@@ -1,82 +1,82 @@
 export const id = 266;
 export const ids = [266];
 export const modules = {
-  42331: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      getBlockFaces: () => hC,
-      getIngameIconUrl: () => rC,
-      getItemIconUrl: () => QC,
-      getItemTextureUrl: () => kC,
-      getParticleTextureUrl: () => yC
+  42196: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      getBlockFaces: () => as,
+      getIngameIconUrl: () => As,
+      getItemIconUrl: () => Os,
+      getItemTextureUrl: () => Bs,
+      getParticleTextureUrl: () => Ms
     });
-    var oC = lC(5510),
-      aC = lC(39094),
-      PC = lC(10700),
-      AC = lC(4603);
-    const KC = new Set,
-      LC = new Set;
-    let vC = null;
+    var Ts = fs(5505),
+      ws = fs(39001),
+      Ds = fs(10655),
+      Ks = fs(4608);
+    const ls = new Set,
+      Fs = new Set;
+    let vs = null;
 
-    function bC(CC) {
-      KC.has(CC) || (KC.add(CC), LC.add(CC), vC ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${LC.size} names`, [...LC]), LC.clear(), vC = null
+    function Us(ss) {
+      ls.has(ss) || (ls.add(ss), Fs.add(ss), vs ??= setTimeout((() => {
+        console.warn(`Docs gallery: no default texture for ${Fs.size} names`, [...Fs]), Fs.clear(), vs = null
       }), 1e3))
     }
 
-    function cC(CC, DC) {
+    function Hs(ss, Qs) {
       try {
-        return (0, PC.getDefaultTexture)(CC, DC).url
+        return (0, Ds.getDefaultTexture)(ss, Qs).url
       } catch {
-        return bC(CC), null
+        return Us(ss), null
       }
     }
 
-    function hC(CC) {
-      var DC, lC;
-      const PC = aC.s[CC];
-      if (!PC || PC.itemTexture || !PC.textureInfo) return null;
+    function as(ss) {
+      var Qs, fs;
+      const Ds = ws.n[ss];
+      if (!Ds || Ds.itemTexture || !Ds.textureInfo) return null;
       const {
-        textureInfo: KC,
-        texturePerSide: LC
-      } = PC, vC = CC => {
-        return "string" === typeof(DC = LC && Array.isArray(KC) ? KC[LC[CC]] : KC) ? cC(DC, AC.e.BLOCK) : DC && "object" === typeof DC && "animTextures" in DC ? cC((0, oC.j)(DC), AC.e.BLOCK) : null;
-        var DC
-      }, bC = vC(2);
-      return bC ? {
-        top: bC,
-        left: null !== (DC = vC(4)) && void 0 !== DC ? DC : bC,
-        right: null !== (lC = vC(0)) && void 0 !== lC ? lC : bC
+        textureInfo: ls,
+        texturePerSide: Fs
+      } = Ds, vs = ss => {
+        return "string" === typeof(Qs = Fs && Array.isArray(ls) ? ls[Fs[ss]] : ls) ? Hs(Qs, Ks.i.BLOCK) : Qs && "object" === typeof Qs && "animTextures" in Qs ? Hs((0, Ts.j)(Qs), Ks.i.BLOCK) : null;
+        var Qs
+      }, Us = vs(2);
+      return Us ? {
+        top: Us,
+        left: null !== (Qs = vs(4)) && void 0 !== Qs ? Qs : Us,
+        right: null !== (fs = vs(0)) && void 0 !== fs ? fs : Us
       } : null
     }
 
-    function kC(CC) {
-      var DC;
-      const lC = aC.s[CC];
-      return cC(null !== (DC = null === lC || void 0 === lC ? void 0 : lC.itemTexture) && void 0 !== DC ? DC : "string" === typeof(null === lC || void 0 === lC ? void 0 : lC.textureInfo) ? lC.textureInfo : CC, AC.e.ITEM)
+    function Bs(ss) {
+      var Qs;
+      const fs = ws.n[ss];
+      return Hs(null !== (Qs = null === fs || void 0 === fs ? void 0 : fs.itemTexture) && void 0 !== Qs ? Qs : "string" === typeof(null === fs || void 0 === fs ? void 0 : fs.textureInfo) ? fs.textureInfo : ss, Ks.i.ITEM)
     }
 
-    function QC(CC) {
-      var DC, lC;
-      return aC.s[CC] ? null !== (DC = null === (lC = hC(CC)) || void 0 === lC ? void 0 : lC.top) && void 0 !== DC ? DC : kC(CC) : null
+    function Os(ss) {
+      var Qs, fs;
+      return ws.n[ss] ? null !== (Qs = null === (fs = as(ss)) || void 0 === fs ? void 0 : fs.top) && void 0 !== Qs ? Qs : Bs(ss) : null
     }
 
-    function rC(CC) {
-      return cC(CC, AC.e.ICON)
+    function As(ss) {
+      return Hs(ss, Ks.i.ICON)
     }
 
-    function yC(CC) {
+    function Ms(ss) {
       try {
-        return lC(4780)(`./${CC}.png`)
+        return fs(4772)(`./${ss}.png`)
       } catch {
-        return bC(CC), null
+        return Us(ss), null
       }
     }
   },
-  39121: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => oC
+  39026: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ts
     });
-    const oC = {
+    const Ts = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -238,4 +238,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

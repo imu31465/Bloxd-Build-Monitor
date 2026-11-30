@@ -1,585 +1,585 @@
-/*! For license information please see u1vbvt.241.54dd4f9b.chunk.js.LICENSE.txt */
+/*! For license information please see qj933q.241.bd3f599f.chunk.js.LICENSE.txt */
 export const id = 241;
 export const ids = [241];
 export const modules = {
-  41961: (CC, DC, lC) => {
-    function oC() {
+  41821: (ss, Qs, fs) => {
+    function Ts() {
       return "object" === typeof process && "object" === typeof process.versions && "undefined" !== typeof process.versions.node
     }
 
-    function aC(CC) {
-      return CC instanceof Uint8Array && (!oC() || !Buffer.isBuffer(CC))
+    function ws(ss) {
+      return ss instanceof Uint8Array && (!Ts() || !Buffer.isBuffer(ss))
     }
 
-    function PC(CC) {
-      return CC instanceof ArrayBuffer
+    function Ds(ss) {
+      return ss instanceof ArrayBuffer
     }
 
-    function AC(CC) {
-      return !!oC() && Buffer.isBuffer(CC)
+    function Ks(ss) {
+      return !!Ts() && Buffer.isBuffer(ss)
     }
-    var KC = lC(41968).b,
-      LC = lC(41970).b,
-      vC = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
-    DC.e = function(CC) {
-      if (!aC(CC) && !PC(CC) && !AC(CC)) throw new TypeError(vC);
-      var DC = !1,
-        lC = !1;
-      aC(CC) ? DC = !0 : PC(CC) && (lC = !0, CC = new Uint8Array(CC));
-      var oC, KC, bC, cC = new LC(CC),
-        hC = cC.maxCompressedLength();
-      if (DC ? (oC = new Uint8Array(hC), bC = cC.compressToBuffer(oC)) : lC ? (oC = new ArrayBuffer(hC), KC = new Uint8Array(oC), bC = cC.compressToBuffer(KC)) : (oC = Buffer.alloc(hC), bC = cC.compressToBuffer(oC)), !oC.slice) {
-        var kC = new Uint8Array(Array.prototype.slice.call(oC, 0, bC));
-        if (DC) return kC;
-        if (lC) return kC.buffer;
+    var ls = fs(41823).d,
+      Fs = fs(41832).e,
+      vs = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
+    Qs.b = function(ss) {
+      if (!ws(ss) && !Ds(ss) && !Ks(ss)) throw new TypeError(vs);
+      var Qs = !1,
+        fs = !1;
+      ws(ss) ? Qs = !0 : Ds(ss) && (fs = !0, ss = new Uint8Array(ss));
+      var Ts, ls, Us, Hs = new Fs(ss),
+        as = Hs.maxCompressedLength();
+      if (Qs ? (Ts = new Uint8Array(as), Us = Hs.compressToBuffer(Ts)) : fs ? (Ts = new ArrayBuffer(as), ls = new Uint8Array(Ts), Us = Hs.compressToBuffer(ls)) : (Ts = Buffer.alloc(as), Us = Hs.compressToBuffer(Ts)), !Ts.slice) {
+        var Bs = new Uint8Array(Array.prototype.slice.call(Ts, 0, Us));
+        if (Qs) return Bs;
+        if (fs) return Bs.buffer;
         throw new Error("Not implemented")
       }
-      return oC.slice(0, bC)
+      return Ts.slice(0, Us)
     }
   },
-  41970: (CC, DC) => {
-    var lC = new Array(15);
+  41832: (ss, Qs) => {
+    var fs = new Array(15);
 
-    function oC(CC, DC) {
-      return 506832829 * CC >>> DC
+    function Ts(ss, Qs) {
+      return 506832829 * ss >>> Qs
     }
 
-    function aC(CC, DC) {
-      return CC[DC] + (CC[DC + 1] << 8) + (CC[DC + 2] << 16) + (CC[DC + 3] << 24)
+    function ws(ss, Qs) {
+      return ss[Qs] + (ss[Qs + 1] << 8) + (ss[Qs + 2] << 16) + (ss[Qs + 3] << 24)
     }
 
-    function PC(CC, DC, lC) {
-      return CC[DC] === CC[lC] && CC[DC + 1] === CC[lC + 1] && CC[DC + 2] === CC[lC + 2] && CC[DC + 3] === CC[lC + 3]
+    function Ds(ss, Qs, fs) {
+      return ss[Qs] === ss[fs] && ss[Qs + 1] === ss[fs + 1] && ss[Qs + 2] === ss[fs + 2] && ss[Qs + 3] === ss[fs + 3]
     }
 
-    function AC(CC, DC, lC, oC, aC) {
-      return lC <= 60 ? (oC[aC] = lC - 1 << 2, aC += 1) : lC < 256 ? (oC[aC] = 240, oC[aC + 1] = lC - 1, aC += 2) : (oC[aC] = 244, oC[aC + 1] = lC - 1 & 255, oC[aC + 2] = lC - 1 >>> 8, aC += 3),
-        function(CC, DC, lC, oC, aC) {
-          var PC;
-          for (PC = 0; PC < aC; PC++) lC[oC + PC] = CC[DC + PC]
-        }(CC, DC, oC, aC, lC), aC + lC
+    function Ks(ss, Qs, fs, Ts, ws) {
+      return fs <= 60 ? (Ts[ws] = fs - 1 << 2, ws += 1) : fs < 256 ? (Ts[ws] = 240, Ts[ws + 1] = fs - 1, ws += 2) : (Ts[ws] = 244, Ts[ws + 1] = fs - 1 & 255, Ts[ws + 2] = fs - 1 >>> 8, ws += 3),
+        function(ss, Qs, fs, Ts, ws) {
+          var Ds;
+          for (Ds = 0; Ds < ws; Ds++) fs[Ts + Ds] = ss[Qs + Ds]
+        }(ss, Qs, Ts, ws, fs), ws + fs
     }
 
-    function KC(CC, DC, lC, oC) {
-      return oC < 12 && lC < 2048 ? (CC[DC] = 1 + (oC - 4 << 2) + (lC >>> 8 << 5), CC[DC + 1] = 255 & lC, DC + 2) : (CC[DC] = 2 + (oC - 1 << 2), CC[DC + 1] = 255 & lC, CC[DC + 2] = lC >>> 8, DC + 3)
+    function ls(ss, Qs, fs, Ts) {
+      return Ts < 12 && fs < 2048 ? (ss[Qs] = 1 + (Ts - 4 << 2) + (fs >>> 8 << 5), ss[Qs + 1] = 255 & fs, Qs + 2) : (ss[Qs] = 2 + (Ts - 1 << 2), ss[Qs + 1] = 255 & fs, ss[Qs + 2] = fs >>> 8, Qs + 3)
     }
 
-    function LC(CC, DC, lC, oC) {
-      for (; oC >= 68;) DC = KC(CC, DC, lC, 64), oC -= 64;
-      return oC > 64 && (DC = KC(CC, DC, lC, 60), oC -= 60), KC(CC, DC, lC, oC)
+    function Fs(ss, Qs, fs, Ts) {
+      for (; Ts >= 68;) Qs = ls(ss, Qs, fs, 64), Ts -= 64;
+      return Ts > 64 && (Qs = ls(ss, Qs, fs, 60), Ts -= 60), ls(ss, Qs, fs, Ts)
     }
 
-    function vC(CC, DC, KC, vC, bC) {
-      for (var cC = 1; 1 << cC <= KC && cC <= 14;) cC += 1;
-      var hC = 32 - (cC -= 1);
-      "undefined" === typeof lC[cC] && (lC[cC] = new Uint16Array(1 << cC));
-      var kC, QC = lC[cC];
-      for (kC = 0; kC < QC.length; kC++) QC[kC] = 0;
-      var rC, yC, iC, XC, RC, EC, xC, nC, wC, uC, jC = DC + KC,
-        SC = DC,
-        BC = DC,
-        sC = !0;
-      if (KC >= 15)
-        for (rC = jC - 15, iC = oC(aC(CC, DC += 1), hC); sC;) {
-          EC = 32, XC = DC;
+    function vs(ss, Qs, ls, vs, Us) {
+      for (var Hs = 1; 1 << Hs <= ls && Hs <= 14;) Hs += 1;
+      var as = 32 - (Hs -= 1);
+      "undefined" === typeof fs[Hs] && (fs[Hs] = new Uint16Array(1 << Hs));
+      var Bs, Os = fs[Hs];
+      for (Bs = 0; Bs < Os.length; Bs++) Os[Bs] = 0;
+      var As, Ms, ys, es, ns, Ns, cs, Gs, Cs, ks, hs = Qs + ls,
+        Zs = Qs,
+        Ls = Qs,
+        ds = !0;
+      if (ls >= 15)
+        for (As = hs - 15, ys = Ts(ws(ss, Qs += 1), as); ds;) {
+          Ns = 32, es = Qs;
           do {
-            if (yC = iC, xC = EC >>> 5, EC += 1, XC = (DC = XC) + xC, DC > rC) {
-              sC = !1;
+            if (Ms = ys, cs = Ns >>> 5, Ns += 1, es = (Qs = es) + cs, Qs > As) {
+              ds = !1;
               break
             }
-            iC = oC(aC(CC, XC), hC), RC = SC + QC[yC], QC[yC] = DC - SC
-          } while (!PC(CC, DC, RC));
-          if (!sC) break;
-          bC = AC(CC, BC, DC - BC, vC, bC);
+            ys = Ts(ws(ss, es), as), ns = Zs + Os[Ms], Os[Ms] = Qs - Zs
+          } while (!Ds(ss, Qs, ns));
+          if (!ds) break;
+          Us = Ks(ss, Ls, Qs - Ls, vs, Us);
           do {
-            for (nC = DC, wC = 4; DC + wC < jC && CC[DC + wC] === CC[RC + wC];) wC += 1;
-            if (DC += wC, bC = LC(vC, bC, nC - RC, wC), BC = DC, DC >= rC) {
-              sC = !1;
+            for (Gs = Qs, Cs = 4; Qs + Cs < hs && ss[Qs + Cs] === ss[ns + Cs];) Cs += 1;
+            if (Qs += Cs, Us = Fs(vs, Us, Gs - ns, Cs), Ls = Qs, Qs >= As) {
+              ds = !1;
               break
             }
-            QC[oC(aC(CC, DC - 1), hC)] = DC - 1 - SC, RC = SC + QC[uC = oC(aC(CC, DC), hC)], QC[uC] = DC - SC
-          } while (PC(CC, DC, RC));
-          if (!sC) break;
-          iC = oC(aC(CC, DC += 1), hC)
+            Os[Ts(ws(ss, Qs - 1), as)] = Qs - 1 - Zs, ns = Zs + Os[ks = Ts(ws(ss, Qs), as)], Os[ks] = Qs - Zs
+          } while (Ds(ss, Qs, ns));
+          if (!ds) break;
+          ys = Ts(ws(ss, Qs += 1), as)
         }
-      return BC < jC && (bC = AC(CC, BC, jC - BC, vC, bC)), bC
+      return Ls < hs && (Us = Ks(ss, Ls, hs - Ls, vs, Us)), Us
     }
 
-    function bC(CC) {
-      this.array = CC
+    function Us(ss) {
+      this.array = ss
     }
-    bC.prototype.maxCompressedLength = function() {
-      var CC = this.array.length;
-      return 32 + CC + Math.floor(CC / 6)
-    }, bC.prototype.compressToBuffer = function(CC) {
-      var DC, lC = this.array,
-        oC = lC.length,
-        aC = 0,
-        PC = 0;
-      for (PC = function(CC, DC, lC) {
+    Us.prototype.maxCompressedLength = function() {
+      var ss = this.array.length;
+      return 32 + ss + Math.floor(ss / 6)
+    }, Us.prototype.compressToBuffer = function(ss) {
+      var Qs, fs = this.array,
+        Ts = fs.length,
+        ws = 0,
+        Ds = 0;
+      for (Ds = function(ss, Qs, fs) {
           do {
-            DC[lC] = 127 & CC, (CC >>>= 7) > 0 && (DC[lC] += 128), lC += 1
-          } while (CC > 0);
-          return lC
-        }(oC, CC, PC); aC < oC;) PC = vC(lC, aC, DC = Math.min(oC - aC, 65536), CC, PC), aC += DC;
-      return PC
-    }, DC.b = bC
+            Qs[fs] = 127 & ss, (ss >>>= 7) > 0 && (Qs[fs] += 128), fs += 1
+          } while (ss > 0);
+          return fs
+        }(Ts, ss, Ds); ws < Ts;) Ds = vs(fs, ws, Qs = Math.min(Ts - ws, 65536), ss, Ds), ws += Qs;
+      return Ds
+    }, Qs.e = Us
   },
-  41968: (CC, DC) => {
-    var lC = [0, 255, 65535, 16777215, 4294967295];
+  41823: (ss, Qs) => {
+    var fs = [0, 255, 65535, 16777215, 4294967295];
 
-    function oC(CC, DC, lC, oC, aC) {
-      var PC;
-      for (PC = 0; PC < aC; PC++) lC[oC + PC] = CC[DC + PC]
+    function Ts(ss, Qs, fs, Ts, ws) {
+      var Ds;
+      for (Ds = 0; Ds < ws; Ds++) fs[Ts + Ds] = ss[Qs + Ds]
     }
 
-    function aC(CC, DC, lC, oC) {
-      var aC;
-      for (aC = 0; aC < oC; aC++) CC[DC + aC] = CC[DC - lC + aC]
+    function ws(ss, Qs, fs, Ts) {
+      var ws;
+      for (ws = 0; ws < Ts; ws++) ss[Qs + ws] = ss[Qs - fs + ws]
     }
 
-    function PC(CC) {
-      this.array = CC, this.pos = 0
+    function Ds(ss) {
+      this.array = ss, this.pos = 0
     }
-    PC.prototype.readUncompressedLength = function() {
-      for (var CC, DC, lC = 0, oC = 0; oC < 32 && this.pos < this.array.length;) {
-        if (CC = this.array[this.pos], this.pos += 1, (DC = 127 & CC) << oC >>> oC !== DC) return -1;
-        if (lC |= DC << oC, CC < 128) return lC;
-        oC += 7
+    Ds.prototype.readUncompressedLength = function() {
+      for (var ss, Qs, fs = 0, Ts = 0; Ts < 32 && this.pos < this.array.length;) {
+        if (ss = this.array[this.pos], this.pos += 1, (Qs = 127 & ss) << Ts >>> Ts !== Qs) return -1;
+        if (fs |= Qs << Ts, ss < 128) return fs;
+        Ts += 7
       }
       return -1
-    }, PC.prototype.uncompressToBuffer = function(CC) {
-      for (var DC, PC, AC, KC, LC = this.array, vC = LC.length, bC = this.pos, cC = 0; bC < LC.length;)
-        if (DC = LC[bC], bC += 1, 0 === (3 & DC)) {
-          if ((PC = 1 + (DC >>> 2)) > 60) {
-            if (bC + 3 >= vC) return !1;
-            AC = PC - 60, PC = 1 + ((PC = LC[bC] + (LC[bC + 1] << 8) + (LC[bC + 2] << 16) + (LC[bC + 3] << 24)) & lC[AC]), bC += AC
+    }, Ds.prototype.uncompressToBuffer = function(ss) {
+      for (var Qs, Ds, Ks, ls, Fs = this.array, vs = Fs.length, Us = this.pos, Hs = 0; Us < Fs.length;)
+        if (Qs = Fs[Us], Us += 1, 0 === (3 & Qs)) {
+          if ((Ds = 1 + (Qs >>> 2)) > 60) {
+            if (Us + 3 >= vs) return !1;
+            Ks = Ds - 60, Ds = 1 + ((Ds = Fs[Us] + (Fs[Us + 1] << 8) + (Fs[Us + 2] << 16) + (Fs[Us + 3] << 24)) & fs[Ks]), Us += Ks
           }
-          if (bC + PC > vC) return !1;
-          oC(LC, bC, CC, cC, PC), bC += PC, cC += PC
+          if (Us + Ds > vs) return !1;
+          Ts(Fs, Us, ss, Hs, Ds), Us += Ds, Hs += Ds
         } else {
-          switch (3 & DC) {
+          switch (3 & Qs) {
             case 1:
-              PC = 4 + (DC >>> 2 & 7), KC = LC[bC] + (DC >>> 5 << 8), bC += 1;
+              Ds = 4 + (Qs >>> 2 & 7), ls = Fs[Us] + (Qs >>> 5 << 8), Us += 1;
               break;
             case 2:
-              if (bC + 1 >= vC) return !1;
-              PC = 1 + (DC >>> 2), KC = LC[bC] + (LC[bC + 1] << 8), bC += 2;
+              if (Us + 1 >= vs) return !1;
+              Ds = 1 + (Qs >>> 2), ls = Fs[Us] + (Fs[Us + 1] << 8), Us += 2;
               break;
             case 3:
-              if (bC + 3 >= vC) return !1;
-              PC = 1 + (DC >>> 2), KC = LC[bC] + (LC[bC + 1] << 8) + (LC[bC + 2] << 16) + (LC[bC + 3] << 24), bC += 4
+              if (Us + 3 >= vs) return !1;
+              Ds = 1 + (Qs >>> 2), ls = Fs[Us] + (Fs[Us + 1] << 8) + (Fs[Us + 2] << 16) + (Fs[Us + 3] << 24), Us += 4
           }
-          if (0 === KC || KC > cC) return !1;
-          aC(CC, cC, KC, PC), cC += PC
+          if (0 === ls || ls > Hs) return !1;
+          ws(ss, Hs, ls, Ds), Hs += Ds
         } return !0
-    }, DC.b = PC
+    }, Qs.d = Ds
   },
-  37970: CC => {
-    CC.exports = function(CC, DC, lC, oC) {
-      var aC = self || window;
+  37890: ss => {
+    ss.exports = function(ss, Qs, fs, Ts) {
+      var ws = self || window;
       try {
         try {
-          var PC;
+          var Ds;
           try {
-            PC = new aC.Blob([CC])
-          } catch (vC) {
-            (PC = new(aC.BlobBuilder || aC.WebKitBlobBuilder || aC.MozBlobBuilder || aC.MSBlobBuilder)).append(CC), PC = PC.getBlob()
+            Ds = new ws.Blob([ss])
+          } catch (vs) {
+            (Ds = new(ws.BlobBuilder || ws.WebKitBlobBuilder || ws.MozBlobBuilder || ws.MSBlobBuilder)).append(ss), Ds = Ds.getBlob()
           }
-          var AC = aC.URL || aC.webkitURL,
-            KC = AC.createObjectURL(PC),
-            LC = new aC[DC](KC, lC);
-          return AC.revokeObjectURL(KC), LC
-        } catch (vC) {
-          return new aC[DC]("data:application/javascript,".concat(encodeURIComponent(CC)), lC)
+          var Ks = ws.URL || ws.webkitURL,
+            ls = Ks.createObjectURL(Ds),
+            Fs = new ws[Qs](ls, fs);
+          return Ks.revokeObjectURL(ls), Fs
+        } catch (vs) {
+          return new ws[Qs]("data:application/javascript,".concat(encodeURIComponent(ss)), fs)
         }
-      } catch (vC) {
-        if (!oC) throw Error("Inline worker is not supported");
-        return new aC[DC](oC, lC)
+      } catch (vs) {
+        if (!Ts) throw Error("Inline worker is not supported");
+        return new ws[Qs](Ts, fs)
       }
     }
   },
-  42096: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC,
-      e: () => aC,
-      h: () => vC,
-      k: () => kC,
-      n: () => AC,
-      q: () => QC
+  41968: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ds,
+      i: () => ws,
+      l: () => vs,
+      p: () => Bs,
+      r: () => Ks,
+      s: () => Os
     });
-    var oC = lC(42098);
-    const aC = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
-      PC = [-1, 1, 2, 3, 4, 5, 6, 8],
-      AC = CC => {
-        if (!CC || CC.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
-        const DC = new oC.b(CC),
-          lC = KC(DC),
+    var Ts = fs(41976);
+    const ws = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
+      Ds = [-1, 1, 2, 3, 4, 5, 6, 8],
+      Ks = ss => {
+        if (!ss || ss.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
+        const Qs = new Ts.e(ss),
+          fs = ls(Qs),
           {
-            frequencyIndex: aC,
-            sampleRate: AC
-          } = LC(DC),
-          vC = DC.readBits(4);
-        let bC = null;
-        vC >= 1 && vC <= 7 && (bC = PC[vC]);
-        let cC = lC,
-          hC = !1,
-          kC = AC;
-        if (5 === lC || 29 === lC) hC = 29 === lC, kC = LC(DC).sampleRate, cC = KC(DC), 22 === cC && DC.skipBits(4);
+            frequencyIndex: ws,
+            sampleRate: Ks
+          } = Fs(Qs),
+          vs = Qs.readBits(4);
+        let Us = null;
+        vs >= 1 && vs <= 7 && (Us = Ds[vs]);
+        let Hs = fs,
+          as = !1,
+          Bs = Ks;
+        if (5 === fs || 29 === fs) as = 29 === fs, Bs = Fs(Qs).sampleRate, Hs = ls(Qs), 22 === Hs && Qs.skipBits(4);
         else
-          for (; DC.getBitsLeft() > 15;) {
-            const CC = DC.pos;
-            if (695 === DC.readBits(11)) {
-              5 === KC(DC) && DC.readBits(1) && (kC = LC(DC).sampleRate, DC.getBitsLeft() > 11 && 1352 === DC.readBits(11) && (hC = !!DC.readBits(1)));
+          for (; Qs.getBitsLeft() > 15;) {
+            const ss = Qs.pos;
+            if (695 === Qs.readBits(11)) {
+              5 === ls(Qs) && Qs.readBits(1) && (Bs = Fs(Qs).sampleRate, Qs.getBitsLeft() > 11 && 1352 === Qs.readBits(11) && (as = !!Qs.readBits(1)));
               break
             }
-            DC.pos = CC + 1
+            Qs.pos = ss + 1
           }
-        return null !== bC && bC > 1 && (hC = !1), {
-          objectType: lC,
-          coreObjectType: cC,
-          frequencyIndex: aC,
-          channelConfiguration: vC,
-          outputSampleRate: kC,
-          outputNumberOfChannels: hC && 1 === bC ? 2 : bC
+        return null !== Us && Us > 1 && (as = !1), {
+          objectType: fs,
+          coreObjectType: Hs,
+          frequencyIndex: ws,
+          channelConfiguration: vs,
+          outputSampleRate: Bs,
+          outputNumberOfChannels: as && 1 === Us ? 2 : Us
         }
       },
-      KC = CC => {
-        const DC = CC.readBits(5);
-        return 31 === DC ? 32 + CC.readBits(6) : DC
+      ls = ss => {
+        const Qs = ss.readBits(5);
+        return 31 === Qs ? 32 + ss.readBits(6) : Qs
       },
-      LC = CC => {
-        const DC = CC.readBits(4);
-        return 15 === DC ? {
-          frequencyIndex: DC,
-          sampleRate: CC.readBits(24)
+      Fs = ss => {
+        const Qs = ss.readBits(4);
+        return 15 === Qs ? {
+          frequencyIndex: Qs,
+          sampleRate: ss.readBits(24)
         } : {
-          frequencyIndex: DC,
-          sampleRate: DC < aC.length ? aC[DC] : null
+          frequencyIndex: Qs,
+          sampleRate: Qs < ws.length ? ws[Qs] : null
         }
       },
-      vC = CC => {
-        const DC = 5 === CC.objectType || 29 === CC.objectType,
-          lC = 29 === CC.objectType,
-          aC = DC ? CC.outputSampleRate / 2 : CC.outputSampleRate,
-          AC = lC ? 1 : CC.outputNumberOfChannels,
-          KC = PC.indexOf(AC);
-        if (-1 === KC) throw new TypeError(`Unsupported number of channels: ${CC.outputNumberOfChannels}`);
-        let LC = 16;
-        CC.objectType >= 32 && (LC += 6), 15 === hC(aC) && (LC += 24), DC && (LC += 9, 15 === hC(CC.outputSampleRate) && (LC += 24));
-        const vC = Math.ceil(LC / 8),
-          kC = new Uint8Array(vC),
-          QC = new oC.b(kC);
-        return bC(QC, CC.objectType), cC(QC, aC), QC.writeBits(4, KC), DC && (cC(QC, CC.outputSampleRate), bC(QC, 2)), QC.writeBits(3, 0), kC
+      vs = ss => {
+        const Qs = 5 === ss.objectType || 29 === ss.objectType,
+          fs = 29 === ss.objectType,
+          ws = Qs ? ss.outputSampleRate / 2 : ss.outputSampleRate,
+          Ks = fs ? 1 : ss.outputNumberOfChannels,
+          ls = Ds.indexOf(Ks);
+        if (-1 === ls) throw new TypeError(`Unsupported number of channels: ${ss.outputNumberOfChannels}`);
+        let Fs = 16;
+        ss.objectType >= 32 && (Fs += 6), 15 === as(ws) && (Fs += 24), Qs && (Fs += 9, 15 === as(ss.outputSampleRate) && (Fs += 24));
+        const vs = Math.ceil(Fs / 8),
+          Bs = new Uint8Array(vs),
+          Os = new Ts.e(Bs);
+        return Us(Os, ss.objectType), Hs(Os, ws), Os.writeBits(4, ls), Qs && (Hs(Os, ss.outputSampleRate), Us(Os, 2)), Os.writeBits(3, 0), Bs
       },
-      bC = (CC, DC) => {
-        DC < 32 ? CC.writeBits(5, DC) : (CC.writeBits(5, 31), CC.writeBits(6, DC - 32))
+      Us = (ss, Qs) => {
+        Qs < 32 ? ss.writeBits(5, Qs) : (ss.writeBits(5, 31), ss.writeBits(6, Qs - 32))
       },
-      cC = (CC, DC) => {
-        const lC = hC(DC);
-        CC.writeBits(4, lC), 15 === lC && CC.writeBits(24, DC)
+      Hs = (ss, Qs) => {
+        const fs = as(Qs);
+        ss.writeBits(4, fs), 15 === fs && ss.writeBits(24, Qs)
       },
-      hC = CC => {
-        const DC = aC.indexOf(CC);
-        return -1 === DC ? 15 : DC
+      as = ss => {
+        const Qs = ws.indexOf(ss);
+        return -1 === Qs ? 15 : Qs
       },
-      kC = CC => {
-        const DC = new Uint8Array(7),
-          lC = new oC.b(DC),
+      Bs = ss => {
+        const Qs = new Uint8Array(7),
+          fs = new Ts.e(Qs),
           {
-            coreObjectType: aC,
-            frequencyIndex: PC,
-            channelConfiguration: AC
-          } = CC,
-          KC = aC - 1;
-        return lC.writeBits(12, 4095), lC.writeBits(1, 0), lC.writeBits(2, 0), lC.writeBits(1, 1), lC.writeBits(2, KC), lC.writeBits(4, PC), lC.writeBits(1, 0), lC.writeBits(3, AC), lC.writeBits(1, 0), lC.writeBits(1, 0), lC.writeBits(1, 0), lC.writeBits(1, 0), lC.skipBits(13), lC.writeBits(11, 2047), lC.writeBits(2, 0), {
-          header: DC,
-          bitstream: lC
+            coreObjectType: ws,
+            frequencyIndex: Ds,
+            channelConfiguration: Ks
+          } = ss,
+          ls = ws - 1;
+        return fs.writeBits(12, 4095), fs.writeBits(1, 0), fs.writeBits(2, 0), fs.writeBits(1, 1), fs.writeBits(2, ls), fs.writeBits(4, Ds), fs.writeBits(1, 0), fs.writeBits(3, Ks), fs.writeBits(1, 0), fs.writeBits(1, 0), fs.writeBits(1, 0), fs.writeBits(1, 0), fs.skipBits(13), fs.writeBits(11, 2047), fs.writeBits(2, 0), {
+          header: Qs,
+          bitstream: fs
         }
       },
-      QC = (CC, DC) => {
-        CC.pos = 30, CC.writeBits(13, DC)
+      Os = (ss, Qs) => {
+        ss.pos = 30, ss.writeBits(13, Qs)
       }
   },
-  42098: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => oC
+  41976: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ts
     });
-    class oC {
-      constructor(CC) {
-        this.bytes = CC, this.pos = 0
+    class Ts {
+      constructor(ss) {
+        this.bytes = ss, this.pos = 0
       }
-      seekToByte(CC) {
-        this.pos = 8 * CC
+      seekToByte(ss) {
+        this.pos = 8 * ss
       }
       readBit() {
-        const CC = Math.floor(this.pos / 8),
-          DC = this.bytes[CC] ?? 0,
-          lC = 7 - (7 & this.pos),
-          oC = (DC & 1 << lC) >> lC;
-        return this.pos++, oC
+        const ss = Math.floor(this.pos / 8),
+          Qs = this.bytes[ss] ?? 0,
+          fs = 7 - (7 & this.pos),
+          Ts = (Qs & 1 << fs) >> fs;
+        return this.pos++, Ts
       }
-      readBits(CC) {
-        if (1 === CC) return this.readBit();
-        let DC = 0;
-        for (let lC = 0; lC < CC; lC++) DC <<= 1, DC |= this.readBit();
-        return DC
+      readBits(ss) {
+        if (1 === ss) return this.readBit();
+        let Qs = 0;
+        for (let fs = 0; fs < ss; fs++) Qs <<= 1, Qs |= this.readBit();
+        return Qs
       }
-      writeBits(CC, DC) {
-        const lC = this.pos + CC;
-        for (let oC = this.pos; oC < lC; oC++) {
-          const CC = Math.floor(oC / 8);
-          let aC = this.bytes[CC];
-          const PC = 7 - (7 & oC);
-          aC &= ~(1 << PC), aC |= (DC & 1 << lC - oC - 1) >> lC - oC - 1 << PC, this.bytes[CC] = aC
+      writeBits(ss, Qs) {
+        const fs = this.pos + ss;
+        for (let Ts = this.pos; Ts < fs; Ts++) {
+          const ss = Math.floor(Ts / 8);
+          let ws = this.bytes[ss];
+          const Ds = 7 - (7 & Ts);
+          ws &= ~(1 << Ds), ws |= (Qs & 1 << fs - Ts - 1) >> fs - Ts - 1 << Ds, this.bytes[ss] = ws
         }
-        this.pos = lC
+        this.pos = fs
       }
-      copyBits(CC, DC) {
-        let lC = 0;
-        for (; lC < CC - 7; lC += 8) this.writeBits(8, DC.readBits(8));
-        const oC = CC - lC;
-        oC > 0 && this.writeBits(oC, DC.readBits(oC))
+      copyBits(ss, Qs) {
+        let fs = 0;
+        for (; fs < ss - 7; fs += 8) this.writeBits(8, Qs.readBits(8));
+        const Ts = ss - fs;
+        Ts > 0 && this.writeBits(Ts, Qs.readBits(Ts))
       }
       readAlignedByte() {
         if (this.pos % 8 !== 0) throw new Error("Bitstream is not byte-aligned.");
-        const CC = this.pos / 8,
-          DC = this.bytes[CC] ?? 0;
-        return this.pos += 8, DC
+        const ss = this.pos / 8,
+          Qs = this.bytes[ss] ?? 0;
+        return this.pos += 8, Qs
       }
-      skipBits(CC) {
-        this.pos += CC
+      skipBits(ss) {
+        this.pos += ss
       }
       getBitsLeft() {
         return 8 * this.bytes.length - this.pos
       }
       clone() {
-        const CC = new oC(this.bytes);
-        return CC.pos = this.pos, CC
+        const ss = new Ts(this.bytes);
+        return ss.pos = this.pos, ss
       }
     }
   },
-  42115: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => pC,
-      g: () => LC,
-      i: () => CD,
-      m: () => zC,
-      q: () => vC,
-      s: () => HC,
-      u: () => QD,
-      x: () => iC,
-      y: () => XC,
-      C: () => YC,
-      E: () => xC,
-      F: () => qC,
-      H: () => gC,
-      J: () => VC,
-      I: () => RC,
-      N: () => BC,
-      P: () => QC,
-      T: () => SC,
-      X: () => JC,
-      $: () => hC,
-      db: () => kC,
-      eb: () => NC,
-      fb: () => cD,
-      ib: () => lD,
-      mb: () => GC,
-      nb: () => WC,
-      ob: () => fC,
-      sb: () => EC,
-      vb: () => eC
+  41985: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => QQ,
+      d: () => Fs,
+      e: () => fQ,
+      i: () => os,
+      k: () => vs,
+      n: () => gs,
+      p: () => MQ,
+      s: () => ys,
+      w: () => es,
+      y: () => Ss,
+      z: () => cs,
+      D: () => ms,
+      G: () => Ps,
+      L: () => Ys,
+      I: () => ns,
+      P: () => Ls,
+      Q: () => Os,
+      T: () => Zs,
+      U: () => Es,
+      W: () => as,
+      Z: () => Bs,
+      bb: () => sQ,
+      cb: () => BQ,
+      eb: () => wQ,
+      ib: () => Rs,
+      kb: () => bs,
+      lb: () => Xs,
+      nb: () => Ns,
+      rb: () => qs
     });
-    var oC = lC(42106),
-      aC = lC(42078),
-      PC = lC(42120);
-    const AC = [48e3, 44100, 32e3],
-      KC = [24e3, 22050, 16e3];
-    var LC, vC, bC = lC(42098),
-      cC = lC(42125);
-    ! function(CC) {
-      CC[CC.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", CC[CC.SLICE_DPA = 2] = "SLICE_DPA", CC[CC.SLICE_DPB = 3] = "SLICE_DPB", CC[CC.SLICE_DPC = 4] = "SLICE_DPC", CC[CC.IDR = 5] = "IDR", CC[CC.SEI = 6] = "SEI", CC[CC.SPS = 7] = "SPS", CC[CC.PPS = 8] = "PPS", CC[CC.AUD = 9] = "AUD", CC[CC.SPS_EXT = 13] = "SPS_EXT"
-    }(LC || (LC = {})),
-    function(CC) {
-      CC[CC.RASL_N = 8] = "RASL_N", CC[CC.RASL_R = 9] = "RASL_R", CC[CC.BLA_W_LP = 16] = "BLA_W_LP", CC[CC.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", CC[CC.VPS_NUT = 32] = "VPS_NUT", CC[CC.SPS_NUT = 33] = "SPS_NUT", CC[CC.PPS_NUT = 34] = "PPS_NUT", CC[CC.AUD_NUT = 35] = "AUD_NUT", CC[CC.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", CC[CC.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
-    }(vC || (vC = {}));
-    const hC = function*(CC) {
-        let DC = 0,
-          lC = -1;
-        for (; DC < CC.length - 2;) {
-          const oC = CC.indexOf(0, DC);
-          if (-1 === oC || oC >= CC.length - 2) break;
-          DC = oC;
-          let aC = 0;
-          DC + 3 < CC.length && 0 === CC[DC + 1] && 0 === CC[DC + 2] && 1 === CC[DC + 3] ? aC = 4 : 0 === CC[DC + 1] && 1 === CC[DC + 2] && (aC = 3), 0 !== aC ? (-1 !== lC && DC > lC && (yield {
-            offset: lC,
-            length: DC - lC
-          }), lC = DC + aC, DC = lC) : DC++
-        } - 1 !== lC && lC < CC.length && (yield {
-          offset: lC,
-          length: CC.length - lC
+    var Ts = fs(41981),
+      ws = fs(41947),
+      Ds = fs(41989);
+    const Ks = [48e3, 44100, 32e3],
+      ls = [24e3, 22050, 16e3];
+    var Fs, vs, Us = fs(41976),
+      Hs = fs(41994);
+    ! function(ss) {
+      ss[ss.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", ss[ss.SLICE_DPA = 2] = "SLICE_DPA", ss[ss.SLICE_DPB = 3] = "SLICE_DPB", ss[ss.SLICE_DPC = 4] = "SLICE_DPC", ss[ss.IDR = 5] = "IDR", ss[ss.SEI = 6] = "SEI", ss[ss.SPS = 7] = "SPS", ss[ss.PPS = 8] = "PPS", ss[ss.AUD = 9] = "AUD", ss[ss.SPS_EXT = 13] = "SPS_EXT"
+    }(Fs || (Fs = {})),
+    function(ss) {
+      ss[ss.RASL_N = 8] = "RASL_N", ss[ss.RASL_R = 9] = "RASL_R", ss[ss.BLA_W_LP = 16] = "BLA_W_LP", ss[ss.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", ss[ss.VPS_NUT = 32] = "VPS_NUT", ss[ss.SPS_NUT = 33] = "SPS_NUT", ss[ss.PPS_NUT = 34] = "PPS_NUT", ss[ss.AUD_NUT = 35] = "AUD_NUT", ss[ss.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", ss[ss.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
+    }(vs || (vs = {}));
+    const as = function*(ss) {
+        let Qs = 0,
+          fs = -1;
+        for (; Qs < ss.length - 2;) {
+          const Ts = ss.indexOf(0, Qs);
+          if (-1 === Ts || Ts >= ss.length - 2) break;
+          Qs = Ts;
+          let ws = 0;
+          Qs + 3 < ss.length && 0 === ss[Qs + 1] && 0 === ss[Qs + 2] && 1 === ss[Qs + 3] ? ws = 4 : 0 === ss[Qs + 1] && 1 === ss[Qs + 2] && (ws = 3), 0 !== ws ? (-1 !== fs && Qs > fs && (yield {
+            offset: fs,
+            length: Qs - fs
+          }), fs = Qs + ws, Qs = fs) : Qs++
+        } - 1 !== fs && fs < ss.length && (yield {
+          offset: fs,
+          length: ss.length - fs
         })
       },
-      kC = function*(CC, DC) {
-        let lC = 0;
-        const oC = new DataView(CC.buffer, CC.byteOffset, CC.byteLength);
-        for (; lC + DC <= CC.length;) {
-          let CC;
-          1 === DC ? CC = oC.getUint8(lC) : 2 === DC ? CC = oC.getUint16(lC, !1) : 3 === DC ? CC = (0, aC.wb)(oC, lC, !1) : ((0, aC.O)(4 === DC), CC = oC.getUint32(lC, !1)), lC += DC, yield {
-            offset: lC,
-            length: CC
-          }, lC += CC
+      Bs = function*(ss, Qs) {
+        let fs = 0;
+        const Ts = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+        for (; fs + Qs <= ss.length;) {
+          let ss;
+          1 === Qs ? ss = Ts.getUint8(fs) : 2 === Qs ? ss = Ts.getUint16(fs, !1) : 3 === Qs ? ss = (0, ws.yb)(Ts, fs, !1) : ((0, ws.K)(4 === Qs), ss = Ts.getUint32(fs, !1)), fs += Qs, yield {
+            offset: fs,
+            length: ss
+          }, fs += ss
         }
       },
-      QC = CC => 31 & CC,
-      rC = CC => {
-        const DC = [],
-          lC = CC.length;
-        for (let oC = 0; oC < lC; oC++) oC + 2 < lC && 0 === CC[oC] && 0 === CC[oC + 1] && 3 === CC[oC + 2] ? (DC.push(0, 0), oC += 2) : DC.push(CC[oC]);
-        return new Uint8Array(DC)
+      Os = ss => 31 & ss,
+      As = ss => {
+        const Qs = [],
+          fs = ss.length;
+        for (let Ts = 0; Ts < fs; Ts++) Ts + 2 < fs && 0 === ss[Ts] && 0 === ss[Ts + 1] && 3 === ss[Ts + 2] ? (Qs.push(0, 0), Ts += 2) : Qs.push(ss[Ts]);
+        return new Uint8Array(Qs)
       },
-      yC = new Uint8Array([0, 0, 0, 1]),
-      iC = CC => {
-        const DC = CC.reduce(((CC, DC) => CC + yC.byteLength + DC.byteLength), 0),
-          lC = new Uint8Array(DC);
-        let oC = 0;
-        for (const aC of CC) lC.set(yC, oC), oC += yC.byteLength, lC.set(aC, oC), oC += aC.byteLength;
-        return lC
+      Ms = new Uint8Array([0, 0, 0, 1]),
+      ys = ss => {
+        const Qs = ss.reduce(((ss, Qs) => ss + Ms.byteLength + Qs.byteLength), 0),
+          fs = new Uint8Array(Qs);
+        let Ts = 0;
+        for (const ws of ss) fs.set(Ms, Ts), Ts += Ms.byteLength, fs.set(ws, Ts), Ts += ws.byteLength;
+        return fs
       },
-      XC = (CC, DC) => {
-        const lC = CC.reduce(((CC, lC) => CC + DC + lC.byteLength), 0),
-          oC = new Uint8Array(lC);
-        let PC = 0;
-        for (const AC of CC) {
-          const CC = new DataView(oC.buffer, oC.byteOffset, oC.byteLength);
-          switch (DC) {
+      es = (ss, Qs) => {
+        const fs = ss.reduce(((ss, fs) => ss + Qs + fs.byteLength), 0),
+          Ts = new Uint8Array(fs);
+        let Ds = 0;
+        for (const Ks of ss) {
+          const ss = new DataView(Ts.buffer, Ts.byteOffset, Ts.byteLength);
+          switch (Qs) {
             case 1:
-              CC.setUint8(PC, AC.byteLength);
+              ss.setUint8(Ds, Ks.byteLength);
               break;
             case 2:
-              CC.setUint16(PC, AC.byteLength, !1);
+              ss.setUint16(Ds, Ks.byteLength, !1);
               break;
             case 3:
-              (0, aC.cd)(CC, PC, AC.byteLength, !1);
+              (0, ws.ed)(ss, Ds, Ks.byteLength, !1);
               break;
             case 4:
-              CC.setUint32(PC, AC.byteLength, !1)
+              ss.setUint32(Ds, Ks.byteLength, !1)
           }
-          PC += DC, oC.set(AC, PC), PC += AC.byteLength
+          Ds += Qs, Ts.set(Ks, Ds), Ds += Ks.byteLength
         }
-        return oC
+        return Ts
       },
-      RC = CC => {
+      ns = ss => {
         try {
-          const DC = [],
-            lC = [],
-            oC = [];
-          for (const aC of hC(CC)) {
-            const PC = CC.subarray(aC.offset, aC.offset + aC.length),
-              AC = QC(PC[0]);
-            AC === LC.SPS ? DC.push(PC) : AC === LC.PPS ? lC.push(PC) : AC === LC.SPS_EXT && oC.push(PC)
+          const Qs = [],
+            fs = [],
+            Ts = [];
+          for (const ws of as(ss)) {
+            const Ds = ss.subarray(ws.offset, ws.offset + ws.length),
+              Ks = Os(Ds[0]);
+            Ks === Fs.SPS ? Qs.push(Ds) : Ks === Fs.PPS ? fs.push(Ds) : Ks === Fs.SPS_EXT && Ts.push(Ds)
           }
-          if (0 === DC.length) return null;
-          if (0 === lC.length) return null;
-          const PC = DC[0],
-            AC = wC(PC);
-          (0, aC.O)(null !== AC);
-          const KC = 100 === AC.profileIdc || 110 === AC.profileIdc || 122 === AC.profileIdc || 144 === AC.profileIdc;
+          if (0 === Qs.length) return null;
+          if (0 === fs.length) return null;
+          const Ds = Qs[0],
+            Ks = Cs(Ds);
+          (0, ws.K)(null !== Ks);
+          const ls = 100 === Ks.profileIdc || 110 === Ks.profileIdc || 122 === Ks.profileIdc || 144 === Ks.profileIdc;
           return {
             configurationVersion: 1,
-            avcProfileIndication: AC.profileIdc,
-            profileCompatibility: AC.constraintFlags,
-            avcLevelIndication: AC.levelIdc,
+            avcProfileIndication: Ks.profileIdc,
+            profileCompatibility: Ks.constraintFlags,
+            avcLevelIndication: Ks.levelIdc,
             lengthSizeMinusOne: 3,
-            sequenceParameterSets: DC,
-            pictureParameterSets: lC,
-            chromaFormat: KC ? AC.chromaFormatIdc : null,
-            bitDepthLumaMinus8: KC ? AC.bitDepthLumaMinus8 : null,
-            bitDepthChromaMinus8: KC ? AC.bitDepthChromaMinus8 : null,
-            sequenceParameterSetExt: KC ? oC : null
+            sequenceParameterSets: Qs,
+            pictureParameterSets: fs,
+            chromaFormat: ls ? Ks.chromaFormatIdc : null,
+            bitDepthLumaMinus8: ls ? Ks.bitDepthLumaMinus8 : null,
+            bitDepthChromaMinus8: ls ? Ks.bitDepthChromaMinus8 : null,
+            sequenceParameterSetExt: ls ? Ts : null
           }
-        } catch (DC) {
-          return PC.b._error("Error building AVC Decoder Configuration Record:", DC), null
+        } catch (Qs) {
+          return Ds.c._error("Error building AVC Decoder Configuration Record:", Qs), null
         }
       },
-      EC = CC => {
-        const DC = [];
-        DC.push(CC.configurationVersion), DC.push(CC.avcProfileIndication), DC.push(CC.profileCompatibility), DC.push(CC.avcLevelIndication), DC.push(252 | 3 & CC.lengthSizeMinusOne), DC.push(224 | 31 & CC.sequenceParameterSets.length);
-        for (const lC of CC.sequenceParameterSets) {
-          const CC = lC.byteLength;
-          DC.push(CC >> 8), DC.push(255 & CC);
-          for (let oC = 0; oC < CC; oC++) DC.push(lC[oC])
+      Ns = ss => {
+        const Qs = [];
+        Qs.push(ss.configurationVersion), Qs.push(ss.avcProfileIndication), Qs.push(ss.profileCompatibility), Qs.push(ss.avcLevelIndication), Qs.push(252 | 3 & ss.lengthSizeMinusOne), Qs.push(224 | 31 & ss.sequenceParameterSets.length);
+        for (const fs of ss.sequenceParameterSets) {
+          const ss = fs.byteLength;
+          Qs.push(ss >> 8), Qs.push(255 & ss);
+          for (let Ts = 0; Ts < ss; Ts++) Qs.push(fs[Ts])
         }
-        DC.push(CC.pictureParameterSets.length);
-        for (const lC of CC.pictureParameterSets) {
-          const CC = lC.byteLength;
-          DC.push(CC >> 8), DC.push(255 & CC);
-          for (let oC = 0; oC < CC; oC++) DC.push(lC[oC])
+        Qs.push(ss.pictureParameterSets.length);
+        for (const fs of ss.pictureParameterSets) {
+          const ss = fs.byteLength;
+          Qs.push(ss >> 8), Qs.push(255 & ss);
+          for (let Ts = 0; Ts < ss; Ts++) Qs.push(fs[Ts])
         }
-        if ((100 === CC.avcProfileIndication || 110 === CC.avcProfileIndication || 122 === CC.avcProfileIndication || 144 === CC.avcProfileIndication) && null !== CC.chromaFormat) {
-          (0, aC.O)(null !== CC.bitDepthLumaMinus8), (0, aC.O)(null !== CC.bitDepthChromaMinus8), (0, aC.O)(null !== CC.sequenceParameterSetExt), DC.push(252 | 3 & CC.chromaFormat), DC.push(248 | 7 & CC.bitDepthLumaMinus8), DC.push(248 | 7 & CC.bitDepthChromaMinus8), DC.push(CC.sequenceParameterSetExt.length);
-          for (const lC of CC.sequenceParameterSetExt) {
-            const CC = lC.byteLength;
-            DC.push(CC >> 8), DC.push(255 & CC);
-            for (let oC = 0; oC < CC; oC++) DC.push(lC[oC])
+        if ((100 === ss.avcProfileIndication || 110 === ss.avcProfileIndication || 122 === ss.avcProfileIndication || 144 === ss.avcProfileIndication) && null !== ss.chromaFormat) {
+          (0, ws.K)(null !== ss.bitDepthLumaMinus8), (0, ws.K)(null !== ss.bitDepthChromaMinus8), (0, ws.K)(null !== ss.sequenceParameterSetExt), Qs.push(252 | 3 & ss.chromaFormat), Qs.push(248 | 7 & ss.bitDepthLumaMinus8), Qs.push(248 | 7 & ss.bitDepthChromaMinus8), Qs.push(ss.sequenceParameterSetExt.length);
+          for (const fs of ss.sequenceParameterSetExt) {
+            const ss = fs.byteLength;
+            Qs.push(ss >> 8), Qs.push(255 & ss);
+            for (let Ts = 0; Ts < ss; Ts++) Qs.push(fs[Ts])
           }
         }
-        return new Uint8Array(DC)
+        return new Uint8Array(Qs)
       },
-      xC = CC => {
+      cs = ss => {
         try {
-          const DC = (0, aC.qd)(CC);
-          let lC = 0;
-          const oC = DC.getUint8(lC++),
-            PC = DC.getUint8(lC++),
-            AC = DC.getUint8(lC++),
-            KC = DC.getUint8(lC++),
-            LC = 3 & DC.getUint8(lC++),
-            vC = 31 & DC.getUint8(lC++),
-            bC = [];
-          for (let aC = 0; aC < vC; aC++) {
-            const oC = DC.getUint16(lC, !1);
-            lC += 2, bC.push(CC.subarray(lC, lC + oC)), lC += oC
+          const Qs = (0, ws.sd)(ss);
+          let fs = 0;
+          const Ts = Qs.getUint8(fs++),
+            Ds = Qs.getUint8(fs++),
+            Ks = Qs.getUint8(fs++),
+            ls = Qs.getUint8(fs++),
+            Fs = 3 & Qs.getUint8(fs++),
+            vs = 31 & Qs.getUint8(fs++),
+            Us = [];
+          for (let ws = 0; ws < vs; ws++) {
+            const Ts = Qs.getUint16(fs, !1);
+            fs += 2, Us.push(ss.subarray(fs, fs + Ts)), fs += Ts
           }
-          const cC = DC.getUint8(lC++),
-            hC = [];
-          for (let aC = 0; aC < cC; aC++) {
-            const oC = DC.getUint16(lC, !1);
-            lC += 2, hC.push(CC.subarray(lC, lC + oC)), lC += oC
+          const Hs = Qs.getUint8(fs++),
+            as = [];
+          for (let ws = 0; ws < Hs; ws++) {
+            const Ts = Qs.getUint16(fs, !1);
+            fs += 2, as.push(ss.subarray(fs, fs + Ts)), fs += Ts
           }
-          const kC = {
-            configurationVersion: oC,
-            avcProfileIndication: PC,
-            profileCompatibility: AC,
-            avcLevelIndication: KC,
-            lengthSizeMinusOne: LC,
-            sequenceParameterSets: bC,
-            pictureParameterSets: hC,
+          const Bs = {
+            configurationVersion: Ts,
+            avcProfileIndication: Ds,
+            profileCompatibility: Ks,
+            avcLevelIndication: ls,
+            lengthSizeMinusOne: Fs,
+            sequenceParameterSets: Us,
+            pictureParameterSets: as,
             chromaFormat: null,
             bitDepthLumaMinus8: null,
             bitDepthChromaMinus8: null,
             sequenceParameterSetExt: null
           };
-          if ((100 === PC || 110 === PC || 122 === PC || 144 === PC) && lC + 4 <= CC.length) {
-            const oC = 3 & DC.getUint8(lC++),
-              aC = 7 & DC.getUint8(lC++),
-              PC = 7 & DC.getUint8(lC++),
-              AC = DC.getUint8(lC++);
-            kC.chromaFormat = oC, kC.bitDepthLumaMinus8 = aC, kC.bitDepthChromaMinus8 = PC;
-            const KC = [];
-            for (let LC = 0; LC < AC; LC++) {
-              const oC = DC.getUint16(lC, !1);
-              lC += 2, KC.push(CC.subarray(lC, lC + oC)), lC += oC
+          if ((100 === Ds || 110 === Ds || 122 === Ds || 144 === Ds) && fs + 4 <= ss.length) {
+            const Ts = 3 & Qs.getUint8(fs++),
+              ws = 7 & Qs.getUint8(fs++),
+              Ds = 7 & Qs.getUint8(fs++),
+              Ks = Qs.getUint8(fs++);
+            Bs.chromaFormat = Ts, Bs.bitDepthLumaMinus8 = ws, Bs.bitDepthChromaMinus8 = Ds;
+            const ls = [];
+            for (let Fs = 0; Fs < Ks; Fs++) {
+              const Ts = Qs.getUint16(fs, !1);
+              fs += 2, ls.push(ss.subarray(fs, fs + Ts)), fs += Ts
             }
-            kC.sequenceParameterSetExt = KC
+            Bs.sequenceParameterSetExt = ls
           }
-          return kC
-        } catch (DC) {
-          return PC.b._error("Error deserializing AVC Decoder Configuration Record:", DC), null
+          return Bs
+        } catch (Qs) {
+          return Ds.c._error("Error deserializing AVC Decoder Configuration Record:", Qs), null
         }
       },
-      nC = {
+      Gs = {
         1: {
           num: 1,
           den: 1
@@ -645,497 +645,497 @@ export const modules = {
           den: 1
         }
       },
-      wC = CC => {
+      Cs = ss => {
         try {
-          const DC = rC(CC),
-            lC = new bC.b(DC);
-          lC.skipBits(1), lC.skipBits(2);
-          if (7 !== lC.readBits(5)) return null;
-          const PC = lC.readAlignedByte(),
-            AC = lC.readAlignedByte(),
-            KC = lC.readAlignedByte();
-          (0, aC.Gc)(lC);
-          let LC = 1,
-            vC = 0,
-            cC = 0,
-            hC = 0;
-          if (100 === PC || 110 === PC || 122 === PC || 244 === PC || 44 === PC || 83 === PC || 86 === PC || 118 === PC || 128 === PC) {
-            LC = (0, aC.Gc)(lC), 3 === LC && (hC = lC.readBits(1)), vC = (0, aC.Gc)(lC), cC = (0, aC.Gc)(lC), lC.skipBits(1);
-            if (lC.readBits(1))
-              for (let CC = 0; CC < (3 !== LC ? 8 : 12); CC++) {
-                if (lC.readBits(1)) {
-                  const DC = CC < 6 ? 16 : 64;
-                  let oC = 8,
-                    PC = 8;
-                  for (let CC = 0; CC < DC; CC++) {
-                    if (0 !== PC) {
-                      PC = (oC + (0, aC.Kc)(lC) + 256) % 256
+          const Qs = As(ss),
+            fs = new Us.e(Qs);
+          fs.skipBits(1), fs.skipBits(2);
+          if (7 !== fs.readBits(5)) return null;
+          const Ds = fs.readAlignedByte(),
+            Ks = fs.readAlignedByte(),
+            ls = fs.readAlignedByte();
+          (0, ws.Hc)(fs);
+          let Fs = 1,
+            vs = 0,
+            Hs = 0,
+            as = 0;
+          if (100 === Ds || 110 === Ds || 122 === Ds || 244 === Ds || 44 === Ds || 83 === Ds || 86 === Ds || 118 === Ds || 128 === Ds) {
+            Fs = (0, ws.Hc)(fs), 3 === Fs && (as = fs.readBits(1)), vs = (0, ws.Hc)(fs), Hs = (0, ws.Hc)(fs), fs.skipBits(1);
+            if (fs.readBits(1))
+              for (let ss = 0; ss < (3 !== Fs ? 8 : 12); ss++) {
+                if (fs.readBits(1)) {
+                  const Qs = ss < 6 ? 16 : 64;
+                  let Ts = 8,
+                    Ds = 8;
+                  for (let ss = 0; ss < Qs; ss++) {
+                    if (0 !== Ds) {
+                      Ds = (Ts + (0, ws.Ic)(fs) + 256) % 256
                     }
-                    oC = 0 === PC ? oC : PC
+                    Ts = 0 === Ds ? Ts : Ds
                   }
                 }
               }
-          }(0, aC.Gc)(lC);
-          const kC = (0, aC.Gc)(lC);
-          if (0 === kC)(0, aC.Gc)(lC);
-          else if (1 === kC) {
-            lC.skipBits(1), (0, aC.Kc)(lC), (0, aC.Kc)(lC);
-            const CC = (0, aC.Gc)(lC);
-            for (let DC = 0; DC < CC; DC++)(0, aC.Kc)(lC)
-          }(0, aC.Gc)(lC), lC.skipBits(1);
-          const QC = (0, aC.Gc)(lC),
-            yC = (0, aC.Gc)(lC),
-            iC = 16 * (QC + 1),
-            XC = 16 * (yC + 1);
-          let RC = iC,
-            EC = XC;
-          const xC = lC.readBits(1);
-          xC || lC.skipBits(1), lC.skipBits(1);
-          if (lC.readBits(1)) {
-            const CC = (0, aC.Gc)(lC),
-              DC = (0, aC.Gc)(lC),
-              oC = (0, aC.Gc)(lC),
-              PC = (0, aC.Gc)(lC);
-            let AC, KC;
-            if (0 === (0 === hC ? LC : 0)) AC = 1, KC = 2 - xC;
+          }(0, ws.Hc)(fs);
+          const Bs = (0, ws.Hc)(fs);
+          if (0 === Bs)(0, ws.Hc)(fs);
+          else if (1 === Bs) {
+            fs.skipBits(1), (0, ws.Ic)(fs), (0, ws.Ic)(fs);
+            const ss = (0, ws.Hc)(fs);
+            for (let Qs = 0; Qs < ss; Qs++)(0, ws.Ic)(fs)
+          }(0, ws.Hc)(fs), fs.skipBits(1);
+          const Os = (0, ws.Hc)(fs),
+            Ms = (0, ws.Hc)(fs),
+            ys = 16 * (Os + 1),
+            es = 16 * (Ms + 1);
+          let ns = ys,
+            Ns = es;
+          const cs = fs.readBits(1);
+          cs || fs.skipBits(1), fs.skipBits(1);
+          if (fs.readBits(1)) {
+            const ss = (0, ws.Hc)(fs),
+              Qs = (0, ws.Hc)(fs),
+              Ts = (0, ws.Hc)(fs),
+              Ds = (0, ws.Hc)(fs);
+            let Ks, ls;
+            if (0 === (0 === as ? Fs : 0)) Ks = 1, ls = 2 - cs;
             else {
-              AC = 3 === LC ? 1 : 2, KC = (1 === LC ? 2 : 1) * (2 - xC)
+              Ks = 3 === Fs ? 1 : 2, ls = (1 === Fs ? 2 : 1) * (2 - cs)
             }
-            RC -= AC * (CC + DC), EC -= KC * (oC + PC)
+            ns -= Ks * (ss + Qs), Ns -= ls * (Ts + Ds)
           }
-          let wC = 2,
-            jC = 2,
-            SC = 2,
-            BC = 0,
-            sC = {
+          let Cs = 2,
+            hs = 2,
+            Zs = 2,
+            Ls = 0,
+            ds = {
               num: 1,
               den: 1
             },
-            ZC = null,
-            UC = null,
-            TC = null,
-            dC = null;
-          const MC = lC.pos;
-          if (lC.readBits(1)) {
-            if (lC.readBits(1)) {
-              const CC = lC.readBits(8);
-              if (255 === CC) sC = {
-                num: lC.readBits(16),
-                den: lC.readBits(16)
+            ts = null,
+            rs = null,
+            us = null,
+            Is = null;
+          const ps = fs.pos;
+          if (fs.readBits(1)) {
+            if (fs.readBits(1)) {
+              const ss = fs.readBits(8);
+              if (255 === ss) ds = {
+                num: fs.readBits(16),
+                den: fs.readBits(16)
               };
               else {
-                const DC = nC[CC];
-                DC && (sC = DC)
+                const Qs = Gs[ss];
+                Qs && (ds = Qs)
               }
             }
-            lC.readBits(1) && lC.skipBits(1);
-            if (lC.readBits(1)) {
-              lC.skipBits(3), BC = lC.readBits(1);
-              lC.readBits(1) && (wC = lC.readBits(8), jC = lC.readBits(8), SC = lC.readBits(8))
+            fs.readBits(1) && fs.skipBits(1);
+            if (fs.readBits(1)) {
+              fs.skipBits(3), Ls = fs.readBits(1);
+              fs.readBits(1) && (Cs = fs.readBits(8), hs = fs.readBits(8), Zs = fs.readBits(8))
             }
-            lC.readBits(1) && ((0, aC.Gc)(lC), (0, aC.Gc)(lC));
-            lC.readBits(1) && (lC.skipBits(32), lC.skipBits(32), lC.skipBits(1));
-            const CC = lC.readBits(1);
-            CC && uC(lC);
-            const DC = lC.readBits(1);
-            DC && uC(lC), (CC || DC) && lC.skipBits(1), lC.skipBits(1), TC = lC.pos, dC = lC.readBits(1), dC && (lC.skipBits(1), (0, aC.Gc)(lC), (0, aC.Gc)(lC), (0, aC.Gc)(lC), (0, aC.Gc)(lC), ZC = (0, aC.Gc)(lC), UC = (0, aC.Gc)(lC))
+            fs.readBits(1) && ((0, ws.Hc)(fs), (0, ws.Hc)(fs));
+            fs.readBits(1) && (fs.skipBits(32), fs.skipBits(32), fs.skipBits(1));
+            const ss = fs.readBits(1);
+            ss && ks(fs);
+            const Qs = fs.readBits(1);
+            Qs && ks(fs), (ss || Qs) && fs.skipBits(1), fs.skipBits(1), us = fs.pos, Is = fs.readBits(1), Is && (fs.skipBits(1), (0, ws.Hc)(fs), (0, ws.Hc)(fs), (0, ws.Hc)(fs), (0, ws.Hc)(fs), ts = (0, ws.Hc)(fs), rs = (0, ws.Hc)(fs))
           }
-          if (null === ZC) {
-            (0, aC.O)(null === UC);
-            if (44 !== PC && 86 !== PC && 100 !== PC && 110 !== PC && 122 !== PC && 244 !== PC || !(16 & AC)) {
-              const CC = QC + 1,
-                DC = (2 - xC) * (yC + 1),
-                lC = oC.g.find((CC => CC.level >= KC)) ?? (0, aC.lc)(oC.g),
-                PC = Math.min(Math.floor(lC.maxDpbMbs / (CC * DC)), 16);
-              ZC = PC, UC = PC
-            } else ZC = 0, UC = 0
+          if (null === ts) {
+            (0, ws.K)(null === rs);
+            if (44 !== Ds && 86 !== Ds && 100 !== Ds && 110 !== Ds && 122 !== Ds && 244 !== Ds || !(16 & Ks)) {
+              const ss = Os + 1,
+                Qs = (2 - cs) * (Ms + 1),
+                fs = Ts.f.find((ss => ss.level >= ls)) ?? (0, ws.mc)(Ts.f),
+                Ds = Math.min(Math.floor(fs.maxDpbMbs / (ss * Qs)), 16);
+              ts = Ds, rs = Ds
+            } else ts = 0, rs = 0
           }
-          return (0, aC.O)(null !== UC), {
-            emulationUnpreventedBytes: DC,
-            profileIdc: PC,
-            constraintFlags: AC,
-            levelIdc: KC,
-            frameMbsOnlyFlag: xC,
-            chromaFormatIdc: LC,
-            bitDepthLumaMinus8: vC,
-            bitDepthChromaMinus8: cC,
-            codedWidth: iC,
-            codedHeight: XC,
-            displayWidth: RC,
-            displayHeight: EC,
-            pixelAspectRatio: sC,
-            colourPrimaries: wC,
-            matrixCoefficients: SC,
-            transferCharacteristics: jC,
-            fullRangeFlag: BC,
-            numReorderFrames: ZC,
-            maxDecFrameBuffering: UC,
-            vuiParametersFlagBitOffset: MC,
-            bitstreamRestrictionFlagBitOffset: TC,
-            bitstreamRestrictionFlag: dC
+          return (0, ws.K)(null !== rs), {
+            emulationUnpreventedBytes: Qs,
+            profileIdc: Ds,
+            constraintFlags: Ks,
+            levelIdc: ls,
+            frameMbsOnlyFlag: cs,
+            chromaFormatIdc: Fs,
+            bitDepthLumaMinus8: vs,
+            bitDepthChromaMinus8: Hs,
+            codedWidth: ys,
+            codedHeight: es,
+            displayWidth: ns,
+            displayHeight: Ns,
+            pixelAspectRatio: ds,
+            colourPrimaries: Cs,
+            matrixCoefficients: Zs,
+            transferCharacteristics: hs,
+            fullRangeFlag: Ls,
+            numReorderFrames: ts,
+            maxDecFrameBuffering: rs,
+            vuiParametersFlagBitOffset: ps,
+            bitstreamRestrictionFlagBitOffset: us,
+            bitstreamRestrictionFlag: Is
           }
-        } catch (DC) {
-          return PC.b._error("Error parsing AVC SPS:", DC), null
+        } catch (Qs) {
+          return Ds.c._error("Error parsing AVC SPS:", Qs), null
         }
       },
-      uC = CC => {
-        const DC = (0, aC.Gc)(CC);
-        CC.skipBits(4), CC.skipBits(4);
-        for (let lC = 0; lC <= DC; lC++)(0, aC.Gc)(CC), (0, aC.Gc)(CC), CC.skipBits(1);
-        CC.skipBits(5), CC.skipBits(5), CC.skipBits(5), CC.skipBits(5)
+      ks = ss => {
+        const Qs = (0, ws.Hc)(ss);
+        ss.skipBits(4), ss.skipBits(4);
+        for (let fs = 0; fs <= Qs; fs++)(0, ws.Hc)(ss), (0, ws.Hc)(ss), ss.skipBits(1);
+        ss.skipBits(5), ss.skipBits(5), ss.skipBits(5), ss.skipBits(5)
       },
-      jC = (CC, DC) => {
-        if (DC.description) {
-          const lC = 3 & (0, aC.sd)(DC.description)[21];
-          return kC(CC, lC + 1)
+      hs = (ss, Qs) => {
+        if (Qs.description) {
+          const fs = 3 & (0, ws.vd)(Qs.description)[21];
+          return Bs(ss, fs + 1)
         }
-        return hC(CC)
+        return as(ss)
       },
-      SC = CC => CC >> 1 & 63,
-      BC = CC => {
+      Zs = ss => ss >> 1 & 63,
+      Ls = ss => {
         try {
-          const DC = [],
-            lC = [],
-            oC = [],
-            AC = [];
-          for (const aC of hC(CC)) {
-            const PC = CC.subarray(aC.offset, aC.offset + aC.length),
-              KC = SC(PC[0]);
-            KC === vC.VPS_NUT ? DC.push(PC) : KC === vC.SPS_NUT ? lC.push(PC) : KC === vC.PPS_NUT ? oC.push(PC) : KC !== vC.PREFIX_SEI_NUT && KC !== vC.SUFFIX_SEI_NUT || AC.push(PC)
+          const Qs = [],
+            fs = [],
+            Ts = [],
+            Ks = [];
+          for (const ws of as(ss)) {
+            const Ds = ss.subarray(ws.offset, ws.offset + ws.length),
+              ls = Zs(Ds[0]);
+            ls === vs.VPS_NUT ? Qs.push(Ds) : ls === vs.SPS_NUT ? fs.push(Ds) : ls === vs.PPS_NUT ? Ts.push(Ds) : ls !== vs.PREFIX_SEI_NUT && ls !== vs.SUFFIX_SEI_NUT || Ks.push(Ds)
           }
-          if (0 === lC.length || 0 === oC.length) return null;
-          const KC = (CC => {
+          if (0 === fs.length || 0 === Ts.length) return null;
+          const ls = (ss => {
             try {
-              const DC = new bC.b(rC(CC));
-              DC.skipBits(16), DC.readBits(4);
-              const lC = DC.readBits(3),
-                oC = DC.readBits(1),
+              const Qs = new Us.e(As(ss));
+              Qs.skipBits(16), Qs.readBits(4);
+              const fs = Qs.readBits(3),
+                Ts = Qs.readBits(1),
                 {
-                  general_profile_space: PC,
-                  general_tier_flag: AC,
-                  general_profile_idc: KC,
-                  general_profile_compatibility_flags: LC,
-                  general_constraint_indicator_flags: vC,
-                  general_level_idc: cC
-                } = sC(DC, lC);
-              (0, aC.Gc)(DC);
-              const hC = (0, aC.Gc)(DC);
-              let kC = 0;
-              3 === hC && (kC = DC.readBits(1));
-              const QC = (0, aC.Gc)(DC),
-                yC = (0, aC.Gc)(DC);
-              let iC = QC,
-                XC = yC;
-              if (DC.readBits(1)) {
-                const CC = (0, aC.Gc)(DC),
-                  lC = (0, aC.Gc)(DC),
-                  oC = (0, aC.Gc)(DC),
-                  PC = (0, aC.Gc)(DC);
-                let AC = 1,
-                  KC = 1;
-                const LC = 0 === kC ? hC : 0;
-                1 === LC ? (AC = 2, KC = 2) : 2 === LC && (AC = 2, KC = 1), iC -= (CC + lC) * AC, XC -= (oC + PC) * KC
+                  general_profile_space: Ds,
+                  general_tier_flag: Ks,
+                  general_profile_idc: ls,
+                  general_profile_compatibility_flags: Fs,
+                  general_constraint_indicator_flags: vs,
+                  general_level_idc: Hs
+                } = ds(Qs, fs);
+              (0, ws.Hc)(Qs);
+              const as = (0, ws.Hc)(Qs);
+              let Bs = 0;
+              3 === as && (Bs = Qs.readBits(1));
+              const Os = (0, ws.Hc)(Qs),
+                Ms = (0, ws.Hc)(Qs);
+              let ys = Os,
+                es = Ms;
+              if (Qs.readBits(1)) {
+                const ss = (0, ws.Hc)(Qs),
+                  fs = (0, ws.Hc)(Qs),
+                  Ts = (0, ws.Hc)(Qs),
+                  Ds = (0, ws.Hc)(Qs);
+                let Ks = 1,
+                  ls = 1;
+                const Fs = 0 === Bs ? as : 0;
+                1 === Fs ? (Ks = 2, ls = 2) : 2 === Fs && (Ks = 2, ls = 1), ys -= (ss + fs) * Ks, es -= (Ts + Ds) * ls
               }
-              const RC = (0, aC.Gc)(DC),
-                EC = (0, aC.Gc)(DC);
-              (0, aC.Gc)(DC);
-              const xC = DC.readBits(1);
-              let nC = 0;
-              for (let CC = xC ? 0 : lC; CC <= lC; CC++)(0, aC.Gc)(DC), nC = (0, aC.Gc)(DC), (0, aC.Gc)(DC);
-              (0, aC.Gc)(DC), (0, aC.Gc)(DC), (0, aC.Gc)(DC), (0, aC.Gc)(DC), (0, aC.Gc)(DC), (0, aC.Gc)(DC), DC.readBits(1) && DC.readBits(1) && ZC(DC), DC.skipBits(1), DC.skipBits(1), DC.readBits(1) && (DC.skipBits(4), DC.skipBits(4), (0, aC.Gc)(DC), (0, aC.Gc)(DC), DC.skipBits(1));
-              const wC = (0, aC.Gc)(DC);
-              if (UC(DC, wC), DC.readBits(1)) {
-                const CC = (0, aC.Gc)(DC);
-                for (let lC = 0; lC < CC; lC++)(0, aC.Gc)(DC), DC.skipBits(1)
+              const ns = (0, ws.Hc)(Qs),
+                Ns = (0, ws.Hc)(Qs);
+              (0, ws.Hc)(Qs);
+              const cs = Qs.readBits(1);
+              let Gs = 0;
+              for (let ss = cs ? 0 : fs; ss <= fs; ss++)(0, ws.Hc)(Qs), Gs = (0, ws.Hc)(Qs), (0, ws.Hc)(Qs);
+              (0, ws.Hc)(Qs), (0, ws.Hc)(Qs), (0, ws.Hc)(Qs), (0, ws.Hc)(Qs), (0, ws.Hc)(Qs), (0, ws.Hc)(Qs), Qs.readBits(1) && Qs.readBits(1) && ts(Qs), Qs.skipBits(1), Qs.skipBits(1), Qs.readBits(1) && (Qs.skipBits(4), Qs.skipBits(4), (0, ws.Hc)(Qs), (0, ws.Hc)(Qs), Qs.skipBits(1));
+              const Cs = (0, ws.Hc)(Qs);
+              if (rs(Qs, Cs), Qs.readBits(1)) {
+                const ss = (0, ws.Hc)(Qs);
+                for (let fs = 0; fs < ss; fs++)(0, ws.Hc)(Qs), Qs.skipBits(1)
               }
-              DC.skipBits(1), DC.skipBits(1);
-              let uC = 2,
-                jC = 2,
-                SC = 2,
-                BC = 0,
-                TC = 0,
-                MC = {
+              Qs.skipBits(1), Qs.skipBits(1);
+              let ks = 2,
+                hs = 2,
+                Zs = 2,
+                Ls = 0,
+                us = 0,
+                ps = {
                   num: 1,
                   den: 1
                 };
-              if (DC.readBits(1)) {
-                const CC = dC(DC, lC);
-                MC = CC.pixelAspectRatio, uC = CC.colourPrimaries, jC = CC.transferCharacteristics, SC = CC.matrixCoefficients, BC = CC.fullRangeFlag, TC = CC.minSpatialSegmentationIdc
+              if (Qs.readBits(1)) {
+                const ss = Is(Qs, fs);
+                ps = ss.pixelAspectRatio, ks = ss.colourPrimaries, hs = ss.transferCharacteristics, Zs = ss.matrixCoefficients, Ls = ss.fullRangeFlag, us = ss.minSpatialSegmentationIdc
               }
               return {
-                displayWidth: iC,
-                displayHeight: XC,
-                pixelAspectRatio: MC,
-                colourPrimaries: uC,
-                transferCharacteristics: jC,
-                matrixCoefficients: SC,
-                fullRangeFlag: BC,
-                maxDecFrameBuffering: nC + 1,
-                spsMaxSubLayersMinus1: lC,
-                spsTemporalIdNestingFlag: oC,
-                generalProfileSpace: PC,
-                generalTierFlag: AC,
-                generalProfileIdc: KC,
-                generalProfileCompatibilityFlags: LC,
-                generalConstraintIndicatorFlags: vC,
-                generalLevelIdc: cC,
-                chromaFormatIdc: hC,
-                bitDepthLumaMinus8: RC,
-                bitDepthChromaMinus8: EC,
-                minSpatialSegmentationIdc: TC
+                displayWidth: ys,
+                displayHeight: es,
+                pixelAspectRatio: ps,
+                colourPrimaries: ks,
+                transferCharacteristics: hs,
+                matrixCoefficients: Zs,
+                fullRangeFlag: Ls,
+                maxDecFrameBuffering: Gs + 1,
+                spsMaxSubLayersMinus1: fs,
+                spsTemporalIdNestingFlag: Ts,
+                generalProfileSpace: Ds,
+                generalTierFlag: Ks,
+                generalProfileIdc: ls,
+                generalProfileCompatibilityFlags: Fs,
+                generalConstraintIndicatorFlags: vs,
+                generalLevelIdc: Hs,
+                chromaFormatIdc: as,
+                bitDepthLumaMinus8: ns,
+                bitDepthChromaMinus8: Ns,
+                minSpatialSegmentationIdc: us
               }
-            } catch (DC) {
-              return PC.b._error("Error parsing HEVC SPS:", DC), null
+            } catch (Qs) {
+              return Ds.c._error("Error parsing HEVC SPS:", Qs), null
             }
-          })(lC[0]);
-          if (!KC) return null;
-          let LC = 0;
-          if (oC.length > 0) {
-            const CC = oC[0],
-              DC = new bC.b(rC(CC));
-            DC.skipBits(16), (0, aC.Gc)(DC), (0, aC.Gc)(DC), DC.skipBits(1), DC.skipBits(1), DC.skipBits(3), DC.skipBits(1), DC.skipBits(1), (0, aC.Gc)(DC), (0, aC.Gc)(DC), (0, aC.Kc)(DC), DC.skipBits(1), DC.skipBits(1), DC.readBits(1) && (0, aC.Gc)(DC), (0, aC.Kc)(DC), (0, aC.Kc)(DC), DC.skipBits(1), DC.skipBits(1), DC.skipBits(1), DC.skipBits(1);
-            const lC = DC.readBits(1),
-              PC = DC.readBits(1);
-            LC = lC || PC ? lC && !PC ? 2 : !lC && PC ? 3 : 0 : 0
+          })(fs[0]);
+          if (!ls) return null;
+          let Fs = 0;
+          if (Ts.length > 0) {
+            const ss = Ts[0],
+              Qs = new Us.e(As(ss));
+            Qs.skipBits(16), (0, ws.Hc)(Qs), (0, ws.Hc)(Qs), Qs.skipBits(1), Qs.skipBits(1), Qs.skipBits(3), Qs.skipBits(1), Qs.skipBits(1), (0, ws.Hc)(Qs), (0, ws.Hc)(Qs), (0, ws.Ic)(Qs), Qs.skipBits(1), Qs.skipBits(1), Qs.readBits(1) && (0, ws.Hc)(Qs), (0, ws.Ic)(Qs), (0, ws.Ic)(Qs), Qs.skipBits(1), Qs.skipBits(1), Qs.skipBits(1), Qs.skipBits(1);
+            const fs = Qs.readBits(1),
+              Ds = Qs.readBits(1);
+            Fs = fs || Ds ? fs && !Ds ? 2 : !fs && Ds ? 3 : 0 : 0
           }
-          const cC = [...DC.length ? [{
+          const Hs = [...Qs.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: vC.VPS_NUT,
-            nalUnits: DC
-          }] : [], ...lC.length ? [{
+            nalUnitType: vs.VPS_NUT,
+            nalUnits: Qs
+          }] : [], ...fs.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: vC.SPS_NUT,
-            nalUnits: lC
-          }] : [], ...oC.length ? [{
+            nalUnitType: vs.SPS_NUT,
+            nalUnits: fs
+          }] : [], ...Ts.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: vC.PPS_NUT,
-            nalUnits: oC
-          }] : [], ...AC.length ? [{
+            nalUnitType: vs.PPS_NUT,
+            nalUnits: Ts
+          }] : [], ...Ks.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: SC(AC[0][0]),
-            nalUnits: AC
+            nalUnitType: Zs(Ks[0][0]),
+            nalUnits: Ks
           }] : []];
           return {
             configurationVersion: 1,
-            generalProfileSpace: KC.generalProfileSpace,
-            generalTierFlag: KC.generalTierFlag,
-            generalProfileIdc: KC.generalProfileIdc,
-            generalProfileCompatibilityFlags: KC.generalProfileCompatibilityFlags,
-            generalConstraintIndicatorFlags: KC.generalConstraintIndicatorFlags,
-            generalLevelIdc: KC.generalLevelIdc,
-            minSpatialSegmentationIdc: KC.minSpatialSegmentationIdc,
-            parallelismType: LC,
-            chromaFormatIdc: KC.chromaFormatIdc,
-            bitDepthLumaMinus8: KC.bitDepthLumaMinus8,
-            bitDepthChromaMinus8: KC.bitDepthChromaMinus8,
+            generalProfileSpace: ls.generalProfileSpace,
+            generalTierFlag: ls.generalTierFlag,
+            generalProfileIdc: ls.generalProfileIdc,
+            generalProfileCompatibilityFlags: ls.generalProfileCompatibilityFlags,
+            generalConstraintIndicatorFlags: ls.generalConstraintIndicatorFlags,
+            generalLevelIdc: ls.generalLevelIdc,
+            minSpatialSegmentationIdc: ls.minSpatialSegmentationIdc,
+            parallelismType: Fs,
+            chromaFormatIdc: ls.chromaFormatIdc,
+            bitDepthLumaMinus8: ls.bitDepthLumaMinus8,
+            bitDepthChromaMinus8: ls.bitDepthChromaMinus8,
             avgFrameRate: 0,
             constantFrameRate: 0,
-            numTemporalLayers: KC.spsMaxSubLayersMinus1 + 1,
-            temporalIdNested: KC.spsTemporalIdNestingFlag,
+            numTemporalLayers: ls.spsMaxSubLayersMinus1 + 1,
+            temporalIdNested: ls.spsTemporalIdNestingFlag,
             lengthSizeMinusOne: 3,
-            arrays: cC
+            arrays: Hs
           }
-        } catch (DC) {
-          return PC.b._error("Error building HEVC Decoder Configuration Record:", DC), null
+        } catch (Qs) {
+          return Ds.c._error("Error building HEVC Decoder Configuration Record:", Qs), null
         }
       },
-      sC = (CC, DC) => {
-        const lC = CC.readBits(2),
-          oC = CC.readBits(1),
-          aC = CC.readBits(5);
-        let PC = 0;
-        for (let bC = 0; bC < 32; bC++) PC = PC << 1 | CC.readBits(1);
-        const AC = new Uint8Array(6);
-        for (let bC = 0; bC < 6; bC++) AC[bC] = CC.readBits(8);
-        const KC = CC.readBits(8),
-          LC = [],
-          vC = [];
-        for (let bC = 0; bC < DC; bC++) LC.push(CC.readBits(1)), vC.push(CC.readBits(1));
-        if (DC > 0)
-          for (let bC = DC; bC < 8; bC++) CC.skipBits(2);
-        for (let bC = 0; bC < DC; bC++) LC[bC] && CC.skipBits(88), vC[bC] && CC.skipBits(8);
+      ds = (ss, Qs) => {
+        const fs = ss.readBits(2),
+          Ts = ss.readBits(1),
+          ws = ss.readBits(5);
+        let Ds = 0;
+        for (let Us = 0; Us < 32; Us++) Ds = Ds << 1 | ss.readBits(1);
+        const Ks = new Uint8Array(6);
+        for (let Us = 0; Us < 6; Us++) Ks[Us] = ss.readBits(8);
+        const ls = ss.readBits(8),
+          Fs = [],
+          vs = [];
+        for (let Us = 0; Us < Qs; Us++) Fs.push(ss.readBits(1)), vs.push(ss.readBits(1));
+        if (Qs > 0)
+          for (let Us = Qs; Us < 8; Us++) ss.skipBits(2);
+        for (let Us = 0; Us < Qs; Us++) Fs[Us] && ss.skipBits(88), vs[Us] && ss.skipBits(8);
         return {
-          general_profile_space: lC,
-          general_tier_flag: oC,
-          general_profile_idc: aC,
-          general_profile_compatibility_flags: PC,
-          general_constraint_indicator_flags: AC,
-          general_level_idc: KC
+          general_profile_space: fs,
+          general_tier_flag: Ts,
+          general_profile_idc: ws,
+          general_profile_compatibility_flags: Ds,
+          general_constraint_indicator_flags: Ks,
+          general_level_idc: ls
         }
       },
-      ZC = CC => {
-        for (let DC = 0; DC < 4; DC++)
-          for (let lC = 0; lC < (3 === DC ? 2 : 6); lC++) {
-            if (CC.readBits(1)) {
-              const lC = Math.min(64, 1 << 4 + (DC << 1));
-              DC > 1 && (0, aC.Kc)(CC);
-              for (let DC = 0; DC < lC; DC++)(0, aC.Kc)(CC)
-            } else(0, aC.Gc)(CC)
+      ts = ss => {
+        for (let Qs = 0; Qs < 4; Qs++)
+          for (let fs = 0; fs < (3 === Qs ? 2 : 6); fs++) {
+            if (ss.readBits(1)) {
+              const fs = Math.min(64, 1 << 4 + (Qs << 1));
+              Qs > 1 && (0, ws.Ic)(ss);
+              for (let Qs = 0; Qs < fs; Qs++)(0, ws.Ic)(ss)
+            } else(0, ws.Hc)(ss)
           }
       },
-      UC = (CC, DC) => {
-        const lC = [];
-        for (let oC = 0; oC < DC; oC++) lC[oC] = TC(CC, oC, DC, lC)
+      rs = (ss, Qs) => {
+        const fs = [];
+        for (let Ts = 0; Ts < Qs; Ts++) fs[Ts] = us(ss, Ts, Qs, fs)
       },
-      TC = (CC, DC, lC, oC) => {
-        let PC = 0,
-          AC = 0,
-          KC = 0;
-        if (0 !== DC && (AC = CC.readBits(1)), AC) {
-          if (DC === lC) {
-            KC = DC - ((0, aC.Gc)(CC) + 1)
-          } else KC = DC - 1;
-          CC.readBits(1), (0, aC.Gc)(CC);
-          const AC = oC[KC] ?? 0;
-          for (let DC = 0; DC <= AC; DC++) {
-            CC.readBits(1) || CC.readBits(1)
+      us = (ss, Qs, fs, Ts) => {
+        let Ds = 0,
+          Ks = 0,
+          ls = 0;
+        if (0 !== Qs && (Ks = ss.readBits(1)), Ks) {
+          if (Qs === fs) {
+            ls = Qs - ((0, ws.Hc)(ss) + 1)
+          } else ls = Qs - 1;
+          ss.readBits(1), (0, ws.Hc)(ss);
+          const Ks = Ts[ls] ?? 0;
+          for (let Qs = 0; Qs <= Ks; Qs++) {
+            ss.readBits(1) || ss.readBits(1)
           }
-          PC = oC[KC]
+          Ds = Ts[ls]
         } else {
-          const DC = (0, aC.Gc)(CC),
-            lC = (0, aC.Gc)(CC);
-          for (let oC = 0; oC < DC; oC++)(0, aC.Gc)(CC), CC.readBits(1);
-          for (let oC = 0; oC < lC; oC++)(0, aC.Gc)(CC), CC.readBits(1);
-          PC = DC + lC
+          const Qs = (0, ws.Hc)(ss),
+            fs = (0, ws.Hc)(ss);
+          for (let Ts = 0; Ts < Qs; Ts++)(0, ws.Hc)(ss), ss.readBits(1);
+          for (let Ts = 0; Ts < fs; Ts++)(0, ws.Hc)(ss), ss.readBits(1);
+          Ds = Qs + fs
         }
-        return PC
+        return Ds
       },
-      dC = (CC, DC) => {
-        let lC = 2,
-          oC = 2,
-          PC = 2,
-          AC = 0,
-          KC = 0,
-          LC = {
+      Is = (ss, Qs) => {
+        let fs = 2,
+          Ts = 2,
+          Ds = 2,
+          Ks = 0,
+          ls = 0,
+          Fs = {
             num: 1,
             den: 1
           };
-        if (CC.readBits(1)) {
-          const DC = CC.readBits(8);
-          if (255 === DC) LC = {
-            num: CC.readBits(16),
-            den: CC.readBits(16)
+        if (ss.readBits(1)) {
+          const Qs = ss.readBits(8);
+          if (255 === Qs) Fs = {
+            num: ss.readBits(16),
+            den: ss.readBits(16)
           };
           else {
-            const CC = nC[DC];
-            CC && (LC = CC)
+            const ss = Gs[Qs];
+            ss && (Fs = ss)
           }
         }
-        return CC.readBits(1) && CC.readBits(1), CC.readBits(1) && (CC.readBits(3), AC = CC.readBits(1), CC.readBits(1) && (lC = CC.readBits(8), oC = CC.readBits(8), PC = CC.readBits(8))), CC.readBits(1) && ((0, aC.Gc)(CC), (0, aC.Gc)(CC)), CC.readBits(1), CC.readBits(1), CC.readBits(1), CC.readBits(1) && ((0, aC.Gc)(CC), (0, aC.Gc)(CC), (0, aC.Gc)(CC), (0, aC.Gc)(CC)), CC.readBits(1) && (CC.readBits(32), CC.readBits(32), CC.readBits(1) && (0, aC.Gc)(CC), CC.readBits(1) && MC(CC, !0, DC)), CC.readBits(1) && (CC.readBits(1), CC.readBits(1), CC.readBits(1), KC = (0, aC.Gc)(CC), (0, aC.Gc)(CC), (0, aC.Gc)(CC), (0, aC.Gc)(CC), (0, aC.Gc)(CC)), {
-          pixelAspectRatio: LC,
-          colourPrimaries: lC,
-          transferCharacteristics: oC,
-          matrixCoefficients: PC,
-          fullRangeFlag: AC,
-          minSpatialSegmentationIdc: KC
+        return ss.readBits(1) && ss.readBits(1), ss.readBits(1) && (ss.readBits(3), Ks = ss.readBits(1), ss.readBits(1) && (fs = ss.readBits(8), Ts = ss.readBits(8), Ds = ss.readBits(8))), ss.readBits(1) && ((0, ws.Hc)(ss), (0, ws.Hc)(ss)), ss.readBits(1), ss.readBits(1), ss.readBits(1), ss.readBits(1) && ((0, ws.Hc)(ss), (0, ws.Hc)(ss), (0, ws.Hc)(ss), (0, ws.Hc)(ss)), ss.readBits(1) && (ss.readBits(32), ss.readBits(32), ss.readBits(1) && (0, ws.Hc)(ss), ss.readBits(1) && ps(ss, !0, Qs)), ss.readBits(1) && (ss.readBits(1), ss.readBits(1), ss.readBits(1), ls = (0, ws.Hc)(ss), (0, ws.Hc)(ss), (0, ws.Hc)(ss), (0, ws.Hc)(ss), (0, ws.Hc)(ss)), {
+          pixelAspectRatio: Fs,
+          colourPrimaries: fs,
+          transferCharacteristics: Ts,
+          matrixCoefficients: Ds,
+          fullRangeFlag: Ks,
+          minSpatialSegmentationIdc: ls
         }
       },
-      MC = (CC, DC, lC) => {
-        let oC = !1,
-          PC = !1,
-          AC = !1;
-        DC && (oC = 1 === CC.readBits(1), PC = 1 === CC.readBits(1), (oC || PC) && (AC = 1 === CC.readBits(1), AC && (CC.readBits(8), CC.readBits(5), CC.readBits(1), CC.readBits(5)), CC.readBits(4), CC.readBits(4), AC && CC.readBits(4), CC.readBits(5), CC.readBits(5), CC.readBits(5)));
-        for (let KC = 0; KC <= lC; KC++) {
-          let DC = !0;
-          1 === CC.readBits(1) || (DC = 1 === CC.readBits(1));
-          let lC = !1;
-          DC ? (0, aC.Gc)(CC) : lC = 1 === CC.readBits(1);
-          let KC = 1;
-          if (!lC) {
-            KC = (0, aC.Gc)(CC) + 1
+      ps = (ss, Qs, fs) => {
+        let Ts = !1,
+          Ds = !1,
+          Ks = !1;
+        Qs && (Ts = 1 === ss.readBits(1), Ds = 1 === ss.readBits(1), (Ts || Ds) && (Ks = 1 === ss.readBits(1), Ks && (ss.readBits(8), ss.readBits(5), ss.readBits(1), ss.readBits(5)), ss.readBits(4), ss.readBits(4), Ks && ss.readBits(4), ss.readBits(5), ss.readBits(5), ss.readBits(5)));
+        for (let ls = 0; ls <= fs; ls++) {
+          let Qs = !0;
+          1 === ss.readBits(1) || (Qs = 1 === ss.readBits(1));
+          let fs = !1;
+          Qs ? (0, ws.Hc)(ss) : fs = 1 === ss.readBits(1);
+          let ls = 1;
+          if (!fs) {
+            ls = (0, ws.Hc)(ss) + 1
           }
-          oC && IC(CC, KC, AC), PC && IC(CC, KC, AC)
+          Ts && xs(ss, ls, Ks), Ds && xs(ss, ls, Ks)
         }
       },
-      IC = (CC, DC, lC) => {
-        for (let oC = 0; oC < DC; oC++)(0, aC.Gc)(CC), (0, aC.Gc)(CC), lC && ((0, aC.Gc)(CC), (0, aC.Gc)(CC)), CC.readBits(1)
+      xs = (ss, Qs, fs) => {
+        for (let Ts = 0; Ts < Qs; Ts++)(0, ws.Hc)(ss), (0, ws.Hc)(ss), fs && ((0, ws.Hc)(ss), (0, ws.Hc)(ss)), ss.readBits(1)
       },
-      eC = CC => {
-        const DC = [];
-        DC.push(CC.configurationVersion), DC.push((3 & CC.generalProfileSpace) << 6 | (1 & CC.generalTierFlag) << 5 | 31 & CC.generalProfileIdc), DC.push(CC.generalProfileCompatibilityFlags >>> 24 & 255), DC.push(CC.generalProfileCompatibilityFlags >>> 16 & 255), DC.push(CC.generalProfileCompatibilityFlags >>> 8 & 255), DC.push(255 & CC.generalProfileCompatibilityFlags), DC.push(...CC.generalConstraintIndicatorFlags), DC.push(255 & CC.generalLevelIdc), DC.push(240 | CC.minSpatialSegmentationIdc >> 8 & 15), DC.push(255 & CC.minSpatialSegmentationIdc), DC.push(252 | 3 & CC.parallelismType), DC.push(252 | 3 & CC.chromaFormatIdc), DC.push(248 | 7 & CC.bitDepthLumaMinus8), DC.push(248 | 7 & CC.bitDepthChromaMinus8), DC.push(CC.avgFrameRate >> 8 & 255), DC.push(255 & CC.avgFrameRate), DC.push((3 & CC.constantFrameRate) << 6 | (7 & CC.numTemporalLayers) << 3 | (1 & CC.temporalIdNested) << 2 | 3 & CC.lengthSizeMinusOne), DC.push(255 & CC.arrays.length);
-        for (const lC of CC.arrays) {
-          DC.push((1 & lC.arrayCompleteness) << 7 | 63 & lC.nalUnitType), DC.push(lC.nalUnits.length >> 8 & 255), DC.push(255 & lC.nalUnits.length);
-          for (const CC of lC.nalUnits) {
-            DC.push(CC.length >> 8 & 255), DC.push(255 & CC.length);
-            for (let lC = 0; lC < CC.length; lC++) DC.push(CC[lC])
+      qs = ss => {
+        const Qs = [];
+        Qs.push(ss.configurationVersion), Qs.push((3 & ss.generalProfileSpace) << 6 | (1 & ss.generalTierFlag) << 5 | 31 & ss.generalProfileIdc), Qs.push(ss.generalProfileCompatibilityFlags >>> 24 & 255), Qs.push(ss.generalProfileCompatibilityFlags >>> 16 & 255), Qs.push(ss.generalProfileCompatibilityFlags >>> 8 & 255), Qs.push(255 & ss.generalProfileCompatibilityFlags), Qs.push(...ss.generalConstraintIndicatorFlags), Qs.push(255 & ss.generalLevelIdc), Qs.push(240 | ss.minSpatialSegmentationIdc >> 8 & 15), Qs.push(255 & ss.minSpatialSegmentationIdc), Qs.push(252 | 3 & ss.parallelismType), Qs.push(252 | 3 & ss.chromaFormatIdc), Qs.push(248 | 7 & ss.bitDepthLumaMinus8), Qs.push(248 | 7 & ss.bitDepthChromaMinus8), Qs.push(ss.avgFrameRate >> 8 & 255), Qs.push(255 & ss.avgFrameRate), Qs.push((3 & ss.constantFrameRate) << 6 | (7 & ss.numTemporalLayers) << 3 | (1 & ss.temporalIdNested) << 2 | 3 & ss.lengthSizeMinusOne), Qs.push(255 & ss.arrays.length);
+        for (const fs of ss.arrays) {
+          Qs.push((1 & fs.arrayCompleteness) << 7 | 63 & fs.nalUnitType), Qs.push(fs.nalUnits.length >> 8 & 255), Qs.push(255 & fs.nalUnits.length);
+          for (const ss of fs.nalUnits) {
+            Qs.push(ss.length >> 8 & 255), Qs.push(255 & ss.length);
+            for (let fs = 0; fs < ss.length; fs++) Qs.push(ss[fs])
           }
         }
-        return new Uint8Array(DC)
+        return new Uint8Array(Qs)
       },
-      qC = CC => {
+      ms = ss => {
         try {
-          const DC = (0, aC.qd)(CC);
-          let lC = 0;
-          const oC = DC.getUint8(lC++),
-            PC = DC.getUint8(lC++),
-            AC = PC >> 6 & 3,
-            KC = PC >> 5 & 1,
-            LC = 31 & PC,
-            vC = DC.getUint32(lC, !1);
-          lC += 4;
-          const bC = CC.subarray(lC, lC + 6);
-          lC += 6;
-          const cC = DC.getUint8(lC++),
-            hC = (15 & DC.getUint8(lC++)) << 8 | DC.getUint8(lC++),
-            kC = 3 & DC.getUint8(lC++),
-            QC = 3 & DC.getUint8(lC++),
-            rC = 7 & DC.getUint8(lC++),
-            yC = 7 & DC.getUint8(lC++),
-            iC = DC.getUint16(lC, !1);
-          lC += 2;
-          const XC = DC.getUint8(lC++),
-            RC = XC >> 6 & 3,
-            EC = XC >> 3 & 7,
-            xC = XC >> 2 & 1,
-            nC = 3 & XC,
-            wC = DC.getUint8(lC++),
-            uC = [];
-          for (let aC = 0; aC < wC; aC++) {
-            const oC = DC.getUint8(lC++),
-              aC = oC >> 7 & 1,
-              PC = 63 & oC,
-              AC = DC.getUint16(lC, !1);
-            lC += 2;
-            const KC = [];
-            for (let LC = 0; LC < AC; LC++) {
-              const oC = DC.getUint16(lC, !1);
-              lC += 2, KC.push(CC.subarray(lC, lC + oC)), lC += oC
+          const Qs = (0, ws.sd)(ss);
+          let fs = 0;
+          const Ts = Qs.getUint8(fs++),
+            Ds = Qs.getUint8(fs++),
+            Ks = Ds >> 6 & 3,
+            ls = Ds >> 5 & 1,
+            Fs = 31 & Ds,
+            vs = Qs.getUint32(fs, !1);
+          fs += 4;
+          const Us = ss.subarray(fs, fs + 6);
+          fs += 6;
+          const Hs = Qs.getUint8(fs++),
+            as = (15 & Qs.getUint8(fs++)) << 8 | Qs.getUint8(fs++),
+            Bs = 3 & Qs.getUint8(fs++),
+            Os = 3 & Qs.getUint8(fs++),
+            As = 7 & Qs.getUint8(fs++),
+            Ms = 7 & Qs.getUint8(fs++),
+            ys = Qs.getUint16(fs, !1);
+          fs += 2;
+          const es = Qs.getUint8(fs++),
+            ns = es >> 6 & 3,
+            Ns = es >> 3 & 7,
+            cs = es >> 2 & 1,
+            Gs = 3 & es,
+            Cs = Qs.getUint8(fs++),
+            ks = [];
+          for (let ws = 0; ws < Cs; ws++) {
+            const Ts = Qs.getUint8(fs++),
+              ws = Ts >> 7 & 1,
+              Ds = 63 & Ts,
+              Ks = Qs.getUint16(fs, !1);
+            fs += 2;
+            const ls = [];
+            for (let Fs = 0; Fs < Ks; Fs++) {
+              const Ts = Qs.getUint16(fs, !1);
+              fs += 2, ls.push(ss.subarray(fs, fs + Ts)), fs += Ts
             }
-            uC.push({
-              arrayCompleteness: aC,
-              nalUnitType: PC,
-              nalUnits: KC
+            ks.push({
+              arrayCompleteness: ws,
+              nalUnitType: Ds,
+              nalUnits: ls
             })
           }
           return {
-            configurationVersion: oC,
-            generalProfileSpace: AC,
-            generalTierFlag: KC,
-            generalProfileIdc: LC,
-            generalProfileCompatibilityFlags: vC,
-            generalConstraintIndicatorFlags: bC,
-            generalLevelIdc: cC,
-            minSpatialSegmentationIdc: hC,
-            parallelismType: kC,
-            chromaFormatIdc: QC,
-            bitDepthLumaMinus8: rC,
-            bitDepthChromaMinus8: yC,
-            avgFrameRate: iC,
-            constantFrameRate: RC,
-            numTemporalLayers: EC,
-            temporalIdNested: xC,
-            lengthSizeMinusOne: nC,
-            arrays: uC
+            configurationVersion: Ts,
+            generalProfileSpace: Ks,
+            generalTierFlag: ls,
+            generalProfileIdc: Fs,
+            generalProfileCompatibilityFlags: vs,
+            generalConstraintIndicatorFlags: Us,
+            generalLevelIdc: Hs,
+            minSpatialSegmentationIdc: as,
+            parallelismType: Bs,
+            chromaFormatIdc: Os,
+            bitDepthLumaMinus8: As,
+            bitDepthChromaMinus8: Ms,
+            avgFrameRate: ys,
+            constantFrameRate: ns,
+            numTemporalLayers: Ns,
+            temporalIdNested: cs,
+            lengthSizeMinusOne: Gs,
+            arrays: ks
           }
-        } catch (DC) {
-          return PC.b._error("Error deserializing HEVC Decoder Configuration Record:", DC), null
+        } catch (Qs) {
+          return Ds.c._error("Error deserializing HEVC Decoder Configuration Record:", Qs), null
         }
       };
-    var tC;
-    ! function(CC) {
-      CC[CC.audAllowed = 0] = "audAllowed", CC[CC.beforeFirstVcl = 1] = "beforeFirstVcl", CC[CC.afterFirstVcl = 2] = "afterFirstVcl", CC[CC.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", CC[CC.noMoreDataAllowed = 4] = "noMoreDataAllowed"
-    }(tC || (tC = {}));
-    const FC = {
+    var is;
+    ! function(ss) {
+      ss[ss.audAllowed = 0] = "audAllowed", ss[ss.beforeFirstVcl = 1] = "beforeFirstVcl", ss[ss.afterFirstVcl = 2] = "afterFirstVcl", ss[ss.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", ss[ss.noMoreDataAllowed = 4] = "noMoreDataAllowed"
+    }(is || (is = {}));
+    const Vs = {
         1: {
           colourPrimaries: 5,
           transferCharacteristics: 6,
@@ -1167,648 +1167,648 @@ export const modules = {
           matrixCoefficients: 0
         }
       },
-      JC = CC => {
-        const DC = new bC.b(CC);
-        if (2 !== DC.readBits(2)) return null;
-        const lC = DC.readBits(1),
-          PC = (DC.readBits(1) << 1) + lC;
-        3 === PC && DC.skipBits(1);
-        if (1 === DC.readBits(1)) return null;
-        if (0 !== DC.readBits(1)) return null;
-        DC.skipBits(2);
-        if (4817730 !== DC.readBits(24)) return null;
-        let AC = 8;
-        if (PC >= 2) {
-          AC = DC.readBits(1) ? 12 : 10
+      Es = ss => {
+        const Qs = new Us.e(ss);
+        if (2 !== Qs.readBits(2)) return null;
+        const fs = Qs.readBits(1),
+          Ds = (Qs.readBits(1) << 1) + fs;
+        3 === Ds && Qs.skipBits(1);
+        if (1 === Qs.readBits(1)) return null;
+        if (0 !== Qs.readBits(1)) return null;
+        Qs.skipBits(2);
+        if (4817730 !== Qs.readBits(24)) return null;
+        let Ks = 8;
+        if (Ds >= 2) {
+          Ks = Qs.readBits(1) ? 12 : 10
         }
-        const KC = DC.readBits(3);
-        let LC = 0,
-          vC = 0;
-        if (7 !== KC) {
-          if (vC = DC.readBits(1), 1 === PC || 3 === PC) {
-            const CC = DC.readBits(1),
-              lC = DC.readBits(1);
-            LC = CC || lC ? CC && !lC ? 2 : 1 : 3, DC.skipBits(1)
-          } else LC = 1
-        } else LC = 3, vC = 1;
-        const cC = (DC.readBits(16) + 1) * (DC.readBits(16) + 1);
-        let hC = (0, aC.lc)(oC.y).level;
-        for (const aC of oC.y)
-          if (cC <= aC.maxPictureSize) {
-            hC = aC.level;
+        const ls = Qs.readBits(3);
+        let Fs = 0,
+          vs = 0;
+        if (7 !== ls) {
+          if (vs = Qs.readBits(1), 1 === Ds || 3 === Ds) {
+            const ss = Qs.readBits(1),
+              fs = Qs.readBits(1);
+            Fs = ss || fs ? ss && !fs ? 2 : 1 : 3, Qs.skipBits(1)
+          } else Fs = 1
+        } else Fs = 3, vs = 1;
+        const Hs = (Qs.readBits(16) + 1) * (Qs.readBits(16) + 1);
+        let as = (0, ws.mc)(Ts.x).level;
+        for (const ws of Ts.x)
+          if (Hs <= ws.maxPictureSize) {
+            as = ws.level;
             break
-          } const kC = FC[KC];
+          } const Bs = Vs[ls];
         return {
-          profile: PC,
-          level: hC,
-          bitDepth: AC,
-          chromaSubsampling: LC,
-          videoFullRangeFlag: vC,
-          colourPrimaries: kC?.colourPrimaries ?? 2,
-          transferCharacteristics: kC?.transferCharacteristics ?? 2,
-          matrixCoefficients: kC?.matrixCoefficients ?? 2
+          profile: Ds,
+          level: as,
+          bitDepth: Ks,
+          chromaSubsampling: Fs,
+          videoFullRangeFlag: vs,
+          colourPrimaries: Bs?.colourPrimaries ?? 2,
+          transferCharacteristics: Bs?.transferCharacteristics ?? 2,
+          matrixCoefficients: Bs?.matrixCoefficients ?? 2
         }
       },
-      OC = function*(CC) {
-        const DC = new bC.b(CC),
-          lC = () => {
-            let CC = 0;
-            for (let lC = 0; lC < 8; lC++) {
-              const oC = DC.readAlignedByte();
-              if (CC += (127 & oC) * 2 ** (7 * lC), !(128 & oC)) break;
-              if (7 === lC && 128 & oC) return null
+      zs = function*(ss) {
+        const Qs = new Us.e(ss),
+          fs = () => {
+            let ss = 0;
+            for (let fs = 0; fs < 8; fs++) {
+              const Ts = Qs.readAlignedByte();
+              if (ss += (127 & Ts) * 2 ** (7 * fs), !(128 & Ts)) break;
+              if (7 === fs && 128 & Ts) return null
             }
-            return CC > 2 ** 32 - 1 ? null : CC
+            return ss > 2 ** 32 - 1 ? null : ss
           };
-        for (; DC.getBitsLeft() >= 8;) {
-          DC.skipBits(1);
-          const oC = DC.readBits(4),
-            PC = DC.readBits(1),
-            AC = DC.readBits(1);
-          let KC;
-          if (DC.skipBits(1), PC && DC.skipBits(8), AC) {
-            const CC = lC();
-            if (null === CC) return;
-            KC = CC
-          } else KC = Math.floor(DC.getBitsLeft() / 8);
-          (0, aC.O)(DC.pos % 8 === 0), yield {
-            type: oC,
-            data: CC.subarray(DC.pos / 8, DC.pos / 8 + KC)
-          }, DC.skipBits(8 * KC)
+        for (; Qs.getBitsLeft() >= 8;) {
+          Qs.skipBits(1);
+          const Ts = Qs.readBits(4),
+            Ds = Qs.readBits(1),
+            Ks = Qs.readBits(1);
+          let ls;
+          if (Qs.skipBits(1), Ds && Qs.skipBits(8), Ks) {
+            const ss = fs();
+            if (null === ss) return;
+            ls = ss
+          } else ls = Math.floor(Qs.getBitsLeft() / 8);
+          (0, ws.K)(Qs.pos % 8 === 0), yield {
+            type: Ts,
+            data: ss.subarray(Qs.pos / 8, Qs.pos / 8 + ls)
+          }, Qs.skipBits(8 * ls)
         }
       },
-      VC = CC => {
+      Ys = ss => {
         for (const {
-            type: DC,
-            data: lC
+            type: Qs,
+            data: fs
           }
-          of OC(CC)) {
-          if (1 !== DC) continue;
-          const CC = new bC.b(lC),
-            oC = CC.readBits(3),
-            aC = (CC.readBits(1), CC.readBits(1));
-          let PC = 0,
-            AC = 0,
-            KC = 0;
-          if (aC) PC = CC.readBits(5);
+          of zs(ss)) {
+          if (1 !== Qs) continue;
+          const ss = new Us.e(fs),
+            Ts = ss.readBits(3),
+            ws = (ss.readBits(1), ss.readBits(1));
+          let Ds = 0,
+            Ks = 0,
+            ls = 0;
+          if (ws) Ds = ss.readBits(5);
           else {
-            let DC = 0;
-            if (CC.readBits(1)) {
-              CC.skipBits(32), CC.skipBits(32);
-              if (CC.readBits(1)) {
-                let DC = 0;
-                for (; DC < 32 && !CC.readBits(1);) DC++;
-                DC < 32 && CC.skipBits(DC)
+            let Qs = 0;
+            if (ss.readBits(1)) {
+              ss.skipBits(32), ss.skipBits(32);
+              if (ss.readBits(1)) {
+                let Qs = 0;
+                for (; Qs < 32 && !ss.readBits(1);) Qs++;
+                Qs < 32 && ss.skipBits(Qs)
               }
-              DC = CC.readBits(1), DC && (KC = CC.readBits(5), CC.skipBits(32), CC.skipBits(5), CC.skipBits(5))
+              Qs = ss.readBits(1), Qs && (ls = ss.readBits(5), ss.skipBits(32), ss.skipBits(5), ss.skipBits(5))
             }
-            const lC = CC.readBits(1),
-              oC = CC.readBits(5);
-            for (let aC = 0; aC <= oC; aC++) {
-              CC.skipBits(12);
-              const oC = CC.readBits(5);
-              if (0 === aC && (PC = oC), oC > 7) {
-                const DC = CC.readBits(1);
-                0 === aC && (AC = DC)
+            const fs = ss.readBits(1),
+              Ts = ss.readBits(5);
+            for (let ws = 0; ws <= Ts; ws++) {
+              ss.skipBits(12);
+              const Ts = ss.readBits(5);
+              if (0 === ws && (Ds = Ts), Ts > 7) {
+                const Qs = ss.readBits(1);
+                0 === ws && (Ks = Qs)
               }
-              if (DC) {
-                if (CC.readBits(1)) {
-                  const DC = KC + 1;
-                  CC.skipBits(DC), CC.skipBits(DC), CC.skipBits(1)
+              if (Qs) {
+                if (ss.readBits(1)) {
+                  const Qs = ls + 1;
+                  ss.skipBits(Qs), ss.skipBits(Qs), ss.skipBits(1)
                 }
               }
-              if (lC) {
-                CC.readBits(1) && CC.skipBits(4)
+              if (fs) {
+                ss.readBits(1) && ss.skipBits(4)
               }
             }
           }
-          const LC = CC.readBits(4),
-            vC = CC.readBits(4),
-            cC = LC + 1;
-          CC.skipBits(cC);
-          const hC = vC + 1;
-          CC.skipBits(hC);
-          let kC = 0;
-          if (kC = aC ? 0 : CC.readBits(1), kC && (CC.skipBits(4), CC.skipBits(3)), CC.skipBits(1), CC.skipBits(1), CC.skipBits(1), !aC) {
-            CC.skipBits(1), CC.skipBits(1), CC.skipBits(1), CC.skipBits(1);
-            const DC = CC.readBits(1);
-            DC && (CC.skipBits(1), CC.skipBits(1));
-            let lC = 0;
-            if (lC = CC.readBits(1) ? 2 : CC.readBits(1), lC > 0) {
-              CC.readBits(1) || CC.skipBits(1)
+          const Fs = ss.readBits(4),
+            vs = ss.readBits(4),
+            Hs = Fs + 1;
+          ss.skipBits(Hs);
+          const as = vs + 1;
+          ss.skipBits(as);
+          let Bs = 0;
+          if (Bs = ws ? 0 : ss.readBits(1), Bs && (ss.skipBits(4), ss.skipBits(3)), ss.skipBits(1), ss.skipBits(1), ss.skipBits(1), !ws) {
+            ss.skipBits(1), ss.skipBits(1), ss.skipBits(1), ss.skipBits(1);
+            const Qs = ss.readBits(1);
+            Qs && (ss.skipBits(1), ss.skipBits(1));
+            let fs = 0;
+            if (fs = ss.readBits(1) ? 2 : ss.readBits(1), fs > 0) {
+              ss.readBits(1) || ss.skipBits(1)
             }
-            DC && CC.skipBits(3)
+            Qs && ss.skipBits(3)
           }
-          CC.skipBits(1), CC.skipBits(1), CC.skipBits(1);
-          const QC = CC.readBits(1);
-          let rC = 8;
-          if (2 === oC && QC) {
-            rC = CC.readBits(1) ? 12 : 10
-          } else oC <= 2 && (rC = QC ? 10 : 8);
-          let yC = 0;
-          1 !== oC && (yC = CC.readBits(1));
-          let iC = 2,
-            XC = 2,
-            RC = 2;
-          CC.readBits(1) && (iC = CC.readBits(8), XC = CC.readBits(8), RC = CC.readBits(8));
-          let EC = 0,
-            xC = 1,
-            nC = 1,
-            wC = 0;
-          return yC ? EC = CC.readBits(1) : 1 === iC && 13 === XC && 0 === RC ? (EC = 1, xC = 0, nC = 0) : (EC = CC.readBits(1), 0 === oC ? (xC = 1, nC = 1) : 1 === oC ? (xC = 0, nC = 0) : 12 === rC ? (xC = CC.readBits(1), nC = xC ? CC.readBits(1) : 0) : (xC = 1, nC = 0), xC && nC && (wC = CC.readBits(2))), {
-            profile: oC,
-            level: PC,
-            tier: AC,
-            bitDepth: rC,
-            monochrome: yC,
-            chromaSubsamplingX: xC,
-            chromaSubsamplingY: nC,
-            chromaSamplePosition: wC,
-            videoFullRangeFlag: EC,
-            colourPrimaries: iC,
-            transferCharacteristics: XC,
-            matrixCoefficients: RC
+          ss.skipBits(1), ss.skipBits(1), ss.skipBits(1);
+          const Os = ss.readBits(1);
+          let As = 8;
+          if (2 === Ts && Os) {
+            As = ss.readBits(1) ? 12 : 10
+          } else Ts <= 2 && (As = Os ? 10 : 8);
+          let Ms = 0;
+          1 !== Ts && (Ms = ss.readBits(1));
+          let ys = 2,
+            es = 2,
+            ns = 2;
+          ss.readBits(1) && (ys = ss.readBits(8), es = ss.readBits(8), ns = ss.readBits(8));
+          let Ns = 0,
+            cs = 1,
+            Gs = 1,
+            Cs = 0;
+          return Ms ? Ns = ss.readBits(1) : 1 === ys && 13 === es && 0 === ns ? (Ns = 1, cs = 0, Gs = 0) : (Ns = ss.readBits(1), 0 === Ts ? (cs = 1, Gs = 1) : 1 === Ts ? (cs = 0, Gs = 0) : 12 === As ? (cs = ss.readBits(1), Gs = cs ? ss.readBits(1) : 0) : (cs = 1, Gs = 0), cs && Gs && (Cs = ss.readBits(2))), {
+            profile: Ts,
+            level: Ds,
+            tier: Ks,
+            bitDepth: As,
+            monochrome: Ms,
+            chromaSubsamplingX: cs,
+            chromaSubsamplingY: Gs,
+            chromaSamplePosition: Cs,
+            videoFullRangeFlag: Ns,
+            colourPrimaries: ys,
+            transferCharacteristics: es,
+            matrixCoefficients: ns
           }
         }
         return null
       },
-      HC = CC => 2 !== CC.colourPrimaries || 2 !== CC.transferCharacteristics || 2 !== CC.matrixCoefficients,
-      WC = CC => {
-        const DC = (0, aC.qd)(CC),
-          lC = DC.getUint8(9),
-          oC = DC.getUint16(10, !0),
-          PC = DC.getUint32(12, !0),
-          AC = DC.getInt16(16, !0),
-          KC = DC.getUint8(18);
-        let LC = null;
-        return KC && (LC = CC.subarray(19, 21 + lC)), {
-          outputChannelCount: lC,
-          preSkip: oC,
-          inputSampleRate: PC,
-          outputGain: AC,
-          channelMappingFamily: KC,
-          channelMappingTable: LC
+      gs = ss => 2 !== ss.colourPrimaries || 2 !== ss.transferCharacteristics || 2 !== ss.matrixCoefficients,
+      bs = ss => {
+        const Qs = (0, ws.sd)(ss),
+          fs = Qs.getUint8(9),
+          Ts = Qs.getUint16(10, !0),
+          Ds = Qs.getUint32(12, !0),
+          Ks = Qs.getInt16(16, !0),
+          ls = Qs.getUint8(18);
+        let Fs = null;
+        return ls && (Fs = ss.subarray(19, 21 + fs)), {
+          outputChannelCount: fs,
+          preSkip: Ts,
+          inputSampleRate: Ds,
+          outputGain: Ks,
+          channelMappingFamily: ls,
+          channelMappingTable: Fs
         }
       },
-      mC = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
-      fC = CC => {
-        const DC = CC[0] >> 3,
-          lC = 3 & CC[0];
-        let oC;
-        return oC = 0 === lC ? 1 : 1 === lC || 2 === lC ? 2 : 63 & CC[1], {
-          durationInSamples: mC[DC] * oC
+      Ws = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
+      Xs = ss => {
+        const Qs = ss[0] >> 3,
+          fs = 3 & ss[0];
+        let Ts;
+        return Ts = 0 === fs ? 1 : 1 === fs || 2 === fs ? 2 : 63 & ss[1], {
+          durationInSamples: Ws[Qs] * Ts
         }
       },
-      GC = CC => {
-        if (CC.length < 7) throw new Error("Setup header is too short.");
-        if (5 !== CC[0]) throw new Error("Wrong packet type in Setup header.");
-        if ("vorbis" !== String.fromCharCode(...CC.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
-        const DC = CC.length,
-          lC = new Uint8Array(DC);
-        for (let bC = 0; bC < DC; bC++) lC[bC] = CC[DC - 1 - bC];
-        const oC = new bC.b(lC);
-        let aC = 0;
-        for (; oC.getBitsLeft() > 97;)
-          if (1 === oC.readBits(1)) {
-            aC = oC.pos;
+      Rs = ss => {
+        if (ss.length < 7) throw new Error("Setup header is too short.");
+        if (5 !== ss[0]) throw new Error("Wrong packet type in Setup header.");
+        if ("vorbis" !== String.fromCharCode(...ss.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
+        const Qs = ss.length,
+          fs = new Uint8Array(Qs);
+        for (let Us = 0; Us < Qs; Us++) fs[Us] = ss[Qs - 1 - Us];
+        const Ts = new Us.e(fs);
+        let ws = 0;
+        for (; Ts.getBitsLeft() > 97;)
+          if (1 === Ts.readBits(1)) {
+            ws = Ts.pos;
             break
-          } if (0 === aC) throw new Error("Invalid Setup header: framing bit not found.");
-        let PC = 0,
-          AC = !1,
-          KC = 0;
-        for (; oC.getBitsLeft() >= 97;) {
-          const CC = oC.pos,
-            DC = oC.readBits(8),
-            lC = oC.readBits(16),
-            aC = oC.readBits(16);
-          if (DC > 63 || 0 !== lC || 0 !== aC) {
-            oC.pos = CC;
+          } if (0 === ws) throw new Error("Invalid Setup header: framing bit not found.");
+        let Ds = 0,
+          Ks = !1,
+          ls = 0;
+        for (; Ts.getBitsLeft() >= 97;) {
+          const ss = Ts.pos,
+            Qs = Ts.readBits(8),
+            fs = Ts.readBits(16),
+            ws = Ts.readBits(16);
+          if (Qs > 63 || 0 !== fs || 0 !== ws) {
+            Ts.pos = ss;
             break
           }
-          if (oC.skipBits(1), PC++, PC > 64) break;
-          oC.clone().readBits(6) + 1 === PC && (AC = !0, KC = PC)
+          if (Ts.skipBits(1), Ds++, Ds > 64) break;
+          Ts.clone().readBits(6) + 1 === Ds && (Ks = !0, ls = Ds)
         }
-        if (!AC) throw new Error("Invalid Setup header: mode header not found.");
-        if (KC > 63) throw new Error(`Unsupported mode count: ${KC}.`);
-        const LC = KC;
-        oC.pos = 0, oC.skipBits(aC);
-        const vC = Array(LC).fill(0);
-        for (let bC = LC - 1; bC >= 0; bC--) oC.skipBits(40), vC[bC] = oC.readBits(1);
+        if (!Ks) throw new Error("Invalid Setup header: mode header not found.");
+        if (ls > 63) throw new Error(`Unsupported mode count: ${ls}.`);
+        const Fs = ls;
+        Ts.pos = 0, Ts.skipBits(ws);
+        const vs = Array(Fs).fill(0);
+        for (let Us = Fs - 1; Us >= 0; Us--) Ts.skipBits(40), vs[Us] = Ts.readBits(1);
         return {
-          modeBlockflags: vC
+          modeBlockflags: vs
         }
       },
-      gC = (CC, DC, lC) => {
-        switch (CC) {
+      Ps = (ss, Qs, fs) => {
+        switch (ss) {
           case "avc":
-            for (const CC of ((CC, DC) => {
-                if (DC.description) {
-                  const lC = 3 & (0, aC.sd)(DC.description)[4];
-                  return kC(CC, lC + 1)
+            for (const ss of ((ss, Qs) => {
+                if (Qs.description) {
+                  const fs = 3 & (0, ws.vd)(Qs.description)[4];
+                  return Bs(ss, fs + 1)
                 }
-                return hC(CC)
-              })(lC, DC)) {
-              const DC = lC[CC.offset],
-                oC = QC(DC);
-              if (oC >= LC.NON_IDR_SLICE && oC <= LC.SLICE_DPC) return "delta";
-              if (oC === LC.IDR) return "key";
-              if (oC === LC.SEI && !(0, aC.Ib)()) {
-                const DC = lC.subarray(CC.offset, CC.offset + CC.length),
-                  oC = rC(DC);
-                let PC = 1;
+                return as(ss)
+              })(fs, Qs)) {
+              const Qs = fs[ss.offset],
+                Ts = Os(Qs);
+              if (Ts >= Fs.NON_IDR_SLICE && Ts <= Fs.SLICE_DPC) return "delta";
+              if (Ts === Fs.IDR) return "key";
+              if (Ts === Fs.SEI && !(0, ws.Eb)()) {
+                const Qs = fs.subarray(ss.offset, ss.offset + ss.length),
+                  Ts = As(Qs);
+                let Ds = 1;
                 do {
-                  let CC = 0;
+                  let ss = 0;
                   for (;;) {
-                    const DC = oC[PC++];
-                    if (void 0 === DC) break;
-                    if (CC += DC, DC < 255) break
+                    const Qs = Ts[Ds++];
+                    if (void 0 === Qs) break;
+                    if (ss += Qs, Qs < 255) break
                   }
-                  let DC = 0;
+                  let Qs = 0;
                   for (;;) {
-                    const CC = oC[PC++];
-                    if (void 0 === CC) break;
-                    if (DC += CC, CC < 255) break
+                    const ss = Ts[Ds++];
+                    if (void 0 === ss) break;
+                    if (Qs += ss, ss < 255) break
                   }
-                  if (CC === 6) {
-                    const CC = new bC.b(oC);
-                    CC.pos = 8 * PC;
-                    const DC = (0, aC.Gc)(CC),
-                      lC = CC.readBits(1);
-                    if (0 === DC && 1 === lC) return "key"
+                  if (ss === 6) {
+                    const ss = new Us.e(Ts);
+                    ss.pos = 8 * Ds;
+                    const Qs = (0, ws.Hc)(ss),
+                      fs = ss.readBits(1);
+                    if (0 === Qs && 1 === fs) return "key"
                   }
-                  PC += DC
-                } while (PC < oC.length - 1)
+                  Ds += Qs
+                } while (Ds < Ts.length - 1)
               }
             }
             return "delta";
           case "hevc":
-            for (const CC of jC(lC, DC)) {
-              const DC = SC(lC[CC.offset]);
-              if (DC < vC.BLA_W_LP) return "delta";
-              if (DC <= vC.RSV_IRAP_VCL23) return "key"
+            for (const ss of hs(fs, Qs)) {
+              const Qs = Zs(fs[ss.offset]);
+              if (Qs < vs.BLA_W_LP) return "delta";
+              if (Qs <= vs.RSV_IRAP_VCL23) return "key"
             }
             return "delta";
           case "vp8":
-            return 0 === (1 & lC[0]) ? "key" : "delta";
+            return 0 === (1 & fs[0]) ? "key" : "delta";
           case "vp9": {
-            const CC = new bC.b(lC);
-            if (2 !== CC.readBits(2)) return null;
-            const DC = CC.readBits(1);
-            3 === (CC.readBits(1) << 1) + DC && CC.skipBits(1);
-            if (CC.readBits(1)) return null;
-            return 0 === CC.readBits(1) ? "key" : "delta"
+            const ss = new Us.e(fs);
+            if (2 !== ss.readBits(2)) return null;
+            const Qs = ss.readBits(1);
+            3 === (ss.readBits(1) << 1) + Qs && ss.skipBits(1);
+            if (ss.readBits(1)) return null;
+            return 0 === ss.readBits(1) ? "key" : "delta"
           }
           case "av1": {
-            let CC = !1;
+            let ss = !1;
             for (const {
-                type: DC,
-                data: oC
+                type: Qs,
+                data: Ts
               }
-              of OC(lC))
-              if (1 === DC) {
-                const DC = new bC.b(oC);
-                DC.skipBits(4), CC = !!DC.readBits(1)
-              } else if (3 === DC || 6 === DC || 7 === DC) {
-              if (CC) return "key";
-              const DC = new bC.b(oC);
-              if (DC.readBits(1)) return null;
-              return 0 === DC.readBits(2) ? "key" : "delta"
+              of zs(fs))
+              if (1 === Qs) {
+                const Qs = new Us.e(Ts);
+                Qs.skipBits(4), ss = !!Qs.readBits(1)
+              } else if (3 === Qs || 6 === Qs || 7 === Qs) {
+              if (ss) return "key";
+              const Qs = new Us.e(Ts);
+              if (Qs.readBits(1)) return null;
+              return 0 === Qs.readBits(2) ? "key" : "delta"
             }
             return null
           }
           case "prores":
             return "key";
           default:
-            (0, aC.K)(CC), (0, aC.O)(!1)
+            (0, ws.I)(ss), (0, ws.K)(!1)
         }
       };
-    var zC;
-    ! function(CC) {
-      CC[CC.STREAMINFO = 0] = "STREAMINFO", CC[CC.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", CC[CC.PICTURE = 6] = "PICTURE"
-    }(zC || (zC = {}));
-    const YC = (CC, DC, lC) => {
-        const oC = [CC],
-          PC = aC.jd.encode(cC.c);
-        let AC = new Uint8Array(4 + PC.length),
-          KC = new DataView(AC.buffer);
-        KC.setUint32(0, PC.length, !0), AC.set(PC, 4), oC.push(AC);
-        const LC = [],
-          vC = (CC, DC) => {
-            const lC = `${CC}=${DC}`,
-              PC = aC.jd.encode(lC);
-            AC = new Uint8Array(4 + PC.length), KC = new DataView(AC.buffer), KC.setUint32(0, PC.length, !0), AC.set(PC, 4), oC.push(AC), LC.push(CC)
+    var os;
+    ! function(ss) {
+      ss[ss.STREAMINFO = 0] = "STREAMINFO", ss[ss.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", ss[ss.PICTURE = 6] = "PICTURE"
+    }(os || (os = {}));
+    const Ss = (ss, Qs, fs) => {
+        const Ts = [ss],
+          Ds = ws.od.encode(Hs.c);
+        let Ks = new Uint8Array(4 + Ds.length),
+          ls = new DataView(Ks.buffer);
+        ls.setUint32(0, Ds.length, !0), Ks.set(Ds, 4), Ts.push(Ks);
+        const Fs = [],
+          vs = (ss, Qs) => {
+            const fs = `${ss}=${Qs}`,
+              Ds = ws.od.encode(fs);
+            Ks = new Uint8Array(4 + Ds.length), ls = new DataView(Ks.buffer), ls.setUint32(0, Ds.length, !0), Ks.set(Ds, 4), Ts.push(Ks), Fs.push(ss)
           };
         for (const {
-            key: cC,
-            value: rC
+            key: Hs,
+            value: As
           }
-          of(0, aC.ic)(DC)) switch (cC) {
+          of(0, ws.ic)(Qs)) switch (Hs) {
           case "title":
-            vC("TITLE", rC);
+            vs("TITLE", As);
             break;
           case "description":
-            vC("DESCRIPTION", rC);
+            vs("DESCRIPTION", As);
             break;
           case "artist":
-            vC("ARTIST", rC);
+            vs("ARTIST", As);
             break;
           case "album":
-            vC("ALBUM", rC);
+            vs("ALBUM", As);
             break;
           case "albumArtist":
-            vC("ALBUMARTIST", rC);
+            vs("ALBUMARTIST", As);
             break;
           case "genre":
-            vC("GENRE", rC);
+            vs("GENRE", As);
             break;
           case "date":
-            vC("DATE", rC.toISOString().slice(0, 10));
+            vs("DATE", As.toISOString().slice(0, 10));
             break;
           case "comment":
-            vC("COMMENT", rC);
+            vs("COMMENT", As);
             break;
           case "lyrics":
-            vC("LYRICS", rC);
+            vs("LYRICS", As);
             break;
           case "trackNumber":
-            vC("TRACKNUMBER", rC.toString());
+            vs("TRACKNUMBER", As.toString());
             break;
           case "tracksTotal":
-            vC("TRACKTOTAL", rC.toString());
+            vs("TRACKTOTAL", As.toString());
             break;
           case "discNumber":
-            vC("DISCNUMBER", rC.toString());
+            vs("DISCNUMBER", As.toString());
             break;
           case "discsTotal":
-            vC("DISCTOTAL", rC.toString());
+            vs("DISCTOTAL", As.toString());
             break;
           case "beatsPerMinute":
-            vC("BPM", rC.toString());
+            vs("BPM", As.toString());
             break;
           case "images":
-            if (!lC) break;
-            for (const CC of rC) {
-              const DC = "coverFront" === CC.kind ? 3 : "coverBack" === CC.kind ? 4 : 0,
-                lC = new Uint8Array(CC.mimeType.length);
-              for (let aC = 0; aC < CC.mimeType.length; aC++) lC[aC] = CC.mimeType.charCodeAt(aC);
-              const oC = aC.jd.encode(CC.description ?? ""),
-                PC = new Uint8Array(8 + lC.length + 4 + oC.length + 16 + 4 + CC.data.length),
-                AC = (0, aC.qd)(PC);
-              AC.setUint32(0, DC, !1), AC.setUint32(4, lC.length, !1), PC.set(lC, 8), AC.setUint32(8 + lC.length, oC.length, !1), PC.set(oC, 12 + lC.length), AC.setUint32(28 + lC.length + oC.length, CC.data.length, !1), PC.set(CC.data, 32 + lC.length + oC.length);
-              vC("METADATA_BLOCK_PICTURE", (0, aC.V)(PC))
+            if (!fs) break;
+            for (const ss of As) {
+              const Qs = "coverFront" === ss.kind ? 3 : "coverBack" === ss.kind ? 4 : 0,
+                fs = new Uint8Array(ss.mimeType.length);
+              for (let ws = 0; ws < ss.mimeType.length; ws++) fs[ws] = ss.mimeType.charCodeAt(ws);
+              const Ts = ws.od.encode(ss.description ?? ""),
+                Ds = new Uint8Array(8 + fs.length + 4 + Ts.length + 16 + 4 + ss.data.length),
+                Ks = (0, ws.sd)(Ds);
+              Ks.setUint32(0, Qs, !1), Ks.setUint32(4, fs.length, !1), Ds.set(fs, 8), Ks.setUint32(8 + fs.length, Ts.length, !1), Ds.set(Ts, 12 + fs.length), Ks.setUint32(28 + fs.length + Ts.length, ss.data.length, !1), Ds.set(ss.data, 32 + fs.length + Ts.length);
+              vs("METADATA_BLOCK_PICTURE", (0, ws.R)(Ds))
             }
             break;
           case "raw":
             break;
           default:
-            (0, aC.K)(cC)
+            (0, ws.I)(Hs)
         }
-        if (DC.raw)
-          for (const aC in DC.raw) {
-            const CC = DC.raw[aC] ?? DC.raw[aC.toLowerCase()];
-            if ("vendor" !== aC && null != CC && !LC.includes(aC))
-              if ("string" === typeof CC) vC(aC, CC);
-              else if (Array.isArray(CC)) {
-              if (CC.every((CC => "string" === typeof CC)))
-                for (const DC of CC) vC(aC, DC)
+        if (Qs.raw)
+          for (const ws in Qs.raw) {
+            const ss = Qs.raw[ws] ?? Qs.raw[ws.toLowerCase()];
+            if ("vendor" !== ws && null != ss && !Fs.includes(ws))
+              if ("string" === typeof ss) vs(ws, ss);
+              else if (Array.isArray(ss)) {
+              if (ss.every((ss => "string" === typeof ss)))
+                for (const Qs of ss) vs(ws, Qs)
             }
           }
-        const bC = new Uint8Array(4);
-        (0, aC.qd)(bC).setUint32(0, LC.length, !0), oC.splice(2, 0, bC);
-        const hC = oC.reduce(((CC, DC) => CC + DC.length), 0),
-          kC = new Uint8Array(hC);
-        let QC = 0;
-        for (const aC of oC) kC.set(aC, QC), QC += aC.length;
-        return kC
+        const Us = new Uint8Array(4);
+        (0, ws.sd)(Us).setUint32(0, Fs.length, !0), Ts.splice(2, 0, Us);
+        const as = Ts.reduce(((ss, Qs) => ss + Qs.length), 0),
+          Bs = new Uint8Array(as);
+        let Os = 0;
+        for (const ws of Ts) Bs.set(ws, Os), Os += ws.length;
+        return Bs
       },
-      NC = CC => {
-        if (CC.length < 7) return null;
-        if (11 !== CC[0] || 119 !== CC[1]) return null;
-        const DC = new bC.b(CC);
-        DC.skipBits(16), DC.skipBits(16);
-        const lC = DC.readBits(2);
-        if (3 === lC) return null;
-        const oC = DC.readBits(6),
-          aC = DC.readBits(5);
-        if (aC > 8) return null;
-        const PC = DC.readBits(3),
-          AC = DC.readBits(3);
-        0 !== (1 & AC) && 1 !== AC && DC.skipBits(2), 0 !== (4 & AC) && DC.skipBits(2), 2 === AC && DC.skipBits(2);
+      sQ = ss => {
+        if (ss.length < 7) return null;
+        if (11 !== ss[0] || 119 !== ss[1]) return null;
+        const Qs = new Us.e(ss);
+        Qs.skipBits(16), Qs.skipBits(16);
+        const fs = Qs.readBits(2);
+        if (3 === fs) return null;
+        const Ts = Qs.readBits(6),
+          ws = Qs.readBits(5);
+        if (ws > 8) return null;
+        const Ds = Qs.readBits(3),
+          Ks = Qs.readBits(3);
+        0 !== (1 & Ks) && 1 !== Ks && Qs.skipBits(2), 0 !== (4 & Ks) && Qs.skipBits(2), 2 === Ks && Qs.skipBits(2);
         return {
-          fscod: lC,
-          bsid: aC,
-          bsmod: PC,
-          acmod: AC,
-          lfeon: DC.readBits(1),
-          bitRateCode: Math.floor(oC / 2)
+          fscod: fs,
+          bsid: ws,
+          bsmod: Ds,
+          acmod: Ks,
+          lfeon: Qs.readBits(1),
+          bitRateCode: Math.floor(Ts / 2)
         }
       },
-      pC = new Uint8Array([5, 4, 65, 67, 45, 51]),
-      CD = new Uint8Array([5, 4, 69, 65, 67, 51]),
-      DD = [1, 2, 3, 6],
-      lD = CC => {
-        if (CC.length < 6) return null;
-        if (11 !== CC[0] || 119 !== CC[1]) return null;
-        const DC = new bC.b(CC);
-        DC.skipBits(16);
-        const lC = DC.readBits(2);
-        if (DC.skipBits(3), 0 !== lC && 2 !== lC) return null;
-        const oC = DC.readBits(11),
-          aC = DC.readBits(2);
-        let PC, LC = 0;
-        3 === aC ? (LC = DC.readBits(2), PC = 3) : PC = DC.readBits(2);
-        const vC = DC.readBits(3),
-          cC = DC.readBits(1),
-          hC = DC.readBits(5);
-        if (hC < 11 || hC > 16) return null;
-        const kC = DD[PC];
-        let QC;
-        QC = aC < 3 ? AC[aC] / 1e3 : KC[LC] / 1e3;
+      QQ = new Uint8Array([5, 4, 65, 67, 45, 51]),
+      fQ = new Uint8Array([5, 4, 69, 65, 67, 51]),
+      TQ = [1, 2, 3, 6],
+      wQ = ss => {
+        if (ss.length < 6) return null;
+        if (11 !== ss[0] || 119 !== ss[1]) return null;
+        const Qs = new Us.e(ss);
+        Qs.skipBits(16);
+        const fs = Qs.readBits(2);
+        if (Qs.skipBits(3), 0 !== fs && 2 !== fs) return null;
+        const Ts = Qs.readBits(11),
+          ws = Qs.readBits(2);
+        let Ds, Fs = 0;
+        3 === ws ? (Fs = Qs.readBits(2), Ds = 3) : Ds = Qs.readBits(2);
+        const vs = Qs.readBits(3),
+          Hs = Qs.readBits(1),
+          as = Qs.readBits(5);
+        if (as < 11 || as > 16) return null;
+        const Bs = TQ[Ds];
+        let Os;
+        Os = ws < 3 ? Ks[ws] / 1e3 : ls[Fs] / 1e3;
         return {
-          dataRate: Math.round((oC + 1) * QC / (16 * kC)),
+          dataRate: Math.round((Ts + 1) * Os / (16 * Bs)),
           substreams: [{
-            fscod: aC,
-            fscod2: LC,
-            bsid: hC,
+            fscod: ws,
+            fscod2: Fs,
+            bsid: as,
             bsmod: 0,
-            acmod: vC,
-            lfeon: cC,
+            acmod: vs,
+            lfeon: Hs,
             numDepSub: 0,
             chanLoc: 0
           }]
         }
       },
-      oD = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
-      aD = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
-      PD = [16, 16, 20, 20, 0, 24, 24, 0],
-      AD = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
-      KD = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
-      LD = [32e3, 44100, 48e3, 0],
-      vD = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
-      bD = [512, 1024, 2048, 4096],
-      cD = CC => {
-        const DC = hD(CC),
-          lC = (0, aC.qd)(CC);
-        let oC = DC ? 4 * Math.ceil(DC.frameSize / 4) : 0,
-          PC = null;
-        for (; oC + 4 <= CC.length && 1683496997 === lC.getUint32(oC);) {
-          const DC = kD(CC.subarray(oC));
-          if (!DC) break;
-          PC ??= DC, oC += DC.frameSize
+      DQ = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
+      KQ = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
+      lQ = [16, 16, 20, 20, 0, 24, 24, 0],
+      FQ = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
+      vQ = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
+      UQ = [32e3, 44100, 48e3, 0],
+      HQ = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
+      aQ = [512, 1024, 2048, 4096],
+      BQ = ss => {
+        const Qs = OQ(ss),
+          fs = (0, ws.sd)(ss);
+        let Ts = Qs ? 4 * Math.ceil(Qs.frameSize / 4) : 0,
+          Ds = null;
+        for (; Ts + 4 <= ss.length && 1683496997 === fs.getUint32(Ts);) {
+          const Qs = AQ(ss.subarray(Ts));
+          if (!Qs) break;
+          Ds ??= Qs, Ts += Qs.frameSize
         }
-        if (DC) return {
-          frameSize: PC ? oC : DC.frameSize,
-          sampleRate: DC.sampleRate,
-          numberOfChannels: DC.numberOfChannels,
-          sampleCount: DC.sampleCount,
-          channelLayout: DC.channelLayout,
-          pcmResolution: DC.pcmResolution,
-          bitRate: DC.bitRate,
-          core: DC,
-          hasExtensions: null !== PC
+        if (Qs) return {
+          frameSize: Ds ? Ts : Qs.frameSize,
+          sampleRate: Qs.sampleRate,
+          numberOfChannels: Qs.numberOfChannels,
+          sampleCount: Qs.sampleCount,
+          channelLayout: Qs.channelLayout,
+          pcmResolution: Qs.pcmResolution,
+          bitRate: Qs.bitRate,
+          core: Qs,
+          hasExtensions: null !== Ds
         };
-        if (!PC?.asset) return null;
+        if (!Ds?.asset) return null;
         const {
-          asset: AC
-        } = PC;
+          asset: Ks
+        } = Ds;
         return {
-          frameSize: oC,
-          sampleRate: AC.sampleRate,
-          numberOfChannels: AC.numberOfChannels,
-          sampleCount: AC.sampleCount,
-          channelLayout: AC.channelLayout,
-          pcmResolution: AC.pcmResolution,
+          frameSize: Ts,
+          sampleRate: Ks.sampleRate,
+          numberOfChannels: Ks.numberOfChannels,
+          sampleCount: Ks.sampleCount,
+          channelLayout: Ks.channelLayout,
+          pcmResolution: Ks.pcmResolution,
           bitRate: 0,
           core: null,
           hasExtensions: !0
         }
       },
-      hD = CC => {
-        if (CC.length < 18) return null;
-        if (127 !== CC[0] || 254 !== CC[1] || 128 !== CC[2] || 1 !== CC[3]) return null;
-        const DC = new bC.b(CC);
-        if (DC.skipBits(32), DC.skipBits(1), 31 !== DC.readBits(5)) return null;
-        const lC = DC.readBits(1),
-          oC = DC.readBits(7) + 1;
-        if (oC % 8 !== 0) return null;
-        const aC = DC.readBits(14) + 1;
-        if (aC < 96) return null;
-        const PC = DC.readBits(6);
-        if (PC >= AD.length) return null;
-        const AC = oD[DC.readBits(4)];
-        if (0 === AC) return null;
-        const KC = aD[DC.readBits(5)];
-        if (0 !== DC.readBits(1)) return null;
-        DC.skipBits(4), DC.skipBits(5);
-        const LC = DC.readBits(2);
-        if (3 === LC) return null;
-        DC.skipBits(1), lC && DC.skipBits(16), DC.skipBits(7);
-        const vC = PD[DC.readBits(3)];
-        if (0 === vC) return null;
-        const cC = 0 !== LC;
+      OQ = ss => {
+        if (ss.length < 18) return null;
+        if (127 !== ss[0] || 254 !== ss[1] || 128 !== ss[2] || 1 !== ss[3]) return null;
+        const Qs = new Us.e(ss);
+        if (Qs.skipBits(32), Qs.skipBits(1), 31 !== Qs.readBits(5)) return null;
+        const fs = Qs.readBits(1),
+          Ts = Qs.readBits(7) + 1;
+        if (Ts % 8 !== 0) return null;
+        const ws = Qs.readBits(14) + 1;
+        if (ws < 96) return null;
+        const Ds = Qs.readBits(6);
+        if (Ds >= FQ.length) return null;
+        const Ks = DQ[Qs.readBits(4)];
+        if (0 === Ks) return null;
+        const ls = KQ[Qs.readBits(5)];
+        if (0 !== Qs.readBits(1)) return null;
+        Qs.skipBits(4), Qs.skipBits(5);
+        const Fs = Qs.readBits(2);
+        if (3 === Fs) return null;
+        Qs.skipBits(1), fs && Qs.skipBits(16), Qs.skipBits(7);
+        const vs = lQ[Qs.readBits(3)];
+        if (0 === vs) return null;
+        const Hs = 0 !== Fs;
         return {
-          frameSize: aC,
-          sampleRate: AC,
-          numberOfChannels: AD[PC] + (cC ? 1 : 0),
-          sampleCount: 32 * oC,
-          channelLayout: KD[PC] | (cC ? 8 : 0),
-          amode: PC,
-          lfePresent: cC,
-          bitRate: KC,
-          pcmResolution: vC
+          frameSize: ws,
+          sampleRate: Ks,
+          numberOfChannels: FQ[Ds] + (Hs ? 1 : 0),
+          sampleCount: 32 * Ts,
+          channelLayout: vQ[Ds] | (Hs ? 8 : 0),
+          amode: Ds,
+          lfePresent: Hs,
+          bitRate: ls,
+          pcmResolution: vs
         }
       },
-      kD = CC => {
-        if (CC.length < 10) return null;
-        if (100 !== CC[0] || 88 !== CC[1] || 32 !== CC[2] || 37 !== CC[3]) return null;
-        const DC = new bC.b(CC);
-        DC.skipBits(32), DC.skipBits(8);
-        const lC = DC.readBits(2),
-          oC = DC.readBits(1),
-          PC = 8 + 4 * oC,
-          AC = 16 + 4 * oC;
-        DC.skipBits(PC);
-        const KC = DC.readBits(AC) + 1,
-          LC = {
-            frameSize: KC,
+      AQ = ss => {
+        if (ss.length < 10) return null;
+        if (100 !== ss[0] || 88 !== ss[1] || 32 !== ss[2] || 37 !== ss[3]) return null;
+        const Qs = new Us.e(ss);
+        Qs.skipBits(32), Qs.skipBits(8);
+        const fs = Qs.readBits(2),
+          Ts = Qs.readBits(1),
+          Ds = 8 + 4 * Ts,
+          Ks = 16 + 4 * Ts;
+        Qs.skipBits(Ds);
+        const ls = Qs.readBits(Ks) + 1,
+          Fs = {
+            frameSize: ls,
             asset: null
           };
-        if (!DC.readBits(1)) return LC;
-        const vC = LD[DC.readBits(2)],
-          cC = 512 * (DC.readBits(3) + 1);
-        DC.readBits(1) && DC.skipBits(36);
-        const hC = DC.readBits(3) + 1,
-          kC = DC.readBits(3) + 1,
-          QC = [];
-        for (let aC = 0; aC < hC; aC++) QC.push(DC.readBits(lC + 1));
-        for (const bC of QC) DC.skipBits(8 * (0, aC.Ac)(bC));
-        if (DC.readBits(1)) {
-          DC.skipBits(2);
-          const CC = DC.readBits(2) + 1 << 2,
-            lC = DC.readBits(2) + 1;
-          DC.skipBits(lC * CC)
+        if (!Qs.readBits(1)) return Fs;
+        const vs = UQ[Qs.readBits(2)],
+          Hs = 512 * (Qs.readBits(3) + 1);
+        Qs.readBits(1) && Qs.skipBits(36);
+        const as = Qs.readBits(3) + 1,
+          Bs = Qs.readBits(3) + 1,
+          Os = [];
+        for (let ws = 0; ws < as; ws++) Os.push(Qs.readBits(fs + 1));
+        for (const Us of Os) Qs.skipBits(8 * (0, ws.zc)(Us));
+        if (Qs.readBits(1)) {
+          Qs.skipBits(2);
+          const ss = Qs.readBits(2) + 1 << 2,
+            fs = Qs.readBits(2) + 1;
+          Qs.skipBits(fs * ss)
         }
-        for (let aC = 0; aC < kC; aC++) DC.skipBits(AC);
-        DC.skipBits(9), DC.skipBits(3), DC.readBits(1) && DC.skipBits(4), DC.readBits(1) && DC.skipBits(24), DC.readBits(1) && DC.skipBits(8 * (DC.readBits(10) + 1));
-        const rC = DC.readBits(5) + 1,
-          yC = vD[DC.readBits(4)],
-          iC = DC.readBits(8) + 1;
-        let XC = 0;
-        if (DC.readBits(1) && (iC > 2 && DC.skipBits(1), iC > 6 && DC.skipBits(1), DC.readBits(1))) {
-          const CC = DC.readBits(2) + 1 << 2;
-          XC = DC.readBits(CC)
+        for (let ws = 0; ws < Bs; ws++) Qs.skipBits(Ks);
+        Qs.skipBits(9), Qs.skipBits(3), Qs.readBits(1) && Qs.skipBits(4), Qs.readBits(1) && Qs.skipBits(24), Qs.readBits(1) && Qs.skipBits(8 * (Qs.readBits(10) + 1));
+        const As = Qs.readBits(5) + 1,
+          Ms = HQ[Qs.readBits(4)],
+          ys = Qs.readBits(8) + 1;
+        let es = 0;
+        if (Qs.readBits(1) && (ys > 2 && Qs.skipBits(1), ys > 6 && Qs.skipBits(1), Qs.readBits(1))) {
+          const ss = Qs.readBits(2) + 1 << 2;
+          es = Qs.readBits(ss)
         }
-        return 0 === vC || DC.getBitsLeft() < 0 ? LC : {
-          frameSize: KC,
+        return 0 === vs || Qs.getBitsLeft() < 0 ? Fs : {
+          frameSize: ls,
           asset: {
-            sampleRate: yC,
-            numberOfChannels: iC,
-            sampleCount: Math.round(cC * yC / vC),
-            channelLayout: XC,
-            pcmResolution: rC
+            sampleRate: Ms,
+            numberOfChannels: ys,
+            sampleCount: Math.round(Hs * Ms / vs),
+            channelLayout: es,
+            pcmResolution: As
           }
         }
       },
-      QD = CC => {
-        const DC = new Uint8Array(20),
-          lC = (0, aC.qd)(DC);
-        lC.setUint32(0, CC.sampleRate), lC.setUint32(4, CC.bitRate), lC.setUint32(8, CC.bitRate), DC[12] = CC.pcmResolution;
-        const oC = CC.core && !CC.hasExtensions ? 1 : 0,
-          PC = new bC.b(DC);
-        return PC.seekToByte(13), PC.writeBits(2, Math.max(bD.indexOf(CC.sampleCount), 0)), PC.writeBits(5, oC), PC.writeBits(1, CC.core?.lfePresent ? 1 : 0), PC.writeBits(6, CC.core?.amode ?? 0), PC.writeBits(14, CC.core ? CC.core.frameSize - 1 : 0), PC.writeBits(1, 0), PC.writeBits(3, 0), PC.writeBits(16, CC.channelLayout), PC.writeBits(1, 0), PC.writeBits(1, 0), PC.writeBits(1, 0), PC.writeBits(5, 0), DC
+      MQ = ss => {
+        const Qs = new Uint8Array(20),
+          fs = (0, ws.sd)(Qs);
+        fs.setUint32(0, ss.sampleRate), fs.setUint32(4, ss.bitRate), fs.setUint32(8, ss.bitRate), Qs[12] = ss.pcmResolution;
+        const Ts = ss.core && !ss.hasExtensions ? 1 : 0,
+          Ds = new Us.e(Qs);
+        return Ds.seekToByte(13), Ds.writeBits(2, Math.max(aQ.indexOf(ss.sampleCount), 0)), Ds.writeBits(5, Ts), Ds.writeBits(1, ss.core?.lfePresent ? 1 : 0), Ds.writeBits(6, ss.core?.amode ?? 0), Ds.writeBits(14, ss.core ? ss.core.frameSize - 1 : 0), Ds.writeBits(1, 0), Ds.writeBits(3, 0), Ds.writeBits(16, ss.channelLayout), Ds.writeBits(1, 0), Ds.writeBits(1, 0), Ds.writeBits(1, 0), Ds.writeBits(5, 0), Qs
       }
   },
-  42106: (CC, DC, lC) => {
-    lC.d(DC, {
-      B: () => wC,
-      D: () => RC,
-      H: () => nC,
-      I: () => xC,
-      L: () => EC,
-      P: () => ZC,
-      Q: () => sC,
-      T: () => BC,
-      W: () => SC,
-      _: () => tC,
-      bb: () => FC,
-      c: () => LC,
-      db: () => eC,
-      g: () => bC,
-      h: () => KC,
-      l: () => uC,
-      p: () => AC,
-      r: () => vC,
-      u: () => PC,
-      y: () => hC
+  41981: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      $: () => qs,
+      B: () => ns,
+      E: () => Gs,
+      F: () => cs,
+      H: () => Ns,
+      K: () => ts,
+      M: () => ds,
+      Q: () => Ls,
+      R: () => Zs,
+      V: () => is,
+      Z: () => Vs,
+      c: () => Fs,
+      f: () => Us,
+      i: () => ls,
+      l: () => ks,
+      p: () => Ks,
+      r: () => vs,
+      u: () => Ds,
+      x: () => as,
+      z: () => Cs
     });
-    var oC = lC(42115),
-      aC = lC(42078);
-    const PC = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
-      AC = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
-      KC = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
-      LC = [...KC, ...AC],
-      vC = ["webvtt"],
-      bC = [{
+    var Ts = fs(41985),
+      ws = fs(41947);
+    const Ds = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
+      Ks = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
+      ls = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
+      Fs = [...ls, ...Ks],
+      vs = ["webvtt"],
+      Us = [{
         maxMacroblocks: 99,
         maxBitrate: 64e3,
         maxDpbMbs: 396,
@@ -1904,7 +1904,7 @@ export const modules = {
         maxDpbMbs: 696320,
         level: 62
       }],
-      cC = [{
+      Hs = [{
         maxPictureSize: 36864,
         maxBitrate: 128e3,
         tier: "L",
@@ -2010,7 +2010,7 @@ export const modules = {
         tier: "H",
         level: 186
       }],
-      hC = [{
+      as = [{
         maxPictureSize: 36864,
         maxBitrate: 2e5,
         level: 10
@@ -2067,7 +2067,7 @@ export const modules = {
         maxBitrate: 48e7,
         level: 62
       }],
-      kC = [{
+      Bs = [{
         maxPictureSize: 147456,
         maxBitrate: 15e5,
         tier: "M",
@@ -2188,11 +2188,11 @@ export const modules = {
         tier: "H",
         level: 19
       }],
-      QC = ".01.01.01.01.00",
-      rC = ".0.110.01.01.01.0",
-      yC = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
-      iC = ["dtsc", "dtsh", "dtsl", "dtse"],
-      XC = [{
+      Os = ".01.01.01.01.00",
+      As = ".0.110.01.01.01.0",
+      Ms = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
+      ys = ["dtsc", "dtsh", "dtsl", "dtse"],
+      es = [{
         fourCc: "apco",
         bitrate: 45e6,
         alpha: !1
@@ -2217,451 +2217,451 @@ export const modules = {
         bitrate: 5e8,
         alpha: !0
       }],
-      RC = (CC, DC, lC, oC, PC) => {
-        if ("avc" === CC) {
-          const CC = 100,
-            PC = Math.ceil(DC / 16) * Math.ceil(lC / 16),
-            AC = bC.find((CC => PC <= CC.maxMacroblocks && oC <= CC.maxBitrate)) ?? (0, aC.lc)(bC),
-            KC = AC ? AC.level : 0;
-          return `avc1.${CC.toString(16).padStart(2,"0")}${"00"}${KC.toString(16).padStart(2,"0")}`
+      ns = (ss, Qs, fs, Ts, Ds) => {
+        if ("avc" === ss) {
+          const ss = 100,
+            Ds = Math.ceil(Qs / 16) * Math.ceil(fs / 16),
+            Ks = Us.find((ss => Ds <= ss.maxMacroblocks && Ts <= ss.maxBitrate)) ?? (0, ws.mc)(Us),
+            ls = Ks ? Ks.level : 0;
+          return `avc1.${ss.toString(16).padStart(2,"0")}${"00"}${ls.toString(16).padStart(2,"0")}`
         }
-        if ("hevc" === CC) {
-          const CC = "",
-            PC = 1,
-            AC = "6",
-            KC = DC * lC,
-            LC = cC.find((CC => KC <= CC.maxPictureSize && oC <= CC.maxBitrate)) ?? (0, aC.lc)(cC),
-            vC = "B0";
-          return `hev1.${CC}${PC}.${AC}.${LC.tier}${LC.level}.${vC}`
+        if ("hevc" === ss) {
+          const ss = "",
+            Ds = 1,
+            Ks = "6",
+            ls = Qs * fs,
+            Fs = Hs.find((ss => ls <= ss.maxPictureSize && Ts <= ss.maxBitrate)) ?? (0, ws.mc)(Hs),
+            vs = "B0";
+          return `hev1.${ss}${Ds}.${Ks}.${Fs.tier}${Fs.level}.${vs}`
         }
-        if ("vp8" === CC) return "vp8";
-        if ("vp9" === CC) {
-          const CC = DC * lC,
-            PC = "08";
-          return `vp09.${"00"}.${(hC.find((DC=>CC<=DC.maxPictureSize&&oC<=DC.maxBitrate))??(0,aC.lc)(hC)).level.toString().padStart(2,"0")}.${PC}`
+        if ("vp8" === ss) return "vp8";
+        if ("vp9" === ss) {
+          const ss = Qs * fs,
+            Ds = "08";
+          return `vp09.${"00"}.${(as.find((Qs=>ss<=Qs.maxPictureSize&&Ts<=Qs.maxBitrate))??(0,ws.mc)(as)).level.toString().padStart(2,"0")}.${Ds}`
         }
-        if ("av1" === CC) {
-          const CC = 0,
-            PC = DC * lC,
-            AC = kC.find((CC => PC <= CC.maxPictureSize && oC <= CC.maxBitrate)) ?? (0, aC.lc)(kC),
-            KC = "08";
-          return `av01.${CC}.${AC.level.toString().padStart(2,"0")}${AC.tier}.${KC}`
+        if ("av1" === ss) {
+          const ss = 0,
+            Ds = Qs * fs,
+            Ks = Bs.find((ss => Ds <= ss.maxPictureSize && Ts <= ss.maxBitrate)) ?? (0, ws.mc)(Bs),
+            ls = "08";
+          return `av01.${ss}.${Ks.level.toString().padStart(2,"0")}${Ks.tier}.${ls}`
         }
-        if ("prores" === CC) {
-          const CC = 2073600,
-            aC = Math.pow(DC * lC / CC, .95),
-            AC = XC.filter((CC => CC.alpha === PC));
-          let KC = AC[0].fourCc,
-            LC = 1 / 0;
+        if ("prores" === ss) {
+          const ss = 2073600,
+            ws = Math.pow(Qs * fs / ss, .95),
+            Ks = es.filter((ss => ss.alpha === Ds));
+          let ls = Ks[0].fourCc,
+            Fs = 1 / 0;
           for (const {
-              fourCc: DC,
-              bitrate: lC
+              fourCc: Qs,
+              bitrate: fs
             }
-            of AC) {
-            const CC = Math.abs(lC * aC - oC);
-            CC < LC && (LC = CC, KC = DC)
+            of Ks) {
+            const ss = Math.abs(fs * ws - Ts);
+            ss < Fs && (Fs = ss, ls = Qs)
           }
-          return KC
+          return ls
         }
-        throw (0, aC.K)(CC), new TypeError(`Unhandled codec '${String(CC)}'.`)
+        throw (0, ws.I)(ss), new TypeError(`Unhandled codec '${String(ss)}'.`)
       },
-      EC = CC => {
-        const DC = CC.split(".");
-        return [1, 1, Number(DC[1]), 2, 1, Number(DC[2]), 3, 1, Number(DC[3]), 4, 1, DC[4] ? Number(DC[4]) : 1]
+      Ns = ss => {
+        const Qs = ss.split(".");
+        return [1, 1, Number(Qs[1]), 2, 1, Number(Qs[2]), 3, 1, Number(Qs[3]), 4, 1, Qs[4] ? Number(Qs[4]) : 1]
       },
-      xC = CC => {
-        const DC = CC.split("."),
-          lC = Number(DC[1]),
-          oC = DC[2],
-          aC = (lC << 5) + Number(oC.slice(0, -1)),
-          PC = "H" === oC.slice(-1) ? 1 : 0,
-          AC = Number(DC[3]);
-        return [129, aC, (PC << 7) + ((8 === AC ? 0 : 1) << 6) + ((12 === AC ? 1 : 0) << 5) + ((DC[4] ? Number(DC[4]) : 0) << 4) + ((DC[5] ? Number(DC[5][0]) : 1) << 3) + ((DC[5] ? Number(DC[5][1]) : 1) << 2) + (DC[5] ? Number(DC[5][2]) : 0), 0]
+      cs = ss => {
+        const Qs = ss.split("."),
+          fs = Number(Qs[1]),
+          Ts = Qs[2],
+          ws = (fs << 5) + Number(Ts.slice(0, -1)),
+          Ds = "H" === Ts.slice(-1) ? 1 : 0,
+          Ks = Number(Qs[3]);
+        return [129, ws, (Ds << 7) + ((8 === Ks ? 0 : 1) << 6) + ((12 === Ks ? 1 : 0) << 5) + ((Qs[4] ? Number(Qs[4]) : 0) << 4) + ((Qs[5] ? Number(Qs[5][0]) : 1) << 3) + ((Qs[5] ? Number(Qs[5][1]) : 1) << 2) + (Qs[5] ? Number(Qs[5][2]) : 0), 0]
       },
-      nC = CC => {
+      Gs = ss => {
         const {
-          codec: DC,
-          codecDescription: lC,
-          colorSpace: PC,
-          avcCodecInfo: AC,
-          hevcCodecInfo: KC,
-          vp9CodecInfo: LC,
-          av1CodecInfo: vC,
-          proresFormat: bC
-        } = CC;
-        if ("avc" === DC) {
-          if ((0, aC.O)(null !== CC.avcType), AC) {
-            const DC = new Uint8Array([AC.avcProfileIndication, AC.profileCompatibility, AC.avcLevelIndication]);
-            return `avc${CC.avcType}.${(0,aC.W)(DC)}`
+          codec: Qs,
+          codecDescription: fs,
+          colorSpace: Ds,
+          avcCodecInfo: Ks,
+          hevcCodecInfo: ls,
+          vp9CodecInfo: Fs,
+          av1CodecInfo: vs,
+          proresFormat: Us
+        } = ss;
+        if ("avc" === Qs) {
+          if ((0, ws.K)(null !== ss.avcType), Ks) {
+            const Qs = new Uint8Array([Ks.avcProfileIndication, Ks.profileCompatibility, Ks.avcLevelIndication]);
+            return `avc${ss.avcType}.${(0,ws.T)(Qs)}`
           }
-          if (!lC || lC.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
-          return `avc${CC.avcType}.${(0,aC.W)(lC.subarray(1,4))}`
+          if (!fs || fs.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
+          return `avc${ss.avcType}.${(0,ws.T)(fs.subarray(1,4))}`
         }
-        if ("hevc" === DC) {
-          let CC, DC, oC, PC, AC, LC;
-          if (KC) CC = KC.generalProfileSpace, DC = KC.generalProfileIdc, oC = (0, aC.Mc)(KC.generalProfileCompatibilityFlags), PC = KC.generalTierFlag, AC = KC.generalLevelIdc, LC = [...KC.generalConstraintIndicatorFlags];
+        if ("hevc" === Qs) {
+          let ss, Qs, Ts, Ds, Ks, Fs;
+          if (ls) ss = ls.generalProfileSpace, Qs = ls.generalProfileIdc, Ts = (0, ws.Lc)(ls.generalProfileCompatibilityFlags), Ds = ls.generalTierFlag, Ks = ls.generalLevelIdc, Fs = [...ls.generalConstraintIndicatorFlags];
           else {
-            if (!lC || lC.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
-            const KC = (0, aC.qd)(lC),
-              vC = KC.getUint8(1);
-            CC = vC >> 6 & 3, DC = 31 & vC, oC = (0, aC.Mc)(KC.getUint32(2)), PC = vC >> 5 & 1, AC = KC.getUint8(12), LC = [];
-            for (let CC = 0; CC < 6; CC++) LC.push(KC.getUint8(6 + CC))
+            if (!fs || fs.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
+            const ls = (0, ws.sd)(fs),
+              vs = ls.getUint8(1);
+            ss = vs >> 6 & 3, Qs = 31 & vs, Ts = (0, ws.Lc)(ls.getUint32(2)), Ds = vs >> 5 & 1, Ks = ls.getUint8(12), Fs = [];
+            for (let ss = 0; ss < 6; ss++) Fs.push(ls.getUint8(6 + ss))
           }
-          let vC = "hev1.";
-          for (vC += ["", "A", "B", "C"][CC] + DC, vC += ".", vC += oC.toString(16).toUpperCase(), vC += ".", vC += 0 === PC ? "L" : "H", vC += AC; LC.length > 0 && 0 === LC[LC.length - 1];) LC.pop();
-          return LC.length > 0 && (vC += ".", vC += LC.map((CC => CC.toString(16).toUpperCase())).join(".")), vC
+          let vs = "hev1.";
+          for (vs += ["", "A", "B", "C"][ss] + Qs, vs += ".", vs += Ts.toString(16).toUpperCase(), vs += ".", vs += 0 === Ds ? "L" : "H", vs += Ks; Fs.length > 0 && 0 === Fs[Fs.length - 1];) Fs.pop();
+          return Fs.length > 0 && (vs += ".", vs += Fs.map((ss => ss.toString(16).toUpperCase())).join(".")), vs
         }
-        if ("vp8" === DC) return "vp8";
-        if ("vp9" === DC) {
-          if (!LC) {
-            const DC = CC.width * CC.height;
-            let lC = (0, aC.lc)(hC).level;
-            for (const CC of hC)
-              if (DC <= CC.maxPictureSize) {
-                lC = CC.level;
+        if ("vp8" === Qs) return "vp8";
+        if ("vp9" === Qs) {
+          if (!Fs) {
+            const Qs = ss.width * ss.height;
+            let fs = (0, ws.mc)(as).level;
+            for (const ss of as)
+              if (Qs <= ss.maxPictureSize) {
+                fs = ss.level;
                 break
-              } return `vp09.00.${lC.toString().padStart(2,"0")}.08`
+              } return `vp09.00.${fs.toString().padStart(2,"0")}.08`
           }
-          let DC = `vp09.${LC.profile.toString().padStart(2,"0")}.${LC.level.toString().padStart(2,"0")}.${LC.bitDepth.toString().padStart(2,"0")}.${LC.chromaSubsampling.toString().padStart(2,"0")}`;
-          return DC += `.${LC.colourPrimaries.toString().padStart(2,"0")}.${LC.transferCharacteristics.toString().padStart(2,"0")}.${LC.matrixCoefficients.toString().padStart(2,"0")}.${LC.videoFullRangeFlag.toString().padStart(2,"0")}`, DC.endsWith(QC) && (DC = DC.slice(0, -15)), DC
+          let Qs = `vp09.${Fs.profile.toString().padStart(2,"0")}.${Fs.level.toString().padStart(2,"0")}.${Fs.bitDepth.toString().padStart(2,"0")}.${Fs.chromaSubsampling.toString().padStart(2,"0")}`;
+          return Qs += `.${Fs.colourPrimaries.toString().padStart(2,"0")}.${Fs.transferCharacteristics.toString().padStart(2,"0")}.${Fs.matrixCoefficients.toString().padStart(2,"0")}.${Fs.videoFullRangeFlag.toString().padStart(2,"0")}`, Qs.endsWith(Os) && (Qs = Qs.slice(0, -15)), Qs
         }
-        if ("av1" === DC) {
-          if (!vC) {
-            const DC = CC.width * CC.height;
-            let lC = (0, aC.lc)(hC).level;
-            for (const CC of hC)
-              if (DC <= CC.maxPictureSize) {
-                lC = CC.level;
+        if ("av1" === Qs) {
+          if (!vs) {
+            const Qs = ss.width * ss.height;
+            let fs = (0, ws.mc)(as).level;
+            for (const ss of as)
+              if (Qs <= ss.maxPictureSize) {
+                fs = ss.level;
                 break
-              } return `av01.0.${lC.toString().padStart(2,"0")}M.08`
+              } return `av01.0.${fs.toString().padStart(2,"0")}M.08`
           }
-          const DC = vC.profile,
-            lC = vC.level.toString().padStart(2, "0"),
-            AC = vC.tier ? "H" : "M",
-            KC = vC.bitDepth.toString().padStart(2, "0"),
-            LC = vC.monochrome ? "1" : "0",
-            bC = 100 * vC.chromaSubsamplingX + 10 * vC.chromaSubsamplingY + 1 * (vC.chromaSubsamplingX && vC.chromaSubsamplingY ? vC.chromaSamplePosition : 0);
-          let cC, kC, QC, yC;
-          (0, oC.s)(vC) ? (cC = vC.colourPrimaries, kC = vC.transferCharacteristics, QC = vC.matrixCoefficients, yC = vC.videoFullRangeFlag) : (cC = PC?.primaries ? aC.f[PC.primaries] : 1, kC = PC?.transfer ? aC.y[PC.transfer] : 1, QC = PC?.matrix ? aC.r[PC.matrix] : 1, yC = PC?.fullRange ? 1 : 0);
-          let iC = `av01.${DC}.${lC}${AC}.${KC}`;
-          return iC += `.${LC}.${bC.toString().padStart(3,"0")}`, iC += `.${cC.toString().padStart(2,"0")}`, iC += `.${kC.toString().padStart(2,"0")}`, iC += `.${QC.toString().padStart(2,"0")}`, iC += `.${yC}`, iC.endsWith(rC) && (iC = iC.slice(0, -17)), iC
+          const Qs = vs.profile,
+            fs = vs.level.toString().padStart(2, "0"),
+            Ks = vs.tier ? "H" : "M",
+            ls = vs.bitDepth.toString().padStart(2, "0"),
+            Fs = vs.monochrome ? "1" : "0",
+            Us = 100 * vs.chromaSubsamplingX + 10 * vs.chromaSubsamplingY + 1 * (vs.chromaSubsamplingX && vs.chromaSubsamplingY ? vs.chromaSamplePosition : 0);
+          let Hs, Bs, Os, Ms;
+          (0, Ts.n)(vs) ? (Hs = vs.colourPrimaries, Bs = vs.transferCharacteristics, Os = vs.matrixCoefficients, Ms = vs.videoFullRangeFlag) : (Hs = Ds?.primaries ? ws.g[Ds.primaries] : 1, Bs = Ds?.transfer ? ws.w[Ds.transfer] : 1, Os = Ds?.matrix ? ws.r[Ds.matrix] : 1, Ms = Ds?.fullRange ? 1 : 0);
+          let ys = `av01.${Qs}.${fs}${Ks}.${ls}`;
+          return ys += `.${Fs}.${Us.toString().padStart(3,"0")}`, ys += `.${Hs.toString().padStart(2,"0")}`, ys += `.${Bs.toString().padStart(2,"0")}`, ys += `.${Os.toString().padStart(2,"0")}`, ys += `.${Ms}`, ys.endsWith(As) && (ys = ys.slice(0, -17)), ys
         }
-        if ("prores" === DC) return bC ?? "apch";
-        throw null !== DC && (0, aC.K)(DC), new TypeError(`Unhandled codec '${DC}'.`)
+        if ("prores" === Qs) return Us ?? "apch";
+        throw null !== Qs && (0, ws.I)(Qs), new TypeError(`Unhandled codec '${Qs}'.`)
       },
-      wC = (CC, DC, lC) => {
-        if ("aac" === CC) return DC >= 2 && lC <= 24e3 ? "mp4a.40.29" : lC <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
-        if ("mp3" === CC) return "mp3";
-        if ("opus" === CC) return "opus";
-        if ("vorbis" === CC) return "vorbis";
-        if ("flac" === CC) return "flac";
-        if ("ac3" === CC) return "ac-3";
-        if ("eac3" === CC) return "ec-3";
-        if ("dts" === CC) return "dtsc";
-        if (AC.includes(CC)) return CC;
-        throw new TypeError(`Unhandled codec '${CC}'.`)
+      Cs = (ss, Qs, fs) => {
+        if ("aac" === ss) return Qs >= 2 && fs <= 24e3 ? "mp4a.40.29" : fs <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
+        if ("mp3" === ss) return "mp3";
+        if ("opus" === ss) return "opus";
+        if ("vorbis" === ss) return "vorbis";
+        if ("flac" === ss) return "flac";
+        if ("ac3" === ss) return "ac-3";
+        if ("eac3" === ss) return "ec-3";
+        if ("dts" === ss) return "dtsc";
+        if (Ks.includes(ss)) return ss;
+        throw new TypeError(`Unhandled codec '${ss}'.`)
       },
-      uC = 48e3,
-      jC = /^pcm-([usf])(\d+)(be)?$/,
-      SC = CC => {
-        if ((0, aC.O)(AC.includes(CC)), "ulaw" === CC) return {
+      ks = 48e3,
+      hs = /^pcm-([usf])(\d+)(be)?$/,
+      Zs = ss => {
+        if ((0, ws.K)(Ks.includes(ss)), "ulaw" === ss) return {
           dataType: "ulaw",
           sampleSize: 1,
           littleEndian: !0,
           silentValue: 255
         };
-        if ("alaw" === CC) return {
+        if ("alaw" === ss) return {
           dataType: "alaw",
           sampleSize: 1,
           littleEndian: !0,
           silentValue: 213
         };
-        const DC = jC.exec(CC);
-        let lC;
-        (0, aC.O)(DC), lC = "u" === DC[1] ? "unsigned" : "s" === DC[1] ? "signed" : "float";
+        const Qs = hs.exec(ss);
+        let fs;
+        (0, ws.K)(Qs), fs = "u" === Qs[1] ? "unsigned" : "s" === Qs[1] ? "signed" : "float";
         return {
-          dataType: lC,
-          sampleSize: Number(DC[2]) / 8,
-          littleEndian: "be" !== DC[3],
-          silentValue: "pcm-u8" === CC ? 128 : 0
+          dataType: fs,
+          sampleSize: Number(Qs[2]) / 8,
+          littleEndian: "be" !== Qs[3],
+          silentValue: "pcm-u8" === ss ? 128 : 0
         }
       },
-      BC = CC => CC.startsWith("avc1") || CC.startsWith("avc3") ? "avc" : CC.startsWith("hev1") || CC.startsWith("hvc1") ? "hevc" : "vp8" === CC ? "vp8" : CC.startsWith("vp09") ? "vp9" : CC.startsWith("av01") ? "av1" : yC.includes(CC) ? "prores" : "mp3" === CC || "mp4a.69" === CC || "mp4a.6B" === CC || "mp4a.6b" === CC || "mp4a.40.34" === CC ? "mp3" : CC.startsWith("mp4a.40.") || "mp4a.67" === CC ? "aac" : "opus" === CC || "Opus" === CC ? "opus" : "vorbis" === CC ? "vorbis" : "flac" === CC ? "flac" : "ac-3" === CC || "ac3" === CC ? "ac3" : "ec-3" === CC || "eac3" === CC ? "eac3" : iC.includes(CC) ? "dts" : "ulaw" === CC ? "ulaw" : "alaw" === CC ? "alaw" : jC.test(CC) ? CC : "webvtt" === CC ? "webvtt" : null,
-      sC = CC => "avc" === CC ? {
+      Ls = ss => ss.startsWith("avc1") || ss.startsWith("avc3") ? "avc" : ss.startsWith("hev1") || ss.startsWith("hvc1") ? "hevc" : "vp8" === ss ? "vp8" : ss.startsWith("vp09") ? "vp9" : ss.startsWith("av01") ? "av1" : Ms.includes(ss) ? "prores" : "mp3" === ss || "mp4a.69" === ss || "mp4a.6B" === ss || "mp4a.6b" === ss || "mp4a.40.34" === ss ? "mp3" : ss.startsWith("mp4a.40.") || "mp4a.67" === ss ? "aac" : "opus" === ss || "Opus" === ss ? "opus" : "vorbis" === ss ? "vorbis" : "flac" === ss ? "flac" : "ac-3" === ss || "ac3" === ss ? "ac3" : "ec-3" === ss || "eac3" === ss ? "eac3" : ys.includes(ss) ? "dts" : "ulaw" === ss ? "ulaw" : "alaw" === ss ? "alaw" : hs.test(ss) ? ss : "webvtt" === ss ? "webvtt" : null,
+      ds = ss => "avc" === ss ? {
         avc: {
           format: "avc"
         }
-      } : "hevc" === CC ? {
+      } : "hevc" === ss ? {
         hevc: {
           format: "hevc"
         }
       } : {},
-      ZC = CC => "aac" === CC ? {
+      ts = ss => "aac" === ss ? {
         aac: {
           format: "aac"
         }
-      } : "opus" === CC ? {
+      } : "opus" === ss ? {
         opus: {
           format: "opus"
         }
       } : {},
-      UC = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...yC],
-      TC = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
-      dC = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
-      MC = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
-      IC = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
-      eC = (CC, DC) => {
-        if (!CC) throw new TypeError("Video chunk metadata must be provided.");
-        if ("object" !== typeof CC) throw new TypeError("Video chunk metadata must be an object.");
-        if (!CC.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
-        if ("object" !== typeof CC.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
-        if ("string" !== typeof CC.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
-        if (!UC.some((DC => CC.decoderConfig.codec.startsWith(DC)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
-        if (!Number.isInteger(CC.decoderConfig.codedWidth) || CC.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
-        if (!Number.isInteger(CC.decoderConfig.codedHeight) || CC.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
-        if (void 0 !== CC.decoderConfig.displayAspectWidth && (!Number.isInteger(CC.decoderConfig.displayAspectWidth) || CC.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
-        if (void 0 !== CC.decoderConfig.displayAspectHeight && (!Number.isInteger(CC.decoderConfig.displayAspectHeight) || CC.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
-        if (void 0 !== CC.decoderConfig.displayAspectWidth !== (void 0 !== CC.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
-        if (void 0 !== CC.decoderConfig.description && !(0, aC.Eb)(CC.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
-        if (void 0 !== CC.decoderConfig.colorSpace) {
+      rs = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...Ms],
+      us = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
+      Is = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
+      ps = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
+      xs = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
+      qs = (ss, Qs) => {
+        if (!ss) throw new TypeError("Video chunk metadata must be provided.");
+        if ("object" !== typeof ss) throw new TypeError("Video chunk metadata must be an object.");
+        if (!ss.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof ss.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof ss.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
+        if (!rs.some((Qs => ss.decoderConfig.codec.startsWith(Qs)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(ss.decoderConfig.codedWidth) || ss.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
+        if (!Number.isInteger(ss.decoderConfig.codedHeight) || ss.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
+        if (void 0 !== ss.decoderConfig.displayAspectWidth && (!Number.isInteger(ss.decoderConfig.displayAspectWidth) || ss.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
+        if (void 0 !== ss.decoderConfig.displayAspectHeight && (!Number.isInteger(ss.decoderConfig.displayAspectHeight) || ss.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
+        if (void 0 !== ss.decoderConfig.displayAspectWidth !== (void 0 !== ss.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
+        if (void 0 !== ss.decoderConfig.description && !(0, ws.Db)(ss.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (void 0 !== ss.decoderConfig.colorSpace) {
           const {
-            colorSpace: DC
-          } = CC.decoderConfig;
-          if ("object" !== typeof DC) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
-          const lC = Object.keys(aC.f);
-          if (null != DC.primaries && !lC.includes(DC.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${lC.join(", ")}.`);
-          const oC = Object.keys(aC.y);
-          if (null != DC.transfer && !oC.includes(DC.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${oC.join(", ")}.`);
-          const PC = Object.keys(aC.r);
-          if (null != DC.matrix && !PC.includes(DC.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${PC.join(", ")}.`);
-          if (null != DC.fullRange && "boolean" !== typeof DC.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
+            colorSpace: Qs
+          } = ss.decoderConfig;
+          if ("object" !== typeof Qs) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
+          const fs = Object.keys(ws.g);
+          if (null != Qs.primaries && !fs.includes(Qs.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${fs.join(", ")}.`);
+          const Ts = Object.keys(ws.w);
+          if (null != Qs.transfer && !Ts.includes(Qs.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${Ts.join(", ")}.`);
+          const Ds = Object.keys(ws.r);
+          if (null != Qs.matrix && !Ds.includes(Qs.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${Ds.join(", ")}.`);
+          if (null != Qs.fullRange && "boolean" !== typeof Qs.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
         }
-        if (CC.decoderConfig.codec.startsWith("avc1") || CC.decoderConfig.codec.startsWith("avc3")) {
-          if (!TC.test(CC.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
-        } else if (CC.decoderConfig.codec.startsWith("hev1") || CC.decoderConfig.codec.startsWith("hvc1")) {
-          if (!dC.test(CC.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
-        } else if (CC.decoderConfig.codec.startsWith("vp8")) {
-          if ("vp8" !== CC.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
-        } else if (CC.decoderConfig.codec.startsWith("vp09")) {
-          if (!MC.test(CC.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
-        } else if (CC.decoderConfig.codec.startsWith("av01")) {
-          if (!IC.test(CC.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
-        } else if (yC.some((DC => CC.decoderConfig.codec.startsWith(DC))) && !yC.some((DC => CC.decoderConfig.codec === DC))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${yC.join(", ")}.`);
-        if (null !== DC && BC(CC.decoderConfig.codec) !== DC) throw new TypeError(`Video chunk metadata decoder configuration codec string '${CC.decoderConfig.codec}' does not fit to the track codec '${DC}'.`)
+        if (ss.decoderConfig.codec.startsWith("avc1") || ss.decoderConfig.codec.startsWith("avc3")) {
+          if (!us.test(ss.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
+        } else if (ss.decoderConfig.codec.startsWith("hev1") || ss.decoderConfig.codec.startsWith("hvc1")) {
+          if (!Is.test(ss.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
+        } else if (ss.decoderConfig.codec.startsWith("vp8")) {
+          if ("vp8" !== ss.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
+        } else if (ss.decoderConfig.codec.startsWith("vp09")) {
+          if (!ps.test(ss.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
+        } else if (ss.decoderConfig.codec.startsWith("av01")) {
+          if (!xs.test(ss.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
+        } else if (Ms.some((Qs => ss.decoderConfig.codec.startsWith(Qs))) && !Ms.some((Qs => ss.decoderConfig.codec === Qs))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${Ms.join(", ")}.`);
+        if (null !== Qs && Ls(ss.decoderConfig.codec) !== Qs) throw new TypeError(`Video chunk metadata decoder configuration codec string '${ss.decoderConfig.codec}' does not fit to the track codec '${Qs}'.`)
       },
-      qC = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
-      tC = (CC, DC) => {
-        if (!CC) throw new TypeError("Audio chunk metadata must be provided.");
-        if ("object" !== typeof CC) throw new TypeError("Audio chunk metadata must be an object.");
-        if (!CC.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
-        if ("object" !== typeof CC.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
-        if ("string" !== typeof CC.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
-        if (!qC.some((DC => CC.decoderConfig.codec.startsWith(DC)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
-        if (!Number.isInteger(CC.decoderConfig.sampleRate) || CC.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
-        if (!Number.isInteger(CC.decoderConfig.numberOfChannels) || CC.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
-        if (void 0 !== CC.decoderConfig.description && !(0, aC.Eb)(CC.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
-        if (CC.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== CC.decoderConfig.codec && "mp4a.6B" !== CC.decoderConfig.codec && "mp4a.6b" !== CC.decoderConfig.codec) {
-          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(CC.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
-        } else if (CC.decoderConfig.codec.startsWith("mp3") || CC.decoderConfig.codec.startsWith("mp4a")) {
-          if ("mp3" !== CC.decoderConfig.codec && "mp4a.69" !== CC.decoderConfig.codec && "mp4a.6B" !== CC.decoderConfig.codec && "mp4a.6b" !== CC.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
-        } else if (CC.decoderConfig.codec.startsWith("opus")) {
-          if ("opus" !== CC.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
-          if (CC.decoderConfig.description && CC.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
-        } else if (CC.decoderConfig.codec.startsWith("vorbis")) {
-          if ("vorbis" !== CC.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
-          if (!CC.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
-        } else if (CC.decoderConfig.codec.startsWith("flac")) {
-          if ("flac" !== CC.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
-          const DC = 42;
-          if (!CC.decoderConfig.description || CC.decoderConfig.description.byteLength < DC) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
-        } else if (CC.decoderConfig.codec.startsWith("ac-3") || CC.decoderConfig.codec.startsWith("ac3")) {
-          if ("ac-3" !== CC.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
-        } else if (CC.decoderConfig.codec.startsWith("ec-3") || CC.decoderConfig.codec.startsWith("eac3")) {
-          if ("ec-3" !== CC.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
-        } else if (CC.decoderConfig.codec.startsWith("dts")) {
-          if (!iC.includes(CC.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${iC.join(", ")}.`)
-        } else if ((CC.decoderConfig.codec.startsWith("pcm") || CC.decoderConfig.codec.startsWith("ulaw") || CC.decoderConfig.codec.startsWith("alaw")) && !AC.includes(CC.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${AC.join(", ")}).`);
-        if (null !== DC && BC(CC.decoderConfig.codec) !== DC) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${CC.decoderConfig.codec}' does not fit to the track codec '${DC}'.`)
+      ms = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
+      is = (ss, Qs) => {
+        if (!ss) throw new TypeError("Audio chunk metadata must be provided.");
+        if ("object" !== typeof ss) throw new TypeError("Audio chunk metadata must be an object.");
+        if (!ss.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof ss.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof ss.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
+        if (!ms.some((Qs => ss.decoderConfig.codec.startsWith(Qs)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(ss.decoderConfig.sampleRate) || ss.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
+        if (!Number.isInteger(ss.decoderConfig.numberOfChannels) || ss.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
+        if (void 0 !== ss.decoderConfig.description && !(0, ws.Db)(ss.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (ss.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== ss.decoderConfig.codec && "mp4a.6B" !== ss.decoderConfig.codec && "mp4a.6b" !== ss.decoderConfig.codec) {
+          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(ss.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
+        } else if (ss.decoderConfig.codec.startsWith("mp3") || ss.decoderConfig.codec.startsWith("mp4a")) {
+          if ("mp3" !== ss.decoderConfig.codec && "mp4a.69" !== ss.decoderConfig.codec && "mp4a.6B" !== ss.decoderConfig.codec && "mp4a.6b" !== ss.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
+        } else if (ss.decoderConfig.codec.startsWith("opus")) {
+          if ("opus" !== ss.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
+          if (ss.decoderConfig.description && ss.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
+        } else if (ss.decoderConfig.codec.startsWith("vorbis")) {
+          if ("vorbis" !== ss.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
+          if (!ss.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
+        } else if (ss.decoderConfig.codec.startsWith("flac")) {
+          if ("flac" !== ss.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
+          const Qs = 42;
+          if (!ss.decoderConfig.description || ss.decoderConfig.description.byteLength < Qs) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
+        } else if (ss.decoderConfig.codec.startsWith("ac-3") || ss.decoderConfig.codec.startsWith("ac3")) {
+          if ("ac-3" !== ss.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
+        } else if (ss.decoderConfig.codec.startsWith("ec-3") || ss.decoderConfig.codec.startsWith("eac3")) {
+          if ("ec-3" !== ss.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
+        } else if (ss.decoderConfig.codec.startsWith("dts")) {
+          if (!ys.includes(ss.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${ys.join(", ")}.`)
+        } else if ((ss.decoderConfig.codec.startsWith("pcm") || ss.decoderConfig.codec.startsWith("ulaw") || ss.decoderConfig.codec.startsWith("alaw")) && !Ks.includes(ss.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${Ks.join(", ")}).`);
+        if (null !== Qs && Ls(ss.decoderConfig.codec) !== Qs) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${ss.decoderConfig.codec}' does not fit to the track codec '${Qs}'.`)
       },
-      FC = CC => {
-        if (!CC) throw new TypeError("Subtitle metadata must be provided.");
-        if ("object" !== typeof CC) throw new TypeError("Subtitle metadata must be an object.");
-        if (!CC.config) throw new TypeError("Subtitle metadata must include a config object.");
-        if ("object" !== typeof CC.config) throw new TypeError("Subtitle metadata config must be an object.");
-        if ("string" !== typeof CC.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
+      Vs = ss => {
+        if (!ss) throw new TypeError("Subtitle metadata must be provided.");
+        if ("object" !== typeof ss) throw new TypeError("Subtitle metadata must be an object.");
+        if (!ss.config) throw new TypeError("Subtitle metadata must include a config object.");
+        if ("object" !== typeof ss.config) throw new TypeError("Subtitle metadata config must be an object.");
+        if ("string" !== typeof ss.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
       }
   },
-  42160: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => hC,
-      f: () => cC,
-      j: () => iC,
-      n: () => LC,
-      r: () => XC,
-      t: () => vC,
-      x: () => AC
+  42035: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => as,
+      h: () => Hs,
+      i: () => ys,
+      j: () => Fs,
+      m: () => es,
+      p: () => vs,
+      s: () => Ks
     });
-    var oC = lC(42106),
-      aC = lC(42078),
-      PC = lC(42169);
+    var Ts = fs(41981),
+      ws = fs(41947),
+      Ds = fs(42042);
     new Map, new Map;
-    const AC = CC => {
-        if (!CC || "object" !== typeof CC) throw new TypeError("Encoding config must be an object.");
-        if (!oC.u.includes(CC.codec)) throw new TypeError(`Invalid video codec '${CC.codec}'. Must be one of: ${oC.u.join(", ")}.`);
-        const DC = CC.bitrate;
-        if (void 0 === CC.quality && void 0 === DC) throw new TypeError("config.quality must be provided.");
-        if (void 0 !== CC.quality && void 0 !== DC) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
-        if (void 0 !== CC.quality && !(CC.quality instanceof hC)) throw new TypeError("config.quality, when provided, must be a Quality.");
-        if (void 0 !== DC && !(DC instanceof hC) && (!Number.isInteger(DC) || DC <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
-        if (void 0 !== CC.keyFrameInterval && (!Number.isFinite(CC.keyFrameInterval) || CC.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
-        if (void 0 !== CC.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(CC.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
-        if (void 0 !== CC.transform) {
-          if ("object" !== typeof CC.transform || !CC.transform) throw new TypeError("config.transform, when provided, must be an object.");
-          if (void 0 !== CC.transform.width && (!Number.isInteger(CC.transform.width) || CC.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
-          if (void 0 !== CC.transform.height && (!Number.isInteger(CC.transform.height) || CC.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
-          if (void 0 !== CC.transform.fit && !["fill", "contain", "cover"].includes(CC.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
-          if (void 0 !== CC.transform.width && void 0 !== CC.transform.height && void 0 === CC.transform.fit && !["fill", "contain", "cover"].includes(CC.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
-          if (void 0 !== CC.transform.fit && ["fill", "contain", "cover"].includes(CC.sizeChangeBehavior) && CC.transform.fit !== CC.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
-          if (void 0 !== CC.transform.rotate && ![0, 90, 180, 270].includes(CC.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
-          if (void 0 !== CC.transform.flip && "boolean" !== typeof CC.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
-          if (void 0 !== CC.transform.crop && (0, PC.m)(CC.transform.crop, "config.transform."), void 0 !== CC.transform.process && "function" !== typeof CC.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
-          if (void 0 !== CC.transform.frameRate && (!Number.isFinite(CC.transform.frameRate) || CC.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
-          if (void 0 !== CC.transform.force && "boolean" !== typeof CC.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
+    const Ks = ss => {
+        if (!ss || "object" !== typeof ss) throw new TypeError("Encoding config must be an object.");
+        if (!Ts.u.includes(ss.codec)) throw new TypeError(`Invalid video codec '${ss.codec}'. Must be one of: ${Ts.u.join(", ")}.`);
+        const Qs = ss.bitrate;
+        if (void 0 === ss.quality && void 0 === Qs) throw new TypeError("config.quality must be provided.");
+        if (void 0 !== ss.quality && void 0 !== Qs) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== ss.quality && !(ss.quality instanceof as)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== Qs && !(Qs instanceof as) && (!Number.isInteger(Qs) || Qs <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== ss.keyFrameInterval && (!Number.isFinite(ss.keyFrameInterval) || ss.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
+        if (void 0 !== ss.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(ss.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
+        if (void 0 !== ss.transform) {
+          if ("object" !== typeof ss.transform || !ss.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== ss.transform.width && (!Number.isInteger(ss.transform.width) || ss.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
+          if (void 0 !== ss.transform.height && (!Number.isInteger(ss.transform.height) || ss.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
+          if (void 0 !== ss.transform.fit && !["fill", "contain", "cover"].includes(ss.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
+          if (void 0 !== ss.transform.width && void 0 !== ss.transform.height && void 0 === ss.transform.fit && !["fill", "contain", "cover"].includes(ss.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
+          if (void 0 !== ss.transform.fit && ["fill", "contain", "cover"].includes(ss.sizeChangeBehavior) && ss.transform.fit !== ss.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
+          if (void 0 !== ss.transform.rotate && ![0, 90, 180, 270].includes(ss.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
+          if (void 0 !== ss.transform.flip && "boolean" !== typeof ss.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
+          if (void 0 !== ss.transform.crop && (0, Ds.j)(ss.transform.crop, "config.transform."), void 0 !== ss.transform.process && "function" !== typeof ss.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
+          if (void 0 !== ss.transform.frameRate && (!Number.isFinite(ss.transform.frameRate) || ss.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
+          if (void 0 !== ss.transform.force && "boolean" !== typeof ss.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
         }
-        if (void 0 !== CC.onEncodedPacket && "function" !== typeof CC.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
-        if (void 0 !== CC.onEncoderConfig && "function" !== typeof CC.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
-        if (void 0 !== CC.onEncodedSample && "function" !== typeof CC.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
-        KC(CC.codec, CC)
+        if (void 0 !== ss.onEncodedPacket && "function" !== typeof ss.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== ss.onEncoderConfig && "function" !== typeof ss.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== ss.onEncodedSample && "function" !== typeof ss.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        ls(ss.codec, ss)
       },
-      KC = (CC, DC) => {
-        if (!DC || "object" !== typeof DC) throw new TypeError("Encoding options must be an object.");
-        if (void 0 !== DC.alpha && !["discard", "keep"].includes(DC.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
-        const lC = DC.bitrateMode;
-        if (void 0 !== lC && !["constant", "variable"].includes(lC)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if (void 0 !== DC.latencyMode && !["quality", "realtime"].includes(DC.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
-        if (void 0 !== DC.fullCodecString && "string" !== typeof DC.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
-        if (void 0 !== DC.fullCodecString && (0, oC.T)(DC.fullCodecString) !== CC) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${CC}).`);
-        if (void 0 !== DC.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(DC.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
-        if (void 0 !== DC.scalabilityMode && "string" !== typeof DC.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
-        if (void 0 !== DC.contentHint && "string" !== typeof DC.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
+      ls = (ss, Qs) => {
+        if (!Qs || "object" !== typeof Qs) throw new TypeError("Encoding options must be an object.");
+        if (void 0 !== Qs.alpha && !["discard", "keep"].includes(Qs.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
+        const fs = Qs.bitrateMode;
+        if (void 0 !== fs && !["constant", "variable"].includes(fs)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== Qs.latencyMode && !["quality", "realtime"].includes(Qs.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
+        if (void 0 !== Qs.fullCodecString && "string" !== typeof Qs.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== Qs.fullCodecString && (0, Ts.Q)(Qs.fullCodecString) !== ss) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${ss}).`);
+        if (void 0 !== Qs.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(Qs.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
+        if (void 0 !== Qs.scalabilityMode && "string" !== typeof Qs.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
+        if (void 0 !== Qs.contentHint && "string" !== typeof Qs.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
       },
-      LC = CC => {
-        const DC = CC.bitrateMode,
-          lC = CC.quality._toVideoRateControl(CC.codec, CC.width, CC.height, DC),
-          PC = (DC, lC, aC) => ({
-            codec: CC.fullCodecString ?? (0, oC.D)(CC.codec, CC.width, CC.height, aC, "keep" === CC.alpha),
-            width: CC.width,
-            height: CC.height,
-            displayWidth: CC.squarePixelWidth,
-            displayHeight: CC.squarePixelHeight,
-            bitrate: DC,
-            bitrateMode: lC,
-            alpha: CC.alpha ?? "discard",
-            framerate: CC.framerate,
-            latencyMode: CC.latencyMode,
-            hardwareAcceleration: CC.hardwareAcceleration,
-            scalabilityMode: CC.scalabilityMode,
-            contentHint: CC.contentHint,
-            ...(0, oC.Q)(CC.codec)
+      Fs = ss => {
+        const Qs = ss.bitrateMode,
+          fs = ss.quality._toVideoRateControl(ss.codec, ss.width, ss.height, Qs),
+          Ds = (Qs, fs, ws) => ({
+            codec: ss.fullCodecString ?? (0, Ts.B)(ss.codec, ss.width, ss.height, ws, "keep" === ss.alpha),
+            width: ss.width,
+            height: ss.height,
+            displayWidth: ss.squarePixelWidth,
+            displayHeight: ss.squarePixelHeight,
+            bitrate: Qs,
+            bitrateMode: fs,
+            alpha: ss.alpha ?? "discard",
+            framerate: ss.framerate,
+            latencyMode: ss.latencyMode,
+            hardwareAcceleration: ss.hardwareAcceleration,
+            scalabilityMode: ss.scalabilityMode,
+            contentHint: ss.contentHint,
+            ...(0, Ts.M)(ss.codec)
           }),
-          AC = [];
-        return null !== lC.quantizer && AC.push({
-          config: PC(void 0, "quantizer", lC.bitrate),
-          quantizer: lC.quantizer
-        }), "quantizer" !== lC.bitrateMode && AC.push({
-          config: PC(lC.bitrate, lC.bitrateMode, lC.bitrate),
+          Ks = [];
+        return null !== fs.quantizer && Ks.push({
+          config: Ds(void 0, "quantizer", fs.bitrate),
+          quantizer: fs.quantizer
+        }), "quantizer" !== fs.bitrateMode && Ks.push({
+          config: Ds(fs.bitrate, fs.bitrateMode, fs.bitrate),
           quantizer: null
-        }), (0, aC.O)(AC.length > 0), AC
+        }), (0, ws.K)(Ks.length > 0), Ks
       },
-      vC = CC => {
-        if (!CC || "object" !== typeof CC) throw new TypeError("Encoding config must be an object.");
-        if (!oC.c.includes(CC.codec)) throw new TypeError(`Invalid audio codec '${CC.codec}'. Must be one of: ${oC.c.join(", ")}.`);
-        const DC = CC.bitrate;
-        if (void 0 === CC.quality && void 0 === DC && !oC.p.includes(CC.codec) && "flac" !== CC.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
-        if (void 0 !== CC.quality && void 0 !== DC) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
-        if (void 0 !== CC.quality && !(CC.quality instanceof hC)) throw new TypeError("config.quality, when provided, must be a Quality.");
-        if (void 0 !== DC && !(DC instanceof hC) && (!Number.isInteger(DC) || DC <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
-        if (void 0 !== CC.transform) {
-          if ("object" !== typeof CC.transform || !CC.transform) throw new TypeError("config.transform, when provided, must be an object.");
-          if (void 0 !== CC.transform.numberOfChannels && (!Number.isInteger(CC.transform.numberOfChannels) || CC.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
-          if (void 0 !== CC.transform.sampleRate && (!Number.isInteger(CC.transform.sampleRate) || CC.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
-          if (void 0 !== CC.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(CC.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
-          if (void 0 !== CC.transform.process && "function" !== typeof CC.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
+      vs = ss => {
+        if (!ss || "object" !== typeof ss) throw new TypeError("Encoding config must be an object.");
+        if (!Ts.c.includes(ss.codec)) throw new TypeError(`Invalid audio codec '${ss.codec}'. Must be one of: ${Ts.c.join(", ")}.`);
+        const Qs = ss.bitrate;
+        if (void 0 === ss.quality && void 0 === Qs && !Ts.p.includes(ss.codec) && "flac" !== ss.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
+        if (void 0 !== ss.quality && void 0 !== Qs) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== ss.quality && !(ss.quality instanceof as)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== Qs && !(Qs instanceof as) && (!Number.isInteger(Qs) || Qs <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== ss.transform) {
+          if ("object" !== typeof ss.transform || !ss.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== ss.transform.numberOfChannels && (!Number.isInteger(ss.transform.numberOfChannels) || ss.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
+          if (void 0 !== ss.transform.sampleRate && (!Number.isInteger(ss.transform.sampleRate) || ss.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
+          if (void 0 !== ss.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(ss.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
+          if (void 0 !== ss.transform.process && "function" !== typeof ss.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
         }
-        if (void 0 !== CC.onEncodedPacket && "function" !== typeof CC.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
-        if (void 0 !== CC.onEncoderConfig && "function" !== typeof CC.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
-        if (void 0 !== CC.onEncodedSample && "function" !== typeof CC.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
-        bC(CC.codec, CC)
+        if (void 0 !== ss.onEncodedPacket && "function" !== typeof ss.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== ss.onEncoderConfig && "function" !== typeof ss.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== ss.onEncodedSample && "function" !== typeof ss.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        Us(ss.codec, ss)
       },
-      bC = (CC, DC) => {
-        if (!DC || "object" !== typeof DC) throw new TypeError("Encoding options must be an object.");
-        const lC = DC.bitrateMode;
-        if (void 0 !== lC && !["constant", "variable"].includes(lC)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if (void 0 !== DC.fullCodecString && "string" !== typeof DC.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
-        if (void 0 !== DC.fullCodecString && (0, oC.T)(DC.fullCodecString) !== CC) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${CC}).`)
+      Us = (ss, Qs) => {
+        if (!Qs || "object" !== typeof Qs) throw new TypeError("Encoding options must be an object.");
+        const fs = Qs.bitrateMode;
+        if (void 0 !== fs && !["constant", "variable"].includes(fs)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== Qs.fullCodecString && "string" !== typeof Qs.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== Qs.fullCodecString && (0, Ts.Q)(Qs.fullCodecString) !== ss) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${ss}).`)
       },
-      cC = CC => {
-        const DC = CC.bitrateMode;
+      Hs = ss => {
+        const Qs = ss.bitrateMode;
         return {
-          codec: CC.fullCodecString ?? (0, oC.B)(CC.codec, CC.numberOfChannels, CC.sampleRate),
-          numberOfChannels: CC.numberOfChannels,
-          sampleRate: CC.sampleRate,
-          bitrate: CC.quality?._toAudioBitrate(CC.codec),
-          bitrateMode: CC.quality?._bitrateMode ?? DC,
-          ...(0, oC.P)(CC.codec)
+          codec: ss.fullCodecString ?? (0, Ts.z)(ss.codec, ss.numberOfChannels, ss.sampleRate),
+          numberOfChannels: ss.numberOfChannels,
+          sampleRate: ss.sampleRate,
+          bitrate: ss.quality?._toAudioBitrate(ss.codec),
+          bitrateMode: ss.quality?._bitrateMode ?? Qs,
+          ...(0, Ts.K)(ss.codec)
         }
       };
-    class hC {
-      constructor(CC) {
-        if ("number" !== typeof CC && "string" !== typeof CC || (CC = {
-            quality: CC
-          }), !CC || "object" !== typeof CC) throw new TypeError("options must be an object.");
-        if (void 0 !== CC.bitrateMode && !["constant", "variable"].includes(CC.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if ("quality" in CC) {
-          if ("string" === typeof CC.quality ? !(CC.quality in kC) : "number" !== typeof CC.quality || Number.isNaN(CC.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
-          if (void 0 !== CC.preferBitrate && "boolean" !== typeof CC.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
-          if ("bitrate" in CC || "quantizer" in CC) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
-          this._quality = "string" === typeof CC.quality ? kC[CC.quality] : CC.quality, this._preferBitrate = CC.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
+    class as {
+      constructor(ss) {
+        if ("number" !== typeof ss && "string" !== typeof ss || (ss = {
+            quality: ss
+          }), !ss || "object" !== typeof ss) throw new TypeError("options must be an object.");
+        if (void 0 !== ss.bitrateMode && !["constant", "variable"].includes(ss.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if ("quality" in ss) {
+          if ("string" === typeof ss.quality ? !(ss.quality in Bs) : "number" !== typeof ss.quality || Number.isNaN(ss.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
+          if (void 0 !== ss.preferBitrate && "boolean" !== typeof ss.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
+          if ("bitrate" in ss || "quantizer" in ss) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
+          this._quality = "string" === typeof ss.quality ? Bs[ss.quality] : ss.quality, this._preferBitrate = ss.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
         } else {
-          if (void 0 !== CC.bitrate && (!Number.isInteger(CC.bitrate) || CC.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
-          if (void 0 !== CC.quantizer && (!Number.isInteger(CC.quantizer) || CC.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
-          if (void 0 === CC.bitrate && void 0 === CC.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
-          if ("preferBitrate" in CC) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
-          this._quality = void 0, this._preferBitrate = !1, this._bitrate = CC.bitrate, this._quantizer = CC.quantizer
+          if (void 0 !== ss.bitrate && (!Number.isInteger(ss.bitrate) || ss.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
+          if (void 0 !== ss.quantizer && (!Number.isInteger(ss.quantizer) || ss.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
+          if (void 0 === ss.bitrate && void 0 === ss.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
+          if ("preferBitrate" in ss) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
+          this._quality = void 0, this._preferBitrate = !1, this._bitrate = ss.bitrate, this._quantizer = ss.quantizer
         }
-        this._bitrateMode = CC.bitrateMode
+        this._bitrateMode = ss.bitrateMode
       }
-      _toVideoRateControl(CC, DC, lC, oC) {
-        const PC = QC[CC];
-        let AC, KC = null,
-          LC = this._bitrateMode ?? oC ?? "variable";
+      _toVideoRateControl(ss, Qs, fs, Ts) {
+        const Ds = Os[ss];
+        let Ks, ls = null,
+          Fs = this._bitrateMode ?? Ts ?? "variable";
         if (void 0 !== this._quantizer) {
-          if (PC)
-            if (this._quantizer < PC.min || this._quantizer > PC.max) {
-              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${CC}'; must be between ${PC.min} and ${PC.max}.`)
-            } else KC = this._quantizer, void 0 === this._bitrate && (LC = "quantizer");
-          else if (void 0 === this._bitrate) throw new Error(`Codec '${CC}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
-        } else void 0 === this._bitrate && PC && !this._preferBitrate && ((0, aC.O)(void 0 !== this._quality), KC = (0, aC.bb)(Math.round((0, aC.mc)(PC.worst, PC.best, this._quality)), PC.min, PC.max));
-        if (void 0 !== this._bitrate) AC = this._bitrate;
+          if (Ds)
+            if (this._quantizer < Ds.min || this._quantizer > Ds.max) {
+              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${ss}'; must be between ${Ds.min} and ${Ds.max}.`)
+            } else ls = this._quantizer, void 0 === this._bitrate && (Fs = "quantizer");
+          else if (void 0 === this._bitrate) throw new Error(`Codec '${ss}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
+        } else void 0 === this._bitrate && Ds && !this._preferBitrate && ((0, ws.K)(void 0 !== this._quality), ls = (0, ws.Y)(Math.round((0, ws.pc)(Ds.worst, Ds.best, this._quality)), Ds.min, Ds.max));
+        if (void 0 !== this._bitrate) Ks = this._bitrate;
         else {
-          let oC = this._quality;
-          void 0 === oC && ((0, aC.O)(null !== KC && PC), oC = (0, aC.bb)((KC - PC.worst) / (PC.best - PC.worst), 0, 1)), AC = yC(CC, DC, lC, rC(oC))
+          let Ts = this._quality;
+          void 0 === Ts && ((0, ws.K)(null !== ls && Ds), Ts = (0, ws.Y)((ls - Ds.worst) / (Ds.best - Ds.worst), 0, 1)), Ks = Ms(ss, Qs, fs, As(Ts))
         }
         return {
-          quantizer: KC,
-          bitrate: AC,
-          bitrateMode: LC
+          quantizer: ls,
+          bitrate: Ks,
+          bitrateMode: Fs
         }
       }
-      _toVideoBitrate(CC, DC, lC) {
-        return void 0 !== this._bitrate ? this._bitrate : ((0, aC.O)(void 0 !== this._quality), yC(CC, DC, lC, rC(this._quality)))
+      _toVideoBitrate(ss, Qs, fs) {
+        return void 0 !== this._bitrate ? this._bitrate : ((0, ws.K)(void 0 !== this._quality), Ms(ss, Qs, fs, As(this._quality)))
       }
-      _toAudioBitrate(CC) {
-        if (oC.p.includes(CC) || "flac" === CC) return;
+      _toAudioBitrate(ss) {
+        if (Ts.p.includes(ss) || "flac" === ss) return;
         if (void 0 !== this._bitrate) return this._bitrate;
         if (void 0 === this._quality) throw new Error("This Quality defines neither a quality level nor a bitrate and therefore cannot be used for audio encoding.");
-        const DC = rC(this._quality),
-          lC = {
+        const Qs = As(this._quality),
+          fs = {
             aac: 128e3,
             opus: 64e3,
             mp3: 16e4,
@@ -2669,26 +2669,26 @@ export const modules = {
             ac3: 384e3,
             eac3: 192e3,
             dts: 768e3
-          } [CC];
-        if (!lC) throw new Error(`Unhandled codec: ${CC}`);
-        let aC = lC * DC;
-        if ("aac" === CC) {
-          aC = [96e3, 128e3, 16e4, 192e3].reduce(((CC, DC) => Math.abs(DC - aC) < Math.abs(CC - aC) ? DC : CC))
-        } else if ("opus" === CC || "vorbis" === CC) aC = Math.max(6e3, aC);
-        else if ("mp3" === CC) {
-          aC = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((CC, DC) => Math.abs(DC - aC) < Math.abs(CC - aC) ? DC : CC))
+          } [ss];
+        if (!fs) throw new Error(`Unhandled codec: ${ss}`);
+        let ws = fs * Qs;
+        if ("aac" === ss) {
+          ws = [96e3, 128e3, 16e4, 192e3].reduce(((ss, Qs) => Math.abs(Qs - ws) < Math.abs(ss - ws) ? Qs : ss))
+        } else if ("opus" === ss || "vorbis" === ss) ws = Math.max(6e3, ws);
+        else if ("mp3" === ss) {
+          ws = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((ss, Qs) => Math.abs(Qs - ws) < Math.abs(ss - ws) ? Qs : ss))
         }
-        return 1e3 * Math.round(aC / 1e3)
+        return 1e3 * Math.round(ws / 1e3)
       }
     }
-    const kC = {
+    const Bs = {
         "very-low": 0,
         low: .25,
         medium: .5,
         high: .75,
         "very-high": 1
       },
-      QC = {
+      Os = {
         avc: {
           min: 0,
           max: 51,
@@ -2714,94 +2714,94 @@ export const modules = {
           best: 80
         }
       },
-      rC = CC => .3 * Math.exp(2.5538 * CC),
-      yC = (CC, DC, lC, oC) => {
-        const aC = DC * lC,
-          PC = 3e6,
-          AC = PC * Math.pow(aC / 2073600, .95) * {
+      As = ss => .3 * Math.exp(2.5538 * ss),
+      Ms = (ss, Qs, fs, Ts) => {
+        const ws = Qs * fs,
+          Ds = 3e6,
+          Ks = Ds * Math.pow(ws / 2073600, .95) * {
             avc: 1,
             hevc: .6,
             vp9: .6,
             av1: .4,
             vp8: 1.2,
             prores: 73.33333333333333
-          } [CC] * oC;
-        return 1e3 * Math.ceil(AC / 1e3)
+          } [ss] * Ts;
+        return 1e3 * Math.ceil(Ks / 1e3)
       },
-      iC = (CC, DC) => "avc" === CC ? {
+      ys = (ss, Qs) => "avc" === ss ? {
         avc: {
-          quantizer: DC
+          quantizer: Qs
         }
-      } : "hevc" === CC ? {
+      } : "hevc" === ss ? {
         hevc: {
-          quantizer: DC
+          quantizer: Qs
         }
-      } : "vp9" === CC ? {
+      } : "vp9" === ss ? {
         vp9: {
-          quantizer: DC
+          quantizer: Qs
         }
-      } : "av1" === CC ? {
+      } : "av1" === ss ? {
         av1: {
-          quantizer: DC
+          quantizer: Qs
         }
-      } : void(0, aC.O)(!1),
-      XC = (CC, DC) => void 0 !== CC ? CC : void 0 !== DC ? DC instanceof hC ? DC : new hC({
-        bitrate: DC
+      } : void(0, ws.K)(!1),
+      es = (ss, Qs) => void 0 !== ss ? ss : void 0 !== Qs ? Qs instanceof as ? Qs : new as({
+        bitrate: Qs
       }) : void 0
   },
-  42120: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => PC
+  41989: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ds
     });
-    var oC, aC = lC(42078);
-    ! function(CC) {
-      CC[CC.Silent = 0] = "Silent", CC[CC.Errors = 1] = "Errors", CC[CC.Warnings = 2] = "Warnings", CC[CC.Info = 3] = "Info"
-    }(oC || (oC = {}));
-    class PC {
+    var Ts, ws = fs(41947);
+    ! function(ss) {
+      ss[ss.Silent = 0] = "Silent", ss[ss.Errors = 1] = "Errors", ss[ss.Warnings = 2] = "Warnings", ss[ss.Info = 3] = "Info"
+    }(Ts || (Ts = {}));
+    class Ds {
       constructor() {}
       static get level() {
-        return PC._level
+        return Ds._level
       }
-      static set level(CC) {
-        if (CC !== oC.Silent && CC !== oC.Errors && CC !== oC.Warnings && CC !== oC.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
-        PC._level = CC
+      static set level(ss) {
+        if (ss !== Ts.Silent && ss !== Ts.Errors && ss !== Ts.Warnings && ss !== Ts.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
+        Ds._level = ss
       }
       static get _emitter() {
-        return PC._emitterInstance ??= new aC.m
+        return Ds._emitterInstance ??= new ws.m
       }
-      static on(CC, DC, lC) {
-        return PC._emitter.on(CC, DC, lC)
+      static on(ss, Qs, fs) {
+        return Ds._emitter.on(ss, Qs, fs)
       }
       static _error() {
-        for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
-        PC._emitter._emit("error", DC), PC._level >= oC.Errors && console.error(...DC)
+        for (var ss = arguments.length, Qs = new Array(ss), fs = 0; fs < ss; fs++) Qs[fs] = arguments[fs];
+        Ds._emitter._emit("error", Qs), Ds._level >= Ts.Errors && console.error(...Qs)
       }
       static _warn() {
-        for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
-        PC._emitter._emit("warn", DC), PC._level >= oC.Warnings && console.warn(...DC)
+        for (var ss = arguments.length, Qs = new Array(ss), fs = 0; fs < ss; fs++) Qs[fs] = arguments[fs];
+        Ds._emitter._emit("warn", Qs), Ds._level >= Ts.Warnings && console.warn(...Qs)
       }
       static _info() {
-        for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
-        PC._emitter._emit("info", DC), PC._level >= oC.Info && console.info(...DC)
+        for (var ss = arguments.length, Qs = new Array(ss), fs = 0; fs < ss; fs++) Qs[fs] = arguments[fs];
+        Ds._emitter._emit("info", Qs), Ds._level >= Ts.Info && console.info(...Qs)
       }
     }
-    PC._level = oC.Info, PC._emitterInstance = null
+    Ds._level = Ts.Info, Ds._emitterInstance = null
   },
-  42178: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => vC,
-      e: () => bC,
-      i: () => LC,
-      k: () => cC,
-      l: () => AC
+  42051: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => vs,
+      e: () => Us,
+      g: () => Fs,
+      j: () => Hs,
+      l: () => Ks
     });
-    lC(42096);
-    var oC = lC(42106);
-    lC(42078), lC(42134);
-    var aC = lC(42151);
-    lC(42169), lC(42160);
-    lC(42115), lC(42120), "function" === typeof SuppressedError && SuppressedError;
-    class PC {
+    fs(41968);
+    var Ts = fs(41981);
+    fs(41947), fs(41999);
+    var ws = fs(42029);
+    fs(42042), fs(42035);
+    fs(41985), fs(41989), "function" === typeof SuppressedError && SuppressedError;
+    class Ds {
       constructor() {
         this._connectedTrack = null, this._closingPromise = null, this._closed = !1, this._nominalBitrate = null
       }
@@ -2813,123 +2813,123 @@ export const modules = {
         if (this._closed) throw new Error("Source is closed.")
       }
       async _start() {}
-      async _flushAndClose(CC) {}
+      async _flushAndClose(ss) {}
       close() {
         if (this._closingPromise) return;
-        const CC = this._connectedTrack;
-        if (!CC) throw new Error("Cannot call close without connecting the source to an output track.");
-        if ("pending" === CC.output.state) throw new Error("Cannot call close before output has been started.");
+        const ss = this._connectedTrack;
+        if (!ss) throw new Error("Cannot call close without connecting the source to an output track.");
+        if ("pending" === ss.output.state) throw new Error("Cannot call close before output has been started.");
         this._closingPromise = (async () => {
-          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== CC.output.state && "finalized" !== CC.output.state && CC.output._muxer.onTrackClose(CC)
+          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== ss.output.state && "finalized" !== ss.output.state && ss.output._muxer.onTrackClose(ss)
         })()
       }
-      async _flushOrWaitForOngoingClose(CC) {
+      async _flushOrWaitForOngoingClose(ss) {
         return this._closingPromise ??= (async () => {
-          await this._flushAndClose(CC), this._closed = !0
+          await this._flushAndClose(ss), this._closed = !0
         })()
       }
     }
-    class AC extends PC {
-      constructor(CC) {
-        if (super(), !oC.u.includes(CC)) throw new TypeError(`Invalid video codec '${CC}'. Must be one of: ${oC.u.join(", ")}.`);
-        this._codec = CC
+    class Ks extends Ds {
+      constructor(ss) {
+        if (super(), !Ts.u.includes(ss)) throw new TypeError(`Invalid video codec '${ss}'. Must be one of: ${Ts.u.join(", ")}.`);
+        this._codec = ss
       }
     }
-    const KC = (CC, DC) => {
-      if (CC.metadata.hasOnlyKeyPackets && "key" !== DC.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
+    const ls = (ss, Qs) => {
+      if (ss.metadata.hasOnlyKeyPackets && "key" !== Qs.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
     };
-    class LC extends AC {
-      constructor(CC) {
-        super(CC)
+    class Fs extends Ks {
+      constructor(ss) {
+        super(ss)
       }
-      add(CC, DC) {
-        if (!(CC instanceof aC.d)) throw new TypeError("packet must be an EncodedPacket.");
-        if (CC.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
-        if (void 0 !== DC && (!DC || "object" !== typeof DC)) throw new TypeError("meta, when provided, must be an object.");
-        return this._ensureValidAdd(), KC(this._connectedTrack, CC), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, CC, DC)
-      }
-    }
-    class vC extends PC {
-      constructor(CC) {
-        if (super(), !oC.c.includes(CC)) throw new TypeError(`Invalid audio codec '${CC}'. Must be one of: ${oC.c.join(", ")}.`);
-        this._codec = CC
+      add(ss, Qs) {
+        if (!(ss instanceof ws.c)) throw new TypeError("packet must be an EncodedPacket.");
+        if (ss.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== Qs && (!Qs || "object" !== typeof Qs)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), ls(this._connectedTrack, ss), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, ss, Qs)
       }
     }
-    class bC extends vC {
-      constructor(CC) {
-        super(CC)
-      }
-      add(CC, DC) {
-        if (!(CC instanceof aC.d)) throw new TypeError("packet must be an EncodedPacket.");
-        if (CC.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
-        if (void 0 !== DC && (!DC || "object" !== typeof DC)) throw new TypeError("meta, when provided, must be an object.");
-        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, CC, DC)
+    class vs extends Ds {
+      constructor(ss) {
+        if (super(), !Ts.c.includes(ss)) throw new TypeError(`Invalid audio codec '${ss}'. Must be one of: ${Ts.c.join(", ")}.`);
+        this._codec = ss
       }
     }
-    class cC extends PC {
-      constructor(CC) {
-        if (super(), !oC.r.includes(CC)) throw new TypeError(`Invalid subtitle codec '${CC}'. Must be one of: ${oC.r.join(", ")}.`);
-        this._codec = CC
+    class Us extends vs {
+      constructor(ss) {
+        super(ss)
+      }
+      add(ss, Qs) {
+        if (!(ss instanceof ws.c)) throw new TypeError("packet must be an EncodedPacket.");
+        if (ss.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== Qs && (!Qs || "object" !== typeof Qs)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, ss, Qs)
+      }
+    }
+    class Hs extends Ds {
+      constructor(ss) {
+        if (super(), !Ts.r.includes(ss)) throw new TypeError(`Invalid subtitle codec '${ss}'. Must be one of: ${Ts.r.join(", ")}.`);
+        this._codec = ss
       }
     }
   },
-  42083: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => PC,
-      h: () => LC,
-      l: () => aC,
-      n: () => KC,
-      p: () => AC,
-      q: () => vC
+  41954: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ds,
+      e: () => Fs,
+      h: () => ws,
+      j: () => ls,
+      k: () => Ks,
+      m: () => vs
     });
-    var oC = lC(42078);
-    class aC {
-      constructor(CC, DC) {
-        if (this.data = CC, this.mimeType = DC, !(CC instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if ("string" !== typeof DC) throw new TypeError("mimeType must be a string.")
+    var Ts = fs(41947);
+    class ws {
+      constructor(ss, Qs) {
+        if (this.data = ss, this.mimeType = Qs, !(ss instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("string" !== typeof Qs) throw new TypeError("mimeType must be a string.")
       }
     }
-    class PC {
-      constructor(CC, DC, lC, oC) {
-        if (this.data = CC, this.mimeType = DC, this.name = lC, this.description = oC, !(CC instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if (void 0 !== DC && "string" !== typeof DC) throw new TypeError("mimeType, when provided, must be a string.");
-        if (void 0 !== lC && "string" !== typeof lC) throw new TypeError("name, when provided, must be a string.");
-        if (void 0 !== oC && "string" !== typeof oC) throw new TypeError("description, when provided, must be a string.")
+    class Ds {
+      constructor(ss, Qs, fs, Ts) {
+        if (this.data = ss, this.mimeType = Qs, this.name = fs, this.description = Ts, !(ss instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if (void 0 !== Qs && "string" !== typeof Qs) throw new TypeError("mimeType, when provided, must be a string.");
+        if (void 0 !== fs && "string" !== typeof fs) throw new TypeError("name, when provided, must be a string.");
+        if (void 0 !== Ts && "string" !== typeof Ts) throw new TypeError("description, when provided, must be a string.")
       }
     }
-    const AC = CC => {
-        if (!CC || "object" !== typeof CC) throw new TypeError("tags must be an object.");
-        if (void 0 !== CC.title && "string" !== typeof CC.title) throw new TypeError("tags.title, when provided, must be a string.");
-        if (void 0 !== CC.description && "string" !== typeof CC.description) throw new TypeError("tags.description, when provided, must be a string.");
-        if (void 0 !== CC.artist && "string" !== typeof CC.artist) throw new TypeError("tags.artist, when provided, must be a string.");
-        if (void 0 !== CC.album && "string" !== typeof CC.album) throw new TypeError("tags.album, when provided, must be a string.");
-        if (void 0 !== CC.albumArtist && "string" !== typeof CC.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
-        if (void 0 !== CC.trackNumber && (!Number.isInteger(CC.trackNumber) || CC.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
-        if (void 0 !== CC.tracksTotal && (!Number.isInteger(CC.tracksTotal) || CC.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
-        if (void 0 !== CC.discNumber && (!Number.isInteger(CC.discNumber) || CC.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
-        if (void 0 !== CC.discsTotal && (!Number.isInteger(CC.discsTotal) || CC.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
-        if (void 0 !== CC.genre && "string" !== typeof CC.genre) throw new TypeError("tags.genre, when provided, must be a string.");
-        if (void 0 !== CC.date && (!(CC.date instanceof Date) || Number.isNaN(CC.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
-        if (void 0 !== CC.beatsPerMinute && (!Number.isInteger(CC.beatsPerMinute) || CC.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
-        if (void 0 !== CC.lyrics && "string" !== typeof CC.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
-        if (void 0 !== CC.images) {
-          if (!Array.isArray(CC.images)) throw new TypeError("tags.images, when provided, must be an array.");
-          for (const DC of CC.images) {
-            if (!DC || "object" !== typeof DC) throw new TypeError("Each image in tags.images must be an object.");
-            if (!(DC.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
-            if ("string" !== typeof DC.mimeType) throw new TypeError("Each image.mimeType must be a string.");
-            if (!["coverFront", "coverBack", "unknown"].includes(DC.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
+    const Ks = ss => {
+        if (!ss || "object" !== typeof ss) throw new TypeError("tags must be an object.");
+        if (void 0 !== ss.title && "string" !== typeof ss.title) throw new TypeError("tags.title, when provided, must be a string.");
+        if (void 0 !== ss.description && "string" !== typeof ss.description) throw new TypeError("tags.description, when provided, must be a string.");
+        if (void 0 !== ss.artist && "string" !== typeof ss.artist) throw new TypeError("tags.artist, when provided, must be a string.");
+        if (void 0 !== ss.album && "string" !== typeof ss.album) throw new TypeError("tags.album, when provided, must be a string.");
+        if (void 0 !== ss.albumArtist && "string" !== typeof ss.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
+        if (void 0 !== ss.trackNumber && (!Number.isInteger(ss.trackNumber) || ss.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
+        if (void 0 !== ss.tracksTotal && (!Number.isInteger(ss.tracksTotal) || ss.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
+        if (void 0 !== ss.discNumber && (!Number.isInteger(ss.discNumber) || ss.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
+        if (void 0 !== ss.discsTotal && (!Number.isInteger(ss.discsTotal) || ss.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
+        if (void 0 !== ss.genre && "string" !== typeof ss.genre) throw new TypeError("tags.genre, when provided, must be a string.");
+        if (void 0 !== ss.date && (!(ss.date instanceof Date) || Number.isNaN(ss.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
+        if (void 0 !== ss.beatsPerMinute && (!Number.isInteger(ss.beatsPerMinute) || ss.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
+        if (void 0 !== ss.lyrics && "string" !== typeof ss.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
+        if (void 0 !== ss.images) {
+          if (!Array.isArray(ss.images)) throw new TypeError("tags.images, when provided, must be an array.");
+          for (const Qs of ss.images) {
+            if (!Qs || "object" !== typeof Qs) throw new TypeError("Each image in tags.images must be an object.");
+            if (!(Qs.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
+            if ("string" !== typeof Qs.mimeType) throw new TypeError("Each image.mimeType must be a string.");
+            if (!["coverFront", "coverBack", "unknown"].includes(Qs.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
           }
         }
-        if (void 0 !== CC.comment && "string" !== typeof CC.comment) throw new TypeError("tags.comment, when provided, must be a string.");
-        if (void 0 !== CC.raw) {
-          if (!CC.raw || "object" !== typeof CC.raw) throw new TypeError("tags.raw, when provided, must be an object.");
-          for (const DC of Object.values(CC.raw))
-            if (null !== DC && "string" !== typeof DC && (!Array.isArray(DC) || !DC.every((CC => "string" === typeof CC))) && !(DC instanceof Uint8Array) && !(DC instanceof aC) && !(DC instanceof PC) && !(0, oC.Zb)(DC)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
+        if (void 0 !== ss.comment && "string" !== typeof ss.comment) throw new TypeError("tags.comment, when provided, must be a string.");
+        if (void 0 !== ss.raw) {
+          if (!ss.raw || "object" !== typeof ss.raw) throw new TypeError("tags.raw, when provided, must be an object.");
+          for (const Qs of Object.values(ss.raw))
+            if (null !== Qs && "string" !== typeof Qs && (!Array.isArray(Qs) || !Qs.every((ss => "string" === typeof ss))) && !(Qs instanceof Uint8Array) && !(Qs instanceof ws) && !(Qs instanceof Ds) && !(0, Ts.Xb)(Qs)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
         }
       },
-      KC = CC => void 0 === CC.title && void 0 === CC.description && void 0 === CC.artist && void 0 === CC.album && void 0 === CC.albumArtist && void 0 === CC.trackNumber && void 0 === CC.tracksTotal && void 0 === CC.discNumber && void 0 === CC.discsTotal && void 0 === CC.genre && void 0 === CC.beatsPerMinute && void 0 === CC.date && void 0 === CC.lyrics && (!CC.images || 0 === CC.images.length) && void 0 === CC.comment && (void 0 === CC.raw || 0 === Object.keys(CC.raw).length),
-      LC = {
+      ls = ss => void 0 === ss.title && void 0 === ss.description && void 0 === ss.artist && void 0 === ss.album && void 0 === ss.albumArtist && void 0 === ss.trackNumber && void 0 === ss.tracksTotal && void 0 === ss.discNumber && void 0 === ss.discsTotal && void 0 === ss.genre && void 0 === ss.beatsPerMinute && void 0 === ss.date && void 0 === ss.lyrics && (!ss.images || 0 === ss.images.length) && void 0 === ss.comment && (void 0 === ss.raw || 0 === Object.keys(ss.raw).length),
+      Fs = {
         default: !0,
         primary: !0,
         forced: !1,
@@ -2938,257 +2938,257 @@ export const modules = {
         hearingImpaired: !1,
         visuallyImpaired: !1
       },
-      vC = CC => {
-        if (!CC || "object" !== typeof CC) throw new TypeError("disposition must be an object.");
-        if (void 0 !== CC.default && "boolean" !== typeof CC.default) throw new TypeError("disposition.default must be a boolean.");
-        if (void 0 !== CC.primary && "boolean" !== typeof CC.primary) throw new TypeError("disposition.primary must be a boolean.");
-        if (void 0 !== CC.forced && "boolean" !== typeof CC.forced) throw new TypeError("disposition.forced must be a boolean.");
-        if (void 0 !== CC.original && "boolean" !== typeof CC.original) throw new TypeError("disposition.original must be a boolean.");
-        if (void 0 !== CC.commentary && "boolean" !== typeof CC.commentary) throw new TypeError("disposition.commentary must be a boolean.");
-        if (void 0 !== CC.hearingImpaired && "boolean" !== typeof CC.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
-        if (void 0 !== CC.visuallyImpaired && "boolean" !== typeof CC.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
+      vs = ss => {
+        if (!ss || "object" !== typeof ss) throw new TypeError("disposition must be an object.");
+        if (void 0 !== ss.default && "boolean" !== typeof ss.default) throw new TypeError("disposition.default must be a boolean.");
+        if (void 0 !== ss.primary && "boolean" !== typeof ss.primary) throw new TypeError("disposition.primary must be a boolean.");
+        if (void 0 !== ss.forced && "boolean" !== typeof ss.forced) throw new TypeError("disposition.forced must be a boolean.");
+        if (void 0 !== ss.original && "boolean" !== typeof ss.original) throw new TypeError("disposition.original must be a boolean.");
+        if (void 0 !== ss.commentary && "boolean" !== typeof ss.commentary) throw new TypeError("disposition.commentary must be a boolean.");
+        if (void 0 !== ss.hearingImpaired && "boolean" !== typeof ss.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
+        if (void 0 !== ss.visuallyImpaired && "boolean" !== typeof ss.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
       }
   },
-  42078: (CC, DC, lC) => {
-    function oC(CC) {
-      if (!CC) throw new Error("Assertion failed.")
+  41947: (ss, Qs, fs) => {
+    function Ts(ss) {
+      if (!ss) throw new Error("Assertion failed.")
     }
-    lC.d(DC, {
-      A: () => jC,
-      Ac: () => DD,
-      Cb: () => RD,
-      D: () => zC,
-      E: () => SD,
-      Eb: () => MC,
-      Ec: () => FC,
-      G: () => jD,
-      Gc: () => RC,
-      Ib: () => hD,
-      K: () => OC,
-      Kc: () => EC,
-      Lb: () => QD,
-      Mb: () => bD,
-      Mc: () => qC,
-      Nb: () => oD,
-      O: () => oC,
-      Qb: () => sC,
-      Qc: () => cC,
-      R: () => tC,
-      Tb: () => XC,
-      Tc: () => NC,
-      V: () => ED,
-      Vb: () => wD,
-      Vc: () => YC,
-      W: () => eC,
-      Wc: () => kC,
-      Z: () => LC,
-      Zb: () => VD,
-      Zc: () => qD,
-      _b: () => yD,
-      ad: () => WC,
-      b: () => IC,
-      bb: () => fC,
-      bd: () => mC,
-      cc: () => iC,
-      cd: () => HC,
-      dd: () => BD,
-      ec: () => LD,
-      f: () => ZC,
-      fb: () => tD,
-      gc: () => uD,
-      hb: () => iD,
-      hd: () => SC,
-      ib: () => dC,
-      ic: () => XD,
-      j: () => AD,
-      jb: () => rC,
-      jd: () => BC,
-      lc: () => yC,
-      m: () => OD,
-      mb: () => PD,
-      mc: () => GC,
-      md: () => JD,
-      o: () => KC,
-      ob: () => vC,
-      qb: () => JC,
-      qc: () => kD,
-      qd: () => wC,
-      r: () => TC,
-      s: () => PC,
-      sb: () => pC,
-      sd: () => nC,
-      tc: () => gC,
-      td: () => xD,
-      u: () => aD,
-      uc: () => QC,
-      vd: () => sD,
-      wb: () => VC,
-      wd: () => FD,
-      xc: () => AC,
-      y: () => UC,
-      yb: () => CD,
-      yd: () => xC,
-      zc: () => nD
+    fs.d(Qs, {
+      A: () => os,
+      Ab: () => fQ,
+      B: () => LQ,
+      Cb: () => cQ,
+      Db: () => ps,
+      Dc: () => Vs,
+      Dd: () => cs,
+      Eb: () => OQ,
+      F: () => ZQ,
+      Hb: () => MQ,
+      Hc: () => ns,
+      I: () => zs,
+      Ic: () => Ns,
+      K: () => Ts,
+      Kb: () => aQ,
+      Lc: () => ms,
+      Mc: () => Hs,
+      N: () => is,
+      Ob: () => DQ,
+      Qc: () => sQ,
+      R: () => GQ,
+      Rb: () => ds,
+      Rc: () => Ss,
+      Sb: () => es,
+      T: () => qs,
+      U: () => Fs,
+      Uc: () => Bs,
+      Wb: () => kQ,
+      Xb: () => YQ,
+      Y: () => Xs,
+      Yc: () => mQ,
+      _b: () => eQ,
+      ab: () => iQ,
+      ad: () => bs,
+      bd: () => Ws,
+      cc: () => ys,
+      d: () => xs,
+      eb: () => nQ,
+      ed: () => gs,
+      g: () => ts,
+      gc: () => UQ,
+      gd: () => dQ,
+      hc: () => hQ,
+      i: () => FQ,
+      ib: () => Is,
+      ic: () => NQ,
+      kd: () => Zs,
+      m: () => zQ,
+      mb: () => As,
+      mc: () => Ms,
+      ob: () => lQ,
+      od: () => Ls,
+      p: () => ls,
+      pb: () => vs,
+      pc: () => Rs,
+      pd: () => EQ,
+      qc: () => AQ,
+      r: () => us,
+      rc: () => Ps,
+      sd: () => Cs,
+      tb: () => Es,
+      tc: () => Os,
+      u: () => Ds,
+      ub: () => QQ,
+      v: () => KQ,
+      vd: () => Gs,
+      w: () => rs,
+      wc: () => Ks,
+      wd: () => jQ,
+      xd: () => tQ,
+      y: () => hs,
+      yb: () => Ys,
+      yc: () => CQ,
+      zc: () => TQ,
+      zd: () => VQ
     });
-    const aC = Math.PI / 180,
-      PC = 180 / Math.PI,
-      AC = CC => {
-        const DC = (CC % 360 + 360) % 360;
-        if (0 === DC || 90 === DC || 180 === DC || 270 === DC) return DC;
-        throw new Error(`Invalid rotation ${CC}.`)
+    const ws = Math.PI / 180,
+      Ds = 180 / Math.PI,
+      Ks = ss => {
+        const Qs = (ss % 360 + 360) % 360;
+        if (0 === Qs || 90 === Qs || 180 === Qs || 270 === Qs) return Qs;
+        throw new Error(`Invalid rotation ${ss}.`)
       },
-      KC = [1, 0, 0, 0, 1, 0, 0, 0, 1],
-      LC = (CC, DC, lC) => {
-        const [oC, aC, , PC, AC] = CC, KC = Math.abs(oC) * DC + Math.abs(PC) * lC, LC = Math.abs(aC) * DC + Math.abs(AC) * lC;
-        return QC(QC(hC(-DC / 2, -lC / 2), CC), hC(KC / 2, LC / 2))
+      ls = [1, 0, 0, 0, 1, 0, 0, 0, 1],
+      Fs = (ss, Qs, fs) => {
+        const [Ts, ws, , Ds, Ks] = ss, ls = Math.abs(Ts) * Qs + Math.abs(Ds) * fs, Fs = Math.abs(ws) * Qs + Math.abs(Ks) * fs;
+        return Os(Os(as(-Qs / 2, -fs / 2), ss), as(ls / 2, Fs / 2))
       },
-      vC = CC => {
-        const [DC, lC] = CC, oC = Math.atan2(lC, bC(CC) ? -DC : DC);
-        return AC(YC(oC * PC, 90))
+      vs = ss => {
+        const [Qs, fs] = ss, Ts = Math.atan2(fs, Us(ss) ? -Qs : Qs);
+        return Ks(Ss(Ts * Ds, 90))
       },
-      bC = CC => {
-        const [DC, lC, , oC, aC] = CC;
-        return DC * aC - lC * oC < 0
+      Us = ss => {
+        const [Qs, fs, , Ts, ws] = ss;
+        return Qs * ws - fs * Ts < 0
       },
-      cC = CC => {
-        const DC = CC * aC,
-          lC = Math.round(Math.cos(DC)),
-          oC = Math.round(Math.sin(DC));
-        return [lC, oC, 0, -oC, lC, 0, 0, 0, 1]
+      Hs = ss => {
+        const Qs = ss * ws,
+          fs = Math.round(Math.cos(Qs)),
+          Ts = Math.round(Math.sin(Qs));
+        return [fs, Ts, 0, -Ts, fs, 0, 0, 0, 1]
       },
-      hC = (CC, DC) => [1, 0, 0, 0, 1, 0, CC, DC, 1],
-      kC = (CC, DC) => [CC, 0, 0, 0, DC, 0, 0, 0, 1],
-      QC = (CC, DC) => {
-        const lC = new Array(9);
-        for (let oC = 0; oC < 3; oC++)
-          for (let aC = 0; aC < 3; aC++) lC[3 * oC + aC] = CC[3 * oC] * DC[aC] + CC[3 * oC + 1] * DC[3 + aC] + CC[3 * oC + 2] * DC[6 + aC];
-        return lC
+      as = (ss, Qs) => [1, 0, 0, 0, 1, 0, ss, Qs, 1],
+      Bs = (ss, Qs) => [ss, 0, 0, 0, Qs, 0, 0, 0, 1],
+      Os = (ss, Qs) => {
+        const fs = new Array(9);
+        for (let Ts = 0; Ts < 3; Ts++)
+          for (let ws = 0; ws < 3; ws++) fs[3 * Ts + ws] = ss[3 * Ts] * Qs[ws] + ss[3 * Ts + 1] * Qs[3 + ws] + ss[3 * Ts + 2] * Qs[6 + ws];
+        return fs
       },
-      rC = (CC, DC, lC, oC) => ({
-        rotation: AC(CC + (DC ? -lC : lC)),
-        flip: DC !== oC
+      As = (ss, Qs, fs, Ts) => ({
+        rotation: Ks(ss + (Qs ? -fs : fs)),
+        flip: Qs !== Ts
       }),
-      yC = CC => CC && CC[CC.length - 1],
-      iC = CC => CC >= 0 && CC < 2 ** 32,
-      XC = CC => CC >= -(2 ** 31) && CC < 2 ** 31,
-      RC = CC => {
-        let DC = 0;
-        for (; 0 === CC.readBits(1) && DC < 32;) DC++;
-        if (DC >= 32) throw new Error("Invalid exponential-Golomb code.");
-        return (1 << DC) - 1 + CC.readBits(DC)
+      Ms = ss => ss && ss[ss.length - 1],
+      ys = ss => ss >= 0 && ss < 2 ** 32,
+      es = ss => ss >= -(2 ** 31) && ss < 2 ** 31,
+      ns = ss => {
+        let Qs = 0;
+        for (; 0 === ss.readBits(1) && Qs < 32;) Qs++;
+        if (Qs >= 32) throw new Error("Invalid exponential-Golomb code.");
+        return (1 << Qs) - 1 + ss.readBits(Qs)
       },
-      EC = CC => {
-        const DC = RC(CC);
-        return 0 === (1 & DC) ? -(DC >> 1) : DC + 1 >> 1
+      Ns = ss => {
+        const Qs = ns(ss);
+        return 0 === (1 & Qs) ? -(Qs >> 1) : Qs + 1 >> 1
       },
-      xC = (CC, DC, lC, oC) => {
-        for (let aC = DC; aC < lC; aC++) {
-          const DC = Math.floor(aC / 8);
-          let PC = CC[DC];
-          const AC = 7 - (7 & aC);
-          PC &= ~(1 << AC), PC |= (oC & 1 << lC - aC - 1) >> lC - aC - 1 << AC, CC[DC] = PC
+      cs = (ss, Qs, fs, Ts) => {
+        for (let ws = Qs; ws < fs; ws++) {
+          const Qs = Math.floor(ws / 8);
+          let Ds = ss[Qs];
+          const Ks = 7 - (7 & ws);
+          Ds &= ~(1 << Ks), Ds |= (Ts & 1 << fs - ws - 1) >> fs - ws - 1 << Ks, ss[Qs] = Ds
         }
       },
-      nC = CC => CC.constructor === Uint8Array ? CC : ArrayBuffer.isView(CC) ? new Uint8Array(CC.buffer, CC.byteOffset, CC.byteLength) : new Uint8Array(CC),
-      wC = CC => CC.constructor === DataView ? CC : ArrayBuffer.isView(CC) ? new DataView(CC.buffer, CC.byteOffset, CC.byteLength) : new DataView(CC),
-      uC = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
+      Gs = ss => ss.constructor === Uint8Array ? ss : ArrayBuffer.isView(ss) ? new Uint8Array(ss.buffer, ss.byteOffset, ss.byteLength) : new Uint8Array(ss),
+      Cs = ss => ss.constructor === DataView ? ss : ArrayBuffer.isView(ss) ? new DataView(ss.buffer, ss.byteOffset, ss.byteLength) : new DataView(ss),
+      ks = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
         constructor() {
           this.encoding = "utf-8"
         }
         encode() {
-          let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-          const DC = new Uint8Array(3 * CC.length);
-          let lC = 0;
-          for (let oC = 0; oC < CC.length; oC++) {
-            let aC = CC.charCodeAt(oC);
-            if (aC < 128) DC[lC++] = aC;
-            else if (aC < 2048) DC[lC++] = 192 | aC >> 6, DC[lC++] = 128 | 63 & aC;
-            else if (aC < 55296 || aC > 57343) DC[lC++] = 224 | aC >> 12, DC[lC++] = 128 | aC >> 6 & 63, DC[lC++] = 128 | 63 & aC;
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+          const Qs = new Uint8Array(3 * ss.length);
+          let fs = 0;
+          for (let Ts = 0; Ts < ss.length; Ts++) {
+            let ws = ss.charCodeAt(Ts);
+            if (ws < 128) Qs[fs++] = ws;
+            else if (ws < 2048) Qs[fs++] = 192 | ws >> 6, Qs[fs++] = 128 | 63 & ws;
+            else if (ws < 55296 || ws > 57343) Qs[fs++] = 224 | ws >> 12, Qs[fs++] = 128 | ws >> 6 & 63, Qs[fs++] = 128 | 63 & ws;
             else {
-              const PC = oC + 1 < CC.length ? CC.charCodeAt(oC + 1) : 0;
-              aC < 56320 && PC >= 56320 && PC <= 57343 ? (aC = 65536 + (aC - 55296 << 10) + (PC - 56320), oC++, DC[lC++] = 240 | aC >> 18, DC[lC++] = 128 | aC >> 12 & 63, DC[lC++] = 128 | aC >> 6 & 63, DC[lC++] = 128 | 63 & aC) : (DC[lC++] = 239, DC[lC++] = 191, DC[lC++] = 189)
+              const Ds = Ts + 1 < ss.length ? ss.charCodeAt(Ts + 1) : 0;
+              ws < 56320 && Ds >= 56320 && Ds <= 57343 ? (ws = 65536 + (ws - 55296 << 10) + (Ds - 56320), Ts++, Qs[fs++] = 240 | ws >> 18, Qs[fs++] = 128 | ws >> 12 & 63, Qs[fs++] = 128 | ws >> 6 & 63, Qs[fs++] = 128 | 63 & ws) : (Qs[fs++] = 239, Qs[fs++] = 191, Qs[fs++] = 189)
             }
           }
-          return DC.slice(0, lC)
+          return Qs.slice(0, fs)
         }
       },
-      jC = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
+      hs = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
         constructor() {
-          let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
-          const DC = CC.trim().toLowerCase();
-          if ("utf-8" === DC || "utf8" === DC || "unicode-1-1-utf-8" === DC) this.encoding = "utf-8";
-          else if ("utf-16le" === DC || "utf-16" === DC) this.encoding = "utf-16le";
+          let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
+          const Qs = ss.trim().toLowerCase();
+          if ("utf-8" === Qs || "utf8" === Qs || "unicode-1-1-utf-8" === Qs) this.encoding = "utf-8";
+          else if ("utf-16le" === Qs || "utf-16" === Qs) this.encoding = "utf-16le";
           else {
-            if ("utf-16be" !== DC) throw new RangeError(`The encoding label provided ('${CC}') is invalid.`);
+            if ("utf-16be" !== Qs) throw new RangeError(`The encoding label provided ('${ss}') is invalid.`);
             this.encoding = "utf-16be"
           }
         }
-        decode(CC) {
-          const DC = CC ? nC(CC) : new Uint8Array(0),
-            lC = [];
+        decode(ss) {
+          const Qs = ss ? Gs(ss) : new Uint8Array(0),
+            fs = [];
           if ("utf-8" === this.encoding) {
-            let CC = DC.length >= 3 && 239 === DC[0] && 187 === DC[1] && 191 === DC[2] ? 3 : 0;
-            for (; CC < DC.length;) {
-              const oC = DC[CC];
-              if (oC < 128) {
-                lC.push(oC), CC++;
+            let ss = Qs.length >= 3 && 239 === Qs[0] && 187 === Qs[1] && 191 === Qs[2] ? 3 : 0;
+            for (; ss < Qs.length;) {
+              const Ts = Qs[ss];
+              if (Ts < 128) {
+                fs.push(Ts), ss++;
                 continue
               }
-              let aC, PC;
-              if (oC >= 194 && oC < 224) aC = 1, PC = 31 & oC;
-              else if (oC >= 224 && oC < 240) aC = 2, PC = 15 & oC;
+              let ws, Ds;
+              if (Ts >= 194 && Ts < 224) ws = 1, Ds = 31 & Ts;
+              else if (Ts >= 224 && Ts < 240) ws = 2, Ds = 15 & Ts;
               else {
-                if (!(oC >= 240 && oC < 245)) {
-                  lC.push(65533), CC++;
+                if (!(Ts >= 240 && Ts < 245)) {
+                  fs.push(65533), ss++;
                   continue
                 }
-                aC = 3, PC = 7 & oC
+                ws = 3, Ds = 7 & Ts
               }
-              let AC = 224 === oC ? 160 : 240 === oC ? 144 : 128,
-                KC = 237 === oC ? 159 : 244 === oC ? 143 : 191,
-                LC = 1;
-              for (; LC <= aC; LC++) {
-                const lC = CC + LC < DC.length ? DC[CC + LC] : 0;
-                if (lC < AC || lC > KC) break;
-                PC = PC << 6 | 63 & lC, AC = 128, KC = 191
+              let Ks = 224 === Ts ? 160 : 240 === Ts ? 144 : 128,
+                ls = 237 === Ts ? 159 : 244 === Ts ? 143 : 191,
+                Fs = 1;
+              for (; Fs <= ws; Fs++) {
+                const fs = ss + Fs < Qs.length ? Qs[ss + Fs] : 0;
+                if (fs < Ks || fs > ls) break;
+                Ds = Ds << 6 | 63 & fs, Ks = 128, ls = 191
               }
-              CC += LC, LC <= aC ? lC.push(65533) : PC >= 65536 ? (PC -= 65536, lC.push(55296 | PC >> 10, 56320 | 1023 & PC)) : lC.push(PC)
+              ss += Fs, Fs <= ws ? fs.push(65533) : Ds >= 65536 ? (Ds -= 65536, fs.push(55296 | Ds >> 10, 56320 | 1023 & Ds)) : fs.push(Ds)
             }
           } else {
-            const CC = "utf-16le" === this.encoding,
-              oC = CC ? 255 : 254,
-              aC = CC ? 254 : 255;
-            let PC = DC.length >= 2 && DC[0] === oC && DC[1] === aC ? 2 : 0;
-            for (; PC + 1 < DC.length;) {
-              const oC = CC ? DC[PC] | DC[PC + 1] << 8 : DC[PC] << 8 | DC[PC + 1];
-              if (PC += 2, oC >= 55296 && oC <= 56319) {
-                const aC = PC + 1 < DC.length ? CC ? DC[PC] | DC[PC + 1] << 8 : DC[PC] << 8 | DC[PC + 1] : -1;
-                aC >= 56320 && aC <= 57343 ? (lC.push(oC, aC), PC += 2) : lC.push(65533)
-              } else oC >= 56320 && oC <= 57343 ? lC.push(65533) : lC.push(oC)
+            const ss = "utf-16le" === this.encoding,
+              Ts = ss ? 255 : 254,
+              ws = ss ? 254 : 255;
+            let Ds = Qs.length >= 2 && Qs[0] === Ts && Qs[1] === ws ? 2 : 0;
+            for (; Ds + 1 < Qs.length;) {
+              const Ts = ss ? Qs[Ds] | Qs[Ds + 1] << 8 : Qs[Ds] << 8 | Qs[Ds + 1];
+              if (Ds += 2, Ts >= 55296 && Ts <= 56319) {
+                const ws = Ds + 1 < Qs.length ? ss ? Qs[Ds] | Qs[Ds + 1] << 8 : Qs[Ds] << 8 | Qs[Ds + 1] : -1;
+                ws >= 56320 && ws <= 57343 ? (fs.push(Ts, ws), Ds += 2) : fs.push(65533)
+              } else Ts >= 56320 && Ts <= 57343 ? fs.push(65533) : fs.push(Ts)
             }
-            PC < DC.length && lC.push(65533)
+            Ds < Qs.length && fs.push(65533)
           }
-          let oC = "";
-          for (let aC = 0; aC < lC.length; aC += 8192) oC += String.fromCharCode(...lC.slice(aC, aC + 8192));
-          return oC
+          let Ts = "";
+          for (let ws = 0; ws < fs.length; ws += 8192) Ts += String.fromCharCode(...fs.slice(ws, ws + 8192));
+          return Ts
         }
       },
-      SC = new jC,
-      BC = new uC,
-      sC = CC => {
-        for (let DC = 0; DC < CC.length; DC++) {
-          if (CC.charCodeAt(DC) > 255) return !1
+      Zs = new hs,
+      Ls = new ks,
+      ds = ss => {
+        for (let Qs = 0; Qs < ss.length; Qs++) {
+          if (ss.charCodeAt(Qs) > 255) return !1
         }
         return !0
       },
-      ZC = {
+      ts = {
         bt709: 1,
         bt470bg: 5,
         smpte170m: 6,
         bt2020: 9,
         smpte432: 12
       },
-      UC = {
+      rs = {
         bt709: 1,
         smpte170m: 6,
         linear: 8,
@@ -3196,148 +3196,148 @@ export const modules = {
         pq: 16,
         hlg: 18
       },
-      TC = {
+      us = {
         rgb: 0,
         bt709: 1,
         bt470bg: 5,
         smpte170m: 6,
         "bt2020-ncl": 9
       },
-      dC = CC => !CC || null == CC.primaries && null == CC.transfer && null == CC.matrix && null == CC.fullRange,
-      MC = CC => CC instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && CC instanceof SharedArrayBuffer || ArrayBuffer.isView(CC);
-    class IC {
+      Is = ss => !ss || null == ss.primaries && null == ss.transfer && null == ss.matrix && null == ss.fullRange,
+      ps = ss => ss instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && ss instanceof SharedArrayBuffer || ArrayBuffer.isView(ss);
+    class xs {
       constructor() {
         this.currentPromise = Promise.resolve(), this.pending = 0
       }
       async acquire() {
-        let CC;
-        const DC = new Promise((DC => {
-            let lC = !1;
-            CC = () => {
-              lC || (DC(), this.pending--, lC = !0)
+        let ss;
+        const Qs = new Promise((Qs => {
+            let fs = !1;
+            ss = () => {
+              fs || (Qs(), this.pending--, fs = !0)
             }
           })),
-          lC = this.currentPromise;
-        return this.currentPromise = DC, this.pending++, await lC, CC
+          fs = this.currentPromise;
+        return this.currentPromise = Qs, this.pending++, await fs, ss
       }
     }
-    const eC = CC => [...CC].map((CC => CC.toString(16).padStart(2, "0"))).join(""),
-      qC = CC => (CC = (CC = (CC = (CC = (CC = CC >> 1 & 1431655765 | (1431655765 & CC) << 1) >> 2 & 858993459 | (858993459 & CC) << 2) >> 4 & 252645135 | (252645135 & CC) << 4) >> 8 & 16711935 | (16711935 & CC) << 8) >> 16 & 65535 | (65535 & CC) << 16) >>> 0,
-      tC = (CC, DC, lC) => {
-        let oC = 0,
-          aC = CC.length - 1,
-          PC = -1;
-        for (; oC <= aC;) {
-          const AC = oC + (aC - oC + 1) / 2 | 0;
-          lC(CC[AC]) <= DC ? (PC = AC, oC = AC + 1) : aC = AC - 1
+    const qs = ss => [...ss].map((ss => ss.toString(16).padStart(2, "0"))).join(""),
+      ms = ss => (ss = (ss = (ss = (ss = (ss = ss >> 1 & 1431655765 | (1431655765 & ss) << 1) >> 2 & 858993459 | (858993459 & ss) << 2) >> 4 & 252645135 | (252645135 & ss) << 4) >> 8 & 16711935 | (16711935 & ss) << 8) >> 16 & 65535 | (65535 & ss) << 16) >>> 0,
+      is = (ss, Qs, fs) => {
+        let Ts = 0,
+          ws = ss.length - 1,
+          Ds = -1;
+        for (; Ts <= ws;) {
+          const Ks = Ts + (ws - Ts + 1) / 2 | 0;
+          fs(ss[Ks]) <= Qs ? (Ds = Ks, Ts = Ks + 1) : ws = Ks - 1
         }
-        return PC
+        return Ds
       },
-      FC = () => {
-        let CC, DC;
+      Vs = () => {
+        let ss, Qs;
         return {
-          promise: new Promise(((lC, oC) => {
-            CC = lC, DC = oC
+          promise: new Promise(((fs, Ts) => {
+            ss = fs, Qs = Ts
           })),
-          resolve: CC,
-          reject: DC
+          resolve: ss,
+          reject: Qs
         }
       },
-      JC = (CC, DC) => {
-        for (let lC = CC.length - 1; lC >= 0; lC--)
-          if (DC(CC[lC])) return lC;
+      Es = (ss, Qs) => {
+        for (let fs = ss.length - 1; fs >= 0; fs--)
+          if (Qs(ss[fs])) return fs;
         return -1
       },
-      OC = CC => {
-        throw new Error(`Unexpected value: ${CC}`)
+      zs = ss => {
+        throw new Error(`Unexpected value: ${ss}`)
       },
-      VC = (CC, DC, lC) => {
-        const oC = CC.getUint8(DC),
-          aC = CC.getUint8(DC + 1),
-          PC = CC.getUint8(DC + 2);
-        return lC ? oC | aC << 8 | PC << 16 : oC << 16 | aC << 8 | PC
+      Ys = (ss, Qs, fs) => {
+        const Ts = ss.getUint8(Qs),
+          ws = ss.getUint8(Qs + 1),
+          Ds = ss.getUint8(Qs + 2);
+        return fs ? Ts | ws << 8 | Ds << 16 : Ts << 16 | ws << 8 | Ds
       },
-      HC = (CC, DC, lC, oC) => {
-        lC >>>= 0, lC &= 16777215, oC ? (CC.setUint8(DC, 255 & lC), CC.setUint8(DC + 1, lC >>> 8 & 255), CC.setUint8(DC + 2, lC >>> 16 & 255)) : (CC.setUint8(DC, lC >>> 16 & 255), CC.setUint8(DC + 1, lC >>> 8 & 255), CC.setUint8(DC + 2, 255 & lC))
+      gs = (ss, Qs, fs, Ts) => {
+        fs >>>= 0, fs &= 16777215, Ts ? (ss.setUint8(Qs, 255 & fs), ss.setUint8(Qs + 1, fs >>> 8 & 255), ss.setUint8(Qs + 2, fs >>> 16 & 255)) : (ss.setUint8(Qs, fs >>> 16 & 255), ss.setUint8(Qs + 1, fs >>> 8 & 255), ss.setUint8(Qs + 2, 255 & fs))
       },
-      WC = (CC, DC, lC, oC) => {
-        (lC = fC(lC, -8388608, 8388607)) < 0 && (lC = lC + 16777216 & 16777215), HC(CC, DC, lC, oC)
+      bs = (ss, Qs, fs, Ts) => {
+        (fs = Xs(fs, -8388608, 8388607)) < 0 && (fs = fs + 16777216 & 16777215), gs(ss, Qs, fs, Ts)
       },
-      mC = (CC, DC, lC, oC) => {
-        oC ? (CC.setUint32(DC + 0, lC, !0), CC.setInt32(DC + 4, Math.floor(lC / 2 ** 32), !0)) : (CC.setInt32(DC + 0, Math.floor(lC / 2 ** 32), !0), CC.setUint32(DC + 4, lC, !0))
+      Ws = (ss, Qs, fs, Ts) => {
+        Ts ? (ss.setUint32(Qs + 0, fs, !0), ss.setInt32(Qs + 4, Math.floor(fs / 2 ** 32), !0)) : (ss.setInt32(Qs + 0, Math.floor(fs / 2 ** 32), !0), ss.setUint32(Qs + 4, fs, !0))
       },
-      fC = (CC, DC, lC) => Math.max(DC, Math.min(lC, CC)),
-      GC = (CC, DC, lC) => CC + (DC - CC) * lC,
-      gC = (CC, DC) => CC - Math.floor(CC / DC) * DC,
-      zC = "und",
-      YC = (CC, DC) => Math.round(CC / DC) * DC,
-      NC = (CC, DC) => Math.round(CC * DC) / DC,
-      pC = (CC, DC) => Math.floor(CC * DC) / DC,
-      CD = CC => {
-        let DC = 0;
-        for (; CC;) DC++, CC >>= 1;
-        return DC
+      Xs = (ss, Qs, fs) => Math.max(Qs, Math.min(fs, ss)),
+      Rs = (ss, Qs, fs) => ss + (Qs - ss) * fs,
+      Ps = (ss, Qs) => ss - Math.floor(ss / Qs) * Qs,
+      os = "und",
+      Ss = (ss, Qs) => Math.round(ss / Qs) * Qs,
+      sQ = (ss, Qs) => Math.round(ss * Qs) / Qs,
+      QQ = (ss, Qs) => Math.floor(ss * Qs) / Qs,
+      fQ = ss => {
+        let Qs = 0;
+        for (; ss;) Qs++, ss >>= 1;
+        return Qs
       },
-      DD = CC => {
-        let DC = 0;
-        for (; 0 !== CC;) CC &= CC - 1, DC++;
-        return DC
+      TQ = ss => {
+        let Qs = 0;
+        for (; 0 !== ss;) ss &= ss - 1, Qs++;
+        return Qs
       },
-      lD = /^[a-z]{3}$/,
-      oD = CC => lD.test(CC),
-      aD = 1e6 * (1 + Number.EPSILON),
-      PD = (CC, DC) => {
-        const lC = CC < 0 ? -1 : 1;
-        let oC = 0,
-          aC = 1,
-          PC = 1,
-          AC = 0,
-          KC = CC = Math.abs(CC);
+      wQ = /^[a-z]{3}$/,
+      DQ = ss => wQ.test(ss),
+      KQ = 1e6 * (1 + Number.EPSILON),
+      lQ = (ss, Qs) => {
+        const fs = ss < 0 ? -1 : 1;
+        let Ts = 0,
+          ws = 1,
+          Ds = 1,
+          Ks = 0,
+          ls = ss = Math.abs(ss);
         for (;;) {
-          const CC = Math.floor(KC),
-            LC = CC * PC + oC,
-            vC = CC * AC + aC;
-          if (vC > DC) return {
-            num: lC * PC,
-            den: AC
+          const ss = Math.floor(ls),
+            Fs = ss * Ds + Ts,
+            vs = ss * Ks + ws;
+          if (vs > Qs) return {
+            num: fs * Ds,
+            den: Ks
           };
-          if (oC = PC, aC = AC, PC = LC, AC = vC, KC = 1 / (KC - CC), !isFinite(KC)) break
+          if (Ts = Ds, ws = Ks, Ds = Fs, Ks = vs, ls = 1 / (ls - ss), !isFinite(ls)) break
         }
         return {
-          num: lC * PC,
-          den: AC
+          num: fs * Ds,
+          den: Ks
         }
       };
-    class AD {
+    class FQ {
       constructor() {
         this.currentPromise = Promise.resolve()
       }
-      call(CC) {
-        return this.currentPromise = this.currentPromise.then(CC)
+      call(ss) {
+        return this.currentPromise = this.currentPromise.then(ss)
       }
     }
-    let KD = null;
-    const LD = () => null !== KD ? KD : KD = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
-    let vD = null;
-    const bD = () => null !== vD ? vD : vD = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
-    let cD = null;
-    const hD = () => null !== cD ? cD : cD = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
-    const kD = CC => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${CC} is not available in this environment.` : `${CC} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
-      QD = CC => CC instanceof DOMException && "QuotaExceededError" === CC.name && /reclaimed/i.test(CC.message),
-      rD = (async () => {})().constructor,
-      yD = CC => CC instanceof rD || CC instanceof Promise || "function" === typeof CC?.then,
-      iD = (CC, DC) => -1 !== CC ? CC : DC,
-      XD = function*(CC) {
-        for (const DC in CC) {
-          const lC = CC[DC];
-          void 0 !== lC && (yield {
-            key: DC,
-            value: lC
+    let vQ = null;
+    const UQ = () => null !== vQ ? vQ : vQ = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
+    let HQ = null;
+    const aQ = () => null !== HQ ? HQ : HQ = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
+    let BQ = null;
+    const OQ = () => null !== BQ ? BQ : BQ = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
+    const AQ = ss => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${ss} is not available in this environment.` : `${ss} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
+      MQ = ss => ss instanceof DOMException && "QuotaExceededError" === ss.name && /reclaimed/i.test(ss.message),
+      yQ = (async () => {})().constructor,
+      eQ = ss => ss instanceof yQ || ss instanceof Promise || "function" === typeof ss?.then,
+      nQ = (ss, Qs) => -1 !== ss ? ss : Qs,
+      NQ = function*(ss) {
+        for (const Qs in ss) {
+          const fs = ss[Qs];
+          void 0 !== fs && (yield {
+            key: Qs,
+            value: fs
           })
         }
       },
-      RD = CC => {
-        switch (CC.toLowerCase()) {
+      cQ = ss => {
+        switch (ss.toLowerCase()) {
           case "image/jpeg":
           case "image/jpg":
             return ".jpg";
@@ -3362,218 +3362,218 @@ export const modules = {
             return null
         }
       },
-      ED = CC => {
-        let DC = "";
-        for (let lC = 0; lC < CC.length; lC++) DC += String.fromCharCode(CC[lC]);
-        return btoa(DC)
+      GQ = ss => {
+        let Qs = "";
+        for (let fs = 0; fs < ss.length; fs++) Qs += String.fromCharCode(ss[fs]);
+        return btoa(Qs)
       },
-      xD = (CC, DC) => {
-        if (CC.length !== DC.length) return !1;
-        for (let lC = 0; lC < CC.length; lC++)
-          if (CC[lC] !== DC[lC]) return !1;
+      jQ = (ss, Qs) => {
+        if (ss.length !== Qs.length) return !1;
+        for (let fs = 0; fs < ss.length; fs++)
+          if (ss[fs] !== Qs[fs]) return !1;
         return !0
       },
-      nD = () => {
+      CQ = () => {
         Symbol.dispose ??= Symbol("Symbol.dispose")
       },
-      wD = CC => "number" === typeof CC && !Number.isNaN(CC),
-      uD = (CC, DC) => {
-        if (DC.includes("://")) return DC;
-        if (CC.includes("://")) {
-          const DC = CC.indexOf("?"); - 1 !== DC && (CC = CC.slice(0, DC))
+      kQ = ss => "number" === typeof ss && !Number.isNaN(ss),
+      hQ = (ss, Qs) => {
+        if (Qs.includes("://")) return Qs;
+        if (ss.includes("://")) {
+          const Qs = ss.indexOf("?"); - 1 !== Qs && (ss = ss.slice(0, Qs))
         }
-        let lC;
-        if (DC.startsWith("/")) {
-          const oC = CC.indexOf("://");
-          if (-1 === oC) lC = DC;
+        let fs;
+        if (Qs.startsWith("/")) {
+          const Ts = ss.indexOf("://");
+          if (-1 === Ts) fs = Qs;
           else {
-            const aC = CC.indexOf("/", oC + 3);
-            lC = -1 === aC ? CC + DC : CC.slice(0, aC) + DC
+            const ws = ss.indexOf("/", Ts + 3);
+            fs = -1 === ws ? ss + Qs : ss.slice(0, ws) + Qs
           }
         } else {
-          const oC = CC.lastIndexOf("/");
-          lC = -1 === oC ? DC : CC.slice(0, oC + 1) + DC
+          const Ts = ss.lastIndexOf("/");
+          fs = -1 === Ts ? Qs : ss.slice(0, Ts + 1) + Qs
         }
-        let oC = "";
-        const aC = lC.indexOf("://");
-        if (-1 !== aC) {
-          const CC = lC.indexOf("/", aC + 3); - 1 !== CC && (oC = lC.slice(0, CC), lC = lC.slice(CC))
+        let Ts = "";
+        const ws = fs.indexOf("://");
+        if (-1 !== ws) {
+          const ss = fs.indexOf("/", ws + 3); - 1 !== ss && (Ts = fs.slice(0, ss), fs = fs.slice(ss))
         }
-        const PC = lC.split("/"),
-          AC = [];
-        for (const KC of PC) ".." === KC ? AC.pop() : "." !== KC && AC.push(KC);
-        return oC + AC.join("/")
+        const Ds = fs.split("/"),
+          Ks = [];
+        for (const ls of Ds) ".." === ls ? Ks.pop() : "." !== ls && Ks.push(ls);
+        return Ts + Ks.join("/")
       },
-      jD = (CC, DC) => {
-        let lC = -1,
-          oC = 1 / 0;
-        for (let aC = 0; aC < CC.length; aC++) {
-          const PC = DC(CC[aC]);
-          PC < oC && (oC = PC, lC = aC)
+      ZQ = (ss, Qs) => {
+        let fs = -1,
+          Ts = 1 / 0;
+        for (let ws = 0; ws < ss.length; ws++) {
+          const Ds = Qs(ss[ws]);
+          Ds < Ts && (Ts = Ds, fs = ws)
         }
-        return lC
+        return fs
       },
-      SD = (CC, DC) => {
-        let lC = -1,
-          oC = -1 / 0;
-        for (let aC = 0; aC < CC.length; aC++) {
-          const PC = DC(CC[aC]);
-          PC > oC && (oC = PC, lC = aC)
+      LQ = (ss, Qs) => {
+        let fs = -1,
+          Ts = -1 / 0;
+        for (let ws = 0; ws < ss.length; ws++) {
+          const Ds = Qs(ss[ws]);
+          Ds > Ts && (Ts = Ds, fs = ws)
         }
-        return lC
+        return fs
       },
-      BD = CC => {
-        oC(Number.isInteger(CC.num)), oC(Number.isInteger(CC.den)), oC(0 !== CC.den);
-        let DC = Math.abs(CC.num),
-          lC = Math.abs(CC.den);
-        for (; 0 !== lC;) {
-          const CC = DC % lC;
-          DC = lC, lC = CC
+      dQ = ss => {
+        Ts(Number.isInteger(ss.num)), Ts(Number.isInteger(ss.den)), Ts(0 !== ss.den);
+        let Qs = Math.abs(ss.num),
+          fs = Math.abs(ss.den);
+        for (; 0 !== fs;) {
+          const ss = Qs % fs;
+          Qs = fs, fs = ss
         }
-        const aC = DC || 1;
+        const ws = Qs || 1;
         return {
-          num: CC.num / aC,
-          den: CC.den / aC
+          num: ss.num / ws,
+          den: ss.den / ws
         }
       },
-      sD = (CC, DC) => {
-        if ("object" !== typeof CC || !CC) throw new TypeError(`${DC} must be an object.`);
-        if (!Number.isInteger(CC.left) || CC.left < 0) throw new TypeError(`${DC}.left must be a non-negative integer.`);
-        if (!Number.isInteger(CC.top) || CC.top < 0) throw new TypeError(`${DC}.top must be a non-negative integer.`);
-        if (!Number.isInteger(CC.width) || CC.width < 0) throw new TypeError(`${DC}.width must be a non-negative integer.`);
-        if (!Number.isInteger(CC.height) || CC.height < 0) throw new TypeError(`${DC}.height must be a non-negative integer.`)
+      tQ = (ss, Qs) => {
+        if ("object" !== typeof ss || !ss) throw new TypeError(`${Qs} must be an object.`);
+        if (!Number.isInteger(ss.left) || ss.left < 0) throw new TypeError(`${Qs}.left must be a non-negative integer.`);
+        if (!Number.isInteger(ss.top) || ss.top < 0) throw new TypeError(`${Qs}.top must be a non-negative integer.`);
+        if (!Number.isInteger(ss.width) || ss.width < 0) throw new TypeError(`${Qs}.width must be a non-negative integer.`);
+        if (!Number.isInteger(ss.height) || ss.height < 0) throw new TypeError(`${Qs}.height must be a non-negative integer.`)
       };
-    let ZD, UD = 1;
-    const TD = new Map,
-      dD = new Map,
-      MD = () => "undefined" === typeof window,
-      ID = () => {
-        const CC = new Map,
-          DC = new Map;
-        self.onmessage = lC => {
-          const oC = lC.data;
-          switch (oC.type) {
+    let JQ, rQ = 1;
+    const uQ = new Map,
+      IQ = new Map,
+      pQ = () => "undefined" === typeof window,
+      xQ = () => {
+        const ss = new Map,
+          Qs = new Map;
+        self.onmessage = fs => {
+          const Ts = fs.data;
+          switch (Ts.type) {
             case "set-timeout": {
-              const DC = setTimeout((() => {
-                CC.delete(oC.timerId), self.postMessage({
+              const Qs = setTimeout((() => {
+                ss.delete(Ts.timerId), self.postMessage({
                   type: "fire",
-                  timerId: oC.timerId
+                  timerId: Ts.timerId
                 })
-              }), oC.delay);
-              CC.set(oC.timerId, DC)
+              }), Ts.delay);
+              ss.set(Ts.timerId, Qs)
             }
             break;
             case "set-interval": {
-              const CC = setInterval((() => {
+              const ss = setInterval((() => {
                 self.postMessage({
                   type: "fire",
-                  timerId: oC.timerId
+                  timerId: Ts.timerId
                 })
-              }), oC.delay);
-              DC.set(oC.timerId, CC)
+              }), Ts.delay);
+              Qs.set(Ts.timerId, ss)
             }
             break;
             case "clear-timeout": {
-              const DC = CC.get(oC.timerId);
-              void 0 !== DC && (clearTimeout(DC), CC.delete(oC.timerId))
+              const Qs = ss.get(Ts.timerId);
+              void 0 !== Qs && (clearTimeout(Qs), ss.delete(Ts.timerId))
             }
             break;
             case "clear-interval": {
-              const CC = DC.get(oC.timerId);
-              void 0 !== CC && (clearInterval(CC), DC.delete(oC.timerId))
+              const ss = Qs.get(Ts.timerId);
+              void 0 !== ss && (clearInterval(ss), Qs.delete(Ts.timerId))
             }
           }
         }
       },
-      eD = () => {
-        if (ZD) return ZD;
-        const CC = `(${ID.toString()})();`,
-          DC = URL.createObjectURL(new Blob([CC], {
+      qQ = () => {
+        if (JQ) return JQ;
+        const ss = `(${xQ.toString()})();`,
+          Qs = URL.createObjectURL(new Blob([ss], {
             type: "text/javascript"
           }));
-        return ZD = new Worker(DC), URL.revokeObjectURL(DC), ZD.onmessage = CC => {
-          const DC = CC.data,
-            lC = TD.get(DC.timerId);
-          if (lC) return TD.delete(DC.timerId), void lC();
-          const oC = dD.get(DC.timerId);
-          oC && oC()
-        }, ZD
+        return JQ = new Worker(Qs), URL.revokeObjectURL(Qs), JQ.onmessage = ss => {
+          const Qs = ss.data,
+            fs = uQ.get(Qs.timerId);
+          if (fs) return uQ.delete(Qs.timerId), void fs();
+          const Ts = IQ.get(Qs.timerId);
+          Ts && Ts()
+        }, JQ
       },
-      qD = (CC, DC) => {
-        if (MD()) return {
-          id: setInterval(CC, DC)
+      mQ = (ss, Qs) => {
+        if (pQ()) return {
+          id: setInterval(ss, Qs)
         };
-        const lC = UD++;
-        return dD.set(lC, (() => {
-          CC()
-        })), eD().postMessage({
+        const fs = rQ++;
+        return IQ.set(fs, (() => {
+          ss()
+        })), qQ().postMessage({
           type: "set-interval",
-          timerId: lC,
-          delay: DC
+          timerId: fs,
+          delay: Qs
         }), {
-          id: lC
+          id: fs
         }
       },
-      tD = CC => {
-        MD() ? clearInterval(CC.id) : (oC("number" === typeof CC.id), dD.delete(CC.id), eD().postMessage({
+      iQ = ss => {
+        pQ() ? clearInterval(ss.id) : (Ts("number" === typeof ss.id), IQ.delete(ss.id), qQ().postMessage({
           type: "clear-interval",
-          timerId: CC.id
+          timerId: ss.id
         }))
       },
-      FD = CC => new Promise((DC => setTimeout(DC, CC))),
-      JD = CC => Array.isArray(CC) ? CC : [CC];
-    class OD {
+      VQ = ss => new Promise((Qs => setTimeout(Qs, ss))),
+      EQ = ss => Array.isArray(ss) ? ss : [ss];
+    class zQ {
       constructor() {
         this._listeners = new Map
       }
-      on(CC, DC, lC) {
-        this._listeners.has(CC) || this._listeners.set(CC, new Set);
-        const oC = {
-          oc: DC,
-          once: lC?.once ?? !1
+      on(ss, Qs, fs) {
+        this._listeners.has(ss) || this._listeners.set(ss, new Set);
+        const Ts = {
+          DH: Qs,
+          once: fs?.once ?? !1
         };
-        return this._listeners.get(CC).add(oC), () => {
-          this._listeners.get(CC)?.delete(oC)
+        return this._listeners.get(ss).add(Ts), () => {
+          this._listeners.get(ss)?.delete(Ts)
         }
       }
       _emit() {
-        for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
-        const [oC, aC] = DC, PC = this._listeners.get(oC);
-        if (PC)
-          for (const KC of PC) {
+        for (var ss = arguments.length, Qs = new Array(ss), fs = 0; fs < ss; fs++) Qs[fs] = arguments[fs];
+        const [Ts, ws] = Qs, Ds = this._listeners.get(Ts);
+        if (Ds)
+          for (const ls of Ds) {
             try {
-              KC.oc(aC)
-            } catch (AC) {
-              console.error(AC)
+              ls.DH(ws)
+            } catch (Ks) {
+              console.error(Ks)
             }
-            KC.once && PC.delete(KC)
+            ls.once && Ds.delete(ls)
           }
       }
     }
-    const VD = CC => null !== CC && "object" === typeof CC && Object.getPrototypeOf(CC) === Object.prototype && Object.values(CC).every((CC => "string" === typeof CC))
+    const YQ = ss => null !== ss && "object" === typeof ss && Object.getPrototypeOf(ss) === Object.prototype && Object.values(ss).every((ss => "string" === typeof ss))
   },
-  42087: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => el,
-      h: () => ql,
-      i: () => Il,
-      l: () => dl,
-      m: () => Fl
+  41959: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => mf,
+      e: () => Vf,
+      f: () => qf,
+      i: () => pf,
+      k: () => zf
     });
-    var oC = lC(42096),
-      aC = lC(42106);
-    var PC;
-    ! function(CC) {
-      CC[CC.FrameCount = 1] = "FrameCount", CC[CC.FileSize = 2] = "FileSize", CC[CC.Toc = 4] = "Toc"
-    }(PC || (PC = {}));
-    var AC = lC(42120),
-      KC = lC(42078);
-    class LC {
-      constructor(CC, DC, lC, oC, aC) {
-        this.bytes = CC, this.view = DC, this.offset = lC, this.start = oC, this.end = aC, this.bufferPos = oC - lC
+    var Ts = fs(41968),
+      ws = fs(41981);
+    var Ds;
+    ! function(ss) {
+      ss[ss.FrameCount = 1] = "FrameCount", ss[ss.FileSize = 2] = "FileSize", ss[ss.Toc = 4] = "Toc"
+    }(Ds || (Ds = {}));
+    var Ks = fs(41989),
+      ls = fs(41947);
+    class Fs {
+      constructor(ss, Qs, fs, Ts, ws) {
+        this.bytes = ss, this.view = Qs, this.offset = fs, this.start = Ts, this.end = ws, this.bufferPos = Ts - fs
       }
-      static tempFromBytes(CC) {
-        return new LC(CC, (0, KC.qd)(CC), 0, 0, CC.length)
+      static tempFromBytes(ss) {
+        return new Fs(ss, (0, ls.sd)(ss), 0, 0, ss.length)
       }
       get length() {
         return this.end - this.start
@@ -3581,501 +3581,501 @@ export const modules = {
       get filePos() {
         return this.offset + this.bufferPos
       }
-      set filePos(CC) {
-        this.bufferPos = CC - this.offset
+      set filePos(ss) {
+        this.bufferPos = ss - this.offset
       }
       get remainingLength() {
         return Math.max(this.end - this.filePos, 0)
       }
-      skip(CC) {
-        this.bufferPos += CC
+      skip(ss) {
+        this.bufferPos += ss
       }
-      slice(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - CC;
-        if (CC < this.start || CC + DC > this.end) throw new RangeError("Slicing outside of original slice.");
-        return new LC(this.bytes, this.view, this.offset, CC, CC + DC)
+      slice(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - ss;
+        if (ss < this.start || ss + Qs > this.end) throw new RangeError("Slicing outside of original slice.");
+        return new Fs(this.bytes, this.view, this.offset, ss, ss + Qs)
       }
     }
-    const vC = (CC, DC) => {
-        if (CC.filePos < CC.start || CC.filePos + DC > CC.end) throw new RangeError(`Tried reading [${CC.filePos}, ${CC.filePos+DC}), but slice is [${CC.start}, ${CC.end}). This is likely an internal error, please report it alongside the file that caused it.`)
+    const vs = (ss, Qs) => {
+        if (ss.filePos < ss.start || ss.filePos + Qs > ss.end) throw new RangeError(`Tried reading [${ss.filePos}, ${ss.filePos+Qs}), but slice is [${ss.start}, ${ss.end}). This is likely an internal error, please report it alongside the file that caused it.`)
       },
-      bC = (CC, DC) => {
-        vC(CC, DC);
-        const lC = CC.bytes.subarray(CC.bufferPos, CC.bufferPos + DC);
-        return CC.bufferPos += DC, lC
+      Us = (ss, Qs) => {
+        vs(ss, Qs);
+        const fs = ss.bytes.subarray(ss.bufferPos, ss.bufferPos + Qs);
+        return ss.bufferPos += Qs, fs
       };
-    var cC, hC;
-    ! function(CC) {
-      CC[CC.Unsynchronisation = 128] = "Unsynchronisation", CC[CC.ExtendedHeader = 64] = "ExtendedHeader", CC[CC.ExperimentalIndicator = 32] = "ExperimentalIndicator", CC[CC.Footer = 16] = "Footer"
-    }(cC || (cC = {})),
-    function(CC) {
-      CC[CC.ISO_8859_1 = 0] = "ISO_8859_1", CC[CC.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", CC[CC.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", CC[CC.UTF_8 = 3] = "UTF_8"
-    }(hC || (hC = {}));
-    var kC = lC(42083);
-    class QC {
-      constructor(CC) {
-        this.mutex = new KC.b, this.trackTimestampInfo = new WeakMap, this.output = CC
+    var Hs, as;
+    ! function(ss) {
+      ss[ss.Unsynchronisation = 128] = "Unsynchronisation", ss[ss.ExtendedHeader = 64] = "ExtendedHeader", ss[ss.ExperimentalIndicator = 32] = "ExperimentalIndicator", ss[ss.Footer = 16] = "Footer"
+    }(Hs || (Hs = {})),
+    function(ss) {
+      ss[ss.ISO_8859_1 = 0] = "ISO_8859_1", ss[ss.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", ss[ss.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", ss[ss.UTF_8 = 3] = "UTF_8"
+    }(as || (as = {}));
+    var Bs = fs(41954);
+    class Os {
+      constructor(ss) {
+        this.mutex = new ls.d, this.trackTimestampInfo = new WeakMap, this.output = ss
       }
-      onTrackClose(CC) {}
-      validateTimestamp(CC, DC, lC) {
-        let oC = this.trackTimestampInfo.get(CC);
-        if (oC) {
-          if (lC && (oC.maxTimestampBeforeLastKeyPacket = oC.maxTimestamp), null !== oC.maxTimestampBeforeLastKeyPacket && DC < oC.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${DC}s, but largest timestamp is ${oC.maxTimestampBeforeLastKeyPacket}s.`);
-          oC.maxTimestamp = Math.max(oC.maxTimestamp, DC)
+      onTrackClose(ss) {}
+      validateTimestamp(ss, Qs, fs) {
+        let Ts = this.trackTimestampInfo.get(ss);
+        if (Ts) {
+          if (fs && (Ts.maxTimestampBeforeLastKeyPacket = Ts.maxTimestamp), null !== Ts.maxTimestampBeforeLastKeyPacket && Qs < Ts.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${Qs}s, but largest timestamp is ${Ts.maxTimestampBeforeLastKeyPacket}s.`);
+          Ts.maxTimestamp = Math.max(Ts.maxTimestamp, Qs)
         } else {
-          if (!lC) throw new Error("First packet must be a key packet.");
-          oC = {
-            maxTimestamp: DC,
+          if (!fs) throw new Error("First packet must be a key packet.");
+          Ts = {
+            maxTimestamp: Qs,
             maxTimestampBeforeLastKeyPacket: null
-          }, this.trackTimestampInfo.set(CC, oC)
+          }, this.trackTimestampInfo.set(ss, Ts)
         }
       }
     }
-    var rC = lC(42115),
-      yC = lC(42098);
-    var iC = lC(42134),
-      XC = lC(42125);
-    class RC {
-      constructor(CC) {
-        this.writer = CC, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
+    var As = fs(41985),
+      Ms = fs(41976);
+    var ys = fs(41999),
+      es = fs(41994);
+    class ns {
+      constructor(ss) {
+        this.writer = ss, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
       }
-      writeU32(CC) {
-        this.helperView.setUint32(0, CC, !1), this.writer.write(this.helper.subarray(0, 4))
+      writeU32(ss) {
+        this.helperView.setUint32(0, ss, !1), this.writer.write(this.helper.subarray(0, 4))
       }
-      writeU64(CC) {
-        this.helperView.setUint32(0, Math.floor(CC / 2 ** 32), !1), this.helperView.setUint32(4, CC, !1), this.writer.write(this.helper.subarray(0, 8))
+      writeU64(ss) {
+        this.helperView.setUint32(0, Math.floor(ss / 2 ** 32), !1), this.helperView.setUint32(4, ss, !1), this.writer.write(this.helper.subarray(0, 8))
       }
-      writeAscii(CC) {
-        for (let DC = 0; DC < CC.length; DC++) this.helperView.setUint8(DC % 8, CC.charCodeAt(DC)), DC % 8 === 7 && this.writer.write(this.helper);
-        CC.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, CC.length % 8))
+      writeAscii(ss) {
+        for (let Qs = 0; Qs < ss.length; Qs++) this.helperView.setUint8(Qs % 8, ss.charCodeAt(Qs)), Qs % 8 === 7 && this.writer.write(this.helper);
+        ss.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, ss.length % 8))
       }
-      writeBox(CC) {
-        if (this.offsets.set(CC, this.writer.getPos()), CC.contents && !CC.children) this.writeBoxHeader(CC, CC.size ?? CC.contents.byteLength + 8), this.writer.write(CC.contents);
+      writeBox(ss) {
+        if (this.offsets.set(ss, this.writer.getPos()), ss.contents && !ss.children) this.writeBoxHeader(ss, ss.size ?? ss.contents.byteLength + 8), this.writer.write(ss.contents);
         else {
-          const DC = this.writer.getPos();
-          if (this.writeBoxHeader(CC, 0), CC.contents && this.writer.write(CC.contents), CC.children)
-            for (const aC of CC.children) aC && this.writeBox(aC);
-          const lC = this.writer.getPos(),
-            oC = CC.size ?? lC - DC;
-          this.writer.seek(DC), this.writeBoxHeader(CC, oC), this.writer.seek(lC)
+          const Qs = this.writer.getPos();
+          if (this.writeBoxHeader(ss, 0), ss.contents && this.writer.write(ss.contents), ss.children)
+            for (const ws of ss.children) ws && this.writeBox(ws);
+          const fs = this.writer.getPos(),
+            Ts = ss.size ?? fs - Qs;
+          this.writer.seek(Qs), this.writeBoxHeader(ss, Ts), this.writer.seek(fs)
         }
       }
-      writeBoxHeader(CC, DC) {
-        this.writeU32(CC.largeSize ? 1 : DC), this.writeAscii(CC.type), CC.largeSize && this.writeU64(DC)
+      writeBoxHeader(ss, Qs) {
+        this.writeU32(ss.largeSize ? 1 : Qs), this.writeAscii(ss.type), ss.largeSize && this.writeU64(Qs)
       }
-      measureBoxHeader(CC) {
-        return 8 + (CC.largeSize ? 8 : 0)
+      measureBoxHeader(ss) {
+        return 8 + (ss.largeSize ? 8 : 0)
       }
-      patchBox(CC) {
-        const DC = this.offsets.get(CC);
-        (0, KC.O)(void 0 !== DC);
-        const lC = this.writer.getPos();
-        this.writer.seek(DC), this.writeBox(CC), this.writer.seek(lC)
+      patchBox(ss) {
+        const Qs = this.offsets.get(ss);
+        (0, ls.K)(void 0 !== Qs);
+        const fs = this.writer.getPos();
+        this.writer.seek(Qs), this.writeBox(ss), this.writer.seek(fs)
       }
-      measureBox(CC) {
-        if (CC.contents && !CC.children) {
-          return this.measureBoxHeader(CC) + CC.contents.byteLength
+      measureBox(ss) {
+        if (ss.contents && !ss.children) {
+          return this.measureBoxHeader(ss) + ss.contents.byteLength
         } {
-          let DC = this.measureBoxHeader(CC);
-          if (CC.contents && (DC += CC.contents.byteLength), CC.children)
-            for (const lC of CC.children) lC && (DC += this.measureBox(lC));
-          return DC
+          let Qs = this.measureBoxHeader(ss);
+          if (ss.contents && (Qs += ss.contents.byteLength), ss.children)
+            for (const fs of ss.children) fs && (Qs += this.measureBox(fs));
+          return Qs
         }
       }
     }
-    const EC = new Uint8Array(8),
-      xC = new DataView(EC.buffer),
-      nC = CC => [(CC % 256 + 256) % 256],
-      wC = CC => (xC.setUint16(0, CC, !1), [EC[0], EC[1]]),
-      uC = CC => (xC.setInt16(0, CC, !1), [EC[0], EC[1]]),
-      jC = CC => (xC.setUint32(0, CC, !1), [EC[1], EC[2], EC[3]]),
-      SC = CC => (xC.setUint32(0, CC, !1), [EC[0], EC[1], EC[2], EC[3]]),
-      BC = CC => (xC.setInt32(0, CC, !1), [EC[0], EC[1], EC[2], EC[3]]),
-      sC = CC => (xC.setUint32(0, Math.floor(CC / 2 ** 32), !1), xC.setUint32(4, CC, !1), [EC[0], EC[1], EC[2], EC[3], EC[4], EC[5], EC[6], EC[7]]),
-      ZC = CC => (xC.setInt32(0, Math.floor(CC / 2 ** 32), !1), xC.setUint32(4, CC, !1), [EC[0], EC[1], EC[2], EC[3], EC[4], EC[5], EC[6], EC[7]]),
-      UC = CC => (xC.setInt16(0, 256 * CC, !1), [EC[0], EC[1]]),
-      TC = CC => (xC.setInt32(0, 65536 * CC, !1), [EC[0], EC[1], EC[2], EC[3]]),
-      dC = CC => (xC.setInt32(0, 2 ** 30 * CC, !1), [EC[0], EC[1], EC[2], EC[3]]),
-      MC = (CC, DC) => {
-        const lC = [];
-        let oC = CC;
+    const Ns = new Uint8Array(8),
+      cs = new DataView(Ns.buffer),
+      Gs = ss => [(ss % 256 + 256) % 256],
+      Cs = ss => (cs.setUint16(0, ss, !1), [Ns[0], Ns[1]]),
+      ks = ss => (cs.setInt16(0, ss, !1), [Ns[0], Ns[1]]),
+      hs = ss => (cs.setUint32(0, ss, !1), [Ns[1], Ns[2], Ns[3]]),
+      Zs = ss => (cs.setUint32(0, ss, !1), [Ns[0], Ns[1], Ns[2], Ns[3]]),
+      Ls = ss => (cs.setInt32(0, ss, !1), [Ns[0], Ns[1], Ns[2], Ns[3]]),
+      ds = ss => (cs.setUint32(0, Math.floor(ss / 2 ** 32), !1), cs.setUint32(4, ss, !1), [Ns[0], Ns[1], Ns[2], Ns[3], Ns[4], Ns[5], Ns[6], Ns[7]]),
+      ts = ss => (cs.setInt32(0, Math.floor(ss / 2 ** 32), !1), cs.setUint32(4, ss, !1), [Ns[0], Ns[1], Ns[2], Ns[3], Ns[4], Ns[5], Ns[6], Ns[7]]),
+      rs = ss => (cs.setInt16(0, 256 * ss, !1), [Ns[0], Ns[1]]),
+      us = ss => (cs.setInt32(0, 65536 * ss, !1), [Ns[0], Ns[1], Ns[2], Ns[3]]),
+      Is = ss => (cs.setInt32(0, 2 ** 30 * ss, !1), [Ns[0], Ns[1], Ns[2], Ns[3]]),
+      ps = (ss, Qs) => {
+        const fs = [];
+        let Ts = ss;
         do {
-          let CC = 127 & oC;
-          oC >>= 7, lC.length > 0 && (CC |= 128), lC.push(CC), void 0 !== DC && DC--
-        } while (oC > 0 || DC);
-        return lC.reverse()
+          let ss = 127 & Ts;
+          Ts >>= 7, fs.length > 0 && (ss |= 128), fs.push(ss), void 0 !== Qs && Qs--
+        } while (Ts > 0 || Qs);
+        return fs.reverse()
       },
-      IC = function(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const lC = Array(CC.length).fill(null).map(((DC, lC) => CC.charCodeAt(lC)));
-        return DC && lC.push(0), lC
+      xs = function(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const fs = Array(ss.length).fill(null).map(((Qs, fs) => ss.charCodeAt(fs)));
+        return Qs && fs.push(0), fs
       },
-      eC = CC => [TC(CC[0]), TC(CC[1]), dC(CC[2]), TC(CC[3]), TC(CC[4]), dC(CC[5]), TC(CC[6]), TC(CC[7]), dC(CC[8])],
-      qC = (CC, DC, lC) => ({
-        type: CC,
-        contents: DC && new Uint8Array(DC.flat(10)),
-        children: lC
+      qs = ss => [us(ss[0]), us(ss[1]), Is(ss[2]), us(ss[3]), us(ss[4]), Is(ss[5]), us(ss[6]), us(ss[7]), Is(ss[8])],
+      ms = (ss, Qs, fs) => ({
+        type: ss,
+        contents: Qs && new Uint8Array(Qs.flat(10)),
+        children: fs
       }),
-      tC = (CC, DC, lC, oC, aC) => qC(CC, [nC(DC), jC(lC), oC ?? []], aC),
-      FC = () => qC("styp", [IC("iso5"), SC(0), IC("iso5"), IC("iso6"), IC("mp41"), IC("cmfc"), IC("dash")]),
-      JC = (CC, DC) => {
-        const lC = Math.max(0, CC.minWrittenTimestamp);
-        let oC = Math.max(0, CC.maxWrittenEndTimestamp - lC);
-        return Number.isFinite(oC) || (oC = 0), tC("sidx", 1, 0, [SC(1), SC(bl), sC(hl(lC, bl)), sC(0), wC(0), wC(1), SC(2147483647 & DC), SC(hl(oC, bl)), SC(0)])
+      is = (ss, Qs, fs, Ts, ws) => ms(ss, [Gs(Qs), hs(fs), Ts ?? []], ws),
+      Vs = () => ms("styp", [xs("iso5"), Zs(0), xs("iso5"), xs("iso6"), xs("mp41"), xs("cmfc"), xs("dash")]),
+      Es = (ss, Qs) => {
+        const fs = Math.max(0, ss.minWrittenTimestamp);
+        let Ts = Math.max(0, ss.maxWrittenEndTimestamp - fs);
+        return Number.isFinite(Ts) || (Ts = 0), is("sidx", 1, 0, [Zs(1), Zs(af), ds(Of(fs, af)), ds(0), Cs(0), Cs(1), Zs(2147483647 & Qs), Zs(Of(Ts, af)), Zs(0)])
       },
-      OC = CC => ({
+      zs = ss => ({
         type: "mdat",
-        largeSize: CC
+        largeSize: ss
       }),
-      VC = CC => qC("moov", void 0, [HC(CC.creationTime, CC.trackDatas), ...CC.trackDatas.map((DC => WC(DC, CC.creationTime))), CC.isFragmented ? UD(CC.trackDatas) : null, mD(CC)]),
-      HC = (CC, DC) => {
-        const lC = Math.max(0, ...DC.map((CC => Math.max(0, hl(kl(CC), bl) + hl(CC.startTimestampOffset ?? 0, bl))))),
-          oC = Math.max(0, ...DC.map((CC => CC.track.id))) + 1,
-          aC = !(0, KC.cc)(CC) || !(0, KC.cc)(lC),
-          PC = aC ? sC : SC;
-        return tC("mvhd", +aC, 0, [PC(CC), PC(CC), SC(bl), PC(lC), TC(1), UC(1), Array(10).fill(0), eC(KC.o), Array(24).fill(0), SC(oC)])
+      Ys = ss => ms("moov", void 0, [gs(ss.creationTime, ss.trackDatas), ...ss.trackDatas.map((Qs => bs(Qs, ss.creationTime))), ss.isFragmented ? rQ(ss.trackDatas) : null, WQ(ss)]),
+      gs = (ss, Qs) => {
+        const fs = Math.max(0, ...Qs.map((ss => Math.max(0, Of(Af(ss), af) + Of(ss.startTimestampOffset ?? 0, af))))),
+          Ts = Math.max(0, ...Qs.map((ss => ss.track.id))) + 1,
+          ws = !(0, ls.cc)(ss) || !(0, ls.cc)(fs),
+          Ds = ws ? ds : Zs;
+        return is("mvhd", +ws, 0, [Ds(ss), Ds(ss), Zs(af), Ds(fs), us(1), rs(1), Array(10).fill(0), qs(ls.p), Array(24).fill(0), Zs(Ts)])
       },
-      WC = (CC, DC) => {
-        const lC = cl(CC),
-          oC = null !== CC.startTimestampOffset && 0 !== CC.startTimestampOffset;
-        return qC("trak", void 0, [mC(CC, DC), oC ? fC(CC) : null, GC(CC, DC), void 0 !== lC.name ? qC("udta", void 0, [qC("name", [...KC.jd.encode(lC.name)])]) : null])
+      bs = (ss, Qs) => {
+        const fs = Bf(ss),
+          Ts = null !== ss.startTimestampOffset && 0 !== ss.startTimestampOffset;
+        return ms("trak", void 0, [Ws(ss, Qs), Ts ? Xs(ss) : null, Rs(ss, Qs), void 0 !== fs.name ? ms("udta", void 0, [ms("name", [...ls.od.encode(fs.name)])]) : null])
       },
-      mC = (CC, DC) => {
-        const lC = Math.max(0, hl(kl(CC), bl) + hl(CC.startTimestampOffset ?? 0, bl)),
-          oC = !(0, KC.cc)(DC) || !(0, KC.cc)(lC),
-          aC = oC ? sC : SC;
-        let PC;
-        if ("video" === CC.type && CC.track.metadata.transformationMatrix) PC = CC.track.metadata.transformationMatrix;
-        else if ("video" === CC.type) {
+      Ws = (ss, Qs) => {
+        const fs = Math.max(0, Of(Af(ss), af) + Of(ss.startTimestampOffset ?? 0, af)),
+          Ts = !(0, ls.cc)(Qs) || !(0, ls.cc)(fs),
+          ws = Ts ? ds : Zs;
+        let Ds;
+        if ("video" === ss.type && ss.track.metadata.transformationMatrix) Ds = ss.track.metadata.transformationMatrix;
+        else if ("video" === ss.type) {
           const {
-            rotation: DC,
-            flip: lC
-          } = CC.track.metadata, oC = (0, KC.uc)((0, KC.Qc)(DC ?? 0), (0, KC.Wc)(lC ? -1 : 1, 1));
-          PC = (0, KC.Z)(oC, CC.info.width, CC.info.height)
-        } else PC = KC.o;
-        let AC = 2;
-        !1 !== CC.track.metadata.disposition?.default && (AC |= 1);
-        const LC = "video" === CC.type ? 0 : "audio" === CC.type ? 1 : "subtitle" === CC.type ? 2 : (0, KC.K)(CC);
-        return tC("tkhd", +oC, AC, [aC(DC), aC(DC), SC(CC.track.id), SC(0), aC(lC), Array(8).fill(0), wC(0), wC(LC), UC("audio" === CC.type ? 1 : 0), wC(0), eC(PC), TC("video" === CC.type ? CC.info.width : 0), TC("video" === CC.type ? CC.info.height : 0)])
+            rotation: Qs,
+            flip: fs
+          } = ss.track.metadata, Ts = (0, ls.tc)((0, ls.Mc)(Qs ?? 0), (0, ls.Uc)(fs ? -1 : 1, 1));
+          Ds = (0, ls.U)(Ts, ss.info.width, ss.info.height)
+        } else Ds = ls.p;
+        let Ks = 2;
+        !1 !== ss.track.metadata.disposition?.default && (Ks |= 1);
+        const Fs = "video" === ss.type ? 0 : "audio" === ss.type ? 1 : "subtitle" === ss.type ? 2 : (0, ls.I)(ss);
+        return is("tkhd", +Ts, Ks, [ws(Qs), ws(Qs), Zs(ss.track.id), Zs(0), ws(fs), Array(8).fill(0), Cs(0), Cs(Fs), rs("audio" === ss.type ? 1 : 0), Cs(0), qs(Ds), us("video" === ss.type ? ss.info.width : 0), us("video" === ss.type ? ss.info.height : 0)])
       },
-      fC = CC => {
-        const DC = CC.startTimestampOffset;
-        if ((0, KC.O)(null !== DC), DC > 0) {
-          const lC = hl(DC, bl),
-            oC = hl(kl(CC), bl),
-            aC = !(0, KC.cc)(lC) || !(0, KC.cc)(oC),
-            PC = aC ? sC : SC,
-            AC = aC ? ZC : BC;
-          return qC("edts", void 0, [tC("elst", aC ? 1 : 0, 0, [SC(2), PC(lC), AC(-1), TC(1), PC(oC), AC(0), TC(1)])])
+      Xs = ss => {
+        const Qs = ss.startTimestampOffset;
+        if ((0, ls.K)(null !== Qs), Qs > 0) {
+          const fs = Of(Qs, af),
+            Ts = Of(Af(ss), af),
+            ws = !(0, ls.cc)(fs) || !(0, ls.cc)(Ts),
+            Ds = ws ? ds : Zs,
+            Ks = ws ? ts : Ls;
+          return ms("edts", void 0, [is("elst", ws ? 1 : 0, 0, [Zs(2), Ds(fs), Ks(-1), us(1), Ds(Ts), Ks(0), us(1)])])
         } {
-          const lC = hl(-DC, CC.timescale),
-            oC = Math.max(0, hl(kl(CC), bl) + hl(DC, bl)),
-            aC = !(0, KC.Tb)(lC) || !(0, KC.cc)(oC),
-            PC = aC ? sC : SC,
-            AC = aC ? ZC : BC;
-          return qC("edts", void 0, [tC("elst", aC ? 1 : 0, 0, [SC(1), PC(oC), AC(lC), TC(1)])])
+          const fs = Of(-Qs, ss.timescale),
+            Ts = Math.max(0, Of(Af(ss), af) + Of(Qs, af)),
+            ws = !(0, ls.Sb)(fs) || !(0, ls.cc)(Ts),
+            Ds = ws ? ds : Zs,
+            Ks = ws ? ts : Ls;
+          return ms("edts", void 0, [is("elst", ws ? 1 : 0, 0, [Zs(1), Ds(Ts), Ks(fs), us(1)])])
         }
       },
-      GC = (CC, DC) => qC("mdia", void 0, [gC(CC, DC), NC(!0, zC[CC.type], YC[CC.type]), pC(CC)]),
-      gC = (CC, DC) => {
-        const lC = hl(kl(CC), CC.timescale),
-          oC = !(0, KC.cc)(DC) || !(0, KC.cc)(lC),
-          aC = oC ? sC : SC;
-        return tC("mdhd", +oC, 0, [aC(DC), aC(DC), SC(CC.timescale), aC(lC), wC(Al(CC.track.metadata.languageCode ?? KC.D)), wC(0)])
+      Rs = (ss, Qs) => ms("mdia", void 0, [Ps(ss, Qs), sQ(!0, os[ss.type], Ss[ss.type]), QQ(ss)]),
+      Ps = (ss, Qs) => {
+        const fs = Of(Af(ss), ss.timescale),
+          Ts = !(0, ls.cc)(Qs) || !(0, ls.cc)(fs),
+          ws = Ts ? ds : Zs;
+        return is("mdhd", +Ts, 0, [ws(Qs), ws(Qs), Zs(ss.timescale), ws(fs), Cs(Ff(ss.track.metadata.languageCode ?? ls.A)), Cs(0)])
       },
-      zC = {
+      os = {
         video: "vide",
         audio: "soun",
         subtitle: "text"
       },
-      YC = {
+      Ss = {
         video: "MediabunnyVideoHandler",
         audio: "MediabunnySoundHandler",
         subtitle: "MediabunnyTextHandler"
       },
-      NC = function(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
-        return tC("hdlr", 0, 0, [CC ? IC("mhlr") : SC(0), IC(DC), IC(oC), SC(0), SC(0), IC(lC, !0)])
+      sQ = function(ss, Qs, fs) {
+        let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
+        return is("hdlr", 0, 0, [ss ? xs("mhlr") : Zs(0), xs(Qs), xs(Ts), Zs(0), Zs(0), xs(fs, !0)])
       },
-      pC = CC => qC("minf", void 0, [CD[CC.type](), DD(), aD(CC)]),
-      CD = {
-        video: () => tC("vmhd", 0, 1, [wC(0), wC(0), wC(0), wC(0)]),
-        audio: () => tC("smhd", 0, 0, [wC(0), wC(0)]),
-        subtitle: () => tC("nmhd", 0, 0)
+      QQ = ss => ms("minf", void 0, [fQ[ss.type](), TQ(), KQ(ss)]),
+      fQ = {
+        video: () => is("vmhd", 0, 1, [Cs(0), Cs(0), Cs(0), Cs(0)]),
+        audio: () => is("smhd", 0, 0, [Cs(0), Cs(0)]),
+        subtitle: () => is("nmhd", 0, 0)
       },
-      DD = () => qC("dinf", void 0, [lD()]),
-      lD = () => tC("dref", 0, 0, [SC(1)], [oD()]),
-      oD = () => tC("url ", 0, 1),
-      aD = CC => {
-        const DC = CC.compositionTimeOffsetTable.length > 1 || CC.compositionTimeOffsetTable.some((CC => 0 !== CC.sampleCompositionTimeOffset));
-        return qC("stbl", void 0, [PD(CC), wD(CC), DC ? sD(CC) : null, DC ? ZD(CC) : null, jD(CC), SD(CC), BD(CC), uD(CC)])
+      TQ = () => ms("dinf", void 0, [wQ()]),
+      wQ = () => is("dref", 0, 0, [Zs(1)], [DQ()]),
+      DQ = () => is("url ", 0, 1),
+      KQ = ss => {
+        const Qs = ss.compositionTimeOffsetTable.length > 1 || ss.compositionTimeOffsetTable.some((ss => 0 !== ss.sampleCompositionTimeOffset));
+        return ms("stbl", void 0, [lQ(ss), kQ(ss), Qs ? tQ(ss) : null, Qs ? JQ(ss) : null, ZQ(ss), LQ(ss), dQ(ss), hQ(ss)])
       },
-      PD = CC => {
-        let DC;
-        if ("video" === CC.type) DC = AD(Cl(CC.track.source._codec, CC.info.decoderConfig.codec), CC);
-        else if ("audio" === CC.type) {
-          const lC = ll(CC.track.source._codec, CC.info.decoderConfig.codec, CC.muxer.isQuickTime);
-          (0, KC.O)(lC), DC = cD(lC, CC)
-        } else "subtitle" === CC.type && (DC = nD(al[CC.track.source._codec], CC));
-        return (0, KC.O)(DC), tC("stsd", 0, 0, [SC(1)], [DC])
+      lQ = ss => {
+        let Qs;
+        if ("video" === ss.type) Qs = FQ(ff(ss.track.source._codec, ss.info.decoderConfig.codec), ss);
+        else if ("audio" === ss.type) {
+          const fs = wf(ss.track.source._codec, ss.info.decoderConfig.codec, ss.muxer.isQuickTime);
+          (0, ls.K)(fs), Qs = BQ(fs, ss)
+        } else "subtitle" === ss.type && (Qs = CQ(Kf[ss.track.source._codec], ss));
+        return (0, ls.K)(Qs), is("stsd", 0, 0, [Zs(1)], [Qs])
       },
-      AD = (CC, DC) => qC(CC, [Array(6).fill(0), wC(1), wC(0), wC(0), Array(12).fill(0), wC(DC.info.width), wC(DC.info.height), SC(4718592), SC(4718592), SC(0), wC(1), nC(XC.c.length), IC(XC.c), Array(31 - XC.c.length).fill(0), wC(DC.info.hasAlphaChannel ? 32 : 24), uC(65535)], [Dl[DC.track.source._codec]?.(DC) ?? null, LD(DC), (0, KC.ib)(DC.info.decoderConfig.colorSpace) ? null : vD(DC), KD(DC)]),
-      KD = CC => 0 === CC.avgBitrate && 0 === CC.maxBitrate ? null : qC("btrt", [SC(0), SC(CC.maxBitrate), SC(CC.avgBitrate)]),
-      LD = CC => CC.info.pixelAspectRatio.num === CC.info.pixelAspectRatio.den ? null : qC("pasp", [SC(CC.info.pixelAspectRatio.num), SC(CC.info.pixelAspectRatio.den)]),
-      vD = CC => {
-        const DC = CC.info.decoderConfig.colorSpace;
-        return qC("colr", [IC(CC.muxer.isQuickTime ? "nclc" : "nclx"), wC(null != DC?.primaries ? KC.f[DC.primaries] : 2), wC(null != DC?.transfer ? KC.y[DC.transfer] : 2), wC(null != DC?.matrix ? KC.r[DC.matrix] : 2), CC.muxer.isQuickTime ? [] : nC((DC?.fullRange ? 1 : 0) << 7)])
+      FQ = (ss, Qs) => ms(ss, [Array(6).fill(0), Cs(1), Cs(0), Cs(0), Array(12).fill(0), Cs(Qs.info.width), Cs(Qs.info.height), Zs(4718592), Zs(4718592), Zs(0), Cs(1), Gs(es.c.length), xs(es.c), Array(31 - es.c.length).fill(0), Cs(Qs.info.hasAlphaChannel ? 32 : 24), ks(65535)], [Tf[Qs.track.source._codec]?.(Qs) ?? null, UQ(Qs), (0, ls.ib)(Qs.info.decoderConfig.colorSpace) ? null : HQ(Qs), vQ(Qs)]),
+      vQ = ss => 0 === ss.avgBitrate && 0 === ss.maxBitrate ? null : ms("btrt", [Zs(0), Zs(ss.maxBitrate), Zs(ss.avgBitrate)]),
+      UQ = ss => ss.info.pixelAspectRatio.num === ss.info.pixelAspectRatio.den ? null : ms("pasp", [Zs(ss.info.pixelAspectRatio.num), Zs(ss.info.pixelAspectRatio.den)]),
+      HQ = ss => {
+        const Qs = ss.info.decoderConfig.colorSpace;
+        return ms("colr", [xs(ss.muxer.isQuickTime ? "nclc" : "nclx"), Cs(null != Qs?.primaries ? ls.g[Qs.primaries] : 2), Cs(null != Qs?.transfer ? ls.w[Qs.transfer] : 2), Cs(null != Qs?.matrix ? ls.r[Qs.matrix] : 2), ss.muxer.isQuickTime ? [] : Gs((Qs?.fullRange ? 1 : 0) << 7)])
       },
-      bD = CC => {
-        if (!CC.info.decoderConfig) return null;
-        const DC = CC.info.decoderConfig,
-          lC = DC.codec.split("."),
-          oC = Number(lC[1]),
-          aC = Number(lC[2]),
-          PC = (Number(lC[3]) << 4) + ((lC[4] ? Number(lC[4]) : 1) << 1) + (lC[8] ? Number(lC[8]) : Number(DC.colorSpace?.fullRange ?? 0)),
-          AC = lC[5] ? Number(lC[5]) : DC.colorSpace?.primaries ? KC.f[DC.colorSpace.primaries] : 1,
-          LC = lC[6] ? Number(lC[6]) : DC.colorSpace?.transfer ? KC.y[DC.colorSpace.transfer] : 1,
-          vC = lC[7] ? Number(lC[7]) : DC.colorSpace?.matrix ? KC.r[DC.colorSpace.matrix] : 1;
-        return tC("vpcC", 1, 0, [nC(oC), nC(aC), nC(PC), nC(AC), nC(LC), nC(vC), wC(0)])
+      aQ = ss => {
+        if (!ss.info.decoderConfig) return null;
+        const Qs = ss.info.decoderConfig,
+          fs = Qs.codec.split("."),
+          Ts = Number(fs[1]),
+          ws = Number(fs[2]),
+          Ds = (Number(fs[3]) << 4) + ((fs[4] ? Number(fs[4]) : 1) << 1) + (fs[8] ? Number(fs[8]) : Number(Qs.colorSpace?.fullRange ?? 0)),
+          Ks = fs[5] ? Number(fs[5]) : Qs.colorSpace?.primaries ? ls.g[Qs.colorSpace.primaries] : 1,
+          Fs = fs[6] ? Number(fs[6]) : Qs.colorSpace?.transfer ? ls.w[Qs.colorSpace.transfer] : 1,
+          vs = fs[7] ? Number(fs[7]) : Qs.colorSpace?.matrix ? ls.r[Qs.colorSpace.matrix] : 1;
+        return is("vpcC", 1, 0, [Gs(Ts), Gs(ws), Gs(Ds), Gs(Ks), Gs(Fs), Gs(vs), Cs(0)])
       },
-      cD = (CC, DC) => {
-        let lC, oC = 0,
-          PC = 16;
-        const AC = aC.p.includes(DC.track.source._codec);
-        if (AC) {
-          const CC = DC.track.source._codec,
+      BQ = (ss, Qs) => {
+        let fs, Ts = 0,
+          Ds = 16;
+        const Ks = ws.p.includes(Qs.track.source._codec);
+        if (Ks) {
+          const ss = Qs.track.source._codec,
             {
-              sampleSize: lC
-            } = (0, aC.W)(CC);
-          PC = 8 * lC, PC > 16 && (oC = 1)
+              sampleSize: fs
+            } = (0, ws.R)(ss);
+          Ds = 8 * fs, Ds > 16 && (Ts = 1)
         }
-        if (DC.muxer.isQuickTime && (oC = 1), 0 === oC) lC = [Array(6).fill(0), wC(1), wC(oC), wC(0), SC(0), wC(DC.info.numberOfChannels), wC(PC), wC(0), wC(0), wC(DC.info.sampleRate < 65536 ? DC.info.sampleRate : 0), wC(0)];
+        if (Qs.muxer.isQuickTime && (Ts = 1), 0 === Ts) fs = [Array(6).fill(0), Cs(1), Cs(Ts), Cs(0), Zs(0), Cs(Qs.info.numberOfChannels), Cs(Ds), Cs(0), Cs(0), Cs(Qs.info.sampleRate < 65536 ? Qs.info.sampleRate : 0), Cs(0)];
         else {
-          const CC = AC ? 0 : -2;
-          lC = [Array(6).fill(0), wC(1), wC(oC), wC(0), SC(0), wC(DC.info.numberOfChannels), wC(Math.min(PC, 16)), uC(CC), wC(0), wC(DC.info.sampleRate < 65536 ? DC.info.sampleRate : 0), wC(0), AC ? [SC(1), SC(PC / 8), SC(DC.info.numberOfChannels * PC / 8)] : [SC(0), SC(0), SC(0)], SC(2)]
+          const ss = Ks ? 0 : -2;
+          fs = [Array(6).fill(0), Cs(1), Cs(Ts), Cs(0), Zs(0), Cs(Qs.info.numberOfChannels), Cs(Math.min(Ds, 16)), ks(ss), Cs(0), Cs(Qs.info.sampleRate < 65536 ? Qs.info.sampleRate : 0), Cs(0), Ks ? [Zs(1), Zs(Ds / 8), Zs(Qs.info.numberOfChannels * Ds / 8)] : [Zs(0), Zs(0), Zs(0)], Zs(2)]
         }
-        return qC(CC, lC, [ol(DC.track.source._codec, DC.muxer.isQuickTime)?.(DC) ?? null, KD(DC)])
+        return ms(ss, fs, [Df(Qs.track.source._codec, Qs.muxer.isQuickTime)?.(Qs) ?? null, vQ(Qs)])
       },
-      hD = CC => {
-        let DC;
-        switch (CC.track.source._codec) {
+      OQ = ss => {
+        let Qs;
+        switch (ss.track.source._codec) {
           case "aac":
-            DC = 64;
+            Qs = 64;
             break;
           case "mp3":
-            DC = 107;
+            Qs = 107;
             break;
           case "vorbis":
-            DC = 221;
+            Qs = 221;
             break;
           default:
-            throw new Error(`Unhandled audio codec: ${CC.track.source._codec}`)
+            throw new Error(`Unhandled audio codec: ${ss.track.source._codec}`)
         }
-        let lC = [...nC(DC), ...nC(21), ...jC(0), ...SC(CC.maxBitrate), ...SC(CC.avgBitrate)];
-        if (CC.info.decoderConfig.description) {
-          const DC = (0, KC.sd)(CC.info.decoderConfig.description);
-          lC = [...lC, ...nC(5), ...MC(DC.byteLength), ...DC]
+        let fs = [...Gs(Qs), ...Gs(21), ...hs(0), ...Zs(ss.maxBitrate), ...Zs(ss.avgBitrate)];
+        if (ss.info.decoderConfig.description) {
+          const Qs = (0, ls.vd)(ss.info.decoderConfig.description);
+          fs = [...fs, ...Gs(5), ...ps(Qs.byteLength), ...Qs]
         }
-        return lC = [...wC(1), ...nC(0), ...nC(4), ...MC(lC.length), ...lC, ...nC(6), ...nC(1), ...nC(2)], lC = [...nC(3), ...MC(lC.length), ...lC], tC("esds", 0, 0, lC)
+        return fs = [...Cs(1), ...Gs(0), ...Gs(4), ...ps(fs.length), ...fs, ...Gs(6), ...Gs(1), ...Gs(2)], fs = [...Gs(3), ...ps(fs.length), ...fs], is("esds", 0, 0, fs)
       },
-      kD = CC => qC("wave", void 0, [QD(CC), rD(CC), qC("\0\0\0\0")]),
-      QD = CC => qC("frma", [IC(ll(CC.track.source._codec, CC.info.decoderConfig.codec, CC.muxer.isQuickTime))]),
-      rD = CC => {
+      AQ = ss => ms("wave", void 0, [MQ(ss), yQ(ss), ms("\0\0\0\0")]),
+      MQ = ss => ms("frma", [xs(wf(ss.track.source._codec, ss.info.decoderConfig.codec, ss.muxer.isQuickTime))]),
+      yQ = ss => {
         const {
-          littleEndian: DC
-        } = (0, aC.W)(CC.track.source._codec);
-        return qC("enda", [wC(+DC)])
+          littleEndian: Qs
+        } = (0, ws.R)(ss.track.source._codec);
+        return ms("enda", [Cs(+Qs)])
       },
-      yD = CC => {
-        let DC = CC.info.numberOfChannels,
-          lC = 3840,
-          oC = CC.info.sampleRate,
-          aC = 0,
-          PC = 0,
-          AC = new Uint8Array(0);
-        const LC = CC.info.decoderConfig?.description;
-        if (LC) {
-          (0, KC.O)(LC.byteLength >= 18);
-          const CC = (0, KC.sd)(LC),
-            vC = (0, rC.nb)(CC);
-          DC = vC.outputChannelCount, lC = vC.preSkip, oC = vC.inputSampleRate, aC = vC.outputGain, PC = vC.channelMappingFamily, vC.channelMappingTable && (AC = vC.channelMappingTable)
+      eQ = ss => {
+        let Qs = ss.info.numberOfChannels,
+          fs = 3840,
+          Ts = ss.info.sampleRate,
+          ws = 0,
+          Ds = 0,
+          Ks = new Uint8Array(0);
+        const Fs = ss.info.decoderConfig?.description;
+        if (Fs) {
+          (0, ls.K)(Fs.byteLength >= 18);
+          const ss = (0, ls.vd)(Fs),
+            vs = (0, As.kb)(ss);
+          Qs = vs.outputChannelCount, fs = vs.preSkip, Ts = vs.inputSampleRate, ws = vs.outputGain, Ds = vs.channelMappingFamily, vs.channelMappingTable && (Ks = vs.channelMappingTable)
         }
-        return qC("dOps", [nC(0), nC(DC), wC(lC), SC(oC), uC(aC), nC(PC), ...AC])
+        return ms("dOps", [Gs(0), Gs(Qs), Cs(fs), Zs(Ts), ks(ws), Gs(Ds), ...Ks])
       },
-      iD = CC => {
-        const DC = CC.info.decoderConfig?.description;
-        (0, KC.O)(DC);
-        const lC = (0, KC.sd)(DC);
-        return tC("dfLa", 0, 0, [...lC.subarray(4)])
+      nQ = ss => {
+        const Qs = ss.info.decoderConfig?.description;
+        (0, ls.K)(Qs);
+        const fs = (0, ls.vd)(Qs);
+        return is("dfLa", 0, 0, [...fs.subarray(4)])
       },
-      XD = CC => {
+      NQ = ss => {
         const {
-          littleEndian: DC,
-          sampleSize: lC
-        } = (0, aC.W)(CC.track.source._codec);
-        return tC("pcmC", 0, 0, [nC(+DC), nC(8 * lC)])
+          littleEndian: Qs,
+          sampleSize: fs
+        } = (0, ws.R)(ss.track.source._codec);
+        return is("pcmC", 0, 0, [Gs(+Qs), Gs(8 * fs)])
       },
-      RD = CC => {
-        (0, KC.O)(CC.info.primingPacket);
-        const DC = (0, rC.eb)(CC.info.primingPacket.data);
-        if (!DC) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
-        const lC = new Uint8Array(3),
-          oC = new yC.b(lC);
-        return oC.writeBits(2, DC.fscod), oC.writeBits(5, DC.bsid), oC.writeBits(3, DC.bsmod), oC.writeBits(3, DC.acmod), oC.writeBits(1, DC.lfeon), oC.writeBits(5, DC.bitRateCode), oC.writeBits(5, 0), qC("dac3", [...lC])
+      cQ = ss => {
+        (0, ls.K)(ss.info.primingPacket);
+        const Qs = (0, As.bb)(ss.info.primingPacket.data);
+        if (!Qs) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
+        const fs = new Uint8Array(3),
+          Ts = new Ms.e(fs);
+        return Ts.writeBits(2, Qs.fscod), Ts.writeBits(5, Qs.bsid), Ts.writeBits(3, Qs.bsmod), Ts.writeBits(3, Qs.acmod), Ts.writeBits(1, Qs.lfeon), Ts.writeBits(5, Qs.bitRateCode), Ts.writeBits(5, 0), ms("dac3", [...fs])
       },
-      ED = CC => {
-        (0, KC.O)(CC.info.primingPacket);
-        const DC = (0, rC.ib)(CC.info.primingPacket.data);
-        if (!DC) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
-        let lC = 16;
-        for (const AC of DC.substreams) lC += 23, AC.numDepSub > 0 ? lC += 9 : lC += 1;
-        const oC = Math.ceil(lC / 8),
-          aC = new Uint8Array(oC),
-          PC = new yC.b(aC);
-        PC.writeBits(13, DC.dataRate), PC.writeBits(3, DC.substreams.length - 1);
-        for (const AC of DC.substreams) PC.writeBits(2, AC.fscod), PC.writeBits(5, AC.bsid), PC.writeBits(1, 0), PC.writeBits(1, 0), PC.writeBits(3, AC.bsmod), PC.writeBits(3, AC.acmod), PC.writeBits(1, AC.lfeon), PC.writeBits(3, 0), PC.writeBits(4, AC.numDepSub), AC.numDepSub > 0 ? PC.writeBits(9, AC.chanLoc) : PC.writeBits(1, 0);
-        return qC("dec3", [...aC])
+      GQ = ss => {
+        (0, ls.K)(ss.info.primingPacket);
+        const Qs = (0, As.eb)(ss.info.primingPacket.data);
+        if (!Qs) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
+        let fs = 16;
+        for (const Ks of Qs.substreams) fs += 23, Ks.numDepSub > 0 ? fs += 9 : fs += 1;
+        const Ts = Math.ceil(fs / 8),
+          ws = new Uint8Array(Ts),
+          Ds = new Ms.e(ws);
+        Ds.writeBits(13, Qs.dataRate), Ds.writeBits(3, Qs.substreams.length - 1);
+        for (const Ks of Qs.substreams) Ds.writeBits(2, Ks.fscod), Ds.writeBits(5, Ks.bsid), Ds.writeBits(1, 0), Ds.writeBits(1, 0), Ds.writeBits(3, Ks.bsmod), Ds.writeBits(3, Ks.acmod), Ds.writeBits(1, Ks.lfeon), Ds.writeBits(3, 0), Ds.writeBits(4, Ks.numDepSub), Ks.numDepSub > 0 ? Ds.writeBits(9, Ks.chanLoc) : Ds.writeBits(1, 0);
+        return ms("dec3", [...ws])
       },
-      xD = CC => {
-        (0, KC.O)(CC.info.primingPacket);
-        const DC = (0, rC.fb)(CC.info.primingPacket.data);
-        if (!DC) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
-        return qC("ddts", [...(0, rC.u)(DC)])
+      jQ = ss => {
+        (0, ls.K)(ss.info.primingPacket);
+        const Qs = (0, As.cb)(ss.info.primingPacket.data);
+        if (!Qs) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
+        return ms("ddts", [...(0, As.p)(Qs)])
       },
-      nD = (CC, DC) => qC(CC, [Array(6).fill(0), wC(1)], [Pl[DC.track.source._codec](DC), KD(DC)]),
-      wD = CC => tC("stts", 0, 0, [SC(CC.timeToSampleTable.length), CC.timeToSampleTable.map((CC => [SC(CC.sampleCount), SC(CC.sampleDelta)]))]),
-      uD = CC => {
-        if (CC.samples.every((CC => "key" === CC.type))) return null;
-        const DC = [...CC.samples.entries()].filter((CC => {
-          let [, DC] = CC;
-          return "key" === DC.type
+      CQ = (ss, Qs) => ms(ss, [Array(6).fill(0), Cs(1)], [lf[Qs.track.source._codec](Qs), vQ(Qs)]),
+      kQ = ss => is("stts", 0, 0, [Zs(ss.timeToSampleTable.length), ss.timeToSampleTable.map((ss => [Zs(ss.sampleCount), Zs(ss.sampleDelta)]))]),
+      hQ = ss => {
+        if (ss.samples.every((ss => "key" === ss.type))) return null;
+        const Qs = [...ss.samples.entries()].filter((ss => {
+          let [, Qs] = ss;
+          return "key" === Qs.type
         }));
-        return tC("stss", 0, 0, [SC(DC.length), DC.map((CC => {
-          let [DC] = CC;
-          return SC(DC + 1)
+        return is("stss", 0, 0, [Zs(Qs.length), Qs.map((ss => {
+          let [Qs] = ss;
+          return Zs(Qs + 1)
         }))])
       },
-      jD = CC => tC("stsc", 0, 0, [SC(CC.compactlyCodedChunkTable.length), CC.compactlyCodedChunkTable.map((CC => [SC(CC.firstChunk), SC(CC.samplesPerChunk), SC(1)]))]),
-      SD = CC => {
-        if ("audio" === CC.type && CC.info.requiresPcmTransformation) {
+      ZQ = ss => is("stsc", 0, 0, [Zs(ss.compactlyCodedChunkTable.length), ss.compactlyCodedChunkTable.map((ss => [Zs(ss.firstChunk), Zs(ss.samplesPerChunk), Zs(1)]))]),
+      LQ = ss => {
+        if ("audio" === ss.type && ss.info.requiresPcmTransformation) {
           const {
-            sampleSize: DC
-          } = (0, aC.W)(CC.track.source._codec);
-          return tC("stsz", 0, 0, [SC(DC * CC.info.numberOfChannels), SC(CC.samples.reduce(((DC, lC) => DC + hl(lC.duration, CC.timescale)), 0))])
+            sampleSize: Qs
+          } = (0, ws.R)(ss.track.source._codec);
+          return is("stsz", 0, 0, [Zs(Qs * ss.info.numberOfChannels), Zs(ss.samples.reduce(((Qs, fs) => Qs + Of(fs.duration, ss.timescale)), 0))])
         }
-        return tC("stsz", 0, 0, [SC(0), SC(CC.samples.length), CC.samples.map((CC => SC(CC.size)))])
+        return is("stsz", 0, 0, [Zs(0), Zs(ss.samples.length), ss.samples.map((ss => Zs(ss.size)))])
       },
-      BD = CC => CC.finalizedChunks.length > 0 && (0, KC.lc)(CC.finalizedChunks).offset >= 2 ** 32 ? tC("co64", 0, 0, [SC(CC.finalizedChunks.length), CC.finalizedChunks.map((CC => sC(CC.offset)))]) : tC("stco", 0, 0, [SC(CC.finalizedChunks.length), CC.finalizedChunks.map((CC => SC(CC.offset)))]),
-      sD = CC => tC("ctts", 1, 0, [SC(CC.compositionTimeOffsetTable.length), CC.compositionTimeOffsetTable.map((CC => [SC(CC.sampleCount), BC(CC.sampleCompositionTimeOffset)]))]),
-      ZD = CC => {
-        let DC = 1 / 0,
-          lC = -1 / 0,
-          oC = 1 / 0,
-          aC = -1 / 0;
-        (0, KC.O)(CC.compositionTimeOffsetTable.length > 0), (0, KC.O)(CC.samples.length > 0);
-        for (let AC = 0; AC < CC.compositionTimeOffsetTable.length; AC++) {
-          const oC = CC.compositionTimeOffsetTable[AC];
-          DC = Math.min(DC, oC.sampleCompositionTimeOffset), lC = Math.max(lC, oC.sampleCompositionTimeOffset)
+      dQ = ss => ss.finalizedChunks.length > 0 && (0, ls.mc)(ss.finalizedChunks).offset >= 2 ** 32 ? is("co64", 0, 0, [Zs(ss.finalizedChunks.length), ss.finalizedChunks.map((ss => ds(ss.offset)))]) : is("stco", 0, 0, [Zs(ss.finalizedChunks.length), ss.finalizedChunks.map((ss => Zs(ss.offset)))]),
+      tQ = ss => is("ctts", 1, 0, [Zs(ss.compositionTimeOffsetTable.length), ss.compositionTimeOffsetTable.map((ss => [Zs(ss.sampleCount), Ls(ss.sampleCompositionTimeOffset)]))]),
+      JQ = ss => {
+        let Qs = 1 / 0,
+          fs = -1 / 0,
+          Ts = 1 / 0,
+          ws = -1 / 0;
+        (0, ls.K)(ss.compositionTimeOffsetTable.length > 0), (0, ls.K)(ss.samples.length > 0);
+        for (let Ks = 0; Ks < ss.compositionTimeOffsetTable.length; Ks++) {
+          const Ts = ss.compositionTimeOffsetTable[Ks];
+          Qs = Math.min(Qs, Ts.sampleCompositionTimeOffset), fs = Math.max(fs, Ts.sampleCompositionTimeOffset)
         }
-        for (let AC = 0; AC < CC.samples.length; AC++) {
-          const DC = CC.samples[AC];
-          oC = Math.min(oC, hl(DC.timestamp, CC.timescale)), aC = Math.max(aC, hl(DC.timestamp + DC.duration, CC.timescale))
+        for (let Ks = 0; Ks < ss.samples.length; Ks++) {
+          const Qs = ss.samples[Ks];
+          Ts = Math.min(Ts, Of(Qs.timestamp, ss.timescale)), ws = Math.max(ws, Of(Qs.timestamp + Qs.duration, ss.timescale))
         }
-        const PC = Math.max(-DC, 0);
-        return aC >= 2 ** 31 ? null : tC("cslg", 0, 0, [BC(PC), BC(DC), BC(lC), BC(oC), BC(aC)])
+        const Ds = Math.max(-Qs, 0);
+        return ws >= 2 ** 31 ? null : is("cslg", 0, 0, [Ls(Ds), Ls(Qs), Ls(fs), Ls(Ts), Ls(ws)])
       },
-      UD = CC => qC("mvex", void 0, CC.map(TD)),
-      TD = CC => tC("trex", 0, 0, [SC(CC.track.id), SC(1), SC(0), SC(0), SC(0)]),
-      dD = (CC, DC) => qC("moof", void 0, [MD(CC), ...DC.map(eD)]),
-      MD = CC => tC("mfhd", 0, 0, [SC(CC)]),
-      ID = CC => {
-        let DC = 0,
-          lC = 0;
-        const oC = "delta" === CC.type;
-        return lC |= +oC, DC |= oC ? 1 : 2, DC << 24 | lC << 16
+      rQ = ss => ms("mvex", void 0, ss.map(uQ)),
+      uQ = ss => is("trex", 0, 0, [Zs(ss.track.id), Zs(1), Zs(0), Zs(0), Zs(0)]),
+      IQ = (ss, Qs) => ms("moof", void 0, [pQ(ss), ...Qs.map(qQ)]),
+      pQ = ss => is("mfhd", 0, 0, [Zs(ss)]),
+      xQ = ss => {
+        let Qs = 0,
+          fs = 0;
+        const Ts = "delta" === ss.type;
+        return fs |= +Ts, Qs |= Ts ? 1 : 2, Qs << 24 | fs << 16
       },
-      eD = CC => qC("traf", void 0, [qD(CC), tD(CC), FD(CC)]),
-      qD = CC => {
-        (0, KC.O)(CC.currentChunk);
-        let DC = 0;
-        DC |= 8, DC |= 16, DC |= 32, DC |= 131072;
-        const lC = CC.currentChunk.samples[1] ?? CC.currentChunk.samples[0],
-          oC = {
-            duration: lC.timescaleUnitsToNextSample,
-            size: lC.size,
-            flags: ID(lC)
+      qQ = ss => ms("traf", void 0, [mQ(ss), iQ(ss), VQ(ss)]),
+      mQ = ss => {
+        (0, ls.K)(ss.currentChunk);
+        let Qs = 0;
+        Qs |= 8, Qs |= 16, Qs |= 32, Qs |= 131072;
+        const fs = ss.currentChunk.samples[1] ?? ss.currentChunk.samples[0],
+          Ts = {
+            duration: fs.timescaleUnitsToNextSample,
+            size: fs.size,
+            flags: xQ(fs)
           };
-        return tC("tfhd", 0, 131128, [SC(CC.track.id), SC(oC.duration), SC(oC.size), SC(oC.flags)])
+        return is("tfhd", 0, 131128, [Zs(ss.track.id), Zs(Ts.duration), Zs(Ts.size), Zs(Ts.flags)])
       },
-      tD = CC => ((0, KC.O)(CC.currentChunk), tC("tfdt", 1, 0, [sC(hl(CC.currentChunk.startTimestamp, CC.timescale))])),
-      FD = CC => {
-        (0, KC.O)(CC.currentChunk);
-        const DC = CC.currentChunk.samples.map((CC => CC.timescaleUnitsToNextSample)),
-          lC = CC.currentChunk.samples.map((CC => CC.size)),
-          oC = CC.currentChunk.samples.map(ID),
-          aC = CC.currentChunk.samples.map((DC => hl(DC.timestamp - DC.decodeTimestamp, CC.timescale))),
-          PC = new Set(DC),
-          AC = new Set(lC),
-          LC = new Set(oC),
-          vC = new Set(aC),
-          bC = 2 === LC.size && oC[0] !== oC[1],
-          cC = PC.size > 1,
-          hC = AC.size > 1,
-          kC = !bC && LC.size > 1,
-          QC = vC.size > 1 || [...vC].some((CC => 0 !== CC));
-        let rC = 0;
-        return rC |= 1, rC |= 4 * +bC, rC |= 256 * +cC, rC |= 512 * +hC, rC |= 1024 * +kC, rC |= 2048 * +QC, tC("trun", 1, rC, [SC(CC.currentChunk.samples.length), SC(CC.currentChunk.offset - CC.currentChunk.moofOffset || 0), bC ? SC(oC[0]) : [], CC.currentChunk.samples.map(((CC, PC) => [cC ? SC(DC[PC]) : [], hC ? SC(lC[PC]) : [], kC ? SC(oC[PC]) : [], QC ? BC(aC[PC]) : []]))])
+      iQ = ss => ((0, ls.K)(ss.currentChunk), is("tfdt", 1, 0, [ds(Of(ss.currentChunk.startTimestamp, ss.timescale))])),
+      VQ = ss => {
+        (0, ls.K)(ss.currentChunk);
+        const Qs = ss.currentChunk.samples.map((ss => ss.timescaleUnitsToNextSample)),
+          fs = ss.currentChunk.samples.map((ss => ss.size)),
+          Ts = ss.currentChunk.samples.map(xQ),
+          ws = ss.currentChunk.samples.map((Qs => Of(Qs.timestamp - Qs.decodeTimestamp, ss.timescale))),
+          Ds = new Set(Qs),
+          Ks = new Set(fs),
+          Fs = new Set(Ts),
+          vs = new Set(ws),
+          Us = 2 === Fs.size && Ts[0] !== Ts[1],
+          Hs = Ds.size > 1,
+          as = Ks.size > 1,
+          Bs = !Us && Fs.size > 1,
+          Os = vs.size > 1 || [...vs].some((ss => 0 !== ss));
+        let As = 0;
+        return As |= 1, As |= 4 * +Us, As |= 256 * +Hs, As |= 512 * +as, As |= 1024 * +Bs, As |= 2048 * +Os, is("trun", 1, As, [Zs(ss.currentChunk.samples.length), Zs(ss.currentChunk.offset - ss.currentChunk.moofOffset || 0), Us ? Zs(Ts[0]) : [], ss.currentChunk.samples.map(((ss, Ds) => [Hs ? Zs(Qs[Ds]) : [], as ? Zs(fs[Ds]) : [], Bs ? Zs(Ts[Ds]) : [], Os ? Ls(ws[Ds]) : []]))])
       },
-      JD = CC => tC("tfra", 1, 0, [SC(CC.track.id), SC(63), SC(CC.finalizedChunks.length), CC.finalizedChunks.map((DC => [sC(hl(DC.samples[0].timestamp, CC.timescale)), sC(DC.moofOffset), SC(DC.trafIndex + 1), SC(1), SC(1)]))]),
-      OD = () => tC("mfro", 0, 0, [SC(0)]),
-      VD = () => qC("vtte"),
-      HD = (CC, DC, lC, oC, aC) => qC("vttc", void 0, [null !== aC ? qC("vsid", [BC(aC)]) : null, null !== lC ? qC("iden", [...KC.jd.encode(lC)]) : null, null !== DC ? qC("ctim", [...KC.jd.encode((0, iC.h)(DC))]) : null, null !== oC ? qC("sttg", [...KC.jd.encode(oC)]) : null, qC("payl", [...KC.jd.encode(CC)])]),
-      WD = CC => qC("vtta", [...KC.jd.encode(CC)]),
-      mD = CC => {
-        const DC = [],
-          lC = CC.format._options.metadataFormat ?? "auto",
-          oC = CC.output._metadataTags;
-        if ("mdir" === lC || "auto" === lC && !CC.isQuickTime) {
-          const CC = YD(oC);
-          CC && DC.push(CC)
-        } else if ("mdta" === lC) {
-          const CC = ND(oC);
-          CC && DC.push(CC)
-        } else("udta" === lC || "auto" === lC && CC.isQuickTime) && fD(DC, CC.output._metadataTags);
-        return 0 === DC.length ? null : qC("udta", void 0, DC)
+      EQ = ss => is("tfra", 1, 0, [Zs(ss.track.id), Zs(63), Zs(ss.finalizedChunks.length), ss.finalizedChunks.map((Qs => [ds(Of(Qs.samples[0].timestamp, ss.timescale)), ds(Qs.moofOffset), Zs(Qs.trafIndex + 1), Zs(1), Zs(1)]))]),
+      zQ = () => is("mfro", 0, 0, [Zs(0)]),
+      YQ = () => ms("vtte"),
+      gQ = (ss, Qs, fs, Ts, ws) => ms("vttc", void 0, [null !== ws ? ms("vsid", [Ls(ws)]) : null, null !== fs ? ms("iden", [...ls.od.encode(fs)]) : null, null !== Qs ? ms("ctim", [...ls.od.encode((0, ys.h)(Qs))]) : null, null !== Ts ? ms("sttg", [...ls.od.encode(Ts)]) : null, ms("payl", [...ls.od.encode(ss)])]),
+      bQ = ss => ms("vtta", [...ls.od.encode(ss)]),
+      WQ = ss => {
+        const Qs = [],
+          fs = ss.format._options.metadataFormat ?? "auto",
+          Ts = ss.output._metadataTags;
+        if ("mdir" === fs || "auto" === fs && !ss.isQuickTime) {
+          const ss = SQ(Ts);
+          ss && Qs.push(ss)
+        } else if ("mdta" === fs) {
+          const ss = sf(Ts);
+          ss && Qs.push(ss)
+        } else("udta" === fs || "auto" === fs && ss.isQuickTime) && XQ(Qs, ss.output._metadataTags);
+        return 0 === Qs.length ? null : ms("udta", void 0, Qs)
       },
-      fD = (CC, DC) => {
+      XQ = (ss, Qs) => {
         for (const {
-            key: lC,
-            value: oC
+            key: fs,
+            value: Ts
           }
-          of(0, KC.ic)(DC)) switch (lC) {
+          of(0, ls.ic)(Qs)) switch (fs) {
           case "title":
-            CC.push(GD("\xa9nam", oC));
+            ss.push(RQ("\xa9nam", Ts));
             break;
           case "description":
-            CC.push(GD("\xa9des", oC));
+            ss.push(RQ("\xa9des", Ts));
             break;
           case "artist":
-            CC.push(GD("\xa9ART", oC));
+            ss.push(RQ("\xa9ART", Ts));
             break;
           case "album":
-            CC.push(GD("\xa9alb", oC));
+            ss.push(RQ("\xa9alb", Ts));
             break;
           case "albumArtist":
-            CC.push(GD("albr", oC));
+            ss.push(RQ("albr", Ts));
             break;
           case "genre":
-            CC.push(GD("\xa9gen", oC));
+            ss.push(RQ("\xa9gen", Ts));
             break;
           case "date":
-            CC.push(GD("\xa9day", oC.toISOString().slice(0, 10)));
+            ss.push(RQ("\xa9day", Ts.toISOString().slice(0, 10)));
             break;
           case "comment":
-            CC.push(GD("\xa9cmt", oC));
+            ss.push(RQ("\xa9cmt", Ts));
             break;
           case "lyrics":
-            CC.push(GD("\xa9lyr", oC));
+            ss.push(RQ("\xa9lyr", Ts));
             break;
           case "raw":
           case "discNumber":
@@ -4086,112 +4086,112 @@ export const modules = {
           case "images":
             break;
           default:
-            (0, KC.K)(lC)
+            (0, ls.I)(fs)
         }
-        if (DC.raw)
-          for (const lC in DC.raw) {
-            const oC = DC.raw[lC];
-            null == oC || 4 !== lC.length || CC.some((CC => CC.type === lC)) || ("string" === typeof oC ? CC.push(GD(lC, oC)) : oC instanceof Uint8Array && CC.push(qC(lC, Array.from(oC))))
+        if (Qs.raw)
+          for (const fs in Qs.raw) {
+            const Ts = Qs.raw[fs];
+            null == Ts || 4 !== fs.length || ss.some((ss => ss.type === fs)) || ("string" === typeof Ts ? ss.push(RQ(fs, Ts)) : Ts instanceof Uint8Array && ss.push(ms(fs, Array.from(Ts))))
           }
       },
-      GD = (CC, DC) => {
-        const lC = KC.jd.encode(DC);
-        return qC(CC, [wC(lC.length), wC(Al("und")), Array.from(lC)])
+      RQ = (ss, Qs) => {
+        const fs = ls.od.encode(Qs);
+        return ms(ss, [Cs(fs.length), Cs(Ff("und")), Array.from(fs)])
       },
-      gD = {
+      PQ = {
         "image/jpeg": 13,
         "image/png": 14,
         "image/bmp": 27
       },
-      zD = (CC, DC) => {
-        const lC = [];
+      oQ = (ss, Qs) => {
+        const fs = [];
         for (const {
-            key: oC,
-            value: aC
+            key: Ts,
+            value: ws
           }
-          of(0, KC.ic)(CC)) switch (oC) {
+          of(0, ls.ic)(ss)) switch (Ts) {
           case "title":
-            lC.push({
-              key: DC ? "title" : "\xa9nam",
-              value: pD(aC)
+            fs.push({
+              key: Qs ? "title" : "\xa9nam",
+              value: Qf(ws)
             });
             break;
           case "description":
-            lC.push({
-              key: DC ? "description" : "\xa9des",
-              value: pD(aC)
+            fs.push({
+              key: Qs ? "description" : "\xa9des",
+              value: Qf(ws)
             });
             break;
           case "artist":
-            lC.push({
-              key: DC ? "artist" : "\xa9ART",
-              value: pD(aC)
+            fs.push({
+              key: Qs ? "artist" : "\xa9ART",
+              value: Qf(ws)
             });
             break;
           case "album":
-            lC.push({
-              key: DC ? "album" : "\xa9alb",
-              value: pD(aC)
+            fs.push({
+              key: Qs ? "album" : "\xa9alb",
+              value: Qf(ws)
             });
             break;
           case "albumArtist":
-            lC.push({
-              key: DC ? "album_artist" : "aART",
-              value: pD(aC)
+            fs.push({
+              key: Qs ? "album_artist" : "aART",
+              value: Qf(ws)
             });
             break;
           case "comment":
-            lC.push({
-              key: DC ? "comment" : "\xa9cmt",
-              value: pD(aC)
+            fs.push({
+              key: Qs ? "comment" : "\xa9cmt",
+              value: Qf(ws)
             });
             break;
           case "genre":
-            lC.push({
-              key: DC ? "genre" : "\xa9gen",
-              value: pD(aC)
+            fs.push({
+              key: Qs ? "genre" : "\xa9gen",
+              value: Qf(ws)
             });
             break;
           case "beatsPerMinute":
-            DC || lC.push({
+            Qs || fs.push({
               key: "tmpo",
-              value: qC("data", [SC(21), SC(0), wC(aC)])
+              value: ms("data", [Zs(21), Zs(0), Cs(ws)])
             });
             break;
           case "lyrics":
-            lC.push({
-              key: DC ? "lyrics" : "\xa9lyr",
-              value: pD(aC)
+            fs.push({
+              key: Qs ? "lyrics" : "\xa9lyr",
+              value: Qf(ws)
             });
             break;
           case "date":
-            lC.push({
-              key: DC ? "date" : "\xa9day",
-              value: pD(aC.toISOString().slice(0, 10))
+            fs.push({
+              key: Qs ? "date" : "\xa9day",
+              value: Qf(ws.toISOString().slice(0, 10))
             });
             break;
           case "images":
-            for (const CC of aC) "coverFront" === CC.kind && lC.push({
+            for (const ss of ws) "coverFront" === ss.kind && fs.push({
               key: "covr",
-              value: qC("data", [SC(gD[CC.mimeType] ?? 0), SC(0), Array.from(CC.data)])
+              value: ms("data", [Zs(PQ[ss.mimeType] ?? 0), Zs(0), Array.from(ss.data)])
             });
             break;
           case "trackNumber":
-            if (DC) {
-              const DC = void 0 !== CC.tracksTotal ? `${aC}/${CC.tracksTotal}` : aC.toString();
-              lC.push({
+            if (Qs) {
+              const Qs = void 0 !== ss.tracksTotal ? `${ws}/${ss.tracksTotal}` : ws.toString();
+              fs.push({
                 key: "track",
-                value: pD(DC)
+                value: Qf(Qs)
               })
-            } else lC.push({
+            } else fs.push({
               key: "trkn",
-              value: qC("data", [SC(0), SC(0), wC(0), wC(aC), wC(CC.tracksTotal ?? 0), wC(0)])
+              value: ms("data", [Zs(0), Zs(0), Cs(0), Cs(ws), Cs(ss.tracksTotal ?? 0), Cs(0)])
             });
             break;
           case "discNumber":
-            DC || lC.push({
+            Qs || fs.push({
               key: "disc",
-              value: qC("data", [SC(0), SC(0), wC(0), wC(aC), wC(CC.discsTotal ?? 0), wC(0)])
+              value: ms("data", [Zs(0), Zs(0), Cs(0), Cs(ws), Cs(ss.discsTotal ?? 0), Cs(0)])
             });
             break;
           case "tracksTotal":
@@ -4199,40 +4199,40 @@ export const modules = {
           case "raw":
             break;
           default:
-            (0, KC.K)(oC)
+            (0, ls.I)(Ts)
         }
-        if (CC.raw)
-          for (const oC in CC.raw) {
-            const aC = CC.raw[oC];
-            null == aC || !DC && 4 !== oC.length || lC.some((CC => CC.key === oC)) || ("string" === typeof aC ? lC.push({
-              key: oC,
-              value: pD(aC)
-            }) : aC instanceof Uint8Array ? lC.push({
-              key: oC,
-              value: qC("data", [SC(0), SC(0), Array.from(aC)])
-            }) : aC instanceof kC.l && lC.push({
-              key: oC,
-              value: qC("data", [SC(gD[aC.mimeType] ?? 0), SC(0), Array.from(aC.data)])
+        if (ss.raw)
+          for (const Ts in ss.raw) {
+            const ws = ss.raw[Ts];
+            null == ws || !Qs && 4 !== Ts.length || fs.some((ss => ss.key === Ts)) || ("string" === typeof ws ? fs.push({
+              key: Ts,
+              value: Qf(ws)
+            }) : ws instanceof Uint8Array ? fs.push({
+              key: Ts,
+              value: ms("data", [Zs(0), Zs(0), Array.from(ws)])
+            }) : ws instanceof Bs.h && fs.push({
+              key: Ts,
+              value: ms("data", [Zs(PQ[ws.mimeType] ?? 0), Zs(0), Array.from(ws.data)])
             }))
           }
-        return lC
+        return fs
       },
-      YD = CC => {
-        const DC = zD(CC, !1);
-        return 0 === DC.length ? null : tC("meta", 0, 0, void 0, [NC(!1, "mdir", "", "appl"), qC("ilst", void 0, DC.map((CC => qC(CC.key, void 0, [CC.value]))))])
+      SQ = ss => {
+        const Qs = oQ(ss, !1);
+        return 0 === Qs.length ? null : is("meta", 0, 0, void 0, [sQ(!1, "mdir", "", "appl"), ms("ilst", void 0, Qs.map((ss => ms(ss.key, void 0, [ss.value]))))])
       },
-      ND = CC => {
-        const DC = zD(CC, !0);
-        return 0 === DC.length ? null : qC("meta", void 0, [NC(!1, "mdta", ""), tC("keys", 0, 0, [SC(DC.length)], DC.map((CC => qC("mdta", [...KC.jd.encode(CC.key)])))), qC("ilst", void 0, DC.map(((CC, DC) => {
-          const lC = String.fromCharCode(...SC(DC + 1));
-          return qC(lC, void 0, [CC.value])
+      sf = ss => {
+        const Qs = oQ(ss, !0);
+        return 0 === Qs.length ? null : ms("meta", void 0, [sQ(!1, "mdta", ""), is("keys", 0, 0, [Zs(Qs.length)], Qs.map((ss => ms("mdta", [...ls.od.encode(ss.key)])))), ms("ilst", void 0, Qs.map(((ss, Qs) => {
+          const fs = String.fromCharCode(...Zs(Qs + 1));
+          return ms(fs, void 0, [ss.value])
         })))])
       },
-      pD = CC => qC("data", [SC(1), SC(0), ...KC.jd.encode(CC)]),
-      Cl = (CC, DC) => {
-        switch (CC) {
+      Qf = ss => ms("data", [Zs(1), Zs(0), ...ls.od.encode(ss)]),
+      ff = (ss, Qs) => {
+        switch (ss) {
           case "avc":
-            return DC.startsWith("avc3") ? "avc3" : "avc1";
+            return Qs.startsWith("avc3") ? "avc3" : "avc1";
           case "hevc":
             return "hvc1";
           case "vp8":
@@ -4242,19 +4242,19 @@ export const modules = {
           case "av1":
             return "av01";
           case "prores":
-            return DC
+            return Qs
         }
       },
-      Dl = {
-        avc: CC => CC.info.decoderConfig && qC("avcC", [...(0, KC.sd)(CC.info.decoderConfig.description)]),
-        hevc: CC => CC.info.decoderConfig && qC("hvcC", [...(0, KC.sd)(CC.info.decoderConfig.description)]),
-        vp8: bD,
-        vp9: bD,
-        av1: CC => qC("av1C", (0, aC.I)(CC.info.decoderConfig.codec)),
+      Tf = {
+        avc: ss => ss.info.decoderConfig && ms("avcC", [...(0, ls.vd)(ss.info.decoderConfig.description)]),
+        hevc: ss => ss.info.decoderConfig && ms("hvcC", [...(0, ls.vd)(ss.info.decoderConfig.description)]),
+        vp8: aQ,
+        vp9: aQ,
+        av1: ss => ms("av1C", (0, ws.F)(ss.info.decoderConfig.codec)),
         prores: null
       },
-      ll = (CC, DC, lC) => {
-        switch (CC) {
+      wf = (ss, Qs, fs) => {
+        switch (ss) {
           case "aac":
           case "mp3":
           case "vorbis":
@@ -4276,9 +4276,9 @@ export const modules = {
           case "eac3":
             return "ec-3";
           case "dts":
-            return DC
+            return Qs
         }
-        if (lC) switch (CC) {
+        if (fs) switch (ss) {
           case "pcm-s16":
             return "sowt";
           case "pcm-s16be":
@@ -4295,7 +4295,7 @@ export const modules = {
           case "pcm-f64":
           case "pcm-f64be":
             return "fl64"
-        } else switch (CC) {
+        } else switch (ss) {
           case "pcm-s16":
           case "pcm-s16be":
           case "pcm-s24":
@@ -4310,24 +4310,24 @@ export const modules = {
             return "fpcm"
         }
       },
-      ol = (CC, DC) => {
-        switch (CC) {
+      Df = (ss, Qs) => {
+        switch (ss) {
           case "aac":
           case "mp3":
           case "vorbis":
-            return hD;
+            return OQ;
           case "opus":
-            return yD;
+            return eQ;
           case "flac":
-            return iD;
+            return nQ;
           case "ac3":
-            return RD;
+            return cQ;
           case "eac3":
-            return ED;
+            return GQ;
           case "dts":
-            return xD
+            return jQ
         }
-        if (DC) switch (CC) {
+        if (Qs) switch (ss) {
           case "pcm-s24":
           case "pcm-s24be":
           case "pcm-s32":
@@ -4336,8 +4336,8 @@ export const modules = {
           case "pcm-f32be":
           case "pcm-f64":
           case "pcm-f64be":
-            return kD
-        } else switch (CC) {
+            return AQ
+        } else switch (ss) {
           case "pcm-s16":
           case "pcm-s16be":
           case "pcm-s24":
@@ -4348,192 +4348,192 @@ export const modules = {
           case "pcm-f32be":
           case "pcm-f64":
           case "pcm-f64be":
-            return XD
+            return NQ
         }
         return null
       },
-      al = {
+      Kf = {
         webvtt: "wvtt"
       },
-      Pl = {
-        webvtt: CC => qC("vttC", [...KC.jd.encode(CC.info.config.description)])
+      lf = {
+        webvtt: ss => ms("vttC", [...ls.od.encode(ss.info.config.description)])
       },
-      Al = CC => {
-        (0, KC.O)(3 === CC.length);
-        let DC = 0;
-        for (let lC = 0; lC < 3; lC++) DC <<= 5, DC += CC.charCodeAt(lC) - 96;
-        return DC
+      Ff = ss => {
+        (0, ls.K)(3 === ss.length);
+        let Qs = 0;
+        for (let fs = 0; fs < 3; fs++) Qs <<= 5, Qs += ss.charCodeAt(fs) - 96;
+        return Qs
       };
-    var Kl = lC(42136),
-      Ll = lC(42140);
-    const vl = CC => {
-        const DC = CC.filePos,
-          lC = bC(CC, 9),
-          oC = new yC.b(lC);
-        if (4095 !== oC.readBits(12)) return null;
-        oC.skipBits(1);
-        if (0 !== oC.readBits(2)) return null;
-        const aC = oC.readBits(1),
-          PC = oC.readBits(2) + 1,
-          AC = oC.readBits(4);
-        if (15 === AC) return null;
-        oC.skipBits(1);
-        const KC = oC.readBits(3);
-        if (0 === KC) throw new Error("ADTS frames with channel configuration 0 are not supported.");
-        oC.skipBits(1), oC.skipBits(1), oC.skipBits(1), oC.skipBits(1);
-        const LC = oC.readBits(13);
-        oC.skipBits(11);
-        const vC = oC.readBits(2) + 1;
-        if (1 !== vC) throw new Error("ADTS frames with more than one AAC frame are not supported.");
-        let cC = null;
-        return 1 === aC ? CC.filePos -= 2 : cC = oC.readBits(16), {
-          objectType: PC,
-          samplingFrequencyIndex: AC,
-          channelConfiguration: KC,
-          frameLength: LC,
-          numberOfAacFrames: vC,
-          crcCheck: cC,
-          startPos: DC
+    var vf = fs(42005),
+      Uf = fs(42013);
+    const Hf = ss => {
+        const Qs = ss.filePos,
+          fs = Us(ss, 9),
+          Ts = new Ms.e(fs);
+        if (4095 !== Ts.readBits(12)) return null;
+        Ts.skipBits(1);
+        if (0 !== Ts.readBits(2)) return null;
+        const ws = Ts.readBits(1),
+          Ds = Ts.readBits(2) + 1,
+          Ks = Ts.readBits(4);
+        if (15 === Ks) return null;
+        Ts.skipBits(1);
+        const ls = Ts.readBits(3);
+        if (0 === ls) throw new Error("ADTS frames with channel configuration 0 are not supported.");
+        Ts.skipBits(1), Ts.skipBits(1), Ts.skipBits(1), Ts.skipBits(1);
+        const Fs = Ts.readBits(13);
+        Ts.skipBits(11);
+        const vs = Ts.readBits(2) + 1;
+        if (1 !== vs) throw new Error("ADTS frames with more than one AAC frame are not supported.");
+        let Hs = null;
+        return 1 === ws ? ss.filePos -= 2 : Hs = Ts.readBits(16), {
+          objectType: Ds,
+          samplingFrequencyIndex: Ks,
+          channelConfiguration: ls,
+          frameLength: Fs,
+          numberOfAacFrames: vs,
+          crcCheck: Hs,
+          startPos: Qs
         }
       },
-      bl = 57600,
-      cl = CC => {
-        const DC = {},
-          lC = CC.track;
-        return void 0 !== lC.metadata.name && (DC.name = lC.metadata.name), DC
+      af = 57600,
+      Bf = ss => {
+        const Qs = {},
+          fs = ss.track;
+        return void 0 !== fs.metadata.name && (Qs.name = fs.metadata.name), Qs
       },
-      hl = function(CC, DC) {
-        const lC = CC * DC;
-        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(lC) : lC
+      Of = function(ss, Qs) {
+        const fs = ss * Qs;
+        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(fs) : fs
       },
-      kl = CC => {
-        if (0 === CC.samples.length) return 0;
-        let DC = 1 / 0,
-          lC = -1 / 0;
-        for (let oC = 0; oC < CC.samples.length; oC++) {
-          const aC = CC.samples[oC];
-          aC.timestamp < DC && (DC = aC.timestamp), aC.timestamp + aC.duration > lC && (lC = aC.timestamp + aC.duration)
+      Af = ss => {
+        if (0 === ss.samples.length) return 0;
+        let Qs = 1 / 0,
+          fs = -1 / 0;
+        for (let Ts = 0; Ts < ss.samples.length; Ts++) {
+          const ws = ss.samples[Ts];
+          ws.timestamp < Qs && (Qs = ws.timestamp), ws.timestamp + ws.duration > fs && (fs = ws.timestamp + ws.duration)
         }
-        return DC === 1 / 0 ? 0 : lC - DC
+        return Qs === 1 / 0 ? 0 : fs - Qs
       };
-    class Ql extends QC {
-      constructor(CC, DC) {
-        super(CC), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new Ll.d, this.auxWriter = new Kl.b(this.auxTarget, !1), this.auxBoxWriter = new RC(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, KC.Ec)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = DC, this.formatOptions = {
-          ...DC._options
-        }, this.isQuickTime = DC instanceof ql, this.isCmaf = DC instanceof el, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (DC instanceof el ? 1 / 0 : 1), this.auxWriter.start()
+    class Mf extends Os {
+      constructor(ss, Qs) {
+        super(ss), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new Uf.c, this.auxWriter = new vf.e(this.auxTarget, !1), this.auxBoxWriter = new ns(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, ls.Dc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = Qs, this.formatOptions = {
+          ...Qs._options
+        }, this.isQuickTime = Qs instanceof Vf, this.isCmaf = Qs instanceof mf, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (Qs instanceof mf ? 1 / 0 : 1), this.auxWriter.start()
       }
       async start() {
-        const CC = await this.mutex.acquire();
-        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((CC => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : CC instanceof Ll.d)), this.boxWriter = new RC(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof Ll.d && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
+        const ss = await this.mutex.acquire();
+        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((ss => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : ss instanceof Uf.c)), this.boxWriter = new ns(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof Uf.c && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
           if (!this.output._hasInitTarget()) throw new Error("CMAF outputs require the initTarget field in OutputOptions to be set; the init segment will be written to it.");
-          const CC = await this.output._getInitTarget(),
-            DC = new Kl.b(CC, !0);
-          DC.start(), this.initWriter = DC, this.initBoxWriter = new RC(DC)
+          const ss = await this.output._getInitTarget(),
+            Qs = new vf.e(ss, !0);
+          Qs.start(), this.initWriter = Qs, this.initBoxWriter = new ns(Qs)
         }
-        const DC = this.output.tracks.some((CC => CC.isVideoTrack() && "avc" === CC.source._codec));
+        const Qs = this.output.tracks.some((ss => ss.isVideoTrack() && "avc" === ss.source._codec));
         {
-          const CC = this.initBoxWriter ?? this.boxWriter;
-          if ((0, KC.O)(CC), this.formatOptions.onFtyp && CC.writer.startTrackingWrites(), CC.writeBox((CC => {
-              const DC = 512;
-              return CC.isQuickTime ? qC("ftyp", [IC("qt  "), SC(DC), IC("qt  ")]) : CC.fragmented ? CC.cmaf ? qC("ftyp", [IC("iso5"), SC(DC), IC("iso5"), IC("iso6"), IC("mp41"), IC("cmfc"), IC("dash")]) : qC("ftyp", [IC("iso5"), SC(DC), IC("iso5"), IC("iso6"), IC("mp41")]) : qC("ftyp", [IC("isom"), SC(DC), IC("isom"), CC.holdsAvc ? IC("avc1") : [], IC("mp41")])
+          const ss = this.initBoxWriter ?? this.boxWriter;
+          if ((0, ls.K)(ss), this.formatOptions.onFtyp && ss.writer.startTrackingWrites(), ss.writeBox((ss => {
+              const Qs = 512;
+              return ss.isQuickTime ? ms("ftyp", [xs("qt  "), Zs(Qs), xs("qt  ")]) : ss.fragmented ? ss.cmaf ? ms("ftyp", [xs("iso5"), Zs(Qs), xs("iso5"), xs("iso6"), xs("mp41"), xs("cmfc"), xs("dash")]) : ms("ftyp", [xs("iso5"), Zs(Qs), xs("iso5"), xs("iso6"), xs("mp41")]) : ms("ftyp", [xs("isom"), Zs(Qs), xs("isom"), ss.holdsAvc ? xs("avc1") : [], xs("mp41")])
             })({
               isQuickTime: this.isQuickTime,
-              holdsAvc: DC,
+              holdsAvc: Qs,
               fragmented: this.isFragmented,
               cmaf: this.isCmaf
             })), this.formatOptions.onFtyp) {
             const {
-              data: DC,
-              start: lC
-            } = CC.writer.stopTrackingWrites();
-            this.formatOptions.onFtyp(DC, lC)
+              data: Qs,
+              start: fs
+            } = ss.writer.stopTrackingWrites();
+            this.formatOptions.onFtyp(Qs, fs)
           }
-          this.ftypSize = CC.writer.getPos(), this.isCmaf && await this.initWriter.flush()
+          this.ftypSize = ss.writer.getPos(), this.isCmaf && await this.initWriter.flush()
         }
         if ("in-memory" === this.fastStart);
         else if ("reserve" === this.fastStart) {
-          for (const lC of this.output.tracks)
-            if (void 0 === lC.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
-        } else this.isFragmented || ((0, KC.O)(this.writer), (0, KC.O)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = OC(!0), this.boxWriter.writeBox(this.mdat));
+          for (const fs of this.output.tracks)
+            if (void 0 === fs.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
+        } else this.isFragmented || ((0, ls.K)(this.writer), (0, ls.K)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = zs(!0), this.boxWriter.writeBox(this.mdat));
         await (this.writer?.flush());
-        for (const lC of this.output.tracks) lC.isVideoTrack() && lC.metadata.decoderConfig ? this.getVideoTrackData(lC, lC.metadata.primingPacket ?? null, {
-          decoderConfig: lC.metadata.decoderConfig
-        }) : lC.isAudioTrack() && lC.metadata.decoderConfig && this.getAudioTrackData(lC, lC.metadata.primingPacket ?? null, {
-          decoderConfig: lC.metadata.decoderConfig
+        for (const fs of this.output.tracks) fs.isVideoTrack() && fs.metadata.decoderConfig ? this.getVideoTrackData(fs, fs.metadata.primingPacket ?? null, {
+          decoderConfig: fs.metadata.decoderConfig
+        }) : fs.isAudioTrack() && fs.metadata.decoderConfig && this.getAudioTrackData(fs, fs.metadata.primingPacket ?? null, {
+          decoderConfig: fs.metadata.decoderConfig
         });
-        CC()
+        ss()
       }
       allTracksAreKnown() {
-        for (const CC of this.output.tracks)
-          if (!CC.source._closed && !this.trackDatas.some((DC => DC.track === CC))) return !1;
+        for (const ss of this.output.tracks)
+          if (!ss.source._closed && !this.trackDatas.some((Qs => Qs.track === ss))) return !1;
         return !0
       }
       async getMimeType() {
         await this.allTracksKnown.promise;
-        const CC = this.trackDatas.map((CC => {
-          if ("video" === CC.type) return CC.info.decoderConfig.codec;
-          if ("audio" === CC.type) return CC.info.decoderConfig.codec;
+        const ss = this.trackDatas.map((ss => {
+          if ("video" === ss.type) return ss.info.decoderConfig.codec;
+          if ("audio" === ss.type) return ss.info.decoderConfig.codec;
           return {
             webvtt: "wvtt"
-          } [CC.track.source._codec]
+          } [ss.track.source._codec]
         }));
-        return (CC => {
-          let DC = (CC.hasVideo ? "video/" : CC.hasAudio ? "audio/" : "application/") + (CC.isQuickTime ? "quicktime" : "mp4");
-          CC.codecStrings.length > 0 && (DC += `; codecs="${[...new Set(CC.codecStrings)].join(", ")}"`);
-          return DC
+        return (ss => {
+          let Qs = (ss.hasVideo ? "video/" : ss.hasAudio ? "audio/" : "application/") + (ss.isQuickTime ? "quicktime" : "mp4");
+          ss.codecStrings.length > 0 && (Qs += `; codecs="${[...new Set(ss.codecStrings)].join(", ")}"`);
+          return Qs
         })({
           isQuickTime: this.isQuickTime,
-          hasVideo: this.trackDatas.some((CC => "video" === CC.type)),
-          hasAudio: this.trackDatas.some((CC => "audio" === CC.type)),
-          codecStrings: CC
+          hasVideo: this.trackDatas.some((ss => "video" === ss.type)),
+          hasAudio: this.trackDatas.some((ss => "audio" === ss.type)),
+          codecStrings: ss
         })
       }
-      getVideoTrackData(CC, DC, lC) {
-        const oC = this.trackDatas.find((DC => DC.track === CC));
-        if (oC) return oC;
-        (0, aC.db)(lC, CC.source._codec), (0, KC.O)(lC), (0, KC.O)(lC.decoderConfig);
-        const PC = {
-          ...lC.decoderConfig
+      getVideoTrackData(ss, Qs, fs) {
+        const Ts = this.trackDatas.find((Qs => Qs.track === ss));
+        if (Ts) return Ts;
+        (0, ws.$)(fs, ss.source._codec), (0, ls.K)(fs), (0, ls.K)(fs.decoderConfig);
+        const Ds = {
+          ...fs.decoderConfig
         };
-        (0, KC.O)(void 0 !== PC.codedWidth), (0, KC.O)(void 0 !== PC.codedHeight);
-        let AC = !1;
-        if ("avc" !== CC.source._codec || PC.description) {
-          if ("hevc" === CC.source._codec && !PC.description) {
-            if (!DC) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
-            const CC = (0, rC.N)(DC.data);
-            if (!CC) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
-            PC.description = (0, rC.vb)(CC), AC = !0
+        (0, ls.K)(void 0 !== Ds.codedWidth), (0, ls.K)(void 0 !== Ds.codedHeight);
+        let Ks = !1;
+        if ("avc" !== ss.source._codec || Ds.description) {
+          if ("hevc" === ss.source._codec && !Ds.description) {
+            if (!Qs) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
+            const ss = (0, As.P)(Qs.data);
+            if (!ss) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
+            Ds.description = (0, As.rb)(ss), Ks = !0
           }
         } else {
-          if (!DC) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
-          const CC = (0, rC.I)(DC.data);
-          if (!CC) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
-          PC.description = (0, rC.sb)(CC), AC = !0
+          if (!Qs) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
+          const ss = (0, As.I)(Qs.data);
+          if (!ss) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
+          Ds.description = (0, As.nb)(ss), Ks = !0
         }
-        const LC = (0, KC.mb)(1 / (CC.metadata.frameRate ?? bl), 1e6).den,
-          vC = PC.displayAspectWidth,
-          bC = PC.displayAspectHeight,
-          cC = void 0 === vC || void 0 === bC ? {
+        const Fs = (0, ls.ob)(1 / (ss.metadata.frameRate ?? af), 1e6).den,
+          vs = Ds.displayAspectWidth,
+          Us = Ds.displayAspectHeight,
+          Hs = void 0 === vs || void 0 === Us ? {
             num: 1,
             den: 1
-          } : (0, KC.dd)({
-            num: vC * PC.codedHeight,
-            den: bC * PC.codedWidth
+          } : (0, ls.gd)({
+            num: vs * Ds.codedHeight,
+            den: Us * Ds.codedWidth
           }),
-          hC = "ap4h" === PC.codec || "ap4x" === PC.codec,
-          kC = {
+          as = "ap4h" === Ds.codec || "ap4x" === Ds.codec,
+          Bs = {
             muxer: this,
-            track: CC,
+            track: ss,
             type: "video",
             info: {
-              width: PC.codedWidth,
-              height: PC.codedHeight,
-              pixelAspectRatio: cC,
-              decoderConfig: PC,
-              requiresAnnexBTransformation: AC,
-              hasAlphaChannel: hC
+              width: Ds.codedWidth,
+              height: Ds.codedHeight,
+              pixelAspectRatio: Hs,
+              decoderConfig: Ds,
+              requiresAnnexBTransformation: Ks,
+              hasAlphaChannel: as
             },
-            timescale: LC,
+            timescale: Fs,
             samples: [],
             sampleQueue: [],
             timestampProcessingQueue: [],
@@ -4546,50 +4546,50 @@ export const modules = {
             currentChunk: null,
             compactlyCodedChunkTable: [],
             closed: !1,
-            avgBitrate: CC.source._nominalBitrate ?? CC.metadata.averageBitrate ?? 0,
-            maxBitrate: CC.source._nominalBitrate ?? CC.metadata.bitrate ?? 0
+            avgBitrate: ss.source._nominalBitrate ?? ss.metadata.averageBitrate ?? 0,
+            maxBitrate: ss.source._nominalBitrate ?? ss.metadata.bitrate ?? 0
           };
-        return this.trackDatas.push(kC), this.trackDatas.sort(((CC, DC) => CC.track.id - DC.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), kC
+        return this.trackDatas.push(Bs), this.trackDatas.sort(((ss, Qs) => ss.track.id - Qs.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), Bs
       }
-      getAudioTrackData(CC, DC, lC) {
-        const PC = this.trackDatas.find((DC => DC.track === CC));
-        if (PC) return PC;
-        (0, aC._)(lC, CC.source._codec), (0, KC.O)(lC), (0, KC.O)(lC.decoderConfig);
-        const AC = {
-          ...lC.decoderConfig
+      getAudioTrackData(ss, Qs, fs) {
+        const Ds = this.trackDatas.find((Qs => Qs.track === ss));
+        if (Ds) return Ds;
+        (0, ws.V)(fs, ss.source._codec), (0, ls.K)(fs), (0, ls.K)(fs.decoderConfig);
+        const Ks = {
+          ...fs.decoderConfig
         };
-        let vC = !1;
-        if ("aac" === CC.source._codec && !AC.description) {
-          if (!DC) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
-          const CC = vl(LC.tempFromBytes(DC.data));
-          if (!CC) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
-          const lC = oC.e[CC.samplingFrequencyIndex],
-            aC = oC.c[CC.channelConfiguration];
-          if (void 0 === lC || void 0 === aC) throw new Error("Invalid ADTS frame header.");
-          AC.description = (0, oC.h)({
-            objectType: CC.objectType,
-            outputSampleRate: lC,
-            outputNumberOfChannels: aC
-          }), vC = !0
+        let vs = !1;
+        if ("aac" === ss.source._codec && !Ks.description) {
+          if (!Qs) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const ss = Hf(Fs.tempFromBytes(Qs.data));
+          if (!ss) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const fs = Ts.i[ss.samplingFrequencyIndex],
+            ws = Ts.e[ss.channelConfiguration];
+          if (void 0 === fs || void 0 === ws) throw new Error("Invalid ADTS frame header.");
+          Ks.description = (0, Ts.l)({
+            objectType: ss.objectType,
+            outputSampleRate: fs,
+            outputNumberOfChannels: ws
+          }), vs = !0
         }
-        if (!DC) {
-          if ("ac3" === CC.source._codec || "eac3" === CC.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
-          if ("dts" === CC.source._codec) throw new Error("DTS requires a priming packet.")
+        if (!Qs) {
+          if ("ac3" === ss.source._codec || "eac3" === ss.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
+          if ("dts" === ss.source._codec) throw new Error("DTS requires a priming packet.")
         }
-        const bC = {
+        const Us = {
           muxer: this,
-          track: CC,
+          track: ss,
           type: "audio",
           info: {
-            numberOfChannels: lC.decoderConfig.numberOfChannels,
-            sampleRate: lC.decoderConfig.sampleRate,
-            decoderConfig: AC,
-            requiresPcmTransformation: !this.isFragmented && aC.p.includes(CC.source._codec),
+            numberOfChannels: fs.decoderConfig.numberOfChannels,
+            sampleRate: fs.decoderConfig.sampleRate,
+            decoderConfig: Ks,
+            requiresPcmTransformation: !this.isFragmented && ws.p.includes(ss.source._codec),
             expectedNextPcmPacketTimestamp: null,
-            requiresAdtsStripping: vC,
-            primingPacket: DC
+            requiresAdtsStripping: vs,
+            primingPacket: Qs
           },
-          timescale: AC.sampleRate,
+          timescale: Ks.sampleRate,
           samples: [],
           sampleQueue: [],
           timestampProcessingQueue: [],
@@ -4602,21 +4602,21 @@ export const modules = {
           currentChunk: null,
           compactlyCodedChunkTable: [],
           closed: !1,
-          avgBitrate: CC.source._nominalBitrate ?? CC.metadata.averageBitrate ?? 0,
-          maxBitrate: CC.source._nominalBitrate ?? CC.metadata.bitrate ?? 0
+          avgBitrate: ss.source._nominalBitrate ?? ss.metadata.averageBitrate ?? 0,
+          maxBitrate: ss.source._nominalBitrate ?? ss.metadata.bitrate ?? 0
         };
-        return this.trackDatas.push(bC), this.trackDatas.sort(((CC, DC) => CC.track.id - DC.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), bC
+        return this.trackDatas.push(Us), this.trackDatas.sort(((ss, Qs) => ss.track.id - Qs.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), Us
       }
-      getSubtitleTrackData(CC, DC) {
-        const lC = this.trackDatas.find((DC => DC.track === CC));
-        if (lC) return lC;
-        (0, aC.bb)(DC), (0, KC.O)(DC), (0, KC.O)(DC.config);
-        const oC = {
+      getSubtitleTrackData(ss, Qs) {
+        const fs = this.trackDatas.find((Qs => Qs.track === ss));
+        if (fs) return fs;
+        (0, ws.Z)(Qs), (0, ls.K)(Qs), (0, ls.K)(Qs.config);
+        const Ts = {
           muxer: this,
-          track: CC,
+          track: ss,
           type: "subtitle",
           info: {
-            config: DC.config
+            config: Qs.config
           },
           timescale: 1e3,
           samples: [],
@@ -4631,618 +4631,618 @@ export const modules = {
           currentChunk: null,
           compactlyCodedChunkTable: [],
           closed: !1,
-          avgBitrate: CC.source._nominalBitrate ?? CC.metadata.averageBitrate ?? 0,
-          maxBitrate: CC.source._nominalBitrate ?? CC.metadata.bitrate ?? 0,
+          avgBitrate: ss.source._nominalBitrate ?? ss.metadata.averageBitrate ?? 0,
+          maxBitrate: ss.source._nominalBitrate ?? ss.metadata.bitrate ?? 0,
           lastCueEndTimestamp: null,
           cueQueue: [],
           nextSourceId: 0,
           cueToSourceId: new WeakMap
         };
-        return this.trackDatas.push(oC), this.trackDatas.sort(((CC, DC) => CC.track.id - DC.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), oC
+        return this.trackDatas.push(Ts), this.trackDatas.sort(((ss, Qs) => ss.track.id - Qs.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), Ts
       }
-      async addEncodedVideoPacket(CC, DC, lC) {
-        const oC = await this.mutex.acquire();
+      async addEncodedVideoPacket(ss, Qs, fs) {
+        const Ts = await this.mutex.acquire();
         try {
-          const oC = this.getVideoTrackData(CC, DC, lC);
-          let aC = DC.data;
-          if (oC.info.requiresAnnexBTransformation) {
-            const CC = [...(0, rC.$)(aC)].map((CC => aC.subarray(CC.offset, CC.offset + CC.length)));
-            if (0 === CC.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
-            aC = (0, rC.y)(CC, 4)
+          const Ts = this.getVideoTrackData(ss, Qs, fs);
+          let ws = Qs.data;
+          if (Ts.info.requiresAnnexBTransformation) {
+            const ss = [...(0, As.W)(ws)].map((ss => ws.subarray(ss.offset, ss.offset + ss.length)));
+            if (0 === ss.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
+            ws = (0, As.w)(ss, 4)
           }
-          this.validateTimestamp(oC.track, DC.timestamp, "key" === DC.type);
-          const PC = this.createSampleForTrack(oC, aC, DC.timestamp, DC.duration, DC.type);
-          await this.registerSample(oC, PC)
+          this.validateTimestamp(Ts.track, Qs.timestamp, "key" === Qs.type);
+          const Ds = this.createSampleForTrack(Ts, ws, Qs.timestamp, Qs.duration, Qs.type);
+          await this.registerSample(Ts, Ds)
         } finally {
-          oC()
+          Ts()
         }
       }
-      async addEncodedAudioPacket(CC, DC, lC) {
-        const oC = await this.mutex.acquire();
+      async addEncodedAudioPacket(ss, Qs, fs) {
+        const Ts = await this.mutex.acquire();
         try {
-          const oC = this.getAudioTrackData(CC, DC, lC);
-          let PC = DC.data;
-          if (oC.info.requiresAdtsStripping) {
-            const CC = vl(LC.tempFromBytes(PC));
-            if (!CC) throw new Error("Expected ADTS frame, didn't get one.");
-            const DC = null === CC.crcCheck ? 7 : 9;
-            PC = PC.subarray(DC)
+          const Ts = this.getAudioTrackData(ss, Qs, fs);
+          let Ds = Qs.data;
+          if (Ts.info.requiresAdtsStripping) {
+            const ss = Hf(Fs.tempFromBytes(Ds));
+            if (!ss) throw new Error("Expected ADTS frame, didn't get one.");
+            const Qs = null === ss.crcCheck ? 7 : 9;
+            Ds = Ds.subarray(Qs)
           }
-          this.validateTimestamp(oC.track, DC.timestamp, "key" === DC.type);
-          let AC = DC.timestamp,
-            KC = DC.duration;
-          if (oC.info.requiresPcmTransformation) {
-            const CC = (0, aC.W)(oC.info.decoderConfig.codec).sampleSize * oC.info.numberOfChannels;
-            if (KC = PC.byteLength / CC / oC.info.sampleRate, null !== oC.info.expectedNextPcmPacketTimestamp) {
-              const CC = AC - oC.info.expectedNextPcmPacketTimestamp;
-              if (CC < .01) AC = oC.info.expectedNextPcmPacketTimestamp;
+          this.validateTimestamp(Ts.track, Qs.timestamp, "key" === Qs.type);
+          let Ks = Qs.timestamp,
+            ls = Qs.duration;
+          if (Ts.info.requiresPcmTransformation) {
+            const ss = (0, ws.R)(Ts.info.decoderConfig.codec).sampleSize * Ts.info.numberOfChannels;
+            if (ls = Ds.byteLength / ss / Ts.info.sampleRate, null !== Ts.info.expectedNextPcmPacketTimestamp) {
+              const ss = Ks - Ts.info.expectedNextPcmPacketTimestamp;
+              if (ss < .01) Ks = Ts.info.expectedNextPcmPacketTimestamp;
               else {
-                const DC = await this.padWithSilence(oC, oC.info.expectedNextPcmPacketTimestamp, CC);
-                AC = oC.info.expectedNextPcmPacketTimestamp + DC
+                const Qs = await this.padWithSilence(Ts, Ts.info.expectedNextPcmPacketTimestamp, ss);
+                Ks = Ts.info.expectedNextPcmPacketTimestamp + Qs
               }
             }
-            oC.info.expectedNextPcmPacketTimestamp = AC + KC
+            Ts.info.expectedNextPcmPacketTimestamp = Ks + ls
           }
-          const vC = this.createSampleForTrack(oC, PC, AC, KC, DC.type);
-          await this.registerSample(oC, vC)
+          const vs = this.createSampleForTrack(Ts, Ds, Ks, ls, Qs.type);
+          await this.registerSample(Ts, vs)
         } finally {
-          oC()
+          Ts()
         }
       }
-      async padWithSilence(CC, DC, lC) {
-        const oC = hl(lC, CC.timescale);
-        if (lC = oC / CC.timescale, oC > 0) {
+      async padWithSilence(ss, Qs, fs) {
+        const Ts = Of(fs, ss.timescale);
+        if (fs = Ts / ss.timescale, Ts > 0) {
           const {
-            sampleSize: PC,
-            silentValue: AC
-          } = (0, aC.W)(CC.info.decoderConfig.codec), KC = oC * CC.info.numberOfChannels, LC = new Uint8Array(PC * KC).fill(AC), vC = this.createSampleForTrack(CC, new Uint8Array(LC.buffer), DC, lC, "key");
-          await this.registerSample(CC, vC)
+            sampleSize: Ds,
+            silentValue: Ks
+          } = (0, ws.R)(ss.info.decoderConfig.codec), ls = Ts * ss.info.numberOfChannels, Fs = new Uint8Array(Ds * ls).fill(Ks), vs = this.createSampleForTrack(ss, new Uint8Array(Fs.buffer), Qs, fs, "key");
+          await this.registerSample(ss, vs)
         }
-        return lC
+        return fs
       }
-      async addSubtitleCue(CC, DC, lC) {
-        const oC = await this.mutex.acquire();
+      async addSubtitleCue(ss, Qs, fs) {
+        const Ts = await this.mutex.acquire();
         try {
-          const oC = this.getSubtitleTrackData(CC, lC);
-          this.validateTimestamp(oC.track, DC.timestamp, !0), "webvtt" === CC.source._codec && (oC.cueQueue.push(DC), await this.processWebVTTCues(oC, DC.timestamp))
+          const Ts = this.getSubtitleTrackData(ss, fs);
+          this.validateTimestamp(Ts.track, Qs.timestamp, !0), "webvtt" === ss.source._codec && (Ts.cueQueue.push(Qs), await this.processWebVTTCues(Ts, Qs.timestamp))
         } finally {
-          oC()
+          Ts()
         }
       }
-      async processWebVTTCues(CC, DC) {
-        for (; CC.cueQueue.length > 0;) {
-          CC.lastCueEndTimestamp ??= Math.min(0, CC.cueQueue[0].timestamp);
-          const lC = new Set([]);
-          for (const vC of CC.cueQueue)(0, KC.O)(vC.timestamp <= DC), (0, KC.O)(CC.lastCueEndTimestamp <= vC.timestamp + vC.duration), lC.add(Math.max(vC.timestamp, CC.lastCueEndTimestamp)), lC.add(vC.timestamp + vC.duration);
-          const oC = [...lC].sort(((CC, DC) => CC - DC)),
-            aC = oC[0],
-            PC = oC[1] ?? aC;
-          if (DC < PC) break;
-          if (CC.lastCueEndTimestamp < aC) {
+      async processWebVTTCues(ss, Qs) {
+        for (; ss.cueQueue.length > 0;) {
+          ss.lastCueEndTimestamp ??= Math.min(0, ss.cueQueue[0].timestamp);
+          const fs = new Set([]);
+          for (const vs of ss.cueQueue)(0, ls.K)(vs.timestamp <= Qs), (0, ls.K)(ss.lastCueEndTimestamp <= vs.timestamp + vs.duration), fs.add(Math.max(vs.timestamp, ss.lastCueEndTimestamp)), fs.add(vs.timestamp + vs.duration);
+          const Ts = [...fs].sort(((ss, Qs) => ss - Qs)),
+            ws = Ts[0],
+            Ds = Ts[1] ?? ws;
+          if (Qs < Ds) break;
+          if (ss.lastCueEndTimestamp < ws) {
             this.auxWriter.seek(0);
-            const DC = VD();
-            this.auxBoxWriter.writeBox(DC);
-            const lC = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
-              oC = this.createSampleForTrack(CC, lC, CC.lastCueEndTimestamp, aC - CC.lastCueEndTimestamp, "key");
-            await this.registerSample(CC, oC), CC.lastCueEndTimestamp = aC
+            const Qs = YQ();
+            this.auxBoxWriter.writeBox(Qs);
+            const fs = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+              Ts = this.createSampleForTrack(ss, fs, ss.lastCueEndTimestamp, ws - ss.lastCueEndTimestamp, "key");
+            await this.registerSample(ss, Ts), ss.lastCueEndTimestamp = ws
           }
           this.auxWriter.seek(0);
-          for (let DC = 0; DC < CC.cueQueue.length; DC++) {
-            const lC = CC.cueQueue[DC];
-            if (lC.timestamp >= PC) break;
-            iC.j.lastIndex = 0;
-            const oC = iC.j.test(lC.text),
-              AC = lC.timestamp + lC.duration;
-            let KC = CC.cueToSourceId.get(lC);
-            if (void 0 === KC && PC < AC && (KC = CC.nextSourceId++, CC.cueToSourceId.set(lC, KC)), lC.notes) {
-              const CC = WD(lC.notes);
-              this.auxBoxWriter.writeBox(CC)
+          for (let Qs = 0; Qs < ss.cueQueue.length; Qs++) {
+            const fs = ss.cueQueue[Qs];
+            if (fs.timestamp >= Ds) break;
+            ys.i.lastIndex = 0;
+            const Ts = ys.i.test(fs.text),
+              Ks = fs.timestamp + fs.duration;
+            let ls = ss.cueToSourceId.get(fs);
+            if (void 0 === ls && Ds < Ks && (ls = ss.nextSourceId++, ss.cueToSourceId.set(fs, ls)), fs.notes) {
+              const ss = bQ(fs.notes);
+              this.auxBoxWriter.writeBox(ss)
             }
-            const LC = HD(lC.text, oC ? aC : null, lC.identifier ?? null, lC.settings ?? null, KC ?? null);
-            this.auxBoxWriter.writeBox(LC), AC === PC && CC.cueQueue.splice(DC--, 1)
+            const Fs = gQ(fs.text, Ts ? ws : null, fs.identifier ?? null, fs.settings ?? null, ls ?? null);
+            this.auxBoxWriter.writeBox(Fs), Ks === Ds && ss.cueQueue.splice(Qs--, 1)
           }
-          const AC = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
-            LC = this.createSampleForTrack(CC, AC, aC, PC - aC, "key");
-          await this.registerSample(CC, LC), CC.lastCueEndTimestamp = PC
+          const Ks = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+            Fs = this.createSampleForTrack(ss, Ks, ws, Ds - ws, "key");
+          await this.registerSample(ss, Fs), ss.lastCueEndTimestamp = Ds
         }
       }
-      createSampleForTrack(CC, DC, lC, oC, aC) {
+      createSampleForTrack(ss, Qs, fs, Ts, ws) {
         return {
-          timestamp: lC,
-          decodeTimestamp: lC,
-          duration: oC,
-          data: DC,
-          size: DC.byteLength,
-          type: aC,
-          timescaleUnitsToNextSample: hl(oC, CC.timescale)
+          timestamp: fs,
+          decodeTimestamp: fs,
+          duration: Ts,
+          data: Qs,
+          size: Qs.byteLength,
+          type: ws,
+          timescaleUnitsToNextSample: Of(Ts, ss.timescale)
         }
       }
-      processTimestamps(CC, DC) {
-        if (0 === CC.timestampProcessingQueue.length) return;
-        if ("audio" === CC.type && CC.info.requiresPcmTransformation) {
-          (0, KC.O)(!this.isFragmented), CC.startTimestampOffset ??= CC.timestampProcessingQueue[0].timestamp;
-          let DC = 0;
-          for (let lC = 0; lC < CC.timestampProcessingQueue.length; lC++) {
-            const oC = CC.timestampProcessingQueue[lC];
-            DC += hl(oC.duration, CC.timescale)
+      processTimestamps(ss, Qs) {
+        if (0 === ss.timestampProcessingQueue.length) return;
+        if ("audio" === ss.type && ss.info.requiresPcmTransformation) {
+          (0, ls.K)(!this.isFragmented), ss.startTimestampOffset ??= ss.timestampProcessingQueue[0].timestamp;
+          let Qs = 0;
+          for (let fs = 0; fs < ss.timestampProcessingQueue.length; fs++) {
+            const Ts = ss.timestampProcessingQueue[fs];
+            Qs += Of(Ts.duration, ss.timescale)
           }
-          if (0 === CC.timeToSampleTable.length) CC.timeToSampleTable.push({
-            sampleCount: DC,
+          if (0 === ss.timeToSampleTable.length) ss.timeToSampleTable.push({
+            sampleCount: Qs,
             sampleDelta: 1
           });
           else {
-            (0, KC.lc)(CC.timeToSampleTable).sampleCount += DC
+            (0, ls.mc)(ss.timeToSampleTable).sampleCount += Qs
           }
-          return void(CC.timestampProcessingQueue.length = 0)
+          return void(ss.timestampProcessingQueue.length = 0)
         }
-        const lC = CC.timestampProcessingQueue.map((CC => CC.timestamp)).sort(((CC, DC) => CC - DC));
-        this.isFragmented ? CC.startTimestampOffset ??= Math.min(lC[0], 0) : CC.startTimestampOffset ??= lC[0];
-        for (let oC = 0; oC < CC.timestampProcessingQueue.length; oC++) {
-          const DC = CC.timestampProcessingQueue[oC];
-          DC.decodeTimestamp = lC[oC];
-          const aC = hl(DC.timestamp - DC.decodeTimestamp, CC.timescale),
-            PC = hl(DC.duration, CC.timescale);
-          if (null !== CC.lastTimescaleUnits) {
-            (0, KC.O)(CC.lastSample);
-            const lC = hl(DC.decodeTimestamp, CC.timescale, !1),
-              oC = Math.round(lC - CC.lastTimescaleUnits);
-            if ((0, KC.O)(oC >= 0), CC.lastTimescaleUnits += oC, CC.lastSample.timescaleUnitsToNextSample = oC, !this.isFragmented) {
-              let DC = (0, KC.lc)(CC.timeToSampleTable);
-              if ((0, KC.O)(DC), 1 === DC.sampleCount) {
-                DC.sampleDelta = oC;
-                const lC = CC.timeToSampleTable[CC.timeToSampleTable.length - 2];
-                lC && lC.sampleDelta === oC && (lC.sampleCount++, CC.timeToSampleTable.pop(), DC = lC)
-              } else DC.sampleDelta !== oC && (DC.sampleCount--, CC.timeToSampleTable.push(DC = {
+        const fs = ss.timestampProcessingQueue.map((ss => ss.timestamp)).sort(((ss, Qs) => ss - Qs));
+        this.isFragmented ? ss.startTimestampOffset ??= Math.min(fs[0], 0) : ss.startTimestampOffset ??= fs[0];
+        for (let Ts = 0; Ts < ss.timestampProcessingQueue.length; Ts++) {
+          const Qs = ss.timestampProcessingQueue[Ts];
+          Qs.decodeTimestamp = fs[Ts];
+          const ws = Of(Qs.timestamp - Qs.decodeTimestamp, ss.timescale),
+            Ds = Of(Qs.duration, ss.timescale);
+          if (null !== ss.lastTimescaleUnits) {
+            (0, ls.K)(ss.lastSample);
+            const fs = Of(Qs.decodeTimestamp, ss.timescale, !1),
+              Ts = Math.round(fs - ss.lastTimescaleUnits);
+            if ((0, ls.K)(Ts >= 0), ss.lastTimescaleUnits += Ts, ss.lastSample.timescaleUnitsToNextSample = Ts, !this.isFragmented) {
+              let Qs = (0, ls.mc)(ss.timeToSampleTable);
+              if ((0, ls.K)(Qs), 1 === Qs.sampleCount) {
+                Qs.sampleDelta = Ts;
+                const fs = ss.timeToSampleTable[ss.timeToSampleTable.length - 2];
+                fs && fs.sampleDelta === Ts && (fs.sampleCount++, ss.timeToSampleTable.pop(), Qs = fs)
+              } else Qs.sampleDelta !== Ts && (Qs.sampleCount--, ss.timeToSampleTable.push(Qs = {
                 sampleCount: 1,
-                sampleDelta: oC
+                sampleDelta: Ts
               }));
-              DC.sampleDelta === PC ? DC.sampleCount++ : CC.timeToSampleTable.push({
+              Qs.sampleDelta === Ds ? Qs.sampleCount++ : ss.timeToSampleTable.push({
                 sampleCount: 1,
-                sampleDelta: PC
+                sampleDelta: Ds
               });
-              const lC = (0, KC.lc)(CC.compositionTimeOffsetTable);
-              (0, KC.O)(lC), lC.sampleCompositionTimeOffset === aC ? lC.sampleCount++ : CC.compositionTimeOffsetTable.push({
+              const fs = (0, ls.mc)(ss.compositionTimeOffsetTable);
+              (0, ls.K)(fs), fs.sampleCompositionTimeOffset === ws ? fs.sampleCount++ : ss.compositionTimeOffsetTable.push({
                 sampleCount: 1,
-                sampleCompositionTimeOffset: aC
+                sampleCompositionTimeOffset: ws
               })
             }
-          } else CC.lastTimescaleUnits = hl(DC.decodeTimestamp, CC.timescale, !1), this.isFragmented || (CC.timeToSampleTable.push({
+          } else ss.lastTimescaleUnits = Of(Qs.decodeTimestamp, ss.timescale, !1), this.isFragmented || (ss.timeToSampleTable.push({
             sampleCount: 1,
-            sampleDelta: PC
-          }), CC.compositionTimeOffsetTable.push({
+            sampleDelta: Ds
+          }), ss.compositionTimeOffsetTable.push({
             sampleCount: 1,
-            sampleCompositionTimeOffset: aC
+            sampleCompositionTimeOffset: ws
           }));
-          CC.lastSample = DC
+          ss.lastSample = Qs
         }
-        if (CC.timestampProcessingQueue.length = 0, (0, KC.O)(CC.lastSample), (0, KC.O)(null !== CC.lastTimescaleUnits), void 0 !== DC && 0 === CC.lastSample.timescaleUnitsToNextSample) {
-          (0, KC.O)("key" === DC.type);
-          const lC = hl(DC.timestamp, CC.timescale, !1),
-            oC = Math.round(lC - CC.lastTimescaleUnits);
-          CC.lastSample.timescaleUnitsToNextSample = oC
+        if (ss.timestampProcessingQueue.length = 0, (0, ls.K)(ss.lastSample), (0, ls.K)(null !== ss.lastTimescaleUnits), void 0 !== Qs && 0 === ss.lastSample.timescaleUnitsToNextSample) {
+          (0, ls.K)("key" === Qs.type);
+          const fs = Of(Qs.timestamp, ss.timescale, !1),
+            Ts = Math.round(fs - ss.lastTimescaleUnits);
+          ss.lastSample.timescaleUnitsToNextSample = Ts
         }
       }
-      async registerSample(CC, DC) {
-        "key" === DC.type && this.processTimestamps(CC, DC), CC.timestampProcessingQueue.push(DC), this.isFragmented ? (CC.sampleQueue.push(DC), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(CC, DC) : await this.addSampleToTrack(CC, DC)
+      async registerSample(ss, Qs) {
+        "key" === Qs.type && this.processTimestamps(ss, Qs), ss.timestampProcessingQueue.push(Qs), this.isFragmented ? (ss.sampleQueue.push(Qs), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(ss, Qs) : await this.addSampleToTrack(ss, Qs)
       }
-      async addSampleToTrack(CC, DC) {
-        if (!this.isFragmented && (CC.samples.push(DC), "reserve" === this.fastStart)) {
-          const DC = CC.track.metadata.maximumPacketCount;
-          if ((0, KC.O)(void 0 !== DC), CC.samples.length > DC) throw new Error(`Track #${CC.track.id} has already reached the maximum packet count (${DC}). Either add less packets or increase the maximum packet count.`)
+      async addSampleToTrack(ss, Qs) {
+        if (!this.isFragmented && (ss.samples.push(Qs), "reserve" === this.fastStart)) {
+          const Qs = ss.track.metadata.maximumPacketCount;
+          if ((0, ls.K)(void 0 !== Qs), ss.samples.length > Qs) throw new Error(`Track #${ss.track.id} has already reached the maximum packet count (${Qs}). Either add less packets or increase the maximum packet count.`)
         }
-        let lC = !1;
-        if (CC.currentChunk) {
-          CC.currentChunk.startTimestamp = Math.min(CC.currentChunk.startTimestamp, DC.timestamp);
-          const oC = DC.timestamp - CC.currentChunk.startTimestamp;
+        let fs = !1;
+        if (ss.currentChunk) {
+          ss.currentChunk.startTimestamp = Math.min(ss.currentChunk.startTimestamp, Qs.timestamp);
+          const Ts = Qs.timestamp - ss.currentChunk.startTimestamp;
           if (this.isFragmented) {
-            const aC = this.trackDatas.every((lC => {
-              if (CC === lC) return "key" === DC.type;
-              const oC = lC.sampleQueue[0];
-              return oC ? "key" === oC.type : lC.closed
+            const ws = this.trackDatas.every((fs => {
+              if (ss === fs) return "key" === Qs.type;
+              const Ts = fs.sampleQueue[0];
+              return Ts ? "key" === Ts.type : fs.closed
             }));
-            oC >= this.minimumFragmentDuration && aC && DC.timestamp > this.maxWrittenTimestamp && (lC = !0, await this.finalizeFragment())
-          } else lC = oC >= .5
-        } else lC = !0;
-        lC && (CC.currentChunk && await this.finalizeCurrentChunk(CC), CC.currentChunk = {
-          startTimestamp: DC.timestamp,
+            Ts >= this.minimumFragmentDuration && ws && Qs.timestamp > this.maxWrittenTimestamp && (fs = !0, await this.finalizeFragment())
+          } else fs = Ts >= .5
+        } else fs = !0;
+        fs && (ss.currentChunk && await this.finalizeCurrentChunk(ss), ss.currentChunk = {
+          startTimestamp: Qs.timestamp,
           samples: [],
           offset: null,
           moofOffset: null,
           trafIndex: null
-        }), (0, KC.O)(CC.currentChunk), CC.currentChunk.samples.push(DC), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, DC.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, DC.timestamp + DC.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, DC.timestamp))
+        }), (0, ls.K)(ss.currentChunk), ss.currentChunk.samples.push(Qs), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, Qs.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, Qs.timestamp + Qs.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, Qs.timestamp))
       }
-      async finalizeCurrentChunk(CC) {
-        if ((0, KC.O)(!this.isFragmented), (0, KC.O)(this.writer), !CC.currentChunk) return;
-        CC.finalizedChunks.push(CC.currentChunk), this.finalizedChunks.push(CC.currentChunk);
-        let DC = CC.currentChunk.samples.length;
-        if ("audio" === CC.type && CC.info.requiresPcmTransformation && (DC = CC.currentChunk.samples.reduce(((DC, lC) => DC + hl(lC.duration, CC.timescale)), 0)), 0 !== CC.compactlyCodedChunkTable.length && (0, KC.lc)(CC.compactlyCodedChunkTable).samplesPerChunk === DC || CC.compactlyCodedChunkTable.push({
-            firstChunk: CC.finalizedChunks.length,
-            samplesPerChunk: DC
+      async finalizeCurrentChunk(ss) {
+        if ((0, ls.K)(!this.isFragmented), (0, ls.K)(this.writer), !ss.currentChunk) return;
+        ss.finalizedChunks.push(ss.currentChunk), this.finalizedChunks.push(ss.currentChunk);
+        let Qs = ss.currentChunk.samples.length;
+        if ("audio" === ss.type && ss.info.requiresPcmTransformation && (Qs = ss.currentChunk.samples.reduce(((Qs, fs) => Qs + Of(fs.duration, ss.timescale)), 0)), 0 !== ss.compactlyCodedChunkTable.length && (0, ls.mc)(ss.compactlyCodedChunkTable).samplesPerChunk === Qs || ss.compactlyCodedChunkTable.push({
+            firstChunk: ss.finalizedChunks.length,
+            samplesPerChunk: Qs
           }), "in-memory" !== this.fastStart) {
-          CC.currentChunk.offset = this.writer.getPos();
-          for (const DC of CC.currentChunk.samples)(0, KC.O)(DC.data), this.writer.write(DC.data), DC.data = null;
+          ss.currentChunk.offset = this.writer.getPos();
+          for (const Qs of ss.currentChunk.samples)(0, ls.K)(Qs.data), this.writer.write(Qs.data), Qs.data = null;
           await this.writer.flush()
-        } else CC.currentChunk.offset = 0
+        } else ss.currentChunk.offset = 0
       }
       async interleaveSamples() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if ((0, KC.O)(this.isFragmented), CC || this.allTracksAreKnown()) CC: for (;;) {
-          let DC = null,
-            lC = 1 / 0;
-          for (const aC of this.trackDatas) {
-            if (!CC && 0 === aC.sampleQueue.length && !aC.closed) break CC;
-            aC.sampleQueue.length > 0 && aC.sampleQueue[0].timestamp < lC && (DC = aC, lC = aC.sampleQueue[0].timestamp)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ((0, ls.K)(this.isFragmented), ss || this.allTracksAreKnown()) ss: for (;;) {
+          let Qs = null,
+            fs = 1 / 0;
+          for (const ws of this.trackDatas) {
+            if (!ss && 0 === ws.sampleQueue.length && !ws.closed) break ss;
+            ws.sampleQueue.length > 0 && ws.sampleQueue[0].timestamp < fs && (Qs = ws, fs = ws.sampleQueue[0].timestamp)
           }
-          if (!DC) break;
-          const oC = DC.sampleQueue.shift();
-          await this.addSampleToTrack(DC, oC)
+          if (!Qs) break;
+          const Ts = Qs.sampleQueue.shift();
+          await this.addSampleToTrack(Qs, Ts)
         }
       }
       async finalizeFragment() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
-        if ((0, KC.O)(this.isFragmented), !this.wroteFragmentedHeader) {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
+        if ((0, ls.K)(this.isFragmented), !this.wroteFragmentedHeader) {
           this.wroteFragmentedHeader = !0;
-          const CC = this.initBoxWriter ?? this.boxWriter;
-          (0, KC.O)(CC), this.formatOptions.onMoov && CC.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
-          const DC = VC(this);
-          if (CC.writeBox(DC), this.formatOptions.onMoov) {
+          const ss = this.initBoxWriter ?? this.boxWriter;
+          (0, ls.K)(ss), this.formatOptions.onMoov && ss.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
+          const Qs = Ys(this);
+          if (ss.writeBox(Qs), this.formatOptions.onMoov) {
             const {
-              data: DC,
-              start: lC
-            } = CC.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(DC, lC)
+              data: Qs,
+              start: fs
+            } = ss.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(Qs, fs)
           }
           if (this.isCmaf) {
-            (0, KC.O)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new RC(this.writer);
-            const CC = this.boxWriter.measureBox(FC()),
-              DC = this.boxWriter.measureBox(JC(this, 0));
-            this.segmentHeaderSize = CC + DC, this.writer.seek(this.segmentHeaderSize)
+            (0, ls.K)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new ns(this.writer);
+            const ss = this.boxWriter.measureBox(Vs()),
+              Qs = this.boxWriter.measureBox(Es(this, 0));
+            this.segmentHeaderSize = ss + Qs, this.writer.seek(this.segmentHeaderSize)
           }
-        }(0, KC.O)(this.writer), (0, KC.O)(this.boxWriter);
-        const DC = this.trackDatas.filter((CC => CC.currentChunk));
-        if (0 === DC.length) return void(CC && await this.writer.flush());
-        const lC = this.nextFragmentNumber++,
-          oC = dD(lC, DC),
-          aC = this.writer.getPos(),
-          PC = aC + this.boxWriter.measureBox(oC);
-        let AC = PC + 8,
-          LC = 1 / 0;
-        for (let kC = 0; kC < DC.length; kC++) {
-          const CC = DC[kC];
-          (0, KC.O)(CC.currentChunk), (0, KC.O)(null !== CC.startTimestampOffset), CC.currentChunk.offset = AC, CC.currentChunk.moofOffset = aC, CC.currentChunk.trafIndex = kC, CC.currentChunk.startTimestamp -= CC.startTimestampOffset;
-          for (const DC of CC.currentChunk.samples) AC += DC.size, DC.timestamp -= CC.startTimestampOffset, DC.decodeTimestamp -= CC.startTimestampOffset;
-          LC = Math.min(LC, CC.currentChunk.startTimestamp)
+        }(0, ls.K)(this.writer), (0, ls.K)(this.boxWriter);
+        const Qs = this.trackDatas.filter((ss => ss.currentChunk));
+        if (0 === Qs.length) return void(ss && await this.writer.flush());
+        const fs = this.nextFragmentNumber++,
+          Ts = IQ(fs, Qs),
+          ws = this.writer.getPos(),
+          Ds = ws + this.boxWriter.measureBox(Ts);
+        let Ks = Ds + 8,
+          Fs = 1 / 0;
+        for (let Bs = 0; Bs < Qs.length; Bs++) {
+          const ss = Qs[Bs];
+          (0, ls.K)(ss.currentChunk), (0, ls.K)(null !== ss.startTimestampOffset), ss.currentChunk.offset = Ks, ss.currentChunk.moofOffset = ws, ss.currentChunk.trafIndex = Bs, ss.currentChunk.startTimestamp -= ss.startTimestampOffset;
+          for (const Qs of ss.currentChunk.samples) Ks += Qs.size, Qs.timestamp -= ss.startTimestampOffset, Qs.decodeTimestamp -= ss.startTimestampOffset;
+          Fs = Math.min(Fs, ss.currentChunk.startTimestamp)
         }
-        const vC = AC - PC,
-          bC = vC >= 2 ** 32;
-        if (bC)
-          for (const KC of DC) KC.currentChunk.offset += 8;
+        const vs = Ks - Ds,
+          Us = vs >= 2 ** 32;
+        if (Us)
+          for (const ls of Qs) ls.currentChunk.offset += 8;
         this.formatOptions.onMoof && this.writer.startTrackingWrites();
-        const cC = dD(lC, DC);
-        if (this.boxWriter.writeBox(cC), this.formatOptions.onMoof) {
+        const Hs = IQ(fs, Qs);
+        if (this.boxWriter.writeBox(Hs), this.formatOptions.onMoof) {
           const {
-            data: CC,
-            start: DC
+            data: ss,
+            start: Qs
           } = this.writer.stopTrackingWrites();
-          this.formatOptions.onMoof(CC, DC, LC)
-        }(0, KC.O)(this.writer.getPos() === PC), this.formatOptions.onMdat && this.writer.startTrackingWrites();
-        const hC = OC(bC);
-        hC.size = vC, this.boxWriter.writeBox(hC), this.writer.seek(PC + (bC ? 16 : 8));
-        for (const KC of DC)
-          for (const CC of KC.currentChunk.samples) this.writer.write(CC.data), CC.data = null;
+          this.formatOptions.onMoof(ss, Qs, Fs)
+        }(0, ls.K)(this.writer.getPos() === Ds), this.formatOptions.onMdat && this.writer.startTrackingWrites();
+        const as = zs(Us);
+        as.size = vs, this.boxWriter.writeBox(as), this.writer.seek(Ds + (Us ? 16 : 8));
+        for (const ls of Qs)
+          for (const ss of ls.currentChunk.samples) this.writer.write(ss.data), ss.data = null;
         if (this.formatOptions.onMdat) {
           const {
-            data: CC,
-            start: DC
+            data: ss,
+            start: Qs
           } = this.writer.stopTrackingWrites();
-          this.formatOptions.onMdat(CC, DC)
+          this.formatOptions.onMdat(ss, Qs)
         }
-        for (const KC of DC) KC.finalizedChunks.push(KC.currentChunk), this.finalizedChunks.push(KC.currentChunk), KC.currentChunk = null;
-        CC && await this.writer.flush()
+        for (const ls of Qs) ls.finalizedChunks.push(ls.currentChunk), this.finalizedChunks.push(ls.currentChunk), ls.currentChunk = null;
+        ss && await this.writer.flush()
       }
-      async registerSampleFastStartReserve(CC, DC) {
-        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(CC, DC)) : CC.sampleQueue.push(DC)
+      async registerSampleFastStartReserve(ss, Qs) {
+        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(ss, Qs)) : ss.sampleQueue.push(Qs)
       }
       async createFastStartReserveMdat() {
-        (0, KC.O)(this.writer), (0, KC.O)(this.boxWriter), this.ensureOneEnabledTrack();
-        const CC = VC(this),
-          DC = this.boxWriter.measureBox(CC) + this.computeSampleTableSizeUpperBound() + 4096;
-        (0, KC.O)(null !== this.ftypSize), this.writer.seek(this.ftypSize + DC), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = OC(!0), this.boxWriter.writeBox(this.mdat);
-        for (const lC of this.trackDatas) {
-          for (const CC of lC.sampleQueue) await this.addSampleToTrack(lC, CC);
-          lC.sampleQueue.length = 0
+        (0, ls.K)(this.writer), (0, ls.K)(this.boxWriter), this.ensureOneEnabledTrack();
+        const ss = Ys(this),
+          Qs = this.boxWriter.measureBox(ss) + this.computeSampleTableSizeUpperBound() + 4096;
+        (0, ls.K)(null !== this.ftypSize), this.writer.seek(this.ftypSize + Qs), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = zs(!0), this.boxWriter.writeBox(this.mdat);
+        for (const fs of this.trackDatas) {
+          for (const ss of fs.sampleQueue) await this.addSampleToTrack(fs, ss);
+          fs.sampleQueue.length = 0
         }
       }
       computeSampleTableSizeUpperBound() {
-        (0, KC.O)("reserve" === this.fastStart);
-        let CC = 0;
-        for (const DC of this.trackDatas) {
-          const lC = DC.track.metadata.maximumPacketCount;
-          (0, KC.O)(void 0 !== lC), CC += 8 * Math.ceil(2 / 3 * lC), CC += 4 * lC, CC += 8 * Math.ceil(2 / 3 * lC), CC += 12 * Math.ceil(2 / 3 * lC), CC += 4 * lC, CC += 8 * lC
+        (0, ls.K)("reserve" === this.fastStart);
+        let ss = 0;
+        for (const Qs of this.trackDatas) {
+          const fs = Qs.track.metadata.maximumPacketCount;
+          (0, ls.K)(void 0 !== fs), ss += 8 * Math.ceil(2 / 3 * fs), ss += 4 * fs, ss += 8 * Math.ceil(2 / 3 * fs), ss += 12 * Math.ceil(2 / 3 * fs), ss += 4 * fs, ss += 8 * fs
         }
-        return CC
+        return ss
       }
-      async onTrackClose(CC) {
-        const DC = await this.mutex.acquire(),
-          lC = this.trackDatas.find((DC => DC.track === CC));
-        lC && (lC.closed = !0, "subtitle" === lC.type && "webvtt" === CC.source._codec && await this.processWebVTTCues(lC, 1 / 0), this.processTimestamps(lC)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), DC()
+      async onTrackClose(ss) {
+        const Qs = await this.mutex.acquire(),
+          fs = this.trackDatas.find((Qs => Qs.track === ss));
+        fs && (fs.closed = !0, "subtitle" === fs.type && "webvtt" === ss.source._codec && await this.processWebVTTCues(fs, 1 / 0), this.processTimestamps(fs)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), Qs()
       }
       ensureOneEnabledTrack() {
-        for (const CC of ["video", "audio", "subtitle"]) {
-          const DC = this.trackDatas.filter((DC => DC.type === CC));
-          if (0 === DC.length) continue;
-          if (!DC.some((CC => !1 !== CC.track.metadata.disposition?.default))) {
-            const CC = DC[0];
-            CC.track.metadata.disposition = {
-              ...CC.track.metadata.disposition,
+        for (const ss of ["video", "audio", "subtitle"]) {
+          const Qs = this.trackDatas.filter((Qs => Qs.type === ss));
+          if (0 === Qs.length) continue;
+          if (!Qs.some((ss => !1 !== ss.track.metadata.disposition?.default))) {
+            const ss = Qs[0];
+            ss.track.metadata.disposition = {
+              ...ss.track.metadata.disposition,
               default: !0
             }
           }
         }
       }
       async forceFragmentFinalization() {
-        (0, KC.O)(this.isFragmented);
-        const CC = await this.mutex.acquire();
+        (0, ls.K)(this.isFragmented);
+        const ss = await this.mutex.acquire();
         try {
-          for (const CC of this.trackDatas) "subtitle" === CC.type && "webvtt" === CC.track.source._codec && await this.processWebVTTCues(CC, 1 / 0), this.processTimestamps(CC);
+          for (const ss of this.trackDatas) "subtitle" === ss.type && "webvtt" === ss.track.source._codec && await this.processWebVTTCues(ss, 1 / 0), this.processTimestamps(ss);
           await this.interleaveSamples(!0), await this.finalizeFragment()
         } finally {
-          CC()
+          ss()
         }
       }
       async finalize() {
-        const CC = await this.mutex.acquire();
+        const ss = await this.mutex.acquire();
         this.allTracksKnown.resolve(), this.ensureOneEnabledTrack(), this.mdat || "reserve" !== this.fastStart || await this.createFastStartReserveMdat();
-        for (const lC of this.trackDatas) lC.closed = !0, "subtitle" === lC.type && "webvtt" === lC.track.source._codec && await this.processWebVTTCues(lC, 1 / 0), this.processTimestamps(lC);
+        for (const fs of this.trackDatas) fs.closed = !0, "subtitle" === fs.type && "webvtt" === fs.track.source._codec && await this.processWebVTTCues(fs, 1 / 0), this.processTimestamps(fs);
         if (this.isFragmented) await this.interleaveSamples(!0), await this.finalizeFragment(!1);
         else
-          for (const lC of this.trackDatas) {
-            await this.finalizeCurrentChunk(lC);
-            const CC = kl(lC);
-            if (CC > 0) {
-              let DC = 0;
-              for (const CC of lC.samples) DC += CC.size;
-              lC.avgBitrate = Math.round(8 * DC / CC)
-            } else lC.avgBitrate = 0;
-            let DC = 0,
-              oC = 0,
-              aC = 0;
-            for (let PC = 0; PC < lC.samples.length; PC++) {
-              const CC = lC.samples[PC];
-              for (oC += CC.size; CC.decodeTimestamp - lC.samples[DC].decodeTimestamp >= 1;) oC -= lC.samples[DC].size, DC++;
-              aC = Math.max(aC, oC)
+          for (const fs of this.trackDatas) {
+            await this.finalizeCurrentChunk(fs);
+            const ss = Af(fs);
+            if (ss > 0) {
+              let Qs = 0;
+              for (const ss of fs.samples) Qs += ss.size;
+              fs.avgBitrate = Math.round(8 * Qs / ss)
+            } else fs.avgBitrate = 0;
+            let Qs = 0,
+              Ts = 0,
+              ws = 0;
+            for (let Ds = 0; Ds < fs.samples.length; Ds++) {
+              const ss = fs.samples[Ds];
+              for (Ts += ss.size; ss.decodeTimestamp - fs.samples[Qs].decodeTimestamp >= 1;) Ts -= fs.samples[Qs].size, Qs++;
+              ws = Math.max(ws, Ts)
             }
-            if (lC.maxBitrate = 8 * aC, null !== lC.startTimestampOffset)
-              for (let PC = 0; PC < lC.samples.length; PC++) {
-                const CC = lC.samples[PC];
-                CC.timestamp -= lC.startTimestampOffset, CC.decodeTimestamp -= lC.startTimestampOffset
+            if (fs.maxBitrate = 8 * ws, null !== fs.startTimestampOffset)
+              for (let Ds = 0; Ds < fs.samples.length; Ds++) {
+                const ss = fs.samples[Ds];
+                ss.timestamp -= fs.startTimestampOffset, ss.decodeTimestamp -= fs.startTimestampOffset
               }
           }
-        if ((0, KC.O)(this.writer), (0, KC.O)(this.boxWriter), "in-memory" === this.fastStart) {
-          let CC;
-          this.mdat = OC(!1);
-          for (let lC = 0; lC < 2; lC++) {
-            const DC = VC(this),
-              lC = this.boxWriter.measureBox(DC);
-            CC = this.boxWriter.measureBox(this.mdat);
-            let oC = this.writer.getPos() + lC + CC;
-            for (const aC of this.finalizedChunks) {
-              aC.offset = oC;
+        if ((0, ls.K)(this.writer), (0, ls.K)(this.boxWriter), "in-memory" === this.fastStart) {
+          let ss;
+          this.mdat = zs(!1);
+          for (let fs = 0; fs < 2; fs++) {
+            const Qs = Ys(this),
+              fs = this.boxWriter.measureBox(Qs);
+            ss = this.boxWriter.measureBox(this.mdat);
+            let Ts = this.writer.getPos() + fs + ss;
+            for (const ws of this.finalizedChunks) {
+              ws.offset = Ts;
               for (const {
-                  data: DC
+                  data: Qs
                 }
-                of aC.samples)(0, KC.O)(DC), oC += DC.byteLength, CC += DC.byteLength
+                of ws.samples)(0, ls.K)(Qs), Ts += Qs.byteLength, ss += Qs.byteLength
             }
-            if (oC < 2 ** 32) break;
-            CC >= 2 ** 32 && (this.mdat.largeSize = !0)
+            if (Ts < 2 ** 32) break;
+            ss >= 2 ** 32 && (this.mdat.largeSize = !0)
           }
           this.formatOptions.onMoov && this.writer.startTrackingWrites();
-          const DC = VC(this);
-          if (this.boxWriter.writeBox(DC), this.formatOptions.onMoov) {
+          const Qs = Ys(this);
+          if (this.boxWriter.writeBox(Qs), this.formatOptions.onMoov) {
             const {
-              data: CC,
-              start: DC
+              data: ss,
+              start: Qs
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(CC, DC)
+            this.formatOptions.onMoov(ss, Qs)
           }
-          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = CC, this.boxWriter.writeBox(this.mdat);
-          for (const lC of this.finalizedChunks)
-            for (const CC of lC.samples)(0, KC.O)(CC.data), this.writer.write(CC.data), CC.data = null;
+          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = ss, this.boxWriter.writeBox(this.mdat);
+          for (const fs of this.finalizedChunks)
+            for (const ss of fs.samples)(0, ls.K)(ss.data), this.writer.write(ss.data), ss.data = null;
           if (this.formatOptions.onMdat) {
             const {
-              data: CC,
-              start: DC
+              data: ss,
+              start: Qs
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMdat(CC, DC)
+            this.formatOptions.onMdat(ss, Qs)
           }
         } else if (this.isFragmented)
           if (this.isCmaf) {
-            const CC = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
-            this.writer.seek(0), this.boxWriter.writeBox(FC()), this.boxWriter.writeBox(JC(this, CC))
+            const ss = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
+            this.writer.seek(0), this.boxWriter.writeBox(Vs()), this.boxWriter.writeBox(Es(this, ss))
           } else {
-            const CC = this.writer.getPos(),
-              lC = (DC = this.trackDatas, qC("mfra", void 0, [...DC.map(JD), OD()]));
-            this.boxWriter.writeBox(lC);
-            const oC = this.writer.getPos() - CC;
-            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(oC)
+            const ss = this.writer.getPos(),
+              fs = (Qs = this.trackDatas, ms("mfra", void 0, [...Qs.map(EQ), zQ()]));
+            this.boxWriter.writeBox(fs);
+            const Ts = this.writer.getPos() - ss;
+            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(Ts)
           }
         else {
-          (0, KC.O)(this.mdat);
-          const CC = this.boxWriter.offsets.get(this.mdat);
-          (0, KC.O)(void 0 !== CC);
-          const DC = this.writer.getPos() - CC;
-          if (this.mdat.size = DC, this.mdat.largeSize = DC >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
+          (0, ls.K)(this.mdat);
+          const ss = this.boxWriter.offsets.get(this.mdat);
+          (0, ls.K)(void 0 !== ss);
+          const Qs = this.writer.getPos() - ss;
+          if (this.mdat.size = Qs, this.mdat.largeSize = Qs >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
             const {
-              data: CC,
-              start: DC
+              data: ss,
+              start: Qs
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMdat(CC, DC)
+            this.formatOptions.onMdat(ss, Qs)
           }
-          const lC = VC(this);
+          const fs = Ys(this);
           if ("reserve" === this.fastStart) {
-            (0, KC.O)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(lC);
-            const CC = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
+            (0, ls.K)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(fs);
+            const ss = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
             this.boxWriter.writeBox({
               type: "free",
-              size: CC
+              size: ss
             })
-          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(lC);
+          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(fs);
           if (this.formatOptions.onMoov) {
             const {
-              data: CC,
-              start: DC
+              data: ss,
+              start: Qs
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(CC, DC)
+            this.formatOptions.onMoov(ss, Qs)
           }
         }
-        var DC;
-        CC()
+        var Qs;
+        ss()
       }
     }
-    class rl {
-      constructor(CC) {
-        this.value = CC
+    class yf {
+      constructor(ss) {
+        this.value = ss
       }
     }
-    class yl {
-      constructor(CC) {
-        this.value = CC
+    class ef {
+      constructor(ss) {
+        this.value = ss
       }
     }
-    class il {
-      constructor(CC) {
-        this.value = CC
+    class nf {
+      constructor(ss) {
+        this.value = ss
       }
     }
-    class Xl {
-      constructor(CC) {
-        this.value = CC
+    class Nf {
+      constructor(ss) {
+        this.value = ss
       }
     }
-    var Rl;
-    ! function(CC) {
-      CC[CC.EBML = 440786851] = "EBML", CC[CC.EBMLVersion = 17030] = "EBMLVersion", CC[CC.EBMLReadVersion = 17143] = "EBMLReadVersion", CC[CC.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", CC[CC.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", CC[CC.DocType = 17026] = "DocType", CC[CC.DocTypeVersion = 17031] = "DocTypeVersion", CC[CC.DocTypeReadVersion = 17029] = "DocTypeReadVersion", CC[CC.Void = 236] = "Void", CC[CC.Segment = 408125543] = "Segment", CC[CC.SeekHead = 290298740] = "SeekHead", CC[CC.Seek = 19899] = "Seek", CC[CC.SeekID = 21419] = "SeekID", CC[CC.SeekPosition = 21420] = "SeekPosition", CC[CC.Duration = 17545] = "Duration", CC[CC.Info = 357149030] = "Info", CC[CC.TimestampScale = 2807729] = "TimestampScale", CC[CC.MuxingApp = 19840] = "MuxingApp", CC[CC.WritingApp = 22337] = "WritingApp", CC[CC.Tracks = 374648427] = "Tracks", CC[CC.TrackEntry = 174] = "TrackEntry", CC[CC.TrackNumber = 215] = "TrackNumber", CC[CC.TrackUID = 29637] = "TrackUID", CC[CC.TrackType = 131] = "TrackType", CC[CC.FlagEnabled = 185] = "FlagEnabled", CC[CC.FlagDefault = 136] = "FlagDefault", CC[CC.FlagForced = 21930] = "FlagForced", CC[CC.FlagOriginal = 21934] = "FlagOriginal", CC[CC.FlagHearingImpaired = 21931] = "FlagHearingImpaired", CC[CC.FlagVisualImpaired = 21932] = "FlagVisualImpaired", CC[CC.FlagCommentary = 21935] = "FlagCommentary", CC[CC.FlagLacing = 156] = "FlagLacing", CC[CC.Name = 21358] = "Name", CC[CC.Language = 2274716] = "Language", CC[CC.LanguageBCP47 = 2274717] = "LanguageBCP47", CC[CC.CodecID = 134] = "CodecID", CC[CC.CodecPrivate = 25506] = "CodecPrivate", CC[CC.CodecDelay = 22186] = "CodecDelay", CC[CC.SeekPreRoll = 22203] = "SeekPreRoll", CC[CC.DefaultDuration = 2352003] = "DefaultDuration", CC[CC.Video = 224] = "Video", CC[CC.PixelWidth = 176] = "PixelWidth", CC[CC.PixelHeight = 186] = "PixelHeight", CC[CC.DisplayWidth = 21680] = "DisplayWidth", CC[CC.DisplayHeight = 21690] = "DisplayHeight", CC[CC.DisplayUnit = 21682] = "DisplayUnit", CC[CC.AlphaMode = 21440] = "AlphaMode", CC[CC.Audio = 225] = "Audio", CC[CC.SamplingFrequency = 181] = "SamplingFrequency", CC[CC.Channels = 159] = "Channels", CC[CC.BitDepth = 25188] = "BitDepth", CC[CC.SimpleBlock = 163] = "SimpleBlock", CC[CC.BlockGroup = 160] = "BlockGroup", CC[CC.Block = 161] = "Block", CC[CC.BlockAdditions = 30113] = "BlockAdditions", CC[CC.BlockMore = 166] = "BlockMore", CC[CC.BlockAdditional = 165] = "BlockAdditional", CC[CC.BlockAddID = 238] = "BlockAddID", CC[CC.BlockDuration = 155] = "BlockDuration", CC[CC.ReferenceBlock = 251] = "ReferenceBlock", CC[CC.Cluster = 524531317] = "Cluster", CC[CC.Timestamp = 231] = "Timestamp", CC[CC.Cues = 475249515] = "Cues", CC[CC.CuePoint = 187] = "CuePoint", CC[CC.CueTime = 179] = "CueTime", CC[CC.CueTrackPositions = 183] = "CueTrackPositions", CC[CC.CueTrack = 247] = "CueTrack", CC[CC.CueClusterPosition = 241] = "CueClusterPosition", CC[CC.Colour = 21936] = "Colour", CC[CC.MatrixCoefficients = 21937] = "MatrixCoefficients", CC[CC.TransferCharacteristics = 21946] = "TransferCharacteristics", CC[CC.Primaries = 21947] = "Primaries", CC[CC.Range = 21945] = "Range", CC[CC.Projection = 30320] = "Projection", CC[CC.ProjectionType = 30321] = "ProjectionType", CC[CC.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", CC[CC.ProjectionPosePitch = 30324] = "ProjectionPosePitch", CC[CC.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", CC[CC.Attachments = 423732329] = "Attachments", CC[CC.AttachedFile = 24999] = "AttachedFile", CC[CC.FileDescription = 18046] = "FileDescription", CC[CC.FileName = 18030] = "FileName", CC[CC.FileMediaType = 18016] = "FileMediaType", CC[CC.FileData = 18012] = "FileData", CC[CC.FileUID = 18094] = "FileUID", CC[CC.Chapters = 272869232] = "Chapters", CC[CC.Tags = 307544935] = "Tags", CC[CC.Tag = 29555] = "Tag", CC[CC.Targets = 25536] = "Targets", CC[CC.TargetTypeValue = 26826] = "TargetTypeValue", CC[CC.TargetType = 25546] = "TargetType", CC[CC.TagTrackUID = 25541] = "TagTrackUID", CC[CC.TagEditionUID = 25545] = "TagEditionUID", CC[CC.TagChapterUID = 25540] = "TagChapterUID", CC[CC.TagAttachmentUID = 25542] = "TagAttachmentUID", CC[CC.SimpleTag = 26568] = "SimpleTag", CC[CC.TagName = 17827] = "TagName", CC[CC.TagLanguage = 17530] = "TagLanguage", CC[CC.TagString = 17543] = "TagString", CC[CC.TagBinary = 17541] = "TagBinary", CC[CC.ContentEncodings = 28032] = "ContentEncodings", CC[CC.ContentEncoding = 25152] = "ContentEncoding", CC[CC.ContentEncodingOrder = 20529] = "ContentEncodingOrder", CC[CC.ContentEncodingScope = 20530] = "ContentEncodingScope", CC[CC.ContentCompression = 20532] = "ContentCompression", CC[CC.ContentCompAlgo = 16980] = "ContentCompAlgo", CC[CC.ContentCompSettings = 16981] = "ContentCompSettings", CC[CC.ContentEncryption = 20533] = "ContentEncryption"
-    }(Rl || (Rl = {}));
-    Rl.EBML, Rl.Segment, Rl.SeekHead, Rl.Info, Rl.Cluster, Rl.Tracks, Rl.Cues, Rl.Attachments, Rl.Chapters, Rl.Tags;
-    const El = CC => CC < 256 ? 1 : CC < 65536 ? 2 : CC < 1 << 24 ? 3 : CC < 2 ** 32 ? 4 : CC < 2 ** 40 ? 5 : 6,
-      xl = CC => CC < 256n ? 1 : CC < 65536n ? 2 : CC < 1n << 24n ? 3 : CC < 1n << 32n ? 4 : CC < 1n << 40n ? 5 : CC < 1n << 48n ? 6 : CC < 1n << 56n ? 7 : 8,
-      nl = CC => CC >= -64 && CC < 64 ? 1 : CC >= -8192 && CC < 8192 ? 2 : CC >= -1048576 && CC < 1 << 20 ? 3 : CC >= -(1 << 27) && CC < 1 << 27 ? 4 : CC >= -(2 ** 34) && CC < 2 ** 34 ? 5 : 6;
-    class wl {
-      constructor(CC) {
-        this.writer = CC, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
+    var Gf;
+    ! function(ss) {
+      ss[ss.EBML = 440786851] = "EBML", ss[ss.EBMLVersion = 17030] = "EBMLVersion", ss[ss.EBMLReadVersion = 17143] = "EBMLReadVersion", ss[ss.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", ss[ss.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", ss[ss.DocType = 17026] = "DocType", ss[ss.DocTypeVersion = 17031] = "DocTypeVersion", ss[ss.DocTypeReadVersion = 17029] = "DocTypeReadVersion", ss[ss.Void = 236] = "Void", ss[ss.Segment = 408125543] = "Segment", ss[ss.SeekHead = 290298740] = "SeekHead", ss[ss.Seek = 19899] = "Seek", ss[ss.SeekID = 21419] = "SeekID", ss[ss.SeekPosition = 21420] = "SeekPosition", ss[ss.Duration = 17545] = "Duration", ss[ss.Info = 357149030] = "Info", ss[ss.TimestampScale = 2807729] = "TimestampScale", ss[ss.MuxingApp = 19840] = "MuxingApp", ss[ss.WritingApp = 22337] = "WritingApp", ss[ss.Tracks = 374648427] = "Tracks", ss[ss.TrackEntry = 174] = "TrackEntry", ss[ss.TrackNumber = 215] = "TrackNumber", ss[ss.TrackUID = 29637] = "TrackUID", ss[ss.TrackType = 131] = "TrackType", ss[ss.FlagEnabled = 185] = "FlagEnabled", ss[ss.FlagDefault = 136] = "FlagDefault", ss[ss.FlagForced = 21930] = "FlagForced", ss[ss.FlagOriginal = 21934] = "FlagOriginal", ss[ss.FlagHearingImpaired = 21931] = "FlagHearingImpaired", ss[ss.FlagVisualImpaired = 21932] = "FlagVisualImpaired", ss[ss.FlagCommentary = 21935] = "FlagCommentary", ss[ss.FlagLacing = 156] = "FlagLacing", ss[ss.Name = 21358] = "Name", ss[ss.Language = 2274716] = "Language", ss[ss.LanguageBCP47 = 2274717] = "LanguageBCP47", ss[ss.CodecID = 134] = "CodecID", ss[ss.CodecPrivate = 25506] = "CodecPrivate", ss[ss.CodecDelay = 22186] = "CodecDelay", ss[ss.SeekPreRoll = 22203] = "SeekPreRoll", ss[ss.DefaultDuration = 2352003] = "DefaultDuration", ss[ss.Video = 224] = "Video", ss[ss.PixelWidth = 176] = "PixelWidth", ss[ss.PixelHeight = 186] = "PixelHeight", ss[ss.DisplayWidth = 21680] = "DisplayWidth", ss[ss.DisplayHeight = 21690] = "DisplayHeight", ss[ss.DisplayUnit = 21682] = "DisplayUnit", ss[ss.AlphaMode = 21440] = "AlphaMode", ss[ss.Audio = 225] = "Audio", ss[ss.SamplingFrequency = 181] = "SamplingFrequency", ss[ss.Channels = 159] = "Channels", ss[ss.BitDepth = 25188] = "BitDepth", ss[ss.SimpleBlock = 163] = "SimpleBlock", ss[ss.BlockGroup = 160] = "BlockGroup", ss[ss.Block = 161] = "Block", ss[ss.BlockAdditions = 30113] = "BlockAdditions", ss[ss.BlockMore = 166] = "BlockMore", ss[ss.BlockAdditional = 165] = "BlockAdditional", ss[ss.BlockAddID = 238] = "BlockAddID", ss[ss.BlockDuration = 155] = "BlockDuration", ss[ss.ReferenceBlock = 251] = "ReferenceBlock", ss[ss.Cluster = 524531317] = "Cluster", ss[ss.Timestamp = 231] = "Timestamp", ss[ss.Cues = 475249515] = "Cues", ss[ss.CuePoint = 187] = "CuePoint", ss[ss.CueTime = 179] = "CueTime", ss[ss.CueTrackPositions = 183] = "CueTrackPositions", ss[ss.CueTrack = 247] = "CueTrack", ss[ss.CueClusterPosition = 241] = "CueClusterPosition", ss[ss.Colour = 21936] = "Colour", ss[ss.MatrixCoefficients = 21937] = "MatrixCoefficients", ss[ss.TransferCharacteristics = 21946] = "TransferCharacteristics", ss[ss.Primaries = 21947] = "Primaries", ss[ss.Range = 21945] = "Range", ss[ss.Projection = 30320] = "Projection", ss[ss.ProjectionType = 30321] = "ProjectionType", ss[ss.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", ss[ss.ProjectionPosePitch = 30324] = "ProjectionPosePitch", ss[ss.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", ss[ss.Attachments = 423732329] = "Attachments", ss[ss.AttachedFile = 24999] = "AttachedFile", ss[ss.FileDescription = 18046] = "FileDescription", ss[ss.FileName = 18030] = "FileName", ss[ss.FileMediaType = 18016] = "FileMediaType", ss[ss.FileData = 18012] = "FileData", ss[ss.FileUID = 18094] = "FileUID", ss[ss.Chapters = 272869232] = "Chapters", ss[ss.Tags = 307544935] = "Tags", ss[ss.Tag = 29555] = "Tag", ss[ss.Targets = 25536] = "Targets", ss[ss.TargetTypeValue = 26826] = "TargetTypeValue", ss[ss.TargetType = 25546] = "TargetType", ss[ss.TagTrackUID = 25541] = "TagTrackUID", ss[ss.TagEditionUID = 25545] = "TagEditionUID", ss[ss.TagChapterUID = 25540] = "TagChapterUID", ss[ss.TagAttachmentUID = 25542] = "TagAttachmentUID", ss[ss.SimpleTag = 26568] = "SimpleTag", ss[ss.TagName = 17827] = "TagName", ss[ss.TagLanguage = 17530] = "TagLanguage", ss[ss.TagString = 17543] = "TagString", ss[ss.TagBinary = 17541] = "TagBinary", ss[ss.ContentEncodings = 28032] = "ContentEncodings", ss[ss.ContentEncoding = 25152] = "ContentEncoding", ss[ss.ContentEncodingOrder = 20529] = "ContentEncodingOrder", ss[ss.ContentEncodingScope = 20530] = "ContentEncodingScope", ss[ss.ContentCompression = 20532] = "ContentCompression", ss[ss.ContentCompAlgo = 16980] = "ContentCompAlgo", ss[ss.ContentCompSettings = 16981] = "ContentCompSettings", ss[ss.ContentEncryption = 20533] = "ContentEncryption"
+    }(Gf || (Gf = {}));
+    Gf.EBML, Gf.Segment, Gf.SeekHead, Gf.Info, Gf.Cluster, Gf.Tracks, Gf.Cues, Gf.Attachments, Gf.Chapters, Gf.Tags;
+    const jf = ss => ss < 256 ? 1 : ss < 65536 ? 2 : ss < 1 << 24 ? 3 : ss < 2 ** 32 ? 4 : ss < 2 ** 40 ? 5 : 6,
+      Cf = ss => ss < 256n ? 1 : ss < 65536n ? 2 : ss < 1n << 24n ? 3 : ss < 1n << 32n ? 4 : ss < 1n << 40n ? 5 : ss < 1n << 48n ? 6 : ss < 1n << 56n ? 7 : 8,
+      kf = ss => ss >= -64 && ss < 64 ? 1 : ss >= -8192 && ss < 8192 ? 2 : ss >= -1048576 && ss < 1 << 20 ? 3 : ss >= -(1 << 27) && ss < 1 << 27 ? 4 : ss >= -(2 ** 34) && ss < 2 ** 34 ? 5 : 6;
+    class hf {
+      constructor(ss) {
+        this.writer = ss, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
       }
-      writeByte(CC) {
-        this.helperView.setUint8(0, CC), this.writer.write(this.helper.subarray(0, 1))
+      writeByte(ss) {
+        this.helperView.setUint8(0, ss), this.writer.write(this.helper.subarray(0, 1))
       }
-      writeFloat32(CC) {
-        this.helperView.setFloat32(0, CC, !1), this.writer.write(this.helper.subarray(0, 4))
+      writeFloat32(ss) {
+        this.helperView.setFloat32(0, ss, !1), this.writer.write(this.helper.subarray(0, 4))
       }
-      writeFloat64(CC) {
-        this.helperView.setFloat64(0, CC, !1), this.writer.write(this.helper)
+      writeFloat64(ss) {
+        this.helperView.setFloat64(0, ss, !1), this.writer.write(this.helper)
       }
-      writeUnsignedInt(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : El(CC),
-          lC = 0;
-        switch (DC) {
+      writeUnsignedInt(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : jf(ss),
+          fs = 0;
+        switch (Qs) {
           case 6:
-            this.helperView.setUint8(lC++, CC / 2 ** 40 | 0);
+            this.helperView.setUint8(fs++, ss / 2 ** 40 | 0);
           case 5:
-            this.helperView.setUint8(lC++, CC / 2 ** 32 | 0);
+            this.helperView.setUint8(fs++, ss / 2 ** 32 | 0);
           case 4:
-            this.helperView.setUint8(lC++, CC >> 24);
+            this.helperView.setUint8(fs++, ss >> 24);
           case 3:
-            this.helperView.setUint8(lC++, CC >> 16);
+            this.helperView.setUint8(fs++, ss >> 16);
           case 2:
-            this.helperView.setUint8(lC++, CC >> 8);
+            this.helperView.setUint8(fs++, ss >> 8);
           case 1:
-            this.helperView.setUint8(lC++, CC);
+            this.helperView.setUint8(fs++, ss);
             break;
           default:
-            throw new Error("Bad unsigned int size " + DC)
+            throw new Error("Bad unsigned int size " + Qs)
         }
-        this.writer.write(this.helper.subarray(0, lC))
+        this.writer.write(this.helper.subarray(0, fs))
       }
-      writeUnsignedBigInt(CC) {
-        let DC = 0;
-        for (let lC = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xl(CC)) - 1; lC >= 0; lC--) this.helperView.setUint8(DC++, Number(CC >> BigInt(8 * lC) & 0xffn));
-        this.writer.write(this.helper.subarray(0, DC))
+      writeUnsignedBigInt(ss) {
+        let Qs = 0;
+        for (let fs = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cf(ss)) - 1; fs >= 0; fs--) this.helperView.setUint8(Qs++, Number(ss >> BigInt(8 * fs) & 0xffn));
+        this.writer.write(this.helper.subarray(0, Qs))
       }
-      writeSignedInt(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nl(CC);
-        CC < 0 && (CC += 2 ** (8 * DC)), this.writeUnsignedInt(CC, DC)
+      writeSignedInt(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kf(ss);
+        ss < 0 && (ss += 2 ** (8 * Qs)), this.writeUnsignedInt(ss, Qs)
       }
-      writeVarInt(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (CC => {
-            if (CC < 127) return 1;
-            if (CC < 16383) return 2;
-            if (CC < 2097151) return 3;
-            if (CC < 268435455) return 4;
-            if (CC < 2 ** 35 - 1) return 5;
-            if (CC < 2 ** 42 - 1) return 6;
-            throw new Error("EBML varint size not supported " + CC)
-          })(CC),
-          lC = 0;
-        switch (DC) {
+      writeVarInt(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (ss => {
+            if (ss < 127) return 1;
+            if (ss < 16383) return 2;
+            if (ss < 2097151) return 3;
+            if (ss < 268435455) return 4;
+            if (ss < 2 ** 35 - 1) return 5;
+            if (ss < 2 ** 42 - 1) return 6;
+            throw new Error("EBML varint size not supported " + ss)
+          })(ss),
+          fs = 0;
+        switch (Qs) {
           case 1:
-            this.helperView.setUint8(lC++, 128 | CC);
+            this.helperView.setUint8(fs++, 128 | ss);
             break;
           case 2:
-            this.helperView.setUint8(lC++, 64 | CC >> 8), this.helperView.setUint8(lC++, CC);
+            this.helperView.setUint8(fs++, 64 | ss >> 8), this.helperView.setUint8(fs++, ss);
             break;
           case 3:
-            this.helperView.setUint8(lC++, 32 | CC >> 16), this.helperView.setUint8(lC++, CC >> 8), this.helperView.setUint8(lC++, CC);
+            this.helperView.setUint8(fs++, 32 | ss >> 16), this.helperView.setUint8(fs++, ss >> 8), this.helperView.setUint8(fs++, ss);
             break;
           case 4:
-            this.helperView.setUint8(lC++, 16 | CC >> 24), this.helperView.setUint8(lC++, CC >> 16), this.helperView.setUint8(lC++, CC >> 8), this.helperView.setUint8(lC++, CC);
+            this.helperView.setUint8(fs++, 16 | ss >> 24), this.helperView.setUint8(fs++, ss >> 16), this.helperView.setUint8(fs++, ss >> 8), this.helperView.setUint8(fs++, ss);
             break;
           case 5:
-            this.helperView.setUint8(lC++, 8 | CC / 2 ** 32 & 7), this.helperView.setUint8(lC++, CC >> 24), this.helperView.setUint8(lC++, CC >> 16), this.helperView.setUint8(lC++, CC >> 8), this.helperView.setUint8(lC++, CC);
+            this.helperView.setUint8(fs++, 8 | ss / 2 ** 32 & 7), this.helperView.setUint8(fs++, ss >> 24), this.helperView.setUint8(fs++, ss >> 16), this.helperView.setUint8(fs++, ss >> 8), this.helperView.setUint8(fs++, ss);
             break;
           case 6:
-            this.helperView.setUint8(lC++, 4 | CC / 2 ** 40 & 3), this.helperView.setUint8(lC++, CC / 2 ** 32 | 0), this.helperView.setUint8(lC++, CC >> 24), this.helperView.setUint8(lC++, CC >> 16), this.helperView.setUint8(lC++, CC >> 8), this.helperView.setUint8(lC++, CC);
+            this.helperView.setUint8(fs++, 4 | ss / 2 ** 40 & 3), this.helperView.setUint8(fs++, ss / 2 ** 32 | 0), this.helperView.setUint8(fs++, ss >> 24), this.helperView.setUint8(fs++, ss >> 16), this.helperView.setUint8(fs++, ss >> 8), this.helperView.setUint8(fs++, ss);
             break;
           default:
-            throw new Error("Bad EBML varint size " + DC)
+            throw new Error("Bad EBML varint size " + Qs)
         }
-        this.writer.write(this.helper.subarray(0, lC))
+        this.writer.write(this.helper.subarray(0, fs))
       }
-      writeAsciiString(CC) {
-        this.writer.write(new Uint8Array(CC.split("").map((CC => CC.charCodeAt(0)))))
+      writeAsciiString(ss) {
+        this.writer.write(new Uint8Array(ss.split("").map((ss => ss.charCodeAt(0)))))
       }
-      writeEBML(CC) {
-        if (null !== CC)
-          if (CC instanceof Uint8Array) this.writer.write(CC);
-          else if (Array.isArray(CC))
-          for (const DC of CC) this.writeEBML(DC);
-        else if (this.offsets.set(CC, this.writer.getPos()), this.writeUnsignedInt(CC.id), Array.isArray(CC.data)) {
-          const DC = this.writer.getPos(),
-            lC = -1 === CC.size ? 1 : CC.size ?? 4; - 1 === CC.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + lC);
-          const oC = this.writer.getPos();
-          if (this.dataOffsets.set(CC, oC), this.writeEBML(CC.data), -1 !== CC.size) {
-            const CC = this.writer.getPos() - oC,
-              aC = this.writer.getPos();
-            this.writer.seek(DC), this.writeVarInt(CC, lC), this.writer.seek(aC)
+      writeEBML(ss) {
+        if (null !== ss)
+          if (ss instanceof Uint8Array) this.writer.write(ss);
+          else if (Array.isArray(ss))
+          for (const Qs of ss) this.writeEBML(Qs);
+        else if (this.offsets.set(ss, this.writer.getPos()), this.writeUnsignedInt(ss.id), Array.isArray(ss.data)) {
+          const Qs = this.writer.getPos(),
+            fs = -1 === ss.size ? 1 : ss.size ?? 4; - 1 === ss.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + fs);
+          const Ts = this.writer.getPos();
+          if (this.dataOffsets.set(ss, Ts), this.writeEBML(ss.data), -1 !== ss.size) {
+            const ss = this.writer.getPos() - Ts,
+              ws = this.writer.getPos();
+            this.writer.seek(Qs), this.writeVarInt(ss, fs), this.writer.seek(ws)
           }
-        } else if ("number" === typeof CC.data) {
-          const DC = CC.size ?? El(CC.data);
-          this.writeVarInt(DC), this.writeUnsignedInt(CC.data, DC)
-        } else if ("bigint" === typeof CC.data) {
-          const DC = CC.size ?? xl(CC.data);
-          this.writeVarInt(DC), this.writeUnsignedBigInt(CC.data, DC)
-        } else if ("string" === typeof CC.data) this.writeVarInt(CC.data.length), this.writeAsciiString(CC.data);
-        else if (CC.data instanceof Uint8Array) this.writeVarInt(CC.data.byteLength, CC.size), this.writer.write(CC.data);
-        else if (CC.data instanceof rl) this.writeVarInt(4), this.writeFloat32(CC.data.value);
-        else if (CC.data instanceof yl) this.writeVarInt(8), this.writeFloat64(CC.data.value);
-        else if (CC.data instanceof il) {
-          const DC = CC.size ?? nl(CC.data.value);
-          this.writeVarInt(DC), this.writeSignedInt(CC.data.value, DC)
-        } else if (CC.data instanceof Xl) {
-          const DC = KC.jd.encode(CC.data.value);
-          this.writeVarInt(DC.length), this.writer.write(DC)
-        } else(0, KC.K)(CC.data)
+        } else if ("number" === typeof ss.data) {
+          const Qs = ss.size ?? jf(ss.data);
+          this.writeVarInt(Qs), this.writeUnsignedInt(ss.data, Qs)
+        } else if ("bigint" === typeof ss.data) {
+          const Qs = ss.size ?? Cf(ss.data);
+          this.writeVarInt(Qs), this.writeUnsignedBigInt(ss.data, Qs)
+        } else if ("string" === typeof ss.data) this.writeVarInt(ss.data.length), this.writeAsciiString(ss.data);
+        else if (ss.data instanceof Uint8Array) this.writeVarInt(ss.data.byteLength, ss.size), this.writer.write(ss.data);
+        else if (ss.data instanceof yf) this.writeVarInt(4), this.writeFloat32(ss.data.value);
+        else if (ss.data instanceof ef) this.writeVarInt(8), this.writeFloat64(ss.data.value);
+        else if (ss.data instanceof nf) {
+          const Qs = ss.size ?? kf(ss.data.value);
+          this.writeVarInt(Qs), this.writeSignedInt(ss.data.value, Qs)
+        } else if (ss.data instanceof Nf) {
+          const Qs = ls.od.encode(ss.data.value);
+          this.writeVarInt(Qs.length), this.writer.write(Qs)
+        } else(0, ls.I)(ss.data)
       }
     }
-    const ul = {
+    const Zf = {
       avc: "V_MPEG4/ISO/AVC",
       hevc: "V_MPEGH/ISO/HEVC",
       vp8: "V_VP8",
@@ -5268,365 +5268,365 @@ export const modules = {
       "pcm-f64": "A_PCM/FLOAT/IEEE",
       webvtt: "S_TEXT/WEBVTT"
     };
-    const jl = {
+    const Lf = {
       video: 1,
       audio: 2,
       subtitle: 17
     };
-    class Sl extends QC {
-      constructor(CC, DC) {
-        super(CC), this.trackDatas = [], this.allTracksKnown = (0, KC.Ec)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = DC
+    class df extends Os {
+      constructor(ss, Qs) {
+        super(ss), this.trackDatas = [], this.allTracksKnown = (0, ls.Dc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = Qs
       }
       async start() {
-        const CC = await this.mutex.acquire();
-        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new wl(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
-        for (const DC of this.output.tracks) DC.isVideoTrack() && DC.metadata.decoderConfig ? this.getVideoTrackData(DC, DC.metadata.primingPacket ?? null, {
-          decoderConfig: DC.metadata.decoderConfig
-        }) : DC.isAudioTrack() && DC.metadata.decoderConfig && this.getAudioTrackData(DC, DC.metadata.primingPacket ?? null, {
-          decoderConfig: DC.metadata.decoderConfig
+        const ss = await this.mutex.acquire();
+        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new hf(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
+        for (const Qs of this.output.tracks) Qs.isVideoTrack() && Qs.metadata.decoderConfig ? this.getVideoTrackData(Qs, Qs.metadata.primingPacket ?? null, {
+          decoderConfig: Qs.metadata.decoderConfig
+        }) : Qs.isAudioTrack() && Qs.metadata.decoderConfig && this.getAudioTrackData(Qs, Qs.metadata.primingPacket ?? null, {
+          decoderConfig: Qs.metadata.decoderConfig
         });
-        CC()
+        ss()
       }
       writeEBMLHeader() {
         this.format._options.onEbmlHeader && this.writer.startTrackingWrites();
-        const CC = {
-          id: Rl.EBML,
+        const ss = {
+          id: Gf.EBML,
           data: [{
-            id: Rl.EBMLVersion,
+            id: Gf.EBMLVersion,
             data: 1
           }, {
-            id: Rl.EBMLReadVersion,
+            id: Gf.EBMLReadVersion,
             data: 1
           }, {
-            id: Rl.EBMLMaxIDLength,
+            id: Gf.EBMLMaxIDLength,
             data: 4
           }, {
-            id: Rl.EBMLMaxSizeLength,
+            id: Gf.EBMLMaxSizeLength,
             data: 8
           }, {
-            id: Rl.DocType,
-            data: this.format instanceof Fl ? "webm" : "matroska"
+            id: Gf.DocType,
+            data: this.format instanceof zf ? "webm" : "matroska"
           }, {
-            id: Rl.DocTypeVersion,
+            id: Gf.DocTypeVersion,
             data: 4
           }, {
-            id: Rl.DocTypeReadVersion,
+            id: Gf.DocTypeReadVersion,
             data: 2
           }]
         };
-        if (this.ebmlWriter.writeEBML(CC), this.format._options.onEbmlHeader) {
+        if (this.ebmlWriter.writeEBML(ss), this.format._options.onEbmlHeader) {
           const {
-            data: CC,
-            start: DC
+            data: ss,
+            start: Qs
           } = this.writer.stopTrackingWrites();
-          this.format._options.onEbmlHeader(CC, DC)
+          this.format._options.onEbmlHeader(ss, Qs)
         }
       }
-      maybeCreateSeekHead(CC) {
+      maybeCreateSeekHead(ss) {
         if (this.format._options.appendOnly) return;
-        const DC = new Uint8Array([28, 83, 187, 107]),
-          lC = new Uint8Array([21, 73, 169, 102]),
-          oC = new Uint8Array([22, 84, 174, 107]),
-          aC = new Uint8Array([25, 65, 164, 105]),
-          PC = new Uint8Array([18, 84, 195, 103]),
-          AC = {
-            id: Rl.SeekHead,
+        const Qs = new Uint8Array([28, 83, 187, 107]),
+          fs = new Uint8Array([21, 73, 169, 102]),
+          Ts = new Uint8Array([22, 84, 174, 107]),
+          ws = new Uint8Array([25, 65, 164, 105]),
+          Ds = new Uint8Array([18, 84, 195, 103]),
+          Ks = {
+            id: Gf.SeekHead,
             data: [{
-              id: Rl.Seek,
+              id: Gf.Seek,
               data: [{
-                id: Rl.SeekID,
-                data: lC
+                id: Gf.SeekID,
+                data: fs
               }, {
-                id: Rl.SeekPosition,
+                id: Gf.SeekPosition,
                 size: 5,
-                data: CC ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
+                data: ss ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
               }]
             }, {
-              id: Rl.Seek,
+              id: Gf.Seek,
               data: [{
-                id: Rl.SeekID,
-                data: oC
+                id: Gf.SeekID,
+                data: Ts
               }, {
-                id: Rl.SeekPosition,
+                id: Gf.SeekPosition,
                 size: 5,
-                data: CC ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
+                data: ss ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
               }]
             }, this.attachmentsElement ? {
-              id: Rl.Seek,
+              id: Gf.Seek,
               data: [{
-                id: Rl.SeekID,
-                data: aC
+                id: Gf.SeekID,
+                data: ws
               }, {
-                id: Rl.SeekPosition,
+                id: Gf.SeekPosition,
                 size: 5,
-                data: CC ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
+                data: ss ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
               }]
             } : null, this.tagsElement ? {
-              id: Rl.Seek,
+              id: Gf.Seek,
               data: [{
-                id: Rl.SeekID,
-                data: PC
+                id: Gf.SeekID,
+                data: Ds
               }, {
-                id: Rl.SeekPosition,
+                id: Gf.SeekPosition,
                 size: 5,
-                data: CC ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
+                data: ss ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
               }]
             } : null, {
-              id: Rl.Seek,
+              id: Gf.Seek,
               data: [{
-                id: Rl.SeekID,
-                data: DC
+                id: Gf.SeekID,
+                data: Qs
               }, {
-                id: Rl.SeekPosition,
+                id: Gf.SeekPosition,
                 size: 5,
-                data: CC ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
+                data: ss ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
               }]
             }]
           };
-        this.seekHead = AC
+        this.seekHead = Ks
       }
       createSegmentInfo() {
-        const CC = {
-          id: Rl.Duration,
-          data: new yl(0)
+        const ss = {
+          id: Gf.Duration,
+          data: new ef(0)
         };
-        this.segmentDuration = CC;
-        const DC = {
-          id: Rl.Info,
+        this.segmentDuration = ss;
+        const Qs = {
+          id: Gf.Info,
           data: [{
-            id: Rl.TimestampScale,
+            id: Gf.TimestampScale,
             data: 1e6
           }, {
-            id: Rl.MuxingApp,
-            data: XC.c
+            id: Gf.MuxingApp,
+            data: es.c
           }, {
-            id: Rl.WritingApp,
-            data: XC.c
-          }, this.format._options.appendOnly ? null : CC]
+            id: Gf.WritingApp,
+            data: es.c
+          }, this.format._options.appendOnly ? null : ss]
         };
-        this.segmentInfo = DC
+        this.segmentInfo = Qs
       }
       createTracks() {
-        const CC = {
-          id: Rl.Tracks,
+        const ss = {
+          id: Gf.Tracks,
           data: []
         };
-        this.tracksElement = CC;
-        for (const DC of this.trackDatas) {
-          let lC = ul[DC.track.source._codec];
-          (0, KC.O)(lC), "audio" === DC.type && "dts" === DC.track.source._codec && ("dtse" === DC.info.decoderConfig.codec ? lC = "A_DTS/EXPRESS" : "dtsl" === DC.info.decoderConfig.codec && (lC = "A_DTS/LOSSLESS"));
-          let oC = 0;
-          if ("audio" === DC.type && "opus" === DC.track.source._codec) {
-            oC = 8e7;
-            const CC = DC.info.decoderConfig.description;
-            if (CC) {
-              const DC = (0, KC.sd)(CC),
-                lC = (0, rC.nb)(DC);
-              oC = Math.round(lC.preSkip / aC.l * 1e9)
+        this.tracksElement = ss;
+        for (const Qs of this.trackDatas) {
+          let fs = Zf[Qs.track.source._codec];
+          (0, ls.K)(fs), "audio" === Qs.type && "dts" === Qs.track.source._codec && ("dtse" === Qs.info.decoderConfig.codec ? fs = "A_DTS/EXPRESS" : "dtsl" === Qs.info.decoderConfig.codec && (fs = "A_DTS/LOSSLESS"));
+          let Ts = 0;
+          if ("audio" === Qs.type && "opus" === Qs.track.source._codec) {
+            Ts = 8e7;
+            const ss = Qs.info.decoderConfig.description;
+            if (ss) {
+              const Qs = (0, ls.vd)(ss),
+                fs = (0, As.kb)(Qs);
+              Ts = Math.round(fs.preSkip / ws.l * 1e9)
             }
           }
-          CC.data.push({
-            id: Rl.TrackEntry,
+          ss.data.push({
+            id: Gf.TrackEntry,
             data: [{
-              id: Rl.TrackNumber,
-              data: DC.track.id
+              id: Gf.TrackNumber,
+              data: Qs.track.id
             }, {
-              id: Rl.TrackUID,
-              data: DC.track.id
+              id: Gf.TrackUID,
+              data: Qs.track.id
             }, {
-              id: Rl.TrackType,
-              data: jl[DC.type]
-            }, !1 === DC.track.metadata.disposition?.default ? {
-              id: Rl.FlagDefault,
+              id: Gf.TrackType,
+              data: Lf[Qs.type]
+            }, !1 === Qs.track.metadata.disposition?.default ? {
+              id: Gf.FlagDefault,
               data: 0
-            } : null, DC.track.metadata.disposition?.forced ? {
-              id: Rl.FlagForced,
+            } : null, Qs.track.metadata.disposition?.forced ? {
+              id: Gf.FlagForced,
               data: 1
-            } : null, DC.track.metadata.disposition?.hearingImpaired ? {
-              id: Rl.FlagHearingImpaired,
+            } : null, Qs.track.metadata.disposition?.hearingImpaired ? {
+              id: Gf.FlagHearingImpaired,
               data: 1
-            } : null, DC.track.metadata.disposition?.visuallyImpaired ? {
-              id: Rl.FlagVisualImpaired,
+            } : null, Qs.track.metadata.disposition?.visuallyImpaired ? {
+              id: Gf.FlagVisualImpaired,
               data: 1
-            } : null, DC.track.metadata.disposition?.original ? {
-              id: Rl.FlagOriginal,
+            } : null, Qs.track.metadata.disposition?.original ? {
+              id: Gf.FlagOriginal,
               data: 1
-            } : null, DC.track.metadata.disposition?.commentary ? {
-              id: Rl.FlagCommentary,
+            } : null, Qs.track.metadata.disposition?.commentary ? {
+              id: Gf.FlagCommentary,
               data: 1
             } : null, {
-              id: Rl.FlagLacing,
+              id: Gf.FlagLacing,
               data: 0
             }, {
-              id: Rl.Language,
-              data: DC.track.metadata.languageCode ?? KC.D
+              id: Gf.Language,
+              data: Qs.track.metadata.languageCode ?? ls.A
             }, {
-              id: Rl.CodecID,
-              data: lC
-            }, DC.codecPrivate ? {
-              id: Rl.CodecPrivate,
-              data: (0, KC.sd)(DC.codecPrivate)
-            } : null, oC > 0 ? {
-              id: Rl.SeekPreRoll,
-              data: oC
-            } : null, void 0 !== DC.track.metadata.name ? {
-              id: Rl.Name,
-              data: new Xl(DC.track.metadata.name)
-            } : null, "video" === DC.type ? this.videoSpecificTrackInfo(DC) : null, "audio" === DC.type ? this.audioSpecificTrackInfo(DC) : null, "subtitle" === DC.type ? this.subtitleSpecificTrackInfo(DC) : null]
+              id: Gf.CodecID,
+              data: fs
+            }, Qs.codecPrivate ? {
+              id: Gf.CodecPrivate,
+              data: (0, ls.vd)(Qs.codecPrivate)
+            } : null, Ts > 0 ? {
+              id: Gf.SeekPreRoll,
+              data: Ts
+            } : null, void 0 !== Qs.track.metadata.name ? {
+              id: Gf.Name,
+              data: new Nf(Qs.track.metadata.name)
+            } : null, "video" === Qs.type ? this.videoSpecificTrackInfo(Qs) : null, "audio" === Qs.type ? this.audioSpecificTrackInfo(Qs) : null, "subtitle" === Qs.type ? this.subtitleSpecificTrackInfo(Qs) : null]
           })
         }
       }
-      videoSpecificTrackInfo(CC) {
+      videoSpecificTrackInfo(ss) {
         const {
-          frameRate: DC,
-          transformationMatrix: lC
-        } = CC.track.metadata, oC = [DC ? {
-          id: Rl.DefaultDuration,
-          data: 1e9 / DC
+          frameRate: Qs,
+          transformationMatrix: fs
+        } = ss.track.metadata, Ts = [Qs ? {
+          id: Gf.DefaultDuration,
+          data: 1e9 / Qs
         } : null];
-        let aC, PC, AC;
-        if (lC) {
-          aC = (0, KC.ob)(lC);
-          const CC = (0, KC.uc)((0, KC.Qc)(-aC), lC);
-          PC = Math.sign(CC[0]), AC = Math.sign(CC[4]), -1 === AC && (AC = 1, PC = -PC, aC = (0, KC.xc)(aC + 180))
-        } else aC = CC.track.metadata.rotation ?? 0, PC = CC.track.metadata.flip ? -1 : 1, AC = 1;
-        const LC = aC ? (0, KC.xc)(-1 === PC ? aC : -aC) : 0,
-          vC = Math.round(Math.acos(PC) * KC.s),
-          bC = Math.round(Math.acos(AC) * KC.s),
-          cC = !!CC.info.aspectRatio && CC.info.aspectRatio.num * CC.info.height !== CC.info.aspectRatio.den * CC.info.width,
-          hC = CC.info.decoderConfig.colorSpace,
-          kC = {
-            id: Rl.Video,
+        let ws, Ds, Ks;
+        if (fs) {
+          ws = (0, ls.pb)(fs);
+          const ss = (0, ls.tc)((0, ls.Mc)(-ws), fs);
+          Ds = Math.sign(ss[0]), Ks = Math.sign(ss[4]), -1 === Ks && (Ks = 1, Ds = -Ds, ws = (0, ls.wc)(ws + 180))
+        } else ws = ss.track.metadata.rotation ?? 0, Ds = ss.track.metadata.flip ? -1 : 1, Ks = 1;
+        const Fs = ws ? (0, ls.wc)(-1 === Ds ? ws : -ws) : 0,
+          vs = Math.round(Math.acos(Ds) * ls.u),
+          Us = Math.round(Math.acos(Ks) * ls.u),
+          Hs = !!ss.info.aspectRatio && ss.info.aspectRatio.num * ss.info.height !== ss.info.aspectRatio.den * ss.info.width,
+          as = ss.info.decoderConfig.colorSpace,
+          Bs = {
+            id: Gf.Video,
             data: [{
-              id: Rl.PixelWidth,
-              data: CC.info.width
+              id: Gf.PixelWidth,
+              data: ss.info.width
             }, {
-              id: Rl.PixelHeight,
-              data: CC.info.height
-            }, cC ? {
-              id: Rl.DisplayWidth,
-              data: CC.info.aspectRatio.num
-            } : null, cC ? {
-              id: Rl.DisplayHeight,
-              data: CC.info.aspectRatio.den
-            } : null, cC ? {
-              id: Rl.DisplayUnit,
+              id: Gf.PixelHeight,
+              data: ss.info.height
+            }, Hs ? {
+              id: Gf.DisplayWidth,
+              data: ss.info.aspectRatio.num
+            } : null, Hs ? {
+              id: Gf.DisplayHeight,
+              data: ss.info.aspectRatio.den
+            } : null, Hs ? {
+              id: Gf.DisplayUnit,
               data: 3
-            } : null, CC.info.alphaMode ? {
-              id: Rl.AlphaMode,
+            } : null, ss.info.alphaMode ? {
+              id: Gf.AlphaMode,
               data: 1
-            } : null, (0, KC.ib)(hC) ? null : {
-              id: Rl.Colour,
+            } : null, (0, ls.ib)(as) ? null : {
+              id: Gf.Colour,
               data: [{
-                id: Rl.MatrixCoefficients,
-                data: null != hC?.matrix ? KC.r[hC.matrix] : 2
+                id: Gf.MatrixCoefficients,
+                data: null != as?.matrix ? ls.r[as.matrix] : 2
               }, {
-                id: Rl.TransferCharacteristics,
-                data: null != hC?.transfer ? KC.y[hC.transfer] : 2
+                id: Gf.TransferCharacteristics,
+                data: null != as?.transfer ? ls.w[as.transfer] : 2
               }, {
-                id: Rl.Primaries,
-                data: null != hC?.primaries ? KC.f[hC.primaries] : 2
+                id: Gf.Primaries,
+                data: null != as?.primaries ? ls.g[as.primaries] : 2
               }, {
-                id: Rl.Range,
-                data: null != hC?.fullRange ? hC.fullRange ? 2 : 1 : 0
+                id: Gf.Range,
+                data: null != as?.fullRange ? as.fullRange ? 2 : 1 : 0
               }]
-            }, LC || vC || bC ? {
-              id: Rl.Projection,
+            }, Fs || vs || Us ? {
+              id: Gf.Projection,
               data: [{
-                id: Rl.ProjectionType,
+                id: Gf.ProjectionType,
                 data: 0
-              }, vC ? {
-                id: Rl.ProjectionPoseYaw,
-                data: new rl(vC)
-              } : null, bC ? {
-                id: Rl.ProjectionPosePitch,
-                data: new rl(bC)
-              } : null, LC ? {
-                id: Rl.ProjectionPoseRoll,
-                data: new rl((LC + 180) % 360 - 180)
+              }, vs ? {
+                id: Gf.ProjectionPoseYaw,
+                data: new yf(vs)
+              } : null, Us ? {
+                id: Gf.ProjectionPosePitch,
+                data: new yf(Us)
+              } : null, Fs ? {
+                id: Gf.ProjectionPoseRoll,
+                data: new yf((Fs + 180) % 360 - 180)
               } : null]
             } : null]
           };
-        return oC.push(kC), oC
+        return Ts.push(Bs), Ts
       }
-      audioSpecificTrackInfo(CC) {
-        const DC = aC.p.includes(CC.track.source._codec) ? (0, aC.W)(CC.track.source._codec) : null;
+      audioSpecificTrackInfo(ss) {
+        const Qs = ws.p.includes(ss.track.source._codec) ? (0, ws.R)(ss.track.source._codec) : null;
         return [{
-          id: Rl.Audio,
+          id: Gf.Audio,
           data: [{
-            id: Rl.SamplingFrequency,
-            data: new rl(CC.info.sampleRate)
+            id: Gf.SamplingFrequency,
+            data: new yf(ss.info.sampleRate)
           }, {
-            id: Rl.Channels,
-            data: CC.info.numberOfChannels
-          }, DC ? {
-            id: Rl.BitDepth,
-            data: 8 * DC.sampleSize
+            id: Gf.Channels,
+            data: ss.info.numberOfChannels
+          }, Qs ? {
+            id: Gf.BitDepth,
+            data: 8 * Qs.sampleSize
           } : null]
         }]
       }
-      subtitleSpecificTrackInfo(CC) {
+      subtitleSpecificTrackInfo(ss) {
         return []
       }
       maybeCreateTags() {
-        const CC = [],
-          DC = (DC, lC) => {
-            CC.push({
-              id: Rl.SimpleTag,
+        const ss = [],
+          Qs = (Qs, fs) => {
+            ss.push({
+              id: Gf.SimpleTag,
               data: [{
-                id: Rl.TagName,
-                data: new Xl(DC)
-              }, "string" === typeof lC ? {
-                id: Rl.TagString,
-                data: new Xl(lC)
+                id: Gf.TagName,
+                data: new Nf(Qs)
+              }, "string" === typeof fs ? {
+                id: Gf.TagString,
+                data: new Nf(fs)
               } : {
-                id: Rl.TagBinary,
-                data: lC
+                id: Gf.TagBinary,
+                data: fs
               }]
             })
           },
-          lC = this.output._metadataTags,
-          oC = new Set;
+          fs = this.output._metadataTags,
+          Ts = new Set;
         for (const {
-            key: aC,
-            value: PC
+            key: ws,
+            value: Ds
           }
-          of(0, KC.ic)(lC)) switch (aC) {
+          of(0, ls.ic)(fs)) switch (ws) {
           case "title":
-            DC("TITLE", PC), oC.add("TITLE");
+            Qs("TITLE", Ds), Ts.add("TITLE");
             break;
           case "description":
-            DC("DESCRIPTION", PC), oC.add("DESCRIPTION");
+            Qs("DESCRIPTION", Ds), Ts.add("DESCRIPTION");
             break;
           case "artist":
-            DC("ARTIST", PC), oC.add("ARTIST");
+            Qs("ARTIST", Ds), Ts.add("ARTIST");
             break;
           case "album":
-            DC("ALBUM", PC), oC.add("ALBUM");
+            Qs("ALBUM", Ds), Ts.add("ALBUM");
             break;
           case "albumArtist":
-            DC("ALBUM_ARTIST", PC), oC.add("ALBUM_ARTIST");
+            Qs("ALBUM_ARTIST", Ds), Ts.add("ALBUM_ARTIST");
             break;
           case "genre":
-            DC("GENRE", PC), oC.add("GENRE");
+            Qs("GENRE", Ds), Ts.add("GENRE");
             break;
           case "beatsPerMinute":
-            DC("BPM", PC.toString()), oC.add("BPM");
+            Qs("BPM", Ds.toString()), Ts.add("BPM");
             break;
           case "comment":
-            DC("COMMENT", PC), oC.add("COMMENT");
+            Qs("COMMENT", Ds), Ts.add("COMMENT");
             break;
           case "lyrics":
-            DC("LYRICS", PC), oC.add("LYRICS");
+            Qs("LYRICS", Ds), Ts.add("LYRICS");
             break;
           case "date":
-            DC("DATE", PC.toISOString().slice(0, 10)), oC.add("DATE");
+            Qs("DATE", Ds.toISOString().slice(0, 10)), Ts.add("DATE");
             break;
           case "trackNumber":
-            DC("PART_NUMBER", void 0 !== lC.tracksTotal ? `${PC}/${lC.tracksTotal}` : PC.toString()), oC.add("PART_NUMBER");
+            Qs("PART_NUMBER", void 0 !== fs.tracksTotal ? `${Ds}/${fs.tracksTotal}` : Ds.toString()), Ts.add("PART_NUMBER");
             break;
           case "discNumber":
-            DC("DISC", void 0 !== lC.discsTotal ? `${PC}/${lC.discsTotal}` : PC.toString()), oC.add("DISC");
+            Qs("DISC", void 0 !== fs.discsTotal ? `${Ds}/${fs.discsTotal}` : Ds.toString()), Ts.add("DISC");
             break;
           case "tracksTotal":
           case "discsTotal":
@@ -5634,543 +5634,543 @@ export const modules = {
           case "raw":
             break;
           default:
-            (0, KC.K)(aC)
+            (0, ls.I)(ws)
         }
-        if (lC.raw)
-          for (const aC in lC.raw) {
-            const CC = lC.raw[aC];
-            null == CC || oC.has(aC) || ("string" === typeof CC || CC instanceof Uint8Array) && DC(aC, CC)
+        if (fs.raw)
+          for (const ws in fs.raw) {
+            const ss = fs.raw[ws];
+            null == ss || Ts.has(ws) || ("string" === typeof ss || ss instanceof Uint8Array) && Qs(ws, ss)
           }
-        0 !== CC.length && (this.tagsElement = {
-          id: Rl.Tags,
+        0 !== ss.length && (this.tagsElement = {
+          id: Gf.Tags,
           data: [{
-            id: Rl.Tag,
+            id: Gf.Tag,
             data: [{
-              id: Rl.Targets,
+              id: Gf.Targets,
               data: [{
-                id: Rl.TargetTypeValue,
+                id: Gf.TargetTypeValue,
                 data: 50
               }, {
-                id: Rl.TargetType,
+                id: Gf.TargetType,
                 data: "MOVIE"
               }]
-            }, ...CC]
+            }, ...ss]
           }]
         })
       }
       maybeCreateAttachments() {
-        const CC = this.output._metadataTags,
-          DC = [],
-          lC = new Set,
-          oC = CC.images ?? [];
-        for (const aC of oC) {
-          let CC, oC = aC.name;
-          if (void 0 === oC) {
-            oC = ("coverFront" === aC.kind ? "cover" : "coverBack" === aC.kind ? "back" : "image") + ((0, KC.Cb)(aC.mimeType) ?? "")
+        const ss = this.output._metadataTags,
+          Qs = [],
+          fs = new Set,
+          Ts = ss.images ?? [];
+        for (const ws of Ts) {
+          let ss, Ts = ws.name;
+          if (void 0 === Ts) {
+            Ts = ("coverFront" === ws.kind ? "cover" : "coverBack" === ws.kind ? "back" : "image") + ((0, ls.Cb)(ws.mimeType) ?? "")
           }
           for (;;) {
-            CC = 0n;
-            for (let DC = 0; DC < 8; DC++) CC <<= 8n, CC |= BigInt(Math.floor(256 * Math.random()));
-            if (0n !== CC && !lC.has(CC)) break
+            ss = 0n;
+            for (let Qs = 0; Qs < 8; Qs++) ss <<= 8n, ss |= BigInt(Math.floor(256 * Math.random()));
+            if (0n !== ss && !fs.has(ss)) break
           }
-          lC.add(CC), DC.push({
-            id: Rl.AttachedFile,
-            data: [void 0 !== aC.description ? {
-              id: Rl.FileDescription,
-              data: new Xl(aC.description)
+          fs.add(ss), Qs.push({
+            id: Gf.AttachedFile,
+            data: [void 0 !== ws.description ? {
+              id: Gf.FileDescription,
+              data: new Nf(ws.description)
             } : null, {
-              id: Rl.FileName,
-              data: new Xl(oC)
+              id: Gf.FileName,
+              data: new Nf(Ts)
             }, {
-              id: Rl.FileMediaType,
-              data: aC.mimeType
+              id: Gf.FileMediaType,
+              data: ws.mimeType
             }, {
-              id: Rl.FileData,
-              data: aC.data
+              id: Gf.FileData,
+              data: ws.data
             }, {
-              id: Rl.FileUID,
-              data: CC
+              id: Gf.FileUID,
+              data: ss
             }]
           })
         }
-        for (const [aC, PC] of Object.entries(CC.raw ?? {})) {
-          if (!(PC instanceof kC.e)) continue;
-          /^\d+$/.test(aC) && (oC.find((CC => CC.mimeType === PC.mimeType && (0, KC.td)(CC.data, PC.data))) || DC.push({
-            id: Rl.AttachedFile,
-            data: [void 0 !== PC.description ? {
-              id: Rl.FileDescription,
-              data: new Xl(PC.description)
+        for (const [ws, Ds] of Object.entries(ss.raw ?? {})) {
+          if (!(Ds instanceof Bs.b)) continue;
+          /^\d+$/.test(ws) && (Ts.find((ss => ss.mimeType === Ds.mimeType && (0, ls.wd)(ss.data, Ds.data))) || Qs.push({
+            id: Gf.AttachedFile,
+            data: [void 0 !== Ds.description ? {
+              id: Gf.FileDescription,
+              data: new Nf(Ds.description)
             } : null, {
-              id: Rl.FileName,
-              data: new Xl(PC.name ?? "")
+              id: Gf.FileName,
+              data: new Nf(Ds.name ?? "")
             }, {
-              id: Rl.FileMediaType,
-              data: PC.mimeType ?? ""
+              id: Gf.FileMediaType,
+              data: Ds.mimeType ?? ""
             }, {
-              id: Rl.FileData,
-              data: PC.data
+              id: Gf.FileData,
+              data: Ds.data
             }, {
-              id: Rl.FileUID,
-              data: BigInt(aC)
+              id: Gf.FileUID,
+              data: BigInt(ws)
             }]
           }))
         }
-        0 !== DC.length && (this.attachmentsElement = {
-          id: Rl.Attachments,
-          data: DC
+        0 !== Qs.length && (this.attachmentsElement = {
+          id: Gf.Attachments,
+          data: Qs
         })
       }
       createSegment() {
         this.createTracks(), this.maybeCreateTags(), this.maybeCreateAttachments(), this.maybeCreateSeekHead(!1);
-        const CC = {
-          id: Rl.Segment,
+        const ss = {
+          id: Gf.Segment,
           size: this.format._options.appendOnly ? -1 : 6,
           data: [this.seekHead, this.segmentInfo, this.tracksElement, this.attachmentsElement, this.tagsElement]
         };
-        if (this.segment = CC, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(CC), this.format._options.onSegmentHeader) {
+        if (this.segment = ss, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(ss), this.format._options.onSegmentHeader) {
           const {
-            data: CC,
-            start: DC
+            data: ss,
+            start: Qs
           } = this.writer.stopTrackingWrites();
-          this.format._options.onSegmentHeader(CC, DC)
+          this.format._options.onSegmentHeader(ss, Qs)
         }
       }
       createCues() {
         this.cues = {
-          id: Rl.Cues,
+          id: Gf.Cues,
           data: []
         }
       }
       get segmentDataOffset() {
-        return (0, KC.O)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
+        return (0, ls.K)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
       }
       allTracksAreKnown() {
-        for (const CC of this.output.tracks)
-          if (!CC.source._closed && !this.trackDatas.some((DC => DC.track === CC))) return !1;
+        for (const ss of this.output.tracks)
+          if (!ss.source._closed && !this.trackDatas.some((Qs => Qs.track === ss))) return !1;
         return !0
       }
       async getMimeType() {
         await this.allTracksKnown.promise;
-        const CC = this.trackDatas.map((CC => {
-          if ("video" === CC.type) return CC.info.decoderConfig.codec;
-          if ("audio" === CC.type) return CC.info.decoderConfig.codec;
+        const ss = this.trackDatas.map((ss => {
+          if ("video" === ss.type) return ss.info.decoderConfig.codec;
+          if ("audio" === ss.type) return ss.info.decoderConfig.codec;
           return {
             webvtt: "wvtt"
-          } [CC.track.source._codec]
+          } [ss.track.source._codec]
         }));
-        return (CC => {
-          let DC = (CC.hasVideo ? "video/" : CC.hasAudio ? "audio/" : "application/") + (CC.isWebM ? "webm" : "x-matroska");
-          CC.codecStrings.length > 0 && (DC += `; codecs="${[...new Set(CC.codecStrings.filter(Boolean))].join(", ")}"`);
-          return DC
+        return (ss => {
+          let Qs = (ss.hasVideo ? "video/" : ss.hasAudio ? "audio/" : "application/") + (ss.isWebM ? "webm" : "x-matroska");
+          ss.codecStrings.length > 0 && (Qs += `; codecs="${[...new Set(ss.codecStrings.filter(Boolean))].join(", ")}"`);
+          return Qs
         })({
-          isWebM: this.format instanceof Fl,
-          hasVideo: this.trackDatas.some((CC => "video" === CC.type)),
-          hasAudio: this.trackDatas.some((CC => "audio" === CC.type)),
-          codecStrings: CC
+          isWebM: this.format instanceof zf,
+          hasVideo: this.trackDatas.some((ss => "video" === ss.type)),
+          hasAudio: this.trackDatas.some((ss => "audio" === ss.type)),
+          codecStrings: ss
         })
       }
-      getVideoTrackData(CC, DC, lC) {
-        const oC = this.trackDatas.find((DC => DC.track === CC));
-        if (oC) return oC;
-        (0, aC.db)(lC, CC.source._codec), (0, KC.O)(lC), (0, KC.O)(lC.decoderConfig), (0, KC.O)(void 0 !== lC.decoderConfig.codedWidth), (0, KC.O)(void 0 !== lC.decoderConfig.codedHeight);
-        const PC = lC.decoderConfig.displayAspectWidth,
-          AC = lC.decoderConfig.displayAspectHeight,
-          LC = void 0 === PC || void 0 === AC ? null : (0, KC.dd)({
-            num: PC,
-            den: AC
+      getVideoTrackData(ss, Qs, fs) {
+        const Ts = this.trackDatas.find((Qs => Qs.track === ss));
+        if (Ts) return Ts;
+        (0, ws.$)(fs, ss.source._codec), (0, ls.K)(fs), (0, ls.K)(fs.decoderConfig), (0, ls.K)(void 0 !== fs.decoderConfig.codedWidth), (0, ls.K)(void 0 !== fs.decoderConfig.codedHeight);
+        const Ds = fs.decoderConfig.displayAspectWidth,
+          Ks = fs.decoderConfig.displayAspectHeight,
+          Fs = void 0 === Ds || void 0 === Ks ? null : (0, ls.gd)({
+            num: Ds,
+            den: Ks
           }),
-          vC = {
-            track: CC,
+          vs = {
+            track: ss,
             type: "video",
             info: {
-              width: lC.decoderConfig.codedWidth,
-              height: lC.decoderConfig.codedHeight,
-              aspectRatio: LC,
-              decoderConfig: lC.decoderConfig,
-              alphaMode: CC.metadata.canBeTransparent || (DC ? !!DC.sideData.alpha : null)
+              width: fs.decoderConfig.codedWidth,
+              height: fs.decoderConfig.codedHeight,
+              aspectRatio: Fs,
+              decoderConfig: fs.decoderConfig,
+              alphaMode: ss.metadata.canBeTransparent || (Qs ? !!Qs.sideData.alpha : null)
             },
             chunkQueue: [],
             lastWrittenMsTimestamp: null,
-            codecPrivate: lC.decoderConfig.description ?? null,
+            codecPrivate: fs.decoderConfig.description ?? null,
             closed: !1
           };
-        return "vp9" === CC.source._codec ? vC.codecPrivate = new Uint8Array((0, aC.L)(vC.info.decoderConfig.codec)) : "av1" === CC.source._codec ? vC.codecPrivate = new Uint8Array((0, aC.I)(vC.info.decoderConfig.codec)) : "prores" === CC.source._codec && (vC.codecPrivate = KC.jd.encode(lC.decoderConfig.codec)), this.trackDatas.push(vC), this.trackDatas.sort(((CC, DC) => CC.track.id - DC.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), vC
+        return "vp9" === ss.source._codec ? vs.codecPrivate = new Uint8Array((0, ws.H)(vs.info.decoderConfig.codec)) : "av1" === ss.source._codec ? vs.codecPrivate = new Uint8Array((0, ws.F)(vs.info.decoderConfig.codec)) : "prores" === ss.source._codec && (vs.codecPrivate = ls.od.encode(fs.decoderConfig.codec)), this.trackDatas.push(vs), this.trackDatas.sort(((ss, Qs) => ss.track.id - Qs.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), vs
       }
-      getAudioTrackData(CC, DC, lC) {
-        const PC = this.trackDatas.find((DC => DC.track === CC));
-        if (PC) return PC;
-        (0, aC._)(lC, CC.source._codec), (0, KC.O)(lC), (0, KC.O)(lC.decoderConfig);
-        const AC = {
-          ...lC.decoderConfig
+      getAudioTrackData(ss, Qs, fs) {
+        const Ds = this.trackDatas.find((Qs => Qs.track === ss));
+        if (Ds) return Ds;
+        (0, ws.V)(fs, ss.source._codec), (0, ls.K)(fs), (0, ls.K)(fs.decoderConfig);
+        const Ks = {
+          ...fs.decoderConfig
         };
-        let vC = !1;
-        if ("aac" === CC.source._codec && !AC.description) {
-          if (!DC) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
-          const CC = vl(LC.tempFromBytes(DC.data));
-          if (!CC) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
-          const lC = oC.e[CC.samplingFrequencyIndex],
-            aC = oC.c[CC.channelConfiguration];
-          if (void 0 === lC || void 0 === aC) throw new Error("Invalid ADTS frame header.");
-          AC.description = (0, oC.h)({
-            objectType: CC.objectType,
-            outputSampleRate: lC,
-            outputNumberOfChannels: aC
-          }), vC = !0
+        let vs = !1;
+        if ("aac" === ss.source._codec && !Ks.description) {
+          if (!Qs) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const ss = Hf(Fs.tempFromBytes(Qs.data));
+          if (!ss) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const fs = Ts.i[ss.samplingFrequencyIndex],
+            ws = Ts.e[ss.channelConfiguration];
+          if (void 0 === fs || void 0 === ws) throw new Error("Invalid ADTS frame header.");
+          Ks.description = (0, Ts.l)({
+            objectType: ss.objectType,
+            outputSampleRate: fs,
+            outputNumberOfChannels: ws
+          }), vs = !0
         }
-        const bC = {
-          track: CC,
+        const Us = {
+          track: ss,
           type: "audio",
           info: {
-            numberOfChannels: lC.decoderConfig.numberOfChannels,
-            sampleRate: lC.decoderConfig.sampleRate,
-            decoderConfig: AC,
-            requiresAdtsStripping: vC
+            numberOfChannels: fs.decoderConfig.numberOfChannels,
+            sampleRate: fs.decoderConfig.sampleRate,
+            decoderConfig: Ks,
+            requiresAdtsStripping: vs
           },
           chunkQueue: [],
           lastWrittenMsTimestamp: null,
-          codecPrivate: AC.description ?? null,
+          codecPrivate: Ks.description ?? null,
           closed: !1
         };
-        return this.trackDatas.push(bC), this.trackDatas.sort(((CC, DC) => CC.track.id - DC.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), bC
+        return this.trackDatas.push(Us), this.trackDatas.sort(((ss, Qs) => ss.track.id - Qs.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), Us
       }
-      getSubtitleTrackData(CC, DC) {
-        const lC = this.trackDatas.find((DC => DC.track === CC));
-        if (lC) return lC;
-        (0, aC.bb)(DC), (0, KC.O)(DC), (0, KC.O)(DC.config);
-        const oC = {
-          track: CC,
+      getSubtitleTrackData(ss, Qs) {
+        const fs = this.trackDatas.find((Qs => Qs.track === ss));
+        if (fs) return fs;
+        (0, ws.Z)(Qs), (0, ls.K)(Qs), (0, ls.K)(Qs.config);
+        const Ts = {
+          track: ss,
           type: "subtitle",
           info: {
-            config: DC.config
+            config: Qs.config
           },
           chunkQueue: [],
           lastWrittenMsTimestamp: null,
-          codecPrivate: KC.jd.encode(DC.config.description),
+          codecPrivate: ls.od.encode(Qs.config.description),
           closed: !1
         };
-        return this.trackDatas.push(oC), this.trackDatas.sort(((CC, DC) => CC.track.id - DC.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), oC
+        return this.trackDatas.push(Ts), this.trackDatas.sort(((ss, Qs) => ss.track.id - Qs.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), Ts
       }
-      async addEncodedVideoPacket(CC, DC, lC) {
-        const oC = await this.mutex.acquire();
+      async addEncodedVideoPacket(ss, Qs, fs) {
+        const Ts = await this.mutex.acquire();
         try {
-          const oC = this.getVideoTrackData(CC, DC, lC);
-          oC.info.alphaMode ??= !!DC.sideData.alpha;
-          let aC = DC.data;
-          if ("prores" === CC.source._codec) {
-            if (aC.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
-            aC = aC.subarray(8)
+          const Ts = this.getVideoTrackData(ss, Qs, fs);
+          Ts.info.alphaMode ??= !!Qs.sideData.alpha;
+          let ws = Qs.data;
+          if ("prores" === ss.source._codec) {
+            if (ws.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
+            ws = ws.subarray(8)
           }
-          const PC = "key" === DC.type;
-          this.validateTimestamp(oC.track, DC.timestamp, PC);
-          let AC = DC.timestamp,
-            LC = DC.duration;
-          void 0 !== CC.metadata.frameRate && (AC = (0, KC.Tc)(AC, CC.metadata.frameRate), LC = (0, KC.Tc)(LC, CC.metadata.frameRate));
-          const vC = oC.info.alphaMode ? DC.sideData.alpha ?? null : null,
-            bC = this.createInternalChunk(aC, AC, LC, DC.type, vC);
-          "vp9" === CC.source._codec && this.fixVP9ColorSpace(oC, bC), oC.chunkQueue.push(bC), await this.interleaveChunks()
+          const Ds = "key" === Qs.type;
+          this.validateTimestamp(Ts.track, Qs.timestamp, Ds);
+          let Ks = Qs.timestamp,
+            Fs = Qs.duration;
+          void 0 !== ss.metadata.frameRate && (Ks = (0, ls.Qc)(Ks, ss.metadata.frameRate), Fs = (0, ls.Qc)(Fs, ss.metadata.frameRate));
+          const vs = Ts.info.alphaMode ? Qs.sideData.alpha ?? null : null,
+            Us = this.createInternalChunk(ws, Ks, Fs, Qs.type, vs);
+          "vp9" === ss.source._codec && this.fixVP9ColorSpace(Ts, Us), Ts.chunkQueue.push(Us), await this.interleaveChunks()
         } finally {
-          oC()
+          Ts()
         }
       }
-      async addEncodedAudioPacket(CC, DC, lC) {
-        const oC = await this.mutex.acquire();
+      async addEncodedAudioPacket(ss, Qs, fs) {
+        const Ts = await this.mutex.acquire();
         try {
-          const oC = this.getAudioTrackData(CC, DC, lC);
-          let aC = DC.data;
-          if (oC.info.requiresAdtsStripping) {
-            const CC = vl(LC.tempFromBytes(aC));
-            if (!CC) throw new Error("Expected ADTS frame, didn't get one.");
-            const DC = null === CC.crcCheck ? 7 : 9;
-            aC = aC.subarray(DC)
+          const Ts = this.getAudioTrackData(ss, Qs, fs);
+          let ws = Qs.data;
+          if (Ts.info.requiresAdtsStripping) {
+            const ss = Hf(Fs.tempFromBytes(ws));
+            if (!ss) throw new Error("Expected ADTS frame, didn't get one.");
+            const Qs = null === ss.crcCheck ? 7 : 9;
+            ws = ws.subarray(Qs)
           }
-          const PC = "key" === DC.type;
-          this.validateTimestamp(oC.track, DC.timestamp, PC);
-          const AC = this.createInternalChunk(aC, DC.timestamp, DC.duration, DC.type);
-          oC.chunkQueue.push(AC), await this.interleaveChunks()
+          const Ds = "key" === Qs.type;
+          this.validateTimestamp(Ts.track, Qs.timestamp, Ds);
+          const Ks = this.createInternalChunk(ws, Qs.timestamp, Qs.duration, Qs.type);
+          Ts.chunkQueue.push(Ks), await this.interleaveChunks()
         } finally {
-          oC()
+          Ts()
         }
       }
-      async addSubtitleCue(CC, DC, lC) {
-        const oC = await this.mutex.acquire();
+      async addSubtitleCue(ss, Qs, fs) {
+        const Ts = await this.mutex.acquire();
         try {
-          const oC = this.getSubtitleTrackData(CC, lC);
-          this.validateTimestamp(oC.track, DC.timestamp, !0);
-          let aC = DC.text;
-          const PC = Math.round(1e3 * DC.timestamp);
-          iC.j.lastIndex = 0, aC = aC.replace(iC.j, (CC => {
-            const DC = (0, iC.k)(CC.slice(1, -1)) - PC;
-            return `<${(0,iC.h)(DC)}>`
+          const Ts = this.getSubtitleTrackData(ss, fs);
+          this.validateTimestamp(Ts.track, Qs.timestamp, !0);
+          let ws = Qs.text;
+          const Ds = Math.round(1e3 * Qs.timestamp);
+          ys.i.lastIndex = 0, ws = ws.replace(ys.i, (ss => {
+            const Qs = (0, ys.m)(ss.slice(1, -1)) - Ds;
+            return `<${(0,ys.h)(Qs)}>`
           }));
-          const AC = KC.jd.encode(aC),
-            LC = `${DC.settings??""}\n${DC.identifier??""}\n${DC.notes??""}`,
-            vC = this.createInternalChunk(AC, DC.timestamp, DC.duration, "key", LC.trim() ? KC.jd.encode(LC) : null);
-          oC.chunkQueue.push(vC), await this.interleaveChunks()
+          const Ks = ls.od.encode(ws),
+            Fs = `${Qs.settings??""}\n${Qs.identifier??""}\n${Qs.notes??""}`,
+            vs = this.createInternalChunk(Ks, Qs.timestamp, Qs.duration, "key", Fs.trim() ? ls.od.encode(Fs) : null);
+          Ts.chunkQueue.push(vs), await this.interleaveChunks()
         } finally {
-          oC()
+          Ts()
         }
       }
       async interleaveChunks() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (CC || this.allTracksAreKnown()) {
-          CC: for (;;) {
-            let DC = null,
-              lC = 1 / 0;
-            for (const aC of this.trackDatas) {
-              if (!CC && 0 === aC.chunkQueue.length && !aC.closed) break CC;
-              aC.chunkQueue.length > 0 && aC.chunkQueue[0].timestamp < lC && (DC = aC, lC = aC.chunkQueue[0].timestamp)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (ss || this.allTracksAreKnown()) {
+          ss: for (;;) {
+            let Qs = null,
+              fs = 1 / 0;
+            for (const ws of this.trackDatas) {
+              if (!ss && 0 === ws.chunkQueue.length && !ws.closed) break ss;
+              ws.chunkQueue.length > 0 && ws.chunkQueue[0].timestamp < fs && (Qs = ws, fs = ws.chunkQueue[0].timestamp)
             }
-            if (!DC) break;
-            const oC = DC.chunkQueue.shift();
-            this.writeBlock(DC, oC)
+            if (!Qs) break;
+            const Ts = Qs.chunkQueue.shift();
+            this.writeBlock(Qs, Ts)
           }
-          CC || await this.writer.flush()
+          ss || await this.writer.flush()
         }
       }
-      fixVP9ColorSpace(CC, DC) {
-        if ("key" !== DC.type) return;
-        if (!CC.info.decoderConfig.colorSpace || !CC.info.decoderConfig.colorSpace.matrix) return;
-        const lC = new yC.b(DC.data);
-        lC.skipBits(2);
-        const oC = lC.readBits(1),
-          aC = (lC.readBits(1) << 1) + oC;
-        3 === aC && lC.skipBits(1);
-        if (lC.readBits(1)) return;
-        if (0 !== lC.readBits(1)) return;
-        lC.skipBits(2);
-        if (4817730 !== lC.readBits(24)) return;
-        aC >= 2 && lC.skipBits(1);
-        const PC = {
+      fixVP9ColorSpace(ss, Qs) {
+        if ("key" !== Qs.type) return;
+        if (!ss.info.decoderConfig.colorSpace || !ss.info.decoderConfig.colorSpace.matrix) return;
+        const fs = new Ms.e(Qs.data);
+        fs.skipBits(2);
+        const Ts = fs.readBits(1),
+          ws = (fs.readBits(1) << 1) + Ts;
+        3 === ws && fs.skipBits(1);
+        if (fs.readBits(1)) return;
+        if (0 !== fs.readBits(1)) return;
+        fs.skipBits(2);
+        if (4817730 !== fs.readBits(24)) return;
+        ws >= 2 && fs.skipBits(1);
+        const Ds = {
           rgb: 7,
           bt709: 2,
           bt470bg: 1,
           smpte170m: 3
-        } [CC.info.decoderConfig.colorSpace.matrix];
-        (0, KC.yd)(DC.data, lC.pos, lC.pos + 3, PC)
+        } [ss.info.decoderConfig.colorSpace.matrix];
+        (0, ls.Dd)(Qs.data, fs.pos, fs.pos + 3, Ds)
       }
-      createInternalChunk(CC, DC, lC, oC) {
+      createInternalChunk(ss, Qs, fs, Ts) {
         return {
-          data: CC,
-          type: oC,
-          timestamp: DC,
-          duration: lC,
+          data: ss,
+          type: Ts,
+          timestamp: Qs,
+          duration: fs,
           additions: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
         }
       }
-      writeBlock(CC, DC) {
+      writeBlock(ss, Qs) {
         this.segment || this.createSegment();
-        const lC = Math.round(1e3 * DC.timestamp),
-          oC = this.trackDatas.every((lC => {
-            if (CC === lC) return "key" === DC.type;
-            const oC = lC.chunkQueue[0];
-            return oC ? "key" === oC.type : lC.closed
+        const fs = Math.round(1e3 * Qs.timestamp),
+          Ts = this.trackDatas.every((fs => {
+            if (ss === fs) return "key" === Qs.type;
+            const Ts = fs.chunkQueue[0];
+            return Ts ? "key" === Ts.type : fs.closed
           }));
-        let aC = !1;
+        let ws = !1;
         if (this.currentCluster) {
-          (0, KC.O)(null !== this.currentClusterStartMsTimestamp), (0, KC.O)(null !== this.currentClusterMaxMsTimestamp);
-          const CC = lC - this.currentClusterStartMsTimestamp;
-          aC = oC && lC > this.currentClusterMaxMsTimestamp && CC >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || CC > 32767
-        } else aC = !0;
-        aC && this.createNewCluster(lC);
-        const PC = lC - this.currentClusterStartMsTimestamp;
-        if (PC < -32768) {
+          (0, ls.K)(null !== this.currentClusterStartMsTimestamp), (0, ls.K)(null !== this.currentClusterMaxMsTimestamp);
+          const ss = fs - this.currentClusterStartMsTimestamp;
+          ws = Ts && fs > this.currentClusterMaxMsTimestamp && ss >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || ss > 32767
+        } else ws = !0;
+        ws && this.createNewCluster(fs);
+        const Ds = fs - this.currentClusterStartMsTimestamp;
+        if (Ds < -32768) {
           if (!this.warnedAboutTooNegativeTimestamp) {
-            const CC = this.format instanceof Fl ? "WebM" : "Matroska";
-            AC.b._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${CC}.`), this.warnedAboutTooNegativeTimestamp = !0
+            const ss = this.format instanceof zf ? "WebM" : "Matroska";
+            Ks.c._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${ss}.`), this.warnedAboutTooNegativeTimestamp = !0
           }
           return
         }
-        const LC = new Uint8Array(4),
-          vC = new DataView(LC.buffer);
-        vC.setUint8(0, 128 | CC.track.id), vC.setInt16(1, PC, !1);
-        const bC = Math.round(1e3 * DC.duration);
-        if (!!DC.additions || "subtitle" === CC.type) {
-          const oC = {
-            id: Rl.BlockGroup,
+        const Fs = new Uint8Array(4),
+          vs = new DataView(Fs.buffer);
+        vs.setUint8(0, 128 | ss.track.id), vs.setInt16(1, Ds, !1);
+        const Us = Math.round(1e3 * Qs.duration);
+        if (!!Qs.additions || "subtitle" === ss.type) {
+          const Ts = {
+            id: Gf.BlockGroup,
             data: [{
-              id: Rl.Block,
-              data: [LC, DC.data]
-            }, "delta" === DC.type ? {
-              id: Rl.ReferenceBlock,
-              data: new il(CC.lastWrittenMsTimestamp - lC)
-            } : null, DC.additions ? {
-              id: Rl.BlockAdditions,
+              id: Gf.Block,
+              data: [Fs, Qs.data]
+            }, "delta" === Qs.type ? {
+              id: Gf.ReferenceBlock,
+              data: new nf(ss.lastWrittenMsTimestamp - fs)
+            } : null, Qs.additions ? {
+              id: Gf.BlockAdditions,
               data: [{
-                id: Rl.BlockMore,
+                id: Gf.BlockMore,
                 data: [{
-                  id: Rl.BlockAddID,
+                  id: Gf.BlockAddID,
                   data: 1
                 }, {
-                  id: Rl.BlockAdditional,
-                  data: DC.additions
+                  id: Gf.BlockAdditional,
+                  data: Qs.additions
                 }]
               }]
-            } : null, bC > 0 ? {
-              id: Rl.BlockDuration,
-              data: bC
+            } : null, Us > 0 ? {
+              id: Gf.BlockDuration,
+              data: Us
             } : null]
           };
-          this.ebmlWriter.writeEBML(oC)
+          this.ebmlWriter.writeEBML(Ts)
         } else {
-          vC.setUint8(3, Number("key" === DC.type) << 7);
-          const CC = {
-            id: Rl.SimpleBlock,
-            data: [LC, DC.data]
+          vs.setUint8(3, Number("key" === Qs.type) << 7);
+          const ss = {
+            id: Gf.SimpleBlock,
+            data: [Fs, Qs.data]
           };
-          this.ebmlWriter.writeEBML(CC)
+          this.ebmlWriter.writeEBML(ss)
         }
-        this.startTimestamp = Math.min(this.startTimestamp, lC), this.endTimestamp = Math.max(this.endTimestamp, lC + bC), CC.lastWrittenMsTimestamp = lC, this.trackDatasInCurrentCluster.has(CC) || this.trackDatasInCurrentCluster.set(CC, {
-          firstMsTimestamp: lC
-        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, lC)
+        this.startTimestamp = Math.min(this.startTimestamp, fs), this.endTimestamp = Math.max(this.endTimestamp, fs + Us), ss.lastWrittenMsTimestamp = fs, this.trackDatasInCurrentCluster.has(ss) || this.trackDatasInCurrentCluster.set(ss, {
+          firstMsTimestamp: fs
+        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, fs)
       }
-      createNewCluster(CC) {
-        CC = Math.max(0, CC), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
-          id: Rl.Cluster,
+      createNewCluster(ss) {
+        ss = Math.max(0, ss), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
+          id: Gf.Cluster,
           size: this.format._options.appendOnly ? -1 : 5,
           data: [{
-            id: Rl.Timestamp,
-            data: CC
+            id: Gf.Timestamp,
+            data: ss
           }]
-        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = CC, this.currentClusterMaxMsTimestamp = CC, this.trackDatasInCurrentCluster.clear()
+        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = ss, this.currentClusterMaxMsTimestamp = ss, this.trackDatasInCurrentCluster.clear()
       }
       finalizeCurrentCluster() {
-        if ((0, KC.O)(this.currentCluster), !this.format._options.appendOnly) {
-          const CC = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
-            DC = this.writer.getPos();
-          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(CC, 5), this.writer.seek(DC)
+        if ((0, ls.K)(this.currentCluster), !this.format._options.appendOnly) {
+          const ss = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
+            Qs = this.writer.getPos();
+          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(ss, 5), this.writer.seek(Qs)
         }
         if (this.format._options.onCluster) {
-          (0, KC.O)(null !== this.currentClusterStartMsTimestamp);
+          (0, ls.K)(null !== this.currentClusterStartMsTimestamp);
           const {
-            data: CC,
-            start: DC
+            data: ss,
+            start: Qs
           } = this.writer.stopTrackingWrites();
-          this.format._options.onCluster(CC, DC, this.currentClusterStartMsTimestamp / 1e3)
+          this.format._options.onCluster(ss, Qs, this.currentClusterStartMsTimestamp / 1e3)
         }
-        const CC = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
-          DC = new Map;
-        for (const [oC, {
-            firstMsTimestamp: aC
-          }] of this.trackDatasInCurrentCluster) DC.has(aC) || DC.set(aC, []), DC.get(aC).push(oC);
-        const lC = [...DC.entries()].sort(((CC, DC) => CC[0] - DC[0]));
-        for (const [oC, aC] of lC)(0, KC.O)(this.cues), this.cues.data.push({
-          id: Rl.CuePoint,
+        const ss = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
+          Qs = new Map;
+        for (const [Ts, {
+            firstMsTimestamp: ws
+          }] of this.trackDatasInCurrentCluster) Qs.has(ws) || Qs.set(ws, []), Qs.get(ws).push(Ts);
+        const fs = [...Qs.entries()].sort(((ss, Qs) => ss[0] - Qs[0]));
+        for (const [Ts, ws] of fs)(0, ls.K)(this.cues), this.cues.data.push({
+          id: Gf.CuePoint,
           data: [{
-            id: Rl.CueTime,
-            data: Math.max(0, oC)
-          }, ...aC.map((DC => ({
-            id: Rl.CueTrackPositions,
+            id: Gf.CueTime,
+            data: Math.max(0, Ts)
+          }, ...ws.map((Qs => ({
+            id: Gf.CueTrackPositions,
             data: [{
-              id: Rl.CueTrack,
-              data: DC.track.id
+              id: Gf.CueTrack,
+              data: Qs.track.id
             }, {
-              id: Rl.CueClusterPosition,
-              data: CC
+              id: Gf.CueClusterPosition,
+              data: ss
             }]
           })))]
         })
       }
-      async onTrackClose(CC) {
-        const DC = await this.mutex.acquire(),
-          lC = this.trackDatas.find((DC => DC.track === CC));
-        lC && (lC.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), DC()
+      async onTrackClose(ss) {
+        const Qs = await this.mutex.acquire(),
+          fs = this.trackDatas.find((Qs => Qs.track === ss));
+        fs && (fs.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), Qs()
       }
       async finalize() {
-        const CC = await this.mutex.acquire();
+        const ss = await this.mutex.acquire();
         this.allTracksKnown.resolve();
-        for (const DC of this.trackDatas) DC.closed = !0;
-        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, KC.O)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
-          const CC = this.writer.getPos() - this.segmentDataOffset;
-          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(CC, 6);
-          const DC = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
-          this.segmentDuration.data = new yl(DC), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, KC.O)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
+        for (const Qs of this.trackDatas) Qs.closed = !0;
+        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, ls.K)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
+          const ss = this.writer.getPos() - this.segmentDataOffset;
+          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(ss, 6);
+          const Qs = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
+          this.segmentDuration.data = new ef(Qs), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, ls.K)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
         }
-        CC()
+        ss()
       }
     }
-    const Bl = new Uint32Array(256);
-    for (let Jl = 0; Jl < 256; Jl++) {
-      let CC = Jl << 24;
-      for (let DC = 0; DC < 8; DC++) CC = 2147483648 & CC ? CC << 1 ^ 79764919 : CC << 1;
-      Bl[Jl] = CC >>> 0 & 4294967295
+    const tf = new Uint32Array(256);
+    for (let Yf = 0; Yf < 256; Yf++) {
+      let ss = Yf << 24;
+      for (let Qs = 0; Qs < 8; Qs++) ss = 2147483648 & ss ? ss << 1 ^ 79764919 : ss << 1;
+      tf[Yf] = ss >>> 0 & 4294967295
     }
     new Uint8Array([9, 240]), new Uint8Array([70, 1]);
-    const sl = new Uint32Array(256);
-    for (let Jl = 0; Jl < 256; Jl++) {
-      let CC = Jl << 24;
-      for (let DC = 0; DC < 8; DC++) CC = 2147483648 & CC ? CC << 1 ^ 79764919 : CC << 1;
-      sl[Jl] = CC >>> 0 & 4294967295
+    const Jf = new Uint32Array(256);
+    for (let Yf = 0; Yf < 256; Yf++) {
+      let ss = Yf << 24;
+      for (let Qs = 0; Qs < 8; Qs++) ss = 2147483648 & ss ? ss << 1 ^ 79764919 : ss << 1;
+      Jf[Yf] = ss >>> 0 & 4294967295
     }
-    const Zl = CC => {
-        let DC = 4294967295;
-        for (let lC = 0; lC < CC.length; lC++) {
-          const oC = CC[lC];
-          DC = (DC << 8 ^ sl[DC >>> 24 ^ oC]) >>> 0
+    const rf = ss => {
+        let Qs = 4294967295;
+        for (let fs = 0; fs < ss.length; fs++) {
+          const Ts = ss[fs];
+          Qs = (Qs << 8 ^ Jf[Qs >>> 24 ^ Ts]) >>> 0
         }
-        return DC
+        return Qs
       },
-      Ul = new Uint8Array(16);
+      uf = new Uint8Array(16);
     {
-      const CC = (0, KC.qd)(Ul);
-      Ul[0] = 0, CC.setUint16(1, 45069, !1), CC.setUint16(3, 1, !1), Ul[5] = 193, Ul[6] = 0, Ul[7] = 0, CC.setUint16(8, 1, !1), CC.setUint16(10, 61440, !1), CC.setUint32(12, Zl(Ul.subarray(0, 12)), !1)
+      const ss = (0, ls.sd)(uf);
+      uf[0] = 0, ss.setUint16(1, 45069, !1), ss.setUint16(3, 1, !1), uf[5] = 193, uf[6] = 0, uf[7] = 0, ss.setUint16(8, 1, !1), ss.setUint16(10, 61440, !1), ss.setUint32(12, rf(uf.subarray(0, 12)), !1)
     }
-    var Tl;
-    lC(42151);
-    ! function(CC) {
-      CC[CC.PCM = 1] = "PCM", CC[CC.IEEE_FLOAT = 3] = "IEEE_FLOAT", CC[CC.ALAW = 6] = "ALAW", CC[CC.MULAW = 7] = "MULAW", CC[CC.EXTENSIBLE = 65534] = "EXTENSIBLE"
-    }(Tl || (Tl = {}));
-    lC(42160), lC(42178), lC(42071);
-    class dl {
+    var If;
+    fs(42029);
+    ! function(ss) {
+      ss[ss.PCM = 1] = "PCM", ss[ss.IEEE_FLOAT = 3] = "IEEE_FLOAT", ss[ss.ALAW = 6] = "ALAW", ss[ss.MULAW = 7] = "MULAW", ss[ss.EXTENSIBLE = 65534] = "EXTENSIBLE"
+    }(If || (If = {}));
+    fs(42035), fs(42051), fs(41945);
+    class pf {
       get supportsVideoRotationMetadata() {
         return this.supportsVideoTransformationMetadata
       }
       getSupportedVideoCodecs() {
-        return this.getSupportedCodecs().filter((CC => aC.u.includes(CC)))
+        return this.getSupportedCodecs().filter((ss => ws.u.includes(ss)))
       }
       getSupportedAudioCodecs() {
-        return this.getSupportedCodecs().filter((CC => aC.c.includes(CC)))
+        return this.getSupportedCodecs().filter((ss => ws.c.includes(ss)))
       }
       getSupportedSubtitleCodecs() {
-        return this.getSupportedCodecs().filter((CC => aC.r.includes(CC)))
+        return this.getSupportedCodecs().filter((ss => ws.r.includes(ss)))
       }
-      _codecUnsupportedHint(CC) {
+      _codecUnsupportedHint(ss) {
         return ""
       }
       _isFragmentedIsobmff() {
         return !1
       }
     }
-    class Ml extends dl {
+    class xf extends pf {
       constructor() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (!CC || "object" !== typeof CC) throw new TypeError("options must be an object.");
-        if (void 0 !== CC.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(CC.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
-        if (void 0 !== CC.minimumFragmentDuration && (!(0, KC.Vb)(CC.minimumFragmentDuration) || CC.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
-        if (void 0 !== CC.onFtyp && "function" !== typeof CC.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
-        if (void 0 !== CC.onMoov && "function" !== typeof CC.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
-        if (void 0 !== CC.onMdat && "function" !== typeof CC.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
-        if (void 0 !== CC.onMoof && "function" !== typeof CC.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
-        if (void 0 !== CC.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(CC.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
-        super(), this._options = CC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!ss || "object" !== typeof ss) throw new TypeError("options must be an object.");
+        if (void 0 !== ss.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(ss.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
+        if (void 0 !== ss.minimumFragmentDuration && (!(0, ls.Wb)(ss.minimumFragmentDuration) || ss.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
+        if (void 0 !== ss.onFtyp && "function" !== typeof ss.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
+        if (void 0 !== ss.onMoov && "function" !== typeof ss.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
+        if (void 0 !== ss.onMdat && "function" !== typeof ss.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
+        if (void 0 !== ss.onMoof && "function" !== typeof ss.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
+        if (void 0 !== ss.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(ss.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
+        super(), this._options = ss
       }
       getSupportedTrackCounts() {
-        const CC = 2 ** 32 - 1;
+        const ss = 2 ** 32 - 1;
         return {
           video: {
             min: 0,
-            max: CC
+            max: ss
           },
           audio: {
             min: 0,
-            max: CC
+            max: ss
           },
           subtitle: {
             min: 0,
-            max: CC
+            max: ss
           },
           total: {
             min: 0,
-            max: CC
+            max: ss
           }
         }
       }
@@ -6183,16 +6183,16 @@ export const modules = {
       get negativeTimestampSupport() {
         return "full"
       }
-      _createMuxer(CC) {
-        return new Ql(CC, this)
+      _createMuxer(ss) {
+        return new Mf(ss, this)
       }
       _isFragmentedIsobmff() {
         return "fragmented" === this._options.fastStart
       }
     }
-    class Il extends Ml {
-      constructor(CC) {
-        super(CC)
+    class qf extends xf {
+      constructor(ss) {
+        super(ss)
       }
       get _name() {
         return "MP4"
@@ -6204,15 +6204,15 @@ export const modules = {
         return "video/mp4"
       }
       getSupportedCodecs() {
-        return [...aC.u, ...aC.h, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...aC.r]
+        return [...ws.u, ...ws.i, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...ws.r]
       }
-      _codecUnsupportedHint(CC) {
-        return (new ql).getSupportedCodecs().includes(CC) ? " Switching to MOV will grant support for this codec." : ""
+      _codecUnsupportedHint(ss) {
+        return (new Vf).getSupportedCodecs().includes(ss) ? " Switching to MOV will grant support for this codec." : ""
       }
     }
-    class el extends Ml {
-      constructor(CC) {
-        super(CC)
+    class mf extends xf {
+      constructor(ss) {
+        super(ss)
       }
       get _name() {
         return "CMAF"
@@ -6224,12 +6224,12 @@ export const modules = {
         return "video/mp4"
       }
       getSupportedCodecs() {
-        return [...aC.u, ...aC.h, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...aC.r]
+        return [...ws.u, ...ws.i, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...ws.r]
       }
     }
-    class ql extends Ml {
-      constructor(CC) {
-        super(CC)
+    class Vf extends xf {
+      constructor(ss) {
+        super(ss)
       }
       get _name() {
         return "MOV"
@@ -6241,47 +6241,47 @@ export const modules = {
         return "video/quicktime"
       }
       getSupportedCodecs() {
-        return [...aC.u, ...aC.c]
+        return [...ws.u, ...ws.c]
       }
-      _codecUnsupportedHint(CC) {
-        return (new Il).getSupportedCodecs().includes(CC) ? " Switching to MP4 will grant support for this codec." : ""
+      _codecUnsupportedHint(ss) {
+        return (new qf).getSupportedCodecs().includes(ss) ? " Switching to MP4 will grant support for this codec." : ""
       }
     }
-    class tl extends dl {
+    class Ef extends pf {
       constructor() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (!CC || "object" !== typeof CC) throw new TypeError("options must be an object.");
-        if (void 0 !== CC.appendOnly && "boolean" !== typeof CC.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
-        if (void 0 !== CC.minimumClusterDuration && (!(0, KC.Vb)(CC.minimumClusterDuration) || CC.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
-        if (void 0 !== CC.onEbmlHeader && "function" !== typeof CC.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
-        if (void 0 !== CC.onSegmentHeader && "function" !== typeof CC.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
-        if (void 0 !== CC.onCluster && "function" !== typeof CC.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
-        super(), this._options = CC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!ss || "object" !== typeof ss) throw new TypeError("options must be an object.");
+        if (void 0 !== ss.appendOnly && "boolean" !== typeof ss.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
+        if (void 0 !== ss.minimumClusterDuration && (!(0, ls.Wb)(ss.minimumClusterDuration) || ss.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
+        if (void 0 !== ss.onEbmlHeader && "function" !== typeof ss.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
+        if (void 0 !== ss.onSegmentHeader && "function" !== typeof ss.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
+        if (void 0 !== ss.onCluster && "function" !== typeof ss.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
+        super(), this._options = ss
       }
-      _createMuxer(CC) {
-        return new Sl(CC, this)
+      _createMuxer(ss) {
+        return new df(ss, this)
       }
       get _name() {
         return "Matroska"
       }
       getSupportedTrackCounts() {
-        const CC = 127;
+        const ss = 127;
         return {
           video: {
             min: 0,
-            max: CC
+            max: ss
           },
           audio: {
             min: 0,
-            max: CC
+            max: ss
           },
           subtitle: {
             min: 0,
-            max: CC
+            max: ss
           },
           total: {
             min: 0,
-            max: CC
+            max: ss
           }
         }
       }
@@ -6292,7 +6292,7 @@ export const modules = {
         return "video/x-matroska"
       }
       getSupportedCodecs() {
-        return [...aC.u, ...aC.h, ...aC.p.filter((CC => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(CC))), ...aC.r]
+        return [...ws.u, ...ws.i, ...ws.p.filter((ss => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(ss))), ...ws.r]
       }
       get supportsVideoTransformationMetadata() {
         return !1
@@ -6304,12 +6304,12 @@ export const modules = {
         return "prefer-non-negative"
       }
     }
-    class Fl extends tl {
-      constructor(CC) {
-        super(CC)
+    class zf extends Ef {
+      constructor(ss) {
+        super(ss)
       }
       getSupportedCodecs() {
-        return [...aC.u.filter((CC => ["vp8", "vp9", "av1"].includes(CC))), ...aC.c.filter((CC => ["opus", "vorbis"].includes(CC))), ...aC.r]
+        return [...ws.u.filter((ss => ["vp8", "vp9", "av1"].includes(ss))), ...ws.c.filter((ss => ["opus", "vorbis"].includes(ss))), ...ws.r]
       }
       get _name() {
         return "WebM"
@@ -6320,28 +6320,28 @@ export const modules = {
       get mimeType() {
         return "video/webm"
       }
-      _codecUnsupportedHint(CC) {
-        return (new tl).getSupportedCodecs().includes(CC) ? " Switching to MKV will grant support for this codec." : ""
+      _codecUnsupportedHint(ss) {
+        return (new Ef).getSupportedCodecs().includes(ss) ? " Switching to MKV will grant support for this codec." : ""
       }
     }
   },
-  42071: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => RC
+  41945: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => ns
     });
-    var oC = lC(42078),
-      aC = lC(42083),
-      PC = lC(42087),
-      AC = lC(42178),
-      KC = lC(42140),
-      LC = lC(42136),
-      vC = lC(42120),
-      bC = lC(42151),
-      cC = lC(42106);
-    const hC = ["video", "audio", "subtitle"];
-    class kC {
-      constructor(CC, DC, lC, oC, aC) {
-        this.id = CC, this.output = DC, this.type = lC, this.source = oC, this.metadata = aC
+    var Ts = fs(41947),
+      ws = fs(41954),
+      Ds = fs(41959),
+      Ks = fs(42051),
+      ls = fs(42013),
+      Fs = fs(42005),
+      vs = fs(41989),
+      Us = fs(42029),
+      Hs = fs(41981);
+    const as = ["video", "audio", "subtitle"];
+    class Bs {
+      constructor(ss, Qs, fs, Ts, ws) {
+        this.id = ss, this.output = Qs, this.type = fs, this.source = Ts, this.metadata = ws
       }
       isVideoTrack() {
         return "video" === this.type
@@ -6352,95 +6352,95 @@ export const modules = {
       isSubtitleTrack() {
         return "subtitle" === this.type
       }
-      canBePairedWith(CC) {
-        if (!(CC instanceof kC)) throw new TypeError("other must be an OutputTrack.");
-        if (this === CC) return !1;
-        const DC = (0, oC.md)(this.metadata.group),
-          lC = (0, oC.md)(CC.metadata.group);
-        for (const oC of DC) {
-          if (this.type !== CC.type && lC.some((CC => oC === CC))) return !0;
-          if (lC.some((CC => oC._pairedGroups.has(CC)))) return !0
+      canBePairedWith(ss) {
+        if (!(ss instanceof Bs)) throw new TypeError("other must be an OutputTrack.");
+        if (this === ss) return !1;
+        const Qs = (0, Ts.pd)(this.metadata.group),
+          fs = (0, Ts.pd)(ss.metadata.group);
+        for (const Ts of Qs) {
+          if (this.type !== ss.type && fs.some((ss => Ts === ss))) return !0;
+          if (fs.some((ss => Ts._pairedGroups.has(ss)))) return !0
         }
         return !1
       }
     }
-    class QC extends kC {
-      constructor(CC, DC, lC, oC) {
-        super(CC, DC, "video", lC, oC)
+    class Os extends Bs {
+      constructor(ss, Qs, fs, Ts) {
+        super(ss, Qs, "video", fs, Ts)
       }
     }
-    class rC extends kC {
-      constructor(CC, DC, lC, oC) {
-        super(CC, DC, "audio", lC, oC)
+    class As extends Bs {
+      constructor(ss, Qs, fs, Ts) {
+        super(ss, Qs, "audio", fs, Ts)
       }
     }
-    class yC extends kC {
-      constructor(CC, DC, lC, oC) {
-        super(CC, DC, "subtitle", lC, oC)
+    class Ms extends Bs {
+      constructor(ss, Qs, fs, Ts) {
+        super(ss, Qs, "subtitle", fs, Ts)
       }
     }
-    class iC {
+    class ys {
       constructor() {
         this._pairedGroups = new Set
       }
-      pairWith(CC) {
-        if (!(CC instanceof iC)) throw new TypeError("other must be an OutputTrackGroup.");
-        if (this === CC) throw new TypeError("Cannot pair a group with itself.");
-        this._pairedGroups.add(CC), CC._pairedGroups.add(this)
+      pairWith(ss) {
+        if (!(ss instanceof ys)) throw new TypeError("other must be an OutputTrackGroup.");
+        if (this === ss) throw new TypeError("Cannot pair a group with itself.");
+        this._pairedGroups.add(ss), ss._pairedGroups.add(this)
       }
     }
-    const XC = CC => {
-      if (!CC || "object" !== typeof CC) throw new TypeError("metadata must be an object.");
-      if (void 0 !== CC.languageCode && !(0, oC.Nb)(CC.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
-      if (void 0 !== CC.name && "string" !== typeof CC.name) throw new TypeError("metadata.name, when provided, must be a string.");
-      if (void 0 !== CC.disposition && (0, aC.q)(CC.disposition), void 0 !== CC.maximumPacketCount && (!Number.isInteger(CC.maximumPacketCount) || CC.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
-      if (void 0 !== CC.bitrate && (!Number.isFinite(CC.bitrate) || CC.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
-      if (void 0 !== CC.averageBitrate && (!Number.isFinite(CC.averageBitrate) || CC.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
-      if (void 0 !== CC.group && !(CC.group instanceof iC) && (!Array.isArray(CC.group) || CC.group.some((CC => !(CC instanceof iC))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
+    const es = ss => {
+      if (!ss || "object" !== typeof ss) throw new TypeError("metadata must be an object.");
+      if (void 0 !== ss.languageCode && !(0, Ts.Ob)(ss.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
+      if (void 0 !== ss.name && "string" !== typeof ss.name) throw new TypeError("metadata.name, when provided, must be a string.");
+      if (void 0 !== ss.disposition && (0, ws.m)(ss.disposition), void 0 !== ss.maximumPacketCount && (!Number.isInteger(ss.maximumPacketCount) || ss.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
+      if (void 0 !== ss.bitrate && (!Number.isFinite(ss.bitrate) || ss.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
+      if (void 0 !== ss.averageBitrate && (!Number.isFinite(ss.averageBitrate) || ss.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
+      if (void 0 !== ss.group && !(ss.group instanceof ys) && (!Array.isArray(ss.group) || ss.group.some((ss => !(ss instanceof ys))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
     };
-    class RC extends oC.m {
+    class ns extends Ts.m {
       get target() {
-        const CC = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
-        if (this._rootTargetPromise) throw new TypeError(CC);
-        const DC = this._getRootTarget();
-        if ((0, oC._b)(DC)) throw new TypeError(CC);
-        return DC
+        const ss = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
+        if (this._rootTargetPromise) throw new TypeError(ss);
+        const Qs = this._getRootTarget();
+        if ((0, Ts._b)(Qs)) throw new TypeError(ss);
+        return Qs
       }
-      constructor(CC) {
-        if (super(), this.state = "pending", this.defaultTrackGroup = new iC, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new oC.b, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !CC || "object" !== typeof CC) throw new TypeError("options must be an object.");
-        if (!(CC.format instanceof PC.l)) throw new TypeError("options.format must be an OutputFormat.");
-        if (!(CC.target instanceof KC.k || CC.target instanceof KC.j)) throw new TypeError("options.target must be a Target or a PathedTarget.");
-        if (CC.target instanceof KC.k && this._rememberTarget(CC.target), void 0 !== CC.initTarget && !(CC.initTarget instanceof KC.k) && "function" !== typeof CC.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
-        if (void 0 !== CC.onFinalize && "function" !== typeof CC.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
-        this.format = CC.format, this.Sc = CC.target, this._onFinalize = CC.onFinalize ?? null, this._initTarget = CC.initTarget ?? null, this._initTarget instanceof KC.k && this._rememberTarget(this._initTarget), this._muxer = CC.format._createMuxer(this)
+      constructor(ss) {
+        if (super(), this.state = "pending", this.defaultTrackGroup = new ys, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new Ts.d, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !ss || "object" !== typeof ss) throw new TypeError("options must be an object.");
+        if (!(ss.format instanceof Ds.i)) throw new TypeError("options.format must be an OutputFormat.");
+        if (!(ss.target instanceof ls.f || ss.target instanceof ls.e)) throw new TypeError("options.target must be a Target or a PathedTarget.");
+        if (ss.target instanceof ls.f && this._rememberTarget(ss.target), void 0 !== ss.initTarget && !(ss.initTarget instanceof ls.f) && "function" !== typeof ss.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
+        if (void 0 !== ss.onFinalize && "function" !== typeof ss.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        this.format = ss.format, this.hH = ss.target, this._onFinalize = ss.onFinalize ?? null, this._initTarget = ss.initTarget ?? null, this._initTarget instanceof ls.f && this._rememberTarget(this._initTarget), this._muxer = ss.format._createMuxer(this)
       }
-      _getTargetValidated(CC) {
-        (0, oC.O)(this.Sc instanceof KC.j);
-        const DC = this.Sc.getTarget(CC),
-          lC = CC => {
-            if (!(CC instanceof KC.k)) throw new TypeError("getTarget must return a Target.");
-            return CC
+      _getTargetValidated(ss) {
+        (0, Ts.K)(this.hH instanceof ls.e);
+        const Qs = this.hH.getTarget(ss),
+          fs = ss => {
+            if (!(ss instanceof ls.f)) throw new TypeError("getTarget must return a Target.");
+            return ss
           };
-        return (0, oC._b)(DC) ? DC.then(lC) : lC(DC)
+        return (0, Ts._b)(Qs) ? Qs.then(fs) : fs(Qs)
       }
-      async _getTarget(CC) {
-        (0, oC.O)(this.Sc instanceof KC.j);
-        const DC = await this._getTargetValidated(CC);
+      async _getTarget(ss) {
+        (0, Ts.K)(this.hH instanceof ls.e);
+        const Qs = await this._getTargetValidated(ss);
         return this._emit("target", {
-          target: DC,
-          request: CC,
-          isRoot: CC.isRoot
-        }), "canceled" === this.state ? await DC._close() : this._rememberTarget(DC), DC
+          target: Qs,
+          request: ss,
+          isRoot: ss.isRoot
+        }), "canceled" === this.state ? await Qs._close() : this._rememberTarget(Qs), Qs
       }
-      _rememberTarget(CC) {
-        this._unfinalizedTargets.add(CC), CC.on("finalized", (() => this._unfinalizedTargets.delete(CC)), {
+      _rememberTarget(ss) {
+        this._unfinalizedTargets.add(ss), ss.on("finalized", (() => this._unfinalizedTargets.delete(ss)), {
           once: !0
         })
       }
       async _getInitTarget() {
-        if ((0, oC.O)(null !== this._initTarget), this._initTarget instanceof KC.k) return this._initTarget;
-        const CC = await this._initTarget();
-        return "canceled" === this.state ? await CC._close() : this._rememberTarget(CC), CC
+        if ((0, Ts.K)(null !== this._initTarget), this._initTarget instanceof ls.f) return this._initTarget;
+        const ss = await this._initTarget();
+        return "canceled" === this.state ? await ss._close() : this._rememberTarget(ss), ss
       }
       _hasInitTarget() {
         return null !== this._initTarget
@@ -6448,129 +6448,129 @@ export const modules = {
       _getRootTarget() {
         if (this._rootTarget) return this._rootTarget;
         if (this._rootTargetPromise) return this._rootTargetPromise;
-        if (this.Sc instanceof KC.k) return this._emit("target", {
-          target: this.Sc,
+        if (this.hH instanceof ls.f) return this._emit("target", {
+          target: this.hH,
           request: null,
           isRoot: !0
-        }), this._rootTarget = this.Sc, this.Sc;
-        const CC = {
-            path: this.Sc.rootPath,
+        }), this._rootTarget = this.hH, this.hH;
+        const ss = {
+            path: this.hH.rootPath,
             isRoot: !0,
             mimeType: this.format.mimeType
           },
-          DC = this._getTargetValidated(CC),
-          lC = DC => ("canceled" === this.state ? DC._close() : this._rememberTarget(DC), this._emit("target", {
-            target: DC,
-            request: CC,
+          Qs = this._getTargetValidated(ss),
+          fs = Qs => ("canceled" === this.state ? Qs._close() : this._rememberTarget(Qs), this._emit("target", {
+            target: Qs,
+            request: ss,
             isRoot: !0
-          }), this._rootTarget = DC, DC);
-        return (0, oC._b)(DC) ? this._rootTargetPromise = DC.then(lC) : lC(DC)
+          }), this._rootTarget = Qs, Qs);
+        return (0, Ts._b)(Qs) ? this._rootTargetPromise = Qs.then(fs) : fs(Qs)
       }
-      _getRootWriter(CC) {
+      _getRootWriter(ss) {
         return this._rootWriterPromise ??= (async () => {
-          const DC = await this._getRootTarget(),
-            lC = new LC.b(DC, "boolean" === typeof CC ? CC : CC(DC));
-          return lC.start(), lC
+          const Qs = await this._getRootTarget(),
+            fs = new Fs.e(Qs, "boolean" === typeof ss ? ss : ss(Qs));
+          return fs.start(), fs
         })()
       }
-      addVideoTrack(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(CC instanceof AC.l)) throw new TypeError("source must be a VideoSource.");
-        if (XC(DC), void 0 !== DC.rotation && ![0, 90, 180, 270].includes(DC.rotation)) throw new TypeError(`Invalid video rotation: ${DC.rotation}. Has to be 0, 90, 180 or 270.`);
-        if (void 0 !== DC.flip && "boolean" !== typeof DC.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
-        if (void 0 !== DC.transformationMatrix && (!Array.isArray(DC.transformationMatrix) || 9 !== DC.transformationMatrix.length || !DC.transformationMatrix.every((CC => Number.isFinite(CC))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
-        if (void 0 !== DC.frameRate && (!Number.isFinite(DC.frameRate) || DC.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${DC.frameRate}. Must be a positive number.`);
-        if (void 0 !== DC.hasOnlyKeyPackets && "boolean" !== typeof DC.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
-        if (void 0 !== DC.canBeTransparent && "boolean" !== typeof DC.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
-        if (void 0 !== DC.decoderConfig && (0, cC.db)({
-            decoderConfig: DC.decoderConfig
-          }, CC._codec), void 0 !== DC.primingPacket) {
-          if (!(DC.primingPacket instanceof bC.d)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
-          if (void 0 === DC.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+      addVideoTrack(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(ss instanceof Ks.l)) throw new TypeError("source must be a VideoSource.");
+        if (es(Qs), void 0 !== Qs.rotation && ![0, 90, 180, 270].includes(Qs.rotation)) throw new TypeError(`Invalid video rotation: ${Qs.rotation}. Has to be 0, 90, 180 or 270.`);
+        if (void 0 !== Qs.flip && "boolean" !== typeof Qs.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
+        if (void 0 !== Qs.transformationMatrix && (!Array.isArray(Qs.transformationMatrix) || 9 !== Qs.transformationMatrix.length || !Qs.transformationMatrix.every((ss => Number.isFinite(ss))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
+        if (void 0 !== Qs.frameRate && (!Number.isFinite(Qs.frameRate) || Qs.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${Qs.frameRate}. Must be a positive number.`);
+        if (void 0 !== Qs.hasOnlyKeyPackets && "boolean" !== typeof Qs.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
+        if (void 0 !== Qs.canBeTransparent && "boolean" !== typeof Qs.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
+        if (void 0 !== Qs.decoderConfig && (0, Hs.$)({
+            decoderConfig: Qs.decoderConfig
+          }, ss._codec), void 0 !== Qs.primingPacket) {
+          if (!(Qs.primingPacket instanceof Us.c)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === Qs.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
         }
-        const lC = {
-          ...DC
+        const fs = {
+          ...Qs
         };
-        return lC.group ??= this.defaultTrackGroup, this._addTrack(new QC(this.tracks.length + 1, this, CC, lC))
+        return fs.group ??= this.defaultTrackGroup, this._addTrack(new Os(this.tracks.length + 1, this, ss, fs))
       }
-      addAudioTrack(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(CC instanceof AC.b)) throw new TypeError("source must be an AudioSource.");
-        if (XC(DC), void 0 !== DC.decoderConfig && (0, cC._)({
-            decoderConfig: DC.decoderConfig
-          }, CC._codec), void 0 !== DC.primingPacket) {
-          if (!(DC.primingPacket instanceof bC.d)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
-          if (void 0 === DC.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+      addAudioTrack(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(ss instanceof Ks.b)) throw new TypeError("source must be an AudioSource.");
+        if (es(Qs), void 0 !== Qs.decoderConfig && (0, Hs.V)({
+            decoderConfig: Qs.decoderConfig
+          }, ss._codec), void 0 !== Qs.primingPacket) {
+          if (!(Qs.primingPacket instanceof Us.c)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === Qs.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
         }
-        const lC = {
-          ...DC
+        const fs = {
+          ...Qs
         };
-        return lC.group ??= this.defaultTrackGroup, this._addTrack(new rC(this.tracks.length + 1, this, CC, lC))
+        return fs.group ??= this.defaultTrackGroup, this._addTrack(new As(this.tracks.length + 1, this, ss, fs))
       }
-      addSubtitleTrack(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(CC instanceof AC.k)) throw new TypeError("source must be a SubtitleSource.");
-        XC(DC);
-        const lC = {
-          ...DC
+      addSubtitleTrack(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(ss instanceof Ks.j)) throw new TypeError("source must be a SubtitleSource.");
+        es(Qs);
+        const fs = {
+          ...Qs
         };
-        return lC.group ??= this.defaultTrackGroup, this._addTrack(new yC(this.tracks.length + 1, this, CC, lC))
+        return fs.group ??= this.defaultTrackGroup, this._addTrack(new Ms(this.tracks.length + 1, this, ss, fs))
       }
-      setMetadataTags(CC) {
-        if ((0, aC.p)(CC), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
-        this._metadataTags = CC
+      setMetadataTags(ss) {
+        if ((0, ws.k)(ss), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
+        this._metadataTags = ss
       }
-      _addTrack(CC) {
+      _addTrack(ss) {
         if ("pending" !== this.state) throw new Error("Cannot add track after output has been started or canceled.");
-        if (CC.source._connectedTrack) throw new Error("Source is already used for a track.");
-        const DC = this.format.getSupportedTrackCounts(),
-          lC = this.tracks.reduce(((DC, lC) => DC + (lC.type === CC.type ? 1 : 0)), 0),
-          oC = DC[CC.type].max;
-        if (lC === oC) throw new Error(0 === oC ? `${this.format._name} does not support ${CC.type} tracks.` : `${this.format._name} does not support more than ${oC} ${CC.type} track` + (1 === oC ? "" : "s") + ".");
-        const aC = DC.total.max;
-        if (this.tracks.length === aC) throw new Error(`${this.format._name} does not support more than ${aC} tracks` + (1 === aC ? "" : "s") + " in total.");
-        if (CC.isVideoTrack()) {
-          const DC = this.format.getSupportedVideoCodecs();
-          if (0 === DC.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(CC.source._codec));
-          if (!DC.includes(CC.source._codec)) throw new Error(`Codec '${CC.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${DC.map((CC=>`'${CC}'`)).join(", ")}.` + this.format._codecUnsupportedHint(CC.source._codec))
-        } else if (CC.isAudioTrack()) {
-          const DC = this.format.getSupportedAudioCodecs();
-          if (0 === DC.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(CC.source._codec));
-          if (!DC.includes(CC.source._codec)) throw new Error(`Codec '${CC.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${DC.map((CC=>`'${CC}'`)).join(", ")}.` + this.format._codecUnsupportedHint(CC.source._codec))
-        } else if (CC.isSubtitleTrack()) {
-          const DC = this.format.getSupportedSubtitleCodecs();
-          if (0 === DC.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(CC.source._codec));
-          if (!DC.includes(CC.source._codec)) throw new Error(`Codec '${CC.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${DC.map((CC=>`'${CC}'`)).join(", ")}.` + this.format._codecUnsupportedHint(CC.source._codec))
+        if (ss.source._connectedTrack) throw new Error("Source is already used for a track.");
+        const Qs = this.format.getSupportedTrackCounts(),
+          fs = this.tracks.reduce(((Qs, fs) => Qs + (fs.type === ss.type ? 1 : 0)), 0),
+          Ts = Qs[ss.type].max;
+        if (fs === Ts) throw new Error(0 === Ts ? `${this.format._name} does not support ${ss.type} tracks.` : `${this.format._name} does not support more than ${Ts} ${ss.type} track` + (1 === Ts ? "" : "s") + ".");
+        const ws = Qs.total.max;
+        if (this.tracks.length === ws) throw new Error(`${this.format._name} does not support more than ${ws} tracks` + (1 === ws ? "" : "s") + " in total.");
+        if (ss.isVideoTrack()) {
+          const Qs = this.format.getSupportedVideoCodecs();
+          if (0 === Qs.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(ss.source._codec));
+          if (!Qs.includes(ss.source._codec)) throw new Error(`Codec '${ss.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${Qs.map((ss=>`'${ss}'`)).join(", ")}.` + this.format._codecUnsupportedHint(ss.source._codec))
+        } else if (ss.isAudioTrack()) {
+          const Qs = this.format.getSupportedAudioCodecs();
+          if (0 === Qs.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(ss.source._codec));
+          if (!Qs.includes(ss.source._codec)) throw new Error(`Codec '${ss.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${Qs.map((ss=>`'${ss}'`)).join(", ")}.` + this.format._codecUnsupportedHint(ss.source._codec))
+        } else if (ss.isSubtitleTrack()) {
+          const Qs = this.format.getSupportedSubtitleCodecs();
+          if (0 === Qs.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(ss.source._codec));
+          if (!Qs.includes(ss.source._codec)) throw new Error(`Codec '${ss.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${Qs.map((ss=>`'${ss}'`)).join(", ")}.` + this.format._codecUnsupportedHint(ss.source._codec))
         }
-        return this.tracks.push(CC), CC.source._connectedTrack = CC, CC
+        return this.tracks.push(ss), ss.source._connectedTrack = ss, ss
       }
       hasEnoughTracks() {
-        const CC = this.format.getSupportedTrackCounts();
-        for (const lC of hC) {
-          if (this.tracks.reduce(((CC, DC) => CC + (DC.type === lC ? 1 : 0)), 0) < CC[lC].min) return !1
+        const ss = this.format.getSupportedTrackCounts();
+        for (const fs of as) {
+          if (this.tracks.reduce(((ss, Qs) => ss + (Qs.type === fs ? 1 : 0)), 0) < ss[fs].min) return !1
         }
-        const DC = CC.total.min;
-        return !(this.tracks.length < DC)
+        const Qs = ss.total.min;
+        return !(this.tracks.length < Qs)
       }
       async start() {
-        const CC = this.format.getSupportedTrackCounts();
-        for (const lC of hC) {
-          const DC = this.tracks.reduce(((CC, DC) => CC + (DC.type === lC ? 1 : 0)), 0),
-            oC = CC[lC].min;
-          if (DC < oC) throw new Error(oC === CC[lC].max ? `${this.format._name} requires exactly ${oC} ${lC} track${1===oC?"":"s"}.` : `${this.format._name} requires at least ${oC} ${lC} track${1===oC?"":"s"}.`)
+        const ss = this.format.getSupportedTrackCounts();
+        for (const fs of as) {
+          const Qs = this.tracks.reduce(((ss, Qs) => ss + (Qs.type === fs ? 1 : 0)), 0),
+            Ts = ss[fs].min;
+          if (Qs < Ts) throw new Error(Ts === ss[fs].max ? `${this.format._name} requires exactly ${Ts} ${fs} track${1===Ts?"":"s"}.` : `${this.format._name} requires at least ${Ts} ${fs} track${1===Ts?"":"s"}.`)
         }
-        const DC = CC.total.min;
-        if (this.tracks.length < DC) throw new Error(DC === CC.total.max ? `${this.format._name} requires exactly ${DC} track` + (1 === DC ? "" : "s") + "." : `${this.format._name} requires at least ${DC} track` + (1 === DC ? "" : "s") + ".");
+        const Qs = ss.total.min;
+        if (this.tracks.length < Qs) throw new Error(Qs === ss.total.max ? `${this.format._name} requires exactly ${Qs} track` + (1 === Qs ? "" : "s") + "." : `${this.format._name} requires at least ${Qs} track` + (1 === Qs ? "" : "s") + ".");
         if ("canceled" === this.state) throw new Error("Output has been canceled.");
-        return this._startPromise ? (vC.b._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
+        return this._startPromise ? (vs.c._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
           this.state = "started";
-          const CC = this._mutex.acquire();
+          const ss = this._mutex.acquire();
           try {
             await this._muxer.start();
-            const CC = this.tracks.map((CC => CC.source._start()));
-            await Promise.all(CC)
+            const ss = this.tracks.map((ss => ss.source._start()));
+            await Promise.all(ss)
           } finally {
-            (await CC)()
+            (await ss)()
           }
         })()
       }
@@ -6580,69 +6580,69 @@ export const modules = {
       async cancel() {
         return "canceled" === this.state ? this._cancelPromise ?? void 0 : "finalizing" !== this.state && "finalized" !== this.state ? this._cancelPromise = (async () => {
           this.state = "canceled";
-          const CC = await this._mutex.acquire();
+          const ss = await this._mutex.acquire();
           try {
-            const CC = this.tracks.map((CC => CC.source._flushOrWaitForOngoingClose(!0)));
-            await Promise.all(CC), await Promise.all([...this._unfinalizedTargets].map((CC => CC._close()))), this._unfinalizedTargets.clear()
+            const ss = this.tracks.map((ss => ss.source._flushOrWaitForOngoingClose(!0)));
+            await Promise.all(ss), await Promise.all([...this._unfinalizedTargets].map((ss => ss._close()))), this._unfinalizedTargets.clear()
           } finally {
-            CC()
+            ss()
           }
-        })() : void("finalized" === this.state && vC.b._warn("Output has already been finalized."))
+        })() : void("finalized" === this.state && vs.c._warn("Output has already been finalized."))
       }
       async finalize() {
         if ("pending" === this.state) throw new Error("Cannot finalize before starting.");
         if ("canceled" === this.state) throw new Error("Cannot finalize after canceling.");
-        return this._finalizePromise ? (vC.b._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
+        return this._finalizePromise ? (vs.c._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
           this.state = "finalizing";
-          const CC = await this._mutex.acquire();
+          const ss = await this._mutex.acquire();
           try {
-            const CC = this.tracks.map((CC => CC.source._flushOrWaitForOngoingClose(!1)));
-            if (await Promise.all(CC), await this._muxer.finalize(), this._rootWriterPromise) {
-              const CC = await this._rootWriterPromise;
-              CC.finalized || (await CC.flush(), await CC.finalize())
+            const ss = this.tracks.map((ss => ss.source._flushOrWaitForOngoingClose(!1)));
+            if (await Promise.all(ss), await this._muxer.finalize(), this._rootWriterPromise) {
+              const ss = await this._rootWriterPromise;
+              ss.finalized || (await ss.flush(), await ss.finalize())
             }
             this._onFinalize && await this._onFinalize(), this.state = "finalized"
-          } catch (DC) {
-            throw this.state = "canceled", DC
+          } catch (Qs) {
+            throw this.state = "canceled", Qs
           } finally {
-            await Promise.all([...this._unfinalizedTargets].map((CC => CC._close().catch((() => {}))))), this._unfinalizedTargets.clear(), CC()
+            await Promise.all([...this._unfinalizedTargets].map((ss => ss._close().catch((() => {}))))), this._unfinalizedTargets.clear(), ss()
           }
         })()
       }
     }
   },
-  42151: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => PC,
-      e: () => aC
+  42029: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ds,
+      g: () => ws
     });
-    var oC = lC(42078);
-    const aC = new Uint8Array(0);
-    class PC {
-      constructor(CC, DC, lC, oC) {
-        let PC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          AC = arguments.length > 5 ? arguments[5] : void 0,
-          KC = arguments.length > 6 ? arguments[6] : void 0;
-        if (this.data = CC, this.type = DC, this.timestamp = lC, this.duration = oC, this.sequenceNumber = PC, CC === aC && void 0 === AC) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
-        if (void 0 === AC && (AC = CC.byteLength), !(CC instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if ("key" !== DC && "delta" !== DC) throw new TypeError('type must be either "key" or "delta".');
-        if (!Number.isFinite(lC)) throw new TypeError("timestamp must be a number.");
-        if (!Number.isFinite(oC) || oC < 0) throw new TypeError("duration must be a non-negative number.");
-        if (!Number.isFinite(PC)) throw new TypeError("sequenceNumber must be a number.");
-        if (!Number.isInteger(AC) || AC < 0) throw new TypeError("byteLength must be a non-negative integer.");
-        if (void 0 !== KC && ("object" !== typeof KC || !KC)) throw new TypeError("sideData, when provided, must be an object.");
-        if (void 0 !== KC?.alpha && !(KC.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
-        if (void 0 !== KC?.alphaByteLength && (!Number.isInteger(KC.alphaByteLength) || KC.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
-        this.byteLength = AC, this.sideData = KC ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
+    var Ts = fs(41947);
+    const ws = new Uint8Array(0);
+    class Ds {
+      constructor(ss, Qs, fs, Ts) {
+        let Ds = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          Ks = arguments.length > 5 ? arguments[5] : void 0,
+          ls = arguments.length > 6 ? arguments[6] : void 0;
+        if (this.data = ss, this.type = Qs, this.timestamp = fs, this.duration = Ts, this.sequenceNumber = Ds, ss === ws && void 0 === Ks) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
+        if (void 0 === Ks && (Ks = ss.byteLength), !(ss instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("key" !== Qs && "delta" !== Qs) throw new TypeError('type must be either "key" or "delta".');
+        if (!Number.isFinite(fs)) throw new TypeError("timestamp must be a number.");
+        if (!Number.isFinite(Ts) || Ts < 0) throw new TypeError("duration must be a non-negative number.");
+        if (!Number.isFinite(Ds)) throw new TypeError("sequenceNumber must be a number.");
+        if (!Number.isInteger(Ks) || Ks < 0) throw new TypeError("byteLength must be a non-negative integer.");
+        if (void 0 !== ls && ("object" !== typeof ls || !ls)) throw new TypeError("sideData, when provided, must be an object.");
+        if (void 0 !== ls?.alpha && !(ls.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
+        if (void 0 !== ls?.alphaByteLength && (!Number.isInteger(ls.alphaByteLength) || ls.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
+        this.byteLength = Ks, this.sideData = ls ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
       }
       get isMetadataOnly() {
-        return this.data === aC
+        return this.data === ws
       }
       get microsecondTimestamp() {
-        return Math.trunc(oC.u * this.timestamp)
+        return Math.trunc(Ts.v * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(oC.u * this.duration)
+        return Math.trunc(Ts.v * this.duration)
       }
       toEncodedVideoChunk() {
         if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
@@ -6655,13 +6655,13 @@ export const modules = {
         })
       }
       alphaToEncodedVideoChunk() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
         if (!this.sideData.alpha) throw new TypeError("This packet does not contain alpha side data.");
         if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
         if ("undefined" === typeof EncodedVideoChunk) throw new Error("EncodedVideoChunk is not available in this environment.");
         return new EncodedVideoChunk({
           data: this.sideData.alpha,
-          type: CC,
+          type: ss,
           timestamp: this.microsecondTimestamp,
           duration: this.microsecondDuration
         })
@@ -6676,104 +6676,104 @@ export const modules = {
           duration: this.microsecondDuration
         })
       }
-      static fromEncodedChunk(CC, DC) {
-        if (!(CC instanceof EncodedVideoChunk || CC instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
-        const lC = new Uint8Array(CC.byteLength);
-        return CC.copyTo(lC), new PC(lC, CC.type, CC.timestamp / 1e6, (CC.duration ?? 0) / 1e6, void 0, void 0, DC)
+      static fromEncodedChunk(ss, Qs) {
+        if (!(ss instanceof EncodedVideoChunk || ss instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
+        const fs = new Uint8Array(ss.byteLength);
+        return ss.copyTo(fs), new Ds(fs, ss.type, ss.timestamp / 1e6, (ss.duration ?? 0) / 1e6, void 0, void 0, Qs)
       }
-      clone(CC) {
-        if (void 0 !== CC && ("object" !== typeof CC || null === CC)) throw new TypeError("options, when provided, must be an object.");
-        if (void 0 !== CC?.data && !(CC.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
-        if (void 0 !== CC?.type && "key" !== CC.type && "delta" !== CC.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
-        if (void 0 !== CC?.timestamp && !Number.isFinite(CC.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
-        if (void 0 !== CC?.duration && !Number.isFinite(CC.duration)) throw new TypeError("options.duration, when provided, must be a number.");
-        if (void 0 !== CC?.sequenceNumber && !Number.isFinite(CC.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
-        if (void 0 !== CC?.sideData && ("object" !== typeof CC.sideData || null === CC.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
-        return new PC(CC?.data ?? this.data, CC?.type ?? this.type, CC?.timestamp ?? this.timestamp, CC?.duration ?? this.duration, CC?.sequenceNumber ?? this.sequenceNumber, this.byteLength, CC?.sideData ?? this.sideData)
+      clone(ss) {
+        if (void 0 !== ss && ("object" !== typeof ss || null === ss)) throw new TypeError("options, when provided, must be an object.");
+        if (void 0 !== ss?.data && !(ss.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
+        if (void 0 !== ss?.type && "key" !== ss.type && "delta" !== ss.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
+        if (void 0 !== ss?.timestamp && !Number.isFinite(ss.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
+        if (void 0 !== ss?.duration && !Number.isFinite(ss.duration)) throw new TypeError("options.duration, when provided, must be a number.");
+        if (void 0 !== ss?.sequenceNumber && !Number.isFinite(ss.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
+        if (void 0 !== ss?.sideData && ("object" !== typeof ss.sideData || null === ss.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
+        return new Ds(ss?.data ?? this.data, ss?.type ?? this.type, ss?.timestamp ?? this.timestamp, ss?.duration ?? this.duration, ss?.sequenceNumber ?? this.sequenceNumber, this.byteLength, ss?.sideData ?? this.sideData)
       }
     }
   },
-  42169: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => TC,
-      d: () => kC,
-      e: () => JC,
-      i: () => tC,
-      m: () => xC
+  42042: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => us,
+      f: () => Bs,
+      g: () => Es,
+      h: () => is,
+      j: () => cs
     });
-    var oC = lC(42078),
-      aC = lC(42120),
-      PC = function(CC, DC, lC) {
-        if (null !== DC && void 0 !== DC) {
-          if ("object" !== typeof DC && "function" !== typeof DC) throw new TypeError("Object expected.");
-          var oC, aC;
-          if (lC) {
+    var Ts = fs(41947),
+      ws = fs(41989),
+      Ds = function(ss, Qs, fs) {
+        if (null !== Qs && void 0 !== Qs) {
+          if ("object" !== typeof Qs && "function" !== typeof Qs) throw new TypeError("Object expected.");
+          var Ts, ws;
+          if (fs) {
             if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-            oC = DC[Symbol.asyncDispose]
+            Ts = Qs[Symbol.asyncDispose]
           }
-          if (void 0 === oC) {
+          if (void 0 === Ts) {
             if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-            oC = DC[Symbol.dispose], lC && (aC = oC)
+            Ts = Qs[Symbol.dispose], fs && (ws = Ts)
           }
-          if ("function" !== typeof oC) throw new TypeError("Object not disposable.");
-          aC && (oC = function() {
+          if ("function" !== typeof Ts) throw new TypeError("Object not disposable.");
+          ws && (Ts = function() {
             try {
-              aC.call(this)
-            } catch (CC) {
-              return Promise.reject(CC)
+              ws.call(this)
+            } catch (ss) {
+              return Promise.reject(ss)
             }
-          }), CC.stack.push({
-            value: DC,
-            dispose: oC,
-            async: lC
+          }), ss.stack.push({
+            value: Qs,
+            dispose: Ts,
+            async: fs
           })
-        } else lC && CC.stack.push({
+        } else fs && ss.stack.push({
           async: !0
         });
-        return DC
+        return Qs
       },
-      AC = function(CC) {
-        return function(DC) {
-          function lC(lC) {
-            DC.error = DC.hasError ? new CC(lC, DC.error, "An error was suppressed during disposal.") : lC, DC.hasError = !0
+      Ks = function(ss) {
+        return function(Qs) {
+          function fs(fs) {
+            Qs.error = Qs.hasError ? new ss(fs, Qs.error, "An error was suppressed during disposal.") : fs, Qs.hasError = !0
           }
-          var oC, aC = 0;
-          return function CC() {
-            for (; oC = DC.stack.pop();) try {
-              if (!oC.async && 1 === aC) return aC = 0, DC.stack.push(oC), Promise.resolve().then(CC);
-              if (oC.dispose) {
-                var PC = oC.dispose.call(oC.value);
-                if (oC.async) return aC |= 2, Promise.resolve(PC).then(CC, (function(DC) {
-                  return lC(DC), CC()
+          var Ts, ws = 0;
+          return function ss() {
+            for (; Ts = Qs.stack.pop();) try {
+              if (!Ts.async && 1 === ws) return ws = 0, Qs.stack.push(Ts), Promise.resolve().then(ss);
+              if (Ts.dispose) {
+                var Ds = Ts.dispose.call(Ts.value);
+                if (Ts.async) return ws |= 2, Promise.resolve(Ds).then(ss, (function(Qs) {
+                  return fs(Qs), ss()
                 }))
-              } else aC |= 1
-            } catch (AC) {
-              lC(AC)
+              } else ws |= 1
+            } catch (Ks) {
+              fs(Ks)
             }
-            if (1 === aC) return DC.hasError ? Promise.reject(DC.error) : Promise.resolve();
-            if (DC.hasError) throw DC.error
+            if (1 === ws) return Qs.hasError ? Promise.reject(Qs.error) : Promise.resolve();
+            if (Qs.hasError) throw Qs.error
           }()
         }
-      }("function" === typeof SuppressedError ? SuppressedError : function(CC, DC, lC) {
-        var oC = new Error(lC);
-        return oC.name = "SuppressedError", oC.error = CC, oC.suppressed = DC, oC
+      }("function" === typeof SuppressedError ? SuppressedError : function(ss, Qs, fs) {
+        var Ts = new Error(fs);
+        return Ts.name = "SuppressedError", Ts.error = ss, Ts.suppressed = Qs, Ts
       });
-    (0, oC.zc)();
-    let KC = -1 / 0,
-      LC = -1 / 0,
-      vC = null;
-    "undefined" !== typeof FinalizationRegistry && (vC = new FinalizationRegistry((CC => {
-      const DC = performance.now();
-      "video" === CC.type ? (DC - KC >= 1e3 && (aC.b._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), KC = DC), "undefined" !== typeof VideoFrame && CC.data instanceof VideoFrame && CC.data.close()) : (DC - LC >= 1e3 && (aC.b._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), LC = DC), "undefined" !== typeof AudioData && CC.data instanceof AudioData && CC.data.close())
+    (0, Ts.yc)();
+    let ls = -1 / 0,
+      Fs = -1 / 0,
+      vs = null;
+    "undefined" !== typeof FinalizationRegistry && (vs = new FinalizationRegistry((ss => {
+      const Qs = performance.now();
+      "video" === ss.type ? (Qs - ls >= 1e3 && (ws.c._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), ls = Qs), "undefined" !== typeof VideoFrame && ss.data instanceof VideoFrame && ss.data.close()) : (Qs - Fs >= 1e3 && (ws.c._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), Fs = Qs), "undefined" !== typeof AudioData && ss.data instanceof AudioData && ss.data.close())
     })));
-    class bC {
+    class Us {
       constructor() {
         this._referenceCount = 0, this._lastAllocationBuffer = null
       }
     }
-    const cC = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
-      hC = new Set(cC);
-    class kC {
+    const Hs = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
+      as = new Set(Hs);
+    class Bs {
       get codedWidth() {
         return this.visibleRect.width
       }
@@ -6787,39 +6787,39 @@ export const modules = {
         return this.rotation % 180 === 0 ? this.squarePixelHeight : this.squarePixelWidth
       }
       get microsecondTimestamp() {
-        return Math.trunc(oC.u * this.timestamp)
+        return Math.trunc(Ts.v * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(oC.u * this.duration)
+        return Math.trunc(Ts.v * this.duration)
       }
       get hasAlpha() {
         return this.format && this.format.includes("A")
       }
-      constructor(CC, DC) {
-        if (this._closed = !1, CC instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && CC instanceof SharedArrayBuffer || ArrayBuffer.isView(CC)) {
-          if (!DC || "object" !== typeof DC) throw new TypeError("init must be an object.");
-          if (void 0 === DC.format || !hC.has(DC.format)) throw new TypeError("init.format must be one of: " + cC.join(", "));
-          if (!Number.isInteger(DC.codedWidth) || DC.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
-          if (!Number.isInteger(DC.codedHeight) || DC.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
-          if (void 0 !== DC.rotation && ![0, 90, 180, 270].includes(DC.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== DC.flip && "boolean" !== typeof DC.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(DC.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== DC.duration && (!Number.isFinite(DC.duration) || DC.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (void 0 !== DC.layout) {
-            if (!Array.isArray(DC.layout)) throw new TypeError("init.layout, when provided, must be an array.");
-            for (const CC of DC.layout) {
-              if (!CC || "object" !== typeof CC || Array.isArray(CC)) throw new TypeError("Each entry in init.layout must be an object.");
-              if (!Number.isInteger(CC.offset) || CC.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
-              if (!Number.isInteger(CC.stride) || CC.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+      constructor(ss, Qs) {
+        if (this._closed = !1, ss instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && ss instanceof SharedArrayBuffer || ArrayBuffer.isView(ss)) {
+          if (!Qs || "object" !== typeof Qs) throw new TypeError("init must be an object.");
+          if (void 0 === Qs.format || !as.has(Qs.format)) throw new TypeError("init.format must be one of: " + Hs.join(", "));
+          if (!Number.isInteger(Qs.codedWidth) || Qs.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
+          if (!Number.isInteger(Qs.codedHeight) || Qs.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
+          if (void 0 !== Qs.rotation && ![0, 90, 180, 270].includes(Qs.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== Qs.flip && "boolean" !== typeof Qs.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(Qs.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== Qs.duration && (!Number.isFinite(Qs.duration) || Qs.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== Qs.layout) {
+            if (!Array.isArray(Qs.layout)) throw new TypeError("init.layout, when provided, must be an array.");
+            for (const ss of Qs.layout) {
+              if (!ss || "object" !== typeof ss || Array.isArray(ss)) throw new TypeError("Each entry in init.layout must be an object.");
+              if (!Number.isInteger(ss.offset) || ss.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+              if (!Number.isInteger(ss.stride) || ss.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
             }
           }
-          if (void 0 !== DC.visibleRect && (0, oC.vd)(DC.visibleRect, "init.visibleRect"), void 0 !== DC.displayWidth && (!Number.isInteger(DC.displayWidth) || DC.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
-          if (void 0 !== DC.displayHeight && (!Number.isInteger(DC.displayHeight) || DC.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
-          if (void 0 !== DC.displayWidth !== (void 0 !== DC.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
-          this.format = DC.format, this.rotation = DC.rotation ?? 0, this.flip = DC.flip ?? !1, this.timestamp = DC.timestamp, this.duration = DC.duration ?? 0;
-          const lC = DC.layout ?? wC(DC.format, DC.codedWidth, DC.codedHeight);
-          let aC = DC.colorSpace ?? null;
-          null === aC && (aC = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
+          if (void 0 !== Qs.visibleRect && (0, Ts.xd)(Qs.visibleRect, "init.visibleRect"), void 0 !== Qs.displayWidth && (!Number.isInteger(Qs.displayWidth) || Qs.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
+          if (void 0 !== Qs.displayHeight && (!Number.isInteger(Qs.displayHeight) || Qs.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
+          if (void 0 !== Qs.displayWidth !== (void 0 !== Qs.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
+          this.format = Qs.format, this.rotation = Qs.rotation ?? 0, this.flip = Qs.flip ?? !1, this.timestamp = Qs.timestamp, this.duration = Qs.duration ?? 0;
+          const fs = Qs.layout ?? Cs(Qs.format, Qs.codedWidth, Qs.codedHeight);
+          let ws = Qs.colorSpace ?? null;
+          null === ws && (ws = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
             primaries: "bt709",
             transfer: "iec61966-2-1",
             matrix: "rgb",
@@ -6830,106 +6830,106 @@ export const modules = {
             matrix: "bt709",
             fullRange: !1
           }), this.visibleRect = {
-            left: DC.visibleRect?.left ?? 0,
-            top: DC.visibleRect?.top ?? 0,
-            width: DC.visibleRect?.width ?? DC.codedWidth,
-            height: DC.visibleRect?.height ?? DC.codedHeight
-          }, void 0 !== DC.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? DC.displayWidth : DC.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? DC.displayHeight : DC.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = DC._doNotCopy ? (0, oC.sd)(CC) : (0, oC.sd)(CC).slice(), this._layout = lC, this.colorSpace = new XC(aC)
-        } else if ("undefined" !== typeof VideoFrame && CC instanceof VideoFrame) {
-          if (void 0 !== DC?.rotation && ![0, 90, 180, 270].includes(DC.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== DC?.flip && "boolean" !== typeof DC.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (void 0 !== DC?.timestamp && !Number.isFinite(DC?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
-          if (void 0 !== DC?.duration && (!Number.isFinite(DC.duration) || DC.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          void 0 !== DC?.visibleRect && (0, oC.vd)(DC.visibleRect, "init.visibleRect"), this._data = CC, this._layout = null, this.format = CC.format, this.visibleRect = {
-            left: CC.visibleRect?.x ?? 0,
-            top: CC.visibleRect?.y ?? 0,
-            width: CC.visibleRect?.width ?? CC.codedWidth,
-            height: CC.visibleRect?.height ?? CC.codedHeight
-          }, this.rotation = DC?.rotation ?? 0, this.flip = DC?.flip ?? !1, this.squarePixelWidth = CC.displayWidth, this.squarePixelHeight = CC.displayHeight, this.timestamp = DC?.timestamp ?? CC.timestamp / 1e6, this.duration = DC?.duration ?? (CC.duration ?? 0) / 1e6, this.colorSpace = new XC(CC.colorSpace)
-        } else if ("undefined" !== typeof HTMLImageElement && CC instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && CC instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && CC instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && CC instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && CC instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && CC instanceof OffscreenCanvas) {
-          if (!DC || "object" !== typeof DC) throw new TypeError("init must be an object.");
-          if (void 0 !== DC.rotation && ![0, 90, 180, 270].includes(DC.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== DC.flip && "boolean" !== typeof DC.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(DC.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== DC.duration && (!Number.isFinite(DC.duration) || DC.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (void 0 !== DC.visibleRect && (0, oC.vd)(DC.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new kC(new VideoFrame(CC, {
-            timestamp: Math.trunc(DC.timestamp * oC.u),
-            duration: Math.trunc((DC.duration ?? 0) * oC.u) || void 0,
-            visibleRect: DC.visibleRect && {
-              x: DC.visibleRect.left,
-              y: DC.visibleRect.top,
-              width: DC.visibleRect.width,
-              height: DC.visibleRect.height
+            left: Qs.visibleRect?.left ?? 0,
+            top: Qs.visibleRect?.top ?? 0,
+            width: Qs.visibleRect?.width ?? Qs.codedWidth,
+            height: Qs.visibleRect?.height ?? Qs.codedHeight
+          }, void 0 !== Qs.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? Qs.displayWidth : Qs.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? Qs.displayHeight : Qs.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = Qs._doNotCopy ? (0, Ts.vd)(ss) : (0, Ts.vd)(ss).slice(), this._layout = fs, this.colorSpace = new es(ws)
+        } else if ("undefined" !== typeof VideoFrame && ss instanceof VideoFrame) {
+          if (void 0 !== Qs?.rotation && ![0, 90, 180, 270].includes(Qs.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== Qs?.flip && "boolean" !== typeof Qs.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (void 0 !== Qs?.timestamp && !Number.isFinite(Qs?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
+          if (void 0 !== Qs?.duration && (!Number.isFinite(Qs.duration) || Qs.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          void 0 !== Qs?.visibleRect && (0, Ts.xd)(Qs.visibleRect, "init.visibleRect"), this._data = ss, this._layout = null, this.format = ss.format, this.visibleRect = {
+            left: ss.visibleRect?.x ?? 0,
+            top: ss.visibleRect?.y ?? 0,
+            width: ss.visibleRect?.width ?? ss.codedWidth,
+            height: ss.visibleRect?.height ?? ss.codedHeight
+          }, this.rotation = Qs?.rotation ?? 0, this.flip = Qs?.flip ?? !1, this.squarePixelWidth = ss.displayWidth, this.squarePixelHeight = ss.displayHeight, this.timestamp = Qs?.timestamp ?? ss.timestamp / 1e6, this.duration = Qs?.duration ?? (ss.duration ?? 0) / 1e6, this.colorSpace = new es(ss.colorSpace)
+        } else if ("undefined" !== typeof HTMLImageElement && ss instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && ss instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && ss instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && ss instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && ss instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && ss instanceof OffscreenCanvas) {
+          if (!Qs || "object" !== typeof Qs) throw new TypeError("init must be an object.");
+          if (void 0 !== Qs.rotation && ![0, 90, 180, 270].includes(Qs.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== Qs.flip && "boolean" !== typeof Qs.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(Qs.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== Qs.duration && (!Number.isFinite(Qs.duration) || Qs.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== Qs.visibleRect && (0, Ts.xd)(Qs.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new Bs(new VideoFrame(ss, {
+            timestamp: Math.trunc(Qs.timestamp * Ts.v),
+            duration: Math.trunc((Qs.duration ?? 0) * Ts.v) || void 0,
+            visibleRect: Qs.visibleRect && {
+              x: Qs.visibleRect.left,
+              y: Qs.visibleRect.top,
+              width: Qs.visibleRect.width,
+              height: Qs.visibleRect.height
             }
-          }), DC);
-          let lC = 0,
-            aC = 0;
-          if ("naturalWidth" in CC ? (lC = CC.naturalWidth, aC = CC.naturalHeight) : "videoWidth" in CC ? (lC = CC.videoWidth, aC = CC.videoHeight) : "width" in CC && (lC = Number(CC.width), aC = Number(CC.height)), !lC || !aC) throw new TypeError("Could not determine dimensions.");
-          const PC = DC.visibleRect ?? {
+          }), Qs);
+          let fs = 0,
+            ws = 0;
+          if ("naturalWidth" in ss ? (fs = ss.naturalWidth, ws = ss.naturalHeight) : "videoWidth" in ss ? (fs = ss.videoWidth, ws = ss.videoHeight) : "width" in ss && (fs = Number(ss.width), ws = Number(ss.height)), !fs || !ws) throw new TypeError("Could not determine dimensions.");
+          const Ds = Qs.visibleRect ?? {
               left: 0,
               top: 0,
-              width: lC,
-              height: aC
+              width: fs,
+              height: ws
             },
-            AC = new OffscreenCanvas(PC.width, PC.height),
-            KC = AC.getContext("2d", {
-              alpha: (0, oC.Mb)(),
+            Ks = new OffscreenCanvas(Ds.width, Ds.height),
+            ls = Ks.getContext("2d", {
+              alpha: (0, Ts.Kb)(),
               willReadFrequently: !0
             });
-          if (!KC) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
-          KC.drawImage(CC, -PC.left, -PC.top), this._data = AC, this._layout = null, this.format = "RGBX", this.visibleRect = {
+          if (!ls) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
+          ls.drawImage(ss, -Ds.left, -Ds.top), this._data = Ks, this._layout = null, this.format = "RGBX", this.visibleRect = {
             left: 0,
             top: 0,
-            width: PC.width,
-            height: PC.height
-          }, this.squarePixelWidth = PC.width, this.squarePixelHeight = PC.height, this.rotation = DC.rotation ?? 0, this.flip = DC.flip ?? !1, this.timestamp = DC.timestamp, this.duration = DC.duration ?? 0, this.colorSpace = new XC({
+            width: Ds.width,
+            height: Ds.height
+          }, this.squarePixelWidth = Ds.width, this.squarePixelHeight = Ds.height, this.rotation = Qs.rotation ?? 0, this.flip = Qs.flip ?? !1, this.timestamp = Qs.timestamp, this.duration = Qs.duration ?? 0, this.colorSpace = new es({
             matrix: "rgb",
             primaries: "bt709",
             transfer: "iec61966-2-1",
             fullRange: !0
           })
         } else {
-          if (!(CC instanceof bC)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
-          if (!DC || "object" !== typeof DC) throw new TypeError("init must be an object.");
-          if (void 0 !== DC.rotation && ![0, 90, 180, 270].includes(DC.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== DC.flip && "boolean" !== typeof DC.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(DC.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== DC.duration && (!Number.isFinite(DC.duration) || DC.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (this._data = CC, CC._referenceCount++, this.format = CC.getFormat(), null !== this.format && !cC.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
+          if (!(ss instanceof Us)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
+          if (!Qs || "object" !== typeof Qs) throw new TypeError("init must be an object.");
+          if (void 0 !== Qs.rotation && ![0, 90, 180, 270].includes(Qs.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== Qs.flip && "boolean" !== typeof Qs.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(Qs.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== Qs.duration && (!Number.isFinite(Qs.duration) || Qs.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (this._data = ss, ss._referenceCount++, this.format = ss.getFormat(), null !== this.format && !Hs.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
           if (this.visibleRect = {
               left: 0,
               top: 0,
-              width: CC.getCodedWidth(),
-              height: CC.getCodedHeight()
+              width: ss.getCodedWidth(),
+              height: ss.getCodedHeight()
             }, !Number.isInteger(this.visibleRect.width) || this.visibleRect.width <= 0) throw new TypeError("getCodedWidth() must return a positive integer.");
           if (!Number.isInteger(this.visibleRect.height) || this.visibleRect.height <= 0) throw new TypeError("getCodedHeight() must return a positive integer.");
-          if (this.squarePixelWidth = CC.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
-          if (this.squarePixelHeight = CC.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
-          this.rotation = DC.rotation ?? 0, this.flip = DC.flip ?? !1, this.timestamp = DC.timestamp, this.duration = DC.duration ?? 0, this.colorSpace = CC.getColorSpace()
+          if (this.squarePixelWidth = ss.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
+          if (this.squarePixelHeight = ss.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
+          this.rotation = Qs.rotation ?? 0, this.flip = Qs.flip ?? !1, this.timestamp = Qs.timestamp, this.duration = Qs.duration ?? 0, this.colorSpace = ss.getColorSpace()
         }
-        this.encodeOptions = DC?.encodeOptions ?? {}, this.pixelAspectRatio = (0, oC.dd)({
+        this.encodeOptions = Qs?.encodeOptions ?? {}, this.pixelAspectRatio = (0, Ts.gd)({
           num: this.squarePixelWidth * this.codedHeight,
           den: this.squarePixelHeight * this.codedWidth
-        }), vC?.register(this, {
+        }), vs?.register(this, {
           type: "video",
           data: this._data
         }, this)
       }
       clone() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        return (0, oC.O)(null !== this._data), this._data instanceof bC ? new kC(this._data, {
+        return (0, Ts.K)(null !== this._data), this._data instanceof Us ? new Bs(this._data, {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: this.rotation,
           flip: this.flip,
           encodeOptions: this.encodeOptions
-        }) : RC(this._data) ? new kC(this._data.clone(), {
+        }) : ns(this._data) ? new Bs(this._data.clone(), {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: this.rotation,
           flip: this.flip,
           encodeOptions: this.encodeOptions
-        }) : this._data instanceof Uint8Array ? ((0, oC.O)(this._layout), new kC(this._data, {
+        }) : this._data instanceof Uint8Array ? ((0, Ts.K)(this._layout), new Bs(this._data, {
           format: this.format,
           layout: this._layout,
           codedWidth: this.codedWidth,
@@ -6944,7 +6944,7 @@ export const modules = {
           displayHeight: this.displayHeight,
           encodeOptions: this.encodeOptions,
           _doNotCopy: !0
-        })) : new kC(this._data, {
+        })) : new Bs(this._data, {
           format: this.format,
           codedWidth: this.codedWidth,
           codedHeight: this.codedHeight,
@@ -6960,129 +6960,129 @@ export const modules = {
         })
       }
       close() {
-        this._closed || (vC?.unregister(this), this._data instanceof bC ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : RC(this._data) ? this._data.close() : this._data = null, this._closed = !0)
+        this._closed || (vs?.unregister(this), this._data instanceof Us ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : ns(this._data) ? this._data.close() : this._data = null, this._closed = !0)
       }
       allocationSize() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (nC(CC), this._closed) throw new Error("VideoSample is closed.");
-        if (null == (CC.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
-        if (RC(this._data)) return this._data.allocationSize(CC);
-        return jC(this, CC).allocationSize
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (Gs(ss), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (ss.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
+        if (ns(this._data)) return this._data.allocationSize(ss);
+        return hs(this, ss).allocationSize
       }
-      async copyTo(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(0, oC.Eb)(CC)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
-        if (nC(DC), this._closed) throw new Error("VideoSample is closed.");
-        if (null == (DC.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
-        if ((0, oC.O)(null !== this._data), RC(this._data)) return this._data.copyTo(CC, DC);
-        if (DC.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(DC.format)) {
-          if (!(this._data instanceof bC)) {
+      async copyTo(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(0, Ts.Db)(ss)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (Gs(Qs), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (Qs.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
+        if ((0, Ts.K)(null !== this._data), ns(this._data)) return this._data.copyTo(ss, Qs);
+        if (Qs.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(Qs.format)) {
+          if (!(this._data instanceof Us)) {
             if ("undefined" === typeof VideoFrame) throw new Error("For this sample, converting from a non-RGB to an RGB format requires VideoFrame to be defined.");
-            const lC = this.toVideoFrame(),
-              oC = await lC.copyTo(CC, DC);
-            return lC.close(), oC
+            const fs = this.toVideoFrame(),
+              Ts = await fs.copyTo(ss, Qs);
+            return fs.close(), Ts
           } {
-            const lC = {
+            const fs = {
               stack: [],
               error: void 0,
               hasError: !1
             };
             try {
-              const oC = PC(lC, await this._data.toRgbSample({
+              const Ts = Ds(fs, await this._data.toRgbSample({
                 timestamp: this.timestamp,
                 duration: this.duration,
                 rotation: this.rotation,
                 flip: this.flip
-              }, DC.colorSpace ?? "srgb"), !1);
-              if (!(oC instanceof kC)) throw new TypeError("toRgbSample() must return a VideoSample.");
-              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(oC.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${oC.format}' instead.`);
-              return await oC.copyTo(CC, DC)
-            } catch (hC) {
-              lC.error = hC, lC.hasError = !0
+              }, Qs.colorSpace ?? "srgb"), !1);
+              if (!(Ts instanceof Bs)) throw new TypeError("toRgbSample() must return a VideoSample.");
+              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(Ts.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${Ts.format}' instead.`);
+              return await Ts.copyTo(ss, Qs)
+            } catch (as) {
+              fs.error = as, fs.hasError = !0
             } finally {
-              AC(lC)
+              Ks(fs)
             }
           }
         }
-        const lC = jC(this, DC);
-        (0, oC.O)(this.format);
-        const aC = (0, oC.sd)(CC);
-        if (aC.byteLength < lC.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${lC.allocationSize}, Available: ${aC.byteLength}`);
-        const KC = uC(this.format);
-        let LC;
-        if (this._data instanceof bC) {
-          let CC = this._data.getDataPlanes();
-          if ((0, oC._b)(CC) && (CC = await CC), !Array.isArray(CC) || CC.some((CC => !(CC.data instanceof Uint8Array) || !Number.isInteger(CC.stride) || CC.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
-          LC = CC
-        } else if (this._data instanceof Uint8Array)(0, oC.O)(this._layout), (0, oC.O)(this._layout.length === KC.length), LC = this._layout.map(((CC, DC) => {
-          const lC = Math.ceil(this.codedHeight / KC[DC].heightDivisor);
+        const fs = hs(this, Qs);
+        (0, Ts.K)(this.format);
+        const ws = (0, Ts.vd)(ss);
+        if (ws.byteLength < fs.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${fs.allocationSize}, Available: ${ws.byteLength}`);
+        const ls = ks(this.format);
+        let Fs;
+        if (this._data instanceof Us) {
+          let ss = this._data.getDataPlanes();
+          if ((0, Ts._b)(ss) && (ss = await ss), !Array.isArray(ss) || ss.some((ss => !(ss.data instanceof Uint8Array) || !Number.isInteger(ss.stride) || ss.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
+          Fs = ss
+        } else if (this._data instanceof Uint8Array)(0, Ts.K)(this._layout), (0, Ts.K)(this._layout.length === ls.length), Fs = this._layout.map(((ss, Qs) => {
+          const fs = Math.ceil(this.codedHeight / ls[Qs].heightDivisor);
           return {
-            data: this._data.subarray(CC.offset, CC.offset + CC.stride * lC),
-            stride: CC.stride
+            data: this._data.subarray(ss.offset, ss.offset + ss.stride * fs),
+            stride: ss.stride
           }
         }));
         else {
-          const CC = this._data.getContext("2d");
-          (0, oC.O)(CC);
-          const DC = CC.getImageData(0, 0, this.codedWidth, this.codedHeight);
-          LC = [{
-            data: (0, oC.sd)(DC.data),
+          const ss = this._data.getContext("2d");
+          (0, Ts.K)(ss);
+          const Qs = ss.getImageData(0, 0, this.codedWidth, this.codedHeight);
+          Fs = [{
+            data: (0, Ts.vd)(Qs.data),
             stride: 4 * this.codedWidth
           }]
         }
-        const vC = [],
-          cC = KC.length;
-        for (let oC = 0; oC < cC; oC++) {
-          const CC = lC.computedLayouts[oC],
-            DC = LC[oC].stride,
-            PC = LC[oC].data;
-          let AC = CC.sourceTop * DC;
-          AC += CC.sourceLeftBytes;
-          let KC = CC.destinationOffset;
-          const bC = CC.sourceWidthBytes,
-            cC = {
-              offset: KC,
-              stride: CC.destinationStride
+        const vs = [],
+          Hs = ls.length;
+        for (let Ts = 0; Ts < Hs; Ts++) {
+          const ss = fs.computedLayouts[Ts],
+            Qs = Fs[Ts].stride,
+            Ds = Fs[Ts].data;
+          let Ks = ss.sourceTop * Qs;
+          Ks += ss.sourceLeftBytes;
+          let ls = ss.destinationOffset;
+          const Us = ss.sourceWidthBytes,
+            Hs = {
+              offset: ls,
+              stride: ss.destinationStride
             };
-          for (let lC = 0; lC < CC.sourceHeight; lC++) {
-            if (AC + bC > PC.byteLength) throw new Error("Source buffer OOB read.");
-            if (KC + bC > aC.byteLength) throw new Error("Destination buffer OOB write.");
-            const lC = PC.subarray(AC, AC + bC);
-            aC.set(lC, KC), AC += DC, KC += CC.destinationStride
+          for (let fs = 0; fs < ss.sourceHeight; fs++) {
+            if (Ks + Us > Ds.byteLength) throw new Error("Source buffer OOB read.");
+            if (ls + Us > ws.byteLength) throw new Error("Destination buffer OOB write.");
+            const fs = Ds.subarray(Ks, Ks + Us);
+            ws.set(fs, ls), Ks += Qs, ls += ss.destinationStride
           }
-          vC.push(cC)
+          vs.push(Hs)
         }
-        if (void 0 !== DC.format) {
-          const CC = this.format.startsWith("RGB") !== DC.format.startsWith("RGB"),
-            oC = this.format.includes("X") && DC.format.includes("A");
-          if (CC || oC)
-            for (let DC = 0; DC < lC.allocationSize; DC += 4) {
-              if (CC) {
-                const CC = aC[DC],
-                  lC = aC[DC + 2];
-                aC[DC] = lC, aC[DC + 2] = CC
+        if (void 0 !== Qs.format) {
+          const ss = this.format.startsWith("RGB") !== Qs.format.startsWith("RGB"),
+            Ts = this.format.includes("X") && Qs.format.includes("A");
+          if (ss || Ts)
+            for (let Qs = 0; Qs < fs.allocationSize; Qs += 4) {
+              if (ss) {
+                const ss = ws[Qs],
+                  fs = ws[Qs + 2];
+                ws[Qs] = fs, ws[Qs + 2] = ss
               }
-              oC && (aC[DC + 3] = 255)
+              Ts && (ws[Qs + 3] = 255)
             }
         }
-        return vC
+        return vs
       }
       toVideoFrame() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        if ((0, oC.O)(null !== this._data), this._data instanceof bC) {
+        if ((0, Ts.K)(null !== this._data), this._data instanceof Us) {
           if (null === this.format) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if format is null.");
-          const CC = this._data.getDataPlanes();
-          if ((0, oC._b)(CC)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
-          const DC = CC.reduce(((CC, DC) => CC + DC.data.byteLength), 0),
-            lC = new Uint8Array(DC);
-          let aC = 0;
-          const PC = [];
-          for (const oC of CC) lC.set(oC.data, aC), PC.push(aC), aC += oC.data.byteLength;
-          return new VideoFrame(lC, {
+          const ss = this._data.getDataPlanes();
+          if ((0, Ts._b)(ss)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
+          const Qs = ss.reduce(((ss, Qs) => ss + Qs.data.byteLength), 0),
+            fs = new Uint8Array(Qs);
+          let ws = 0;
+          const Ds = [];
+          for (const Ts of ss) fs.set(Ts.data, ws), Ds.push(ws), ws += Ts.data.byteLength;
+          return new VideoFrame(fs, {
             format: this.format,
-            layout: CC.map(((CC, DC) => ({
-              offset: PC[DC],
-              stride: CC.stride
+            layout: ss.map(((ss, Qs) => ({
+              offset: Ds[Qs],
+              stride: ss.stride
             }))),
             codedWidth: this.codedWidth,
             codedHeight: this.codedHeight,
@@ -7094,10 +7094,10 @@ export const modules = {
             displayHeight: this.squarePixelHeight
           })
         }
-        return RC(this._data) ? new VideoFrame(this._data, {
+        return ns(this._data) ? new VideoFrame(this._data, {
           timestamp: this.microsecondTimestamp,
           duration: this.microsecondDuration || void 0
-        }) : this._data instanceof Uint8Array ? ((0, oC.O)(this._layout), new VideoFrame(this._data, {
+        }) : this._data instanceof Uint8Array ? ((0, Ts.K)(this._layout), new VideoFrame(this._data, {
           format: this.format,
           codedWidth: this.codedWidth,
           codedHeight: this.codedHeight,
@@ -7113,244 +7113,244 @@ export const modules = {
           duration: this.microsecondDuration || void 0
         })
       }
-      draw(CC, DC, lC, oC, aC, PC, AC, KC, LC) {
-        let vC = 0,
-          bC = 0,
-          cC = this.displayWidth,
-          hC = this.displayHeight,
-          kC = 0,
-          QC = 0,
-          rC = this.displayWidth,
-          yC = this.displayHeight;
-        if (void 0 !== PC ? (vC = DC, bC = lC, cC = oC, hC = aC, kC = PC, QC = AC, void 0 !== KC ? (rC = KC, yC = LC) : (rC = cC, yC = hC)) : (kC = DC, QC = lC, void 0 !== oC && (rC = oC, yC = aC)), !("undefined" !== typeof CanvasRenderingContext2D && CC instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && CC instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
-        if (!Number.isFinite(vC)) throw new TypeError("sx must be a number.");
-        if (!Number.isFinite(bC)) throw new TypeError("sy must be a number.");
-        if (!Number.isFinite(cC) || cC < 0) throw new TypeError("sWidth must be a non-negative number.");
-        if (!Number.isFinite(hC) || hC < 0) throw new TypeError("sHeight must be a non-negative number.");
-        if (!Number.isFinite(kC)) throw new TypeError("dx must be a number.");
-        if (!Number.isFinite(QC)) throw new TypeError("dy must be a number.");
-        if (!Number.isFinite(rC) || rC < 0) throw new TypeError("dWidth must be a non-negative number.");
-        if (!Number.isFinite(yC) || yC < 0) throw new TypeError("dHeight must be a non-negative number.");
+      draw(ss, Qs, fs, Ts, ws, Ds, Ks, ls, Fs) {
+        let vs = 0,
+          Us = 0,
+          Hs = this.displayWidth,
+          as = this.displayHeight,
+          Bs = 0,
+          Os = 0,
+          As = this.displayWidth,
+          Ms = this.displayHeight;
+        if (void 0 !== Ds ? (vs = Qs, Us = fs, Hs = Ts, as = ws, Bs = Ds, Os = Ks, void 0 !== ls ? (As = ls, Ms = Fs) : (As = Hs, Ms = as)) : (Bs = Qs, Os = fs, void 0 !== Ts && (As = Ts, Ms = ws)), !("undefined" !== typeof CanvasRenderingContext2D && ss instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && ss instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!Number.isFinite(vs)) throw new TypeError("sx must be a number.");
+        if (!Number.isFinite(Us)) throw new TypeError("sy must be a number.");
+        if (!Number.isFinite(Hs) || Hs < 0) throw new TypeError("sWidth must be a non-negative number.");
+        if (!Number.isFinite(as) || as < 0) throw new TypeError("sHeight must be a non-negative number.");
+        if (!Number.isFinite(Bs)) throw new TypeError("dx must be a number.");
+        if (!Number.isFinite(Os)) throw new TypeError("dy must be a number.");
+        if (!Number.isFinite(As) || As < 0) throw new TypeError("dWidth must be a non-negative number.");
+        if (!Number.isFinite(Ms) || Ms < 0) throw new TypeError("dHeight must be a non-negative number.");
         if (this._closed) throw new Error("VideoSample is closed.");
         ({
-          sx: vC,
-          sy: bC,
-          sWidth: cC,
-          sHeight: hC
-        } = this._unmapSourceRegion(vC, bC, cC, hC, this.rotation, this.flip));
-        const iC = this.toCanvasImageSource();
-        CC.save();
-        const XC = kC + rC / 2,
-          RC = QC + yC / 2;
-        CC.translate(XC, RC), this.flip && CC.scale(-1, 1), CC.rotate(this.rotation * Math.PI / 180);
-        const EC = this.rotation % 180 === 0 ? 1 : rC / yC;
-        CC.scale(1 / EC, EC), CC.drawImage(iC, vC, bC, cC, hC, -rC / 2, -yC / 2, rC, yC), CC.restore()
+          sx: vs,
+          sy: Us,
+          sWidth: Hs,
+          sHeight: as
+        } = this._unmapSourceRegion(vs, Us, Hs, as, this.rotation, this.flip));
+        const ys = this.toCanvasImageSource();
+        ss.save();
+        const es = Bs + As / 2,
+          ns = Os + Ms / 2;
+        ss.translate(es, ns), this.flip && ss.scale(-1, 1), ss.rotate(this.rotation * Math.PI / 180);
+        const Ns = this.rotation % 180 === 0 ? 1 : As / Ms;
+        ss.scale(1 / Ns, Ns), ss.drawImage(ys, vs, Us, Hs, as, -As / 2, -Ms / 2, As, Ms), ss.restore()
       }
-      drawWithFit(CC, DC) {
-        if (!("undefined" !== typeof CanvasRenderingContext2D && CC instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && CC instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
-        if (!DC || "object" !== typeof DC) throw new TypeError("options must be an object.");
-        if (!["fill", "contain", "cover"].includes(DC.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
-        if (void 0 !== DC.rotation && ![0, 90, 180, 270].includes(DC.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
-        if (void 0 !== DC.flip && "boolean" !== typeof DC.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
-        void 0 !== DC.crop && xC(DC.crop, "options.");
-        const lC = CC.canvas.width,
-          oC = CC.canvas.height,
-          aC = DC.rotation ?? this.rotation,
-          PC = DC.flip ?? this.flip,
-          [AC, KC] = aC % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
-        let LC, vC, bC, cC, hC = DC.crop;
-        hC && (hC = EC(hC, AC, KC));
+      drawWithFit(ss, Qs) {
+        if (!("undefined" !== typeof CanvasRenderingContext2D && ss instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && ss instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!Qs || "object" !== typeof Qs) throw new TypeError("options must be an object.");
+        if (!["fill", "contain", "cover"].includes(Qs.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
+        if (void 0 !== Qs.rotation && ![0, 90, 180, 270].includes(Qs.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
+        if (void 0 !== Qs.flip && "boolean" !== typeof Qs.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        void 0 !== Qs.crop && cs(Qs.crop, "options.");
+        const fs = ss.canvas.width,
+          Ts = ss.canvas.height,
+          ws = Qs.rotation ?? this.rotation,
+          Ds = Qs.flip ?? this.flip,
+          [Ks, ls] = ws % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let Fs, vs, Us, Hs, as = Qs.crop;
+        as && (as = Ns(as, Ks, ls));
         const {
-          sx: kC,
-          sy: QC,
-          sWidth: rC,
-          sHeight: yC
-        } = this._unmapSourceRegion(DC.crop?.left ?? 0, DC.crop?.top ?? 0, DC.crop?.width ?? AC, DC.crop?.height ?? KC, aC, PC);
-        if ("fill" === DC.fit) LC = 0, vC = 0, bC = lC, cC = oC;
+          sx: Bs,
+          sy: Os,
+          sWidth: As,
+          sHeight: Ms
+        } = this._unmapSourceRegion(Qs.crop?.left ?? 0, Qs.crop?.top ?? 0, Qs.crop?.width ?? Ks, Qs.crop?.height ?? ls, ws, Ds);
+        if ("fill" === Qs.fit) Fs = 0, vs = 0, Us = fs, Hs = Ts;
         else {
-          const [CC, aC] = DC.crop ? [DC.crop.width, DC.crop.height] : [AC, KC], PC = "contain" === DC.fit ? Math.min(lC / CC, oC / aC) : Math.max(lC / CC, oC / aC);
-          bC = CC * PC, cC = aC * PC, LC = (lC - bC) / 2, vC = (oC - cC) / 2
+          const [ss, ws] = Qs.crop ? [Qs.crop.width, Qs.crop.height] : [Ks, ls], Ds = "contain" === Qs.fit ? Math.min(fs / ss, Ts / ws) : Math.max(fs / ss, Ts / ws);
+          Us = ss * Ds, Hs = ws * Ds, Fs = (fs - Us) / 2, vs = (Ts - Hs) / 2
         }
-        CC.save();
-        const iC = aC % 180 === 0 ? 1 : bC / cC;
-        CC.translate(lC / 2, oC / 2), PC && CC.scale(-1, 1), CC.rotate(aC * Math.PI / 180), CC.scale(1 / iC, iC), CC.translate(-lC / 2, -oC / 2), CC.drawImage(this.toCanvasImageSource(), kC, QC, rC, yC, LC, vC, bC, cC), CC.restore()
+        ss.save();
+        const ys = ws % 180 === 0 ? 1 : Us / Hs;
+        ss.translate(fs / 2, Ts / 2), Ds && ss.scale(-1, 1), ss.rotate(ws * Math.PI / 180), ss.scale(1 / ys, ys), ss.translate(-fs / 2, -Ts / 2), ss.drawImage(this.toCanvasImageSource(), Bs, Os, As, Ms, Fs, vs, Us, Hs), ss.restore()
       }
-      _unmapSourceRegion(CC, DC, lC, oC, aC, PC) {
-        if (PC) {
-          CC = (aC % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - CC - lC
+      _unmapSourceRegion(ss, Qs, fs, Ts, ws, Ds) {
+        if (Ds) {
+          ss = (ws % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - ss - fs
         }
-        return 90 === aC ? [CC, DC, lC, oC] = [DC, this.squarePixelHeight - CC - lC, oC, lC] : 180 === aC ? [CC, DC] = [this.squarePixelWidth - CC - lC, this.squarePixelHeight - DC - oC] : 270 === aC && ([CC, DC, lC, oC] = [this.squarePixelWidth - DC - oC, CC, oC, lC]), {
-          sx: CC,
-          sy: DC,
-          sWidth: lC,
-          sHeight: oC
+        return 90 === ws ? [ss, Qs, fs, Ts] = [Qs, this.squarePixelHeight - ss - fs, Ts, fs] : 180 === ws ? [ss, Qs] = [this.squarePixelWidth - ss - fs, this.squarePixelHeight - Qs - Ts] : 270 === ws && ([ss, Qs, fs, Ts] = [this.squarePixelWidth - Qs - Ts, ss, Ts, fs]), {
+          sx: ss,
+          sy: Qs,
+          sWidth: fs,
+          sHeight: Ts
         }
       }
-      _drawWithFitAndMipmapping(CC, DC, lC) {
-        const oC = CC.width,
-          aC = CC.height,
-          [PC, AC] = lC.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
-          KC = lC.crop ? lC.crop.width : PC,
-          LC = lC.crop ? lC.crop.height : AC;
-        let vC = 0;
-        2 * oC < KC && 2 * aC < LC && (vC = Math.floor(Math.log2(Math.min(KC / oC, LC / aC))));
-        const bC = oC * 2 ** vC,
-          cC = aC * 2 ** vC,
+      _drawWithFitAndMipmapping(ss, Qs, fs) {
+        const Ts = ss.width,
+          ws = ss.height,
+          [Ds, Ks] = fs.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
+          ls = fs.crop ? fs.crop.width : Ds,
+          Fs = fs.crop ? fs.crop.height : Ks;
+        let vs = 0;
+        2 * Ts < ls && 2 * ws < Fs && (vs = Math.floor(Math.log2(Math.min(ls / Ts, Fs / ws))));
+        const Us = Ts * 2 ** vs,
+          Hs = ws * 2 ** vs,
           {
-            canvas: hC,
-            context: kC,
-            isNew: QC
-          } = vC > 0 ? iC(bC, cC) : {
-            canvas: CC,
-            context: DC,
-            isNew: lC.targetIsFresh
+            canvas: as,
+            context: Bs,
+            isNew: Os
+          } = vs > 0 ? ys(Us, Hs) : {
+            canvas: ss,
+            context: Qs,
+            isNew: fs.targetIsFresh
           };
-        kC.imageSmoothingQuality = "high", lC.fillBlack ? (kC.fillStyle = "black", kC.fillRect(0, 0, bC, cC)) : QC || kC.clearRect(0, 0, bC, cC), this.drawWithFit(kC, {
-          fit: lC.fit,
-          rotation: lC.rotation,
-          flip: lC.flip,
-          crop: lC.crop
-        }), kC.globalCompositeOperation = "copy";
-        for (let rC = vC; rC > 1; rC--) {
-          const CC = oC * 2 ** rC,
-            DC = aC * 2 ** rC;
-          kC.drawImage(hC, 0, 0, CC, DC, 0, 0, CC / 2, DC / 2)
+        Bs.imageSmoothingQuality = "high", fs.fillBlack ? (Bs.fillStyle = "black", Bs.fillRect(0, 0, Us, Hs)) : Os || Bs.clearRect(0, 0, Us, Hs), this.drawWithFit(Bs, {
+          fit: fs.fit,
+          rotation: fs.rotation,
+          flip: fs.flip,
+          crop: fs.crop
+        }), Bs.globalCompositeOperation = "copy";
+        for (let As = vs; As > 1; As--) {
+          const ss = Ts * 2 ** As,
+            Qs = ws * 2 ** As;
+          Bs.drawImage(as, 0, 0, ss, Qs, 0, 0, ss / 2, Qs / 2)
         }
-        kC.globalCompositeOperation = "source-over", vC > 0 && (DC.imageSmoothingQuality = "high", DC.globalCompositeOperation = "copy", DC.drawImage(hC, 0, 0, 2 * oC, 2 * aC, 0, 0, oC, aC), DC.globalCompositeOperation = "source-over")
+        Bs.globalCompositeOperation = "source-over", vs > 0 && (Qs.imageSmoothingQuality = "high", Qs.globalCompositeOperation = "copy", Qs.drawImage(as, 0, 0, 2 * Ts, 2 * ws, 0, 0, Ts, ws), Qs.globalCompositeOperation = "source-over")
       }
       toCanvasImageSource() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        if ((0, oC.O)(null !== this._data), this._data instanceof bC || this._data instanceof Uint8Array) {
-          const CC = this.toVideoFrame();
-          return queueMicrotask((() => CC.close())), CC
+        if ((0, Ts.K)(null !== this._data), this._data instanceof Us || this._data instanceof Uint8Array) {
+          const ss = this.toVideoFrame();
+          return queueMicrotask((() => ss.close())), ss
         }
         return this._data
       }
-      async transform(CC) {
-        if (!CC || "object" !== typeof CC) throw new TypeError("options must be an object.");
-        if (void 0 !== CC.width && (!Number.isInteger(CC.width) || CC.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
-        if (void 0 !== CC.height && (!Number.isInteger(CC.height) || CC.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
-        if (void 0 !== CC.roundDimensionsTo && (!Number.isInteger(CC.roundDimensionsTo) || CC.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
-        if (void 0 !== CC.fit && !["fill", "contain", "cover"].includes(CC.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
-        if (void 0 !== CC.width && void 0 !== CC.height && void 0 === CC.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
-        if (void 0 !== CC.rotate && ![0, 90, 180, 270].includes(CC.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
-        if (void 0 !== CC.flip && "boolean" !== typeof CC.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
-        if (void 0 !== CC.crop && xC(CC.crop, "options."), void 0 !== CC.alpha && !["keep", "discard"].includes(CC.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
+      async transform(ss) {
+        if (!ss || "object" !== typeof ss) throw new TypeError("options must be an object.");
+        if (void 0 !== ss.width && (!Number.isInteger(ss.width) || ss.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
+        if (void 0 !== ss.height && (!Number.isInteger(ss.height) || ss.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
+        if (void 0 !== ss.roundDimensionsTo && (!Number.isInteger(ss.roundDimensionsTo) || ss.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
+        if (void 0 !== ss.fit && !["fill", "contain", "cover"].includes(ss.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
+        if (void 0 !== ss.width && void 0 !== ss.height && void 0 === ss.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
+        if (void 0 !== ss.rotate && ![0, 90, 180, 270].includes(ss.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
+        if (void 0 !== ss.flip && "boolean" !== typeof ss.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        if (void 0 !== ss.crop && cs(ss.crop, "options."), void 0 !== ss.alpha && !["keep", "discard"].includes(ss.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
         const {
-          rotation: DC,
-          flip: lC
-        } = (0, oC.jb)(this.rotation, this.flip, CC.rotate ?? 0, CC.flip ?? !1), [aC, PC] = DC % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
-        let AC = CC.crop;
-        AC && (AC = EC(AC, aC, PC));
-        const KC = AC ? AC.width : aC,
-          LC = AC ? AC.height : PC,
-          vC = KC / LC;
-        let bC, cC;
-        void 0 !== CC.width && void 0 === CC.height ? (bC = CC.width, cC = bC / vC) : void 0 === CC.width && void 0 !== CC.height ? (cC = CC.height, bC = cC * vC) : void 0 !== CC.width && void 0 !== CC.height ? (bC = CC.width, cC = CC.height) : (bC = KC, cC = LC), bC = (0, oC.Vc)(bC, CC.roundDimensionsTo ?? 1), cC = (0, oC.Vc)(cC, CC.roundDimensionsTo ?? 1);
-        const hC = {
-          width: bC,
-          height: cC,
-          fit: CC.fit ?? "fill",
-          rotation: DC,
-          flip: lC,
-          crop: AC ?? {
+          rotation: Qs,
+          flip: fs
+        } = (0, Ts.mb)(this.rotation, this.flip, ss.rotate ?? 0, ss.flip ?? !1), [ws, Ds] = Qs % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let Ks = ss.crop;
+        Ks && (Ks = Ns(Ks, ws, Ds));
+        const ls = Ks ? Ks.width : ws,
+          Fs = Ks ? Ks.height : Ds,
+          vs = ls / Fs;
+        let Us, Hs;
+        void 0 !== ss.width && void 0 === ss.height ? (Us = ss.width, Hs = Us / vs) : void 0 === ss.width && void 0 !== ss.height ? (Hs = ss.height, Us = Hs * vs) : void 0 !== ss.width && void 0 !== ss.height ? (Us = ss.width, Hs = ss.height) : (Us = ls, Hs = Fs), Us = (0, Ts.Rc)(Us, ss.roundDimensionsTo ?? 1), Hs = (0, Ts.Rc)(Hs, ss.roundDimensionsTo ?? 1);
+        const as = {
+          width: Us,
+          height: Hs,
+          fit: ss.fit ?? "fill",
+          rotation: Qs,
+          flip: fs,
+          crop: Ks ?? {
             left: 0,
             top: 0,
-            width: aC,
-            height: PC
+            width: ws,
+            height: Ds
           },
-          alpha: CC.alpha ?? "keep"
+          alpha: ss.alpha ?? "keep"
         };
-        for (const kC of QC) {
-          let CC = kC(this, hC);
-          if ((0, oC._b)(CC) && (CC = await CC), null !== CC) return CC
+        for (const Bs of Os) {
+          let ss = Bs(this, as);
+          if ((0, Ts._b)(ss) && (ss = await ss), null !== ss) return ss
         }
         const {
-          canvas: rC,
-          context: yC,
-          isNew: XC
-        } = iC(hC.width, hC.height);
-        return this._drawWithFitAndMipmapping(rC, yC, {
-          fit: hC.fit,
-          rotation: hC.rotation,
-          flip: hC.flip,
-          crop: hC.crop,
-          targetIsFresh: XC,
-          fillBlack: "discard" === hC.alpha
-        }), new kC(rC, {
+          canvas: As,
+          context: Ms,
+          isNew: es
+        } = ys(as.width, as.height);
+        return this._drawWithFitAndMipmapping(As, Ms, {
+          fit: as.fit,
+          rotation: as.rotation,
+          flip: as.flip,
+          crop: as.crop,
+          targetIsFresh: es,
+          fillBlack: "discard" === as.alpha
+        }), new Bs(As, {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: 0,
           flip: !1
         })
       }
-      setRotation(CC) {
-        if (![0, 90, 180, 270].includes(CC)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
-        this.rotation = CC
+      setRotation(ss) {
+        if (![0, 90, 180, 270].includes(ss)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
+        this.rotation = ss
       }
-      setFlip(CC) {
-        if ("boolean" !== typeof CC) throw new TypeError("newFlip must be a boolean.");
-        this.flip = CC
+      setFlip(ss) {
+        if ("boolean" !== typeof ss) throw new TypeError("newFlip must be a boolean.");
+        this.flip = ss
       }
-      setTimestamp(CC) {
-        if (!Number.isFinite(CC)) throw new TypeError("newTimestamp must be a number.");
-        this.timestamp = CC
+      setTimestamp(ss) {
+        if (!Number.isFinite(ss)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = ss
       }
-      setDuration(CC) {
-        if (!Number.isFinite(CC) || CC < 0) throw new TypeError("newDuration must be a non-negative number.");
-        this.duration = CC
+      setDuration(ss) {
+        if (!Number.isFinite(ss) || ss < 0) throw new TypeError("newDuration must be a non-negative number.");
+        this.duration = ss
       }
-      setEncodeOptions(CC) {
-        if (!CC || "object" !== typeof CC) throw new TypeError("newEncodeOptions must be an object.");
-        this.encodeOptions = CC
+      setEncodeOptions(ss) {
+        if (!ss || "object" !== typeof ss) throw new TypeError("newEncodeOptions must be an object.");
+        this.encodeOptions = ss
       } [Symbol.dispose]() {
         this.close()
       }
     }
-    const QC = [],
-      rC = [];
-    let yC = 0;
-    const iC = (CC, DC) => {
-      for (const oC of rC)
-        if (oC.canvas.width === CC && oC.canvas.height === DC) return oC.age = yC++, {
-          canvas: oC.canvas,
-          context: oC.context,
+    const Os = [],
+      As = [];
+    let Ms = 0;
+    const ys = (ss, Qs) => {
+      for (const Ts of As)
+        if (Ts.canvas.width === ss && Ts.canvas.height === Qs) return Ts.age = Ms++, {
+          canvas: Ts.canvas,
+          context: Ts.context,
           isNew: !1
         };
-      let lC;
-      if ("undefined" !== typeof OffscreenCanvas) lC = new OffscreenCanvas(CC, DC);
+      let fs;
+      if ("undefined" !== typeof OffscreenCanvas) fs = new OffscreenCanvas(ss, Qs);
       else {
         if ("undefined" === typeof window || "undefined" === typeof document) throw new Error("Cannot transform VideoSamples in this environment. Either run in an environment with OffscreenCanvas or HTMLCanvasElement, or supply a custom VideoSample transformer using registerVideoSampleTransformer().");
-        lC = document.createElement("canvas"), lC.width = CC, lC.height = DC
+        fs = document.createElement("canvas"), fs.width = ss, fs.height = Qs
       }
-      const aC = lC.getContext("2d", {
+      const ws = fs.getContext("2d", {
         alpha: !0,
         willReadFrequently: !1
       });
-      if (!aC) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
-      return rC.length >= 3 && rC.splice((0, oC.G)(rC, (CC => CC.age)), 1), rC.push({
-        canvas: lC,
-        context: aC,
-        age: yC++
+      if (!ws) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
+      return As.length >= 3 && As.splice((0, Ts.F)(As, (ss => ss.age)), 1), As.push({
+        canvas: fs,
+        context: ws,
+        age: Ms++
       }), {
-        canvas: lC,
-        context: aC,
+        canvas: fs,
+        context: ws,
         isNew: !0
       }
     };
-    class XC {
-      constructor(CC) {
-        if (void 0 !== CC) {
-          if (!CC || "object" !== typeof CC) throw new TypeError("init.colorSpace, when provided, must be an object.");
-          const DC = Object.keys(oC.f);
-          if (null != CC.primaries && !DC.includes(CC.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${DC.join(", ")}.`);
-          const lC = Object.keys(oC.y);
-          if (null != CC.transfer && !lC.includes(CC.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${lC.join(", ")}.`);
-          const aC = Object.keys(oC.r);
-          if (null != CC.matrix && !aC.includes(CC.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${aC.join(", ")}.`);
-          if (null != CC.fullRange && "boolean" !== typeof CC.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
+    class es {
+      constructor(ss) {
+        if (void 0 !== ss) {
+          if (!ss || "object" !== typeof ss) throw new TypeError("init.colorSpace, when provided, must be an object.");
+          const Qs = Object.keys(Ts.g);
+          if (null != ss.primaries && !Qs.includes(ss.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${Qs.join(", ")}.`);
+          const fs = Object.keys(Ts.w);
+          if (null != ss.transfer && !fs.includes(ss.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${fs.join(", ")}.`);
+          const ws = Object.keys(Ts.r);
+          if (null != ss.matrix && !ws.includes(ss.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${ws.join(", ")}.`);
+          if (null != ss.fullRange && "boolean" !== typeof ss.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
         }
-        this.primaries = CC?.primaries ?? null, this.transfer = CC?.transfer ?? null, this.matrix = CC?.matrix ?? null, this.fullRange = CC?.fullRange ?? null
+        this.primaries = ss?.primaries ?? null, this.transfer = ss?.transfer ?? null, this.matrix = ss?.matrix ?? null, this.fullRange = ss?.fullRange ?? null
       }
       toJSON() {
         return {
@@ -7361,114 +7361,114 @@ export const modules = {
         }
       }
     }
-    const RC = CC => "undefined" !== typeof VideoFrame && CC instanceof VideoFrame,
-      EC = (CC, DC, lC) => {
-        const aC = Math.min(CC.left, DC),
-          PC = Math.min(CC.top, lC),
-          AC = Math.min(CC.width, DC - aC),
-          KC = Math.min(CC.height, lC - PC);
-        return (0, oC.O)(AC >= 0), (0, oC.O)(KC >= 0), {
-          left: aC,
-          top: PC,
-          width: AC,
-          height: KC
+    const ns = ss => "undefined" !== typeof VideoFrame && ss instanceof VideoFrame,
+      Ns = (ss, Qs, fs) => {
+        const ws = Math.min(ss.left, Qs),
+          Ds = Math.min(ss.top, fs),
+          Ks = Math.min(ss.width, Qs - ws),
+          ls = Math.min(ss.height, fs - Ds);
+        return (0, Ts.K)(Ks >= 0), (0, Ts.K)(ls >= 0), {
+          left: ws,
+          top: Ds,
+          width: Ks,
+          height: ls
         }
       },
-      xC = (CC, DC) => {
-        if (!CC || "object" !== typeof CC) throw new TypeError(DC + "crop, when provided, must be an object.");
-        if (!Number.isInteger(CC.left) || CC.left < 0) throw new TypeError(DC + "crop.left must be a non-negative integer.");
-        if (!Number.isInteger(CC.top) || CC.top < 0) throw new TypeError(DC + "crop.top must be a non-negative integer.");
-        if (!Number.isInteger(CC.width) || CC.width < 0) throw new TypeError(DC + "crop.width must be a non-negative integer.");
-        if (!Number.isInteger(CC.height) || CC.height < 0) throw new TypeError(DC + "crop.height must be a non-negative integer.")
+      cs = (ss, Qs) => {
+        if (!ss || "object" !== typeof ss) throw new TypeError(Qs + "crop, when provided, must be an object.");
+        if (!Number.isInteger(ss.left) || ss.left < 0) throw new TypeError(Qs + "crop.left must be a non-negative integer.");
+        if (!Number.isInteger(ss.top) || ss.top < 0) throw new TypeError(Qs + "crop.top must be a non-negative integer.");
+        if (!Number.isInteger(ss.width) || ss.width < 0) throw new TypeError(Qs + "crop.width must be a non-negative integer.");
+        if (!Number.isInteger(ss.height) || ss.height < 0) throw new TypeError(Qs + "crop.height must be a non-negative integer.")
       },
-      nC = CC => {
-        if (!CC || "object" !== typeof CC) throw new TypeError("options must be an object.");
-        if (void 0 !== CC.colorSpace && !["display-p3", "srgb"].includes(CC.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
-        if (void 0 !== CC.format && "string" !== typeof CC.format) throw new TypeError("options.format, when provided, must be a string.");
-        if (void 0 !== CC.layout) {
-          if (!Array.isArray(CC.layout)) throw new TypeError("options.layout, when provided, must be an array.");
-          for (const DC of CC.layout) {
-            if (!DC || "object" !== typeof DC) throw new TypeError("Each entry in options.layout must be an object.");
-            if (!Number.isInteger(DC.offset) || DC.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
-            if (!Number.isInteger(DC.stride) || DC.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+      Gs = ss => {
+        if (!ss || "object" !== typeof ss) throw new TypeError("options must be an object.");
+        if (void 0 !== ss.colorSpace && !["display-p3", "srgb"].includes(ss.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
+        if (void 0 !== ss.format && "string" !== typeof ss.format) throw new TypeError("options.format, when provided, must be a string.");
+        if (void 0 !== ss.layout) {
+          if (!Array.isArray(ss.layout)) throw new TypeError("options.layout, when provided, must be an array.");
+          for (const Qs of ss.layout) {
+            if (!Qs || "object" !== typeof Qs) throw new TypeError("Each entry in options.layout must be an object.");
+            if (!Number.isInteger(Qs.offset) || Qs.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+            if (!Number.isInteger(Qs.stride) || Qs.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
           }
         }
-        if (void 0 !== CC.rect) {
-          if (!CC.rect || "object" !== typeof CC.rect) throw new TypeError("options.rect, when provided, must be an object.");
-          if (void 0 !== CC.rect.x && (!Number.isInteger(CC.rect.x) || CC.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
-          if (void 0 !== CC.rect.y && (!Number.isInteger(CC.rect.y) || CC.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
-          if (void 0 !== CC.rect.width && (!Number.isInteger(CC.rect.width) || CC.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
-          if (void 0 !== CC.rect.height && (!Number.isInteger(CC.rect.height) || CC.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
+        if (void 0 !== ss.rect) {
+          if (!ss.rect || "object" !== typeof ss.rect) throw new TypeError("options.rect, when provided, must be an object.");
+          if (void 0 !== ss.rect.x && (!Number.isInteger(ss.rect.x) || ss.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
+          if (void 0 !== ss.rect.y && (!Number.isInteger(ss.rect.y) || ss.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
+          if (void 0 !== ss.rect.width && (!Number.isInteger(ss.rect.width) || ss.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
+          if (void 0 !== ss.rect.height && (!Number.isInteger(ss.rect.height) || ss.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
         }
       },
-      wC = (CC, DC, lC) => {
-        const oC = uC(CC),
-          aC = [];
-        let PC = 0;
-        for (const AC of oC) {
-          const CC = Math.ceil(DC / AC.widthDivisor),
-            oC = Math.ceil(lC / AC.heightDivisor),
-            KC = CC * AC.sampleBytes,
-            LC = KC * oC;
-          aC.push({
-            offset: PC,
-            stride: KC
-          }), PC += LC
+      Cs = (ss, Qs, fs) => {
+        const Ts = ks(ss),
+          ws = [];
+        let Ds = 0;
+        for (const Ks of Ts) {
+          const ss = Math.ceil(Qs / Ks.widthDivisor),
+            Ts = Math.ceil(fs / Ks.heightDivisor),
+            ls = ss * Ks.sampleBytes,
+            Fs = ls * Ts;
+          ws.push({
+            offset: Ds,
+            stride: ls
+          }), Ds += Fs
         }
-        return aC
+        return ws
       },
-      uC = CC => {
-        const DC = (CC, DC, lC, oC, aC) => {
-          const PC = [{
-            sampleBytes: CC,
+      ks = ss => {
+        const Qs = (ss, Qs, fs, Ts, ws) => {
+          const Ds = [{
+            sampleBytes: ss,
             widthDivisor: 1,
             heightDivisor: 1
           }, {
-            sampleBytes: DC,
-            widthDivisor: lC,
-            heightDivisor: oC
+            sampleBytes: Qs,
+            widthDivisor: fs,
+            heightDivisor: Ts
           }, {
-            sampleBytes: DC,
-            widthDivisor: lC,
-            heightDivisor: oC
+            sampleBytes: Qs,
+            widthDivisor: fs,
+            heightDivisor: Ts
           }];
-          return aC && PC.push({
-            sampleBytes: CC,
+          return ws && Ds.push({
+            sampleBytes: ss,
             widthDivisor: 1,
             heightDivisor: 1
-          }), PC
+          }), Ds
         };
-        switch (CC) {
+        switch (ss) {
           case "I420":
-            return DC(1, 1, 2, 2, !1);
+            return Qs(1, 1, 2, 2, !1);
           case "I420P10":
           case "I420P12":
-            return DC(2, 2, 2, 2, !1);
+            return Qs(2, 2, 2, 2, !1);
           case "I420A":
-            return DC(1, 1, 2, 2, !0);
+            return Qs(1, 1, 2, 2, !0);
           case "I420AP10":
           case "I420AP12":
-            return DC(2, 2, 2, 2, !0);
+            return Qs(2, 2, 2, 2, !0);
           case "I422":
-            return DC(1, 1, 2, 1, !1);
+            return Qs(1, 1, 2, 1, !1);
           case "I422P10":
           case "I422P12":
-            return DC(2, 2, 2, 1, !1);
+            return Qs(2, 2, 2, 1, !1);
           case "I422A":
-            return DC(1, 1, 2, 1, !0);
+            return Qs(1, 1, 2, 1, !0);
           case "I422AP10":
           case "I422AP12":
-            return DC(2, 2, 2, 1, !0);
+            return Qs(2, 2, 2, 1, !0);
           case "I444":
-            return DC(1, 1, 1, 1, !1);
+            return Qs(1, 1, 1, 1, !1);
           case "I444P10":
           case "I444P12":
-            return DC(2, 2, 1, 1, !1);
+            return Qs(2, 2, 1, 1, !1);
           case "I444A":
-            return DC(1, 1, 1, 1, !0);
+            return Qs(1, 1, 1, 1, !0);
           case "I444AP10":
           case "I444AP12":
-            return DC(2, 2, 1, 1, !0);
+            return Qs(2, 2, 1, 1, !0);
           case "NV12":
             return [{
               sampleBytes: 1,
@@ -7489,64 +7489,64 @@ export const modules = {
               heightDivisor: 1
             }];
           default:
-            (0, oC.K)(CC), (0, oC.O)(!1)
+            (0, Ts.I)(ss), (0, Ts.K)(!1)
         }
       },
-      jC = (CC, DC) => {
-        const lC = {
+      hs = (ss, Qs) => {
+        const fs = {
             left: 0,
             top: 0,
-            width: CC.codedWidth,
-            height: CC.codedHeight
+            width: ss.codedWidth,
+            height: ss.codedHeight
           },
-          oC = DC.rect,
-          aC = SC(lC, oC, CC.codedWidth, CC.codedHeight, CC.format),
-          PC = DC.layout;
-        let AC;
-        if (DC.format && DC.format !== CC.format) {
-          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(DC.format)) throw new Error("NotSupportedError: Invalid destination format.");
-          AC = DC.format
-        } else AC = CC.format;
-        return sC(aC, AC, PC)
+          Ts = Qs.rect,
+          ws = Zs(fs, Ts, ss.codedWidth, ss.codedHeight, ss.format),
+          Ds = Qs.layout;
+        let Ks;
+        if (Qs.format && Qs.format !== ss.format) {
+          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(Qs.format)) throw new Error("NotSupportedError: Invalid destination format.");
+          Ks = Qs.format
+        } else Ks = ss.format;
+        return ds(ws, Ks, Ds)
       },
-      SC = (CC, DC, lC, oC, aC) => {
-        const PC = {
-          ...CC
+      Zs = (ss, Qs, fs, Ts, ws) => {
+        const Ds = {
+          ...ss
         };
-        if (void 0 !== DC) {
-          if (0 === DC.width || 0 === DC.height) throw new TypeError("visibleRect dimensions cannot be zero.");
-          if ((DC.x || 0) + (DC.width || 0) > lC) throw new TypeError("visibleRect exceeds codedWidth.");
-          if ((DC.y || 0) + (DC.height || 0) > oC) throw new TypeError("visibleRect exceeds codedHeight.");
-          PC.x = DC.x || 0, PC.y = DC.y || 0, PC.width = DC.width || 0, PC.height = DC.height || 0
+        if (void 0 !== Qs) {
+          if (0 === Qs.width || 0 === Qs.height) throw new TypeError("visibleRect dimensions cannot be zero.");
+          if ((Qs.x || 0) + (Qs.width || 0) > fs) throw new TypeError("visibleRect exceeds codedWidth.");
+          if ((Qs.y || 0) + (Qs.height || 0) > Ts) throw new TypeError("visibleRect exceeds codedHeight.");
+          Ds.x = Qs.x || 0, Ds.y = Qs.y || 0, Ds.width = Qs.width || 0, Ds.height = Qs.height || 0
         }
-        if (!BC(aC, PC)) throw new TypeError("visibleRect alignment is invalid for the format.");
-        return PC
+        if (!Ls(ws, Ds)) throw new TypeError("visibleRect alignment is invalid for the format.");
+        return Ds
       },
-      BC = (CC, DC) => {
-        if (null === CC) return !0;
-        const lC = uC(CC);
-        for (let oC = 0; oC < lC.length; oC++) {
-          const CC = lC[oC],
-            aC = CC.widthDivisor,
-            PC = CC.heightDivisor;
-          if ((DC.x || 0) % aC !== 0) return !1;
-          if ((DC.y || 0) % PC !== 0) return !1
+      Ls = (ss, Qs) => {
+        if (null === ss) return !0;
+        const fs = ks(ss);
+        for (let Ts = 0; Ts < fs.length; Ts++) {
+          const ss = fs[Ts],
+            ws = ss.widthDivisor,
+            Ds = ss.heightDivisor;
+          if ((Qs.x || 0) % ws !== 0) return !1;
+          if ((Qs.y || 0) % Ds !== 0) return !1
         }
         return !0
       },
-      sC = (CC, DC, lC) => {
-        const oC = uC(DC),
-          aC = oC.length;
-        if (void 0 !== lC && lC.length !== aC) throw new TypeError(`Layout must have ${aC} planes.`);
-        let PC = 0;
-        const AC = [],
-          KC = [];
-        for (let LC = 0; LC < aC; LC++) {
-          const DC = oC[LC],
-            aC = DC.sampleBytes,
-            vC = DC.widthDivisor,
-            bC = DC.heightDivisor,
-            cC = {
+      ds = (ss, Qs, fs) => {
+        const Ts = ks(Qs),
+          ws = Ts.length;
+        if (void 0 !== fs && fs.length !== ws) throw new TypeError(`Layout must have ${ws} planes.`);
+        let Ds = 0;
+        const Ks = [],
+          ls = [];
+        for (let Fs = 0; Fs < ws; Fs++) {
+          const Qs = Ts[Fs],
+            ws = Qs.sampleBytes,
+            vs = Qs.widthDivisor,
+            Us = Qs.heightDivisor,
+            Hs = {
               destinationOffset: 0,
               destinationStride: 0,
               sourceTop: 0,
@@ -7554,200 +7554,200 @@ export const modules = {
               sourceLeftBytes: 0,
               sourceWidthBytes: 0
             };
-          if (cC.sourceTop = Math.ceil(Math.trunc(CC.y || 0) / bC), cC.sourceHeight = Math.ceil(Math.trunc(CC.height || 0) / bC), cC.sourceLeftBytes = Math.floor(Math.trunc(CC.x || 0) / vC) * aC, cC.sourceWidthBytes = Math.floor(Math.trunc(CC.width || 0) / vC) * aC, void 0 !== lC) {
-            const CC = lC[LC];
-            if (CC.stride < cC.sourceWidthBytes) throw new TypeError(`Stride for plane ${LC} is too small.`);
-            cC.destinationOffset = CC.offset, cC.destinationStride = CC.stride
-          } else cC.destinationOffset = PC, cC.destinationStride = cC.sourceWidthBytes;
-          const hC = cC.destinationStride * cC.sourceHeight + cC.destinationOffset;
-          if (hC > 4294967295) throw new TypeError("Allocation size exceeds limit.");
-          KC.push(hC), PC = Math.max(PC, hC);
-          for (let CC = 0; CC < LC; CC++) {
-            const DC = AC[CC];
-            if (!(KC[LC] <= DC.destinationOffset || KC[CC] <= cC.destinationOffset)) throw new TypeError("Planes overlap.")
+          if (Hs.sourceTop = Math.ceil(Math.trunc(ss.y || 0) / Us), Hs.sourceHeight = Math.ceil(Math.trunc(ss.height || 0) / Us), Hs.sourceLeftBytes = Math.floor(Math.trunc(ss.x || 0) / vs) * ws, Hs.sourceWidthBytes = Math.floor(Math.trunc(ss.width || 0) / vs) * ws, void 0 !== fs) {
+            const ss = fs[Fs];
+            if (ss.stride < Hs.sourceWidthBytes) throw new TypeError(`Stride for plane ${Fs} is too small.`);
+            Hs.destinationOffset = ss.offset, Hs.destinationStride = ss.stride
+          } else Hs.destinationOffset = Ds, Hs.destinationStride = Hs.sourceWidthBytes;
+          const as = Hs.destinationStride * Hs.sourceHeight + Hs.destinationOffset;
+          if (as > 4294967295) throw new TypeError("Allocation size exceeds limit.");
+          ls.push(as), Ds = Math.max(Ds, as);
+          for (let ss = 0; ss < Fs; ss++) {
+            const Qs = Ks[ss];
+            if (!(ls[Fs] <= Qs.destinationOffset || ls[ss] <= Hs.destinationOffset)) throw new TypeError("Planes overlap.")
           }
-          AC.push(cC)
+          Ks.push(Hs)
         }
         return {
-          allocationSize: PC,
-          computedLayouts: AC
+          allocationSize: Ds,
+          computedLayouts: Ks
         }
       },
-      ZC = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
-    class UC {
+      ts = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
+    class rs {
       constructor() {
         this._referenceCount = 0
       }
     }
-    class TC {
+    class us {
       get microsecondTimestamp() {
-        return Math.trunc(oC.u * this.timestamp)
+        return Math.trunc(Ts.v * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(oC.u * this.duration)
+        return Math.trunc(Ts.v * this.duration)
       }
-      constructor(CC) {
-        if (this._closed = !1, qC(CC)) {
-          if (null === CC.format) throw new TypeError("AudioData with null format is not supported.");
-          this._data = CC, this.format = CC.format, this.sampleRate = CC.sampleRate, this.numberOfFrames = CC.numberOfFrames, this.numberOfChannels = CC.numberOfChannels, this.timestamp = CC.timestamp / 1e6, this.duration = CC.numberOfFrames / CC.sampleRate
-        } else if (CC instanceof UC) {
-          if (this._data = CC, CC._referenceCount++, this.format = CC.getFormat(), !ZC.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
-          if (this.sampleRate = CC.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
-          if (this.numberOfFrames = CC.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
-          if (this.numberOfChannels = CC.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
-          if (this.timestamp = CC.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
+      constructor(ss) {
+        if (this._closed = !1, ms(ss)) {
+          if (null === ss.format) throw new TypeError("AudioData with null format is not supported.");
+          this._data = ss, this.format = ss.format, this.sampleRate = ss.sampleRate, this.numberOfFrames = ss.numberOfFrames, this.numberOfChannels = ss.numberOfChannels, this.timestamp = ss.timestamp / 1e6, this.duration = ss.numberOfFrames / ss.sampleRate
+        } else if (ss instanceof rs) {
+          if (this._data = ss, ss._referenceCount++, this.format = ss.getFormat(), !ts.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
+          if (this.sampleRate = ss.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
+          if (this.numberOfFrames = ss.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
+          if (this.numberOfChannels = ss.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
+          if (this.timestamp = ss.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
           this.duration = this.numberOfFrames / this.sampleRate
         } else {
-          if (!CC || "object" !== typeof CC) throw new TypeError("Invalid AudioDataInit: must be an object.");
-          if (!ZC.has(CC.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
-          if (!Number.isFinite(CC.sampleRate) || CC.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
-          if (!Number.isInteger(CC.numberOfChannels) || 0 === CC.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
-          if (!Number.isFinite(CC?.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          const DC = CC.data.byteLength / (dC(CC.format) * CC.numberOfChannels);
-          if (!Number.isInteger(DC)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
-          let lC;
-          if (this.format = CC.format, this.sampleRate = CC.sampleRate, this.numberOfFrames = DC, this.numberOfChannels = CC.numberOfChannels, this.timestamp = CC.timestamp, this.duration = DC / CC.sampleRate, CC.data instanceof ArrayBuffer) lC = new Uint8Array(CC.data);
+          if (!ss || "object" !== typeof ss) throw new TypeError("Invalid AudioDataInit: must be an object.");
+          if (!ts.has(ss.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
+          if (!Number.isFinite(ss.sampleRate) || ss.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
+          if (!Number.isInteger(ss.numberOfChannels) || 0 === ss.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
+          if (!Number.isFinite(ss?.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          const Qs = ss.data.byteLength / (Is(ss.format) * ss.numberOfChannels);
+          if (!Number.isInteger(Qs)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
+          let fs;
+          if (this.format = ss.format, this.sampleRate = ss.sampleRate, this.numberOfFrames = Qs, this.numberOfChannels = ss.numberOfChannels, this.timestamp = ss.timestamp, this.duration = Qs / ss.sampleRate, ss.data instanceof ArrayBuffer) fs = new Uint8Array(ss.data);
           else {
-            if (!ArrayBuffer.isView(CC.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
-            lC = new Uint8Array(CC.data.buffer, CC.data.byteOffset, CC.data.byteLength)
+            if (!ArrayBuffer.isView(ss.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
+            fs = new Uint8Array(ss.data.buffer, ss.data.byteOffset, ss.data.byteLength)
           }
-          const oC = this.numberOfFrames * this.numberOfChannels * dC(this.format);
-          if (lC.byteLength < oC) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
-          this._data = lC
+          const Ts = this.numberOfFrames * this.numberOfChannels * Is(this.format);
+          if (fs.byteLength < Ts) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
+          this._data = fs
         }
-        vC?.register(this, {
+        vs?.register(this, {
           type: "audio",
           data: this._data
         }, this)
       }
-      allocationSize(CC) {
-        if (!CC || "object" !== typeof CC) throw new TypeError("options must be an object.");
-        if (!Number.isInteger(CC.planeIndex) || CC.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
-        if (void 0 !== CC.format && !ZC.has(CC.format)) throw new TypeError("Invalid format.");
-        if (void 0 !== CC.frameOffset && (!Number.isInteger(CC.frameOffset) || CC.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
-        if (void 0 !== CC.frameCount && (!Number.isInteger(CC.frameCount) || CC.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+      allocationSize(ss) {
+        if (!ss || "object" !== typeof ss) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(ss.planeIndex) || ss.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== ss.format && !ts.has(ss.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== ss.frameOffset && (!Number.isInteger(ss.frameOffset) || ss.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== ss.frameCount && (!Number.isInteger(ss.frameCount) || ss.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
         if (this._closed) throw new Error("AudioSample is closed.");
-        const DC = CC.format ?? this.format,
-          lC = CC.frameOffset ?? 0;
-        if (lC >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
-        const oC = void 0 !== CC.frameCount ? CC.frameCount : this.numberOfFrames - lC;
-        if (oC > this.numberOfFrames - lC) throw new RangeError("frameCount out of range");
-        const aC = dC(DC),
-          PC = MC(DC);
-        if (PC && CC.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
-        if (!PC && 0 !== CC.planeIndex) throw new RangeError("planeIndex out of range");
-        return (PC ? oC : oC * this.numberOfChannels) * aC
+        const Qs = ss.format ?? this.format,
+          fs = ss.frameOffset ?? 0;
+        if (fs >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
+        const Ts = void 0 !== ss.frameCount ? ss.frameCount : this.numberOfFrames - fs;
+        if (Ts > this.numberOfFrames - fs) throw new RangeError("frameCount out of range");
+        const ws = Is(Qs),
+          Ds = ps(Qs);
+        if (Ds && ss.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
+        if (!Ds && 0 !== ss.planeIndex) throw new RangeError("planeIndex out of range");
+        return (Ds ? Ts : Ts * this.numberOfChannels) * ws
       }
-      copyTo(CC, DC) {
-        if (!(0, oC.Eb)(CC)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
-        if (!DC || "object" !== typeof DC) throw new TypeError("options must be an object.");
-        if (!Number.isInteger(DC.planeIndex) || DC.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
-        if (void 0 !== DC.format && !ZC.has(DC.format)) throw new TypeError("Invalid format.");
-        if (void 0 !== DC.frameOffset && (!Number.isInteger(DC.frameOffset) || DC.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
-        if (void 0 !== DC.frameCount && (!Number.isInteger(DC.frameCount) || DC.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+      copyTo(ss, Qs) {
+        if (!(0, Ts.Db)(ss)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (!Qs || "object" !== typeof Qs) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(Qs.planeIndex) || Qs.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== Qs.format && !ts.has(Qs.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== Qs.frameOffset && (!Number.isInteger(Qs.frameOffset) || Qs.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== Qs.frameCount && (!Number.isInteger(Qs.frameCount) || Qs.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
         if (this._closed) throw new Error("AudioSample is closed.");
         const {
-          format: lC,
-          frameCount: aC,
-          frameOffset: PC
-        } = DC;
+          format: fs,
+          frameCount: ws,
+          frameOffset: Ds
+        } = Qs;
         let {
-          planeIndex: AC
-        } = DC, KC = this.format;
-        const LC = lC ?? this.format;
-        if (!LC) throw new Error("Destination format not determined");
-        const vC = this.numberOfFrames,
-          bC = this.numberOfChannels,
-          cC = PC ?? 0;
-        if (cC >= vC) throw new RangeError("frameOffset out of range");
-        const hC = void 0 !== aC ? aC : vC - cC;
-        if (hC > vC - cC) throw new RangeError("frameCount out of range");
-        const kC = dC(LC),
-          QC = MC(LC);
-        if (QC && AC >= bC) throw new RangeError("planeIndex out of range");
-        if (!QC && 0 !== AC) throw new RangeError("planeIndex out of range");
-        const rC = (QC ? hC : hC * bC) * kC;
-        if (CC.byteLength < rC) throw new RangeError("Destination buffer is too small");
-        const yC = (0, oC.qd)(CC),
-          iC = eC(LC);
-        if (qC(this._data)) {
-          if ((0, oC.ec)() && bC > 2 && LC !== KC) return void FC(this._data, yC, KC, LC, bC, AC, cC, hC);
+          planeIndex: Ks
+        } = Qs, ls = this.format;
+        const Fs = fs ?? this.format;
+        if (!Fs) throw new Error("Destination format not determined");
+        const vs = this.numberOfFrames,
+          Us = this.numberOfChannels,
+          Hs = Ds ?? 0;
+        if (Hs >= vs) throw new RangeError("frameOffset out of range");
+        const as = void 0 !== ws ? ws : vs - Hs;
+        if (as > vs - Hs) throw new RangeError("frameCount out of range");
+        const Bs = Is(Fs),
+          Os = ps(Fs);
+        if (Os && Ks >= Us) throw new RangeError("planeIndex out of range");
+        if (!Os && 0 !== Ks) throw new RangeError("planeIndex out of range");
+        const As = (Os ? as : as * Us) * Bs;
+        if (ss.byteLength < As) throw new RangeError("Destination buffer is too small");
+        const Ms = (0, Ts.sd)(ss),
+          ys = qs(Fs);
+        if (ms(this._data)) {
+          if ((0, Ts.gc)() && Us > 2 && Fs !== ls) return void Vs(this._data, Ms, ls, Fs, Us, Ks, Hs, as);
           try {
-            return void this._data.copyTo(CC, {
-              planeIndex: AC,
-              frameOffset: cC,
-              frameCount: hC,
-              format: LC
+            return void this._data.copyTo(ss, {
+              planeIndex: Ks,
+              frameOffset: Hs,
+              frameCount: as,
+              format: Fs
             })
-          } catch (wC) {
-            if ("f32-planar" === LC) throw wC;
-            KC = "f32-planar"
+          } catch (Cs) {
+            if ("f32-planar" === Fs) throw Cs;
+            ls = "f32-planar"
           }
         }
-        const XC = IC(KC),
-          RC = dC(KC),
-          EC = MC(KC);
-        let xC;
-        if (this._data instanceof UC) {
-          const CC = CC => {
-            const DC = this._data.getDataPlane(CC);
-            if (!(DC instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
-            const lC = vC * RC * (EC ? 1 : bC);
-            if (DC.byteLength !== lC) throw new TypeError(`Data plane ${CC} has invalid size. Expected exactly ${lC} bytes, got ${DC.byteLength} bytes.`);
-            return DC
+        const es = xs(ls),
+          ns = Is(ls),
+          Ns = ps(ls);
+        let cs;
+        if (this._data instanceof rs) {
+          const ss = ss => {
+            const Qs = this._data.getDataPlane(ss);
+            if (!(Qs instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
+            const fs = vs * ns * (Ns ? 1 : Us);
+            if (Qs.byteLength !== fs) throw new TypeError(`Data plane ${ss} has invalid size. Expected exactly ${fs} bytes, got ${Qs.byteLength} bytes.`);
+            return Qs
           };
-          if (EC)
-            if (QC) xC = CC(AC), AC = 0;
+          if (Ns)
+            if (Os) cs = ss(Ks), Ks = 0;
             else {
-              xC = new Uint8Array(vC * RC * bC);
-              for (let DC = 0; DC < bC; DC++) {
-                const lC = CC(DC);
-                xC.set(lC, DC * vC * RC)
+              cs = new Uint8Array(vs * ns * Us);
+              for (let Qs = 0; Qs < Us; Qs++) {
+                const fs = ss(Qs);
+                cs.set(fs, Qs * vs * ns)
               }
             }
-          else xC = CC(0)
-        } else if (this._data instanceof Uint8Array) xC = this._data;
-        else if ((0, oC.O)("f32-planar" === KC), QC) xC = new Uint8Array(this._data.allocationSize({
+          else cs = ss(0)
+        } else if (this._data instanceof Uint8Array) cs = this._data;
+        else if ((0, Ts.K)("f32-planar" === ls), Os) cs = new Uint8Array(this._data.allocationSize({
           format: "f32-planar",
-          planeIndex: AC
-        })), this._data.copyTo(xC, {
+          planeIndex: Ks
+        })), this._data.copyTo(cs, {
           format: "f32-planar",
-          planeIndex: AC
-        }), AC = 0;
+          planeIndex: Ks
+        }), Ks = 0;
         else {
-          xC = new Uint8Array(this._data.allocationSize({
+          cs = new Uint8Array(this._data.allocationSize({
             format: "f32-planar",
             planeIndex: 0
-          }) * bC);
-          for (let CC = 0; CC < bC; CC++) this._data.copyTo(xC.subarray(CC * vC * RC, (CC + 1) * vC * RC), {
+          }) * Us);
+          for (let ss = 0; ss < Us; ss++) this._data.copyTo(cs.subarray(ss * vs * ns, (ss + 1) * vs * ns), {
             format: "f32-planar",
-            planeIndex: CC
+            planeIndex: ss
           })
         }
-        const nC = (0, oC.qd)(xC);
-        for (let oC = 0; oC < hC; oC++)
-          if (QC) {
-            let CC;
-            CC = EC ? (AC * vC + (oC + cC)) * RC : ((oC + cC) * bC + AC) * RC;
-            iC(yC, oC * kC, XC(nC, CC))
+        const Gs = (0, Ts.sd)(cs);
+        for (let Ts = 0; Ts < as; Ts++)
+          if (Os) {
+            let ss;
+            ss = Ns ? (Ks * vs + (Ts + Hs)) * ns : ((Ts + Hs) * Us + Ks) * ns;
+            ys(Ms, Ts * Bs, es(Gs, ss))
           } else
-            for (let CC = 0; CC < bC; CC++) {
-              let DC;
-              DC = EC ? (CC * vC + (oC + cC)) * RC : ((oC + cC) * bC + CC) * RC;
-              iC(yC, (oC * bC + CC) * kC, XC(nC, DC))
+            for (let ss = 0; ss < Us; ss++) {
+              let Qs;
+              Qs = Ns ? (ss * vs + (Ts + Hs)) * ns : ((Ts + Hs) * Us + ss) * ns;
+              ys(Ms, (Ts * Us + ss) * Bs, es(Gs, Qs))
             }
       }
       clone() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        if (this._data instanceof UC) {
-          const CC = new TC(this._data);
-          return CC.setTimestamp(this.timestamp), CC
+        if (this._data instanceof rs) {
+          const ss = new us(this._data);
+          return ss.setTimestamp(this.timestamp), ss
         }
-        if (qC(this._data)) {
-          const CC = new TC(this._data.clone());
-          return CC.setTimestamp(this.timestamp), CC
+        if (ms(this._data)) {
+          const ss = new us(this._data.clone());
+          return ss.setTimestamp(this.timestamp), ss
         }
-        return new TC({
+        return new us({
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfFrames: this.numberOfFrames,
@@ -7756,46 +7756,46 @@ export const modules = {
           data: this._data
         })
       }
-      trim(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
-        if (!Number.isInteger(CC) || CC < 0) throw new TypeError("startFrame must be a non-negative integer.");
-        if (!Number.isInteger(DC) || DC < 0) throw new TypeError("endFrame must be a non-negative integer.");
-        if (CC > this.numberOfFrames) throw new RangeError("startFrame out of range.");
-        if (DC > this.numberOfFrames) throw new RangeError("endFrame out of range.");
-        if (DC < CC) throw new RangeError("endFrame must not be less than startFrame.");
+      trim(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
+        if (!Number.isInteger(ss) || ss < 0) throw new TypeError("startFrame must be a non-negative integer.");
+        if (!Number.isInteger(Qs) || Qs < 0) throw new TypeError("endFrame must be a non-negative integer.");
+        if (ss > this.numberOfFrames) throw new RangeError("startFrame out of range.");
+        if (Qs > this.numberOfFrames) throw new RangeError("endFrame out of range.");
+        if (Qs < ss) throw new RangeError("endFrame must not be less than startFrame.");
         if (this._closed) throw new Error("AudioSample is closed.");
-        const lC = DC - CC,
-          oC = dC(this.format);
-        let aC;
-        if (MC(this.format)) {
-          const DC = lC * oC;
-          if (aC = new Uint8Array(DC * this.numberOfChannels), lC > 0)
-            for (let oC = 0; oC < this.numberOfChannels; oC++) this.copyTo(aC.subarray(oC * DC, (oC + 1) * DC), {
-              planeIndex: oC,
+        const fs = Qs - ss,
+          Ts = Is(this.format);
+        let ws;
+        if (ps(this.format)) {
+          const Qs = fs * Ts;
+          if (ws = new Uint8Array(Qs * this.numberOfChannels), fs > 0)
+            for (let Ts = 0; Ts < this.numberOfChannels; Ts++) this.copyTo(ws.subarray(Ts * Qs, (Ts + 1) * Qs), {
+              planeIndex: Ts,
               format: this.format,
-              frameOffset: CC,
-              frameCount: lC
+              frameOffset: ss,
+              frameCount: fs
             })
-        } else aC = new Uint8Array(lC * this.numberOfChannels * oC), lC > 0 && this.copyTo(aC, {
+        } else ws = new Uint8Array(fs * this.numberOfChannels * Ts), fs > 0 && this.copyTo(ws, {
           planeIndex: 0,
           format: this.format,
-          frameOffset: CC,
-          frameCount: lC
+          frameOffset: ss,
+          frameCount: fs
         });
-        return new TC({
-          data: aC,
+        return new us({
+          data: ws,
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfChannels: this.numberOfChannels,
-          timestamp: this.timestamp + CC / this.sampleRate
+          timestamp: this.timestamp + ss / this.sampleRate
         })
       }
       close() {
-        this._closed || (vC?.unregister(this), this._data instanceof UC ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : qC(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
+        this._closed || (vs?.unregister(this), this._data instanceof rs ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : ms(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
       }
       toAudioData() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        return this._data instanceof UC ? this._createAudioDataFromData() : qC(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
+        return this._data instanceof rs ? this._createAudioDataFromData() : ms(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfFrames: this.numberOfFrames,
@@ -7805,14 +7805,14 @@ export const modules = {
         })
       }
       _createAudioDataFromData() {
-        if (MC(this.format)) {
-          const CC = this.allocationSize({
+        if (ps(this.format)) {
+          const ss = this.allocationSize({
               planeIndex: 0,
               format: this.format
             }),
-            DC = new ArrayBuffer(CC * this.numberOfChannels);
-          for (let lC = 0; lC < this.numberOfChannels; lC++) this.copyTo(new Uint8Array(DC, lC * CC, CC), {
-            planeIndex: lC,
+            Qs = new ArrayBuffer(ss * this.numberOfChannels);
+          for (let fs = 0; fs < this.numberOfChannels; fs++) this.copyTo(new Uint8Array(Qs, fs * ss, ss), {
+            planeIndex: fs,
             format: this.format
           });
           return new AudioData({
@@ -7821,14 +7821,14 @@ export const modules = {
             numberOfFrames: this.numberOfFrames,
             numberOfChannels: this.numberOfChannels,
             timestamp: this.microsecondTimestamp,
-            data: DC
+            data: Qs
           })
         } {
-          const CC = new ArrayBuffer(this.allocationSize({
+          const ss = new ArrayBuffer(this.allocationSize({
             planeIndex: 0,
             format: this.format
           }));
-          return this.copyTo(CC, {
+          return this.copyTo(ss, {
             planeIndex: 0,
             format: this.format
           }), new AudioData({
@@ -7837,83 +7837,83 @@ export const modules = {
             numberOfFrames: this.numberOfFrames,
             numberOfChannels: this.numberOfChannels,
             timestamp: this.microsecondTimestamp,
-            data: CC
+            data: ss
           })
         }
       }
       toAudioBuffer() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        const CC = new AudioBuffer({
+        const ss = new AudioBuffer({
             numberOfChannels: this.numberOfChannels,
             length: this.numberOfFrames,
             sampleRate: this.sampleRate
           }),
-          DC = new Float32Array(this.allocationSize({
+          Qs = new Float32Array(this.allocationSize({
             planeIndex: 0,
             format: "f32-planar"
           }) / 4);
-        for (let lC = 0; lC < this.numberOfChannels; lC++) this.copyTo(DC, {
-          planeIndex: lC,
+        for (let fs = 0; fs < this.numberOfChannels; fs++) this.copyTo(Qs, {
+          planeIndex: fs,
           format: "f32-planar"
-        }), CC.copyToChannel(DC, lC);
-        return CC
+        }), ss.copyToChannel(Qs, fs);
+        return ss
       }
-      setTimestamp(CC) {
-        if (!Number.isFinite(CC)) throw new TypeError("newTimestamp must be a number.");
-        this.timestamp = CC
+      setTimestamp(ss) {
+        if (!Number.isFinite(ss)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = ss
       } [Symbol.dispose]() {
         this.close()
       }
-      static * _fromAudioBuffer(CC, DC) {
-        if (!(CC instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
-        const lC = CC.numberOfChannels,
-          oC = CC.sampleRate,
-          aC = CC.length,
-          PC = Math.floor(24e4 / lC);
-        let AC = 0,
-          KC = aC;
-        for (; KC > 0;) {
-          const aC = Math.min(PC, KC),
-            LC = new Float32Array(lC * aC);
-          for (let DC = 0; DC < lC; DC++) CC.copyFromChannel(LC.subarray(DC * aC, (DC + 1) * aC), DC, AC);
-          yield new TC({
+      static * _fromAudioBuffer(ss, Qs) {
+        if (!(ss instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const fs = ss.numberOfChannels,
+          Ts = ss.sampleRate,
+          ws = ss.length,
+          Ds = Math.floor(24e4 / fs);
+        let Ks = 0,
+          ls = ws;
+        for (; ls > 0;) {
+          const ws = Math.min(Ds, ls),
+            Fs = new Float32Array(fs * ws);
+          for (let Qs = 0; Qs < fs; Qs++) ss.copyFromChannel(Fs.subarray(Qs * ws, (Qs + 1) * ws), Qs, Ks);
+          yield new us({
             format: "f32-planar",
-            sampleRate: oC,
-            numberOfFrames: aC,
-            numberOfChannels: lC,
-            timestamp: DC + AC / oC,
-            data: LC
-          }), AC += aC, KC -= aC
+            sampleRate: Ts,
+            numberOfFrames: ws,
+            numberOfChannels: fs,
+            timestamp: Qs + Ks / Ts,
+            data: Fs
+          }), Ks += ws, ls -= ws
         }
       }
-      static fromAudioBuffer(CC, DC) {
-        if (!(CC instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
-        const lC = CC.numberOfChannels,
-          oC = CC.sampleRate,
-          aC = CC.length,
-          PC = Math.floor(24e4 / lC);
-        let AC = 0,
-          KC = aC;
-        const LC = [];
-        for (; KC > 0;) {
-          const aC = Math.min(PC, KC),
-            vC = new Float32Array(lC * aC);
-          for (let DC = 0; DC < lC; DC++) CC.copyFromChannel(vC.subarray(DC * aC, (DC + 1) * aC), DC, AC);
-          const bC = new TC({
+      static fromAudioBuffer(ss, Qs) {
+        if (!(ss instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const fs = ss.numberOfChannels,
+          Ts = ss.sampleRate,
+          ws = ss.length,
+          Ds = Math.floor(24e4 / fs);
+        let Ks = 0,
+          ls = ws;
+        const Fs = [];
+        for (; ls > 0;) {
+          const ws = Math.min(Ds, ls),
+            vs = new Float32Array(fs * ws);
+          for (let Qs = 0; Qs < fs; Qs++) ss.copyFromChannel(vs.subarray(Qs * ws, (Qs + 1) * ws), Qs, Ks);
+          const Us = new us({
             format: "f32-planar",
-            sampleRate: oC,
-            numberOfFrames: aC,
-            numberOfChannels: lC,
-            timestamp: DC + AC / oC,
-            data: vC
+            sampleRate: Ts,
+            numberOfFrames: ws,
+            numberOfChannels: fs,
+            timestamp: Qs + Ks / Ts,
+            data: vs
           });
-          LC.push(bC), AC += aC, KC -= aC
+          Fs.push(Us), Ks += ws, ls -= ws
         }
-        return LC
+        return Fs
       }
     }
-    const dC = CC => {
-        switch (CC) {
+    const Is = ss => {
+        switch (ss) {
           case "u8":
           case "u8-planar":
             return 1;
@@ -7929,8 +7929,8 @@ export const modules = {
             throw new Error("Unknown AudioSampleFormat")
         }
       },
-      MC = CC => {
-        switch (CC) {
+      ps = ss => {
+        switch (ss) {
           case "u8-planar":
           case "s16-planar":
           case "s32-planar":
@@ -7940,41 +7940,41 @@ export const modules = {
             return !1
         }
       },
-      IC = CC => {
-        switch (CC) {
+      xs = ss => {
+        switch (ss) {
           case "u8":
           case "u8-planar":
-            return (CC, DC) => (CC.getUint8(DC) - 128) / 128;
+            return (ss, Qs) => (ss.getUint8(Qs) - 128) / 128;
           case "s16":
           case "s16-planar":
-            return (CC, DC) => CC.getInt16(DC, !0) / 32768;
+            return (ss, Qs) => ss.getInt16(Qs, !0) / 32768;
           case "s32":
           case "s32-planar":
-            return (CC, DC) => CC.getInt32(DC, !0) / 2147483648;
+            return (ss, Qs) => ss.getInt32(Qs, !0) / 2147483648;
           case "f32":
           case "f32-planar":
-            return (CC, DC) => CC.getFloat32(DC, !0)
+            return (ss, Qs) => ss.getFloat32(Qs, !0)
         }
       },
-      eC = CC => {
-        switch (CC) {
+      qs = ss => {
+        switch (ss) {
           case "u8":
           case "u8-planar":
-            return (CC, DC, lC) => CC.setUint8(DC, (0, oC.bb)(Math.round(128 * lC) + 128, 0, 255));
+            return (ss, Qs, fs) => ss.setUint8(Qs, (0, Ts.Y)(Math.round(128 * fs) + 128, 0, 255));
           case "s16":
           case "s16-planar":
-            return (CC, DC, lC) => CC.setInt16(DC, (0, oC.bb)(Math.round(32768 * lC), -32768, 32767), !0);
+            return (ss, Qs, fs) => ss.setInt16(Qs, (0, Ts.Y)(Math.round(32768 * fs), -32768, 32767), !0);
           case "s32":
           case "s32-planar":
-            return (CC, DC, lC) => CC.setInt32(DC, (0, oC.bb)(Math.round(2147483648 * lC), -2147483648, 2147483647), !0);
+            return (ss, Qs, fs) => ss.setInt32(Qs, (0, Ts.Y)(Math.round(2147483648 * fs), -2147483648, 2147483647), !0);
           case "f32":
           case "f32-planar":
-            return (CC, DC, lC) => CC.setFloat32(DC, lC, !0)
+            return (ss, Qs, fs) => ss.setFloat32(Qs, fs, !0)
         }
       },
-      qC = CC => "undefined" !== typeof AudioData && CC instanceof AudioData,
-      tC = CC => {
-        switch (CC) {
+      ms = ss => "undefined" !== typeof AudioData && ss instanceof AudioData,
+      is = ss => {
+        switch (ss) {
           case "u8-planar":
             return "u8";
           case "s16-planar":
@@ -7984,228 +7984,228 @@ export const modules = {
           case "f32-planar":
             return "f32";
           default:
-            return CC
+            return ss
         }
       },
-      FC = (CC, DC, lC, aC, PC, AC, KC, LC) => {
-        const vC = IC(lC),
-          bC = eC(aC),
-          cC = dC(lC),
-          hC = dC(aC),
-          kC = MC(lC);
-        if (MC(aC))
-          if (kC) {
-            const aC = new ArrayBuffer(LC * cC),
-              PC = (0, oC.qd)(aC);
-            CC.copyTo(aC, {
-              planeIndex: AC,
-              frameOffset: KC,
-              frameCount: LC,
-              format: lC
+      Vs = (ss, Qs, fs, ws, Ds, Ks, ls, Fs) => {
+        const vs = xs(fs),
+          Us = qs(ws),
+          Hs = Is(fs),
+          as = Is(ws),
+          Bs = ps(fs);
+        if (ps(ws))
+          if (Bs) {
+            const ws = new ArrayBuffer(Fs * Hs),
+              Ds = (0, Ts.sd)(ws);
+            ss.copyTo(ws, {
+              planeIndex: Ks,
+              frameOffset: ls,
+              frameCount: Fs,
+              format: fs
             });
-            for (let CC = 0; CC < LC; CC++) {
-              bC(DC, CC * hC, vC(PC, CC * cC))
+            for (let ss = 0; ss < Fs; ss++) {
+              Us(Qs, ss * as, vs(Ds, ss * Hs))
             }
           } else {
-            const aC = new ArrayBuffer(LC * PC * cC),
-              kC = (0, oC.qd)(aC);
-            CC.copyTo(aC, {
+            const ws = new ArrayBuffer(Fs * Ds * Hs),
+              Bs = (0, Ts.sd)(ws);
+            ss.copyTo(ws, {
               planeIndex: 0,
-              frameOffset: KC,
-              frameCount: LC,
-              format: lC
+              frameOffset: ls,
+              frameCount: Fs,
+              format: fs
             });
-            for (let CC = 0; CC < LC; CC++) {
-              bC(DC, CC * hC, vC(kC, (CC * PC + AC) * cC))
+            for (let ss = 0; ss < Fs; ss++) {
+              Us(Qs, ss * as, vs(Bs, (ss * Ds + Ks) * Hs))
             }
           }
-        else if (kC) {
-          const aC = new ArrayBuffer(LC * cC),
-            AC = (0, oC.qd)(aC);
-          for (let oC = 0; oC < PC; oC++) {
-            CC.copyTo(aC, {
-              planeIndex: oC,
-              frameOffset: KC,
-              frameCount: LC,
-              format: lC
+        else if (Bs) {
+          const ws = new ArrayBuffer(Fs * Hs),
+            Ks = (0, Ts.sd)(ws);
+          for (let Ts = 0; Ts < Ds; Ts++) {
+            ss.copyTo(ws, {
+              planeIndex: Ts,
+              frameOffset: ls,
+              frameCount: Fs,
+              format: fs
             });
-            for (let CC = 0; CC < LC; CC++) {
-              bC(DC, (CC * PC + oC) * hC, vC(AC, CC * cC))
+            for (let ss = 0; ss < Fs; ss++) {
+              Us(Qs, (ss * Ds + Ts) * as, vs(Ks, ss * Hs))
             }
           }
         } else {
-          const aC = new ArrayBuffer(LC * PC * cC),
-            AC = (0, oC.qd)(aC);
-          CC.copyTo(aC, {
+          const ws = new ArrayBuffer(Fs * Ds * Hs),
+            Ks = (0, Ts.sd)(ws);
+          ss.copyTo(ws, {
             planeIndex: 0,
-            frameOffset: KC,
-            frameCount: LC,
-            format: lC
+            frameOffset: ls,
+            frameCount: Fs,
+            format: fs
           });
-          for (let CC = 0; CC < LC; CC++)
-            for (let lC = 0; lC < PC; lC++) {
-              const oC = CC * PC + lC;
-              bC(DC, oC * hC, vC(AC, oC * cC))
+          for (let ss = 0; ss < Fs; ss++)
+            for (let fs = 0; fs < Ds; fs++) {
+              const Ts = ss * Ds + fs;
+              Us(Qs, Ts * as, vs(Ks, Ts * Hs))
             }
         }
       },
-      JC = (CC, DC) => {
-        const lC = CC.allocationSize({
-            format: DC,
+      Es = (ss, Qs) => {
+        const fs = ss.allocationSize({
+            format: Qs,
             planeIndex: 0
           }),
-          oC = new ArrayBuffer(lC);
-        return CC.copyTo(oC, {
-          format: DC,
+          Ts = new ArrayBuffer(fs);
+        return ss.copyTo(Ts, {
+          format: Qs,
           planeIndex: 0
-        }), new TC({
-          data: oC,
-          format: DC,
-          numberOfChannels: CC.numberOfChannels,
-          sampleRate: CC.sampleRate,
-          timestamp: CC.timestamp,
-          duration: CC.duration
+        }), new us({
+          data: Ts,
+          format: Qs,
+          numberOfChannels: ss.numberOfChannels,
+          sampleRate: ss.sampleRate,
+          timestamp: ss.timestamp,
+          duration: ss.duration
         })
       }
   },
-  42134: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC,
-      h: () => vC,
-      j: () => PC,
-      k: () => LC
+  41999: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ks,
+      h: () => vs,
+      i: () => Ds,
+      m: () => Fs
     });
-    const oC = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
-      aC = /^WEBVTT(.|\n)*?\n{2}/,
-      PC = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
-    class AC {
-      constructor(CC) {
-        this.preambleText = null, this.preambleEmitted = !1, this.options = CC
+    const Ts = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
+      ws = /^WEBVTT(.|\n)*?\n{2}/,
+      Ds = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
+    class Ks {
+      constructor(ss) {
+        this.preambleText = null, this.preambleEmitted = !1, this.options = ss
       }
-      parse(CC) {
-        let DC;
-        if (CC = CC.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), oC.lastIndex = 0, !this.preambleText) {
-          if (!aC.test(CC)) throw new Error("WebVTT preamble incorrect.");
-          DC = oC.exec(CC);
-          const lC = CC.slice(0, DC?.index ?? CC.length).trimEnd();
-          if (!lC) throw new Error("No WebVTT preamble provided.");
-          this.preambleText = lC, DC && (CC = CC.slice(DC.index), oC.lastIndex = 0)
+      parse(ss) {
+        let Qs;
+        if (ss = ss.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), Ts.lastIndex = 0, !this.preambleText) {
+          if (!ws.test(ss)) throw new Error("WebVTT preamble incorrect.");
+          Qs = Ts.exec(ss);
+          const fs = ss.slice(0, Qs?.index ?? ss.length).trimEnd();
+          if (!fs) throw new Error("No WebVTT preamble provided.");
+          this.preambleText = fs, Qs && (ss = ss.slice(Qs.index), Ts.lastIndex = 0)
         }
-        for (; DC = oC.exec(CC);) {
-          const lC = CC.slice(0, DC.index),
-            aC = DC[1],
-            PC = DC.index + DC[0].length,
-            AC = CC.indexOf("\n", PC) + 1,
-            KC = CC.slice(PC, AC).trim();
-          let vC = CC.indexOf("\n\n", PC); - 1 === vC && (vC = CC.length);
-          const bC = LC(DC[2]),
-            cC = LC(DC[3]) - bC,
-            hC = CC.slice(AC, vC).trim();
-          CC = CC.slice(vC).trimStart(), oC.lastIndex = 0;
-          const kC = {
-              timestamp: bC / 1e3,
-              duration: cC / 1e3,
-              text: hC,
-              identifier: aC,
-              settings: KC,
-              notes: lC
+        for (; Qs = Ts.exec(ss);) {
+          const fs = ss.slice(0, Qs.index),
+            ws = Qs[1],
+            Ds = Qs.index + Qs[0].length,
+            Ks = ss.indexOf("\n", Ds) + 1,
+            ls = ss.slice(Ds, Ks).trim();
+          let vs = ss.indexOf("\n\n", Ds); - 1 === vs && (vs = ss.length);
+          const Us = Fs(Qs[2]),
+            Hs = Fs(Qs[3]) - Us,
+            as = ss.slice(Ks, vs).trim();
+          ss = ss.slice(vs).trimStart(), Ts.lastIndex = 0;
+          const Bs = {
+              timestamp: Us / 1e3,
+              duration: Hs / 1e3,
+              text: as,
+              identifier: ws,
+              settings: ls,
+              notes: fs
             },
-            QC = {};
-          this.preambleEmitted || (QC.config = {
+            Os = {};
+          this.preambleEmitted || (Os.config = {
             description: this.preambleText
-          }, this.preambleEmitted = !0), this.options.output(kC, QC)
+          }, this.preambleEmitted = !0), this.options.output(Bs, Os)
         }
       }
     }
-    const KC = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
-      LC = CC => {
-        const DC = KC.exec(CC);
-        if (!DC) throw new Error("Expected match.");
-        return 36e5 * Number(DC[1] || "0") + 6e4 * Number(DC[2]) + 1e3 * Number(DC[3]) + Number(DC[4])
+    const ls = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
+      Fs = ss => {
+        const Qs = ls.exec(ss);
+        if (!Qs) throw new Error("Expected match.");
+        return 36e5 * Number(Qs[1] || "0") + 6e4 * Number(Qs[2]) + 1e3 * Number(Qs[3]) + Number(Qs[4])
       },
-      vC = CC => {
-        const DC = Math.floor(CC / 36e5),
-          lC = Math.floor(CC % 36e5 / 6e4),
-          oC = Math.floor(CC % 6e4 / 1e3),
-          aC = CC % 1e3;
-        return DC.toString().padStart(2, "0") + ":" + lC.toString().padStart(2, "0") + ":" + oC.toString().padStart(2, "0") + "." + aC.toString().padStart(3, "0")
+      vs = ss => {
+        const Qs = Math.floor(ss / 36e5),
+          fs = Math.floor(ss % 36e5 / 6e4),
+          Ts = Math.floor(ss % 6e4 / 1e3),
+          ws = ss % 1e3;
+        return Qs.toString().padStart(2, "0") + ":" + fs.toString().padStart(2, "0") + ":" + Ts.toString().padStart(2, "0") + "." + ws.toString().padStart(3, "0")
       }
   },
-  42140: (CC, DC, lC) => {
-    var oC;
-    lC.d(DC, {
-      d: () => vC,
-      g: () => bC,
-      j: () => hC,
-      k: () => AC
+  42013: (ss, Qs, fs) => {
+    var Ts;
+    fs.d(Qs, {
+      c: () => vs,
+      d: () => Us,
+      e: () => as,
+      f: () => Ks
     });
-    var aC = lC(42146),
-      PC = lC(42078);
-    "undefined" !== typeof(oC || (oC = lC.t(aC, 2))) && (oC || (oC = lC.t(aC, 2)));
-    class AC extends PC.m {
+    var ws = fs(42022),
+      Ds = fs(41947);
+    "undefined" !== typeof(Ts || (Ts = fs.t(ws, 2))) && (Ts || (Ts = fs.t(ws, 2)));
+    class Ks extends Ds.m {
       constructor() {
         super(...arguments), this._writerAcquired = !1, this._monotonicity = null, this.onwrite = null
       }
-      _setMonotonicity(CC) {
-        !1 !== this._monotonicity && (this._monotonicity = CC)
+      _setMonotonicity(ss) {
+        !1 !== this._monotonicity && (this._monotonicity = ss)
       }
-      _dispatchWrite(CC, DC) {
-        this.onwrite?.(CC, DC), this._emit("write", {
-          start: CC,
-          end: DC
+      _dispatchWrite(ss, Qs) {
+        this.onwrite?.(ss, Qs), this._emit("write", {
+          start: ss,
+          end: Qs
         })
       }
-      slice(CC) {
-        if (!Number.isInteger(CC) || CC < 0) throw new TypeError("offset must be a non-negative integer.");
-        return new cC(this, CC)
+      slice(ss) {
+        if (!Number.isInteger(ss) || ss < 0) throw new TypeError("offset must be a non-negative integer.");
+        return new Hs(this, ss)
       }
     }
-    const KC = 65536,
-      LC = 2 ** 32;
-    class vC extends AC {
+    const ls = 65536,
+      Fs = 2 ** 32;
+    class vs extends Ks {
       constructor() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (super(), this.buffer = null, this._maxPos = 0, !CC || "object" !== typeof CC) throw new TypeError("BufferTarget options, when provided, must be an object.");
-        if (void 0 !== CC.onFinalize && "function" !== typeof CC.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
-        if (this._options = CC, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
-          this._buffer = new ArrayBuffer(KC, {
-            maxByteLength: LC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (super(), this.buffer = null, this._maxPos = 0, !ss || "object" !== typeof ss) throw new TypeError("BufferTarget options, when provided, must be an object.");
+        if (void 0 !== ss.onFinalize && "function" !== typeof ss.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        if (this._options = ss, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
+          this._buffer = new ArrayBuffer(ls, {
+            maxByteLength: Fs
           })
         } catch {
-          this._buffer = new ArrayBuffer(KC), this._supportsResize = !1
-        } else this._buffer = new ArrayBuffer(KC);
+          this._buffer = new ArrayBuffer(ls), this._supportsResize = !1
+        } else this._buffer = new ArrayBuffer(ls);
         this._bytes = new Uint8Array(this._buffer)
       }
-      _ensureSize(CC) {
-        let DC = this._buffer.byteLength;
-        for (; DC < CC;) DC *= 2;
-        if (DC !== this._buffer.byteLength) {
-          if (DC > LC) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
-          if (this._supportsResize) this._buffer.resize(DC);
+      _ensureSize(ss) {
+        let Qs = this._buffer.byteLength;
+        for (; Qs < ss;) Qs *= 2;
+        if (Qs !== this._buffer.byteLength) {
+          if (Qs > Fs) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
+          if (this._supportsResize) this._buffer.resize(Qs);
           else {
-            const CC = new ArrayBuffer(DC),
-              lC = new Uint8Array(CC);
-            lC.set(this._bytes, 0), this._buffer = CC, this._bytes = lC
+            const ss = new ArrayBuffer(Qs),
+              fs = new Uint8Array(ss);
+            fs.set(this._bytes, 0), this._buffer = ss, this._bytes = fs
           }
         }
       }
       _start() {}
-      _write(CC, DC) {
-        this._ensureSize(DC + CC.byteLength), this._bytes.set(CC, DC), this._maxPos = Math.max(this._maxPos, DC + CC.byteLength), this._dispatchWrite(DC, DC + CC.byteLength)
+      _write(ss, Qs) {
+        this._ensureSize(Qs + ss.byteLength), this._bytes.set(ss, Qs), this._maxPos = Math.max(this._maxPos, Qs + ss.byteLength), this._dispatchWrite(Qs, Qs + ss.byteLength)
       }
       async _flush() {}
       async _finalize() {
         this.buffer = this._buffer.slice(0, this._maxPos), this._options.onFinalize && await this._options.onFinalize(this.buffer), this._emit("finalized")
       }
       async _close() {}
-      _getSlice(CC, DC) {
-        return this._bytes.slice(CC, DC)
+      _getSlice(ss, Qs) {
+        return this._bytes.slice(ss, Qs)
       }
     }
-    class bC extends AC {
+    class Us extends Ks {
       _start() {}
-      _write(CC, DC) {
-        this._dispatchWrite(DC, DC + CC.byteLength)
+      _write(ss, Qs) {
+        this._dispatchWrite(Qs, Qs + ss.byteLength)
       }
       async _flush() {}
       async _finalize() {
@@ -8213,13 +8213,13 @@ export const modules = {
       }
       async _close() {}
     }
-    class cC extends AC {
-      constructor(CC, DC) {
-        super(), this._baseTarget = CC, this._offset = DC
+    class Hs extends Ks {
+      constructor(ss, Qs) {
+        super(), this._baseTarget = ss, this._offset = Qs
       }
       _start() {}
-      _write(CC, DC) {
-        this._baseTarget._write(CC, this._offset + DC), this._dispatchWrite(DC, DC + CC.byteLength)
+      _write(ss, Qs) {
+        this._baseTarget._write(ss, this._offset + Qs), this._dispatchWrite(Qs, Qs + ss.byteLength)
       }
       _flush() {
         return this._baseTarget._flush()
@@ -8228,81 +8228,81 @@ export const modules = {
         this._emit("finalized")
       }
       async _close() {}
-      _setMonotonicity(CC) {
-        super._setMonotonicity(CC), this._baseTarget._setMonotonicity(CC)
+      _setMonotonicity(ss) {
+        super._setMonotonicity(ss), this._baseTarget._setMonotonicity(ss)
       }
     }
-    class hC {
-      constructor(CC, DC) {
-        if (this.rootPath = CC, this.getTarget = DC, "string" !== typeof CC) throw new TypeError("rootPath must be a string.");
-        if ("function" !== typeof DC) throw new TypeError("getTarget must be a function.")
+    class as {
+      constructor(ss, Qs) {
+        if (this.rootPath = ss, this.getTarget = Qs, "string" !== typeof ss) throw new TypeError("rootPath must be a string.");
+        if ("function" !== typeof Qs) throw new TypeError("getTarget must be a function.")
       }
     }
   },
-  42125: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => oC
+  41994: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ts
     });
-    const oC = "Mediabunny v1.61.3"
+    const Ts = "Mediabunny v1.61.3"
   },
-  42136: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => aC
+  42005: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => ws
     });
-    var oC = lC(42078);
-    class aC {
-      constructor(CC, DC) {
-        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, CC._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
-        this.target = CC, CC._setMonotonicity(DC), CC._writerAcquired = !0
+    var Ts = fs(41947);
+    class ws {
+      constructor(ss, Qs) {
+        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, ss._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
+        this.target = ss, ss._setMonotonicity(Qs), ss._writerAcquired = !0
       }
       start() {
-        (0, oC.O)(!this.started), this.target._start(), this.started = !0
+        (0, Ts.K)(!this.started), this.target._start(), this.started = !0
       }
-      write(CC) {
-        (0, oC.O)(this.started && !this.finalized), this.maybeTrackWrites(CC), this.target._write(CC, this.pos), this.pos += CC.byteLength
+      write(ss) {
+        (0, Ts.K)(this.started && !this.finalized), this.maybeTrackWrites(ss), this.target._write(ss, this.pos), this.pos += ss.byteLength
       }
-      seek(CC) {
-        this.pos = CC
+      seek(ss) {
+        this.pos = ss
       }
       getPos() {
         return this.pos
       }
       async flush() {
-        return (0, oC.O)(this.started && !this.finalized), this.target._flush()
+        return (0, Ts.K)(this.started && !this.finalized), this.target._flush()
       }
       async finalize() {
-        (0, oC.O)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
+        (0, Ts.K)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
       }
-      maybeTrackWrites(CC) {
+      maybeTrackWrites(ss) {
         if (!this.trackedWrites) return;
-        let DC = this.getPos();
-        if (DC < this.trackedStart) {
-          if (DC + CC.byteLength <= this.trackedStart) return;
-          CC = CC.subarray(this.trackedStart - DC), DC = 0
+        let Qs = this.getPos();
+        if (Qs < this.trackedStart) {
+          if (Qs + ss.byteLength <= this.trackedStart) return;
+          ss = ss.subarray(this.trackedStart - Qs), Qs = 0
         }
-        const lC = DC + CC.byteLength - this.trackedStart;
-        let oC = this.trackedWrites.byteLength;
-        for (; oC < lC;) oC *= 2;
-        if (oC !== this.trackedWrites.byteLength) {
-          const CC = new Uint8Array(oC);
-          CC.set(this.trackedWrites, 0), this.trackedWrites = CC
+        const fs = Qs + ss.byteLength - this.trackedStart;
+        let Ts = this.trackedWrites.byteLength;
+        for (; Ts < fs;) Ts *= 2;
+        if (Ts !== this.trackedWrites.byteLength) {
+          const ss = new Uint8Array(Ts);
+          ss.set(this.trackedWrites, 0), this.trackedWrites = ss
         }
-        this.trackedWrites.set(CC, DC - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, DC + CC.byteLength)
+        this.trackedWrites.set(ss, Qs - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, Qs + ss.byteLength)
       }
       startTrackingWrites() {
         this.trackedWrites = new Uint8Array(1024), this.trackedStart = this.getPos(), this.trackedEnd = this.trackedStart
       }
       stopTrackingWrites() {
         if (!this.trackedWrites) throw new Error("Internal error: Can't get tracked writes since nothing was tracked.");
-        const CC = {
+        const ss = {
           data: this.trackedWrites.subarray(0, this.trackedEnd - this.trackedStart),
           start: this.trackedStart,
           end: this.trackedEnd
         };
-        return this.trackedWrites = null, CC
+        return this.trackedWrites = null, ss
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,20 +1,20 @@
 export const id = 94;
 export const ids = [94];
 export const modules = {
-  5829: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      reportCarriedGlLossWait: () => aC
+  5831: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      reportCarriedGlLossWait: () => ws
     });
-    var oC = lC(5442);
+    var Ts = fs(5439);
 
-    function aC(CC) {
+    function ws(ss) {
       try {
-        (0, oC.c)(CC.message, CC.code, void 0, {}, {})
-      } catch (DC) {
-        console.warn("Couldn't report the last page's WebGL context wait", DC)
+        (0, Ts.d)(ss.message, ss.code, void 0, {}, {})
+      } catch (Qs) {
+        console.warn("Couldn't report the last page's WebGL context wait", Qs)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

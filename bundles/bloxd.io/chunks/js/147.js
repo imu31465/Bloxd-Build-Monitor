@@ -1,203 +1,203 @@
 export const id = 147;
 export const ids = [147];
 export const modules = {
-  7803: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => KC
+  7730: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => ls
     });
-    var oC = lC(1214),
-      aC = lC.n(oC),
-      PC = lC(1312),
-      AC = lC(1431);
+    var Ts = fs(1165),
+      ws = fs.n(Ts),
+      Ds = fs(1260),
+      Ks = fs(1357);
 
-    function KC(CC) {
+    function ls(ss) {
       let {
-        item: DC,
-        className: lC
-      } = CC;
+        item: Qs,
+        className: fs
+      } = ss;
       const {
-        t: oC
-      } = (0, PC.E)();
-      return null === DC.renderId || DC.previewsOutdated ? (0, AC.jsx)("div", {
-        className: aC()("ShaderPackPreviewsNotice", lC),
-        children: (0, AC.jsx)("span", {
-          children: oC(null === DC.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: Ts
+      } = (0, Ds.D)();
+      return null === Qs.renderId || Qs.previewsOutdated ? (0, Ks.jsx)("div", {
+        className: ws()("ShaderPackPreviewsNotice", fs),
+        children: (0, Ks.jsx)("span", {
+          children: Ts(null === Qs.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  7819: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => vC
+  7749: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => vs
     });
-    var oC = lC(1214),
-      aC = lC.n(oC),
-      PC = lC(7801),
-      AC = lC(1312),
-      KC = lC(7792),
-      LC = lC(1431);
+    var Ts = fs(1165),
+      ws = fs.n(Ts),
+      Ds = fs(7725),
+      Ks = fs(1260),
+      ls = fs(7722),
+      Fs = fs(1357);
 
-    function vC(CC) {
+    function vs(ss) {
       let {
-        selected: DC,
-        onSelect: lC,
-        imageUrl: oC
-      } = CC;
+        selected: Qs,
+        onSelect: fs,
+        imageUrl: Ts
+      } = ss;
       const {
-        t: vC
-      } = (0, AC.E)();
-      return (0, LC.jsx)("div", {
+        t: vs
+      } = (0, Ks.D)();
+      return (0, Fs.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: PC.F.map((CC => {
-          const PC = oC(CC);
-          return (0, LC.jsxs)("button", {
+        children: Ds.C.map((ss => {
+          const Ds = Ts(ss);
+          return (0, Fs.jsxs)("button", {
             type: "button",
-            "aria-pressed": CC === DC,
-            className: aC()("ShaderPackViewOption", {
-              Selected: CC === DC
+            "aria-pressed": ss === Qs,
+            className: ws()("ShaderPackViewOption", {
+              Selected: ss === Qs
             }),
             onClick: () => {
-              lC(CC)
+              fs(ss)
             },
-            children: [null !== PC && (0, LC.jsx)("img", {
-              src: PC,
+            children: [null !== Ds && (0, Fs.jsx)("img", {
+              src: Ds,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, LC.jsx)("span", {
+            }), (0, Fs.jsx)("span", {
               className: "SmallTextBold",
-              children: vC(KC.db[CC])
+              children: vs(ls.ob[ss])
             })]
-          }, CC)
+          }, ss)
         }))
       })
     }
   },
-  7808: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => hC,
-      f: () => kC,
-      i: () => cC,
-      j: () => QC
+  7733: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => as,
+      e: () => Bs,
+      h: () => Hs,
+      k: () => Os
     });
-    var oC = lC(81),
-      aC = lC(7801),
-      PC = lC(1750),
-      AC = lC(7792),
-      KC = lC(7811),
-      LC = lC(1228);
-    const vC = "shaderPackListingView",
-      bC = "shaderPackListingFilterOpen";
+    var Ts = fs(53),
+      ws = fs(7725),
+      Ds = fs(1653),
+      Ks = fs(7722),
+      ls = fs(7740),
+      Fs = fs(1183);
+    const vs = "shaderPackListingView",
+      Us = "shaderPackListingFilterOpen";
 
-    function cC() {
-      var CC;
-      const [DC, lC] = (0, KC.e)(vC, aC.F[0]);
-      return [null !== (CC = aC.F.find((CC => CC === DC))) && void 0 !== CC ? CC : aC.F[0], lC]
+    function Hs() {
+      var ss;
+      const [Qs, fs] = (0, ls.b)(vs, ws.C[0]);
+      return [null !== (ss = ws.C.find((ss => ss === Qs))) && void 0 !== ss ? ss : ws.C[0], fs]
     }
 
-    function hC() {
-      (0, oC.useEffect)((() => () => {
-        window.location.pathname.startsWith(AC.P) || (0, AC.i)()
+    function as() {
+      (0, Ts.useEffect)((() => () => {
+        window.location.pathname.startsWith(Ks.ab) || (0, Ks.l)()
       }), [])
     }
 
-    function kC() {
-      return (0, KC.e)(bC, !1)
+    function Bs() {
+      return (0, ls.b)(Us, !1)
     }
 
-    function QC() {
+    function Os() {
       const {
-        userContext: CC,
-        isUserContextUpdating: DC
-      } = (0, LC.b)(), [lC, aC] = (0, oC.useState)(null), AC = (0, oC.useRef)(new Set);
+        userContext: ss,
+        isUserContextUpdating: Qs
+      } = (0, Fs.e)(), [fs, ws] = (0, Ts.useState)(null), Ks = (0, Ts.useRef)(new Set);
 
-      function KC(CC, DC) {
-        aC((lC => {
-          const oC = new Set(lC);
-          return DC ? oC.add(CC) : oC.delete(CC), oC
+      function ls(ss, Qs) {
+        ws((fs => {
+          const Ts = new Set(fs);
+          return Qs ? Ts.add(ss) : Ts.delete(ss), Ts
         }))
       }
-      return (0, oC.useEffect)((() => {
-        if (DC) return;
-        let lC = !1;
-        return PC.e.getFavouriteShaderPacks(CC).then((CC => {
-          lC || aC(new Set(CC))
-        })).catch((CC => {
-          console.error("Failed to get favourite shader packs", CC), lC || aC(new Set)
+      return (0, Ts.useEffect)((() => {
+        if (Qs) return;
+        let fs = !1;
+        return Ds.c.getFavouriteShaderPacks(ss).then((ss => {
+          fs || ws(new Set(ss))
+        })).catch((ss => {
+          console.error("Failed to get favourite shader packs", ss), fs || ws(new Set)
         })), () => {
-          lC = !0
+          fs = !0
         }
-      }), [CC, DC]), {
-        isFavourite: CC => null === lC ? null : lC.has(CC),
-        toggle: function(DC) {
-          if (null === lC || AC.current.has(DC)) return;
-          AC.current.add(DC);
-          const oC = !lC.has(DC);
-          KC(DC, oC), (oC ? PC.e.favouriteShaderPack(CC, DC) : PC.e.unfavouriteShaderPack(CC, DC)).catch((CC => {
-            console.error("Failed to change a favourite shader pack", CC), KC(DC, !oC)
+      }), [ss, Qs]), {
+        isFavourite: ss => null === fs ? null : fs.has(ss),
+        toggle: function(Qs) {
+          if (null === fs || Ks.current.has(Qs)) return;
+          Ks.current.add(Qs);
+          const Ts = !fs.has(Qs);
+          ls(Qs, Ts), (Ts ? Ds.c.favouriteShaderPack(ss, Qs) : Ds.c.unfavouriteShaderPack(ss, Qs)).catch((ss => {
+            console.error("Failed to change a favourite shader pack", ss), ls(Qs, !Ts)
           })).finally((() => {
-            AC.current.delete(DC)
+            Ks.current.delete(Qs)
           }))
         }
       }
     }
   },
-  7792: (CC, DC, lC) => {
-    lC.d(DC, {
-      A: () => QC,
-      B: () => iC,
-      D: () => BC,
-      E: () => bC,
-      H: () => ZC,
-      I: () => rC,
-      K: () => tC,
-      L: () => eC,
-      P: () => AC,
-      T: () => qC,
-      U: () => LC,
-      Y: () => KC,
-      ab: () => MC,
-      d: () => XC,
-      db: () => IC,
-      e: () => jC,
-      g: () => yC,
-      gb: () => RC,
-      i: () => hC,
-      ib: () => sC,
-      j: () => cC,
-      n: () => UC,
-      r: () => kC,
-      t: () => TC,
-      w: () => FC
+  7722: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      D: () => Os,
+      H: () => ys,
+      K: () => Ls,
+      O: () => Us,
+      P: () => ts,
+      S: () => As,
+      W: () => is,
+      _: () => qs,
+      ab: () => Ks,
+      b: () => es,
+      e: () => hs,
+      eb: () => ms,
+      i: () => Ms,
+      ib: () => Fs,
+      kb: () => ls,
+      l: () => as,
+      lb: () => ps,
+      o: () => Hs,
+      ob: () => xs,
+      pb: () => ns,
+      s: () => rs,
+      t: () => Bs,
+      tb: () => ds,
+      x: () => us,
+      z: () => Vs
     });
-    var oC = lC(7801),
-      aC = lC(191),
-      PC = lC(5614);
-    const AC = "/shader-packs",
-      KC = `${AC}/publish`;
+    var Ts = fs(7725),
+      ws = fs(155),
+      Ds = fs(5610);
+    const Ks = "/shader-packs",
+      ls = `${Ks}/publish`;
 
-    function LC(CC) {
-      return `${AC}/${encodeURIComponent(CC)}`
+    function Fs(ss) {
+      return `${Ks}/${encodeURIComponent(ss)}`
     }
-    let vC = null;
+    let vs = null;
 
-    function bC(CC) {
-      vC = CC
-    }
-
-    function cC() {
-      return vC
+    function Us(ss) {
+      vs = ss
     }
 
-    function hC() {
-      vC = null
+    function Hs() {
+      return vs
     }
 
-    function kC(CC) {
-      return CC.playerHasRank("developer") || CC.playerHasRank("admin")
+    function as() {
+      vs = null
     }
-    const QC = ["terrain", "water", "models", "sunShadows", "strict"],
-      rC = {
+
+    function Bs(ss) {
+      return ss.playerHasRank("developer") || ss.playerHasRank("admin")
+    }
+    const Os = ["terrain", "water", "models", "sunShadows", "strict"],
+      As = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -205,89 +205,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function yC(CC, DC) {
-      return CC.withFeatures.includes(DC) ? "with" : CC.withoutFeatures.includes(DC) ? "without" : null
+    function Ms(ss, Qs) {
+      return ss.withFeatures.includes(Qs) ? "with" : ss.withoutFeatures.includes(Qs) ? "without" : null
     }
 
-    function iC(CC) {
-      return null === CC ? "with" : "with" === CC ? "without" : null
+    function ys(ss) {
+      return null === ss ? "with" : "with" === ss ? "without" : null
     }
 
-    function XC(CC) {
-      return "with" === CC ? "only" : null === CC ? "include" : void 0
+    function es(ss) {
+      return "with" === ss ? "only" : null === ss ? "include" : void 0
     }
 
-    function RC(CC, DC) {
-      const lC = yC(CC, DC),
-        oC = CC => CC.filter((CC => CC !== DC));
+    function ns(ss, Qs) {
+      const fs = Ms(ss, Qs),
+        Ts = ss => ss.filter((ss => ss !== Qs));
       return {
-        withFeatures: null === lC ? [...CC.withFeatures, DC] : oC(CC.withFeatures),
-        withoutFeatures: "with" === lC ? [...CC.withoutFeatures, DC] : oC(CC.withoutFeatures)
+        withFeatures: null === fs ? [...ss.withFeatures, Qs] : Ts(ss.withFeatures),
+        withoutFeatures: "with" === fs ? [...ss.withoutFeatures, Qs] : Ts(ss.withoutFeatures)
       }
     }
-    const EC = "section",
-      xC = "sort",
-      nC = "filters",
-      wC = "q",
-      uC = "banned",
-      jC = "popular",
-      SC = "strict";
+    const Ns = "section",
+      cs = "sort",
+      Gs = "filters",
+      Cs = "q",
+      ks = "banned",
+      hs = "popular",
+      Zs = "strict";
 
-    function BC(CC) {
-      var DC, lC, aC;
-      const AC = CC.get(EC),
-        KC = (null !== (DC = CC.get(nC)) && void 0 !== DC ? DC : SC).split(","),
-        LC = CC.get(uC);
+    function Ls(ss) {
+      var Qs, fs, ws;
+      const Ks = ss.get(Ns),
+        ls = (null !== (Qs = ss.get(Gs)) && void 0 !== Qs ? Qs : Zs).split(","),
+        Fs = ss.get(ks);
       return {
-        section: "favourites" === AC || "mine" === AC ? AC : "explore",
-        sort: null !== (lC = oC.z.find((DC => DC === CC.get(xC)))) && void 0 !== lC ? lC : jC,
-        withFeatures: QC.filter((CC => KC.includes(CC) && !KC.includes(`-${CC}`))),
-        withoutFeatures: QC.filter((CC => KC.includes(`-${CC}`))),
-        searchQuery: (null === (aC = CC.get(wC)) || void 0 === aC ? void 0 : aC.slice(0, oC.J)) || null,
-        pageNumber: (0, PC.e)(CC.get(PC.c)),
-        banned: "only" === LC ? "with" : "include" === LC ? null : "without"
+        section: "favourites" === Ks || "mine" === Ks ? Ks : "explore",
+        sort: null !== (fs = Ts.v.find((Qs => Qs === ss.get(cs)))) && void 0 !== fs ? fs : hs,
+        withFeatures: Os.filter((ss => ls.includes(ss) && !ls.includes(`-${ss}`))),
+        withoutFeatures: Os.filter((ss => ls.includes(`-${ss}`))),
+        searchQuery: (null === (ws = ss.get(Cs)) || void 0 === ws ? void 0 : ws.slice(0, Ts.H)) || null,
+        pageNumber: (0, Ds.e)(ss.get(Ds.c)),
+        banned: "only" === Fs ? "with" : "include" === Fs ? null : "without"
       }
     }
 
-    function sC(CC, DC) {
-      var lC;
-      const oC = dC(DC);
-      (0, PC.h)(CC, EC, "explore" === DC.section ? null : DC.section), (0, PC.h)(CC, xC, DC.sort === jC ? null : DC.sort), (0, PC.h)(CC, nC, oC === SC ? null : oC), (0, PC.h)(CC, wC, DC.searchQuery), (0, PC.h)(CC, uC, null !== (lC = XC(DC.banned)) && void 0 !== lC ? lC : null), (0, PC.l)(CC, DC.pageNumber)
+    function ds(ss, Qs) {
+      var fs;
+      const Ts = Is(Qs);
+      (0, Ds.h)(ss, Ns, "explore" === Qs.section ? null : Qs.section), (0, Ds.h)(ss, cs, Qs.sort === hs ? null : Qs.sort), (0, Ds.h)(ss, Gs, Ts === Zs ? null : Ts), (0, Ds.h)(ss, Cs, Qs.searchQuery), (0, Ds.h)(ss, ks, null !== (fs = es(Qs.banned)) && void 0 !== fs ? fs : null), (0, Ds.i)(ss, Qs.pageNumber)
     }
 
-    function ZC(CC) {
-      const DC = new URLSearchParams;
-      return sC(DC, {
+    function ts(ss) {
+      const Qs = new URLSearchParams;
+      return ds(Qs, {
         section: "explore",
-        sort: jC,
-        withFeatures: "strict" === CC ? [CC] : [CC, "strict"],
+        sort: hs,
+        withFeatures: "strict" === ss ? [ss] : [ss, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${AC}?${DC.toString()}`
+      }), `${Ks}?${Qs.toString()}`
     }
 
-    function UC(CC) {
-      return dC(CC) === SC
+    function rs(ss) {
+      return Is(ss) === Zs
     }
 
-    function TC(CC) {
-      return null !== CC.searchQuery || "with" === CC.banned || dC(CC) !== SC
+    function us(ss) {
+      return null !== ss.searchQuery || "with" === ss.banned || Is(ss) !== Zs
     }
 
-    function dC(CC) {
-      return QC.flatMap((DC => {
-        const lC = yC(CC, DC);
-        return "with" === lC ? [DC] : "without" === lC ? [`-${DC}`] : []
+    function Is(ss) {
+      return Os.flatMap((Qs => {
+        const fs = Ms(ss, Qs);
+        return "with" === fs ? [Qs] : "without" === fs ? [`-${Qs}`] : []
       })).join(",")
     }
-    const MC = {
+    const ps = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      IC = {
+      xs = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -295,94 +295,94 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function eC(CC) {
-      return Math.round(100 * Math.max(0, 1 - 1 / CC))
+    function qs(ss) {
+      return Math.round(100 * Math.max(0, 1 - 1 / ss))
     }
 
-    function qC(CC, DC, lC, aC) {
-      const PC = [];
-      CC.isBanned && PC.push({
+    function ms(ss, Qs, fs, ws) {
+      const Ds = [];
+      ss.isBanned && Ds.push({
         tone: "warning",
-        text: aC("shaderPackListing:ownerBanned"),
+        text: ws("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: AC
-      } = CC;
-      if (null === CC.brokenError || AC && !AC.error || PC.push({
+        pending: Ks
+      } = ss;
+      if (null === ss.brokenError || Ks && !Ks.error || Ds.push({
           tone: "warning",
-          text: aC("shaderPackListing:ownerBroken"),
-          detail: CC.brokenError
-        }), null !== AC && void 0 !== AC && AC.error) PC.push({
+          text: ws("shaderPackListing:ownerBroken"),
+          detail: ss.brokenError
+        }), null !== Ks && void 0 !== Ks && Ks.error) Ds.push({
         tone: "warning",
-        text: aC(DC ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, oC.o)(AC.error) ? null : AC.error
+        text: ws(Qs ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, Ts.n)(Ks.error) ? null : Ks.error
       });
-      else if (AC) {
-        const CC = null === AC.renderNotBefore ? 0 : AC.renderNotBefore - lC,
-          oC = String(Math.ceil(CC / 6e4)),
-          KC = aC(DC ? CC > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : CC > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: oC
+      else if (Ks) {
+        const ss = null === Ks.renderNotBefore ? 0 : Ks.renderNotBefore - fs,
+          Ts = String(Math.ceil(ss / 6e4)),
+          ls = ws(Qs ? ss > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : ss > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: Ts
           });
-        PC.push({
+        Ds.push({
           tone: "info",
-          text: KC,
+          text: ls,
           detail: null
         })
       }
-      return CC.listed || PC.push({
+      return ss.listed || Ds.push({
         tone: "info",
-        text: aC("shaderPackListing:ownerUnlisted"),
+        text: ws("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), PC
+      }), Ds
     }
 
-    function tC(CC) {
-      return Math.max(1, Math.round(CC / 1024))
+    function is(ss) {
+      return Math.max(1, Math.round(ss / 1024))
     }
 
-    function FC(CC, DC, lC) {
-      return CC instanceof aC.e && CC.errorMessageForUser ? CC.errorMessageForUser : DC(lC)
+    function Vs(ss, Qs, fs) {
+      return ss instanceof ws.d && ss.errorMessageForUser ? ss.errorMessageForUser : Qs(fs)
     }
   },
-  7811: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => PC
+  7740: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ds
     });
-    var oC = lC(81),
-      aC = lC(46);
+    var Ts = fs(53),
+      ws = fs(34);
 
-    function PC(CC, DC) {
-      var lC;
-      const [PC, AC] = (0, oC.useState)(null !== (lC = aC.i.getItem(CC)) && void 0 !== lC ? lC : DC);
-      return [PC, DC => {
-        aC.i.setItem(CC, DC), AC(DC)
+    function Ds(ss, Qs) {
+      var fs;
+      const [Ds, Ks] = (0, Ts.useState)(null !== (fs = ws.k.getItem(ss)) && void 0 !== fs ? fs : Qs);
+      return [Ds, Qs => {
+        ws.k.setItem(ss, Qs), Ks(Qs)
       }]
     }
   },
-  7801: (CC, DC, lC) => {
-    lC.d(DC, {
-      C: () => KC,
-      D: () => AC,
-      F: () => oC,
-      I: () => hC,
-      J: () => bC,
-      M: () => EC,
-      Q: () => cC,
-      R: () => vC,
-      b: () => QC,
-      f: () => yC,
-      g: () => rC,
-      k: () => kC,
-      o: () => RC,
-      q: () => nC,
-      s: () => LC,
-      t: () => aC,
-      v: () => xC,
-      z: () => PC
+  7725: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      A: () => Ks,
+      C: () => Ts,
+      G: () => as,
+      H: () => Us,
+      L: () => Ns,
+      P: () => Hs,
+      R: () => vs,
+      b: () => Os,
+      f: () => Ms,
+      i: () => As,
+      l: () => Bs,
+      n: () => ns,
+      o: () => Gs,
+      p: () => Fs,
+      q: () => ws,
+      s: () => cs,
+      v: () => Ds,
+      w: () => ls
     });
-    const oC = ["forest", "desert", "water", "night", "cave"];
-    const aC = {
+    const Ts = ["forest", "desert", "water", "night", "cave"];
+    const ws = {
         full: {
           width: 3840,
           height: 2160
@@ -396,49 +396,49 @@ export const modules = {
           height: 360
         }
       },
-      PC = ["popular", "updated", "newest"],
-      AC = 3,
-      KC = 32,
-      LC = 300;
+      Ds = ["popular", "updated", "newest"],
+      Ks = 3,
+      ls = 32,
+      Fs = 300;
 
-    function vC(CC, DC) {
-      return CC.slice(0, DC).replace(/[\uD800-\uDBFF]$/, "")
+    function vs(ss, Qs) {
+      return ss.slice(0, Qs).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const bC = 64,
-      cC = 512,
-      hC = 18e5;
+    const Us = 64,
+      Hs = 512,
+      as = 18e5;
 
-    function kC(CC) {
-      const DC = CC,
-        lC = null === DC || void 0 === DC ? void 0 : DC.files;
-      return "number" === typeof(null === DC || void 0 === DC ? void 0 : DC.apiVersion) && "string" === typeof DC.name && (null === DC.author || "string" === typeof DC.author) && (void 0 === DC.keepCircleShadows || "boolean" === typeof DC.keepCircleShadows) && "object" === typeof lC && null !== lC && Object.values(lC).every((CC => "string" === typeof CC))
+    function Bs(ss) {
+      const Qs = ss,
+        fs = null === Qs || void 0 === Qs ? void 0 : Qs.files;
+      return "number" === typeof(null === Qs || void 0 === Qs ? void 0 : Qs.apiVersion) && "string" === typeof Qs.name && (null === Qs.author || "string" === typeof Qs.author) && (void 0 === Qs.keepCircleShadows || "boolean" === typeof Qs.keepCircleShadows) && "object" === typeof fs && null !== fs && Object.values(fs).every((ss => "string" === typeof ss))
     }
-    const QC = "Bloxdhub",
-      rC = "https://bloxdhub.com/shaders";
+    const Os = "Bloxdhub",
+      As = "https://bloxdhub.com/shaders";
 
-    function yC(CC) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(CC)}`
+    function Ms(ss) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(ss)}`
     }
-    const iC = "Screenshot generation failed.",
-      XC = "Its screenshots couldn't be generated:";
+    const ys = "Screenshot generation failed.",
+      es = "Its screenshots couldn't be generated:";
 
-    function RC(CC) {
-      var DC;
-      return CC === iC || null !== (DC = null === CC || void 0 === CC ? void 0 : CC.startsWith(XC)) && void 0 !== DC && DC
-    }
-
-    function EC(CC, DC) {
-      return `shaderPacks/${CC}/${DC}.json`
+    function ns(ss) {
+      var Qs;
+      return ss === ys || null !== (Qs = null === ss || void 0 === ss ? void 0 : ss.startsWith(es)) && void 0 !== Qs && Qs
     }
 
-    function xC(CC, DC, lC, oC) {
-      return null === DC.renderId ? nC(CC, DC.baselineVersion, lC, oC) : `${CC}/${function(CC,DC,lC,oC){return`shaderPacks/${CC}/${DC}/${lC}-${oC}.webp`}(DC.packId,DC.renderId,lC,oC)}`
+    function Ns(ss, Qs) {
+      return `shaderPacks/${ss}/${Qs}.json`
     }
 
-    function nC(CC, DC, lC, oC) {
-      return `${CC}/${function(CC,DC,lC){return`shaderPacks/baseline/${CC}/${DC}-${lC}.webp`}(DC,lC,oC)}`
+    function cs(ss, Qs, fs, Ts) {
+      return null === Qs.renderId ? Gs(ss, Qs.baselineVersion, fs, Ts) : `${ss}/${function(ss,Qs,fs,Ts){return`shaderPacks/${ss}/${Qs}/${fs}-${Ts}.webp`}(Qs.packId,Qs.renderId,fs,Ts)}`
+    }
+
+    function Gs(ss, Qs, fs, Ts) {
+      return `${ss}/${function(ss,Qs,fs){return`shaderPacks/baseline/${ss}/${Qs}-${fs}.webp`}(Qs,fs,Ts)}`
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

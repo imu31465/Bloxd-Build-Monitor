@@ -1,35 +1,35 @@
 export const id = 678;
 export const ids = [678];
 export const modules = {
-  65094: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      WorldCodeAiOutOfUsage: () => KC
+  65181: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      WorldCodeAiOutOfUsage: () => ls
     });
-    var oC = lC(1312),
-      aC = lC(3221),
-      PC = lC(1700),
-      AC = lC(1431);
+    var Ts = fs(1260),
+      ws = fs(3108),
+      Ds = fs(1602),
+      Ks = fs(1357);
 
-    function KC(CC) {
+    function ls(ss) {
       let {
-        onGetSuperRank: DC
-      } = CC;
+        onGetSuperRank: Qs
+      } = ss;
       const {
-        t: lC
-      } = (0, oC.E)(), KC = (0, aC.r)(Date.now()), LC = lC(KC.nameKey);
-      return (0, AC.jsxs)("div", {
+        t: fs
+      } = (0, Ts.D)(), ls = (0, ws.v)(Date.now()), Fs = fs(ls.nameKey);
+      return (0, Ks.jsxs)("div", {
         className: "WorldCodeAiOutOfUsage",
-        children: [(0, AC.jsx)("p", {
+        children: [(0, Ks.jsx)("p", {
           className: "WorldCodeAiOutOfUsageText",
-          children: `You don't have any Super Bot.xd usage left - use Bot.xd or get ${LC} for more usage!`
-        }), (0, AC.jsx)(PC.k, {
+          children: `You don't have any Super Bot.xd usage left - use Bot.xd or get ${Fs} for more usage!`
+        }), (0, Ks.jsx)(Ds.o, {
           className: "WorldCodeAiOutOfUsageButton",
-          onClick: DC,
-          children: lC(KC.getKey)
+          onClick: Qs,
+          children: fs(ls.getKey)
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

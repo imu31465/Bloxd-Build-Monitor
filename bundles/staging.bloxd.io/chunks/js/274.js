@@ -1,394 +1,394 @@
 export const id = 274;
 export const ids = [274];
 export const modules = {
-  39213: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => KC,
-      g: () => AC,
-      k: () => aC
+  39123: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => ls,
+      h: () => Ks,
+      i: () => ws
     });
-    const oC = 1024,
-      aC = 16,
-      PC = 36e4;
-    class AC {
-      constructor(CC) {
-        this.boneCount = CC, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * CC), this.position = new Float64Array(3 * CC), this.scale = new Float64Array(3 * CC).fill(1), this.touched = new Uint8Array(CC)
+    const Ts = 1024,
+      ws = 16,
+      Ds = 36e4;
+    class Ks {
+      constructor(ss) {
+        this.boneCount = ss, this.rotation = void 0, this.position = void 0, this.scale = void 0, this.touched = void 0, this.rotation = new Float64Array(3 * ss), this.position = new Float64Array(3 * ss), this.scale = new Float64Array(3 * ss).fill(1), this.touched = new Uint8Array(ss)
       }
       clampToLimits() {
-        for (let CC = 0; CC < this.boneCount; CC++)
-          if (0 !== this.touched[CC])
-            for (let DC = 3 * CC; DC < 3 * CC + 3; DC++) {
-              const CC = this.rotation[DC],
-                lC = this.position[DC],
-                AC = this.scale[DC];
-              CC >= -36e4 && CC <= PC || (this.rotation[DC] = LC(CC, PC)), lC >= -1024 && lC <= oC || (this.position[DC] = LC(lC, oC)), AC >= -aC && AC <= aC || (this.scale[DC] = LC(AC, aC, 1))
+        for (let ss = 0; ss < this.boneCount; ss++)
+          if (0 !== this.touched[ss])
+            for (let Qs = 3 * ss; Qs < 3 * ss + 3; Qs++) {
+              const ss = this.rotation[Qs],
+                fs = this.position[Qs],
+                Ks = this.scale[Qs];
+              ss >= -36e4 && ss <= Ds || (this.rotation[Qs] = Fs(ss, Ds)), fs >= -1024 && fs <= Ts || (this.position[Qs] = Fs(fs, Ts)), Ks >= -ws && Ks <= ws || (this.scale[Qs] = Fs(Ks, ws, 1))
             }
       }
       reset() {
-        for (let CC = 0; CC < this.boneCount; CC++)
-          if (0 !== this.touched[CC]) {
-            this.touched[CC] = 0;
-            for (let DC = 3 * CC; DC < 3 * CC + 3; DC++) this.rotation[DC] = 0, this.position[DC] = 0, this.scale[DC] = 1
+        for (let ss = 0; ss < this.boneCount; ss++)
+          if (0 !== this.touched[ss]) {
+            this.touched[ss] = 0;
+            for (let Qs = 3 * ss; Qs < 3 * ss + 3; Qs++) this.rotation[Qs] = 0, this.position[Qs] = 0, this.scale[Qs] = 1
           }
       }
     }
-    class KC {
-      constructor(CC) {
-        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * CC), this.position = new Float64Array(3 * CC), this.scaleDelta = new Float64Array(3 * CC), this.boneWeight = new Float64Array(CC), this.touched = new Uint8Array(CC), this.overrides = new Uint8Array(CC), this.touchedBones = new Int32Array(CC)
+    class ls {
+      constructor(ss) {
+        this.rotation = void 0, this.position = void 0, this.scaleDelta = void 0, this.boneWeight = void 0, this.touched = void 0, this.overrides = void 0, this.touchedBones = void 0, this.touchedCount = 0, this.rotation = new Float64Array(3 * ss), this.position = new Float64Array(3 * ss), this.scaleDelta = new Float64Array(3 * ss), this.boneWeight = new Float64Array(ss), this.touched = new Uint8Array(ss), this.overrides = new Uint8Array(ss), this.touchedBones = new Int32Array(ss)
       }
-      touch(CC, DC, lC) {
-        0 === this.touched[CC] && (this.touched[CC] = 1, this.touchedBones[this.touchedCount++] = CC), this.boneWeight[CC] += DC, lC && (this.overrides[CC] = 1)
+      touch(ss, Qs, fs) {
+        0 === this.touched[ss] && (this.touched[ss] = 1, this.touchedBones[this.touchedCount++] = ss), this.boneWeight[ss] += Qs, fs && (this.overrides[ss] = 1)
       }
-      applyTo(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        for (let aC = 0; aC < this.touchedCount; aC++) {
-          const PC = this.touchedBones[aC],
-            AC = this.boneWeight[PC];
-          if (lC || 1 === this.overrides[PC]) {
-            const lC = DC * Math.min(1, AC);
-            for (let DC = 3 * PC; DC < 3 * PC + 3; DC++) CC.rotation[DC] += (this.rotation[DC] / AC - CC.rotation[DC]) * lC, CC.position[DC] += (this.position[DC] / AC - CC.position[DC]) * lC, CC.scale[DC] += (1 + this.scaleDelta[DC] / AC - CC.scale[DC]) * lC
+      applyTo(ss, Qs, fs) {
+        let Ts = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        for (let ws = 0; ws < this.touchedCount; ws++) {
+          const Ds = this.touchedBones[ws],
+            Ks = this.boneWeight[Ds];
+          if (fs || 1 === this.overrides[Ds]) {
+            const fs = Qs * Math.min(1, Ks);
+            for (let Qs = 3 * Ds; Qs < 3 * Ds + 3; Qs++) ss.rotation[Qs] += (this.rotation[Qs] / Ks - ss.rotation[Qs]) * fs, ss.position[Qs] += (this.position[Qs] / Ks - ss.position[Qs]) * fs, ss.scale[Qs] += (1 + this.scaleDelta[Qs] / Ks - ss.scale[Qs]) * fs
           } else {
-            const lC = oC && AC > 1 ? DC / AC : DC;
-            for (let DC = 3 * PC; DC < 3 * PC + 3; DC++) CC.rotation[DC] += this.rotation[DC] * lC, CC.position[DC] += this.position[DC] * lC, CC.scale[DC] *= 1 + this.scaleDelta[DC] * lC
+            const fs = Ts && Ks > 1 ? Qs / Ks : Qs;
+            for (let Qs = 3 * Ds; Qs < 3 * Ds + 3; Qs++) ss.rotation[Qs] += this.rotation[Qs] * fs, ss.position[Qs] += this.position[Qs] * fs, ss.scale[Qs] *= 1 + this.scaleDelta[Qs] * fs
           }
-          CC.touched[PC] = 1
+          ss.touched[Ds] = 1
         }
       }
       clear() {
-        for (let CC = 0; CC < this.touchedCount; CC++) {
-          const DC = this.touchedBones[CC];
-          this.touched[DC] = 0, this.overrides[DC] = 0, this.boneWeight[DC] = 0;
-          for (let CC = 3 * DC; CC < 3 * DC + 3; CC++) this.rotation[CC] = 0, this.position[CC] = 0, this.scaleDelta[CC] = 0
+        for (let ss = 0; ss < this.touchedCount; ss++) {
+          const Qs = this.touchedBones[ss];
+          this.touched[Qs] = 0, this.overrides[Qs] = 0, this.boneWeight[Qs] = 0;
+          for (let ss = 3 * Qs; ss < 3 * Qs + 3; ss++) this.rotation[ss] = 0, this.position[ss] = 0, this.scaleDelta[ss] = 0
         }
         this.touchedCount = 0
       }
     }
 
-    function LC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      return Number.isNaN(CC) ? lC : Math.min(DC, Math.max(-DC, CC))
+    function Fs(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      return Number.isNaN(ss) ? fs : Math.min(Qs, Math.max(-Qs, ss))
     }
   },
-  39204: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => LC,
-      g: () => KC
+  39115: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Fs,
+      f: () => ls
     });
-    var oC = lC(39194),
-      aC = lC(382),
-      PC = lC(2178),
-      AC = lC(39213);
+    var Ts = fs(39106),
+      ws = fs(351),
+      Ds = fs(2110),
+      Ks = fs(39123);
 
-    function KC(CC) {
-      if ("RP" in CC) return jC.createAnimationScript(CC);
-      return new bC(CC).createAnimationScript()
+    function ls(ss) {
+      if ("jD" in ss) return hs.createAnimationScript(ss);
+      return new Us(ss).createAnimationScript()
     }
 
-    function LC(CC, DC, lC, aC) {
-      const PC = CC.RP <= 0 ? 1 : DC + lC * Math.max(0, aC) / CC.RP;
-      return CC.EP === oC.h.LoopOnLastFrame ? PC % 1 : CC.EP === oC.h.NoLoop && PC >= 1 ? null : Math.min(1, PC)
+    function Fs(ss, Qs, fs, ws) {
+      const Ds = ss.jD <= 0 ? 1 : Qs + fs * Math.max(0, ws) / ss.jD;
+      return ss.CD === Ts.i.LoopOnLastFrame ? Ds % 1 : ss.CD === Ts.i.NoLoop && Ds >= 1 ? null : Math.min(1, Ds)
     }
-    class vC {
-      createAnimationScript(CC) {
+    class vs {
+      createAnimationScript(ss) {
         const {
-          RP: DC,
-          loop: lC,
-          xP: oC
-        } = CC;
+          jD: Qs,
+          loop: fs,
+          kD: Ts
+        } = ss;
         return {
-          RP: Math.round(DC),
-          EP: this.createLoopMode(null !== lC && void 0 !== lC && lC),
-          xP: this.createNodeSkeletonAnimationScript(null !== oC && void 0 !== oC ? oC : null)
+          jD: Math.round(Qs),
+          CD: this.createLoopMode(null !== fs && void 0 !== fs && fs),
+          kD: this.createNodeSkeletonAnimationScript(null !== Ts && void 0 !== Ts ? Ts : null)
         }
       }
-      createLoopMode(CC) {
-        switch (CC) {
+      createLoopMode(ss) {
+        switch (ss) {
           case !1:
-            return oC.h.NoLoop;
+            return Ts.i.NoLoop;
           case !0:
-            return oC.h.LoopOnLastFrame;
+            return Ts.i.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return oC.h.HoldOnLastFrame
+            return Ts.i.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${CC}`)
+        throw new Error(`Invalid loop mode schema: ${ss}`)
       }
-      createNodeSkeletonAnimationScript(CC) {
-        if (null === CC) return null;
-        const DC = {};
-        for (const lC in CC) {
-          const oC = CC[lC];
-          DC[lC] = this.createNodeAnimationScript(oC)
+      createNodeSkeletonAnimationScript(ss) {
+        if (null === ss) return null;
+        const Qs = {};
+        for (const fs in ss) {
+          const Ts = ss[fs];
+          Qs[fs] = this.createNodeAnimationScript(Ts)
         }
-        return DC
+        return Qs
       }
-      createNodeAnimationScript(CC) {
+      createNodeAnimationScript(ss) {
         const {
-          timeline: DC
-        } = CC, lC = DC.filter((CC => Number.isFinite(CC.timeFraction)));
-        return lC.sort(((CC, DC) => CC.timeFraction - DC.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(lC, "rotation", kC),
-          position: this.createTimelineFromKeyframes(lC, "position", rC),
-          scale: this.createTimelineFromKeyframes(lC, "scale", rC, iC)
+          timeline: Qs
+        } = ss, fs = Qs.filter((ss => Number.isFinite(ss.timeFraction)));
+        return fs.sort(((ss, Qs) => ss.timeFraction - Qs.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(fs, "rotation", Bs),
+          position: this.createTimelineFromKeyframes(fs, "position", As),
+          scale: this.createTimelineFromKeyframes(fs, "scale", As, ys)
         }
       }
-      createTimelineFromKeyframes(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CC => CC;
-        const aC = [];
-        for (const vC of CC) {
-          const CC = vC[DC];
-          if (CC) {
-            const DC = this.createAnimationFrameWithoutPrecomputes(vC.timeFraction, CC, oC);
-            cC(DC) && aC.push(DC)
+      createTimelineFromKeyframes(ss, Qs, fs) {
+        let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ss => ss;
+        const ws = [];
+        for (const vs of ss) {
+          const ss = vs[Qs];
+          if (ss) {
+            const Qs = this.createAnimationFrameWithoutPrecomputes(vs.timeFraction, ss, Ts);
+            Hs(Qs) && ws.push(Qs)
           }
         }
-        const PC = [];
-        for (let vC = 0; vC < aC.length; vC++) {
-          var AC, KC, LC;
-          const CC = aC[vC],
-            DC = null !== (AC = aC[vC - 1]) && void 0 !== AC ? AC : CC,
-            oC = null !== (KC = aC[vC + 1]) && void 0 !== KC ? KC : CC,
-            bC = null !== (LC = aC[vC + 2]) && void 0 !== LC ? LC : oC;
-          PC.push({
-            ...CC,
-            ...lC(DC.post, DC.timeFraction, CC.post, CC.timeFraction, oC.pre, oC.timeFraction, bC.pre, bC.timeFraction)
+        const Ds = [];
+        for (let vs = 0; vs < ws.length; vs++) {
+          var Ks, ls, Fs;
+          const ss = ws[vs],
+            Qs = null !== (Ks = ws[vs - 1]) && void 0 !== Ks ? Ks : ss,
+            Ts = null !== (ls = ws[vs + 1]) && void 0 !== ls ? ls : ss,
+            Us = null !== (Fs = ws[vs + 2]) && void 0 !== Fs ? Fs : Ts;
+          Ds.push({
+            ...ss,
+            ...fs(Qs.post, Qs.timeFraction, ss.post, ss.timeFraction, Ts.pre, Ts.timeFraction, Us.pre, Us.timeFraction)
           })
         }
-        return PC
+        return Ds
       }
-      createAnimationFrameWithoutPrecomputes(CC, DC, lC) {
-        let oC, aC, PC = null;
-        var AC;
-        if ("object" === typeof DC && "point" in DC) PC = null !== (AC = DC.uP) && void 0 !== AC ? AC : null, oC = DC.point, aC = DC.point;
-        else if ("object" === typeof DC && "pre" in DC) {
-          var KC;
-          PC = null !== (KC = DC.uP) && void 0 !== KC ? KC : null, oC = DC.pre, aC = DC.post
-        } else oC = DC, aC = DC;
+      createAnimationFrameWithoutPrecomputes(ss, Qs, fs) {
+        let Ts, ws, Ds = null;
+        var Ks;
+        if ("object" === typeof Qs && "point" in Qs) Ds = null !== (Ks = Qs.LD) && void 0 !== Ks ? Ks : null, Ts = Qs.point, ws = Qs.point;
+        else if ("object" === typeof Qs && "pre" in Qs) {
+          var ls;
+          Ds = null !== (ls = Qs.LD) && void 0 !== ls ? ls : null, Ts = Qs.pre, ws = Qs.post
+        } else Ts = Qs, ws = Qs;
         return {
-          timeFraction: CC,
-          uP: this.createLerpMode(PC),
-          pre: lC(oC),
-          post: lC(aC)
+          timeFraction: ss,
+          LD: this.createLerpMode(Ds),
+          pre: fs(Ts),
+          post: fs(ws)
         }
       }
-      createLerpMode(CC) {
-        return null === CC ? oC.f.Linear : vC.LERP_MODE_SCHEMA_MAPPING[CC]
+      createLerpMode(ss) {
+        return null === ss ? Ts.e.Linear : vs.LERP_MODE_SCHEMA_MAPPING[ss]
       }
     }
-    vC.LERP_MODE_SCHEMA_MAPPING = {
-      linear: oC.f.Linear,
-      "catmull-rom-spline": oC.f.CatmullRomSpline
+    vs.LERP_MODE_SCHEMA_MAPPING = {
+      linear: Ts.e.Linear,
+      "catmull-rom-spline": Ts.e.CatmullRomSpline
     };
-    class bC {
-      constructor(CC) {
-        this.animationSchema = CC
+    class Us {
+      constructor(ss) {
+        this.animationSchema = ss
       }
       createAnimationScript() {
         const {
-          animation_length: CC,
-          loop: DC,
-          bones: lC
+          animation_length: ss,
+          loop: Qs,
+          bones: fs
         } = this.animationSchema;
         return {
-          RP: Math.round(1e3 * CC),
-          EP: this.createLoopMode(null !== DC && void 0 !== DC && DC),
-          xP: this.createNodeSkeletonAnimationScript(null !== lC && void 0 !== lC ? lC : null)
+          jD: Math.round(1e3 * ss),
+          CD: this.createLoopMode(null !== Qs && void 0 !== Qs && Qs),
+          kD: this.createNodeSkeletonAnimationScript(null !== fs && void 0 !== fs ? fs : null)
         }
       }
-      createLoopMode(CC) {
-        switch (CC) {
+      createLoopMode(ss) {
+        switch (ss) {
           case !1:
-            return oC.h.NoLoop;
+            return Ts.i.NoLoop;
           case !0:
-            return oC.h.LoopOnLastFrame;
+            return Ts.i.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return oC.h.HoldOnLastFrame
+            return Ts.i.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${CC}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${ss}`)
       }
-      createNodeSkeletonAnimationScript(CC) {
-        if (null === CC) return null;
-        const DC = {};
-        for (const lC in CC) {
-          const oC = CC[lC];
-          DC[lC] = this.createNodeAnimationScript(oC)
+      createNodeSkeletonAnimationScript(ss) {
+        if (null === ss) return null;
+        const Qs = {};
+        for (const fs in ss) {
+          const Ts = ss[fs];
+          Qs[fs] = this.createNodeAnimationScript(Ts)
         }
-        return DC
+        return Qs
       }
-      createNodeAnimationScript(CC) {
+      createNodeAnimationScript(ss) {
         const {
-          rotation: DC,
-          position: lC,
-          scale: oC
-        } = CC;
+          rotation: Qs,
+          position: fs,
+          scale: Ts
+        } = ss;
         return {
-          rotation: this.createAnimationTimeline(null !== DC && void 0 !== DC ? DC : null, RC, kC, !0),
-          position: this.createAnimationTimeline(null !== lC && void 0 !== lC ? lC : null, xC, rC, !1),
-          scale: this.createAnimationTimeline(null !== oC && void 0 !== oC ? oC : null, yC, rC, !1)
+          rotation: this.createAnimationTimeline(null !== Qs && void 0 !== Qs ? Qs : null, ns, Bs, !0),
+          position: this.createAnimationTimeline(null !== fs && void 0 !== fs ? fs : null, cs, As, !1),
+          scale: this.createAnimationTimeline(null !== Ts && void 0 !== Ts ? Ts : null, Ms, As, !1)
         }
       }
-      createAnimationTimeline(CC, DC, lC, oC) {
-        if (null === CC) return [];
-        (Array.isArray(CC) || "number" === typeof CC) && (CC = {
-          "0.0": CC
+      createAnimationTimeline(ss, Qs, fs, Ts) {
+        if (null === ss) return [];
+        (Array.isArray(ss) || "number" === typeof ss) && (ss = {
+          "0.0": ss
         });
-        const aC = Object.entries(CC).map((CC => {
-          let [lC, oC] = CC;
-          const aC = Number(lC) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(aC, oC, DC)
-        })).filter(cC);
-        aC.sort(((CC, DC) => CC.timeFraction - DC.timeFraction)), oC && function(CC) {
-          for (let DC = 1; DC < CC.length; DC++) {
-            const lC = CC[DC - 1].post,
-              oC = CC[DC],
-              aC = nC(oC.pre),
-              PC = nC(oC.post),
-              AC = uC(lC, oC.pre);
-            uC(lC, aC) < AC && (CC[DC] = {
-              ...oC,
-              pre: aC,
-              post: PC
+        const ws = Object.entries(ss).map((ss => {
+          let [fs, Ts] = ss;
+          const ws = Number(fs) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(ws, Ts, Qs)
+        })).filter(Hs);
+        ws.sort(((ss, Qs) => ss.timeFraction - Qs.timeFraction)), Ts && function(ss) {
+          for (let Qs = 1; Qs < ss.length; Qs++) {
+            const fs = ss[Qs - 1].post,
+              Ts = ss[Qs],
+              ws = Gs(Ts.pre),
+              Ds = Gs(Ts.post),
+              Ks = ks(fs, Ts.pre);
+            ks(fs, ws) < Ks && (ss[Qs] = {
+              ...Ts,
+              pre: ws,
+              post: Ds
             })
           }
-        }(aC);
-        const PC = [];
-        for (let vC = 0; vC < aC.length; vC++) {
-          var AC, KC, LC;
-          const CC = aC[vC],
-            DC = null !== (AC = aC[vC - 1]) && void 0 !== AC ? AC : CC,
-            oC = null !== (KC = aC[vC + 1]) && void 0 !== KC ? KC : CC,
-            bC = null !== (LC = aC[vC + 2]) && void 0 !== LC ? LC : oC;
-          PC.push({
-            ...CC,
-            ...lC(DC.post, DC.timeFraction, CC.post, CC.timeFraction, oC.pre, oC.timeFraction, bC.pre, bC.timeFraction)
+        }(ws);
+        const Ds = [];
+        for (let vs = 0; vs < ws.length; vs++) {
+          var Ks, ls, Fs;
+          const ss = ws[vs],
+            Qs = null !== (Ks = ws[vs - 1]) && void 0 !== Ks ? Ks : ss,
+            Ts = null !== (ls = ws[vs + 1]) && void 0 !== ls ? ls : ss,
+            Us = null !== (Fs = ws[vs + 2]) && void 0 !== Fs ? Fs : Ts;
+          Ds.push({
+            ...ss,
+            ...fs(Qs.post, Qs.timeFraction, ss.post, ss.timeFraction, Ts.pre, Ts.timeFraction, Us.pre, Us.timeFraction)
           })
         }
-        return PC
+        return Ds
       }
-      createAnimationFrameWithoutPrecomputes(CC, DC, lC) {
-        let oC, aC, PC = null;
-        if ("object" === typeof DC && "post" in DC) {
-          var AC;
-          PC = null !== (AC = DC.lerp_mode) && void 0 !== AC ? AC : null, aC = lC(DC.post), oC = void 0 !== DC.pre ? lC(DC.pre) : aC
+      createAnimationFrameWithoutPrecomputes(ss, Qs, fs) {
+        let Ts, ws, Ds = null;
+        if ("object" === typeof Qs && "post" in Qs) {
+          var Ks;
+          Ds = null !== (Ks = Qs.lerp_mode) && void 0 !== Ks ? Ks : null, ws = fs(Qs.post), Ts = void 0 !== Qs.pre ? fs(Qs.pre) : ws
         } else {
-          const CC = lC(DC);
-          aC = CC, oC = CC
+          const ss = fs(Qs);
+          ws = ss, Ts = ss
         }
         return {
-          timeFraction: CC,
-          uP: this.createLerpMode(PC),
-          pre: oC,
-          post: aC
+          timeFraction: ss,
+          LD: this.createLerpMode(Ds),
+          pre: Ts,
+          post: ws
         }
       }
-      createLerpMode(CC) {
-        return null === CC ? oC.f.Linear : bC.LERP_MODE_SCHEMA_MAPPING[CC]
+      createLerpMode(ss) {
+        return null === ss ? Ts.e.Linear : Us.LERP_MODE_SCHEMA_MAPPING[ss]
       }
     }
 
-    function cC(CC) {
-      return Number.isFinite(CC.timeFraction) && hC(CC.pre) && hC(CC.post)
+    function Hs(ss) {
+      return Number.isFinite(ss.timeFraction) && as(ss.pre) && as(ss.post)
     }
 
-    function hC(CC) {
-      return Number.isFinite(CC[0]) && Number.isFinite(CC[1]) && Number.isFinite(CC[2])
+    function as(ss) {
+      return Number.isFinite(ss[0]) && Number.isFinite(ss[1]) && Number.isFinite(ss[2])
     }
 
-    function kC(CC, DC, lC, oC, aC, PC, AC, KC) {
-      const LC = PC - DC,
-        vC = PC - oC,
-        bC = KC - oC,
-        cC = [null, null, null];
-      for (let hC = 0; hC < cC.length; hC++) cC[hC] = QC(CC[hC], lC[hC], aC[hC], AC[hC], LC, bC);
+    function Bs(ss, Qs, fs, Ts, ws, Ds, Ks, ls) {
+      const Fs = Ds - Qs,
+        vs = Ds - Ts,
+        Us = ls - Ts,
+        Hs = [null, null, null];
+      for (let as = 0; as < Hs.length; as++) Hs[as] = Os(ss[as], fs[as], ws[as], Ks[as], Fs, Us);
       return {
-        jP: vC,
-        SP: cC
+        dD: vs,
+        tD: Hs
       }
     }
 
-    function QC(CC, DC, lC, oC, PC, AC) {
+    function Os(ss, Qs, fs, Ts, Ds, Ks) {
       return {
-        sP: aC.d.computeShortestRotation(CC, lC) / PC,
-        ZP: aC.d.computeShortestRotation(DC, oC) / AC,
-        delta: aC.d.computeShortestRotation(DC, lC)
+        rD: ws.b.computeShortestRotation(ss, fs) / Ds,
+        uD: ws.b.computeShortestRotation(Qs, Ts) / Ks,
+        delta: ws.b.computeShortestRotation(Qs, fs)
       }
     }
 
-    function rC(CC, DC, lC, oC, aC, PC, AC, KC) {
-      const LC = PC - DC,
-        vC = PC - oC,
-        bC = KC - oC,
-        cC = [null, null, null];
-      for (let hC = 0; hC < cC.length; hC++) cC[hC] = {
-        sP: (aC[hC] - CC[hC]) / LC,
-        ZP: (AC[hC] - lC[hC]) / bC,
-        delta: aC[hC] - lC[hC]
+    function As(ss, Qs, fs, Ts, ws, Ds, Ks, ls) {
+      const Fs = Ds - Qs,
+        vs = Ds - Ts,
+        Us = ls - Ts,
+        Hs = [null, null, null];
+      for (let as = 0; as < Hs.length; as++) Hs[as] = {
+        rD: (ws[as] - ss[as]) / Fs,
+        uD: (Ks[as] - fs[as]) / Us,
+        delta: ws[as] - fs[as]
       };
       return {
-        jP: vC,
-        SP: cC
+        dD: vs,
+        tD: Hs
       }
     }
 
-    function yC(CC) {
-      return iC("number" === typeof CC ? [CC, CC, CC] : CC)
+    function Ms(ss) {
+      return ys("number" === typeof ss ? [ss, ss, ss] : ss)
     }
 
-    function iC(CC) {
-      return [XC(CC[0]), XC(CC[1]), XC(CC[2])]
+    function ys(ss) {
+      return [es(ss[0]), es(ss[1]), es(ss[2])]
     }
 
-    function XC(CC) {
-      return Number.isFinite(CC) ? Math.min(AC.k, Math.max(-AC.k, CC)) : CC
+    function es(ss) {
+      return Number.isFinite(ss) ? Math.min(Ks.i, Math.max(-Ks.i, ss)) : ss
     }
 
-    function RC(CC) {
-      const [DC, lC, oC] = CC, AC = -(0, PC.o)(DC), KC = -(0, PC.o)(lC), LC = (0, PC.o)(oC), vC = aC.d.quaternionFromEulerZYX(AC, KC, LC);
-      return aC.d.eulerYXZFromQuaternion(vC)
+    function ns(ss) {
+      const [Qs, fs, Ts] = ss, Ks = -(0, Ds.f)(Qs), ls = -(0, Ds.f)(fs), Fs = (0, Ds.f)(Ts), vs = ws.b.quaternionFromEulerZYX(Ks, ls, Fs);
+      return ws.b.eulerYXZFromQuaternion(vs)
     }
-    bC.LERP_MODE_SCHEMA_MAPPING = {
-      linear: oC.f.Linear,
-      catmullrom: oC.f.CatmullRomSpline
+    Us.LERP_MODE_SCHEMA_MAPPING = {
+      linear: Ts.e.Linear,
+      catmullrom: Ts.e.CatmullRomSpline
     };
-    const EC = 1 / 16;
+    const Ns = 1 / 16;
 
-    function xC(CC) {
-      return [-CC[0] * EC, CC[1] * EC, CC[2] * EC]
+    function cs(ss) {
+      return [-ss[0] * Ns, ss[1] * Ns, ss[2] * Ns]
     }
 
-    function nC(CC) {
-      const [DC, lC, oC] = CC;
-      return [DC >= 0 ? Math.PI - DC : -Math.PI - DC, wC(lC + Math.PI), wC(oC + Math.PI)]
+    function Gs(ss) {
+      const [Qs, fs, Ts] = ss;
+      return [Qs >= 0 ? Math.PI - Qs : -Math.PI - Qs, Cs(fs + Math.PI), Cs(Ts + Math.PI)]
     }
 
-    function wC(CC) {
-      return aC.d.mod(CC + Math.PI, 2 * Math.PI) - Math.PI
+    function Cs(ss) {
+      return ws.b.mod(ss + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function uC(CC, DC) {
-      return Math.abs(aC.d.computeShortestRotation(CC[0], DC[0])) + Math.abs(aC.d.computeShortestRotation(CC[1], DC[1])) + Math.abs(aC.d.computeShortestRotation(CC[2], DC[2]))
+    function ks(ss, Qs) {
+      return Math.abs(ws.b.computeShortestRotation(ss[0], Qs[0])) + Math.abs(ws.b.computeShortestRotation(ss[1], Qs[1])) + Math.abs(ws.b.computeShortestRotation(ss[2], Qs[2]))
     }
-    const jC = new vC
+    const hs = new vs
   },
-  39194: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC,
-      d: () => PC,
-      f: () => oC,
-      h: () => aC
+  39106: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ks,
+      d: () => Ds,
+      e: () => Ts,
+      i: () => ws
     });
-    let oC = function(CC) {
-        return CC[CC.Linear = 0] = "Linear", CC[CC.CatmullRomSpline = 1] = "CatmullRomSpline", CC
+    let Ts = function(ss) {
+        return ss[ss.Linear = 0] = "Linear", ss[ss.CatmullRomSpline = 1] = "CatmullRomSpline", ss
       }({}),
-      aC = function(CC) {
-        return CC[CC.NoLoop = 0] = "NoLoop", CC[CC.LoopOnLastFrame = 1] = "LoopOnLastFrame", CC[CC.HoldOnLastFrame = 2] = "HoldOnLastFrame", CC
+      ws = function(ss) {
+        return ss[ss.NoLoop = 0] = "NoLoop", ss[ss.LoopOnLastFrame = 1] = "LoopOnLastFrame", ss[ss.HoldOnLastFrame = 2] = "HoldOnLastFrame", ss
       }({}),
-      PC = function(CC) {
-        return CC[CC.Movement = 0] = "Movement", CC[CC.Action = 1] = "Action", CC[CC.Emote = 2] = "Emote", CC[CC.Custom = 3] = "Custom", CC
+      Ds = function(ss) {
+        return ss[ss.Movement = 0] = "Movement", ss[ss.Action = 1] = "Action", ss[ss.Emote = 2] = "Emote", ss[ss.Custom = 3] = "Custom", ss
       }({}),
-      AC = function(CC) {
-        return CC[CC.Start = 0] = "Start", CC[CC.Stop = 1] = "Stop", CC
+      Ks = function(ss) {
+        return ss[ss.Start = 0] = "Start", ss[ss.Stop = 1] = "Stop", ss
       }({})
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

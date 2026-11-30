@@ -1,84 +1,84 @@
 export const id = 220;
 export const ids = [220, 221];
 export const modules = {
-  35638: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      reportJsMainStall: () => KC,
-      resetJsMainStallReport: () => LC
+  35530: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      reportJsMainStall: () => ls,
+      resetJsMainStallReport: () => Fs
     });
-    var oC = lC(35644),
-      aC = lC(2033),
-      PC = lC(35648);
-    let AC = !1;
+    var Ts = fs(35538),
+      ws = fs(1949),
+      Ds = fs(35540);
+    let Ks = !1;
 
-    function KC(CC, DC, lC, KC) {
-      AC || (AC = !0, (0, aC.reportClientError)("wasm_load", (0, PC.e)(CC, DC, lC, KC, (0, PC.g)()), "JS-mainStall", !0, oC.CAPPED_COUNTS_VISIT_CAP))
+    function ls(ss, Qs, fs, ls) {
+      Ks || (Ks = !0, (0, ws.reportClientError)("wasm_load", (0, Ds.d)(ss, Qs, fs, ls, (0, Ds.g)()), "JS-mainStall", !0, Ts.CAPPED_COUNTS_VISIT_CAP))
     }
 
-    function LC() {
-      AC = !1
+    function Fs() {
+      Ks = !1
     }
   },
-  35648: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => KC,
-      g: () => AC
+  35540: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => ls,
+      g: () => Ks
     });
-    var oC = lC(299),
-      aC = lC(152),
-      PC = lC(35654);
+    var Ts = fs(257),
+      ws = fs(125),
+      Ds = fs(35546);
 
-    function AC() {
-      var CC, DC, lC;
-      return null !== (CC = (0, oC.l)(null !== (DC = null === (lC = (0, aC.p)()) || void 0 === lC ? void 0 : lC.renderer) && void 0 !== DC ? DC : null, (0, aC.m)())) && void 0 !== CC ? CC : "unknown"
+    function Ks() {
+      var ss, Qs, fs;
+      return null !== (ss = (0, Ts.k)(null !== (Qs = null === (fs = (0, ws.l)()) || void 0 === fs ? void 0 : fs.renderer) && void 0 !== Qs ? Qs : null, (0, ws.k)())) && void 0 !== ss ? ss : "unknown"
     }
 
-    function KC(CC, DC, lC, oC, aC) {
-      const AC = null === DC ? "untimed" : `${Math.round(DC)} ms`;
-      return `frames stalled, ${lC}, gpu ${(0,PC.d)(aC)}, blocking ${AC}, drawn ${Math.round(CC)} ms apart, timers ${oC.timers}, timer gap ${Math.round(oC.longestGapMs)} ms`
+    function ls(ss, Qs, fs, Ts, ws) {
+      const Ks = null === Qs ? "untimed" : `${Math.round(Qs)} ms`;
+      return `frames stalled, ${fs}, gpu ${(0,Ds.c)(ws)}, blocking ${Ks}, drawn ${Math.round(ss)} ms apart, timers ${Ts.timers}, timer gap ${Math.round(Ts.longestGapMs)} ms`
     }
   },
-  35644: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      CAPPED_COUNTS_VISIT_CAP: () => PC,
-      reportCappedWasmFailure: () => LC,
-      reportUncappedWasmFailure: () => KC,
-      reportWasmCrash: () => aC,
-      reportWasmFailure: () => AC
+  35538: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      CAPPED_COUNTS_VISIT_CAP: () => Ds,
+      reportCappedWasmFailure: () => Fs,
+      reportUncappedWasmFailure: () => ls,
+      reportWasmCrash: () => ws,
+      reportWasmFailure: () => Ks
     });
-    var oC = lC(2033);
+    var Ts = fs(1949);
 
-    function aC(CC) {
-      (0, oC.reportClientError)("wasm_load", CC.message, CC.code)
+    function ws(ss) {
+      (0, Ts.reportClientError)("wasm_load", ss.message, ss.code)
     }
-    const PC = oC.MAX_ERRORS_PER_VISIT - 4;
+    const Ds = Ts.MAX_ERRORS_PER_VISIT - 4;
 
-    function AC(CC, DC, lC, aC) {
-      (0, oC.reportClientError)(CC, DC, lC, !1, oC.MAX_ERRORS_PER_VISIT, {
-        context: aC
+    function Ks(ss, Qs, fs, ws) {
+      (0, Ts.reportClientError)(ss, Qs, fs, !1, Ts.MAX_ERRORS_PER_VISIT, {
+        context: ws
       })
     }
 
-    function KC(CC, DC, lC, aC) {
-      (0, oC.reportClientError)(CC, DC, lC, !1, 1 / 0, {
-        context: aC
+    function ls(ss, Qs, fs, ws) {
+      (0, Ts.reportClientError)(ss, Qs, fs, !1, 1 / 0, {
+        context: ws
       })
     }
 
-    function LC(CC, DC, lC, aC) {
-      (0, oC.reportClientError)(CC, DC, lC, !1, PC, {
-        context: aC
+    function Fs(ss, Qs, fs, ws) {
+      (0, Ts.reportClientError)(ss, Qs, fs, !1, Ds, {
+        context: ws
       })
     }
   },
-  35654: (CC, DC, lC) => {
-    function oC(CC) {
-      return String(CC).replace(/\d/g, (CC => String.fromCharCode(97 + Number(CC))))
+  35546: (ss, Qs, fs) => {
+    function Ts(ss) {
+      return String(ss).replace(/\d/g, (ss => String.fromCharCode(97 + Number(ss))))
     }
-    lC.d(DC, {
-      d: () => oC
+    fs.d(Qs, {
+      c: () => Ts
     })
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

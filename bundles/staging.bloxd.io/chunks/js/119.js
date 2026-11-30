@@ -1,506 +1,506 @@
 export const id = 119;
 export const ids = [119];
 export const modules = {
-  6051: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => hC
+  6043: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => as
     });
-    var oC = lC(1214),
-      aC = lC.n(oC),
-      PC = lC(1581),
-      AC = lC(1572),
-      KC = lC(5039),
-      LC = lC(157),
-      vC = lC(5103),
-      bC = lC(5075),
-      cC = lC(1431);
+    var Ts = fs(1165),
+      ws = fs.n(Ts),
+      Ds = fs(1500),
+      Ks = fs(1491),
+      ls = fs(5045),
+      Fs = fs(128),
+      vs = fs(5101),
+      Us = fs(5080),
+      Hs = fs(1357);
 
-    function hC(CC) {
+    function as(ss) {
       let {
-        game: DC
-      } = CC;
-      const lC = (0, LC.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        oC = (0, vC.h)(DC, lC),
-        hC = (0, KC.h)(oC),
-        kC = void 0 !== hC.blurhash;
-      return (0, cC.jsxs)("div", {
+        game: Qs
+      } = ss;
+      const fs = (0, Fs.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Ts = (0, vs.d)(Qs, fs),
+        as = (0, ls.i)(Ts),
+        Bs = void 0 !== as.blurhash;
+      return (0, Hs.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [hC.isLoading && !kC && (0, cC.jsx)(AC.e, {
+        children: [as.isLoading && !Bs && (0, Hs.jsx)(Ks.c, {
           loaderType: "Secondary"
-        }), !hC.failed && (null !== hC.src || kC) && (0, cC.jsx)("div", {
-          className: aC()("SchematicImage", bC.j, {
-            SchematicImageFadeIn: hC.fadeIn && !kC
+        }), !as.failed && (null !== as.src || Bs) && (0, Hs.jsx)("div", {
+          className: ws()("SchematicImage", Us.f, {
+            SchematicImageFadeIn: as.fadeIn && !Bs
           }),
-          style: (0, bC.i)(hC),
-          children: (0, cC.jsx)(bC.e, {
-            image: hC
+          style: (0, Us.d)(as),
+          children: (0, Hs.jsx)(Us.b, {
+            image: as
           })
-        }), hC.failed && (0, cC.jsx)("div", {
+        }), as.failed && (0, Hs.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, cC.jsx)(PC.b, {
+          children: (0, Hs.jsx)(Ds.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  6183: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => yC
+  6155: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ms
     });
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(6126),
-      KC = lC(1572),
-      LC = lC(1312),
-      vC = lC(4603),
-      bC = lC(4755),
-      cC = lC(1581),
-      hC = lC(4609),
-      kC = lC(6189),
-      QC = lC(6214),
-      rC = lC(1431);
+    var Ts = fs(53),
+      ws = fs(1165),
+      Ds = fs.n(ws),
+      Ks = fs(6099),
+      ls = fs(1491),
+      Fs = fs(1260),
+      vs = fs(4608),
+      Us = fs(4750),
+      Hs = fs(1500),
+      as = fs(4615),
+      Bs = fs(6162),
+      Os = fs(6177),
+      As = fs(1357);
 
-    function yC(CC) {
+    function Ms(ss) {
       let {
-        folderName: DC,
-        onTexturePackUpdated: aC,
-        disabled: yC = !1,
-        maxFileSizeMb: iC,
-        packOwner: XC
-      } = CC;
+        folderName: Qs,
+        onTexturePackUpdated: ws,
+        disabled: Ms = !1,
+        maxFileSizeMb: ys,
+        packOwner: es
+      } = ss;
       const {
-        t: RC
-      } = (0, LC.E)(), [EC, xC] = (0, oC.useState)(!1), [nC, wC] = (0, oC.useState)(null), [uC, jC] = (0, oC.useState)(null), SC = (0, oC.useRef)(null);
-      async function BC(CC) {
-        xC(!0);
+        t: ns
+      } = (0, Fs.D)(), [Ns, cs] = (0, Ts.useState)(!1), [Gs, Cs] = (0, Ts.useState)(null), [ks, hs] = (0, Ts.useState)(null), Zs = (0, Ts.useRef)(null);
+      async function Ls(ss) {
+        cs(!0);
         try {
-          const DC = await (0, vC.l)(CC);
-          if ("customGame" === XC && (0, bC.l)(DC)) return void wC(RC(bC.e));
-          if (void 0 !== iC) {
-            const CC = JSON.stringify(DC).length / 1048576;
-            if (CC > iC) return void wC(RC("customTexturePack:packTooBig", {
-              size: CC.toFixed(1),
-              max: iC
+          const Qs = await (0, vs.m)(ss);
+          if ("customGame" === es && (0, Us.k)(Qs)) return void Cs(ns(Us.b));
+          if (void 0 !== ys) {
+            const ss = JSON.stringify(Qs).length / 1048576;
+            if (ss > ys) return void Cs(ns("customTexturePack:packTooBig", {
+              size: ss.toFixed(1),
+              max: ys
             }))
           }
-          wC(null), jC(null), aC(DC), SC.current = DC,
-            function(CC, DC) {
-              const oC = CC.modelOverrides;
-              oC && Promise.all([lC.e(238), lC.e(237)]).then((() => lC(35992))).then((lC => {
+          Cs(null), hs(null), ws(Qs), Zs.current = Qs,
+            function(ss, Qs) {
+              const Ts = ss.modelOverrides;
+              Ts && Promise.all([fs.e(238), fs.e(237)]).then((() => fs(35880))).then((fs => {
                 let {
-                  packDisplayName: aC,
-                  refusedPackModels: PC,
-                  packModelSummary: AC
-                } = lC;
-                const KC = aC(CC.metaData);
-                DC(AC(KC, PC(KC, oC, !1)))
-              })).catch((CC => {
-                console.error("Checking the texture pack's models failed:", CC)
+                  packDisplayName: ws,
+                  refusedPackModels: Ds,
+                  packModelSummary: Ks
+                } = fs;
+                const ls = ws(ss.metaData);
+                Qs(Ks(ls, Ds(ls, Ts, !1)))
+              })).catch((ss => {
+                console.error("Checking the texture pack's models failed:", ss)
               }))
-            }(DC, (CC => {
-              SC.current === DC && jC(CC)
+            }(Qs, (ss => {
+              Zs.current === Qs && hs(ss)
             }))
-        } catch (DC) {
-          if (DC instanceof hC.c) {
-            const CC = "customTexturePack:invalidPack" !== DC.translationKey || (0, QC.i)() ? DC.translationKey : "customTexturePack:invalidPackZip";
-            wC((0, kC.k)(RC, CC, DC.params))
-          } else console.error("Couldn't read the texture pack", DC), wC(RC("customTexturePack:errorTitle"))
+        } catch (Qs) {
+          if (Qs instanceof as.b) {
+            const ss = "customTexturePack:invalidPack" !== Qs.translationKey || (0, Os.e)() ? Qs.translationKey : "customTexturePack:invalidPackZip";
+            Cs((0, Bs.g)(ns, ss, Qs.params))
+          } else console.error("Couldn't read the texture pack", Qs), Cs(ns("customTexturePack:errorTitle"))
         } finally {
-          xC(!1)
+          cs(!1)
         }
       }
       const {
-        getRootProps: sC,
-        getInputProps: ZC,
-        isDragActive: UC,
-        open: TC
-      } = (0, AC.d)({
-        onDrop: BC,
+        getRootProps: ds,
+        getInputProps: ts,
+        isDragActive: rs,
+        open: us
+      } = (0, Ks.b)({
+        onDrop: Ls,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: yC
+        disabled: Ms
       });
-      return (0, rC.jsxs)("div", {
+      return (0, As.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, rC.jsxs)("div", {
+        children: [(0, As.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [RC("settingsMenu:customTextureWarning"), ".", (0, rC.jsx)("br", {}), RC("settingsMenu:viewDocumentation"), ":", " ", (0, rC.jsx)("a", {
+          children: [ns("settingsMenu:customTextureWarning"), ".", (0, As.jsx)("br", {}), ns("settingsMenu:viewDocumentation"), ":", " ", (0, As.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), nC && (0, rC.jsxs)("div", {
+        }), Gs && (0, As.jsxs)("div", {
           className: "CustomTextureError",
-          children: [RC("general:error"), ": ", nC]
-        }), uC && (0, rC.jsx)("div", {
+          children: [ns("general:error"), ": ", Gs]
+        }), ks && (0, As.jsx)("div", {
           className: "CustomTextureError",
-          children: uC
-        }), (0, rC.jsxs)("div", {
-          ...sC({
-            className: PC()("CustomTextureFolderUpload", {
-              ActiveDrag: UC,
-              Disabled: yC
+          children: ks
+        }), (0, As.jsxs)("div", {
+          ...ds({
+            className: Ds()("CustomTextureFolderUpload", {
+              ActiveDrag: rs,
+              Disabled: Ms
             })
           }),
-          children: [(0, rC.jsx)("input", {
-            ...ZC({
+          children: [(0, As.jsx)("input", {
+            ...ts({
               webkitdirectory: "true"
             })
-          }), EC && (0, rC.jsx)("div", {
+          }), Ns && (0, As.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, rC.jsx)(KC.e, {})
-          }), !EC && !UC && DC && (0, rC.jsxs)(rC.Fragment, {
-            children: [(0, rC.jsx)("div", {
+            children: (0, As.jsx)(ls.c, {})
+          }), !Ns && !rs && Qs && (0, As.jsxs)(As.Fragment, {
+            children: [(0, As.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, rC.jsx)(cC.b, {
+              children: (0, As.jsx)(Hs.e, {
                 name: "folder-image"
               })
-            }), (0, rC.jsx)("div", {
+            }), (0, As.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: DC
+              children: Qs
             })]
-          }), !EC && (UC || !DC) && (0, rC.jsxs)(rC.Fragment, {
-            children: [(0, rC.jsx)("div", {
+          }), !Ns && (rs || !Qs) && (0, As.jsxs)(As.Fragment, {
+            children: [(0, As.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, rC.jsx)(cC.b, {
+              children: (0, As.jsx)(Hs.e, {
                 name: "up-from-bracket"
               })
-            }), (0, rC.jsx)("div", {
+            }), (0, As.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: RC((0, QC.i)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: ns((0, Os.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !EC && (0, rC.jsx)(QC.e, {
-            disabled: yC,
-            openFolderPicker: TC,
-            onFiles: CC => {
-              BC(CC)
+          }), !Ns && (0, As.jsx)(Os.b, {
+            disabled: Ms,
+            openFolderPicker: us,
+            onFiles: ss => {
+              Ls(ss)
             }
           })]
         })]
       })
     }
   },
-  6214: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => bC,
-      i: () => vC
+  6177: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Us,
+      e: () => vs
     });
-    var oC = lC(81),
-      aC = lC(1700),
-      PC = lC(1312),
-      AC = lC(125),
-      KC = lC(4573),
-      LC = lC(1431);
+    var Ts = fs(53),
+      ws = fs(1602),
+      Ds = fs(1260),
+      Ks = fs(101),
+      ls = fs(4567),
+      Fs = fs(1357);
 
-    function vC() {
-      return !(0, AC.isMobile)()
+    function vs() {
+      return !(0, Ks.isMobile)()
     }
 
-    function bC(CC) {
+    function Us(ss) {
       let {
-        disabled: DC,
-        openFolderPicker: lC,
-        onFiles: AC
-      } = CC;
+        disabled: Qs,
+        openFolderPicker: fs,
+        onFiles: Ks
+      } = ss;
       const {
-        t: bC
-      } = (0, PC.E)(), cC = (0, oC.useRef)(null);
-      return (0, LC.jsxs)("div", {
+        t: Us
+      } = (0, Ds.D)(), Hs = (0, Ts.useRef)(null);
+      return (0, Fs.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, LC.jsx)("input", {
-          ref: cC,
+        children: [(0, Fs.jsx)("input", {
+          ref: Hs,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(CC) {
-            const DC = Array.from(CC.target.files);
-            CC.target.value = "", AC(DC)
+          onChange: function(ss) {
+            const Qs = Array.from(ss.target.files);
+            ss.target.value = "", Ks(Qs)
           }
-        }), vC() && (0, LC.jsx)(aC.f, {
-          disabled: DC,
-          onClick: lC,
-          children: bC("general:chooseFolder")
-        }), (0, LC.jsx)(aC.f, {
-          disabled: DC,
+        }), vs() && (0, Fs.jsx)(ws.h, {
+          disabled: Qs,
+          onClick: fs,
+          children: Us("general:chooseFolder")
+        }), (0, Fs.jsx)(ws.h, {
+          disabled: Qs,
           onClick: () => {
-            (0, KC.h)(cC.current)
+            (0, ls.f)(Hs.current)
           },
-          children: bC("general:chooseZip")
+          children: Us("general:chooseZip")
         })]
       })
     }
   },
-  6157: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => QC,
-      d: () => EC,
-      f: () => rC,
-      g: () => RC
+  6123: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Os,
+      e: () => Ns,
+      f: () => As,
+      h: () => ns
     });
-    var oC = lC(81),
-      aC = lC(6160),
-      PC = lC(5380),
-      AC = lC(1621),
-      KC = lC(4426),
-      LC = lC(1214),
-      vC = lC.n(LC),
-      bC = lC(1607),
-      cC = lC(2004),
-      hC = lC(6174),
-      kC = lC(1431);
+    var Ts = fs(53),
+      ws = fs(6127),
+      Ds = fs(5372),
+      Ks = fs(1531),
+      ls = fs(4408),
+      Fs = fs(1165),
+      vs = fs.n(Fs),
+      Us = fs(1521),
+      Hs = fs(1921),
+      as = fs(6148),
+      Bs = fs(1357);
 
-    function QC(CC) {
+    function Os(ss) {
       let {
-        label: DC,
-        onClick: lC,
-        checked: oC,
-        circleInfoText: aC,
-        className: KC,
-        disabled: LC,
-        note: bC
-      } = CC;
-      return (0, kC.jsxs)("div", {
-        "aria-disabled": LC || void 0,
+        label: Qs,
+        onClick: fs,
+        checked: Ts,
+        circleInfoText: ws,
+        className: ls,
+        disabled: Fs,
+        note: Us
+      } = ss;
+      return (0, Bs.jsxs)("div", {
+        "aria-disabled": Fs || void 0,
         "data-pad-focusable": !0,
-        className: vC()("SettingBox CheckboxContainer", {
-          [KC]: KC,
-          SettingBoxDisabled: LC
+        className: vs()("SettingBox CheckboxContainer", {
+          [ls]: ls,
+          SettingBoxDisabled: Fs
         }),
         onClick: () => {
-          LC || lC(!oC)
+          Fs || fs(!Ts)
         },
-        children: [(0, kC.jsxs)("div", {
+        children: [(0, Bs.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, kC.jsx)("label", {
+          children: [(0, Bs.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, kC.jsx)(PC.c, {
+            children: (0, Bs.jsx)(Ds.e, {
               className: "SettingsCheckbox",
-              checked: oC,
-              disabled: LC,
+              checked: Ts,
+              disabled: Fs,
               onChange: () => {}
             })
-          }), (0, kC.jsxs)("div", {
+          }), (0, Bs.jsxs)("div", {
             className: "CheckboxText",
-            children: [DC, aC && (0, kC.jsx)("span", {
-              onClick: CC => CC.stopPropagation(),
-              children: (0, kC.jsx)(AC.d, {
+            children: [Qs, ws && (0, Bs.jsx)("span", {
+              onClick: ss => ss.stopPropagation(),
+              children: (0, Bs.jsx)(Ks.d, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: aC
+                hoverInfo: ws
               })
             })]
           })]
-        }), bC && (0, kC.jsx)("div", {
+        }), Us && (0, Bs.jsx)("div", {
           className: "SettingNote",
-          children: bC
+          children: Us
         })]
       })
     }
 
-    function rC(CC) {
+    function As(ss) {
       let {
-        name: DC,
-        onChange: lC,
-        min: aC,
-        max: PC,
-        step: KC,
-        initValue: LC,
-        circleInfoText: bC,
-        format: cC,
-        className: hC,
-        padStep: QC,
-        disabled: rC = !1,
-        selectableMax: yC,
-        cappedNote: iC,
-        note: RC,
-        onChangeComplete: EC,
-        labelAction: xC
-      } = CC;
-      const [nC, wC] = (0, oC.useState)(LC), uC = (0, oC.useRef)(LC);
-      (0, oC.useEffect)((() => {
-        uC.current = LC, wC(LC)
-      }), [LC]);
-      const jC = void 0 !== yC && yC < PC,
-        SC = jC ? {
-          "--slider-selectable": (yC - aC) / (PC - aC)
+        name: Qs,
+        onChange: fs,
+        min: ws,
+        max: Ds,
+        step: ls,
+        initValue: Fs,
+        circleInfoText: Us,
+        format: Hs,
+        className: as,
+        padStep: Os,
+        disabled: As = !1,
+        selectableMax: Ms,
+        cappedNote: ys,
+        note: ns,
+        onChangeComplete: Ns,
+        labelAction: cs
+      } = ss;
+      const [Gs, Cs] = (0, Ts.useState)(Fs), ks = (0, Ts.useRef)(Fs);
+      (0, Ts.useEffect)((() => {
+        ks.current = Fs, Cs(Fs)
+      }), [Fs]);
+      const hs = void 0 !== Ms && Ms < Ds,
+        Zs = hs ? {
+          "--slider-selectable": (Ms - ws) / (Ds - ws)
         } : void 0,
-        BC = jC && iC ? iC : RC,
-        sC = (0, kC.jsxs)("div", {
+        Ls = hs && ys ? ys : ns,
+        ds = (0, Bs.jsxs)("div", {
           className: "SliderText",
-          children: [`${DC}: ${cC?cC(nC):nC}`, bC && (0, kC.jsx)(AC.d, {
+          children: [`${Qs}: ${Hs?Hs(Gs):Gs}`, Us && (0, Bs.jsx)(Ks.d, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: bC
+            hoverInfo: Us
           })]
         });
-      return (0, kC.jsxs)("div", {
-        className: vC()("SettingBox SettingsSliderDiv", {
-          [hC]: hC,
-          SettingBoxDisabled: rC,
-          SliderCapped: jC
+      return (0, Bs.jsxs)("div", {
+        className: vs()("SettingBox SettingsSliderDiv", {
+          [as]: as,
+          SettingBoxDisabled: As,
+          SliderCapped: hs
         }),
-        style: SC,
-        children: [void 0 === xC && sC, void 0 !== xC && (0, kC.jsxs)("div", {
+        style: Zs,
+        children: [void 0 === cs && ds, void 0 !== cs && (0, Bs.jsxs)("div", {
           className: "SliderHeader",
-          children: [sC, xC]
-        }), (0, kC.jsx)("div", {
+          children: [ds, cs]
+        }), (0, Bs.jsx)("div", {
           className: "SliderDiv",
-          children: (0, kC.jsx)(XC, {
-            value: nC,
-            min: aC,
-            max: PC,
-            step: KC,
-            onChange: CC => {
-              if (jC && CC >= yC && nC === yC) return;
-              const DC = jC ? Math.min(CC, yC) : CC;
-              uC.current = DC, wC(DC), lC(DC)
+          children: (0, Bs.jsx)(es, {
+            value: Gs,
+            min: ws,
+            max: Ds,
+            step: ls,
+            onChange: ss => {
+              if (hs && ss >= Ms && Gs === Ms) return;
+              const Qs = hs ? Math.min(ss, Ms) : ss;
+              ks.current = Qs, Cs(Qs), fs(Qs)
             },
-            onChangeComplete: EC && (() => {
-              EC(uC.current)
+            onChangeComplete: Ns && (() => {
+              Ns(ks.current)
             }),
-            format: cC,
-            padStep: QC,
-            disabled: rC
+            format: Hs,
+            padStep: Os,
+            disabled: As
           })
-        }), BC && (0, kC.jsx)("div", {
+        }), Ls && (0, Bs.jsx)("div", {
           className: "SettingNote",
-          children: BC
+          children: Ls
         })]
       })
     }
-    const yC = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const Ms = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function iC(CC) {
-      var DC;
-      return (null !== (DC = String(CC).split(".")[1]) && void 0 !== DC ? DC : "").length
+    function ys(ss) {
+      var Qs;
+      return (null !== (Qs = String(ss).split(".")[1]) && void 0 !== Qs ? Qs : "").length
     }
 
-    function XC(CC) {
+    function es(ss) {
       let {
-        value: DC,
-        min: lC,
-        max: PC,
-        step: AC,
-        onChange: KC,
-        orientation: LC,
-        reverse: vC,
-        setIsChanging: bC,
-        tooltip: cC,
-        labels: QC,
-        handleLabel: rC,
-        format: XC,
-        onChangeStart: RC,
-        onChangeComplete: EC,
-        padStep: xC,
-        disabled: nC = !1
-      } = CC;
-      const wC = (0, oC.useRef)(null),
-        uC = (0, oC.useRef)(null);
-      (0, oC.useLayoutEffect)((() => {
-        var CC, DC, lC;
-        const oC = null !== (CC = null === (DC = wC.current) || void 0 === DC ? void 0 : DC.querySelector(".rangeslider")) && void 0 !== CC ? CC : null;
-        null === oC || void 0 === oC || oC.setAttribute("data-pad-slider", ""), null === oC || void 0 === oC || oC.setAttribute("data-pad-focusable", ""), null === oC || void 0 === oC || null === (lC = oC.querySelector(".rangeslider__handle")) || void 0 === lC || lC.setAttribute("data-pad-slider-handle", ""), uC.current = oC
-      }), []), (0, oC.useLayoutEffect)((() => {
-        var CC, DC;
-        nC ? null === (CC = uC.current) || void 0 === CC || CC.setAttribute("aria-disabled", "true") : null === (DC = uC.current) || void 0 === DC || DC.removeAttribute("aria-disabled")
-      }), [nC]);
-      const jC = Math.max(iC(AC), iC(lC)),
-        SC = CC => {
-          if (CC >= PC) return PC;
-          if (CC <= lC) return lC;
-          const DC = Number((Math.round((CC - lC) / AC) * AC + lC).toFixed(jC));
-          return Math.min(PC, Math.max(lC, DC))
+        value: Qs,
+        min: fs,
+        max: Ds,
+        step: Ks,
+        onChange: ls,
+        orientation: Fs,
+        reverse: vs,
+        setIsChanging: Us,
+        tooltip: Hs,
+        labels: Os,
+        handleLabel: As,
+        format: es,
+        onChangeStart: ns,
+        onChangeComplete: Ns,
+        padStep: cs,
+        disabled: Gs = !1
+      } = ss;
+      const Cs = (0, Ts.useRef)(null),
+        ks = (0, Ts.useRef)(null);
+      (0, Ts.useLayoutEffect)((() => {
+        var ss, Qs, fs;
+        const Ts = null !== (ss = null === (Qs = Cs.current) || void 0 === Qs ? void 0 : Qs.querySelector(".rangeslider")) && void 0 !== ss ? ss : null;
+        null === Ts || void 0 === Ts || Ts.setAttribute("data-pad-slider", ""), null === Ts || void 0 === Ts || Ts.setAttribute("data-pad-focusable", ""), null === Ts || void 0 === Ts || null === (fs = Ts.querySelector(".rangeslider__handle")) || void 0 === fs || fs.setAttribute("data-pad-slider-handle", ""), ks.current = Ts
+      }), []), (0, Ts.useLayoutEffect)((() => {
+        var ss, Qs;
+        Gs ? null === (ss = ks.current) || void 0 === ss || ss.setAttribute("aria-disabled", "true") : null === (Qs = ks.current) || void 0 === Qs || Qs.removeAttribute("aria-disabled")
+      }), [Gs]);
+      const hs = Math.max(ys(Ks), ys(fs)),
+        Zs = ss => {
+          if (ss >= Ds) return Ds;
+          if (ss <= fs) return fs;
+          const Qs = Number((Math.round((ss - fs) / Ks) * Ks + fs).toFixed(hs));
+          return Math.min(Ds, Math.max(fs, Qs))
         },
-        BC = (0, oC.useRef)(EC);
-      BC.current = EC, (0, oC.useEffect)((() => {
-        const CC = wC.current;
-        if (!CC) return;
-        const DC = CC => {
-          var DC;
-          yC.has(CC.key) && (null === (DC = BC.current) || void 0 === DC || DC.call(BC))
+        Ls = (0, Ts.useRef)(Ns);
+      Ls.current = Ns, (0, Ts.useEffect)((() => {
+        const ss = Cs.current;
+        if (!ss) return;
+        const Qs = ss => {
+          var Qs;
+          Ms.has(ss.key) && (null === (Qs = Ls.current) || void 0 === Qs || Qs.call(Ls))
         };
-        return CC.addEventListener("keyup", DC), () => {
-          CC.removeEventListener("keyup", DC)
+        return ss.addEventListener("keyup", Qs), () => {
+          ss.removeEventListener("keyup", Qs)
         }
       }), []);
-      const sC = (0, oC.useRef)(null),
-        ZC = (0, oC.useRef)((() => {}));
-      ZC.current = () => {
-        null === bC || void 0 === bC || bC(!1), null === EC || void 0 === EC || EC()
-      }, (0, oC.useLayoutEffect)((() => {
-        const CC = sC.current,
-          DC = wC.current;
-        let lC = !1;
-        const oC = () => {
-            CC.state.active && CC.handleEnd()
+      const ds = (0, Ts.useRef)(null),
+        ts = (0, Ts.useRef)((() => {}));
+      ts.current = () => {
+        null === Us || void 0 === Us || Us(!1), null === Ns || void 0 === Ns || Ns()
+      }, (0, Ts.useLayoutEffect)((() => {
+        const ss = ds.current,
+          Qs = Cs.current;
+        let fs = !1;
+        const Ts = () => {
+            ss.state.active && ss.handleEnd()
           },
-          aC = CC => {
-            lC = Array.from(CC.touches).some((CC => CC.target instanceof Node && DC.contains(CC.target))), "touchcancel" !== CC.type || lC || oC()
+          ws = ss => {
+            fs = Array.from(ss.touches).some((ss => ss.target instanceof Node && Qs.contains(ss.target))), "touchcancel" !== ss.type || fs || Ts()
           },
-          PC = () => {
-            lC || document.hasFocus() || oC()
+          Ds = () => {
+            fs || document.hasFocus() || Ts()
           },
-          AC = CC => {
-            lC || CC.buttons !== 1 << [0, 2, 1][CC.button] || oC()
+          Ks = ss => {
+            fs || ss.buttons !== 1 << [0, 2, 1][ss.button] || Ts()
           };
-        return DC.addEventListener("touchstart", aC, !0), DC.addEventListener("touchend", aC, !0), DC.addEventListener("touchcancel", aC, !0), window.addEventListener("blur", PC), document.addEventListener("mousedown", AC, !0), () => {
-          DC.removeEventListener("touchstart", aC, !0), DC.removeEventListener("touchend", aC, !0), DC.removeEventListener("touchcancel", aC, !0), window.removeEventListener("blur", PC), document.removeEventListener("mousedown", AC, !0), document.removeEventListener("mousemove", CC.handleDrag), document.removeEventListener("mouseup", CC.handleEnd), CC.state.active && ZC.current()
+        return Qs.addEventListener("touchstart", ws, !0), Qs.addEventListener("touchend", ws, !0), Qs.addEventListener("touchcancel", ws, !0), window.addEventListener("blur", Ds), document.addEventListener("mousedown", Ks, !0), () => {
+          Qs.removeEventListener("touchstart", ws, !0), Qs.removeEventListener("touchend", ws, !0), Qs.removeEventListener("touchcancel", ws, !0), window.removeEventListener("blur", Ds), document.removeEventListener("mousedown", Ks, !0), document.removeEventListener("mousemove", ss.handleDrag), document.removeEventListener("mouseup", ss.handleEnd), ss.state.active && ts.current()
         }
       }), []);
-      const UC = (0, oC.useRef)(!1);
-      return (0, hC.g)(uC, {
-        adjust: CC => {
-          if (nC) return;
-          const oC = null !== xC && void 0 !== xC ? xC : Math.max(AC, Math.round((PC - lC) / 20 / AC) * AC),
-            aC = SC(DC + CC * oC * (vC ? -1 : 1));
-          aC !== DC && (null === RC || void 0 === RC || RC(), KC(aC), null === EC || void 0 === EC || EC())
+      const rs = (0, Ts.useRef)(!1);
+      return (0, as.i)(ks, {
+        adjust: ss => {
+          if (Gs) return;
+          const Ts = null !== cs && void 0 !== cs ? cs : Math.max(Ks, Math.round((Ds - fs) / 20 / Ks) * Ks),
+            ws = Zs(Qs + ss * Ts * (vs ? -1 : 1));
+          ws !== Qs && (null === ns || void 0 === ns || ns(), ls(ws), null === Ns || void 0 === Ns || Ns())
         },
-        setFraction: CC => {
-          if (nC) return;
-          const oC = SC(lC + (vC ? 1 - CC : CC) * (PC - lC));
-          oC !== DC && (UC.current || (UC.current = !0, null === RC || void 0 === RC || RC()), KC(oC))
+        setFraction: ss => {
+          if (Gs) return;
+          const Ts = Zs(fs + (vs ? 1 - ss : ss) * (Ds - fs));
+          Ts !== Qs && (rs.current || (rs.current = !0, null === ns || void 0 === ns || ns()), ls(Ts))
         },
         endDrag: () => {
-          UC.current && (UC.current = !1, null === EC || void 0 === EC || EC())
+          rs.current && (rs.current = !1, null === Ns || void 0 === Ns || Ns())
         }
-      }), (0, kC.jsx)("div", {
-        ref: wC,
+      }), (0, Bs.jsx)("div", {
+        ref: Cs,
         style: {
           display: "contents"
         },
-        children: (0, kC.jsx)(aC.b, {
-          ref: sC,
-          value: DC,
-          min: lC,
-          max: PC,
-          step: AC,
-          onChange: (CC, DC) => {
-            if ("keydown" !== DC.type) {
-              if ("mousemove" === DC.type && 0 === DC.buttons) return void sC.current.handleEnd();
-              if (sC.current.state.limit <= 0) return
+        children: (0, Bs.jsx)(ws.d, {
+          ref: ds,
+          value: Qs,
+          min: fs,
+          max: Ds,
+          step: Ks,
+          onChange: (ss, Qs) => {
+            if ("keydown" !== Qs.type) {
+              if ("mousemove" === Qs.type && 0 === Qs.buttons) return void ds.current.handleEnd();
+              if (ds.current.state.limit <= 0) return
             }
-            KC(SC(CC))
+            ls(Zs(ss))
           },
-          orientation: LC,
-          reverse: vC,
-          tooltip: cC,
-          labels: QC,
-          handleLabel: rC,
-          format: XC,
+          orientation: Fs,
+          reverse: vs,
+          tooltip: Hs,
+          labels: Os,
+          handleLabel: As,
+          format: es,
           onChangeStart: () => {
-            null === RC || void 0 === RC || RC(), null === bC || void 0 === bC || bC(!0)
+            null === ns || void 0 === ns || ns(), null === Us || void 0 === Us || Us(!0)
           },
           onChangeComplete: () => {
-            ZC.current()
+            ts.current()
           }
         })
       })
     }
-    async function RC() {
-      const CC = bC.NotificationProvider.showPromptPopup({
+    async function ns() {
+      const ss = Us.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -508,75 +508,75 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: ""
       });
-      !0 === await CC.getResult() && (0, cC.reloadBloxd)()
+      !0 === await ss.getResult() && (0, Hs.reloadBloxd)()
     }
 
-    function EC(CC) {
+    function Ns(ss) {
       let {
-        label: DC,
-        options: lC,
-        value: oC,
-        onChange: aC,
-        circleInfoText: PC
-      } = CC;
-      return (0, kC.jsxs)("div", {
+        label: Qs,
+        options: fs,
+        value: Ts,
+        onChange: ws,
+        circleInfoText: Ds
+      } = ss;
+      return (0, Bs.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, kC.jsxs)("div", {
+        children: [(0, Bs.jsxs)("div", {
           className: "SliderText",
-          children: [DC, PC && (0, kC.jsx)(AC.d, {
+          children: [Qs, Ds && (0, Bs.jsx)(Ks.d, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: PC
+            hoverInfo: Ds
           })]
-        }), (0, kC.jsx)(KC.b, {
-          ariaLabel: DC,
-          options: lC,
-          value: oC,
-          onChange: aC
+        }), (0, Bs.jsx)(ls.c, {
+          ariaLabel: Qs,
+          options: fs,
+          value: Ts,
+          onChange: ws
         })]
       })
     }
   },
-  6152: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => yC,
-      e: () => iC
+  6121: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ms,
+      e: () => ys
     });
-    var oC = lC(4603),
-      aC = lC(2479),
-      PC = lC(81),
-      AC = lC(1214),
-      KC = lC.n(AC),
-      LC = lC(1572),
-      vC = lC(4595),
-      bC = lC(1607),
-      cC = lC(6157),
-      hC = lC(6183),
-      kC = lC(728),
-      QC = lC(6222),
-      rC = lC(1431);
+    var Ts = fs(4608),
+      ws = fs(2385),
+      Ds = fs(53),
+      Ks = fs(1165),
+      ls = fs.n(Ks),
+      Fs = fs(1491),
+      vs = fs(4600),
+      Us = fs(1521),
+      Hs = fs(6123),
+      as = fs(6155),
+      Bs = fs(676),
+      Os = fs(6179),
+      As = fs(1357);
 
-    function yC(CC) {
-      var DC;
+    function Ms(ss) {
+      var Qs;
       let {
-        setApplySettingsCallback: lC
-      } = CC;
-      const [, AC] = (0, PC.useReducer)((CC => CC + 1), 0), KC = (0, PC.useRef)(!1), LC = (0, PC.useRef)(null);
+        setApplySettingsCallback: fs
+      } = ss;
+      const [, Ks] = (0, Ds.useReducer)((ss => ss + 1), 0), ls = (0, Ds.useRef)(!1), Fs = (0, Ds.useRef)(null);
 
-      function yC(CC, DC) {
-        vC.e.setFromJson(CC, "player");
-        const oC = vC.e.saveTexturePack();
-        if (kC.I) {
-          const CC = vC.e.toJson();
-          oC.then((DC => {
-            DC && (0, QC.b)(CC)
+      function Ms(ss, Qs) {
+        vs.d.setFromJson(ss, "player");
+        const Ts = vs.d.saveTexturePack();
+        if (Bs.G) {
+          const ss = vs.d.toJson();
+          Ts.then((Qs => {
+            Qs && (0, Os.d)(ss)
           }))
-        } else KC.current ||= DC, LC.current !== vC.e.getId() || vC.e.getId() === aC.p.CUSTOM && KC.current ? lC((() => cC.g)) : lC(null);
-        AC()
+        } else ls.current ||= Qs, Fs.current !== vs.d.getId() || vs.d.getId() === ws.p.CUSTOM && ls.current ? fs((() => Hs.h)) : fs(null);
+        Ks()
       }
-      async function XC(CC) {
-        if (vC.e.getId() !== CC.metaData.id) {
-          if (vC.e.getId() === aC.p.CUSTOM && vC.e.getFromFolderName()) {
-            const CC = bC.NotificationProvider.showPromptPopup({
+      async function es(ss) {
+        if (vs.d.getId() !== ss.metaData.id) {
+          if (vs.d.getId() === ws.p.CUSTOM && vs.d.getFromFolderName()) {
+            const ss = Us.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -585,29 +585,29 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await CC.getResult()) return
+            if (!0 !== await ss.getResult()) return
           }
-          yC(CC, !1)
+          Ms(ss, !1)
         }
-      }(0, PC.useEffect)((() => {
-        LC.current = vC.e.getId()
+      }(0, Ds.useEffect)((() => {
+        Fs.current = vs.d.getId()
       }), []);
-      const RC = oC.b,
-        EC = [RC, ...Object.values(aC.p).filter((CC => CC !== RC))];
-      return (0, rC.jsx)(rC.Fragment, {
-        children: (0, rC.jsxs)("div", {
+      const ns = Ts.e,
+        Ns = [ns, ...Object.values(ws.p).filter((ss => ss !== ns))];
+      return (0, As.jsx)(As.Fragment, {
+        children: (0, As.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, rC.jsx)("div", {
+          children: [(0, As.jsx)("div", {
             className: "TexturePackList",
-            children: EC.map((CC => (0, rC.jsx)(iC, {
-              id: CC,
-              isSelected: CC === vC.e.getId(),
-              setSelected: XC
-            }, CC)))
-          }), vC.e.getId() === aC.p.CUSTOM && (0, rC.jsx)(hC.e, {
-            folderName: null !== (DC = vC.e.getFromFolderName()) && void 0 !== DC ? DC : null,
-            onTexturePackUpdated: function(CC) {
-              yC(CC, !0)
+            children: Ns.map((ss => (0, As.jsx)(ys, {
+              id: ss,
+              isSelected: ss === vs.d.getId(),
+              setSelected: es
+            }, ss)))
+          }), vs.d.getId() === ws.p.CUSTOM && (0, As.jsx)(as.c, {
+            folderName: null !== (Qs = vs.d.getFromFolderName()) && void 0 !== Qs ? Qs : null,
+            onTexturePackUpdated: function(ss) {
+              Ms(ss, !0)
             },
             packOwner: "player"
           })]
@@ -615,367 +615,367 @@ export const modules = {
       })
     }
 
-    function iC(CC) {
+    function ys(ss) {
       let {
-        id: DC,
-        isSelected: lC,
-        setSelected: AC,
-        disabled: vC = !1
-      } = CC;
-      const [bC, cC] = (0, PC.useState)(!0), [hC, kC] = (0, PC.useState)(""), [QC, yC] = (0, PC.useState)(""), [iC, XC] = (0, PC.useState)(""), RC = (0, PC.useRef)({});
-      return (0, PC.useEffect)((() => {
-        (0, oC.j)(DC).then((CC => {
-          var DC;
-          CC && (RC.current = CC, cC(!1), kC(RC.current.metaData.name), yC(RC.current.metaData.author), XC(null !== (DC = RC.current.metaData.previewImage) && void 0 !== DC ? DC : ""))
-        })).catch((CC => {
-          console.warn(`Failed to fetch texture pack ${DC}`, CC)
+        id: Qs,
+        isSelected: fs,
+        setSelected: Ks,
+        disabled: vs = !1
+      } = ss;
+      const [Us, Hs] = (0, Ds.useState)(!0), [as, Bs] = (0, Ds.useState)(""), [Os, Ms] = (0, Ds.useState)(""), [ys, es] = (0, Ds.useState)(""), ns = (0, Ds.useRef)({});
+      return (0, Ds.useEffect)((() => {
+        (0, Ts.l)(Qs).then((ss => {
+          var Qs;
+          ss && (ns.current = ss, Hs(!1), Bs(ns.current.metaData.name), Ms(ns.current.metaData.author), es(null !== (Qs = ns.current.metaData.previewImage) && void 0 !== Qs ? Qs : ""))
+        })).catch((ss => {
+          console.warn(`Failed to fetch texture pack ${Qs}`, ss)
         }))
-      }), [DC]), (0, rC.jsxs)("div", {
+      }), [Qs]), (0, As.jsxs)("div", {
         "data-pad-focusable": !0,
-        "aria-disabled": vC || void 0,
-        className: KC()("TexturePack", {
-          Selected: lC,
-          Custom: DC === aC.p.CUSTOM,
-          Disabled: vC
+        "aria-disabled": vs || void 0,
+        className: ls()("TexturePack", {
+          Selected: fs,
+          Custom: Qs === ws.p.CUSTOM,
+          Disabled: vs
         }),
         onClick: () => {
-          bC || vC || AC(RC.current)
+          Us || vs || Ks(ns.current)
         },
-        children: [(0, rC.jsx)("div", {
+        children: [(0, As.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: iC ? `url(${iC})` : void 0
+            backgroundImage: ys ? `url(${ys})` : void 0
           }
-        }), bC && (0, rC.jsx)("div", {
+        }), Us && (0, As.jsx)("div", {
           className: "TexturePackName",
-          children: (0, rC.jsx)(LC.e, {})
-        }), !bC && hC && (0, rC.jsx)("div", {
+          children: (0, As.jsx)(Fs.c, {})
+        }), !Us && as && (0, As.jsx)("div", {
           className: "TexturePackName",
-          children: hC
-        }), !bC && QC && (0, rC.jsx)("div", {
+          children: as
+        }), !Us && Os && (0, As.jsx)("div", {
           className: "TexturePackAuthor",
-          children: QC
+          children: Os
         })]
       })
     }
   },
-  6189: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => KC,
-      h: () => AC,
-      k: () => PC
+  6162: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => ls,
+      d: () => Ks,
+      g: () => Ds
     });
-    var oC = lC(6198);
-    const aC = [CC => CC.strict ? "strict" : "nonStrict", CC => CC.program];
+    var Ts = fs(6171);
+    const ws = [ss => ss.strict ? "strict" : "nonStrict", ss => ss.program];
 
-    function PC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const oC = {};
-      for (const aC in lC) oC[aC] = `\0${aC}\0`;
-      return CC(DC, oC).replace(/\0(\w+)\0/g, ((CC, DC) => lC[DC]))
+    function Ds(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const Ts = {};
+      for (const ws in fs) Ts[ws] = `\0${ws}\0`;
+      return ss(Qs, Ts).replace(/\0(\w+)\0/g, ((ss, Qs) => fs[Qs]))
     }
 
-    function AC(CC) {
-      return null === CC.file ? null : CC.line > 0 ? `${CC.file}:${CC.line}` : CC.file
+    function Ks(ss) {
+      return null === ss.file ? null : ss.line > 0 ? `${ss.file}:${ss.line}` : ss.file
     }
 
-    function KC(CC) {
-      const DC = new Map(CC.map((CC => [LC(CC).join("."), CC])));
-      if (0 === DC.size) return [];
-      const lC = bC([...DC.values()]);
-      return 0 === lC[0].length ? [] : lC
+    function ls(ss) {
+      const Qs = new Map(ss.map((ss => [Fs(ss).join("."), ss])));
+      if (0 === Qs.size) return [];
+      const fs = Us([...Qs.values()]);
+      return 0 === fs[0].length ? [] : fs
     }
 
-    function LC(CC) {
-      return aC.map((DC => DC(CC)))
+    function Fs(ss) {
+      return ws.map((Qs => Qs(ss)))
     }
-    const vC = aC.map((CC => new Set(oC.g.map(CC)).size));
+    const vs = ws.map((ss => new Set(Ts.e.map(ss)).size));
 
-    function bC(CC) {
-      const DC = aC.map((DC => new Set(CC.map(DC)))),
-        lC = DC.reduce(((CC, DC) => CC * DC.size), 1),
-        oC = DC.every(((CC, DC) => 1 === CC.size || CC.size === vC[DC]));
-      if (lC === CC.length && oC) return [aC.filter(((CC, lC) => 1 === DC[lC].size)).map((DC => DC(CC[0])))];
-      let PC = null;
-      for (let AC = 0; AC < aC.length; AC++) {
-        if (1 === DC[AC].size) continue;
-        const lC = cC(CC, aC[AC]).flatMap(bC);
-        (null === PC || lC.length < PC.length) && (PC = lC)
+    function Us(ss) {
+      const Qs = ws.map((Qs => new Set(ss.map(Qs)))),
+        fs = Qs.reduce(((ss, Qs) => ss * Qs.size), 1),
+        Ts = Qs.every(((ss, Qs) => 1 === ss.size || ss.size === vs[Qs]));
+      if (fs === ss.length && Ts) return [ws.filter(((ss, fs) => 1 === Qs[fs].size)).map((Qs => Qs(ss[0])))];
+      let Ds = null;
+      for (let Ks = 0; Ks < ws.length; Ks++) {
+        if (1 === Qs[Ks].size) continue;
+        const fs = Hs(ss, ws[Ks]).flatMap(Us);
+        (null === Ds || fs.length < Ds.length) && (Ds = fs)
       }
-      return PC
+      return Ds
     }
 
-    function cC(CC, DC) {
-      const lC = new Map;
-      for (const aC of CC) {
-        var oC;
-        const CC = DC(aC);
-        lC.set(CC, [...null !== (oC = lC.get(CC)) && void 0 !== oC ? oC : [], aC])
+    function Hs(ss, Qs) {
+      const fs = new Map;
+      for (const ws of ss) {
+        var Ts;
+        const ss = Qs(ws);
+        fs.set(ss, [...null !== (Ts = fs.get(ss)) && void 0 !== Ts ? Ts : [], ws])
       }
-      return [...lC.values()]
+      return [...fs.values()]
     }
   },
-  6174: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC,
-      g: () => AC
+  6148: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ds,
+      i: () => Ks
     });
-    var oC = lC(81);
-    const aC = new WeakMap,
-      PC = CC => {
-        var DC;
-        const lC = CC.closest("[data-pad-slider]");
-        return lC && null !== (DC = aC.get(lC)) && void 0 !== DC ? DC : null
+    var Ts = fs(53);
+    const ws = new WeakMap,
+      Ds = ss => {
+        var Qs;
+        const fs = ss.closest("[data-pad-slider]");
+        return fs && null !== (Qs = ws.get(fs)) && void 0 !== Qs ? Qs : null
       },
-      AC = (CC, DC) => {
-        const lC = (0, oC.useRef)(DC);
-        lC.current = DC, (0, oC.useEffect)((() => {
-          if (CC.current) return ((CC, DC) => (aC.set(CC, DC), () => {
-            aC.get(CC) === DC && aC.delete(CC)
-          }))(CC.current, {
-            adjust: CC => {
-              lC.current.adjust(CC)
+      Ks = (ss, Qs) => {
+        const fs = (0, Ts.useRef)(Qs);
+        fs.current = Qs, (0, Ts.useEffect)((() => {
+          if (ss.current) return ((ss, Qs) => (ws.set(ss, Qs), () => {
+            ws.get(ss) === Qs && ws.delete(ss)
+          }))(ss.current, {
+            adjust: ss => {
+              fs.current.adjust(ss)
             },
-            setFraction: CC => {
-              lC.current.setFraction(CC)
+            setFraction: ss => {
+              fs.current.setFraction(ss)
             },
             endDrag: () => {
-              lC.current.endDrag()
+              fs.current.endDrag()
             }
           })
-        }), [CC])
+        }), [ss])
       }
   },
-  6198: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => oC.k,
-      g: () => aC,
-      i: () => oC.u
+  6171: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ts.l,
+      e: () => ws,
+      h: () => Ts.r
     });
-    var oC = lC(6206);
-    const aC = [!1, !0].flatMap((CC => ["terrain", "liquid", "model"].map((DC => ({
-      strict: CC,
-      program: DC
+    var Ts = fs(6175);
+    const ws = [!1, !0].flatMap((ss => ["terrain", "liquid", "model"].map((Qs => ({
+      strict: ss,
+      program: Qs
     })))))
   },
-  6228: (CC, DC, lC) => {
-    function oC(CC, DC) {
-      return aC(CC, DC)
+  6181: (ss, Qs, fs) => {
+    function Ts(ss, Qs) {
+      return ws(ss, Qs)
     }
 
-    function aC(CC, DC) {
-      if (CC === DC) return !0;
-      if ("object" !== typeof CC || "object" !== typeof DC || null === CC || null === DC || Array.isArray(CC) !== Array.isArray(DC)) return !1;
-      const lC = CC,
-        oC = DC,
-        PC = Object.keys(lC);
-      return PC.length === Object.keys(oC).length && PC.every((CC => Object.prototype.hasOwnProperty.call(oC, CC) && aC(lC[CC], oC[CC])))
+    function ws(ss, Qs) {
+      if (ss === Qs) return !0;
+      if ("object" !== typeof ss || "object" !== typeof Qs || null === ss || null === Qs || Array.isArray(ss) !== Array.isArray(Qs)) return !1;
+      const fs = ss,
+        Ts = Qs,
+        Ds = Object.keys(fs);
+      return Ds.length === Object.keys(Ts).length && Ds.every((ss => Object.prototype.hasOwnProperty.call(Ts, ss) && ws(fs[ss], Ts[ss])))
     }
-    lC.d(DC, {
-      e: () => oC
+    fs.d(Qs, {
+      d: () => Ts
     })
   },
-  6222: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC,
-      d: () => KC
+  6179: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ks,
+      g: () => ls
     });
-    var oC = lC(2479),
-      aC = lC(6228);
-    let PC = null;
+    var Ts = fs(2385),
+      ws = fs(6181);
+    let Ds = null;
 
-    function AC(CC) {
-      PC = {
-        pack: CC.metaData.id === oC.b ? null : CC
+    function Ks(ss) {
+      Ds = {
+        pack: ss.metaData.id === Ts.b ? null : ss
       }
     }
 
-    function KC(CC) {
-      return !(null === PC || !(0, aC.e)(PC.pack, CC)) && (PC = null, !0)
+    function ls(ss) {
+      return !(null === Ds || !(0, ws.d)(Ds.pack, ss)) && (Ds = null, !0)
     }
   },
-  6206: (CC, DC, lC) => {
-    lC.d(DC, {
-      A: () => bC,
-      B: () => hC,
-      e: () => KC,
-      i: () => AC,
-      k: () => oC,
-      m: () => rC,
-      q: () => cC,
-      u: () => aC,
-      w: () => PC,
-      x: () => vC
+  6175: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => ls,
+      i: () => Ks,
+      l: () => Ts,
+      m: () => As,
+      o: () => Hs,
+      r: () => ws,
+      u: () => Ds,
+      v: () => vs,
+      x: () => Us,
+      y: () => as
     });
-    const oC = 5;
+    const Ts = 5;
 
-    function aC(CC) {
-      return CC === oC
+    function ws(ss) {
+      return ss === Ts
     }
 
-    function PC(CC) {
-      return [...CC.features]
+    function Ds(ss) {
+      return [...ss.features]
     }
-    const AC = 262144,
-      KC = 256,
-      LC = 256;
+    const Ks = 262144,
+      ls = 256,
+      Fs = 256;
 
-    function vC(CC) {
-      if ("object" !== typeof CC || null === CC || Array.isArray(CC)) return "The pack has no files.";
-      const DC = [];
-      for (const [lC, oC] of Object.entries(CC)) {
-        if ("string" !== typeof oC) return `${lC} isn't text.`;
-        DC.push({
-          path: lC,
-          source: oC
+    function vs(ss) {
+      if ("object" !== typeof ss || null === ss || Array.isArray(ss)) return "The pack has no files.";
+      const Qs = [];
+      for (const [fs, Ts] of Object.entries(ss)) {
+        if ("string" !== typeof Ts) return `${fs} isn't text.`;
+        Qs.push({
+          path: fs,
+          source: Ts
         })
       }
-      return DC.sort(((CC, DC) => cC(CC.path, DC.path))),
-        function(CC) {
-          if (0 === CC.length) return "The pack has no .wgsl files.";
-          if (CC.length > KC) return `The pack has more than ${KC} .wgsl files.`;
-          const DC = new Set;
+      return Qs.sort(((ss, Qs) => Hs(ss.path, Qs.path))),
+        function(ss) {
+          if (0 === ss.length) return "The pack has no .wgsl files.";
+          if (ss.length > ls) return `The pack has more than ${ls} .wgsl files.`;
+          const Qs = new Set;
           for (const {
-              path: lC
+              path: fs
             }
-            of CC) {
-            const CC = kC(lC);
-            if (null !== CC) return CC;
-            if (DC.has(lC)) return `The pack has two files at ${lC}.`;
-            DC.add(lC)
+            of ss) {
+            const ss = Bs(fs);
+            if (null !== ss) return ss;
+            if (Qs.has(fs)) return `The pack has two files at ${fs}.`;
+            Qs.add(fs)
           }
-          return hC(CC) > AC ? `The pack's .wgsl files are over ${AC/1024} KB in total.` : null
-        }(DC) ?? DC
+          return as(ss) > Ks ? `The pack's .wgsl files are over ${Ks/1024} KB in total.` : null
+        }(Qs) ?? Qs
     }
 
-    function bC(CC) {
-      const DC = {};
-      for (const lC of CC) DC[lC.path] = lC.source;
-      return DC
+    function Us(ss) {
+      const Qs = {};
+      for (const fs of ss) Qs[fs.path] = fs.source;
+      return Qs
     }
 
-    function cC(CC, DC) {
-      return CC < DC ? -1 : CC > DC ? 1 : 0
+    function Hs(ss, Qs) {
+      return ss < Qs ? -1 : ss > Qs ? 1 : 0
     }
 
-    function hC(CC) {
-      const DC = new TextEncoder;
-      let lC = 0;
+    function as(ss) {
+      const Qs = new TextEncoder;
+      let fs = 0;
       for (const {
-          source: oC
+          source: Ts
         }
-        of CC) lC += DC.encode(oC).byteLength;
-      return lC
+        of ss) fs += Qs.encode(Ts).byteLength;
+      return fs
     }
 
-    function kC(CC) {
-      if (!CC.toLowerCase().endsWith(".wgsl")) return `${CC} isn't a .wgsl file.`;
-      if (CC.length > LC) return `A file path is over ${LC} characters.`;
-      if (CC.includes("\\") || /[\u0000-\u001f]/.test(CC)) return `${CC} isn't a valid file path.`;
-      return CC.split("/").some((CC => "" === CC || "." === CC || ".." === CC)) ? `${CC} isn't a valid file path.` : null
+    function Bs(ss) {
+      if (!ss.toLowerCase().endsWith(".wgsl")) return `${ss} isn't a .wgsl file.`;
+      if (ss.length > Fs) return `A file path is over ${Fs} characters.`;
+      if (ss.includes("\\") || /[\u0000-\u001f]/.test(ss)) return `${ss} isn't a valid file path.`;
+      return ss.split("/").some((ss => "" === ss || "." === ss || ".." === ss)) ? `${ss} isn't a valid file path.` : null
     }
-    const QC = /^(.*)\[rot\[([1-4])$/;
+    const Os = /^(.*)\[rot\[([1-4])$/;
 
-    function rC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const oC = new Map;
-      DC.forEach(((CC, DC) => {
+    function As(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const Ts = new Map;
+      Qs.forEach(((ss, Qs) => {
         let {
-          numAnimStates: lC,
-          animStartIdx: aC
-        } = CC;
-        for (let PC = 1; PC < lC; PC++) oC.set(aC + PC - 1, DC)
+          numAnimStates: fs,
+          animStartIdx: ws
+        } = ss;
+        for (let Ds = 1; Ds < fs; Ds++) Ts.set(ws + Ds - 1, Qs)
       }));
-      const aC = Object.entries(CC),
-        PC = new Map;
-      for (const [rC, yC] of aC) {
-        const CC = QC.exec(rC);
-        "1" === CC?.[2] && PC.set(CC[1], yC + 1)
+      const ws = Object.entries(ss),
+        Ds = new Map;
+      for (const [As, Ms] of ws) {
+        const ss = Os.exec(As);
+        "1" === ss?.[2] && Ds.set(ss[1], Ms + 1)
       }
-      const AC = CC => {
-          const DC = QC.exec(CC);
-          return DC && PC.has(DC[1]) ? {
-            root: DC[1],
-            rotation: Number(DC[2]) - 1
+      const Ks = ss => {
+          const Qs = Os.exec(ss);
+          return Qs && Ds.has(Qs[1]) ? {
+            root: Qs[1],
+            rotation: Number(Qs[2]) - 1
           } : null
         },
-        KC = new Set(aC.map((CC => {
-          let [DC] = CC;
-          return AC(DC)?.root ?? DC
+        ls = new Set(ws.map((ss => {
+          let [Qs] = ss;
+          return Ks(Qs)?.root ?? Qs
         }))),
-        LC = (CC, lC) => {
-          const oC = CC.replace(/_?0$/, "");
-          return (DC[lC]?.numAnimStates ?? 0) > 1 && !KC.has(oC) ? oC : CC
+        Fs = (ss, fs) => {
+          const Ts = ss.replace(/_?0$/, "");
+          return (Qs[fs]?.numAnimStates ?? 0) > 1 && !ls.has(Ts) ? Ts : ss
         },
-        vC = new Map;
-      for (const [QC, rC] of aC) vC.set(rC, LC(AC(QC)?.root ?? QC, rC));
-      const bC = aC.reduce(((CC, DC) => {
-          let [, lC] = DC;
-          return Math.max(CC, lC + 1)
+        vs = new Map;
+      for (const [Os, As] of ws) vs.set(As, Fs(Ks(Os)?.root ?? Os, As));
+      const Us = ws.reduce(((ss, Qs) => {
+          let [, fs] = Qs;
+          return Math.max(ss, fs + 1)
         }), 0),
-        cC = Array.from({
-          length: bC
-        }, ((CC, DC) => ({
-          id: DC + 1,
+        Hs = Array.from({
+          length: Us
+        }, ((ss, Qs) => ({
+          id: Qs + 1,
           rotation: 0
         }))),
-        hC = new Map,
-        kC = new Map;
-      for (const [QC, rC] of aC) {
-        const CC = AC(QC),
-          DC = oC.get(rC);
-        if (void 0 !== DC) {
-          const lC = vC.get(DC);
-          kC.set(QC, {
-            name: QC,
-            texture: lC,
+        as = new Map,
+        Bs = new Map;
+      for (const [Os, As] of ws) {
+        const ss = Ks(Os),
+          Qs = Ts.get(As);
+        if (void 0 !== Qs) {
+          const fs = vs.get(Qs);
+          Bs.set(Os, {
+            name: Os,
+            texture: fs,
             kind: "frame"
-          }), CC && !kC.has(CC.root) && kC.set(CC.root, {
-            name: CC.root,
-            texture: lC,
+          }), ss && !Bs.has(ss.root) && Bs.set(ss.root, {
+            name: ss.root,
+            texture: fs,
             kind: "frame"
           });
           continue
         }
-        const lC = vC.get(rC),
-          aC = CC?.root ?? QC;
-        if (lC !== aC && kC.set(aC, {
-            name: aC,
-            texture: lC,
+        const fs = vs.get(As),
+          ws = ss?.root ?? Os;
+        if (fs !== ws && Bs.set(ws, {
+            name: ws,
+            texture: fs,
             kind: "frame"
-          }), CC) {
-          const DC = PC.get(CC.root);
-          cC[rC] = {
-            id: DC,
-            rotation: CC.rotation
-          }, hC.set(lC, DC), kC.set(QC, {
-            name: QC,
-            texture: lC,
+          }), ss) {
+          const Qs = Ds.get(ss.root);
+          Hs[As] = {
+            id: Qs,
+            rotation: ss.rotation
+          }, as.set(fs, Qs), Bs.set(Os, {
+            name: Os,
+            texture: fs,
             kind: "rotation"
           })
-        } else hC.set(lC, rC + 1)
+        } else as.set(fs, As + 1)
       }
-      for (const QC of hC.keys()) kC.delete(QC);
-      for (const [QC, rC] of lC) {
-        const CC = hC.get(rC);
-        void 0 === CC || hC.has(QC) || (hC.set(QC, CC), kC.delete(QC))
+      for (const Os of as.keys()) Bs.delete(Os);
+      for (const [Os, As] of fs) {
+        const ss = as.get(As);
+        void 0 === ss || as.has(Os) || (as.set(Os, ss), Bs.delete(Os))
       }
       return {
-        named: [...hC].sort(((CC, DC) => {
-          let [lC] = CC, [oC] = DC;
-          return lC < oC ? -1 : lC > oC ? 1 : 0
-        })).map((CC => {
-          let [DC, lC] = CC;
+        named: [...as].sort(((ss, Qs) => {
+          let [fs] = ss, [Ts] = Qs;
+          return fs < Ts ? -1 : fs > Ts ? 1 : 0
+        })).map((ss => {
+          let [Qs, fs] = ss;
           return {
-            name: DC,
-            id: lC
+            name: Qs,
+            id: fs
           }
         })),
-        aliases: [...kC.values()],
-        layers: cC
+        aliases: [...Bs.values()],
+        layers: Hs
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

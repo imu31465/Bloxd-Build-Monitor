@@ -1,46 +1,46 @@
 export const id = 217;
 export const ids = [217];
 export const modules = {
-  40787: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC,
-      d: () => aC
+  40736: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ds,
+      g: () => ws
     });
-    const oC = new Map;
+    const Ts = new Map;
 
-    function aC(CC, DC) {
-      oC.set(CC, DC)
+    function ws(ss, Qs) {
+      Ts.set(ss, Qs)
     }
 
-    function PC(CC) {
-      return CC ? oC.get(CC) : void 0
+    function Ds(ss) {
+      return ss ? Ts.get(ss) : void 0
     }
   },
-  41915: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => aC
+  41764: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => ws
     });
-    var oC = lC(40285);
+    var Ts = fs(40236);
 
-    function aC(CC, DC, lC) {
-      var aC, PC, AC, KC, LC, vC, bC;
-      const cC = (0, oC.d)(CC, DC, lC[0], lC[1], lC[2]),
-        hC = cC ? null !== (aC = cC.textCell) && void 0 !== aC ? aC : cC.rect.anchor : lC,
-        kC = DC(hC[0], hC[1], hC[2]);
+    function ws(ss, Qs, fs) {
+      var ws, Ds, Ks, ls, Fs, vs, Us;
+      const Hs = (0, Ts.e)(ss, Qs, fs[0], fs[1], fs[2]),
+        as = Hs ? null !== (ws = Hs.textCell) && void 0 !== ws ? ws : Hs.rect.anchor : fs,
+        Bs = Qs(as[0], as[1], as[2]);
       return {
-        pos: [lC[0], lC[1], lC[2]],
-        noticeboardSpan: cC && {
-          width: cC.rect.width,
-          height: cC.rect.height
+        pos: [fs[0], fs[1], fs[2]],
+        noticeboardSpan: Hs && {
+          width: Hs.rect.width,
+          height: Hs.rect.height
         },
-        text: null !== (PC = null === kC || void 0 === kC || null === (AC = kC.persisted) || void 0 === AC || null === (KC = AC.shared) || void 0 === KC ? void 0 : KC.text) && void 0 !== PC ? PC : "",
-        textSize: null !== (LC = null === kC || void 0 === kC || null === (vC = kC.persisted) || void 0 === vC || null === (bC = vC.shared) || void 0 === bC ? void 0 : bC.textSize) && void 0 !== LC ? LC : null
+        text: null !== (Ds = null === Bs || void 0 === Bs || null === (Ks = Bs.persisted) || void 0 === Ks || null === (ls = Ks.shared) || void 0 === ls ? void 0 : ls.text) && void 0 !== Ds ? Ds : "",
+        textSize: null !== (Fs = null === Bs || void 0 === Bs || null === (vs = Bs.persisted) || void 0 === vs || null === (Us = vs.shared) || void 0 === Us ? void 0 : Us.textSize) && void 0 !== Fs ? Fs : null
       }
     }
   },
-  40585: (CC, DC, lC) => {
-    function oC(CC) {
-      switch (CC.kind) {
+  40526: (ss, Qs, fs) => {
+    function Ts(ss) {
+      switch (ss.kind) {
         case void 0:
         case "flatEmissive":
           return !1;
@@ -49,401 +49,401 @@ export const modules = {
           return !0
       }
     }
-    lC.d(DC, {
-      b: () => aC,
-      e: () => PC,
-      h: () => oC
+    fs.d(Qs, {
+      c: () => ws,
+      d: () => Ds,
+      g: () => Ts
     });
-    const aC = 4,
-      PC = 3
+    const ws = 4,
+      Ds = 3
   },
-  41273: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => aC,
-      d: () => PC
+  41239: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => ws,
+      d: () => Ds
     });
-    var oC = lC(382);
-    const aC = new Set(["bedwars", "bridgeBattle", "buildAFactory2", "classic", "clutch", "containmentBreach", "cooking", "defusal", "frontline", "goalRush", "greenville", "hideseek", "luckyBedwars", "murderMystery", "ninetyNineNights", "oneBlock", "plots", "pvpCiv", "secretSanta", "shooting", "skyIslands", "skyblock", "tsunami"]);
-    class PC {
-      constructor(CC) {
-        this.importGame = CC, this.loads = new Map, this.loaded = new Map
+    var Ts = fs(351);
+    const ws = new Set(["bedwars", "bridgeBattle", "buildAFactory2", "classic", "clutch", "containmentBreach", "cooking", "defusal", "frontline", "goalRush", "greenville", "hideseek", "luckyBedwars", "murderMystery", "ninetyNineNights", "oneBlock", "plots", "pvpCiv", "secretSanta", "shooting", "skyIslands", "skyblock", "tsunami"]);
+    class Ds {
+      constructor(ss) {
+        this.importGame = ss, this.loads = new Map, this.loaded = new Map
       }
-      load(CC) {
-        const DC = (0, oC._b)(CC);
-        if (!aC.has(DC)) return Promise.resolve(void 0);
-        let lC = this.loads.get(DC);
-        return lC || (lC = this.importGame(DC).then((CC => {
-          const lC = CC.default;
-          if ("function" !== typeof lC) throw new Error(`${DC}'s client code has no default-exported factory`);
-          return this.loaded.set(DC, lC), lC
-        })).catch((CC => {
-          throw this.loads.delete(DC), CC
-        })), this.loads.set(DC, lC)), lC
+      load(ss) {
+        const Qs = (0, Ts.kc)(ss);
+        if (!ws.has(Qs)) return Promise.resolve(void 0);
+        let fs = this.loads.get(Qs);
+        return fs || (fs = this.importGame(Qs).then((ss => {
+          const fs = ss.default;
+          if ("function" !== typeof fs) throw new Error(`${Qs}'s client code has no default-exported factory`);
+          return this.loaded.set(Qs, fs), fs
+        })).catch((ss => {
+          throw this.loads.delete(Qs), ss
+        })), this.loads.set(Qs, fs)), fs
       }
-      loadedFactory(CC) {
-        const DC = (0, oC._b)(CC);
-        if (!aC.has(DC)) return;
-        const lC = this.loaded.get(DC);
-        if (!lC) throw new Error(`${DC}'s client code started before it loaded`);
-        return lC
+      loadedFactory(ss) {
+        const Qs = (0, Ts.kc)(ss);
+        if (!ws.has(Qs)) return;
+        const fs = this.loaded.get(Qs);
+        if (!fs) throw new Error(`${Qs}'s client code started before it loaded`);
+        return fs
       }
     }
   },
-  41264: (CC, DC, lC) => {
-    function oC(CC, DC) {
+  41237: (ss, Qs, fs) => {
+    function Ts(ss, Qs) {
       return Object.values({
-        ...CC,
-        ...DC
-      }).filter((CC => null !== CC))
+        ...ss,
+        ...Qs
+      }).filter((ss => null !== ss))
     }
-    lC.d(DC, {
-      c: () => oC
+    fs.d(Qs, {
+      c: () => Ts
     })
   },
-  41918: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
+  41771: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ks
     });
-    var oC = lC(10813),
-      aC = lC(35846),
-      PC = lC(4738);
+    var Ts = fs(10767),
+      ws = fs(35737),
+      Ds = fs(4740);
 
-    function AC(CC) {
-      if (CC === oC.c) return 0;
-      const DC = (0, PC.c)(CC);
-      if (void 0 !== DC && DC <= aC.MAX_BLOCK_ID) return DC;
-      const lC = (0, PC.c)(CC.split("|")[0]);
-      if (void 0 !== lC && lC <= aC.MAX_BLOCK_ID && (0, aC.rootMetaDescOf)(lC) === CC) return lC;
-      throw new Error(`Invalid block name. You sent ${CC}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`)
+    function Ks(ss) {
+      if (ss === Ts.d) return 0;
+      const Qs = (0, Ds.e)(ss);
+      if (void 0 !== Qs && Qs <= ws.MAX_BLOCK_ID) return Qs;
+      const fs = (0, Ds.e)(ss.split("|")[0]);
+      if (void 0 !== fs && fs <= ws.MAX_BLOCK_ID && (0, ws.rootMetaDescOf)(fs) === ss) return fs;
+      throw new Error(`Invalid block name. You sent ${ss}. The only valid block names are 'Air' and those contained within the blockMetadata.ts file`)
     }
   },
-  41330: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => aC
+  41278: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => ws
     });
-    var oC = lC(22);
-    class aC {
-      constructor(CC) {
-        this.screen = CC, this.hidesHud = !1
+    var Ts = fs(20);
+    class ws {
+      constructor(ss) {
+        this.screen = ss, this.hidesHud = !1
       }
-      show(CC, DC) {
-        this.screen.setFade(CC.colour, CC.alpha), this.screen.setLetterbox(!0 === DC.letterbox, CC.alpha < 1), this.setHudHidden(!0 === DC.hideHud)
+      show(ss, Qs) {
+        this.screen.setFade(ss.colour, ss.alpha), this.screen.setLetterbox(!0 === Qs.letterbox, ss.alpha < 1), this.setHudHidden(!0 === Qs.hideHud)
       }
       clear() {
         this.screen.clear(), this.setHudHidden(!1)
       }
-      setHudHidden(CC) {
-        this.hidesHud !== CC && (this.hidesHud = CC, oC.e.set({
-          isUiHiddenByCamera: CC
+      setHudHidden(ss) {
+        this.hidesHud !== ss && (this.hidesHud = ss, Ts.d.set({
+          isUiHiddenByCamera: ss
         }))
       }
     }
   },
-  41325: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => PC,
-      h: () => aC
+  41273: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ds,
+      c: () => ws
     });
-    var oC = lC(38804);
+    var Ts = fs(38725);
 
-    function aC(CC) {
-      var DC;
-      const lC = "default" === CC.mode ? "movement" : null !== (DC = CC.playerFacing) && void 0 !== DC ? DC : "movement";
-      return "cursor" === lC ? {
-        facing: lC,
+    function ws(ss) {
+      var Qs;
+      const fs = "default" === ss.mode ? "movement" : null !== (Qs = ss.playerFacing) && void 0 !== Qs ? Qs : "movement";
+      return "cursor" === fs ? {
+        facing: fs,
         mouseTurns: null
       } : {
-        facing: lC,
-        mouseTurns: "default" !== CC.mode && void 0 !== CC.playerLook ? "look" : "view"
+        facing: fs,
+        mouseTurns: "default" !== ss.mode && void 0 !== ss.playerLook ? "look" : "view"
       }
     }
 
-    function PC(CC, DC, lC, aC, PC, AC) {
-      return AC.mJ = 0, AC.GJ = 0, AC.pointedAt = void 0, void 0 !== aC ? PC ? (AC.pointedAt = aC, CC) : (0, oC.v)(aC.heading) : PC ? (AC.mJ = DC, AC.GJ = lC, CC) : (0, oC.v)(CC + DC)
+    function Ds(ss, Qs, fs, ws, Ds, Ks) {
+      return Ks.Qq = 0, Ks.wq = 0, Ks.pointedAt = void 0, void 0 !== ws ? Ds ? (Ks.pointedAt = ws, ss) : (0, Ts.z)(ws.heading) : Ds ? (Ks.Qq = Qs, Ks.wq = fs, ss) : (0, Ts.z)(ss + Qs)
     }
   },
-  41302: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => fC
+  41260: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Xs
     });
-    var oC = lC(41311),
-      aC = lC(38804),
-      PC = lC(39047);
+    var Ts = fs(41262),
+      ws = fs(38725),
+      Ds = fs(38957);
 
-    function AC(CC, DC, lC, oC) {
-      if (!(oC > 0)) return DC;
-      const aC = DC > CC ? Math.min(DC, CC + lC / oC) : Math.max(DC, CC - lC / oC);
-      return Math.abs(DC - aC) < 1e-9 ? DC : aC
+    function Ks(ss, Qs, fs, Ts) {
+      if (!(Ts > 0)) return Qs;
+      const ws = Qs > ss ? Math.min(Qs, ss + fs / Ts) : Math.max(Qs, ss - fs / Ts);
+      return Math.abs(Qs - ws) < 1e-9 ? Qs : ws
     }
-    class KC {
+    class ls {
       constructor() {
-        this.phase = null, this.outMs = 0, this.holdMs = 0, this.inMs = 0, this.gJ = 0, this.sinceTurnMs = 1 / 0, this.clearMs = 1 / 0, this.waiting = null, this.screen = {
-          colour: oC.c,
+        this.phase = null, this.outMs = 0, this.holdMs = 0, this.inMs = 0, this.lq = 0, this.sinceTurnMs = 1 / 0, this.clearMs = 1 / 0, this.waiting = null, this.screen = {
+          colour: Ts.f,
           alpha: 0
         }
       }
       getScreen() {
         return this.screen
       }
-      fadeOut(CC) {
-        !this.isGoingOut() && this.sinceTurnMs < oC.l.minFadeTurnMs ? this.waiting = {
+      fadeOut(ss) {
+        !this.isGoingOut() && this.sinceTurnMs < Ts.p.minFadeTurnMs ? this.waiting = {
           turn: "out",
-          transition: CC
-        } : (this.waiting = null, this.startOut(CC))
+          transition: ss
+        } : (this.waiting = null, this.startOut(ss))
       }
-      fadeIn(CC) {
-        this.isGoingOut() ? this.sinceTurnMs < oC.l.minFadeTurnMs ? this.waiting = {
+      fadeIn(ss) {
+        this.isGoingOut() ? this.sinceTurnMs < Ts.p.minFadeTurnMs ? this.waiting = {
           turn: "in",
-          minMs: CC
-        } : (this.waiting = null, this.startIn(CC)) : this.waiting = null
+          minMs: ss
+        } : (this.waiting = null, this.startIn(ss)) : this.waiting = null
       }
-      advance(CC) {
-        const DC = this.waiting;
-        if (null === DC) return this.step(CC);
-        const lC = oC.l.minFadeTurnMs - this.sinceTurnMs;
-        if (lC > CC) return this.step(CC);
-        const aC = this.step(lC);
-        return this.waiting = null, "out" === DC.turn ? this.startOut(DC.transition) : this.startIn(DC.minMs), this.step(CC - lC) || aC
+      advance(ss) {
+        const Qs = this.waiting;
+        if (null === Qs) return this.step(ss);
+        const fs = Ts.p.minFadeTurnMs - this.sinceTurnMs;
+        if (fs > ss) return this.step(ss);
+        const ws = this.step(fs);
+        return this.waiting = null, "out" === Qs.turn ? this.startOut(Qs.transition) : this.startIn(Qs.minMs), this.step(ss - fs) || ws
       }
       isGoingOut() {
         return "out" === this.phase || "hold" === this.phase
       }
-      startOut(CC) {
-        ("in" === this.phase || null === this.phase && this.clearMs < oC.l.minFadeTurnMs) && (this.sinceTurnMs = 0), this.phase = "out", 0 === this.screen.alpha && (this.screen.colour = CC.colour), this.outMs = CC.outMs, this.holdMs = CC.holdMs, this.inMs = CC.inMs
+      startOut(ss) {
+        ("in" === this.phase || null === this.phase && this.clearMs < Ts.p.minFadeTurnMs) && (this.sinceTurnMs = 0), this.phase = "out", 0 === this.screen.alpha && (this.screen.colour = ss.colour), this.outMs = ss.outMs, this.holdMs = ss.holdMs, this.inMs = ss.inMs
       }
-      startIn(CC) {
-        this.isGoingOut() && (this.sinceTurnMs = 0), this.phase = "in", this.inMs = Math.max(CC, this.inMs)
+      startIn(ss) {
+        this.isGoingOut() && (this.sinceTurnMs = 0), this.phase = "in", this.inMs = Math.max(ss, this.inMs)
       }
-      step(CC) {
-        const DC = this.screen;
-        this.sinceTurnMs += CC, null === this.phase && (this.clearMs += CC);
-        let lC = !1,
-          aC = CC;
+      step(ss) {
+        const Qs = this.screen;
+        this.sinceTurnMs += ss, null === this.phase && (this.clearMs += ss);
+        let fs = !1,
+          ws = ss;
         if ("out" === this.phase) {
-          const oC = (1 - DC.alpha) * this.outMs;
-          if (DC.alpha = AC(DC.alpha, 1, CC, this.outMs), DC.alpha < 1) return !1;
-          this.phase = "hold", this.gJ = 0, aC = Math.max(0, CC - oC), lC = !0
+          const Ts = (1 - Qs.alpha) * this.outMs;
+          if (Qs.alpha = Ks(Qs.alpha, 1, ss, this.outMs), Qs.alpha < 1) return !1;
+          this.phase = "hold", this.lq = 0, ws = Math.max(0, ss - Ts), fs = !0
         }
-        let PC = CC;
+        let Ds = ss;
         if ("hold" === this.phase) {
-          this.gJ += aC;
-          const CC = Math.min(this.gJ - this.holdMs, this.sinceTurnMs - oC.l.minFadeTurnMs);
-          if (CC < 0 || lC) return lC;
-          this.phase = "in", this.sinceTurnMs = CC, PC = CC
+          this.lq += ws;
+          const ss = Math.min(this.lq - this.holdMs, this.sinceTurnMs - Ts.p.minFadeTurnMs);
+          if (ss < 0 || fs) return fs;
+          this.phase = "in", this.sinceTurnMs = ss, Ds = ss
         }
-        return "in" === this.phase && (DC.alpha = AC(DC.alpha, 0, PC, this.inMs), DC.alpha <= 0 && (this.phase = null, this.clearMs = 0)), lC
+        return "in" === this.phase && (Qs.alpha = Ks(Qs.alpha, 0, Ds, this.inMs), Qs.alpha <= 0 && (this.phase = null, this.clearMs = 0)), fs
       }
     }
-    var LC = lC(41286),
-      vC = lC(41320),
-      bC = lC(2178),
-      cC = lC(38731);
+    var Fs = fs(41246),
+      vs = fs(41265),
+      Us = fs(2110),
+      Hs = fs(38666);
 
-    function hC(CC, DC) {
-      for (let lC = 0; lC < DC.length; lC++) DC[lC] = CC[lC]
+    function as(ss, Qs) {
+      for (let fs = 0; fs < Qs.length; fs++) Qs[fs] = ss[fs]
     }
 
-    function kC(CC, DC) {
-      var lC;
-      return null !== (lC = CC.fov) && void 0 !== lC ? lC : DC.getDefaultFov()
+    function Bs(ss, Qs) {
+      var fs;
+      return null !== (fs = ss.fov) && void 0 !== fs ? fs : Qs.getDefaultFov()
     }
 
-    function QC(CC, DC, lC, oC, aC) {
-      const PC = 2 / oC,
-        AC = Math.exp(-PC * aC);
-      for (let KC = 0; KC < CC.length; KC++) {
-        const oC = CC[KC] - lC[KC],
-          LC = (DC[KC] + PC * oC) * aC;
-        CC[KC] = lC[KC] + (oC + LC) * AC, DC[KC] = (DC[KC] - PC * LC) * AC
+    function Os(ss, Qs, fs, Ts, ws) {
+      const Ds = 2 / Ts,
+        Ks = Math.exp(-Ds * ws);
+      for (let ls = 0; ls < ss.length; ls++) {
+        const Ts = ss[ls] - fs[ls],
+          Fs = (Qs[ls] + Ds * Ts) * ws;
+        ss[ls] = fs[ls] + (Ts + Fs) * Ks, Qs[ls] = (Qs[ls] - Ds * Fs) * Ks
       }
     }
-    class rC {
-      constructor(CC, DC, lC, oC) {
-        var PC, AC, KC, LC, vC;
-        this.settings = CC, this.Zc = DC, this.targets = lC, this.base = void 0, this.closestDistance = void 0, this.furthestDistance = void 0, this.goal = void 0, this.framedTargets = !1, this.smoothed = [0, 0, 0, 0, 0, 0], this.Zy = [0, 0, 0, 0, 0, 0], this.started = !1, this.angles = {
+    class As {
+      constructor(ss, Qs, fs, Ts) {
+        var Ds, Ks, ls, Fs, vs;
+        this.settings = ss, this.tH = Qs, this.targets = fs, this.base = void 0, this.closestDistance = void 0, this.furthestDistance = void 0, this.goal = void 0, this.framedTargets = !1, this.smoothed = [0, 0, 0, 0, 0, 0], this.vM = [0, 0, 0, 0, 0, 0], this.started = !1, this.angles = {
           heading: 0,
           pitch: 0
         }, this.points = [], this.forward = [0, 0, 0], this.base = {
-          heading: (0, aC.v)((0, bC.o)(null !== (PC = CC.viewHeading) && void 0 !== PC ? PC : 0)),
-          pitch: (0, aC.i)((0, bC.o)(null !== (AC = CC.viewElevation) && void 0 !== AC ? AC : 45))
-        }, this.closestDistance = null !== (KC = CC.closestDistance) && void 0 !== KC ? KC : Math.min(6, null !== (LC = CC.furthestDistance) && void 0 !== LC ? LC : 1 / 0), this.furthestDistance = null !== (vC = CC.furthestDistance) && void 0 !== vC ? vC : Math.max(64, this.closestDistance);
-        const cC = (0, aC.f)(this.base.heading, this.base.pitch, this.forward),
-          hC = oC.position,
-          kC = this.closestDistance;
-        this.goal = [hC[0] + cC[0] * kC, hC[1] + cC[1] * kC, hC[2] + cC[2] * kC, kC, this.base.heading, this.base.pitch]
+          heading: (0, ws.z)((0, Us.f)(null !== (Ds = ss.viewHeading) && void 0 !== Ds ? Ds : 0)),
+          pitch: (0, ws.h)((0, Us.f)(null !== (Ks = ss.viewElevation) && void 0 !== Ks ? Ks : 45))
+        }, this.closestDistance = null !== (ls = ss.closestDistance) && void 0 !== ls ? ls : Math.min(6, null !== (Fs = ss.furthestDistance) && void 0 !== Fs ? Fs : 1 / 0), this.furthestDistance = null !== (vs = ss.furthestDistance) && void 0 !== vs ? vs : Math.max(64, this.closestDistance);
+        const Hs = (0, ws.f)(this.base.heading, this.base.pitch, this.forward),
+          as = Ts.position,
+          Bs = this.closestDistance;
+        this.goal = [as[0] + Hs[0] * Bs, as[1] + Hs[1] * Bs, as[2] + Hs[2] * Bs, Bs, this.base.heading, this.base.pitch]
       }
-      update(CC, DC, lC) {
-        var oC, PC;
-        this.placeGoal(null !== (oC = this.settings.fov) && void 0 !== oC ? oC : this.Zc.getBaseFov()), this.goal[4] = (0, aC.B)(this.smoothed[4], this.base.heading), this.goal[5] = this.base.pitch;
-        const AC = null !== (PC = this.settings.smoothMs) && void 0 !== PC ? PC : 400;
-        !this.started || AC < 1 ? (hC(this.goal, this.smoothed), this.Zy.fill(0), this.started = !0) : QC(this.smoothed, this.Zy, this.goal, AC, CC), this.angles.heading = this.smoothed[4], this.angles.pitch = (0, aC.i)(this.smoothed[5]), DC.apply(this.angles, lC);
-        const KC = (0, aC.f)(lC.heading, lC.pitch, this.forward);
-        for (let aC = 0; aC < 3; aC++) lC.position[aC] = this.smoothed[aC] - KC[aC] * this.smoothed[3];
-        lC.fov = kC(this.settings, this.Zc)
+      update(ss, Qs, fs) {
+        var Ts, Ds;
+        this.placeGoal(null !== (Ts = this.settings.fov) && void 0 !== Ts ? Ts : this.tH.getBaseFov()), this.goal[4] = (0, ws.E)(this.smoothed[4], this.base.heading), this.goal[5] = this.base.pitch;
+        const Ks = null !== (Ds = this.settings.smoothMs) && void 0 !== Ds ? Ds : 400;
+        !this.started || Ks < 1 ? (as(this.goal, this.smoothed), this.vM.fill(0), this.started = !0) : Os(this.smoothed, this.vM, this.goal, Ks, ss), this.angles.heading = this.smoothed[4], this.angles.pitch = (0, ws.h)(this.smoothed[5]), Qs.apply(this.angles, fs);
+        const ls = (0, ws.f)(fs.heading, fs.pitch, this.forward);
+        for (let ws = 0; ws < 3; ws++) fs.position[ws] = this.smoothed[ws] - ls[ws] * this.smoothed[3];
+        fs.fov = Bs(this.settings, this.tH)
       }
-      continueFrom(CC) {
-        CC instanceof rC && (hC(CC.goal, this.goal), hC(CC.smoothed, this.smoothed), hC(CC.Zy, this.Zy), this.framedTargets = CC.framedTargets, this.started = CC.started)
+      continueFrom(ss) {
+        ss instanceof As && (as(ss.goal, this.goal), as(ss.smoothed, this.smoothed), as(ss.vM, this.vM), this.framedTargets = ss.framedTargets, this.started = ss.started)
       }
       reset() {
-        this.Zy.fill(0), this.started = !1
+        this.vM.fill(0), this.started = !1
       }
-      placeGoal(CC) {
-        var DC;
-        let lC = 0;
-        for (const bC of this.settings.targets) {
-          const CC = this.targets.currentAimPoint(bC);
-          CC && (0, LC.m)(CC, this.pointAt(lC++))
+      placeGoal(ss) {
+        var Qs;
+        let fs = 0;
+        for (const Us of this.settings.targets) {
+          const ss = this.targets.currentAimPoint(Us);
+          ss && (0, Fs.g)(ss, this.pointAt(fs++))
         }
-        if (lC > 0) this.framedTargets = !0;
+        if (fs > 0) this.framedTargets = !0;
         else if (!this.framedTargets) {
-          const CC = this.targets.aimPoint(this.Zc.localPlayerId);
-          CC && (0, LC.m)(CC, this.pointAt(lC++))
+          const ss = this.targets.aimPoint(this.tH.localPlayerId);
+          ss && (0, Fs.g)(ss, this.pointAt(fs++))
         }
-        const oC = this.goal;
-        if (0 === lC) return void(oC[3] = this.withinDistances(oC[3]));
-        for (let LC = 0; LC < 3; LC++) {
-          let CC = 1 / 0,
-            DC = -1 / 0;
-          for (let oC = 0; oC < lC; oC++) CC = Math.min(CC, this.points[oC][LC]), DC = Math.max(DC, this.points[oC][LC]);
-          oC[LC] = (CC + DC) / 2
+        const Ts = this.goal;
+        if (0 === fs) return void(Ts[3] = this.withinDistances(Ts[3]));
+        for (let Fs = 0; Fs < 3; Fs++) {
+          let ss = 1 / 0,
+            Qs = -1 / 0;
+          for (let Ts = 0; Ts < fs; Ts++) ss = Math.min(ss, this.points[Ts][Fs]), Qs = Math.max(Qs, this.points[Ts][Fs]);
+          Ts[Fs] = (ss + Qs) / 2
         }
-        let aC = 0;
-        for (let LC = 0; LC < lC; LC++) {
-          const CC = this.points[LC];
-          aC = Math.max(aC, Math.hypot(CC[0] - oC[0], CC[1] - oC[1], CC[2] - oC[2]))
+        let ws = 0;
+        for (let Fs = 0; Fs < fs; Fs++) {
+          const ss = this.points[Fs];
+          ws = Math.max(ws, Math.hypot(ss[0] - Ts[0], ss[1] - Ts[1], ss[2] - Ts[2]))
         }
-        const PC = Math.tan((0, bC.o)(CC) / 2),
-          AC = Math.atan(PC * (!0 === this.settings.letterbox ? cC.c : 1)),
-          KC = Math.atan(PC * this.Zc.getAspectRatio()),
-          vC = (aC + (null !== (DC = this.settings.padding) && void 0 !== DC ? DC : 2)) / Math.sin(Math.min(AC, KC));
-        oC[3] = this.withinDistances(vC)
+        const Ds = Math.tan((0, Us.f)(ss) / 2),
+          Ks = Math.atan(Ds * (!0 === this.settings.letterbox ? Hs.i : 1)),
+          ls = Math.atan(Ds * this.tH.getAspectRatio()),
+          vs = (ws + (null !== (Qs = this.settings.padding) && void 0 !== Qs ? Qs : 2)) / Math.sin(Math.min(Ks, ls));
+        Ts[3] = this.withinDistances(vs)
       }
-      withinDistances(CC) {
-        return Math.min(this.furthestDistance, Math.max(this.closestDistance, CC))
+      withinDistances(ss) {
+        return Math.min(this.furthestDistance, Math.max(this.closestDistance, ss))
       }
-      pointAt(CC) {
-        return CC === this.points.length && this.points.push([0, 0, 0]), this.points[CC]
+      pointAt(ss) {
+        return ss === this.points.length && this.points.push([0, 0, 0]), this.points[ss]
       }
     }
-    class yC {
-      constructor(CC) {
-        this.limits = CC, this.yawOffset = 0, this.pitchOffset = 0, this.ky = 0, this.pointedAt = null
+    class Ms {
+      constructor(ss) {
+        this.limits = ss, this.yawOffset = 0, this.pitchOffset = 0, this.sM = 0, this.pointedAt = null
       }
-      continueFrom(CC) {
-        this.limits && (this.yawOffset = CC.yawOffset, this.pitchOffset = CC.pitchOffset, this.ky = CC.ky)
+      continueFrom(ss) {
+        this.limits && (this.yawOffset = ss.yawOffset, this.pitchOffset = ss.pitchOffset, this.sM = ss.sM)
       }
-      update(CC, DC) {
-        const lC = this.limits;
-        if (!lC) return;
-        const oC = Number.isFinite(DC.mJ) ? DC.mJ : 0,
-          aC = Number.isFinite(DC.GJ) ? DC.GJ : 0;
-        if (DC.pointedAt) this.ky = 0, this.pointedAt = {
-          heading: DC.pointedAt.heading,
-          pitch: DC.pointedAt.pitch
+      update(ss, Qs) {
+        const fs = this.limits;
+        if (!fs) return;
+        const Ts = Number.isFinite(Qs.Qq) ? Qs.Qq : 0,
+          ws = Number.isFinite(Qs.wq) ? Qs.wq : 0;
+        if (Qs.pointedAt) this.sM = 0, this.pointedAt = {
+          heading: Qs.pointedAt.heading,
+          pitch: Qs.pointedAt.pitch
         };
-        else if (0 !== oC || 0 !== aC) this.ky = 0, this.yawOffset += oC, this.pitchOffset += aC;
+        else if (0 !== Ts || 0 !== ws) this.sM = 0, this.yawOffset += Ts, this.pitchOffset += ws;
         else {
-          const DC = Math.max(0, this.ky + CC - 200) - Math.max(0, this.ky - 200);
-          if (this.ky += CC, void 0 !== lC.returnMs && DC > 0) {
-            const CC = lC.returnMs > 0 ? Math.exp(-3 * DC / lC.returnMs) : 0;
-            this.yawOffset *= CC, this.pitchOffset *= CC
+          const Qs = Math.max(0, this.sM + ss - 200) - Math.max(0, this.sM - 200);
+          if (this.sM += ss, void 0 !== fs.returnMs && Qs > 0) {
+            const ss = fs.returnMs > 0 ? Math.exp(-3 * Qs / fs.returnMs) : 0;
+            this.yawOffset *= ss, this.pitchOffset *= ss
           }
         }
-        this.clampOffsets(lC)
+        this.clampOffsets(fs)
       }
-      clampOffsets(CC) {
-        if (CC.maxYaw >= 180) this.yawOffset = (0, aC.y)(0, this.yawOffset);
+      clampOffsets(ss) {
+        if (ss.maxYaw >= 180) this.yawOffset = (0, ws.C)(0, this.yawOffset);
         else {
-          const DC = (0, bC.o)(CC.maxYaw);
-          this.yawOffset = Math.max(-DC, Math.min(DC, this.yawOffset))
+          const Qs = (0, Us.f)(ss.maxYaw);
+          this.yawOffset = Math.max(-Qs, Math.min(Qs, this.yawOffset))
         }
-        const DC = (0, bC.o)(CC.maxPitch);
-        this.pitchOffset = Math.max(-DC, Math.min(DC, this.pitchOffset))
+        const Qs = (0, Us.f)(ss.maxPitch);
+        this.pitchOffset = Math.max(-Qs, Math.min(Qs, this.pitchOffset))
       }
-      apply(CC, DC) {
-        this.pointedAt && this.limits && (this.yawOffset = (0, aC.y)(CC.heading, this.pointedAt.heading), this.pitchOffset = this.pointedAt.pitch - CC.pitch, this.pointedAt = null, this.clampOffsets(this.limits));
-        const lC = (0, aC.i)(CC.pitch + this.pitchOffset);
-        this.pitchOffset = lC - CC.pitch, DC.heading = (0, aC.v)(CC.heading + this.yawOffset), DC.pitch = lC
+      apply(ss, Qs) {
+        this.pointedAt && this.limits && (this.yawOffset = (0, ws.C)(ss.heading, this.pointedAt.heading), this.pitchOffset = this.pointedAt.pitch - ss.pitch, this.pointedAt = null, this.clampOffsets(this.limits));
+        const fs = (0, ws.h)(ss.pitch + this.pitchOffset);
+        this.pitchOffset = fs - ss.pitch, Qs.heading = (0, ws.z)(ss.heading + this.yawOffset), Qs.pitch = fs
       }
-      unapply(CC, DC) {
-        DC.heading = (0, aC.v)(CC.heading - this.yawOffset), DC.pitch = (0, aC.i)(CC.pitch - this.pitchOffset)
+      unapply(ss, Qs) {
+        Qs.heading = (0, ws.z)(ss.heading - this.yawOffset), Qs.pitch = (0, ws.h)(ss.pitch - this.pitchOffset)
       }
     }
-    const iC = 1e-6;
+    const ys = 1e-6;
 
-    function XC(CC) {
-      return Math.sqrt(CC[0] * CC[0] + CC[1] * CC[1] + CC[2] * CC[2])
+    function es(ss) {
+      return Math.sqrt(ss[0] * ss[0] + ss[1] * ss[1] + ss[2] * ss[2])
     }
 
-    function RC(CC, DC, lC, oC, aC) {
-      const PC = aC * aC,
-        AC = PC * aC;
-      return (2 * AC - 3 * PC + 1) * CC + (AC - 2 * PC + aC) * DC + (-2 * AC + 3 * PC) * lC + (AC - PC) * oC
+    function ns(ss, Qs, fs, Ts, ws) {
+      const Ds = ws * ws,
+        Ks = Ds * ws;
+      return (2 * Ks - 3 * Ds + 1) * ss + (Ks - 2 * Ds + ws) * Qs + (-2 * Ks + 3 * Ds) * fs + (Ks - Ds) * Ts
     }
 
-    function EC(CC, DC, lC, oC, aC) {
-      const PC = aC * aC;
-      return (6 * PC - 6 * aC) * CC + (3 * PC - 4 * aC + 1) * DC + (-6 * PC + 6 * aC) * lC + (3 * PC - 2 * aC) * oC
+    function Ns(ss, Qs, fs, Ts, ws) {
+      const Ds = ws * ws;
+      return (6 * Ds - 6 * ws) * ss + (3 * Ds - 4 * ws + 1) * Qs + (-6 * Ds + 6 * ws) * fs + (3 * Ds - 2 * ws) * Ts
     }
 
-    function xC(CC, DC) {
-      const lC = DC[0] - CC[0],
-        oC = DC[1] - CC[1],
-        aC = DC[2] - CC[2];
-      return Math.sqrt(lC * lC + oC * oC + aC * aC)
+    function cs(ss, Qs) {
+      const fs = Qs[0] - ss[0],
+        Ts = Qs[1] - ss[1],
+        ws = Qs[2] - ss[2];
+      return Math.sqrt(fs * fs + Ts * Ts + ws * ws)
     }
 
-    function nC(CC, DC, lC, oC, aC, PC) {
-      for (let AC = 0; AC < 3; AC++) PC[AC] = aC ? CC[AC] * oC : lC[AC] - DC[AC];
-      return aC && function(CC, DC) {
-        const lC = XC(CC);
-        if (lC > DC) {
-          const oC = DC / lC;
-          CC[0] *= oC, CC[1] *= oC, CC[2] *= oC
+    function Gs(ss, Qs, fs, Ts, ws, Ds) {
+      for (let Ks = 0; Ks < 3; Ks++) Ds[Ks] = ws ? ss[Ks] * Ts : fs[Ks] - Qs[Ks];
+      return ws && function(ss, Qs) {
+        const fs = es(ss);
+        if (fs > Qs) {
+          const Ts = Qs / fs;
+          ss[0] *= Ts, ss[1] *= Ts, ss[2] *= Ts
         }
-      }(PC, 3 * xC(DC, lC)), PC
+      }(Ds, 3 * cs(Qs, fs)), Ds
     }
 
-    function wC(CC, DC, lC, oC) {
-      for (let aC = 0; aC < 3; aC++) oC[aC] = 6 * (DC[aC] - CC[aC]) - 2 * lC[aC];
-      if (XC(oC) < iC)
-        for (let aC = 0; aC < 3; aC++) oC[aC] = DC[aC] - CC[aC];
-      return oC
+    function Cs(ss, Qs, fs, Ts) {
+      for (let ws = 0; ws < 3; ws++) Ts[ws] = 6 * (Qs[ws] - ss[ws]) - 2 * fs[ws];
+      if (es(Ts) < ys)
+        for (let ws = 0; ws < 3; ws++) Ts[ws] = Qs[ws] - ss[ws];
+      return Ts
     }
 
-    function uC(CC, DC) {
-      return [2 * DC[0] - CC[0], 2 * DC[1] - CC[1], 2 * DC[2] - CC[2]]
+    function ks(ss, Qs) {
+      return [2 * Qs[0] - ss[0], 2 * Qs[1] - ss[1], 2 * Qs[2] - ss[2]]
     }
 
-    function jC(CC, DC, lC, oC, aC, PC, AC) {
-      if (!PC && !AC) return 0;
-      const KC = PC ? CC : 2 * DC - lC,
-        LC = AC ? lC : 2 * DC - CC,
-        vC = PC ? oC : aC,
-        bC = AC ? aC : oC,
-        cC = (DC - KC) / vC,
-        hC = (LC - DC) / bC;
-      if (cC * hC <= 0) return 0;
-      const kC = (LC - KC) / (vC + bC),
-        QC = 3 * Math.min(Math.abs(cC), Math.abs(hC));
-      return Math.max(-QC, Math.min(QC, kC))
+    function hs(ss, Qs, fs, Ts, ws, Ds, Ks) {
+      if (!Ds && !Ks) return 0;
+      const ls = Ds ? ss : 2 * Qs - fs,
+        Fs = Ks ? fs : 2 * Qs - ss,
+        vs = Ds ? Ts : ws,
+        Us = Ks ? ws : Ts,
+        Hs = (Qs - ls) / vs,
+        as = (Fs - Qs) / Us;
+      if (Hs * as <= 0) return 0;
+      const Bs = (Fs - ls) / (vs + Us),
+        Os = 3 * Math.min(Math.abs(Hs), Math.abs(as));
+      return Math.max(-Os, Math.min(Os, Bs))
     }
 
-    function SC(CC, DC, lC, oC, aC, PC, AC) {
+    function Zs(ss, Qs, fs, Ts, ws, Ds, Ks) {
       const {
-        u: KC,
-        segmentMs: LC
-      } = CC;
-      if (!CC.curved) return lC + (oC - lC) * KC;
-      return RC(lC, jC(DC, lC, oC, CC.beforeMs, LC, PC, !0) * LC, oC, jC(lC, oC, aC, LC, CC.afterMs, !0, AC) * LC, KC)
+        u: ls,
+        segmentMs: Fs
+      } = ss;
+      if (!ss.curved) return fs + (Ts - fs) * ls;
+      return ns(fs, hs(Qs, fs, Ts, ss.beforeMs, Fs, Ds, !0) * Fs, Ts, hs(fs, Ts, ws, Fs, ss.afterMs, !0, Ks) * Fs, ls)
     }
 
-    function BC(CC) {
-      return Math.abs(CC.pitch) >= aC.c
+    function Ls(ss) {
+      return Math.abs(ss.pitch) >= ws.c
     }
-    class sC {
-      constructor(CC, DC, lC, oC, aC) {
-        this.nodes = CC, this.prevNodes = lC, this.nextNodes = oC, this.tangents = void 0, this.derivative = [0, 0, 0], this.beforeAngles = {
+    class ds {
+      constructor(ss, Qs, fs, Ts, ws) {
+        this.nodes = ss, this.prevNodes = fs, this.nextNodes = Ts, this.tangents = void 0, this.derivative = [0, 0, 0], this.beforeAngles = {
           heading: 0,
           pitch: 0
         }, this.fromAngles = {
@@ -458,84 +458,84 @@ export const modules = {
         }, this.borrowedAngles = {
           heading: 0,
           pitch: 0
-        }, this.tangents = CC.map(((CC, lC) => this.nodeTangent(DC, aC, lC)))
+        }, this.tangents = ss.map(((ss, fs) => this.nodeTangent(Qs, ws, fs)))
       }
-      sample(CC, DC, lC) {
+      sample(ss, Qs, fs) {
         const {
-          index: oC,
-          toIndex: PC,
-          segmentMs: AC,
-          curved: KC
-        } = CC, LC = this.fromAngles, vC = this.toAngles, bC = this.nodeAngles(oC, lC.position, DC, LC), cC = this.nodeAngles(PC, lC.position, DC, vC);
-        if (AC > 0 && "aim" !== bC && "aim" !== cC && this.liveTangent(CC, LC)) return lC.heading = (0, aC.v)(LC.heading), void(lC.pitch = LC.pitch);
-        if ("none" === bC && "none" === cC) return;
-        !KC && AC > 0 && ("tangent" === bC && this.liveTangent(CC, LC), "tangent" === cC && this.liveTangent(CC, vC)), "none" === bC ? (0, aC.j)(vC, LC) : "none" === cC && (0, aC.j)(LC, vC);
-        const hC = KC && CC.beforeIndex >= 0 && "none" !== this.nodeAngles(CC.beforeIndex, lC.position, DC, this.beforeAngles),
-          kC = KC && CC.afterIndex >= 0 && "none" !== this.nodeAngles(CC.afterIndex, lC.position, DC, this.afterAngles),
-          QC = (0, aC.B)(LC.heading, vC.heading),
-          rC = SC(CC, hC ? (0, aC.B)(LC.heading, this.beforeAngles.heading) : 0, LC.heading, QC, kC ? (0, aC.B)(QC, this.afterAngles.heading) : 0, hC, kC);
-        lC.heading = (0, aC.v)(rC), lC.pitch = (0, aC.i)(SC(CC, this.beforeAngles.pitch, LC.pitch, vC.pitch, this.afterAngles.pitch, hC, kC))
+          index: Ts,
+          toIndex: Ds,
+          segmentMs: Ks,
+          curved: ls
+        } = ss, Fs = this.fromAngles, vs = this.toAngles, Us = this.nodeAngles(Ts, fs.position, Qs, Fs), Hs = this.nodeAngles(Ds, fs.position, Qs, vs);
+        if (Ks > 0 && "aim" !== Us && "aim" !== Hs && this.liveTangent(ss, Fs)) return fs.heading = (0, ws.z)(Fs.heading), void(fs.pitch = Fs.pitch);
+        if ("none" === Us && "none" === Hs) return;
+        !ls && Ks > 0 && ("tangent" === Us && this.liveTangent(ss, Fs), "tangent" === Hs && this.liveTangent(ss, vs)), "none" === Us ? (0, ws.l)(vs, Fs) : "none" === Hs && (0, ws.l)(Fs, vs);
+        const as = ls && ss.beforeIndex >= 0 && "none" !== this.nodeAngles(ss.beforeIndex, fs.position, Qs, this.beforeAngles),
+          Bs = ls && ss.afterIndex >= 0 && "none" !== this.nodeAngles(ss.afterIndex, fs.position, Qs, this.afterAngles),
+          Os = (0, ws.E)(Fs.heading, vs.heading),
+          As = Zs(ss, as ? (0, ws.E)(Fs.heading, this.beforeAngles.heading) : 0, Fs.heading, Os, Bs ? (0, ws.E)(Os, this.afterAngles.heading) : 0, as, Bs);
+        fs.heading = (0, ws.z)(As), fs.pitch = (0, ws.h)(Zs(ss, this.beforeAngles.pitch, Fs.pitch, vs.pitch, this.afterAngles.pitch, as, Bs))
       }
-      nodeAngles(CC, DC, lC, oC) {
-        const aC = this.rawNodeAngles(CC, DC, lC, oC);
-        return "none" !== aC && BC(oC) && !this.borrowHeading(this.prevNodes[CC], DC, lC, oC) && this.borrowHeading(this.nextNodes[CC], DC, lC, oC), aC
+      nodeAngles(ss, Qs, fs, Ts) {
+        const ws = this.rawNodeAngles(ss, Qs, fs, Ts);
+        return "none" !== ws && Ls(Ts) && !this.borrowHeading(this.prevNodes[ss], Qs, fs, Ts) && this.borrowHeading(this.nextNodes[ss], Qs, fs, Ts), ws
       }
-      borrowHeading(CC, DC, lC, oC) {
-        const aC = this.borrowedAngles;
-        return !(CC < 0 || "none" === this.rawNodeAngles(CC, DC, lC, aC) || BC(aC)) && (oC.heading = aC.heading, !0)
+      borrowHeading(ss, Qs, fs, Ts) {
+        const ws = this.borrowedAngles;
+        return !(ss < 0 || "none" === this.rawNodeAngles(ss, Qs, fs, ws) || Ls(ws)) && (Ts.heading = ws.heading, !0)
       }
-      rawNodeAngles(CC, DC, lC, oC) {
-        const PC = this.nodes[CC].keyframe;
-        if (PC.lookDirection) return (0, aC.m)(PC.lookDirection, oC), "aim";
-        if (void 0 !== PC.lookAt) {
-          const CC = lC(PC.lookAt);
-          if (CC) return (0, aC.s)(DC, CC, oC), "aim"
+      rawNodeAngles(ss, Qs, fs, Ts) {
+        const Ds = this.nodes[ss].keyframe;
+        if (Ds.lookDirection) return (0, ws.p)(Ds.lookDirection, Ts), "aim";
+        if (void 0 !== Ds.lookAt) {
+          const ss = fs(Ds.lookAt);
+          if (ss) return (0, ws.v)(Qs, ss, Ts), "aim"
         }
-        const AC = this.tangents[CC];
-        return AC ? ((0, aC.j)(AC, oC), "tangent") : "none"
+        const Ks = this.tangents[ss];
+        return Ks ? ((0, ws.l)(Ks, Ts), "tangent") : "none"
       }
-      liveTangent(CC, DC) {
-        const lC = this.nodes[CC.index].position,
-          oC = this.nodes[CC.toIndex].position,
-          PC = this.derivative;
-        for (let aC = 0; aC < 3; aC++) PC[aC] = EC(lC[aC], CC.fromTangent[aC], oC[aC], CC.toTangent[aC], CC.u);
-        return XC(PC) > 1e-9 ? ((0, aC.m)(PC, DC), !0) : !(xC(lC, oC) < iC) && ((0, aC.m)(wC(lC, oC, CC.u < .5 ? CC.toTangent : CC.fromTangent, PC), DC), !0)
+      liveTangent(ss, Qs) {
+        const fs = this.nodes[ss.index].position,
+          Ts = this.nodes[ss.toIndex].position,
+          Ds = this.derivative;
+        for (let ws = 0; ws < 3; ws++) Ds[ws] = Ns(fs[ws], ss.fromTangent[ws], Ts[ws], ss.toTangent[ws], ss.u);
+        return es(Ds) > 1e-9 ? ((0, ws.p)(Ds, Qs), !0) : !(cs(fs, Ts) < ys) && ((0, ws.p)(Cs(fs, Ts, ss.u < .5 ? ss.toTangent : ss.fromTangent, Ds), Qs), !0)
       }
-      nodeTangent(CC, DC, lC) {
-        var oC;
-        const PC = CC[lC];
-        if (XC(PC) > 1e-9) return (0, aC.m)(PC, {
+      nodeTangent(ss, Qs, fs) {
+        var Ts;
+        const Ds = ss[fs];
+        if (es(Ds) > 1e-9) return (0, ws.p)(Ds, {
           heading: 0,
           pitch: 0
         });
-        const AC = null !== (oC = this.restDirectionTo(lC, lC + 1, CC, DC)) && void 0 !== oC ? oC : this.restDirectionTo(lC, lC - 1, CC, DC);
-        return AC ? (0, aC.m)(AC, {
+        const Ks = null !== (Ts = this.restDirectionTo(fs, fs + 1, ss, Qs)) && void 0 !== Ts ? Ts : this.restDirectionTo(fs, fs - 1, ss, Qs);
+        return Ks ? (0, ws.p)(Ks, {
           heading: 0,
           pitch: 0
         }) : null
       }
-      restDirectionTo(CC, DC, lC, oC) {
-        const aC = this.nodes[CC],
-          PC = this.nodes[DC];
-        if (!PC || xC(aC.position, PC.position) < iC) return null;
-        const [AC, KC] = DC > CC ? [aC, PC] : [PC, aC], LC = nC(lC[DC], AC.position, KC.position, KC.timeMs - AC.timeMs, oC, [0, 0, 0]);
-        return wC(AC.position, KC.position, LC, [0, 0, 0])
+      restDirectionTo(ss, Qs, fs, Ts) {
+        const ws = this.nodes[ss],
+          Ds = this.nodes[Qs];
+        if (!Ds || cs(ws.position, Ds.position) < ys) return null;
+        const [Ks, ls] = Qs > ss ? [ws, Ds] : [Ds, ws], Fs = Gs(fs[Qs], Ks.position, ls.position, ls.timeMs - Ks.timeMs, Ts, [0, 0, 0]);
+        return Cs(Ks.position, ls.position, Fs, [0, 0, 0])
       }
     }
 
-    function ZC(CC, DC) {
-      const lC = CC.lookDirection || DC.lookDirection ? function(CC, DC) {
-        if (!CC || !DC) return CC === DC;
-        const lC = XC(CC),
-          oC = XC(DC);
-        return Math.hypot(CC[0] / lC - DC[0] / oC, CC[1] / lC - DC[1] / oC, CC[2] / lC - DC[2] / oC) < iC
-      }(CC.lookDirection, DC.lookDirection) : (oC = CC.lookAt, aC = DC.lookAt, "object" !== typeof oC || "object" !== typeof aC ? oC === aC : xC(oC, aC) < iC);
-      var oC, aC;
-      return xC(CC.position, DC.position) < iC && CC.fov === DC.fov && lC
+    function ts(ss, Qs) {
+      const fs = ss.lookDirection || Qs.lookDirection ? function(ss, Qs) {
+        if (!ss || !Qs) return ss === Qs;
+        const fs = es(ss),
+          Ts = es(Qs);
+        return Math.hypot(ss[0] / fs - Qs[0] / Ts, ss[1] / fs - Qs[1] / Ts, ss[2] / fs - Qs[2] / Ts) < ys
+      }(ss.lookDirection, Qs.lookDirection) : (Ts = ss.lookAt, ws = Qs.lookAt, "object" !== typeof Ts || "object" !== typeof ws ? Ts === ws : cs(Ts, ws) < ys);
+      var Ts, ws;
+      return cs(ss.position, Qs.position) < ys && ss.fov === Qs.fov && fs
     }
-    class UC {
-      constructor(CC, DC, lC) {
-        if (this.smooth = DC, this.nodes = void 0, this.velocities = void 0, this.prevNodes = void 0, this.nextNodes = void 0, this.prevGaps = void 0, this.nextGaps = void 0, this.loopMs = void 0, this.aim = void 0, this.segment = {
+    class rs {
+      constructor(ss, Qs, fs) {
+        if (this.smooth = Qs, this.nodes = void 0, this.velocities = void 0, this.prevNodes = void 0, this.nextNodes = void 0, this.prevGaps = void 0, this.nextGaps = void 0, this.loopMs = void 0, this.aim = void 0, this.segment = {
             index: 0,
             toIndex: 0,
             u: 0,
@@ -547,361 +547,361 @@ export const modules = {
             afterMs: 0,
             fromTangent: [0, 0, 0],
             toTangent: [0, 0, 0]
-          }, 0 === CC.length) throw new Error("A camera path needs at least one keyframe");
-        for (let PC = 1; PC < CC.length; PC++)
-          if (!(CC[PC].timeMs > CC[PC - 1].timeMs)) throw new Error("Camera path keyframe times must strictly increase");
-        this.nodes = CC.map((CC => {
-          var DC;
+          }, 0 === ss.length) throw new Error("A camera path needs at least one keyframe");
+        for (let Ds = 1; Ds < ss.length; Ds++)
+          if (!(ss[Ds].timeMs > ss[Ds - 1].timeMs)) throw new Error("Camera path keyframe times must strictly increase");
+        this.nodes = ss.map((ss => {
+          var Qs;
           return {
-            timeMs: CC.timeMs,
-            position: [...CC.position],
-            keyframe: CC,
-            easing: (0, PC.v)(null !== (DC = CC.easing) && void 0 !== DC ? DC : "linear")
+            timeMs: ss.timeMs,
+            position: [...ss.position],
+            keyframe: ss,
+            easing: (0, Ds.o)(null !== (Qs = ss.easing) && void 0 !== Qs ? Qs : "linear")
           }
         }));
-        const oC = this.nodes[0],
-          aC = this.nodes[this.nodes.length - 1],
-          AC = lC && this.nodes.length > 1;
-        AC && !ZC(oC.keyframe, aC.keyframe) && this.nodes.push({
-          ...oC,
-          timeMs: aC.timeMs + (aC.timeMs - oC.timeMs) / (this.nodes.length - 1)
-        }), this.loopMs = AC ? this.nodes[this.nodes.length - 1].timeMs - oC.timeMs : 0, this.prevNodes = this.nodes.map(((CC, DC) => this.neighbour(DC, -1))), this.nextNodes = this.nodes.map(((CC, DC) => this.neighbour(DC, 1))), this.prevGaps = this.prevNodes.map(((CC, DC) => CC >= 0 ? this.gapMs(DC, -1) : 0)), this.nextGaps = this.nextNodes.map(((CC, DC) => CC >= 0 ? this.gapMs(DC, 1) : 0)), this.velocities = this.nodes.map(((CC, DC) => {
-          const lC = this.prevNodes[DC],
-            oC = this.nextNodes[DC];
-          return function(CC, DC, lC, oC, aC, PC) {
-            if (PC[0] = 0, PC[1] = 0, PC[2] = 0, !CC && !lC) return PC;
-            const AC = null !== CC && void 0 !== CC ? CC : uC(null !== lC && void 0 !== lC ? lC : DC, DC),
-              KC = null !== lC && void 0 !== lC ? lC : uC(null !== CC && void 0 !== CC ? CC : DC, DC),
-              LC = CC ? oC : aC,
-              vC = lC ? aC : oC,
-              bC = xC(AC, DC),
-              cC = xC(DC, KC);
-            if (bC < iC || cC < iC) return PC;
-            const hC = Math.sqrt(bC),
-              kC = Math.sqrt(cC),
-              QC = (hC + kC) / (LC + vC);
-            for (let rC = 0; rC < 3; rC++) {
-              const CC = (DC[rC] - AC[rC]) / hC - (KC[rC] - AC[rC]) / (hC + kC) + (KC[rC] - DC[rC]) / kC;
-              PC[rC] = CC * QC
+        const Ts = this.nodes[0],
+          ws = this.nodes[this.nodes.length - 1],
+          Ks = fs && this.nodes.length > 1;
+        Ks && !ts(Ts.keyframe, ws.keyframe) && this.nodes.push({
+          ...Ts,
+          timeMs: ws.timeMs + (ws.timeMs - Ts.timeMs) / (this.nodes.length - 1)
+        }), this.loopMs = Ks ? this.nodes[this.nodes.length - 1].timeMs - Ts.timeMs : 0, this.prevNodes = this.nodes.map(((ss, Qs) => this.neighbour(Qs, -1))), this.nextNodes = this.nodes.map(((ss, Qs) => this.neighbour(Qs, 1))), this.prevGaps = this.prevNodes.map(((ss, Qs) => ss >= 0 ? this.gapMs(Qs, -1) : 0)), this.nextGaps = this.nextNodes.map(((ss, Qs) => ss >= 0 ? this.gapMs(Qs, 1) : 0)), this.velocities = this.nodes.map(((ss, Qs) => {
+          const fs = this.prevNodes[Qs],
+            Ts = this.nextNodes[Qs];
+          return function(ss, Qs, fs, Ts, ws, Ds) {
+            if (Ds[0] = 0, Ds[1] = 0, Ds[2] = 0, !ss && !fs) return Ds;
+            const Ks = null !== ss && void 0 !== ss ? ss : ks(null !== fs && void 0 !== fs ? fs : Qs, Qs),
+              ls = null !== fs && void 0 !== fs ? fs : ks(null !== ss && void 0 !== ss ? ss : Qs, Qs),
+              Fs = ss ? Ts : ws,
+              vs = fs ? ws : Ts,
+              Us = cs(Ks, Qs),
+              Hs = cs(Qs, ls);
+            if (Us < ys || Hs < ys) return Ds;
+            const as = Math.sqrt(Us),
+              Bs = Math.sqrt(Hs),
+              Os = (as + Bs) / (Fs + vs);
+            for (let As = 0; As < 3; As++) {
+              const ss = (Qs[As] - Ks[As]) / as - (ls[As] - Ks[As]) / (as + Bs) + (ls[As] - Qs[As]) / Bs;
+              Ds[As] = ss * Os
             }
-            return PC
-          }(lC >= 0 ? this.nodes[lC].position : null, CC.position, oC >= 0 ? this.nodes[oC].position : null, this.prevGaps[DC], this.nextGaps[DC], [0, 0, 0])
-        })), this.aim = new sC(this.nodes, this.velocities, this.prevNodes, this.nextNodes, DC)
+            return Ds
+          }(fs >= 0 ? this.nodes[fs].position : null, ss.position, Ts >= 0 ? this.nodes[Ts].position : null, this.prevGaps[Qs], this.nextGaps[Qs], [0, 0, 0])
+        })), this.aim = new ds(this.nodes, this.velocities, this.prevNodes, this.nextNodes, Qs)
       }
-      sample(CC, DC, lC, oC) {
-        const aC = this.findSegment(this.pathTime(CC));
-        this.samplePosition(aC, oC.position), this.aim.sample(aC, DC, oC);
+      sample(ss, Qs, fs, Ts) {
+        const ws = this.findSegment(this.pathTime(ss));
+        this.samplePosition(ws, Ts.position), this.aim.sample(ws, Qs, Ts);
         const {
-          beforeIndex: PC,
-          afterIndex: AC
-        } = aC;
-        oC.fov = SC(aC, PC >= 0 ? this.fovAt(PC, lC) : 0, this.fovAt(aC.index, lC), this.fovAt(aC.toIndex, lC), AC >= 0 ? this.fovAt(AC, lC) : 0, PC >= 0, AC >= 0)
+          beforeIndex: Ds,
+          afterIndex: Ks
+        } = ws;
+        Ts.fov = Zs(ws, Ds >= 0 ? this.fovAt(Ds, fs) : 0, this.fovAt(ws.index, fs), this.fovAt(ws.toIndex, fs), Ks >= 0 ? this.fovAt(Ks, fs) : 0, Ds >= 0, Ks >= 0)
       }
-      pathTime(CC) {
-        const DC = this.nodes[0].timeMs;
-        if (this.loopMs <= 0 || CC <= DC) return CC;
-        const lC = CC - DC;
-        return DC + lC - this.loopMs * Math.floor(lC / this.loopMs)
+      pathTime(ss) {
+        const Qs = this.nodes[0].timeMs;
+        if (this.loopMs <= 0 || ss <= Qs) return ss;
+        const fs = ss - Qs;
+        return Qs + fs - this.loopMs * Math.floor(fs / this.loopMs)
       }
-      findSegment(CC) {
-        const DC = this.nodes,
-          lC = this.segment;
-        let oC = lC.index;
-        for (CC < DC[oC].timeMs && (oC = 0); oC < DC.length - 2 && DC[oC + 1].timeMs <= CC;) oC++;
-        const aC = Math.min(oC + 1, DC.length - 1),
-          AC = DC[aC].timeMs - DC[oC].timeMs;
-        return lC.index = oC, lC.toIndex = aC, lC.segmentMs = AC, lC.u = AC > 0 ? (0, PC.s)((CC - DC[oC].timeMs) / AC, DC[oC].easing) : 1, lC.curved = this.smooth && AC > 0, lC.beforeIndex = this.prevNodes[oC], lC.afterIndex = this.nextNodes[aC], lC.beforeMs = this.prevGaps[oC], lC.afterMs = this.nextGaps[aC], lC
+      findSegment(ss) {
+        const Qs = this.nodes,
+          fs = this.segment;
+        let Ts = fs.index;
+        for (ss < Qs[Ts].timeMs && (Ts = 0); Ts < Qs.length - 2 && Qs[Ts + 1].timeMs <= ss;) Ts++;
+        const ws = Math.min(Ts + 1, Qs.length - 1),
+          Ks = Qs[ws].timeMs - Qs[Ts].timeMs;
+        return fs.index = Ts, fs.toIndex = ws, fs.segmentMs = Ks, fs.u = Ks > 0 ? (0, Ds.l)((ss - Qs[Ts].timeMs) / Ks, Qs[Ts].easing) : 1, fs.curved = this.smooth && Ks > 0, fs.beforeIndex = this.prevNodes[Ts], fs.afterIndex = this.nextNodes[ws], fs.beforeMs = this.prevGaps[Ts], fs.afterMs = this.nextGaps[ws], fs
       }
-      samplePosition(CC, DC) {
+      samplePosition(ss, Qs) {
         const {
-          fromTangent: lC,
-          toTangent: oC,
-          curved: aC
-        } = CC, PC = this.nodes[CC.index].position, AC = this.nodes[CC.toIndex].position;
-        nC(this.velocities[CC.index], PC, AC, CC.segmentMs, aC, lC), nC(this.velocities[CC.toIndex], PC, AC, CC.segmentMs, aC, oC);
-        const KC = CC.u;
-        for (let LC = 0; LC < 3; LC++) DC[LC] = aC ? RC(PC[LC], lC[LC], AC[LC], oC[LC], KC) : PC[LC] + (AC[LC] - PC[LC]) * KC
+          fromTangent: fs,
+          toTangent: Ts,
+          curved: ws
+        } = ss, Ds = this.nodes[ss.index].position, Ks = this.nodes[ss.toIndex].position;
+        Gs(this.velocities[ss.index], Ds, Ks, ss.segmentMs, ws, fs), Gs(this.velocities[ss.toIndex], Ds, Ks, ss.segmentMs, ws, Ts);
+        const ls = ss.u;
+        for (let Fs = 0; Fs < 3; Fs++) Qs[Fs] = ws ? ns(Ds[Fs], fs[Fs], Ks[Fs], Ts[Fs], ls) : Ds[Fs] + (Ks[Fs] - Ds[Fs]) * ls
       }
-      fovAt(CC, DC) {
-        var lC;
-        return null !== (lC = this.nodes[CC].keyframe.fov) && void 0 !== lC ? lC : DC
+      fovAt(ss, Qs) {
+        var fs;
+        return null !== (fs = this.nodes[ss].keyframe.fov) && void 0 !== fs ? fs : Qs
       }
-      neighbour(CC, DC) {
-        const lC = this.nodes.length - 1,
-          oC = CC + DC;
-        return oC >= 0 && oC <= lC ? oC : this.loopMs <= 0 || lC < 2 ? -1 : oC < 0 ? lC - 1 : 1
+      neighbour(ss, Qs) {
+        const fs = this.nodes.length - 1,
+          Ts = ss + Qs;
+        return Ts >= 0 && Ts <= fs ? Ts : this.loopMs <= 0 || fs < 2 ? -1 : Ts < 0 ? fs - 1 : 1
       }
-      gapMs(CC, DC) {
-        const lC = this.nodes.length - 1;
-        if (1 === DC) {
-          const DC = CC === lC ? 0 : CC;
-          return this.nodes[DC + 1].timeMs - this.nodes[DC].timeMs
+      gapMs(ss, Qs) {
+        const fs = this.nodes.length - 1;
+        if (1 === Qs) {
+          const Qs = ss === fs ? 0 : ss;
+          return this.nodes[Qs + 1].timeMs - this.nodes[Qs].timeMs
         }
-        const oC = 0 === CC ? lC : CC;
-        return this.nodes[oC].timeMs - this.nodes[oC - 1].timeMs
+        const Ts = 0 === ss ? fs : ss;
+        return this.nodes[Ts].timeMs - this.nodes[Ts - 1].timeMs
       }
     }
 
-    function TC(CC, DC, lC) {
-      return null !== lC && Number.isFinite(lC) ? (CC.set(DC, lC), lC) : CC.get(DC)
+    function us(ss, Qs, fs) {
+      return null !== fs && Number.isFinite(fs) ? (ss.set(Qs, fs), fs) : ss.get(Qs)
     }
-    class dC {
-      constructor(CC) {
-        this.Zc = CC, this.lastFeet = new Map, this.lastAimPoints = new Map, this.lastHeadings = new Map, this.lastPitches = new Map, this.lastLookHeadings = new Map, this.readFeet = void 0, this.readAimPoint = void 0, this.readFeet = DC => CC.getEntityPosition(DC), this.readAimPoint = DC => CC.getEntityAimPoint(DC)
+    class Is {
+      constructor(ss) {
+        this.tH = ss, this.lastFeet = new Map, this.lastAimPoints = new Map, this.lastHeadings = new Map, this.lastPitches = new Map, this.lastLookHeadings = new Map, this.readFeet = void 0, this.readAimPoint = void 0, this.readFeet = Qs => ss.getEntityPosition(Qs), this.readAimPoint = Qs => ss.getEntityAimPoint(Qs)
       }
-      aimPoint(CC) {
-        return "string" !== typeof CC ? (0, LC.w)(CC, 3) ? CC : null : this.resolve(CC, this.readAimPoint, this.lastAimPoints)
+      aimPoint(ss) {
+        return "string" !== typeof ss ? (0, Fs.l)(ss, 3) ? ss : null : this.resolve(ss, this.readAimPoint, this.lastAimPoints)
       }
-      currentAimPoint(CC) {
-        const DC = "string" === typeof CC ? this.Zc.getEntityAimPoint(CC) : CC;
-        return DC && (0, LC.w)(DC, 3) ? DC : null
+      currentAimPoint(ss) {
+        const Qs = "string" === typeof ss ? this.tH.getEntityAimPoint(ss) : ss;
+        return Qs && (0, Fs.l)(Qs, 3) ? Qs : null
       }
-      feetPosition(CC) {
-        return this.resolve(CC, this.readFeet, this.lastFeet)
+      feetPosition(ss) {
+        return this.resolve(ss, this.readFeet, this.lastFeet)
       }
-      heading(CC) {
-        const DC = TC(this.lastHeadings, CC, this.Zc.getEntityHeading(CC));
-        return void 0 !== DC ? DC : CC === this.Zc.localPlayerId ? 0 : this.heading(this.Zc.localPlayerId)
+      heading(ss) {
+        const Qs = us(this.lastHeadings, ss, this.tH.getEntityHeading(ss));
+        return void 0 !== Qs ? Qs : ss === this.tH.localPlayerId ? 0 : this.heading(this.tH.localPlayerId)
       }
-      pitch(CC) {
-        var DC;
-        return null !== (DC = TC(this.lastPitches, CC, this.Zc.getEntityPitch(CC))) && void 0 !== DC ? DC : 0
+      pitch(ss) {
+        var Qs;
+        return null !== (Qs = us(this.lastPitches, ss, this.tH.getEntityPitch(ss))) && void 0 !== Qs ? Qs : 0
       }
-      lookHeading(CC) {
-        var DC;
-        return null !== (DC = TC(this.lastLookHeadings, CC, this.Zc.getEntityLookHeading(CC))) && void 0 !== DC ? DC : this.heading(CC)
+      lookHeading(ss) {
+        var Qs;
+        return null !== (Qs = us(this.lastLookHeadings, ss, this.tH.getEntityLookHeading(ss))) && void 0 !== Qs ? Qs : this.heading(ss)
       }
-      resolve(CC, DC, lC) {
-        const oC = DC(CC);
-        let aC = lC.get(CC);
-        return oC && (0, LC.w)(oC, 3) ? (aC || (aC = [0, 0, 0], lC.set(CC, aC)), aC[0] = oC[0], aC[1] = oC[1], aC[2] = oC[2], aC) : aC || (CC === this.Zc.localPlayerId ? null : this.resolve(this.Zc.localPlayerId, DC, lC))
+      resolve(ss, Qs, fs) {
+        const Ts = Qs(ss);
+        let ws = fs.get(ss);
+        return Ts && (0, Fs.l)(Ts, 3) ? (ws || (ws = [0, 0, 0], fs.set(ss, ws)), ws[0] = Ts[0], ws[1] = Ts[1], ws[2] = Ts[2], ws) : ws || (ss === this.tH.localPlayerId ? null : this.resolve(this.tH.localPlayerId, Qs, fs))
       }
     }
-    const MC = 20 * Math.PI / 180,
-      IC = Math.cos(MC);
-    class eC {
+    const ps = 20 * Math.PI / 180,
+      xs = Math.cos(ps);
+    class qs {
       constructor() {
         this.distance = -1, this.nearest = new Float64Array(8).fill(1 / 0), this.nearestDir = new Float64Array(24), this.slice = 0, this.sliceLeftMs = 50
       }
-      update(CC, DC, lC, oC) {
-        this.advance(oC);
-        const aC = this.slice;
-        CC < DC && (CC < this.nearest[aC] || !this.holdsAlong(aC, lC)) && (this.nearest[aC] = CC, this.nearestDir.set(lC, 3 * aC));
-        let PC = Math.min(CC, DC);
-        for (let LC = 0; LC < 8; LC++) this.nearest[LC] < PC && this.holdsAlong(LC, lC) && (PC = this.nearest[LC]);
-        const AC = this.distance,
-          KC = AC < 0 || PC <= AC ? PC : PC + (AC - PC) * Math.exp(-oC / 150);
-        return DC - KC < .001 ? (this.reset(), DC) : (this.distance = KC, KC)
+      update(ss, Qs, fs, Ts) {
+        this.advance(Ts);
+        const ws = this.slice;
+        ss < Qs && (ss < this.nearest[ws] || !this.holdsAlong(ws, fs)) && (this.nearest[ws] = ss, this.nearestDir.set(fs, 3 * ws));
+        let Ds = Math.min(ss, Qs);
+        for (let Fs = 0; Fs < 8; Fs++) this.nearest[Fs] < Ds && this.holdsAlong(Fs, fs) && (Ds = this.nearest[Fs]);
+        const Ks = this.distance,
+          ls = Ks < 0 || Ds <= Ks ? Ds : Ds + (Ks - Ds) * Math.exp(-Ts / 150);
+        return Qs - ls < .001 ? (this.reset(), Qs) : (this.distance = ls, ls)
       }
       reset() {
         this.distance = -1, this.clearHold()
       }
-      mF(CC) {
-        this.distance = CC.distance, this.nearest.set(CC.nearest), this.nearestDir.set(CC.nearestDir), this.slice = CC.slice, this.sliceLeftMs = CC.sliceLeftMs
+      RJ(ss) {
+        this.distance = ss.distance, this.nearest.set(ss.nearest), this.nearestDir.set(ss.nearestDir), this.slice = ss.slice, this.sliceLeftMs = ss.sliceLeftMs
       }
       clearHold() {
         this.nearest.fill(1 / 0), this.slice = 0, this.sliceLeftMs = 50
       }
-      holdsAlong(CC, DC) {
-        const lC = 3 * CC;
-        return DC[0] * this.nearestDir[lC] + DC[1] * this.nearestDir[lC + 1] + DC[2] * this.nearestDir[lC + 2] >= IC
+      holdsAlong(ss, Qs) {
+        const fs = 3 * ss;
+        return Qs[0] * this.nearestDir[fs] + Qs[1] * this.nearestDir[fs + 1] + Qs[2] * this.nearestDir[fs + 2] >= xs
       }
-      advance(CC) {
-        if (CC >= 400) this.clearHold();
+      advance(ss) {
+        if (ss >= 400) this.clearHold();
         else
-          for (this.sliceLeftMs -= CC; this.sliceLeftMs <= 0;) this.slice = (this.slice + 1) % 8, this.nearest[this.slice] = 1 / 0, this.sliceLeftMs += 50
+          for (this.sliceLeftMs -= ss; this.sliceLeftMs <= 0;) this.slice = (this.slice + 1) % 8, this.nearest[this.slice] = 1 / 0, this.sliceLeftMs += 50
       }
     }
 
-    function qC(CC) {
+    function ms(ss) {
       return {
-        heading: CC.heading,
-        pitch: CC.pitch
+        heading: ss.heading,
+        pitch: ss.pitch
       }
     }
 
-    function tC(CC, DC) {
-      Number.isFinite(CC.heading) && Number.isFinite(CC.pitch) || (0, aC.j)(DC, CC)
+    function is(ss, Qs) {
+      Number.isFinite(ss.heading) && Number.isFinite(ss.pitch) || (0, ws.l)(Qs, ss)
     }
 
-    function FC(CC, DC, lC, oC, PC) {
-      if (DC) return void(0, aC.m)(DC, PC);
-      const AC = oC.aimPoint(lC);
-      AC && (0, aC.s)(CC, AC, PC)
+    function Vs(ss, Qs, fs, Ts, Ds) {
+      if (Qs) return void(0, ws.p)(Qs, Ds);
+      const Ks = Ts.aimPoint(fs);
+      Ks && (0, ws.v)(ss, Ks, Ds)
     }
-    class JC {
-      constructor(CC, DC, lC, oC) {
-        this.settings = CC, this.Zc = DC, this.targets = lC, this.base = void 0, this.base = qC(oC)
+    class Es {
+      constructor(ss, Qs, fs, Ts) {
+        this.settings = ss, this.tH = Qs, this.targets = fs, this.base = void 0, this.base = ms(Ts)
       }
-      update(CC, DC, lC) {
-        var oC;
-        const aC = this.settings;
-        (0, LC.m)(aC.position, lC.position), FC(aC.position, aC.lookDirection, null !== (oC = aC.lookAt) && void 0 !== oC ? oC : this.Zc.localPlayerId, this.targets, this.base), DC.apply(this.base, lC), lC.fov = kC(aC, this.Zc)
+      update(ss, Qs, fs) {
+        var Ts;
+        const ws = this.settings;
+        (0, Fs.g)(ws.position, fs.position), Vs(ws.position, ws.lookDirection, null !== (Ts = ws.lookAt) && void 0 !== Ts ? Ts : this.tH.localPlayerId, this.targets, this.base), Qs.apply(this.base, fs), fs.fov = Bs(ws, this.tH)
       }
-      continueFrom(CC) {
-        CC instanceof JC && (0, aC.j)(CC.base, this.base)
+      continueFrom(ss) {
+        ss instanceof Es && (0, ws.l)(ss.base, this.base)
       }
-      reset(CC) {
-        tC(this.base, CC)
+      reset(ss) {
+        is(this.base, ss)
       }
     }
-    class OC {
-      constructor(CC, DC, lC, oC) {
-        this.settings = CC, this.Zc = DC, this.targets = lC, this.base = void 0, this.goal = void 0, this.lastFeet = [0, 0, 0], this.foundFeet = !1, this.smoothed = [0, 0, 0], this.Zy = [0, 0, 0], this.started = !1, this.pull = new eC, this.toCamera = [0, 0, 0], this.aimOrigin = [0, 0, 0], this.eyeHeading = NaN, this.eyePitch = NaN, this.base = qC(oC), this.goal = [...oC.position]
+    class zs {
+      constructor(ss, Qs, fs, Ts) {
+        this.settings = ss, this.tH = Qs, this.targets = fs, this.base = void 0, this.goal = void 0, this.lastFeet = [0, 0, 0], this.foundFeet = !1, this.smoothed = [0, 0, 0], this.vM = [0, 0, 0], this.started = !1, this.pull = new qs, this.toCamera = [0, 0, 0], this.aimOrigin = [0, 0, 0], this.eyeHeading = NaN, this.eyePitch = NaN, this.base = ms(Ts), this.goal = [...Ts.position]
       }
-      update(CC, DC, lC) {
-        var oC, PC;
-        const AC = this.settings,
-          KC = null !== (oC = AC.target) && void 0 !== oC ? oC : this.Zc.localPlayerId,
-          vC = this.targets.feetPosition(KC),
-          bC = "eye" === AC.anchor;
-        let cC = !1;
-        var hC;
-        vC && (cC = this.foundFeet && xC(this.lastFeet, vC) > 32 + .1 * CC, (0, LC.m)(vC, this.lastFeet), this.foundFeet = !0, this.placeGoal(null !== (hC = bC ? this.targets.aimPoint(KC) : null) && void 0 !== hC ? hC : vC, KC));
-        const rC = null !== (PC = AC.smoothMs) && void 0 !== PC ? PC : 0;
-        !this.started || rC < 1 || cC ? ((0, LC.m)(this.goal, this.smoothed), this.Zy.fill(0), this.started = !0) : QC(this.smoothed, this.Zy, this.goal, rC, CC), cC && this.pull.reset(), (0, LC.m)(this.smoothed, lC.position);
-        const yC = !0 === AC.avoidTerrain ? this.pullIn(KC, CC, lC) : 1;
-        let iC = this.goal;
-        if ("target" === AC.offsetSpace) iC = lC.position;
-        else if (yC < 1) {
-          iC = this.aimOrigin;
-          for (let CC = 0; CC < 3; CC++) iC[CC] = lC.position[CC] + (this.goal[CC] - this.smoothed[CC]) * yC
+      update(ss, Qs, fs) {
+        var Ts, Ds;
+        const Ks = this.settings,
+          ls = null !== (Ts = Ks.target) && void 0 !== Ts ? Ts : this.tH.localPlayerId,
+          vs = this.targets.feetPosition(ls),
+          Us = "eye" === Ks.anchor;
+        let Hs = !1;
+        var as;
+        vs && (Hs = this.foundFeet && cs(this.lastFeet, vs) > 32 + .1 * ss, (0, Fs.g)(vs, this.lastFeet), this.foundFeet = !0, this.placeGoal(null !== (as = Us ? this.targets.aimPoint(ls) : null) && void 0 !== as ? as : vs, ls));
+        const As = null !== (Ds = Ks.smoothMs) && void 0 !== Ds ? Ds : 0;
+        !this.started || As < 1 || Hs ? ((0, Fs.g)(this.goal, this.smoothed), this.vM.fill(0), this.started = !0) : Os(this.smoothed, this.vM, this.goal, As, ss), Hs && this.pull.reset(), (0, Fs.g)(this.smoothed, fs.position);
+        const Ms = !0 === Ks.avoidTerrain ? this.pullIn(ls, ss, fs) : 1;
+        let ys = this.goal;
+        if ("target" === Ks.offsetSpace) ys = fs.position;
+        else if (Ms < 1) {
+          ys = this.aimOrigin;
+          for (let ss = 0; ss < 3; ss++) ys[ss] = fs.position[ss] + (this.goal[ss] - this.smoothed[ss]) * Ms
         }
-        if (bC && !AC.lookDirection && void 0 === AC.lookAt) {
-          const DC = this.targets.lookHeading(KC),
-            lC = this.targets.pitch(KC),
-            oC = 1 - Math.exp(-CC / 50),
-            PC = (0, aC.v)(this.eyeHeading + (0, aC.y)(this.eyeHeading, DC) * oC),
-            AC = this.eyePitch + (lC - this.eyePitch) * oC,
-            LC = KC !== this.Zc.localPlayerId && Number.isFinite(PC) && Number.isFinite(AC) && !cC;
-          this.eyeHeading = LC ? PC : (0, aC.v)(DC), this.eyePitch = LC ? AC : lC, this.base.heading = this.eyeHeading, this.base.pitch = this.eyePitch
+        if (Us && !Ks.lookDirection && void 0 === Ks.lookAt) {
+          const Qs = this.targets.lookHeading(ls),
+            fs = this.targets.pitch(ls),
+            Ts = 1 - Math.exp(-ss / 50),
+            Ds = (0, ws.z)(this.eyeHeading + (0, ws.C)(this.eyeHeading, Qs) * Ts),
+            Ks = this.eyePitch + (fs - this.eyePitch) * Ts,
+            Fs = ls !== this.tH.localPlayerId && Number.isFinite(Ds) && Number.isFinite(Ks) && !Hs;
+          this.eyeHeading = Fs ? Ds : (0, ws.z)(Qs), this.eyePitch = Fs ? Ks : fs, this.base.heading = this.eyeHeading, this.base.pitch = this.eyePitch
         } else {
-          var XC;
-          this.eyeHeading = NaN, this.eyePitch = NaN, FC(iC, AC.lookDirection, null !== (XC = AC.lookAt) && void 0 !== XC ? XC : KC, this.targets, this.base)
+          var es;
+          this.eyeHeading = NaN, this.eyePitch = NaN, Vs(ys, Ks.lookDirection, null !== (es = Ks.lookAt) && void 0 !== es ? es : ls, this.targets, this.base)
         }
-        DC.apply(this.base, lC), lC.fov = kC(AC, this.Zc)
+        Qs.apply(this.base, fs), fs.fov = Bs(Ks, this.tH)
       }
-      continueFrom(CC) {
-        CC instanceof OC && (0, oC.q)(CC.settings.target, this.settings.target) && ((0, aC.j)(CC.base, this.base), (0, LC.m)(CC.goal, this.goal), (0, LC.m)(CC.lastFeet, this.lastFeet), this.foundFeet = CC.foundFeet, (0, LC.m)(CC.smoothed, this.smoothed), (0, LC.m)(CC.Zy, this.Zy), this.started = CC.started, this.eyeHeading = CC.eyeHeading, this.eyePitch = CC.eyePitch, !0 === CC.settings.avoidTerrain && this.pull.mF(CC.pull))
+      continueFrom(ss) {
+        ss instanceof zs && (0, Ts.z)(ss.settings.target, this.settings.target) && ((0, ws.l)(ss.base, this.base), (0, Fs.g)(ss.goal, this.goal), (0, Fs.g)(ss.lastFeet, this.lastFeet), this.foundFeet = ss.foundFeet, (0, Fs.g)(ss.smoothed, this.smoothed), (0, Fs.g)(ss.vM, this.vM), this.started = ss.started, this.eyeHeading = ss.eyeHeading, this.eyePitch = ss.eyePitch, !0 === ss.settings.avoidTerrain && this.pull.RJ(ss.pull))
       }
-      reset(CC) {
-        tC(this.base, CC), this.Zy.fill(0), this.started = !1, this.pull.reset(), this.eyeHeading = NaN, this.eyePitch = NaN
+      reset(ss) {
+        is(this.base, ss), this.vM.fill(0), this.started = !1, this.pull.reset(), this.eyeHeading = NaN, this.eyePitch = NaN
       }
-      pullIn(CC, DC, lC) {
-        const oC = this.targets.aimPoint(CC),
-          aC = lC.position,
-          PC = oC ? xC(oC, aC) : NaN;
-        if (!oC || !(PC > 0)) return this.pull.reset(), 1;
-        const AC = this.toCamera;
-        for (let LC = 0; LC < 3; LC++) AC[LC] = (aC[LC] - oC[LC]) / PC;
-        const KC = this.pull.update(function(CC, DC, lC, oC) {
-          const aC = CC.raycastTerrain(DC, lC, oC);
-          return null !== aC && Number.isFinite(aC) ? Math.min(oC, Math.max(0, aC - .2)) : oC
-        }(this.Zc, oC, AC, PC), PC, AC, DC);
-        if (KC >= PC) return 1;
-        for (let LC = 0; LC < 3; LC++) aC[LC] = oC[LC] + AC[LC] * KC;
-        return KC / PC
+      pullIn(ss, Qs, fs) {
+        const Ts = this.targets.aimPoint(ss),
+          ws = fs.position,
+          Ds = Ts ? cs(Ts, ws) : NaN;
+        if (!Ts || !(Ds > 0)) return this.pull.reset(), 1;
+        const Ks = this.toCamera;
+        for (let Fs = 0; Fs < 3; Fs++) Ks[Fs] = (ws[Fs] - Ts[Fs]) / Ds;
+        const ls = this.pull.update(function(ss, Qs, fs, Ts) {
+          const ws = ss.raycastTerrain(Qs, fs, Ts);
+          return null !== ws && Number.isFinite(ws) ? Math.min(Ts, Math.max(0, ws - .2)) : Ts
+        }(this.tH, Ts, Ks, Ds), Ds, Ks, Qs);
+        if (ls >= Ds) return 1;
+        for (let Fs = 0; Fs < 3; Fs++) ws[Fs] = Ts[Fs] + Ks[Fs] * ls;
+        return ls / Ds
       }
-      placeGoal(CC, DC) {
-        const lC = this.settings.offset;
-        let oC = lC[0],
-          aC = lC[2];
+      placeGoal(ss, Qs) {
+        const fs = this.settings.offset;
+        let Ts = fs[0],
+          ws = fs[2];
         if ("target" === this.settings.offsetSpace) {
-          const CC = this.targets.heading(DC),
-            PC = Math.cos(CC),
-            AC = Math.sin(CC);
-          oC = lC[0] * PC + lC[2] * AC, aC = -lC[0] * AC + lC[2] * PC
+          const ss = this.targets.heading(Qs),
+            Ds = Math.cos(ss),
+            Ks = Math.sin(ss);
+          Ts = fs[0] * Ds + fs[2] * Ks, ws = -fs[0] * Ks + fs[2] * Ds
         }
-        this.goal[0] = CC[0] + oC, this.goal[1] = CC[1] + lC[1], this.goal[2] = CC[2] + aC
+        this.goal[0] = ss[0] + Ts, this.goal[1] = ss[1] + fs[1], this.goal[2] = ss[2] + ws
       }
     }
-    class VC {
-      constructor(CC, DC, lC, oC) {
-        var aC, PC;
-        this.settings = CC, this.Zc = DC, this.sampler = void 0, this.base = void 0, this.resolveTarget = void 0, this.elapsedMs = 0, this.sampler = CC.keyframes.length > 0 ? new UC(CC.keyframes, null === (aC = CC.smooth) || void 0 === aC || aC, null !== (PC = CC.loop) && void 0 !== PC && PC) : null, this.base = (0, LC.i)(oC, (0, LC.q)()), this.resolveTarget = CC => lC.aimPoint(CC)
+    class Ys {
+      constructor(ss, Qs, fs, Ts) {
+        var ws, Ds;
+        this.settings = ss, this.tH = Qs, this.sampler = void 0, this.base = void 0, this.resolveTarget = void 0, this.elapsedMs = 0, this.sampler = ss.keyframes.length > 0 ? new rs(ss.keyframes, null === (ws = ss.smooth) || void 0 === ws || ws, null !== (Ds = ss.loop) && void 0 !== Ds && Ds) : null, this.base = (0, Fs.f)(Ts, (0, Fs.i)()), this.resolveTarget = ss => fs.aimPoint(ss)
       }
-      update(CC, DC, lC) {
-        this.elapsedMs += CC;
-        const oC = kC(this.settings, this.Zc);
-        this.sampler ? this.sampler.sample(this.elapsedMs, this.resolveTarget, oC, this.base) : this.base.fov = oC, (0, LC.m)(this.base.position, lC.position), lC.fov = this.base.fov, DC.apply(this.base, lC)
+      update(ss, Qs, fs) {
+        this.elapsedMs += ss;
+        const Ts = Bs(this.settings, this.tH);
+        this.sampler ? this.sampler.sample(this.elapsedMs, this.resolveTarget, Ts, this.base) : this.base.fov = Ts, (0, Fs.g)(this.base.position, fs.position), fs.fov = this.base.fov, Qs.apply(this.base, fs)
       }
-      continueFrom(CC) {
-        CC instanceof VC && (0, oC.q)(CC.settings.keyframes, this.settings.keyframes) && (this.elapsedMs = CC.elapsedMs, (0, LC.i)(CC.base, this.base))
+      continueFrom(ss) {
+        ss instanceof Ys && (0, Ts.z)(ss.settings.keyframes, this.settings.keyframes) && (this.elapsedMs = ss.elapsedMs, (0, Fs.f)(ss.base, this.base))
       }
-      reset(CC) {
-        tC(this.base, CC), Number.isFinite(this.elapsedMs) || (this.elapsedMs = 0)
+      reset(ss) {
+        is(this.base, ss), Number.isFinite(this.elapsedMs) || (this.elapsedMs = 0)
       }
     }
 
-    function HC(CC, DC) {
-      return (0, oC.u)(CC, DC)
+    function gs(ss, Qs) {
+      return (0, Ts.C)(ss, Qs)
     }
-    class WC {
-      constructor(CC, DC, lC) {
-        var oC;
-        this.settings = CC, this.Zc = DC, this.pose = void 0, this.lastGoodPose = void 0, this.look = void 0, this.targets = void 0, this.mode = void 0, this.warnedNonFinite = !1;
-        const aC = null !== lC && lC.settings.mode === CC.mode,
-          PC = aC ? lC.pose : DC.getDefaultPose();
-        this.pose = (0, LC.i)(PC, (0, LC.q)()), this.lastGoodPose = (0, LC.i)(aC ? lC.lastGoodPose : PC, (0, LC.q)()), this.look = new yC(CC.playerLook), this.targets = null !== (oC = null === lC || void 0 === lC ? void 0 : lC.targets) && void 0 !== oC ? oC : new dC(DC);
-        const AC = (0, LC.i)(PC, (0, LC.q)());
-        aC && lC.look.unapply(AC, AC), this.mode = function(CC, DC, lC, oC) {
-          switch (CC.mode) {
+    class bs {
+      constructor(ss, Qs, fs) {
+        var Ts;
+        this.settings = ss, this.tH = Qs, this.pose = void 0, this.lastGoodPose = void 0, this.look = void 0, this.targets = void 0, this.mode = void 0, this.warnedNonFinite = !1;
+        const ws = null !== fs && fs.settings.mode === ss.mode,
+          Ds = ws ? fs.pose : Qs.getDefaultPose();
+        this.pose = (0, Fs.f)(Ds, (0, Fs.i)()), this.lastGoodPose = (0, Fs.f)(ws ? fs.lastGoodPose : Ds, (0, Fs.i)()), this.look = new Ms(ss.playerLook), this.targets = null !== (Ts = null === fs || void 0 === fs ? void 0 : fs.targets) && void 0 !== Ts ? Ts : new Is(Qs);
+        const Ks = (0, Fs.f)(Ds, (0, Fs.i)());
+        ws && fs.look.unapply(Ks, Ks), this.mode = function(ss, Qs, fs, Ts) {
+          switch (ss.mode) {
             case "fixed":
-              return new JC(CC, DC, lC, oC);
+              return new Es(ss, Qs, fs, Ts);
             case "follow":
-              return new OC(CC, DC, lC, oC);
+              return new zs(ss, Qs, fs, Ts);
             case "path":
-              return new VC(CC, DC, lC, oC);
+              return new Ys(ss, Qs, fs, Ts);
             case "frame":
-              return new rC(CC, DC, lC, oC)
+              return new As(ss, Qs, fs, Ts)
           }
-        }(CC, DC, this.targets, AC), aC && (this.look.continueFrom(lC.look), this.mode.continueFrom(lC.mode))
+        }(ss, Qs, this.targets, Ks), ws && (this.look.continueFrom(fs.look), this.mode.continueFrom(fs.mode))
       }
-      update(CC, DC) {
-        return this.look.update(CC, DC), this.mode.update(CC, this.look, this.pose), (0, LC.t)(this.pose) ? (0, LC.i)(this.pose, this.lastGoodPose) : (this.warnedNonFinite || (console.warn("Scripted camera produced a non-finite pose; holding the last good one"), this.warnedNonFinite = !0), (0, LC.i)(this.lastGoodPose, this.pose), this.mode.reset((0, LC.t)(this.lastGoodPose) ? this.lastGoodPose : this.Zc.getDefaultPose())), this.pose
+      update(ss, Qs) {
+        return this.look.update(ss, Qs), this.mode.update(ss, this.look, this.pose), (0, Fs.j)(this.pose) ? (0, Fs.f)(this.pose, this.lastGoodPose) : (this.warnedNonFinite || (console.warn("Scripted camera produced a non-finite pose; holding the last good one"), this.warnedNonFinite = !0), (0, Fs.f)(this.lastGoodPose, this.pose), this.mode.reset((0, Fs.j)(this.lastGoodPose) ? this.lastGoodPose : this.tH.getDefaultPose())), this.pose
       }
     }
 
-    function mC(CC) {
-      return [0, 0, CC[2], CC[3]]
+    function Ws(ss) {
+      return [0, 0, ss[2], ss[3]]
     }
-    class fC {
-      constructor(CC) {
-        this.Zc = CC, this.settings = {
+    class Xs {
+      constructor(ss) {
+        this.tH = ss, this.settings = {
           mode: "default"
-        }, this.pending = null, this.fade = new KC, this.shot = null, this.blend = null, this.mixed = (0, LC.q)(), this.output = (0, LC.q)(), this.hasOutput = !1, this.loadingPositions = [], this.loadingSlots = Array.from({
+        }, this.pending = null, this.fade = new ls, this.shot = null, this.blend = null, this.mixed = (0, Fs.i)(), this.output = (0, Fs.i)(), this.hasOutput = !1, this.loadingPositions = [], this.loadingSlots = Array.from({
           length: 3
         }, (() => [0, 0, 0]))
       }
-      setSettings(CC) {
-        const DC = (0, vC.d)(CC);
-        if ((0, oC.q)(DC, this.pending ? this.pending.settings : this.settings)) return;
-        const lC = HC(this.settings, DC);
-        if (void 0 !== DC.transition && !lC) return this.pending = {
-          settings: DC,
-          shot: "default" === DC.mode ? null : new WC(DC, this.Zc, null)
-        }, void this.fade.fadeOut(DC.transition);
-        const aC = null !== this.pending;
-        this.pending = null, !aC && lC || this.fade.fadeIn(oC.l.minTransitionFadeMs), this.show(DC, !1)
+      setSettings(ss) {
+        const Qs = (0, vs.d)(ss);
+        if ((0, Ts.z)(Qs, this.pending ? this.pending.settings : this.settings)) return;
+        const fs = gs(this.settings, Qs);
+        if (void 0 !== Qs.transition && !fs) return this.pending = {
+          settings: Qs,
+          shot: "default" === Qs.mode ? null : new bs(Qs, this.tH, null)
+        }, void this.fade.fadeOut(Qs.transition);
+        const ws = null !== this.pending;
+        this.pending = null, !ws && fs || this.fade.fadeIn(Ts.p.minTransitionFadeMs), this.show(Qs, !1)
       }
-      show(CC, DC) {
-        var lC, aC;
-        if ((0, oC.q)(CC, this.settings)) return;
-        const AC = !DC && HC(this.settings, CC);
-        this.settings = CC;
-        const KC = null !== this.blend && this.blend.elapsedMs > 0,
-          vC = (0, LC.i)(this.hasOutput ? this.output : this.Zc.getDefaultPose(), (0, LC.q)());
-        if (this.shot = "default" === CC.mode ? null : new WC(CC, this.Zc, DC ? null : this.shot), AC) return;
-        const bC = DC || !this.shot && !this.hasOutput ? 0 : null !== (lC = CC.blendInMs) && void 0 !== lC ? lC : 0;
-        if (bC <= 0) return void(this.blend = null);
-        const cC = (0, PC.v)(null !== (aC = CC.blendEasing) && void 0 !== aC ? aC : "easeInOut");
+      show(ss, Qs) {
+        var fs, ws;
+        if ((0, Ts.z)(ss, this.settings)) return;
+        const Ks = !Qs && gs(this.settings, ss);
+        this.settings = ss;
+        const ls = null !== this.blend && this.blend.elapsedMs > 0,
+          vs = (0, Fs.f)(this.hasOutput ? this.output : this.tH.getDefaultPose(), (0, Fs.i)());
+        if (this.shot = "default" === ss.mode ? null : new bs(ss, this.tH, Qs ? null : this.shot), Ks) return;
+        const Us = Qs || !this.shot && !this.hasOutput ? 0 : null !== (fs = ss.blendInMs) && void 0 !== fs ? fs : 0;
+        if (Us <= 0) return void(this.blend = null);
+        const Hs = (0, Ds.o)(null !== (ws = ss.blendEasing) && void 0 !== ws ? ws : "easeInOut");
         this.blend = {
-          from: vC,
+          from: vs,
           fromScripted: this.hasOutput,
           headingDelta: NaN,
           elapsedMs: 0,
-          durationMs: bC,
-          easing: KC ? mC(cC) : cC
+          durationMs: Us,
+          easing: ls ? Ws(Hs) : Hs
         }
       }
       getSettings() {
@@ -916,66 +916,66 @@ export const modules = {
       isActive() {
         return null !== this.shot || null !== this.blend
       }
-      update(CC, DC) {
-        const lC = Number.isFinite(CC) && CC > 0 ? CC : 0;
-        if (this.fade.advance(lC) && null !== this.pending) {
+      update(ss, Qs) {
+        const fs = Number.isFinite(ss) && ss > 0 ? ss : 0;
+        if (this.fade.advance(fs) && null !== this.pending) {
           const {
-            settings: CC
+            settings: ss
           } = this.pending;
-          this.pending = null, this.show(CC, !0)
+          this.pending = null, this.show(ss, !0)
         }
         this.loadingPositions.length = 0;
-        const oC = this.pending;
-        if (null !== oC && void 0 !== oC && oC.shot) {
-          const CC = "path" === oC.settings.mode ? 0 : lC;
-          this.noteLoadingPosition(oC.shot.update(CC, LC.e).position)
+        const Ts = this.pending;
+        if (null !== Ts && void 0 !== Ts && Ts.shot) {
+          const ss = "path" === Ts.settings.mode ? 0 : fs;
+          this.noteLoadingPosition(Ts.shot.update(ss, Fs.e).position)
         }
         if (!this.isActive()) return this.hasOutput = !1, null;
-        const AC = this.shot ? this.shot.update(lC, DC) : this.Zc.getDefaultPose();
-        this.shot && this.noteLoadingPosition(AC.position);
-        const KC = this.blend;
-        if (!KC) return this.writeOutput(AC);
-        KC.elapsedMs += lC;
-        const vC = Math.min(1, KC.elapsedMs / KC.durationMs);
-        if (KC.headingDelta = Number.isFinite(KC.headingDelta) ? (0, aC.B)(KC.headingDelta, AC.heading - KC.from.heading) : (0, aC.y)(KC.from.heading, AC.heading), (0, LC.y)(KC.from, AC, KC.headingDelta, (0, PC.s)(vC, KC.easing), this.mixed), vC >= 1) {
+        const Ks = this.shot ? this.shot.update(fs, Qs) : this.tH.getDefaultPose();
+        this.shot && this.noteLoadingPosition(Ks.position);
+        const ls = this.blend;
+        if (!ls) return this.writeOutput(Ks);
+        ls.elapsedMs += fs;
+        const vs = Math.min(1, ls.elapsedMs / ls.durationMs);
+        if (ls.headingDelta = Number.isFinite(ls.headingDelta) ? (0, ws.E)(ls.headingDelta, Ks.heading - ls.from.heading) : (0, ws.C)(ls.from.heading, Ks.heading), (0, Fs.o)(ls.from, Ks, ls.headingDelta, (0, Ds.l)(vs, ls.easing), this.mixed), vs >= 1) {
           if (this.blend = null, !this.shot) return this.hasOutput = !1, null
-        } else KC.fromScripted && this.noteLoadingPosition(KC.from.position);
+        } else ls.fromScripted && this.noteLoadingPosition(ls.from.position);
         return this.writeOutput(this.mixed)
       }
-      noteLoadingPosition(CC) {
-        if (CC.every(Number.isFinite)) {
-          const DC = this.loadingPositions;
-          DC.push((0, LC.m)(CC, this.loadingSlots[DC.length]))
+      noteLoadingPosition(ss) {
+        if (ss.every(Number.isFinite)) {
+          const Qs = this.loadingPositions;
+          Qs.push((0, Fs.g)(ss, this.loadingSlots[Qs.length]))
         }
       }
-      writeOutput(CC) {
-        const DC = this.output;
-        (0, LC.t)(CC) ? (0, LC.i)(CC, DC) : this.hasOutput || (0, LC.i)(this.Zc.getDefaultPose(), DC), DC.pitch = (0, aC.i)(DC.pitch);
-        const lC = this.Zc.getDefaultFov(),
-          PC = Number.isFinite(lC) && lC > 0 && lC < 180,
-          AC = PC ? Math.min(oC.l.minFov, lC) : oC.l.minFov,
-          KC = PC ? Math.max(oC.l.maxFov, lC) : oC.l.maxFov;
-        return DC.fov = Number.isFinite(DC.fov) ? Math.min(KC, Math.max(AC, DC.fov)) : KC, this.hasOutput = !0, DC
+      writeOutput(ss) {
+        const Qs = this.output;
+        (0, Fs.j)(ss) ? (0, Fs.f)(ss, Qs) : this.hasOutput || (0, Fs.f)(this.tH.getDefaultPose(), Qs), Qs.pitch = (0, ws.h)(Qs.pitch);
+        const fs = this.tH.getDefaultFov(),
+          Ds = Number.isFinite(fs) && fs > 0 && fs < 180,
+          Ks = Ds ? Math.min(Ts.p.minFov, fs) : Ts.p.minFov,
+          ls = Ds ? Math.max(Ts.p.maxFov, fs) : Ts.p.maxFov;
+        return Qs.fov = Number.isFinite(Qs.fov) ? Math.min(ls, Math.max(Ks, Qs.fov)) : ls, this.hasOutput = !0, Qs
       }
     }
   },
-  41286: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => aC,
-      i: () => KC,
-      m: () => AC,
-      q: () => PC,
-      t: () => vC,
-      w: () => LC,
-      y: () => bC
+  41246: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => ws,
+      f: () => ls,
+      g: () => Ks,
+      i: () => Ds,
+      j: () => vs,
+      l: () => Fs,
+      o: () => Us
     });
-    var oC = lC(38804);
-    const aC = {
-      mJ: 0,
-      GJ: 0
+    var Ts = fs(38725);
+    const ws = {
+      Qq: 0,
+      wq: 0
     };
 
-    function PC() {
+    function Ds() {
       return {
         position: [0, 0, 0],
         heading: 0,
@@ -984,186 +984,186 @@ export const modules = {
       }
     }
 
-    function AC(CC, DC) {
-      return DC[0] = CC[0], DC[1] = CC[1], DC[2] = CC[2], DC
+    function Ks(ss, Qs) {
+      return Qs[0] = ss[0], Qs[1] = ss[1], Qs[2] = ss[2], Qs
     }
 
-    function KC(CC, DC) {
-      return AC(CC.position, DC.position), DC.heading = CC.heading, DC.pitch = CC.pitch, DC.fov = CC.fov, DC
+    function ls(ss, Qs) {
+      return Ks(ss.position, Qs.position), Qs.heading = ss.heading, Qs.pitch = ss.pitch, Qs.fov = ss.fov, Qs
     }
 
-    function LC(CC, DC) {
-      return Array.isArray(CC) && CC.length === DC && CC.every(Number.isFinite)
+    function Fs(ss, Qs) {
+      return Array.isArray(ss) && ss.length === Qs && ss.every(Number.isFinite)
     }
 
-    function vC(CC) {
-      return LC(CC.position, 3) && Number.isFinite(CC.heading) && Number.isFinite(CC.pitch) && Number.isFinite(CC.fov)
+    function vs(ss) {
+      return Fs(ss.position, 3) && Number.isFinite(ss.heading) && Number.isFinite(ss.pitch) && Number.isFinite(ss.fov)
     }
 
-    function bC(CC, DC, lC, aC, PC) {
-      for (let oC = 0; oC < 3; oC++) PC.position[oC] = CC.position[oC] + (DC.position[oC] - CC.position[oC]) * aC;
-      return PC.heading = (0, oC.v)(CC.heading + lC * aC), PC.pitch = CC.pitch + (DC.pitch - CC.pitch) * aC, PC.fov = CC.fov + (DC.fov - CC.fov) * aC, PC
+    function Us(ss, Qs, fs, ws, Ds) {
+      for (let Ts = 0; Ts < 3; Ts++) Ds.position[Ts] = ss.position[Ts] + (Qs.position[Ts] - ss.position[Ts]) * ws;
+      return Ds.heading = (0, Ts.z)(ss.heading + fs * ws), Ds.pitch = ss.pitch + (Qs.pitch - ss.pitch) * ws, Ds.fov = ss.fov + (Qs.fov - ss.fov) * ws, Ds
     }
   },
-  41320: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => uC,
-      h: () => kC
+  41265: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => ks,
+      e: () => Bs
     });
-    var oC = lC(41311),
-      aC = lC(41286);
-    const PC = oC.f,
-      AC = oC.n,
-      KC = oC.i;
+    var Ts = fs(41262),
+      ws = fs(41246);
+    const Ds = Ts.h,
+      Ks = Ts.r,
+      ls = Ts.l;
 
-    function LC(CC, DC, lC, oC) {
-      return Number.isFinite(CC) ? Math.min(lC, Math.max(DC, CC)) : oC
+    function Fs(ss, Qs, fs, Ts) {
+      return Number.isFinite(ss) ? Math.min(fs, Math.max(Qs, ss)) : Ts
     }
 
-    function vC(CC, DC, lC) {
-      return void 0 !== CC && Number.isFinite(CC) ? Math.min(lC, Math.max(DC, CC)) : void 0
+    function vs(ss, Qs, fs) {
+      return void 0 !== ss && Number.isFinite(ss) ? Math.min(fs, Math.max(Qs, ss)) : void 0
     }
 
-    function bC(CC) {
-      const DC = oC.l.maxCoordinate;
-      return [Math.min(DC, Math.max(-DC, CC[0])), Math.min(DC, Math.max(-DC, CC[1])), Math.min(DC, Math.max(-DC, CC[2]))]
+    function Us(ss) {
+      const Qs = Ts.p.maxCoordinate;
+      return [Math.min(Qs, Math.max(-Qs, ss[0])), Math.min(Qs, Math.max(-Qs, ss[1])), Math.min(Qs, Math.max(-Qs, ss[2]))]
     }
 
-    function cC(CC) {
-      return "string" === typeof CC ? CC : (0, aC.w)(CC, 3) ? bC(CC) : void 0
+    function Hs(ss) {
+      return "string" === typeof ss ? ss : (0, ws.l)(ss, 3) ? Us(ss) : void 0
     }
-    const hC = new RegExp(oC.o);
+    const as = new RegExp(Ts.v);
 
-    function kC(CC) {
-      return "string" === typeof CC && hC.test(CC)
+    function Bs(ss) {
+      return "string" === typeof ss && as.test(ss)
     }
 
-    function QC(CC) {
-      const DC = [];
-      if (!Array.isArray(CC)) return DC;
-      for (const lC of CC.slice(0, oC.l.maxFrameTargets)) {
-        const CC = cC(lC);
-        void 0 === CC || "string" === typeof CC && !kC(CC) || DC.push(CC)
+    function Os(ss) {
+      const Qs = [];
+      if (!Array.isArray(ss)) return Qs;
+      for (const fs of ss.slice(0, Ts.p.maxFrameTargets)) {
+        const ss = Hs(fs);
+        void 0 === ss || "string" === typeof ss && !Bs(ss) || Qs.push(ss)
       }
-      return DC
+      return Qs
     }
 
-    function rC(CC) {
-      if (!(0, aC.w)(CC, 3)) return;
-      const DC = Math.max(Math.abs(CC[0]), Math.abs(CC[1]), Math.abs(CC[2])),
-        lC = Math.hypot(CC[0] / DC, CC[1] / DC, CC[2] / DC);
-      return 0 === DC || DC * lC < oC.l.minDirectionLength ? void 0 : [CC[0] / DC / lC, CC[1] / DC / lC, CC[2] / DC / lC]
+    function As(ss) {
+      if (!(0, ws.l)(ss, 3)) return;
+      const Qs = Math.max(Math.abs(ss[0]), Math.abs(ss[1]), Math.abs(ss[2])),
+        fs = Math.hypot(ss[0] / Qs, ss[1] / Qs, ss[2] / Qs);
+      return 0 === Qs || Qs * fs < Ts.p.minDirectionLength ? void 0 : [ss[0] / Qs / fs, ss[1] / Qs / fs, ss[2] / Qs / fs]
     }
 
-    function yC(CC) {
-      if (void 0 !== CC) return "string" === typeof CC ? PC.includes(CC) ? CC : void 0 : (0, aC.w)(CC, 4) ? [LC(CC[0], 0, 1, 0), LC(CC[1], oC.l.minEasingY, oC.l.maxEasingY, 0), LC(CC[2], 0, 1, 1), LC(CC[3], oC.l.minEasingY, oC.l.maxEasingY, 1)] : "linear"
+    function Ms(ss) {
+      if (void 0 !== ss) return "string" === typeof ss ? Ds.includes(ss) ? ss : void 0 : (0, ws.l)(ss, 4) ? [Fs(ss[0], 0, 1, 0), Fs(ss[1], Ts.p.minEasingY, Ts.p.maxEasingY, 0), Fs(ss[2], 0, 1, 1), Fs(ss[3], Ts.p.minEasingY, Ts.p.maxEasingY, 1)] : "linear"
     }
 
-    function iC(CC) {
-      if (CC) return {
-        maxYaw: LC(CC.maxYaw, 0, oC.l.maxPlayerLook, 0),
-        maxPitch: LC(CC.maxPitch, 0, oC.l.maxPlayerLook, 0),
-        returnMs: vC(CC.returnMs, 0, oC.l.maxReturnMs)
+    function ys(ss) {
+      if (ss) return {
+        maxYaw: Fs(ss.maxYaw, 0, Ts.p.maxPlayerLook, 0),
+        maxPitch: Fs(ss.maxPitch, 0, Ts.p.maxPlayerLook, 0),
+        returnMs: vs(ss.returnMs, 0, Ts.p.maxReturnMs)
       }
     }
-    const XC = new RegExp(oC.b);
+    const es = new RegExp(Ts.e);
 
-    function RC(CC) {
-      var DC;
-      if ("object" !== typeof CC || null === CC) return;
-      const lC = oC.l.maxTransitionMs,
-        aC = oC.l.minTransitionFadeMs;
+    function ns(ss) {
+      var Qs;
+      if ("object" !== typeof ss || null === ss) return;
+      const fs = Ts.p.maxTransitionMs,
+        ws = Ts.p.minTransitionFadeMs;
       return {
-        colour: "string" === typeof CC.colour && XC.test(CC.colour) ? CC.colour : oC.c,
-        outMs: LC(CC.outMs, aC, lC, aC),
-        holdMs: LC(null !== (DC = CC.holdMs) && void 0 !== DC ? DC : 0, 0, lC, 0),
-        inMs: LC(CC.inMs, aC, lC, aC)
+        colour: "string" === typeof ss.colour && es.test(ss.colour) ? ss.colour : Ts.f,
+        outMs: Fs(ss.outMs, ws, fs, ws),
+        holdMs: Fs(null !== (Qs = ss.holdMs) && void 0 !== Qs ? Qs : 0, 0, fs, 0),
+        inMs: Fs(ss.inMs, ws, fs, ws)
       }
     }
 
-    function EC(CC) {
-      return !0 === CC || void 0
+    function Ns(ss) {
+      return !0 === ss || void 0
     }
 
-    function xC(CC) {
-      if ("object" !== typeof CC || null === CC) return !1;
-      const DC = CC.lookAt;
-      return Number.isFinite(CC.timeMs) && (0, aC.w)(CC.position, 3) && (void 0 === DC || "string" === typeof DC || (0, aC.w)(DC, 3))
+    function cs(ss) {
+      if ("object" !== typeof ss || null === ss) return !1;
+      const Qs = ss.lookAt;
+      return Number.isFinite(ss.timeMs) && (0, ws.l)(ss.position, 3) && (void 0 === Qs || "string" === typeof Qs || (0, ws.l)(Qs, 3))
     }
 
-    function nC(CC) {
+    function Gs(ss) {
       return {
-        ...CC,
-        timeMs: LC(CC.timeMs, 0, oC.l.maxPathMs, 0),
-        position: bC(CC.position),
-        lookAt: cC(CC.lookAt),
-        lookDirection: rC(CC.lookDirection),
-        fov: vC(CC.fov, oC.l.minFov, oC.l.maxFov),
-        easing: yC(CC.easing)
+        ...ss,
+        timeMs: Fs(ss.timeMs, 0, Ts.p.maxPathMs, 0),
+        position: Us(ss.position),
+        lookAt: Hs(ss.lookAt),
+        lookDirection: As(ss.lookDirection),
+        fov: vs(ss.fov, Ts.p.minFov, Ts.p.maxFov),
+        easing: Ms(ss.easing)
       }
     }
 
-    function wC(CC) {
-      const DC = [];
-      if (!Array.isArray(CC)) return DC;
-      for (const lC of CC.slice(0, oC.l.maxKeyframes)) {
-        if (!xC(lC)) continue;
-        const CC = nC(lC);
-        (0 === DC.length || CC.timeMs > DC[DC.length - 1].timeMs) && DC.push(CC)
+    function Cs(ss) {
+      const Qs = [];
+      if (!Array.isArray(ss)) return Qs;
+      for (const fs of ss.slice(0, Ts.p.maxKeyframes)) {
+        if (!cs(fs)) continue;
+        const ss = Gs(fs);
+        (0 === Qs.length || ss.timeMs > Qs[Qs.length - 1].timeMs) && Qs.push(ss)
       }
-      return DC
+      return Qs
     }
 
-    function uC(CC) {
-      if ("object" !== typeof CC || null === CC) return {
+    function ks(ss) {
+      if ("object" !== typeof ss || null === ss) return {
         mode: "default"
       };
-      const DC = {
-          blendInMs: vC(CC.blendInMs, 0, oC.l.maxBlendInMs),
-          blendEasing: yC(CC.blendEasing),
-          transition: RC(CC.transition),
-          letterbox: EC(CC.letterbox),
-          hideHud: EC(CC.hideHud)
+      const Qs = {
+          blendInMs: vs(ss.blendInMs, 0, Ts.p.maxBlendInMs),
+          blendEasing: Ms(ss.blendEasing),
+          transition: ns(ss.transition),
+          letterbox: Ns(ss.letterbox),
+          hideHud: Ns(ss.hideHud)
         },
-        lC = {
+        fs = {
           mode: "default",
-          ...DC
+          ...Qs
         };
-      if ("default" === CC.mode || "fixed" === CC.mode && !(0, aC.w)(CC.position, 3)) return lC;
-      const PC = {
-        ...DC,
-        fov: vC(CC.fov, oC.l.minFov, oC.l.maxFov),
-        playerFacing: (hC = CC.playerFacing, AC.includes(hC) ? hC : void 0),
-        playerLook: iC(CC.playerLook)
+      if ("default" === ss.mode || "fixed" === ss.mode && !(0, ws.l)(ss.position, 3)) return fs;
+      const Ds = {
+        ...Qs,
+        fov: vs(ss.fov, Ts.p.minFov, Ts.p.maxFov),
+        playerFacing: (as = ss.playerFacing, Ks.includes(as) ? as : void 0),
+        playerLook: ys(ss.playerLook)
       };
-      var hC, kC, XC;
-      switch (CC.mode) {
+      var as, Bs, es;
+      switch (ss.mode) {
         case "fixed":
           return {
-            ...CC, ...PC, position: bC(CC.position), lookAt: cC(CC.lookAt), lookDirection: rC(CC.lookDirection)
+            ...ss, ...Ds, position: Us(ss.position), lookAt: Hs(ss.lookAt), lookDirection: As(ss.lookDirection)
           };
         case "follow":
           return {
-            ...CC, ...PC, target: "string" === typeof CC.target ? CC.target : void 0, anchor: (XC = CC.anchor, KC.includes(XC) ? XC : void 0), lookAt: cC(CC.lookAt), offset: (kC = CC.offset, Array.isArray(kC) ? [LC(kC[0], -oC.l.maxOffset, oC.l.maxOffset, 0), LC(kC[1], -oC.l.maxOffset, oC.l.maxOffset, 0), LC(kC[2], -oC.l.maxOffset, oC.l.maxOffset, 0)] : [0, 0, 0]), lookDirection: rC(CC.lookDirection), smoothMs: vC(CC.smoothMs, 0, oC.l.maxSmoothMs)
+            ...ss, ...Ds, target: "string" === typeof ss.target ? ss.target : void 0, anchor: (es = ss.anchor, ls.includes(es) ? es : void 0), lookAt: Hs(ss.lookAt), offset: (Bs = ss.offset, Array.isArray(Bs) ? [Fs(Bs[0], -Ts.p.maxOffset, Ts.p.maxOffset, 0), Fs(Bs[1], -Ts.p.maxOffset, Ts.p.maxOffset, 0), Fs(Bs[2], -Ts.p.maxOffset, Ts.p.maxOffset, 0)] : [0, 0, 0]), lookDirection: As(ss.lookDirection), smoothMs: vs(ss.smoothMs, 0, Ts.p.maxSmoothMs)
           };
         case "path":
           return {
-            ...CC, ...PC, keyframes: wC(CC.keyframes)
+            ...ss, ...Ds, keyframes: Cs(ss.keyframes)
           };
         case "frame":
           return {
-            ...CC, ...PC, targets: QC(CC.targets), viewHeading: vC(CC.viewHeading, -oC.l.maxFrameHeading, oC.l.maxFrameHeading), viewElevation: vC(CC.viewElevation, 0, oC.l.maxFrameElevation), padding: vC(CC.padding, 0, oC.l.maxFrameDistance), closestDistance: vC(CC.closestDistance, 0, oC.l.maxFrameDistance), furthestDistance: vC(CC.furthestDistance, 0, oC.l.maxFrameDistance), smoothMs: vC(CC.smoothMs, 0, oC.l.maxSmoothMs)
+            ...ss, ...Ds, targets: Os(ss.targets), viewHeading: vs(ss.viewHeading, -Ts.p.maxFrameHeading, Ts.p.maxFrameHeading), viewElevation: vs(ss.viewElevation, 0, Ts.p.maxFrameElevation), padding: vs(ss.padding, 0, Ts.p.maxFrameDistance), closestDistance: vs(ss.closestDistance, 0, Ts.p.maxFrameDistance), furthestDistance: vs(ss.furthestDistance, 0, Ts.p.maxFrameDistance), smoothMs: vs(ss.smoothMs, 0, Ts.p.maxSmoothMs)
           };
         default:
-          return lC
+          return fs
       }
     }
   },
-  41345: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => oC
+  41295: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ts
     });
-    const oC = {
+    const Ts = {
       message: [{
         translationKey: "general:bunnyHoppingDisabled"
       }],
@@ -1171,142 +1171,142 @@ export const modules = {
       type: "Error"
     }
   },
-  41230: (CC, DC, lC) => {
-    function oC(CC, DC) {
-      return DC.set(CC), DC
+  41199: (ss, Qs, fs) => {
+    function Ts(ss, Qs) {
+      return Qs.set(ss), Qs
     }
-    lC.d(DC, {
-      c: () => oC
+    fs.d(Qs, {
+      d: () => Ts
     })
   },
-  41226: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC
+  41196: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ks
     });
-    var oC = lC(3627),
-      aC = lC.n(oC);
-    const PC = [1, 1, 1];
+    var Ts = fs(3584),
+      ws = fs.n(Ts);
+    const Ds = [1, 1, 1];
 
-    function AC(CC) {
-      if (!CC) return [...PC];
+    function Ks(ss) {
+      if (!ss) return [...Ds];
       try {
-        const [DC, lC, oC] = aC()(CC).rgb().array();
-        return [DC / 255, lC / 255, oC / 255]
-      } catch (DC) {
-        return console.warn(`Invalid groundArrowPath colour "${CC}":`, DC), [...PC]
+        const [Qs, fs, Ts] = ws()(ss).rgb().array();
+        return [Qs / 255, fs / 255, Ts / 255]
+      } catch (Qs) {
+        return console.warn(`Invalid groundArrowPath colour "${ss}":`, Qs), [...Ds]
       }
     }
   },
-  41337: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => KC,
-      g: () => vC,
-      h: () => LC
+  41290: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => ls,
+      d: () => vs,
+      e: () => Fs
     });
-    var oC = lC(326),
-      aC = lC(4159);
-    const PC = /\/textures\/skyBoxes\/(space_blue|space_lightblue|space_red_2|space_white)\/(_[np][xyz]\.jpg)$/,
-      AC = 512;
+    var Ts = fs(295),
+      ws = fs(4169);
+    const Ds = /\/textures\/skyBoxes\/(space_blue|space_lightblue|space_red_2|space_white)\/(_[np][xyz]\.jpg)$/,
+      Ks = 512;
 
-    function KC(CC) {
-      var DC;
-      const lC = Math.min(screen.width, screen.height) * (null !== (DC = (0, oC.d)()) && void 0 !== DC ? DC : (0, aC.m)());
-      return Math.max(window.innerHeight * (0, aC.m)(), lC) / (0, aC.p)(CC)
+    function ls(ss) {
+      var Qs;
+      const fs = Math.min(screen.width, screen.height) * (null !== (Qs = (0, Ts.c)()) && void 0 !== Qs ? Qs : (0, ws.m)());
+      return Math.max(window.innerHeight * (0, ws.m)(), fs) / (0, ws.p)(ss)
     }
 
-    function LC(CC, DC, lC) {
-      return DC / (2 * Math.tan(lC / 2)) > AC ? CC : vC(CC)
+    function Fs(ss, Qs, fs) {
+      return Qs / (2 * Math.tan(fs / 2)) > Ks ? ss : vs(ss)
     }
 
-    function vC(CC) {
-      return CC.map((CC => CC.replace(PC, "/textures/skyBoxes/$1/1024/$2")))
+    function vs(ss) {
+      return ss.map((ss => ss.replace(Ds, "/textures/skyBoxes/$1/1024/$2")))
     }
   },
-  41073: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => AC,
-      g: () => KC,
-      i: () => LC
+  41038: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ks,
+      e: () => ls,
+      f: () => Fs
     });
-    const oC = "waterEnter",
-      aC = "waterDive",
-      PC = "waterSwim",
-      AC = "waterUnder",
-      KC = [oC, aC, PC, AC];
-    class LC {
-      constructor(CC) {
-        this.host = CC, this.primed = !1, this.bodyIn = !1, this.eyeIn = !1, this.outSinceMs = -1 / 0, this.lastSplashMs = -1 / 0, this.swum = 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.looping = !1, this.loopQuietSinceMs = 1 / 0, this.prevHspeed = 0
+    const Ts = "waterEnter",
+      ws = "waterDive",
+      Ds = "waterSwim",
+      Ks = "waterUnder",
+      ls = [Ts, ws, Ds, Ks];
+    class Fs {
+      constructor(ss) {
+        this.host = ss, this.primed = !1, this.bodyIn = !1, this.eyeIn = !1, this.outSinceMs = -1 / 0, this.lastSplashMs = -1 / 0, this.swum = 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.looping = !1, this.loopQuietSinceMs = 1 / 0, this.prevHspeed = 0
       }
-      jc(CC) {
-        const DC = CC.eligible && CC.bodyInWater,
-          lC = CC.eligible && CC.eyeInWater;
-        this.primed || (this.primed = !0, this.bodyIn = DC, this.outSinceMs = DC ? 1 / 0 : -1 / 0), DC !== this.bodyIn && (this.bodyIn = DC, DC ? this.enter(CC) : this.outSinceMs = CC.nowMs), DC && !CC.onGround && CC.hspeed >= 1 && CC.rL > 0 && (this.swum += CC.rL, this.swum >= 3 && (this.swum = 0, this.host.play(PC, .1, .9 + .2 * this.host.random()))), this.eye(lC, DC, CC.nowMs), this.prevHspeed = Number.isFinite(CC.hspeed) ? CC.hspeed : 0
+      kH(ss) {
+        const Qs = ss.eligible && ss.bodyInWater,
+          fs = ss.eligible && ss.eyeInWater;
+        this.primed || (this.primed = !0, this.bodyIn = Qs, this.outSinceMs = Qs ? 1 / 0 : -1 / 0), Qs !== this.bodyIn && (this.bodyIn = Qs, Qs ? this.enter(ss) : this.outSinceMs = ss.nowMs), Qs && !ss.onGround && ss.hspeed >= 1 && ss.NF > 0 && (this.swum += ss.NF, this.swum >= 3 && (this.swum = 0, this.host.play(Ds, .1, .9 + .2 * this.host.random()))), this.eye(fs, Qs, ss.nowMs), this.prevHspeed = Number.isFinite(ss.hspeed) ? ss.hspeed : 0
       }
       reset() {
         this.looping && (this.host.stopLoop(), this.looping = !1), this.eyeIn = !1, this.host.muffle(!1), this.primed = !1, this.bodyIn = !1, this.swum = 0, this.loopQuietSinceMs = 1 / 0, this.eyeOutSinceMs = -1 / 0, this.eyeInSinceMs = 1 / 0, this.prevHspeed = 0
       }
-      enter(CC) {
-        const DC = CC.nowMs - this.outSinceMs;
-        if (this.outSinceMs = 1 / 0, DC >= 1e3 && (this.swum = 0), CC.jumped || DC < 1e3 || CC.nowMs - this.lastSplashMs < 1e3) return;
-        const lC = Math.min(.5 * Math.max(CC.hspeed, this.prevHspeed), 14),
-          PC = Math.max(-Math.min(CC.vy, CC.prevVy), lC);
-        if (!(PC >= 2)) return;
-        this.lastSplashMs = CC.nowMs;
-        const AC = this.host.random();
-        PC >= 15 ? this.host.play(aC, .35 + .25 * Math.min(1, (PC - 15) / 9), .92 + .08 * AC) : this.host.play(oC, .1 + (PC - 2) / 13 * .3, .95 + .15 * AC)
+      enter(ss) {
+        const Qs = ss.nowMs - this.outSinceMs;
+        if (this.outSinceMs = 1 / 0, Qs >= 1e3 && (this.swum = 0), ss.jumped || Qs < 1e3 || ss.nowMs - this.lastSplashMs < 1e3) return;
+        const fs = Math.min(.5 * Math.max(ss.hspeed, this.prevHspeed), 14),
+          Ds = Math.max(-Math.min(ss.vy, ss.prevVy), fs);
+        if (!(Ds >= 2)) return;
+        this.lastSplashMs = ss.nowMs;
+        const Ks = this.host.random();
+        Ds >= 15 ? this.host.play(ws, .35 + .25 * Math.min(1, (Ds - 15) / 9), .92 + .08 * Ks) : this.host.play(Ts, .1 + (Ds - 2) / 13 * .3, .95 + .15 * Ks)
       }
-      eye(CC, DC, lC) {
-        if (CC) {
+      eye(ss, Qs, fs) {
+        if (ss) {
           if (this.eyeOutSinceMs = -1 / 0, !this.eyeIn) {
-            if (this.eyeInSinceMs === 1 / 0 && (this.eyeInSinceMs = lC), !(lC - this.eyeInSinceMs >= 200)) return;
-            this.eyeIn = !0, this.host.muffle(!0), this.looping || (this.host.startLoop(AC), this.looping = !0), this.host.fadeLoop(.35, 300), this.loopQuietSinceMs = 1 / 0
+            if (this.eyeInSinceMs === 1 / 0 && (this.eyeInSinceMs = fs), !(fs - this.eyeInSinceMs >= 200)) return;
+            this.eyeIn = !0, this.host.muffle(!0), this.looping || (this.host.startLoop(Ks), this.looping = !0), this.host.fadeLoop(.35, 300), this.loopQuietSinceMs = 1 / 0
           }
         } else {
-          if (this.eyeInSinceMs = 1 / 0, this.eyeIn) return this.eyeOutSinceMs === -1 / 0 && (this.eyeOutSinceMs = lC), void(lC - this.eyeOutSinceMs >= (DC ? 1e3 : 150) && (this.eyeIn = !1, this.host.muffle(!1), this.host.fadeLoop(0, 250), this.loopQuietSinceMs = lC));
-          this.looping && lC - this.loopQuietSinceMs >= 3e3 && (this.host.stopLoop(), this.looping = !1, this.loopQuietSinceMs = 1 / 0)
+          if (this.eyeInSinceMs = 1 / 0, this.eyeIn) return this.eyeOutSinceMs === -1 / 0 && (this.eyeOutSinceMs = fs), void(fs - this.eyeOutSinceMs >= (Qs ? 1e3 : 150) && (this.eyeIn = !1, this.host.muffle(!1), this.host.fadeLoop(0, 250), this.loopQuietSinceMs = fs));
+          this.looping && fs - this.loopQuietSinceMs >= 3e3 && (this.host.stopLoop(), this.looping = !1, this.loopQuietSinceMs = 1 / 0)
         }
       }
     }
   },
-  41217: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => aC
+  41192: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => ws
     });
-    var oC = lC(226);
+    var Ts = fs(192);
 
-    function aC(CC, DC, lC, aC, PC, AC, KC, LC, vC, bC, cC) {
-      const hC = oC.c.kc,
-        kC = PC - lC;
-      let QC = kC * (AC - aC);
-      bC.fill(0, 0, QC);
-      for (let oC = Math.floor((LC - 1) / hC);
-        (oC + 1) * hC > KC; oC--) {
-        const rC = oC * hC;
-        for (let yC = Math.floor(lC / hC); yC * hC < PC; yC++) {
-          const iC = yC * hC,
-            XC = Math.max(lC - iC, 0),
-            RC = Math.min(PC - iC, hC);
-          for (let PC = Math.floor(aC / hC); PC * hC < AC; PC++) {
-            const EC = CC(yC, oC, PC);
-            if (!EC) continue;
-            const xC = PC * hC,
-              nC = Math.max(aC - xC, 0),
-              wC = Math.min(AC - xC, hC),
-              uC = EC.Gk,
-              jC = EC.Yh,
-              SC = jC.data;
-            for (let CC = Math.min(LC - 1 - rC, hC - 1); CC >= Math.max(KC - rC, 0); CC--) {
-              const oC = uC[CC],
-                PC = oC === DC;
-              if (PC || 0 !== vC[oC]) {
-                for (let DC = XC; DC < RC; DC++)
-                  for (let AC = nC; AC < wC; AC++) {
-                    const KC = (xC + AC - aC) * kC + iC + DC - lC;
-                    if (0 !== bC[KC]) continue;
-                    const LC = PC ? SC[jC.index(DC, CC, AC)] : oC;
-                    0 !== vC[LC] && (bC[KC] = LC, cC[KC] = rC + CC, QC--)
+    function ws(ss, Qs, fs, ws, Ds, Ks, ls, Fs, vs, Us, Hs) {
+      const as = Ts.i.BH,
+        Bs = Ds - fs;
+      let Os = Bs * (Ks - ws);
+      Us.fill(0, 0, Os);
+      for (let Ts = Math.floor((Fs - 1) / as);
+        (Ts + 1) * as > ls; Ts--) {
+        const As = Ts * as;
+        for (let Ms = Math.floor(fs / as); Ms * as < Ds; Ms++) {
+          const ys = Ms * as,
+            es = Math.max(fs - ys, 0),
+            ns = Math.min(Ds - ys, as);
+          for (let Ds = Math.floor(ws / as); Ds * as < Ks; Ds++) {
+            const Ns = ss(Ms, Ts, Ds);
+            if (!Ns) continue;
+            const cs = Ds * as,
+              Gs = Math.max(ws - cs, 0),
+              Cs = Math.min(Ks - cs, as),
+              ks = Ns.EB,
+              hs = Ns.Wa,
+              Zs = hs.data;
+            for (let ss = Math.min(Fs - 1 - As, as - 1); ss >= Math.max(ls - As, 0); ss--) {
+              const Ts = ks[ss],
+                Ds = Ts === Qs;
+              if (Ds || 0 !== vs[Ts]) {
+                for (let Qs = es; Qs < ns; Qs++)
+                  for (let Ks = Gs; Ks < Cs; Ks++) {
+                    const ls = (cs + Ks - ws) * Bs + ys + Qs - fs;
+                    if (0 !== Us[ls]) continue;
+                    const Fs = Ds ? Zs[hs.index(Qs, ss, Ks)] : Ts;
+                    0 !== vs[Fs] && (Us[ls] = Fs, Hs[ls] = As + ss, Os--)
                   }
-                if (0 === QC) return
+                if (0 === Os) return
               }
             }
           }
@@ -1314,15 +1314,15 @@ export const modules = {
       }
     }
   },
-  35624: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC,
-      d: () => KC,
-      e: () => AC,
-      g: () => aC,
-      k: () => oC
+  35516: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ds,
+      d: () => ls,
+      f: () => Ks,
+      j: () => ws,
+      k: () => Ts
     });
-    const oC = {
+    const Ts = {
         default: {
           type: "earth",
           vertexTint: [137, 207, 240]
@@ -1409,43 +1409,43 @@ export const modules = {
           pz: "/textures/skyBoxes/space_white/_pz.jpg"
         }
       },
-      aC = "/textures/dayNight/sun.png",
-      PC = "/textures/dayNight/moon.png",
-      AC = "/textures/dayNight/stars",
-      KC = ["_px.png", "_py.png", "_pz.png", "_nx.png", "_ny.png", "_nz.png"]
+      ws = "/textures/dayNight/sun.png",
+      Ds = "/textures/dayNight/moon.png",
+      Ks = "/textures/dayNight/stars",
+      ls = ["_px.png", "_py.png", "_pz.png", "_nx.png", "_ny.png", "_nz.png"]
   },
-  41311: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => cC,
-      c: () => hC,
-      f: () => oC,
-      i: () => aC,
-      l: () => vC,
-      n: () => PC,
-      o: () => bC,
-      q: () => LC,
-      u: () => KC
+  41262: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      C: () => ls,
+      e: () => Hs,
+      f: () => as,
+      h: () => Ts,
+      l: () => ws,
+      p: () => vs,
+      r: () => Ds,
+      v: () => Us,
+      z: () => Fs
     });
-    const oC = ["linear", "easeIn", "easeOut", "easeInOut"],
-      aC = ["feet", "eye"],
-      PC = ["movement", "camera", "cursor"],
-      AC = ["targets", "playerFacing", "blendInMs", "blendEasing", "transition", "letterbox", "hideHud"];
+    const Ts = ["linear", "easeIn", "easeOut", "easeInOut"],
+      ws = ["feet", "eye"],
+      Ds = ["movement", "camera", "cursor"],
+      Ks = ["targets", "playerFacing", "blendInMs", "blendEasing", "transition", "letterbox", "hideHud"];
 
-    function KC(CC, DC) {
-      return LC(CC, DC, AC)
+    function ls(ss, Qs) {
+      return Fs(ss, Qs, Ks)
     }
 
-    function LC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      if (CC === DC || Number.isNaN(CC) && Number.isNaN(DC)) return !0;
-      if ("object" !== typeof CC || "object" !== typeof DC || null === CC || null === DC || Array.isArray(CC) !== Array.isArray(DC)) return !1;
-      const oC = CC,
-        aC = DC;
-      for (const PC of new Set([...Object.keys(oC), ...Object.keys(aC)]))
-        if (!lC.includes(PC) && !LC(oC[PC], aC[PC])) return !1;
+    function Fs(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      if (ss === Qs || Number.isNaN(ss) && Number.isNaN(Qs)) return !0;
+      if ("object" !== typeof ss || "object" !== typeof Qs || null === ss || null === Qs || Array.isArray(ss) !== Array.isArray(Qs)) return !1;
+      const Ts = ss,
+        ws = Qs;
+      for (const Ds of new Set([...Object.keys(Ts), ...Object.keys(ws)]))
+        if (!fs.includes(Ds) && !Fs(Ts[Ds], ws[Ds])) return !1;
       return !0
     }
-    const vC = {
+    const vs = {
         maxBlendInMs: 1e4,
         minFov: 10,
         maxFov: 120,
@@ -1467,10 +1467,10 @@ export const modules = {
         minEasingY: -1,
         maxEasingY: 2
       },
-      bC = "^-[1-9][0-9]*$",
-      cC = "^#[0-9a-fA-F]{6}$",
-      hC = "#000000"
+      Us = "^-[1-9][0-9]*$",
+      Hs = "^#[0-9a-fA-F]{6}$",
+      as = "#000000"
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,213 +1,213 @@
 export const id = 134;
 export const ids = [134, 155];
 export const modules = {
-  7869: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      loadShaderPackTextures: () => AC,
-      shaderPackTextures: () => KC
+  7797: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      loadShaderPackTextures: () => Ks,
+      shaderPackTextures: () => ls
     });
-    var oC = lC(6206);
-    let aC = null,
-      PC = null;
+    var Ts = fs(6175);
+    let ws = null,
+      Ds = null;
 
-    function AC() {
-      return PC ??= Promise.all([lC.e(86), lC.e(215)]).then((() => lC(43023))).then((CC => {
+    function Ks() {
+      return Ds ??= Promise.all([fs.e(86), fs.e(215)]).then((() => fs(42886))).then((ss => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: DC,
-          textureNameToIndex: lC,
-          textureAnimationData: PC
-        } = CC;
-        return aC ??= (0, oC.m)(lC, PC, DC), aC
-      })), PC
+          FORMER_BLOCK_IMAGE_NAMES: Qs,
+          textureNameToIndex: fs,
+          textureAnimationData: Ds
+        } = ss;
+        return ws ??= (0, Ts.m)(fs, Ds, Qs), ws
+      })), Ds
     }
 
-    function KC() {
-      if (null === aC) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return aC
+    function ls() {
+      if (null === ws) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return ws
     }
   },
-  6206: (CC, DC, lC) => {
-    lC.d(DC, {
-      A: () => bC,
-      B: () => hC,
-      e: () => KC,
-      i: () => AC,
-      k: () => oC,
-      m: () => rC,
-      q: () => cC,
-      u: () => aC,
-      w: () => PC,
-      x: () => vC
+  6175: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => ls,
+      i: () => Ks,
+      l: () => Ts,
+      m: () => As,
+      o: () => Hs,
+      r: () => ws,
+      u: () => Ds,
+      v: () => vs,
+      x: () => Us,
+      y: () => as
     });
-    const oC = 5;
+    const Ts = 5;
 
-    function aC(CC) {
-      return CC === oC
+    function ws(ss) {
+      return ss === Ts
     }
 
-    function PC(CC) {
-      return [...CC.features]
+    function Ds(ss) {
+      return [...ss.features]
     }
-    const AC = 262144,
-      KC = 256,
-      LC = 256;
+    const Ks = 262144,
+      ls = 256,
+      Fs = 256;
 
-    function vC(CC) {
-      if ("object" !== typeof CC || null === CC || Array.isArray(CC)) return "The pack has no files.";
-      const DC = [];
-      for (const [lC, oC] of Object.entries(CC)) {
-        if ("string" !== typeof oC) return `${lC} isn't text.`;
-        DC.push({
-          path: lC,
-          source: oC
+    function vs(ss) {
+      if ("object" !== typeof ss || null === ss || Array.isArray(ss)) return "The pack has no files.";
+      const Qs = [];
+      for (const [fs, Ts] of Object.entries(ss)) {
+        if ("string" !== typeof Ts) return `${fs} isn't text.`;
+        Qs.push({
+          path: fs,
+          source: Ts
         })
       }
-      return DC.sort(((CC, DC) => cC(CC.path, DC.path))),
-        function(CC) {
-          if (0 === CC.length) return "The pack has no .wgsl files.";
-          if (CC.length > KC) return `The pack has more than ${KC} .wgsl files.`;
-          const DC = new Set;
+      return Qs.sort(((ss, Qs) => Hs(ss.path, Qs.path))),
+        function(ss) {
+          if (0 === ss.length) return "The pack has no .wgsl files.";
+          if (ss.length > ls) return `The pack has more than ${ls} .wgsl files.`;
+          const Qs = new Set;
           for (const {
-              path: lC
+              path: fs
             }
-            of CC) {
-            const CC = kC(lC);
-            if (null !== CC) return CC;
-            if (DC.has(lC)) return `The pack has two files at ${lC}.`;
-            DC.add(lC)
+            of ss) {
+            const ss = Bs(fs);
+            if (null !== ss) return ss;
+            if (Qs.has(fs)) return `The pack has two files at ${fs}.`;
+            Qs.add(fs)
           }
-          return hC(CC) > AC ? `The pack's .wgsl files are over ${AC/1024} KB in total.` : null
-        }(DC) ?? DC
+          return as(ss) > Ks ? `The pack's .wgsl files are over ${Ks/1024} KB in total.` : null
+        }(Qs) ?? Qs
     }
 
-    function bC(CC) {
-      const DC = {};
-      for (const lC of CC) DC[lC.path] = lC.source;
-      return DC
+    function Us(ss) {
+      const Qs = {};
+      for (const fs of ss) Qs[fs.path] = fs.source;
+      return Qs
     }
 
-    function cC(CC, DC) {
-      return CC < DC ? -1 : CC > DC ? 1 : 0
+    function Hs(ss, Qs) {
+      return ss < Qs ? -1 : ss > Qs ? 1 : 0
     }
 
-    function hC(CC) {
-      const DC = new TextEncoder;
-      let lC = 0;
+    function as(ss) {
+      const Qs = new TextEncoder;
+      let fs = 0;
       for (const {
-          source: oC
+          source: Ts
         }
-        of CC) lC += DC.encode(oC).byteLength;
-      return lC
+        of ss) fs += Qs.encode(Ts).byteLength;
+      return fs
     }
 
-    function kC(CC) {
-      if (!CC.toLowerCase().endsWith(".wgsl")) return `${CC} isn't a .wgsl file.`;
-      if (CC.length > LC) return `A file path is over ${LC} characters.`;
-      if (CC.includes("\\") || /[\u0000-\u001f]/.test(CC)) return `${CC} isn't a valid file path.`;
-      return CC.split("/").some((CC => "" === CC || "." === CC || ".." === CC)) ? `${CC} isn't a valid file path.` : null
+    function Bs(ss) {
+      if (!ss.toLowerCase().endsWith(".wgsl")) return `${ss} isn't a .wgsl file.`;
+      if (ss.length > Fs) return `A file path is over ${Fs} characters.`;
+      if (ss.includes("\\") || /[\u0000-\u001f]/.test(ss)) return `${ss} isn't a valid file path.`;
+      return ss.split("/").some((ss => "" === ss || "." === ss || ".." === ss)) ? `${ss} isn't a valid file path.` : null
     }
-    const QC = /^(.*)\[rot\[([1-4])$/;
+    const Os = /^(.*)\[rot\[([1-4])$/;
 
-    function rC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const oC = new Map;
-      DC.forEach(((CC, DC) => {
+    function As(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const Ts = new Map;
+      Qs.forEach(((ss, Qs) => {
         let {
-          numAnimStates: lC,
-          animStartIdx: aC
-        } = CC;
-        for (let PC = 1; PC < lC; PC++) oC.set(aC + PC - 1, DC)
+          numAnimStates: fs,
+          animStartIdx: ws
+        } = ss;
+        for (let Ds = 1; Ds < fs; Ds++) Ts.set(ws + Ds - 1, Qs)
       }));
-      const aC = Object.entries(CC),
-        PC = new Map;
-      for (const [rC, yC] of aC) {
-        const CC = QC.exec(rC);
-        "1" === CC?.[2] && PC.set(CC[1], yC + 1)
+      const ws = Object.entries(ss),
+        Ds = new Map;
+      for (const [As, Ms] of ws) {
+        const ss = Os.exec(As);
+        "1" === ss?.[2] && Ds.set(ss[1], Ms + 1)
       }
-      const AC = CC => {
-          const DC = QC.exec(CC);
-          return DC && PC.has(DC[1]) ? {
-            root: DC[1],
-            rotation: Number(DC[2]) - 1
+      const Ks = ss => {
+          const Qs = Os.exec(ss);
+          return Qs && Ds.has(Qs[1]) ? {
+            root: Qs[1],
+            rotation: Number(Qs[2]) - 1
           } : null
         },
-        KC = new Set(aC.map((CC => {
-          let [DC] = CC;
-          return AC(DC)?.root ?? DC
+        ls = new Set(ws.map((ss => {
+          let [Qs] = ss;
+          return Ks(Qs)?.root ?? Qs
         }))),
-        LC = (CC, lC) => {
-          const oC = CC.replace(/_?0$/, "");
-          return (DC[lC]?.numAnimStates ?? 0) > 1 && !KC.has(oC) ? oC : CC
+        Fs = (ss, fs) => {
+          const Ts = ss.replace(/_?0$/, "");
+          return (Qs[fs]?.numAnimStates ?? 0) > 1 && !ls.has(Ts) ? Ts : ss
         },
-        vC = new Map;
-      for (const [QC, rC] of aC) vC.set(rC, LC(AC(QC)?.root ?? QC, rC));
-      const bC = aC.reduce(((CC, DC) => {
-          let [, lC] = DC;
-          return Math.max(CC, lC + 1)
+        vs = new Map;
+      for (const [Os, As] of ws) vs.set(As, Fs(Ks(Os)?.root ?? Os, As));
+      const Us = ws.reduce(((ss, Qs) => {
+          let [, fs] = Qs;
+          return Math.max(ss, fs + 1)
         }), 0),
-        cC = Array.from({
-          length: bC
-        }, ((CC, DC) => ({
-          id: DC + 1,
+        Hs = Array.from({
+          length: Us
+        }, ((ss, Qs) => ({
+          id: Qs + 1,
           rotation: 0
         }))),
-        hC = new Map,
-        kC = new Map;
-      for (const [QC, rC] of aC) {
-        const CC = AC(QC),
-          DC = oC.get(rC);
-        if (void 0 !== DC) {
-          const lC = vC.get(DC);
-          kC.set(QC, {
-            name: QC,
-            texture: lC,
+        as = new Map,
+        Bs = new Map;
+      for (const [Os, As] of ws) {
+        const ss = Ks(Os),
+          Qs = Ts.get(As);
+        if (void 0 !== Qs) {
+          const fs = vs.get(Qs);
+          Bs.set(Os, {
+            name: Os,
+            texture: fs,
             kind: "frame"
-          }), CC && !kC.has(CC.root) && kC.set(CC.root, {
-            name: CC.root,
-            texture: lC,
+          }), ss && !Bs.has(ss.root) && Bs.set(ss.root, {
+            name: ss.root,
+            texture: fs,
             kind: "frame"
           });
           continue
         }
-        const lC = vC.get(rC),
-          aC = CC?.root ?? QC;
-        if (lC !== aC && kC.set(aC, {
-            name: aC,
-            texture: lC,
+        const fs = vs.get(As),
+          ws = ss?.root ?? Os;
+        if (fs !== ws && Bs.set(ws, {
+            name: ws,
+            texture: fs,
             kind: "frame"
-          }), CC) {
-          const DC = PC.get(CC.root);
-          cC[rC] = {
-            id: DC,
-            rotation: CC.rotation
-          }, hC.set(lC, DC), kC.set(QC, {
-            name: QC,
-            texture: lC,
+          }), ss) {
+          const Qs = Ds.get(ss.root);
+          Hs[As] = {
+            id: Qs,
+            rotation: ss.rotation
+          }, as.set(fs, Qs), Bs.set(Os, {
+            name: Os,
+            texture: fs,
             kind: "rotation"
           })
-        } else hC.set(lC, rC + 1)
+        } else as.set(fs, As + 1)
       }
-      for (const QC of hC.keys()) kC.delete(QC);
-      for (const [QC, rC] of lC) {
-        const CC = hC.get(rC);
-        void 0 === CC || hC.has(QC) || (hC.set(QC, CC), kC.delete(QC))
+      for (const Os of as.keys()) Bs.delete(Os);
+      for (const [Os, As] of fs) {
+        const ss = as.get(As);
+        void 0 === ss || as.has(Os) || (as.set(Os, ss), Bs.delete(Os))
       }
       return {
-        named: [...hC].sort(((CC, DC) => {
-          let [lC] = CC, [oC] = DC;
-          return lC < oC ? -1 : lC > oC ? 1 : 0
-        })).map((CC => {
-          let [DC, lC] = CC;
+        named: [...as].sort(((ss, Qs) => {
+          let [fs] = ss, [Ts] = Qs;
+          return fs < Ts ? -1 : fs > Ts ? 1 : 0
+        })).map((ss => {
+          let [Qs, fs] = ss;
           return {
-            name: DC,
-            id: lC
+            name: Qs,
+            id: fs
           }
         })),
-        aliases: [...kC.values()],
-        layers: cC
+        aliases: [...Bs.values()],
+        layers: Hs
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

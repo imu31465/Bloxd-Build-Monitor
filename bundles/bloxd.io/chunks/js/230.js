@@ -1,573 +1,573 @@
 export const id = 230;
 export const ids = [230, 254];
 export const modules = {
-  38033: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      capturePreviewPicture: () => VC,
-      holdPreviewsLow: () => AC.e,
-      openLiveFigure: () => OC,
-      pageRenderBackend: () => MC.E,
-      rasterNametag: () => fC
+  37970: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      capturePreviewPicture: () => Ys,
+      holdPreviewsLow: () => Ks.f,
+      openLiveFigure: () => zs,
+      pageRenderBackend: () => ps.H,
+      rasterNametag: () => Xs
     });
-    var oC = lC(1370),
-      aC = lC(3766),
-      PC = lC(35897),
-      AC = lC(38036),
-      KC = lC(38044),
-      LC = lC(35877),
-      vC = lC(38047),
-      bC = lC(38131),
-      cC = lC(4980);
-    var hC = lC(4996);
-    var kC = lC(4985);
-    const QC = new(lC(38175).e)(new URL(lC.p + lC.u(40), lC.b), {
+    var Ts = fs(1319),
+      ws = fs(3734),
+      Ds = fs(35793),
+      Ks = fs(37975),
+      ls = fs(37980),
+      Fs = fs(35770),
+      vs = fs(37984),
+      Us = fs(38085),
+      Hs = fs(4965);
+    var as = fs(4991);
+    var Bs = fs(4979);
+    const Os = new(fs(38127).b)(new URL(fs.p + fs.u(40), fs.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var rC = lC(1907),
-      yC = lC(125);
-    const iC = 3e4,
-      XC = 1e4;
-    let RC = null,
-      EC = !1,
-      xC = 0;
-    const nC = new Map;
+    var As = fs(1814),
+      Ms = fs(101);
+    const ys = 3e4,
+      es = 1e4;
+    let ns = null,
+      Ns = !1,
+      cs = 0;
+    const Gs = new Map;
 
-    function wC() {
-      return !EC && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, yC.isWebKit)()
+    function Cs() {
+      return !Ns && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, Ms.isWebKit)()
     }
 
-    function uC(CC) {
-      var DC;
-      EC || console.warn(`[loading-character] pictures are taken on the page, as their worker ${CC}`), EC = !0, null === (DC = RC) || void 0 === DC || DC.then((CC => {
-        CC.terminate()
-      }), (() => {})), RC = null;
-      for (const lC of nC.values()) lC("failed");
-      nC.clear()
+    function ks(ss) {
+      var Qs;
+      Ns || console.warn(`[loading-character] pictures are taken on the page, as their worker ${ss}`), Ns = !0, null === (Qs = ns) || void 0 === Qs || Qs.then((ss => {
+        ss.terminate()
+      }), (() => {})), ns = null;
+      for (const fs of Gs.values()) fs("failed");
+      Gs.clear()
     }
 
-    function jC() {
-      return RC ??= (async () => {
-        const CC = await async function() {
-          return await QC.ready(), QC.start()
-        }(), DC = new Promise(((DC, lC) => {
-          CC.onmessage = lC => {
-            var oC;
+    function hs() {
+      return ns ??= (async () => {
+        const ss = await async function() {
+          return await Os.ready(), Os.start()
+        }(), Qs = new Promise(((Qs, fs) => {
+          ss.onmessage = fs => {
+            var Ts;
             let {
-              data: aC
-            } = lC;
-            "started" !== aC.type ? "failed" !== aC.type ? (null === (oC = nC.get(aC.id)) || void 0 === oC || oC(aC.url), nC.delete(aC.id)) : uC(`failed a picture (${aC.message})`) : DC(CC)
-          }, CC.onerror = CC => {
-            CC.preventDefault();
-            const DC = CC.message || "its script did not load or run";
-            uC(`stopped (${DC})`), lC(new Error(DC))
+              data: ws
+            } = fs;
+            "started" !== ws.type ? "failed" !== ws.type ? (null === (Ts = Gs.get(ws.id)) || void 0 === Ts || Ts(ws.url), Gs.delete(ws.id)) : ks(`failed a picture (${ws.message})`) : Qs(ss)
+          }, ss.onerror = ss => {
+            ss.preventDefault();
+            const Qs = ss.message || "its script did not load or run";
+            ks(`stopped (${Qs})`), fs(new Error(Qs))
           }
         }));
-        return (0, rC.j)(DC, iC, `did not start in ${iC/1e3} s`).catch((DC => {
-          throw CC.terminate(), DC
+        return (0, As.l)(Qs, ys, `did not start in ${ys/1e3} s`).catch((Qs => {
+          throw ss.terminate(), Qs
         }))
-      })(), RC
+      })(), ns
     }
-    const SC = 480,
-      BC = {
+    const Zs = 480,
+      Ls = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function sC(CC, DC) {
+    function ds(ss, Qs) {
       try {
-        performance.measure(CC, {
-          start: DC,
+        performance.measure(ss, {
+          start: Qs,
           end: performance.now()
         })
       } catch {}
     }
 
-    function ZC(CC) {
-      const DC = Math.min(CC.width, Math.round(CC.height * cC.g));
+    function ts(ss) {
+      const Qs = Math.min(ss.width, Math.round(ss.height * Hs.g));
       return {
-        canvas: CC,
-        x: Math.round((CC.width - DC) / 2),
-        width: DC
+        canvas: ss,
+        x: Math.round((ss.width - Qs) / 2),
+        width: Qs
       }
     }
 
-    function UC(CC, DC, lC, oC) {
-      return new Promise((aC => {
-        let PC = !1;
-        const KC = oC => {
-          (0, AC.c)((() => {
-            if (!DC() || !CC.isConnected) return void aC();
-            const AC = ZC(CC),
-              LC = TC(AC);
-            if (null === LC) return void aC();
-            const vC = lC.wanted(LC.height);
-            if ("take" !== vC) return "pb" === vC && lC.pb(), void aC();
-            const bC = (0, kC.v)(),
-              cC = () => {
-                oC > 1 && DC() ? KC(oC - 1) : aC()
+    function rs(ss, Qs, fs, Ts) {
+      return new Promise((ws => {
+        let Ds = !1;
+        const ls = Ts => {
+          (0, Ks.e)((() => {
+            if (!Qs() || !ss.isConnected) return void ws();
+            const Ks = ts(ss),
+              Fs = us(Ks);
+            if (null === Fs) return void ws();
+            const vs = fs.wanted(Fs.height);
+            if ("take" !== vs) return "QH" === vs && fs.QH(), void ws();
+            const Us = (0, Bs.r)(),
+              Hs = () => {
+                Ts > 1 && Qs() ? ls(Ts - 1) : ws()
               },
-              hC = CC => {
-                const DC = performance.now();
-                lC.taken(CC, LC.height, bC), sC(BC.keep, DC)
+              as = ss => {
+                const Qs = performance.now();
+                fs.taken(ss, Fs.height, Us), ds(Ls.keep, Qs)
               },
-              QC = performance.now(),
-              iC = !PC && lC.offThread() && wC() ? function(CC, DC) {
+              Os = performance.now(),
+              ys = !Ds && fs.offThread() && Cs() ? function(ss, Qs) {
                 const {
-                  canvas: lC,
-                  x: oC,
-                  width: aC
-                } = CC;
+                  canvas: fs,
+                  x: Ts,
+                  width: ws
+                } = ss;
                 try {
-                  if ((0, yC.isBlink)()) {
-                    const CC = {
-                      resizeWidth: DC.width,
-                      resizeHeight: DC.height,
+                  if ((0, Ms.isBlink)()) {
+                    const ss = {
+                      resizeWidth: Qs.width,
+                      resizeHeight: Qs.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(lC, oC, 0, aC, lC.height, CC).then((CC => ({
-                      bitmap: CC,
+                    return createImageBitmap(fs, Ts, 0, ws, fs.height, ss).then((ss => ({
+                      bitmap: ss,
                       crop: {
                         x: 0,
-                        width: CC.width
+                        width: ss.width
                       }
                     })))
                   }
-                  return createImageBitmap(lC).then((CC => ({
-                    bitmap: CC,
+                  return createImageBitmap(fs).then((ss => ({
+                    bitmap: ss,
                     crop: {
-                      x: oC,
-                      width: aC
+                      x: Ts,
+                      width: ws
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(AC, LC) : null;
-            if (null === iC) {
-              const CC = dC(AC);
-              return sC(BC.page, QC), null === CC ? void cC() : (hC(CC), void aC())
+              }(Ks, Fs) : null;
+            if (null === ys) {
+              const ss = Is(Ks);
+              return ds(Ls.page, Os), null === ss ? void Hs() : (as(ss), void ws())
             }
-            sC(BC.snapshot, QC);
+            ds(Ls.snapshot, Os);
             (async () => {
-              let CC;
+              let ss;
               try {
-                CC = await iC
+                ss = await ys
               } catch {
-                return PC = !0, void cC()
+                return Ds = !0, void Hs()
               }
-              const DC = await async function(CC, DC, lC, oC) {
-                let aC = null;
-                if (!EC) try {
-                  aC = await jC()
-                } catch (vC) {
-                  uC(`did not start (${String(vC)})`)
+              const Qs = await async function(ss, Qs, fs, Ts) {
+                let ws = null;
+                if (!Ns) try {
+                  ws = await hs()
+                } catch (vs) {
+                  ks(`did not start (${String(vs)})`)
                 }
-                if (null === aC || EC) return CC.close(), "failed";
-                const PC = ++xC,
-                  AC = new Promise((CC => {
-                    nC.set(PC, CC)
+                if (null === ws || Ns) return ss.close(), "failed";
+                const Ds = ++cs,
+                  Ks = new Promise((ss => {
+                    Gs.set(Ds, ss)
                   })),
-                  KC = {
+                  ls = {
                     type: "picture",
-                    id: PC,
-                    bitmap: CC,
-                    crop: DC,
-                    width: lC,
-                    height: oC
+                    id: Ds,
+                    bitmap: ss,
+                    crop: Qs,
+                    width: fs,
+                    height: Ts
                   };
                 try {
-                  aC.postMessage(KC, [CC])
-                } catch (vC) {
-                  return nC.delete(PC), CC.close(), uC(`refused a picture (${String(vC)})`), "failed"
+                  ws.postMessage(ls, [ss])
+                } catch (vs) {
+                  return Gs.delete(Ds), ss.close(), ks(`refused a picture (${String(vs)})`), "failed"
                 }
-                const LC = `did not answer in ${XC/1e3} s`;
-                return (0, rC.j)(AC, XC, LC).catch((() => (uC(LC), "failed")))
-              }(CC.bitmap, CC.crop, LC.width, LC.height).catch((() => "failed"));
-              sC(BC.worker, QC), null !== DC && "failed" !== DC ? (hC(DC), aC()) : cC()
+                const Fs = `did not answer in ${es/1e3} s`;
+                return (0, As.l)(Ks, es, Fs).catch((() => (ks(Fs), "failed")))
+              }(ss.bitmap, ss.crop, Fs.width, Fs.height).catch((() => "failed"));
+              ds(Ls.worker, Os), null !== Qs && "failed" !== Qs ? (as(Qs), ws()) : Hs()
             })()
           }))
         };
-        KC(oC)
+        ls(Ts)
       }))
     }
 
-    function TC(CC) {
+    function us(ss) {
       let {
-        canvas: DC,
-        width: lC
-      } = CC;
-      if (0 === lC || 0 === DC.height) return null;
-      const oC = Math.min(1, SC / DC.height);
+        canvas: Qs,
+        width: fs
+      } = ss;
+      if (0 === fs || 0 === Qs.height) return null;
+      const Ts = Math.min(1, Zs / Qs.height);
       return {
-        width: Math.max(1, Math.round(lC * oC)),
-        height: Math.max(1, Math.round(DC.height * oC))
+        width: Math.max(1, Math.round(fs * Ts)),
+        height: Math.max(1, Math.round(Qs.height * Ts))
       }
     }
 
-    function dC(CC) {
-      const DC = TC(CC);
-      if (null === DC) return null;
+    function Is(ss) {
+      const Qs = us(ss);
+      if (null === Qs) return null;
       const {
-        canvas: lC,
-        x: oC,
-        width: aC
-      } = CC, PC = document.createElement("canvas");
-      PC.width = DC.width, PC.height = DC.height;
-      const AC = PC.getContext("2d", {
+        canvas: fs,
+        x: Ts,
+        width: ws
+      } = ss, Ds = document.createElement("canvas");
+      Ds.width = Qs.width, Ds.height = Qs.height;
+      const Ks = Ds.getContext("2d", {
         willReadFrequently: !0
       });
-      return AC ? (AC.drawImage(lC, oC, 0, aC, lC.height, 0, 0, PC.width, PC.height), function(CC) {
-        for (let DC = 3; DC < CC.length; DC += 4)
-          if (0 !== CC[DC]) return !0;
+      return Ks ? (Ks.drawImage(fs, Ts, 0, ws, fs.height, 0, 0, Ds.width, Ds.height), function(ss) {
+        for (let Qs = 3; Qs < ss.length; Qs += 4)
+          if (0 !== ss[Qs]) return !0;
         return !1
-      }(AC.getImageData(0, 0, PC.width, PC.height).data) ? PC.toDataURL("image/webp", .85) : null) : null
+      }(Ks.getImageData(0, 0, Ds.width, Ds.height).data) ? Ds.toDataURL("image/webp", .85) : null) : null
     }
-    var MC = lC(38179);
-    const IC = 16,
-      eC = {
+    var ps = fs(38130);
+    const xs = 16,
+      qs = {
         minGapMs: 250,
         now: () => performance.now(),
-        skip: AC.w
+        skip: Ks.t
       },
-      qC = 30,
-      tC = 1e4,
-      FC = KC.e * cC.g / cC.d,
-      JC = 40;
+      ms = 30,
+      is = 1e4,
+      Vs = ls.e * Hs.g / Hs.e,
+      Es = 40;
 
-    function OC(CC, DC, lC, vC) {
-      let bC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => ({
+    function zs(ss, Qs, fs, vs) {
+      let Us = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : () => ({
         dx: 0,
         dy: 0
       });
-      const cC = PC.i.openCharacter(CC, "player");
-      let kC = !1,
-        QC = !1,
-        rC = null;
-      const yC = {
-        alpha: PC.e.player.yaw,
-        beta: PC.e.player.pitch
+      const Hs = Ds.f.openCharacter(ss, "player");
+      let Bs = !1,
+        Os = !1,
+        As = null;
+      const Ms = {
+        alpha: Ds.b.player.yaw,
+        beta: Ds.b.player.pitch
       };
-      let iC = yC,
-        XC = null;
-      const RC = () => {
-          var CC;
-          null === (CC = XC) || void 0 === CC || CC(), XC = null
+      let ys = Ms,
+        es = null;
+      const ns = () => {
+          var ss;
+          null === (ss = es) || void 0 === ss || ss(), es = null
         },
-        EC = (CC, DC) => {
-          iC = (0, LC.j)(iC, CC, DC), cC.setOrbit({
-            yaw: iC.alpha,
-            pitch: iC.beta
+        Ns = (ss, Qs) => {
+          ys = (0, Fs.i)(ys, ss, Qs), Hs.setOrbit({
+            yaw: ys.alpha,
+            pitch: ys.beta
           })
         };
-      let xC = null,
-        nC = null;
-      const wC = (CC, DC) => {
-          (0, hC.l)((() => kC ? {
+      let cs = null,
+        Gs = null;
+      const Cs = (ss, Qs) => {
+          (0, as.i)((() => Bs ? {
             dx: 0,
             dy: 0
-          } : CC()), ((CC, DC) => {
-            kC || EC(CC, DC)
-          }), AC.c, (() => {
-            kC || DC()
+          } : ss()), ((ss, Qs) => {
+            Bs || Ns(ss, Qs)
+          }), Ks.e, (() => {
+            Bs || Qs()
           }))
         },
-        uC = async () => {
-          const CC = cC.dev.canvas(),
-            DC = await (oC = () => CC.isConnected && function(CC) {
-              const DC = WC(ZC(CC), IC);
-              return null !== DC && mC(DC.pixels)
-            }(CC), aC = AC.c, PC = () => !kC && cC.isReady(), KC = eC, new Promise((CC => {
-              let DC = Number.NEGATIVE_INFINITY;
-              const lC = () => {
-                aC((() => {
+        ks = async () => {
+          const ss = Hs.dev.canvas(),
+            Qs = await (Ts = () => ss.isConnected && function(ss) {
+              const Qs = bs(ts(ss), xs);
+              return null !== Qs && Ws(Qs.pixels)
+            }(ss), ws = Ks.e, Ds = () => !Bs && Hs.isReady(), ls = qs, new Promise((ss => {
+              let Qs = Number.NEGATIVE_INFINITY;
+              const fs = () => {
+                ws((() => {
                   try {
-                    if (!PC()) return void CC(!1);
-                    if (KC.skip()) return void CC(!0);
-                    const aC = KC.now();
-                    if (aC - DC >= KC.minGapMs && (DC = aC, oC())) return void CC(!0);
-                    lC()
-                  } catch (aC) {
-                    console.warn("[loading-character] couldn't read a figure's frame", aC), CC(!1)
+                    if (!Ds()) return void ss(!1);
+                    if (ls.skip()) return void ss(!0);
+                    const ws = ls.now();
+                    if (ws - Qs >= ls.minGapMs && (Qs = ws, Ts())) return void ss(!0);
+                    fs()
+                  } catch (ws) {
+                    console.warn("[loading-character] couldn't read a figure's frame", ws), ss(!1)
                   }
                 }))
               };
-              lC()
+              fs()
             })));
-          var oC, aC, PC, KC;
-          return !DC || kC || QC || (QC = !0, wC(bC, (() => {
-            QC && lC(!0)
-          }))), DC
+          var Ts, ws, Ds, ls;
+          return !Qs || Bs || Os || (Os = !0, Cs(Us, (() => {
+            Os && fs(!0)
+          }))), Qs
         };
-      return cC.ready.then((() => {
-        if (kC) return !1;
-        for (const AC of oC.v) {
-          var CC;
-          cC.setCosmetic(AC, null !== (CC = DC.cosmetics[AC]) && void 0 !== CC ? CC : (0, aC.e)(AC))
+      return Hs.ready.then((() => {
+        if (Bs) return !1;
+        for (const Ks of Ts.u) {
+          var ss;
+          Hs.setCosmetic(Ks, null !== (ss = Qs.cosmetics[Ks]) && void 0 !== ss ? ss : (0, ws.e)(Ks))
         }
-        const lC = Promise.all(oC.v.map((CC => cC.untilDrawn(CC)))).then((() => !0)),
-          PC = new Promise((CC => {
+        const fs = Promise.all(Ts.u.map((ss => Hs.untilDrawn(ss)))).then((() => !0)),
+          Ds = new Promise((ss => {
             setTimeout((() => {
-              (0, AC.c)((() => {
-                CC(!1)
+              (0, Ks.e)((() => {
+                ss(!1)
               }))
-            }), tC)
+            }), is)
           }));
-        return Promise.race([lC, PC])
-      })).then((async CC => {
-        if (!kC && cC.isReady() && await uC() && CC) return UC(cC.dev.canvas(), (() => !kC && cC.isReady()), vC, qC)
-      })).catch((CC => {
-        console.warn("[loading-character] a figure couldn't draw", CC)
+        return Promise.race([fs, Ds])
+      })).then((async ss => {
+        if (!Bs && Hs.isReady() && await ks() && ss) return rs(Hs.dev.canvas(), (() => !Bs && Hs.isReady()), vs, ms)
+      })).catch((ss => {
+        console.warn("[loading-character] a figure couldn't draw", ss)
       })), {
-        resize: (CC, DC) => {
-          const oC = (0, KC.i)(CC, DC, window.devicePixelRatio, void 0, FC),
-            aC = null !== rC && (rC[0] !== oC[0] || rC[1] !== oC[1]);
-          rC = oC, cC.resize(CC, DC, FC), aC && QC && (QC = !1, lC(!1), uC())
+        resize: (ss, Qs) => {
+          const Ts = (0, ls.f)(ss, Qs, window.devicePixelRatio, void 0, Vs),
+            ws = null !== As && (As[0] !== Ts[0] || As[1] !== Ts[1]);
+          As = Ts, Hs.resize(ss, Qs, Vs), ws && Os && (Os = !1, fs(!1), ks())
         },
-        turn: (CC, DC) => {
-          RC(), !kC && cC.isReady() && EC(CC, DC)
+        turn: (ss, Qs) => {
+          ns(), !Bs && Hs.isReady() && Ns(ss, Qs)
         },
-        settle: CC => {
-          if (RC(), kC || !cC.isReady()) return;
-          const DC = iC,
-            lC = {
-              alpha: (0, hC.i)(iC.alpha, yC.alpha),
-              beta: yC.beta
+        settle: ss => {
+          if (ns(), Bs || !Hs.isReady()) return;
+          const Qs = ys,
+            fs = {
+              alpha: (0, as.f)(ys.alpha, Ms.alpha),
+              beta: Ms.beta
             },
-            oC = performance.now();
-          let aC = 0;
-          const PC = () => {
-            const AC = (performance.now() - oC) / CC;
-            iC = (0, hC.k)(DC, lC, AC), cC.setOrbit({
-              yaw: iC.alpha,
-              pitch: iC.beta
-            }), aC = AC < 1 ? requestAnimationFrame(PC) : 0
+            Ts = performance.now();
+          let ws = 0;
+          const Ds = () => {
+            const Ks = (performance.now() - Ts) / ss;
+            ys = (0, as.h)(Qs, fs, Ks), Hs.setOrbit({
+              yaw: ys.alpha,
+              pitch: ys.beta
+            }), ws = Ks < 1 ? requestAnimationFrame(Ds) : 0
           };
-          aC = requestAnimationFrame(PC), XC = () => {
-            cancelAnimationFrame(aC)
+          ws = requestAnimationFrame(Ds), es = () => {
+            cancelAnimationFrame(ws)
           }
         },
-        stopSettle: RC,
-        showTurned: wC,
+        stopSettle: ns,
+        showTurned: Cs,
         readHitMask: () => {
-          var CC;
-          null === (CC = nC) || void 0 === CC || CC();
-          const DC = CC => {
-            nC = (0, AC.c)((() => {
-              nC = null;
-              const lC = cC.dev.canvas(),
-                oC = !kC && cC.isReady() && lC.isConnected ? function(CC) {
-                  const DC = WC({
-                    canvas: CC,
+          var ss;
+          null === (ss = Gs) || void 0 === ss || ss();
+          const Qs = ss => {
+            Gs = (0, Ks.e)((() => {
+              Gs = null;
+              const fs = Hs.dev.canvas(),
+                Ts = !Bs && Hs.isReady() && fs.isConnected ? function(ss) {
+                  const Qs = bs({
+                    canvas: ss,
                     x: 0,
-                    width: CC.width
-                  }, JC);
-                  if (null === DC || !mC(DC.pixels)) return null;
-                  const lC = new Uint8Array(DC.cols * DC.rows);
-                  for (let oC = 0; oC < lC.length; oC++) lC[oC] = 0 !== DC.pixels[4 * oC + 3] ? 1 : 0;
+                    width: ss.width
+                  }, Es);
+                  if (null === Qs || !Ws(Qs.pixels)) return null;
+                  const fs = new Uint8Array(Qs.cols * Qs.rows);
+                  for (let Ts = 0; Ts < fs.length; Ts++) fs[Ts] = 0 !== Qs.pixels[4 * Ts + 3] ? 1 : 0;
                   return {
-                    cols: DC.cols,
-                    rows: DC.rows,
-                    drawn: lC
+                    cols: Qs.cols,
+                    rows: Qs.rows,
+                    drawn: fs
                   }
-                }(lC) : null;
-              null !== oC ? xC = oC : CC > 1 && !kC && DC(CC - 1)
+                }(fs) : null;
+              null !== Ts ? cs = Ts : ss > 1 && !Bs && Qs(ss - 1)
             }))
           };
-          DC(qC)
+          Qs(ms)
         },
-        hitMask: () => xC,
+        hitMask: () => cs,
         close: () => {
-          var CC;
-          kC = !0, RC(), null === (CC = nC) || void 0 === CC || CC(), cC.close()
+          var ss;
+          Bs = !0, ns(), null === (ss = Gs) || void 0 === ss || ss(), Hs.close()
         }
       }
     }
 
-    function VC(CC, DC) {
-      return new Promise((lC => {
-        const oC = aC => {
-          (0, AC.c)((() => {
-            if (!DC()) return void lC(null);
-            const PC = CC.isConnected ? dC(ZC(CC)) : null;
-            null !== PC || aC <= 1 || !CC.isConnected ? lC(PC) : oC(aC - 1)
+    function Ys(ss, Qs) {
+      return new Promise((fs => {
+        const Ts = ws => {
+          (0, Ks.e)((() => {
+            if (!Qs()) return void fs(null);
+            const Ds = ss.isConnected ? Is(ts(ss)) : null;
+            null !== Ds || ws <= 1 || !ss.isConnected ? fs(Ds) : Ts(ws - 1)
           }))
         };
-        oC(qC)
+        Ts(ms)
       }))
     }
-    let HC = null;
+    let gs = null;
 
-    function WC(CC, DC) {
+    function bs(ss, Qs) {
       let {
-        canvas: lC,
-        x: oC,
-        width: aC
-      } = CC;
-      if (0 === aC || 0 === lC.height) return null;
-      if (HC ??= document.createElement("canvas").getContext("2d", {
+        canvas: fs,
+        x: Ts,
+        width: ws
+      } = ss;
+      if (0 === ws || 0 === fs.height) return null;
+      if (gs ??= document.createElement("canvas").getContext("2d", {
           willReadFrequently: !0
-        }), null === HC) return null;
-      const PC = HC.canvas;
-      PC.height = Math.min(lC.height, DC), PC.width = Math.max(1, Math.round(aC * PC.height / lC.height));
-      const AC = HC;
-      return AC.imageSmoothingQuality = "high", AC.drawImage(lC, oC, 0, aC, lC.height, 0, 0, PC.width, PC.height), {
-        cols: PC.width,
-        rows: PC.height,
-        pixels: AC.getImageData(0, 0, PC.width, PC.height).data
+        }), null === gs) return null;
+      const Ds = gs.canvas;
+      Ds.height = Math.min(fs.height, Qs), Ds.width = Math.max(1, Math.round(ws * Ds.height / fs.height));
+      const Ks = gs;
+      return Ks.imageSmoothingQuality = "high", Ks.drawImage(fs, Ts, 0, ws, fs.height, 0, 0, Ds.width, Ds.height), {
+        cols: Ds.width,
+        rows: Ds.height,
+        pixels: Ks.getImageData(0, 0, Ds.width, Ds.height).data
       }
     }
 
-    function mC(CC) {
-      for (let DC = 3; DC < CC.length; DC += 4)
-        if (0 !== CC[DC]) return !0;
+    function Ws(ss) {
+      for (let Qs = 3; Qs < ss.length; Qs += 4)
+        if (0 !== ss[Qs]) return !0;
       return !1
     }
-    async function fC(CC) {
-      var DC;
-      await bC.k.load();
-      const lC = {
-          name: CC.name,
+    async function Xs(ss) {
+      var Qs;
+      await Us.h.load();
+      const fs = {
+          name: ss.name,
           info: null,
-          colour: null !== (DC = CC.nameColour) && void 0 !== DC ? DC : "default",
-          ranks: CC.ranks,
+          colour: null !== (Qs = ss.nameColour) && void 0 !== Qs ? Qs : "default",
+          ranks: ss.ranks,
           effects: [],
           health: null,
-          rL: null,
+          NF: null,
           hideNameSeed: null,
-          player: !CC.isYou && void 0 === CC.relation
+          player: !ss.isYou && void 0 === ss.relation
         },
-        oC = document.createElement("canvas");
-      oC.getContext("2d", {
+        Ts = document.createElement("canvas");
+      Ts.getContext("2d", {
         willReadFrequently: !0
       });
-      const [aC, PC] = (0, vC.i)((0, vC.k)(vC.e.Nametag, lC), oC, !0);
-      return 0 === aC || 0 === PC ? null : {
-        src: oC.toDataURL("image/png"),
-        width: aC,
-        height: PC
+      const [ws, Ds] = (0, vs.g)((0, vs.h)(vs.e.Nametag, fs), Ts, !0);
+      return 0 === ws || 0 === Ds ? null : {
+        src: Ts.toDataURL("image/png"),
+        width: ws,
+        height: Ds
       }
     }
   },
-  35903: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => KC,
-      d: () => aC,
-      h: () => cC
+  35797: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => ls,
+      h: () => ws,
+      i: () => Hs
     });
-    var oC = lC(1811);
+    var Ts = fs(1721);
 
-    function aC(CC) {
-      var DC;
+    function ws(ss) {
+      var Qs;
       return {
-        ...KC.store,
-        yaw: KC.store.yaw + (null !== (DC = oC.d[CC].previewYaw) && void 0 !== DC ? DC : 0)
+        ...ls.store,
+        yaw: ls.store.yaw + (null !== (Qs = Ts.e[ss].previewYaw) && void 0 !== Qs ? Qs : 0)
       }
     }
-    const PC = {
+    const Ds = {
         yaw: .61 * Math.PI,
         pitch: Math.PI / 2.05,
         radius: 30,
         target: [0, 0, 0]
       },
-      AC = {
-        ...PC,
+      Ks = {
+        ...Ds,
         radius: 33,
         target: [0, 3.9, 0]
       },
-      KC = {
-        player: PC,
-        store: AC,
+      ls = {
+        player: Ds,
+        store: Ks,
         showcase: {
-          ...AC,
+          ...Ks,
           target: [0, 1.9, 0]
         }
       };
 
-    function LC(CC, DC) {
-      CC instanceof Promise ? CC.then(DC).catch((CC => {
-        console.error("Couldn't open the preview", CC)
-      })) : DC(CC)
+    function Fs(ss, Qs) {
+      ss instanceof Promise ? ss.then(Qs).catch((ss => {
+        console.error("Couldn't open the preview", ss)
+      })) : Qs(ss)
     }
-    class vC {
-      constructor(CC) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, LC(CC, (CC => {
-          this.closed ? CC.close() : (this.opened = CC, null !== this.size && CC.resize(this.size.width, this.size.height), null !== this.view && CC.show(this.view))
+    class vs {
+      constructor(ss) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, Fs(ss, (ss => {
+          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(this.size.width, this.size.height), null !== this.view && ss.show(this.view))
         }))
       }
-      show(CC) {
-        var DC;
-        this.view = CC, null === (DC = this.opened) || void 0 === DC || DC.show(CC)
+      show(ss) {
+        var Qs;
+        this.view = ss, null === (Qs = this.opened) || void 0 === Qs || Qs.show(ss)
       }
-      resize(CC, DC) {
-        var lC;
+      resize(ss, Qs) {
+        var fs;
         this.size = {
-          width: CC,
-          height: DC
-        }, null === (lC = this.opened) || void 0 === lC || lC.resize(CC, DC)
+          width: ss,
+          height: Qs
+        }, null === (fs = this.opened) || void 0 === fs || fs.resize(ss, Qs)
       }
       close() {
-        var CC;
-        this.closed = !0, null === (CC = this.opened) || void 0 === CC || CC.close(), this.opened = null
+        var ss;
+        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
       }
     }
-    class bC {
-      constructor(CC) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(CC).then((CC => CC.ready)), LC(CC, (CC => {
-          this.closed ? CC.close() : (this.opened = CC, null !== this.size && CC.resize(...this.size))
+    class Us {
+      constructor(ss) {
+        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(ss).then((ss => ss.ready)), Fs(ss, (ss => {
+          this.closed ? ss.close() : (this.opened = ss, null !== this.size && ss.resize(...this.size))
         }))
       }
       get dev() {
         return this.opened.dev
       }
       isReady() {
-        var CC, DC;
-        return null !== (CC = null === (DC = this.opened) || void 0 === DC ? void 0 : DC.isReady()) && void 0 !== CC && CC
+        var ss, Qs;
+        return null !== (ss = null === (Qs = this.opened) || void 0 === Qs ? void 0 : Qs.isReady()) && void 0 !== ss && ss
       }
-      setCosmetic(CC, DC) {
-        var lC;
-        null === (lC = this.opened) || void 0 === lC || lC.setCosmetic(CC, DC)
+      setCosmetic(ss, Qs) {
+        var fs;
+        null === (fs = this.opened) || void 0 === fs || fs.setCosmetic(ss, Qs)
       }
-      setNametag(CC) {
-        var DC;
-        null === (DC = this.opened) || void 0 === DC || DC.setNametag(CC)
+      setNametag(ss) {
+        var Qs;
+        null === (Qs = this.opened) || void 0 === Qs || Qs.setNametag(ss)
       }
-      playEmote(CC) {
-        var DC;
-        null === (DC = this.opened) || void 0 === DC || DC.playEmote(CC)
+      playEmote(ss) {
+        var Qs;
+        null === (Qs = this.opened) || void 0 === Qs || Qs.playEmote(ss)
       }
-      setOrbit(CC) {
-        var DC;
-        null === (DC = this.opened) || void 0 === DC || DC.setOrbit(CC)
+      setOrbit(ss) {
+        var Qs;
+        null === (Qs = this.opened) || void 0 === Qs || Qs.setOrbit(ss)
       }
       resetCamera() {
-        var CC;
-        null === (CC = this.opened) || void 0 === CC || CC.resetCamera()
+        var ss;
+        null === (ss = this.opened) || void 0 === ss || ss.resetCamera()
       }
-      async untilDrawn(CC) {
-        var DC;
-        await this.ready, await (null === (DC = this.opened) || void 0 === DC ? void 0 : DC.untilDrawn(CC))
+      async untilDrawn(ss) {
+        var Qs;
+        await this.ready, await (null === (Qs = this.opened) || void 0 === Qs ? void 0 : Qs.untilDrawn(ss))
       }
       resize() {
-        for (var CC, DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
-        this.size = lC, null === (CC = this.opened) || void 0 === CC || CC.resize(...lC)
+        for (var ss, Qs = arguments.length, fs = new Array(Qs), Ts = 0; Ts < Qs; Ts++) fs[Ts] = arguments[Ts];
+        this.size = fs, null === (ss = this.opened) || void 0 === ss || ss.resize(...fs)
       }
       close() {
-        var CC;
-        this.closed = !0, null === (CC = this.opened) || void 0 === CC || CC.close(), this.opened = null
+        var ss;
+        this.closed = !0, null === (ss = this.opened) || void 0 === ss || ss.close(), this.opened = null
       }
     }
-    const cC = new class {
+    const Hs = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(CC) {
-        this.host = CC
+      setHost(ss) {
+        this.host = ss
       }
-      setDefaultHost(CC) {
-        this.makeDefault = CC
+      setDefaultHost(ss) {
+        this.makeDefault = ss
       }
       current() {
         if (null === this.host) {
@@ -576,227 +576,227 @@ export const modules = {
         }
         return this.host
       }
-      openMob(CC) {
-        return new vC(this.current().openMob(CC))
+      openMob(ss) {
+        return new vs(this.current().openMob(ss))
       }
-      openPet(CC) {
-        return new vC(this.current().openPet(CC))
+      openPet(ss) {
+        return new vs(this.current().openPet(ss))
       }
-      openMobLineup(CC) {
-        return new vC(this.current().openMobLineup(CC))
+      openMobLineup(ss) {
+        return new vs(this.current().openMobLineup(ss))
       }
       sharesCharacter() {
         return !0 === this.current().sharesCharacter
       }
-      openCharacter(CC, DC) {
-        return new bC(this.current().openCharacter(CC, DC))
+      openCharacter(ss, Qs) {
+        return new Us(this.current().openCharacter(ss, Qs))
       }
     }
   },
-  35897: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => oC.c,
-      g: () => oC.d,
-      i: () => oC.h
+  35793: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ts.e,
+      e: () => Ts.h,
+      f: () => Ts.i
     });
-    var oC = lC(35903);
-    class aC {
-      constructor(CC) {
-        this.load = CC, this.loaded = null, this.loading = null
+    var Ts = fs(35797);
+    class ws {
+      constructor(ss) {
+        this.load = ss, this.loaded = null, this.loading = null
       }
-      run(CC) {
-        return null !== this.loaded ? CC(this.loaded) : (this.loading ??= this.load().then((CC => (this.loaded = CC, CC)), (CC => {
-          throw this.loading = null, CC
-        })), this.loading.then(CC))
+      run(ss) {
+        return null !== this.loaded ? ss(this.loaded) : (this.loading ??= this.load().then((ss => (this.loaded = ss, ss)), (ss => {
+          throw this.loading = null, ss
+        })), this.loading.then(ss))
       }
     }
-    class PC {
+    class Ds {
       constructor() {
-        this.sharesCharacter = !0, this.mobScene = new aC((() => Promise.all([lC.e(86), lC.e(272), lC.e(271), lC.e(296), lC.e(114), lC.e(297), lC.e(90), lC.e(87), lC.e(294), lC.e(88), lC.e(89), lC.e(304), lC.e(298), lC.e(303), lC.e(301), lC.e(293), lC.e(316), lC.e(268), lC.e(285), lC.e(299), lC.e(302), lC.e(92), lC.e(261), lC.e(113), lC.e(274), lC.e(213), lC.e(265), lC.e(137), lC.e(91), lC.e(181)]).then((() => lC(43420))))), this.characterScene = new aC((() => Promise.all([lC.e(86), lC.e(272), lC.e(271), lC.e(296), lC.e(114), lC.e(297), lC.e(90), lC.e(87), lC.e(294), lC.e(88), lC.e(89), lC.e(304), lC.e(298), lC.e(303), lC.e(301), lC.e(293), lC.e(316), lC.e(173), lC.e(268), lC.e(285), lC.e(299), lC.e(302), lC.e(92), lC.e(227), lC.e(261), lC.e(113), lC.e(274), lC.e(213), lC.e(265), lC.e(137), lC.e(91), lC.e(286), lC.e(180)]).then((() => lC(43520)))))
+        this.sharesCharacter = !0, this.mobScene = new ws((() => Promise.all([fs.e(86), fs.e(272), fs.e(271), fs.e(296), fs.e(114), fs.e(297), fs.e(90), fs.e(87), fs.e(294), fs.e(88), fs.e(89), fs.e(304), fs.e(298), fs.e(303), fs.e(301), fs.e(293), fs.e(316), fs.e(268), fs.e(285), fs.e(299), fs.e(302), fs.e(92), fs.e(261), fs.e(113), fs.e(274), fs.e(213), fs.e(265), fs.e(137), fs.e(91), fs.e(181)]).then((() => fs(43307))))), this.characterScene = new ws((() => Promise.all([fs.e(86), fs.e(272), fs.e(271), fs.e(296), fs.e(114), fs.e(297), fs.e(90), fs.e(87), fs.e(294), fs.e(88), fs.e(89), fs.e(304), fs.e(298), fs.e(303), fs.e(301), fs.e(293), fs.e(316), fs.e(173), fs.e(268), fs.e(285), fs.e(299), fs.e(302), fs.e(92), fs.e(227), fs.e(261), fs.e(113), fs.e(274), fs.e(213), fs.e(265), fs.e(137), fs.e(91), fs.e(286), fs.e(180)]).then((() => fs(43391)))))
       }
-      openMob(CC) {
-        return this.mobScene.run((DC => DC.openMobPreview(CC)))
+      openMob(ss) {
+        return this.mobScene.run((Qs => Qs.openMobPreview(ss)))
       }
-      openPet(CC) {
-        return this.mobScene.run((DC => DC.openPetPreview(CC)))
+      openPet(ss) {
+        return this.mobScene.run((Qs => Qs.openPetPreview(ss)))
       }
-      openMobLineup(CC) {
-        return this.mobScene.run((DC => DC.openMobLineupPreview(CC)))
+      openMobLineup(ss) {
+        return this.mobScene.run((Qs => Qs.openMobLineupPreview(ss)))
       }
-      openCharacter(CC, DC) {
-        return this.characterScene.run((lC => lC.openCharacterPreview(CC, DC)))
+      openCharacter(ss, Qs) {
+        return this.characterScene.run((fs => fs.openCharacterPreview(ss, Qs)))
       }
     }
-    oC.h.setDefaultHost((() => new PC))
+    Ts.i.setDefaultHost((() => new Ds))
   },
-  38044: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => oC,
-      i: () => PC
+  37980: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ts,
+      f: () => Ds
     });
-    const oC = 4e5,
-      aC = 2;
+    const Ts = 4e5,
+      ws = 2;
 
-    function PC(CC, DC, lC) {
-      let [PC, AC] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [CC, DC], KC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : oC, LC = Math.min(Number.isFinite(lC) && lC > 0 ? lC : 1, aC);
-      const vC = Math.max(0, PC, CC) * Math.max(0, AC, DC) * LC * LC;
-      return vC > KC && (LC *= Math.sqrt(KC / vC)), [Math.max(1, Math.floor(Math.max(0, CC) * LC)), Math.max(1, Math.floor(Math.max(0, DC) * LC))]
+    function Ds(ss, Qs, fs) {
+      let [Ds, Ks] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ss, Qs], ls = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : Ts, Fs = Math.min(Number.isFinite(fs) && fs > 0 ? fs : 1, ws);
+      const vs = Math.max(0, Ds, ss) * Math.max(0, Ks, Qs) * Fs * Fs;
+      return vs > ls && (Fs *= Math.sqrt(ls / vs)), [Math.max(1, Math.floor(Math.max(0, ss) * Fs)), Math.max(1, Math.floor(Math.max(0, Qs) * Fs))]
     }
   },
-  35877: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => oC,
-      f: () => cC,
-      j: () => bC
+  35770: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ts,
+      f: () => Hs,
+      i: () => Us
     });
-    const oC = .01,
-      aC = .08,
-      PC = .01,
-      AC = 5,
-      KC = 100,
-      LC = 40,
-      vC = 800;
+    const Ts = .01,
+      ws = .08,
+      Ds = .01,
+      Ks = 5,
+      ls = 100,
+      Fs = 40,
+      vs = 800;
 
-    function bC(CC, DC, lC) {
+    function Us(ss, Qs, fs) {
       return {
-        ...CC,
-        alpha: CC.alpha - DC * oC,
-        beta: Math.min(Math.PI - PC, Math.max(PC, CC.beta - lC * oC))
+        ...ss,
+        alpha: ss.alpha - Qs * Ts,
+        beta: Math.min(Math.PI - Ds, Math.max(Ds, ss.beta - fs * Ts))
       }
     }
 
-    function cC(CC) {
+    function Hs(ss) {
       const {
-        canvas: DC
-      } = CC;
-      let lC = null;
-      const oC = CC => {
-          var oC;
-          lC = {
-            pointer: CC.pointerId,
-            x: CC.clientX,
-            y: CC.clientY
-          }, null === (oC = DC.setPointerCapture) || void 0 === oC || oC.call(DC, CC.pointerId)
+        canvas: Qs
+      } = ss;
+      let fs = null;
+      const Ts = ss => {
+          var Ts;
+          fs = {
+            pointer: ss.pointerId,
+            x: ss.clientX,
+            y: ss.clientY
+          }, null === (Ts = Qs.setPointerCapture) || void 0 === Ts || Ts.call(Qs, ss.pointerId)
         },
-        PC = DC => {
-          var oC;
-          const aC = CC.orbit;
-          if ((null === (oC = lC) || void 0 === oC ? void 0 : oC.pointer) !== DC.pointerId || null === aC) return;
-          const PC = DC.clientX - lC.x,
-            AC = DC.clientY - lC.y;
-          lC = {
-            ...lC,
-            x: DC.clientX,
-            y: DC.clientY
-          }, CC.setOrbit({
-            ...bC(aC, PC, AC),
-            radius: aC.radius
+        Ds = Qs => {
+          var Ts;
+          const ws = ss.orbit;
+          if ((null === (Ts = fs) || void 0 === Ts ? void 0 : Ts.pointer) !== Qs.pointerId || null === ws) return;
+          const Ds = Qs.clientX - fs.x,
+            Ks = Qs.clientY - fs.y;
+          fs = {
+            ...fs,
+            x: Qs.clientX,
+            y: Qs.clientY
+          }, ss.setOrbit({
+            ...Us(ws, Ds, Ks),
+            radius: ws.radius
           })
         },
-        cC = CC => {
-          var DC;
-          (null === (DC = lC) || void 0 === DC ? void 0 : DC.pointer) === CC.pointerId && (lC = null)
+        Hs = ss => {
+          var Qs;
+          (null === (Qs = fs) || void 0 === Qs ? void 0 : Qs.pointer) === ss.pointerId && (fs = null)
         },
-        hC = DC => {
-          const lC = CC.orbit;
-          if (null === lC) return;
-          DC.preventDefault();
-          const oC = DC.deltaY * (DC.deltaMode === WheelEvent.DOM_DELTA_LINE ? LC : DC.deltaMode === WheelEvent.DOM_DELTA_PAGE ? vC : 1),
-            PC = Math.min(KC, Math.max(AC, lC.radius + oC * aC));
-          CC.setOrbit({
-            ...lC,
-            radius: PC
+        as = Qs => {
+          const fs = ss.orbit;
+          if (null === fs) return;
+          Qs.preventDefault();
+          const Ts = Qs.deltaY * (Qs.deltaMode === WheelEvent.DOM_DELTA_LINE ? Fs : Qs.deltaMode === WheelEvent.DOM_DELTA_PAGE ? vs : 1),
+            Ds = Math.min(ls, Math.max(Ks, fs.radius + Ts * ws));
+          ss.setOrbit({
+            ...fs,
+            radius: Ds
           })
         };
-      return DC.style.touchAction = "none", DC.addEventListener("pointerdown", oC), DC.addEventListener("pointermove", PC), DC.addEventListener("pointerup", cC), DC.addEventListener("pointercancel", cC), DC.addEventListener("wheel", hC, {
+      return Qs.style.touchAction = "none", Qs.addEventListener("pointerdown", Ts), Qs.addEventListener("pointermove", Ds), Qs.addEventListener("pointerup", Hs), Qs.addEventListener("pointercancel", Hs), Qs.addEventListener("wheel", as, {
         passive: !1
       }), () => {
-        DC.removeEventListener("pointerdown", oC), DC.removeEventListener("pointermove", PC), DC.removeEventListener("pointerup", cC), DC.removeEventListener("pointercancel", cC), DC.removeEventListener("wheel", hC)
+        Qs.removeEventListener("pointerdown", Ts), Qs.removeEventListener("pointermove", Ds), Qs.removeEventListener("pointerup", Hs), Qs.removeEventListener("pointercancel", Hs), Qs.removeEventListener("wheel", as)
       }
     }
   },
-  38036: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => yC,
-      e: () => bC,
-      h: () => kC,
-      l: () => cC,
-      m: () => iC,
-      q: () => QC,
-      s: () => rC,
-      w: () => hC
+  37975: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ms,
+      f: () => Us,
+      i: () => Bs,
+      j: () => Hs,
+      m: () => ys,
+      o: () => Os,
+      p: () => As,
+      t: () => as
     });
-    const oC = 30,
-      aC = 4;
-    let PC = 0,
-      AC = !1,
-      KC = !1,
-      LC = Number.NEGATIVE_INFINITY,
-      vC = [];
+    const Ts = 30,
+      ws = 4;
+    let Ds = 0,
+      Ks = !1,
+      ls = !1,
+      Fs = Number.NEGATIVE_INFINITY,
+      vs = [];
 
-    function bC() {
-      0 === PC && (AC = !1, KC = !1), PC++;
-      let CC = !1;
+    function Us() {
+      0 === Ds && (Ks = !1, ls = !1), Ds++;
+      let ss = !1;
       return () => {
-        CC || (CC = !0, PC--)
+        ss || (ss = !0, Ds--)
       }
     }
 
-    function cC(CC) {
-      CC && (KC = !0)
+    function Hs(ss) {
+      ss && (ls = !0)
     }
 
-    function hC() {
-      return KC
+    function as() {
+      return ls
     }
 
-    function kC(CC) {
-      AC = CC
+    function Bs(ss) {
+      Ks = ss
     }
 
-    function QC() {
-      return PC > 0
+    function Os() {
+      return Ds > 0
     }
 
-    function rC(CC) {
-      return !(PC > 0 && (AC || CC - LC < 1e3 / oC - aC)) && (LC = CC, !0)
+    function As(ss) {
+      return !(Ds > 0 && (Ks || ss - Fs < 1e3 / Ts - ws)) && (Fs = ss, !0)
     }
 
-    function yC(CC) {
-      return vC.push(CC), () => {
-        vC = vC.filter((DC => DC !== CC))
+    function Ms(ss) {
+      return vs.push(ss), () => {
+        vs = vs.filter((Qs => Qs !== ss))
       }
     }
 
-    function iC() {
-      if (0 === vC.length) return;
-      const CC = vC;
-      vC = [];
-      for (const lC of CC) try {
-        lC()
-      } catch (DC) {
-        console.warn("[bloxd-previews] an after-draw callback threw", DC)
+    function ys() {
+      if (0 === vs.length) return;
+      const ss = vs;
+      vs = [];
+      for (const fs of ss) try {
+        fs()
+      } catch (Qs) {
+        console.warn("[bloxd-previews] an after-draw callback threw", Qs)
       }
     }
   },
-  38369: (CC, DC, lC) => {
-    function oC(CC) {
-      return "fetch" === CC || "timeout" === CC || "integrity" === CC ? "download" : "browser"
+  38332: (ss, Qs, fs) => {
+    function Ts(ss) {
+      return "fetch" === ss || "timeout" === ss || "integrity" === ss ? "download" : "browser"
     }
-    lC.d(DC, {
-      b: () => aC,
-      d: () => LC,
-      e: () => bC,
-      f: () => KC,
-      j: () => AC,
-      l: () => vC,
-      o: () => oC,
-      r: () => PC
+    fs.d(Qs, {
+      e: () => ws,
+      h: () => Fs,
+      j: () => Us,
+      k: () => ls,
+      l: () => Ks,
+      n: () => vs,
+      o: () => Ts,
+      p: () => Ds
     });
-    const aC = "https://discord.gg/playbloxd";
+    const ws = "https://discord.gg/playbloxd";
 
-    function PC(CC, DC) {
-      return "download" === CC ? {
+    function Ds(ss, Qs) {
+      return "download" === ss ? {
         icon: "wifi",
         title: "wasmScreens:downloadFailedTitle",
         help: "wasmScreens:downloadFailedHelp",
@@ -804,18 +804,18 @@ export const modules = {
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
-      } : "memory" === CC || "noContext" === CC || "graphicsLost" === CC ? {
+      } : "memory" === ss || "noContext" === ss || "graphicsLost" === ss ? {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${CC}Title`,
-        help: `wasmUnsupported:${CC}Help${DC?"App":""}`,
+        title: `wasmUnsupported:${ss}Title`,
+        help: `wasmUnsupported:${ss}Help${Qs?"App":""}`,
         helpValues: {},
         discordLink: !1,
         confirm: "general:tryAgain",
         cancel: "general:back"
       } : {
         icon: "face-dizzy",
-        title: DC ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
-        help: DC ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === CC ? "noWebAssemblyHelp" : "help"),
+        title: Qs ? "wasmUnsupported:titleApp" : "wasmUnsupported:title",
+        help: Qs ? "wasmUnsupported:helpApp" : "wasmUnsupported:" + ("noWebAssembly" === ss ? "noWebAssemblyHelp" : "help"),
         helpValues: {},
         discordLink: !1,
         confirm: "general:ok",
@@ -823,17 +823,17 @@ export const modules = {
       }
     }
 
-    function AC(CC, DC) {
+    function Ks(ss, Qs) {
       return {
-        ...PC(CC, DC),
-        help: DC ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${CC}StillHelp`
+        ...Ds(ss, Qs),
+        help: Qs ? "wasmUnsupported:stillBlockedHelpApp" : `wasmUnsupported:${ss}StillHelp`
       }
     }
 
-    function KC(CC) {
+    function ls(ss) {
       return {
         icon: "face-dizzy",
-        title: `wasmUnsupported:${CC}Title`,
+        title: `wasmUnsupported:${ss}Title`,
         help: "wasmScreens:noContextHelp",
         helpValues: {},
         discordLink: !1,
@@ -842,21 +842,21 @@ export const modules = {
       }
     }
 
-    function LC(CC, DC) {
+    function Fs(ss, Qs) {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:crashTitle",
-        help: DC ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
+        help: Qs ? "wasmScreens:crashHelp" : "wasmScreens:crashHelpNoDiscord",
         helpValues: {
-          code: CC.code
+          code: ss.code
         },
-        discordLink: DC,
+        discordLink: Qs,
         confirm: "general:reload",
         cancel: "general:back"
       }
     }
 
-    function vC() {
+    function vs() {
       return {
         icon: "face-dizzy",
         title: "wasmScreens:turnstilePageTitle",
@@ -868,42 +868,42 @@ export const modules = {
       }
     }
 
-    function bC(CC, DC, lC) {
+    function Us(ss, Qs, fs) {
       return {
         icon: "wifi",
         title: "wasmScreens:disconnectedTitle",
-        help: lC ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
+        help: fs ? "wasmScreens:reconnectingHelp" : "wasmScreens:disconnectedHelp",
         helpValues: {
-          reason: CC.reason
+          reason: ss.reason
         },
-        discordLink: null === CC.name,
-        confirm: DC ? "general:reconnect" : CC.requiresRefresh ? "general:reload" : "general:ok",
+        discordLink: null === ss.name,
+        confirm: Qs ? "general:reconnect" : ss.requiresRefresh ? "general:reload" : "general:ok",
         cancel: null
       }
     }
   },
-  38175: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => aC
+  38127: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => ws
     });
-    const oC = {
-      wait: function(CC) {
-        return new Promise((DC => {
-          setTimeout(DC, CC)
+    const Ts = {
+      wait: function(ss) {
+        return new Promise((Qs => {
+          setTimeout(Qs, ss)
         }))
       },
       stallMs: 2e4
     };
-    class aC {
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : oC;
-        this.url = CC, this.options = DC, this.timing = lC, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = CC
+    class ws {
+      constructor(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Ts;
+        this.url = ss, this.options = Qs, this.timing = fs, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ss
       }
       ready() {
         if (null === this.fetched) {
-          const CC = new AbortController;
-          this.fetchAbort = CC, this.fetched = this.fetchWithRetries(CC.signal).then((DC => (this.fetchAbort === CC && (this.fetchAbort = null), DC)))
+          const ss = new AbortController;
+          this.fetchAbort = ss, this.fetched = this.fetchWithRetries(ss.signal).then((Qs => (this.fetchAbort === ss && (this.fetchAbort = null), Qs)))
         }
         return this.fetched
       }
@@ -919,51 +919,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(CC) {
-        for (let DC = 0;; DC++) {
-          const lC = new URL(this.url);
-          if (DC > 0 && lC.searchParams.set("cache-bust", `${Date.now()}-${DC}`), await this.fetchWhole(lC, CC)) return this.scriptUrl = lC, !0;
-          if (DC >= 3 || CC.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** DC), CC.aborted) return !1
+      async fetchWithRetries(ss) {
+        for (let Qs = 0;; Qs++) {
+          const fs = new URL(this.url);
+          if (Qs > 0 && fs.searchParams.set("cache-bust", `${Date.now()}-${Qs}`), await this.fetchWhole(fs, ss)) return this.scriptUrl = fs, !0;
+          if (Qs >= 3 || ss.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** Qs), ss.aborted) return !1
         }
       }
-      async fetchWhole(CC, DC) {
-        const lC = new AbortController;
-        let oC;
-        const aC = () => {
-            clearTimeout(oC), oC = setTimeout((() => {
-              lC.abort()
+      async fetchWhole(ss, Qs) {
+        const fs = new AbortController;
+        let Ts;
+        const ws = () => {
+            clearTimeout(Ts), Ts = setTimeout((() => {
+              fs.abort()
             }), this.timing.stallMs)
           },
-          PC = () => {
-            lC.abort()
+          Ds = () => {
+            fs.abort()
           };
-        DC.addEventListener("abort", PC, {
+        Qs.addEventListener("abort", Ds, {
           once: !0
-        }), aC();
+        }), ws();
         try {
-          var AC;
-          const DC = await fetch(CC, {
-            signal: lC.signal
+          var Ks;
+          const Qs = await fetch(ss, {
+            signal: fs.signal
           });
-          if (!DC.ok) return !1;
-          const oC = null === (AC = DC.body) || void 0 === AC ? void 0 : AC.getReader();
-          if (!oC) return !1;
+          if (!Qs.ok) return !1;
+          const Ts = null === (Ks = Qs.body) || void 0 === Ks ? void 0 : Ks.getReader();
+          if (!Ts) return !1;
           for (;;) {
             const {
-              done: CC
-            } = await oC.read();
-            if (CC) return !0;
-            aC()
+              done: ss
+            } = await Ts.read();
+            if (ss) return !0;
+            ws()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(oC), DC.removeEventListener("abort", PC)
+          clearTimeout(Ts), Qs.removeEventListener("abort", Ds)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

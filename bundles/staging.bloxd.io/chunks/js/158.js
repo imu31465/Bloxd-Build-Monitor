@@ -1,132 +1,132 @@
 export const id = 158;
 export const ids = [158];
 export const modules = {
-  7872: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => EC,
-      c: () => xC,
-      d: () => XC,
-      f: () => iC
+  7806: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ns,
+      f: () => cs,
+      h: () => es,
+      j: () => ys
     });
-    var oC = lC(7874);
-    const aC = 6,
-      PC = 3,
-      AC = 1,
-      KC = 2,
-      LC = 4,
-      vC = 8,
-      bC = 16,
-      cC = 32,
-      hC = 64,
-      kC = 128,
-      QC = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight"];
+    var Ts = fs(7812);
+    const ws = 6,
+      Ds = 3,
+      Ks = 1,
+      ls = 2,
+      Fs = 4,
+      vs = 8,
+      Us = 16,
+      Hs = 32,
+      as = 64,
+      Bs = 128,
+      Os = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight"];
 
-    function rC(CC) {
-      if (!CC) return 0;
-      const DC = QC.indexOf(CC);
-      if (DC <= 0) throw new Error(`"${CC}" is not a shader pack hook function`);
-      return DC
+    function As(ss) {
+      if (!ss) return 0;
+      const Qs = Os.indexOf(ss);
+      if (Qs <= 0) throw new Error(`"${ss}" is not a shader pack hook function`);
+      return Qs
     }
 
-    function yC(CC) {
-      if (0 === CC) return null;
-      const DC = QC[CC];
-      if (void 0 === DC) throw new Error(`${CC} is not a shader pack hook function id`);
-      return DC
+    function Ms(ss) {
+      if (0 === ss) return null;
+      const Qs = Os[ss];
+      if (void 0 === Qs) throw new Error(`${ss} is not a shader pack hook function id`);
+      return Qs
     }
 
-    function iC(CC) {
-      const DC = oC.d.length;
+    function ys(ss) {
+      const Qs = Ts.b.length;
       return {
-        strict: CC >= DC,
-        program: oC.d[CC % DC]
+        strict: ss >= Qs,
+        program: Ts.b[ss % Qs]
       }
     }
 
-    function XC(CC) {
-      return Number(CC.strict) * oC.d.length + oC.d.indexOf(CC.program)
+    function es(ss) {
+      return Number(ss.strict) * Ts.b.length + Ts.b.indexOf(ss.program)
     }
 
-    function RC(CC) {
-      return "" === CC ? [] : CC.split(" ")
+    function ns(ss) {
+      return "" === ss ? [] : ss.split(" ")
     }
 
-    function EC(CC) {
-      const DC = {
-        variantFlags: new Uint8Array(aC),
-        hooks: new Uint8Array(aC * PC),
-        moduleCodes: Array(aC).fill(""),
-        reads: Array(2 * aC).fill("")
+    function Ns(ss) {
+      const Qs = {
+        variantFlags: new Uint8Array(ws),
+        hooks: new Uint8Array(ws * Ds),
+        moduleCodes: Array(ws).fill(""),
+        reads: Array(2 * ws).fill("")
       };
-      for (const lC of CC) {
-        const CC = XC(lC.key),
-          oC = (CC, DC) => null === lC.hooks.surface || lC.reads.fragment.includes(CC) ? 0 : DC;
-        DC.variantFlags[CC] = (lC.sceneDepth ? AC : 0) | (lC.movesVertices ? KC : 0) | (lC.sunShadow ? LC : 0) | (lC.airShadow ? vC : 0) | (lC.discards ? bC : 0) | oC("localPosition", cC) | oC("enchantSpeed", hC) | oC("enchantTier", kC), DC.hooks[CC * PC] = rC(lC.hooks.vertex), DC.hooks[CC * PC + 1] = rC(lC.hooks.surface), DC.hooks[CC * PC + 2] = rC(lC.hooks.light), DC.moduleCodes[CC] = lC.moduleCode, DC.reads[2 * CC] = lC.reads.vertex.join(" "), DC.reads[2 * CC + 1] = lC.reads.fragment.join(" ")
+      for (const fs of ss) {
+        const ss = es(fs.key),
+          Ts = (ss, Qs) => null === fs.hooks.surface || fs.reads.fragment.includes(ss) ? 0 : Qs;
+        Qs.variantFlags[ss] = (fs.sceneDepth ? Ks : 0) | (fs.movesVertices ? ls : 0) | (fs.sunShadow ? Fs : 0) | (fs.airShadow ? vs : 0) | (fs.discards ? Us : 0) | Ts("localPosition", Hs) | Ts("enchantSpeed", as) | Ts("enchantTier", Bs), Qs.hooks[ss * Ds] = As(fs.hooks.vertex), Qs.hooks[ss * Ds + 1] = As(fs.hooks.surface), Qs.hooks[ss * Ds + 2] = As(fs.hooks.light), Qs.moduleCodes[ss] = fs.moduleCode, Qs.reads[2 * ss] = fs.reads.vertex.join(" "), Qs.reads[2 * ss + 1] = fs.reads.fragment.join(" ")
       }
-      return DC
+      return Qs
     }
 
-    function xC(CC) {
+    function cs(ss) {
       const {
-        hooks: DC,
-        moduleCodes: lC,
-        reads: oC
-      } = CC;
-      return Array.from(CC.variantFlags, ((CC, aC) => {
-        const cC = aC * PC;
+        hooks: Qs,
+        moduleCodes: fs,
+        reads: Ts
+      } = ss;
+      return Array.from(ss.variantFlags, ((ss, ws) => {
+        const Hs = ws * Ds;
         return {
-          key: iC(aC),
+          key: ys(ws),
           hooks: {
-            vertex: yC(DC[cC]),
-            surface: yC(DC[cC + 1]),
-            light: yC(DC[cC + 2])
+            vertex: Ms(Qs[Hs]),
+            surface: Ms(Qs[Hs + 1]),
+            light: Ms(Qs[Hs + 2])
           },
-          moduleCode: lC[aC],
-          sceneDepth: 0 !== (CC & AC),
-          sunShadow: 0 !== (CC & LC),
-          airShadow: 0 !== (CC & vC),
-          movesVertices: 0 !== (CC & KC),
-          discards: 0 !== (CC & bC),
+          moduleCode: fs[ws],
+          sceneDepth: 0 !== (ss & Ks),
+          sunShadow: 0 !== (ss & Fs),
+          airShadow: 0 !== (ss & vs),
+          movesVertices: 0 !== (ss & ls),
+          discards: 0 !== (ss & Us),
           reads: {
-            vertex: RC(oC[2 * aC]),
-            fragment: RC(oC[2 * aC + 1])
+            vertex: ns(Ts[2 * ws]),
+            fragment: ns(Ts[2 * ws + 1])
           }
         }
       }))
     }
   },
-  38342: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => aC,
-      d: () => oC,
-      e: () => hC,
-      g: () => bC,
-      h: () => yC,
-      j: () => PC,
-      l: () => KC,
-      p: () => LC,
-      r: () => AC,
-      t: () => rC,
-      v: () => kC,
-      x: () => QC
+  38297: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      B: () => Bs,
+      C: () => Os,
+      d: () => ws,
+      f: () => Ts,
+      g: () => as,
+      k: () => Us,
+      o: () => Ms,
+      q: () => Ds,
+      s: () => ls,
+      v: () => Fs,
+      y: () => Ks,
+      z: () => As
     });
-    const oC = 3,
-      aC = 0,
-      PC = 1,
-      AC = 2,
-      KC = {
+    const Ts = 3,
+      ws = 0,
+      Ds = 1,
+      Ks = 2,
+      ls = {
         uniform: 3,
-        Yh: 4,
+        Wa: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      LC = 10,
-      vC = "BloxdPackInputs",
-      bC = "bloxdPackInputs",
-      cC = [{
+      Fs = 10,
+      vs = "BloxdPackInputs",
+      Us = "bloxdPackInputs",
+      Hs = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -151,99 +151,99 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      hC = 80;
+      as = 80;
 
-    function kC() {
-      const CC = cC.map((CC => {
+    function Bs() {
+      const ss = Hs.map((ss => {
         let {
-          name: DC,
-          type: lC
-        } = CC;
-        return `    ${DC}: ${lC},\n`
+          name: Qs,
+          type: fs
+        } = ss;
+        return `    ${Qs}: ${fs},\n`
       })).join("");
-      return `struct ${vC} {\n${CC}}\n@group(${oC}) @binding(${aC}) var<uniform> ${bC}: ${vC};\n`
+      return `struct ${vs} {\n${ss}}\n@group(${Ts}) @binding(${ws}) var<uniform> ${Us}: ${vs};\n`
     }
 
-    function QC(CC, DC) {
-      const lC = new DataView(CC, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, hC),
-        [oC, aC, PC, AC, KC, LC] = cC;
-      lC.setFloat32(oC.offset, DC.seconds, !0), lC.setUint32(aC.offset, DC.lit ? 1 : 0, !0);
-      for (let vC = 0; vC < 3; vC++) lC.setInt32(PC.offset + 4 * vC, DC.renderOffset[vC], !0), lC.setFloat32(AC.offset + 4 * vC, DC.ODC[vC], !0), lC.setFloat32(KC.offset + 4 * vC, DC.eyePosition[vC], !0), lC.setFloat32(LC.offset + 4 * vC, DC.shadowDirection[vC], !0)
+    function Os(ss, Qs) {
+      const fs = new DataView(ss, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, as),
+        [Ts, ws, Ds, Ks, ls, Fs] = Hs;
+      fs.setFloat32(Ts.offset, Qs.seconds, !0), fs.setUint32(ws.offset, Qs.lit ? 1 : 0, !0);
+      for (let vs = 0; vs < 3; vs++) fs.setInt32(Ds.offset + 4 * vs, Qs.renderOffset[vs], !0), fs.setFloat32(Ks.offset + 4 * vs, Qs.wfs[vs], !0), fs.setFloat32(ls.offset + 4 * vs, Qs.eyePosition[vs], !0), fs.setFloat32(Fs.offset + 4 * vs, Qs.shadowDirection[vs], !0)
     }
 
-    function rC(CC) {
-      const DC = new Uint32Array(Math.max(1, CC.length));
-      return CC.forEach(((CC, lC) => {
+    function As(ss) {
+      const Qs = new Uint32Array(Math.max(1, ss.length));
+      return ss.forEach(((ss, fs) => {
         let {
-          id: oC,
-          rotation: aC
-        } = CC;
-        DC[lC] = 65535 & oC | (3 & aC) << 16
-      })), DC
+          id: Ts,
+          rotation: ws
+        } = ss;
+        Qs[fs] = 65535 & Ts | (3 & ws) << 16
+      })), Qs
     }
-    const yC = {
+    const Ms = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  7874: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => oC,
-      g: () => AC,
-      j: () => KC,
-      l: () => aC,
-      m: () => PC
+  7812: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ts,
+      d: () => Ks,
+      g: () => ls,
+      k: () => ws,
+      n: () => Ds
     });
-    const oC = ["terrain", "liquid", "model"];
+    const Ts = ["terrain", "liquid", "model"];
 
-    function aC() {
-      const CC = [];
-      for (const DC of [!1, !0])
-        for (const lC of oC) CC.push({
-          strict: DC,
-          program: lC
+    function ws() {
+      const ss = [];
+      for (const Qs of [!1, !0])
+        for (const fs of Ts) ss.push({
+          strict: Qs,
+          program: fs
         });
-      return CC
+      return ss
     }
 
-    function PC(CC) {
-      return `${CC.strict?"strict":"allow"}.${CC.program}`
+    function Ds(ss) {
+      return `${ss.strict?"strict":"allow"}.${ss.program}`
     }
 
-    function AC(CC) {
-      return !CC.hooks.vertex && !CC.hooks.surface && !CC.hooks.light
+    function Ks(ss) {
+      return !ss.hooks.vertex && !ss.hooks.surface && !ss.hooks.light
     }
 
-    function KC(CC, DC) {
-      return "off" !== DC && (null === CC || CC.some((CC => CC.key.strict === ("strict" === DC) && !AC(CC))))
+    function ls(ss, Qs) {
+      return "off" !== Qs && (null === ss || ss.some((ss => ss.key.strict === ("strict" === Qs) && !Ks(ss))))
     }
   },
-  54151: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      SHADER_PACK_INPUTS_BINDING: () => PC.b,
-      SHADER_PACK_INPUTS_GROUP: () => PC.d,
-      SHADER_PACK_INPUTS_SIZE: () => PC.e,
-      SHADER_PACK_INPUTS_VAR: () => PC.g,
-      SHADER_PACK_MODES: () => PC.h,
-      SHADER_PACK_PROGRAMS: () => oC.d,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => PC.j,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => PC.l,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => PC.p,
-      SHADER_PACK_TEXTURES_BINDING: () => PC.r,
-      encodeTextureLayers: () => PC.t,
-      flattenVariants: () => aC.b,
-      isVariantOff: () => oC.g,
-      packRunsIn: () => oC.j,
-      shaderPackInputsWgsl: () => PC.v,
-      shaderPackVariantKeys: () => oC.l,
-      variantKeyId: () => oC.m,
-      writeShaderPackInputs: () => PC.x
+  54077: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      SHADER_PACK_INPUTS_BINDING: () => Ds.d,
+      SHADER_PACK_INPUTS_GROUP: () => Ds.f,
+      SHADER_PACK_INPUTS_SIZE: () => Ds.g,
+      SHADER_PACK_INPUTS_VAR: () => Ds.k,
+      SHADER_PACK_MODES: () => Ds.o,
+      SHADER_PACK_PROGRAMS: () => Ts.b,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => Ds.q,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => Ds.s,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => Ds.v,
+      SHADER_PACK_TEXTURES_BINDING: () => Ds.y,
+      encodeTextureLayers: () => Ds.z,
+      flattenVariants: () => ws.d,
+      isVariantOff: () => Ts.d,
+      packRunsIn: () => Ts.g,
+      shaderPackInputsWgsl: () => Ds.B,
+      shaderPackVariantKeys: () => Ts.k,
+      variantKeyId: () => Ts.n,
+      writeShaderPackInputs: () => Ds.C
     });
-    var oC = lC(7874),
-      aC = lC(7872),
-      PC = lC(38342)
+    var Ts = fs(7812),
+      ws = fs(7806),
+      Ds = fs(38297)
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

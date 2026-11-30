@@ -1,109 +1,109 @@
 export const id = 0;
 export const ids = [0];
 export const modules = {
-  43457: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      CapeMaterialPlugin: () => EC,
-      HueTintMaterialPlugin: () => xC,
-      LifeformMaterialPlugin: () => nC,
-      OverlayMaterialPlugin: () => wC
+  43341: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      CapeMaterialPlugin: () => Ns,
+      HueTintMaterialPlugin: () => cs,
+      LifeformMaterialPlugin: () => Gs,
+      OverlayMaterialPlugin: () => Cs
     });
-    var oC = lC(43459),
-      aC = lC(40096);
-    class PC extends((0, oC.d)(aC.d)) {}(0, oC.g)(aC.d, PC);
-    var AC = lC(39378);
-    class KC extends((0, oC.d)(AC.f)) {}(0, oC.g)(AC.f, KC);
-    var LC = lC(39949);
-    class vC extends((0, oC.d)(LC.f)) {}(0, oC.g)(LC.f, vC);
-    var bC = lC(39408),
-      cC = lC(42810),
-      hC = lC(39401);
-    class kC extends((0, oC.d)(hC.d)) {
-      constructor(CC, DC, lC) {
-        super(CC, DC, lC), (0, bC.l)(CC)
+    var Ts = fs(43345),
+      ws = fs(40025);
+    class Ds extends((0, Ts.h)(ws.e)) {}(0, Ts.l)(ws.e, Ds);
+    var Ks = fs(39283);
+    class ls extends((0, Ts.h)(Ks.f)) {}(0, Ts.l)(Ks.f, ls);
+    var Fs = fs(39858);
+    class vs extends((0, Ts.h)(Fs.g)) {}(0, Ts.l)(Fs.g, vs);
+    var Us = fs(39310),
+      Hs = fs(42650),
+      as = fs(39307);
+    class Bs extends((0, Ts.h)(as.d)) {
+      constructor(ss, Qs, fs) {
+        super(ss, Qs, fs), (0, Us.j)(ss)
       }
-      dispose(CC) {
-        (0, bC.m)(this._material), super.dispose(CC)
+      dispose(ss) {
+        (0, Us.l)(this._material), super.dispose(ss)
       }
-    }(0, oC.g)(hC.d, kC), (0, hC.h)({
-      disableUnusedSpecularTerm: oC.c,
-      isLightingDisabled: CC => CC instanceof cC.StandardMaterial && CC.disableLighting
+    }(0, Ts.l)(as.d, Bs), (0, as.e)({
+      disableUnusedSpecularTerm: Ts.d,
+      isLightingDisabled: ss => ss instanceof Hs.StandardMaterial && ss.disableLighting
     });
-    var QC = lC(40823);
-    class rC extends((0, oC.d)(QC.g)) {}(0, oC.g)(QC.g, rC);
-    var yC = lC(40924),
-      iC = lC(39274),
-      XC = lC(40215),
-      RC = lC(39392);
-    class EC extends((0, oC.d)(yC.d)) {}(0, oC.g)(yC.d, EC);
-    class xC extends((0, oC.d)(iC.c)) {}(0, oC.g)(iC.c, xC);
-    class nC extends((0, oC.d)(XC.k)) {}(0, oC.g)(XC.k, nC);
-    class wC extends((0, oC.d)(RC.c)) {}(0, oC.g)(RC.c, wC)
+    var Os = fs(40766);
+    class As extends((0, Ts.h)(Os.f)) {}(0, Ts.l)(Os.f, As);
+    var Ms = fs(40871),
+      ys = fs(39170),
+      es = fs(40152),
+      ns = fs(39298);
+    class Ns extends((0, Ts.h)(Ms.e)) {}(0, Ts.l)(Ms.e, Ns);
+    class cs extends((0, Ts.h)(ys.b)) {}(0, Ts.l)(ys.b, cs);
+    class Gs extends((0, Ts.h)(es.i)) {}(0, Ts.l)(es.i, Gs);
+    class Cs extends((0, Ts.h)(ns.c)) {}(0, Ts.l)(ns.c, Cs)
   },
-  54396: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      addBabylonLights: () => BD,
-      createSceneParticleSystem: () => TD,
-      default: () => MD
+  54382: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      addBabylonLights: () => dQ,
+      createSceneParticleSystem: () => uQ,
+      default: () => pQ
     });
-    var oC = lC(54399),
-      aC = (lC(42504), lC(43451), lC(43008), lC(54410)),
-      PC = lC(39266),
-      AC = lC(39136),
-      KC = lC(54419),
-      LC = lC(54426),
-      vC = lC(39327),
-      bC = (lC(43459), lC(54434)),
-      cC = lC(54429),
-      hC = lC(40854),
-      kC = lC(54436),
-      QC = lC(42376),
-      rC = lC(40840);
-    const yC = "gpuParticles",
-      iC = "gpuParticlesSummed",
-      XC = rC.v,
-      RC = CC => CC / 4,
-      EC = (CC, DC, lC, oC) => Array.from({
-        length: DC
-      }, ((aC, PC) => `(${((CC,DC,lC)=>0===DC?`${CC} < 1`:DC===lC-1?`${CC} >= ${DC}`:`${CC} == ${DC}`)(CC,PC,DC)} ? ${lC(PC)} : ${oC})`)).join("\n\t\t+ "),
-      xC = (CC, DC, lC) => `vec4 ${CC}(int i) {\n\treturn ${EC("i",lC,(CC=>`gpuParticleSystem[${DC+CC}]`),"vec4(0.0)")};\n}\n`,
-      nC = `\n${xC("colorPositionsAt",RC(XC.colorPositions),rC.e/4)}\n${xC("color1At",RC(XC.color1),rC.e)}\n${xC("color2At",RC(XC.color2),rC.e)}\n${xC("velocityAt",RC(XC.Zy),rC.e)}\n${xC("remapStopAt",RC(XC.remap),rC.e)}\nfloat componentAt(vec4 v, int j) {\n\treturn ${EC("j",4,(CC=>`v[${CC}]`),"0.0")};\n}\n`,
-      wC = (CC, DC, lC, oC) => CC ? `${lC}(${oC})` : `gpuParticleSystem[${DC} + ${oC}]`,
-      uC = CC => `gpuParticleSystem[${CC>>2}].${"xyzw"[3&CC]}`,
-      jC = CC => `\nprecision highp float;\nprecision highp int;\nprecision highp usampler2D;\n\n#define MAX_STOPS ${rC.e}\n#define COLOR_POSITIONS ${RC(XC.colorPositions)}\n#define COLOR1 ${RC(XC.color1)}\n#define COLOR2 ${RC(XC.color2)}\n#define VELOCITY ${RC(XC.Zy)}\n#define REMAP ${RC(XC.remap)}\n#define RECORDS_PER_ROW ${rC.l}\n\nuniform mat4 gpuParticleView;\nuniform mat4 gpuParticleProjection;\nuniform vec4 gpuParticleSystem[${rC.p/4}];\n// The records' frame offset and the system's clock; the slot drawn first (the oldest) and the slots in use.\nuniform vec4 gpuParticleFrame;\nuniform vec2 gpuParticleRange;\nuniform usampler2D gpuParticleRecords;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvec3 gravity() { return vec3(${uC(XC.gravity)}, ${uC(XC.gravity+1)}, ${uC(XC.gravity+2)}); }\nint colorCount() { return int(${uC(XC.colorCount)}); }\nvec4 colorDead() { return gpuParticleSystem[${RC(XC.colorDead)}]; }\nint velocityCount() { return int(${uC(XC.velocityCount)}); }\nint remapCount() { return int(${uC(XC.remapCount)}); }\n${CC?nC:""}\nuint hash(uint v) {\n\tuint state = v * 747796405u + 2891336453u;\n\t// (state >> 28) + 4 as constant shifts: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 shifts by a variable amount wrongly\n\tuint top = state >> 28u;\n\tuint bits0 = state >> 4u;\n\tuint bits1 = (top & 1u) != 0u ? bits0 >> 1u : bits0;\n\tuint bits2 = (top & 2u) != 0u ? bits1 >> 2u : bits1;\n\tuint bits3 = (top & 4u) != 0u ? bits2 >> 4u : bits2;\n\tuint word = (((top & 8u) != 0u ? bits3 >> 8u : bits3) ^ state) * 277803737u;\n\treturn (word >> 22u) ^ word;\n}\n\n// The particle's own random pick for a gradient stop, as Babylon picks one when the particle reaches it.\nfloat random(uint seed, int stop) {\n\treturn float(hash(seed ^ (uint(stop) * 0x9e3779b9u)) >> 8u) / 16777216.0;\n}\n\nfloat colourPosition(int i) {\n\treturn ${CC?"componentAt(colorPositionsAt(i / 4), i % 4)":"gpuParticleSystem[COLOR_POSITIONS + i / 4][i % 4]"};\n}\n\nvec4 stopColour(int i, uint seed) {\n\treturn mix(${wC(CC,"COLOR1","color1At","i")}, ${wC(CC,"COLOR2","color2At","i")}, random(seed, i));\n}\n\nfloat velocityFactor(int i, uint seed) {\n\tvec4 stop = ${wC(CC,"VELOCITY","velocityAt","i")};\n\treturn mix(stop.y, stop.z, random(seed, MAX_STOPS + i));\n}\n\nvec4 colourAt(vec4 colour0, float age, float ratio, uint seed) {\n\tint n = colorCount();\n\tvec4 colour;\n\tif (n == 0) {\n\t\tcolour = mix(colour0, colorDead(), ratio);\n\t} else if (age == 0.0) {\n\t\treturn stopColour(0, seed);\n\t} else if (ratio < colourPosition(0)) {\n\t\tcolour = stopColour(min(1, n - 1), seed);\n\t} else {\n\t\tcolour = stopColour(n - 1, seed);\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tfloat a = colourPosition(i);\n\t\t\tfloat b = colourPosition(i + 1);\n\t\t\tif (ratio >= a && ratio <= b) {\n\t\t\t\tfloat scale = b > a ? (ratio - a) / (b - a) : 0.0;\n\t\t\t\tcolour = mix(stopColour(i, seed), stopColour(i + 1, seed), scale);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\tcolour.a = max(colour.a, 0.0);\n\treturn colour;\n}\n\nvec3 travel(float alpha, float beta, vec3 d, vec3 g, float s0, float s1) {\n\tfloat ds = s1 - s0;\n\tfloat ds2 = (s1 * s1 - s0 * s0) * 0.5;\n\tfloat ds3 = (s1 * s1 * s1 - s0 * s0 * s0) / 3.0;\n\treturn d * (alpha * ds) + (g * alpha + d * beta) * ds2 + g * (beta * ds3);\n}\n\nvec3 displacement(vec3 d, float age, float life, uint seed) {\n\tvec3 g = gravity();\n\tint n = velocityCount();\n\tif (n == 0) {\n\t\treturn d * age + g * (0.5 * age * age);\n\t}\n\tvec3 total = vec3(0.0);\n\tfloat beforeFirst = min(age, gpuParticleSystem[VELOCITY].x * life);\n\tif (beforeFirst > 0.0) {\n\t\ttotal += travel(velocityFactor(min(1, n - 1), seed), 0.0, d, g, 0.0, beforeFirst);\n\t}\n\tfor (int i = 0; i + 1 < n; i++) {\n\t\tfloat a = ${wC(CC,"VELOCITY","velocityAt","i")}.x * life;\n\t\tfloat b = ${wC(CC,"VELOCITY","velocityAt","i + 1")}.x * life;\n\t\tfloat lo = max(a, 0.0);\n\t\tfloat hi = min(b, age);\n\t\tif (hi > lo) {\n\t\t\tfloat fa = velocityFactor(i, seed);\n\t\t\tfloat beta = (velocityFactor(i + 1, seed) - fa) / (b - a);\n\t\t\ttotal += travel(fa - beta * a, beta, d, g, lo, hi);\n\t\t}\n\t}\n\tfloat afterLast = max(${wC(CC,"VELOCITY","velocityAt","n - 1")}.x * life, 0.0);\n\tif (age > afterLast) {\n\t\ttotal += travel(velocityFactor(n - 1, seed), 0.0, d, g, afterLast, age);\n\t}\n\treturn total;\n}\n\nvec4 remapAt(float age, float ratio) {\n\tint n = remapCount();\n\tif (n == 0 || age == 0.0) {\n\t\treturn vec4(0.0, 1.0, 0.0, 1.0);\n\t}\n\tvec2 stop = ${wC(CC,"REMAP","remapStopAt","n - 1")}.yz;\n\tif (ratio < gpuParticleSystem[REMAP].x) {\n\t\tstop = gpuParticleSystem[REMAP].yz;\n\t} else {\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tvec4 a = ${wC(CC,"REMAP","remapStopAt","i")};\n\t\t\tvec4 b = ${wC(CC,"REMAP","remapStopAt","i + 1")};\n\t\t\tif (ratio >= a.x && ratio <= b.x) {\n\t\t\t\tstop = mix(a.yz, b.yz, b.x > a.x ? (ratio - a.x) / (b.x - a.x) : 0.0);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn vec4(stop.x, stop.y - stop.x, 0.0, 1.0);\n}\n\nvoid main(void) {\n\t// No division by a variable: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 is suspected of dividing by a uniform wrongly\n\tint count = int(gpuParticleRange.y);\n\tint unwrapped = int(gpuParticleRange.x) + gl_InstanceID;\n\t// One wrap, as start < count and the draw's instances are count (gpuParticleRing.ts)\n\tint slot = unwrapped >= count ? unwrapped - count : unwrapped;\n\tivec2 at = ivec2((slot % RECORDS_PER_ROW) * 4, slot / RECORDS_PER_ROW);\n\tvec4 spawn = uintBitsToFloat(texelFetch(gpuParticleRecords, at, 0));\n\tvec4 velocity = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(1, 0), 0));\n\tuvec4 sizeSeed = texelFetch(gpuParticleRecords, at + ivec2(2, 0), 0);\n\tvec4 colour0 = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(3, 0), 0));\n\tfloat age = gpuParticleFrame.w - spawn.w;\n\tfloat life = velocity.w;\n\t// The strip's corners: (0, 0), (1, 0), (0, 1), (1, 1).\n\tvec2 corner = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));\n\tvUV = corner;\n\tif (!(age >= 0.0 && age < life)) {\n\t\t// Dead, or not yet written: outside the clip volume.\n\t\tgl_Position = vec4(0.0, 0.0, 2.0, 1.0);\n\t\tvColor = vec4(0.0);\n\t\tvRemap = vec4(0.0, 1.0, 0.0, 1.0);\n\t\treturn;\n\t}\n\tfloat ratio = age / life;\n\tuint seed = sizeSeed.y;\n\tvec3 centre = gpuParticleFrame.xyz + spawn.xyz + displacement(velocity.xyz, age, life, seed);\n\t// particles.vertex's billboard: the corner offset in view space.\n\tvec3 viewPos = (gpuParticleView * vec4(centre, 1.0)).xyz + vec3((corner - 0.5) * uintBitsToFloat(sizeSeed.x), 0.0);\n\tgl_Position = gpuParticleProjection * vec4(viewPos, 1.0);\n\tvColor = colourAt(colour0, age, ratio, seed);\n\tvRemap = remapAt(age, ratio);\n}\n`,
-      SC = "\nprecision highp float;\n\nuniform sampler2D gpuParticleTexture;\nuniform sampler2D gpuParticleRampTexture;\nuniform float gpuParticleRamp;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvoid main(void) {\n\tvec4 textureColour = texture2D(gpuParticleTexture, vUV);\n\tvec4 colour = textureColour * vColor;\n\tif (gpuParticleRamp != 0.0) {\n\t\tfloat alpha = colour.a;\n\t\tfloat index = clamp((alpha - vRemap.x) / vRemap.y, 0.0, 1.0);\n\t\tvec4 rampColour = texture2D(gpuParticleRampTexture, vec2(1.0 - index, 0.0));\n\t\tcolour = vec4(colour.rgb * rampColour.rgb, clamp((alpha * rampColour.a - vRemap.z) / vRemap.w, 0.0, 1.0));\n\t}\n#ifdef MULTIPLY_PASS\n\t// The MULTIPLY pass of BLENDMULTIPLYMODE, which MULTIPLYADD draws before its ADD pass.\n\tfloat sourceAlpha = vColor.a * textureColour.a;\n\tcolour.rgb = colour.rgb * sourceAlpha + vec3(1.0 - sourceAlpha);\n#endif\n\tgl_FragColor = colour;\n}\n";
-    QC.d.ShadersStore[`${yC}VertexShader`] = jC(!1), QC.d.ShadersStore[`${yC}PixelShader`] = SC, QC.d.ShadersStore[`${iC}VertexShader`] = jC(!0), QC.d.ShadersStore[`${iC}PixelShader`] = SC;
-    const BC = ["gpuParticleView", "gpuParticleProjection", "gpuParticleSystem", "gpuParticleFrame", "gpuParticleRange", "gpuParticleRamp"],
-      sC = ["gpuParticleTexture", "gpuParticleRampTexture", "gpuParticleRecords"];
-    var ZC = lC(40832),
-      UC = lC(54445);
-    class TC extends ZC.b {
-      constructor(CC, DC, lC, oC) {
-        super(CC, DC, lC), this.renderer = lC, this.mr = oC, this.id = void 0, this.renderingGroupId = 0, this.layerMask = 268435455, this.records = void 0, this.uniforms = new Float32Array(rC.p), this.uniformBits = new Uint32Array(this.uniforms.buffer), this.ramp = null, this.rampTexels = (0, UC.d)(), this.engine = void 0, this.animatedFrame = -1, this.uploadSlots = (CC, DC) => {
+    var Ts = fs(54391),
+      ws = (fs(42375), fs(43335), fs(42871), fs(54402)),
+      Ds = fs(39164),
+      Ks = fs(39044),
+      ls = fs(54414),
+      Fs = fs(54418),
+      vs = fs(39230),
+      Us = (fs(43345), fs(54432)),
+      Hs = fs(54425),
+      as = fs(40793),
+      Bs = fs(54437),
+      Os = fs(42261),
+      As = fs(40780);
+    const Ms = "gpuParticles",
+      ys = "gpuParticlesSummed",
+      es = As.w,
+      ns = ss => ss / 4,
+      Ns = (ss, Qs, fs, Ts) => Array.from({
+        length: Qs
+      }, ((ws, Ds) => `(${((ss,Qs,fs)=>0===Qs?`${ss} < 1`:Qs===fs-1?`${ss} >= ${Qs}`:`${ss} == ${Qs}`)(ss,Ds,Qs)} ? ${fs(Ds)} : ${Ts})`)).join("\n\t\t+ "),
+      cs = (ss, Qs, fs) => `vec4 ${ss}(int i) {\n\treturn ${Ns("i",fs,(ss=>`gpuParticleSystem[${Qs+ss}]`),"vec4(0.0)")};\n}\n`,
+      Gs = `\n${cs("colorPositionsAt",ns(es.colorPositions),As.e/4)}\n${cs("color1At",ns(es.color1),As.e)}\n${cs("color2At",ns(es.color2),As.e)}\n${cs("velocityAt",ns(es.vM),As.e)}\n${cs("remapStopAt",ns(es.remap),As.e)}\nfloat componentAt(vec4 v, int j) {\n\treturn ${Ns("j",4,(ss=>`v[${ss}]`),"0.0")};\n}\n`,
+      Cs = (ss, Qs, fs, Ts) => ss ? `${fs}(${Ts})` : `gpuParticleSystem[${Qs} + ${Ts}]`,
+      ks = ss => `gpuParticleSystem[${ss>>2}].${"xyzw"[3&ss]}`,
+      hs = ss => `\nprecision highp float;\nprecision highp int;\nprecision highp usampler2D;\n\n#define MAX_STOPS ${As.e}\n#define COLOR_POSITIONS ${ns(es.colorPositions)}\n#define COLOR1 ${ns(es.color1)}\n#define COLOR2 ${ns(es.color2)}\n#define VELOCITY ${ns(es.vM)}\n#define REMAP ${ns(es.remap)}\n#define RECORDS_PER_ROW ${As.o}\n\nuniform mat4 gpuParticleView;\nuniform mat4 gpuParticleProjection;\nuniform vec4 gpuParticleSystem[${As.q/4}];\n// The records' frame offset and the system's clock; the slot drawn first (the oldest) and the slots in use.\nuniform vec4 gpuParticleFrame;\nuniform vec2 gpuParticleRange;\nuniform usampler2D gpuParticleRecords;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvec3 gravity() { return vec3(${ks(es.gravity)}, ${ks(es.gravity+1)}, ${ks(es.gravity+2)}); }\nint colorCount() { return int(${ks(es.colorCount)}); }\nvec4 colorDead() { return gpuParticleSystem[${ns(es.colorDead)}]; }\nint velocityCount() { return int(${ks(es.velocityCount)}); }\nint remapCount() { return int(${ks(es.remapCount)}); }\n${ss?Gs:""}\nuint hash(uint v) {\n\tuint state = v * 747796405u + 2891336453u;\n\t// (state >> 28) + 4 as constant shifts: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 shifts by a variable amount wrongly\n\tuint top = state >> 28u;\n\tuint bits0 = state >> 4u;\n\tuint bits1 = (top & 1u) != 0u ? bits0 >> 1u : bits0;\n\tuint bits2 = (top & 2u) != 0u ? bits1 >> 2u : bits1;\n\tuint bits3 = (top & 4u) != 0u ? bits2 >> 4u : bits2;\n\tuint word = (((top & 8u) != 0u ? bits3 >> 8u : bits3) ^ state) * 277803737u;\n\treturn (word >> 22u) ^ word;\n}\n\n// The particle's own random pick for a gradient stop, as Babylon picks one when the particle reaches it.\nfloat random(uint seed, int stop) {\n\treturn float(hash(seed ^ (uint(stop) * 0x9e3779b9u)) >> 8u) / 16777216.0;\n}\n\nfloat colourPosition(int i) {\n\treturn ${ss?"componentAt(colorPositionsAt(i / 4), i % 4)":"gpuParticleSystem[COLOR_POSITIONS + i / 4][i % 4]"};\n}\n\nvec4 stopColour(int i, uint seed) {\n\treturn mix(${Cs(ss,"COLOR1","color1At","i")}, ${Cs(ss,"COLOR2","color2At","i")}, random(seed, i));\n}\n\nfloat velocityFactor(int i, uint seed) {\n\tvec4 stop = ${Cs(ss,"VELOCITY","velocityAt","i")};\n\treturn mix(stop.y, stop.z, random(seed, MAX_STOPS + i));\n}\n\nvec4 colourAt(vec4 colour0, float age, float ratio, uint seed) {\n\tint n = colorCount();\n\tvec4 colour;\n\tif (n == 0) {\n\t\tcolour = mix(colour0, colorDead(), ratio);\n\t} else if (age == 0.0) {\n\t\treturn stopColour(0, seed);\n\t} else if (ratio < colourPosition(0)) {\n\t\tcolour = stopColour(min(1, n - 1), seed);\n\t} else {\n\t\tcolour = stopColour(n - 1, seed);\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tfloat a = colourPosition(i);\n\t\t\tfloat b = colourPosition(i + 1);\n\t\t\tif (ratio >= a && ratio <= b) {\n\t\t\t\tfloat scale = b > a ? (ratio - a) / (b - a) : 0.0;\n\t\t\t\tcolour = mix(stopColour(i, seed), stopColour(i + 1, seed), scale);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\tcolour.a = max(colour.a, 0.0);\n\treturn colour;\n}\n\nvec3 travel(float alpha, float beta, vec3 d, vec3 g, float s0, float s1) {\n\tfloat ds = s1 - s0;\n\tfloat ds2 = (s1 * s1 - s0 * s0) * 0.5;\n\tfloat ds3 = (s1 * s1 * s1 - s0 * s0 * s0) / 3.0;\n\treturn d * (alpha * ds) + (g * alpha + d * beta) * ds2 + g * (beta * ds3);\n}\n\nvec3 displacement(vec3 d, float age, float life, uint seed) {\n\tvec3 g = gravity();\n\tint n = velocityCount();\n\tif (n == 0) {\n\t\treturn d * age + g * (0.5 * age * age);\n\t}\n\tvec3 total = vec3(0.0);\n\tfloat beforeFirst = min(age, gpuParticleSystem[VELOCITY].x * life);\n\tif (beforeFirst > 0.0) {\n\t\ttotal += travel(velocityFactor(min(1, n - 1), seed), 0.0, d, g, 0.0, beforeFirst);\n\t}\n\tfor (int i = 0; i + 1 < n; i++) {\n\t\tfloat a = ${Cs(ss,"VELOCITY","velocityAt","i")}.x * life;\n\t\tfloat b = ${Cs(ss,"VELOCITY","velocityAt","i + 1")}.x * life;\n\t\tfloat lo = max(a, 0.0);\n\t\tfloat hi = min(b, age);\n\t\tif (hi > lo) {\n\t\t\tfloat fa = velocityFactor(i, seed);\n\t\t\tfloat beta = (velocityFactor(i + 1, seed) - fa) / (b - a);\n\t\t\ttotal += travel(fa - beta * a, beta, d, g, lo, hi);\n\t\t}\n\t}\n\tfloat afterLast = max(${Cs(ss,"VELOCITY","velocityAt","n - 1")}.x * life, 0.0);\n\tif (age > afterLast) {\n\t\ttotal += travel(velocityFactor(n - 1, seed), 0.0, d, g, afterLast, age);\n\t}\n\treturn total;\n}\n\nvec4 remapAt(float age, float ratio) {\n\tint n = remapCount();\n\tif (n == 0 || age == 0.0) {\n\t\treturn vec4(0.0, 1.0, 0.0, 1.0);\n\t}\n\tvec2 stop = ${Cs(ss,"REMAP","remapStopAt","n - 1")}.yz;\n\tif (ratio < gpuParticleSystem[REMAP].x) {\n\t\tstop = gpuParticleSystem[REMAP].yz;\n\t} else {\n\t\tfor (int i = 0; i + 1 < n; i++) {\n\t\t\tvec4 a = ${Cs(ss,"REMAP","remapStopAt","i")};\n\t\t\tvec4 b = ${Cs(ss,"REMAP","remapStopAt","i + 1")};\n\t\t\tif (ratio >= a.x && ratio <= b.x) {\n\t\t\t\tstop = mix(a.yz, b.yz, b.x > a.x ? (ratio - a.x) / (b.x - a.x) : 0.0);\n\t\t\t\tbreak;\n\t\t\t}\n\t\t}\n\t}\n\treturn vec4(stop.x, stop.y - stop.x, 0.0, 1.0);\n}\n\nvoid main(void) {\n\t// No division by a variable: ANGLE's Direct3D 11 on Intel gen 7/7.5/8 is suspected of dividing by a uniform wrongly\n\tint count = int(gpuParticleRange.y);\n\tint unwrapped = int(gpuParticleRange.x) + gl_InstanceID;\n\t// One wrap, as start < count and the draw's instances are count (gpuParticleRing.ts)\n\tint slot = unwrapped >= count ? unwrapped - count : unwrapped;\n\tivec2 at = ivec2((slot % RECORDS_PER_ROW) * 4, slot / RECORDS_PER_ROW);\n\tvec4 spawn = uintBitsToFloat(texelFetch(gpuParticleRecords, at, 0));\n\tvec4 velocity = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(1, 0), 0));\n\tuvec4 sizeSeed = texelFetch(gpuParticleRecords, at + ivec2(2, 0), 0);\n\tvec4 colour0 = uintBitsToFloat(texelFetch(gpuParticleRecords, at + ivec2(3, 0), 0));\n\tfloat age = gpuParticleFrame.w - spawn.w;\n\tfloat life = velocity.w;\n\t// The strip's corners: (0, 0), (1, 0), (0, 1), (1, 1).\n\tvec2 corner = vec2(float(gl_VertexID & 1), float(gl_VertexID >> 1));\n\tvUV = corner;\n\tif (!(age >= 0.0 && age < life)) {\n\t\t// Dead, or not yet written: outside the clip volume.\n\t\tgl_Position = vec4(0.0, 0.0, 2.0, 1.0);\n\t\tvColor = vec4(0.0);\n\t\tvRemap = vec4(0.0, 1.0, 0.0, 1.0);\n\t\treturn;\n\t}\n\tfloat ratio = age / life;\n\tuint seed = sizeSeed.y;\n\tvec3 centre = gpuParticleFrame.xyz + spawn.xyz + displacement(velocity.xyz, age, life, seed);\n\t// particles.vertex's billboard: the corner offset in view space.\n\tvec3 viewPos = (gpuParticleView * vec4(centre, 1.0)).xyz + vec3((corner - 0.5) * uintBitsToFloat(sizeSeed.x), 0.0);\n\tgl_Position = gpuParticleProjection * vec4(viewPos, 1.0);\n\tvColor = colourAt(colour0, age, ratio, seed);\n\tvRemap = remapAt(age, ratio);\n}\n`,
+      Zs = "\nprecision highp float;\n\nuniform sampler2D gpuParticleTexture;\nuniform sampler2D gpuParticleRampTexture;\nuniform float gpuParticleRamp;\n\nvarying vec2 vUV;\nvarying vec4 vColor;\nvarying vec4 vRemap;\n\nvoid main(void) {\n\tvec4 textureColour = texture2D(gpuParticleTexture, vUV);\n\tvec4 colour = textureColour * vColor;\n\tif (gpuParticleRamp != 0.0) {\n\t\tfloat alpha = colour.a;\n\t\tfloat index = clamp((alpha - vRemap.x) / vRemap.y, 0.0, 1.0);\n\t\tvec4 rampColour = texture2D(gpuParticleRampTexture, vec2(1.0 - index, 0.0));\n\t\tcolour = vec4(colour.rgb * rampColour.rgb, clamp((alpha * rampColour.a - vRemap.z) / vRemap.w, 0.0, 1.0));\n\t}\n#ifdef MULTIPLY_PASS\n\t// The MULTIPLY pass of BLENDMULTIPLYMODE, which MULTIPLYADD draws before its ADD pass.\n\tfloat sourceAlpha = vColor.a * textureColour.a;\n\tcolour.rgb = colour.rgb * sourceAlpha + vec3(1.0 - sourceAlpha);\n#endif\n\tgl_FragColor = colour;\n}\n";
+    Os.d.ShadersStore[`${Ms}VertexShader`] = hs(!1), Os.d.ShadersStore[`${Ms}PixelShader`] = Zs, Os.d.ShadersStore[`${ys}VertexShader`] = hs(!0), Os.d.ShadersStore[`${ys}PixelShader`] = Zs;
+    const Ls = ["gpuParticleView", "gpuParticleProjection", "gpuParticleSystem", "gpuParticleFrame", "gpuParticleRange", "gpuParticleRamp"],
+      ds = ["gpuParticleTexture", "gpuParticleRampTexture", "gpuParticleRecords"];
+    var ts = fs(40778),
+      rs = fs(54439);
+    class us extends ts.e {
+      constructor(ss, Qs, fs, Ts) {
+        super(ss, Qs, fs), this.renderer = fs, this.qA = Ts, this.id = void 0, this.renderingGroupId = 0, this.layerMask = 268435455, this.records = void 0, this.uniforms = new Float32Array(As.q), this.uniformBits = new Uint32Array(this.uniforms.buffer), this.ramp = null, this.rampTexels = (0, rs.g)(), this.engine = void 0, this.animatedFrame = -1, this.uploadSlots = (ss, Qs) => {
           const {
-            engine: lC
-          } = this, oC = lC._gl;
-          lC._bindTextureDirectly(oC.TEXTURE_2D, this.records, !0), lC._unpackFlipY(!1);
-          const aC = this.ring.recordBits;
-          for (let PC = CC; PC < DC;) {
-            const CC = Math.floor(PC / rC.l),
-              lC = Math.min(DC, (CC + 1) * rC.l);
-            oC.texSubImage2D(oC.TEXTURE_2D, 0, PC % rC.l * 4, CC, 4 * (lC - PC), 1, oC.RGBA_INTEGER, oC.UNSIGNED_INT, aC, PC * rC.h), PC = lC
+            engine: fs
+          } = this, Ts = fs._gl;
+          fs._bindTextureDirectly(Ts.TEXTURE_2D, this.records, !0), fs._unpackFlipY(!1);
+          const ws = this.ring.recordBits;
+          for (let Ds = ss; Ds < Qs;) {
+            const ss = Math.floor(Ds / As.o),
+              fs = Math.min(Qs, (ss + 1) * As.o);
+            Ts.texSubImage2D(Ts.TEXTURE_2D, 0, Ds % As.o * 4, ss, 4 * (fs - Ds), 1, Ts.RGBA_INTEGER, Ts.UNSIGNED_INT, ws, Ds * As.g), Ds = fs
           }
-          lC._bindTextureDirectly(oC.TEXTURE_2D, null)
-        }, this.id = CC;
-        const aC = oC.eQ();
-        this.engine = aC;
-        const PC = Math.max(1, DC),
-          AC = Math.min(PC, rC.l);
-        this.records = aC.createRawTexture(null, 4 * AC, Math.ceil(PC / AC), bC.b.TEXTUREFORMAT_RGBA_INTEGER, !1, !1, bC.b.TEXTURE_NEAREST_SAMPLINGMODE, null, bC.b.TEXTURETYPE_UNSIGNED_INTEGER)
+          fs._bindTextureDirectly(Ts.TEXTURE_2D, null)
+        }, this.id = ss;
+        const ws = Ts.tO();
+        this.engine = ws;
+        const Ds = Math.max(1, Qs),
+          Ks = Math.min(Ds, As.o);
+        this.records = ws.createRawTexture(null, 4 * Ks, Math.ceil(Ds / Ks), Us.b.TEXTUREFORMAT_RGBA_INTEGER, !1, !1, Us.b.TEXTURE_NEAREST_SAMPLINGMODE, null, Us.b.TEXTURETYPE_UNSIGNED_INTEGER)
       }
       animate() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.mr.getAnimationRatio() || 1;
-        const DC = this.mr.getFrameId();
-        if (DC === this.animatedFrame) return !1;
-        const lC = super.animate(CC);
-        return lC && (this.animatedFrame = DC, this.ring.takeUploads(this.uploadSlots)), lC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.qA.getAnimationRatio() || 1;
+        const Qs = this.qA.getFrameId();
+        if (Qs === this.animatedFrame) return !1;
+        const fs = super.animate(ss);
+        return fs && (this.animatedFrame = Qs, this.ring.takeUploads(this.uploadSlots)), fs
       }
       render() {
         return this.renderer.render(this)
@@ -112,780 +112,780 @@ export const modules = {
       clone() {
         return null
       }
-      prepareDraw(CC) {
-        (0, UC.h)(this, this.uniforms, this.uniformBits, CC);
-        for (const lC of rC.s) this.uniforms[lC] = this.uniformBits[lC];
-        var DC;
-        (0, UC.k)(this, this.rampTexels) && (0 === this.rampTexels.key.length ? (null === (DC = this.ramp) || void 0 === DC || DC.dispose(), this.ramp = null) : this.ramp ? this.ramp.update(this.rampTexels.texels) : this.ramp = cC.b.CreateRGBATexture(this.rampTexels.texels, rC.k, 1, this.mr, !1, !1, bC.b.TEXTURE_NEAREST_SAMPLINGMODE))
+      prepareDraw(ss) {
+        (0, rs.j)(this, this.uniforms, this.uniformBits, ss);
+        for (const fs of As.s) this.uniforms[fs] = this.uniformBits[fs];
+        var Qs;
+        (0, rs.n)(this, this.rampTexels) && (0 === this.rampTexels.key.length ? (null === (Qs = this.ramp) || void 0 === Qs || Qs.dispose(), this.ramp = null) : this.ramp ? this.ramp.update(this.rampTexels.texels) : this.ramp = Hs.c.CreateRGBATexture(this.rampTexels.texels, As.m, 1, this.qA, !1, !1, Us.b.TEXTURE_NEAREST_SAMPLINGMODE))
       }
       releaseGl() {
-        var CC;
-        this.records.dispose(), null === (CC = this.ramp) || void 0 === CC || CC.dispose(), this.ramp = null
+        var ss;
+        this.records.dispose(), null === (ss = this.ramp) || void 0 === ss || ss.dispose(), this.ramp = null
       }
     }
-    const dC = "the context was lost before the programs linked";
-    class MC {
-      constructor(CC, DC) {
-        this.mr = CC, this.reportFailure = DC, this.failed = !1, this.engine = void 0, this.effect = void 0, this.multiplyEffect = void 0, this.linkingPair = !1, this.pairFailure = null, this.shader = yC, this.whiteRamp = void 0, this.vertexBuffers = {}, this.frame = new Float32Array(4), this.warnOnce = (0, kC.d)(), this.engine = CC.eQ(), this.whiteRamp = cC.b.CreateRGBATexture(new Uint8Array([255, 255, 255, 255]), 1, 1, CC, !1, !1, bC.b.TEXTURE_NEAREST_SAMPLINGMODE);
-        const lC = this.linkPair(yC),
-          oC = null !== lC && lC !== dC ? this.linkPair(iC) : lC;
-        null === oC && null !== lC ? (console.warn(`GPU particles link their fallback here: ${lC}`), this.reportFailure(lC, !0)) : null !== oC && this.fail(oC === dC ? dC : null !== lC && void 0 !== lC ? lC : oC)
+    const Is = "the context was lost before the programs linked";
+    class ps {
+      constructor(ss, Qs) {
+        this.qA = ss, this.reportFailure = Qs, this.failed = !1, this.engine = void 0, this.effect = void 0, this.multiplyEffect = void 0, this.linkingPair = !1, this.pairFailure = null, this.shader = Ms, this.whiteRamp = void 0, this.vertexBuffers = {}, this.frame = new Float32Array(4), this.warnOnce = (0, Bs.c)(), this.engine = ss.tO(), this.whiteRamp = Hs.c.CreateRGBATexture(new Uint8Array([255, 255, 255, 255]), 1, 1, ss, !1, !1, Us.b.TEXTURE_NEAREST_SAMPLINGMODE);
+        const fs = this.linkPair(Ms),
+          Ts = null !== fs && fs !== Is ? this.linkPair(ys) : fs;
+        null === Ts && null !== fs ? (console.warn(`GPU particles link their fallback here: ${fs}`), this.reportFailure(fs, !0)) : null !== Ts && this.fail(Ts === Is ? Is : null !== fs && void 0 !== fs ? fs : Ts)
       }
-      gH(CC, DC) {
-        const lC = rC.l * this.engine.getCaps().maxTextureSize;
-        DC > lC && this.warnOnce(`capacity:${CC}`, `particle system ${CC} holds ${lC} particles, not ${DC}: its records texture's limit`);
-        const oC = new TC(CC, Math.min(DC, lC), this, this.mr);
-        return this.mr.addParticleSystem(oC), oC
+      mV(ss, Qs) {
+        const fs = As.o * this.engine.getCaps().maxTextureSize;
+        Qs > fs && this.warnOnce(`capacity:${ss}`, `particle system ${ss} holds ${fs} particles, not ${Qs}: its records texture's limit`);
+        const Ts = new us(ss, Math.min(Qs, fs), this, this.qA);
+        return this.qA.addParticleSystem(Ts), Ts
       }
-      canDraw(CC) {
-        var DC, lC;
-        if (this.failed || null === (DC = CC.texture) || void 0 === DC || null === (lC = DC.mirror) || void 0 === lC || !lC.isReady()) return !1;
-        for (const oC of (0, hC.n)(CC.blendMode))
-          if (!this.effectFor(oC).isReady()) return !1;
+      canDraw(ss) {
+        var Qs, fs;
+        if (this.failed || null === (Qs = ss.texture) || void 0 === Qs || null === (fs = Qs.mirror) || void 0 === fs || !fs.isReady()) return !1;
+        for (const Ts of (0, as.i)(ss.blendMode))
+          if (!this.effectFor(Ts).isReady()) return !1;
         return !0
       }
-      disposeStopped(CC) {
-        this.mr._toBeDisposed.push(CC)
+      disposeStopped(ss) {
+        this.qA._toBeDisposed.push(ss)
       }
-      remove(CC) {
-        this.mr.removeParticleSystem(CC), CC.releaseGl()
+      remove(ss) {
+        this.qA.removeParticleSystem(ss), ss.releaseGl()
       }
-      render(CC) {
-        var DC;
-        if (!CC.isReady() || !CC.hasLiveParticles()) return 0;
+      render(ss) {
+        var Qs;
+        if (!ss.isReady() || !ss.hasLiveParticles()) return 0;
         const {
-          engine: lC,
-          mr: oC,
-          frame: aC
+          engine: fs,
+          qA: Ts,
+          frame: ws
         } = this;
-        CC.prepareDraw(this.warnOnce), CC.drawOffset(aC, 0), aC[3] = CC.drawTime();
-        const PC = CC.ring.drawStart(),
-          AC = CC.ring.drawCount(),
-          KC = null !== (DC = CC.ramp) && void 0 !== DC ? DC : this.whiteRamp;
-        lC.setState(!1);
-        for (const LC of (0, hC.n)(CC.blendMode)) {
-          const DC = this.effectFor(LC);
-          lC.enableEffect(DC), DC.setTexture("gpuParticleTexture", CC.texture.mirror), DC.setTexture("gpuParticleRampTexture", KC), DC._bindTexture("gpuParticleRecords", CC.records), DC.setMatrix("gpuParticleView", oC.getViewMatrix()), DC.setMatrix("gpuParticleProjection", oC.getProjectionMatrix()), DC.setFloatArray4("gpuParticleSystem", CC.uniforms), DC.setFloat4("gpuParticleFrame", aC[0], aC[1], aC[2], aC[3]), DC.setFloat2("gpuParticleRange", PC, AC), DC.setFloat("gpuParticleRamp", CC.uniforms[rC.v.ramp]), lC.bindBuffers(this.vertexBuffers, null, DC), lC.setAlphaMode((0, hC.l)(LC)), lC.drawArraysType(bC.b.MATERIAL_TriangleStripDrawMode, 0, 4, AC), DC._bindTexture("gpuParticleRecords", null)
+        ss.prepareDraw(this.warnOnce), ss.drawOffset(ws, 0), ws[3] = ss.drawTime();
+        const Ds = ss.ring.drawStart(),
+          Ks = ss.ring.drawCount(),
+          ls = null !== (Qs = ss.ramp) && void 0 !== Qs ? Qs : this.whiteRamp;
+        fs.setState(!1);
+        for (const Fs of (0, as.i)(ss.blendMode)) {
+          const Qs = this.effectFor(Fs);
+          fs.enableEffect(Qs), Qs.setTexture("gpuParticleTexture", ss.texture.mirror), Qs.setTexture("gpuParticleRampTexture", ls), Qs._bindTexture("gpuParticleRecords", ss.records), Qs.setMatrix("gpuParticleView", Ts.getViewMatrix()), Qs.setMatrix("gpuParticleProjection", Ts.getProjectionMatrix()), Qs.setFloatArray4("gpuParticleSystem", ss.uniforms), Qs.setFloat4("gpuParticleFrame", ws[0], ws[1], ws[2], ws[3]), Qs.setFloat2("gpuParticleRange", Ds, Ks), Qs.setFloat("gpuParticleRamp", ss.uniforms[As.w.ramp]), fs.bindBuffers(this.vertexBuffers, null, Qs), fs.setAlphaMode((0, as.g)(Fs)), fs.drawArraysType(Us.b.MATERIAL_TriangleStripDrawMode, 0, 4, Ks), Qs._bindTexture("gpuParticleRecords", null)
         }
-        return lC.setAlphaMode(bC.b.ALPHA_DISABLE), AC
+        return fs.setAlphaMode(Us.b.ALPHA_DISABLE), Ks
       }
-      linkPair(CC) {
-        this.shader = CC, this.pairFailure = null, this.linkingPair = !0;
+      linkPair(ss) {
+        this.shader = ss, this.pairFailure = null, this.linkingPair = !0;
         try {
-          return this.effect = this.createEffect(CC, ""), this.multiplyEffect = this.createEffect(CC, "#define MULTIPLY_PASS"), this.awaitLink(this.effect), this.awaitLink(this.multiplyEffect), this.pairFailure
+          return this.effect = this.createEffect(ss, ""), this.multiplyEffect = this.createEffect(ss, "#define MULTIPLY_PASS"), this.awaitLink(this.effect), this.awaitLink(this.multiplyEffect), this.pairFailure
         } finally {
           this.linkingPair = !1
         }
       }
-      awaitLink(CC) {
-        const DC = CC.getPipelineContext(),
-          lC = this.gl();
-        lC && null === this.pairFailure && (!DC || DC.isParallelCompiled && !DC.program ? this.warnOnce("asyncProgram", "GPU particles: Babylon made a particle program asynchronously, so a failed link shows only after the first systems are made") : DC.isParallelCompiled && DC.program && (lC.getProgramParameter(DC.program, lC.LINK_STATUS) || this.programFailed(function(CC, DC, lC) {
-          if (CC.isContextLost()) return dC;
-          for (const [oC, aC] of [
-              ["VERTEX SHADER", DC.vertexShader],
-              ["FRAGMENT SHADER", DC.fragmentShader]
+      awaitLink(ss) {
+        const Qs = ss.getPipelineContext(),
+          fs = this.gl();
+        fs && null === this.pairFailure && (!Qs || Qs.isParallelCompiled && !Qs.program ? this.warnOnce("asyncProgram", "GPU particles: Babylon made a particle program asynchronously, so a failed link shows only after the first systems are made") : Qs.isParallelCompiled && Qs.program && (fs.getProgramParameter(Qs.program, fs.LINK_STATUS) || this.programFailed(function(ss, Qs, fs) {
+          if (ss.isContextLost()) return Is;
+          for (const [Ts, ws] of [
+              ["VERTEX SHADER", Qs.vertexShader],
+              ["FRAGMENT SHADER", Qs.fragmentShader]
             ]) {
-            const DC = aC && !CC.getShaderParameter(aC, CC.COMPILE_STATUS) ? CC.getShaderInfoLog(aC) : null;
-            if (DC) return `${oC} ${DC}`
+            const Qs = ws && !ss.getShaderParameter(ws, ss.COMPILE_STATUS) ? ss.getShaderInfoLog(ws) : null;
+            if (Qs) return `${Ts} ${Qs}`
           }
-          return CC.getProgramInfoLog(lC) || "a program did not link"
-        }(lC, DC, DC.program))))
+          return ss.getProgramInfoLog(fs) || "a program did not link"
+        }(fs, Qs, Qs.program))))
       }
       gl() {
         return this.engine._gl
       }
-      effectFor(CC) {
-        return CC === hC.d ? this.multiplyEffect : this.effect
+      effectFor(ss) {
+        return ss === as.c ? this.multiplyEffect : this.effect
       }
-      createEffect(CC, DC) {
-        return this.engine.createEffect(CC, [], BC, sC, DC, void 0, void 0, ((DC, lC) => {
-          var oC;
-          CC === this.shader && this.programFailed(null !== (oC = this.gl()) && void 0 !== oC && oC.isContextLost() ? dC : function(CC) {
-            const DC = CC.split("\n    at ")[0];
-            return /^\S*@\S*:\d+:\d+/.test(DC) ? "a program failed, its log not in this browser's stack" : DC.replace(/^Error: /, "")
-          }(lC))
+      createEffect(ss, Qs) {
+        return this.engine.createEffect(ss, [], Ls, ds, Qs, void 0, void 0, ((Qs, fs) => {
+          var Ts;
+          ss === this.shader && this.programFailed(null !== (Ts = this.gl()) && void 0 !== Ts && Ts.isContextLost() ? Is : function(ss) {
+            const Qs = ss.split("\n    at ")[0];
+            return /^\S*@\S*:\d+:\d+/.test(Qs) ? "a program failed, its log not in this browser's stack" : Qs.replace(/^Error: /, "")
+          }(fs))
         }))
       }
-      programFailed(CC) {
-        this.linkingPair ? this.pairFailure ??= CC : this.fail(CC)
+      programFailed(ss) {
+        this.linkingPair ? this.pairFailure ??= ss : this.fail(ss)
       }
-      fail(CC) {
+      fail(ss) {
         if (!this.failed) {
-          this.failed = !0, console.warn(`GPU particles cannot compile here, so new particle systems are Babylon's: ${CC}`), this.reportFailure(CC, !1);
-          for (const CC of this.mr.KU.slice()) CC instanceof TC && CC.disposeOnStop && CC.dispose()
+          this.failed = !0, console.warn(`GPU particles cannot compile here, so new particle systems are Babylon's: ${ss}`), this.reportFailure(ss, !1);
+          for (const ss of this.qA.Lk.slice()) ss instanceof us && ss.disposeOnStop && ss.dispose()
         }
       }
     }
-    var IC = lC(42352);
-    class eC extends IC.b {
+    var xs = fs(42227);
+    class qs extends xs.e {
       createEffect() {
-        const CC = super.createEffect(...arguments);
-        return tC(CC), qC.has(CC) || (qC.add(CC), CC.onCompileObservable.add((() => {
-          tC(CC)
-        }))), CC
+        const ss = super.createEffect(...arguments);
+        return is(ss), ms.has(ss) || (ms.add(ss), ss.onCompileObservable.add((() => {
+          is(ss)
+        }))), ss
       }
     }
-    const qC = new WeakSet;
+    const ms = new WeakSet;
 
-    function tC(CC) {
-      CC._vertexSourceCodeBeforeMigration = "", CC._fragmentSourceCodeBeforeMigration = ""
+    function is(ss) {
+      ss._vertexSourceCodeBeforeMigration = "", ss._fragmentSourceCodeBeforeMigration = ""
     }
-    var FC = lC(42747),
-      JC = lC(43441),
-      OC = lC(42472),
-      VC = lC(42718),
-      HC = lC(42715),
-      WC = lC(42639),
-      mC = lC(43507),
-      fC = lC(39601),
-      GC = lC(54449),
-      gC = lC(54458),
-      zC = lC(54461),
-      YC = lC(42669),
-      NC = lC(4133),
-      pC = lC(39472),
-      CD = lC(42858),
-      DD = lC(39560),
-      lD = lC(39497);
+    var Vs = fs(42585),
+      Es = fs(43327),
+      zs = fs(42350),
+      Ys = fs(42555),
+      gs = fs(42552),
+      bs = fs(42484),
+      Ws = fs(43383),
+      Xs = fs(39525),
+      Rs = fs(54443),
+      Ps = fs(54450),
+      os = fs(54454),
+      Ss = fs(42498),
+      sQ = fs(4126),
+      QQ = fs(39366),
+      fQ = fs(42699),
+      TQ = fs(39460),
+      wQ = fs(39392);
 
-    function oD(CC) {
-      if (CC.visibility < 1 || !CC.isVisible || !CC.isEnabled() || CC.metadata[lD.f] || !CC.isReady()) return !0;
-      const DC = CC.PU;
-      if (!DC || 0 === DC.length) return !0;
-      for (let lC = 0; lC < DC.length; lC++) {
-        const oC = DC[lC],
-          aC = oC.OQ();
-        if (!aC || !aC.isReadyForSubMesh(CC, oC, !1)) return !0
+    function DQ(ss) {
+      if (ss.visibility < 1 || !ss.isVisible || !ss.isEnabled() || ss.metadata[wQ.g] || !ss.isReady()) return !0;
+      const Qs = ss.Zk;
+      if (!Qs || 0 === Qs.length) return !0;
+      for (let fs = 0; fs < Qs.length; fs++) {
+        const Ts = Qs[fs],
+          ws = Ts.pO();
+        if (!ws || !ws.isReadyForSubMesh(ss, Ts, !1)) return !0
       }
       return !1
     }
-    class aD {
-      constructor(CC, DC) {
-        this.sh = CC, this.culled = 0, this.armed = !1, this.vis = null, this.eye = [0, 0, 0], this.passable = new Set, this.meshes = [], this.cellSlots = new Int32Array(256), this.count = 0, DC.onBeforeActiveMeshesEvaluationObservable.add((() => {
+    class KQ {
+      constructor(ss, Qs) {
+        this.Ca = ss, this.culled = 0, this.armed = !1, this.vis = null, this.eye = [0, 0, 0], this.passable = new Set, this.meshes = [], this.cellSlots = new Int32Array(256), this.count = 0, Qs.onBeforeActiveMeshesEvaluationObservable.add((() => {
           this.armed = !0
         }))
       }
-      rc(CC) {
-        var DC;
-        const lC = this.armed;
-        if (this.armed = !1, this.vis = null, !lC) return !1;
+      AH(ss) {
+        var Qs;
+        const fs = this.armed;
+        if (this.armed = !1, this.vis = null, !fs) return !1;
         this.culled = 0;
         const {
-          sh: oC
-        } = this, aC = null === (DC = oC.sZ) || void 0 === DC ? void 0 : DC.visibility;
-        if (!aC || !CC || oC.wc.ar) return !1;
-        if (!(oC.Zc.IKC[0] >= DD.d)) return !1;
-        const PC = CC.getProjectionMatrix().m;
-        if (0 !== PC[15]) return !1;
-        const AC = oC.fh,
-          KC = CC.globalPosition,
-          LC = this.eye;
-        return LC[0] = KC.x + AC[0], LC[1] = KC.y + AC[1], LC[2] = KC.z + AC[2], !!aC.eyeClear(LC[0], LC[1], LC[2], CC.minZ, PC, oC.Zc) && (this.vis = aC, this.passable.clear(), this.count = 0, !0)
+          Ca: Ts
+        } = this, ws = null === (Qs = Ts.Dk) || void 0 === Qs ? void 0 : Qs.visibility;
+        if (!ws || !ss || Ts.jH.oO) return !1;
+        if (!(Ts.tH.DFs[0] >= TQ.h)) return !1;
+        const Ds = ss.getProjectionMatrix().m;
+        if (0 !== Ds[15]) return !1;
+        const Ks = Ts.za,
+          ls = ss.globalPosition,
+          Fs = this.eye;
+        return Fs[0] = ls.x + Ks[0], Fs[1] = ls.y + Ks[1], Fs[2] = ls.z + Ks[2], !!ws.eyeClear(Fs[0], Fs[1], Fs[2], ss.minZ, Ds, Ts.tH) && (this.vis = ws, this.passable.clear(), this.count = 0, !0)
       }
-      see(CC, DC) {
-        const lC = this.count++;
-        if (lC === this.cellSlots.length) {
-          const CC = new Int32Array(2 * lC);
-          CC.set(this.cellSlots), this.cellSlots = CC
+      see(ss, Qs) {
+        const fs = this.count++;
+        if (fs === this.cellSlots.length) {
+          const ss = new Int32Array(2 * fs);
+          ss.set(this.cellSlots), this.cellSlots = ss
         }
-        this.cellSlots[lC] = DC, this.meshes[lC] = CC
+        this.cellSlots[fs] = Qs, this.meshes[fs] = ss
       }
-      seeThrough(CC) {
-        this.passable.add(CC)
+      seeThrough(ss) {
+        this.passable.add(ss)
       }
-      finish(CC, DC) {
+      finish(ss, Qs) {
         const {
-          vis: lC,
-          eye: oC,
-          meshes: aC,
-          count: PC,
-          cellSlots: AC
+          vis: fs,
+          eye: Ts,
+          meshes: ws,
+          count: Ds,
+          cellSlots: Ks
         } = this, {
-          Zc: KC
-        } = this.sh, [LC, vC] = KC.IKC, bC = null !== lC && lC.update(oC[0], oC[1], oC[2], KC.Qc, LC, vC, this.passable);
-        let cC = 0;
-        for (let hC = 0; hC < PC; hC++) {
-          const oC = aC[hC];
-          if (bC) {
-            const CC = 3 * AC[hC];
-            if (CC >= 0 && !lC.isDrawn(DC[CC], DC[CC + 1], DC[CC + 2])) {
-              cC++;
+          tH: ls
+        } = this.Ca, [Fs, vs] = ls.DFs, Us = null !== fs && fs.update(Ts[0], Ts[1], Ts[2], ls.OH, Fs, vs, this.passable);
+        let Hs = 0;
+        for (let as = 0; as < Ds; as++) {
+          const Ts = ws[as];
+          if (Us) {
+            const ss = 3 * Ks[as];
+            if (ss >= 0 && !fs.isDrawn(Qs[ss], Qs[ss + 1], Qs[ss + 2])) {
+              Hs++;
               continue
             }
           }
-          YC.f.prototype.push.call(CC, oC)
+          Ss.g.prototype.push.call(ss, Ts)
         }
-        aC.fill(null, 0, PC), this.count = 0, this.vis = null, this.culled = cC
+        ws.fill(null, 0, Ds), this.count = 0, this.vis = null, this.culled = Hs
       }
     }
-    var PD = lC(39540),
-      AD = lC(39486),
-      KD = lC(42843),
-      LD = lC(54469),
-      vD = lC(42848),
-      bD = lC(42763);
-    let cD = 1;
-    const hD = new WeakSet;
+    var lQ = fs(39441),
+      FQ = fs(39381),
+      vQ = fs(42676),
+      UQ = fs(54458),
+      HQ = fs(42679),
+      aQ = fs(42601);
+    let BQ = 1;
+    const OQ = new WeakSet;
 
-    function kD() {
-      return cD
+    function AQ() {
+      return BQ
     }
 
-    function QD() {
-      cD = cD >= 1073741823 ? 1 : cD + 1
+    function MQ() {
+      BQ = BQ >= 1073741823 ? 1 : BQ + 1
     }
 
-    function rD(CC) {
-      const DC = CC.metadata;
-      if (!DC || !0 !== DC[pC.n]) return;
-      const lC = DC[pC.r],
-        oC = null === lC || void 0 === lC ? void 0 : lC._noaStamps;
-      if (!lC || !oC) return;
-      const aC = lC.entries.indexOf(CC);
-      aC >= 0 && (oC[aC] = 0)
+    function yQ(ss) {
+      const Qs = ss.metadata;
+      if (!Qs || !0 !== Qs[QQ.u]) return;
+      const fs = Qs[QQ.x],
+        Ts = null === fs || void 0 === fs ? void 0 : fs._noaStamps;
+      if (!fs || !Ts) return;
+      const ws = fs.entries.indexOf(ss);
+      ws >= 0 && (Ts[ws] = 0)
     }
 
-    function yD(CC) {
-      const DC = CC.PU;
-      for (let lC = 0; lC < DC.length; lC++) {
-        const CC = DC[lC].OQ();
-        if (CC && !CC.isFrozen) return !1
+    function eQ(ss) {
+      const Qs = ss.Zk;
+      for (let fs = 0; fs < Qs.length; fs++) {
+        const ss = Qs[fs].pO();
+        if (ss && !ss.isFrozen) return !1
       }
-      for (let lC = 0; lC < DC.length; lC++) {
-        const CC = DC[lC].OQ();
-        CC && hD.add(CC)
+      for (let fs = 0; fs < Qs.length; fs++) {
+        const ss = Qs[fs].pO();
+        ss && OQ.add(ss)
       }
       return !0
     }
-    let iD = !1;
-    const XD = new WeakSet;
+    let nQ = !1;
+    const NQ = new WeakSet;
 
-    function RD(CC, DC) {
-      const lC = CC[DC];
-      if ("function" !== typeof lC) throw new Error(`terrainDrawState: Babylon has no ${DC} to hook`);
-      return lC
+    function cQ(ss, Qs) {
+      const fs = ss[Qs];
+      if ("function" !== typeof fs) throw new Error(`terrainDrawState: Babylon has no ${Qs} to hook`);
+      return fs
     }
 
-    function ED(CC, DC, lC, oC, aC) {
-      const PC = lC.Zc.Qc,
-        AC = new Map;
-      let KC = 0;
-      const LC = new aD(lC, CC),
-        vC = new PD.d(PC, CC.eQ());
-      ! function(CC) {
-        if (XD.has(CC) || (XD.add(CC), CC.onContextLostObservable.add(QD), CC.IQ.add(QD)), iD) return;
-        iD = !0;
-        const DC = LD.d.prototype,
-          lC = RD(DC, "_markSubMeshesAsDirty");
-        Object.assign(DC, {
-          _markSubMeshesAsDirty(CC) {
-            lC.call(this, CC), rD(this)
+    function GQ(ss, Qs, fs, Ts, ws) {
+      const Ds = fs.tH.OH,
+        Ks = new Map;
+      let ls = 0;
+      const Fs = new KQ(fs, ss),
+        vs = new lQ.d(Ds, ss.tO());
+      ! function(ss) {
+        if (NQ.has(ss) || (NQ.add(ss), ss.onContextLostObservable.add(MQ), ss.dO.add(MQ)), nQ) return;
+        nQ = !0;
+        const Qs = UQ.b.prototype,
+          fs = cQ(Qs, "_markSubMeshesAsDirty");
+        Object.assign(Qs, {
+          _markSubMeshesAsDirty(ss) {
+            fs.call(this, ss), yQ(this)
           }
         });
-        const oC = RD(bD.c.prototype, "_syncParentEnabledState");
-        Object.assign(bD.c.prototype, {
+        const Ts = cQ(aQ.b.prototype, "_syncParentEnabledState");
+        Object.assign(aQ.b.prototype, {
           _syncParentEnabledState() {
-            oC.call(this), rD(this)
+            Ts.call(this), yQ(this)
           }
         });
-        const aC = RD(vD.d.prototype, "resetDrawCache");
-        vD.d.prototype.resetDrawCache = function(CC, DC) {
-          aC.call(this, CC, DC), rD(this.getMesh())
+        const ws = cQ(HQ.c.prototype, "resetDrawCache");
+        HQ.c.prototype.resetDrawCache = function(ss, Qs) {
+          ws.call(this, ss, Qs), yQ(this.getMesh())
         };
-        const PC = KD.b.prototype,
-          AC = RD(PC, "markDirty");
-        PC.markDirty = function(CC) {
-          AC.call(this, CC), hD.has(this) && QD()
+        const Ds = vQ.c.prototype,
+          Ks = cQ(Ds, "markDirty");
+        Ds.markDirty = function(ss) {
+          Ks.call(this, ss), OQ.has(this) && MQ()
         };
-        const KC = RD(PC, "_markAllSubMeshesAsDirty");
-        Object.assign(PC, {
-          _markAllSubMeshesAsDirty(CC) {
-            KC.call(this, CC), hD.has(this) && QD()
+        const ls = cQ(Ds, "_markAllSubMeshesAsDirty");
+        Object.assign(Ds, {
+          _markAllSubMeshesAsDirty(ss) {
+            ls.call(this, ss), OQ.has(this) && MQ()
           }
         })
-      }(CC.eQ());
-      let bC = new Float64Array(384),
-        cC = new Int32Array(64),
-        hC = new Uint8Array(64),
-        kC = new Float64Array(64),
-        QC = new Int32Array(192),
-        rC = 0;
-      const yC = [],
-        iC = new Float64Array(24),
-        XC = () => {
-          const CC = yC.pop();
-          return void 0 !== CC ? (cC[CC] = 0, CC) : (rC === cC.length && (bC = xD(bC, new Float64Array(2 * bC.length)), cC = xD(cC, new Int32Array(2 * cC.length)), hC = xD(hC, new Uint8Array(2 * hC.length)), kC = xD(kC, new Float64Array(2 * kC.length)), QC = xD(QC, new Int32Array(2 * QC.length))), rC++)
+      }(ss.tO());
+      let Us = new Float64Array(384),
+        Hs = new Int32Array(64),
+        as = new Uint8Array(64),
+        Bs = new Float64Array(64),
+        Os = new Int32Array(192),
+        As = 0;
+      const Ms = [],
+        ys = new Float64Array(24),
+        es = () => {
+          const ss = Ms.pop();
+          return void 0 !== ss ? (Hs[ss] = 0, ss) : (As === Hs.length && (Us = jQ(Us, new Float64Array(2 * Us.length)), Hs = jQ(Hs, new Int32Array(2 * Hs.length)), as = jQ(as, new Uint8Array(2 * as.length)), Bs = jQ(Bs, new Float64Array(2 * Bs.length)), Os = jQ(Os, new Int32Array(2 * Os.length))), As++)
         },
-        RC = CC => {
-          const DC = 6 * CC._noaSlot,
-            lC = CC.VKC[0],
-            oC = CC.VKC[1];
-          bC[DC] = lC.x, bC[DC + 1] = lC.y, bC[DC + 2] = lC.z, bC[DC + 3] = oC.x, bC[DC + 4] = oC.y, bC[DC + 5] = oC.z
+        ns = ss => {
+          const Qs = 6 * ss._noaSlot,
+            fs = ss.aFs[0],
+            Ts = ss.aFs[1];
+          Us[Qs] = fs.x, Us[Qs + 1] = fs.y, Us[Qs + 2] = fs.z, Us[Qs + 3] = Ts.x, Us[Qs + 4] = Ts.y, Us[Qs + 5] = Ts.z
         },
-        EC = (CC, DC, lC) => {
-          if (!lC) return LC.see(CC, -1), !1;
-          const oC = oD(CC);
-          return oC && LC.seeThrough(kC[DC]), LC.see(CC, DC), !oC
+        Ns = (ss, Qs, fs) => {
+          if (!fs) return Fs.see(ss, -1), !1;
+          const Ts = DQ(ss);
+          return Ts && Fs.seeThrough(Bs[Qs]), Fs.see(ss, Qs), !Ts
         };
-      let xC = -1;
-      return CC.getActiveMeshCandidates = () => {
-        const lC = CC.frustumPlanes,
-          oC = DC._selectionContent;
-        oC.reset(), (lC => {
-          const oC = CC.frustumPlanes;
-          KC = KC + 1 | 0 || 1;
-          const aC = DC.blocks,
-            PC = LC.rc(CC.activeCamera),
-            AC = PC && !0;
-          if (AC) {
-            const DC = CC.eQ().currentRenderPassId;
-            DC !== xC && (xC = DC, QD())
+      let cs = -1;
+      return ss.getActiveMeshCandidates = () => {
+        const fs = ss.frustumPlanes,
+          Ts = Qs._selectionContent;
+        Ts.reset(), (fs => {
+          const Ts = ss.frustumPlanes;
+          ls = ls + 1 | 0 || 1;
+          const ws = Qs.blocks,
+            Ds = Fs.AH(ss.activeCamera),
+            Ks = Ds && !0;
+          if (Ks) {
+            const Qs = ss.tO().currentRenderPassId;
+            Qs !== cs && (cs = Qs, MQ())
           }
-          const vC = kD(),
-            kC = AC && !1;
-          aC.length > 0 && function(CC, DC) {
-            for (let lC = 0; lC < 6; lC++) {
-              const oC = CC[lC],
-                aC = oC.normal;
-              DC[4 * lC] = aC.x, DC[4 * lC + 1] = aC.y, DC[4 * lC + 2] = aC.z, DC[4 * lC + 3] = oC.d
+          const vs = AQ(),
+            Bs = Ks && !1;
+          ws.length > 0 && function(ss, Qs) {
+            for (let fs = 0; fs < 6; fs++) {
+              const Ts = ss[fs],
+                ws = Ts.normal;
+              Qs[4 * fs] = ws.x, Qs[4 * fs + 1] = ws.y, Qs[4 * fs + 2] = ws.z, Qs[4 * fs + 3] = Ts.d
             }
-          }(oC, iC);
-          const rC = bC,
-            yC = cC,
-            XC = hC;
-          for (let CC = 0; CC < aC.length; CC++) {
-            const DC = aC[CC];
-            if (!CD.e.IsInFrustum(DC.VKC, oC)) continue;
-            const bC = DC.entries;
+          }(Ts, ys);
+          const As = Us,
+            Ms = Hs,
+            es = as;
+          for (let ss = 0; ss < ws.length; ss++) {
+            const Qs = ws[ss];
+            if (!fQ.c.IsInFrustum(Qs.aFs, Ts)) continue;
+            const Us = Qs.entries;
             {
-              const CC = DC._noaSlots,
-                oC = DC._noaStamps,
-                aC = DC._noaTerrain;
-              for (let DC = 0; DC < bC.length; DC++) {
-                const cC = CC[DC];
-                if (yC[cC] !== KC && (yC[cC] = KC, XC[cC] = nD(rC, 6 * cC, iC) ? 1 : 0), 0 === XC[cC]) continue;
-                const hC = bC[DC];
-                if (AC && oC[DC] === vC) kC && 1 === aC[DC] && oD(hC) && 0, LC.see(hC, 1 === aC[DC] ? cC : -1);
-                else if (AC) {
-                  oC[DC] = vC;
-                  const CC = !0 === hC.metadata[AD.i];
-                  aC[DC] = CC ? 1 : 0;
-                  const lC = EC(hC, cC, CC);
-                  !CC || lC && yD(hC) || (oC[DC] = 0)
-                } else PC ? EC(hC, cC, !0 === hC.metadata[AD.i]) : YC.f.prototype.push.call(lC, hC)
+              const ss = Qs._noaSlots,
+                Ts = Qs._noaStamps,
+                ws = Qs._noaTerrain;
+              for (let Qs = 0; Qs < Us.length; Qs++) {
+                const Hs = ss[Qs];
+                if (Ms[Hs] !== ls && (Ms[Hs] = ls, es[Hs] = CQ(As, 6 * Hs, ys) ? 1 : 0), 0 === es[Hs]) continue;
+                const as = Us[Qs];
+                if (Ks && Ts[Qs] === vs) Bs && 1 === ws[Qs] && DQ(as) && 0, Fs.see(as, 1 === ws[Qs] ? Hs : -1);
+                else if (Ks) {
+                  Ts[Qs] = vs;
+                  const ss = !0 === as.metadata[FQ.o];
+                  ws[Qs] = ss ? 1 : 0;
+                  const fs = Ns(as, Hs, ss);
+                  !ss || fs && eQ(as) || (Ts[Qs] = 0)
+                } else Ds ? Ns(as, Hs, !0 === as.metadata[FQ.o]) : Ss.g.prototype.push.call(fs, as)
               }
               continue
             }
           }
-          PC && LC.finish(lC, QC)
-        })(oC), vC.apply(oC, CC.activeCamera);
-        const PC = DC.OKC;
-        for (let CC = 0; CC < PC.length; CC++) {
-          const DC = PC[CC];
-          DC.isEnabled() && YC.f.prototype.push.call(oC, DC)
+          Ds && Fs.finish(fs, Os)
+        })(Ts), vs.apply(Ts, ss.activeCamera);
+        const Ds = Qs.HFs;
+        for (let ss = 0; ss < Ds.length; ss++) {
+          const Qs = Ds[ss];
+          Qs.isEnabled() && Ss.g.prototype.push.call(Ts, Qs)
         }
-        return aC(oC, lC), oC
+        return ws(Ts, fs), Ts
       }, {
-        HKC: () => LC.culled,
-        taC: (CC, DC) => {
-          const aC = Math.floor(DC[0] / PC),
-            KC = Math.floor(DC[1] / PC),
-            LC = Math.floor(DC[2] / PC),
-            vC = `${aC}|${KC}|${LC}`;
-          let bC = AC.get(vC);
-          if (!bC) {
-            const CC = [0, 0, 0];
-            lC.glC([aC * PC - 1, KC * PC - 1, LC * PC - 1], null, CC), bC = Object.assign(oC(CC, PC + 2), {
-              WKC: vC,
-              mKC: 0,
+        BFs: () => Fs.culled,
+        vDs: (ss, Qs) => {
+          const ws = Math.floor(Qs[0] / Ds),
+            ls = Math.floor(Qs[1] / Ds),
+            Fs = Math.floor(Qs[2] / Ds),
+            vs = `${ws}|${ls}|${Fs}`;
+          let Us = Ks.get(vs);
+          if (!Us) {
+            const ss = [0, 0, 0];
+            fs.OTs([ws * Ds - 1, ls * Ds - 1, Fs * Ds - 1], null, ss), Us = Object.assign(Ts(ss, Ds + 2), {
+              OFs: vs,
+              AFs: 0,
               _selectionId: 0,
               _inFrustum: !1,
-              _noaSlot: XC()
-            }), RC(bC), kC[bC._noaSlot] = (0, NC.g)(aC, KC, LC), QC[3 * bC._noaSlot] = aC, QC[3 * bC._noaSlot + 1] = KC, QC[3 * bC._noaSlot + 2] = LC, AC.set(vC, bC)
+              _noaSlot: es()
+            }), ns(Us), Bs[Us._noaSlot] = (0, sQ.j)(ws, ls, Fs), Os[3 * Us._noaSlot] = ws, Os[3 * Us._noaSlot + 1] = ls, Os[3 * Us._noaSlot + 2] = Fs, Ks.set(vs, Us)
           }
-          bC.mKC++, CC.metadata[pC.v] = bC
+          Us.AFs++, ss.metadata[QQ.A] = Us
         },
-        jH: CC => {
-          const DC = CC.metadata[pC.v];
-          DC && (DC.mKC--, DC.mKC <= 0 && (AC.delete(DC.WKC), yC.push(DC._noaSlot)), CC.metadata[pC.v] = null)
+        cV: ss => {
+          const Qs = ss.metadata[QQ.A];
+          Qs && (Qs.AFs--, Qs.AFs <= 0 && (Ks.delete(Qs.OFs), Ms.push(Qs._noaSlot)), ss.metadata[QQ.A] = null)
         },
-        JKC: (CC, DC) => {
-          const lC = CC,
-            oC = DC.metadata[pC.v];
-          (lC._noaSlots ??= []).push(oC._noaSlot), (lC._noaStamps ??= []).push(0), (lC._noaTerrain ??= []).push(0), lC.entries.push(DC)
+        UFs: (ss, Qs) => {
+          const fs = ss,
+            Ts = Qs.metadata[QQ.A];
+          (fs._noaSlots ??= []).push(Ts._noaSlot), (fs._noaStamps ??= []).push(0), (fs._noaTerrain ??= []).push(0), fs.entries.push(Qs)
         },
-        removeEntry: (CC, DC) => {
-          const lC = CC,
-            oC = lC.entries,
-            aC = oC.indexOf(DC);
-          if (aC < 0) return;
-          const PC = lC._noaSlots,
-            AC = lC._noaStamps,
-            KC = lC._noaTerrain,
-            LC = oC.length - 1;
-          oC[aC] = oC[LC], PC[aC] = PC[LC], AC[aC] = AC[LC], KC[aC] = KC[LC], oC.pop(), PC.pop(), AC.pop(), KC.pop()
+        removeEntry: (ss, Qs) => {
+          const fs = ss,
+            Ts = fs.entries,
+            ws = Ts.indexOf(Qs);
+          if (ws < 0) return;
+          const Ds = fs._noaSlots,
+            Ks = fs._noaStamps,
+            ls = fs._noaTerrain,
+            Fs = Ts.length - 1;
+          Ts[ws] = Ts[Fs], Ds[ws] = Ds[Fs], Ks[ws] = Ks[Fs], ls[ws] = ls[Fs], Ts.pop(), Ds.pop(), Ks.pop(), ls.pop()
         },
-        sDC: CC => {
-          for (const DC of AC.values()) {
-            DC.MKC.fKC(CC), DC.dKC.fKC(CC);
-            for (const lC of DC.VKC) lC.fKC(CC);
-            RC(DC)
+        bQs: ss => {
+          for (const Qs of Ks.values()) {
+            Qs.wFs.MFs(ss), Qs.TFs.MFs(ss);
+            for (const fs of Qs.aFs) fs.MFs(ss);
+            ns(Qs)
           }
         }
       }
     }
 
-    function xD(CC, DC) {
-      return DC.set(CC), DC
+    function jQ(ss, Qs) {
+      return Qs.set(ss), Qs
     }
 
-    function nD(CC, DC, lC) {
-      const oC = CC[DC],
-        aC = CC[DC + 1],
-        PC = CC[DC + 2],
-        AC = CC[DC + 3],
-        KC = CC[DC + 4],
-        LC = CC[DC + 5];
-      for (let vC = 0; vC < 24; vC += 4) {
-        const CC = lC[vC],
-          DC = lC[vC + 1],
-          bC = lC[vC + 2];
-        if (!(CC * (CC >= 0 ? AC : oC) + DC * (DC >= 0 ? KC : aC) + bC * (bC >= 0 ? LC : PC) + lC[vC + 3] >= 0)) return !1
+    function CQ(ss, Qs, fs) {
+      const Ts = ss[Qs],
+        ws = ss[Qs + 1],
+        Ds = ss[Qs + 2],
+        Ks = ss[Qs + 3],
+        ls = ss[Qs + 4],
+        Fs = ss[Qs + 5];
+      for (let vs = 0; vs < 24; vs += 4) {
+        const ss = fs[vs],
+          Qs = fs[vs + 1],
+          Us = fs[vs + 2];
+        if (!(ss * (ss >= 0 ? Ks : Ts) + Qs * (Qs >= 0 ? ls : ws) + Us * (Us >= 0 ? Fs : Ds) + fs[vs + 3] >= 0)) return !1
       }
       return !0
     }
-    var wD = lC(39861);
-    class uD {
-      constructor(CC, DC) {
-        var lC = CC.mr;
-        lC.saC(new zC.d(lC));
-        var oC = new GC.d(LC);
-        lC.gKC = oC, oC.blocks = [];
-        var aC, PC = {},
-          KC = [];
-        this.textPlanes = KC, this.HKC = () => aC.HKC(), this.sDC = CC => {
-          bC(oC, CC), aC.sDC(CC)
-        }, this.taC = (DC, lC, AC) => {
-          if (!DC.metadata) throw new Error("Mesh should have mesh.metadata property");
-          if (!DC.metadata[pC.r] && !DC.metadata[pC.j]) {
-            if (!lC) {
-              var LC = oC.OKC;
-              if (DC.metadata[pC.y] && !DC.parent) {
-                LC = KC;
-                var bC = DC.cW().YKC;
-                DC.metadata[pC.B] = bC.center.length() + bC.radius, DC.qQ = !0
+    var kQ = fs(39775);
+    class hQ {
+      constructor(ss, Qs) {
+        var fs = ss.qA;
+        fs.sDs(new os.e(fs));
+        var Ts = new Rs.c(Fs);
+        fs.eFs = Ts, Ts.blocks = [];
+        var ws, Ds = {},
+          ls = [];
+        this.textPlanes = ls, this.BFs = () => ws.BFs(), this.bQs = ss => {
+          Us(Ts, ss), ws.bQs(ss)
+        }, this.vDs = (Qs, fs, Ks) => {
+          if (!Qs.metadata) throw new Error("Mesh should have mesh.metadata property");
+          if (!Qs.metadata[QQ.x] && !Qs.metadata[QQ.r]) {
+            if (!fs) {
+              var Fs = Ts.HFs;
+              if (Qs.metadata[QQ.F] && !Qs.parent) {
+                Fs = ls;
+                var Us = Qs.XV().NFs;
+                Qs.metadata[QQ.G] = Us.center.length() + Us.radius, Qs.JO = !0
               }
-              return LC.push(DC), DC.metadata[pC.h] = LC, void(DC.metadata[pC.j] = !0)
+              return Fs.push(Qs), Qs.metadata[QQ.l] = Fs, void(Qs.metadata[QQ.r] = !0)
             }
-            var hC = Math.floor(AC[0] / vC),
-              kC = Math.floor(AC[1] / vC),
-              QC = Math.floor(AC[2] / vC),
-              rC = hC + "|" + kC + "|" + QC,
-              yC = PC[rC];
-            if (!yC) {
-              var iC = [hC * vC, kC * vC, QC * vC],
-                XC = [0, 0, 0];
-              CC.sh.glC(iC, null, XC), yC = cC(XC, vC), oC.blocks.push(yC), PC[rC] = yC, yC.WKC = rC
+            var as = Math.floor(Ks[0] / vs),
+              Bs = Math.floor(Ks[1] / vs),
+              Os = Math.floor(Ks[2] / vs),
+              As = as + "|" + Bs + "|" + Os,
+              Ms = Ds[As];
+            if (!Ms) {
+              var ys = [as * vs, Bs * vs, Os * vs],
+                es = [0, 0, 0];
+              ss.Ca.OTs(ys, null, es), Ms = Hs(es, vs), Ts.blocks.push(Ms), Ds[As] = Ms, Ms.OFs = As
             }
-            aC.taC(DC, AC), aC.JKC(yC, DC), yC.mKC = (yC.mKC || 0) + 1, DC.metadata[pC.r] = yC, DC.metadata[pC.n] = !0, DC.qQ = !0
+            ws.vDs(Qs, Ks), ws.UFs(Ms, Qs), Ms.AFs = (Ms.AFs || 0) + 1, Qs.metadata[QQ.x] = Ms, Qs.metadata[QQ.u] = !0, Qs.JO = !0
           }
-        }, this.jH = CC => {
-          if (CC.metadata) {
-            CC.metadata[pC.j] && ((0, NC.l)(CC.metadata[pC.h], CC), CC.metadata[pC.j] = !1), CC.metadata[pC.h] === KC && (CC.qQ = !1), CC.metadata[pC.h] = void 0, CC.metadata[pC.B] = void 0;
-            var DC = CC.metadata[pC.r];
-            DC && DC.entries && (CC.metadata[pC.n] && aC.removeEntry(DC, CC), DC.mKC--, DC.mKC <= 0 && (delete PC[DC.WKC], (0, NC.l)(oC.blocks, DC))), aC.jH(CC), CC.metadata[pC.r] = null, CC.metadata[pC.n] = !1
+        }, this.cV = ss => {
+          if (ss.metadata) {
+            ss.metadata[QQ.r] && ((0, sQ.n)(ss.metadata[QQ.l], ss), ss.metadata[QQ.r] = !1), ss.metadata[QQ.l] === ls && (ss.JO = !1), ss.metadata[QQ.l] = void 0, ss.metadata[QQ.G] = void 0;
+            var Qs = ss.metadata[QQ.x];
+            Qs && Qs.entries && (ss.metadata[QQ.u] && ws.removeEntry(Qs, ss), Qs.AFs--, Qs.AFs <= 0 && (delete Ds[Qs.OFs], (0, sQ.n)(Ts.blocks, Qs))), ws.cV(ss), ss.metadata[QQ.x] = null, ss.metadata[QQ.u] = !1
           }
-        }, this.vDC = function(CC) {
-          let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          if (CC.metadata[pC.r]) {
-            if (CC.metadata[pC.n] === DC) return;
-            var lC = CC.metadata[pC.r];
-            lC && lC.entries && (DC ? aC.JKC(lC, CC) : aC.removeEntry(lC, CC)), CC.metadata[pC.n] = DC
+        }, this.hQs = function(ss) {
+          let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          if (ss.metadata[QQ.x]) {
+            if (ss.metadata[QQ.u] === Qs) return;
+            var fs = ss.metadata[QQ.x];
+            fs && fs.entries && (Qs ? ws.UFs(fs, ss) : ws.removeEntry(fs, ss)), ss.metadata[QQ.u] = Qs
           } else {
-            if (CC.metadata[pC.j] === DC) return;
-            var PC = CC.metadata[pC.h] || oC.OKC;
-            DC ? PC.push(CC) : (0, NC.l)(PC, CC), CC.metadata[pC.j] = DC
+            if (ss.metadata[QQ.r] === Qs) return;
+            var Ds = ss.metadata[QQ.l] || Ts.HFs;
+            Qs ? Ds.push(ss) : (0, sQ.n)(Ds, ss), ss.metadata[QQ.r] = Qs
           }
         };
-        var LC = () => {},
-          vC = DC * CC.sh.Zc.Qc,
-          bC = (CC, DC) => {
-            CC.blocks.forEach((CC => {
-              CC.MKC.fKC(DC), CC.dKC.fKC(DC), CC.VKC.forEach((CC => CC.fKC(DC))), CC.blocks && bC(CC, DC)
+        var Fs = () => {},
+          vs = Qs * ss.Ca.tH.OH,
+          Us = (ss, Qs) => {
+            ss.blocks.forEach((ss => {
+              ss.wFs.MFs(Qs), ss.TFs.MFs(Qs), ss.aFs.forEach((ss => ss.MFs(Qs))), ss.blocks && Us(ss, Qs)
             }))
           },
-          cC = (CC, DC) => {
-            var lC = new AC.tQ(CC[0], CC[1], CC[2]),
-              oC = new AC.tQ(CC[0] + DC, CC[1] + DC, CC[2] + DC);
-            return new gC.b(lC, oC, void 0, void 0, void 0, LC)
+          Hs = (ss, Qs) => {
+            var fs = new Ks.rO(ss[0], ss[1], ss[2]),
+              Ts = new Ks.rO(ss[0] + Qs, ss[1] + Qs, ss[2] + Qs);
+            return new Ps.c(fs, Ts, void 0, void 0, void 0, Fs)
           };
-        aC = ED(lC, oC, CC.sh, cC, ((CC, DC) => {
-          for (var lC = 0; lC < KC.length; lC++) {
-            var oC = KC[lC];
-            oC.isEnabled(!1) && ((0, wD.e)(oC, DC) && YC.f.prototype.push.call(CC, oC))
+        ws = GQ(fs, Ts, ss.Ca, Hs, ((ss, Qs) => {
+          for (var fs = 0; fs < ls.length; fs++) {
+            var Ts = ls[fs];
+            Ts.isEnabled(!1) && ((0, kQ.c)(Ts, Qs) && Ss.g.prototype.push.call(ss, Ts))
           }
         }))
       }
     }
 
-    function jD(CC) {
+    function ZQ(ss) {
       const {
-        holderPosition: DC,
-        holderRotation: lC,
-        I9: oC,
-        fov: aC,
-        near: PC,
-        far: AC
-      } = CC.model.K9, KC = CC.PLC;
-      KC.position.ZDC(DC[0], DC[1], DC[2]), KC.rotation.ZDC(lC[0], lC[1], lC[2]);
-      const LC = CC.camera;
-      LC.position.ZDC(oC[0], oC[1], oC[2]), LC.fov = aC, LC.minZ = PC, LC.maxZ = AC
+        holderPosition: Qs,
+        holderRotation: fs,
+        Qss: Ts,
+        fov: ws,
+        near: Ds,
+        far: Ks
+      } = ss.model.sss, ls = ss.ZFs;
+      ls.position.WQs(Qs[0], Qs[1], Qs[2]), ls.rotation.WQs(fs[0], fs[1], fs[2]);
+      const Fs = ss.camera;
+      Fs.position.WQs(Ts[0], Ts[1], Ts[2]), Fs.fov = ws, Fs.minZ = Ds, Fs.maxZ = Ks
     }
 
-    function SD(CC) {
-      const DC = CC.eQ(),
-        lC = DC,
-        oC = lC._gl;
-      if (!oC || lC.hr < 2 || DC.FaC || oC.getParameter(oC.DEPTH_BITS) < 24) return !1;
-      const aC = CC._renderingManager,
-        PC = aC.getRenderingGroup(-1),
-        AC = aC.getRenderingGroup(0),
-        KC = VC.b.prototype.render;
-      return PC.render = function(CC, DC, lC, oC, aC, PC, LC, vC, bC) {
-        (CC || AC._empty) && KC.call(this, CC, DC, lC, oC, aC, PC, LC, vC, bC)
-      }, AC.render = function(CC, lC, aC, AC) {
-        let LC = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          vC = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          cC = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          hC = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
-          kC = arguments.length > 8 ? arguments[8] : void 0;
-        CC ? KC.call(this, CC, lC, aC, AC, LC, vC, cC, hC, kC) : (DC.setAlphaMode(bC.b.ALPHA_DISABLE), KC.call(this, null, !1, !1, AC, LC, vC, cC, !1), PC._empty || (oC.depthRange(1, 1), KC.call(PC, null, lC, aC, AC, LC, vC, cC, hC, kC), oC.depthRange(0, 1)), KC.call(this, null, lC, aC, AC, !1, !1, !1, hC, kC))
+    function LQ(ss) {
+      const Qs = ss.tO(),
+        fs = Qs,
+        Ts = fs._gl;
+      if (!Ts || fs.DA < 2 || Qs.UDs || Ts.getParameter(Ts.DEPTH_BITS) < 24) return !1;
+      const ws = ss._renderingManager,
+        Ds = ws.getRenderingGroup(-1),
+        Ks = ws.getRenderingGroup(0),
+        ls = Ys.d.prototype.render;
+      return Ds.render = function(ss, Qs, fs, Ts, ws, Ds, Fs, vs, Us) {
+        (ss || Ks._empty) && ls.call(this, ss, Qs, fs, Ts, ws, Ds, Fs, vs, Us)
+      }, Ks.render = function(ss, fs, ws, Ks) {
+        let Fs = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          vs = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+          Hs = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          as = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7],
+          Bs = arguments.length > 8 ? arguments[8] : void 0;
+        ss ? ls.call(this, ss, fs, ws, Ks, Fs, vs, Hs, as, Bs) : (Qs.setAlphaMode(Us.b.ALPHA_DISABLE), ls.call(this, null, !1, !1, Ks, Fs, vs, Hs, !1), Ds._empty || (Ts.depthRange(1, 1), ls.call(Ds, null, fs, ws, Ks, Fs, vs, Hs, as, Bs), Ts.depthRange(0, 1)), ls.call(this, null, fs, ws, Ks, !1, !1, !1, as, Bs))
       }, !0
     }
 
-    function BD(CC, DC) {
-      return [DC, fC.f].map(((DC, lC) => {
-        const oC = new aC.d("light", AC.tQ.FromArray(DC), CC);
-        return oC.diffuse = PC.Color3.FromArray([1, 1, 1]), oC.specular = PC.Color3.FromArray([1, 1, 1]), oC.intensity = fC.e[lC], oC
+    function dQ(ss, Qs) {
+      return [Qs, Xs.d].map(((Qs, fs) => {
+        const Ts = new ws.b("light", Ks.rO.FromArray(Qs), ss);
+        return Ts.diffuse = Ds.Color3.FromArray([1, 1, 1]), Ts.specular = Ds.Color3.FromArray([1, 1, 1]), Ts.intensity = Xs.b[fs], Ts
       }))
     }
-    class sD extends LC.e {
+    class tQ extends Fs.c {
       constructor() {
         super(...arguments), this.heldTexture = null
       }
       get texture() {
         return this.heldTexture
       }
-      set texture(CC) {
-        var DC;
-        this.heldTexture = CC, this.particleTexture = null !== (DC = null === CC || void 0 === CC ? void 0 : CC.mirror) && void 0 !== DC ? DC : null
+      set texture(ss) {
+        var Qs;
+        this.heldTexture = ss, this.particleTexture = null !== (Qs = null === ss || void 0 === ss ? void 0 : ss.mirror) && void 0 !== Qs ? Qs : null
       }
       isEmitting() {
         return this.isStarted() && !this._stopped
       }
       dispose() {
-        let CC = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
-          DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        CC && (this.particleTexture = null, (0, vC.B)(this.heldTexture), this.heldTexture = null), super.dispose(CC, DC, lC)
+        let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0],
+          Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          fs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        ss && (this.particleTexture = null, (0, vs.F)(this.heldTexture), this.heldTexture = null), super.dispose(ss, Qs, fs)
       }
     }
 
-    function ZD(CC, DC, lC, oC) {
-      return DC && !DC.failed ? DC.gH(lC, oC) : new sD(lC, oC, CC)
+    function JQ(ss, Qs, fs, Ts) {
+      return Qs && !Qs.failed ? Qs.mV(fs, Ts) : new tQ(fs, Ts, ss)
     }
-    const UD = new WeakMap;
+    const rQ = new WeakMap;
 
-    function TD(CC, DC, lC) {
-      var oC;
-      let aC = null !== (oC = UD.get(CC)) && void 0 !== oC ? oC : null;
-      return !aC && CC.eQ().hr >= 2 && (aC = new MC(CC, (DC => {
-        console.error(`Particle programs failed in scene ${CC.uid}: ${DC}`)
-      })), UD.set(CC, aC)), ZD(CC, aC, DC, lC)
+    function uQ(ss, Qs, fs) {
+      var Ts;
+      let ws = null !== (Ts = rQ.get(ss)) && void 0 !== Ts ? Ts : null;
+      return !ws && ss.tO().DA >= 2 && (ws = new ps(ss, (Qs => {
+        console.error(`Particle programs failed in scene ${ss.uid}: ${Qs}`)
+      })), rQ.set(ss, ws)), JQ(ss, ws, Qs, fs)
     }
-    const dD = oC.c.Zero();
-    const MD = {
-      oaC: function(CC, DC) {
-        return new eC(CC, DC.poC, {
-          preserveDrawingBuffer: DC.preserveDrawingBuffer,
+    const IQ = Ts.b.Zero();
+    const pQ = {
+      hws: function(ss, Qs) {
+        return new qs(ss, Qs.Gws, {
+          preserveDrawingBuffer: Qs.preserveDrawingBuffer,
           powerPreference: "high-performance",
           alpha: !1,
           stencil: !1
         })
       },
-      vLC: function(CC, DC) {
-        ! function(CC, DC, lC) {
-          const oC = new WC.e(CC.engine);
-          CC.mr = oC, oC.detachControl(), oC.autoClear = !1, HC.b.MIN_RENDERINGGROUPS = -1;
-          for (let PC = HC.b.MIN_RENDERINGGROUPS; PC <= 1; PC++) oC.setRenderingOrder(PC, VC.b.PainterSortCompare, VC.b.PainterSortCompare, VC.b.PainterSortCompare);
-          oC.setRenderingAutoClearDepthStencil(0, !1), OC.d.Enabled = !1, CC.lLC = new uD(CC, Math.round(DC.oLC)), CC.PLC = new JC.d("camHolder", oC), CC.camera = new FC.c("camera", new AC.tQ(0, 0, 0), oC), CC.camera.parent = CC.PLC, jD(CC), (0, fC.j)(CC, ((CC, DC, lC) => (0, mC.j)(DC, lC, CC.mr))), oC.clearColor = PC.e.FromArray(DC.clearColor), oC.ambientColor = PC.Color3.FromArray(DC.ambientColor);
-          const aC = lC(oC, DC.KLC);
-          oC.onNewLightAddedObservable.add((CC => {
-            aC.some((DC => DC === CC)) || console.error(`Light "${CC.name}" was added to the scene after startup; terrain, block models and Lite will ignore it. Add it in addNoaLights (renderingCamera.ts) and addBabylonLights (babylonBackend.ts).`)
-          })), oC.skipPointerMovePicking = !0
-        }(CC, DC, BD), SD(CC.mr)
+      tFs: function(ss, Qs) {
+        ! function(ss, Qs, fs) {
+          const Ts = new bs.d(ss.engine);
+          ss.qA = Ts, Ts.detachControl(), Ts.autoClear = !1, gs.b.MIN_RENDERINGGROUPS = -1;
+          for (let Ds = gs.b.MIN_RENDERINGGROUPS; Ds <= 1; Ds++) Ts.setRenderingOrder(Ds, Ys.d.PainterSortCompare, Ys.d.PainterSortCompare, Ys.d.PainterSortCompare);
+          Ts.setRenderingAutoClearDepthStencil(0, !1), zs.b.Enabled = !1, ss.CFs = new hQ(ss, Math.round(Qs.kFs)), ss.ZFs = new Es.e("camHolder", Ts), ss.camera = new Vs.e("camera", new Ks.rO(0, 0, 0), Ts), ss.camera.parent = ss.ZFs, ZQ(ss), (0, Xs.h)(ss, ((ss, Qs, fs) => (0, Ws.i)(Qs, fs, ss.qA))), Ts.clearColor = Ds.e.FromArray(Qs.clearColor), Ts.ambientColor = Ds.Color3.FromArray(Qs.ambientColor);
+          const ws = fs(Ts, Qs.dFs);
+          Ts.onNewLightAddedObservable.add((ss => {
+            ws.some((Qs => Qs === ss)) || console.error(`Light "${ss.name}" was added to the scene after startup; terrain, block models and Lite will ignore it. Add it in addNoaLights (renderingCamera.ts) and addBabylonLights (babylonBackend.ts).`)
+          })), Ts.skipPointerMovePicking = !0
+        }(ss, Qs, dQ), LQ(ss.qA)
       },
-      aLC: jD,
-      setBabylonFog: function(CC, DC, lC, oC) {
-        const aC = CC.mr;
-        aC.fogMode = 3, aC.fogStart = DC, aC.fogEnd = lC, aC.fogColor.set(oC[0], oC[1], oC[2])
+      hFs: ZQ,
+      setBabylonFog: function(ss, Qs, fs, Ts) {
+        const ws = ss.qA;
+        ws.fogMode = 3, ws.fogStart = Qs, ws.fogEnd = fs, ws.fogColor.set(Ts[0], Ts[1], Ts[2])
       },
-      cLC: function(CC, DC, lC) {
-        return CC.engine.hr >= 2 && !CC.hLC && (CC.hLC = new MC(CC.mr, CC.kLC)), ZD(CC.mr, CC.hLC, DC, lC)
+      rFs: function(ss, Qs, fs) {
+        return ss.engine.DA >= 2 && !ss.uFs && (ss.uFs = new ps(ss.qA, ss.IFs)), JQ(ss.qA, ss.uFs, Qs, fs)
       },
-      rLC: function(CC, DC) {
-        CC.mr.KU.forEach((lC => {
-          if (lC instanceof TC) return void lC.sDC(DC, CC.sh.fh);
-          const oC = lC;
-          if (oC.emitter.getConnectedParticleSystems)
-            for (const CC of oC._particles) CC.position.set(CC.position.x - DC[0], CC.position.y - DC[1], CC.position.z - DC[2]);
+      xFs: function(ss, Qs) {
+        ss.qA.Lk.forEach((fs => {
+          if (fs instanceof us) return void fs.bQs(Qs, ss.Ca.za);
+          const Ts = fs;
+          if (Ts.emitter.getConnectedParticleSystems)
+            for (const ss of Ts._particles) ss.position.set(ss.position.x - Qs[0], ss.position.y - Qs[1], ss.position.z - Qs[2]);
           else {
-            if (!oC.worldOffset) throw new Error("Particle system has no world offset");
-            oC.worldOffset.x = -CC.sh.fh[0], oC.worldOffset.y = -CC.sh.fh[1], oC.worldOffset.z = -CC.sh.fh[2]
+            if (!Ts.worldOffset) throw new Error("Particle system has no world offset");
+            Ts.worldOffset.x = -ss.Ca.za[0], Ts.worldOffset.y = -ss.Ca.za[1], Ts.worldOffset.z = -ss.Ca.za[2]
           }
         }))
       },
-      linesFromArrays: function(CC, DC, lC) {
-        const oC = new KC.e(DC, CC.mr, null, void 0, void 0, !1);
-        return (0, mC.i)(DC, lC, CC.mr, oC), oC
+      linesFromArrays: function(ss, Qs, fs) {
+        const Ts = new ls.c(Qs, ss.qA, null, void 0, void 0, !1);
+        return (0, Ws.g)(Qs, fs, ss.qA, Ts), Ts
       },
-      Gr: rD,
-      QLC: function(CC, DC) {
-        return dD.origin.mF(DC.origin), dD.direction.mF(DC.direction), dD.length = DC.length, dD.epsilon = DC.epsilon, dD.QLC(CC, !1, void 0, !1, void 0, !0).pickedPoint
+      mA: yQ,
+      pFs: function(ss, Qs) {
+        return IQ.origin.RJ(Qs.origin), IQ.direction.RJ(Qs.direction), IQ.length = Qs.length, IQ.epsilon = Qs.epsilon, IQ.pFs(ss, !1, void 0, !1, void 0, !0).pickedPoint
       }
     }
   },
-  43459: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => VC,
-      d: () => RC,
-      g: () => zC
+  43345: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ys,
+      h: () => ns,
+      l: () => os
     });
-    var oC = lC(42810),
-      aC = lC(43464),
-      PC = lC(43512),
-      AC = lC(43471),
-      KC = lC(39924),
-      LC = lC(39933),
-      vC = lC(39937),
-      bC = lC(39942),
-      cC = lC(39359),
-      hC = lC(39324),
-      kC = lC(39327),
-      QC = lC(43476),
-      rC = lC(39297),
-      yC = lC(39313),
-      iC = lC(39279);
+    var Ts = fs(42650),
+      ws = fs(43347),
+      Ds = fs(43387),
+      Ks = fs(43352),
+      ls = fs(39828),
+      Fs = fs(39835),
+      vs = fs(39839),
+      Us = fs(39841),
+      Hs = fs(39267),
+      as = fs(39228),
+      Bs = fs(39230),
+      Os = fs(43356),
+      As = fs(39195),
+      Ms = fs(39212),
+      ys = fs(39181);
 
-    function XC(CC, DC) {
-      return Object.assign((function(CC, lC, oC, aC) {
-        return DC(this.featureState, CC, lC, oC, aC)
+    function es(ss, Qs) {
+      return Object.assign((function(ss, fs, Ts, ws) {
+        return Qs(this.featureState, ss, fs, Ts, ws)
       }), {
-        oc: CC
+        DH: ss
       })
     }
 
-    function RC(CC) {
-      const DC = class extends QC.e {
-          constructor(DC, lC) {
-            const oC = (0, yC.Y)(DC),
-              aC = oC && (0, yC.x)(oC, CC.name);
-            for (var PC = arguments.length, AC = new Array(PC > 2 ? PC - 2 : 0), KC = 2; KC < PC; KC++) AC[KC - 2] = arguments[KC];
-            super(DC, CC.name, CC.priority, aC ? aC.defines : CC.defines(...AC), !1), this.featureState = void 0, this.featureState = lC, this._pluginManager._addPlugin(this), this._enable(!0), (0, yC.A)(this._material, CC, this.featureState, this._pluginDefineNames)
+    function ns(ss) {
+      const Qs = class extends Os.b {
+          constructor(Qs, fs) {
+            const Ts = (0, Ms.ab)(Qs),
+              ws = Ts && (0, Ms.y)(Ts, ss.name);
+            for (var Ds = arguments.length, Ks = new Array(Ds > 2 ? Ds - 2 : 0), ls = 2; ls < Ds; ls++) Ks[ls - 2] = arguments[ls];
+            super(Qs, ss.name, ss.priority, ws ? ws.defines : ss.defines(...Ks), !1), this.featureState = void 0, this.featureState = fs, this._pluginManager._addPlugin(this), this._enable(!0), (0, Ms.A)(this._material, ss, this.featureState, this._pluginDefineNames)
           }
           getClassName() {
-            return CC.className
+            return ss.className
           }
-          isCompatible(CC) {
-            return CC === iC.d.GLSL || CC === iC.d.WGSL
+          isCompatible(ss) {
+            return ss === ys.e.GLSL || ss === ys.e.WGSL
           }
         },
-        lC = (0, rC.h)(CC);
-      for (const [oC, aC] of Object.entries(rC.e)) {
-        const PC = CC[oC];
-        if (PC) {
-          const CC = lC[oC];
-          Object.defineProperty(DC.prototype, aC, {
-            value: XC(PC, CC),
+        fs = (0, As.g)(ss);
+      for (const [Ts, ws] of Object.entries(As.b)) {
+        const Ds = ss[Ts];
+        if (Ds) {
+          const ss = fs[Ts];
+          Object.defineProperty(Qs.prototype, ws, {
+            value: es(Ds, ss),
             writable: !0,
             configurable: !0
           })
         }
       }
-      return DC
+      return Qs
     }
-    class EC extends(RC(KC.e)) {}
-    var xC = lC(42352),
-      nC = lC(43485),
-      wC = lC(43488);
+    class Ns extends(ns(ls.c)) {}
+    var cs = fs(42227),
+      Gs = fs(43364),
+      Cs = fs(43368);
 
-    function uC(CC, DC, lC) {
-      return (0, wC.d)(lC, DC.urls, (() => async function(CC, DC, lC) {
+    function ks(ss, Qs, fs) {
+      return (0, Cs.i)(fs, Qs.urls, (() => async function(ss, Qs, fs) {
         const {
-          width: oC
-        } = CC[0].getSize(), aC = CC.map(((CC, lC) => {
-          var aC;
-          const PC = Math.round(CC.getSize().height / oC),
-            AC = null === DC || void 0 === DC ? void 0 : DC[lC];
+          width: Ts
+        } = ss[0].getSize(), ws = ss.map(((ss, fs) => {
+          var ws;
+          const Ds = Math.round(ss.getSize().height / Ts),
+            Ks = null === Qs || void 0 === Qs ? void 0 : Qs[fs];
           return {
-            pixels: AC && AC.byteLength === oC * oC * PC * 4 ? AC : null !== (aC = jC.get(CC.getInternalTexture())) && void 0 !== aC ? aC : CC._readPixelsSync(),
-            layers: PC
+            pixels: Ks && Ks.byteLength === Ts * Ts * Ds * 4 ? Ks : null !== (ws = hs.get(ss.getInternalTexture())) && void 0 !== ws ? ws : ss._readPixelsSync(),
+            layers: Ds
           }
-        })), PC = Math.min(lC.eQ().getCaps().texture2DArrayMaxLayerCount, 256), KC = (0, wC.c)(aC, oC, PC).map((CC => {
+        })), Ds = Math.min(fs.tO().getCaps().texture2DArrayMaxLayerCount, 256), ls = (0, Cs.e)(ws, Ts, Ds).map((ss => {
           let {
-            pixels: DC,
-            layers: aC
-          } = CC;
+            pixels: Qs,
+            layers: ws
+          } = ss;
           return {
-            atlas: new nC.d(DC, oC, oC, aC, xC.b.TEXTUREFORMAT_RGBA, lC, !0, !1, AC.d.NEAREST_NEAREST_MIPLINEAR),
-            layers: aC
+            atlas: new Gs.c(Qs, Ts, Ts, ws, cs.e.TEXTUREFORMAT_RGBA, fs, !0, !1, Ks.b.NEAREST_NEAREST_MIPLINEAR),
+            layers: ws
           }
         }));
-        return CC.forEach(((CC, DC) => {
-          const oC = CC.getInternalTexture();
-          jC.has(oC) || (! function(CC, DC) {
-            const lC = DC.createRawTexture(new Uint8Array(4), 1, 1, xC.b.TEXTUREFORMAT_RGBA, !1, !1, AC.d.NEAREST_SAMPLINGMODE);
-            CC._hardwareTexture.release(), DC.unbindAllTextures(), lC._swapAndDie(CC, !1)
-          }(oC, lC.eQ()), jC.set(oC, aC[DC].pixels))
-        })), KC
-      }(CC, DC.pixels, lC)))
+        return ss.forEach(((ss, Qs) => {
+          const Ts = ss.getInternalTexture();
+          hs.has(Ts) || (! function(ss, Qs) {
+            const fs = Qs.createRawTexture(new Uint8Array(4), 1, 1, cs.e.TEXTUREFORMAT_RGBA, !1, !1, Ks.b.NEAREST_SAMPLINGMODE);
+            ss._hardwareTexture.release(), Qs.unbindAllTextures(), fs._swapAndDie(ss, !1)
+          }(Ts, fs.tO()), hs.set(Ts, ws[Qs].pixels))
+        })), ls
+      }(ss, Qs.pixels, fs)))
     }
-    const jC = new WeakMap;
-    var SC = lC(39947);
-    class BC extends(RC(LC.h)) {
-      constructor(CC, DC) {
-        super(CC, DC), this.loaded = new Set, this.mirrors = void 0, this.mirrors = DC.textures.map((CC => CC.mirror)), DC.useWebGL2 && !DC.imagesPerAtlas.length && DC.textureAtlases.splice(0, DC.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((CC, DC) => {
-          CC.onLoadObservable.add((CC => {
-            this.setTextureArrayData(CC, DC).catch((CC => {
-              console.error(`Failed to build the texture arrays, at atlas ${DC}`, CC)
+    const hs = new WeakMap;
+    var Zs = fs(39849);
+    class Ls extends(ns(Fs.h)) {
+      constructor(ss, Qs) {
+        super(ss, Qs), this.loaded = new Set, this.mirrors = void 0, this.mirrors = Qs.textures.map((ss => ss.mirror)), Qs.useWebGL2 && !Qs.imagesPerAtlas.length && Qs.textureAtlases.splice(0, Qs.textureAtlases.length, ...this.mirrors.map((() => null))), this.mirrors.forEach(((ss, Qs) => {
+          ss.onLoadObservable.add((ss => {
+            this.setTextureArrayData(ss, Qs).catch((ss => {
+              console.error(`Failed to build the texture arrays, at atlas ${Qs}`, ss)
             }))
           }))
-        })), (0, SC.k)(DC, CC.shaderLanguage)
+        })), (0, Zs.o)(Qs, ss.shaderLanguage)
       }
-      async setTextureArrayData(CC, DC) {
-        const lC = this.featureState,
+      async setTextureArrayData(ss, Qs) {
+        const fs = this.featureState,
           {
-            width: oC,
-            height: aC
-          } = CC.getSize(),
-          PC = this._material.shaderLanguage;
-        if (!lC.useWebGL2) return void(0, SC.d)(this._material, lC, DC, oC, Math.round(aC / oC), PC);
-        if (this.loaded.add(DC), this.loaded.size < this.mirrors.length) return;
-        const AC = await uC(this.mirrors, lC.sources, this._material.YV());
-        (0, SC.c)(this._material, lC, AC, oC, PC)
+            width: Ts,
+            height: ws
+          } = ss.getSize(),
+          Ds = this._material.shaderLanguage;
+        if (!fs.useWebGL2) return void(0, Zs.i)(this._material, fs, Qs, Ts, Math.round(ws / Ts), Ds);
+        if (this.loaded.add(Qs), this.loaded.size < this.mirrors.length) return;
+        const Ks = await ks(this.mirrors, fs.sources, this._material.Rm());
+        (0, Zs.e)(this._material, fs, Ks, Ts, Ds)
       }
     }
-    var sC = lC(43496),
-      ZC = lC(42854),
-      UC = lC(39136),
-      TC = lC(43504),
-      dC = lC(42951),
-      MC = lC(42848),
-      IC = lC(43441),
-      eC = lC(39576),
-      qC = lC(43507);
-    class tC extends sC.b {
+    var ds = fs(43371),
+      ts = fs(42691),
+      rs = fs(39044),
+      us = fs(43375),
+      Is = fs(42802),
+      ps = fs(42679),
+      xs = fs(43327),
+      qs = fs(39493),
+      ms = fs(43383);
+    class is extends ds.b {
       getData() {
         return null
       }
@@ -894,335 +894,335 @@ export const modules = {
         super._rebuild()
       }
     }
-    const FC = {
-      Mesh: TC.c,
-      TransformNode: IC.d,
-      Yb: sC.b,
-      VertexBuffer: sC.d,
-      BoundingInfo: ZC.d,
-      tQ: UC.tQ,
-      ArenaBuffer: tC,
-      SubMesh: MC.d,
-      VertexData: dC.e,
-      MirroredGeometry: qC.e,
-      meshFromArrays: qC.i,
-      plainMeshFromArrays: qC.j
+    const Vs = {
+      Mesh: us.d,
+      TransformNode: xs.e,
+      SU: ds.b,
+      VertexBuffer: ds.c,
+      BoundingInfo: ts.b,
+      rO: rs.rO,
+      ArenaBuffer: is,
+      SubMesh: ps.c,
+      VertexData: Is.d,
+      MirroredGeometry: ms.d,
+      meshFromArrays: ms.g,
+      plainMeshFromArrays: ms.i
     };
-    (0, eC.g)(FC);
-    var JC = lC(39408);
-    class OC extends(RC(bC.i)) {
-      constructor(CC, DC) {
-        if (super(CC, DC), CC instanceof oC.StandardMaterial && DC.dirLightCount > 0) {
-          const DC = CC,
-            lC = DC._blockDirtyMechanism;
-          DC._blockDirtyMechanism = !0, CC.disableLighting = !0, DC._blockDirtyMechanism = lC;
-          const oC = (0, yC.Y)(CC);
-          oC && (oC.disableLighting = !0, (0, yC.X)(oC))
-        }(0, JC.l)(CC)
+    (0, qs.f)(Vs);
+    var Es = fs(39310);
+    class zs extends(ns(Us.j)) {
+      constructor(ss, Qs) {
+        if (super(ss, Qs), ss instanceof Ts.StandardMaterial && Qs.dirLightCount > 0) {
+          const Qs = ss,
+            fs = Qs._blockDirtyMechanism;
+          Qs._blockDirtyMechanism = !0, ss.disableLighting = !0, Qs._blockDirtyMechanism = fs;
+          const Ts = (0, Ms.ab)(ss);
+          Ts && (Ts.disableLighting = !0, (0, Ms.Y)(Ts))
+        }(0, Es.j)(ss)
       }
-      dispose(CC) {
-        (0, JC.m)(this._material), super.dispose(CC)
+      dispose(ss) {
+        (0, Es.l)(this._material), super.dispose(ss)
       }
     }
 
-    function VC(CC, DC) {
-      if (!(DC instanceof oC.StandardMaterial) || DC.specularTexture) return;
+    function Ys(ss, Qs) {
+      if (!(Qs instanceof Ts.StandardMaterial) || Qs.specularTexture) return;
       const {
-        r: lC,
-        g: aC,
-        b: PC
-      } = DC.specularColor;
-      0 === lC && 0 === aC && 0 === PC && (CC.SPECULARTERM = !1)
-    }(0, bC.h)({
-      disableUnusedSpecularTerm: VC
+        r: fs,
+        g: ws,
+        b: Ds
+      } = Qs.specularColor;
+      0 === fs && 0 === ws && 0 === Ds && (ss.SPECULARTERM = !1)
+    }(0, Us.g)({
+      disableUnusedSpecularTerm: Ys
     });
-    var HC = lC(39332),
-      WC = lC(39587);
-    const mC = new RegExp(`^#define ${vC.d}\\s*$`, "m");
-    class fC extends(RC(vC.i)) {
-      constructor(CC, DC) {
-        super(CC, DC), this.uQ = !1, DC.ditherOnlyWhileFading && (WC.d.add(CC), this.prewarmDitherTwins(CC))
+    var gs = fs(39237),
+      bs = fs(39510);
+    const Ws = new RegExp(`^#define ${vs.e}\\s*$`, "m");
+    class Xs extends(ns(vs.j)) {
+      constructor(ss, Qs) {
+        super(ss, Qs), this.nO = !1, Qs.ditherOnlyWhileFading && (bs.g.add(ss), this.prewarmDitherTwins(ss))
       }
-      prewarmDitherTwins(CC) {
-        const DC = new WeakSet;
-        CC.onEffectCreatedObservable.add((lC => {
+      prewarmDitherTwins(ss) {
+        const Qs = new WeakSet;
+        ss.onEffectCreatedObservable.add((fs => {
           let {
-            effect: oC,
-            subMesh: aC
-          } = lC;
-          if (this.featureState.prewarmingDither || DC.has(oC)) return;
-          DC.add(oC);
-          const PC = null === aC || void 0 === aC ? void 0 : aC.getMesh();
-          PC && !mC.test(oC.defines) && CC.YV().onAfterRenderObservable.addOnce((() => {
-            this.prewarmDither(PC) || DC.delete(oC)
+            effect: Ts,
+            subMesh: ws
+          } = fs;
+          if (this.featureState.prewarmingDither || Qs.has(Ts)) return;
+          Qs.add(Ts);
+          const Ds = null === ws || void 0 === ws ? void 0 : ws.getMesh();
+          Ds && !Ws.test(Ts.defines) && ss.Rm().onAfterRenderObservable.addOnce((() => {
+            this.prewarmDither(Ds) || Qs.delete(Ts)
           }))
         }))
       }
-      prewarmDither(CC) {
-        if (this.uQ || CC.jT()) return !1;
-        const DC = new MC.d(0, 0, 0, 0, 0, CC, void 0, !1, !1);
+      prewarmDither(ss) {
+        if (this.nO || ss.bZ()) return !1;
+        const Qs = new ps.c(0, 0, 0, 0, 0, ss, void 0, !1, !1);
         this.featureState.prewarmingDither = !0;
         try {
-          this._material.isReadyForSubMesh(CC, DC)
+          this._material.isReadyForSubMesh(ss, Qs)
         } finally {
           this.featureState.prewarmingDither = !1
         }
-        return null !== DC.effect
+        return null !== Qs.effect
       }
-      dispose(CC) {
-        this.uQ = !0, super.dispose(CC)
+      dispose(ss) {
+        this.nO = !0, super.dispose(ss)
       }
     }
-    class GC extends(RC(cC.b)) {}
-    const gC = new Map;
+    class Rs extends(ns(Hs.c)) {}
+    const Ps = new Map;
 
-    function zC(CC, DC) {
-      gC.set(CC, DC)
+    function os(ss, Qs) {
+      Ps.set(ss, Qs)
     }
-    zC(KC.e, EC), zC(LC.h, BC), zC(vC.i, fC), zC(bC.i, OC), zC(cC.b, GC), (0, hC.d)({
-      create: (CC, DC) => {
-        const lC = new oC.StandardMaterial(CC.name, DC);
-        return (0, HC.n)(CC, lC), lC.detailMap._pluginDefineNames
+    os(ls.c, Ns), os(Fs.h, Ls), os(vs.j, Xs), os(Us.j, zs), os(Hs.c, Rs), (0, as.d)({
+      create: (ss, Qs) => {
+        const fs = new Ts.StandardMaterial(ss.name, Qs);
+        return (0, gs.q)(ss, fs), fs.detailMap._pluginDefineNames
       },
-      write: (CC, DC, lC) => {
-        (0, HC.V)(CC.mirror, DC, lC)
+      write: (ss, Qs, fs) => {
+        (0, gs.J)(ss.mirror, Qs, fs)
       },
-      addFeature: (CC, DC, lC) => {
-        const oC = gC.get(DC.feature);
-        if (!oC) throw new Error(`${DC.feature.name} has no plugin class (registerPluginClass)`);
-        new oC(CC.mirror, DC.state, ...lC)
+      addFeature: (ss, Qs, fs) => {
+        const Ts = Ps.get(Qs.feature);
+        if (!Ts) throw new Error(`${Qs.feature.name} has no plugin class (registerPluginClass)`);
+        new Ts(ss.mirror, Qs.state, ...fs)
       },
-      texture: (CC, DC, lC) => {
+      texture: (ss, Qs, fs) => {
         let {
-          url: oC,
-          noMipmap: aC,
-          invertY: PC,
-          samplingMode: KC,
-          data: LC,
-          sets: vC
-        } = lC;
-        if (!LC) {
-          const lC = new AC.d(oC, DC, aC, PC, KC);
-          return Object.assign(lC, vC), void(0, kC.I)(CC, lC)
+          url: Ts,
+          noMipmap: ws,
+          invertY: Ds,
+          samplingMode: ls,
+          data: Fs,
+          sets: vs
+        } = fs;
+        if (!Fs) {
+          const fs = new Ks.b(Ts, Qs, ws, Ds, ls);
+          return Object.assign(fs, vs), void(0, Bs.L)(ss, fs)
         }
-        const bC = {},
-          cC = new Promise(((CC, DC) => {
-            bC.onLoad = CC, bC.onError = (CC, lC) => {
-              DC(new Error(`${LC.context}: ${(null===lC||void 0===lC?void 0:lC.message)||CC||"Failed to load texture"}`))
+        const Us = {},
+          Hs = new Promise(((ss, Qs) => {
+            Us.onLoad = ss, Us.onError = (ss, fs) => {
+              Qs(new Error(`${Fs.context}: ${(null===fs||void 0===fs?void 0:fs.message)||ss||"Failed to load texture"}`))
             }
           })),
           {
-            mimeType: hC,
-            bytes: QC,
-            label: rC
-          } = LC,
-          yC = {
-            noMipmap: aC,
+            mimeType: as,
+            bytes: Os,
+            label: As
+          } = Fs,
+          Ms = {
+            noMipmap: ws,
             invertY: !1,
-            samplingMode: KC,
-            ...bC,
-            mimeType: hC,
+            samplingMode: ls,
+            ...Us,
+            mimeType: as,
             loaderOptions: void 0,
             useSRGBBuffer: !1
           },
-          iC = new AC.d(null, DC, yC);
-        HC.q.set(iC, cC), Object.assign(iC, vC), iC.updateURL(oC, QC);
-        const XC = iC.getInternalTexture();
-        XC && (XC.label = rC), CC.uvSet = iC.coordinatesIndex, CC.matrix.set((0, HC.M)(iC)), (0, kC.I)(CC, iC)
+          ys = new Ks.b(null, Qs, Ms);
+        gs.r.set(ys, Hs), Object.assign(ys, vs), ys.updateURL(Ts, Os);
+        const es = ys.getInternalTexture();
+        es && (es.label = As), ss.uvSet = ys.coordinatesIndex, ss.matrix.set((0, gs.E)(ys)), (0, Bs.L)(ss, ys)
       },
-      cube: (CC, DC, lC) => {
+      cube: (ss, Qs, fs) => {
         let {
-          rootUrl: oC,
-          files: PC,
-          noMipmap: KC,
-          luminance: LC
-        } = lC;
+          rootUrl: Ts,
+          files: Ds,
+          noMipmap: ls,
+          luminance: Fs
+        } = fs;
         const {
-          samplingMode: vC
-        } = CC.sampler, bC = vC === (0, kC.z)(KC) ? null : () => {
-          (0, HC.J)(cC, vC)
-        }, cC = new aC.d(oC, DC, null, KC, PC, bC, null, (0, kC.x)(LC));
-        cC.coordinatesMode = AC.d.SKYBOX_MODE, (0, kC.I)(CC, cC)
+          samplingMode: vs
+        } = ss.sampler, Us = vs === (0, Bs.E)(ls) ? null : () => {
+          (0, gs.D)(Hs, vs)
+        }, Hs = new ws.c(Ts, Qs, null, ls, Ds, Us, null, (0, Bs.B)(Fs));
+        Hs.coordinatesMode = Ks.b.SKYBOX_MODE, (0, Bs.L)(ss, Hs)
       },
-      canvas: (CC, DC, lC) => {
+      canvas: (ss, Qs, fs) => {
         let {
-          width: oC,
-          height: aC,
-          mipmaps: KC,
-          samplingMode: LC,
-          hasAlpha: vC = !1,
-          wrap: bC = AC.d.CLAMP_ADDRESSMODE
-        } = lC;
-        const cC = new PC.e(DC, {
-          width: oC,
-          height: aC
-        }, CC, KC, LC);
-        cC.hasAlpha = vC, cC.wrapU = bC, cC.wrapV = bC;
-        const hC = (0, HC.z)(cC);
-        return (0, HC.B)(hC, cC), hC
+          width: Ts,
+          height: ws,
+          mipmaps: ls,
+          samplingMode: Fs,
+          hasAlpha: vs = !1,
+          wrap: Us = Ks.b.CLAMP_ADDRESSMODE
+        } = fs;
+        const Hs = new Ds.d(Qs, {
+          width: Ts,
+          height: ws
+        }, ss, ls, Fs);
+        Hs.hasAlpha = vs, Hs.wrapU = Us, Hs.wrapV = Us;
+        const as = (0, gs.u)(Hs);
+        return (0, gs.x)(as, Hs), as
       }
     })
   },
-  43507: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => bC,
-      i: () => cC,
-      j: () => hC
+  43383: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Us,
+      g: () => Hs,
+      i: () => as
     });
-    var oC = lC(43496),
-      aC = lC(42614),
-      PC = lC(42854),
-      AC = lC(42954),
-      KC = lC(43504),
-      LC = lC(42951),
-      vC = lC(39458);
-    class bC extends AC.d {
+    var Ts = fs(43371),
+      ws = fs(42466),
+      Ds = fs(42691),
+      Ks = fs(42808),
+      ls = fs(43375),
+      Fs = fs(42802),
+      vs = fs(39357);
+    class Us extends Ks.d {
       constructor() {
-        super(...arguments), this.model = null, this.onGeometryUpdated = (CC, DC) => {
-          this.releaseUnlessInstanced(DC)
+        super(...arguments), this.model = null, this.onGeometryUpdated = (ss, Qs) => {
+          this.releaseUnlessInstanced(Qs)
         }, this.onLinked = null
       }
-      link(CC) {
-        var DC;
-        (0, vC.s)(CC), this.model = CC, null === (DC = this.onLinked) || void 0 === DC || DC.call(this, CC)
+      link(ss) {
+        var Qs;
+        (0, vs.q)(ss), this.model = ss, null === (Qs = this.onLinked) || void 0 === Qs || Qs.call(this, ss)
       }
       relink() {
         this.release();
-        const CC = [];
-        for (const aC of Object.values(this._vertexBuffers))
-          if (!aC.getIsInstanced()) {
+        const ss = [];
+        for (const ws of Object.values(this._vertexBuffers))
+          if (!ws.getIsInstanced()) {
             const {
-              byteOffset: DC,
-              byteStride: lC,
-              type: oC,
-              normalized: PC
-            } = aC;
-            CC.push({
-              kind: aC.getKind(),
-              data: aC.getData(),
-              offset: DC,
-              stride: lC,
-              components: aC.getSize(),
-              glType: oC,
-              isNormalized: PC
+              byteOffset: Qs,
+              byteStride: fs,
+              type: Ts,
+              normalized: Ds
+            } = ws;
+            ss.push({
+              kind: ws.getKind(),
+              data: ws.getData(),
+              offset: Qs,
+              stride: fs,
+              components: ws.getSize(),
+              glType: Ts,
+              isNormalized: Ds
             })
-          } const DC = this._indices.length ? this._indices : null,
+          } const Qs = this._indices.length ? this._indices : null,
           {
-            minimum: lC,
-            maximum: oC
+            minimum: fs,
+            maximum: Ts
           } = this.extend;
-        this.link(new vC.i(CC, DC, this.getTotalVertices(), new Float64Array(lC.OaC()), new Float64Array(oC.OaC())))
+        this.link(new vs.i(ss, Qs, this.getTotalVertices(), new Float64Array(fs.aDs()), new Float64Array(Ts.aDs())))
       }
-      copy(CC) {
-        if (!this.model) return super.copy(CC);
-        const DC = new bC(CC, this.YV()),
-          lC = this.VaC(void 0, !0);
-        lC && DC.setIndices(lC);
-        let AC = !1;
-        for (const PC in this._vertexBuffers) {
-          const CC = this._vertexBuffers[PC],
-            lC = CC.getData();
-          if (!lC) continue;
-          const KC = CC.getSize(),
+      copy(ss) {
+        if (!this.model) return super.copy(ss);
+        const Qs = new Us(ss, this.Rm()),
+          fs = this.BDs(void 0, !0);
+        fs && Qs.setIndices(fs);
+        let Ks = !1;
+        for (const Ds in this._vertexBuffers) {
+          const ss = this._vertexBuffers[Ds],
+            fs = ss.getData();
+          if (!fs) continue;
+          const ls = ss.getSize(),
             {
-              type: LC,
-              byteOffset: vC,
-              byteStride: bC,
-              normalized: cC
-            } = CC;
-          AC ||= CC.isUpdatable();
-          const hC = CC.getIsInstanced() ? (lC instanceof Array ? 4 * lC.length : lC.byteLength) / bC : this.getTotalVertices(),
-            kC = (0, aC.p)(lC, KC, LC, vC, bC, hC, !0),
-            QC = {
-              updatable: CC.isUpdatable(),
-              stride: KC,
-              type: LC,
-              normalized: cC,
+              type: Fs,
+              byteOffset: vs,
+              byteStride: Us,
+              normalized: Hs
+            } = ss;
+          Ks ||= ss.isUpdatable();
+          const as = ss.getIsInstanced() ? (fs instanceof Array ? 4 * fs.length : fs.byteLength) / Us : this.getTotalVertices(),
+            Bs = (0, ws.r)(fs, ls, Fs, vs, Us, as, !0),
+            Os = {
+              updatable: ss.isUpdatable(),
+              stride: ls,
+              type: Fs,
+              normalized: Hs,
               takeBufferOwnership: !0,
-              instanced: CC.getIsInstanced()
+              instanced: ss.getIsInstanced()
             };
-          DC.setVerticesBuffer(new oC.d(this.eQ(), kC, PC, QC), hC)
+          Qs.setVerticesBuffer(new Ts.c(this.tO(), Bs, Ds, Os), as)
         }
-        return DC._updatable = AC, DC._boundingInfo = new PC.d(this.extend.minimum, this.extend.maximum), DC.relink(), DC
+        return Qs._updatable = Ks, Qs._boundingInfo = new Ds.b(this.extend.minimum, this.extend.maximum), Qs.relink(), Qs
       }
-      static mergeMeshes(CC, DC, lC, oC, aC, PC) {
-        const LC = CC[0].YV(),
-          vC = new KC.c(CC[0].name + "_merged", LC),
-          cC = new bC(AC.d.RandomId(), LC, void 0, !1, vC);
+      static mergeMeshes(ss, Qs, fs, Ts, ws, Ds) {
+        const Fs = ss[0].Rm(),
+          vs = new ls.d(ss[0].name + "_merged", Fs),
+          Hs = new Us(Ks.d.RandomId(), Fs, void 0, !1, vs);
         try {
-          if (!KC.c.MergeMeshes(CC, DC, lC, vC, aC, PC)) return vC.dispose(), null
-        } catch (hC) {
-          throw vC.dispose(), hC
+          if (!ls.d.MergeMeshes(ss, Qs, fs, vs, ws, Ds)) return vs.dispose(), null
+        } catch (as) {
+          throw vs.dispose(), as
         }
-        return cC.relink(), vC
+        return Hs.relink(), vs
       }
-      removeVerticesData(CC) {
-        this.releaseUnlessInstanced(CC), super.removeVerticesData(CC)
+      removeVerticesData(ss) {
+        this.releaseUnlessInstanced(ss), super.removeVerticesData(ss)
       }
       dispose() {
         this.release(), super.dispose()
       }
-      releaseUnlessInstanced(CC) {
-        var DC;
-        CC && null !== (DC = this.getVertexBuffer(CC)) && void 0 !== DC && DC.getIsInstanced() || this.release()
+      releaseUnlessInstanced(ss) {
+        var Qs;
+        ss && null !== (Qs = this.getVertexBuffer(ss)) && void 0 !== Qs && Qs.getIsInstanced() || this.release()
       }
       release() {
-        this.model && ((0, vC.z)(this.model), this.model = null)
+        this.model && ((0, vs.w)(this.model), this.model = null)
       }
     }
 
-    function cC(CC, DC, lC) {
-      let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new KC.c(CC, lC);
-      const aC = (0, vC.p)(DC),
+    function Hs(ss, Qs, fs) {
+      let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : new ls.d(ss, fs);
+      const ws = (0, vs.o)(Qs),
         {
-          positions: PC,
-          normals: cC,
-          uvs: hC,
-          indices: kC,
-          named: QC = {}
-        } = DC,
-        rC = new LC.e;
-      rC.positions = PC, rC.normals = null !== cC && void 0 !== cC ? cC : null, rC.uvs = null !== hC && void 0 !== hC ? hC : null, rC.indices = kC;
-      const yC = new bC(AC.d.RandomId(), lC, rC, !1, oC);
+          positions: Ds,
+          normals: Hs,
+          uvs: as,
+          indices: Bs,
+          named: Os = {}
+        } = Qs,
+        As = new Fs.d;
+      As.positions = Ds, As.normals = null !== Hs && void 0 !== Hs ? Hs : null, As.uvs = null !== as && void 0 !== as ? as : null, As.indices = Bs;
+      const Ms = new Us(Ks.d.RandomId(), fs, As, !1, Ts);
       for (const {
-          kind: AC,
-          components: KC
+          kind: Ks,
+          components: ls
         }
-        of aC.vertexAttributes) AC in QC && oC.setVerticesData(AC, QC[AC], !1, KC);
-      return yC.link(aC), oC
+        of ws.vertexAttributes) Ks in Os && Ts.setVerticesData(Ks, Os[Ks], !1, ls);
+      return Ms.link(ws), Ts
     }
 
-    function hC(CC, DC, lC) {
-      let oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const aC = new KC.c(CC, lC),
+    function as(ss, Qs, fs) {
+      let Ts = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const ws = new ls.d(ss, fs),
         {
-          positions: PC,
-          normals: AC,
-          uvs: vC,
-          indices: bC
-        } = DC;
-      return Object.assign(new LC.e, {
-        positions: PC,
-        normals: AC,
-        uvs: vC,
-        indices: bC
-      }).applyToMesh(aC, oC), aC
+          positions: Ds,
+          normals: Ks,
+          uvs: vs,
+          indices: Us
+        } = Qs;
+      return Object.assign(new Fs.d, {
+        positions: Ds,
+        normals: Ks,
+        uvs: vs,
+        indices: Us
+      }).applyToMesh(ws, Ts), ws
     }
   },
-  40840: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => oC,
-      h: () => AC,
-      j: () => PC,
-      k: () => aC,
-      l: () => KC,
-      p: () => vC,
-      s: () => bC,
-      v: () => LC
+  40780: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ts,
+      g: () => Ks,
+      k: () => Ds,
+      m: () => ws,
+      o: () => ls,
+      q: () => vs,
+      s: () => Us,
+      w: () => Fs
     });
-    const oC = 16,
-      aC = 256,
-      PC = {
+    const Ts = 16,
+      ws = 256,
+      Ds = {
         position: 0,
         time: 3,
         direction: 4,
@@ -1231,9 +1231,9 @@ export const modules = {
         seed: 9,
         colour: 12
       },
-      AC = 16,
-      KC = 256,
-      LC = {
+      Ks = 16,
+      ls = 256,
+      Fs = {
         gravity: 0,
         colorCount: 3,
         colorDead: 4,
@@ -1241,28 +1241,28 @@ export const modules = {
         remapCount: 9,
         ramp: 10,
         colorPositions: 12,
-        color1: 12 + oC,
-        color2: 12 + 5 * oC,
-        Zy: 12 + 9 * oC,
-        remap: 12 + 13 * oC
+        color1: 12 + Ts,
+        color2: 12 + 5 * Ts,
+        vM: 12 + 9 * Ts,
+        remap: 12 + 13 * Ts
       },
-      vC = 12 + 17 * oC,
-      bC = [LC.colorCount, LC.velocityCount, LC.remapCount, LC.ramp]
+      vs = 12 + 17 * Ts,
+      Us = [Fs.colorCount, Fs.velocityCount, Fs.remapCount, Fs.ramp]
   },
-  40832: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => yC,
-      f: () => RC
+  40778: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ms,
+      h: () => ns
     });
-    var oC = lC(39177),
-      aC = lC(39136),
-      PC = lC(39327),
-      AC = lC(40840);
-    class KC {
-      constructor(CC) {
-        this.mc = CC, this.records = void 0, this.recordBits = void 0, this.deaths = void 0, this.cursor = 0, this.highWater = 0, this.uploadFrom = -1, this.uploadTo = 0, this.wrapTo = 0;
-        const DC = Math.max(1, CC);
-        this.records = new Float32Array(DC * AC.h), this.recordBits = new Uint32Array(this.records.buffer), this.deaths = new Float64Array(DC).fill(-1 / 0)
+    var Ts = fs(39085),
+      ws = fs(39044),
+      Ds = fs(39230),
+      Ks = fs(40780);
+    class ls {
+      constructor(ss) {
+        this.gH = ss, this.records = void 0, this.recordBits = void 0, this.deaths = void 0, this.cursor = 0, this.highWater = 0, this.uploadFrom = -1, this.uploadTo = 0, this.wrapTo = 0;
+        const Qs = Math.max(1, ss);
+        this.records = new Float32Array(Qs * Ks.g), this.recordBits = new Uint32Array(this.records.buffer), this.deaths = new Float64Array(Qs).fill(-1 / 0)
       }
       restart() {
         this.cursor = 0, this.highWater = 0
@@ -1270,30 +1270,30 @@ export const modules = {
       clear() {
         this.deaths.fill(-1 / 0), this.restart(), this.uploadFrom = -1, this.wrapTo = 0
       }
-      freeSlot(CC) {
-        const DC = this.mc;
-        for (let lC = 0; lC < DC; lC++) {
-          const lC = this.cursor;
-          if (this.cursor = lC + 1 === DC ? 0 : lC + 1, this.deaths[lC] <= CC) return lC
+      freeSlot(ss) {
+        const Qs = this.gH;
+        for (let fs = 0; fs < Qs; fs++) {
+          const fs = this.cursor;
+          if (this.cursor = fs + 1 === Qs ? 0 : fs + 1, this.deaths[fs] <= ss) return fs
         }
         return -1
       }
-      written(CC, DC) {
-        this.deaths[CC] = DC, CC >= this.highWater && (this.highWater = CC + 1), this.uploadFrom < 0 ? (this.uploadFrom = CC, this.uploadTo = CC + 1) : CC >= this.uploadFrom && 0 === this.wrapTo ? this.uploadTo = Math.max(this.uploadTo, CC + 1) : this.wrapTo = Math.max(this.wrapTo, CC + 1)
+      written(ss, Qs) {
+        this.deaths[ss] = Qs, ss >= this.highWater && (this.highWater = ss + 1), this.uploadFrom < 0 ? (this.uploadFrom = ss, this.uploadTo = ss + 1) : ss >= this.uploadFrom && 0 === this.wrapTo ? this.uploadTo = Math.max(this.uploadTo, ss + 1) : this.wrapTo = Math.max(this.wrapTo, ss + 1)
       }
-      shiftTimes(CC) {
-        const DC = this.records,
-          lC = this.highWater * AC.h;
-        for (let oC = AC.j.time; oC < lC; oC += AC.h) DC[oC] -= CC;
+      shiftTimes(ss) {
+        const Qs = this.records,
+          fs = this.highWater * Ks.g;
+        for (let Ts = Ks.k.time; Ts < fs; Ts += Ks.g) Qs[Ts] -= ss;
         this.highWater > 0 && (this.uploadFrom = 0, this.uploadTo = this.highWater, this.wrapTo = 0)
       }
-      takeUploads(CC) {
-        this.uploadFrom >= 0 && (CC(this.uploadFrom, this.uploadTo), this.wrapTo > 0 && CC(0, this.wrapTo)), this.uploadFrom = -1, this.wrapTo = 0
+      takeUploads(ss) {
+        this.uploadFrom >= 0 && (ss(this.uploadFrom, this.uploadTo), this.wrapTo > 0 && ss(0, this.wrapTo)), this.uploadFrom = -1, this.wrapTo = 0
       }
-      liveCount(CC) {
-        let DC = 0;
-        for (let lC = 0; lC < this.highWater; lC++) this.deaths[lC] > CC && DC++;
-        return DC
+      liveCount(ss) {
+        let Qs = 0;
+        for (let fs = 0; fs < this.highWater; fs++) this.deaths[fs] > ss && Qs++;
+        return Qs
       }
       drawCount() {
         return this.highWater
@@ -1302,107 +1302,107 @@ export const modules = {
         return this.cursor < this.highWater ? this.cursor : 0
       }
     }
-    var LC = lC(39266),
-      vC = lC(40844),
-      bC = lC(40851),
-      cC = lC(40854);
-    class hC {
+    var Fs = fs(39164),
+      vs = fs(40787),
+      Us = fs(40791),
+      Hs = fs(40793);
+    class as {
       constructor() {
-        this.particleEmitterType = new bC.b, this.texture = null, this.blendMode = cC.h, this.emitRate = 10, this.manualEmitCount = -1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minSize = 1, this.maxSize = 1, this.updateSpeed = .01, this.gravity = aC.tQ.Zero(), this.worldOffset = new aC.tQ(0, 0, 0), this.color1 = new LC.e(1, 1, 1, 1), this.color2 = new LC.e(1, 1, 1, 1), this.colorDead = new LC.e(0, 0, 0, 1), this.useRampGradients = !1, this.disposeOnStop = !1, this.colorGradients = null, this.velocityGradients = null, this.colorRemapGradients = null, this.rampGradients = null
+        this.particleEmitterType = new Us.c, this.texture = null, this.blendMode = Hs.f, this.emitRate = 10, this.manualEmitCount = -1, this.minLifeTime = 1, this.maxLifeTime = 1, this.minEmitPower = 1, this.maxEmitPower = 1, this.minSize = 1, this.maxSize = 1, this.updateSpeed = .01, this.gravity = ws.rO.Zero(), this.worldOffset = new ws.rO(0, 0, 0), this.color1 = new Fs.e(1, 1, 1, 1), this.color2 = new Fs.e(1, 1, 1, 1), this.colorDead = new Fs.e(0, 0, 0, 1), this.useRampGradients = !1, this.disposeOnStop = !1, this.colorGradients = null, this.velocityGradients = null, this.colorRemapGradients = null, this.rampGradients = null
       }
       get direction1() {
-        var CC;
-        return null !== (CC = kC(this).direction1) && void 0 !== CC ? CC : aC.tQ.Zero()
+        var ss;
+        return null !== (ss = Bs(this).direction1) && void 0 !== ss ? ss : ws.rO.Zero()
       }
-      set direction1(CC) {
-        const DC = kC(this);
-        DC.direction1 && (DC.direction1 = CC)
+      set direction1(ss) {
+        const Qs = Bs(this);
+        Qs.direction1 && (Qs.direction1 = ss)
       }
       get direction2() {
-        var CC;
-        return null !== (CC = kC(this).direction2) && void 0 !== CC ? CC : aC.tQ.Zero()
+        var ss;
+        return null !== (ss = Bs(this).direction2) && void 0 !== ss ? ss : ws.rO.Zero()
       }
-      set direction2(CC) {
-        const DC = kC(this);
-        DC.direction2 && (DC.direction2 = CC)
+      set direction2(ss) {
+        const Qs = Bs(this);
+        Qs.direction2 && (Qs.direction2 = ss)
       }
       get minEmitBox() {
-        var CC;
-        return null !== (CC = kC(this).minEmitBox) && void 0 !== CC ? CC : aC.tQ.Zero()
+        var ss;
+        return null !== (ss = Bs(this).minEmitBox) && void 0 !== ss ? ss : ws.rO.Zero()
       }
-      set minEmitBox(CC) {
-        const DC = kC(this);
-        DC.minEmitBox && (DC.minEmitBox = CC)
+      set minEmitBox(ss) {
+        const Qs = Bs(this);
+        Qs.minEmitBox && (Qs.minEmitBox = ss)
       }
       get maxEmitBox() {
-        var CC;
-        return null !== (CC = kC(this).maxEmitBox) && void 0 !== CC ? CC : aC.tQ.Zero()
+        var ss;
+        return null !== (ss = Bs(this).maxEmitBox) && void 0 !== ss ? ss : ws.rO.Zero()
       }
-      set maxEmitBox(CC) {
-        const DC = kC(this);
-        DC.maxEmitBox && (DC.maxEmitBox = CC)
+      set maxEmitBox(ss) {
+        const Qs = Bs(this);
+        Qs.maxEmitBox && (Qs.maxEmitBox = ss)
       }
-      createBoxEmitter(CC, DC, lC, oC) {
-        const aC = new bC.b;
-        return this.particleEmitterType = aC, aC.direction1 = CC, aC.direction2 = DC, aC.minEmitBox = lC, aC.maxEmitBox = oC, aC
+      createBoxEmitter(ss, Qs, fs, Ts) {
+        const ws = new Us.c;
+        return this.particleEmitterType = ws, ws.direction1 = ss, ws.direction2 = Qs, ws.minEmitBox = fs, ws.maxEmitBox = Ts, ws
       }
-      addColorGradient(CC, DC, lC) {
-        return this.colorGradients ??= [], this.colorGradients.push(new vC.e(CC, DC, lC)), this.colorGradients.sort(QC), this
+      addColorGradient(ss, Qs, fs) {
+        return this.colorGradients ??= [], this.colorGradients.push(new vs.b(ss, Qs, fs)), this.colorGradients.sort(Os), this
       }
-      removeColorGradient(CC) {
-        return rC(this.colorGradients, CC), this
+      removeColorGradient(ss) {
+        return As(this.colorGradients, ss), this
       }
       getColorGradients() {
         return this.colorGradients
       }
-      addVelocityGradient(CC, DC, lC) {
-        return this.velocityGradients ??= [], this.velocityGradients.push(new vC.j(CC, DC, lC)), this.velocityGradients.sort(QC), this
+      addVelocityGradient(ss, Qs, fs) {
+        return this.velocityGradients ??= [], this.velocityGradients.push(new vs.h(ss, Qs, fs)), this.velocityGradients.sort(Os), this
       }
       getVelocityGradients() {
         return this.velocityGradients
       }
-      addColorRemapGradient(CC, DC, lC) {
-        return this.colorRemapGradients ??= [], this.colorRemapGradients.push(new vC.j(CC, DC, lC)), this.colorRemapGradients.sort(QC), this
+      addColorRemapGradient(ss, Qs, fs) {
+        return this.colorRemapGradients ??= [], this.colorRemapGradients.push(new vs.h(ss, Qs, fs)), this.colorRemapGradients.sort(Os), this
       }
       getColorRemapGradients() {
         return this.colorRemapGradients
       }
-      addRampGradient(CC, DC) {
-        return this.rampGradients ??= [], this.rampGradients.push(new vC.f(CC, DC)), this.rampGradients.sort(QC), this
+      addRampGradient(ss, Qs) {
+        return this.rampGradients ??= [], this.rampGradients.push(new vs.e(ss, Qs)), this.rampGradients.sort(Os), this
       }
-      removeRampGradient(CC) {
-        return rC(this.rampGradients, CC), this
+      removeRampGradient(ss) {
+        return As(this.rampGradients, ss), this
       }
       getRampGradients() {
         return this.rampGradients
       }
     }
 
-    function kC(CC) {
-      return CC.particleEmitterType
+    function Bs(ss) {
+      return ss.particleEmitterType
     }
 
-    function QC(CC, DC) {
-      return CC.gradient < DC.gradient ? -1 : CC.gradient > DC.gradient ? 1 : 0
+    function Os(ss, Qs) {
+      return ss.gradient < Qs.gradient ? -1 : ss.gradient > Qs.gradient ? 1 : 0
     }
 
-    function rC(CC, DC) {
-      const lC = CC ? CC.findIndex((CC => CC.gradient === DC)) : -1;
-      lC >= 0 && CC.splice(lC, 1)
+    function As(ss, Qs) {
+      const fs = ss ? ss.findIndex((ss => ss.gradient === Qs)) : -1;
+      fs >= 0 && ss.splice(fs, 1)
     }
-    class yC extends hC {
-      constructor(CC, DC, lC) {
-        super(), this.name = CC, this.host = lC, this.onDispose = iC, this.onAnimationEnd = null, this.ring = void 0, this.emitterValue = aC.tQ.Zero(), this.emitterDisposed = null, this.time = 0, this.epoch = 0, this.anchor = [0, 0, 0], this.shift = [0, 0, 0], this.liveUntil = -1 / 0, this.newPartsExcess = 0, this.started = !1, this.stopped = !1, this.alive = !1, this.uQ = !1, this.emitterMatrix = new aC.Matrix, this.inverseEmitterMatrix = new aC.Matrix, this.spawned = {
-          position: new aC.tQ,
-          direction: new aC.tQ
-        }, this.ring = new KC(DC)
+    class Ms extends as {
+      constructor(ss, Qs, fs) {
+        super(), this.name = ss, this.host = fs, this.onDispose = ys, this.onAnimationEnd = null, this.ring = void 0, this.emitterValue = ws.rO.Zero(), this.emitterDisposed = null, this.time = 0, this.epoch = 0, this.anchor = [0, 0, 0], this.shift = [0, 0, 0], this.liveUntil = -1 / 0, this.newPartsExcess = 0, this.started = !1, this.stopped = !1, this.alive = !1, this.nO = !1, this.emitterMatrix = new ws.Matrix, this.inverseEmitterMatrix = new ws.Matrix, this.spawned = {
+          position: new ws.rO,
+          direction: new ws.rO
+        }, this.ring = new ls(Qs)
       }
       get emitter() {
         return this.emitterValue
       }
-      set emitter(CC) {
-        var DC;
-        null === (DC = this.emitterDisposed) || void 0 === DC || DC.remove(), this.emitterDisposed = null, this.emitterValue = CC, CC && EC(CC) && (this.emitterDisposed = CC.DH.add((() => {
+      set emitter(ss) {
+        var Qs;
+        null === (Qs = this.emitterDisposed) || void 0 === Qs || Qs.remove(), this.emitterDisposed = null, this.emitterValue = ss, ss && Ns(ss) && (this.emitterDisposed = ss.sV.add((() => {
           this.emitterDisposed = null, this.dispose()
         })))
       }
@@ -1422,12 +1422,12 @@ export const modules = {
         return this.started && !this.stopped
       }
       isReady() {
-        return !this.uQ && null !== this.emitterValue && this.host.canDraw(this)
+        return !this.nO && null !== this.emitterValue && this.host.canDraw(this)
       }
       dispose() {
-        var CC;
-        let DC = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        this.uQ || (this.uQ = !0, null === (CC = this.emitterDisposed) || void 0 === CC || CC.remove(), this.emitterDisposed = null, DC && ((0, PC.B)(this.texture), this.texture = null), this.host.remove(this), this.onDispose())
+        var ss;
+        let Qs = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        this.nO || (this.nO = !0, null === (ss = this.emitterDisposed) || void 0 === ss || ss.remove(), this.emitterDisposed = null, Qs && ((0, Ds.F)(this.texture), this.texture = null), this.host.remove(this), this.onDispose())
       }
       reset() {
         this.liveUntil = -1 / 0, this.alive = !1, this.ring.clear()
@@ -1435,258 +1435,258 @@ export const modules = {
       getActiveCount() {
         return this.ring.liveCount(this.time)
       }
-      animateIfActive(CC) {
-        const DC = this.emitter;
-        return !!DC && !(EC(DC) && !DC.isEnabled()) && this.animate(CC)
+      animateIfActive(ss) {
+        const Qs = this.emitter;
+        return !!Qs && !(Ns(Qs) && !Qs.isEnabled()) && this.animate(ss)
       }
-      animate(CC) {
+      animate(ss) {
         if (!this.started) return !1;
         if (!this.isReady()) return this.endIfSpent(), !1;
-        const DC = this.updateSpeed * CC;
-        let lC;
-        return this.manualEmitCount > -1 ? (lC = this.manualEmitCount, this.newPartsExcess = 0, this.manualEmitCount = 0) : (lC = this.emitRate * DC | 0, this.newPartsExcess += this.emitRate * DC - lC), this.newPartsExcess > 1 && (lC += this.newPartsExcess | 0, this.newPartsExcess -= this.newPartsExcess | 0), this.stopped && (lC = 0), this.alive = this.liveUntil > this.time, this.time += DC, this.time - this.epoch > 4096 && (this.ring.shiftTimes(this.time - this.epoch), this.epoch = this.time), lC > 0 && this.spawn(lC), !(this.stopped && !this.alive && this.end()) && (0 === this.manualEmitCount && this.disposeOnStop && (this.stopped = !0), !0)
+        const Qs = this.updateSpeed * ss;
+        let fs;
+        return this.manualEmitCount > -1 ? (fs = this.manualEmitCount, this.newPartsExcess = 0, this.manualEmitCount = 0) : (fs = this.emitRate * Qs | 0, this.newPartsExcess += this.emitRate * Qs - fs), this.newPartsExcess > 1 && (fs += this.newPartsExcess | 0, this.newPartsExcess -= this.newPartsExcess | 0), this.stopped && (fs = 0), this.alive = this.liveUntil > this.time, this.time += Qs, this.time - this.epoch > 4096 && (this.ring.shiftTimes(this.time - this.epoch), this.epoch = this.time), fs > 0 && this.spawn(fs), !(this.stopped && !this.alive && this.end()) && (0 === this.manualEmitCount && this.disposeOnStop && (this.stopped = !0), !0)
       }
       endIfSpent() {
-        this.started && this.stopped && !this.uQ && !this.hasLiveParticles() && (this.manualEmitCount > 0 && (this.manualEmitCount = 0), this.end())
+        this.started && this.stopped && !this.nO && !this.hasLiveParticles() && (this.manualEmitCount > 0 && (this.manualEmitCount = 0), this.end())
       }
       end() {
-        var CC;
-        return this.started = !1, null === (CC = this.onAnimationEnd) || void 0 === CC || CC.call(this), !!this.uQ || !!this.disposeOnStop && (this.host.disposeStopped(this), !0)
+        var ss;
+        return this.started = !1, null === (ss = this.onAnimationEnd) || void 0 === ss || ss.call(this), !!this.nO || !!this.disposeOnStop && (this.host.disposeStopped(this), !0)
       }
       hasLiveParticles() {
         return this.liveUntil > this.time
       }
-      drawOffset(CC, DC) {
-        CC[DC] = this.anchor[0] + this.shift[0] + this.worldOffset.x, CC[DC + 1] = this.anchor[1] + this.shift[1] + this.worldOffset.y, CC[DC + 2] = this.anchor[2] + this.shift[2] + this.worldOffset.z
+      drawOffset(ss, Qs) {
+        ss[Qs] = this.anchor[0] + this.shift[0] + this.worldOffset.x, ss[Qs + 1] = this.anchor[1] + this.shift[1] + this.worldOffset.y, ss[Qs + 2] = this.anchor[2] + this.shift[2] + this.worldOffset.z
       }
       drawTime() {
         return this.time - this.epoch
       }
-      sDC(CC, DC) {
-        this.emitterValue && EC(this.emitterValue) ? (this.shift[0] -= CC[0], this.shift[1] -= CC[1], this.shift[2] -= CC[2]) : this.worldOffset.set(-DC[0], -DC[1], -DC[2])
+      bQs(ss, Qs) {
+        this.emitterValue && Ns(this.emitterValue) ? (this.shift[0] -= ss[0], this.shift[1] -= ss[1], this.shift[2] -= ss[2]) : this.worldOffset.set(-Qs[0], -Qs[1], -Qs[2])
       }
-      spawn(CC) {
-        var DC, lC;
-        const PC = this.emitterValue,
-          KC = EC(PC) ? PC.getWorldMatrix() : aC.Matrix.TranslationToRef(PC.x, PC.y, PC.z, this.emitterMatrix);
-        KC.invertToRef(this.inverseEmitterMatrix);
+      spawn(ss) {
+        var Qs, fs;
+        const Ds = this.emitterValue,
+          ls = Ns(Ds) ? Ds.getWorldMatrix() : ws.Matrix.TranslationToRef(Ds.x, Ds.y, Ds.z, this.emitterMatrix);
+        ls.invertToRef(this.inverseEmitterMatrix);
         const {
-          position: LC,
-          direction: vC
-        } = this.spawned, bC = this.spawned, cC = this.ring, hC = this.liveUntil <= this.time;
-        hC && (this.epoch = this.time, this.shift[0] = this.shift[1] = this.shift[2] = 0, cC.restart());
+          position: Fs,
+          direction: vs
+        } = this.spawned, Us = this.spawned, Hs = this.ring, as = this.liveUntil <= this.time;
+        as && (this.epoch = this.time, this.shift[0] = this.shift[1] = this.shift[2] = 0, Hs.restart());
         const {
-          records: kC,
-          recordBits: QC
-        } = cC, rC = AC.j, yC = null === (DC = this.getColorGradients()) || void 0 === DC ? void 0 : DC[0], iC = yC ? yC.color1 : this.color1, XC = yC ? null !== (lC = yC.color2) && void 0 !== lC ? lC : yC.color1 : this.color2;
-        for (let aC = 0; aC < CC; aC++) {
-          const CC = cC.freeSlot(this.time);
-          if (CC < 0) break;
-          const DC = (0, oC.RandomRange)(this.minLifeTime, this.maxLifeTime),
-            lC = (0, oC.RandomRange)(this.minEmitPower, this.maxEmitPower);
-          this.particleEmitterType.startPositionFunction(KC, LC, bC, !1), this.particleEmitterType.startDirectionFunction(KC, vC, bC, !1, this.inverseEmitterMatrix), 0 === lC ? vC.set(0, 0, 0) : vC.scaleInPlace(lC);
-          const PC = (0, oC.RandomRange)(this.minSize, this.maxSize);
-          hC && 0 === aC && (this.anchor[0] = LC.x, this.anchor[1] = LC.y, this.anchor[2] = LC.z);
-          const yC = CC * AC.h;
-          kC[yC + rC.position] = LC.x - this.anchor[0] - this.shift[0], kC[yC + rC.position + 1] = LC.y - this.anchor[1] - this.shift[1], kC[yC + rC.position + 2] = LC.z - this.anchor[2] - this.shift[2], kC[yC + rC.time] = this.time - this.epoch, kC[yC + rC.direction] = vC.x, kC[yC + rC.direction + 1] = vC.y, kC[yC + rC.direction + 2] = vC.z, kC[yC + rC.lifeTime] = DC, kC[yC + rC.size] = PC, QC[yC + rC.seed] = 4294967296 * Math.random() >>> 0;
-          const RC = Math.random();
-          kC[yC + rC.colour] = iC.r + (XC.r - iC.r) * RC, kC[yC + rC.colour + 1] = iC.g + (XC.g - iC.g) * RC, kC[yC + rC.colour + 2] = iC.b + (XC.b - iC.b) * RC, kC[yC + rC.colour + 3] = iC.a + (XC.a - iC.a) * RC;
-          const EC = this.time + DC;
-          EC > this.liveUntil && (this.liveUntil = EC), cC.written(CC, EC)
+          records: Bs,
+          recordBits: Os
+        } = Hs, As = Ks.k, Ms = null === (Qs = this.getColorGradients()) || void 0 === Qs ? void 0 : Qs[0], ys = Ms ? Ms.color1 : this.color1, es = Ms ? null !== (fs = Ms.color2) && void 0 !== fs ? fs : Ms.color1 : this.color2;
+        for (let ws = 0; ws < ss; ws++) {
+          const ss = Hs.freeSlot(this.time);
+          if (ss < 0) break;
+          const Qs = (0, Ts.RandomRange)(this.minLifeTime, this.maxLifeTime),
+            fs = (0, Ts.RandomRange)(this.minEmitPower, this.maxEmitPower);
+          this.particleEmitterType.startPositionFunction(ls, Fs, Us, !1), this.particleEmitterType.startDirectionFunction(ls, vs, Us, !1, this.inverseEmitterMatrix), 0 === fs ? vs.set(0, 0, 0) : vs.scaleInPlace(fs);
+          const Ds = (0, Ts.RandomRange)(this.minSize, this.maxSize);
+          as && 0 === ws && (this.anchor[0] = Fs.x, this.anchor[1] = Fs.y, this.anchor[2] = Fs.z);
+          const Ms = ss * Ks.g;
+          Bs[Ms + As.position] = Fs.x - this.anchor[0] - this.shift[0], Bs[Ms + As.position + 1] = Fs.y - this.anchor[1] - this.shift[1], Bs[Ms + As.position + 2] = Fs.z - this.anchor[2] - this.shift[2], Bs[Ms + As.time] = this.time - this.epoch, Bs[Ms + As.direction] = vs.x, Bs[Ms + As.direction + 1] = vs.y, Bs[Ms + As.direction + 2] = vs.z, Bs[Ms + As.lifeTime] = Qs, Bs[Ms + As.size] = Ds, Os[Ms + As.seed] = 4294967296 * Math.random() >>> 0;
+          const ns = Math.random();
+          Bs[Ms + As.colour] = ys.r + (es.r - ys.r) * ns, Bs[Ms + As.colour + 1] = ys.g + (es.g - ys.g) * ns, Bs[Ms + As.colour + 2] = ys.b + (es.b - ys.b) * ns, Bs[Ms + As.colour + 3] = ys.a + (es.a - ys.a) * ns;
+          const Ns = this.time + Qs;
+          Ns > this.liveUntil && (this.liveUntil = Ns), Hs.written(ss, Ns)
         }
       }
     }
 
-    function iC() {}
-    const XC = 5;
+    function ys() {}
+    const es = 5;
 
-    function RC(CC, DC) {
-      const lC = [];
-      let oC = 0;
-      for (const aC of CC) aC.isReady() || (oC++, lC.length < XC && lC.push(`${DC} particle system ${aC.name}`));
-      return oC > lC.length && lC.push(`${oC-lC.length} more ${DC} particle systems`), lC
+    function ns(ss, Qs) {
+      const fs = [];
+      let Ts = 0;
+      for (const ws of ss) ws.isReady() || (Ts++, fs.length < es && fs.push(`${Qs} particle system ${ws.name}`));
+      return Ts > fs.length && fs.push(`${Ts-fs.length} more ${Qs} particle systems`), fs
     }
 
-    function EC(CC) {
-      return void 0 !== CC.position
+    function Ns(ss) {
+      return void 0 !== ss.position
     }
   },
-  54445: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => yC,
-      d: () => KC,
-      h: () => AC,
-      k: () => vC
+  54439: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ms,
+      g: () => ls,
+      j: () => Ks,
+      n: () => vs
     });
-    var oC = lC(39266),
-      aC = lC(40844),
-      PC = lC(40840);
+    var Ts = fs(39164),
+      ws = fs(40787),
+      Ds = fs(40780);
 
-    function AC(CC, DC, lC, oC) {
-      const aC = PC.v;
-      DC.fill(0), CC.gravity.toArray(DC, aC.gravity), CC.colorDead.toArray(DC, aC.colorDead), lC[aC.ramp] = CC.useRampGradients ? 1 : 0;
-      const AC = CC.getColorGradients(),
-        KC = hC(CC, AC, "colour", oC);
-      lC[aC.colorCount] = KC;
-      for (let PC = 0; PC < KC; PC++) {
-        var LC;
-        const CC = AC[kC(AC, PC)];
-        DC[aC.colorPositions + PC] = CC.gradient, CC.color1.toArray(DC, aC.color1 + 4 * PC), (null !== (LC = CC.color2) && void 0 !== LC ? LC : CC.color1).toArray(DC, aC.color2 + 4 * PC)
+    function Ks(ss, Qs, fs, Ts) {
+      const ws = Ds.w;
+      Qs.fill(0), ss.gravity.toArray(Qs, ws.gravity), ss.colorDead.toArray(Qs, ws.colorDead), fs[ws.ramp] = ss.useRampGradients ? 1 : 0;
+      const Ks = ss.getColorGradients(),
+        ls = as(ss, Ks, "colour", Ts);
+      fs[ws.colorCount] = ls;
+      for (let Ds = 0; Ds < ls; Ds++) {
+        var Fs;
+        const ss = Ks[Bs(Ks, Ds)];
+        Qs[ws.colorPositions + Ds] = ss.gradient, ss.color1.toArray(Qs, ws.color1 + 4 * Ds), (null !== (Fs = ss.color2) && void 0 !== Fs ? Fs : ss.color1).toArray(Qs, ws.color2 + 4 * Ds)
       }
-      const vC = CC.getVelocityGradients(),
-        bC = hC(CC, vC, "Zy", oC);
-      lC[aC.velocityCount] = bC;
-      for (let PC = 0; PC < bC; PC++) XC(DC, aC.Zy + 4 * PC, vC[kC(vC, PC)]);
-      const cC = CC.useRampGradients ? CC.getColorRemapGradients() : null,
-        QC = hC(CC, cC, "colour remap", oC);
-      lC[aC.remapCount] = QC;
-      for (let PC = 0; PC < QC; PC++) XC(DC, aC.remap + 4 * PC, cC[kC(cC, PC)])
+      const vs = ss.getVelocityGradients(),
+        Us = as(ss, vs, "vM", Ts);
+      fs[ws.velocityCount] = Us;
+      for (let Ds = 0; Ds < Us; Ds++) es(Qs, ws.vM + 4 * Ds, vs[Bs(vs, Ds)]);
+      const Hs = ss.useRampGradients ? ss.getColorRemapGradients() : null,
+        Os = as(ss, Hs, "colour remap", Ts);
+      fs[ws.remapCount] = Os;
+      for (let Ds = 0; Ds < Os; Ds++) es(Qs, ws.remap + 4 * Ds, Hs[Bs(Hs, Ds)])
     }
 
-    function KC() {
+    function ls() {
       return {
         key: [],
-        texels: new Uint8Array(4 * PC.k)
+        texels: new Uint8Array(4 * Ds.m)
       }
     }
-    const LC = [];
+    const Fs = [];
 
-    function vC(CC, DC) {
-      return bC(CC, LC), !iC(LC, DC.key) && (DC.key.length = 0, DC.key.push(...LC), DC.key.length > 0 && function(CC, DC) {
-        for (let lC = 0; lC < PC.k; lC++) aC.n.GetCurrentGradient(lC / PC.k, CC, ((CC, DC, lC) => {
-          oC.Color3.LerpToRef(CC.color, DC.color, lC, cC)
-        })), DC[4 * lC] = 255 * cC.r, DC[4 * lC + 1] = 255 * cC.g, DC[4 * lC + 2] = 255 * cC.b, DC[4 * lC + 3] = 255
-      }(CC.getRampGradients(), DC.texels), !0)
+    function vs(ss, Qs) {
+      return Us(ss, Fs), !ys(Fs, Qs.key) && (Qs.key.length = 0, Qs.key.push(...Fs), Qs.key.length > 0 && function(ss, Qs) {
+        for (let fs = 0; fs < Ds.m; fs++) ws.j.GetCurrentGradient(fs / Ds.m, ss, ((ss, Qs, fs) => {
+          Ts.Color3.LerpToRef(ss.color, Qs.color, fs, Hs)
+        })), Qs[4 * fs] = 255 * Hs.r, Qs[4 * fs + 1] = 255 * Hs.g, Qs[4 * fs + 2] = 255 * Hs.b, Qs[4 * fs + 3] = 255
+      }(ss.getRampGradients(), Qs.texels), !0)
     }
 
-    function bC(CC, DC) {
-      DC.length = 0;
-      const lC = CC.useRampGradients ? CC.getRampGradients() : null;
-      if (null !== lC && void 0 !== lC && lC.length) {
-        DC.push(lC.length);
-        for (const CC of lC) DC.push(CC.gradient, CC.color.r, CC.color.g, CC.color.b)
+    function Us(ss, Qs) {
+      Qs.length = 0;
+      const fs = ss.useRampGradients ? ss.getRampGradients() : null;
+      if (null !== fs && void 0 !== fs && fs.length) {
+        Qs.push(fs.length);
+        for (const ss of fs) Qs.push(ss.gradient, ss.color.r, ss.color.g, ss.color.b)
       }
     }
-    const cC = new oC.Color3;
+    const Hs = new Ts.Color3;
 
-    function hC(CC, DC, lC, oC) {
-      return DC ? DC.length > PC.e ? (oC(`particleStops:${lC}`, `GPU particles use the first 2 and last ${PC.e-2} of more than ${PC.e} ${lC} gradient stops (${CC.name})`), PC.e) : DC.length : 0
+    function as(ss, Qs, fs, Ts) {
+      return Qs ? Qs.length > Ds.e ? (Ts(`particleStops:${fs}`, `GPU particles use the first 2 and last ${Ds.e-2} of more than ${Ds.e} ${fs} gradient stops (${ss.name})`), Ds.e) : Qs.length : 0
     }
 
-    function kC(CC, DC) {
-      return DC < 2 || CC.length <= PC.e ? DC : CC.length - PC.e + DC
+    function Bs(ss, Qs) {
+      return Qs < 2 || ss.length <= Ds.e ? Qs : ss.length - Ds.e + Qs
     }
-    const QC = new Float32Array(PC.p),
-      rC = new Uint32Array(QC.buffer);
+    const Os = new Float32Array(Ds.q),
+      As = new Uint32Array(Os.buffer);
 
-    function yC(CC, DC, lC) {
-      return AC(CC, QC, rC, lC), DC && iC(rC, DC) ? null : rC.slice()
+    function Ms(ss, Qs, fs) {
+      return Ks(ss, Os, As, fs), Qs && ys(As, Qs) ? null : As.slice()
     }
 
-    function iC(CC, DC) {
-      if (CC.length !== DC.length) return !1;
-      for (let lC = 0; lC < CC.length; lC++)
-        if (CC[lC] !== DC[lC]) return !1;
+    function ys(ss, Qs) {
+      if (ss.length !== Qs.length) return !1;
+      for (let fs = 0; fs < ss.length; fs++)
+        if (ss[fs] !== Qs[fs]) return !1;
       return !0
     }
 
-    function XC(CC, DC, lC) {
-      var oC;
-      CC[DC] = lC.gradient, CC[DC + 1] = lC.factor1, CC[DC + 2] = null !== (oC = lC.factor2) && void 0 !== oC ? oC : lC.factor1
+    function es(ss, Qs, fs) {
+      var Ts;
+      ss[Qs] = fs.gradient, ss[Qs + 1] = fs.factor1, ss[Qs + 2] = null !== (Ts = fs.factor2) && void 0 !== Ts ? Ts : fs.factor1
     }
   },
-  43488: (CC, DC, lC) => {
-    function oC(CC, DC, lC) {
-      const oC = DC * DC * 4,
-        aC = CC[0].layers,
-        PC = aC * (CC.length - 1) + CC[CC.length - 1].layers,
-        AC = new Uint8Array(PC * oC);
-      CC.forEach(((DC, lC) => {
-        const PC = lC + 1 < CC.length ? Math.min(DC.layers, aC) : DC.layers;
-        AC.set(new Uint8Array(DC.pixels.buffer, DC.pixels.byteOffset, PC * oC), lC * aC * oC)
+  43368: (ss, Qs, fs) => {
+    function Ts(ss, Qs, fs) {
+      const Ts = Qs * Qs * 4,
+        ws = ss[0].layers,
+        Ds = ws * (ss.length - 1) + ss[ss.length - 1].layers,
+        Ks = new Uint8Array(Ds * Ts);
+      ss.forEach(((Qs, fs) => {
+        const Ds = fs + 1 < ss.length ? Math.min(Qs.layers, ws) : Qs.layers;
+        Ks.set(new Uint8Array(Qs.pixels.buffer, Qs.pixels.byteOffset, Ds * Ts), fs * ws * Ts)
       }));
-      const KC = Math.max(1, Math.min(PC, lC || PC));
-      if (KC === PC) return [{
-        pixels: AC,
-        layers: PC
+      const ls = Math.max(1, Math.min(Ds, fs || Ds));
+      if (ls === Ds) return [{
+        pixels: Ks,
+        layers: Ds
       }];
-      const LC = [];
-      for (let vC = 0; vC < PC; vC += KC) {
-        const CC = Math.min(PC, vC + KC);
-        LC.push({
-          pixels: AC.slice(vC * oC, CC * oC),
-          layers: CC - vC
+      const Fs = [];
+      for (let vs = 0; vs < Ds; vs += ls) {
+        const ss = Math.min(Ds, vs + ls);
+        Fs.push({
+          pixels: Ks.slice(vs * Ts, ss * Ts),
+          layers: ss - vs
         })
       }
-      return LC
+      return Fs
     }
-    lC.d(DC, {
-      c: () => oC,
-      d: () => PC
+    fs.d(Qs, {
+      e: () => Ts,
+      i: () => Ds
     });
-    const aC = new WeakMap;
+    const ws = new WeakMap;
 
-    function PC(CC, DC, lC) {
-      var oC, PC;
-      const AC = null !== (oC = aC.get(CC)) && void 0 !== oC ? oC : new Map;
-      aC.set(CC, AC);
-      const KC = null !== (PC = AC.get(DC[0])) && void 0 !== PC ? PC : [];
-      AC.set(DC[0], KC);
-      const LC = KC.find((CC => CC.urls.length === DC.length && CC.urls.every(((CC, lC) => CC === DC[lC]))));
-      if (LC) return LC.built;
-      const vC = {
-        urls: [...DC],
-        built: lC()
+    function Ds(ss, Qs, fs) {
+      var Ts, Ds;
+      const Ks = null !== (Ts = ws.get(ss)) && void 0 !== Ts ? Ts : new Map;
+      ws.set(ss, Ks);
+      const ls = null !== (Ds = Ks.get(Qs[0])) && void 0 !== Ds ? Ds : [];
+      Ks.set(Qs[0], ls);
+      const Fs = ls.find((ss => ss.urls.length === Qs.length && ss.urls.every(((ss, fs) => ss === Qs[fs]))));
+      if (Fs) return Fs.built;
+      const vs = {
+        urls: [...Qs],
+        built: fs()
       };
-      return KC.push(vC), vC.built.catch((() => {
-        KC.splice(KC.indexOf(vC), 1)
-      })), vC.built
+      return ls.push(vs), vs.built.catch((() => {
+        ls.splice(ls.indexOf(vs), 1)
+      })), vs.built
     }
   },
-  40854: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => PC,
-      h: () => aC,
-      l: () => LC,
-      n: () => cC
+  40793: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ds,
+      f: () => ws,
+      g: () => Fs,
+      i: () => Hs
     });
-    var oC = lC(39260);
-    const aC = 0,
-      PC = 3,
-      AC = 4,
-      KC = new Map([
-        [aC, oC.c.ALPHA_ONEONE],
-        [1, oC.c.ALPHA_COMBINE],
-        [2, oC.c.ALPHA_ADD],
-        [PC, oC.c.ALPHA_MULTIPLY],
-        [-1, oC.c.ALPHA_SUBTRACT]
+    var Ts = fs(39161);
+    const ws = 0,
+      Ds = 3,
+      Ks = 4,
+      ls = new Map([
+        [ws, Ts.b.ALPHA_ONEONE],
+        [1, Ts.b.ALPHA_COMBINE],
+        [2, Ts.b.ALPHA_ADD],
+        [Ds, Ts.b.ALPHA_MULTIPLY],
+        [-1, Ts.b.ALPHA_SUBTRACT]
       ]);
 
-    function LC(CC) {
-      var DC;
-      return null !== (DC = KC.get(CC)) && void 0 !== DC ? DC : CC
+    function Fs(ss) {
+      var Qs;
+      return null !== (Qs = ls.get(ss)) && void 0 !== Qs ? Qs : ss
     }
-    const vC = [PC, 2],
-      bC = new Map;
+    const vs = [Ds, 2],
+      Us = new Map;
 
-    function cC(CC) {
-      if (CC === AC) return vC;
-      let DC = bC.get(CC);
-      return DC || (DC = [CC], bC.set(CC, DC)), DC
+    function Hs(ss) {
+      if (ss === Ks) return vs;
+      let Qs = Us.get(ss);
+      return Qs || (Qs = [ss], Us.set(ss, Qs)), Qs
     }
   },
-  54436: (CC, DC, lC) => {
-    function oC() {
-      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-      const DC = new Set;
-      return (lC, oC) => {
-        DC.has(lC) || (DC.add(lC), console.warn(CC + oC))
+  54437: (ss, Qs, fs) => {
+    function Ts() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+      const Qs = new Set;
+      return (fs, Ts) => {
+        Qs.has(fs) || (Qs.add(fs), console.warn(ss + Ts))
       }
     }
-    lC.d(DC, {
-      d: () => oC
+    fs.d(Qs, {
+      c: () => Ts
     })
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,209 +1,209 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  54173: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      PostMatchPodium: () => XC
+  54124: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      PostMatchPodium: () => es
     });
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(35897),
-      KC = lC(54180),
-      LC = lC(54183),
-      vC = lC(2256),
-      bC = lC(2186),
-      cC = lC(1312),
-      hC = lC(38764),
-      kC = lC(1431);
-    const QC = [1, 0, 2],
-      rC = [.26, .17, .1],
-      yC = [.78, .7, .7];
+    var Ts = fs(53),
+      ws = fs(1165),
+      Ds = fs.n(ws),
+      Ks = fs(35793),
+      ls = fs(54128),
+      Fs = fs(54135),
+      vs = fs(2192),
+      Us = fs(2118),
+      Hs = fs(1260),
+      as = fs(38682),
+      Bs = fs(1357);
+    const Os = [1, 0, 2],
+      As = [.26, .17, .1],
+      Ms = [.78, .7, .7];
 
-    function iC(CC) {
-      return AC.i.openMobLineup(CC)
+    function ys(ss) {
+      return Ks.f.openMobLineup(ss)
     }
-    const XC = (0, oC.memo)((function(CC) {
+    const es = (0, Ts.memo)((function(ss) {
       let {
-        view: DC
-      } = CC;
-      const lC = (0, vC.g)("players"),
-        aC = (0, oC.useRef)(null),
-        PC = QC.filter((CC => CC < DC.podium.length)),
-        AC = (0, oC.useMemo)((() => PC.map((CC => {
-          const oC = DC.podium[CC];
+        view: Qs
+      } = ss;
+      const fs = (0, vs.f)("players"),
+        ws = (0, Ts.useRef)(null),
+        Ds = Os.filter((ss => ss < Qs.podium.length)),
+        Ks = (0, Ts.useMemo)((() => Ds.map((ss => {
+          const Ts = Qs.podium[ss];
           return {
-            cosmetics: (0, hC.p)(oC, lC.byId),
-            size: yC[CC],
-            qB: null,
-            animation: KC.j,
-            lift: rC[CC]
+            cosmetics: (0, as.r)(Ts, fs.byId),
+            size: Ms[ss],
+            uC: null,
+            animation: ls.h,
+            lift: As[ss]
           }
-        }))), [DC.Pc]),
-        bC = (0, oC.useMemo)((() => ({
-          figures: AC,
-          shown: AC.map((() => !0))
-        })), [AC]);
-      return (0, LC.c)(aC, iC, bC), (0, kC.jsxs)("div", {
+        }))), [Qs.KH]),
+        Us = (0, Ts.useMemo)((() => ({
+          figures: Ks,
+          shown: Ks.map((() => !0))
+        })), [Ks]);
+      return (0, Fs.b)(ws, ys, Us), (0, Bs.jsxs)("div", {
         className: "PostMatchPodium",
         style: {
-          "--columns": PC.length
+          "--columns": Ds.length
         },
-        children: [(0, kC.jsx)("div", {
+        children: [(0, Bs.jsx)("div", {
           className: "PostMatchPodiumFigures MobPreview",
-          ref: aC
-        }), (0, kC.jsx)("div", {
+          ref: ws
+        }), (0, Bs.jsx)("div", {
           className: "PostMatchPodiumSteps",
-          children: PC.map((CC => (0, kC.jsx)(RC, {
-            view: DC,
-            row: DC.podium[CC],
-            place: CC
-          }, CC)))
+          children: Ds.map((ss => (0, Bs.jsx)(ns, {
+            view: Qs,
+            row: Qs.podium[ss],
+            place: ss
+          }, ss)))
         })]
       })
     }));
 
-    function RC(CC) {
-      var DC;
+    function ns(ss) {
+      var Qs;
       let {
-        view: lC,
-        row: oC,
-        place: aC
-      } = CC;
+        view: fs,
+        row: Ts,
+        place: ws
+      } = ss;
       const {
-        t: AC
-      } = (0, cC.E)(), KC = (0, hC.k)(lC, oC);
-      return (0, kC.jsx)("div", {
-        className: PC()("PostMatchPodiumStep", `Place-${aC+1}`, {
-          IsLocal: oC.isLocal
+        t: Ks
+      } = (0, Hs.D)(), ls = (0, as.o)(fs, Ts);
+      return (0, Bs.jsx)("div", {
+        className: Ds()("PostMatchPodiumStep", `Place-${ws+1}`, {
+          IsLocal: Ts.isLocal
         }),
         style: {
-          "--stepHeight": .151 + rC[aC],
-          "--teamColour": null !== (DC = oC.colour) && void 0 !== DC ? DC : void 0
+          "--stepHeight": .151 + As[ws],
+          "--teamColour": null !== (Qs = Ts.colour) && void 0 !== Qs ? Qs : void 0
         },
-        children: (0, kC.jsxs)("div", {
+        children: (0, Bs.jsxs)("div", {
           className: "PostMatchPodiumBlock",
-          children: [(0, kC.jsx)("span", {
+          children: [(0, Bs.jsx)("span", {
             className: "PostMatchPodiumPlace FullyFancyText",
-            children: aC + 1
-          }), (0, kC.jsx)("span", {
+            children: ws + 1
+          }), (0, Bs.jsx)("span", {
             className: "PostMatchPodiumName SmallTextBold",
-            children: oC.name
-          }), (oC.isMvp || oC.isSvp) && (0, kC.jsx)("span", {
-            className: PC()("PostMatchTag", oC.isMvp ? "Tag-mvp" : "Tag-svp"),
-            children: AC(oC.isMvp ? "postMatch:mvp" : "postMatch:svp")
-          }), null !== KC && (0, kC.jsxs)("span", {
+            children: Ts.name
+          }), (Ts.isMvp || Ts.isSvp) && (0, Bs.jsx)("span", {
+            className: Ds()("PostMatchTag", Ts.isMvp ? "Tag-mvp" : "Tag-svp"),
+            children: Ks(Ts.isMvp ? "postMatch:mvp" : "postMatch:svp")
+          }), null !== ls && (0, Bs.jsxs)("span", {
             className: "PostMatchPodiumStat SmallTextBold",
-            children: [(0, kC.jsx)("b", {
-              children: KC.value
-            }), " ", (0, kC.jsx)(bC.b, {
-              text: KC.label
+            children: [(0, Bs.jsx)("b", {
+              children: ls.value
+            }), " ", (0, Bs.jsx)(Us.e, {
+              text: ls.label
             })]
           })]
         })
       })
     }
   },
-  54183: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC
+  54135: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ds
     });
-    var oC = lC(81),
-      aC = lC(4038);
+    var Ts = fs(53),
+      ws = fs(4012);
 
-    function PC(CC, DC, lC) {
-      const PC = (0, oC.useRef)(null),
+    function Ds(ss, Qs, fs) {
+      const Ds = (0, Ts.useRef)(null),
         {
-          width: AC,
-          height: KC
-        } = (0, aC.e)(CC);
-      (0, oC.useEffect)((() => {
-        const lC = DC(CC.current);
-        return PC.current = lC, () => {
-          lC.close(), PC.current = null
+          width: Ks,
+          height: ls
+        } = (0, ws.d)(ss);
+      (0, Ts.useEffect)((() => {
+        const fs = Qs(ss.current);
+        return Ds.current = fs, () => {
+          fs.close(), Ds.current = null
         }
-      }), [CC, DC]), (0, oC.useEffect)((() => {
-        AC <= 0 || KC <= 0 || PC.current.resize(AC, KC)
-      }), [AC, KC]), (0, oC.useEffect)((() => {
-        PC.current.show(lC)
-      }), [lC])
+      }), [ss, Qs]), (0, Ts.useEffect)((() => {
+        Ks <= 0 || ls <= 0 || Ds.current.resize(Ks, ls)
+      }), [Ks, ls]), (0, Ts.useEffect)((() => {
+        Ds.current.show(fs)
+      }), [fs])
     }
   },
-  54180: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => hC,
-      g: () => cC,
-      j: () => LC
+  54128: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => as,
+      e: () => Hs,
+      h: () => Fs
     });
-    var oC = lC(39204),
-      aC = lC(40763);
+    var Ts = fs(39115),
+      ws = fs(40713);
 
-    function PC(CC, DC) {
-      let [lC, oC, aC] = CC;
-      return [0, .5, 1].map((CC => ({
-        timeFraction: CC,
+    function Ds(ss, Qs) {
+      let [fs, Ts, ws] = ss;
+      return [0, .5, 1].map((ss => ({
+        timeFraction: ss,
         rotation: {
-          uP: "catmull-rom-spline",
-          point: [lC, oC, aC + (.5 === CC ? DC : 0)]
+          LD: "catmull-rom-spline",
+          point: [fs, Ts, ws + (.5 === ss ? Qs : 0)]
         }
       })))
     }
 
-    function AC(CC, DC, lC) {
+    function Ks(ss, Qs, fs) {
       return {
-        RP: 3200,
+        jD: 3200,
         loop: !0,
-        xP: {
+        kD: {
           Root: {
-            timeline: [0, .5, 1].map((CC => ({
-              timeFraction: CC,
+            timeline: [0, .5, 1].map((ss => ({
+              timeFraction: ss,
               position: {
-                uP: "catmull-rom-spline",
-                point: [0, .5 === CC ? .18 : 0, 0]
+                LD: "catmull-rom-spline",
+                point: [0, .5 === ss ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((CC => ({
-              timeFraction: CC,
+            timeline: [0, .25, .75, 1].map((ss => ({
+              timeFraction: ss,
               rotation: {
-                uP: "catmull-rom-spline",
-                point: [0, .25 === CC ? .12 : .75 === CC ? -.12 : 0, 0]
+                LD: "catmull-rom-spline",
+                point: [0, .25 === ss ? .12 : .75 === ss ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: PC(CC, lC)
+            timeline: Ds(ss, fs)
           },
           ArmRightMesh: {
-            timeline: PC(DC, -lC)
+            timeline: Ds(Qs, -fs)
           }
         }
       }
     }
-    const KC = AC([0, 0, 0], [0, 0, 0], .07),
-      LC = (0, aC.b)((0, oC.g)(KC), "mobIdle"),
-      vC = AC([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      bC = AC([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      cC = (0, aC.b)((0, oC.g)(vC), "gunReady"),
-      hC = (0, aC.b)((0, oC.g)(bC), "gunAimed")
+    const ls = Ks([0, 0, 0], [0, 0, 0], .07),
+      Fs = (0, ws.d)((0, Ts.f)(ls), "mobIdle"),
+      vs = Ks([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Us = Ks([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      Hs = (0, ws.d)((0, Ts.f)(vs), "gunReady"),
+      as = (0, ws.d)((0, Ts.f)(Us), "gunAimed")
   },
-  40763: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => aC,
-      e: () => PC
+  40713: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => ws,
+      g: () => Ds
     });
-    const oC = new WeakMap;
+    const Ts = new WeakMap;
 
-    function aC(CC, DC) {
-      return oC.set(CC, DC), CC
+    function ws(ss, Qs) {
+      return Ts.set(ss, Qs), ss
     }
 
-    function PC(CC) {
-      var DC;
-      return null !== (DC = oC.get(CC)) && void 0 !== DC ? DC : null
+    function Ds(ss) {
+      var Qs;
+      return null !== (Qs = Ts.get(ss)) && void 0 !== Qs ? Qs : null
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

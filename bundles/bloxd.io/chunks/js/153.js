@@ -1,759 +1,759 @@
 export const id = 153;
 export const ids = [153];
 export const modules = {
-  7851: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      loadPageShaderPackCompiler: () => kD
+  7778: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      loadPageShaderPackCompiler: () => AQ
     });
-    var oC = {};
-    lC.r(oC), lC.d(oC, {
-      xAC: () => aC,
-      FDC: () => PC,
-      default: () => WC,
-      uLC: () => AC,
-      jLC: () => KC,
-      initSync: () => HC,
-      ac: () => LC,
-      BaC: () => vC,
-      SLC: () => bC,
-      BLC: () => cC,
-      JV: () => hC,
-      sLC: () => kC,
-      tV: () => QC,
-      ZLC: () => rC
+    var Ts = {};
+    fs.r(Ts), fs.d(Ts, {
+      iKs: () => ws,
+      ffs: () => Ds,
+      default: () => bs,
+      bFs: () => Ks,
+      WFs: () => ls,
+      initSync: () => gs,
+      OF: () => Fs,
+      Sws: () => vs,
+      XFs: () => Us,
+      RFs: () => Hs,
+      Am: () => as,
+      PFs: () => Bs,
+      Km: () => Os,
+      oFs: () => As
     });
-    class aC {
-      static __wrap(CC) {
-        const DC = Object.create(aC.prototype);
-        return DC.__wbg_ptr = CC, iC.register(DC, DC.__wbg_ptr, DC), DC
+    class ws {
+      static __wrap(ss) {
+        const Qs = Object.create(ws.prototype);
+        return Qs.__wbg_ptr = ss, ys.register(Qs, Qs.__wbg_ptr, Qs), Qs
       }
       __destroy_into_raw() {
-        const CC = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, iC.unregister(this), CC
+        const ss = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, ys.unregister(this), ss
       }
       free() {
-        const CC = this.__destroy_into_raw();
-        JC.DjIh(CC, 0)
+        const ss = this.__destroy_into_raw();
+        Es.REwj(ss, 0)
       }
-      get ULC() {
-        let CC, DC;
+      get SFs() {
+        let ss, Qs;
         try {
-          const lC = JC.hw4u(this.__wbg_ptr);
-          return CC = lC[0], DC = lC[1], wC(lC[0], lC[1])
+          const fs = Es.WK4f(this.__wbg_ptr);
+          return ss = fs[0], Qs = fs[1], Cs(fs[0], fs[1])
         } finally {
-          JC.RJeZ(CC, DC, 1)
+          Es.k3aU(ss, Qs, 1)
         }
       }
       get features() {
-        const CC = JC.JLCa(this.__wbg_ptr);
-        var DC = RC(CC[0], CC[1]);
-        return JC.RJeZ(CC[0], 4 * CC[1], 4), DC
+        const ss = Es.H9fN(this.__wbg_ptr);
+        var Qs = ns(ss[0], ss[1]);
+        return Es.k3aU(ss[0], 4 * ss[1], 4), Qs
       }
       get hooks() {
-        const CC = JC.MOZY(this.__wbg_ptr);
-        var DC = EC(CC[0], CC[1]).slice();
-        return JC.RJeZ(CC[0], 1 * CC[1], 1), DC
+        const ss = Es.gMqk(this.__wbg_ptr);
+        var Qs = Ns(ss[0], ss[1]).slice();
+        return Es.k3aU(ss[0], 1 * ss[1], 1), Qs
       }
-      mapValidationMessage(CC, DC, lC, oC, aC) {
-        let PC, AC;
+      mapValidationMessage(ss, Qs, fs, Ts, ws) {
+        let Ds, Ks;
         try {
-          const vC = JC.hWbo(this.__wbg_ptr, CC, DC, lC, XC(oC), XC(aC));
-          var KC = vC[0],
-            LC = vC[1];
-          if (vC[3]) throw KC = 0, LC = 0, dC(vC[2]);
-          return PC = KC, AC = LC, wC(KC, LC)
+          const vs = Es.Wa1J(this.__wbg_ptr, ss, Qs, fs, es(Ts), es(ws));
+          var ls = vs[0],
+            Fs = vs[1];
+          if (vs[3]) throw ls = 0, Fs = 0, Is(vs[2]);
+          return Ds = ls, Ks = Fs, Cs(ls, Fs)
         } finally {
-          JC.RJeZ(PC, AC, 1)
+          Es.k3aU(Ds, Ks, 1)
         }
       }
       get moduleCodes() {
-        const CC = JC.JI5F(this.__wbg_ptr);
-        var DC = RC(CC[0], CC[1]);
-        return JC.RJeZ(CC[0], 4 * CC[1], 4), DC
+        const ss = Es.PWzo(this.__wbg_ptr);
+        var Qs = ns(ss[0], ss[1]);
+        return Es.k3aU(ss[0], 4 * ss[1], 4), Qs
       }
-      get TLC() {
-        let CC, DC;
+      get Qvs() {
+        let ss, Qs;
         try {
-          const lC = JC.uecF(this.__wbg_ptr);
-          return CC = lC[0], DC = lC[1], wC(lC[0], lC[1])
+          const fs = Es.vYx6(this.__wbg_ptr);
+          return ss = fs[0], Qs = fs[1], Cs(fs[0], fs[1])
         } finally {
-          JC.RJeZ(CC, DC, 1)
+          Es.k3aU(ss, Qs, 1)
         }
       }
       get reads() {
-        const CC = JC.ggaa(this.__wbg_ptr);
-        var DC = RC(CC[0], CC[1]);
-        return JC.RJeZ(CC[0], 4 * CC[1], 4), DC
+        const ss = Es.I7BC(this.__wbg_ptr);
+        var Qs = ns(ss[0], ss[1]);
+        return Es.k3aU(ss[0], 4 * ss[1], 4), Qs
       }
       get validationModuleCodes() {
-        const CC = JC.qay1(this.__wbg_ptr);
-        var DC = RC(CC[0], CC[1]);
-        return JC.RJeZ(CC[0], 4 * CC[1], 4), DC
+        const ss = Es.iDHP(this.__wbg_ptr);
+        var Qs = ns(ss[0], ss[1]);
+        return Es.k3aU(ss[0], 4 * ss[1], 4), Qs
       }
       get validationModuleKeys() {
-        const CC = JC.izyv(this.__wbg_ptr);
-        var DC = EC(CC[0], CC[1]).slice();
-        return JC.RJeZ(CC[0], 1 * CC[1], 1), DC
+        const ss = Es.eaxV(this.__wbg_ptr);
+        var Qs = Ns(ss[0], ss[1]).slice();
+        return Es.k3aU(ss[0], 1 * ss[1], 1), Qs
       }
       get variantFlags() {
-        const CC = JC.m4oF(this.__wbg_ptr);
-        var DC = EC(CC[0], CC[1]).slice();
-        return JC.RJeZ(CC[0], 1 * CC[1], 1), DC
+        const ss = Es.DTpx(this.__wbg_ptr);
+        var Qs = Ns(ss[0], ss[1]).slice();
+        return Es.k3aU(ss[0], 1 * ss[1], 1), Qs
       }
     }
 
-    function PC(CC, DC, lC, oC, PC, AC, KC) {
-      const LC = TC(CC, JC.Bj1B),
-        vC = OC,
-        bC = TC(DC, JC.Bj1B),
-        cC = OC,
-        hC = TC(lC, JC.Bj1B),
-        kC = OC,
-        QC = UC(oC, JC.Bj1B),
-        rC = OC,
-        yC = TC(PC, JC.Bj1B),
-        iC = OC,
-        XC = TC(AC, JC.Bj1B),
-        RC = OC,
-        EC = TC(KC, JC.Bj1B),
-        xC = OC,
-        nC = JC.WqbC(LC, vC, bC, cC, hC, kC, QC, rC, yC, iC, XC, RC, EC, xC);
-      if (nC[2]) throw dC(nC[1]);
-      return aC.__wrap(nC[0])
+    function Ds(ss, Qs, fs, Ts, Ds, Ks, ls) {
+      const Fs = us(ss, Es.PGq3),
+        vs = zs,
+        Us = us(Qs, Es.PGq3),
+        Hs = zs,
+        as = us(fs, Es.PGq3),
+        Bs = zs,
+        Os = rs(Ts, Es.PGq3),
+        As = zs,
+        Ms = us(Ds, Es.PGq3),
+        ys = zs,
+        es = us(Ks, Es.PGq3),
+        ns = zs,
+        Ns = us(ls, Es.PGq3),
+        cs = zs,
+        Gs = Es.NxlR(Fs, vs, Us, Hs, as, Bs, Os, As, Ms, ys, es, ns, Ns, cs);
+      if (Gs[2]) throw Is(Gs[1]);
+      return ws.__wrap(Gs[0])
     }
 
-    function AC() {
-      const CC = JC.aWwe();
-      var DC = RC(CC[0], CC[1]);
-      return JC.RJeZ(CC[0], 4 * CC[1], 4), DC
+    function Ks() {
+      const ss = Es.UyM7();
+      var Qs = ns(ss[0], ss[1]);
+      return Es.k3aU(ss[0], 4 * ss[1], 4), Qs
     }
 
-    function KC() {
-      const CC = JC.h7lq();
-      var DC = RC(CC[0], CC[1]);
-      return JC.RJeZ(CC[0], 4 * CC[1], 4), DC
+    function ls() {
+      const ss = Es.QsZw();
+      var Qs = ns(ss[0], ss[1]);
+      return Es.k3aU(ss[0], 4 * ss[1], 4), Qs
     }
 
-    function LC() {
-      JC.eec8()
+    function Fs() {
+      Es.KNmM()
     }
 
-    function vC(CC, DC, lC, oC, aC) {
-      let PC, AC;
+    function vs(ss, Qs, fs, Ts, ws) {
+      let Ds, Ks;
       try {
-        const vC = TC(CC, JC.Bj1B),
-          bC = OC,
-          cC = UC(DC, JC.Bj1B),
-          hC = OC,
-          kC = TC(lC, JC.Bj1B),
-          QC = OC,
-          rC = UC(oC, JC.Bj1B),
-          yC = OC,
-          iC = function(CC, DC) {
-            const lC = DC(1 * CC.length, 1) >>> 0;
-            return SC().set(CC, lC / 1), OC = CC.length, lC
-          }(aC, JC.Bj1B),
-          XC = OC,
-          RC = JC.y8Tu(vC, bC, cC, hC, kC, QC, rC, yC, iC, XC);
-        var KC = RC[0],
-          LC = RC[1];
-        if (RC[3]) throw KC = 0, LC = 0, dC(RC[2]);
-        return PC = KC, AC = LC, wC(KC, LC)
+        const vs = us(ss, Es.PGq3),
+          Us = zs,
+          Hs = rs(Qs, Es.PGq3),
+          as = zs,
+          Bs = us(fs, Es.PGq3),
+          Os = zs,
+          As = rs(Ts, Es.PGq3),
+          Ms = zs,
+          ys = function(ss, Qs) {
+            const fs = Qs(1 * ss.length, 1) >>> 0;
+            return Zs().set(ss, fs / 1), zs = ss.length, fs
+          }(ws, Es.PGq3),
+          es = zs,
+          ns = Es.OD8O(vs, Us, Hs, as, Bs, Os, As, Ms, ys, es);
+        var ls = ns[0],
+          Fs = ns[1];
+        if (ns[3]) throw ls = 0, Fs = 0, Is(ns[2]);
+        return Ds = ls, Ks = Fs, Cs(ls, Fs)
       } finally {
-        JC.RJeZ(PC, AC, 1)
+        Es.k3aU(Ds, Ks, 1)
       }
     }
 
-    function bC() {
-      let CC, DC;
+    function Us() {
+      let ss, Qs;
       try {
-        const lC = JC.gLdF();
-        return CC = lC[0], DC = lC[1], wC(lC[0], lC[1])
+        const fs = Es.op4h();
+        return ss = fs[0], Qs = fs[1], Cs(fs[0], fs[1])
       } finally {
-        JC.RJeZ(CC, DC, 1)
+        Es.k3aU(ss, Qs, 1)
       }
     }
 
-    function cC(CC) {
-      let DC, lC;
+    function Hs(ss) {
+      let Qs, fs;
       try {
-        const PC = JC.Wcfl(CC);
-        var oC = PC[0],
-          aC = PC[1];
-        if (PC[3]) throw oC = 0, aC = 0, dC(PC[2]);
-        return DC = oC, lC = aC, wC(oC, aC)
+        const Ds = Es.LSAO(ss);
+        var Ts = Ds[0],
+          ws = Ds[1];
+        if (Ds[3]) throw Ts = 0, ws = 0, Is(Ds[2]);
+        return Qs = Ts, fs = ws, Cs(Ts, ws)
       } finally {
-        JC.RJeZ(DC, lC, 1)
+        Es.k3aU(Qs, fs, 1)
       }
     }
 
-    function hC() {
-      return JC.nznM() >>> 0
+    function as() {
+      return Es.ahCc() >>> 0
     }
 
-    function kC() {
-      let CC, DC;
+    function Bs() {
+      let ss, Qs;
       try {
-        const lC = JC.EXpJ();
-        return CC = lC[0], DC = lC[1], wC(lC[0], lC[1])
+        const fs = Es.hhdY();
+        return ss = fs[0], Qs = fs[1], Cs(fs[0], fs[1])
       } finally {
-        JC.RJeZ(CC, DC, 1)
+        Es.k3aU(ss, Qs, 1)
       }
     }
 
-    function QC(CC, DC) {
-      let lC, oC;
+    function Os(ss, Qs) {
+      let fs, Ts;
       try {
-        const AC = TC(CC, JC.Bj1B),
-          KC = OC,
-          LC = UC(DC, JC.Bj1B),
-          vC = OC,
-          bC = JC.qsNS(AC, KC, LC, vC);
-        var aC = bC[0],
-          PC = bC[1];
-        if (bC[3]) throw aC = 0, PC = 0, dC(bC[2]);
-        return lC = aC, oC = PC, wC(aC, PC)
+        const Ks = us(ss, Es.PGq3),
+          ls = zs,
+          Fs = rs(Qs, Es.PGq3),
+          vs = zs,
+          Us = Es.K4WF(Ks, ls, Fs, vs);
+        var ws = Us[0],
+          Ds = Us[1];
+        if (Us[3]) throw ws = 0, Ds = 0, Is(Us[2]);
+        return fs = ws, Ts = Ds, Cs(ws, Ds)
       } finally {
-        JC.RJeZ(lC, oC, 1)
+        Es.k3aU(fs, Ts, 1)
       }
     }
 
-    function rC(CC) {
-      let DC, lC;
+    function As(ss) {
+      let Qs, fs;
       try {
-        const PC = JC.xZgP(XC(CC));
-        var oC = PC[0],
-          aC = PC[1];
-        if (PC[3]) throw oC = 0, aC = 0, dC(PC[2]);
-        return DC = oC, lC = aC, wC(oC, aC)
+        const Ds = Es.IwM1(es(ss));
+        var Ts = Ds[0],
+          ws = Ds[1];
+        if (Ds[3]) throw Ts = 0, ws = 0, Is(Ds[2]);
+        return Qs = Ts, fs = ws, Cs(Ts, ws)
       } finally {
-        JC.RJeZ(DC, lC, 1)
+        Es.k3aU(Qs, fs, 1)
       }
     }
 
-    function yC() {
+    function Ms() {
       return {
         __proto__: null,
-        Acin: {
+        zUki: {
           __proto__: null,
-          vlM0: function(CC, DC) {
-            return XC(Error(wC(CC, DC)))
+          bIwk: function(ss, Qs) {
+            return es(Error(Cs(ss, Qs)))
           },
-          kVl9: function(CC) {
-            return null === BC(CC)
+          oDQu: function(ss) {
+            return null === Ls(ss)
           },
-          GfKg: function(CC) {
-            return "string" === typeof BC(CC)
+          Uzk1: function(ss) {
+            return "string" === typeof Ls(ss)
           },
-          PfKt: function(CC, DC) {
-            const lC = BC(DC),
-              oC = "string" === typeof lC ? lC : void 0;
-            var aC, PC = void 0 === (aC = oC) || null === aC ? 0 : function(CC, DC, lC) {
-                if (void 0 === lC) {
-                  const lC = qC.encode(CC),
-                    oC = DC(lC.length, 1) >>> 0;
-                  return SC().subarray(oC, oC + lC.length).set(lC), OC = lC.length, oC
+          foAz: function(ss, Qs) {
+            const fs = Ls(Qs),
+              Ts = "string" === typeof fs ? fs : void 0;
+            var ws, Ds = void 0 === (ws = Ts) || null === ws ? 0 : function(ss, Qs, fs) {
+                if (void 0 === fs) {
+                  const fs = ms.encode(ss),
+                    Ts = Qs(fs.length, 1) >>> 0;
+                  return Zs().subarray(Ts, Ts + fs.length).set(fs), zs = fs.length, Ts
                 }
-                let oC = CC.length,
-                  aC = DC(oC, 1) >>> 0;
-                const PC = SC();
-                let AC = 0;
-                for (; AC < oC; AC++) {
-                  const DC = CC.charCodeAt(AC);
-                  if (DC > 127) break;
-                  PC[aC + AC] = DC
+                let Ts = ss.length,
+                  ws = Qs(Ts, 1) >>> 0;
+                const Ds = Zs();
+                let Ks = 0;
+                for (; Ks < Ts; Ks++) {
+                  const Qs = ss.charCodeAt(Ks);
+                  if (Qs > 127) break;
+                  Ds[ws + Ks] = Qs
                 }
-                if (AC !== oC) {
-                  0 !== AC && (CC = CC.slice(AC)), aC = lC(aC, oC, oC = AC + 3 * CC.length, 1) >>> 0;
-                  const DC = SC().subarray(aC + AC, aC + oC);
-                  AC += qC.encodeInto(CC, DC).written, aC = lC(aC, oC, AC, 1) >>> 0
+                if (Ks !== Ts) {
+                  0 !== Ks && (ss = ss.slice(Ks)), ws = fs(ws, Ts, Ts = Ks + 3 * ss.length, 1) >>> 0;
+                  const Qs = Zs().subarray(ws + Ks, ws + Ts);
+                  Ks += ms.encodeInto(ss, Qs).written, ws = fs(ws, Ts, Ks, 1) >>> 0
                 }
-                return OC = AC, aC
-              }(oC, JC.Bj1B, JC.zwKq),
-              AC = OC;
-            nC().setInt32(CC + 4, AC, !0), nC().setInt32(CC + 0, PC, !0)
+                return zs = Ks, ws
+              }(Ts, Es.PGq3, Es.QURJ),
+              Ks = zs;
+            Gs().setInt32(ss + 4, Ks, !0), Gs().setInt32(ss + 0, Ds, !0)
           },
-          QJWW: function(CC, DC) {
-            throw new Error(wC(CC, DC))
+          KiMQ: function(ss, Qs) {
+            throw new Error(Cs(ss, Qs))
           },
-          dcnI: function(CC, DC) {
-            return BC(CC).charCodeAt(DC >>> 0)
+          vyGW: function(ss, Qs) {
+            return Ls(ss).charCodeAt(Qs >>> 0)
           },
-          JGyR: function(CC, DC) {
-            console.error(wC(CC, DC))
+          a5je: function(ss, Qs) {
+            console.error(Cs(ss, Qs))
           },
-          T1GM: function(CC) {
-            return BC(CC).length
+          KJRQ: function(ss) {
+            return Ls(ss).length
           },
-          c6Sd: function(CC, DC) {
-            return XC(wC(CC, DC))
+          WZcD: function(ss, Qs) {
+            return es(Cs(ss, Qs))
           },
-          K3YP: function(CC) {
-            dC(CC)
+          XiQ5: function(ss) {
+            Is(ss)
           }
         }
       }
     }
-    Symbol.dispose && (aC.prototype[Symbol.dispose] = aC.prototype.free);
-    const iC = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (ws.prototype[Symbol.dispose] = ws.prototype.free);
+    const ys = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((CC => JC.DjIh(CC, 1)));
+    } : new FinalizationRegistry((ss => Es.REwj(ss, 1)));
 
-    function XC(CC) {
-      ZC === sC.length && sC.push(sC.length + 1);
-      const DC = ZC;
-      return ZC = sC[DC], sC[DC] = CC, DC
+    function es(ss) {
+      ts === ds.length && ds.push(ds.length + 1);
+      const Qs = ts;
+      return ts = ds[Qs], ds[Qs] = ss, Qs
     }
 
-    function RC(CC, DC) {
-      CC >>>= 0;
-      const lC = nC(),
-        oC = [];
-      for (let aC = CC; aC < CC + 4 * DC; aC += 4) oC.push(dC(lC.getUint32(aC, !0)));
-      return oC
+    function ns(ss, Qs) {
+      ss >>>= 0;
+      const fs = Gs(),
+        Ts = [];
+      for (let ws = ss; ws < ss + 4 * Qs; ws += 4) Ts.push(Is(fs.getUint32(ws, !0)));
+      return Ts
     }
 
-    function EC(CC, DC) {
-      return CC >>>= 0, SC().subarray(CC / 1, CC / 1 + DC)
+    function Ns(ss, Qs) {
+      return ss >>>= 0, Zs().subarray(ss / 1, ss / 1 + Qs)
     }
-    let xC = null;
+    let cs = null;
 
-    function nC() {
-      return null !== xC && xC.buffer === JC.memory.buffer || (xC = new DataView(JC.memory.buffer)), xC
+    function Gs() {
+      return null !== cs && cs.buffer === Es.memory.buffer || (cs = new DataView(Es.memory.buffer)), cs
     }
 
-    function wC(CC, DC) {
-      return function(CC, DC) {
-        eC += DC, eC >= IC && (MC = new TextDecoder("utf-8", {
+    function Cs(ss, Qs) {
+      return function(ss, Qs) {
+        qs += Qs, qs >= xs && (ps = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), MC.decode(), eC = DC);
-        return MC.decode(SC().subarray(CC, CC + DC))
-      }(CC >>> 0, DC)
+        }), ps.decode(), qs = Qs);
+        return ps.decode(Zs().subarray(ss, ss + Qs))
+      }(ss >>> 0, Qs)
     }
-    let uC = null;
-    let jC = null;
+    let ks = null;
+    let hs = null;
 
-    function SC() {
-      return null !== jC && 0 !== jC.byteLength || (jC = new Uint8Array(JC.memory.buffer)), jC
-    }
-
-    function BC(CC) {
-      return sC[CC]
-    }
-    let sC = new Array(1024).fill(void 0);
-    sC.push(void 0, null, !0, !1);
-    let ZC = sC.length;
-
-    function UC(CC, DC) {
-      const lC = DC(4 * CC.length, 4) >>> 0;
-      return (null !== uC && 0 !== uC.byteLength || (uC = new Uint32Array(JC.memory.buffer)), uC).set(CC, lC / 4), OC = CC.length, lC
+    function Zs() {
+      return null !== hs && 0 !== hs.byteLength || (hs = new Uint8Array(Es.memory.buffer)), hs
     }
 
-    function TC(CC, DC) {
-      const lC = DC(4 * CC.length, 4) >>> 0,
-        oC = nC();
-      for (let aC = 0; aC < CC.length; aC++) oC.setUint32(lC + 4 * aC, XC(CC[aC]), !0);
-      return OC = CC.length, lC
+    function Ls(ss) {
+      return ds[ss]
+    }
+    let ds = new Array(1024).fill(void 0);
+    ds.push(void 0, null, !0, !1);
+    let ts = ds.length;
+
+    function rs(ss, Qs) {
+      const fs = Qs(4 * ss.length, 4) >>> 0;
+      return (null !== ks && 0 !== ks.byteLength || (ks = new Uint32Array(Es.memory.buffer)), ks).set(ss, fs / 4), zs = ss.length, fs
     }
 
-    function dC(CC) {
-      const DC = BC(CC);
-      return function(CC) {
-        CC < 1028 || (sC[CC] = ZC, ZC = CC)
-      }(CC), DC
+    function us(ss, Qs) {
+      const fs = Qs(4 * ss.length, 4) >>> 0,
+        Ts = Gs();
+      for (let ws = 0; ws < ss.length; ws++) Ts.setUint32(fs + 4 * ws, es(ss[ws]), !0);
+      return zs = ss.length, fs
     }
-    let MC = new TextDecoder("utf-8", {
+
+    function Is(ss) {
+      const Qs = Ls(ss);
+      return function(ss) {
+        ss < 1028 || (ds[ss] = ts, ts = ss)
+      }(ss), Qs
+    }
+    let ps = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    MC.decode();
-    const IC = 2146435072;
-    let eC = 0;
-    const qC = new TextEncoder;
-    "encodeInto" in qC || (qC.encodeInto = function(CC, DC) {
-      const lC = qC.encode(CC);
-      return DC.set(lC), {
-        read: CC.length,
-        written: lC.length
+    ps.decode();
+    const xs = 2146435072;
+    let qs = 0;
+    const ms = new TextEncoder;
+    "encodeInto" in ms || (ms.encodeInto = function(ss, Qs) {
+      const fs = ms.encode(ss);
+      return Qs.set(fs), {
+        read: ss.length,
+        written: fs.length
       }
     });
-    let tC, FC, JC, OC = 0;
+    let is, Vs, Es, zs = 0;
 
-    function VC(CC, DC) {
-      return FC = CC, JC = CC.exports, tC = DC, xC = null, uC = null, jC = null, JC.QpRq(), JC
+    function Ys(ss, Qs) {
+      return Vs = ss, Es = ss.exports, is = Qs, cs = null, ks = null, hs = null, Es.gkNq(), Es
     }
 
-    function HC(CC) {
-      if (void 0 !== JC) return JC;
-      void 0 !== CC && (Object.getPrototypeOf(CC) === Object.prototype ? ({
-        module: CC
-      } = CC) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const DC = yC();
-      CC instanceof WebAssembly.Module || (CC = new WebAssembly.Module(CC));
-      return VC(new WebAssembly.Instance(CC, DC), CC)
+    function gs(ss) {
+      if (void 0 !== Es) return Es;
+      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
+        module: ss
+      } = ss) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const Qs = Ms();
+      ss instanceof WebAssembly.Module || (ss = new WebAssembly.Module(ss));
+      return Ys(new WebAssembly.Instance(ss, Qs), ss)
     }
-    async function WC(CC) {
-      if (void 0 !== JC) return JC;
-      void 0 !== CC && (Object.getPrototypeOf(CC) === Object.prototype ? ({
-        module_or_path: CC
-      } = CC) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const DC = yC();
-      ("string" === typeof CC || "function" === typeof Request && CC instanceof Request || "function" === typeof URL && CC instanceof URL) && (CC = fetch(CC));
+    async function bs(ss) {
+      if (void 0 !== Es) return Es;
+      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
+        module_or_path: ss
+      } = ss) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const Qs = Ms();
+      ("string" === typeof ss || "function" === typeof Request && ss instanceof Request || "function" === typeof URL && ss instanceof URL) && (ss = fetch(ss));
       const {
-        instance: lC,
-        module: oC
-      } = await async function(CC, DC) {
-        if ("function" === typeof Response && CC instanceof Response) {
-          if (!CC.ok) throw new Error(`failed to fetch Wasm: ${CC.status} ${CC.statusText} fetching '${CC.url}'`);
+        instance: fs,
+        module: Ts
+      } = await async function(ss, Qs) {
+        if ("function" === typeof Response && ss instanceof Response) {
+          if (!ss.ok) throw new Error(`failed to fetch Wasm: ${ss.status} ${ss.statusText} fetching '${ss.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(CC, DC)
-          } catch (lC) {
-            if (! function(CC) {
-                switch (CC) {
+            return await WebAssembly.instantiateStreaming(ss, Qs)
+          } catch (fs) {
+            if (! function(ss) {
+                switch (ss) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(CC.type) || "application/wasm" === CC.headers.get("Content-Type")) throw lC;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", lC)
+              }(ss.type) || "application/wasm" === ss.headers.get("Content-Type")) throw fs;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", fs)
           }
-          const oC = await CC.arrayBuffer();
-          return await WebAssembly.instantiate(oC, DC)
+          const Ts = await ss.arrayBuffer();
+          return await WebAssembly.instantiate(Ts, Qs)
         } {
-          const lC = await WebAssembly.instantiate(CC, DC);
-          return lC instanceof WebAssembly.Instance ? {
-            instance: lC,
-            module: CC
-          } : lC
+          const fs = await WebAssembly.instantiate(ss, Qs);
+          return fs instanceof WebAssembly.Instance ? {
+            instance: fs,
+            module: ss
+          } : fs
         }
-      }(await CC, DC);
-      return VC(lC, oC)
+      }(await ss, Qs);
+      return Ys(fs, Ts)
     }
-    var mC = lC(2571),
-      fC = lC(7854);
-    class GC extends Error {
+    var Ws = fs(2457),
+      Xs = fs(7785);
+    class Rs extends Error {
       stage;
-      constructor(CC, DC) {
-        super((0, mC.K)(CC, DC), {
-          cause: DC
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = CC
+      constructor(ss, Qs) {
+        super((0, Ws.D)(ss, Qs), {
+          cause: Qs
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = ss
       }
     }
-    let gC = null,
-      zC = null;
+    let Ps = null,
+      os = null;
 
-    function YC() {
-      return gC ? Promise.resolve(gC) : (zC || (zC = async function() {
-        let CC;
+    function Ss() {
+      return Ps ? Promise.resolve(Ps) : (os || (os = async function() {
+        let ss;
         try {
-          CC = await (0, mC.O)(new lC.U(lC(7860)), (0, fC.c)("bloxd_wasm_shader_pack"))
-        } catch (DC) {
-          throw new GC((0, mC.U)(DC), DC)
+          ss = await (0, Ws.F)(new fs.U(fs(7791)), (0, Xs.c)("bloxd_wasm_shader_pack"))
+        } catch (Qs) {
+          throw new Rs((0, Ws.N)(Qs), Qs)
         }
         try {
-          await WC({
-            module_or_path: CC
+          await bs({
+            module_or_path: ss
           })
-        } catch (DC) {
-          throw new GC("instantiate", DC)
+        } catch (Qs) {
+          throw new Rs("instantiate", Qs)
         }
-        return gC = oC, gC
-      }(), zC.then(void 0, (() => {
-        zC = null
-      }))), zC)
+        return Ps = Ts, Ps
+      }(), os.then(void 0, (() => {
+        os = null
+      }))), os)
     }
-    var NC = lC(7872);
+    var sQ = fs(7806);
 
-    function pC(CC) {
-      let [DC, lC, oC, aC] = CC;
-      const PC = {
-        file: DC,
-        line: lC,
-        message: oC
+    function QQ(ss) {
+      let [Qs, fs, Ts, ws] = ss;
+      const Ds = {
+        file: Qs,
+        line: fs,
+        message: Ts
       };
-      return aC && (PC.variants = aC.map(NC.f)), PC
+      return ws && (Ds.variants = ws.map(sQ.j)), Ds
     }
 
-    function CD(CC) {
-      return JSON.parse(CC).map(pC)
+    function fQ(ss) {
+      return JSON.parse(ss).map(QQ)
     }
 
-    function DD(CC, DC) {
-      if (!Number.isInteger(CC) || CC < 0 || CC > 4294967295) throw new Error(`${DC} ${CC} is not a whole number from 0 to 4294967295`);
-      return CC
+    function TQ(ss, Qs) {
+      if (!Number.isInteger(ss) || ss < 0 || ss > 4294967295) throw new Error(`${Qs} ${ss} is not a whole number from 0 to 4294967295`);
+      return ss
     }
 
-    function lD(CC) {
-      return [CC.named.map((CC => CC.name)), Uint32Array.from(CC.named, (CC => DD(CC.id, "Texture ID")))]
+    function wQ(ss) {
+      return [ss.named.map((ss => ss.name)), Uint32Array.from(ss.named, (ss => TQ(ss.id, "Texture ID")))]
     }
-    const oD = new WeakMap;
-    const aD = new WeakMap,
-      PD = new WeakSet;
+    const DQ = new WeakMap;
+    const KQ = new WeakMap,
+      lQ = new WeakSet;
 
-    function AD(CC, DC) {
-      if (PD.has(CC)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    function FQ(ss, Qs) {
+      if (lQ.has(ss)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
       try {
-        return DC()
-      } catch (lC) {
-        throw lC instanceof WebAssembly.RuntimeError && PD.add(CC), lC
+        return Qs()
+      } catch (fs) {
+        throw fs instanceof WebAssembly.RuntimeError && lQ.add(ss), fs
       }
     }
 
-    function KD(CC) {
-      let DC = aD.get(CC);
-      if (!DC) {
-        let lC, oC;
-        DC = {
-          FDC: (DC, lC) => AD(CC, (() => function(CC, DC, lC) {
-            const oC = CC.FDC(DC.map((CC => CC.path)), DC.map((CC => CC.source)), ...lD(lC), lC.aliases.map((CC => CC.name)), lC.aliases.map((CC => CC.texture)), lC.aliases.map((CC => CC.kind)));
-            let aC = !1;
+    function vQ(ss) {
+      let Qs = KQ.get(ss);
+      if (!Qs) {
+        let fs, Ts;
+        Qs = {
+          ffs: (Qs, fs) => FQ(ss, (() => function(ss, Qs, fs) {
+            const Ts = ss.ffs(Qs.map((ss => ss.path)), Qs.map((ss => ss.source)), ...wQ(fs), fs.aliases.map((ss => ss.name)), fs.aliases.map((ss => ss.texture)), fs.aliases.map((ss => ss.kind)));
+            let ws = !1;
             try {
-              const CC = oC.validationModuleCodes,
-                DC = Array.from(oC.validationModuleKeys, ((DC, lC) => ({
-                  key: (0, NC.f)(DC),
-                  code: CC[lC]
+              const ss = Ts.validationModuleCodes,
+                Qs = Array.from(Ts.validationModuleKeys, ((Qs, fs) => ({
+                  key: (0, sQ.j)(Qs),
+                  code: ss[fs]
                 }))),
-                lC = {
-                  errors: CD(oC.ULC),
-                  offInStrict: CD(oC.TLC),
-                  variants: (0, NC.c)(oC),
-                  validationModules: DC,
-                  features: oC.features
+                fs = {
+                  errors: fQ(Ts.SFs),
+                  offInStrict: fQ(Ts.Qvs),
+                  variants: (0, sQ.f)(Ts),
+                  validationModules: Qs,
+                  features: Ts.features
                 };
-              return DC.forEach(((CC, DC) => {
-                oD.set(CC, {
-                  pack: oC,
-                  index: DC
+              return Qs.forEach(((ss, Qs) => {
+                DQ.set(ss, {
+                  pack: Ts,
+                  index: Qs
                 })
-              })), aC = DC.length > 0, lC
+              })), ws = Qs.length > 0, fs
             } finally {
-              aC || oC.free()
+              ws || Ts.free()
             }
-          }(CC, DC, lC))),
-          mapValidationMessage: (DC, lC) => {
-            const oC = oD.get(DC);
-            if (!oC) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return pC(JSON.parse(AD(CC, (() => oC.pack.mapValidationMessage(oC.index, lC.lineNum, lC.linePos, lC.message, lC.type)))))
+          }(ss, Qs, fs))),
+          mapValidationMessage: (Qs, fs) => {
+            const Ts = DQ.get(Qs);
+            if (!Ts) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return QQ(JSON.parse(FQ(ss, (() => Ts.pack.mapValidationMessage(Ts.index, fs.lineNum, fs.linePos, fs.message, fs.type)))))
           },
-          BaC: DC => AD(CC, (() => function(CC, DC) {
-            const lC = new Int32Array(DC.length),
-              oC = [];
-            return DC.forEach(((CC, DC) => {
-              lC[DC] = CC.variants ? CC.variants.length : -1;
-              for (const lC of CC.variants ?? []) oC.push((0, NC.d)(lC))
-            })), CD(CC.BaC(DC.map((CC => CC.file)), Uint32Array.from(DC, (CC => DD(CC.line, "Diagnostic line"))), DC.map((CC => CC.message)), lC, Uint8Array.from(oC)))
-          }(CC, DC))),
-          tV: DC => AD(CC, (() => CC.tV(...lD(DC)))),
+          Sws: Qs => FQ(ss, (() => function(ss, Qs) {
+            const fs = new Int32Array(Qs.length),
+              Ts = [];
+            return Qs.forEach(((ss, Qs) => {
+              fs[Qs] = ss.variants ? ss.variants.length : -1;
+              for (const fs of ss.variants ?? []) Ts.push((0, sQ.h)(fs))
+            })), fQ(ss.Sws(Qs.map((ss => ss.file)), Uint32Array.from(Qs, (ss => TQ(ss.line, "Diagnostic line"))), Qs.map((ss => ss.message)), fs, Uint8Array.from(Ts)))
+          }(ss, Qs))),
+          Km: Qs => FQ(ss, (() => ss.Km(...wQ(Qs)))),
           get SHADER_PACK_HEADER_VERSION() {
-            return lC ??= AD(CC, (() => CC.sLC())), lC
+            return fs ??= FQ(ss, (() => ss.PFs())), fs
           },
           get DEFAULT_SHADER_PACK_FILES() {
-            return oC ??= AD(CC, (() => {
-              const DC = CC.jLC();
-              return CC.uLC().map(((CC, lC) => ({
-                path: CC,
-                source: DC[lC]
+            return Ts ??= FQ(ss, (() => {
+              const Qs = ss.WFs();
+              return ss.bFs().map(((ss, fs) => ({
+                path: ss,
+                source: Qs[fs]
               })))
-            })), oC
+            })), Ts
           },
-          ZLC: DC => AD(CC, (() => CC.ZLC(DC))),
-          resolveHeader: DC => AD(CC, (() => CC.BLC((0, NC.d)(DC)))),
-          SLC: () => AD(CC, (() => CC.SLC()))
-        }, aD.set(CC, DC)
+          oFs: Qs => FQ(ss, (() => ss.oFs(Qs))),
+          resolveHeader: Qs => FQ(ss, (() => ss.RFs((0, sQ.h)(Qs)))),
+          XFs: () => FQ(ss, (() => ss.XFs()))
+        }, KQ.set(ss, Qs)
       }
-      return DC
+      return Qs
     }
-    var LD = lC(4676),
-      vD = lC(346),
-      bD = lC(7869);
-    const cD = "bloxdShaderPackWasmFailureReported";
-    let hD = null;
+    var UQ = fs(4680),
+      HQ = fs(322),
+      aQ = fs(7797);
+    const BQ = "bloxdShaderPackWasmFailureReported";
+    let OQ = null;
 
-    function kD() {
-      return hD ??= async function() {
-        if ("undefined" === typeof WebAssembly) return QD("unsupported", "This browser has no WebAssembly"), null;
-        const CC = (0, bD.loadShaderPackTextures)().then((() => !0), (CC => (console.error("Could not load the shader pack textures, so shader packs can't run", CC), !1)));
+    function AQ() {
+      return OQ ??= async function() {
+        if ("undefined" === typeof WebAssembly) return MQ("unsupported", "This browser has no WebAssembly"), null;
+        const ss = (0, aQ.loadShaderPackTextures)().then((() => !0), (ss => (console.error("Could not load the shader pack textures, so shader packs can't run", ss), !1)));
         try {
-          await (0, vD.o)();
-          const DC = await async function() {
-            let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : YC;
-            return KD(await CC())
+          await (0, HQ.o)();
+          const Qs = await async function() {
+            let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ss;
+            return vQ(await ss())
           }();
-          return await CC ? DC : null
-        } catch (DC) {
-          const CC = DC instanceof Error ? DC.message : String(DC);
-          return QD(LD.d[DC instanceof GC ? DC.stage : "instantiate"], CC), null
+          return await ss ? Qs : null
+        } catch (Qs) {
+          const ss = Qs instanceof Error ? Qs.message : String(Qs);
+          return MQ(UQ.c[Qs instanceof Rs ? Qs.stage : "instantiate"], ss), null
         }
-      }(), hD
+      }(), OQ
     }
 
-    function QD(CC, DC) {
-      (0, LD.f)(cD, `Shader pack wasm ${CC}, so shader packs can't run: ${DC}`, DC, `shader_pack_${CC}`)
+    function MQ(ss, Qs) {
+      (0, UQ.g)(BQ, `Shader pack wasm ${ss}, so shader packs can't run: ${Qs}`, Qs, `shader_pack_${ss}`)
     }
   },
-  7860: (CC, DC, lC) => {
-    CC.exports = lC.p + "static/media/bloxd_wasm_shader_pack_bg.d2e259f280bda887af27.wasm"
+  7791: (ss, Qs, fs) => {
+    ss.exports = fs.p + "static/media/bloxd_wasm_shader_pack_bg.73237b2ef60b14caf078.wasm"
   },
-  7854: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
+  7785: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ks
     });
-    var oC = lC(2571);
-    const aC = {
-      bloxd_wasm: () => "57affc645eb6053e64287e9ca4266565d4c6cab41eda46e2c12704568e4f925f",
-      bloxd_wasm_client: () => "63e687a46fcfbebea5ec1a240956dc4beff5b2fa2856b469e8e5f379fd59b927",
-      bloxd_wasm_workers: () => "2c28f77a3735be9879fc0b8828b642440da2cfb598522a965aae7537d6592810",
-      bloxd_wasm_models: () => "7c5724e7c948fa73d91ccfe6cf1dbbe2febe5c9a9e2975221303ac6ced98f0d2",
-      bloxd_wasm_webgpu: () => "9434e63f3e1e1f4481f43f8b131d78a077f9112aa318e0bb8ca2f3fc3559af61",
-      bloxd_wasm_webgl: () => "654a653724856e91e1772969e53cf3b9a127767659ed83aaac450586d1e51c8d",
-      bloxd_wasm_webgl1: () => "8c67b3cbf53c57cccde40b3879d6ef8661126fb21ad96204ecd6da977263e398",
-      bloxd_wasm_replay: () => "fb259fcfcf4d82a96a1f9ae5ed875131c0db07a21a2658895890b1dc84daab3c",
-      bloxd_wasm_recorder: () => "3d7629f83c1aee3287684263fcabea5cfff9ee892d97e0fce8d13617935f2b8b",
-      bloxd_wasm_anim: () => "18e11094c7065d580b3ba6ef75f50eedad610a419fb1120745625381f2b611c7",
-      bloxd_wasm_textures: () => "3aaefb0d8067bbd6895e0bf4a615f554ec8f1484641edc1e013ec6c29b274c75",
-      bloxd_wasm_shader_pack: () => "973e5c3dc18716af02b1836f182449240b2dc944b40fa73549b69662760c196e"
+    var Ts = fs(2457);
+    const ws = {
+      bloxd_wasm: () => "8927a0f16150c65f747a96f466b449a982dacb9f4a98392336020af2723fdbac",
+      bloxd_wasm_client: () => "709374483399e47b3811a4721f728dce1852b3a335da52bdfaaf4e96d9cd9144",
+      bloxd_wasm_workers: () => "c9626ac5baded6e9506c3f58a9aa89ee959b55285292dc214b154762a0b0b946",
+      bloxd_wasm_models: () => "340731d848029e512f0653bc716db991f8244735cccbfda6a491a1e29e05c456",
+      bloxd_wasm_webgpu: () => "3db81f0d8fcd8737364376021ae144312ef87e88a9770dc0429f3749cbd13337",
+      bloxd_wasm_webgl: () => "cf4060d31bcf3cb20497230438f4475d7ee2cefb01d2d71292bd27f280af6420",
+      bloxd_wasm_webgl1: () => "38771817c517e2137d07e41c0a783b7d8130972203e1ccc0ced933ef4470ff67",
+      bloxd_wasm_replay: () => "d2b96004cd5ded153a37d093b00bd813c10b62302484cd051e449df1c00e64a1",
+      bloxd_wasm_recorder: () => "b1076587c7cfe693a00c4b57de5524566c3c010833eacc56ec654c768c5fa3cd",
+      bloxd_wasm_anim: () => "efb39f1827bd956b52557ff357e3a08cbb2ef08dcd10c8292ca17f6f096dd5b0",
+      bloxd_wasm_textures: () => "fb24f6f558c969d5dfc29dde4b76dca32669f968a8ceb9f543708b0f9bd130f0",
+      bloxd_wasm_shader_pack: () => "12bc5f8c967f0781ede41d850b898845bac7d3a01c0c261c8b9bee04a53a15bb"
     };
-    var PC = lC(5801);
+    var Ds = fs(5802);
 
-    function AC(CC) {
-      const DC = Object.prototype.hasOwnProperty.call(aC, CC) ? aC[CC]() : void 0;
-      if (void 0 !== DC) return {
-        sha256: DC,
-        onMismatch: PC.z
+    function Ks(ss) {
+      const Qs = Object.prototype.hasOwnProperty.call(ws, ss) ? ws[ss]() : void 0;
+      if (void 0 !== Qs) return {
+        sha256: Qs,
+        onMismatch: Ds.y
       };
-      throw new oC.j(`${CC} has no release digest, so this build refuses it`)
+      throw new Ts.h(`${ss} has no release digest, so this build refuses it`)
     }
   },
-  7872: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => EC,
-      c: () => xC,
-      d: () => XC,
-      f: () => iC
+  7806: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ns,
+      f: () => cs,
+      h: () => es,
+      j: () => ys
     });
-    var oC = lC(7874);
-    const aC = 6,
-      PC = 3,
-      AC = 1,
-      KC = 2,
-      LC = 4,
-      vC = 8,
-      bC = 16,
-      cC = 32,
-      hC = 64,
-      kC = 128,
-      QC = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight"];
+    var Ts = fs(7812);
+    const ws = 6,
+      Ds = 3,
+      Ks = 1,
+      ls = 2,
+      Fs = 4,
+      vs = 8,
+      Us = 16,
+      Hs = 32,
+      as = 64,
+      Bs = 128,
+      Os = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight"];
 
-    function rC(CC) {
-      if (!CC) return 0;
-      const DC = QC.indexOf(CC);
-      if (DC <= 0) throw new Error(`"${CC}" is not a shader pack hook function`);
-      return DC
+    function As(ss) {
+      if (!ss) return 0;
+      const Qs = Os.indexOf(ss);
+      if (Qs <= 0) throw new Error(`"${ss}" is not a shader pack hook function`);
+      return Qs
     }
 
-    function yC(CC) {
-      if (0 === CC) return null;
-      const DC = QC[CC];
-      if (void 0 === DC) throw new Error(`${CC} is not a shader pack hook function id`);
-      return DC
+    function Ms(ss) {
+      if (0 === ss) return null;
+      const Qs = Os[ss];
+      if (void 0 === Qs) throw new Error(`${ss} is not a shader pack hook function id`);
+      return Qs
     }
 
-    function iC(CC) {
-      const DC = oC.d.length;
+    function ys(ss) {
+      const Qs = Ts.b.length;
       return {
-        strict: CC >= DC,
-        program: oC.d[CC % DC]
+        strict: ss >= Qs,
+        program: Ts.b[ss % Qs]
       }
     }
 
-    function XC(CC) {
-      return Number(CC.strict) * oC.d.length + oC.d.indexOf(CC.program)
+    function es(ss) {
+      return Number(ss.strict) * Ts.b.length + Ts.b.indexOf(ss.program)
     }
 
-    function RC(CC) {
-      return "" === CC ? [] : CC.split(" ")
+    function ns(ss) {
+      return "" === ss ? [] : ss.split(" ")
     }
 
-    function EC(CC) {
-      const DC = {
-        variantFlags: new Uint8Array(aC),
-        hooks: new Uint8Array(aC * PC),
-        moduleCodes: Array(aC).fill(""),
-        reads: Array(2 * aC).fill("")
+    function Ns(ss) {
+      const Qs = {
+        variantFlags: new Uint8Array(ws),
+        hooks: new Uint8Array(ws * Ds),
+        moduleCodes: Array(ws).fill(""),
+        reads: Array(2 * ws).fill("")
       };
-      for (const lC of CC) {
-        const CC = XC(lC.key),
-          oC = (CC, DC) => null === lC.hooks.surface || lC.reads.fragment.includes(CC) ? 0 : DC;
-        DC.variantFlags[CC] = (lC.sceneDepth ? AC : 0) | (lC.movesVertices ? KC : 0) | (lC.sunShadow ? LC : 0) | (lC.airShadow ? vC : 0) | (lC.discards ? bC : 0) | oC("localPosition", cC) | oC("enchantSpeed", hC) | oC("enchantTier", kC), DC.hooks[CC * PC] = rC(lC.hooks.vertex), DC.hooks[CC * PC + 1] = rC(lC.hooks.surface), DC.hooks[CC * PC + 2] = rC(lC.hooks.light), DC.moduleCodes[CC] = lC.moduleCode, DC.reads[2 * CC] = lC.reads.vertex.join(" "), DC.reads[2 * CC + 1] = lC.reads.fragment.join(" ")
+      for (const fs of ss) {
+        const ss = es(fs.key),
+          Ts = (ss, Qs) => null === fs.hooks.surface || fs.reads.fragment.includes(ss) ? 0 : Qs;
+        Qs.variantFlags[ss] = (fs.sceneDepth ? Ks : 0) | (fs.movesVertices ? ls : 0) | (fs.sunShadow ? Fs : 0) | (fs.airShadow ? vs : 0) | (fs.discards ? Us : 0) | Ts("localPosition", Hs) | Ts("enchantSpeed", as) | Ts("enchantTier", Bs), Qs.hooks[ss * Ds] = As(fs.hooks.vertex), Qs.hooks[ss * Ds + 1] = As(fs.hooks.surface), Qs.hooks[ss * Ds + 2] = As(fs.hooks.light), Qs.moduleCodes[ss] = fs.moduleCode, Qs.reads[2 * ss] = fs.reads.vertex.join(" "), Qs.reads[2 * ss + 1] = fs.reads.fragment.join(" ")
       }
-      return DC
+      return Qs
     }
 
-    function xC(CC) {
+    function cs(ss) {
       const {
-        hooks: DC,
-        moduleCodes: lC,
-        reads: oC
-      } = CC;
-      return Array.from(CC.variantFlags, ((CC, aC) => {
-        const cC = aC * PC;
+        hooks: Qs,
+        moduleCodes: fs,
+        reads: Ts
+      } = ss;
+      return Array.from(ss.variantFlags, ((ss, ws) => {
+        const Hs = ws * Ds;
         return {
-          key: iC(aC),
+          key: ys(ws),
           hooks: {
-            vertex: yC(DC[cC]),
-            surface: yC(DC[cC + 1]),
-            light: yC(DC[cC + 2])
+            vertex: Ms(Qs[Hs]),
+            surface: Ms(Qs[Hs + 1]),
+            light: Ms(Qs[Hs + 2])
           },
-          moduleCode: lC[aC],
-          sceneDepth: 0 !== (CC & AC),
-          sunShadow: 0 !== (CC & LC),
-          airShadow: 0 !== (CC & vC),
-          movesVertices: 0 !== (CC & KC),
-          discards: 0 !== (CC & bC),
+          moduleCode: fs[ws],
+          sceneDepth: 0 !== (ss & Ks),
+          sunShadow: 0 !== (ss & Fs),
+          airShadow: 0 !== (ss & vs),
+          movesVertices: 0 !== (ss & ls),
+          discards: 0 !== (ss & Us),
           reads: {
-            vertex: RC(oC[2 * aC]),
-            fragment: RC(oC[2 * aC + 1])
+            vertex: ns(Ts[2 * ws]),
+            fragment: ns(Ts[2 * ws + 1])
           }
         }
       }))
     }
   },
-  7874: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => oC,
-      g: () => AC,
-      j: () => KC,
-      l: () => aC,
-      m: () => PC
+  7812: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ts,
+      d: () => Ks,
+      g: () => ls,
+      k: () => ws,
+      n: () => Ds
     });
-    const oC = ["terrain", "liquid", "model"];
+    const Ts = ["terrain", "liquid", "model"];
 
-    function aC() {
-      const CC = [];
-      for (const DC of [!1, !0])
-        for (const lC of oC) CC.push({
-          strict: DC,
-          program: lC
+    function ws() {
+      const ss = [];
+      for (const Qs of [!1, !0])
+        for (const fs of Ts) ss.push({
+          strict: Qs,
+          program: fs
         });
-      return CC
+      return ss
     }
 
-    function PC(CC) {
-      return `${CC.strict?"strict":"allow"}.${CC.program}`
+    function Ds(ss) {
+      return `${ss.strict?"strict":"allow"}.${ss.program}`
     }
 
-    function AC(CC) {
-      return !CC.hooks.vertex && !CC.hooks.surface && !CC.hooks.light
+    function Ks(ss) {
+      return !ss.hooks.vertex && !ss.hooks.surface && !ss.hooks.light
     }
 
-    function KC(CC, DC) {
-      return "off" !== DC && (null === CC || CC.some((CC => CC.key.strict === ("strict" === DC) && !AC(CC))))
+    function ls(ss, Qs) {
+      return "off" !== Qs && (null === ss || ss.some((ss => ss.key.strict === ("strict" === Qs) && !Ks(ss))))
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

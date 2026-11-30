@@ -1,157 +1,157 @@
 export const id = 243;
 export const ids = [243];
 export const modules = {
-  54361: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      loadGlbAsset: () => SD,
-      loadGlbTree: () => jD
+  54344: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      loadGlbAsset: () => LQ,
+      loadGlbTree: () => ZQ
     });
-    var oC = lC(40003),
-      aC = lC(157),
-      PC = lC(1323);
+    var Ts = fs(39913),
+      ws = fs(128),
+      Ds = fs(1279);
 
-    function AC(CC) {
-      return (0, aC.isDiscordClient)() ? `https://${PC.c.discordDomain}/${CC.href}` : CC.href
+    function Ks(ss) {
+      return (0, ws.isDiscordClient)() ? `https://${Ds.e.discordDomain}/${ss.href}` : ss.href
     }
-    const KC = {
-      scriptUrl: AC(new lC.U(lC(54369))),
-      wasmBinaryUrl: AC(new lC.U(lC(54375)))
+    const ls = {
+      scriptUrl: Ks(new fs.U(fs(54350))),
+      wasmBinaryUrl: Ks(new fs.U(fs(54359)))
     };
-    var LC = lC(2571),
-      vC = lC(37970),
-      bC = lC.n(vC);
+    var Fs = fs(2457),
+      vs = fs(37890),
+      Us = fs.n(vs);
 
-    function cC() {
-      return bC()('(()=>{class CC extends Error{}function DC(DC,lC){const oC=DC._malloc(lC);if(0===oC)throw new CC(`Draco: the decoder\'s heap refused ${lC} bytes`);return oC}function lC(lC,oC,aC,PC){let AC=null,KC=null,LC=null;try{AC=new lC.Decoder,KC=new lC.DecoderBuffer,KC.Init(oC,oC.byteLength);let vC=0;const bC=AC.GetEncodedGeometryType(KC);if(bC===lC.TRIANGULAR_MESH){const DC=new lC.Mesh;LC=DC;const oC=AC.DecodeBufferToMesh(KC,DC);if(!oC.ok()||0===DC.ptr)throw new CC(oC.error_msg());vC=3*DC.num_faces()}else{if(bC!==lC.POINT_CLOUD)throw new CC(`Draco: Cannot decode invalid geometry type ${bC}`);{const DC=new lC.PointCloud;LC=DC;const oC=AC.DecodeBufferToPointCloud(KC,DC);if(!oC.ok()||!DC.ptr)throw new CC(oC.error_msg())}}const cC=LC.num_points();if(cC!==PC.vertices||vC!==PC.indices)throw new CC(`Draco: decoded ${cC} vertices and ${vC} indices, the accessors declare ${PC.vertices} and ${PC.indices}`);const hC=function(CC){return{[CC.DT_FLOAT32]:Float32Array,[CC.DT_INT8]:Int8Array,[CC.DT_INT16]:Int16Array,[CC.DT_INT32]:Int32Array,[CC.DT_UINT8]:Uint8Array,[CC.DT_UINT16]:Uint16Array,[CC.DT_UINT32]:Uint32Array}}(lC),kC=[];for(const DC of Object.keys(aC)){const lC=aC[DC],oC=PC.components[DC],KC=AC.GetAttributeByUniqueId(LC,lC);if(!KC||0===KC.ptr)throw new CC(`Draco: no attribute with id ${lC} (${DC})`);const vC=KC.data_type();if(!hC[vC])throw new CC(`Draco: Cannot decode invalid data type ${vC}`);if(KC.num_components()!==oC)throw new CC(`Draco: ${DC} decodes to ${KC.num_components()} components, its accessor declares ${oC}`);kC.push([DC,KC,hC[vC]])}let QC=null;if(bC===lC.TRIANGULAR_MESH){const CC=4*vC,oC=DC(lC,CC);try{AC.GetTrianglesUInt32Array(LC,CC,oC),QC=new Uint32Array(vC),QC.set(new Uint32Array(lC.HEAPF32.buffer,oC,vC))}finally{lC._free(oC)}}const rC=[];for(const[CC,oC,aC]of kC){const PC=oC.num_components(),KC=cC*PC,vC=KC*aC.BYTES_PER_ELEMENT,bC=DC(lC,vC);try{AC.GetAttributeDataArrayForAllPoints(LC,oC,oC.data_type(),vC,bC),rC.push({kind:CC,data:new aC(lC.HEAPF32.buffer,bC,KC).slice(),size:PC,byteOffset:oC.byte_offset(),byteStride:oC.byte_stride(),normalized:oC.normalized()})}finally{lC._free(bC)}}return{indices:QC,attributes:rC,totalVertices:cC}}finally{LC&&lC.destroy(LC),KC&&lC.destroy(KC),AC&&lC.destroy(AC)}}const oC=self;let aC=null;self.onmessage=CC=>{let{data:DC}=CC;if("init"===DC.id){try{importScripts(DC.url),aC=DracoDecoderModule({wasmBinary:DC.wasmBinary}),oC.postMessage({id:"initDone"})}catch(vC){oC.postMessage({id:"initError",message:vC instanceof Error?vC.message:String(vC)})}return}const{seq:PC,data:AC,attributeIds:KC,expected:LC}=DC;aC?aC.then((CC=>{try{const DC=lC(CC,AC,KC,LC),aC=DC.attributes.map((CC=>CC.data.buffer));DC.indices&&aC.push(DC.indices.buffer),oC.postMessage({id:"decoded",seq:PC,...DC},aC)}catch(vC){oC.postMessage({id:"decodeError",seq:PC,message:vC instanceof Error?vC.message:String(vC)})}}),(CC=>{oC.postMessage({id:"decodeError",seq:PC,message:CC instanceof Error?CC.message:String(CC)})})):oC.postMessage({id:"decodeError",seq:PC,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, lC.p + "dracoDecode.worker.0c76b158.worker.js")
+    function Hs() {
+      return Us()('(()=>{class ss extends Error{}function Qs(Qs,fs){const Ts=Qs._malloc(fs);if(0===Ts)throw new ss(`Draco: the decoder\'s heap refused ${fs} bytes`);return Ts}function fs(fs,Ts,ws,Ds){let Ks=null,ls=null,Fs=null;try{Ks=new fs.Decoder,ls=new fs.DecoderBuffer,ls.Init(Ts,Ts.byteLength);let vs=0;const Us=Ks.GetEncodedGeometryType(ls);if(Us===fs.TRIANGULAR_MESH){const Qs=new fs.Mesh;Fs=Qs;const Ts=Ks.DecodeBufferToMesh(ls,Qs);if(!Ts.ok()||0===Qs.ptr)throw new ss(Ts.error_msg());vs=3*Qs.num_faces()}else{if(Us!==fs.POINT_CLOUD)throw new ss(`Draco: Cannot decode invalid geometry type ${Us}`);{const Qs=new fs.PointCloud;Fs=Qs;const Ts=Ks.DecodeBufferToPointCloud(ls,Qs);if(!Ts.ok()||!Qs.ptr)throw new ss(Ts.error_msg())}}const Hs=Fs.num_points();if(Hs!==Ds.vertices||vs!==Ds.indices)throw new ss(`Draco: decoded ${Hs} vertices and ${vs} indices, the accessors declare ${Ds.vertices} and ${Ds.indices}`);const as=function(ss){return{[ss.DT_FLOAT32]:Float32Array,[ss.DT_INT8]:Int8Array,[ss.DT_INT16]:Int16Array,[ss.DT_INT32]:Int32Array,[ss.DT_UINT8]:Uint8Array,[ss.DT_UINT16]:Uint16Array,[ss.DT_UINT32]:Uint32Array}}(fs),Bs=[];for(const Qs of Object.keys(ws)){const fs=ws[Qs],Ts=Ds.components[Qs],ls=Ks.GetAttributeByUniqueId(Fs,fs);if(!ls||0===ls.ptr)throw new ss(`Draco: no attribute with id ${fs} (${Qs})`);const vs=ls.data_type();if(!as[vs])throw new ss(`Draco: Cannot decode invalid data type ${vs}`);if(ls.num_components()!==Ts)throw new ss(`Draco: ${Qs} decodes to ${ls.num_components()} components, its accessor declares ${Ts}`);Bs.push([Qs,ls,as[vs]])}let Os=null;if(Us===fs.TRIANGULAR_MESH){const ss=4*vs,Ts=Qs(fs,ss);try{Ks.GetTrianglesUInt32Array(Fs,ss,Ts),Os=new Uint32Array(vs),Os.set(new Uint32Array(fs.HEAPF32.buffer,Ts,vs))}finally{fs._free(Ts)}}const As=[];for(const[ss,Ts,ws]of Bs){const Ds=Ts.num_components(),ls=Hs*Ds,vs=ls*ws.BYTES_PER_ELEMENT,Us=Qs(fs,vs);try{Ks.GetAttributeDataArrayForAllPoints(Fs,Ts,Ts.data_type(),vs,Us),As.push({kind:ss,data:new ws(fs.HEAPF32.buffer,Us,ls).slice(),size:Ds,byteOffset:Ts.byte_offset(),byteStride:Ts.byte_stride(),normalized:Ts.normalized()})}finally{fs._free(Us)}}return{indices:Os,attributes:As,totalVertices:Hs}}finally{Fs&&fs.destroy(Fs),ls&&fs.destroy(ls),Ks&&fs.destroy(Ks)}}const Ts=self;let ws=null;self.onmessage=ss=>{let{data:Qs}=ss;if("init"===Qs.id){try{importScripts(Qs.url),ws=DracoDecoderModule({wasmBinary:Qs.wasmBinary}),Ts.postMessage({id:"initDone"})}catch(vs){Ts.postMessage({id:"initError",message:vs instanceof Error?vs.message:String(vs)})}return}const{seq:Ds,data:Ks,attributeIds:ls,expected:Fs}=Qs;ws?ws.then((ss=>{try{const Qs=fs(ss,Ks,ls,Fs),ws=Qs.attributes.map((ss=>ss.data.buffer));Qs.indices&&ws.push(Qs.indices.buffer),Ts.postMessage({id:"decoded",seq:Ds,...Qs},ws)}catch(vs){Ts.postMessage({id:"decodeError",seq:Ds,message:vs instanceof Error?vs.message:String(vs)})}}),(ss=>{Ts.postMessage({id:"decodeError",seq:Ds,message:ss instanceof Error?ss.message:String(ss)})})):Ts.postMessage({id:"decodeError",seq:Ds,message:"Draco: the decoder module is not loaded"})}})();', "Worker", void 0, fs.p + "dracoDecode.worker.988bd199.worker.js")
     }
-    var hC = lC(125),
-      kC = lC(5424),
-      QC = lC(346);
-    const rC = 2;
-    const yC = 1e3;
-    let iC = null,
-      XC = null;
-    const RC = [],
-      EC = [];
-    let xC = 0;
-    const nC = {
+    var as = fs(101),
+      Bs = fs(5419),
+      Os = fs(322);
+    const As = 2;
+    const Ms = 1e3;
+    let ys = null,
+      es = null;
+    const ns = [],
+      Ns = [];
+    let cs = 0;
+    const Gs = {
       decodes: 0,
       workersStarted: 0,
       mostWorkers: 0
     };
-    let wC = null;
+    let Cs = null;
 
-    function uC() {
-      if (!iC) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
+    function ks() {
+      if (!ys) return Promise.reject(new Error("Draco: configureDracoPool was not called"));
       const {
-        scriptUrl: CC,
-        wasmBinaryUrl: DC
-      } = iC;
-      return XC ??= (0, LC.R)(DC), XC.catch((() => {
-        XC = null
-      })), nC.workersStarted++, Promise.all([XC, (0, QC.o)()]).then((DC => {
-        let [lC] = DC;
-        return new Promise(((DC, oC) => {
-          const aC = new cC;
-          aC.onerror = CC => {
-            aC.onmessage = null, aC.onerror = null, aC.terminate(), oC(new Error("Draco: the decode worker failed to start" + (CC.message ? `: ${CC.message}` : " (its script did not load)")))
-          }, aC.onmessage = CC => {
+        scriptUrl: ss,
+        wasmBinaryUrl: Qs
+      } = ys;
+      return es ??= (0, Fs.J)(Qs), es.catch((() => {
+        es = null
+      })), Gs.workersStarted++, Promise.all([es, (0, Os.o)()]).then((Qs => {
+        let [fs] = Qs;
+        return new Promise(((Qs, Ts) => {
+          const ws = new Hs;
+          ws.onerror = ss => {
+            ws.onmessage = null, ws.onerror = null, ws.terminate(), Ts(new Error("Draco: the decode worker failed to start" + (ss.message ? `: ${ss.message}` : " (its script did not load)")))
+          }, ws.onmessage = ss => {
             let {
-              data: lC
-            } = CC;
-            aC.onmessage = null, aC.onerror = null, "initDone" === lC.id ? DC(aC) : (aC.terminate(), oC(new Error(`Draco: ${"initError"===lC.id?lC.message:"the worker did not start"}`)))
+              data: fs
+            } = ss;
+            ws.onmessage = null, ws.onerror = null, "initDone" === fs.id ? Qs(ws) : (ws.terminate(), Ts(new Error(`Draco: ${"initError"===fs.id?fs.message:"the worker did not start"}`)))
           };
-          const PC = lC.slice().buffer,
-            AC = {
+          const Ds = fs.slice().buffer,
+            Ks = {
               id: "init",
-              url: CC,
-              wasmBinary: PC
+              url: ss,
+              wasmBinary: Ds
             };
-          aC.postMessage(AC, [PC])
+          ws.postMessage(Ks, [Ds])
         }))
       }))
     }
 
-    function jC(CC) {
-      const DC = RC.indexOf(CC); - 1 !== DC && RC.splice(DC, 1);
-      const lC = EC.shift();
-      lC && BC(lC)
+    function hs(ss) {
+      const Qs = ns.indexOf(ss); - 1 !== Qs && ns.splice(Qs, 1);
+      const fs = Ns.shift();
+      fs && Ls(fs)
     }
 
-    function SC(CC, DC) {
-      CC.busy = !0, CC.releaseTimer && (clearTimeout(CC.releaseTimer), CC.releaseTimer = null);
-      CC.worker.then((lC => {
-        const oC = xC++;
-        lC.onmessage = aC => {
+    function Zs(ss, Qs) {
+      ss.busy = !0, ss.releaseTimer && (clearTimeout(ss.releaseTimer), ss.releaseTimer = null);
+      ss.worker.then((fs => {
+        const Ts = cs++;
+        fs.onmessage = ws => {
           let {
-            data: PC
-          } = aC;
-          if (("decoded" === PC.id || "decodeError" === PC.id) && PC.seq === oC) {
-            if (lC.onmessage = null, lC.onerror = null, "decoded" === PC.id) return nC.decodes++, DC.resolve({
-              indices: PC.indices,
-              attributes: PC.attributes,
-              totalVertices: PC.totalVertices
+            data: Ds
+          } = ws;
+          if (("decoded" === Ds.id || "decodeError" === Ds.id) && Ds.seq === Ts) {
+            if (fs.onmessage = null, fs.onerror = null, "decoded" === Ds.id) return Gs.decodes++, Qs.resolve({
+              indices: Ds.indices,
+              attributes: Ds.attributes,
+              totalVertices: Ds.totalVertices
             }), void(() => {
-              const DC = EC.shift();
-              DC ? SC(CC, DC) : (CC.busy = !1, CC.releaseTimer = setTimeout((() => {
-                const DC = RC.indexOf(CC); - 1 !== DC && RC.splice(DC, 1), CC.worker.then((CC => {
-                  CC.terminate()
+              const Qs = Ns.shift();
+              Qs ? Zs(ss, Qs) : (ss.busy = !1, ss.releaseTimer = setTimeout((() => {
+                const Qs = ns.indexOf(ss); - 1 !== Qs && ns.splice(Qs, 1), ss.worker.then((ss => {
+                  ss.terminate()
                 }))
-              }), yC))
+              }), Ms))
             })();
-            lC.terminate(), DC.reject(new Error(PC.message)), jC(CC)
+            fs.terminate(), Qs.reject(new Error(Ds.message)), hs(ss)
           }
-        }, lC.onerror = oC => {
-          lC.onmessage = null, lC.onerror = null, lC.terminate(), DC.reject(new Error(`Draco: the decode worker failed: ${oC.message}`)), jC(CC)
+        }, fs.onerror = Ts => {
+          fs.onmessage = null, fs.onerror = null, fs.terminate(), Qs.reject(new Error(`Draco: the decode worker failed: ${Ts.message}`)), hs(ss)
         };
-        const aC = {
+        const ws = {
           id: "decode",
-          seq: oC,
-          data: DC.data,
-          attributeIds: DC.attributeIds,
-          expected: DC.expected
+          seq: Ts,
+          data: Qs.data,
+          attributeIds: Qs.attributeIds,
+          expected: Qs.expected
         };
-        lC.postMessage(aC, [DC.data.buffer])
-      }), (lC => {
-        DC.reject(lC instanceof Error ? lC : new Error(String(lC))), jC(CC)
+        fs.postMessage(ws, [Qs.data.buffer])
+      }), (fs => {
+        Qs.reject(fs instanceof Error ? fs : new Error(String(fs))), hs(ss)
       }))
     }
 
-    function BC(CC) {
-      const DC = RC.find((CC => !CC.busy));
-      if (DC) SC(DC, CC);
+    function Ls(ss) {
+      const Qs = ns.find((ss => !ss.busy));
+      if (Qs) Zs(Qs, ss);
       else {
-        if (wC ??= (0, kC.g)() ? 1 : function(CC, DC) {
-            const lC = CC ? Math.max(1, Math.min(Math.floor(.5 * CC), 4)) : 1;
-            return DC ? Math.min(lC, rC) : lC
-          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, hC.isMobile)()), RC.length < wC) {
-          const DC = {
-            worker: uC(),
+        if (Cs ??= (0, Bs.e)() ? 1 : function(ss, Qs) {
+            const fs = ss ? Math.max(1, Math.min(Math.floor(.5 * ss), 4)) : 1;
+            return Qs ? Math.min(fs, As) : fs
+          }("object" === typeof navigator ? navigator.hardwareConcurrency : void 0, (0, as.isMobile)()), ns.length < Cs) {
+          const Qs = {
+            worker: ks(),
             busy: !0,
             releaseTimer: null
           };
-          return RC.push(DC), nC.mostWorkers = Math.max(nC.mostWorkers, RC.length), void SC(DC, CC)
+          return ns.push(Qs), Gs.mostWorkers = Math.max(Gs.mostWorkers, ns.length), void Zs(Qs, ss)
         }
-        EC.push(CC)
+        Ns.push(ss)
       }
     }
 
-    function sC(CC, DC, lC) {
-      return new Promise(((oC, aC) => {
-        BC({
-          data: new Int8Array(CC.buffer, CC.byteOffset, CC.byteLength).slice(),
-          attributeIds: DC,
-          expected: lC,
-          resolve: oC,
-          reject: aC
+    function ds(ss, Qs, fs) {
+      return new Promise(((Ts, ws) => {
+        Ls({
+          data: new Int8Array(ss.buffer, ss.byteOffset, ss.byteLength).slice(),
+          attributeIds: Qs,
+          expected: fs,
+          resolve: Ts,
+          reject: ws
         })
       }))
     }
-    var ZC = lC(39441),
-      UC = lC(39458),
-      TC = lC(36004),
-      dC = lC(35997);
-    const MC = {
+    var ts = fs(39343),
+      rs = fs(39357),
+      us = fs(35892),
+      Is = fs(35886);
+    const ps = {
       index: -1,
       magFilter: void 0,
       minFilter: void 0,
@@ -159,323 +159,323 @@ export const modules = {
       wrapT: void 0
     };
 
-    function IC(CC) {
-      const DC = (0, dC.i)(CC.byteLength);
-      if (DC) throw new TC.n(DC);
+    function xs(ss) {
+      const Qs = (0, Is.l)(ss.byteLength);
+      if (Qs) throw new us.l(Qs);
       const {
-        json: lC,
-        bin: oC
-      } = (0, TC.w)(CC), aC = (0, dC.f)(lC, oC);
-      if (aC) throw new TC.n(aC);
+        json: fs,
+        bin: Ts
+      } = (0, us.w)(ss), ws = (0, Is.h)(fs, Ts);
+      if (ws) throw new us.l(ws);
       try {
-        return function(CC, DC) {
-          var lC, oC, aC, PC, AC, KC, LC, vC, bC, cC, hC, kC, QC, rC, yC;
-          const iC = new Map,
-            XC = lC => {
-              let oC = iC.get(lC);
-              if (!oC) {
-                var aC;
-                const PC = CC.bufferViews[lC],
-                  AC = null !== (aC = PC.byteOffset) && void 0 !== aC ? aC : 0;
-                oC = {
-                  index: lC,
-                  bytes: DC.subarray(AC, AC + PC.byteLength),
-                  byteStride: PC.byteStride
-                }, iC.set(lC, oC)
+        return function(ss, Qs) {
+          var fs, Ts, ws, Ds, Ks, ls, Fs, vs, Us, Hs, as, Bs, Os, As, Ms;
+          const ys = new Map,
+            es = fs => {
+              let Ts = ys.get(fs);
+              if (!Ts) {
+                var ws;
+                const Ds = ss.bufferViews[fs],
+                  Ks = null !== (ws = Ds.byteOffset) && void 0 !== ws ? ws : 0;
+                Ts = {
+                  index: fs,
+                  bytes: Qs.subarray(Ks, Ks + Ds.byteLength),
+                  byteStride: Ds.byteStride
+                }, ys.set(fs, Ts)
               }
-              return oC
+              return Ts
             },
-            RC = new Map,
-            EC = DC => {
-              let lC = RC.get(DC);
-              if (!lC) {
-                var oC;
-                const aC = CC.accessors[DC];
-                lC = {
-                  index: DC,
-                  count: aC.count,
-                  type: aC.type,
-                  numComponents: TC.p[aC.type],
-                  componentType: aC.componentType,
-                  normalized: null !== (oC = aC.normalized) && void 0 !== oC && oC,
-                  byteOffset: aC.byteOffset,
-                  bufferView: void 0 === aC.bufferView ? null : XC(aC.bufferView),
-                  min: aC.min,
-                  max: aC.max
-                }, RC.set(DC, lC)
+            ns = new Map,
+            Ns = Qs => {
+              let fs = ns.get(Qs);
+              if (!fs) {
+                var Ts;
+                const ws = ss.accessors[Qs];
+                fs = {
+                  index: Qs,
+                  count: ws.count,
+                  type: ws.type,
+                  numComponents: us.n[ws.type],
+                  componentType: ws.componentType,
+                  normalized: null !== (Ts = ws.normalized) && void 0 !== Ts && Ts,
+                  byteOffset: ws.byteOffset,
+                  bufferView: void 0 === ws.bufferView ? null : es(ws.bufferView),
+                  min: ws.min,
+                  max: ws.max
+                }, ns.set(Qs, fs)
               }
-              return lC
+              return fs
             },
-            xC = null !== (lC = null === (oC = CC.extensionsUsed) || void 0 === oC ? void 0 : oC.includes("KHR_draco_mesh_compression")) && void 0 !== lC && lC,
-            nC = (null !== (aC = CC.meshes) && void 0 !== aC ? aC : []).map(((DC, lC) => {
-              const oC = DC.primitives.map(((DC, lC) => {
-                var oC, aC, PC;
-                const AC = xC ? null === (oC = DC.extensions) || void 0 === oC ? void 0 : oC.KHR_draco_mesh_compression : void 0;
-                let KC = null;
-                const LC = [];
-                if (AC) {
-                  const lC = {
-                    vertices: CC.accessors[DC.attributes.POSITION].count,
-                    indices: void 0 === DC.indices ? 0 : CC.accessors[DC.indices].count,
+            cs = null !== (fs = null === (Ts = ss.extensionsUsed) || void 0 === Ts ? void 0 : Ts.includes("KHR_draco_mesh_compression")) && void 0 !== fs && fs,
+            Gs = (null !== (ws = ss.meshes) && void 0 !== ws ? ws : []).map(((Qs, fs) => {
+              const Ts = Qs.primitives.map(((Qs, fs) => {
+                var Ts, ws, Ds;
+                const Ks = cs ? null === (Ts = Qs.extensions) || void 0 === Ts ? void 0 : Ts.KHR_draco_mesh_compression : void 0;
+                let ls = null;
+                const Fs = [];
+                if (Ks) {
+                  const fs = {
+                    vertices: ss.accessors[Qs.attributes.POSITION].count,
+                    indices: void 0 === Qs.indices ? 0 : ss.accessors[Qs.indices].count,
                     components: {}
                   };
-                  KC = {
-                    bufferView: XC(AC.bufferView),
+                  ls = {
+                    bufferView: es(Ks.bufferView),
                     attributeIds: {},
                     normalized: {},
-                    expected: lC
+                    expected: fs
                   };
-                  for (const [oC, aC] of TC.h) {
-                    const PC = AC.attributes[oC];
-                    if (void 0 === PC) continue;
-                    KC.attributeIds[aC] = PC;
-                    const LC = DC.attributes[oC];
-                    var vC;
-                    if (void 0 !== LC) KC.normalized[aC] = null !== (vC = CC.accessors[LC].normalized) && void 0 !== vC && vC, lC.components[aC] = TC.p[CC.accessors[LC].type]
+                  for (const [Ts, ws] of us.g) {
+                    const Ds = Ks.attributes[Ts];
+                    if (void 0 === Ds) continue;
+                    ls.attributeIds[ws] = Ds;
+                    const Fs = Qs.attributes[Ts];
+                    var vs;
+                    if (void 0 !== Fs) ls.normalized[ws] = null !== (vs = ss.accessors[Fs].normalized) && void 0 !== vs && vs, fs.components[ws] = us.n[ss.accessors[Fs].type]
                   }
                 } else
-                  for (const [CC, bC] of TC.h) {
-                    const lC = DC.attributes[CC];
-                    void 0 !== lC && LC.push({
-                      semantic: CC,
-                      kind: bC,
-                      accessor: EC(lC)
+                  for (const [ss, Us] of us.g) {
+                    const fs = Qs.attributes[ss];
+                    void 0 !== fs && Fs.push({
+                      semantic: ss,
+                      kind: Us,
+                      accessor: Ns(fs)
                     })
                   }
                 return {
-                  index: lC,
-                  mode: null !== (aC = DC.mode) && void 0 !== aC ? aC : 4,
-                  attributes: LC,
-                  indices: AC || void 0 === DC.indices ? null : EC(DC.indices),
-                  position: void 0 === DC.attributes.POSITION ? null : EC(DC.attributes.POSITION),
-                  material: null !== (PC = DC.material) && void 0 !== PC ? PC : null,
-                  draco: KC
+                  index: fs,
+                  mode: null !== (ws = Qs.mode) && void 0 !== ws ? ws : 4,
+                  attributes: Fs,
+                  indices: Ks || void 0 === Qs.indices ? null : Ns(Qs.indices),
+                  position: void 0 === Qs.attributes.POSITION ? null : Ns(Qs.attributes.POSITION),
+                  material: null !== (Ds = Qs.material) && void 0 !== Ds ? Ds : null,
+                  draco: ls
                 }
               }));
               return {
-                index: lC,
-                name: DC.name,
-                primitives: oC,
-                extras: DC.extras
+                index: fs,
+                name: Qs.name,
+                primitives: Ts,
+                extras: Qs.extras
               }
             })),
-            wC = (null !== (PC = CC.nodes) && void 0 !== PC ? PC : []).map(((CC, DC) => {
-              var lC, oC;
+            Cs = (null !== (Ds = ss.nodes) && void 0 !== Ds ? Ds : []).map(((ss, Qs) => {
+              var fs, Ts;
               return {
-                index: DC,
-                name: CC.name,
-                children: null !== (lC = CC.children) && void 0 !== lC ? lC : [],
-                mesh: null !== (oC = CC.mesh) && void 0 !== oC ? oC : null,
-                translation: CC.translation,
-                rotation: CC.rotation,
-                scale: CC.scale,
-                hasCamera: void 0 !== CC.camera,
-                extras: CC.extras
+                index: Qs,
+                name: ss.name,
+                children: null !== (fs = ss.children) && void 0 !== fs ? fs : [],
+                mesh: null !== (Ts = ss.mesh) && void 0 !== Ts ? Ts : null,
+                translation: ss.translation,
+                rotation: ss.rotation,
+                scale: ss.scale,
+                hasCamera: void 0 !== ss.camera,
+                extras: ss.extras
               }
             })),
-            uC = null !== (AC = null === (KC = CC.extensionsUsed) || void 0 === KC ? void 0 : KC.includes("KHR_materials_unlit")) && void 0 !== AC && AC,
-            jC = null !== (LC = null === (vC = CC.extensionsUsed) || void 0 === vC ? void 0 : vC.includes("KHR_texture_transform")) && void 0 !== LC && LC,
-            SC = (null !== (bC = CC.materials) && void 0 !== bC ? bC : []).map(((CC, DC) => {
-              var lC, oC, aC, PC;
-              const AC = CC.pbrMetallicRoughness,
-                KC = null === AC || void 0 === AC ? void 0 : AC.baseColorTexture;
+            ks = null !== (Ks = null === (ls = ss.extensionsUsed) || void 0 === ls ? void 0 : ls.includes("KHR_materials_unlit")) && void 0 !== Ks && Ks,
+            hs = null !== (Fs = null === (vs = ss.extensionsUsed) || void 0 === vs ? void 0 : vs.includes("KHR_texture_transform")) && void 0 !== Fs && Fs,
+            Zs = (null !== (Us = ss.materials) && void 0 !== Us ? Us : []).map(((ss, Qs) => {
+              var fs, Ts, ws, Ds;
+              const Ks = ss.pbrMetallicRoughness,
+                ls = null === Ks || void 0 === Ks ? void 0 : Ks.baseColorTexture;
               return {
-                index: DC,
-                name: CC.name,
-                extras: CC.extras,
-                unlit: uC && void 0 !== (null === (lC = CC.extensions) || void 0 === lC ? void 0 : lC.KHR_materials_unlit),
-                pbr: AC ? {
-                  baseColorFactor: AC.baseColorFactor,
-                  metallicFactor: AC.metallicFactor,
-                  roughnessFactor: AC.roughnessFactor
+                index: Qs,
+                name: ss.name,
+                extras: ss.extras,
+                unlit: ks && void 0 !== (null === (fs = ss.extensions) || void 0 === fs ? void 0 : fs.KHR_materials_unlit),
+                pbr: Ks ? {
+                  baseColorFactor: Ks.baseColorFactor,
+                  metallicFactor: Ks.metallicFactor,
+                  roughnessFactor: Ks.roughnessFactor
                 } : null,
-                baseColorTexture: KC ? {
-                  texture: KC.index,
-                  transform: jC && (null === (oC = KC.extensions) || void 0 === oC ? void 0 : oC.KHR_texture_transform) || null
+                baseColorTexture: ls ? {
+                  texture: ls.index,
+                  transform: hs && (null === (Ts = ls.extensions) || void 0 === Ts ? void 0 : Ts.KHR_texture_transform) || null
                 } : null,
-                emissiveFactor: CC.emissiveFactor,
-                alphaMode: null !== (aC = CC.alphaMode) && void 0 !== aC ? aC : "OPAQUE",
-                alphaCutoff: CC.alphaCutoff,
-                doubleSided: null !== (PC = CC.doubleSided) && void 0 !== PC && PC
+                emissiveFactor: ss.emissiveFactor,
+                alphaMode: null !== (ws = ss.alphaMode) && void 0 !== ws ? ws : "OPAQUE",
+                alphaCutoff: ss.alphaCutoff,
+                doubleSided: null !== (Ds = ss.doubleSided) && void 0 !== Ds && Ds
               }
             })),
-            BC = (null !== (cC = CC.textures) && void 0 !== cC ? cC : []).map(((DC, lC) => {
-              var oC, aC;
-              const PC = void 0 === DC.sampler ? MC : {
-                index: DC.sampler,
-                ...null === (oC = CC.samplers) || void 0 === oC ? void 0 : oC[DC.sampler]
+            Ls = (null !== (Hs = ss.textures) && void 0 !== Hs ? Hs : []).map(((Qs, fs) => {
+              var Ts, ws;
+              const Ds = void 0 === Qs.sampler ? ps : {
+                index: Qs.sampler,
+                ...null === (Ts = ss.samplers) || void 0 === Ts ? void 0 : Ts[Qs.sampler]
               };
               return {
-                index: lC,
+                index: fs,
                 sampler: {
-                  index: PC.index,
-                  magFilter: PC.magFilter,
-                  minFilter: PC.minFilter,
-                  wrapS: PC.wrapS,
-                  wrapT: PC.wrapT
+                  index: Ds.index,
+                  magFilter: Ds.magFilter,
+                  minFilter: Ds.minFilter,
+                  wrapS: Ds.wrapS,
+                  wrapT: Ds.wrapT
                 },
-                image: null !== (aC = DC.source) && void 0 !== aC ? aC : -1
+                image: null !== (ws = Qs.source) && void 0 !== ws ? ws : -1
               }
             })),
-            sC = (null !== (hC = CC.images) && void 0 !== hC ? hC : []).map(((CC, DC) => ({
-              index: DC,
-              name: CC.name,
-              mimeType: CC.mimeType,
-              bufferView: XC(CC.bufferView)
+            ds = (null !== (as = ss.images) && void 0 !== as ? as : []).map(((ss, Qs) => ({
+              index: Qs,
+              name: ss.name,
+              mimeType: ss.mimeType,
+              bufferView: es(ss.bufferView)
             }))),
-            ZC = null !== (kC = (0, TC.u)(CC)) && void 0 !== kC ? kC : 0;
+            ts = null !== (Bs = (0, us.t)(ss)) && void 0 !== Bs ? Bs : 0;
           return {
-            json: CC,
-            rootNodes: null !== (QC = null === (rC = CC.scenes) || void 0 === rC || null === (yC = rC[ZC]) || void 0 === yC ? void 0 : yC.nodes) && void 0 !== QC ? QC : [],
-            nodes: wC,
-            meshes: nC,
-            materials: SC,
-            textures: BC,
-            images: sC
+            json: ss,
+            rootNodes: null !== (Os = null === (As = ss.scenes) || void 0 === As || null === (Ms = As[ts]) || void 0 === Ms ? void 0 : Ms.nodes) && void 0 !== Os ? Os : [],
+            nodes: Cs,
+            meshes: Gs,
+            materials: Zs,
+            textures: Ls,
+            images: ds
           }
-        }(lC, oC)
-      } catch (PC) {
-        throw PC instanceof TC.j ? PC : new TC.j(`reading the GLB failed: ${PC instanceof Error?PC.message:String(PC)}`)
+        }(fs, Ts)
+      } catch (Ds) {
+        throw Ds instanceof us.i ? Ds : new us.i(`reading the GLB failed: ${Ds instanceof Error?Ds.message:String(Ds)}`)
       }
     }
-    async function eC(CC, DC) {
-      var lC, oC;
-      const aC = CC.draco;
-      if (!aC) throw new TC.j("not a Draco primitive");
-      let PC;
+    async function qs(ss, Qs) {
+      var fs, Ts;
+      const ws = ss.draco;
+      if (!ws) throw new us.i("not a Draco primitive");
+      let Ds;
       try {
-        PC = await DC(aC.bufferView.bytes, aC.attributeIds, aC.expected)
-      } catch (vC) {
-        throw new TC.j(`Draco decoding failed: ${vC instanceof Error?vC.message:String(vC)}`)
+        Ds = await Qs(ws.bufferView.bytes, ws.attributeIds, ws.expected)
+      } catch (vs) {
+        throw new us.i(`Draco decoding failed: ${vs instanceof Error?vs.message:String(vs)}`)
       }
       const {
-        vertices: AC,
-        indices: KC,
-        components: LC
-      } = aC.expected;
-      if (PC.totalVertices !== AC || (null !== (lC = null === (oC = PC.indices) || void 0 === oC ? void 0 : oC.length) && void 0 !== lC ? lC : 0) !== KC || PC.attributes.some((CC => CC.size !== LC[CC.kind] || CC.data.length !== AC * CC.size))) throw new TC.j("Draco decoding gave other counts than the accessors declare");
-      for (const bC of PC.attributes) {
-        const CC = aC.normalized[bC.kind];
-        void 0 !== CC && (bC.normalized = CC)
+        vertices: Ks,
+        indices: ls,
+        components: Fs
+      } = ws.expected;
+      if (Ds.totalVertices !== Ks || (null !== (fs = null === (Ts = Ds.indices) || void 0 === Ts ? void 0 : Ts.length) && void 0 !== fs ? fs : 0) !== ls || Ds.attributes.some((ss => ss.size !== Fs[ss.kind] || ss.data.length !== Ks * ss.size))) throw new us.i("Draco decoding gave other counts than the accessors declare");
+      for (const Us of Ds.attributes) {
+        const ss = ws.normalized[Us.kind];
+        void 0 !== ss && (Us.normalized = ss)
       }
-      return PC
+      return Ds
     }
-    const qC = new WeakMap;
+    const ms = new WeakMap;
 
-    function tC(CC, DC) {
-      var lC;
-      const oC = null !== (lC = qC.get(CC)) && void 0 !== lC ? lC : DC(CC);
-      return qC.set(CC, oC), oC
-    }
-
-    function FC(CC) {
-      const DC = CC.bufferView,
-        lC = 5125 === CC.componentType ? Uint32Array : Uint16Array,
-        oC = DC.bytes.buffer,
-        aC = DC.bytes.byteOffset + (CC.byteOffset || 0);
-      return aC % lC.BYTES_PER_ELEMENT !== 0 ? new lC(oC.slice(aC, aC + CC.count * lC.BYTES_PER_ELEMENT), 0) : new lC(oC, aC, CC.count)
+    function is(ss, Qs) {
+      var fs;
+      const Ts = null !== (fs = ms.get(ss)) && void 0 !== fs ? fs : Qs(ss);
+      return ms.set(ss, Ts), Ts
     }
 
-    function JC(CC, DC) {
-      if (CC.min && CC.max) return [new Float64Array(CC.min), new Float64Array(CC.max)];
-      const lC = DC.find((CC => {
+    function Vs(ss) {
+      const Qs = ss.bufferView,
+        fs = 5125 === ss.componentType ? Uint32Array : Uint16Array,
+        Ts = Qs.bytes.buffer,
+        ws = Qs.bytes.byteOffset + (ss.byteOffset || 0);
+      return ws % fs.BYTES_PER_ELEMENT !== 0 ? new fs(Ts.slice(ws, ws + ss.count * fs.BYTES_PER_ELEMENT), 0) : new fs(Ts, ws, ss.count)
+    }
+
+    function Es(ss, Qs) {
+      if (ss.min && ss.max) return [new Float64Array(ss.min), new Float64Array(ss.max)];
+      const fs = Qs.find((ss => {
           let {
-            kind: DC
-          } = CC;
-          return "position" === DC
+            kind: Qs
+          } = ss;
+          return "position" === Qs
         })),
-        oC = lC ? (0, UC.m)(lC, CC.count) : new Float32Array(0);
-      return (0, UC.y)(oC.length / 3, ((CC, DC) => oC[3 * CC + DC]))
+        Ts = fs ? (0, rs.k)(fs, ss.count) : new Float32Array(0);
+      return (0, rs.v)(Ts.length / 3, ((ss, Qs) => Ts[3 * ss + Qs]))
     }
 
-    function OC(CC) {
-      const DC = CC.attributes.map((CC => {
-          var DC, lC;
+    function zs(ss) {
+      const Qs = ss.attributes.map((ss => {
+          var Qs, fs;
           let {
-            kind: oC,
-            accessor: aC
-          } = CC;
+            kind: Ts,
+            accessor: ws
+          } = ss;
           const {
-            bufferView: PC,
-            numComponents: AC
-          } = aC;
-          if (!PC) {
+            bufferView: Ds,
+            numComponents: Ks
+          } = ws;
+          if (!Ds) {
             return {
-              kind: oC,
-              data: tC(aC, (() => new Float32Array(AC * aC.count))),
+              kind: Ts,
+              data: is(ws, (() => new Float32Array(Ks * ws.count))),
               offset: 0,
-              stride: 4 * AC,
-              components: AC,
+              stride: 4 * Ks,
+              components: Ks,
               glType: 5126,
               isNormalized: !1
             }
           }
-          const KC = null !== (DC = PC.byteStride) && void 0 !== DC ? DC : AC * TC.c[aC.componentType];
+          const ls = null !== (Qs = Ds.byteStride) && void 0 !== Qs ? Qs : Ks * us.b[ws.componentType];
           return {
-            kind: oC,
-            data: PC.bytes,
-            offset: null !== (lC = aC.byteOffset) && void 0 !== lC ? lC : 0,
-            stride: KC,
-            components: AC,
-            glType: aC.componentType,
-            isNormalized: aC.normalized
+            kind: Ts,
+            data: Ds.bytes,
+            offset: null !== (fs = ws.byteOffset) && void 0 !== fs ? fs : 0,
+            stride: ls,
+            components: Ks,
+            glType: ws.componentType,
+            isNormalized: ws.normalized
           }
         })),
-        lC = CC.indices,
-        oC = lC && tC(lC, FC),
-        aC = CC.position;
-      return new UC.i(DC, oC, aC.count, ...JC(aC, DC))
+        fs = ss.indices,
+        Ts = fs && is(fs, Vs),
+        ws = ss.position;
+      return new rs.i(Qs, Ts, ws.count, ...Es(ws, Qs))
     }
-    const VC = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
+    const Ys = [Int8Array, Uint8Array, Int16Array, Uint16Array, Int32Array, Uint32Array, Float32Array];
 
-    function HC(CC, DC) {
-      const lC = DC.attributes.map((CC => {
+    function gs(ss, Qs) {
+      const fs = Qs.attributes.map((ss => {
         let {
-          kind: DC,
-          data: lC,
-          size: oC,
-          byteOffset: aC,
-          byteStride: PC,
-          normalized: AC
-        } = CC;
+          kind: Qs,
+          data: fs,
+          size: Ts,
+          byteOffset: ws,
+          byteStride: Ds,
+          normalized: Ks
+        } = ss;
         return {
-          kind: DC,
-          data: lC,
-          offset: aC,
-          stride: PC,
-          components: oC,
-          glType: 5120 + VC.indexOf(lC.constructor),
-          isNormalized: AC
+          kind: Qs,
+          data: fs,
+          offset: ws,
+          stride: Ds,
+          components: Ts,
+          glType: 5120 + Ys.indexOf(fs.constructor),
+          isNormalized: Ks
         }
       }));
-      return new UC.i(lC, DC.indices, DC.totalVertices, ...JC(CC.position, lC))
+      return new rs.i(fs, Qs.indices, Qs.totalVertices, ...Es(ss.position, fs))
     }
 
-    function WC(CC) {
-      const DC = CC.lastIndexOf("/");
-      return DC < 0 ? CC : CC.substring(DC + 1)
+    function bs(ss) {
+      const Qs = ss.lastIndexOf("/");
+      return Qs < 0 ? ss : ss.substring(Qs + 1)
     }
 
-    function mC(CC) {
-      const DC = CC.lastIndexOf("/");
-      return DC < 0 ? "" : CC.substring(0, DC + 1)
+    function Ws(ss) {
+      const Qs = ss.lastIndexOf("/");
+      return Qs < 0 ? "" : ss.substring(0, Qs + 1)
     }
 
-    function fC(CC) {
-      return CC.name || `node${CC.index}`
+    function Xs(ss) {
+      return ss.name || `node${ss.index}`
     }
-    const GC = {
+    const Rs = {
         rotation: [0, 1, 0, 0],
         scale: [1, 1, -1]
       },
-      gC = {
+      Ps = {
         9728: 12,
         9729: 2,
         9984: 9,
         9985: 11,
         9986: 10
       },
-      zC = {
+      os = {
         9728: 1,
         9729: 7,
         9984: 4,
@@ -484,353 +484,353 @@ export const modules = {
         9987: 6
       };
 
-    function YC(CC) {
-      var DC, lC, oC, aC;
-      const PC = null !== (DC = CC.minFilter) && void 0 !== DC ? DC : 9987;
-      return 9729 === (null !== (lC = CC.magFilter) && void 0 !== lC ? lC : 9729) ? null !== (oC = gC[PC]) && void 0 !== oC ? oC : 3 : null !== (aC = zC[PC]) && void 0 !== aC ? aC : 4
+    function Ss(ss) {
+      var Qs, fs, Ts, ws;
+      const Ds = null !== (Qs = ss.minFilter) && void 0 !== Qs ? Qs : 9987;
+      return 9729 === (null !== (fs = ss.magFilter) && void 0 !== fs ? fs : 9729) ? null !== (Ts = Ps[Ds]) && void 0 !== Ts ? Ts : 3 : null !== (ws = os[Ds]) && void 0 !== ws ? ws : 4
     }
-    const NC = {
+    const sQ = {
       33071: 0,
       33648: 2
     };
 
-    function pC(CC) {
-      var DC;
-      return null !== (DC = NC[null !== CC && void 0 !== CC ? CC : 10497]) && void 0 !== DC ? DC : 1
+    function QQ(ss) {
+      var Qs;
+      return null !== (Qs = sQ[null !== ss && void 0 !== ss ? ss : 10497]) && void 0 !== Qs ? Qs : 1
     }
 
-    function CD(CC) {
-      return 9728 === CC.minFilter || 9729 === CC.minFilter
+    function fQ(ss) {
+      return 9728 === ss.minFilter || 9729 === ss.minFilter
     }
 
-    function DD(CC) {
-      var DC, lC, oC;
-      const aC = Float64Array.from(null !== (DC = CC.scale) && void 0 !== DC ? DC : [1, 1, 1]);
-      return CC.hasCamera && (aC[0] = -1), {
-        translation: Float64Array.from(null !== (lC = CC.translation) && void 0 !== lC ? lC : [0, 0, 0]),
-        rotation: Float64Array.from(null !== (oC = CC.rotation) && void 0 !== oC ? oC : [0, 0, 0, 1]),
-        scale: aC
+    function TQ(ss) {
+      var Qs, fs, Ts;
+      const ws = Float64Array.from(null !== (Qs = ss.scale) && void 0 !== Qs ? Qs : [1, 1, 1]);
+      return ss.hasCamera && (ws[0] = -1), {
+        translation: Float64Array.from(null !== (fs = ss.translation) && void 0 !== fs ? fs : [0, 0, 0]),
+        rotation: Float64Array.from(null !== (Ts = ss.rotation) && void 0 !== Ts ? Ts : [0, 0, 0, 1]),
+        scale: ws
       }
     }
 
-    function lD(CC, DC) {
+    function wQ(ss, Qs) {
       let {
-        translation: lC,
-        rotation: oC,
-        scale: aC
-      } = CC;
-      const PC = new Float32Array(16);
-      return (0, ZC.e)(aC, 0, oC, 0, lC, 0, PC), DC && (0, ZC.q)(PC, DC, 0, PC), PC
+        translation: fs,
+        rotation: Ts,
+        scale: ws
+      } = ss;
+      const Ds = new Float32Array(16);
+      return (0, ts.d)(ws, 0, Ts, 0, fs, 0, Ds), Qs && (0, ts.o)(Ds, Qs, 0, Ds), Ds
     }
-    class oD {
-      constructor(CC, DC, lC, oC) {
-        this.model = CC, this.decode = DC, this.fileInfo = lC, this.uniqueRootUrl = oC, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
-        const aC = new Set,
-          PC = (DC, lC) => {
-            const oC = CC.nodes[DC];
-            if (this.parents.has(oC)) throw new TC.j(`/nodes/${DC}: Invalid recursive node hierarchy`);
-            this.parents.set(oC, lC);
-            const AC = null === oC.mesh ? [] : CC.meshes[oC.mesh].primitives,
-              KC = AC.map((CC => {
-                const DC = AC.length > 1;
+    class DQ {
+      constructor(ss, Qs, fs, Ts) {
+        this.model = ss, this.decode = Qs, this.fileInfo = fs, this.uniqueRootUrl = Ts, this.primitives = void 0, this.parents = new Map, this.uses = new Map, this.own = new Map;
+        const ws = new Set,
+          Ds = (Qs, fs) => {
+            const Ts = ss.nodes[Qs];
+            if (this.parents.has(Ts)) throw new us.i(`/nodes/${Qs}: Invalid recursive node hierarchy`);
+            this.parents.set(Ts, fs);
+            const Ks = null === Ts.mesh ? [] : ss.meshes[Ts.mesh].primitives,
+              ls = Ks.map((ss => {
+                const Qs = Ks.length > 1;
                 return {
-                  name: DC ? `${fC(oC)}_primitive${CC.index}` : fC(oC),
-                  node: oC,
-                  primitive: CC,
-                  part: DC,
+                  name: Qs ? `${Xs(Ts)}_primitive${ss.index}` : Xs(Ts),
+                  node: Ts,
+                  primitive: ss,
+                  part: Qs,
                   geometry: null
                 }
               }));
-            this.uses.set(oC, KC);
-            const LC = null !== oC.mesh && aC.has(oC.mesh);
-            aC.add(oC.mesh), this.own.set(oC, LC ? [] : KC);
-            for (const CC of oC.children) PC(CC, oC)
+            this.uses.set(Ts, ls);
+            const Fs = null !== Ts.mesh && ws.has(Ts.mesh);
+            ws.add(Ts.mesh), this.own.set(Ts, Fs ? [] : ls);
+            for (const ss of Ts.children) Ds(ss, Ts)
           };
-        for (const AC of CC.rootNodes) PC(AC, null);
-        this.primitives = CC.nodes.flatMap((CC => {
-          var DC;
-          return null !== (DC = this.own.get(CC)) && void 0 !== DC ? DC : []
+        for (const Ks of ss.rootNodes) Ds(Ks, null);
+        this.primitives = ss.nodes.flatMap((ss => {
+          var Qs;
+          return null !== (Qs = this.own.get(ss)) && void 0 !== Qs ? Qs : []
         }))
       }
       decodeGeometries() {
-        const CC = new Map;
-        return Promise.all(this.primitives.map((async DC => {
+        const ss = new Map;
+        return Promise.all(this.primitives.map((async Qs => {
           const {
-            primitive: lC
-          } = DC, oC = lC.draco;
-          let aC = oC ? CC.get(oC.bufferView.index) : Promise.resolve(OC(lC));
-          aC || (aC = eC(lC, this.decode).then((CC => HC(lC, CC))), CC.set(oC.bufferView.index, aC)), DC.geometry = await aC
+            primitive: fs
+          } = Qs, Ts = fs.draco;
+          let ws = Ts ? ss.get(Ts.bufferView.index) : Promise.resolve(zs(fs));
+          ws || (ws = qs(fs, this.decode).then((ss => gs(fs, ss))), ss.set(Ts.bufferView.index, ws)), Qs.geometry = await ws
         })))
       }
-      parentOf(CC) {
-        var DC;
-        return null !== (DC = this.parents.get(CC)) && void 0 !== DC ? DC : null
+      parentOf(ss) {
+        var Qs;
+        return null !== (Qs = this.parents.get(ss)) && void 0 !== Qs ? Qs : null
       }
-      meshesUnder(CC) {
-        const DC = this.model.nodes.filter((CC => this.uses.has(CC)));
-        for (const oC of DC) {
-          const DC = this.uses.get(oC),
-            lC = DC.find((DC => DC.name === CC));
-          if (lC) return 1 === DC.length ? this.subtree(oC) : this.own.get(oC).includes(lC) ? [lC] : []
+      meshesUnder(ss) {
+        const Qs = this.model.nodes.filter((ss => this.uses.has(ss)));
+        for (const Ts of Qs) {
+          const Qs = this.uses.get(Ts),
+            fs = Qs.find((Qs => Qs.name === ss));
+          if (fs) return 1 === Qs.length ? this.subtree(Ts) : this.own.get(Ts).includes(fs) ? [fs] : []
         }
-        const lC = DC.find((DC => 1 !== this.uses.get(DC).length && fC(DC) === CC));
-        return lC ? this.subtree(lC) : null
+        const fs = Qs.find((Qs => 1 !== this.uses.get(Qs).length && Xs(Qs) === ss));
+        return fs ? this.subtree(fs) : null
       }
-      subtree(CC) {
-        return [...this.own.get(CC), ...CC.children.flatMap((CC => this.subtree(this.model.nodes[CC])))]
+      subtree(ss) {
+        return [...this.own.get(ss), ...ss.children.flatMap((ss => this.subtree(this.model.nodes[ss])))]
       }
-      worldMatrix(CC, DC, lC) {
-        let oC = lD(DD(DC ? GC : {}), null);
-        const aC = [];
-        for (let AC = CC.part ? CC.node : this.parentOf(CC.node); AC; AC = this.parentOf(AC)) aC.unshift(AC);
-        for (const AC of aC) oC = lD(DD(AC), oC);
-        const PC = DD(CC.part ? {} : CC.node);
-        return void 0 !== lC && PC.scale.fill(lC), lD(PC, oC)
+      worldMatrix(ss, Qs, fs) {
+        let Ts = wQ(TQ(Qs ? Rs : {}), null);
+        const ws = [];
+        for (let Ks = ss.part ? ss.node : this.parentOf(ss.node); Ks; Ks = this.parentOf(Ks)) ws.unshift(Ks);
+        for (const Ks of ws) Ts = wQ(TQ(Ks), Ts);
+        const Ds = TQ(ss.part ? {} : ss.node);
+        return void 0 !== fs && Ds.scale.fill(fs), wQ(Ds, Ts)
       }
-      floats(CC) {
+      floats(ss) {
         const {
-          vertexAttributes: DC,
-          vertexCount: lC
-        } = CC.geometry;
-        return new Map(DC.map((CC => [CC.kind, (0, UC.m)(CC, lC)])))
+          vertexAttributes: Qs,
+          vertexCount: fs
+        } = ss.geometry;
+        return new Map(Qs.map((ss => [ss.kind, (0, rs.k)(ss, fs)])))
       }
-      imageUrl(CC) {
-        return function(CC, DC, lC) {
+      imageUrl(ss) {
+        return function(ss, Qs, fs) {
           let {
-            name: oC
-          } = DC;
-          return `data:${CC}${oC}#image${lC}`
-        }(this.uniqueRootUrl, this.fileInfo, CC)
+            name: Ts
+          } = Qs;
+          return `data:${ss}${Ts}#image${fs}`
+        }(this.uniqueRootUrl, this.fileInfo, ss)
       }
-      textureDesc(CC, DC) {
-        var lC;
+      textureDesc(ss, Qs) {
+        var fs;
         let {
-          texture: oC,
-          transform: aC
-        } = CC;
+          texture: Ts,
+          transform: ws
+        } = ss;
         const {
-          sampler: PC,
-          image: AC
-        } = this.model.textures[oC], {
-          bufferView: KC,
-          mimeType: LC,
-          name: vC
-        } = this.model.images[AC], bC = aC && {
-          ...aC.offset ? {
-            uOffset: aC.offset[0],
-            vOffset: aC.offset[1]
+          sampler: Ds,
+          image: Ks
+        } = this.model.textures[Ts], {
+          bufferView: ls,
+          mimeType: Fs,
+          name: vs
+        } = this.model.images[Ks], Us = ws && {
+          ...ws.offset ? {
+            uOffset: ws.offset[0],
+            vOffset: ws.offset[1]
           } : {},
           uRotationCenter: 0,
           vRotationCenter: 0,
-          ...aC.rotation ? {
-            wAng: -aC.rotation
+          ...ws.rotation ? {
+            wAng: -ws.rotation
           } : {},
-          ...aC.scale ? {
-            uScale: aC.scale[0],
-            vScale: aC.scale[1]
+          ...ws.scale ? {
+            uScale: ws.scale[0],
+            vScale: ws.scale[1]
           } : {}
         };
         return {
-          url: this.imageUrl(AC),
-          noMipmap: CD(PC),
+          url: this.imageUrl(Ks),
+          noMipmap: fQ(Ds),
           invertY: !1,
-          samplingMode: YC(PC),
+          samplingMode: Ss(Ds),
           data: {
-            bytes: KC.bytes,
-            mimeType: LC,
-            label: vC,
-            context: `/textures/${oC}`
+            bytes: ls.bytes,
+            mimeType: Fs,
+            label: vs,
+            context: `/textures/${Ts}`
           },
           sets: {
-            wrapU: pC(PC.wrapS),
-            wrapV: pC(PC.wrapT),
-            ...bC,
-            coordinatesIndex: null !== (lC = null === aC || void 0 === aC ? void 0 : aC.texCoord) && void 0 !== lC ? lC : 0,
-            hasAlpha: DC
+            wrapU: QQ(Ds.wrapS),
+            wrapV: QQ(Ds.wrapT),
+            ...Us,
+            coordinatesIndex: null !== (fs = null === ws || void 0 === ws ? void 0 : ws.texCoord) && void 0 !== fs ? fs : 0,
+            hasAlpha: Qs
           }
         }
       }
     }
-    async function aD(CC, DC, lC, oC, aC, PC) {
-      let AC = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-      const KC = function(CC, DC, lC) {
-          return "string" !== typeof DC ? {
+    async function KQ(ss, Qs, fs, Ts, ws, Ds) {
+      let Ks = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
+      const ls = function(ss, Qs, fs) {
+          return "string" !== typeof Qs ? {
             url: "",
-            rootUrl: CC,
-            name: lC()
-          } : DC ? DC.startsWith("data:") ? {
-            url: DC,
-            rootUrl: CC,
+            rootUrl: ss,
+            name: fs()
+          } : Qs ? Qs.startsWith("data:") ? {
+            url: Qs,
+            rootUrl: ss,
             name: ""
-          } : CC ? {
-            url: CC + DC,
-            rootUrl: CC,
-            name: DC
+          } : ss ? {
+            url: ss + Qs,
+            rootUrl: ss,
+            name: Qs
           } : {
-            url: DC,
-            rootUrl: mC(DC),
-            name: WC(DC)
+            url: Qs,
+            rootUrl: Ws(Qs),
+            name: bs(Qs)
           } : {
-            url: CC,
-            rootUrl: mC(CC),
-            name: WC(CC)
+            url: ss,
+            rootUrl: Ws(ss),
+            name: bs(ss)
           }
-        }(lC, CC, aC),
-        LC = {};
-      DC.addPendingData(LC);
+        }(fs, ss, ws),
+        Fs = {};
+      Qs.addPendingData(Fs);
       try {
-        const lC = IC(await async function(CC, DC) {
-            return "string" !== typeof DC ? DC : CC.url.startsWith("data:") ? (0, TC.q)(CC.url) : await (0, TC.t)(CC.url)
-          }(KC, CC)),
-          LC = new oD(lC, oC, KC, function(CC, DC) {
+        const fs = xs(await async function(ss, Qs) {
+            return "string" !== typeof Qs ? Qs : ss.url.startsWith("data:") ? (0, us.p)(ss.url) : await (0, us.r)(ss.url)
+          }(ls, ss)),
+          Fs = new DQ(fs, Ts, ls, function(ss, Qs) {
             let {
-              rootUrl: lC,
-              name: oC
-            } = CC;
-            return !lC.startsWith("file:") && oC ? lC : `${lC}${DC()}/`
-          }(KC, aC));
-        return await PC(LC), DC.importedMeshesFiles && (DC.loadingPluginName = "KV", AC && DC.importedMeshesFiles.push(KC.url)), LC
+              rootUrl: fs,
+              name: Ts
+            } = ss;
+            return !fs.startsWith("file:") && Ts ? fs : `${fs}${Qs()}/`
+          }(ls, ws));
+        return await Ds(Fs), Qs.importedMeshesFiles && (Qs.loadingPluginName = "Mq", Ks && Qs.importedMeshesFiles.push(ls.url)), Fs
       } finally {
-        DC.removePendingData(LC)
+        Qs.removePendingData(Fs)
       }
     }
-    var PD = lC(39576),
-      AD = lC(39425),
-      KD = lC(39984);
+    var lQ = fs(39493),
+      FQ = fs(39322),
+      vQ = fs(39901);
 
-    function LD(CC) {
-      if (null === CC || void 0 === CC || !CC.min || !CC.max) return null;
-      const [DC, lC, oC] = CC.min, [aC, PC, AC] = CC.max, {
-        BoundingInfo: KC,
-        tQ: LC
-      } = (0, PD.d)();
-      return new KC(new LC(DC, lC, oC), new LC(aC, PC, AC))
+    function UQ(ss) {
+      if (null === ss || void 0 === ss || !ss.min || !ss.max) return null;
+      const [Qs, fs, Ts] = ss.min, [ws, Ds, Ks] = ss.max, {
+        BoundingInfo: ls,
+        rO: Fs
+      } = (0, lQ.e)();
+      return new ls(new Fs(Qs, fs, Ts), new Fs(ws, Ds, Ks))
     }
 
-    function vD(CC) {
-      (0, AD.g)(CC) || (CC.geometry && CC.geometry.useBoundingInfoFromGeometry ? CC._updateBoundingInfo() : CC.refreshBoundingInfo(!0, !0))
+    function HQ(ss) {
+      (0, FQ.f)(ss) || (ss.geometry && ss.geometry.useBoundingInfoFromGeometry ? ss._updateBoundingInfo() : ss.refreshBoundingInfo(!0, !0))
     }
-    class bD {
-      constructor(CC, DC) {
-        this.mr = CC, this.decode = DC, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
+    class aQ {
+      constructor(ss, Qs) {
+        this.qA = ss, this.decode = Qs, this.bufferData = Promise.resolve(), this.viewData = new Map, this.viewBuffers = new Map, this.vertexBuffers = new Map, this.dracoGeometry = new Map
       }
-      viewBytes(CC) {
-        let DC = this.viewData.get(CC.index);
-        return DC || (DC = this.bufferData.then((() => CC.bytes)), this.viewData.set(CC.index, DC)), DC
+      viewBytes(ss) {
+        let Qs = this.viewData.get(ss.index);
+        return Qs || (Qs = this.bufferData.then((() => ss.bytes)), this.viewData.set(ss.index, Qs)), Qs
       }
-      viewBuffer(CC) {
-        let DC = this.viewBuffers.get(CC.index);
-        return DC || (DC = this.viewBytes(CC).then((CC => new((0, PD.d)().Yb)(this.mr.eQ(), CC, !1))), this.viewBuffers.set(CC.index, DC)), DC
+      viewBuffer(ss) {
+        let Qs = this.viewBuffers.get(ss.index);
+        return Qs || (Qs = this.viewBytes(ss).then((ss => new((0, lQ.e)().SU)(this.qA.tO(), ss, !1))), this.viewBuffers.set(ss.index, Qs)), Qs
       }
-      vertexBuffer(CC, DC) {
+      vertexBuffer(ss, Qs) {
         const {
-          kind: lC,
-          data: oC
-        } = DC, aC = `${CC.index}:${lC}`;
-        let PC = this.vertexBuffers.get(aC);
-        if (!PC) {
-          const AC = CC.bufferView;
-          PC = AC ? this.viewBuffer(AC).then((CC => this.layoutVertexBuffer(CC, DC))) : Promise.resolve(oC).then((CC => new((0, PD.d)().VertexBuffer)(this.mr.eQ(), CC, lC, !1))), this.vertexBuffers.set(aC, PC)
+          kind: fs,
+          data: Ts
+        } = Qs, ws = `${ss.index}:${fs}`;
+        let Ds = this.vertexBuffers.get(ws);
+        if (!Ds) {
+          const Ks = ss.bufferView;
+          Ds = Ks ? this.viewBuffer(Ks).then((ss => this.layoutVertexBuffer(ss, Qs))) : Promise.resolve(Ts).then((ss => new((0, lQ.e)().VertexBuffer)(this.qA.tO(), ss, fs, !1))), this.vertexBuffers.set(ws, Ds)
         }
-        return PC
+        return Ds
       }
-      layoutVertexBuffer(CC, DC) {
+      layoutVertexBuffer(ss, Qs) {
         let {
-          kind: lC,
-          offset: oC,
-          stride: aC,
-          components: PC,
-          glType: AC,
-          isNormalized: KC
-        } = DC;
-        const LC = this.mr.eQ();
-        return new((0, PD.d)().VertexBuffer)(LC, CC, lC, !1, void 0, aC, void 0, oC, PC, AC, KC, !0, void 0, !0)
+          kind: fs,
+          offset: Ts,
+          stride: ws,
+          components: Ds,
+          glType: Ks,
+          isNormalized: ls
+        } = Qs;
+        const Fs = this.qA.tO();
+        return new((0, lQ.e)().VertexBuffer)(Fs, ss, fs, !1, void 0, ws, void 0, Ts, Ds, Ks, ls, !0, void 0, !0)
       }
-      load(CC, DC, lC) {
-        const oC = (0, AD.g)(lC),
-          aC = CC => {
-            oC || (lC._delayInfo = lC._delayInfo || [], -1 === lC._delayInfo.indexOf(CC) && lC._delayInfo.push(CC))
+      load(ss, Qs, fs) {
+        const Ts = (0, FQ.f)(fs),
+          ws = ss => {
+            Ts || (fs._delayInfo = fs._delayInfo || [], -1 === fs._delayInfo.indexOf(ss) && fs._delayInfo.push(ss))
           },
-          PC = DC.draco;
-        if (PC) {
-          for (const CC in PC.attributeIds) aC(CC);
-          let AC = this.dracoGeometry.get(PC.bufferView.index);
-          return AC || (AC = this.viewBytes(PC.bufferView).then((async () => {
-            let aC;
+          Ds = Qs.draco;
+        if (Ds) {
+          for (const ss in Ds.attributeIds) ws(ss);
+          let Ks = this.dracoGeometry.get(Ds.bufferView.index);
+          return Ks || (Ks = this.viewBytes(Ds.bufferView).then((async () => {
+            let ws;
             try {
-              aC = await eC(DC, this.decode)
-            } catch (LC) {
-              throw new TC.j(`${CC}: ${LC instanceof Error?LC.message:String(LC)}`)
+              ws = await qs(Qs, this.decode)
+            } catch (Fs) {
+              throw new us.i(`${ss}: ${Fs instanceof Error?Fs.message:String(Fs)}`)
             }
-            const PC = HC(DC, aC);
-            if (oC) return PC;
-            const AC = LD(DC.position),
-              KC = new((0, PD.d)().MirroredGeometry)(lC.name, this.mr);
-            AC && (KC._boundingInfo = AC, KC.useBoundingInfoFromGeometry = !0), PC.indexData && KC.setIndices(PC.indexData);
-            for (const CC of PC.vertexAttributes) KC.setVerticesBuffer(this.layoutVertexBuffer(CC.data, CC), PC.vertexCount);
-            return KC.link(PC), KC
-          })), this.dracoGeometry.set(PC.bufferView.index, AC)), AC
+            const Ds = gs(Qs, ws);
+            if (Ts) return Ds;
+            const Ks = UQ(Qs.position),
+              ls = new((0, lQ.e)().MirroredGeometry)(fs.name, this.qA);
+            Ks && (ls._boundingInfo = Ks, ls.useBoundingInfoFromGeometry = !0), Ds.indexData && ls.setIndices(Ds.indexData);
+            for (const ss of Ds.vertexAttributes) ls.setVerticesBuffer(this.layoutVertexBuffer(ss.data, ss), Ds.vertexCount);
+            return ls.link(Ds), ls
+          })), this.dracoGeometry.set(Ds.bufferView.index, Ks)), Ks
         }
-        const AC = [],
-          KC = OC(DC);
-        if (oC) return lC.isUnIndexed = !KC.indexData, lC.hasVertexAlpha = (0, KD.f)(DC), Promise.resolve(KC);
-        const LC = new((0, PD.d)().MirroredGeometry)(lC.name, this.mr),
+        const Ks = [],
+          ls = zs(Qs);
+        if (Ts) return fs.isUnIndexed = !ls.indexData, fs.hasVertexAlpha = (0, vQ.f)(Qs), Promise.resolve(ls);
+        const Fs = new((0, lQ.e)().MirroredGeometry)(fs.name, this.qA),
           {
-            indexData: vC
-          } = KC;
-        vC ? AC.push(this.viewBytes(DC.indices.bufferView).then((() => {
-          LC.setIndices(vC)
-        }))) : lC.isUnIndexed = !0;
-        for (const [bC, {
-            kind: cC,
-            accessor: hC
-          }] of DC.attributes.entries()) aC(cC), AC.push(this.vertexBuffer(hC, KC.vertexAttributes[bC]).then((CC => {
-          if ("position" === CC.getKind()) {
-            const CC = LD(hC);
-            CC && (LC._boundingInfo = CC, LC.useBoundingInfoFromGeometry = !0)
+            indexData: vs
+          } = ls;
+        vs ? Ks.push(this.viewBytes(Qs.indices.bufferView).then((() => {
+          Fs.setIndices(vs)
+        }))) : fs.isUnIndexed = !0;
+        for (const [Us, {
+            kind: Hs,
+            accessor: as
+          }] of Qs.attributes.entries()) ws(Hs), Ks.push(this.vertexBuffer(as, ls.vertexAttributes[Us]).then((ss => {
+          if ("position" === ss.getKind()) {
+            const ss = UQ(as);
+            ss && (Fs._boundingInfo = ss, Fs.useBoundingInfoFromGeometry = !0)
           }
-          LC.setVerticesBuffer(CC, KC.vertexCount)
+          Fs.setVerticesBuffer(ss, ls.vertexCount)
         })));
-        return (0, KD.f)(DC) && (lC.hasVertexAlpha = !0), Promise.all(AC).then((() => (LC.link(KC), LC)))
+        return (0, vQ.f)(Qs) && (fs.hasVertexAlpha = !0), Promise.all(Ks).then((() => (Fs.link(ls), Fs)))
       }
     }
-    var cD, hD = lC(39352),
-      kD = lC(39136),
-      QD = lC(39998),
-      rD = lC(39260),
-      yD = lC(39332),
-      iD = lC(2551),
-      XD = lC(39303);
+    var BQ, OQ = fs(39259),
+      AQ = fs(39044),
+      MQ = fs(39909),
+      yQ = fs(39161),
+      eQ = fs(39237),
+      nQ = fs(2438),
+      NQ = fs(39203);
 
-    function RD(CC, DC) {
-      CC.metadata = CC.metadata || {};
-      const lC = CC._internalMetadata = CC._internalMetadata || {},
-        oC = lC.KV = lC.KV || {};
-      (oC.pointers = oC.pointers || []).push(DC)
+    function cQ(ss, Qs) {
+      ss.metadata = ss.metadata || {};
+      const fs = ss._internalMetadata = ss._internalMetadata || {},
+        Ts = fs.Mq = fs.Mq || {};
+      (Ts.pointers = Ts.pointers || []).push(Qs)
     }
 
-    function ED(CC, DC) {
-      if (DC && Object.keys(DC).length > 0) {
-        const lC = CC.metadata = CC.metadata || {};
-        (lC.KV = lC.KV || {}).extras = DC
+    function GQ(ss, Qs) {
+      if (Qs && Object.keys(Qs).length > 0) {
+        const fs = ss.metadata = ss.metadata || {};
+        (fs.Mq = fs.Mq || {}).extras = Qs
       }
     }
 
-    function xD(CC, DC) {
-      DC.position = CC.translation ? kD.tQ.FromArray(CC.translation) : kD.tQ.Zero(), DC.rotationQuaternion = CC.rotation ? kD.Quaternion.FromArray(CC.rotation) : kD.Quaternion.Identity(), DC.xc = CC.scale ? kD.tQ.FromArray(CC.scale) : kD.tQ.One()
+    function jQ(ss, Qs) {
+      Qs.position = ss.translation ? AQ.rO.FromArray(ss.translation) : AQ.rO.Zero(), Qs.rotationQuaternion = ss.rotation ? AQ.Quaternion.FromArray(ss.rotation) : AQ.Quaternion.Identity(), Qs.cH = ss.scale ? AQ.rO.FromArray(ss.scale) : AQ.rO.One()
     }
-    class nD {
-      constructor(CC, DC) {
-        if (this.mr = CC, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, DC) {
-          const DC = CC.eQ(),
-            lC = CC.DH.add((() => {
+    class CQ {
+      constructor(ss, Qs) {
+        if (this.qA = ss, this.meshes = [], this.transformNodes = [], this.geometries = [], this.materials = [], this.textures = [], this.rootNodes = [], this.release = null, Qs) {
+          const Qs = ss.tO(),
+            fs = ss.sV.add((() => {
               this.dispose()
             })),
-            oC = DC.IQ.add((() => {
-              for (const CC of [...this.geometries, ...this.meshes, ...this.textures]) CC._rebuild()
+            Ts = Qs.dO.add((() => {
+              for (const ss of [...this.geometries, ...this.meshes, ...this.textures]) ss._rebuild()
             }));
           this.release = () => {
-            CC.DH.remove(lC), DC.IQ.remove(oC)
+            ss.sV.remove(fs), Qs.dO.remove(Ts)
           }
         }
       }
@@ -840,252 +840,252 @@ export const modules = {
       addAllToScene() {
         if (this.release) {
           this.release(), this.release = null;
-          for (const CC of this.meshes) this.mr.taC(CC);
-          for (const CC of this.materials) this.mr.addMaterial(CC);
-          for (const CC of this.geometries) this.mr.addGeometry(CC);
-          for (const CC of this.transformNodes) this.mr.addTransformNode(CC);
-          for (const CC of this.textures) this.mr.addTexture(CC)
+          for (const ss of this.meshes) this.qA.vDs(ss);
+          for (const ss of this.materials) this.qA.addMaterial(ss);
+          for (const ss of this.geometries) this.qA.addGeometry(ss);
+          for (const ss of this.transformNodes) this.qA.addTransformNode(ss);
+          for (const ss of this.textures) this.qA.addTexture(ss)
         }
       }
       dispose() {
-        var CC;
-        for (const DC of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
-          for (const CC of DC.slice()) CC.dispose();
-          DC.length = 0
+        var ss;
+        for (const Qs of [this.meshes, this.materials, this.geometries, this.transformNodes, this.textures]) {
+          for (const ss of Qs.slice()) ss.dispose();
+          Qs.length = 0
         }
-        null === (CC = this.release) || void 0 === CC || CC.call(this), this.release = null
+        null === (ss = this.release) || void 0 === ss || ss.call(this), this.release = null
       }
     }
-    class wD {
-      constructor(CC, DC, lC, oC, aC, PC, AC) {
-        this.asset = CC, this.mr = DC, this.tree = lC, this.geometryData = aC, this.materials = PC, this.lite = AC, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = oC ? lC : null
+    class kQ {
+      constructor(ss, Qs, fs, Ts, ws, Ds, Ks) {
+        this.asset = ss, this.qA = Qs, this.tree = fs, this.geometryData = ws, this.materials = Ds, this.lite = Ks, this.container = void 0, this.root = null, this.nodeObjects = new Map, this.nodePrimitives = new Map, this.materialData = new Map, this.container = Ts ? fs : null
       }
-      create(CC) {
-        if (this.lite) return CC();
-        const DC = this.mr;
-        DC._blockEntityCollection = !!this.container;
+      create(ss) {
+        if (this.lite) return ss();
+        const Qs = this.qA;
+        Qs._blockEntityCollection = !!this.container;
         try {
-          const DC = CC();
-          return this.container && (DC._parentContainer = this.container), DC
+          const Qs = ss();
+          return this.container && (Qs._parentContainer = this.container), Qs
         } finally {
-          DC._blockEntityCollection = !1
+          Qs._blockEntityCollection = !1
         }
       }
-      node(CC, DC) {
-        return this.create((() => this.lite ? DC ? (0, QD.e)(this.lite, CC) : (0, QD.o)(this.lite, CC) : DC ? new((0, PD.d)().Mesh)(CC, this.mr) : new((0, PD.d)().TransformNode)(CC, this.mr)))
+      node(ss, Qs) {
+        return this.create((() => this.lite ? Qs ? (0, MQ.g)(this.lite, ss) : (0, MQ.l)(this.lite, ss) : Qs ? new((0, lQ.e)().Mesh)(ss, this.qA) : new((0, lQ.e)().TransformNode)(ss, this.qA)))
       }
       async load() {
-        var CC;
+        var ss;
         this.asset.model.json.nodes && this.createRoot();
-        const DC = this.lite ? null : this.mr,
-          lC = null !== (CC = null === DC || void 0 === DC ? void 0 : DC.blockMaterialDirtyMechanism) && void 0 !== CC && CC;
-        let oC;
-        DC && (DC.blockMaterialDirtyMechanism = !0);
+        const Qs = this.lite ? null : this.qA,
+          fs = null !== (ss = null === Qs || void 0 === Qs ? void 0 : Qs.blockMaterialDirtyMechanism) && void 0 !== ss && ss;
+        let Ts;
+        Qs && (Qs.blockMaterialDirtyMechanism = !0);
         try {
-          oC = this.loadScene()
+          Ts = this.loadScene()
         } finally {
-          null === DC || void 0 === DC || DC._forceBlockMaterialDirtyMechanism(lC)
+          null === Qs || void 0 === Qs || Qs._forceBlockMaterialDirtyMechanism(fs)
         }
-        await oC;
+        await Ts;
         const {
-          root: aC,
-          tree: PC
+          root: ws,
+          tree: Ds
         } = this;
-        aC && (aC.fn(!0), PC.meshes.push(aC), PC.rootNodes.push(aC));
-        for (const KC of this.asset.model.nodes) {
-          const CC = this.nodeObjects.get(KC.index);
-          CC && ["TransformNode", "LiteNode"].includes(CC.getClassName()) && PC.transformNodes.push(CC);
-          for (const DC of null !== (AC = this.nodePrimitives.get(KC.index)) && void 0 !== AC ? AC : []) {
-            var AC;
-            PC.meshes.push(DC);
-            const CC = DC.geometry;
-            CC && !PC.geometries.includes(CC) && PC.geometries.push(CC)
+        ws && (ws.JG(!0), Ds.meshes.push(ws), Ds.rootNodes.push(ws));
+        for (const ls of this.asset.model.nodes) {
+          const ss = this.nodeObjects.get(ls.index);
+          ss && ["TransformNode", "LiteNode"].includes(ss.getClassName()) && Ds.transformNodes.push(ss);
+          for (const Qs of null !== (Ks = this.nodePrimitives.get(ls.index)) && void 0 !== Ks ? Ks : []) {
+            var Ks;
+            Ds.meshes.push(Qs);
+            const ss = Qs.geometry;
+            ss && !Ds.geometries.includes(ss) && Ds.geometries.push(ss)
           }
         }
       }
       createRoot() {
-        const CC = this.node("__root__", !0);
-        this.root = CC, CC.fn(!1), this.mr.useRightHandedSystem || xD(GC, CC)
+        const ss = this.node("__root__", !0);
+        this.root = ss, ss.JG(!1), this.qA.useRightHandedSystem || jQ(Rs, ss)
       }
       loadScene() {
-        const CC = [];
-        for (const DC of this.asset.model.rootNodes) CC.push(this.loadNode(this.asset.model.nodes[DC], (CC => {
-          CC.parent = this.root
+        const ss = [];
+        for (const Qs of this.asset.model.rootNodes) ss.push(this.loadNode(this.asset.model.nodes[Qs], (ss => {
+          ss.parent = this.root
         })));
-        return CC.push(Promise.resolve()), Promise.all(CC).then((() => {}))
+        return ss.push(Promise.resolve()), Promise.all(ss).then((() => {}))
       }
-      loadNode(CC, DC) {
-        const lC = `/nodes/${CC.index}`,
-          oC = [],
-          aC = aC => {
-            if (RD(aC, lC), xD(CC, aC), CC.hasCamera && !this.mr.useRightHandedSystem) {
+      loadNode(ss, Qs) {
+        const fs = `/nodes/${ss.index}`,
+          Ts = [],
+          ws = ws => {
+            if (cQ(ws, fs), jQ(ss, ws), ss.hasCamera && !this.qA.useRightHandedSystem) {
               const {
-                xc: CC
-              } = aC;
-              CC.set(-1, CC.y, CC.z)
+                cH: ss
+              } = ws;
+              ss.set(-1, ss.y, ss.z)
             }
-            for (const DC of CC.children) oC.push(this.loadNode(this.asset.model.nodes[DC], (CC => {
-              CC.parent = aC
+            for (const Qs of ss.children) Ts.push(this.loadNode(this.asset.model.nodes[Qs], (ss => {
+              ss.parent = ws
             })));
-            (lC => {
-              ED(lC, CC.extras), DC(lC)
-            })(aC)
+            (fs => {
+              GQ(fs, ss.extras), Qs(fs)
+            })(ws)
           };
-        if (null === CC.mesh) {
-          const DC = this.node(fC(CC), !1);
-          this.nodeObjects.set(CC.index, DC), aC(DC)
+        if (null === ss.mesh) {
+          const Qs = this.node(Xs(ss), !1);
+          this.nodeObjects.set(ss.index, Qs), ws(Qs)
         } else {
-          const DC = this.asset.model.meshes[CC.mesh];
-          oC.push(this.loadMesh(`/meshes/${DC.index}`, CC, DC, aC))
+          const Qs = this.asset.model.meshes[ss.mesh];
+          Ts.push(this.loadMesh(`/meshes/${Qs.index}`, ss, Qs, ws))
         }
-        return Promise.all(oC).then((() => {
-          for (const lC of null !== (DC = this.nodePrimitives.get(CC.index)) && void 0 !== DC ? DC : []) {
-            var DC;
-            vD(lC)
+        return Promise.all(Ts).then((() => {
+          for (const fs of null !== (Qs = this.nodePrimitives.get(ss.index)) && void 0 !== Qs ? Qs : []) {
+            var Qs;
+            HQ(fs)
           }
-          return this.nodeObjects.get(CC.index)
+          return this.nodeObjects.get(ss.index)
         }))
       }
-      loadMesh(CC, DC, lC, oC) {
-        const aC = [],
-          PC = fC(DC);
-        if (1 === lC.primitives.length) {
-          const oC = lC.primitives[0];
-          aC.push(this.loadPrimitive(`${CC}/primitives/${oC.index}`, PC, oC, (CC => {
-            this.nodeObjects.set(DC.index, CC), this.nodePrimitives.set(DC.index, [CC])
+      loadMesh(ss, Qs, fs, Ts) {
+        const ws = [],
+          Ds = Xs(Qs);
+        if (1 === fs.primitives.length) {
+          const Ts = fs.primitives[0];
+          ws.push(this.loadPrimitive(`${ss}/primitives/${Ts.index}`, Ds, Ts, (ss => {
+            this.nodeObjects.set(Qs.index, ss), this.nodePrimitives.set(Qs.index, [ss])
           })))
         } else {
-          const oC = this.node(PC, !1);
-          this.nodeObjects.set(DC.index, oC);
-          const AC = [];
-          this.nodePrimitives.set(DC.index, AC);
-          for (const DC of lC.primitives) aC.push(this.loadPrimitive(`${CC}/primitives/${DC.index}`, `${PC}_primitive${DC.index}`, DC, (CC => {
-            CC.parent = oC, AC.push(CC)
+          const Ts = this.node(Ds, !1);
+          this.nodeObjects.set(Qs.index, Ts);
+          const Ks = [];
+          this.nodePrimitives.set(Qs.index, Ks);
+          for (const Qs of fs.primitives) ws.push(this.loadPrimitive(`${ss}/primitives/${Qs.index}`, `${Ds}_primitive${Qs.index}`, Qs, (ss => {
+            ss.parent = Ts, Ks.push(ss)
           })))
         }
-        const AC = this.nodeObjects.get(DC.index);
-        return oC(AC), Promise.all(aC).then((() => AC))
+        const Ks = this.nodeObjects.get(Qs.index);
+        return Ts(Ks), Promise.all(ws).then((() => Ks))
       }
-      loadPrimitive(CC, DC, lC, oC) {
-        const aC = [],
-          PC = this.node(DC, !0);
-        if (PC.sideOrientation = this.mr.useRightHandedSystem ? rD.c.CounterClockWiseSideOrientation : rD.c.ClockWiseSideOrientation, aC.push(this.geometryData.load(CC, lC, PC).then((CC => {
-            if ((0, AD.g)(PC)) {
-              var DC, lC;
-              const oC = CC;
-              PC.replaceModel(oC, Int32Array.of(0, null !== (DC = null === (lC = oC.indexData) || void 0 === lC ? void 0 : lC.length) && void 0 !== DC ? DC : oC.vertexCount, 0, oC.vertexCount))
-            } else this.create((() => (CC.applyToMesh(PC), CC)))
+      loadPrimitive(ss, Qs, fs, Ts) {
+        const ws = [],
+          Ds = this.node(Qs, !0);
+        if (Ds.sideOrientation = this.qA.useRightHandedSystem ? yQ.b.CounterClockWiseSideOrientation : yQ.b.ClockWiseSideOrientation, ws.push(this.geometryData.load(ss, fs, Ds).then((ss => {
+            if ((0, FQ.f)(Ds)) {
+              var Qs, fs;
+              const Ts = ss;
+              Ds.replaceModel(Ts, Int32Array.of(0, null !== (Qs = null === (fs = Ts.indexData) || void 0 === fs ? void 0 : fs.length) && void 0 !== Qs ? Qs : Ts.vertexCount, 0, Ts.vertexCount))
+            } else this.create((() => (ss.applyToMesh(Ds), ss)))
           }))), this.materials) {
-          const CC = 0 === lC.mode ? rD.c.PointListDrawMode : rD.c.TriangleFillMode,
-            DC = null === lC.material ? null : this.asset.model.materials[lC.material];
-          aC.push(this.loadMaterial(DC, CC, (CC => {
-            PC.material = CC
+          const ss = 0 === fs.mode ? yQ.b.PointListDrawMode : yQ.b.TriangleFillMode,
+            Qs = null === fs.material ? null : this.asset.model.materials[fs.material];
+          ws.push(this.loadMaterial(Qs, ss, (ss => {
+            Ds.material = ss
           })))
         }
-        return RD(PC, CC), oC(PC), Promise.all(aC).then((() => PC))
+        return cQ(Ds, ss), Ts(Ds), Promise.all(ws).then((() => Ds))
       }
-      loadMaterial(CC, DC, lC) {
-        var oC;
-        const aC = `${null!==(oC=null===CC||void 0===CC?void 0:CC.index)&&void 0!==oC?oC:"default"}:${DC}`;
-        let PC = this.materialData.get(aC);
-        return PC || (PC = this.createMaterial(CC, DC), this.materialData.set(aC, PC)), lC(PC.material), PC.promise
+      loadMaterial(ss, Qs, fs) {
+        var Ts;
+        const ws = `${null!==(Ts=null===ss||void 0===ss?void 0:ss.index)&&void 0!==Ts?Ts:"default"}:${Qs}`;
+        let Ds = this.materialData.get(ws);
+        return Ds || (Ds = this.createMaterial(ss, Qs), this.materialData.set(ws, Ds)), fs(Ds.material), Ds.promise
       }
-      createMaterial(CC, DC) {
-        const lC = CC ? CC.name || `material${CC.index}` : "__GLTFLoader._default",
+      createMaterial(ss, Qs) {
+        const fs = ss ? ss.name || `material${ss.index}` : "__GLTFLoader._default",
           {
-            style: oC,
-            unlit: aC
+            style: Ts,
+            unlit: ws
           } = this.materials;
-        let PC;
-        const AC = this.create((() => {
-          const AC = (0, XD.e)({
-            name: lC,
-            mr: this.mr,
+        let Ds;
+        const Ks = this.create((() => {
+          const Ks = (0, NQ.c)({
+            name: fs,
+            qA: this.qA,
             sets: {
-              ...(0, KD.d)(this.asset, CC, oC, aC),
-              fillMode: DC
+              ...(0, vQ.e)(this.asset, ss, Ts, ws),
+              fillMode: Qs
             },
             unrendered: !0
           });
-          return PC = AC.model, AC.mirror
+          return Ds = Ks.model, Ks.mirror
         }));
-        let KC = Promise.resolve();
-        if (CC) {
-          const DC = `/materials/${CC.index}`,
-            oC = PC.diffuseTexture;
-          if (oC && !oC.mirror) KC = new Promise((CC => setTimeout(CC)));
-          else if (oC) {
-            const aC = oC.mirror;
-            aC._parentContainer = this.container, aC.name = `${lC} (Base Color)`, RD(aC, `${DC}${CC.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(aC), KC = (0, yD.s)(oC)
+        let ls = Promise.resolve();
+        if (ss) {
+          const Qs = `/materials/${ss.index}`,
+            Ts = Ds.diffuseTexture;
+          if (Ts && !Ts.mirror) ls = new Promise((ss => setTimeout(ss)));
+          else if (Ts) {
+            const ws = Ts.mirror;
+            ws._parentContainer = this.container, ws.name = `${fs} (Base Color)`, cQ(ws, `${Qs}${ss.unlit?"":"/pbrMetallicRoughness"}/baseColorTexture`), this.tree.textures.push(ws), ls = (0, eQ.s)(Ts)
           }
-          ED(AC, CC.extras), RD(AC, DC)
+          GQ(Ks, ss.extras), cQ(Ks, Qs)
         }
-        return this.tree.materials.push(AC), {
-          material: AC,
-          promise: KC
+        return this.tree.materials.push(Ks), {
+          material: Ks,
+          promise: ls
         }
       }
     }
 
-    function uD() {
-      hD.i.dracoDecodes = nC.decodes, hD.i.dracoWorkersStarted = nC.workersStarted, hD.i.dracoMostWorkers = nC.mostWorkers
+    function hQ() {
+      OQ.e.dracoDecodes = Gs.decodes, OQ.e.dracoWorkersStarted = Gs.workersStarted, OQ.e.dracoMostWorkers = Gs.mostWorkers
     }
-    async function jD(CC, DC, lC, aC, PC) {
+    async function ZQ(ss, Qs, fs, ws, Ds) {
       try {
-        return await async function(CC, DC, lC, aC, PC, AC) {
-          var KC;
-          let LC;
-          const vC = null === (KC = (0, iD.e)()) || void 0 === KC ? void 0 : KC.wc,
-            bC = null !== vC && void 0 !== vC && vC.ar && DC === vC.YV() ? vC : null,
-            cC = PC && !bC;
-          return await aD(CC, DC, lC, aC, oC.e, (CC => (LC = new nD(DC, cC), new wD(CC, DC, LC, cC, new bD(DC, aC), AC, bC).load())), !PC), LC
-        }(CC, DC, lC, sC, aC, PC)
+        return await async function(ss, Qs, fs, ws, Ds, Ks) {
+          var ls;
+          let Fs;
+          const vs = null === (ls = (0, nQ.h)()) || void 0 === ls ? void 0 : ls.jH,
+            Us = null !== vs && void 0 !== vs && vs.oO && Qs === vs.Rm() ? vs : null,
+            Hs = Ds && !Us;
+          return await KQ(ss, Qs, fs, ws, Ts.e, (ss => (Fs = new CQ(Qs, Hs), new kQ(ss, Qs, Fs, Hs, new aQ(Qs, ws), Ks, Us).load())), !Ds), Fs
+        }(ss, Qs, fs, ds, ws, Ds)
       } finally {
-        uD()
+        hQ()
       }
     }
-    async function SD(CC, DC, lC, aC) {
+    async function LQ(ss, Qs, fs, ws) {
       try {
-        return await aD(CC, DC, lC, sC, oC.e, (CC => aC(CC, new bD(DC, sC))))
+        return await KQ(ss, Qs, fs, ds, Ts.e, (ss => ws(ss, new aQ(Qs, ds))))
       } finally {
-        uD()
+        hQ()
       }
     }
-    cD = KC, iC || (iC = {
-      scriptUrl: new URL(cD.scriptUrl, location.href).href,
-      wasmBinaryUrl: new URL(cD.wasmBinaryUrl, location.href).href
+    BQ = ls, ys || (ys = {
+      scriptUrl: new URL(BQ.scriptUrl, location.href).href,
+      wasmBinaryUrl: new URL(BQ.wasmBinaryUrl, location.href).href
     })
   },
-  37970: CC => {
-    CC.exports = function(CC, DC, lC, oC) {
-      var aC = self || window;
+  37890: ss => {
+    ss.exports = function(ss, Qs, fs, Ts) {
+      var ws = self || window;
       try {
         try {
-          var PC;
+          var Ds;
           try {
-            PC = new aC.Blob([CC])
-          } catch (vC) {
-            (PC = new(aC.BlobBuilder || aC.WebKitBlobBuilder || aC.MozBlobBuilder || aC.MSBlobBuilder)).append(CC), PC = PC.getBlob()
+            Ds = new ws.Blob([ss])
+          } catch (vs) {
+            (Ds = new(ws.BlobBuilder || ws.WebKitBlobBuilder || ws.MozBlobBuilder || ws.MSBlobBuilder)).append(ss), Ds = Ds.getBlob()
           }
-          var AC = aC.URL || aC.webkitURL,
-            KC = AC.createObjectURL(PC),
-            LC = new aC[DC](KC, lC);
-          return AC.revokeObjectURL(KC), LC
-        } catch (vC) {
-          return new aC[DC]("data:application/javascript,".concat(encodeURIComponent(CC)), lC)
+          var Ks = ws.URL || ws.webkitURL,
+            ls = Ks.createObjectURL(Ds),
+            Fs = new ws[Qs](ls, fs);
+          return Ks.revokeObjectURL(ls), Fs
+        } catch (vs) {
+          return new ws[Qs]("data:application/javascript,".concat(encodeURIComponent(ss)), fs)
         }
-      } catch (vC) {
-        if (!oC) throw Error("Inline worker is not supported");
-        return new aC[DC](oC, lC)
+      } catch (vs) {
+        if (!Ts) throw Error("Inline worker is not supported");
+        return new ws[Qs](Ts, fs)
       }
     }
   },
-  54375: (CC, DC, lC) => {
-    CC.exports = lC.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
+  54359: (ss, Qs, fs) => {
+    ss.exports = fs.p + "static/media/draco_decoder_gltf_v2_1.1207caa8c6e38dc2aa04.wasm"
   },
-  54369: (CC, DC, lC) => {
-    CC.exports = lC.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
+  54350: (ss, Qs, fs) => {
+    ss.exports = fs.p + "static/media/draco_wasm_wrapper_gltf_v2_1.8b33994b6159ad3fc976.js"
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

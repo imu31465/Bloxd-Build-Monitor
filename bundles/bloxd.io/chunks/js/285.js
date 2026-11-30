@@ -1,34 +1,34 @@
 export const id = 285;
 export const ids = [285];
 export const modules = {
-  43431: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC,
-      d: () => bC,
-      g: () => vC
+  43314: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ks,
+      c: () => Us,
+      f: () => vs
     });
-    var oC, aC = lC(39177),
-      PC = lC(39144);
-    ! function(CC) {
-      CC[CC.CW = 0] = "CW", CC[CC.CCW = 1] = "CCW"
-    }(oC || (oC = {}));
-    class AC {
-      static Interpolate(CC, DC, lC, oC, aC) {
-        if (0 === CC) return 0;
-        const PC = 1 - 3 * oC + 3 * DC,
-          AC = 3 * oC - 6 * DC,
-          KC = 3 * DC;
-        let LC = CC;
-        for (let vC = 0; vC < 5; vC++) {
-          const DC = LC * LC;
-          LC -= (PC * (DC * LC) + AC * DC + KC * LC - CC) * (1 / (3 * PC * DC + 2 * AC * LC + KC)), LC = Math.min(1, Math.max(0, LC))
+    var Ts, ws = fs(39085),
+      Ds = fs(39049);
+    ! function(ss) {
+      ss[ss.CW = 0] = "CW", ss[ss.CCW = 1] = "CCW"
+    }(Ts || (Ts = {}));
+    class Ks {
+      static Interpolate(ss, Qs, fs, Ts, ws) {
+        if (0 === ss) return 0;
+        const Ds = 1 - 3 * Ts + 3 * Qs,
+          Ks = 3 * Ts - 6 * Qs,
+          ls = 3 * Qs;
+        let Fs = ss;
+        for (let vs = 0; vs < 5; vs++) {
+          const Qs = Fs * Fs;
+          Fs -= (Ds * (Qs * Fs) + Ks * Qs + ls * Fs - ss) * (1 / (3 * Ds * Qs + 2 * Ks * Fs + ls)), Fs = Math.min(1, Math.max(0, Fs))
         }
-        return 3 * Math.pow(1 - LC, 2) * LC * lC + 3 * (1 - LC) * Math.pow(LC, 2) * aC + Math.pow(LC, 3)
+        return 3 * Math.pow(1 - Fs, 2) * Fs * fs + 3 * (1 - Fs) * Math.pow(Fs, 2) * ws + Math.pow(Fs, 3)
       }
     }
-    class KC {
-      constructor(CC) {
-        this._radians = CC, this._radians < 0 && (this._radians += 2 * Math.PI)
+    class ls {
+      constructor(ss) {
+        this._radians = ss, this._radians < 0 && (this._radians += 2 * Math.PI)
       }
       degrees() {
         return 180 * this._radians / Math.PI
@@ -36,242 +36,242 @@ export const modules = {
       radians() {
         return this._radians
       }
-      static BetweenTwoPoints(CC, DC) {
-        const lC = DC.subtract(CC),
-          oC = Math.atan2(lC.y, lC.x);
-        return new KC(oC)
+      static BetweenTwoPoints(ss, Qs) {
+        const fs = Qs.subtract(ss),
+          Ts = Math.atan2(fs.y, fs.x);
+        return new ls(Ts)
       }
-      static BetweenTwoVectors(CC, DC) {
-        let lC = CC.lengthSquared() * DC.lengthSquared();
-        if (0 === lC) return new KC(Math.PI / 2);
-        lC = Math.sqrt(lC);
-        let oC = CC.dot(DC) / lC;
-        oC = (0, aC.Clamp)(oC, -1, 1);
-        const PC = Math.acos(oC);
-        return new KC(PC)
+      static BetweenTwoVectors(ss, Qs) {
+        let fs = ss.lengthSquared() * Qs.lengthSquared();
+        if (0 === fs) return new ls(Math.PI / 2);
+        fs = Math.sqrt(fs);
+        let Ts = ss.dot(Qs) / fs;
+        Ts = (0, ws.Clamp)(Ts, -1, 1);
+        const Ds = Math.acos(Ts);
+        return new ls(Ds)
       }
-      static FromRadians(CC) {
-        return new KC(CC)
+      static FromRadians(ss) {
+        return new ls(ss)
       }
-      static FromDegrees(CC) {
-        return new KC(CC * Math.PI / 180)
-      }
-    }
-    class LC {
-      constructor(CC, DC, lC) {
-        this.startPoint = CC, this.midPoint = DC, this.endPoint = lC;
-        const oC = Math.pow(DC.x, 2) + Math.pow(DC.y, 2),
-          aC = (Math.pow(CC.x, 2) + Math.pow(CC.y, 2) - oC) / 2,
-          AC = (oC - Math.pow(lC.x, 2) - Math.pow(lC.y, 2)) / 2,
-          LC = (CC.x - DC.x) * (DC.y - lC.y) - (DC.x - lC.x) * (CC.y - DC.y);
-        this.centerPoint = new PC.i((aC * (DC.y - lC.y) - AC * (CC.y - DC.y)) / LC, ((CC.x - DC.x) * AC - (DC.x - lC.x) * aC) / LC), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = KC.BetweenTwoPoints(this.centerPoint, this.startPoint);
-        const vC = this.startAngle.degrees();
-        let bC = KC.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
-          cC = KC.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
-        bC - vC > 180 && (bC -= 360), bC - vC < -180 && (bC += 360), cC - bC > 180 && (cC -= 360), cC - bC < -180 && (cC += 360), this.orientation = bC - vC < 0 ? 0 : 1, this.angle = KC.FromDegrees(0 === this.orientation ? vC - cC : cC - vC)
+      static FromDegrees(ss) {
+        return new ls(ss * Math.PI / 180)
       }
     }
-    class vC {
-      constructor(CC, DC) {
-        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new PC.i(CC, DC))
+    class Fs {
+      constructor(ss, Qs, fs) {
+        this.startPoint = ss, this.midPoint = Qs, this.endPoint = fs;
+        const Ts = Math.pow(Qs.x, 2) + Math.pow(Qs.y, 2),
+          ws = (Math.pow(ss.x, 2) + Math.pow(ss.y, 2) - Ts) / 2,
+          Ks = (Ts - Math.pow(fs.x, 2) - Math.pow(fs.y, 2)) / 2,
+          Fs = (ss.x - Qs.x) * (Qs.y - fs.y) - (Qs.x - fs.x) * (ss.y - Qs.y);
+        this.centerPoint = new Ds.k((ws * (Qs.y - fs.y) - Ks * (ss.y - Qs.y)) / Fs, ((ss.x - Qs.x) * Ks - (Qs.x - fs.x) * ws) / Fs), this.radius = this.centerPoint.subtract(this.startPoint).length(), this.startAngle = ls.BetweenTwoPoints(this.centerPoint, this.startPoint);
+        const vs = this.startAngle.degrees();
+        let Us = ls.BetweenTwoPoints(this.centerPoint, this.midPoint).degrees(),
+          Hs = ls.BetweenTwoPoints(this.centerPoint, this.endPoint).degrees();
+        Us - vs > 180 && (Us -= 360), Us - vs < -180 && (Us += 360), Hs - Us > 180 && (Hs -= 360), Hs - Us < -180 && (Hs += 360), this.orientation = Us - vs < 0 ? 0 : 1, this.angle = ls.FromDegrees(0 === this.orientation ? vs - Hs : Hs - vs)
       }
-      addLineTo(CC, DC) {
-        if (this.closed) return this;
-        const lC = new PC.i(CC, DC),
-          oC = this._points[this._points.length - 1];
-        return this._points.push(lC), this._length += lC.subtract(oC).length(), this
+    }
+    class vs {
+      constructor(ss, Qs) {
+        this._points = new Array, this._length = 0, this.closed = !1, this._points.push(new Ds.k(ss, Qs))
       }
-      addArcTo(CC, DC, lC, oC) {
-        let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addLineTo(ss, Qs) {
         if (this.closed) return this;
-        const AC = this._points[this._points.length - 1],
-          KC = new PC.i(CC, DC),
-          vC = new PC.i(lC, oC),
-          bC = new LC(AC, KC, vC);
-        let cC = bC.angle.radians() / aC;
-        0 === bC.orientation && (cC *= -1);
-        let hC = bC.startAngle.radians() + cC;
-        for (let PC = 0; PC < aC; PC++) {
-          const CC = Math.cos(hC) * bC.radius + bC.centerPoint.x,
-            DC = Math.sin(hC) * bC.radius + bC.centerPoint.y;
-          this.addLineTo(CC, DC), hC += cC
+        const fs = new Ds.k(ss, Qs),
+          Ts = this._points[this._points.length - 1];
+        return this._points.push(fs), this._length += fs.subtract(Ts).length(), this
+      }
+      addArcTo(ss, Qs, fs, Ts) {
+        let ws = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+        if (this.closed) return this;
+        const Ks = this._points[this._points.length - 1],
+          ls = new Ds.k(ss, Qs),
+          vs = new Ds.k(fs, Ts),
+          Us = new Fs(Ks, ls, vs);
+        let Hs = Us.angle.radians() / ws;
+        0 === Us.orientation && (Hs *= -1);
+        let as = Us.startAngle.radians() + Hs;
+        for (let Ds = 0; Ds < ws; Ds++) {
+          const ss = Math.cos(as) * Us.radius + Us.centerPoint.x,
+            Qs = Math.sin(as) * Us.radius + Us.centerPoint.y;
+          this.addLineTo(ss, Qs), as += Hs
         }
         return this
       }
-      addQuadraticCurveTo(CC, DC, lC, oC) {
-        let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
+      addQuadraticCurveTo(ss, Qs, fs, Ts) {
+        let ws = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 36;
         if (this.closed) return this;
-        const PC = (CC, DC, lC, oC) => (1 - CC) * (1 - CC) * DC + 2 * CC * (1 - CC) * lC + CC * CC * oC,
-          AC = this._points[this._points.length - 1];
-        for (let KC = 0; KC <= aC; KC++) {
-          const LC = KC / aC,
-            vC = PC(LC, AC.x, CC, lC),
-            bC = PC(LC, AC.y, DC, oC);
-          this.addLineTo(vC, bC)
+        const Ds = (ss, Qs, fs, Ts) => (1 - ss) * (1 - ss) * Qs + 2 * ss * (1 - ss) * fs + ss * ss * Ts,
+          Ks = this._points[this._points.length - 1];
+        for (let ls = 0; ls <= ws; ls++) {
+          const Fs = ls / ws,
+            vs = Ds(Fs, Ks.x, ss, fs),
+            Us = Ds(Fs, Ks.y, Qs, Ts);
+          this.addLineTo(vs, Us)
         }
         return this
       }
-      addBezierCurveTo(CC, DC, lC, oC, aC, PC) {
-        let AC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
+      addBezierCurveTo(ss, Qs, fs, Ts, ws, Ds) {
+        let Ks = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 36;
         if (this.closed) return this;
-        const KC = (CC, DC, lC, oC, aC) => (1 - CC) * (1 - CC) * (1 - CC) * DC + 3 * CC * (1 - CC) * (1 - CC) * lC + 3 * CC * CC * (1 - CC) * oC + CC * CC * CC * aC,
-          LC = this._points[this._points.length - 1];
-        for (let vC = 0; vC <= AC; vC++) {
-          const bC = vC / AC,
-            cC = KC(bC, LC.x, CC, lC, aC),
-            hC = KC(bC, LC.y, DC, oC, PC);
-          this.addLineTo(cC, hC)
+        const ls = (ss, Qs, fs, Ts, ws) => (1 - ss) * (1 - ss) * (1 - ss) * Qs + 3 * ss * (1 - ss) * (1 - ss) * fs + 3 * ss * ss * (1 - ss) * Ts + ss * ss * ss * ws,
+          Fs = this._points[this._points.length - 1];
+        for (let vs = 0; vs <= Ks; vs++) {
+          const Us = vs / Ks,
+            Hs = ls(Us, Fs.x, ss, fs, ws),
+            as = ls(Us, Fs.y, Qs, Ts, Ds);
+          this.addLineTo(Hs, as)
         }
         return this
       }
-      isPointInside(CC) {
-        let DC = !1;
-        const lC = this._points.length;
-        for (let oC = lC - 1, aC = 0; aC < lC; oC = aC++) {
-          let lC = this._points[oC],
-            PC = this._points[aC],
-            AC = PC.x - lC.x,
-            KC = PC.y - lC.y;
-          if (Math.abs(KC) > Number.EPSILON) {
-            if (KC < 0 && (lC = this._points[aC], AC = -AC, PC = this._points[oC], KC = -KC), CC.y < lC.y || CC.y > PC.y) continue;
-            if (CC.y === lC.y && CC.x === lC.x) return !0;
+      isPointInside(ss) {
+        let Qs = !1;
+        const fs = this._points.length;
+        for (let Ts = fs - 1, ws = 0; ws < fs; Ts = ws++) {
+          let fs = this._points[Ts],
+            Ds = this._points[ws],
+            Ks = Ds.x - fs.x,
+            ls = Ds.y - fs.y;
+          if (Math.abs(ls) > Number.EPSILON) {
+            if (ls < 0 && (fs = this._points[ws], Ks = -Ks, Ds = this._points[Ts], ls = -ls), ss.y < fs.y || ss.y > Ds.y) continue;
+            if (ss.y === fs.y && ss.x === fs.x) return !0;
             {
-              const oC = KC * (CC.x - lC.x) - AC * (CC.y - lC.y);
-              if (0 === oC) return !0;
-              if (oC < 0) continue;
-              DC = !DC
+              const Ts = ls * (ss.x - fs.x) - Ks * (ss.y - fs.y);
+              if (0 === Ts) return !0;
+              if (Ts < 0) continue;
+              Qs = !Qs
             }
           } else {
-            if (CC.y !== lC.y) continue;
-            if (PC.x <= CC.x && CC.x <= lC.x || lC.x <= CC.x && CC.x <= PC.x) return !0
+            if (ss.y !== fs.y) continue;
+            if (Ds.x <= ss.x && ss.x <= fs.x || fs.x <= ss.x && ss.x <= Ds.x) return !0
           }
         }
-        return DC
+        return Qs
       }
       close() {
         return this.closed = !0, this
       }
       length() {
-        let CC = this._length;
+        let ss = this._length;
         if (this.closed) {
-          const DC = this._points[this._points.length - 1];
-          CC += this._points[0].subtract(DC).length()
+          const Qs = this._points[this._points.length - 1];
+          ss += this._points[0].subtract(Qs).length()
         }
-        return CC
+        return ss
       }
       area() {
-        const CC = this._points.length;
-        let DC = 0;
-        for (let lC = CC - 1, oC = 0; oC < CC; lC = oC++) DC += this._points[lC].x * this._points[oC].y - this._points[oC].x * this._points[lC].y;
-        return .5 * DC
+        const ss = this._points.length;
+        let Qs = 0;
+        for (let fs = ss - 1, Ts = 0; Ts < ss; fs = Ts++) Qs += this._points[fs].x * this._points[Ts].y - this._points[Ts].x * this._points[fs].y;
+        return .5 * Qs
       }
       getPoints() {
         return this._points
       }
-      getPointAtLengthPosition(CC) {
-        if (CC < 0 || CC > 1) return PC.i.Zero();
-        const DC = CC * this.length();
-        let lC = 0;
-        for (let oC = 0; oC < this._points.length; oC++) {
-          const CC = (oC + 1) % this._points.length,
-            aC = this._points[oC],
-            AC = this._points[CC].subtract(aC),
-            KC = AC.length() + lC;
-          if (DC >= lC && DC <= KC) {
-            const CC = AC.normalize(),
-              oC = DC - lC;
-            return new PC.i(aC.x + CC.x * oC, aC.y + CC.y * oC)
+      getPointAtLengthPosition(ss) {
+        if (ss < 0 || ss > 1) return Ds.k.Zero();
+        const Qs = ss * this.length();
+        let fs = 0;
+        for (let Ts = 0; Ts < this._points.length; Ts++) {
+          const ss = (Ts + 1) % this._points.length,
+            ws = this._points[Ts],
+            Ks = this._points[ss].subtract(ws),
+            ls = Ks.length() + fs;
+          if (Qs >= fs && Qs <= ls) {
+            const ss = Ks.normalize(),
+              Ts = Qs - fs;
+            return new Ds.k(ws.x + ss.x * Ts, ws.y + ss.y * Ts)
           }
-          lC = KC
+          fs = ls
         }
-        return PC.i.Zero()
+        return Ds.k.Zero()
       }
-      static StartingAt(CC, DC) {
-        return new vC(CC, DC)
+      static StartingAt(ss, Qs) {
+        return new vs(ss, Qs)
       }
     }
-    class bC {
-      static CreateQuadraticBezier(CC, DC, lC, oC) {
-        oC = oC > 2 ? oC : 3;
-        const aC = [],
-          AC = (CC, DC, lC, oC) => (1 - CC) * (1 - CC) * DC + 2 * CC * (1 - CC) * lC + CC * CC * oC;
-        for (let KC = 0; KC <= oC; KC++) aC.push(new PC.k(AC(KC / oC, CC.x, DC.x, lC.x), AC(KC / oC, CC.y, DC.y, lC.y), AC(KC / oC, CC.z, DC.z, lC.z)));
-        return new bC(aC)
+    class Us {
+      static CreateQuadraticBezier(ss, Qs, fs, Ts) {
+        Ts = Ts > 2 ? Ts : 3;
+        const ws = [],
+          Ks = (ss, Qs, fs, Ts) => (1 - ss) * (1 - ss) * Qs + 2 * ss * (1 - ss) * fs + ss * ss * Ts;
+        for (let ls = 0; ls <= Ts; ls++) ws.push(new Ds.m(Ks(ls / Ts, ss.x, Qs.x, fs.x), Ks(ls / Ts, ss.y, Qs.y, fs.y), Ks(ls / Ts, ss.z, Qs.z, fs.z)));
+        return new Us(ws)
       }
-      static CreateCubicBezier(CC, DC, lC, oC, aC) {
-        aC = aC > 3 ? aC : 4;
-        const AC = [],
-          KC = (CC, DC, lC, oC, aC) => (1 - CC) * (1 - CC) * (1 - CC) * DC + 3 * CC * (1 - CC) * (1 - CC) * lC + 3 * CC * CC * (1 - CC) * oC + CC * CC * CC * aC;
-        for (let LC = 0; LC <= aC; LC++) AC.push(new PC.k(KC(LC / aC, CC.x, DC.x, lC.x, oC.x), KC(LC / aC, CC.y, DC.y, lC.y, oC.y), KC(LC / aC, CC.z, DC.z, lC.z, oC.z)));
-        return new bC(AC)
+      static CreateCubicBezier(ss, Qs, fs, Ts, ws) {
+        ws = ws > 3 ? ws : 4;
+        const Ks = [],
+          ls = (ss, Qs, fs, Ts, ws) => (1 - ss) * (1 - ss) * (1 - ss) * Qs + 3 * ss * (1 - ss) * (1 - ss) * fs + 3 * ss * ss * (1 - ss) * Ts + ss * ss * ss * ws;
+        for (let Fs = 0; Fs <= ws; Fs++) Ks.push(new Ds.m(ls(Fs / ws, ss.x, Qs.x, fs.x, Ts.x), ls(Fs / ws, ss.y, Qs.y, fs.y, Ts.y), ls(Fs / ws, ss.z, Qs.z, fs.z, Ts.z)));
+        return new Us(Ks)
       }
-      static CreateHermiteSpline(CC, DC, lC, oC, aC) {
-        const AC = [],
-          KC = 1 / aC;
-        for (let LC = 0; LC <= aC; LC++) AC.push(PC.k.Hermite(CC, DC, lC, oC, LC * KC));
-        return new bC(AC)
+      static CreateHermiteSpline(ss, Qs, fs, Ts, ws) {
+        const Ks = [],
+          ls = 1 / ws;
+        for (let Fs = 0; Fs <= ws; Fs++) Ks.push(Ds.m.Hermite(ss, Qs, fs, Ts, Fs * ls));
+        return new Us(Ks)
       }
-      static CreateCatmullRomSpline(CC, DC, lC) {
-        const oC = [],
-          aC = 1 / DC;
-        let AC = 0;
-        if (lC) {
-          const lC = CC.length;
-          for (let KC = 0; KC < lC; KC++) {
-            AC = 0;
-            for (let LC = 0; LC < DC; LC++) oC.push(PC.k.CatmullRom(CC[KC % lC], CC[(KC + 1) % lC], CC[(KC + 2) % lC], CC[(KC + 3) % lC], AC)), AC += aC
+      static CreateCatmullRomSpline(ss, Qs, fs) {
+        const Ts = [],
+          ws = 1 / Qs;
+        let Ks = 0;
+        if (fs) {
+          const fs = ss.length;
+          for (let ls = 0; ls < fs; ls++) {
+            Ks = 0;
+            for (let Fs = 0; Fs < Qs; Fs++) Ts.push(Ds.m.CatmullRom(ss[ls % fs], ss[(ls + 1) % fs], ss[(ls + 2) % fs], ss[(ls + 3) % fs], Ks)), Ks += ws
           }
-          oC.push(oC[0])
+          Ts.push(Ts[0])
         } else {
-          const lC = [];
-          lC.push(CC[0].clone()), lC.push(...CC), lC.push(CC[CC.length - 1].clone());
-          let KC = 0;
-          for (; KC < lC.length - 3; KC++) {
-            AC = 0;
-            for (let CC = 0; CC < DC; CC++) oC.push(PC.k.CatmullRom(lC[KC], lC[KC + 1], lC[KC + 2], lC[KC + 3], AC)), AC += aC
+          const fs = [];
+          fs.push(ss[0].clone()), fs.push(...ss), fs.push(ss[ss.length - 1].clone());
+          let ls = 0;
+          for (; ls < fs.length - 3; ls++) {
+            Ks = 0;
+            for (let ss = 0; ss < Qs; ss++) Ts.push(Ds.m.CatmullRom(fs[ls], fs[ls + 1], fs[ls + 2], fs[ls + 3], Ks)), Ks += ws
           }
-          KC--, oC.push(PC.k.CatmullRom(lC[KC], lC[KC + 1], lC[KC + 2], lC[KC + 3], AC))
+          ls--, Ts.push(Ds.m.CatmullRom(fs[ls], fs[ls + 1], fs[ls + 2], fs[ls + 3], Ks))
         }
-        return new bC(oC)
+        return new Us(Ts)
       }
-      static ArcThru3Points(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
-          aC = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          AC = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        const KC = [],
-          LC = DC.subtract(CC),
-          vC = lC.subtract(DC),
-          cC = CC.subtract(lC),
-          hC = PC.k.Cross(LC, vC),
-          kC = hC.length();
-        if (kC < Math.pow(10, -8)) return new bC(KC);
-        const QC = LC.lengthSquared(),
-          rC = vC.lengthSquared(),
-          yC = cC.lengthSquared(),
-          iC = hC.lengthSquared(),
-          XC = .5 * LC.length() * vC.length() * cC.length() / kC,
-          RC = -.5 * rC * PC.k.Dot(LC, cC) / iC,
-          EC = -.5 * yC * PC.k.Dot(LC, vC) / iC,
-          xC = -.5 * QC * PC.k.Dot(vC, cC) / iC,
-          nC = CC.scale(RC).add(DC.scale(EC)).add(lC.scale(xC)),
-          wC = CC.subtract(nC).normalize(),
-          uC = PC.k.Cross(hC, wC).normalize();
-        if (AC) {
-          const DC = 2 * Math.PI / oC;
-          for (let CC = 0; CC <= 2 * Math.PI; CC += DC) KC.push(nC.add(wC.scale(XC * Math.cos(CC)).add(uC.scale(XC * Math.sin(CC)))));
-          KC.push(CC)
+      static ArcThru3Points(ss, Qs, fs) {
+        let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 32,
+          ws = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          Ks = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        const ls = [],
+          Fs = Qs.subtract(ss),
+          vs = fs.subtract(Qs),
+          Hs = ss.subtract(fs),
+          as = Ds.m.Cross(Fs, vs),
+          Bs = as.length();
+        if (Bs < Math.pow(10, -8)) return new Us(ls);
+        const Os = Fs.lengthSquared(),
+          As = vs.lengthSquared(),
+          Ms = Hs.lengthSquared(),
+          ys = as.lengthSquared(),
+          es = .5 * Fs.length() * vs.length() * Hs.length() / Bs,
+          ns = -.5 * As * Ds.m.Dot(Fs, Hs) / ys,
+          Ns = -.5 * Ms * Ds.m.Dot(Fs, vs) / ys,
+          cs = -.5 * Os * Ds.m.Dot(vs, Hs) / ys,
+          Gs = ss.scale(ns).add(Qs.scale(Ns)).add(fs.scale(cs)),
+          Cs = ss.subtract(Gs).normalize(),
+          ks = Ds.m.Cross(as, Cs).normalize();
+        if (Ks) {
+          const Qs = 2 * Math.PI / Ts;
+          for (let ss = 0; ss <= 2 * Math.PI; ss += Qs) ls.push(Gs.add(Cs.scale(es * Math.cos(ss)).add(ks.scale(es * Math.sin(ss)))));
+          ls.push(ss)
         } else {
-          const DC = 1 / oC;
-          let PC, AC = 0;
+          const Qs = 1 / Ts;
+          let Ds, Ks = 0;
           do {
-            PC = nC.add(wC.scale(XC * Math.cos(AC)).add(uC.scale(XC * Math.sin(AC)))), KC.push(PC), AC += DC
-          } while (!PC.equalsWithEpsilon(lC, XC * DC * 1.1));
-          KC.push(lC), aC && KC.push(CC)
+            Ds = Gs.add(Cs.scale(es * Math.cos(Ks)).add(ks.scale(es * Math.sin(Ks)))), ls.push(Ds), Ks += Qs
+          } while (!Ds.equalsWithEpsilon(fs, es * Qs * 1.1));
+          ls.push(fs), ws && ls.push(ss)
         }
-        return new bC(KC)
+        return new Us(ls)
       }
-      constructor(CC) {
-        this._length = 0, this._points = CC, this._length = this._computeLength(CC)
+      constructor(ss) {
+        this._length = 0, this._points = ss, this._length = this._computeLength(ss)
       }
       getPoints() {
         return this._points
@@ -279,121 +279,121 @@ export const modules = {
       length() {
         return this._length
       }
-      continue (CC) {
-        const DC = this._points[this._points.length - 1],
-          lC = this._points.slice(),
-          oC = CC.getPoints();
-        for (let aC = 1; aC < oC.length; aC++) lC.push(oC[aC].subtract(oC[0]).add(DC));
-        return new bC(lC)
+      continue (ss) {
+        const Qs = this._points[this._points.length - 1],
+          fs = this._points.slice(),
+          Ts = ss.getPoints();
+        for (let ws = 1; ws < Ts.length; ws++) fs.push(Ts[ws].subtract(Ts[0]).add(Qs));
+        return new Us(fs)
       }
-      _computeLength(CC) {
-        let DC = 0;
-        for (let lC = 1; lC < CC.length; lC++) DC += CC[lC].subtract(CC[lC - 1]).length();
-        return DC
+      _computeLength(ss) {
+        let Qs = 0;
+        for (let fs = 1; fs < ss.length; fs++) Qs += ss[fs].subtract(ss[fs - 1]).length();
+        return Qs
       }
     }
   },
-  40806: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC
+  40750: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ds
     });
-    var oC = lC(40814);
-    const aC = (CC, DC, lC) => CC ? CC.getClassName && "Mesh" === CC.getClassName() ? null : !CC.getClassName || "SubMesh" !== CC.getClassName() && "PhysicsBody" !== CC.getClassName() ? CC.clone ? CC.clone() : Array.isArray(CC) ? CC.slice() : lC && "object" === typeof CC ? {
-      ...CC
-    } : null : CC.clone(DC) : null;
-    class PC {
-      static DeepCopy(CC, DC, lC, PC) {
-        let AC = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const KC = function(CC) {
-          const DC = [];
+    var Ts = fs(40759);
+    const ws = (ss, Qs, fs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : fs && "object" === typeof ss ? {
+      ...ss
+    } : null : ss.clone(Qs) : null;
+    class Ds {
+      static DeepCopy(ss, Qs, fs, Ds) {
+        let Ks = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const ls = function(ss) {
+          const Qs = [];
           do {
-            const lC = Object.getOwnPropertyNames(CC);
-            for (const CC of lC) - 1 === DC.indexOf(CC) && DC.push(CC)
-          } while (CC = Object.getPrototypeOf(CC));
-          return DC
-        }(CC);
-        for (const vC of KC) {
-          if ("_" === vC[0] && (!PC || -1 === PC.indexOf(vC))) continue;
-          if (vC.endsWith("Observable")) continue;
-          if (lC && -1 !== lC.indexOf(vC)) continue;
-          const KC = CC[vC],
-            bC = typeof KC;
-          if ("function" !== bC) try {
-            if ("object" === bC)
-              if (KC instanceof Uint8Array) DC[vC] = Uint8Array.from(KC);
-              else if (KC instanceof Array) {
-              if (DC[vC] = [], KC.length > 0)
-                if ("object" == typeof KC[0])
-                  for (let CC = 0; CC < KC.length; CC++) {
-                    const lC = aC(KC[CC], DC, AC); - 1 === DC[vC].indexOf(lC) && DC[vC].push(lC)
-                  } else DC[vC] = KC.slice(0)
-            } else DC[vC] = aC(KC, DC, AC);
-            else DC[vC] = KC
-          } catch (LC) {
-            oC.c.Warn(LC.message)
+            const fs = Object.getOwnPropertyNames(ss);
+            for (const ss of fs) - 1 === Qs.indexOf(ss) && Qs.push(ss)
+          } while (ss = Object.getPrototypeOf(ss));
+          return Qs
+        }(ss);
+        for (const vs of ls) {
+          if ("_" === vs[0] && (!Ds || -1 === Ds.indexOf(vs))) continue;
+          if (vs.endsWith("Observable")) continue;
+          if (fs && -1 !== fs.indexOf(vs)) continue;
+          const ls = ss[vs],
+            Us = typeof ls;
+          if ("function" !== Us) try {
+            if ("object" === Us)
+              if (ls instanceof Uint8Array) Qs[vs] = Uint8Array.from(ls);
+              else if (ls instanceof Array) {
+              if (Qs[vs] = [], ls.length > 0)
+                if ("object" == typeof ls[0])
+                  for (let ss = 0; ss < ls.length; ss++) {
+                    const fs = ws(ls[ss], Qs, Ks); - 1 === Qs[vs].indexOf(fs) && Qs[vs].push(fs)
+                  } else Qs[vs] = ls.slice(0)
+            } else Qs[vs] = ws(ls, Qs, Ks);
+            else Qs[vs] = ls
+          } catch (Fs) {
+            Ts.e.Warn(Fs.message)
           }
         }
       }
     }
   },
-  40814: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => oC
+  40759: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ts
     });
-    class oC {
-      static _CheckLimit(CC, DC) {
-        let lC = oC._LogLimitOutputs[CC];
-        return lC ? lC.current++ : (lC = {
-          limit: DC,
+    class Ts {
+      static _CheckLimit(ss, Qs) {
+        let fs = Ts._LogLimitOutputs[ss];
+        return fs ? fs.current++ : (fs = {
+          limit: Qs,
           current: 1
-        }, oC._LogLimitOutputs[CC] = lC), lC.current <= lC.limit
+        }, Ts._LogLimitOutputs[ss] = fs), fs.current <= fs.limit
       }
-      static _GenerateLimitMessage(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const lC = oC._LogLimitOutputs[CC];
-        if (!lC || !oC.MessageLimitReached) return;
-        const aC = this._Levels[DC];
-        lC.current === lC.limit && oC[aC.name](oC.MessageLimitReached.replace(/%LIMIT%/g, "" + lC.limit).replace(/%TYPE%/g, aC.name ?? ""))
+      static _GenerateLimitMessage(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const fs = Ts._LogLimitOutputs[ss];
+        if (!fs || !Ts.MessageLimitReached) return;
+        const ws = this._Levels[Qs];
+        fs.current === fs.limit && Ts[ws.name](Ts.MessageLimitReached.replace(/%LIMIT%/g, "" + fs.limit).replace(/%TYPE%/g, ws.name ?? ""))
       }
-      static _AddLogEntry(CC) {
-        oC._LogCache = CC + oC._LogCache, oC.OnNewCacheEntry && oC.OnNewCacheEntry(CC)
+      static _AddLogEntry(ss) {
+        Ts._LogCache = ss + Ts._LogCache, Ts.OnNewCacheEntry && Ts.OnNewCacheEntry(ss)
       }
-      static _FormatMessage(CC) {
-        const DC = CC => CC < 10 ? "0" + CC : "" + CC,
-          lC = new Date;
-        return "[" + DC(lC.getHours()) + ":" + DC(lC.getMinutes()) + ":" + DC(lC.getSeconds()) + "]: " + CC
+      static _FormatMessage(ss) {
+        const Qs = ss => ss < 10 ? "0" + ss : "" + ss,
+          fs = new Date;
+        return "[" + Qs(fs.getHours()) + ":" + Qs(fs.getMinutes()) + ":" + Qs(fs.getSeconds()) + "]: " + ss
       }
-      static _LogDisabled(CC, DC) {}
+      static _LogDisabled(ss, Qs) {}
       static _LogEnabled() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          DC = arguments.length > 1 ? arguments[1] : void 0,
-          lC = arguments.length > 2 ? arguments[2] : void 0;
-        const aC = Array.isArray(DC) ? DC[0] : DC;
-        if (void 0 !== lC && !oC._CheckLimit(aC, lC)) return;
-        const PC = oC._FormatMessage(aC),
-          AC = this._Levels[CC],
-          KC = Array.isArray(DC) ? DC.slice(1) : [];
-        AC.logFunc && AC.logFunc("BJS - " + PC, ...KC);
-        const LC = `<div style='color:${AC.color}'>${PC}</div><br>`;
-        oC._AddLogEntry(LC), oC._GenerateLimitMessage(aC, CC)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Qs = arguments.length > 1 ? arguments[1] : void 0,
+          fs = arguments.length > 2 ? arguments[2] : void 0;
+        const ws = Array.isArray(Qs) ? Qs[0] : Qs;
+        if (void 0 !== fs && !Ts._CheckLimit(ws, fs)) return;
+        const Ds = Ts._FormatMessage(ws),
+          Ks = this._Levels[ss],
+          ls = Array.isArray(Qs) ? Qs.slice(1) : [];
+        Ks.logFunc && Ks.logFunc("BJS - " + Ds, ...ls);
+        const Fs = `<div style='color:${Ks.color}'>${Ds}</div><br>`;
+        Ts._AddLogEntry(Fs), Ts._GenerateLimitMessage(ws, ss)
       }
       static get LogCache() {
-        return oC._LogCache
+        return Ts._LogCache
       }
       static ClearLogCache() {
-        oC._LogCache = "", oC._LogLimitOutputs = {}, oC.errorsCount = 0
+        Ts._LogCache = "", Ts._LogLimitOutputs = {}, Ts.errorsCount = 0
       }
-      static set LogLevels(CC) {
-        oC.Log = oC._LogDisabled, oC.Warn = oC._LogDisabled, oC.Error = oC._LogDisabled;
-        const DC = [oC.MessageLogLevel, oC.WarningLogLevel, oC.ErrorLogLevel];
-        for (const lC of DC)
-          if ((CC & lC) === lC) {
-            const CC = this._Levels[lC];
-            oC[CC.name] = oC._LogEnabled.bind(oC, lC)
+      static set LogLevels(ss) {
+        Ts.Log = Ts._LogDisabled, Ts.Warn = Ts._LogDisabled, Ts.Error = Ts._LogDisabled;
+        const Qs = [Ts.MessageLogLevel, Ts.WarningLogLevel, Ts.ErrorLogLevel];
+        for (const fs of Qs)
+          if ((ss & fs) === fs) {
+            const ss = this._Levels[fs];
+            Ts[ss.name] = Ts._LogEnabled.bind(Ts, fs)
           }
       }
     }
-    oC.NoneLogLevel = 0, oC.MessageLogLevel = 1, oC.WarningLogLevel = 2, oC.ErrorLogLevel = 4, oC.AllLogLevel = 7, oC.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", oC._LogCache = "", oC._LogLimitOutputs = {}, oC._Levels = [{}, {
+    Ts.NoneLogLevel = 0, Ts.MessageLogLevel = 1, Ts.WarningLogLevel = 2, Ts.ErrorLogLevel = 4, Ts.AllLogLevel = 7, Ts.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Ts._LogCache = "", Ts._LogLimitOutputs = {}, Ts._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -405,8 +405,8 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], oC.errorsCount = 0, oC.Log = oC._LogEnabled.bind(oC, oC.MessageLogLevel), oC.Warn = oC._LogEnabled.bind(oC, oC.WarningLogLevel), oC.Error = oC._LogEnabled.bind(oC, oC.ErrorLogLevel)
+    }], Ts.errorsCount = 0, Ts.Log = Ts._LogEnabled.bind(Ts, Ts.MessageLogLevel), Ts.Warn = Ts._LogEnabled.bind(Ts, Ts.WarningLogLevel), Ts.Error = Ts._LogEnabled.bind(Ts, Ts.ErrorLogLevel)
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

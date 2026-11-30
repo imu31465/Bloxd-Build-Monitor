@@ -1,546 +1,546 @@
 export const id = 256;
 export const ids = [256];
 export const modules = {
-  38404: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => bC,
-      g: () => hC
+  38360: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Us,
+      e: () => as
     });
-    var oC = lC(81),
-      aC = lC(1607),
-      PC = lC(1312),
-      AC = lC(1572),
-      KC = lC(5018),
-      LC = lC(6075),
-      vC = lC(1431);
+    var Ts = fs(53),
+      ws = fs(1521),
+      Ds = fs(1260),
+      Ks = fs(1491),
+      ls = fs(5021),
+      Fs = fs(6062),
+      vs = fs(1357);
 
-    function bC(CC) {
+    function Us(ss) {
       let {
-        loading: DC,
-        schematics: lC,
-        onSchematicPicked: oC,
-        selectedSchematicIdList: aC = [],
-        disableAutoExport: LC
-      } = CC;
+        loading: Qs,
+        schematics: fs,
+        onSchematicPicked: Ts,
+        selectedSchematicIdList: ws = [],
+        disableAutoExport: Fs
+      } = ss;
       const {
-        t: bC
-      } = (0, PC.E)();
-      return (0, vC.jsxs)("div", {
+        t: Us
+      } = (0, Ds.D)();
+      return (0, vs.jsxs)("div", {
         className: "SchematicList",
-        children: [DC && (0, vC.jsx)(AC.e, {}), !DC && 0 === lC.length && (0, vC.jsx)("div", {
+        children: [Qs && (0, vs.jsx)(Ks.c, {}), !Qs && 0 === fs.length && (0, vs.jsx)("div", {
           className: "NoSchematicsText",
-          children: bC("worldBuilder:noSavedSchematic")
-        }), !DC && lC.map((CC => (0, vC.jsx)(KC.i, {
+          children: Us("worldBuilder:noSavedSchematic")
+        }), !Qs && fs.map((ss => (0, vs.jsx)(ls.d, {
           source: {
             type: "schematic",
-            schematic: CC
+            schematic: ss
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            oC(CC)
+            Ts(ss)
           },
-          isSelected: aC.includes(CC.schematicId),
+          isSelected: ws.includes(ss.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: CC.isAutoExported && LC,
+          disabled: ss.isAutoExported && Fs,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, CC.schematicId)))]
+        }, ss.schematicId)))]
       })
     }
 
-    function cC(CC) {
+    function Hs(ss) {
       let {
-        ownedSchematics: DC,
-        currentWorldSchematicId: lC,
-        onClose: aC
-      } = CC;
+        ownedSchematics: Qs,
+        currentWorldSchematicId: fs,
+        onClose: ws
+      } = ss;
       const {
-        t: AC
-      } = (0, PC.E)(), [KC, cC] = (0, oC.useState)(null);
-      return (0, vC.jsxs)("div", {
+        t: Ks
+      } = (0, Ds.D)(), [ls, Hs] = (0, Ts.useState)(null);
+      return (0, vs.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === KC && (0, vC.jsxs)(vC.Fragment, {
-          children: [(0, vC.jsx)("h1", {
+        children: [null === ls && (0, vs.jsxs)(vs.Fragment, {
+          children: [(0, vs.jsx)("h1", {
             className: "SchematicPopupTitle",
-            children: AC("worldBuilder:schematicList")
-          }), (0, vC.jsx)("h2", {
+            children: Ks("worldBuilder:schematicList")
+          }), (0, vs.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: AC("worldBuilder:clickSchematicForOptions")
-          }), (0, vC.jsx)("div", {
+            children: Ks("worldBuilder:clickSchematicForOptions")
+          }), (0, vs.jsx)("div", {
             className: "SchematicPopupSchematicListContainer",
-            children: (0, vC.jsx)(bC, {
+            children: (0, vs.jsx)(Us, {
               loading: !1,
-              schematics: DC,
-              onSchematicPicked: CC => {
-                cC(CC)
+              schematics: Qs,
+              onSchematicPicked: ss => {
+                Hs(ss)
               },
               disableAutoExport: !1
             })
           })]
-        }), null !== KC && (0, vC.jsx)(LC.h, {
-          schematic: KC,
-          inSourceWorld: KC.schematicId === lC,
-          onSchematicUpdate: CC => {
-            cC(CC)
+        }), null !== ls && (0, vs.jsx)(Fs.h, {
+          schematic: ls,
+          inSourceWorld: ls.schematicId === fs,
+          onSchematicUpdate: ss => {
+            Hs(ss)
           },
           onClose: () => {
-            cC(null), aC()
+            Hs(null), ws()
           }
         })]
       })
     }
 
-    function hC(CC) {
+    function as(ss) {
       let {
-        ownedSchematics: DC,
-        currentWorldSchematicId: lC,
-        onClose: oC
-      } = CC;
-      aC.NotificationProvider.showCustomPopup({
-        body: CC => (0, vC.jsx)(cC, {
-          ownedSchematics: DC,
-          currentWorldSchematicId: lC,
-          onClose: CC
+        ownedSchematics: Qs,
+        currentWorldSchematicId: fs,
+        onClose: Ts
+      } = ss;
+      ws.NotificationProvider.showCustomPopup({
+        body: ss => (0, vs.jsx)(Hs, {
+          ownedSchematics: Qs,
+          currentWorldSchematicId: fs,
+          onClose: ss
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: oC,
+        onClose: Ts,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  54599: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      runClientGameMessage: () => sC
+  54585: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      runClientGameMessage: () => ds
     });
-    var oC = lC(2624),
-      aC = lC(2656),
-      PC = lC(1541),
-      AC = lC(38404),
-      KC = lC(6126),
-      LC = lC(1214),
-      vC = lC.n(LC),
-      bC = lC(81),
-      cC = lC(1607),
-      hC = lC(1700),
-      kC = lC(382),
-      QC = lC(1312),
-      rC = lC(1581),
-      yC = lC(1431);
+    var Ts = fs(2512),
+      ws = fs(2536),
+      Ds = fs(1461),
+      Ks = fs(38360),
+      ls = fs(6099),
+      Fs = fs(1165),
+      vs = fs.n(Fs),
+      Us = fs(53),
+      Hs = fs(1521),
+      as = fs(1602),
+      Bs = fs(351),
+      Os = fs(1260),
+      As = fs(1500),
+      Ms = fs(1357);
 
-    function iC(CC) {
+    function ys(ss) {
       let {
-        onFilePicked: DC
-      } = CC;
+        onFilePicked: Qs
+      } = ss;
       const {
-        t: lC
-      } = (0, QC.E)(), [oC, aC] = (0, bC.useState)(null), {
-        getRootProps: PC,
-        getInputProps: AC,
-        isDragActive: LC
-      } = (0, KC.d)({
-        onDrop: CC => {
-          CC.length > 0 && aC(CC[0])
+        t: fs
+      } = (0, Os.D)(), [Ts, ws] = (0, Us.useState)(null), {
+        getRootProps: Ds,
+        getInputProps: Ks,
+        isDragActive: Fs
+      } = (0, ls.b)({
+        onDrop: ss => {
+          ss.length > 0 && ws(ss[0])
         },
         useFsAccessApi: !1
-      }), cC = oC && oC.size > 1024 * kC.nd;
-      return (0, yC.jsxs)("div", {
+      }), Hs = Ts && Ts.size > 1024 * Bs.xd;
+      return (0, Ms.jsxs)("div", {
         className: "SchematicUploadContainer",
-        children: [(0, yC.jsxs)("div", {
-          ...PC({
-            className: vC()("SchematicUpload", {
-              ActiveDrag: LC
+        children: [(0, Ms.jsxs)("div", {
+          ...Ds({
+            className: vs()("SchematicUpload", {
+              ActiveDrag: Fs
             })
           }),
-          children: [(0, yC.jsx)("input", {
-            ...AC({
+          children: [(0, Ms.jsx)("input", {
+            ...Ks({
               accept: ".bloxdschem"
             })
-          }), !LC && oC ? (0, yC.jsxs)(yC.Fragment, {
-            children: [(0, yC.jsx)("div", {
-              className: vC()("SchematicUploadIcon", "Active", {
-                TooBig: cC
+          }), !Fs && Ts ? (0, Ms.jsxs)(Ms.Fragment, {
+            children: [(0, Ms.jsx)("div", {
+              className: vs()("SchematicUploadIcon", "Active", {
+                TooBig: Hs
               }),
-              children: (0, yC.jsx)(rC.b, {
+              children: (0, Ms.jsx)(As.e, {
                 name: "file-lines"
               })
-            }), (0, yC.jsx)("div", {
+            }), (0, Ms.jsx)("div", {
               className: "SchematicUploadInstructions Active",
-              children: oC.name
+              children: Ts.name
             })]
-          }) : (0, yC.jsxs)(yC.Fragment, {
-            children: [(0, yC.jsx)("div", {
+          }) : (0, Ms.jsxs)(Ms.Fragment, {
+            children: [(0, Ms.jsx)("div", {
               className: "SchematicUploadIcon",
-              children: (0, yC.jsx)(rC.b, {
+              children: (0, Ms.jsx)(As.e, {
                 name: "up-from-bracket"
               })
-            }), (0, yC.jsx)("div", {
+            }), (0, Ms.jsx)("div", {
               className: "SchematicUploadInstructions",
-              children: lC("worldBuilder:dragAFileHere")
+              children: fs("worldBuilder:dragAFileHere")
             })]
           })]
-        }), (0, yC.jsx)(hC.k, {
-          disabled: cC || !oC,
+        }), (0, Ms.jsx)(as.o, {
+          disabled: Hs || !Ts,
           className: "SchematicUploadButton",
           onClick: () => {
-            !cC && oC && DC(oC)
+            !Hs && Ts && Qs(Ts)
           },
-          children: cC ? lC("worldBuilder:fileTooBig", {
-            maxSizeKb: kC.nd
-          }) : lC("worldBuilder:upload")
+          children: Hs ? fs("worldBuilder:fileTooBig", {
+            maxSizeKb: Bs.xd
+          }) : fs("worldBuilder:upload")
         })]
       })
     }
 
-    function XC(CC) {
+    function es(ss) {
       let {
-        ownedSchematics: DC,
-        onClose: lC,
-        onChosenPreset: oC,
-        onChosenFile: aC
-      } = CC;
+        ownedSchematics: Qs,
+        onClose: fs,
+        onChosenPreset: Ts,
+        onChosenFile: ws
+      } = ss;
       const {
-        t: PC
-      } = (0, QC.E)();
-      return (0, yC.jsxs)(yC.Fragment, {
-        children: [(0, yC.jsx)("h1", {
+        t: Ds
+      } = (0, Os.D)();
+      return (0, Ms.jsxs)(Ms.Fragment, {
+        children: [(0, Ms.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: PC("worldBuilder:loadSchematic")
-        }), (0, yC.jsx)("h2", {
+          children: Ds("worldBuilder:loadSchematic")
+        }), (0, Ms.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: PC("worldBuilder:chooseOneOfYourSchematics")
-        }), (0, yC.jsx)("div", {
+          children: Ds("worldBuilder:chooseOneOfYourSchematics")
+        }), (0, Ms.jsx)("div", {
           className: "SchematicPopupSchematicListContainer",
-          children: (0, yC.jsx)(AC.d, {
-            schematics: DC,
-            onSchematicPicked: CC => {
-              oC(CC.schematicId), lC()
+          children: (0, Ms.jsx)(Ks.c, {
+            schematics: Qs,
+            onSchematicPicked: ss => {
+              Ts(ss.schematicId), fs()
             },
             loading: !1,
             disableAutoExport: !0
           })
-        }), (0, yC.jsx)("h2", {
+        }), (0, Ms.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: PC("worldBuilder:uploadNewSchematic")
-        }), (0, yC.jsx)(iC, {
-          onFilePicked: async CC => {
+          children: Ds("worldBuilder:uploadNewSchematic")
+        }), (0, Ms.jsx)(ys, {
+          onFilePicked: async ss => {
             try {
-              await aC(CC)
-            } catch (DC) {
-              console.warn("Schematic upload failed", DC)
+              await ws(ss)
+            } catch (Qs) {
+              console.warn("Schematic upload failed", Qs)
             } finally {
-              lC()
+              fs()
             }
           }
         })]
       })
     }
-    var RC = lC(6075),
-      EC = lC(1929),
-      xC = lC(5380),
-      nC = lC(1355);
+    var ns = fs(6062),
+      Ns = fs(1839),
+      cs = fs(5372),
+      Gs = fs(1303);
 
-    function wC(CC) {
-      var DC;
+    function Cs(ss) {
+      var Qs;
       let {
-        ownedSchematics: lC,
-        onClose: oC,
-        onChosenEdit: aC,
-        onChosenNew: PC,
-        onChosenDownload: KC
-      } = CC;
+        ownedSchematics: fs,
+        onClose: Ts,
+        onChosenEdit: ws,
+        onChosenNew: Ds,
+        onChosenDownload: ls
+      } = ss;
       const {
-        t: LC
-      } = (0, QC.E)(), [vC, cC] = (0, bC.useState)("choose"), [kC, rC] = (0, bC.useState)(null), [iC, XC] = (0, bC.useState)(null);
-      return (0, yC.jsxs)(yC.Fragment, {
-        children: [(0, yC.jsx)("h1", {
+        t: Fs
+      } = (0, Os.D)(), [vs, Hs] = (0, Us.useState)("choose"), [Bs, As] = (0, Us.useState)(null), [ys, es] = (0, Us.useState)(null);
+      return (0, Ms.jsxs)(Ms.Fragment, {
+        children: [(0, Ms.jsx)("h1", {
           className: "SchematicPopupTitle",
-          children: LC("worldBuilder:saveSchematic")
-        }), "choose" === vC && (0, yC.jsxs)(yC.Fragment, {
-          children: [(0, yC.jsx)("h2", {
+          children: Fs("worldBuilder:saveSchematic")
+        }), "choose" === vs && (0, Ms.jsxs)(Ms.Fragment, {
+          children: [(0, Ms.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: LC("worldBuilder:overwriteOneOfYourSchematics")
-          }), (0, yC.jsx)("div", {
+            children: Fs("worldBuilder:overwriteOneOfYourSchematics")
+          }), (0, Ms.jsx)("div", {
             className: "SchematicPopupSchematicListContainer",
-            children: (0, yC.jsx)(AC.d, {
-              schematics: lC,
-              onSchematicPicked: CC => {
-                rC(CC.schematicId), XC("existing"), cC("save")
+            children: (0, Ms.jsx)(Ks.c, {
+              schematics: fs,
+              onSchematicPicked: ss => {
+                As(ss.schematicId), es("existing"), Hs("save")
               },
               loading: !1,
               disableAutoExport: !1
             })
-          }), (0, yC.jsx)("h2", {
+          }), (0, Ms.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: LC("general:otherOptions")
-          }), (0, yC.jsxs)("div", {
+            children: Fs("general:otherOptions")
+          }), (0, Ms.jsxs)("div", {
             className: "OtherOptions",
-            children: [(0, yC.jsx)(hC.k, {
+            children: [(0, Ms.jsx)(as.o, {
               className: "ChooseUploadSchematicButton",
               onClick: () => {
-                XC("new"), cC("save")
+                es("new"), Hs("save")
               },
-              children: LC("worldBuilder:saveAsNewSchematic")
-            }), (0, yC.jsx)(hC.f, {
+              children: Fs("worldBuilder:saveAsNewSchematic")
+            }), (0, Ms.jsx)(as.h, {
               className: "ChooseUploadSchematicButton",
               onClick: () => {
-                XC("file"), cC("save")
+                es("file"), Hs("save")
               },
-              children: LC("worldBuilder:downloadSchematic")
+              children: Fs("worldBuilder:downloadSchematic")
             })]
           })]
-        }), "choose" !== vC && (0, yC.jsx)(uC, {
-          type: iC,
-          ownedSchematics: lC,
-          onSubmit: (CC, DC, lC) => {
-            "file" === iC ? KC(DC, CC) : "new" === iC ? PC(DC, lC, CC) : aC(kC, DC, lC, CC), oC()
+        }), "choose" !== vs && (0, Ms.jsx)(ks, {
+          type: ys,
+          ownedSchematics: fs,
+          onSubmit: (ss, Qs, fs) => {
+            "file" === ys ? ls(Qs, ss) : "new" === ys ? Ds(Qs, fs, ss) : ws(Bs, Qs, fs, ss), Ts()
           },
           onBack: () => {
-            cC("choose")
+            Hs("choose")
           },
-          prepopName: "existing" === iC ? null === (DC = lC.find((CC => CC.schematicId === kC))) || void 0 === DC ? void 0 : DC.name : null
+          prepopName: "existing" === ys ? null === (Qs = fs.find((ss => ss.schematicId === Bs))) || void 0 === Qs ? void 0 : Qs.name : null
         })]
       })
     }
 
-    function uC(CC) {
+    function ks(ss) {
       let {
-        type: DC,
-        prepopName: lC,
-        ownedSchematics: oC,
-        onSubmit: aC,
-        onBack: PC
-      } = CC;
+        type: Qs,
+        prepopName: fs,
+        ownedSchematics: Ts,
+        onSubmit: ws,
+        onBack: Ds
+      } = ss;
       const {
-        t: AC
-      } = (0, QC.E)(), [KC, LC] = (0, bC.useState)(""), [cC, kC] = (0, bC.useState)(""), [rC, iC] = (0, bC.useState)(null), [XC, RC] = (0, bC.useState)(!0), wC = CC => {
-        var aC;
-        CC = null !== (aC = CC) && void 0 !== aC ? aC : KC;
-        const PC = (0, nC.ub)(CC, "new" === DC || "existing" === DC && CC !== lC);
-        return PC ? (iC(AC(PC.translationKey, PC.params)), !1) : "new" === DC && oC.find((DC => DC.name === CC)) ? (iC(AC("worldBuilder:schematicAlreadyExists")), !1) : (iC(null), !0)
+        t: Ks
+      } = (0, Os.D)(), [ls, Fs] = (0, Us.useState)(""), [Hs, Bs] = (0, Us.useState)(""), [As, ys] = (0, Us.useState)(null), [es, ns] = (0, Us.useState)(!0), Cs = ss => {
+        var ws;
+        ss = null !== (ws = ss) && void 0 !== ws ? ws : ls;
+        const Ds = (0, Gs.Bb)(ss, "new" === Qs || "existing" === Qs && ss !== fs);
+        return Ds ? (ys(Ks(Ds.translationKey, Ds.params)), !1) : "new" === Qs && Ts.find((Qs => Qs.name === ss)) ? (ys(Ks("worldBuilder:schematicAlreadyExists")), !1) : (ys(null), !0)
       };
-      return (0, yC.jsxs)("div", {
+      return (0, Ms.jsxs)("div", {
         className: "SaveSchematicWindow",
-        children: [(0, yC.jsx)("h2", {
+        children: [(0, Ms.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: AC("general:name")
-        }), (0, yC.jsx)(EC.c, {
-          className: vC()("SaveSchematicName", {
-            Error: rC
+          children: Ks("general:name")
+        }), (0, Ms.jsx)(Ns.e, {
+          className: vs()("SaveSchematicName", {
+            Error: As
           }),
-          forcedText: lC,
-          onValueChange: CC => {
-            LC(CC), wC(CC)
+          forcedText: fs,
+          onValueChange: ss => {
+            Fs(ss), Cs(ss)
           },
-          placeholderText: AC("worldBuilder:schematicNamePlaceholder"),
-          maxLength: nC.kb
-        }), (0, yC.jsx)("h2", {
-          className: vC()("SaveSchematicError", {
-            Hidden: !rC
+          placeholderText: Ks("worldBuilder:schematicNamePlaceholder"),
+          maxLength: Gs.ob
+        }), (0, Ms.jsx)("h2", {
+          className: vs()("SaveSchematicError", {
+            Hidden: !As
           }),
-          children: rC
-        }), (0, yC.jsx)("h2", {
-          className: vC()("SchematicPopupSubtitle", {
-            Hidden: "file" === DC
+          children: As
+        }), (0, Ms.jsx)("h2", {
+          className: vs()("SchematicPopupSubtitle", {
+            Hidden: "file" === Qs
           }),
-          children: AC("general:description")
-        }), (0, yC.jsx)(EC.c, {
-          className: vC()("SaveSchematicDescription", {
-            Hidden: "file" === DC
+          children: Ks("general:description")
+        }), (0, Ms.jsx)(Ns.e, {
+          className: vs()("SaveSchematicDescription", {
+            Hidden: "file" === Qs
           }),
-          onValueChange: kC,
-          placeholderText: AC("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: nC.jb,
+          onValueChange: Bs,
+          placeholderText: Ks("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: Gs.lb,
           useTextarea: !0
-        }), (0, yC.jsxs)("div", {
-          className: vC()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === DC
+        }), (0, Ms.jsxs)("div", {
+          className: vs()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === Qs
           }),
-          children: [(0, yC.jsx)(xC.c, {
-            checked: XC,
-            onChange: CC => {
-              RC(CC.target.checked)
+          children: [(0, Ms.jsx)(cs.e, {
+            checked: es,
+            onChange: ss => {
+              ns(ss.target.checked)
             },
             disabled: !1,
             className: "SaveSchematicCheckbox"
-          }), (0, yC.jsx)("h1", {
+          }), (0, Ms.jsx)("h1", {
             className: "SchematicPopupSubtitle",
-            children: AC("existing" === DC ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+            children: Ks("existing" === Qs ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
           })]
-        }), "existing" === DC && (0, yC.jsx)("div", {
+        }), "existing" === Qs && (0, Ms.jsx)("div", {
           className: "SaveSchematicLobbyCodeWarning",
-          children: AC("worldBuilder:lobbyCodeWarning")
-        }), (0, yC.jsxs)("div", {
+          children: Ks("worldBuilder:lobbyCodeWarning")
+        }), (0, Ms.jsxs)("div", {
           className: "SaveSchematicButtons",
-          children: [(0, yC.jsx)(hC.k, {
+          children: [(0, Ms.jsx)(as.o, {
             className: "SaveSchematicButton",
             onClick: () => {
-              wC() && aC(XC, KC, cC)
+              Cs() && ws(es, ls, Hs)
             },
-            children: AC("file" === DC ? "general:download" : "general:save")
-          }), (0, yC.jsx)(hC.J, {
+            children: Ks("file" === Qs ? "general:download" : "general:save")
+          }), (0, Ms.jsx)(as.J, {
             className: "SaveSchematicButton",
-            onClick: PC,
-            children: AC("general:cancel")
+            onClick: Ds,
+            children: Ks("general:cancel")
           })]
         })]
       })
     }
-    var jC = lC(1321),
-      SC = lC(2004),
-      BC = lC(1237);
+    var hs = fs(1272),
+      Zs = fs(1921),
+      Ls = fs(1192);
 
-    function sC(CC, DC) {
-      if ("devDownloadJson" !== CC) ! function(CC, DC) {
-        const lC = jC.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, PC.e)().websocketUrl);
-        let KC = !1;
-        const LC = async (CC, DC) => {
-          if (KC) return;
-          KC = !0;
+    function ds(ss, Qs) {
+      if ("devDownloadJson" !== ss) ! function(ss, Qs) {
+        const fs = hs.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, Ds.e)().websocketUrl);
+        let ls = !1;
+        const Fs = async (ss, Qs) => {
+          if (ls) return;
+          ls = !0;
           const {
-            gameNameWithVariation: oC,
-            lobbyName: AC
-          } = (0, PC.e)(), LC = {
-            gameNameWithVariation: oC,
-            lobbyName: AC
+            gameNameWithVariation: Ts,
+            lobbyName: Ks
+          } = (0, Ds.e)(), Fs = {
+            gameNameWithVariation: Ts,
+            lobbyName: Ks
           };
-          return await (0, BC.postJsonWithMetricsCookiesAndJsonResponse)(`${lC}/schematic/${CC}`, aC.E[CC].toBuffer({
-            ...LC,
-            ...DC
+          return await (0, Ls.postJsonWithMetricsCookiesAndJsonResponse)(`${fs}/schematic/${ss}`, ws.B[ss].toBuffer({
+            ...Fs,
+            ...Qs
           }), {
             retries: 1
           })
         };
-        if ("Plugin|WorldBuilder|SaveSchematic" === CC) ! function(CC) {
+        if ("Plugin|WorldBuilder|SaveSchematic" === ss) ! function(ss) {
           let {
-            ownedSchematics: DC,
-            onChosenDownload: lC,
-            onChosenEdit: oC,
-            onChosenNew: aC,
-            onClose: PC
-          } = CC;
-          cC.NotificationProvider.showCustomPopup({
-            body: CC => (0, yC.jsx)(wC, {
-              ownedSchematics: DC,
-              onChosenDownload: lC,
-              onChosenEdit: oC,
-              onChosenNew: aC,
-              onClose: CC
+            ownedSchematics: Qs,
+            onChosenDownload: fs,
+            onChosenEdit: Ts,
+            onChosenNew: ws,
+            onClose: Ds
+          } = ss;
+          Hs.NotificationProvider.showCustomPopup({
+            body: ss => (0, Ms.jsx)(Cs, {
+              ownedSchematics: Qs,
+              onChosenDownload: fs,
+              onChosenEdit: Ts,
+              onChosenNew: ws,
+              onClose: ss
             }),
             middleScreenPopupClassName: "SchematicPopup",
-            onClose: PC,
+            onClose: Ds,
             unlockPointerKey: "schematicSaverPopup"
           })
         }({
-          ownedSchematics: DC,
-          onChosenDownload: (CC, DC) => {
-            LC("download-schematic", {
-              name: CC,
-              includeLobbyCode: DC
-            }).then((DC => {
+          ownedSchematics: Qs,
+          onChosenDownload: (ss, Qs) => {
+            Fs("download-schematic", {
+              name: ss,
+              includeLobbyCode: Qs
+            }).then((Qs => {
               let {
                 buffer: {
-                  data: lC
+                  data: fs
                 }
-              } = DC;
-              const aC = oC.Yb.from(lC);
-              (0, SC.downloadBlob)(new Blob([aC], {
+              } = Qs;
+              const ws = Ts.SU.from(fs);
+              (0, Zs.downloadBlob)(new Blob([ws], {
                 type: "application/octet-stream"
-              }), `${CC}.bloxdschem`)
+              }), `${ss}.bloxdschem`)
             }))
           },
           onClose: () => {
-            LC("cancel", {})
+            Fs("cancel", {})
           },
-          onChosenEdit: (CC, DC, lC, oC) => {
-            LC("save-to-profile", {
-              schematicId: CC,
-              name: DC,
-              description: lC,
-              includeLobbyCode: oC
+          onChosenEdit: (ss, Qs, fs, Ts) => {
+            Fs("save-to-profile", {
+              schematicId: ss,
+              name: Qs,
+              description: fs,
+              includeLobbyCode: Ts
             })
           },
-          onChosenNew: (CC, DC, lC) => {
-            LC("save-to-profile", {
+          onChosenNew: (ss, Qs, fs) => {
+            Fs("save-to-profile", {
               schematicId: null,
-              name: CC,
-              description: DC,
-              includeLobbyCode: lC
+              name: ss,
+              description: Qs,
+              includeLobbyCode: fs
             })
           }
         });
-        else if ("Plugin|WorldBuilder|LoadSchematic" === CC) ! function(CC) {
+        else if ("Plugin|WorldBuilder|LoadSchematic" === ss) ! function(ss) {
           let {
-            ownedSchematics: DC,
-            onChosenFile: lC,
-            onChosenPreset: oC,
-            onClose: aC
-          } = CC;
-          cC.NotificationProvider.showCustomPopup({
-            body: CC => (0, yC.jsx)(XC, {
-              ownedSchematics: DC,
-              onChosenFile: lC,
-              onChosenPreset: oC,
-              onClose: CC
+            ownedSchematics: Qs,
+            onChosenFile: fs,
+            onChosenPreset: Ts,
+            onClose: ws
+          } = ss;
+          Hs.NotificationProvider.showCustomPopup({
+            body: ss => (0, Ms.jsx)(es, {
+              ownedSchematics: Qs,
+              onChosenFile: fs,
+              onChosenPreset: Ts,
+              onClose: ss
             }),
             middleScreenPopupClassName: "SchematicPopup",
-            onClose: aC,
+            onClose: ws,
             unlockPointerKey: "schematicLoaderPopup"
           })
         }({
-          ownedSchematics: DC,
-          onChosenFile: async CC => {
-            const DC = oC.Yb.from(await CC.arrayBuffer()),
+          ownedSchematics: Qs,
+          onChosenFile: async ss => {
+            const Qs = Ts.SU.from(await ss.arrayBuffer()),
               {
-                gameNameWithVariation: AC,
-                lobbyName: KC
-              } = (0, PC.e)();
-            await (0, BC.postBinaryWithMetricsCookiesAndCustomResponse)(`${lC}/schematic/upload-schematic`, aC.E["upload-schematic"].toBuffer({
-              gameNameWithVariation: AC,
-              lobbyName: KC,
-              schematic: DC
+                gameNameWithVariation: Ks,
+                lobbyName: ls
+              } = (0, Ds.e)();
+            await (0, Ls.postBinaryWithMetricsCookiesAndCustomResponse)(`${fs}/schematic/upload-schematic`, ws.B["upload-schematic"].toBuffer({
+              gameNameWithVariation: Ks,
+              lobbyName: ls,
+              schematic: Qs
             }), {
               retries: 1
-            }, BC.HttpPayloadType.json)
+            }, Ls.HttpPayloadType.json)
           },
-          onChosenPreset: CC => {
-            LC("load-from-profile", {
-              schematicId: CC
+          onChosenPreset: ss => {
+            Fs("load-from-profile", {
+              schematicId: ss
             })
           },
           onClose: () => {
-            LC("cancel", {})
+            Fs("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ListSchematics" === CC)(0, AC.g)({
-          ownedSchematics: Array.isArray(DC) ? DC : DC.schematics,
-          currentWorldSchematicId: Array.isArray(DC) ? null : DC.currentWorldSchematicId,
+        else if ("Plugin|WorldBuilder|ListSchematics" === ss)(0, Ks.e)({
+          ownedSchematics: Array.isArray(Qs) ? Qs : Qs.schematics,
+          currentWorldSchematicId: Array.isArray(Qs) ? null : Qs.currentWorldSchematicId,
           onClose: () => {
-            LC("cancel", {})
+            Fs("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ExportWorld" === CC) {
-          var vC;
-          const CC = null !== (vC = DC.schematic) && void 0 !== vC ? vC : DC;
-          (0, RC.k)({
-            schematic: CC,
-            inSourceWorld: CC.schematicId === DC.currentWorldSchematicId,
+        else if ("Plugin|WorldBuilder|ExportWorld" === ss) {
+          var vs;
+          const ss = null !== (vs = Qs.schematic) && void 0 !== vs ? vs : Qs;
+          (0, ns.k)({
+            schematic: ss,
+            inSourceWorld: ss.schematicId === Qs.currentWorldSchematicId,
             onClose: () => {
-              LC("cancel", {})
+              Fs("cancel", {})
             }
           })
-        } else console.error(`Unknown plugin message type ${CC}`)
-      }(CC, DC);
+        } else console.error(`Unknown plugin message type ${ss}`)
+      }(ss, Qs);
       else {
-        const CC = JSON.stringify(DC.data, null, 2);
-        (0, SC.downloadBlob)(new Blob([CC], {
+        const ss = JSON.stringify(Qs.data, null, 2);
+        (0, Zs.downloadBlob)(new Blob([ss], {
           type: "application/json"
-        }), DC.filename)
+        }), Qs.filename)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

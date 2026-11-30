@@ -1,17 +1,17 @@
 export const id = 13;
 export const ids = [13];
 export const modules = {
-  41423: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => PC,
-      e: () => AC,
-      f: () => KC
+  41358: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ds,
+      f: () => Ks,
+      g: () => ls
     });
-    var oC = lC(41432),
-      aC = lC(29);
-    const PC = "smp2OnboardingView",
-      AC = 5e3;
-    class KC {
+    var Ts = fs(41367),
+      ws = fs(28);
+    const Ds = "smp2OnboardingView",
+      Ks = 5e3;
+    class ls {
       constructor() {
         this.view = {
           path: null,
@@ -21,121 +21,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(CC) {
-        let [DC, lC, aC] = CC;
-        const PC = oC.h[DC];
-        if (void 0 === PC) return;
+      receivePath(ss) {
+        let [Qs, fs, ws] = ss;
+        const Ds = Ts.e[Qs];
+        if (void 0 === Ds) return;
         const {
-          title: AC,
-          steps: KC
-        } = oC.d[PC];
-        this.zb({
+          title: Ks,
+          steps: ls
+        } = Ts.c[Ds];
+        this.oU({
           ...this.view,
-          path: lC < KC.length ? {
-            title: AC,
-            steps: KC,
-            step: lC,
-            progress: aC
+          path: fs < ls.length ? {
+            title: Ks,
+            steps: ls,
+            step: fs,
+            progress: ws
           } : null
         })
       }
-      receiveReward(CC) {
-        let [DC, lC] = CC;
-        const aC = oC.l[DC];
-        if (void 0 !== aC && !this.seenRewardIds.has(lC)) {
-          var PC;
-          if (this.seenRewardIds.add(lC), this.queued.push({
-              ...aC,
-              id: lC
-            }), null === this.view.reward) this.zb({
+      receiveReward(ss) {
+        let [Qs, fs] = ss;
+        const ws = Ts.g[Qs];
+        if (void 0 !== ws && !this.seenRewardIds.has(fs)) {
+          var Ds;
+          if (this.seenRewardIds.add(fs), this.queued.push({
+              ...ws,
+              id: fs
+            }), null === this.view.reward) this.oU({
             ...this.view,
-            reward: null !== (PC = this.queued.shift()) && void 0 !== PC ? PC : null
+            reward: null !== (Ds = this.queued.shift()) && void 0 !== Ds ? Ds : null
           });
           this.runTimers()
         }
       }
-      setShowing(CC) {
-        this.showing = CC, this.runTimers()
+      setShowing(ss) {
+        this.showing = ss, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var CC;
-          this.rewardTimer = null, this.zb({
+          var ss;
+          this.rewardTimer = null, this.oU({
             ...this.view,
-            reward: null !== (CC = this.queued.shift()) && void 0 !== CC ? CC : null
+            reward: null !== (ss = this.queued.shift()) && void 0 !== ss ? ss : null
           }), this.runTimers()
-        }), AC)) : this.clearTimers()
+        }), Ks)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      zb(CC) {
-        this.view = CC, aC.h.zb(PC, CC)
+      oU(ss) {
+        this.view = ss, ws.k.oU(Ds, ss)
       }
     }
   },
-  41415: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      makeSmp2ClientGame: () => cC
+  41356: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      makeSmp2ClientGame: () => Hs
     });
-    var oC = lC(81);
-    const aC = "smp2FirstSpawn",
-      PC = "smp2Path",
-      AC = "smp2Reward";
-    var KC = lC(1917),
-      LC = lC(3907),
-      vC = lC(3597),
-      bC = lC(41423);
+    var Ts = fs(53);
+    const ws = "smp2FirstSpawn",
+      Ds = "smp2Path",
+      Ks = "smp2Reward";
+    var ls = fs(1820),
+      Fs = fs(3847),
+      vs = fs(3551),
+      Us = fs(41358);
 
-    function cC() {
-      let CC = !1,
-        DC = !1,
-        cC = "loading",
-        hC = !1;
-      const kC = () => {
-          !CC || DC || hC || "loading" === cC || (DC = !0, (0, KC.f)({
+    function Hs() {
+      let ss = !1,
+        Qs = !1,
+        Hs = "loading",
+        as = !1;
+      const Bs = () => {
+          !ss || Qs || as || "loading" === Hs || (Qs = !0, (0, ls.d)({
             id: "smp2.first_spawn",
-            value: cC
+            value: Hs
           }))
         },
-        QC = new bC.f;
-      let rC = null;
+        Os = new Us.g;
+      let As = null;
       return {
         onCreate: () => {
-          lC.e(178).then((() => lC(54628))).then((CC => {
+          fs.e(178).then((() => fs(54606))).then((ss => {
             let {
-              Smp2OnboardingUi: DC
-            } = CC;
-            hC || (rC = (0, vC.I)((0, oC.createElement)(DC, {
-              store: QC
-            })), cC = "cards")
-          })).catch((CC => {
-            hC || (cC = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, LC.h)(CC) ? " (chunk load failed)" : ""), CC))
-          })).finally(kC)
+              Smp2OnboardingUi: Qs
+            } = ss;
+            as || (As = (0, vs.L)((0, Ts.createElement)(Qs, {
+              store: Os
+            })), Hs = "cards")
+          })).catch((ss => {
+            as || (Hs = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Fs.i)(ss) ? " (chunk load failed)" : ""), ss))
+          })).finally(Bs)
         },
         onClose: () => {
-          var CC;
-          "loading" === cC && (cC = "no_cards"), kC(), hC = !0, null === (CC = rC) || void 0 === CC || CC(), QC.dispose()
+          var ss;
+          "loading" === Hs && (Hs = "no_cards"), Bs(), as = !0, null === (ss = As) || void 0 === ss || ss(), Os.dispose()
         },
-        onReceivedMessageFromServer: (DC, lC) => {
-          DC === aC ? (CC = !0, kC()) : DC === PC ? QC.receivePath(lC) : DC === AC && QC.receiveReward(lC)
+        onReceivedMessageFromServer: (Qs, fs) => {
+          Qs === ws ? (ss = !0, Bs()) : Qs === Ds ? Os.receivePath(fs) : Qs === Ks && Os.receiveReward(fs)
         }
       }
     }
   },
-  41432: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => PC,
-      h: () => oC,
-      l: () => KC,
-      p: () => AC
+  41367: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ds,
+      e: () => Ts,
+      g: () => ls,
+      k: () => Ks
     });
-    const oC = ["starter_path", "portal_first"],
-      aC = "Iron Pickaxe",
-      PC = {
+    const Ts = ["starter_path", "portal_first"],
+      ws = "Iron Pickaxe",
+      Ds = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -185,10 +185,10 @@ export const modules = {
         }
       };
 
-    function AC(CC) {
-      return "logs" === CC.goal ? CC.amount : 1
+    function Ks(ss) {
+      return "logs" === ss.goal ? ss.amount : 1
     }
-    const KC = [{
+    const ls = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -198,19 +198,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${aC} is waiting for you`,
-      icon: aC
+      text: `A free ${ws} is waiting for you`,
+      icon: ws
     }, {
       title: "Welcome back!",
-      text: `Here's your ${aC}`,
-      icon: aC
+      text: `Here's your ${ws}`,
+      icon: ws
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    oC.flatMap((CC => [...PC[CC].steps.map((DC => `${CC}:${DC.key}`)), `${CC}:done`]))
+    Ts.flatMap((ss => [...Ds[ss].steps.map((Qs => `${ss}:${Qs.key}`)), `${ss}:done`]))
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

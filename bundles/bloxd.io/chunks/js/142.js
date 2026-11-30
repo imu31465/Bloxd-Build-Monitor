@@ -1,48 +1,48 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  7750: (CC, DC, lC) => {
-    lC.d(DC, {
-      WorldCodeAiChatGptNotice: () => bC,
-      WorldCodeAiDeepSeekNotice: () => vC,
-      b: () => AC,
-      e: () => LC,
-      h: () => KC
+  7688: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      WorldCodeAiChatGptNotice: () => Us,
+      WorldCodeAiDeepSeekNotice: () => vs,
+      e: () => Ks,
+      g: () => Fs,
+      j: () => ls
     });
-    var oC = lC(1312),
-      aC = lC(7759),
-      PC = lC(1431);
-    const AC = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      KC = "https://openai.com/policies/terms-of-use/",
-      LC = "https://openai.com/policies/privacy-policy/";
+    var Ts = fs(1260),
+      ws = fs(7695),
+      Ds = fs(1357);
+    const Ks = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      ls = "https://openai.com/policies/terms-of-use/",
+      Fs = "https://openai.com/policies/privacy-policy/";
 
-    function vC() {
+    function vs() {
       const {
-        t: CC
-      } = (0, oC.E)();
-      return (0, PC.jsxs)(PC.Fragment, {
-        children: [CC("superBotXd:deepSeekNotice"), " ", (0, PC.jsx)(aC.c, {
-          href: AC,
-          children: CC("superBotXd:deepSeekPrivacyPolicy")
+        t: ss
+      } = (0, Ts.D)();
+      return (0, Ds.jsxs)(Ds.Fragment, {
+        children: [ss("superBotXd:deepSeekNotice"), " ", (0, Ds.jsx)(ws.e, {
+          href: Ks,
+          children: ss("superBotXd:deepSeekPrivacyPolicy")
         })]
       })
     }
 
-    function bC() {
+    function Us() {
       const {
-        t: CC
-      } = (0, oC.E)();
-      return (0, PC.jsxs)(PC.Fragment, {
-        children: [CC("aiHelperChatGpt:notice"), " ", (0, PC.jsx)(aC.c, {
-          href: KC,
-          children: CC("aiHelperChatGpt:terms")
-        }), " ", (0, PC.jsx)(aC.c, {
-          href: LC,
-          children: CC("aiHelperChatGpt:privacyPolicy")
+        t: ss
+      } = (0, Ts.D)();
+      return (0, Ds.jsxs)(Ds.Fragment, {
+        children: [ss("aiHelperChatGpt:notice"), " ", (0, Ds.jsx)(ws.e, {
+          href: ls,
+          children: ss("aiHelperChatGpt:terms")
+        }), " ", (0, Ds.jsx)(ws.e, {
+          href: Fs,
+          children: ss("aiHelperChatGpt:privacyPolicy")
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

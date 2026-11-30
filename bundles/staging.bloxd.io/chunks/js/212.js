@@ -1,2445 +1,2445 @@
 export const id = 212;
 export const ids = [212];
 export const modules = {
-  10689: (CC, DC) => {
-    DC.discordURLBuilder = function(CC) {
-      var DC;
-      const lC = (null === (DC = null === window || void 0 === window ? void 0 : window.location) || void 0 === DC ? void 0 : DC.hostname) || "localhost",
-        oC = CC.hostname.split("."),
-        aC = !CC.hostname.includes("trycloudflare.com") && !CC.hostname.includes("discordsays.com") && oC.length > 2 ? `/${oC[0]}` : "";
-      return CC.pathname.startsWith("/.proxy") ? `${CC.protocol}//${lC}${aC}${CC.pathname}${CC.search}` : `${CC.protocol}//${lC}/.proxy/colyseus${aC}${CC.pathname}${CC.search}`
+  10638: (ss, Qs) => {
+    Qs.discordURLBuilder = function(ss) {
+      var Qs;
+      const fs = (null === (Qs = null === window || void 0 === window ? void 0 : window.location) || void 0 === Qs ? void 0 : Qs.hostname) || "localhost",
+        Ts = ss.hostname.split("."),
+        ws = !ss.hostname.includes("trycloudflare.com") && !ss.hostname.includes("discordsays.com") && Ts.length > 2 ? `/${Ts[0]}` : "";
+      return ss.pathname.startsWith("/.proxy") ? `${ss.protocol}//${fs}${ws}${ss.pathname}${ss.search}` : `${ss.protocol}//${fs}/.proxy/colyseus${ws}${ss.pathname}${ss.search}`
     }
   },
-  10672: (CC, DC, lC) => {
-    var oC, aC, PC, AC, KC = lC(10571),
-      LC = lC(10680),
-      vC = lC(10635);
-    oC = new WeakMap, aC = new WeakMap, PC = new WeakMap, AC = new WeakMap, DC.Auth = class {
-      constructor(CC) {
-        this.http = CC, this.settings = {
+  10633: (ss, Qs, fs) => {
+    var Ts, ws, Ds, Ks, ls = fs(10547),
+      Fs = fs(10636),
+      vs = fs(10600);
+    Ts = new WeakMap, ws = new WeakMap, Ds = new WeakMap, Ks = new WeakMap, Qs.Auth = class {
+      constructor(ss) {
+        this.http = ss, this.settings = {
           path: "/auth",
           key: "colyseus-auth-token"
-        }, oC.set(this, !1), aC.set(this, void 0), PC.set(this, void 0), AC.set(this, vC.createNanoEvents()), LC.getItem(this.settings.key, (CC => this.token = CC))
+        }, Ts.set(this, !1), ws.set(this, void 0), Ds.set(this, void 0), Ks.set(this, vs.createNanoEvents()), Fs.getItem(this.settings.key, (ss => this.token = ss))
       }
-      set token(CC) {
-        this.http.authToken = CC
+      set token(ss) {
+        this.http.authToken = ss
       }
       get token() {
         return this.http.authToken
       }
-      onChange(CC) {
-        const DC = KC.__classPrivateFieldGet(this, AC, "f").on("change", CC);
-        return KC.__classPrivateFieldGet(this, oC, "f") || KC.__classPrivateFieldSet(this, aC, new Promise(((CC, DC) => {
-          this.getUserData().then((CC => {
-            this.emitChange(Object.assign(Object.assign({}, CC), {
+      onChange(ss) {
+        const Qs = ls.__classPrivateFieldGet(this, Ks, "f").on("change", ss);
+        return ls.__classPrivateFieldGet(this, Ts, "f") || ls.__classPrivateFieldSet(this, ws, new Promise(((ss, Qs) => {
+          this.getUserData().then((ss => {
+            this.emitChange(Object.assign(Object.assign({}, ss), {
               token: this.token
             }))
-          })).catch((CC => {
+          })).catch((ss => {
             this.emitChange({
               user: null,
               token: void 0
             })
           })).finally((() => {
-            CC()
+            ss()
           }))
-        })), "f"), KC.__classPrivateFieldSet(this, oC, !0, "f"), DC
+        })), "f"), ls.__classPrivateFieldSet(this, Ts, !0, "f"), Qs
       }
       getUserData() {
-        return KC.__awaiter(this, void 0, void 0, (function*() {
+        return ls.__awaiter(this, void 0, void 0, (function*() {
           if (this.token) return (yield this.http.get(`${this.settings.path}/userdata`)).data;
           throw new Error("missing auth.token")
         }))
       }
-      registerWithEmailAndPassword(CC, DC, lC) {
-        return KC.__awaiter(this, void 0, void 0, (function*() {
-          const oC = (yield this.http.post(`${this.settings.path}/register`, {
+      registerWithEmailAndPassword(ss, Qs, fs) {
+        return ls.__awaiter(this, void 0, void 0, (function*() {
+          const Ts = (yield this.http.post(`${this.settings.path}/register`, {
             body: {
-              email: CC,
-              password: DC,
-              options: lC
+              email: ss,
+              password: Qs,
+              options: fs
             }
           })).data;
-          return this.emitChange(oC), oC
+          return this.emitChange(Ts), Ts
         }))
       }
-      signInWithEmailAndPassword(CC, DC) {
-        return KC.__awaiter(this, void 0, void 0, (function*() {
-          const lC = (yield this.http.post(`${this.settings.path}/login`, {
+      signInWithEmailAndPassword(ss, Qs) {
+        return ls.__awaiter(this, void 0, void 0, (function*() {
+          const fs = (yield this.http.post(`${this.settings.path}/login`, {
             body: {
-              email: CC,
-              password: DC
+              email: ss,
+              password: Qs
             }
           })).data;
-          return this.emitChange(lC), lC
+          return this.emitChange(fs), fs
         }))
       }
-      signInAnonymously(CC) {
-        return KC.__awaiter(this, void 0, void 0, (function*() {
-          const DC = (yield this.http.post(`${this.settings.path}/anonymous`, {
+      signInAnonymously(ss) {
+        return ls.__awaiter(this, void 0, void 0, (function*() {
+          const Qs = (yield this.http.post(`${this.settings.path}/anonymous`, {
             body: {
-              options: CC
+              options: ss
             }
           })).data;
-          return this.emitChange(DC), DC
+          return this.emitChange(Qs), Qs
         }))
       }
-      sendPasswordResetEmail(CC) {
-        return KC.__awaiter(this, void 0, void 0, (function*() {
+      sendPasswordResetEmail(ss) {
+        return ls.__awaiter(this, void 0, void 0, (function*() {
           return (yield this.http.post(`${this.settings.path}/forgot-password`, {
             body: {
-              email: CC
+              email: ss
             }
           })).data
         }))
       }
-      signInWithProvider(CC) {
-        return KC.__awaiter(this, arguments, void 0, (function*(CC) {
-          let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return new Promise(((lC, oC) => {
-            const aC = DC.width || 480,
-              AC = DC.height || 768,
-              LC = this.token ? `?token=${this.token}` : "",
-              vC = `Login with ${CC[0].toUpperCase()+CC.substring(1)}`,
-              bC = this.http.client.getHttpEndpoint(`${DC.prefix||`${this.settings.path}/provider`}/${CC}${LC}`),
-              cC = screen.width / 2 - aC / 2,
-              hC = screen.height / 2 - AC / 2;
-            KC.__classPrivateFieldSet(this, PC, window.open(bC, vC, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + aC + ", height=" + AC + ", top=" + hC + ", left=" + cC), "f");
-            const kC = CC => {
-                void 0 === CC.data.user && void 0 === CC.data.token || (clearInterval(QC), KC.__classPrivateFieldGet(this, PC, "f").close(), KC.__classPrivateFieldSet(this, PC, void 0, "f"), window.removeEventListener("message", kC), void 0 !== CC.data.error ? oC(CC.data.error) : (lC(CC.data), this.emitChange(CC.data)))
+      signInWithProvider(ss) {
+        return ls.__awaiter(this, arguments, void 0, (function*(ss) {
+          let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return new Promise(((fs, Ts) => {
+            const ws = Qs.width || 480,
+              Ks = Qs.height || 768,
+              Fs = this.token ? `?token=${this.token}` : "",
+              vs = `Login with ${ss[0].toUpperCase()+ss.substring(1)}`,
+              Us = this.http.client.getHttpEndpoint(`${Qs.prefix||`${this.settings.path}/provider`}/${ss}${Fs}`),
+              Hs = screen.width / 2 - ws / 2,
+              as = screen.height / 2 - Ks / 2;
+            ls.__classPrivateFieldSet(this, Ds, window.open(Us, vs, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + ws + ", height=" + Ks + ", top=" + as + ", left=" + Hs), "f");
+            const Bs = ss => {
+                void 0 === ss.data.user && void 0 === ss.data.token || (clearInterval(Os), ls.__classPrivateFieldGet(this, Ds, "f").close(), ls.__classPrivateFieldSet(this, Ds, void 0, "f"), window.removeEventListener("message", Bs), void 0 !== ss.data.error ? Ts(ss.data.error) : (fs(ss.data), this.emitChange(ss.data)))
               },
-              QC = setInterval((() => {
-                KC.__classPrivateFieldGet(this, PC, "f") && !KC.__classPrivateFieldGet(this, PC, "f").closed || (KC.__classPrivateFieldSet(this, PC, void 0, "f"), oC("NC"), window.removeEventListener("message", kC))
+              Os = setInterval((() => {
+                ls.__classPrivateFieldGet(this, Ds, "f") && !ls.__classPrivateFieldGet(this, Ds, "f").closed || (ls.__classPrivateFieldSet(this, Ds, void 0, "f"), Ts("wQ"), window.removeEventListener("message", Bs))
               }), 200);
-            window.addEventListener("message", kC)
+            window.addEventListener("message", Bs)
           }))
         }))
       }
       signOut() {
-        return KC.__awaiter(this, void 0, void 0, (function*() {
+        return ls.__awaiter(this, void 0, void 0, (function*() {
           this.emitChange({
             user: null,
             token: null
           })
         }))
       }
-      emitChange(CC) {
-        void 0 !== CC.token && (this.token = CC.token, null === CC.token ? LC.removeItem(this.settings.key) : LC.setItem(this.settings.key, CC.token)), KC.__classPrivateFieldGet(this, AC, "f").emit("change", CC)
+      emitChange(ss) {
+        void 0 !== ss.token && (this.token = ss.token, null === ss.token ? Fs.removeItem(this.settings.key) : Fs.setItem(this.settings.key, ss.token)), ls.__classPrivateFieldGet(this, Ks, "f").emit("change", ss)
       }
     }
   },
-  10563: (CC, DC, lC) => {
-    var oC, aC = lC(10571),
-      PC = lC(10580),
-      AC = lC(10582),
-      KC = lC(10654),
-      LC = lC(10672),
-      vC = lC(10689);
-    class bC extends Error {
-      constructor(CC, DC) {
-        super(CC), this.code = DC, this.name = "MatchMakeError", Object.setPrototypeOf(this, bC.prototype)
+  10539: (ss, Qs, fs) => {
+    var Ts, ws = fs(10547),
+      Ds = fs(10549),
+      Ks = fs(10557),
+      ls = fs(10625),
+      Fs = fs(10633),
+      vs = fs(10638);
+    class Us extends Error {
+      constructor(ss, Qs) {
+        super(ss), this.code = Qs, this.name = "MatchMakeError", Object.setPrototypeOf(this, Us.prototype)
       }
     }
-    const cC = "undefined" !== typeof window && "undefined" !== typeof(null === (oC = null === window || void 0 === window ? void 0 : window.location) || void 0 === oC ? void 0 : oC.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
-    class hC {
+    const Hs = "undefined" !== typeof window && "undefined" !== typeof(null === (Ts = null === window || void 0 === window ? void 0 : window.location) || void 0 === Ts ? void 0 : Ts.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
+    class as {
       constructor() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : cC,
-          DC = arguments.length > 1 ? arguments[1] : void 0;
-        var lC, oC;
-        if ("string" === typeof CC) {
-          const DC = CC.startsWith("/") ? new URL(CC, cC) : new URL(CC),
-            lC = "https:" === DC.protocol || "wss:" === DC.protocol,
-            oC = Number(DC.port || (lC ? 443 : 80));
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Hs,
+          Qs = arguments.length > 1 ? arguments[1] : void 0;
+        var fs, Ts;
+        if ("string" === typeof ss) {
+          const Qs = ss.startsWith("/") ? new URL(ss, Hs) : new URL(ss),
+            fs = "https:" === Qs.protocol || "wss:" === Qs.protocol,
+            Ts = Number(Qs.port || (fs ? 443 : 80));
           this.settings = {
-            hostname: DC.hostname,
-            pathname: DC.pathname,
-            port: oC,
-            secure: lC,
-            searchParams: DC.searchParams.toString() || void 0
+            hostname: Qs.hostname,
+            pathname: Qs.pathname,
+            port: Ts,
+            secure: fs,
+            searchParams: Qs.searchParams.toString() || void 0
           }
-        } else void 0 === CC.port && (CC.port = CC.secure ? 443 : 80), void 0 === CC.pathname && (CC.pathname = ""), this.settings = CC;
-        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new KC.HTTP(this, (null === DC || void 0 === DC ? void 0 : DC.headers) || {}), this.auth = new LC.Auth(this.http), this.urlBuilder = null === DC || void 0 === DC ? void 0 : DC.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (oC = null === (lC = null === window || void 0 === window ? void 0 : window.location) || void 0 === lC ? void 0 : lC.hostname) || void 0 === oC ? void 0 : oC.includes("discordsays.com")) && (this.urlBuilder = vC.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
+        } else void 0 === ss.port && (ss.port = ss.secure ? 443 : 80), void 0 === ss.pathname && (ss.pathname = ""), this.settings = ss;
+        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new ls.HTTP(this, (null === Qs || void 0 === Qs ? void 0 : Qs.headers) || {}), this.auth = new Fs.Auth(this.http), this.urlBuilder = null === Qs || void 0 === Qs ? void 0 : Qs.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (Ts = null === (fs = null === window || void 0 === window ? void 0 : window.location) || void 0 === fs ? void 0 : fs.hostname) || void 0 === Ts ? void 0 : Ts.includes("discordsays.com")) && (this.urlBuilder = vs.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
       }
-      joinOrCreate(CC) {
-        return aC.__awaiter(this, arguments, void 0, (function*(CC) {
-          let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            lC = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinOrCreate", CC, DC, lC)
+      joinOrCreate(ss) {
+        return ws.__awaiter(this, arguments, void 0, (function*(ss) {
+          let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            fs = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinOrCreate", ss, Qs, fs)
         }))
       }
-      create(CC) {
-        return aC.__awaiter(this, arguments, void 0, (function*(CC) {
-          let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            lC = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("create", CC, DC, lC)
+      create(ss) {
+        return ws.__awaiter(this, arguments, void 0, (function*(ss) {
+          let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            fs = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("create", ss, Qs, fs)
         }))
       }
-      join(CC) {
-        return aC.__awaiter(this, arguments, void 0, (function*(CC) {
-          let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            lC = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("join", CC, DC, lC)
+      join(ss) {
+        return ws.__awaiter(this, arguments, void 0, (function*(ss) {
+          let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            fs = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("join", ss, Qs, fs)
         }))
       }
-      joinById(CC) {
-        return aC.__awaiter(this, arguments, void 0, (function*(CC) {
-          let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            lC = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinById", CC, DC, lC)
+      joinById(ss) {
+        return ws.__awaiter(this, arguments, void 0, (function*(ss) {
+          let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            fs = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinById", ss, Qs, fs)
         }))
       }
-      reconnect(CC, DC) {
-        return aC.__awaiter(this, void 0, void 0, (function*() {
-          if ("string" === typeof CC && "string" === typeof DC) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
-          const [lC, oC] = CC.split(":");
-          if (!lC || !oC) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
-          return yield this.createMatchMakeRequest("reconnect", lC, {
-            reconnectionToken: oC
-          }, DC)
+      reconnect(ss, Qs) {
+        return ws.__awaiter(this, void 0, void 0, (function*() {
+          if ("string" === typeof ss && "string" === typeof Qs) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
+          const [fs, Ts] = ss.split(":");
+          if (!fs || !Ts) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
+          return yield this.createMatchMakeRequest("reconnect", fs, {
+            reconnectionToken: Ts
+          }, Qs)
         }))
       }
-      consumeSeatReservation(CC, DC, lC) {
-        return aC.__awaiter(this, void 0, void 0, (function*() {
-          const oC = this.createRoom(CC.room.name, DC);
-          oC.roomId = CC.room.roomId, oC.sessionId = CC.sessionId;
-          const AC = {
-            sessionId: oC.sessionId
+      consumeSeatReservation(ss, Qs, fs) {
+        return ws.__awaiter(this, void 0, void 0, (function*() {
+          const Ts = this.createRoom(ss.room.name, Qs);
+          Ts.roomId = ss.room.roomId, Ts.sessionId = ss.sessionId;
+          const Ks = {
+            sessionId: Ts.sessionId
           };
-          CC.reconnectionToken && (AC.reconnectionToken = CC.reconnectionToken);
-          const KC = lC || oC;
-          return oC.connect(this.buildEndpoint(CC.room, AC, CC.protocol), CC.devMode && (() => aC.__awaiter(this, void 0, void 0, (function*() {
-            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${oC.roomId}'...`);
-            let lC = 0;
-            const PC = () => aC.__awaiter(this, void 0, void 0, (function*() {
-              lC++;
+          ss.reconnectionToken && (Ks.reconnectionToken = ss.reconnectionToken);
+          const ls = fs || Ts;
+          return Ts.connect(this.buildEndpoint(ss.room, Ks, ss.protocol), ss.devMode && (() => ws.__awaiter(this, void 0, void 0, (function*() {
+            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${Ts.roomId}'...`);
+            let fs = 0;
+            const Ds = () => ws.__awaiter(this, void 0, void 0, (function*() {
+              fs++;
               try {
-                yield this.consumeSeatReservation(CC, DC, KC), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${oC.roomId}'`)
-              } catch (aC) {
-                lC < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${lC} out of 8)`), setTimeout(PC, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
+                yield this.consumeSeatReservation(ss, Qs, ls), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${Ts.roomId}'`)
+              } catch (ws) {
+                fs < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${fs} out of 8)`), setTimeout(Ds, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
               }
             }));
-            setTimeout(PC, 2e3)
-          }))), KC, CC, this.http.headers), new Promise(((CC, DC) => {
-            const lC = (CC, lC) => DC(new PC.ServerError(CC, lC));
-            KC.onError.once(lC), KC.onJoin.once((() => {
-              KC.onError.remove(lC), setTimeout((() => {
+            setTimeout(Ds, 2e3)
+          }))), ls, ss, this.http.headers), new Promise(((ss, Qs) => {
+            const fs = (ss, fs) => Qs(new Ds.ServerError(ss, fs));
+            ls.onError.once(fs), ls.onJoin.once((() => {
+              ls.onError.remove(fs), setTimeout((() => {
                 try {
-                  const CC = [243, 121, 162, 239, 225, 89, 45, 49, 131, 204, 45, 239, 215, 12, 116, 85, 163, 130, 202, 132];
-                  CC && KC.bS(128, new Uint8Array(CC))
+                  const ss = [243, 121, 162, 239, 225, 89, 45, 49, 131, 204, 45, 239, 215, 12, 116, 85, 163, 130, 202, 132];
+                  ss && ls.fC(128, new Uint8Array(ss))
                 } catch {}
-              }), 3e3), CC(KC)
+              }), 3e3), ss(ls)
             }))
           }))
         }))
       }
-      createMatchMakeRequest(CC, DC) {
-        return aC.__awaiter(this, arguments, void 0, (function*(CC, DC) {
-          let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-            oC = arguments.length > 3 ? arguments[3] : void 0,
-            aC = arguments.length > 4 ? arguments[4] : void 0;
-          const PC = (yield this.http.post(`matchmake/${CC}/${DC}`, {
+      createMatchMakeRequest(ss, Qs) {
+        return ws.__awaiter(this, arguments, void 0, (function*(ss, Qs) {
+          let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+            Ts = arguments.length > 3 ? arguments[3] : void 0,
+            ws = arguments.length > 4 ? arguments[4] : void 0;
+          const Ds = (yield this.http.post(`matchmake/${ss}/${Qs}`, {
             headers: {
               "X-Requested-With": "XMLHtttpRequest",
               Accept: "application/json",
               "Content-Type": "application/json"
             },
-            body: JSON.stringify(lC)
+            body: JSON.stringify(fs)
           })).data;
-          if (PC.error) throw new bC(PC.error, PC.code);
-          return "reconnect" === CC && (PC.reconnectionToken = lC.reconnectionToken), yield this.consumeSeatReservation(PC, oC, aC)
+          if (Ds.error) throw new Us(Ds.error, Ds.code);
+          return "reconnect" === ss && (Ds.reconnectionToken = fs.reconnectionToken), yield this.consumeSeatReservation(Ds, Ts, ws)
         }))
       }
-      createRoom(CC, DC) {
-        return new AC.kh(CC, DC)
+      createRoom(ss, Qs) {
+        return new Ks.Ua(ss, Qs)
       }
-      buildEndpoint(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
-          oC = this.settings.searchParams || "";
-        this.http.authToken && (DC._authToken = this.http.authToken);
-        for (const AC in DC) DC.hasOwnProperty(AC) && (oC += (oC ? "&" : "") + `${AC}=${DC[AC]}`);
-        "h3" === lC && (lC = "http");
-        let aC = this.settings.secure ? `${lC}s://` : `${lC}://`;
-        CC.publicAddress ? aC += `${CC.publicAddress}` : aC += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
-        const PC = `${aC}/${CC.processId}/${CC.roomId}?${oC}`;
-        return this.urlBuilder ? this.urlBuilder(new URL(PC)) : PC
+      buildEndpoint(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
+          Ts = this.settings.searchParams || "";
+        this.http.authToken && (Qs._authToken = this.http.authToken);
+        for (const Ks in Qs) Qs.hasOwnProperty(Ks) && (Ts += (Ts ? "&" : "") + `${Ks}=${Qs[Ks]}`);
+        "h3" === fs && (fs = "http");
+        let ws = this.settings.secure ? `${fs}s://` : `${fs}://`;
+        ss.publicAddress ? ws += `${ss.publicAddress}` : ws += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
+        const Ds = `${ws}/${ss.processId}/${ss.roomId}?${Ts}`;
+        return this.urlBuilder ? this.urlBuilder(new URL(Ds)) : Ds
       }
       getHttpEndpoint() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-        const DC = CC.startsWith("/") ? CC : `/${CC}`;
-        let lC = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${DC}`;
-        return this.settings.searchParams && (lC += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(lC)) : lC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+        const Qs = ss.startsWith("/") ? ss : `/${ss}`;
+        let fs = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${Qs}`;
+        return this.settings.searchParams && (fs += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(fs)) : fs
       }
       getEndpointPort() {
         return 80 !== this.settings.port && 443 !== this.settings.port ? `:${this.settings.port}` : ""
       }
     }
-    hC.VERSION = "0.16.22", DC.Client = hC, DC.MatchMakeError = bC
+    as.VERSION = "0.16.22", Qs.Client = as, Qs.MatchMakeError = Us
   },
-  10590: (CC, DC, lC) => {
-    var oC = lC(10595),
-      aC = lC(10607);
-    DC.Connection = class {
-      constructor(CC) {
-        if (this.events = {}, "h3" === CC) this.transport = new oC.H3TransportTransport(this.events);
-        else this.transport = new aC.WebSocketTransport(this.events)
+  10563: (ss, Qs, fs) => {
+    var Ts = fs(10565),
+      ws = fs(10577);
+    Qs.Connection = class {
+      constructor(ss) {
+        if (this.events = {}, "h3" === ss) this.transport = new Ts.H3TransportTransport(this.events);
+        else this.transport = new ws.WebSocketTransport(this.events)
       }
-      connect(CC, DC) {
-        this.transport.connect.call(this.transport, CC, DC)
+      connect(ss, Qs) {
+        this.transport.connect.call(this.transport, ss, Qs)
       }
-      send(CC) {
-        this.transport.send(CC)
+      send(ss) {
+        this.transport.send(ss)
       }
-      sendUnreliable(CC) {
-        this.transport.sendUnreliable(CC)
+      sendUnreliable(ss) {
+        this.transport.sendUnreliable(ss)
       }
-      close(CC, DC) {
-        this.transport.close(CC, DC)
+      close(ss, Qs) {
+        this.transport.close(ss, Qs)
       }
       get isOpen() {
         return this.transport.isOpen
       }
     }
   },
-  10654: (CC, DC, lC) => {
-    var oC = lC(10580);
+  10625: (ss, Qs, fs) => {
+    var Ts = fs(10549);
 
-    function aC(CC) {
-      var DC = Object.create(null);
-      return CC && Object.keys(CC).forEach((function(lC) {
-        if ("default" !== lC) {
-          var oC = Object.getOwnPropertyDescriptor(CC, lC);
-          Object.defineProperty(DC, lC, oC.get ? oC : {
+    function ws(ss) {
+      var Qs = Object.create(null);
+      return ss && Object.keys(ss).forEach((function(fs) {
+        if ("default" !== fs) {
+          var Ts = Object.getOwnPropertyDescriptor(ss, fs);
+          Object.defineProperty(Qs, fs, Ts.get ? Ts : {
             enumerable: !0,
             get: function() {
-              return CC[lC]
+              return ss[fs]
             }
           })
         }
-      })), DC.default = CC, Object.freeze(DC)
+      })), Qs.default = ss, Object.freeze(Qs)
     }
-    var PC = aC(lC(10663));
-    DC.HTTP = class {
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.client = CC, this.headers = DC
+    var Ds = ws(fs(10631));
+    Qs.HTTP = class {
+      constructor(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.client = ss, this.headers = Qs
       }
-      get(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("get", CC, DC)
+      get(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("get", ss, Qs)
       }
-      post(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("post", CC, DC)
+      post(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("post", ss, Qs)
       }
-      del(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("del", CC, DC)
+      del(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("del", ss, Qs)
       }
-      put(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("put", CC, DC)
+      put(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("put", ss, Qs)
       }
-      request(CC, DC) {
-        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        return PC[CC](this.client.getHttpEndpoint(DC), this.getOptions(lC)).catch((CC => {
-          var DC;
-          if (CC.aborted) throw new oC.AbortError("Request aborted");
-          const lC = CC.statusCode,
-            aC = (null === (DC = CC.data) || void 0 === DC ? void 0 : DC.error) || CC.statusMessage || CC.message;
-          if (!lC && !aC) throw CC;
-          throw new oC.ServerError(lC, aC)
+      request(ss, Qs) {
+        let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        return Ds[ss](this.client.getHttpEndpoint(Qs), this.getOptions(fs)).catch((ss => {
+          var Qs;
+          if (ss.aborted) throw new Ts.AbortError("Request aborted");
+          const fs = ss.statusCode,
+            ws = (null === (Qs = ss.data) || void 0 === Qs ? void 0 : Qs.error) || ss.statusMessage || ss.message;
+          if (!fs && !ws) throw ss;
+          throw new Ts.ServerError(fs, ws)
         }))
       }
-      getOptions(CC) {
-        return CC.headers = Object.assign({}, this.headers, CC.headers), this.authToken && (CC.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (CC.withCredentials = !0), CC
+      getOptions(ss) {
+        return ss.headers = Object.assign({}, this.headers, ss.headers), this.authToken && (ss.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (ss.withCredentials = !0), ss
       }
     }
   },
-  10621: (CC, DC) => {
-    var lC, oC;
-    DC.Protocol = void 0, (lC = DC.Protocol || (DC.Protocol = {}))[lC.HANDSHAKE = 9] = "HANDSHAKE", lC[lC.JOIN_ROOM = 10] = "JOIN_ROOM", lC[lC.ERROR = 11] = "ERROR", lC[lC.LEAVE_ROOM = 12] = "LEAVE_ROOM", lC[lC.ROOM_DATA = 13] = "ROOM_DATA", lC[lC.ROOM_STATE = 14] = "ROOM_STATE", lC[lC.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", lC[lC.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", lC[lC.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", DC.ErrorCode = void 0, (oC = DC.ErrorCode || (DC.ErrorCode = {}))[oC.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", oC[oC.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", oC[oC.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", oC[oC.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", oC[oC.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", oC[oC.AUTH_FAILED = 4215] = "AUTH_FAILED", oC[oC.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
+  10589: (ss, Qs) => {
+    var fs, Ts;
+    Qs.Protocol = void 0, (fs = Qs.Protocol || (Qs.Protocol = {}))[fs.HANDSHAKE = 9] = "HANDSHAKE", fs[fs.JOIN_ROOM = 10] = "JOIN_ROOM", fs[fs.ERROR = 11] = "ERROR", fs[fs.LEAVE_ROOM = 12] = "LEAVE_ROOM", fs[fs.ROOM_DATA = 13] = "ROOM_DATA", fs[fs.ROOM_STATE = 14] = "ROOM_STATE", fs[fs.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", fs[fs.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", fs[fs.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", Qs.ErrorCode = void 0, (Ts = Qs.ErrorCode || (Qs.ErrorCode = {}))[Ts.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", Ts[Ts.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", Ts[Ts.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", Ts[Ts.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", Ts[Ts.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", Ts[Ts.AUTH_FAILED = 4215] = "AUTH_FAILED", Ts[Ts.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
   },
-  10582: (CC, DC, lC) => {
-    var oC = lC(10590),
-      aC = lC(10621),
-      PC = lC(10627),
-      AC = lC(10635),
-      KC = lC(10639),
-      LC = lC(10600),
-      vC = lC(10642),
-      bC = lC(10580),
-      cC = lC(10646);
-    class hC {
-      constructor(CC, DC) {
-        this.onStateChange = KC.createSignal(), this.onError = KC.createSignal(), this.qE = KC.createSignal(), this.onJoin = KC.createSignal(), this.hasJoined = !1, this.onMessageHandlers = AC.createNanoEvents(), this.roomId = null, this.name = CC, this.packr = new cC.Packr, this.packr.encode(void 0), DC && (this.JR = new(PC.getSerializer("schema")), this.rootSchema = DC, this.JR.state = new DC), this.onError(((CC, DC) => {
-          var lC;
-          return null === (lC = console.warn) || void 0 === lC ? void 0 : lC.call(console, `colyseus.js - onError => (${CC}) ${DC}`)
-        })), this.qE((() => this.Gy()))
+  10557: (ss, Qs, fs) => {
+    var Ts = fs(10563),
+      ws = fs(10589),
+      Ds = fs(10592),
+      Ks = fs(10600),
+      ls = fs(10607),
+      Fs = fs(10573),
+      vs = fs(10615),
+      Us = fs(10549),
+      Hs = fs(10621);
+    class as {
+      constructor(ss, Qs) {
+        this.onStateChange = ls.createSignal(), this.onError = ls.createSignal(), this.wG = ls.createSignal(), this.onJoin = ls.createSignal(), this.hasJoined = !1, this.onMessageHandlers = Ks.createNanoEvents(), this.roomId = null, this.name = ss, this.packr = new Hs.Packr, this.packr.encode(void 0), Qs && (this.lN = new(Ds.getSerializer("schema")), this.rootSchema = Qs, this.lN.state = new Qs), this.onError(((ss, Qs) => {
+          var fs;
+          return null === (fs = console.warn) || void 0 === fs ? void 0 : fs.call(console, `colyseus.js - onError => (${ss}) ${Qs}`)
+        })), this.wG((() => this.IM()))
       }
-      connect(CC, DC) {
-        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
-          aC = arguments.length > 3 ? arguments[3] : void 0,
-          PC = arguments.length > 4 ? arguments[4] : void 0;
-        const AC = new oC.Connection(aC.protocol);
-        if (lC.connection = AC, AC.events.onmessage = hC.prototype.onMessageCallback.bind(lC), AC.events.onclose = function(CC) {
-            var oC;
-            if (!lC.hasJoined) return null === (oC = console.warn) || void 0 === oC || oC.call(console, `Room connection was closed unexpectedly (${CC.code}): ${CC.reason}`), void lC.onError.invoke(CC.code, CC.reason);
-            CC.code === bC.CloseCode.DEVMODE_RESTART && DC ? DC() : (lC.qE.invoke(CC.code, CC.reason), lC.destroy())
-          }, AC.events.onerror = function(CC) {
-            var DC;
-            null === (DC = console.warn) || void 0 === DC || DC.call(console, `Room, onError (${CC.code}): ${CC.reason}`), lC.onError.invoke(CC.code, CC.reason)
-          }, "h3" === aC.protocol) {
-          const DC = new URL(CC);
-          AC.connect(DC.origin, aC)
-        } else AC.connect(CC, PC)
+      connect(ss, Qs) {
+        let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
+          ws = arguments.length > 3 ? arguments[3] : void 0,
+          Ds = arguments.length > 4 ? arguments[4] : void 0;
+        const Ks = new Ts.Connection(ws.protocol);
+        if (fs.connection = Ks, Ks.events.onmessage = as.prototype.onMessageCallback.bind(fs), Ks.events.onclose = function(ss) {
+            var Ts;
+            if (!fs.hasJoined) return null === (Ts = console.warn) || void 0 === Ts || Ts.call(console, `Room connection was closed unexpectedly (${ss.code}): ${ss.reason}`), void fs.onError.invoke(ss.code, ss.reason);
+            ss.code === Us.CloseCode.DEVMODE_RESTART && Qs ? Qs() : (fs.wG.invoke(ss.code, ss.reason), fs.destroy())
+          }, Ks.events.onerror = function(ss) {
+            var Qs;
+            null === (Qs = console.warn) || void 0 === Qs || Qs.call(console, `Room, onError (${ss.code}): ${ss.reason}`), fs.onError.invoke(ss.code, ss.reason)
+          }, "h3" === ws.protocol) {
+          const Qs = new URL(ss);
+          Ks.connect(Qs.origin, ws)
+        } else Ks.connect(ss, Ds)
       }
       leave() {
-        let CC = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return new Promise((DC => {
-          this.qE((CC => DC(CC))), this.connection ? CC ? (this.packr.buffer[0] = aC.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.qE.invoke(bC.CloseCode.CONSENTED)
+        let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return new Promise((Qs => {
+          this.wG((ss => Qs(ss))), this.connection ? ss ? (this.packr.buffer[0] = ws.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.wG.invoke(Us.CloseCode.CONSENTED)
         }))
       }
-      my(CC, DC) {
-        return this.onMessageHandlers.on(this.getMessageHandlerKey(CC), DC)
+      uM(ss, Qs) {
+        return this.onMessageHandlers.on(this.getMessageHandlerKey(ss), Qs)
       }
-      send(CC, DC) {
-        const lC = {
+      send(ss, Qs) {
+        const fs = {
           offset: 1
         };
-        this.packr.buffer[0] = aC.Protocol.ROOM_DATA, "string" === typeof CC ? LC.encode.string(this.packr.buffer, CC, lC) : LC.encode.number(this.packr.buffer, CC, lC), this.packr.position = 0;
-        const oC = void 0 !== DC ? this.packr.pack(DC, 2048 + lC.offset) : this.packr.buffer.subarray(0, lC.offset);
-        this.connection.send(oC)
+        this.packr.buffer[0] = ws.Protocol.ROOM_DATA, "string" === typeof ss ? Fs.encode.string(this.packr.buffer, ss, fs) : Fs.encode.number(this.packr.buffer, ss, fs), this.packr.position = 0;
+        const Ts = void 0 !== Qs ? this.packr.pack(Qs, 2048 + fs.offset) : this.packr.buffer.subarray(0, fs.offset);
+        this.connection.send(Ts)
       }
-      sendUnreliable(CC, DC) {
-        const lC = {
+      sendUnreliable(ss, Qs) {
+        const fs = {
           offset: 1
         };
-        this.packr.buffer[0] = aC.Protocol.ROOM_DATA, "string" === typeof CC ? LC.encode.string(this.packr.buffer, CC, lC) : LC.encode.number(this.packr.buffer, CC, lC), this.packr.position = 0;
-        const oC = void 0 !== DC ? this.packr.pack(DC, 2048 + lC.offset) : this.packr.buffer.subarray(0, lC.offset);
-        this.connection.sendUnreliable(oC)
+        this.packr.buffer[0] = ws.Protocol.ROOM_DATA, "string" === typeof ss ? Fs.encode.string(this.packr.buffer, ss, fs) : Fs.encode.number(this.packr.buffer, ss, fs), this.packr.position = 0;
+        const Ts = void 0 !== Qs ? this.packr.pack(Qs, 2048 + fs.offset) : this.packr.buffer.subarray(0, fs.offset);
+        this.connection.sendUnreliable(Ts)
       }
-      bS(CC, DC) {
-        const lC = {
+      fC(ss, Qs) {
+        const fs = {
           offset: 1
         };
-        if (this.packr.buffer[0] = aC.Protocol.ROOM_DATA_BYTES, "string" === typeof CC ? LC.encode.string(this.packr.buffer, CC, lC) : LC.encode.number(this.packr.buffer, CC, lC), DC.byteLength + lC.offset > this.packr.buffer.byteLength) {
-          const CC = new Uint8Array(lC.offset + DC.byteLength);
-          CC.set(this.packr.buffer), this.packr.useBuffer(CC)
+        if (this.packr.buffer[0] = ws.Protocol.ROOM_DATA_BYTES, "string" === typeof ss ? Fs.encode.string(this.packr.buffer, ss, fs) : Fs.encode.number(this.packr.buffer, ss, fs), Qs.byteLength + fs.offset > this.packr.buffer.byteLength) {
+          const ss = new Uint8Array(fs.offset + Qs.byteLength);
+          ss.set(this.packr.buffer), this.packr.useBuffer(ss)
         }
-        this.packr.buffer.set(DC, lC.offset), this.connection.send(this.packr.buffer.subarray(0, lC.offset + DC.byteLength))
+        this.packr.buffer.set(Qs, fs.offset), this.connection.send(this.packr.buffer.subarray(0, fs.offset + Qs.byteLength))
       }
       get state() {
-        return this.JR.getState()
+        return this.lN.getState()
       }
-      Gy() {
-        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.qE.clear(), this.onMessageHandlers.events = {}, this.JR instanceof vC.LO && (this.JR.Ac.root.callbacks = {})
+      IM() {
+        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.wG.clear(), this.onMessageHandlers.events = {}, this.lN instanceof vs.Fq && (this.lN.lH.root.callbacks = {})
       }
-      onMessageCallback(CC) {
-        const DC = new Uint8Array(CC.data),
-          lC = {
+      onMessageCallback(ss) {
+        const Qs = new Uint8Array(ss.data),
+          fs = {
             offset: 1
           },
-          oC = DC[0];
-        if (oC === aC.Protocol.JOIN_ROOM) {
-          const CC = LC.decode.utf8Read(DC, lC, DC[lC.offset++]);
-          if (this.serializerId = LC.decode.utf8Read(DC, lC, DC[lC.offset++]), !this.JR) {
-            const CC = PC.getSerializer(this.serializerId);
-            this.JR = new CC
+          Ts = Qs[0];
+        if (Ts === ws.Protocol.JOIN_ROOM) {
+          const ss = Fs.decode.utf8Read(Qs, fs, Qs[fs.offset++]);
+          if (this.serializerId = Fs.decode.utf8Read(Qs, fs, Qs[fs.offset++]), !this.lN) {
+            const ss = Ds.getSerializer(this.serializerId);
+            this.lN = new ss
           }
-          DC.byteLength > lC.offset && this.JR.handshake && this.JR.handshake(DC, lC), this.reconnectionToken = `${this.roomId}:${CC}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = aC.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
-        } else if (oC === aC.Protocol.ERROR) {
-          const CC = LC.decode.number(DC, lC),
-            oC = LC.decode.string(DC, lC);
-          this.onError.invoke(CC, oC)
-        } else if (oC === aC.Protocol.LEAVE_ROOM) this.leave();
-        else if (oC === aC.Protocol.ROOM_STATE) this.JR.setState(DC, lC), this.onStateChange.invoke(this.JR.getState());
-        else if (oC === aC.Protocol.ROOM_STATE_PATCH) this.JR.patch(DC, lC), this.onStateChange.invoke(this.JR.getState());
-        else if (oC === aC.Protocol.ROOM_DATA) {
-          const CC = LC.decode.stringCheck(DC, lC) ? LC.decode.string(DC, lC) : LC.decode.number(DC, lC),
-            oC = DC.byteLength > lC.offset ? cC.unpack(DC, {
-              start: lC.offset
+          Qs.byteLength > fs.offset && this.lN.handshake && this.lN.handshake(Qs, fs), this.reconnectionToken = `${this.roomId}:${ss}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = ws.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
+        } else if (Ts === ws.Protocol.ERROR) {
+          const ss = Fs.decode.number(Qs, fs),
+            Ts = Fs.decode.string(Qs, fs);
+          this.onError.invoke(ss, Ts)
+        } else if (Ts === ws.Protocol.LEAVE_ROOM) this.leave();
+        else if (Ts === ws.Protocol.ROOM_STATE) this.lN.setState(Qs, fs), this.onStateChange.invoke(this.lN.getState());
+        else if (Ts === ws.Protocol.ROOM_STATE_PATCH) this.lN.patch(Qs, fs), this.onStateChange.invoke(this.lN.getState());
+        else if (Ts === ws.Protocol.ROOM_DATA) {
+          const ss = Fs.decode.stringCheck(Qs, fs) ? Fs.decode.string(Qs, fs) : Fs.decode.number(Qs, fs),
+            Ts = Qs.byteLength > fs.offset ? Hs.unpack(Qs, {
+              start: fs.offset
             }) : void 0;
-          this.dispatchMessage(CC, oC)
-        } else if (oC === aC.Protocol.ROOM_DATA_BYTES) {
-          const CC = LC.decode.stringCheck(DC, lC) ? LC.decode.string(DC, lC) : LC.decode.number(DC, lC);
-          this.dispatchMessage(CC, DC.subarray(lC.offset))
+          this.dispatchMessage(ss, Ts)
+        } else if (Ts === ws.Protocol.ROOM_DATA_BYTES) {
+          const ss = Fs.decode.stringCheck(Qs, fs) ? Fs.decode.string(Qs, fs) : Fs.decode.number(Qs, fs);
+          this.dispatchMessage(ss, Qs.subarray(fs.offset))
         }
       }
-      dispatchMessage(CC, DC) {
-        var lC;
-        const oC = this.getMessageHandlerKey(CC);
-        this.onMessageHandlers.events[oC] ? this.onMessageHandlers.emit(oC, DC) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", CC, DC) : null === (lC = console.warn) || void 0 === lC || lC.call(console, `colyseus.js: onMessage() not registered for type '${CC}'.`)
+      dispatchMessage(ss, Qs) {
+        var fs;
+        const Ts = this.getMessageHandlerKey(ss);
+        this.onMessageHandlers.events[Ts] ? this.onMessageHandlers.emit(Ts, Qs) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", ss, Qs) : null === (fs = console.warn) || void 0 === fs || fs.call(console, `colyseus.js: onMessage() not registered for type '${ss}'.`)
       }
       destroy() {
-        this.JR && this.JR.teardown()
+        this.lN && this.lN.teardown()
       }
-      getMessageHandlerKey(CC) {
-        switch (typeof CC) {
+      getMessageHandlerKey(ss) {
+        switch (typeof ss) {
           case "string":
-            return CC;
+            return ss;
           case "number":
-            return `i${CC}`;
+            return `i${ss}`;
           default:
             throw new Error("invalid message type.")
         }
       }
     }
-    DC.kh = hC
+    Qs.Ua = as
   },
-  10680: (CC, DC, lC) => {
-    var oC = lC(10571);
-    let aC;
+  10636: (ss, Qs, fs) => {
+    var Ts = fs(10547);
+    let ws;
 
-    function PC() {
-      if (!aC) try {
-        aC = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
-      } catch (CC) {}
-      return aC || "undefined" === typeof globalThis.indexedDB || (aC = new AC), aC || (aC = {
+    function Ds() {
+      if (!ws) try {
+        ws = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
+      } catch (ss) {}
+      return ws || "undefined" === typeof globalThis.indexedDB || (ws = new Ks), ws || (ws = {
         cache: {},
-        setItem: function(CC, DC) {
-          this.cache[CC] = DC
+        setItem: function(ss, Qs) {
+          this.cache[ss] = Qs
         },
-        getItem: function(CC) {
-          this.cache[CC]
+        getItem: function(ss) {
+          this.cache[ss]
         },
-        removeItem: function(CC) {
-          delete this.cache[CC]
+        removeItem: function(ss) {
+          delete this.cache[ss]
         }
-      }), aC
+      }), ws
     }
-    class AC {
+    class Ks {
       constructor() {
-        this.dbPromise = new Promise((CC => {
-          const DC = indexedDB.open("_colyseus_storage", 1);
-          DC.onupgradeneeded = () => DC.result.createObjectStore("store"), DC.onsuccess = () => CC(DC.result)
+        this.dbPromise = new Promise((ss => {
+          const Qs = indexedDB.open("_colyseus_storage", 1);
+          Qs.onupgradeneeded = () => Qs.result.createObjectStore("store"), Qs.onsuccess = () => ss(Qs.result)
         }))
       }
-      tx(CC, DC) {
-        return oC.__awaiter(this, void 0, void 0, (function*() {
-          const lC = (yield this.dbPromise).transaction("store", CC).objectStore("store");
-          return DC(lC)
+      tx(ss, Qs) {
+        return Ts.__awaiter(this, void 0, void 0, (function*() {
+          const fs = (yield this.dbPromise).transaction("store", ss).objectStore("store");
+          return Qs(fs)
         }))
       }
-      setItem(CC, DC) {
-        return this.tx("readwrite", (lC => lC.put(DC, CC))).then()
+      setItem(ss, Qs) {
+        return this.tx("readwrite", (fs => fs.put(Qs, ss))).then()
       }
-      getItem(CC) {
-        return oC.__awaiter(this, void 0, void 0, (function*() {
-          const DC = yield this.tx("readonly", (DC => DC.get(CC)));
-          return new Promise((CC => {
-            DC.onsuccess = () => CC(DC.result)
+      getItem(ss) {
+        return Ts.__awaiter(this, void 0, void 0, (function*() {
+          const Qs = yield this.tx("readonly", (Qs => Qs.get(ss)));
+          return new Promise((ss => {
+            Qs.onsuccess = () => ss(Qs.result)
           }))
         }))
       }
-      removeItem(CC) {
-        return this.tx("readwrite", (DC => DC.delete(CC))).then()
+      removeItem(ss) {
+        return this.tx("readwrite", (Qs => Qs.delete(ss))).then()
       }
     }
-    DC.getItem = function(CC, DC) {
-      const lC = PC().getItem(CC);
-      "undefined" !== typeof Promise && lC instanceof Promise ? lC.then((CC => DC(CC))) : DC(lC)
-    }, DC.removeItem = function(CC) {
-      PC().removeItem(CC)
-    }, DC.setItem = function(CC, DC) {
-      PC().setItem(CC, DC)
+    Qs.getItem = function(ss, Qs) {
+      const fs = Ds().getItem(ss);
+      "undefined" !== typeof Promise && fs instanceof Promise ? fs.then((ss => Qs(ss))) : Qs(fs)
+    }, Qs.removeItem = function(ss) {
+      Ds().removeItem(ss)
+    }, Qs.setItem = function(ss, Qs) {
+      Ds().setItem(ss, Qs)
     }
   },
-  10635: (CC, DC) => {
-    DC.createNanoEvents = () => ({
-      emit(CC) {
-        let DC = this.events[CC] || [];
-        for (var lC = arguments.length, oC = new Array(lC > 1 ? lC - 1 : 0), aC = 1; aC < lC; aC++) oC[aC - 1] = arguments[aC];
-        for (let PC = 0, AC = DC.length; PC < AC; PC++) DC[PC](...oC)
+  10600: (ss, Qs) => {
+    Qs.createNanoEvents = () => ({
+      emit(ss) {
+        let Qs = this.events[ss] || [];
+        for (var fs = arguments.length, Ts = new Array(fs > 1 ? fs - 1 : 0), ws = 1; ws < fs; ws++) Ts[ws - 1] = arguments[ws];
+        for (let Ds = 0, Ks = Qs.length; Ds < Ks; Ds++) Qs[Ds](...Ts)
       },
       events: {},
-      on(CC, DC) {
-        var lC;
-        return (null === (lC = this.events[CC]) || void 0 === lC ? void 0 : lC.push(DC)) || (this.events[CC] = [DC]), () => {
-          var lC;
-          this.events[CC] = null === (lC = this.events[CC]) || void 0 === lC ? void 0 : lC.filter((CC => DC !== CC))
+      on(ss, Qs) {
+        var fs;
+        return (null === (fs = this.events[ss]) || void 0 === fs ? void 0 : fs.push(Qs)) || (this.events[ss] = [Qs]), () => {
+          var fs;
+          this.events[ss] = null === (fs = this.events[ss]) || void 0 === fs ? void 0 : fs.filter((ss => Qs !== ss))
         }
       }
     })
   },
-  10639: (CC, DC) => {
-    class lC {
+  10607: (ss, Qs) => {
+    class fs {
       constructor() {
         this.handlers = []
       }
-      register(CC) {
-        return this.handlers.push(CC), this
+      register(ss) {
+        return this.handlers.push(ss), this
       }
       invoke() {
-        for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
-        this.handlers.forEach((CC => CC.apply(this, DC)))
+        for (var ss = arguments.length, Qs = new Array(ss), fs = 0; fs < ss; fs++) Qs[fs] = arguments[fs];
+        this.handlers.forEach((ss => ss.apply(this, Qs)))
       }
       invokeAsync() {
-        for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
-        return Promise.all(this.handlers.map((CC => CC.apply(this, DC))))
+        for (var ss = arguments.length, Qs = new Array(ss), fs = 0; fs < ss; fs++) Qs[fs] = arguments[fs];
+        return Promise.all(this.handlers.map((ss => ss.apply(this, Qs))))
       }
-      remove(CC) {
-        const DC = this.handlers.indexOf(CC);
-        this.handlers[DC] = this.handlers[this.handlers.length - 1], this.handlers.pop()
+      remove(ss) {
+        const Qs = this.handlers.indexOf(ss);
+        this.handlers[Qs] = this.handlers[this.handlers.length - 1], this.handlers.pop()
       }
       clear() {
         this.handlers = []
       }
     }
-    DC.EventEmitter = lC, DC.createSignal = function() {
-      const CC = new lC;
+    Qs.EventEmitter = fs, Qs.createSignal = function() {
+      const ss = new fs;
 
-      function DC(DC) {
-        return CC.register(DC, null === this)
+      function Qs(Qs) {
+        return ss.register(Qs, null === this)
       }
-      return DC.once = DC => {
-        const lC = function() {
-          for (var oC = arguments.length, aC = new Array(oC), PC = 0; PC < oC; PC++) aC[PC] = arguments[PC];
-          DC.apply(this, aC), CC.remove(lC)
+      return Qs.once = Qs => {
+        const fs = function() {
+          for (var Ts = arguments.length, ws = new Array(Ts), Ds = 0; Ds < Ts; Ds++) ws[Ds] = arguments[Ds];
+          Qs.apply(this, ws), ss.remove(fs)
         };
-        CC.register(lC)
-      }, DC.remove = DC => CC.remove(DC), DC.invoke = function() {
-        return CC.invoke(...arguments)
-      }, DC.invokeAsync = function() {
-        return CC.invokeAsync(...arguments)
-      }, DC.clear = () => CC.clear(), DC
+        ss.register(fs)
+      }, Qs.remove = Qs => ss.remove(Qs), Qs.invoke = function() {
+        return ss.invoke(...arguments)
+      }, Qs.invokeAsync = function() {
+        return ss.invokeAsync(...arguments)
+      }, Qs.clear = () => ss.clear(), Qs
     }
   },
-  10580: (CC, DC) => {
-    var lC;
-    DC.CloseCode = void 0, (lC = DC.CloseCode || (DC.CloseCode = {}))[lC.CONSENTED = 4e3] = "CONSENTED", lC[lC.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
-    class oC extends Error {
-      constructor(CC, DC) {
-        super(DC), this.name = "ServerError", this.code = CC
+  10549: (ss, Qs) => {
+    var fs;
+    Qs.CloseCode = void 0, (fs = Qs.CloseCode || (Qs.CloseCode = {}))[fs.CONSENTED = 4e3] = "CONSENTED", fs[fs.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
+    class Ts extends Error {
+      constructor(ss, Qs) {
+        super(Qs), this.name = "ServerError", this.code = ss
       }
     }
-    class aC extends Error {
-      constructor(CC) {
-        super(CC), this.name = "AbortError"
+    class ws extends Error {
+      constructor(ss) {
+        super(ss), this.name = "AbortError"
       }
     }
-    DC.AbortError = aC, DC.ServerError = oC
+    Qs.AbortError = ws, Qs.ServerError = Ts
   },
-  10548: (CC, DC, lC) => {
-    lC(10556);
-    var oC = lC(10563),
-      aC = lC(10621),
-      PC = lC(10582),
-      AC = lC(10672),
-      KC = lC(10580),
-      LC = lC(10642),
-      vC = lC(10697),
-      bC = lC(10627);
-    bC.registerSerializer("schema", LC.LO), bC.registerSerializer("none", vC.NoneSerializer), DC.Client = oC.Client, DC.MatchMakeError = oC.MatchMakeError, Object.defineProperty(DC, "ErrorCode", {
+  10530: (ss, Qs, fs) => {
+    fs(10536);
+    var Ts = fs(10539),
+      ws = fs(10589),
+      Ds = fs(10557),
+      Ks = fs(10633),
+      ls = fs(10549),
+      Fs = fs(10615),
+      vs = fs(10646),
+      Us = fs(10592);
+    Us.registerSerializer("schema", Fs.Fq), Us.registerSerializer("none", vs.NoneSerializer), Qs.Client = Ts.Client, Qs.MatchMakeError = Ts.MatchMakeError, Object.defineProperty(Qs, "ErrorCode", {
       enumerable: !0,
       get: function() {
-        return aC.ErrorCode
+        return ws.ErrorCode
       }
-    }), Object.defineProperty(DC, "Protocol", {
+    }), Object.defineProperty(Qs, "Protocol", {
       enumerable: !0,
       get: function() {
-        return aC.Protocol
+        return ws.Protocol
       }
-    }), DC.kh = PC.kh, DC.Auth = AC.Auth, DC.ServerError = KC.ServerError, DC.LO = LC.LO, DC.getStateCallbacks = LC.getStateCallbacks, DC.registerSerializer = bC.registerSerializer
+    }), Qs.Ua = Ds.Ua, Qs.Auth = Ks.Auth, Qs.ServerError = ls.ServerError, Qs.Fq = Fs.Fq, Qs.getStateCallbacks = Fs.getStateCallbacks, Qs.registerSerializer = Us.registerSerializer
   },
-  10556: () => {
-    ArrayBuffer.isView || (ArrayBuffer.isView = CC => null !== CC && "object" === typeof CC && CC.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
+  10536: () => {
+    ArrayBuffer.isView || (ArrayBuffer.isView = ss => null !== ss && "object" === typeof ss && ss.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
   },
-  10697: (CC, DC) => {
-    DC.NoneSerializer = class {
-      setState(CC) {}
+  10646: (ss, Qs) => {
+    Qs.NoneSerializer = class {
+      setState(ss) {}
       getState() {
         return null
       }
-      patch(CC) {}
+      patch(ss) {}
       teardown() {}
-      handshake(CC) {}
+      handshake(ss) {}
     }
   },
-  10642: (CC, DC, lC) => {
-    var oC = lC(10600);
-    DC.LO = class {
-      setState(CC, DC) {
-        this.Ac.decode(CC, DC)
+  10615: (ss, Qs, fs) => {
+    var Ts = fs(10573);
+    Qs.Fq = class {
+      setState(ss, Qs) {
+        this.lH.decode(ss, Qs)
       }
       getState() {
         return this.state
       }
-      patch(CC, DC) {
-        return this.Ac.decode(CC, DC)
+      patch(ss, Qs) {
+        return this.lH.decode(ss, Qs)
       }
       teardown() {
-        this.Ac.root.clearRefs()
+        this.lH.root.clearRefs()
       }
-      handshake(CC, DC) {
-        this.state ? (oC.Reflection.decode(CC, DC), this.Ac = new oC.Decoder(this.state)) : (this.Ac = oC.Reflection.decode(CC, DC), this.state = this.Ac.state)
+      handshake(ss, Qs) {
+        this.state ? (Ts.Reflection.decode(ss, Qs), this.lH = new Ts.Decoder(this.state)) : (this.lH = Ts.Reflection.decode(ss, Qs), this.state = this.lH.state)
       }
-    }, DC.getStateCallbacks = function(CC) {
+    }, Qs.getStateCallbacks = function(ss) {
       try {
-        return oC.getDecoderStateCallbacks(CC.JR.Ac)
-      } catch (DC) {
+        return Ts.getDecoderStateCallbacks(ss.lN.lH)
+      } catch (Qs) {
         return
       }
     }
   },
-  10627: (CC, DC) => {
-    const lC = {};
-    DC.getSerializer = function(CC) {
-      const DC = lC[CC];
-      if (!DC) throw new Error("missing serializer: " + CC);
-      return DC
-    }, DC.registerSerializer = function(CC, DC) {
-      lC[CC] = DC
+  10592: (ss, Qs) => {
+    const fs = {};
+    Qs.getSerializer = function(ss) {
+      const Qs = fs[ss];
+      if (!Qs) throw new Error("missing serializer: " + ss);
+      return Qs
+    }, Qs.registerSerializer = function(ss, Qs) {
+      fs[ss] = Qs
     }
   },
-  10595: (CC, DC, lC) => {
-    var oC = lC(10571),
-      aC = lC(10600);
-    DC.H3TransportTransport = class {
-      constructor(CC) {
-        this.events = CC, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
+  10565: (ss, Qs, fs) => {
+    var Ts = fs(10547),
+      ws = fs(10573);
+    Qs.H3TransportTransport = class {
+      constructor(ss) {
+        this.events = ss, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
       }
-      connect(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const lC = DC.fingerprint && {
+      connect(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const fs = Qs.fingerprint && {
           serverCertificateHashes: [{
             algorithm: "sha-256",
-            value: new Uint8Array(DC.fingerprint).buffer
+            value: new Uint8Array(Qs.fingerprint).buffer
           }]
         } || void 0;
-        this.wt = new WebTransport(CC, lC), this.wt.ready.then((CC => {
-          console.log("WebTransport ready!", CC), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
-          this.wt.incomingBidirectionalStreams.getReader().read().then((CC => {
-            this.reader = CC.value.readable.getReader(), this.writer = CC.value.writable.getWriter(), this.sendSeatReservation(DC.room.roomId, DC.sessionId, DC.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
-          })).catch((CC => {
-            console.error("failed to read incoming stream", CC), console.error("TODO: close the connection")
+        this.wt = new WebTransport(ss, fs), this.wt.ready.then((ss => {
+          console.log("WebTransport ready!", ss), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
+          this.wt.incomingBidirectionalStreams.getReader().read().then((ss => {
+            this.reader = ss.value.readable.getReader(), this.writer = ss.value.writable.getWriter(), this.sendSeatReservation(Qs.room.roomId, Qs.sessionId, Qs.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
+          })).catch((ss => {
+            console.error("failed to read incoming stream", ss), console.error("TODO: close the connection")
           }))
-        })).catch((CC => {
-          console.log("WebTransport not ready!", CC), this._close()
-        })), this.wt.closed.then((CC => {
-          console.log("WebTransport closed w/ success", CC), this.events.onclose({
-            code: CC.closeCode,
-            reason: CC.reason
+        })).catch((ss => {
+          console.log("WebTransport not ready!", ss), this._close()
+        })), this.wt.closed.then((ss => {
+          console.log("WebTransport closed w/ success", ss), this.events.onclose({
+            code: ss.closeCode,
+            reason: ss.reason
           })
-        })).catch((CC => {
-          console.log("WebTransport closed w/ error", CC), this.events.onerror(CC), this.events.onclose({
-            code: CC.closeCode,
-            reason: CC.reason
+        })).catch((ss => {
+          console.log("WebTransport closed w/ error", ss), this.events.onerror(ss), this.events.onclose({
+            code: ss.closeCode,
+            reason: ss.reason
           })
         })).finally((() => {
           this._close()
         }))
       }
-      send(CC) {
-        const DC = aC.encode.number(this.lengthPrefixBuffer, CC.length, {
+      send(ss) {
+        const Qs = ws.encode.number(this.lengthPrefixBuffer, ss.length, {
             offset: 0
           }),
-          lC = new Uint8Array(DC + CC.length);
-        lC.set(this.lengthPrefixBuffer.subarray(0, DC), 0), lC.set(CC, DC), this.writer.write(lC)
+          fs = new Uint8Array(Qs + ss.length);
+        fs.set(this.lengthPrefixBuffer.subarray(0, Qs), 0), fs.set(ss, Qs), this.writer.write(fs)
       }
-      sendUnreliable(CC) {
-        const DC = aC.encode.number(this.lengthPrefixBuffer, CC.length, {
+      sendUnreliable(ss) {
+        const Qs = ws.encode.number(this.lengthPrefixBuffer, ss.length, {
             offset: 0
           }),
-          lC = new Uint8Array(DC + CC.length);
-        lC.set(this.lengthPrefixBuffer.subarray(0, DC), 0), lC.set(CC, DC), this.unreliableWriter.write(lC)
+          fs = new Uint8Array(Qs + ss.length);
+        fs.set(this.lengthPrefixBuffer.subarray(0, Qs), 0), fs.set(ss, Qs), this.unreliableWriter.write(fs)
       }
-      close(CC, DC) {
+      close(ss, Qs) {
         try {
           this.wt.close({
-            closeCode: CC,
-            reason: DC
+            closeCode: ss,
+            reason: Qs
           })
-        } catch (lC) {
-          console.error(lC)
+        } catch (fs) {
+          console.error(fs)
         }
       }
       readIncomingData() {
-        return oC.__awaiter(this, void 0, void 0, (function*() {
-          let CC;
+        return Ts.__awaiter(this, void 0, void 0, (function*() {
+          let ss;
           for (; this.isOpen;) {
             try {
-              CC = yield this.reader.read();
-              const DC = CC.value,
-                lC = {
+              ss = yield this.reader.read();
+              const Qs = ss.value,
+                fs = {
                   offset: 0
                 };
               do {
-                const CC = aC.decode.number(DC, lC);
+                const ss = ws.decode.number(Qs, fs);
                 this.events.onmessage({
-                  data: DC.subarray(lC.offset, lC.offset + CC)
-                }), lC.offset += CC
-              } while (lC.offset < DC.length)
-            } catch (DC) {
-              -1 === DC.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", DC);
+                  data: Qs.subarray(fs.offset, fs.offset + ss)
+                }), fs.offset += ss
+              } while (fs.offset < Qs.length)
+            } catch (Qs) {
+              -1 === Qs.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", Qs);
               break
             }
-            if (CC.done) break
+            if (ss.done) break
           }
         }))
       }
       readIncomingUnreliableData() {
-        return oC.__awaiter(this, void 0, void 0, (function*() {
-          let CC;
+        return Ts.__awaiter(this, void 0, void 0, (function*() {
+          let ss;
           for (; this.isOpen;) {
             try {
-              CC = yield this.unreliableReader.read();
-              const DC = CC.value,
-                lC = {
+              ss = yield this.unreliableReader.read();
+              const Qs = ss.value,
+                fs = {
                   offset: 0
                 };
               do {
-                const CC = aC.decode.number(DC, lC);
+                const ss = ws.decode.number(Qs, fs);
                 this.events.onmessage({
-                  data: DC.subarray(lC.offset, lC.offset + CC)
-                }), lC.offset += CC
-              } while (lC.offset < DC.length)
-            } catch (DC) {
-              -1 === DC.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", DC);
+                  data: Qs.subarray(fs.offset, fs.offset + ss)
+                }), fs.offset += ss
+              } while (fs.offset < Qs.length)
+            } catch (Qs) {
+              -1 === Qs.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", Qs);
               break
             }
-            if (CC.done) break
+            if (ss.done) break
           }
         }))
       }
-      sendSeatReservation(CC, DC, lC) {
-        const oC = {
+      sendSeatReservation(ss, Qs, fs) {
+        const Ts = {
             offset: 0
           },
-          PC = [];
-        aC.encode.string(PC, CC, oC), aC.encode.string(PC, DC, oC), lC && aC.encode.string(PC, lC, oC), this.writer.write(new Uint8Array(PC).buffer)
+          Ds = [];
+        ws.encode.string(Ds, ss, Ts), ws.encode.string(Ds, Qs, Ts), fs && ws.encode.string(Ds, fs, Ts), this.writer.write(new Uint8Array(Ds).buffer)
       }
       _close() {
         this.isOpen = !1
       }
     }
   },
-  10607: (CC, DC, lC) => {
-    var oC = lC(10614);
-    const aC = globalThis.WebSocket || oC;
-    DC.WebSocketTransport = class {
-      constructor(CC) {
-        this.events = CC
+  10577: (ss, Qs, fs) => {
+    var Ts = fs(10584);
+    const ws = globalThis.WebSocket || Ts;
+    Qs.WebSocketTransport = class {
+      constructor(ss) {
+        this.events = ss
       }
-      send(CC) {
-        this.ws.send(CC)
+      send(ss) {
+        this.ws.send(ss)
       }
-      sendUnreliable(CC) {
+      sendUnreliable(ss) {
         console.warn("colyseus.js: The WebSocket transport does not support unreliable messages")
       }
-      connect(CC, DC) {
+      connect(ss, Qs) {
         try {
-          this.ws = new aC(CC, {
-            headers: DC,
+          this.ws = new ws(ss, {
+            headers: Qs,
             protocols: this.protocols
           })
-        } catch (lC) {
-          this.ws = new aC(CC, this.protocols)
+        } catch (fs) {
+          this.ws = new ws(ss, this.protocols)
         }
         this.ws.binaryType = "arraybuffer", this.ws.onopen = this.events.onopen, this.ws.onmessage = this.events.onmessage, this.ws.onclose = this.events.onclose, this.ws.onerror = this.events.onerror
       }
-      close(CC, DC) {
-        this.ws.close(CC, DC)
+      close(ss, Qs) {
+        this.ws.close(ss, Qs)
       }
       get isOpen() {
-        return this.ws.readyState === aC.OPEN
+        return this.ws.readyState === ws.OPEN
       }
     }
   },
-  10614: CC => {
-    CC.exports = function() {
+  10584: ss => {
+    ss.exports = function() {
       throw new Error("ws does not work in the browser. Browser clients must use the native WebSocket object")
     }
   },
-  10663: (CC, DC, lC) => {
-    function oC(CC, DC) {
-      DC.headers = CC.headers || {}, DC.statusMessage = CC.statusText, DC.statusCode = CC.status, DC.data = CC.response
+  10631: (ss, Qs, fs) => {
+    function Ts(ss, Qs) {
+      Qs.headers = ss.headers || {}, Qs.statusMessage = ss.statusText, Qs.statusCode = ss.status, Qs.data = ss.response
     }
 
-    function aC(CC, DC, lC) {
-      return new Promise((function(aC, PC) {
-        lC = lC || {};
-        var AC, KC, LC, vC = new XMLHttpRequest,
-          bC = lC.body,
-          cC = lC.headers || {};
-        for (AC in lC.timeout && (vC.timeout = lC.timeout), vC.ontimeout = vC.onerror = function(CC) {
-            CC.timeout = "timeout" == CC.type, PC(CC)
-          }, vC.onabort = function(CC) {
-            CC.aborted = !0, PC(CC)
-          }, vC.open(CC, DC.href || DC), vC.onload = function() {
-            for (LC = vC.getAllResponseHeaders().trim().split(/[\r\n]+/), oC(vC, vC); KC = LC.shift();) KC = KC.split(": "), vC.headers[KC.shift().toLowerCase()] = KC.join(": ");
-            if ((KC = vC.headers["content-type"]) && ~KC.indexOf("application/json")) try {
-              vC.data = JSON.parse(vC.data, lC.reviver)
-            } catch (CC) {
-              return oC(vC, CC), PC(CC)
-            }(vC.status >= 400 ? PC : aC)(vC)
-          }, typeof FormData < "u" && bC instanceof FormData || bC && "object" == typeof bC && (cC["content-type"] = "application/json", bC = JSON.stringify(bC)), vC.withCredentials = !!lC.withCredentials, cC) vC.setRequestHeader(AC, cC[AC]);
-        vC.send(bC), lC.signal && lC.signal.addEventListener("abort", (function() {
-          vC.abort()
+    function ws(ss, Qs, fs) {
+      return new Promise((function(ws, Ds) {
+        fs = fs || {};
+        var Ks, ls, Fs, vs = new XMLHttpRequest,
+          Us = fs.body,
+          Hs = fs.headers || {};
+        for (Ks in fs.timeout && (vs.timeout = fs.timeout), vs.ontimeout = vs.onerror = function(ss) {
+            ss.timeout = "timeout" == ss.type, Ds(ss)
+          }, vs.onabort = function(ss) {
+            ss.aborted = !0, Ds(ss)
+          }, vs.open(ss, Qs.href || Qs), vs.onload = function() {
+            for (Fs = vs.getAllResponseHeaders().trim().split(/[\r\n]+/), Ts(vs, vs); ls = Fs.shift();) ls = ls.split(": "), vs.headers[ls.shift().toLowerCase()] = ls.join(": ");
+            if ((ls = vs.headers["content-type"]) && ~ls.indexOf("application/json")) try {
+              vs.data = JSON.parse(vs.data, fs.reviver)
+            } catch (ss) {
+              return Ts(vs, ss), Ds(ss)
+            }(vs.status >= 400 ? Ds : ws)(vs)
+          }, typeof FormData < "u" && Us instanceof FormData || Us && "object" == typeof Us && (Hs["content-type"] = "application/json", Us = JSON.stringify(Us)), vs.withCredentials = !!fs.withCredentials, Hs) vs.setRequestHeader(Ks, Hs[Ks]);
+        vs.send(Us), fs.signal && fs.signal.addEventListener("abort", (function() {
+          vs.abort()
         }))
       }))
     }
-    lC.r(DC), lC.d(DC, {
-      del: () => LC,
-      get: () => PC,
-      patch: () => KC,
-      post: () => AC,
-      put: () => vC,
-      send: () => aC
+    fs.r(Qs), fs.d(Qs, {
+      del: () => Fs,
+      get: () => Ds,
+      patch: () => ls,
+      post: () => Ks,
+      put: () => vs,
+      send: () => ws
     });
-    var PC = aC.bind(aC, "GET"),
-      AC = aC.bind(aC, "POST"),
-      KC = aC.bind(aC, "PATCH"),
-      LC = aC.bind(aC, "DELETE"),
-      vC = aC.bind(aC, "PUT")
+    var Ds = ws.bind(ws, "GET"),
+      Ks = ws.bind(ws, "POST"),
+      ls = ws.bind(ws, "PATCH"),
+      Fs = ws.bind(ws, "DELETE"),
+      vs = ws.bind(ws, "PUT")
   },
-  10646: (CC, DC, lC) => {
-    var oC, aC, PC;
-    lC.r(DC), lC.d(DC, {
-      ALWAYS: () => fD,
-      C1: () => xC,
-      DECIMAL_FIT: () => gD,
-      DECIMAL_ROUND: () => GD,
-      Decoder: () => LD,
-      Encoder: () => WD,
-      FLOAT32_OPTIONS: () => kD,
-      NEVER: () => mD,
-      Packr: () => MD,
-      RESERVE_START_SPACE: () => ND,
-      RESET_BUFFER_MODE: () => YD,
-      REUSE_BUFFER_MODE: () => zD,
-      Unpackr: () => BC,
-      addExtension: () => FD,
-      clearSource: () => AD,
-      decode: () => hD,
-      decodeIter: () => pD,
-      encode: () => HD,
-      encodeIter: () => Cl,
-      isNativeAccelerationEnabled: () => JC,
-      mapsAsObjects: () => ll,
-      pack: () => VD,
-      roundFloat32: () => RD,
-      unpack: () => bD,
-      unpackMultiple: () => cD,
-      useRecords: () => Dl
+  10621: (ss, Qs, fs) => {
+    var Ts, ws, Ds;
+    fs.r(Qs), fs.d(Qs, {
+      ALWAYS: () => XQ,
+      C1: () => cs,
+      DECIMAL_FIT: () => PQ,
+      DECIMAL_ROUND: () => RQ,
+      Decoder: () => UQ,
+      Encoder: () => bQ,
+      FLOAT32_OPTIONS: () => AQ,
+      NEVER: () => WQ,
+      Packr: () => pQ,
+      RESERVE_START_SPACE: () => sf,
+      RESET_BUFFER_MODE: () => SQ,
+      REUSE_BUFFER_MODE: () => oQ,
+      Unpackr: () => Ls,
+      addExtension: () => VQ,
+      clearSource: () => FQ,
+      decode: () => OQ,
+      decodeIter: () => Qf,
+      encode: () => gQ,
+      encodeIter: () => ff,
+      isNativeAccelerationEnabled: () => Es,
+      mapsAsObjects: () => wf,
+      pack: () => YQ,
+      roundFloat32: () => cQ,
+      unpack: () => aQ,
+      unpackMultiple: () => BQ,
+      useRecords: () => Tf
     });
     try {
-      oC = new TextDecoder
-    } catch (ol) {}
-    var AC = 0;
-    const KC = [];
-    var LC, vC, bC, cC, hC, kC = KC,
-      QC = 0,
-      rC = {},
-      yC = 0,
-      iC = 0,
-      XC = [],
-      RC = {
+      Ts = new TextDecoder
+    } catch (Df) {}
+    var Ks = 0;
+    const ls = [];
+    var Fs, vs, Us, Hs, as, Bs = ls,
+      Os = 0,
+      As = {},
+      Ms = 0,
+      ys = 0,
+      es = [],
+      ns = {
         useRecords: !1,
         mapsAsObjects: !0
       };
-    class EC {}
-    const xC = new EC;
-    xC.name = "MessagePack 0xC1";
-    var nC, wC, uC, jC = !1,
-      SC = 2;
+    class Ns {}
+    const cs = new Ns;
+    cs.name = "MessagePack 0xC1";
+    var Gs, Cs, ks, hs = !1,
+      Zs = 2;
     try {
       new Function("")
-    } catch (ol) {
-      SC = 1 / 0
+    } catch (Df) {
+      Zs = 1 / 0
     }
-    class BC {
-      constructor(CC) {
-        CC && (!1 === CC.useRecords && void 0 === CC.mapsAsObjects && (CC.mapsAsObjects = !0), CC.sequential && !1 !== CC.trusted && (CC.trusted = !0, CC.structures || 0 == CC.useRecords || (CC.structures = [], CC.maxSharedStructures || (CC.maxSharedStructures = 0))), CC.structures ? CC.structures.sharedLength = CC.structures.length : CC.getStructures && ((CC.structures = []).uninitialized = !0, CC.structures.sharedLength = 0), CC.int64AsNumber && (CC.int64AsType = "number")), Object.assign(this, CC)
+    class Ls {
+      constructor(ss) {
+        ss && (!1 === ss.useRecords && void 0 === ss.mapsAsObjects && (ss.mapsAsObjects = !0), ss.sequential && !1 !== ss.trusted && (ss.trusted = !0, ss.structures || 0 == ss.useRecords || (ss.structures = [], ss.maxSharedStructures || (ss.maxSharedStructures = 0))), ss.structures ? ss.structures.sharedLength = ss.structures.length : ss.getStructures && ((ss.structures = []).uninitialized = !0, ss.structures.sharedLength = 0), ss.int64AsNumber && (ss.int64AsType = "number")), Object.assign(this, ss)
       }
-      unpack(CC, DC) {
-        if (aC) return PD((() => (AD(), this ? this.unpack(CC, DC) : BC.prototype.unpack.call(RC, CC, DC))));
-        CC.buffer || CC.constructor !== ArrayBuffer || (CC = "undefined" !== typeof Buffer ? Buffer.from(CC) : new Uint8Array(CC)), "object" === typeof DC ? (PC = DC.end || CC.length, AC = DC.start || 0) : (AC = 0, PC = DC > -1 ? DC : CC.length), QC = 0, iC = 0, vC = null, kC = KC, bC = null, aC = CC;
+      unpack(ss, Qs) {
+        if (ws) return lQ((() => (FQ(), this ? this.unpack(ss, Qs) : Ls.prototype.unpack.call(ns, ss, Qs))));
+        ss.buffer || ss.constructor !== ArrayBuffer || (ss = "undefined" !== typeof Buffer ? Buffer.from(ss) : new Uint8Array(ss)), "object" === typeof Qs ? (Ds = Qs.end || ss.length, Ks = Qs.start || 0) : (Ks = 0, Ds = Qs > -1 ? Qs : ss.length), Os = 0, ys = 0, vs = null, Bs = ls, Us = null, ws = ss;
         try {
-          hC = CC.dataView || (CC.dataView = new DataView(CC.buffer, CC.byteOffset, CC.byteLength))
-        } catch (ol) {
-          if (aC = null, CC instanceof Uint8Array) throw ol;
-          throw new Error("Source must be a Uint8Array or Buffer but was a " + (CC && "object" == typeof CC ? CC.constructor.name : typeof CC))
+          as = ss.dataView || (ss.dataView = new DataView(ss.buffer, ss.byteOffset, ss.byteLength))
+        } catch (Df) {
+          if (ws = null, ss instanceof Uint8Array) throw Df;
+          throw new Error("Source must be a Uint8Array or Buffer but was a " + (ss && "object" == typeof ss ? ss.constructor.name : typeof ss))
         }
-        if (this instanceof BC) {
-          if (rC = this, this.structures) return LC = this.structures, sC(DC);
-          (!LC || LC.length > 0) && (LC = [])
-        } else rC = RC, (!LC || LC.length > 0) && (LC = []);
-        return sC(DC)
+        if (this instanceof Ls) {
+          if (As = this, this.structures) return Fs = this.structures, ds(Qs);
+          (!Fs || Fs.length > 0) && (Fs = [])
+        } else As = ns, (!Fs || Fs.length > 0) && (Fs = []);
+        return ds(Qs)
       }
-      unpackMultiple(CC, DC) {
-        let lC, oC = 0;
+      unpackMultiple(ss, Qs) {
+        let fs, Ts = 0;
         try {
-          jC = !0;
-          let aC = CC.length,
-            PC = this ? this.unpack(CC, aC) : vD.unpack(CC, aC);
-          if (!DC) {
-            for (lC = [PC]; AC < aC;) oC = AC, lC.push(sC());
-            return lC
+          hs = !0;
+          let ws = ss.length,
+            Ds = this ? this.unpack(ss, ws) : HQ.unpack(ss, ws);
+          if (!Qs) {
+            for (fs = [Ds]; Ks < ws;) Ts = Ks, fs.push(ds());
+            return fs
           }
-          if (!1 === DC(PC, oC, AC)) return;
-          for (; AC < aC;)
-            if (oC = AC, !1 === DC(sC(), oC, AC)) return
-        } catch (ol) {
-          throw ol.lastPosition = oC, ol.values = lC, ol
+          if (!1 === Qs(Ds, Ts, Ks)) return;
+          for (; Ks < ws;)
+            if (Ts = Ks, !1 === Qs(ds(), Ts, Ks)) return
+        } catch (Df) {
+          throw Df.lastPosition = Ts, Df.values = fs, Df
         } finally {
-          jC = !1, AD()
+          hs = !1, FQ()
         }
       }
-      _mergeStructures(CC, DC) {
-        wC && (CC = wC.call(this, CC)), CC = CC || [], Object.isFrozen(CC) && (CC = CC.map((CC => CC.slice(0))));
-        for (let lC = 0, oC = CC.length; lC < oC; lC++) {
-          let DC = CC[lC];
-          DC && (DC.isShared = !0, lC >= 32 && (DC.highByte = lC - 32 >> 5))
+      _mergeStructures(ss, Qs) {
+        Cs && (ss = Cs.call(this, ss)), ss = ss || [], Object.isFrozen(ss) && (ss = ss.map((ss => ss.slice(0))));
+        for (let fs = 0, Ts = ss.length; fs < Ts; fs++) {
+          let Qs = ss[fs];
+          Qs && (Qs.isShared = !0, fs >= 32 && (Qs.highByte = fs - 32 >> 5))
         }
-        CC.sharedLength = CC.length;
-        for (let lC in DC || [])
-          if (lC >= 0) {
-            let oC = CC[lC],
-              aC = DC[lC];
-            aC && (oC && ((CC.restoreStructures || (CC.restoreStructures = []))[lC] = oC), CC[lC] = aC)
-          } return this.structures = CC
+        ss.sharedLength = ss.length;
+        for (let fs in Qs || [])
+          if (fs >= 0) {
+            let Ts = ss[fs],
+              ws = Qs[fs];
+            ws && (Ts && ((ss.restoreStructures || (ss.restoreStructures = []))[fs] = Ts), ss[fs] = ws)
+          } return this.structures = ss
       }
-      decode(CC, DC) {
-        return this.unpack(CC, DC)
+      decode(ss, Qs) {
+        return this.unpack(ss, Qs)
       }
     }
 
-    function sC(CC) {
+    function ds(ss) {
       try {
-        if (!rC.trusted && !jC) {
-          let CC = LC.sharedLength || 0;
-          CC < LC.length && (LC.length = CC)
+        if (!As.trusted && !hs) {
+          let ss = Fs.sharedLength || 0;
+          ss < Fs.length && (Fs.length = ss)
         }
-        let DC;
-        if (rC.randomAccessStructure && aC[AC] < 64 && aC[AC] >= 32 && nC ? (DC = nC(aC, AC, PC, rC), aC = null, CC && CC.lazy || !DC || (DC = DC.toJSON()), AC = PC) : DC = UC(), bC && (AC = bC.postBundlePosition, bC = null), jC && (LC.restoreStructures = null), AC == PC) LC && LC.restoreStructures && ZC(), LC = null, aC = null, cC && (cC = null);
+        let Qs;
+        if (As.randomAccessStructure && ws[Ks] < 64 && ws[Ks] >= 32 && Gs ? (Qs = Gs(ws, Ks, Ds, As), ws = null, ss && ss.lazy || !Qs || (Qs = Qs.toJSON()), Ks = Ds) : Qs = rs(), Us && (Ks = Us.postBundlePosition, Us = null), hs && (Fs.restoreStructures = null), Ks == Ds) Fs && Fs.restoreStructures && ts(), Fs = null, ws = null, Hs && (Hs = null);
         else {
-          if (AC > PC) throw new Error("Unexpected end of MessagePack data");
-          if (!jC) {
-            let CC;
+          if (Ks > Ds) throw new Error("Unexpected end of MessagePack data");
+          if (!hs) {
+            let ss;
             try {
-              CC = JSON.stringify(DC, ((CC, DC) => "bigint" === typeof DC ? `${DC}n` : DC)).slice(0, 100)
-            } catch (ol) {
-              CC = "(JSON view not available " + ol + ")"
+              ss = JSON.stringify(Qs, ((ss, Qs) => "bigint" === typeof Qs ? `${Qs}n` : Qs)).slice(0, 100)
+            } catch (Df) {
+              ss = "(JSON view not available " + Df + ")"
             }
-            throw new Error("Data read, but end of buffer not reached " + CC)
+            throw new Error("Data read, but end of buffer not reached " + ss)
           }
         }
-        return DC
-      } catch (ol) {
-        throw LC && LC.restoreStructures && ZC(), AD(), (ol instanceof RangeError || ol.message.startsWith("Unexpected end of buffer") || AC > PC) && (ol.incomplete = !0), ol
+        return Qs
+      } catch (Df) {
+        throw Fs && Fs.restoreStructures && ts(), FQ(), (Df instanceof RangeError || Df.message.startsWith("Unexpected end of buffer") || Ks > Ds) && (Df.incomplete = !0), Df
       }
     }
 
-    function ZC() {
-      for (let CC in LC.restoreStructures) LC[CC] = LC.restoreStructures[CC];
-      LC.restoreStructures = null
+    function ts() {
+      for (let ss in Fs.restoreStructures) Fs[ss] = Fs.restoreStructures[ss];
+      Fs.restoreStructures = null
     }
 
-    function UC() {
-      let CC = aC[AC++];
-      if (CC < 160) {
-        if (CC < 128) {
-          if (CC < 64) return CC;
+    function rs() {
+      let ss = ws[Ks++];
+      if (ss < 160) {
+        if (ss < 128) {
+          if (ss < 64) return ss;
           {
-            let DC = LC[63 & CC] || rC.getStructures && IC()[63 & CC];
-            return DC ? (DC.read || (DC.read = dC(DC, 63 & CC)), DC.read()) : CC
+            let Qs = Fs[63 & ss] || As.getStructures && xs()[63 & ss];
+            return Qs ? (Qs.read || (Qs.read = Is(Qs, 63 & ss)), Qs.read()) : ss
           }
         }
-        if (CC < 144) {
-          if (CC -= 128, rC.mapsAsObjects) {
-            let DC = {};
-            for (let lC = 0; lC < CC; lC++) {
-              let CC = NC();
-              "__proto__" === CC && (CC = "__proto_"), DC[CC] = UC()
+        if (ss < 144) {
+          if (ss -= 128, As.mapsAsObjects) {
+            let Qs = {};
+            for (let fs = 0; fs < ss; fs++) {
+              let ss = sQ();
+              "__proto__" === ss && (ss = "__proto_"), Qs[ss] = rs()
             }
-            return DC
+            return Qs
           } {
-            let DC = new Map;
-            for (let lC = 0; lC < CC; lC++) DC.set(UC(), UC());
-            return DC
+            let Qs = new Map;
+            for (let fs = 0; fs < ss; fs++) Qs.set(rs(), rs());
+            return Qs
           }
         } {
-          CC -= 144;
-          let DC = new Array(CC);
-          for (let lC = 0; lC < CC; lC++) DC[lC] = UC();
-          return rC.freezeData ? Object.freeze(DC) : DC
+          ss -= 144;
+          let Qs = new Array(ss);
+          for (let fs = 0; fs < ss; fs++) Qs[fs] = rs();
+          return As.freezeData ? Object.freeze(Qs) : Qs
         }
       }
-      if (CC < 192) {
-        let DC = CC - 160;
-        if (iC >= AC) return vC.slice(AC - yC, (AC += DC) - yC);
-        if (0 == iC && PC < 140) {
-          let CC = DC < 16 ? fC(DC) : mC(DC);
-          if (null != CC) return CC
+      if (ss < 192) {
+        let Qs = ss - 160;
+        if (ys >= Ks) return vs.slice(Ks - Ms, (Ks += Qs) - Ms);
+        if (0 == ys && Ds < 140) {
+          let ss = Qs < 16 ? Xs(Qs) : Ws(Qs);
+          if (null != ss) return ss
         }
-        return eC(DC)
+        return qs(Qs)
       } {
-        let DC;
-        switch (CC) {
+        let Qs;
+        switch (ss) {
           case 192:
             return null;
           case 193:
-            return bC ? (DC = UC(), DC > 0 ? bC[1].slice(bC.position1, bC.position1 += DC) : bC[0].slice(bC.position0, bC.position0 -= DC)) : xC;
+            return Us ? (Qs = rs(), Qs > 0 ? Us[1].slice(Us.position1, Us.position1 += Qs) : Us[0].slice(Us.position0, Us.position0 -= Qs)) : cs;
           case 194:
             return !1;
           case 195:
             return !0;
           case 196:
-            if (DC = aC[AC++], void 0 === DC) throw new Error("Unexpected end of buffer");
-            return gC(DC);
+            if (Qs = ws[Ks++], void 0 === Qs) throw new Error("Unexpected end of buffer");
+            return Ps(Qs);
           case 197:
-            return DC = hC.getUint16(AC), AC += 2, gC(DC);
+            return Qs = as.getUint16(Ks), Ks += 2, Ps(Qs);
           case 198:
-            return DC = hC.getUint32(AC), AC += 4, gC(DC);
+            return Qs = as.getUint32(Ks), Ks += 4, Ps(Qs);
           case 199:
-            return zC(aC[AC++]);
+            return os(ws[Ks++]);
           case 200:
-            return DC = hC.getUint16(AC), AC += 2, zC(DC);
+            return Qs = as.getUint16(Ks), Ks += 2, os(Qs);
           case 201:
-            return DC = hC.getUint32(AC), AC += 4, zC(DC);
+            return Qs = as.getUint32(Ks), Ks += 4, os(Qs);
           case 202:
-            if (DC = hC.getFloat32(AC), rC.useFloat32 > 2) {
-              let CC = KD[(127 & aC[AC]) << 1 | aC[AC + 1] >> 7];
-              return AC += 4, (CC * DC + (DC > 0 ? .5 : -.5) | 0) / CC
+            if (Qs = as.getFloat32(Ks), As.useFloat32 > 2) {
+              let ss = vQ[(127 & ws[Ks]) << 1 | ws[Ks + 1] >> 7];
+              return Ks += 4, (ss * Qs + (Qs > 0 ? .5 : -.5) | 0) / ss
             }
-            return AC += 4, DC;
+            return Ks += 4, Qs;
           case 203:
-            return DC = hC.getFloat64(AC), AC += 8, DC;
+            return Qs = as.getFloat64(Ks), Ks += 8, Qs;
           case 204:
-            return aC[AC++];
+            return ws[Ks++];
           case 205:
-            return DC = hC.getUint16(AC), AC += 2, DC;
+            return Qs = as.getUint16(Ks), Ks += 2, Qs;
           case 206:
-            return DC = hC.getUint32(AC), AC += 4, DC;
+            return Qs = as.getUint32(Ks), Ks += 4, Qs;
           case 207:
-            return "number" === rC.int64AsType ? (DC = 4294967296 * hC.getUint32(AC), DC += hC.getUint32(AC + 4)) : "string" === rC.int64AsType ? DC = hC.getBigUint64(AC).toString() : "auto" === rC.int64AsType ? (DC = hC.getBigUint64(AC), DC <= BigInt(2) << BigInt(52) && (DC = Number(DC))) : DC = hC.getBigUint64(AC), AC += 8, DC;
+            return "number" === As.int64AsType ? (Qs = 4294967296 * as.getUint32(Ks), Qs += as.getUint32(Ks + 4)) : "string" === As.int64AsType ? Qs = as.getBigUint64(Ks).toString() : "auto" === As.int64AsType ? (Qs = as.getBigUint64(Ks), Qs <= BigInt(2) << BigInt(52) && (Qs = Number(Qs))) : Qs = as.getBigUint64(Ks), Ks += 8, Qs;
           case 208:
-            return hC.getInt8(AC++);
+            return as.getInt8(Ks++);
           case 209:
-            return DC = hC.getInt16(AC), AC += 2, DC;
+            return Qs = as.getInt16(Ks), Ks += 2, Qs;
           case 210:
-            return DC = hC.getInt32(AC), AC += 4, DC;
+            return Qs = as.getInt32(Ks), Ks += 4, Qs;
           case 211:
-            return "number" === rC.int64AsType ? (DC = 4294967296 * hC.getInt32(AC), DC += hC.getUint32(AC + 4)) : "string" === rC.int64AsType ? DC = hC.getBigInt64(AC).toString() : "auto" === rC.int64AsType ? (DC = hC.getBigInt64(AC), DC >= BigInt(-2) << BigInt(52) && DC <= BigInt(2) << BigInt(52) && (DC = Number(DC))) : DC = hC.getBigInt64(AC), AC += 8, DC;
+            return "number" === As.int64AsType ? (Qs = 4294967296 * as.getInt32(Ks), Qs += as.getUint32(Ks + 4)) : "string" === As.int64AsType ? Qs = as.getBigInt64(Ks).toString() : "auto" === As.int64AsType ? (Qs = as.getBigInt64(Ks), Qs >= BigInt(-2) << BigInt(52) && Qs <= BigInt(2) << BigInt(52) && (Qs = Number(Qs))) : Qs = as.getBigInt64(Ks), Ks += 8, Qs;
           case 212:
-            if (DC = aC[AC++], 114 == DC) return CD(63 & aC[AC++]);
+            if (Qs = ws[Ks++], 114 == Qs) return fQ(63 & ws[Ks++]);
             {
-              let CC = XC[DC];
-              if (CC) return CC.read ? (AC++, CC.read(UC())) : CC.noBuffer ? (AC++, CC()) : CC(aC.subarray(AC, ++AC));
-              throw new Error("Unknown extension " + DC)
+              let ss = es[Qs];
+              if (ss) return ss.read ? (Ks++, ss.read(rs())) : ss.noBuffer ? (Ks++, ss()) : ss(ws.subarray(Ks, ++Ks));
+              throw new Error("Unknown extension " + Qs)
             }
           case 213:
-            return DC = aC[AC], 114 == DC ? (AC++, CD(63 & aC[AC++], aC[AC++])) : zC(2);
+            return Qs = ws[Ks], 114 == Qs ? (Ks++, fQ(63 & ws[Ks++], ws[Ks++])) : os(2);
           case 214:
-            return zC(4);
+            return os(4);
           case 215:
-            return zC(8);
+            return os(8);
           case 216:
-            return zC(16);
+            return os(16);
           case 217:
-            return DC = aC[AC++], iC >= AC ? vC.slice(AC - yC, (AC += DC) - yC) : qC(DC);
+            return Qs = ws[Ks++], ys >= Ks ? vs.slice(Ks - Ms, (Ks += Qs) - Ms) : ms(Qs);
           case 218:
-            return DC = hC.getUint16(AC), iC >= (AC += 2) ? vC.slice(AC - yC, (AC += DC) - yC) : tC(DC);
+            return Qs = as.getUint16(Ks), ys >= (Ks += 2) ? vs.slice(Ks - Ms, (Ks += Qs) - Ms) : is(Qs);
           case 219:
-            return DC = hC.getUint32(AC), iC >= (AC += 4) ? vC.slice(AC - yC, (AC += DC) - yC) : FC(DC);
+            return Qs = as.getUint32(Ks), ys >= (Ks += 4) ? vs.slice(Ks - Ms, (Ks += Qs) - Ms) : Vs(Qs);
           case 220:
-            return DC = hC.getUint16(AC), AC += 2, VC(DC);
+            return Qs = as.getUint16(Ks), Ks += 2, Ys(Qs);
           case 221:
-            return DC = hC.getUint32(AC), AC += 4, VC(DC);
+            return Qs = as.getUint32(Ks), Ks += 4, Ys(Qs);
           case 222:
-            return DC = hC.getUint16(AC), AC += 2, HC(DC);
+            return Qs = as.getUint16(Ks), Ks += 2, gs(Qs);
           case 223:
-            return DC = hC.getUint32(AC), AC += 4, HC(DC);
+            return Qs = as.getUint32(Ks), Ks += 4, gs(Qs);
           default:
-            if (CC >= 224) return CC - 256;
-            if (void 0 === CC) {
-              let CC = new Error("Unexpected end of MessagePack data");
-              throw CC.incomplete = !0, CC
+            if (ss >= 224) return ss - 256;
+            if (void 0 === ss) {
+              let ss = new Error("Unexpected end of MessagePack data");
+              throw ss.incomplete = !0, ss
             }
-            throw new Error("Unknown MessagePack token " + CC)
+            throw new Error("Unknown MessagePack token " + ss)
         }
       }
     }
-    const TC = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
+    const us = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
 
-    function dC(CC, DC) {
-      function lC() {
-        if (lC.count++ > SC) {
-          let lC = CC.read = new Function("r", "return function(){return " + (rC.freezeData ? "Object.freeze" : "") + "({" + CC.map((CC => "__proto__" === CC ? "__proto_:r()" : TC.test(CC) ? CC + ":r()" : "[" + JSON.stringify(CC) + "]:r()")).join(",") + "})}")(UC);
-          return 0 === CC.highByte && (CC.read = MC(DC, CC.read)), lC()
+    function Is(ss, Qs) {
+      function fs() {
+        if (fs.count++ > Zs) {
+          let fs = ss.read = new Function("r", "return function(){return " + (As.freezeData ? "Object.freeze" : "") + "({" + ss.map((ss => "__proto__" === ss ? "__proto_:r()" : us.test(ss) ? ss + ":r()" : "[" + JSON.stringify(ss) + "]:r()")).join(",") + "})}")(rs);
+          return 0 === ss.highByte && (ss.read = ps(Qs, ss.read)), fs()
         }
-        let oC = {};
-        for (let DC = 0, lC = CC.length; DC < lC; DC++) {
-          let lC = CC[DC];
-          "__proto__" === lC && (lC = "__proto_"), oC[lC] = UC()
+        let Ts = {};
+        for (let Qs = 0, fs = ss.length; Qs < fs; Qs++) {
+          let fs = ss[Qs];
+          "__proto__" === fs && (fs = "__proto_"), Ts[fs] = rs()
         }
-        return rC.freezeData ? Object.freeze(oC) : oC
+        return As.freezeData ? Object.freeze(Ts) : Ts
       }
-      return lC.count = 0, 0 === CC.highByte ? MC(DC, lC) : lC
+      return fs.count = 0, 0 === ss.highByte ? ps(Qs, fs) : fs
     }
-    const MC = (CC, DC) => function() {
-      let lC = aC[AC++];
-      if (0 === lC) return DC();
-      let oC = CC < 32 ? -(CC + (lC << 5)) : CC + (lC << 5),
-        PC = LC[oC] || IC()[oC];
-      if (!PC) throw new Error("Record id is not defined for " + oC);
-      return PC.read || (PC.read = dC(PC, CC)), PC.read()
+    const ps = (ss, Qs) => function() {
+      let fs = ws[Ks++];
+      if (0 === fs) return Qs();
+      let Ts = ss < 32 ? -(ss + (fs << 5)) : ss + (fs << 5),
+        Ds = Fs[Ts] || xs()[Ts];
+      if (!Ds) throw new Error("Record id is not defined for " + Ts);
+      return Ds.read || (Ds.read = Is(Ds, ss)), Ds.read()
     };
 
-    function IC() {
-      let CC = PD((() => (aC = null, rC.getStructures())));
-      return LC = rC._mergeStructures(CC, LC)
+    function xs() {
+      let ss = lQ((() => (ws = null, As.getStructures())));
+      return Fs = As._mergeStructures(ss, Fs)
     }
-    var eC = OC,
-      qC = OC,
-      tC = OC,
-      FC = OC;
-    let JC = !1;
+    var qs = zs,
+      ms = zs,
+      is = zs,
+      Vs = zs;
+    let Es = !1;
 
-    function OC(CC) {
-      let DC;
-      if (CC < 16 && (DC = fC(CC))) return DC;
-      if (CC > 64 && oC) return oC.decode(aC.subarray(AC, AC += CC));
-      const lC = AC + CC,
-        PC = [];
-      for (DC = ""; AC < lC;) {
-        const CC = aC[AC++];
-        if (0 === (128 & CC)) PC.push(CC);
-        else if (192 === (224 & CC)) {
-          const DC = 63 & aC[AC++];
-          PC.push((31 & CC) << 6 | DC)
-        } else if (224 === (240 & CC)) {
-          const DC = 63 & aC[AC++],
-            lC = 63 & aC[AC++];
-          PC.push((31 & CC) << 12 | DC << 6 | lC)
-        } else if (240 === (248 & CC)) {
-          let DC = (7 & CC) << 18 | (63 & aC[AC++]) << 12 | (63 & aC[AC++]) << 6 | 63 & aC[AC++];
-          DC > 65535 && (DC -= 65536, PC.push(DC >>> 10 & 1023 | 55296), DC = 56320 | 1023 & DC), PC.push(DC)
-        } else PC.push(CC);
-        PC.length >= 4096 && (DC += WC.apply(String, PC), PC.length = 0)
+    function zs(ss) {
+      let Qs;
+      if (ss < 16 && (Qs = Xs(ss))) return Qs;
+      if (ss > 64 && Ts) return Ts.decode(ws.subarray(Ks, Ks += ss));
+      const fs = Ks + ss,
+        Ds = [];
+      for (Qs = ""; Ks < fs;) {
+        const ss = ws[Ks++];
+        if (0 === (128 & ss)) Ds.push(ss);
+        else if (192 === (224 & ss)) {
+          const Qs = 63 & ws[Ks++];
+          Ds.push((31 & ss) << 6 | Qs)
+        } else if (224 === (240 & ss)) {
+          const Qs = 63 & ws[Ks++],
+            fs = 63 & ws[Ks++];
+          Ds.push((31 & ss) << 12 | Qs << 6 | fs)
+        } else if (240 === (248 & ss)) {
+          let Qs = (7 & ss) << 18 | (63 & ws[Ks++]) << 12 | (63 & ws[Ks++]) << 6 | 63 & ws[Ks++];
+          Qs > 65535 && (Qs -= 65536, Ds.push(Qs >>> 10 & 1023 | 55296), Qs = 56320 | 1023 & Qs), Ds.push(Qs)
+        } else Ds.push(ss);
+        Ds.length >= 4096 && (Qs += bs.apply(String, Ds), Ds.length = 0)
       }
-      return PC.length > 0 && (DC += WC.apply(String, PC)), DC
+      return Ds.length > 0 && (Qs += bs.apply(String, Ds)), Qs
     }
 
-    function VC(CC) {
-      let DC = new Array(CC);
-      for (let lC = 0; lC < CC; lC++) DC[lC] = UC();
-      return rC.freezeData ? Object.freeze(DC) : DC
+    function Ys(ss) {
+      let Qs = new Array(ss);
+      for (let fs = 0; fs < ss; fs++) Qs[fs] = rs();
+      return As.freezeData ? Object.freeze(Qs) : Qs
     }
 
-    function HC(CC) {
-      if (rC.mapsAsObjects) {
-        let DC = {};
-        for (let lC = 0; lC < CC; lC++) {
-          let CC = NC();
-          "__proto__" === CC && (CC = "__proto_"), DC[CC] = UC()
+    function gs(ss) {
+      if (As.mapsAsObjects) {
+        let Qs = {};
+        for (let fs = 0; fs < ss; fs++) {
+          let ss = sQ();
+          "__proto__" === ss && (ss = "__proto_"), Qs[ss] = rs()
         }
-        return DC
+        return Qs
       } {
-        let DC = new Map;
-        for (let lC = 0; lC < CC; lC++) DC.set(UC(), UC());
-        return DC
+        let Qs = new Map;
+        for (let fs = 0; fs < ss; fs++) Qs.set(rs(), rs());
+        return Qs
       }
     }
-    var WC = String.fromCharCode;
+    var bs = String.fromCharCode;
 
-    function mC(CC) {
-      let DC = AC,
-        lC = new Array(CC);
-      for (let oC = 0; oC < CC; oC++) {
-        const CC = aC[AC++];
-        if ((128 & CC) > 0) return void(AC = DC);
-        lC[oC] = CC
+    function Ws(ss) {
+      let Qs = Ks,
+        fs = new Array(ss);
+      for (let Ts = 0; Ts < ss; Ts++) {
+        const ss = ws[Ks++];
+        if ((128 & ss) > 0) return void(Ks = Qs);
+        fs[Ts] = ss
       }
-      return WC.apply(String, lC)
+      return bs.apply(String, fs)
     }
 
-    function fC(CC) {
-      if (CC < 4) {
-        if (CC < 2) {
-          if (0 === CC) return "";
+    function Xs(ss) {
+      if (ss < 4) {
+        if (ss < 2) {
+          if (0 === ss) return "";
           {
-            let CC = aC[AC++];
-            return (128 & CC) > 1 ? void(AC -= 1) : WC(CC)
+            let ss = ws[Ks++];
+            return (128 & ss) > 1 ? void(Ks -= 1) : bs(ss)
           }
         } {
-          let DC = aC[AC++],
-            lC = aC[AC++];
-          if ((128 & DC) > 0 || (128 & lC) > 0) return void(AC -= 2);
-          if (CC < 3) return WC(DC, lC);
-          let oC = aC[AC++];
-          return (128 & oC) > 0 ? void(AC -= 3) : WC(DC, lC, oC)
+          let Qs = ws[Ks++],
+            fs = ws[Ks++];
+          if ((128 & Qs) > 0 || (128 & fs) > 0) return void(Ks -= 2);
+          if (ss < 3) return bs(Qs, fs);
+          let Ts = ws[Ks++];
+          return (128 & Ts) > 0 ? void(Ks -= 3) : bs(Qs, fs, Ts)
         }
       } {
-        let DC = aC[AC++],
-          lC = aC[AC++],
-          oC = aC[AC++],
-          PC = aC[AC++];
-        if ((128 & DC) > 0 || (128 & lC) > 0 || (128 & oC) > 0 || (128 & PC) > 0) return void(AC -= 4);
-        if (CC < 6) {
-          if (4 === CC) return WC(DC, lC, oC, PC);
+        let Qs = ws[Ks++],
+          fs = ws[Ks++],
+          Ts = ws[Ks++],
+          Ds = ws[Ks++];
+        if ((128 & Qs) > 0 || (128 & fs) > 0 || (128 & Ts) > 0 || (128 & Ds) > 0) return void(Ks -= 4);
+        if (ss < 6) {
+          if (4 === ss) return bs(Qs, fs, Ts, Ds);
           {
-            let CC = aC[AC++];
-            return (128 & CC) > 0 ? void(AC -= 5) : WC(DC, lC, oC, PC, CC)
+            let ss = ws[Ks++];
+            return (128 & ss) > 0 ? void(Ks -= 5) : bs(Qs, fs, Ts, Ds, ss)
           }
         }
-        if (CC < 8) {
-          let KC = aC[AC++],
-            LC = aC[AC++];
-          if ((128 & KC) > 0 || (128 & LC) > 0) return void(AC -= 6);
-          if (CC < 7) return WC(DC, lC, oC, PC, KC, LC);
-          let vC = aC[AC++];
-          return (128 & vC) > 0 ? void(AC -= 7) : WC(DC, lC, oC, PC, KC, LC, vC)
+        if (ss < 8) {
+          let ls = ws[Ks++],
+            Fs = ws[Ks++];
+          if ((128 & ls) > 0 || (128 & Fs) > 0) return void(Ks -= 6);
+          if (ss < 7) return bs(Qs, fs, Ts, Ds, ls, Fs);
+          let vs = ws[Ks++];
+          return (128 & vs) > 0 ? void(Ks -= 7) : bs(Qs, fs, Ts, Ds, ls, Fs, vs)
         } {
-          let KC = aC[AC++],
-            LC = aC[AC++],
-            vC = aC[AC++],
-            bC = aC[AC++];
-          if ((128 & KC) > 0 || (128 & LC) > 0 || (128 & vC) > 0 || (128 & bC) > 0) return void(AC -= 8);
-          if (CC < 10) {
-            if (8 === CC) return WC(DC, lC, oC, PC, KC, LC, vC, bC);
+          let ls = ws[Ks++],
+            Fs = ws[Ks++],
+            vs = ws[Ks++],
+            Us = ws[Ks++];
+          if ((128 & ls) > 0 || (128 & Fs) > 0 || (128 & vs) > 0 || (128 & Us) > 0) return void(Ks -= 8);
+          if (ss < 10) {
+            if (8 === ss) return bs(Qs, fs, Ts, Ds, ls, Fs, vs, Us);
             {
-              let CC = aC[AC++];
-              return (128 & CC) > 0 ? void(AC -= 9) : WC(DC, lC, oC, PC, KC, LC, vC, bC, CC)
+              let ss = ws[Ks++];
+              return (128 & ss) > 0 ? void(Ks -= 9) : bs(Qs, fs, Ts, Ds, ls, Fs, vs, Us, ss)
             }
           }
-          if (CC < 12) {
-            let cC = aC[AC++],
-              hC = aC[AC++];
-            if ((128 & cC) > 0 || (128 & hC) > 0) return void(AC -= 10);
-            if (CC < 11) return WC(DC, lC, oC, PC, KC, LC, vC, bC, cC, hC);
-            let kC = aC[AC++];
-            return (128 & kC) > 0 ? void(AC -= 11) : WC(DC, lC, oC, PC, KC, LC, vC, bC, cC, hC, kC)
+          if (ss < 12) {
+            let Hs = ws[Ks++],
+              as = ws[Ks++];
+            if ((128 & Hs) > 0 || (128 & as) > 0) return void(Ks -= 10);
+            if (ss < 11) return bs(Qs, fs, Ts, Ds, ls, Fs, vs, Us, Hs, as);
+            let Bs = ws[Ks++];
+            return (128 & Bs) > 0 ? void(Ks -= 11) : bs(Qs, fs, Ts, Ds, ls, Fs, vs, Us, Hs, as, Bs)
           } {
-            let cC = aC[AC++],
-              hC = aC[AC++],
-              kC = aC[AC++],
-              QC = aC[AC++];
-            if ((128 & cC) > 0 || (128 & hC) > 0 || (128 & kC) > 0 || (128 & QC) > 0) return void(AC -= 12);
-            if (CC < 14) {
-              if (12 === CC) return WC(DC, lC, oC, PC, KC, LC, vC, bC, cC, hC, kC, QC);
+            let Hs = ws[Ks++],
+              as = ws[Ks++],
+              Bs = ws[Ks++],
+              Os = ws[Ks++];
+            if ((128 & Hs) > 0 || (128 & as) > 0 || (128 & Bs) > 0 || (128 & Os) > 0) return void(Ks -= 12);
+            if (ss < 14) {
+              if (12 === ss) return bs(Qs, fs, Ts, Ds, ls, Fs, vs, Us, Hs, as, Bs, Os);
               {
-                let CC = aC[AC++];
-                return (128 & CC) > 0 ? void(AC -= 13) : WC(DC, lC, oC, PC, KC, LC, vC, bC, cC, hC, kC, QC, CC)
+                let ss = ws[Ks++];
+                return (128 & ss) > 0 ? void(Ks -= 13) : bs(Qs, fs, Ts, Ds, ls, Fs, vs, Us, Hs, as, Bs, Os, ss)
               }
             } {
-              let rC = aC[AC++],
-                yC = aC[AC++];
-              if ((128 & rC) > 0 || (128 & yC) > 0) return void(AC -= 14);
-              if (CC < 15) return WC(DC, lC, oC, PC, KC, LC, vC, bC, cC, hC, kC, QC, rC, yC);
-              let iC = aC[AC++];
-              return (128 & iC) > 0 ? void(AC -= 15) : WC(DC, lC, oC, PC, KC, LC, vC, bC, cC, hC, kC, QC, rC, yC, iC)
+              let As = ws[Ks++],
+                Ms = ws[Ks++];
+              if ((128 & As) > 0 || (128 & Ms) > 0) return void(Ks -= 14);
+              if (ss < 15) return bs(Qs, fs, Ts, Ds, ls, Fs, vs, Us, Hs, as, Bs, Os, As, Ms);
+              let ys = ws[Ks++];
+              return (128 & ys) > 0 ? void(Ks -= 15) : bs(Qs, fs, Ts, Ds, ls, Fs, vs, Us, Hs, as, Bs, Os, As, Ms, ys)
             }
           }
         }
       }
     }
 
-    function GC() {
-      let CC, DC = aC[AC++];
-      if (DC < 192) CC = DC - 160;
-      else switch (DC) {
+    function Rs() {
+      let ss, Qs = ws[Ks++];
+      if (Qs < 192) ss = Qs - 160;
+      else switch (Qs) {
         case 217:
-          CC = aC[AC++];
+          ss = ws[Ks++];
           break;
         case 218:
-          CC = hC.getUint16(AC), AC += 2;
+          ss = as.getUint16(Ks), Ks += 2;
           break;
         case 219:
-          CC = hC.getUint32(AC), AC += 4;
+          ss = as.getUint32(Ks), Ks += 4;
           break;
         default:
           throw new Error("Expected string")
       }
-      return OC(CC)
+      return zs(ss)
     }
 
-    function gC(CC) {
-      return rC.copyBuffers ? Uint8Array.prototype.slice.call(aC, AC, AC += CC) : aC.subarray(AC, AC += CC)
+    function Ps(ss) {
+      return As.copyBuffers ? Uint8Array.prototype.slice.call(ws, Ks, Ks += ss) : ws.subarray(Ks, Ks += ss)
     }
 
-    function zC(CC) {
-      let DC = aC[AC++];
-      if (XC[DC]) {
-        let lC;
-        return XC[DC](aC.subarray(AC, lC = AC += CC), (CC => {
-          AC = CC;
+    function os(ss) {
+      let Qs = ws[Ks++];
+      if (es[Qs]) {
+        let fs;
+        return es[Qs](ws.subarray(Ks, fs = Ks += ss), (ss => {
+          Ks = ss;
           try {
-            return UC()
+            return rs()
           } finally {
-            AC = lC
+            Ks = fs
           }
         }))
       }
-      throw new Error("Unknown extension type " + DC)
+      throw new Error("Unknown extension type " + Qs)
     }
-    var YC = new Array(4096);
+    var Ss = new Array(4096);
 
-    function NC() {
-      let CC = aC[AC++];
-      if (!(CC >= 160 && CC < 192)) return AC--, pC(UC());
-      if (CC -= 160, iC >= AC) return vC.slice(AC - yC, (AC += CC) - yC);
-      if (!(0 == iC && PC < 180)) return eC(CC);
-      let DC, lC = 4095 & (CC << 5 ^ (CC > 1 ? hC.getUint16(AC) : CC > 0 ? aC[AC] : 0)),
-        oC = YC[lC],
-        KC = AC,
-        LC = AC + CC - 3,
-        bC = 0;
-      if (oC && oC.bytes == CC) {
-        for (; KC < LC;) {
-          if (DC = hC.getUint32(KC), DC != oC[bC++]) {
-            KC = 1879048192;
+    function sQ() {
+      let ss = ws[Ks++];
+      if (!(ss >= 160 && ss < 192)) return Ks--, QQ(rs());
+      if (ss -= 160, ys >= Ks) return vs.slice(Ks - Ms, (Ks += ss) - Ms);
+      if (!(0 == ys && Ds < 180)) return qs(ss);
+      let Qs, fs = 4095 & (ss << 5 ^ (ss > 1 ? as.getUint16(Ks) : ss > 0 ? ws[Ks] : 0)),
+        Ts = Ss[fs],
+        ls = Ks,
+        Fs = Ks + ss - 3,
+        Us = 0;
+      if (Ts && Ts.bytes == ss) {
+        for (; ls < Fs;) {
+          if (Qs = as.getUint32(ls), Qs != Ts[Us++]) {
+            ls = 1879048192;
             break
           }
-          KC += 4
+          ls += 4
         }
-        for (LC += 3; KC < LC;)
-          if (DC = aC[KC++], DC != oC[bC++]) {
-            KC = 1879048192;
+        for (Fs += 3; ls < Fs;)
+          if (Qs = ws[ls++], Qs != Ts[Us++]) {
+            ls = 1879048192;
             break
-          } if (KC === LC) return AC = KC, oC.string;
-        LC -= 3, KC = AC
+          } if (ls === Fs) return Ks = ls, Ts.string;
+        Fs -= 3, ls = Ks
       }
-      for (oC = [], YC[lC] = oC, oC.bytes = CC; KC < LC;) DC = hC.getUint32(KC), oC.push(DC), KC += 4;
-      for (LC += 3; KC < LC;) DC = aC[KC++], oC.push(DC);
-      let cC = CC < 16 ? fC(CC) : mC(CC);
-      return oC.string = null != cC ? cC : eC(CC)
+      for (Ts = [], Ss[fs] = Ts, Ts.bytes = ss; ls < Fs;) Qs = as.getUint32(ls), Ts.push(Qs), ls += 4;
+      for (Fs += 3; ls < Fs;) Qs = ws[ls++], Ts.push(Qs);
+      let Hs = ss < 16 ? Xs(ss) : Ws(ss);
+      return Ts.string = null != Hs ? Hs : qs(ss)
     }
 
-    function pC(CC) {
-      if ("string" === typeof CC) return CC;
-      if ("number" === typeof CC || "boolean" === typeof CC || "bigint" === typeof CC) return CC.toString();
-      if (null == CC) return CC + "";
-      if (rC.allowArraysInMapKeys && Array.isArray(CC) && CC.flat().every((CC => ["string", "number", "boolean", "bigint"].includes(typeof CC)))) return CC.flat().toString();
-      throw new Error("Invalid property type for record: " + typeof CC)
+    function QQ(ss) {
+      if ("string" === typeof ss) return ss;
+      if ("number" === typeof ss || "boolean" === typeof ss || "bigint" === typeof ss) return ss.toString();
+      if (null == ss) return ss + "";
+      if (As.allowArraysInMapKeys && Array.isArray(ss) && ss.flat().every((ss => ["string", "number", "boolean", "bigint"].includes(typeof ss)))) return ss.flat().toString();
+      throw new Error("Invalid property type for record: " + typeof ss)
     }
-    const CD = (CC, DC) => {
-      let lC = UC().map(pC),
-        oC = CC;
-      void 0 !== DC && (CC = CC < 32 ? -((DC << 5) + CC) : (DC << 5) + CC, lC.highByte = DC);
-      let aC = LC[CC];
-      return aC && (aC.isShared || jC) && ((LC.restoreStructures || (LC.restoreStructures = []))[CC] = aC), LC[CC] = lC, lC.read = dC(lC, oC), lC.read()
+    const fQ = (ss, Qs) => {
+      let fs = rs().map(QQ),
+        Ts = ss;
+      void 0 !== Qs && (ss = ss < 32 ? -((Qs << 5) + ss) : (Qs << 5) + ss, fs.highByte = Qs);
+      let ws = Fs[ss];
+      return ws && (ws.isShared || hs) && ((Fs.restoreStructures || (Fs.restoreStructures = []))[ss] = ws), Fs[ss] = fs, fs.read = Is(fs, Ts), fs.read()
     };
-    XC[0] = () => {}, XC[0].noBuffer = !0, XC[66] = CC => {
-      let DC = CC.length,
-        lC = BigInt(128 & CC[0] ? CC[0] - 256 : CC[0]);
-      for (let oC = 1; oC < DC; oC++) lC <<= BigInt(8), lC += BigInt(CC[oC]);
-      return lC
+    es[0] = () => {}, es[0].noBuffer = !0, es[66] = ss => {
+      let Qs = ss.length,
+        fs = BigInt(128 & ss[0] ? ss[0] - 256 : ss[0]);
+      for (let Ts = 1; Ts < Qs; Ts++) fs <<= BigInt(8), fs += BigInt(ss[Ts]);
+      return fs
     };
-    let DD = {
+    let TQ = {
       Error: Error,
       TypeError: TypeError,
       ReferenceError: ReferenceError
     };
-    XC[101] = () => {
-      let CC = UC();
-      return (DD[CC[0]] || Error)(CC[1], {
-        cause: CC[2]
+    es[101] = () => {
+      let ss = rs();
+      return (TQ[ss[0]] || Error)(ss[1], {
+        cause: ss[2]
       })
-    }, XC[105] = CC => {
-      if (!1 === rC.structuredClone) throw new Error("Structured clone extension is disabled");
-      let DC = hC.getUint32(AC - 4);
-      cC || (cC = new Map);
-      let lC, oC = aC[AC];
-      lC = oC >= 144 && oC < 160 || 220 == oC || 221 == oC ? [] : {};
-      let PC = {
-        target: lC
+    }, es[105] = ss => {
+      if (!1 === As.structuredClone) throw new Error("Structured clone extension is disabled");
+      let Qs = as.getUint32(Ks - 4);
+      Hs || (Hs = new Map);
+      let fs, Ts = ws[Ks];
+      fs = Ts >= 144 && Ts < 160 || 220 == Ts || 221 == Ts ? [] : {};
+      let Ds = {
+        target: fs
       };
-      cC.set(DC, PC);
-      let KC = UC();
-      return PC.used ? Object.assign(lC, KC) : (PC.target = KC, KC)
-    }, XC[112] = CC => {
-      if (!1 === rC.structuredClone) throw new Error("Structured clone extension is disabled");
-      let DC = hC.getUint32(AC - 4),
-        lC = cC.get(DC);
-      return lC.used = !0, lC.target
-    }, XC[115] = () => new Set(UC());
-    const lD = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((CC => CC + "Array"));
-    let oD = "object" === typeof globalThis ? globalThis : window;
-    XC[116] = CC => {
-      let DC = CC[0],
-        lC = lD[DC];
-      if (!lC) {
-        if (16 === DC) {
-          let DC = new ArrayBuffer(CC.length - 1);
-          return new Uint8Array(DC).set(CC.subarray(1)), DC
+      Hs.set(Qs, Ds);
+      let ls = rs();
+      return Ds.used ? Object.assign(fs, ls) : (Ds.target = ls, ls)
+    }, es[112] = ss => {
+      if (!1 === As.structuredClone) throw new Error("Structured clone extension is disabled");
+      let Qs = as.getUint32(Ks - 4),
+        fs = Hs.get(Qs);
+      return fs.used = !0, fs.target
+    }, es[115] = () => new Set(rs());
+    const wQ = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((ss => ss + "Array"));
+    let DQ = "object" === typeof globalThis ? globalThis : window;
+    es[116] = ss => {
+      let Qs = ss[0],
+        fs = wQ[Qs];
+      if (!fs) {
+        if (16 === Qs) {
+          let Qs = new ArrayBuffer(ss.length - 1);
+          return new Uint8Array(Qs).set(ss.subarray(1)), Qs
         }
-        throw new Error("Could not find typed array for code " + DC)
+        throw new Error("Could not find typed array for code " + Qs)
       }
-      return new oD[lC](Uint8Array.prototype.slice.call(CC, 1).buffer)
-    }, XC[120] = () => {
-      let CC = UC();
-      return new RegExp(CC[0], CC[1])
+      return new DQ[fs](Uint8Array.prototype.slice.call(ss, 1).buffer)
+    }, es[120] = () => {
+      let ss = rs();
+      return new RegExp(ss[0], ss[1])
     };
-    const aD = [];
+    const KQ = [];
 
-    function PD(CC) {
-      uC && uC();
-      let DC = PC,
-        lC = AC,
-        oC = QC,
-        KC = yC,
-        XC = iC,
-        RC = vC,
-        EC = kC,
-        xC = cC,
-        nC = bC,
-        wC = new Uint8Array(aC.slice(0, PC)),
-        SC = LC,
-        BC = LC.slice(0, LC.length),
-        sC = rC,
-        ZC = jC,
-        UC = CC();
-      return PC = DC, AC = lC, QC = oC, yC = KC, iC = XC, vC = RC, kC = EC, cC = xC, bC = nC, aC = wC, jC = ZC, (LC = SC).splice(0, LC.length, ...BC), rC = sC, hC = new DataView(aC.buffer, aC.byteOffset, aC.byteLength), UC
+    function lQ(ss) {
+      ks && ks();
+      let Qs = Ds,
+        fs = Ks,
+        Ts = Os,
+        ls = Ms,
+        es = ys,
+        ns = vs,
+        Ns = Bs,
+        cs = Hs,
+        Gs = Us,
+        Cs = new Uint8Array(ws.slice(0, Ds)),
+        Zs = Fs,
+        Ls = Fs.slice(0, Fs.length),
+        ds = As,
+        ts = hs,
+        rs = ss();
+      return Ds = Qs, Ks = fs, Os = Ts, Ms = ls, ys = es, vs = ns, Bs = Ns, Hs = cs, Us = Gs, ws = Cs, hs = ts, (Fs = Zs).splice(0, Fs.length, ...Ls), As = ds, as = new DataView(ws.buffer, ws.byteOffset, ws.byteLength), rs
     }
 
-    function AD() {
-      aC = null, cC = null, LC = null
+    function FQ() {
+      ws = null, Hs = null, Fs = null
     }
-    XC[98] = CC => {
-      let DC = (CC[0] << 24) + (CC[1] << 16) + (CC[2] << 8) + CC[3],
-        lC = AC;
-      return AC += DC - CC.length, bC = aD, (bC = [GC(), GC()]).position0 = 0, bC.position1 = 0, bC.postBundlePosition = AC, AC = lC, UC()
-    }, XC[255] = CC => 4 == CC.length ? new Date(1e3 * (16777216 * CC[0] + (CC[1] << 16) + (CC[2] << 8) + CC[3])) : 8 == CC.length ? new Date(((CC[0] << 22) + (CC[1] << 14) + (CC[2] << 6) + (CC[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & CC[3]) + 16777216 * CC[4] + (CC[5] << 16) + (CC[6] << 8) + CC[7])) : 12 == CC.length ? new Date(((CC[0] << 24) + (CC[1] << 16) + (CC[2] << 8) + CC[3]) / 1e6 + 1e3 * ((128 & CC[4] ? -281474976710656 : 0) + 1099511627776 * CC[6] + 4294967296 * CC[7] + 16777216 * CC[8] + (CC[9] << 16) + (CC[10] << 8) + CC[11])) : new Date("invalid");
-    const KD = new Array(147);
-    for (let al = 0; al < 256; al++) KD[al] = +("1e" + Math.floor(45.15 - .30103 * al));
-    const LD = BC;
-    var vD = new BC({
+    es[98] = ss => {
+      let Qs = (ss[0] << 24) + (ss[1] << 16) + (ss[2] << 8) + ss[3],
+        fs = Ks;
+      return Ks += Qs - ss.length, Us = KQ, (Us = [Rs(), Rs()]).position0 = 0, Us.position1 = 0, Us.postBundlePosition = Ks, Ks = fs, rs()
+    }, es[255] = ss => 4 == ss.length ? new Date(1e3 * (16777216 * ss[0] + (ss[1] << 16) + (ss[2] << 8) + ss[3])) : 8 == ss.length ? new Date(((ss[0] << 22) + (ss[1] << 14) + (ss[2] << 6) + (ss[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & ss[3]) + 16777216 * ss[4] + (ss[5] << 16) + (ss[6] << 8) + ss[7])) : 12 == ss.length ? new Date(((ss[0] << 24) + (ss[1] << 16) + (ss[2] << 8) + ss[3]) / 1e6 + 1e3 * ((128 & ss[4] ? -281474976710656 : 0) + 1099511627776 * ss[6] + 4294967296 * ss[7] + 16777216 * ss[8] + (ss[9] << 16) + (ss[10] << 8) + ss[11])) : new Date("invalid");
+    const vQ = new Array(147);
+    for (let Kf = 0; Kf < 256; Kf++) vQ[Kf] = +("1e" + Math.floor(45.15 - .30103 * Kf));
+    const UQ = Ls;
+    var HQ = new Ls({
       useRecords: !1
     });
-    const bD = vD.unpack,
-      cD = vD.unpackMultiple,
-      hD = vD.unpack,
-      kD = {
+    const aQ = HQ.unpack,
+      BQ = HQ.unpackMultiple,
+      OQ = HQ.unpack,
+      AQ = {
         NEVER: 0,
         ALWAYS: 1,
         DECIMAL_ROUND: 3,
         DECIMAL_FIT: 4
       };
-    let QD, rD, yD, iD = new Float32Array(1),
-      XD = new Uint8Array(iD.buffer, 0, 4);
+    let MQ, yQ, eQ, nQ = new Float32Array(1),
+      NQ = new Uint8Array(nQ.buffer, 0, 4);
 
-    function RD(CC) {
-      iD[0] = CC;
-      let DC = KD[(127 & XD[3]) << 1 | XD[2] >> 7];
-      return (DC * CC + (CC > 0 ? .5 : -.5) | 0) / DC
+    function cQ(ss) {
+      nQ[0] = ss;
+      let Qs = vQ[(127 & NQ[3]) << 1 | NQ[2] >> 7];
+      return (Qs * ss + (ss > 0 ? .5 : -.5) | 0) / Qs
     }
     try {
-      QD = new TextEncoder
-    } catch (ol) {}
-    const ED = "undefined" !== typeof Buffer,
-      xD = ED ? function(CC) {
-        return Buffer.allocUnsafeSlow(CC)
+      MQ = new TextEncoder
+    } catch (Df) {}
+    const GQ = "undefined" !== typeof Buffer,
+      jQ = GQ ? function(ss) {
+        return Buffer.allocUnsafeSlow(ss)
       } : Uint8Array,
-      nD = ED ? Buffer : Uint8Array,
-      wD = ED ? 4294967296 : 2144337920;
-    let uD, jD, SD, BD, sD, ZD = 0,
-      UD = null;
-    const TD = /[\u0080-\uFFFF]/,
-      dD = Symbol("record-id");
-    class MD extends BC {
-      constructor(CC) {
-        let DC, lC, oC, aC;
-        super(CC), this.offset = 0;
-        let PC = nD.prototype.utf8Write ? function(CC, DC) {
-            return uD.utf8Write(CC, DC, uD.byteLength - DC)
-          } : !(!QD || !QD.encodeInto) && function(CC, DC) {
-            return QD.encodeInto(CC, uD.subarray(DC)).written
+      CQ = GQ ? Buffer : Uint8Array,
+      kQ = GQ ? 4294967296 : 2144337920;
+    let hQ, ZQ, LQ, dQ, tQ, JQ = 0,
+      rQ = null;
+    const uQ = /[\u0080-\uFFFF]/,
+      IQ = Symbol("record-id");
+    class pQ extends Ls {
+      constructor(ss) {
+        let Qs, fs, Ts, ws;
+        super(ss), this.offset = 0;
+        let Ds = CQ.prototype.utf8Write ? function(ss, Qs) {
+            return hQ.utf8Write(ss, Qs, hQ.byteLength - Qs)
+          } : !(!MQ || !MQ.encodeInto) && function(ss, Qs) {
+            return MQ.encodeInto(ss, hQ.subarray(Qs)).written
           },
-          AC = this;
-        CC || (CC = {});
-        let KC = CC && CC.sequential,
-          LC = CC.structures || CC.saveStructures,
-          vC = CC.maxSharedStructures;
-        if (null == vC && (vC = LC ? 32 : 0), vC > 8160) throw new Error("Maximum maxSharedStructure is 8160");
-        CC.structuredClone && void 0 == CC.moreTypes && (this.moreTypes = !0);
-        let bC = CC.maxOwnStructures;
-        null == bC && (bC = LC ? 32 : 64), this.structures || 0 == CC.useRecords || (this.structures = []);
-        let cC = vC > 32 || bC + vC > 64,
-          hC = vC + 64,
-          kC = vC + bC + 64;
-        if (kC > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
-        let QC = [],
-          rC = 0,
-          yC = 0;
-        this.pack = this.encode = function(CC, PC) {
-          if (uD || (uD = new xD(8192), SD = uD.dataView || (uD.dataView = new DataView(uD.buffer, 0, 8192)), ZD = 0), BD = uD.length - 10, BD - ZD < 2048 ? (uD = new xD(uD.length), SD = uD.dataView || (uD.dataView = new DataView(uD.buffer, 0, uD.length)), BD = uD.length - 10, ZD = 0) : ZD = ZD + 7 & 2147483640, DC = ZD, PC & ND && (ZD += 255 & PC), aC = AC.structuredClone ? new Map : null, AC.bundleStrings && "string" !== typeof CC ? (UD = [], UD.size = 1 / 0) : UD = null, oC = AC.structures, oC) {
-            oC.uninitialized && (oC = AC._mergeStructures(AC.getStructures()));
-            let CC = oC.sharedLength || 0;
-            if (CC > vC) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + oC.sharedLength);
-            if (!oC.transitions) {
-              oC.transitions = Object.create(null);
-              for (let DC = 0; DC < CC; DC++) {
-                let CC = oC[DC];
-                if (!CC) continue;
-                let lC, aC = oC.transitions;
-                for (let DC = 0, oC = CC.length; DC < oC; DC++) {
-                  let oC = CC[DC];
-                  lC = aC[oC], lC || (lC = aC[oC] = Object.create(null)), aC = lC
+          Ks = this;
+        ss || (ss = {});
+        let ls = ss && ss.sequential,
+          Fs = ss.structures || ss.saveStructures,
+          vs = ss.maxSharedStructures;
+        if (null == vs && (vs = Fs ? 32 : 0), vs > 8160) throw new Error("Maximum maxSharedStructure is 8160");
+        ss.structuredClone && void 0 == ss.moreTypes && (this.moreTypes = !0);
+        let Us = ss.maxOwnStructures;
+        null == Us && (Us = Fs ? 32 : 64), this.structures || 0 == ss.useRecords || (this.structures = []);
+        let Hs = vs > 32 || Us + vs > 64,
+          as = vs + 64,
+          Bs = vs + Us + 64;
+        if (Bs > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
+        let Os = [],
+          As = 0,
+          Ms = 0;
+        this.pack = this.encode = function(ss, Ds) {
+          if (hQ || (hQ = new jQ(8192), LQ = hQ.dataView || (hQ.dataView = new DataView(hQ.buffer, 0, 8192)), JQ = 0), dQ = hQ.length - 10, dQ - JQ < 2048 ? (hQ = new jQ(hQ.length), LQ = hQ.dataView || (hQ.dataView = new DataView(hQ.buffer, 0, hQ.length)), dQ = hQ.length - 10, JQ = 0) : JQ = JQ + 7 & 2147483640, Qs = JQ, Ds & sf && (JQ += 255 & Ds), ws = Ks.structuredClone ? new Map : null, Ks.bundleStrings && "string" !== typeof ss ? (rQ = [], rQ.size = 1 / 0) : rQ = null, Ts = Ks.structures, Ts) {
+            Ts.uninitialized && (Ts = Ks._mergeStructures(Ks.getStructures()));
+            let ss = Ts.sharedLength || 0;
+            if (ss > vs) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + Ts.sharedLength);
+            if (!Ts.transitions) {
+              Ts.transitions = Object.create(null);
+              for (let Qs = 0; Qs < ss; Qs++) {
+                let ss = Ts[Qs];
+                if (!ss) continue;
+                let fs, ws = Ts.transitions;
+                for (let Qs = 0, Ts = ss.length; Qs < Ts; Qs++) {
+                  let Ts = ss[Qs];
+                  fs = ws[Ts], fs || (fs = ws[Ts] = Object.create(null)), ws = fs
                 }
-                aC[dD] = DC + 64
+                ws[IQ] = Qs + 64
               }
-              this.lastNamedStructuresLength = CC
+              this.lastNamedStructuresLength = ss
             }
-            KC || (oC.nextId = CC + 64)
+            ls || (Ts.nextId = ss + 64)
           }
-          let LC;
-          lC && (lC = !1);
+          let Fs;
+          fs && (fs = !1);
           try {
-            AC.randomAccessStructure && CC && CC.constructor && CC.constructor === Object ? BC(CC) : RC(CC);
-            let lC = UD;
-            if (UD && tD(DC, RC, 0), aC && aC.idsToInsert) {
-              let CC = aC.idsToInsert.sort(((CC, DC) => CC.offset > DC.offset ? 1 : -1)),
-                oC = CC.length,
-                PC = -1;
-              for (; lC && oC > 0;) {
-                let aC = CC[--oC].offset + DC;
-                aC < lC.stringsPosition + DC && -1 === PC && (PC = 0), aC > lC.position + DC ? PC >= 0 && (PC += 6) : (PC >= 0 && (SD.setUint32(lC.position + DC, SD.getUint32(lC.position + DC) + PC), PC = -1), lC = lC.previous, oC++)
+            Ks.randomAccessStructure && ss && ss.constructor && ss.constructor === Object ? Ls(ss) : ns(ss);
+            let fs = rQ;
+            if (rQ && iQ(Qs, ns, 0), ws && ws.idsToInsert) {
+              let ss = ws.idsToInsert.sort(((ss, Qs) => ss.offset > Qs.offset ? 1 : -1)),
+                Ts = ss.length,
+                Ds = -1;
+              for (; fs && Ts > 0;) {
+                let ws = ss[--Ts].offset + Qs;
+                ws < fs.stringsPosition + Qs && -1 === Ds && (Ds = 0), ws > fs.position + Qs ? Ds >= 0 && (Ds += 6) : (Ds >= 0 && (LQ.setUint32(fs.position + Qs, LQ.getUint32(fs.position + Qs) + Ds), Ds = -1), fs = fs.previous, Ts++)
               }
-              PC >= 0 && lC && SD.setUint32(lC.position + DC, SD.getUint32(lC.position + DC) + PC), ZD += 6 * CC.length, ZD > BD && uC(ZD), AC.offset = ZD;
-              let KC = function(CC, DC) {
-                let lC, oC = 6 * DC.length,
-                  aC = CC.length - oC;
-                for (; lC = DC.pop();) {
-                  let DC = lC.offset,
-                    PC = lC.id;
-                  CC.copyWithin(DC + oC, DC, aC), oC -= 6;
-                  let AC = DC + oC;
-                  CC[AC++] = 214, CC[AC++] = 105, CC[AC++] = PC >> 24, CC[AC++] = PC >> 16 & 255, CC[AC++] = PC >> 8 & 255, CC[AC++] = 255 & PC, aC = DC
+              Ds >= 0 && fs && LQ.setUint32(fs.position + Qs, LQ.getUint32(fs.position + Qs) + Ds), JQ += 6 * ss.length, JQ > dQ && ks(JQ), Ks.offset = JQ;
+              let ls = function(ss, Qs) {
+                let fs, Ts = 6 * Qs.length,
+                  ws = ss.length - Ts;
+                for (; fs = Qs.pop();) {
+                  let Qs = fs.offset,
+                    Ds = fs.id;
+                  ss.copyWithin(Qs + Ts, Qs, ws), Ts -= 6;
+                  let Ks = Qs + Ts;
+                  ss[Ks++] = 214, ss[Ks++] = 105, ss[Ks++] = Ds >> 24, ss[Ks++] = Ds >> 16 & 255, ss[Ks++] = Ds >> 8 & 255, ss[Ks++] = 255 & Ds, ws = Qs
                 }
-                return CC
-              }(uD.subarray(DC, ZD), CC);
-              return aC = null, KC
+                return ss
+              }(hQ.subarray(Qs, JQ), ss);
+              return ws = null, ls
             }
-            return AC.offset = ZD, PC & zD ? (uD.start = DC, uD.end = ZD, uD) : uD.subarray(DC, ZD)
-          } catch (ol) {
-            throw LC = ol, ol
+            return Ks.offset = JQ, Ds & oQ ? (hQ.start = Qs, hQ.end = JQ, hQ) : hQ.subarray(Qs, JQ)
+          } catch (Df) {
+            throw Fs = Df, Df
           } finally {
-            if (oC && (iC(), lC && AC.saveStructures)) {
-              let lC = oC.sharedLength || 0,
-                aC = uD.subarray(DC, ZD),
-                KC = JD(oC, AC);
-              if (!LC) return !1 === AC.saveStructures(KC, KC.isCompatible) ? AC.pack(CC, PC) : (AC.lastNamedStructuresLength = lC, uD.length > 1073741824 && (uD = null), aC)
+            if (Ts && (ys(), fs && Ks.saveStructures)) {
+              let fs = Ts.sharedLength || 0,
+                ws = hQ.subarray(Qs, JQ),
+                ls = EQ(Ts, Ks);
+              if (!Fs) return !1 === Ks.saveStructures(ls, ls.isCompatible) ? Ks.pack(ss, Ds) : (Ks.lastNamedStructuresLength = fs, hQ.length > 1073741824 && (hQ = null), ws)
             }
-            uD.length > 1073741824 && (uD = null), PC & YD && (ZD = DC)
+            hQ.length > 1073741824 && (hQ = null), Ds & SQ && (JQ = Qs)
           }
         };
-        const iC = () => {
-            yC < 10 && yC++;
-            let CC = oC.sharedLength || 0;
-            if (oC.length > CC && !KC && (oC.length = CC), rC > 1e4) oC.transitions = null, yC = 0, rC = 0, QC.length > 0 && (QC = []);
-            else if (QC.length > 0 && !KC) {
-              for (let CC = 0, DC = QC.length; CC < DC; CC++) QC[CC][dD] = 0;
-              QC = []
+        const ys = () => {
+            Ms < 10 && Ms++;
+            let ss = Ts.sharedLength || 0;
+            if (Ts.length > ss && !ls && (Ts.length = ss), As > 1e4) Ts.transitions = null, Ms = 0, As = 0, Os.length > 0 && (Os = []);
+            else if (Os.length > 0 && !ls) {
+              for (let ss = 0, Qs = Os.length; ss < Qs; ss++) Os[ss][IQ] = 0;
+              Os = []
             }
           },
-          XC = CC => {
-            var DC = CC.length;
-            DC < 16 ? uD[ZD++] = 144 | DC : DC < 65536 ? (uD[ZD++] = 220, uD[ZD++] = DC >> 8, uD[ZD++] = 255 & DC) : (uD[ZD++] = 221, SD.setUint32(ZD, DC), ZD += 4);
-            for (let lC = 0; lC < DC; lC++) RC(CC[lC])
+          es = ss => {
+            var Qs = ss.length;
+            Qs < 16 ? hQ[JQ++] = 144 | Qs : Qs < 65536 ? (hQ[JQ++] = 220, hQ[JQ++] = Qs >> 8, hQ[JQ++] = 255 & Qs) : (hQ[JQ++] = 221, LQ.setUint32(JQ, Qs), JQ += 4);
+            for (let fs = 0; fs < Qs; fs++) ns(ss[fs])
           },
-          RC = CC => {
-            ZD > BD && (uD = uC(ZD));
-            var lC, oC = typeof CC;
-            if ("string" === oC) {
-              let oC, aC = CC.length;
-              if (UD && aC >= 4 && aC < 4096) {
-                if ((UD.size += aC) > 21760) {
-                  let CC, lC, oC = (UD[0] ? 3 * UD[0].length + UD[1].length : 0) + 10;
-                  ZD + oC > BD && (uD = uC(ZD + oC)), UD.position ? (lC = UD, uD[ZD] = 200, ZD += 3, uD[ZD++] = 98, CC = ZD - DC, ZD += 4, tD(DC, RC, 0), SD.setUint16(CC + DC - 3, ZD - DC - CC)) : (uD[ZD++] = 214, uD[ZD++] = 98, CC = ZD - DC, ZD += 4), UD = ["", ""], UD.previous = lC, UD.size = 0, UD.position = CC
+          ns = ss => {
+            JQ > dQ && (hQ = ks(JQ));
+            var fs, Ts = typeof ss;
+            if ("string" === Ts) {
+              let Ts, ws = ss.length;
+              if (rQ && ws >= 4 && ws < 4096) {
+                if ((rQ.size += ws) > 21760) {
+                  let ss, fs, Ts = (rQ[0] ? 3 * rQ[0].length + rQ[1].length : 0) + 10;
+                  JQ + Ts > dQ && (hQ = ks(JQ + Ts)), rQ.position ? (fs = rQ, hQ[JQ] = 200, JQ += 3, hQ[JQ++] = 98, ss = JQ - Qs, JQ += 4, iQ(Qs, ns, 0), LQ.setUint16(ss + Qs - 3, JQ - Qs - ss)) : (hQ[JQ++] = 214, hQ[JQ++] = 98, ss = JQ - Qs, JQ += 4), rQ = ["", ""], rQ.previous = fs, rQ.size = 0, rQ.position = ss
                 }
-                let lC = TD.test(CC);
-                return UD[lC ? 0 : 1] += CC, uD[ZD++] = 193, void RC(lC ? -aC : aC)
+                let fs = uQ.test(ss);
+                return rQ[fs ? 0 : 1] += ss, hQ[JQ++] = 193, void ns(fs ? -ws : ws)
               }
-              oC = aC < 32 ? 1 : aC < 256 ? 2 : aC < 65536 ? 3 : 5;
-              let AC = 3 * aC;
-              if (ZD + AC > BD && (uD = uC(ZD + AC)), aC < 64 || !PC) {
-                let DC, PC, AC, KC = ZD + oC;
-                for (DC = 0; DC < aC; DC++) PC = CC.charCodeAt(DC), PC < 128 ? uD[KC++] = PC : PC < 2048 ? (uD[KC++] = PC >> 6 | 192, uD[KC++] = 63 & PC | 128) : 55296 === (64512 & PC) && 56320 === (64512 & (AC = CC.charCodeAt(DC + 1))) ? (PC = 65536 + ((1023 & PC) << 10) + (1023 & AC), DC++, uD[KC++] = PC >> 18 | 240, uD[KC++] = PC >> 12 & 63 | 128, uD[KC++] = PC >> 6 & 63 | 128, uD[KC++] = 63 & PC | 128) : (uD[KC++] = PC >> 12 | 224, uD[KC++] = PC >> 6 & 63 | 128, uD[KC++] = 63 & PC | 128);
-                lC = KC - ZD - oC
-              } else lC = PC(CC, ZD + oC);
-              lC < 32 ? uD[ZD++] = 160 | lC : lC < 256 ? (oC < 2 && uD.copyWithin(ZD + 2, ZD + 1, ZD + 1 + lC), uD[ZD++] = 217, uD[ZD++] = lC) : lC < 65536 ? (oC < 3 && uD.copyWithin(ZD + 3, ZD + 2, ZD + 2 + lC), uD[ZD++] = 218, uD[ZD++] = lC >> 8, uD[ZD++] = 255 & lC) : (oC < 5 && uD.copyWithin(ZD + 5, ZD + 3, ZD + 3 + lC), uD[ZD++] = 219, SD.setUint32(ZD, lC), ZD += 4), ZD += lC
-            } else if ("number" === oC)
-              if (CC >>> 0 === CC) CC < 32 || CC < 128 && !1 === this.useRecords || CC < 64 && !this.randomAccessStructure ? uD[ZD++] = CC : CC < 256 ? (uD[ZD++] = 204, uD[ZD++] = CC) : CC < 65536 ? (uD[ZD++] = 205, uD[ZD++] = CC >> 8, uD[ZD++] = 255 & CC) : (uD[ZD++] = 206, SD.setUint32(ZD, CC), ZD += 4);
-              else if ((CC | 0) === CC) CC >= -32 ? uD[ZD++] = 256 + CC : CC >= -128 ? (uD[ZD++] = 208, uD[ZD++] = CC + 256) : CC >= -32768 ? (uD[ZD++] = 209, SD.setInt16(ZD, CC), ZD += 2) : (uD[ZD++] = 210, SD.setInt32(ZD, CC), ZD += 4);
+              Ts = ws < 32 ? 1 : ws < 256 ? 2 : ws < 65536 ? 3 : 5;
+              let Ks = 3 * ws;
+              if (JQ + Ks > dQ && (hQ = ks(JQ + Ks)), ws < 64 || !Ds) {
+                let Qs, Ds, Ks, ls = JQ + Ts;
+                for (Qs = 0; Qs < ws; Qs++) Ds = ss.charCodeAt(Qs), Ds < 128 ? hQ[ls++] = Ds : Ds < 2048 ? (hQ[ls++] = Ds >> 6 | 192, hQ[ls++] = 63 & Ds | 128) : 55296 === (64512 & Ds) && 56320 === (64512 & (Ks = ss.charCodeAt(Qs + 1))) ? (Ds = 65536 + ((1023 & Ds) << 10) + (1023 & Ks), Qs++, hQ[ls++] = Ds >> 18 | 240, hQ[ls++] = Ds >> 12 & 63 | 128, hQ[ls++] = Ds >> 6 & 63 | 128, hQ[ls++] = 63 & Ds | 128) : (hQ[ls++] = Ds >> 12 | 224, hQ[ls++] = Ds >> 6 & 63 | 128, hQ[ls++] = 63 & Ds | 128);
+                fs = ls - JQ - Ts
+              } else fs = Ds(ss, JQ + Ts);
+              fs < 32 ? hQ[JQ++] = 160 | fs : fs < 256 ? (Ts < 2 && hQ.copyWithin(JQ + 2, JQ + 1, JQ + 1 + fs), hQ[JQ++] = 217, hQ[JQ++] = fs) : fs < 65536 ? (Ts < 3 && hQ.copyWithin(JQ + 3, JQ + 2, JQ + 2 + fs), hQ[JQ++] = 218, hQ[JQ++] = fs >> 8, hQ[JQ++] = 255 & fs) : (Ts < 5 && hQ.copyWithin(JQ + 5, JQ + 3, JQ + 3 + fs), hQ[JQ++] = 219, LQ.setUint32(JQ, fs), JQ += 4), JQ += fs
+            } else if ("number" === Ts)
+              if (ss >>> 0 === ss) ss < 32 || ss < 128 && !1 === this.useRecords || ss < 64 && !this.randomAccessStructure ? hQ[JQ++] = ss : ss < 256 ? (hQ[JQ++] = 204, hQ[JQ++] = ss) : ss < 65536 ? (hQ[JQ++] = 205, hQ[JQ++] = ss >> 8, hQ[JQ++] = 255 & ss) : (hQ[JQ++] = 206, LQ.setUint32(JQ, ss), JQ += 4);
+              else if ((ss | 0) === ss) ss >= -32 ? hQ[JQ++] = 256 + ss : ss >= -128 ? (hQ[JQ++] = 208, hQ[JQ++] = ss + 256) : ss >= -32768 ? (hQ[JQ++] = 209, LQ.setInt16(JQ, ss), JQ += 2) : (hQ[JQ++] = 210, LQ.setInt32(JQ, ss), JQ += 4);
             else {
-              let DC;
-              if ((DC = this.useFloat32) > 0 && CC < 4294967296 && CC >= -2147483648) {
-                let lC;
-                if (uD[ZD++] = 202, SD.setFloat32(ZD, CC), DC < 4 || ((lC = CC * KD[(127 & uD[ZD]) << 1 | uD[ZD + 1] >> 7]) | 0) === lC) return void(ZD += 4);
-                ZD--
+              let Qs;
+              if ((Qs = this.useFloat32) > 0 && ss < 4294967296 && ss >= -2147483648) {
+                let fs;
+                if (hQ[JQ++] = 202, LQ.setFloat32(JQ, ss), Qs < 4 || ((fs = ss * vQ[(127 & hQ[JQ]) << 1 | hQ[JQ + 1] >> 7]) | 0) === fs) return void(JQ += 4);
+                JQ--
               }
-              uD[ZD++] = 203, SD.setFloat64(ZD, CC), ZD += 8
-            } else if ("object" === oC || "function" === oC)
-              if (CC) {
-                if (aC) {
-                  let lC = aC.get(CC);
-                  if (lC) {
-                    if (!lC.id) {
-                      let CC = aC.idsToInsert || (aC.idsToInsert = []);
-                      lC.id = CC.push(lC)
+              hQ[JQ++] = 203, LQ.setFloat64(JQ, ss), JQ += 8
+            } else if ("object" === Ts || "function" === Ts)
+              if (ss) {
+                if (ws) {
+                  let fs = ws.get(ss);
+                  if (fs) {
+                    if (!fs.id) {
+                      let ss = ws.idsToInsert || (ws.idsToInsert = []);
+                      fs.id = ss.push(fs)
                     }
-                    return uD[ZD++] = 214, uD[ZD++] = 112, SD.setUint32(ZD, lC.id), void(ZD += 4)
+                    return hQ[JQ++] = 214, hQ[JQ++] = 112, LQ.setUint32(JQ, fs.id), void(JQ += 4)
                   }
-                  aC.set(CC, {
-                    offset: ZD - DC
+                  ws.set(ss, {
+                    offset: JQ - Qs
                   })
                 }
-                let PC = CC.constructor;
-                if (PC === Object) wC(CC);
-                else if (PC === Array) XC(CC);
-                else if (PC === Map)
-                  if (this.mapAsEmptyObject) uD[ZD++] = 128;
+                let Ds = ss.constructor;
+                if (Ds === Object) Cs(ss);
+                else if (Ds === Array) es(ss);
+                else if (Ds === Map)
+                  if (this.mapAsEmptyObject) hQ[JQ++] = 128;
                   else {
-                    (lC = CC.size) < 16 ? uD[ZD++] = 128 | lC : lC < 65536 ? (uD[ZD++] = 222, uD[ZD++] = lC >> 8, uD[ZD++] = 255 & lC) : (uD[ZD++] = 223, SD.setUint32(ZD, lC), ZD += 4);
-                    for (let [DC, lC] of CC) RC(DC), RC(lC)
+                    (fs = ss.size) < 16 ? hQ[JQ++] = 128 | fs : fs < 65536 ? (hQ[JQ++] = 222, hQ[JQ++] = fs >> 8, hQ[JQ++] = 255 & fs) : (hQ[JQ++] = 223, LQ.setUint32(JQ, fs), JQ += 4);
+                    for (let [Qs, fs] of ss) ns(Qs), ns(fs)
                   }
                 else {
-                  for (let DC = 0, lC = rD.length; DC < lC; DC++) {
-                    if (CC instanceof yD[DC]) {
-                      let lC = rD[DC];
-                      if (lC.write) {
-                        lC.type && (uD[ZD++] = 212, uD[ZD++] = lC.type, uD[ZD++] = 0);
-                        let DC = lC.write.call(this, CC);
-                        return void(DC === CC ? Array.isArray(CC) ? XC(CC) : wC(CC) : RC(DC))
+                  for (let Qs = 0, fs = yQ.length; Qs < fs; Qs++) {
+                    if (ss instanceof eQ[Qs]) {
+                      let fs = yQ[Qs];
+                      if (fs.write) {
+                        fs.type && (hQ[JQ++] = 212, hQ[JQ++] = fs.type, hQ[JQ++] = 0);
+                        let Qs = fs.write.call(this, ss);
+                        return void(Qs === ss ? Array.isArray(ss) ? es(ss) : Cs(ss) : ns(Qs))
                       }
-                      let oC, aC = uD,
-                        PC = SD,
-                        AC = ZD;
-                      uD = null;
+                      let Ts, ws = hQ,
+                        Ds = LQ,
+                        Ks = JQ;
+                      hQ = null;
                       try {
-                        oC = lC.pack.call(this, CC, (CC => (uD = aC, aC = null, ZD += CC, ZD > BD && uC(ZD), {
-                          target: uD,
-                          targetView: SD,
-                          position: ZD - CC
-                        })), RC)
+                        Ts = fs.pack.call(this, ss, (ss => (hQ = ws, ws = null, JQ += ss, JQ > dQ && ks(JQ), {
+                          target: hQ,
+                          targetView: LQ,
+                          position: JQ - ss
+                        })), ns)
                       } finally {
-                        aC && (uD = aC, SD = PC, ZD = AC, BD = uD.length - 10)
+                        ws && (hQ = ws, LQ = Ds, JQ = Ks, dQ = hQ.length - 10)
                       }
-                      return void(oC && (oC.length + ZD > BD && uC(oC.length + ZD), ZD = qD(oC, uD, ZD, lC.type)))
+                      return void(Ts && (Ts.length + JQ > dQ && ks(Ts.length + JQ), JQ = mQ(Ts, hQ, JQ, fs.type)))
                     }
                   }
-                  if (Array.isArray(CC)) XC(CC);
+                  if (Array.isArray(ss)) es(ss);
                   else {
-                    if (CC.toJSON) {
-                      const DC = CC.toJSON();
-                      if (DC !== CC) return RC(DC)
+                    if (ss.toJSON) {
+                      const Qs = ss.toJSON();
+                      if (Qs !== ss) return ns(Qs)
                     }
-                    if ("function" === oC) return RC(this.writeFunction && this.writeFunction(CC));
-                    wC(CC)
+                    if ("function" === Ts) return ns(this.writeFunction && this.writeFunction(ss));
+                    Cs(ss)
                   }
                 }
-              } else uD[ZD++] = 192;
-            else if ("boolean" === oC) uD[ZD++] = CC ? 195 : 194;
-            else if ("bigint" === oC) {
-              if (CC < BigInt(1) << BigInt(63) && CC >= -(BigInt(1) << BigInt(63))) uD[ZD++] = 211, SD.setBigInt64(ZD, CC);
-              else if (CC < BigInt(1) << BigInt(64) && CC > 0) uD[ZD++] = 207, SD.setBigUint64(ZD, CC);
+              } else hQ[JQ++] = 192;
+            else if ("boolean" === Ts) hQ[JQ++] = ss ? 195 : 194;
+            else if ("bigint" === Ts) {
+              if (ss < BigInt(1) << BigInt(63) && ss >= -(BigInt(1) << BigInt(63))) hQ[JQ++] = 211, LQ.setBigInt64(JQ, ss);
+              else if (ss < BigInt(1) << BigInt(64) && ss > 0) hQ[JQ++] = 207, LQ.setBigUint64(JQ, ss);
               else {
                 if (!this.largeBigIntToFloat) {
-                  if (this.largeBigIntToString) return RC(CC.toString());
-                  if (this.useBigIntExtension && CC < BigInt(2) ** BigInt(1023) && CC > -(BigInt(2) ** BigInt(1023))) {
-                    uD[ZD++] = 199, ZD++, uD[ZD++] = 66;
-                    let DC, lC = [];
+                  if (this.largeBigIntToString) return ns(ss.toString());
+                  if (this.useBigIntExtension && ss < BigInt(2) ** BigInt(1023) && ss > -(BigInt(2) ** BigInt(1023))) {
+                    hQ[JQ++] = 199, JQ++, hQ[JQ++] = 66;
+                    let Qs, fs = [];
                     do {
-                      let oC = CC & BigInt(255);
-                      DC = (oC & BigInt(128)) === (CC < BigInt(0) ? BigInt(128) : BigInt(0)), lC.push(oC), CC >>= BigInt(8)
-                    } while (CC !== BigInt(0) && CC !== BigInt(-1) || !DC);
-                    uD[ZD - 2] = lC.length;
-                    for (let CC = lC.length; CC > 0;) uD[ZD++] = Number(lC[--CC]);
+                      let Ts = ss & BigInt(255);
+                      Qs = (Ts & BigInt(128)) === (ss < BigInt(0) ? BigInt(128) : BigInt(0)), fs.push(Ts), ss >>= BigInt(8)
+                    } while (ss !== BigInt(0) && ss !== BigInt(-1) || !Qs);
+                    hQ[JQ - 2] = fs.length;
+                    for (let ss = fs.length; ss > 0;) hQ[JQ++] = Number(fs[--ss]);
                     return
                   }
-                  throw new RangeError(CC + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
+                  throw new RangeError(ss + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
                 }
-                uD[ZD++] = 203, SD.setFloat64(ZD, Number(CC))
+                hQ[JQ++] = 203, LQ.setFloat64(JQ, Number(ss))
               }
-              ZD += 8
+              JQ += 8
             } else {
-              if ("undefined" !== oC) throw new Error("Unknown type: " + oC);
-              this.encodeUndefinedAsNil ? uD[ZD++] = 192 : (uD[ZD++] = 212, uD[ZD++] = 0, uD[ZD++] = 0)
+              if ("undefined" !== Ts) throw new Error("Unknown type: " + Ts);
+              this.encodeUndefinedAsNil ? hQ[JQ++] = 192 : (hQ[JQ++] = 212, hQ[JQ++] = 0, hQ[JQ++] = 0)
             }
           },
-          EC = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? CC => {
-            let DC;
+          Ns = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? ss => {
+            let Qs;
             if (this.skipValues) {
-              DC = [];
-              for (let lC in CC) "function" === typeof CC.hasOwnProperty && !CC.hasOwnProperty(lC) || this.skipValues.includes(CC[lC]) || DC.push(lC)
-            } else DC = Object.keys(CC);
-            let lC, oC = DC.length;
-            if (oC < 16 ? uD[ZD++] = 128 | oC : oC < 65536 ? (uD[ZD++] = 222, uD[ZD++] = oC >> 8, uD[ZD++] = 255 & oC) : (uD[ZD++] = 223, SD.setUint32(ZD, oC), ZD += 4), this.coercibleKeyAsNumber)
-              for (let aC = 0; aC < oC; aC++) {
-                lC = DC[aC];
-                let oC = Number(lC);
-                RC(isNaN(oC) ? lC : oC), RC(CC[lC])
+              Qs = [];
+              for (let fs in ss) "function" === typeof ss.hasOwnProperty && !ss.hasOwnProperty(fs) || this.skipValues.includes(ss[fs]) || Qs.push(fs)
+            } else Qs = Object.keys(ss);
+            let fs, Ts = Qs.length;
+            if (Ts < 16 ? hQ[JQ++] = 128 | Ts : Ts < 65536 ? (hQ[JQ++] = 222, hQ[JQ++] = Ts >> 8, hQ[JQ++] = 255 & Ts) : (hQ[JQ++] = 223, LQ.setUint32(JQ, Ts), JQ += 4), this.coercibleKeyAsNumber)
+              for (let ws = 0; ws < Ts; ws++) {
+                fs = Qs[ws];
+                let Ts = Number(fs);
+                ns(isNaN(Ts) ? fs : Ts), ns(ss[fs])
               } else
-                for (let aC = 0; aC < oC; aC++) RC(lC = DC[aC]), RC(CC[lC])
-          } : CC => {
-            uD[ZD++] = 222;
-            let lC = ZD - DC;
-            ZD += 2;
-            let oC = 0;
-            for (let DC in CC)("function" !== typeof CC.hasOwnProperty || CC.hasOwnProperty(DC)) && (RC(DC), RC(CC[DC]), oC++);
-            if (oC > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
-            uD[lC++ + DC] = oC >> 8, uD[lC + DC] = 255 & oC
+                for (let ws = 0; ws < Ts; ws++) ns(fs = Qs[ws]), ns(ss[fs])
+          } : ss => {
+            hQ[JQ++] = 222;
+            let fs = JQ - Qs;
+            JQ += 2;
+            let Ts = 0;
+            for (let Qs in ss)("function" !== typeof ss.hasOwnProperty || ss.hasOwnProperty(Qs)) && (ns(Qs), ns(ss[Qs]), Ts++);
+            if (Ts > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
+            hQ[fs++ + Qs] = Ts >> 8, hQ[fs + Qs] = 255 & Ts
           },
-          xC = !1 === this.useRecords ? EC : CC.progressiveRecords && !cC ? CC => {
-            let lC, aC, PC = oC.transitions || (oC.transitions = Object.create(null)),
-              AC = ZD++ - DC;
-            for (let KC in CC)
-              if ("function" !== typeof CC.hasOwnProperty || CC.hasOwnProperty(KC)) {
-                if (lC = PC[KC], lC) PC = lC;
+          cs = !1 === this.useRecords ? Ns : ss.progressiveRecords && !Hs ? ss => {
+            let fs, ws, Ds = Ts.transitions || (Ts.transitions = Object.create(null)),
+              Ks = JQ++ - Qs;
+            for (let ls in ss)
+              if ("function" !== typeof ss.hasOwnProperty || ss.hasOwnProperty(ls)) {
+                if (fs = Ds[ls], fs) Ds = fs;
                 else {
-                  let LC = Object.keys(CC),
-                    vC = PC;
-                  PC = oC.transitions;
-                  let bC = 0;
-                  for (let CC = 0, DC = LC.length; CC < DC; CC++) {
-                    let DC = LC[CC];
-                    lC = PC[DC], lC || (lC = PC[DC] = Object.create(null), bC++), PC = lC
+                  let Fs = Object.keys(ss),
+                    vs = Ds;
+                  Ds = Ts.transitions;
+                  let Us = 0;
+                  for (let ss = 0, Qs = Fs.length; ss < Qs; ss++) {
+                    let Qs = Fs[ss];
+                    fs = Ds[Qs], fs || (fs = Ds[Qs] = Object.create(null), Us++), Ds = fs
                   }
-                  AC + DC + 1 == ZD ? (ZD--, jC(PC, LC, bC)) : SC(PC, LC, AC, bC), aC = !0, PC = vC[KC]
+                  Ks + Qs + 1 == JQ ? (JQ--, hs(Ds, Fs, Us)) : Zs(Ds, Fs, Ks, Us), ws = !0, Ds = vs[ls]
                 }
-                RC(CC[KC])
-              } if (!aC) {
-              let lC = PC[dD];
-              lC ? uD[AC + DC] = lC : SC(PC, Object.keys(CC), AC, 0)
+                ns(ss[ls])
+              } if (!ws) {
+              let fs = Ds[IQ];
+              fs ? hQ[Ks + Qs] = fs : Zs(Ds, Object.keys(ss), Ks, 0)
             }
-          } : CC => {
-            let DC, lC = oC.transitions || (oC.transitions = Object.create(null)),
-              aC = 0;
-            for (let oC in CC)("function" !== typeof CC.hasOwnProperty || CC.hasOwnProperty(oC)) && (DC = lC[oC], DC || (DC = lC[oC] = Object.create(null), aC++), lC = DC);
-            let PC = lC[dD];
-            PC ? PC >= 96 && cC ? (uD[ZD++] = 96 + (31 & (PC -= 96)), uD[ZD++] = PC >> 5) : uD[ZD++] = PC : jC(lC, lC.__keys__ || Object.keys(CC), aC);
-            for (let oC in CC)("function" !== typeof CC.hasOwnProperty || CC.hasOwnProperty(oC)) && RC(CC[oC])
+          } : ss => {
+            let Qs, fs = Ts.transitions || (Ts.transitions = Object.create(null)),
+              ws = 0;
+            for (let Ts in ss)("function" !== typeof ss.hasOwnProperty || ss.hasOwnProperty(Ts)) && (Qs = fs[Ts], Qs || (Qs = fs[Ts] = Object.create(null), ws++), fs = Qs);
+            let Ds = fs[IQ];
+            Ds ? Ds >= 96 && Hs ? (hQ[JQ++] = 96 + (31 & (Ds -= 96)), hQ[JQ++] = Ds >> 5) : hQ[JQ++] = Ds : hs(fs, fs.__keys__ || Object.keys(ss), ws);
+            for (let Ts in ss)("function" !== typeof ss.hasOwnProperty || ss.hasOwnProperty(Ts)) && ns(ss[Ts])
           },
-          nC = "function" == typeof this.useRecords && this.useRecords,
-          wC = nC ? CC => {
-            nC(CC) ? xC(CC) : EC(CC)
-          } : xC,
-          uC = CC => {
-            let lC;
-            if (CC > 16777216) {
-              if (CC - DC > wD) throw new Error("Packed buffer would be larger than maximum buffer size");
-              lC = Math.min(wD, 4096 * Math.round(Math.max((CC - DC) * (CC > 67108864 ? 1.25 : 2), 4194304) / 4096))
-            } else lC = 1 + (Math.max(CC - DC << 2, uD.length - 1) >> 12) << 12;
-            let oC = new xD(lC);
-            return SD = oC.dataView || (oC.dataView = new DataView(oC.buffer, 0, lC)), CC = Math.min(CC, uD.length), uD.copy ? uD.copy(oC, 0, DC, CC) : oC.set(uD.slice(DC, CC)), ZD -= DC, DC = 0, BD = oC.length - 10, uD = oC
+          Gs = "function" == typeof this.useRecords && this.useRecords,
+          Cs = Gs ? ss => {
+            Gs(ss) ? cs(ss) : Ns(ss)
+          } : cs,
+          ks = ss => {
+            let fs;
+            if (ss > 16777216) {
+              if (ss - Qs > kQ) throw new Error("Packed buffer would be larger than maximum buffer size");
+              fs = Math.min(kQ, 4096 * Math.round(Math.max((ss - Qs) * (ss > 67108864 ? 1.25 : 2), 4194304) / 4096))
+            } else fs = 1 + (Math.max(ss - Qs << 2, hQ.length - 1) >> 12) << 12;
+            let Ts = new jQ(fs);
+            return LQ = Ts.dataView || (Ts.dataView = new DataView(Ts.buffer, 0, fs)), ss = Math.min(ss, hQ.length), hQ.copy ? hQ.copy(Ts, 0, Qs, ss) : Ts.set(hQ.slice(Qs, ss)), JQ -= Qs, Qs = 0, dQ = Ts.length - 10, hQ = Ts
           },
-          jC = (CC, DC, aC) => {
-            let PC = oC.nextId;
-            PC || (PC = 64), PC < hC && this.shouldShareStructure && !this.shouldShareStructure(DC) ? (PC = oC.nextOwnId, PC < kC || (PC = hC), oC.nextOwnId = PC + 1) : (PC >= kC && (PC = hC), oC.nextId = PC + 1);
-            let AC = DC.highByte = PC >= 96 && cC ? PC - 96 >> 5 : -1;
-            CC[dD] = PC, CC.__keys__ = DC, oC[PC - 64] = DC, PC < hC ? (DC.isShared = !0, oC.sharedLength = PC - 63, lC = !0, AC >= 0 ? (uD[ZD++] = 96 + (31 & PC), uD[ZD++] = AC) : uD[ZD++] = PC) : (AC >= 0 ? (uD[ZD++] = 213, uD[ZD++] = 114, uD[ZD++] = 96 + (31 & PC), uD[ZD++] = AC) : (uD[ZD++] = 212, uD[ZD++] = 114, uD[ZD++] = PC), aC && (rC += yC * aC), QC.length >= bC && (QC.shift()[dD] = 0), QC.push(CC), RC(DC))
+          hs = (ss, Qs, ws) => {
+            let Ds = Ts.nextId;
+            Ds || (Ds = 64), Ds < as && this.shouldShareStructure && !this.shouldShareStructure(Qs) ? (Ds = Ts.nextOwnId, Ds < Bs || (Ds = as), Ts.nextOwnId = Ds + 1) : (Ds >= Bs && (Ds = as), Ts.nextId = Ds + 1);
+            let Ks = Qs.highByte = Ds >= 96 && Hs ? Ds - 96 >> 5 : -1;
+            ss[IQ] = Ds, ss.__keys__ = Qs, Ts[Ds - 64] = Qs, Ds < as ? (Qs.isShared = !0, Ts.sharedLength = Ds - 63, fs = !0, Ks >= 0 ? (hQ[JQ++] = 96 + (31 & Ds), hQ[JQ++] = Ks) : hQ[JQ++] = Ds) : (Ks >= 0 ? (hQ[JQ++] = 213, hQ[JQ++] = 114, hQ[JQ++] = 96 + (31 & Ds), hQ[JQ++] = Ks) : (hQ[JQ++] = 212, hQ[JQ++] = 114, hQ[JQ++] = Ds), ws && (As += Ms * ws), Os.length >= Us && (Os.shift()[IQ] = 0), Os.push(ss), ns(Qs))
           },
-          SC = (CC, lC, oC, aC) => {
-            let PC = uD,
-              AC = ZD,
-              KC = BD,
-              LC = DC;
-            uD = jD, ZD = 0, DC = 0, uD || (jD = uD = new xD(8192)), BD = uD.length - 10, jC(CC, lC, aC), jD = uD;
-            let vC = ZD;
-            if (uD = PC, ZD = AC, BD = KC, DC = LC, vC > 1) {
-              let CC = ZD + vC - 1;
-              CC > BD && uC(CC);
-              let lC = oC + DC;
-              uD.copyWithin(lC + vC, lC + 1, ZD), uD.set(jD.slice(0, vC), lC), ZD = CC
-            } else uD[oC + DC] = jD[0]
+          Zs = (ss, fs, Ts, ws) => {
+            let Ds = hQ,
+              Ks = JQ,
+              ls = dQ,
+              Fs = Qs;
+            hQ = ZQ, JQ = 0, Qs = 0, hQ || (ZQ = hQ = new jQ(8192)), dQ = hQ.length - 10, hs(ss, fs, ws), ZQ = hQ;
+            let vs = JQ;
+            if (hQ = Ds, JQ = Ks, dQ = ls, Qs = Fs, vs > 1) {
+              let ss = JQ + vs - 1;
+              ss > dQ && ks(ss);
+              let fs = Ts + Qs;
+              hQ.copyWithin(fs + vs, fs + 1, JQ), hQ.set(ZQ.slice(0, vs), fs), JQ = ss
+            } else hQ[Ts + Qs] = ZQ[0]
           },
-          BC = CC => {
-            let aC = sD(CC, uD, DC, ZD, oC, uC, ((CC, DC, oC) => {
-              if (oC) return lC = !0;
-              ZD = DC;
-              let aC = uD;
-              return RC(CC), iC(), aC !== uD ? {
-                position: ZD,
-                targetView: SD,
-                target: uD
-              } : ZD
+          Ls = ss => {
+            let ws = tQ(ss, hQ, Qs, JQ, Ts, ks, ((ss, Qs, Ts) => {
+              if (Ts) return fs = !0;
+              JQ = Qs;
+              let ws = hQ;
+              return ns(ss), ys(), ws !== hQ ? {
+                position: JQ,
+                targetView: LQ,
+                target: hQ
+              } : JQ
             }), this);
-            if (0 === aC) return wC(CC);
-            ZD = aC
+            if (0 === ws) return Cs(ss);
+            JQ = ws
           }
       }
-      useBuffer(CC) {
-        uD = CC, SD = uD.dataView || (uD.dataView = new DataView(uD.buffer, uD.byteOffset, uD.byteLength)), ZD = 0
+      useBuffer(ss) {
+        hQ = ss, LQ = hQ.dataView || (hQ.dataView = new DataView(hQ.buffer, hQ.byteOffset, hQ.byteLength)), JQ = 0
       }
-      set position(CC) {
-        ZD = CC
+      set position(ss) {
+        JQ = ss
       }
       get position() {
-        return ZD
+        return JQ
       }
-      set buffer(CC) {
-        uD = CC
+      set buffer(ss) {
+        hQ = ss
       }
       get buffer() {
-        return uD
+        return hQ
       }
       clearSharedData() {
         this.structures && (this.structures = []), this.typedStructs && (this.typedStructs = [])
       }
     }
 
-    function ID(CC, DC, lC, oC) {
-      let aC = CC.byteLength;
-      if (aC + 1 < 256) {
+    function xQ(ss, Qs, fs, Ts) {
+      let ws = ss.byteLength;
+      if (ws + 1 < 256) {
         var {
-          target: PC,
-          position: AC
-        } = lC(4 + aC);
-        PC[AC++] = 199, PC[AC++] = aC + 1
-      } else if (aC + 1 < 65536) {
+          target: Ds,
+          position: Ks
+        } = fs(4 + ws);
+        Ds[Ks++] = 199, Ds[Ks++] = ws + 1
+      } else if (ws + 1 < 65536) {
         var {
-          target: PC,
-          position: AC
-        } = lC(5 + aC);
-        PC[AC++] = 200, PC[AC++] = aC + 1 >> 8, PC[AC++] = aC + 1 & 255
+          target: Ds,
+          position: Ks
+        } = fs(5 + ws);
+        Ds[Ks++] = 200, Ds[Ks++] = ws + 1 >> 8, Ds[Ks++] = ws + 1 & 255
       } else {
         var {
-          target: PC,
-          position: AC,
-          targetView: KC
-        } = lC(7 + aC);
-        PC[AC++] = 201, KC.setUint32(AC, aC + 1), AC += 4
+          target: Ds,
+          position: Ks,
+          targetView: ls
+        } = fs(7 + ws);
+        Ds[Ks++] = 201, ls.setUint32(Ks, ws + 1), Ks += 4
       }
-      PC[AC++] = 116, PC[AC++] = DC, CC.buffer || (CC = new Uint8Array(CC)), PC.set(new Uint8Array(CC.buffer, CC.byteOffset, CC.byteLength), AC)
+      Ds[Ks++] = 116, Ds[Ks++] = Qs, ss.buffer || (ss = new Uint8Array(ss)), Ds.set(new Uint8Array(ss.buffer, ss.byteOffset, ss.byteLength), Ks)
     }
 
-    function eD(CC, DC) {
-      let lC = CC.byteLength;
-      var oC, aC;
-      if (lC < 256) {
+    function qQ(ss, Qs) {
+      let fs = ss.byteLength;
+      var Ts, ws;
+      if (fs < 256) {
         var {
-          target: oC,
-          position: aC
-        } = DC(lC + 2);
-        oC[aC++] = 196, oC[aC++] = lC
-      } else if (lC < 65536) {
+          target: Ts,
+          position: ws
+        } = Qs(fs + 2);
+        Ts[ws++] = 196, Ts[ws++] = fs
+      } else if (fs < 65536) {
         var {
-          target: oC,
-          position: aC
-        } = DC(lC + 3);
-        oC[aC++] = 197, oC[aC++] = lC >> 8, oC[aC++] = 255 & lC
+          target: Ts,
+          position: ws
+        } = Qs(fs + 3);
+        Ts[ws++] = 197, Ts[ws++] = fs >> 8, Ts[ws++] = 255 & fs
       } else {
         var {
-          target: oC,
-          position: aC,
-          targetView: PC
-        } = DC(lC + 5);
-        oC[aC++] = 198, PC.setUint32(aC, lC), aC += 4
+          target: Ts,
+          position: ws,
+          targetView: Ds
+        } = Qs(fs + 5);
+        Ts[ws++] = 198, Ds.setUint32(ws, fs), ws += 4
       }
-      oC.set(CC, aC)
+      Ts.set(ss, ws)
     }
 
-    function qD(CC, DC, lC, oC) {
-      let aC = CC.length;
-      switch (aC) {
+    function mQ(ss, Qs, fs, Ts) {
+      let ws = ss.length;
+      switch (ws) {
         case 1:
-          DC[lC++] = 212;
+          Qs[fs++] = 212;
           break;
         case 2:
-          DC[lC++] = 213;
+          Qs[fs++] = 213;
           break;
         case 4:
-          DC[lC++] = 214;
+          Qs[fs++] = 214;
           break;
         case 8:
-          DC[lC++] = 215;
+          Qs[fs++] = 215;
           break;
         case 16:
-          DC[lC++] = 216;
+          Qs[fs++] = 216;
           break;
         default:
-          aC < 256 ? (DC[lC++] = 199, DC[lC++] = aC) : aC < 65536 ? (DC[lC++] = 200, DC[lC++] = aC >> 8, DC[lC++] = 255 & aC) : (DC[lC++] = 201, DC[lC++] = aC >> 24, DC[lC++] = aC >> 16 & 255, DC[lC++] = aC >> 8 & 255, DC[lC++] = 255 & aC)
+          ws < 256 ? (Qs[fs++] = 199, Qs[fs++] = ws) : ws < 65536 ? (Qs[fs++] = 200, Qs[fs++] = ws >> 8, Qs[fs++] = 255 & ws) : (Qs[fs++] = 201, Qs[fs++] = ws >> 24, Qs[fs++] = ws >> 16 & 255, Qs[fs++] = ws >> 8 & 255, Qs[fs++] = 255 & ws)
       }
-      return DC[lC++] = oC, DC.set(CC, lC), lC += aC
+      return Qs[fs++] = Ts, Qs.set(ss, fs), fs += ws
     }
 
-    function tD(CC, DC, lC) {
-      if (UD.length > 0) {
-        SD.setUint32(UD.position + CC, ZD + lC - UD.position - CC), UD.stringsPosition = ZD - CC;
-        let oC = UD;
-        UD = null, DC(oC[0]), DC(oC[1])
+    function iQ(ss, Qs, fs) {
+      if (rQ.length > 0) {
+        LQ.setUint32(rQ.position + ss, JQ + fs - rQ.position - ss), rQ.stringsPosition = JQ - ss;
+        let Ts = rQ;
+        rQ = null, Qs(Ts[0]), Qs(Ts[1])
       }
     }
 
-    function FD(CC) {
-      if (CC.Class) {
-        if (!CC.pack && !CC.write) throw new Error("Extension has no pack or write function");
-        if (CC.pack && !CC.type) throw new Error("Extension has no type (numeric code to identify the extension)");
-        yD.unshift(CC.Class), rD.unshift(CC)
-      }! function(CC) {
-        CC.unpack ? XC[CC.type] = CC.unpack : XC[CC.type] = CC
-      }(CC)
+    function VQ(ss) {
+      if (ss.Class) {
+        if (!ss.pack && !ss.write) throw new Error("Extension has no pack or write function");
+        if (ss.pack && !ss.type) throw new Error("Extension has no type (numeric code to identify the extension)");
+        eQ.unshift(ss.Class), yQ.unshift(ss)
+      }! function(ss) {
+        ss.unpack ? es[ss.type] = ss.unpack : es[ss.type] = ss
+      }(ss)
     }
 
-    function JD(CC, DC) {
-      return CC.isCompatible = CC => {
-        let lC = !CC || (DC.lastNamedStructuresLength || 0) === CC.length;
-        return lC || DC._mergeStructures(CC), lC
-      }, CC
+    function EQ(ss, Qs) {
+      return ss.isCompatible = ss => {
+        let fs = !ss || (Qs.lastNamedStructuresLength || 0) === ss.length;
+        return fs || Qs._mergeStructures(ss), fs
+      }, ss
     }
-    yD = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, EC], rD = [{
-      pack(CC, DC, lC) {
-        let oC = CC.getTime() / 1e3;
-        if ((this.useTimestamp32 || 0 === CC.getMilliseconds()) && oC >= 0 && oC < 4294967296) {
+    eQ = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, Ns], yQ = [{
+      pack(ss, Qs, fs) {
+        let Ts = ss.getTime() / 1e3;
+        if ((this.useTimestamp32 || 0 === ss.getMilliseconds()) && Ts >= 0 && Ts < 4294967296) {
           let {
-            target: CC,
-            targetView: lC,
-            position: aC
-          } = DC(6);
-          CC[aC++] = 214, CC[aC++] = 255, lC.setUint32(aC, oC)
-        } else if (oC > 0 && oC < 4294967296) {
+            target: ss,
+            targetView: fs,
+            position: ws
+          } = Qs(6);
+          ss[ws++] = 214, ss[ws++] = 255, fs.setUint32(ws, Ts)
+        } else if (Ts > 0 && Ts < 4294967296) {
           let {
-            target: lC,
-            targetView: aC,
-            position: PC
-          } = DC(10);
-          lC[PC++] = 215, lC[PC++] = 255, aC.setUint32(PC, 4e6 * CC.getMilliseconds() + (oC / 1e3 / 4294967296 | 0)), aC.setUint32(PC + 4, oC)
-        } else if (isNaN(oC)) {
-          if (this.onInvalidDate) return DC(0), lC(this.onInvalidDate());
+            target: fs,
+            targetView: ws,
+            position: Ds
+          } = Qs(10);
+          fs[Ds++] = 215, fs[Ds++] = 255, ws.setUint32(Ds, 4e6 * ss.getMilliseconds() + (Ts / 1e3 / 4294967296 | 0)), ws.setUint32(Ds + 4, Ts)
+        } else if (isNaN(Ts)) {
+          if (this.onInvalidDate) return Qs(0), fs(this.onInvalidDate());
           let {
-            target: CC,
-            targetView: oC,
-            position: aC
-          } = DC(3);
-          CC[aC++] = 212, CC[aC++] = 255, CC[aC++] = 255
+            target: ss,
+            targetView: Ts,
+            position: ws
+          } = Qs(3);
+          ss[ws++] = 212, ss[ws++] = 255, ss[ws++] = 255
         } else {
           let {
-            target: lC,
-            targetView: aC,
-            position: PC
-          } = DC(15);
-          lC[PC++] = 199, lC[PC++] = 12, lC[PC++] = 255, aC.setUint32(PC, 1e6 * CC.getMilliseconds()), aC.setBigInt64(PC + 4, BigInt(Math.floor(oC)))
+            target: fs,
+            targetView: ws,
+            position: Ds
+          } = Qs(15);
+          fs[Ds++] = 199, fs[Ds++] = 12, fs[Ds++] = 255, ws.setUint32(Ds, 1e6 * ss.getMilliseconds()), ws.setBigInt64(Ds + 4, BigInt(Math.floor(Ts)))
         }
       }
     }, {
-      pack(CC, DC, lC) {
-        if (this.setAsEmptyObject) return DC(0), lC({});
-        let oC = Array.from(CC),
+      pack(ss, Qs, fs) {
+        if (this.setAsEmptyObject) return Qs(0), fs({});
+        let Ts = Array.from(ss),
           {
-            target: aC,
-            position: PC
-          } = DC(this.moreTypes ? 3 : 0);
-        this.moreTypes && (aC[PC++] = 212, aC[PC++] = 115, aC[PC++] = 0), lC(oC)
+            target: ws,
+            position: Ds
+          } = Qs(this.moreTypes ? 3 : 0);
+        this.moreTypes && (ws[Ds++] = 212, ws[Ds++] = 115, ws[Ds++] = 0), fs(Ts)
       }
     }, {
-      pack(CC, DC, lC) {
+      pack(ss, Qs, fs) {
         let {
-          target: oC,
-          position: aC
-        } = DC(this.moreTypes ? 3 : 0);
-        this.moreTypes && (oC[aC++] = 212, oC[aC++] = 101, oC[aC++] = 0), lC([CC.name, CC.message, CC.cause])
+          target: Ts,
+          position: ws
+        } = Qs(this.moreTypes ? 3 : 0);
+        this.moreTypes && (Ts[ws++] = 212, Ts[ws++] = 101, Ts[ws++] = 0), fs([ss.name, ss.message, ss.cause])
       }
     }, {
-      pack(CC, DC, lC) {
+      pack(ss, Qs, fs) {
         let {
-          target: oC,
-          position: aC
-        } = DC(this.moreTypes ? 3 : 0);
-        this.moreTypes && (oC[aC++] = 212, oC[aC++] = 120, oC[aC++] = 0), lC([CC.source, CC.flags])
+          target: Ts,
+          position: ws
+        } = Qs(this.moreTypes ? 3 : 0);
+        this.moreTypes && (Ts[ws++] = 212, Ts[ws++] = 120, Ts[ws++] = 0), fs([ss.source, ss.flags])
       }
     }, {
-      pack(CC, DC) {
-        this.moreTypes ? ID(CC, 16, DC) : eD(ED ? Buffer.from(CC) : new Uint8Array(CC), DC)
+      pack(ss, Qs) {
+        this.moreTypes ? xQ(ss, 16, Qs) : qQ(GQ ? Buffer.from(ss) : new Uint8Array(ss), Qs)
       }
     }, {
-      pack(CC, DC) {
-        let lC = CC.constructor;
-        lC !== nD && this.moreTypes ? ID(CC, lD.indexOf(lC.name), DC) : eD(CC, DC)
+      pack(ss, Qs) {
+        let fs = ss.constructor;
+        fs !== CQ && this.moreTypes ? xQ(ss, wQ.indexOf(fs.name), Qs) : qQ(ss, Qs)
       }
     }, {
-      pack(CC, DC) {
+      pack(ss, Qs) {
         let {
-          target: lC,
-          position: oC
-        } = DC(1);
-        lC[oC] = 193
+          target: fs,
+          position: Ts
+        } = Qs(1);
+        fs[Ts] = 193
       }
     }];
-    let OD = new MD({
+    let zQ = new pQ({
       useRecords: !1
     });
-    const VD = OD.pack,
-      HD = OD.pack,
-      WD = MD,
+    const YQ = zQ.pack,
+      gQ = zQ.pack,
+      bQ = pQ,
       {
-        NEVER: mD,
-        ALWAYS: fD,
-        DECIMAL_ROUND: GD,
-        DECIMAL_FIT: gD
-      } = kD,
-      zD = 512,
-      YD = 1024,
-      ND = 2048;
-    const pD = function(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!CC || "object" !== typeof CC) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
-        const lC = new BC(DC);
-        let oC;
-        const aC = CC => {
-          let DC;
-          oC && (CC = Buffer.concat([oC, CC]), oC = void 0);
+        NEVER: WQ,
+        ALWAYS: XQ,
+        DECIMAL_ROUND: RQ,
+        DECIMAL_FIT: PQ
+      } = AQ,
+      oQ = 512,
+      SQ = 1024,
+      sf = 2048;
+    const Qf = function(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!ss || "object" !== typeof ss) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
+        const fs = new Ls(Qs);
+        let Ts;
+        const ws = ss => {
+          let Qs;
+          Ts && (ss = Buffer.concat([Ts, ss]), Ts = void 0);
           try {
-            DC = lC.unpackMultiple(CC)
-          } catch (aC) {
-            if (!aC.incomplete) throw aC;
-            oC = CC.slice(aC.lastPosition), DC = aC.values
+            Qs = fs.unpackMultiple(ss)
+          } catch (ws) {
+            if (!ws.incomplete) throw ws;
+            Ts = ss.slice(ws.lastPosition), Qs = ws.values
           }
-          return DC
+          return Qs
         };
-        return "function" === typeof CC[Symbol.iterator] ? function*() {
-          for (const DC of CC) yield* aC(DC)
-        }() : "function" === typeof CC[Symbol.asyncIterator] ? async function*() {
-          for await (const DC of CC) yield* aC(DC)
+        return "function" === typeof ss[Symbol.iterator] ? function*() {
+          for (const Qs of ss) yield* ws(Qs)
+        }() : "function" === typeof ss[Symbol.asyncIterator] ? async function*() {
+          for await (const Qs of ss) yield* ws(Qs)
         }(): void 0
       },
-      Cl = function(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (CC && "object" === typeof CC) {
-          if ("function" === typeof CC[Symbol.iterator]) return function*(CC, DC) {
-            const lC = new MD(DC);
-            for (const oC of CC) yield lC.pack(oC)
-          }(CC, DC);
-          if ("function" === typeof CC.then || "function" === typeof CC[Symbol.asyncIterator]) return async function*(CC, DC) {
-            const lC = new MD(DC);
-            for await (const oC of CC) yield lC.pack(oC)
-          }(CC, DC);
+      ff = function(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (ss && "object" === typeof ss) {
+          if ("function" === typeof ss[Symbol.iterator]) return function*(ss, Qs) {
+            const fs = new pQ(Qs);
+            for (const Ts of ss) yield fs.pack(Ts)
+          }(ss, Qs);
+          if ("function" === typeof ss.then || "function" === typeof ss[Symbol.asyncIterator]) return async function*(ss, Qs) {
+            const fs = new pQ(Qs);
+            for await (const Ts of ss) yield fs.pack(Ts)
+          }(ss, Qs);
           throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a Promise")
         }
         throw new Error("first argument must be an Iterable, Async Iterable, or a Promise for an Async Iterable")
       },
-      Dl = !1,
-      ll = !0
+      Tf = !1,
+      wf = !0
   },
-  10600: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      $changes: () => rC,
-      $childType: () => yC,
-      $decoder: () => bC,
-      $deleteByIndex: () => kC,
-      $encoder: () => vC,
-      $filter: () => cC,
-      $getByIndex: () => hC,
-      $numFields: () => SC,
-      $refId: () => KC,
-      $track: () => LC,
-      $values: () => xC,
-      ArraySchema: () => oo,
-      Callbacks: () => aa,
-      ChangeTree: () => Zl,
-      CollectionSchema: () => Ao,
-      Decoder: () => zo,
-      Encoder: () => mo,
-      FieldBuilder: () => vo,
-      MapSchema: () => Po,
-      Metadata: () => GD,
-      OPERATION: () => aC,
-      Reflection: () => Ca,
-      ReflectionField: () => No,
-      ReflectionType: () => po,
-      Root: () => To,
-      Schema: () => Zo,
-      SetSchema: () => Ko,
-      StateCallbackStrategy: () => oa,
-      StateView: () => to,
-      StreamSchema: () => Lo,
-      TypeContext: () => JD,
-      createPool: () => Aa,
-      decode: () => RD,
-      decodeKeyValueOperation: () => zl,
-      decodeSchemaOperation: () => gl,
-      defineCustomTypes: () => wD,
-      defineTypes: () => So,
-      deprecated: () => uo,
-      dumpChanges: () => so,
-      encode: () => DD,
-      encodeArray: () => tl,
-      encodeIndexedEntry: () => el,
-      encodeKeyValueOperation: () => ql,
-      encodeMapEntry: () => Il,
-      encodeSchemaOperation: () => Ml,
-      XQ: () => yo,
-      fullStateOnly: () => Eo,
-      getDecoderStateCallbacks: () => Da,
-      getEncodeDescriptor: () => Cl,
-      getRawChangesCallback: () => la,
-      isBuilder: () => bo,
-      patchOnly: () => Ro,
-      registerType: () => nD,
-      schema: () => Bo,
-      t: () => Qo,
-      type: () => xo,
-      unreliable: () => Xo,
-      view: () => io
+  10573: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      $changes: () => As,
+      $childType: () => Ms,
+      $decoder: () => Us,
+      $deleteByIndex: () => Bs,
+      $encoder: () => vs,
+      $filter: () => Hs,
+      $getByIndex: () => as,
+      $numFields: () => Zs,
+      $refId: () => ls,
+      $track: () => Fs,
+      $values: () => cs,
+      ArraySchema: () => KT,
+      Callbacks: () => Kw,
+      ChangeTree: () => rf,
+      CollectionSchema: () => vT,
+      Decoder: () => oT,
+      Encoder: () => WT,
+      FieldBuilder: () => aT,
+      MapSchema: () => FT,
+      Metadata: () => RQ,
+      OPERATION: () => ws,
+      Reflection: () => fw,
+      ReflectionField: () => sw,
+      ReflectionType: () => Qw,
+      Root: () => IT,
+      Schema: () => rT,
+      SetSchema: () => UT,
+      StateCallbackStrategy: () => Dw,
+      StateView: () => iT,
+      StreamSchema: () => HT,
+      TypeContext: () => EQ,
+      createPool: () => Fw,
+      decode: () => cQ,
+      decodeKeyValueOperation: () => sT,
+      decodeSchemaOperation: () => Sf,
+      defineCustomTypes: () => kQ,
+      defineTypes: () => dT,
+      deprecated: () => ZT,
+      dumpChanges: () => JT,
+      encode: () => TQ,
+      encodeArray: () => Ef,
+      encodeIndexedEntry: () => mf,
+      encodeKeyValueOperation: () => Vf,
+      encodeMapEntry: () => qf,
+      encodeSchemaOperation: () => xf,
+      aO: () => nT,
+      fullStateOnly: () => jT,
+      getDecoderStateCallbacks: () => Tw,
+      getEncodeDescriptor: () => ff,
+      getRawChangesCallback: () => ww,
+      isBuilder: () => BT,
+      patchOnly: () => GT,
+      registerType: () => CQ,
+      schema: () => tT,
+      t: () => yT,
+      type: () => CT,
+      unreliable: () => cT,
+      view: () => NT
     });
-    const oC = 255;
-    var aC;
+    const Ts = 255;
+    var ws;
 
-    function PC(CC) {
-      Object.defineProperty(CC, Symbol.metadata, {
+    function Ds(ss) {
+      Object.defineProperty(ss, Symbol.metadata, {
         value: void 0,
         writable: !0,
         configurable: !0,
         enumerable: !1
       })
-    }! function(CC) {
-      CC[CC.ADD = 128] = "ADD", CC[CC.REPLACE = 0] = "REPLACE", CC[CC.DELETE = 64] = "DELETE", CC[CC.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", CC[CC.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", CC[CC.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", CC[CC.CLEAR = 10] = "CLEAR", CC[CC.REVERSE = 15] = "REVERSE", CC[CC.MOVE = 32] = "MOVE", CC[CC.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", CC[CC.ADD_BY_REFID = 129] = "ADD_BY_REFID"
-    }(aC || (aC = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
-    const AC = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
+    }! function(ss) {
+      ss[ss.ADD = 128] = "ADD", ss[ss.REPLACE = 0] = "REPLACE", ss[ss.DELETE = 64] = "DELETE", ss[ss.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", ss[ss.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", ss[ss.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", ss[ss.CLEAR = 10] = "CLEAR", ss[ss.REVERSE = 15] = "REVERSE", ss[ss.MOVE = 32] = "MOVE", ss[ss.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", ss[ss.ADD_BY_REFID = 129] = "ADD_BY_REFID"
+    }(ws || (ws = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
+    const Ks = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
     if ("function" === typeof Symbol && "function" !== typeof Symbol.for) {
-      const CC = "colyseus.symbolRegistry",
-        DC = AC[CC] || (AC[CC] = Object.create(null));
-      Symbol.for = function(CC) {
-        return DC[CC] || (DC[CC] = Symbol(CC))
-      }, Symbol.keyFor = function(CC) {
-        for (const lC in DC)
-          if (DC[lC] === CC) return lC
+      const ss = "colyseus.symbolRegistry",
+        Qs = Ks[ss] || (Ks[ss] = Object.create(null));
+      Symbol.for = function(ss) {
+        return Qs[ss] || (Qs[ss] = Symbol(ss))
+      }, Symbol.keyFor = function(ss) {
+        for (const fs in Qs)
+          if (Qs[fs] === ss) return fs
       }
     }
-    const KC = Symbol.for("$refId"),
-      LC = "~track",
-      vC = "~encoder",
-      bC = "~decoder",
-      cC = "~filter",
-      hC = "~getByIndex",
-      kC = "~deleteByIndex",
-      QC = "~resyncPrune",
-      rC = Symbol.for("$changes"),
-      yC = Symbol.for("$childType"),
-      iC = Symbol.for("$proxyTarget"),
-      XC = "~onEncodeEnd",
-      RC = "~reset",
-      EC = "~onDecodeEnd",
-      xC = Symbol.for("$values"),
-      nC = "~builder",
-      wC = "~descriptors",
-      uC = "~__encodeDescriptor",
-      jC = "~encoders",
-      SC = "~__numFields",
-      BC = "~__refTypeFieldIndexes",
-      sC = "~__viewFieldIndexes",
-      ZC = "$__fieldIndexesByViewTag",
-      UC = "~__unreliableFieldIndexes",
-      TC = "~__patchOnlyFieldIndexes",
-      dC = "~__fullSyncSkipIndexes",
-      MC = "~__fullStateOnlyFieldIndexes",
-      IC = "~__streamFieldIndexes",
-      eC = "~__streamPriorities";
-    let qC;
+    const ls = Symbol.for("$refId"),
+      Fs = "~track",
+      vs = "~encoder",
+      Us = "~decoder",
+      Hs = "~filter",
+      as = "~getByIndex",
+      Bs = "~deleteByIndex",
+      Os = "~resyncPrune",
+      As = Symbol.for("$changes"),
+      Ms = Symbol.for("$childType"),
+      ys = Symbol.for("$proxyTarget"),
+      es = "~onEncodeEnd",
+      ns = "~reset",
+      Ns = "~onDecodeEnd",
+      cs = Symbol.for("$values"),
+      Gs = "~builder",
+      Cs = "~descriptors",
+      ks = "~__encodeDescriptor",
+      hs = "~encoders",
+      Zs = "~__numFields",
+      Ls = "~__refTypeFieldIndexes",
+      ds = "~__viewFieldIndexes",
+      ts = "$__fieldIndexesByViewTag",
+      rs = "~__unreliableFieldIndexes",
+      us = "~__patchOnlyFieldIndexes",
+      Is = "~__fullSyncSkipIndexes",
+      ps = "~__fullStateOnlyFieldIndexes",
+      xs = "~__streamFieldIndexes",
+      qs = "~__streamPriorities";
+    let ms;
     try {
-      qC = new TextEncoder
-    } catch (Ka) {}
-    const tC = new ArrayBuffer(8),
-      FC = new Int32Array(tC),
-      JC = new Float32Array(tC),
-      OC = new Float64Array(tC),
-      VC = new BigInt64Array(tC),
-      HC = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(CC, DC) {
-        for (var lC = 0, oC = 0, aC = 0, PC = CC.length; aC < PC; aC++)(lC = CC.charCodeAt(aC)) < 128 ? oC += 1 : lC < 2048 ? oC += 2 : lC < 55296 || lC >= 57344 ? oC += 3 : (aC++, oC += 4);
-        return oC
+      ms = new TextEncoder
+    } catch (vw) {}
+    const is = new ArrayBuffer(8),
+      Vs = new Int32Array(is),
+      Es = new Float32Array(is),
+      zs = new Float64Array(is),
+      Ys = new BigInt64Array(is),
+      gs = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(ss, Qs) {
+        for (var fs = 0, Ts = 0, ws = 0, Ds = ss.length; ws < Ds; ws++)(fs = ss.charCodeAt(ws)) < 128 ? Ts += 1 : fs < 2048 ? Ts += 2 : fs < 55296 || fs >= 57344 ? Ts += 3 : (ws++, Ts += 4);
+        return Ts
       };
 
-    function WC(CC, DC, lC) {
-      for (var oC = 0, aC = 0, PC = DC.length; aC < PC; aC++)(oC = DC.charCodeAt(aC)) < 128 ? CC[lC.offset++] = oC : oC < 2048 ? (CC[lC.offset] = 192 | oC >> 6, CC[lC.offset + 1] = 128 | 63 & oC, lC.offset += 2) : oC < 55296 || oC >= 57344 ? (CC[lC.offset] = 224 | oC >> 12, CC[lC.offset + 1] = 128 | oC >> 6 & 63, CC[lC.offset + 2] = 128 | 63 & oC, lC.offset += 3) : (aC++, oC = 65536 + ((1023 & oC) << 10 | 1023 & DC.charCodeAt(aC)), CC[lC.offset] = 240 | oC >> 18, CC[lC.offset + 1] = 128 | oC >> 12 & 63, CC[lC.offset + 2] = 128 | oC >> 6 & 63, CC[lC.offset + 3] = 128 | 63 & oC, lC.offset += 4)
+    function bs(ss, Qs, fs) {
+      for (var Ts = 0, ws = 0, Ds = Qs.length; ws < Ds; ws++)(Ts = Qs.charCodeAt(ws)) < 128 ? ss[fs.offset++] = Ts : Ts < 2048 ? (ss[fs.offset] = 192 | Ts >> 6, ss[fs.offset + 1] = 128 | 63 & Ts, fs.offset += 2) : Ts < 55296 || Ts >= 57344 ? (ss[fs.offset] = 224 | Ts >> 12, ss[fs.offset + 1] = 128 | Ts >> 6 & 63, ss[fs.offset + 2] = 128 | 63 & Ts, fs.offset += 3) : (ws++, Ts = 65536 + ((1023 & Ts) << 10 | 1023 & Qs.charCodeAt(ws)), ss[fs.offset] = 240 | Ts >> 18, ss[fs.offset + 1] = 128 | Ts >> 12 & 63, ss[fs.offset + 2] = 128 | Ts >> 6 & 63, ss[fs.offset + 3] = 128 | 63 & Ts, fs.offset += 4)
     }
 
-    function mC(CC, DC, lC) {
-      CC[lC.offset++] = 255 & DC
+    function Ws(ss, Qs, fs) {
+      ss[fs.offset++] = 255 & Qs
     }
 
-    function fC(CC, DC, lC) {
-      CC[lC.offset++] = 255 & DC, CC[lC.offset++] = DC >> 8 & 255
+    function Xs(ss, Qs, fs) {
+      ss[fs.offset++] = 255 & Qs, ss[fs.offset++] = Qs >> 8 & 255
     }
 
-    function GC(CC, DC, lC) {
-      CC[lC.offset++] = 255 & DC, CC[lC.offset++] = DC >> 8 & 255
+    function Rs(ss, Qs, fs) {
+      ss[fs.offset++] = 255 & Qs, ss[fs.offset++] = Qs >> 8 & 255
     }
 
-    function gC(CC, DC, lC) {
-      CC[lC.offset++] = 255 & DC, CC[lC.offset++] = DC >> 8 & 255, CC[lC.offset++] = DC >> 16 & 255, CC[lC.offset++] = DC >> 24 & 255
+    function Ps(ss, Qs, fs) {
+      ss[fs.offset++] = 255 & Qs, ss[fs.offset++] = Qs >> 8 & 255, ss[fs.offset++] = Qs >> 16 & 255, ss[fs.offset++] = Qs >> 24 & 255
     }
 
-    function zC(CC, DC, lC) {
-      const oC = DC >> 24,
-        aC = DC >> 16,
-        PC = DC >> 8,
-        AC = DC;
-      CC[lC.offset++] = 255 & AC, CC[lC.offset++] = 255 & PC, CC[lC.offset++] = 255 & aC, CC[lC.offset++] = 255 & oC
+    function os(ss, Qs, fs) {
+      const Ts = Qs >> 24,
+        ws = Qs >> 16,
+        Ds = Qs >> 8,
+        Ks = Qs;
+      ss[fs.offset++] = 255 & Ks, ss[fs.offset++] = 255 & Ds, ss[fs.offset++] = 255 & ws, ss[fs.offset++] = 255 & Ts
     }
 
-    function YC(CC, DC, lC) {
-      const oC = Math.floor(DC / Math.pow(2, 32));
-      zC(CC, DC >>> 0, lC), zC(CC, oC, lC)
+    function Ss(ss, Qs, fs) {
+      const Ts = Math.floor(Qs / Math.pow(2, 32));
+      os(ss, Qs >>> 0, fs), os(ss, Ts, fs)
     }
 
-    function NC(CC, DC, lC) {
-      const oC = DC / Math.pow(2, 32) | 0;
-      zC(CC, DC >>> 0, lC), zC(CC, oC, lC)
+    function sQ(ss, Qs, fs) {
+      const Ts = Qs / Math.pow(2, 32) | 0;
+      os(ss, Qs >>> 0, fs), os(ss, Ts, fs)
     }
 
-    function pC(CC, DC, lC) {
-      JC[0] = DC, gC(CC, FC[0], lC)
+    function QQ(ss, Qs, fs) {
+      Es[0] = Qs, Ps(ss, Vs[0], fs)
     }
 
-    function CD(CC, DC, lC) {
-      OC[0] = DC, gC(CC, FC[0], lC), gC(CC, FC[1], lC)
+    function fQ(ss, Qs, fs) {
+      zs[0] = Qs, Ps(ss, Vs[0], fs), Ps(ss, Vs[1], fs)
     }
-    const DD = {
-        int8: mC,
-        uint8: function(CC, DC, lC) {
-          CC[lC.offset++] = 255 & DC
+    const TQ = {
+        int8: Ws,
+        uint8: function(ss, Qs, fs) {
+          ss[fs.offset++] = 255 & Qs
         },
-        int16: fC,
-        uint16: GC,
-        int32: gC,
-        uint32: zC,
-        int64: YC,
-        uint64: NC,
-        bigint64: function(CC, DC, lC) {
-          VC[0] = BigInt.asIntN(64, DC), gC(CC, FC[0], lC), gC(CC, FC[1], lC)
+        int16: Xs,
+        uint16: Rs,
+        int32: Ps,
+        uint32: os,
+        int64: Ss,
+        uint64: sQ,
+        bigint64: function(ss, Qs, fs) {
+          Ys[0] = BigInt.asIntN(64, Qs), Ps(ss, Vs[0], fs), Ps(ss, Vs[1], fs)
         },
-        biguint64: function(CC, DC, lC) {
-          VC[0] = BigInt.asIntN(64, DC), gC(CC, FC[0], lC), gC(CC, FC[1], lC)
+        biguint64: function(ss, Qs, fs) {
+          Ys[0] = BigInt.asIntN(64, Qs), Ps(ss, Vs[0], fs), Ps(ss, Vs[1], fs)
         },
-        float32: pC,
-        float64: CD,
-        boolean: function(CC, DC, lC) {
-          CC[lC.offset++] = DC ? 1 : 0
+        float32: QQ,
+        float64: fQ,
+        boolean: function(ss, Qs, fs) {
+          ss[fs.offset++] = Qs ? 1 : 0
         },
-        string: function(CC, DC, lC) {
-          DC || (DC = "");
-          let oC = HC(DC, "utf8"),
-            aC = 0;
-          if (oC < 32) CC[lC.offset++] = 160 | oC, aC = 1;
-          else if (oC < 256) CC[lC.offset++] = 217, CC[lC.offset++] = oC, aC = 2;
-          else if (oC < 65536) CC[lC.offset++] = 218, GC(CC, oC, lC), aC = 3;
+        string: function(ss, Qs, fs) {
+          Qs || (Qs = "");
+          let Ts = gs(Qs, "utf8"),
+            ws = 0;
+          if (Ts < 32) ss[fs.offset++] = 160 | Ts, ws = 1;
+          else if (Ts < 256) ss[fs.offset++] = 217, ss[fs.offset++] = Ts, ws = 2;
+          else if (Ts < 65536) ss[fs.offset++] = 218, Rs(ss, Ts, fs), ws = 3;
           else {
-            if (!(oC < 4294967296)) throw new Error("String too long");
-            CC[lC.offset++] = 219, zC(CC, oC, lC), aC = 5
+            if (!(Ts < 4294967296)) throw new Error("String too long");
+            ss[fs.offset++] = 219, os(ss, Ts, fs), ws = 5
           }
-          return WC(CC, DC, lC), aC + oC
+          return bs(ss, Qs, fs), ws + Ts
         },
-        number: function CC(DC, lC, oC) {
-          return isNaN(lC) ? CC(DC, 0, oC) : isFinite(lC) ? lC !== (0 | lC) ? Math.abs(lC) <= 34028235e31 && (JC[0] = lC, Math.abs(Math.abs(JC[0]) - Math.abs(lC)) < 1e-4) ? (DC[oC.offset++] = 202, pC(DC, lC, oC), 5) : (DC[oC.offset++] = 203, CD(DC, lC, oC), 9) : lC >= 0 ? lC < 128 ? (DC[oC.offset++] = 255 & lC, 1) : lC < 256 ? (DC[oC.offset++] = 204, DC[oC.offset++] = 255 & lC, 2) : lC < 65536 ? (DC[oC.offset++] = 205, GC(DC, lC, oC), 3) : lC < 4294967296 ? (DC[oC.offset++] = 206, zC(DC, lC, oC), 5) : (DC[oC.offset++] = 207, NC(DC, lC, oC), 9) : lC >= -32 ? (DC[oC.offset++] = 224 | lC + 32, 1) : lC >= -128 ? (DC[oC.offset++] = 208, mC(DC, lC, oC), 2) : lC >= -32768 ? (DC[oC.offset++] = 209, fC(DC, lC, oC), 3) : lC >= -2147483648 ? (DC[oC.offset++] = 210, gC(DC, lC, oC), 5) : (DC[oC.offset++] = 211, YC(DC, lC, oC), 9) : CC(DC, lC > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, oC)
+        number: function ss(Qs, fs, Ts) {
+          return isNaN(fs) ? ss(Qs, 0, Ts) : isFinite(fs) ? fs !== (0 | fs) ? Math.abs(fs) <= 34028235e31 && (Es[0] = fs, Math.abs(Math.abs(Es[0]) - Math.abs(fs)) < 1e-4) ? (Qs[Ts.offset++] = 202, QQ(Qs, fs, Ts), 5) : (Qs[Ts.offset++] = 203, fQ(Qs, fs, Ts), 9) : fs >= 0 ? fs < 128 ? (Qs[Ts.offset++] = 255 & fs, 1) : fs < 256 ? (Qs[Ts.offset++] = 204, Qs[Ts.offset++] = 255 & fs, 2) : fs < 65536 ? (Qs[Ts.offset++] = 205, Rs(Qs, fs, Ts), 3) : fs < 4294967296 ? (Qs[Ts.offset++] = 206, os(Qs, fs, Ts), 5) : (Qs[Ts.offset++] = 207, sQ(Qs, fs, Ts), 9) : fs >= -32 ? (Qs[Ts.offset++] = 224 | fs + 32, 1) : fs >= -128 ? (Qs[Ts.offset++] = 208, Ws(Qs, fs, Ts), 2) : fs >= -32768 ? (Qs[Ts.offset++] = 209, Xs(Qs, fs, Ts), 3) : fs >= -2147483648 ? (Qs[Ts.offset++] = 210, Ps(Qs, fs, Ts), 5) : (Qs[Ts.offset++] = 211, Ss(Qs, fs, Ts), 9) : ss(Qs, fs > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, Ts)
         },
-        utf8Write: WC,
-        utf8Length: HC
+        utf8Write: bs,
+        utf8Length: gs
       },
-      lD = new ArrayBuffer(8),
-      oD = new Int32Array(lD),
-      aD = new Float32Array(lD),
-      PD = new Float64Array(lD),
-      AD = new BigUint64Array(lD),
-      KD = new BigInt64Array(lD);
+      wQ = new ArrayBuffer(8),
+      DQ = new Int32Array(wQ),
+      KQ = new Float32Array(wQ),
+      lQ = new Float64Array(wQ),
+      FQ = new BigUint64Array(wQ),
+      vQ = new BigInt64Array(wQ);
 
-    function LD(CC, DC, lC) {
-      lC > CC.length - DC.offset && (lC = CC.length - DC.offset);
-      for (var oC = "", aC = 0, PC = DC.offset, AC = DC.offset + lC; PC < AC; PC++) {
-        var KC = CC[PC];
-        if (0 !== (128 & KC))
-          if (192 !== (224 & KC))
-            if (224 !== (240 & KC)) {
-              if (240 !== (248 & KC)) {
-                console.error("decode.utf8Read(): Invalid byte " + KC + " at offset " + PC + ". Skip to end of string: " + (DC.offset + lC));
+    function UQ(ss, Qs, fs) {
+      fs > ss.length - Qs.offset && (fs = ss.length - Qs.offset);
+      for (var Ts = "", ws = 0, Ds = Qs.offset, Ks = Qs.offset + fs; Ds < Ks; Ds++) {
+        var ls = ss[Ds];
+        if (0 !== (128 & ls))
+          if (192 !== (224 & ls))
+            if (224 !== (240 & ls)) {
+              if (240 !== (248 & ls)) {
+                console.error("decode.utf8Read(): Invalid byte " + ls + " at offset " + Ds + ". Skip to end of string: " + (Qs.offset + fs));
                 break
-              }(aC = (7 & KC) << 18 | (63 & CC[++PC]) << 12 | (63 & CC[++PC]) << 6 | 63 & CC[++PC]) >= 65536 ? (aC -= 65536, oC += String.fromCharCode(55296 + (aC >>> 10), 56320 + (1023 & aC))) : oC += String.fromCharCode(aC)
-            } else oC += String.fromCharCode((15 & KC) << 12 | (63 & CC[++PC]) << 6 | 63 & CC[++PC]);
-        else oC += String.fromCharCode((31 & KC) << 6 | 63 & CC[++PC]);
-        else oC += String.fromCharCode(KC)
+              }(ws = (7 & ls) << 18 | (63 & ss[++Ds]) << 12 | (63 & ss[++Ds]) << 6 | 63 & ss[++Ds]) >= 65536 ? (ws -= 65536, Ts += String.fromCharCode(55296 + (ws >>> 10), 56320 + (1023 & ws))) : Ts += String.fromCharCode(ws)
+            } else Ts += String.fromCharCode((15 & ls) << 12 | (63 & ss[++Ds]) << 6 | 63 & ss[++Ds]);
+        else Ts += String.fromCharCode((31 & ls) << 6 | 63 & ss[++Ds]);
+        else Ts += String.fromCharCode(ls)
       }
-      return DC.offset += lC, oC
+      return Qs.offset += fs, Ts
     }
 
-    function vD(CC, DC) {
-      return bD(CC, DC) << 24 >> 24
+    function HQ(ss, Qs) {
+      return aQ(ss, Qs) << 24 >> 24
     }
 
-    function bD(CC, DC) {
-      return CC[DC.offset++]
+    function aQ(ss, Qs) {
+      return ss[Qs.offset++]
     }
 
-    function cD(CC, DC) {
-      return hD(CC, DC) << 16 >> 16
+    function BQ(ss, Qs) {
+      return OQ(ss, Qs) << 16 >> 16
     }
 
-    function hD(CC, DC) {
-      return CC[DC.offset++] | CC[DC.offset++] << 8
+    function OQ(ss, Qs) {
+      return ss[Qs.offset++] | ss[Qs.offset++] << 8
     }
 
-    function kD(CC, DC) {
-      return CC[DC.offset++] | CC[DC.offset++] << 8 | CC[DC.offset++] << 16 | CC[DC.offset++] << 24
+    function AQ(ss, Qs) {
+      return ss[Qs.offset++] | ss[Qs.offset++] << 8 | ss[Qs.offset++] << 16 | ss[Qs.offset++] << 24
     }
 
-    function QD(CC, DC) {
-      return kD(CC, DC) >>> 0
+    function MQ(ss, Qs) {
+      return AQ(ss, Qs) >>> 0
     }
 
-    function rD(CC, DC) {
-      return oD[0] = kD(CC, DC), aD[0]
+    function yQ(ss, Qs) {
+      return DQ[0] = AQ(ss, Qs), KQ[0]
     }
 
-    function yD(CC, DC) {
-      return oD[0] = kD(CC, DC), oD[1] = kD(CC, DC), PD[0]
+    function eQ(ss, Qs) {
+      return DQ[0] = AQ(ss, Qs), DQ[1] = AQ(ss, Qs), lQ[0]
     }
 
-    function iD(CC, DC) {
-      const lC = QD(CC, DC);
-      return kD(CC, DC) * Math.pow(2, 32) + lC
+    function nQ(ss, Qs) {
+      const fs = MQ(ss, Qs);
+      return AQ(ss, Qs) * Math.pow(2, 32) + fs
     }
 
-    function XD(CC, DC) {
-      const lC = QD(CC, DC);
-      return QD(CC, DC) * Math.pow(2, 32) + lC
+    function NQ(ss, Qs) {
+      const fs = MQ(ss, Qs);
+      return MQ(ss, Qs) * Math.pow(2, 32) + fs
     }
-    const RD = {
-        utf8Read: LD,
-        int8: vD,
-        uint8: bD,
-        int16: cD,
-        uint16: hD,
-        int32: kD,
-        uint32: QD,
-        float32: rD,
-        float64: yD,
-        int64: iD,
-        uint64: XD,
-        bigint64: function(CC, DC) {
-          return oD[0] = kD(CC, DC), oD[1] = kD(CC, DC), KD[0]
+    const cQ = {
+        utf8Read: UQ,
+        int8: HQ,
+        uint8: aQ,
+        int16: BQ,
+        uint16: OQ,
+        int32: AQ,
+        uint32: MQ,
+        float32: yQ,
+        float64: eQ,
+        int64: nQ,
+        uint64: NQ,
+        bigint64: function(ss, Qs) {
+          return DQ[0] = AQ(ss, Qs), DQ[1] = AQ(ss, Qs), vQ[0]
         },
-        biguint64: function(CC, DC) {
-          return oD[0] = kD(CC, DC), oD[1] = kD(CC, DC), AD[0]
+        biguint64: function(ss, Qs) {
+          return DQ[0] = AQ(ss, Qs), DQ[1] = AQ(ss, Qs), FQ[0]
         },
-        boolean: function(CC, DC) {
-          return bD(CC, DC) > 0
+        boolean: function(ss, Qs) {
+          return aQ(ss, Qs) > 0
         },
-        string: function(CC, DC) {
-          const lC = CC[DC.offset++];
-          let oC;
-          return lC < 192 ? oC = 31 & lC : 217 === lC ? oC = bD(CC, DC) : 218 === lC ? oC = hD(CC, DC) : 219 === lC && (oC = QD(CC, DC)), LD(CC, DC, oC)
+        string: function(ss, Qs) {
+          const fs = ss[Qs.offset++];
+          let Ts;
+          return fs < 192 ? Ts = 31 & fs : 217 === fs ? Ts = aQ(ss, Qs) : 218 === fs ? Ts = OQ(ss, Qs) : 219 === fs && (Ts = MQ(ss, Qs)), UQ(ss, Qs, Ts)
         },
-        number: function(CC, DC) {
-          const lC = CC[DC.offset++];
-          return lC < 128 ? lC : 202 === lC ? rD(CC, DC) : 203 === lC ? yD(CC, DC) : 204 === lC ? bD(CC, DC) : 205 === lC ? hD(CC, DC) : 206 === lC ? QD(CC, DC) : 207 === lC ? XD(CC, DC) : 208 === lC ? vD(CC, DC) : 209 === lC ? cD(CC, DC) : 210 === lC ? kD(CC, DC) : 211 === lC ? iD(CC, DC) : lC > 223 ? -1 * (255 - lC + 1) : void 0
+        number: function(ss, Qs) {
+          const fs = ss[Qs.offset++];
+          return fs < 128 ? fs : 202 === fs ? yQ(ss, Qs) : 203 === fs ? eQ(ss, Qs) : 204 === fs ? aQ(ss, Qs) : 205 === fs ? OQ(ss, Qs) : 206 === fs ? MQ(ss, Qs) : 207 === fs ? NQ(ss, Qs) : 208 === fs ? HQ(ss, Qs) : 209 === fs ? BQ(ss, Qs) : 210 === fs ? AQ(ss, Qs) : 211 === fs ? nQ(ss, Qs) : fs > 223 ? -1 * (255 - fs + 1) : void 0
         },
-        stringCheck: function(CC, DC) {
-          const lC = CC[DC.offset];
-          return lC < 192 && lC > 160 || 217 === lC || 218 === lC || 219 === lC
+        stringCheck: function(ss, Qs) {
+          const fs = ss[Qs.offset];
+          return fs < 192 && fs > 160 || 217 === fs || 218 === fs || 219 === fs
         }
       },
-      ED = {},
-      xD = new Map;
+      GQ = {},
+      jQ = new Map;
 
-    function nD(CC, DC) {
-      DC.constructor && (Object.prototype.hasOwnProperty.call(DC, "constructor") && null == DC.constructor[Symbol.metadata] && PC(DC.constructor), xD.set(DC.constructor, CC), ED[CC] = DC), DC.encode && (DD[CC] = DC.encode), DC.decode && (RD[CC] = DC.decode)
+    function CQ(ss, Qs) {
+      Qs.constructor && (Object.prototype.hasOwnProperty.call(Qs, "constructor") && null == Qs.constructor[Symbol.metadata] && Ds(Qs.constructor), jQ.set(Qs.constructor, ss), GQ[ss] = Qs), Qs.encode && (TQ[ss] = Qs.encode), Qs.decode && (cQ[ss] = Qs.decode)
     }
 
-    function wD(CC) {
-      for (const DC in CC) nD(DC, CC[DC]);
-      return CC => xo(CC)
+    function kQ(ss) {
+      for (const Qs in ss) CQ(Qs, ss[Qs]);
+      return ss => CT(ss)
     }
-    const uD = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
+    const hQ = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
 
-    function jD() {
+    function ZQ() {
       return {
         pendingByView: new Map,
         sentByView: new Map,
@@ -2450,160 +2450,160 @@ export const modules = {
       }
     }
 
-    function SD(CC) {
-      return CC._stream ??= jD()
+    function LQ(ss) {
+      return ss._stream ??= ZQ()
     }
 
-    function BD(CC, DC, lC) {
-      0 === DC.activeViews.size && SD(CC).broadcastPending.add(lC)
+    function dQ(ss, Qs, fs) {
+      0 === Qs.activeViews.size && LQ(ss).broadcastPending.add(fs)
     }
 
-    function sD(CC, DC, lC, oC) {
-      const PC = CC._stream;
-      if (void 0 === PC) return !0;
-      let AC = !1;
-      return PC.broadcastPending.delete(oC) ? AC = !0 : PC.sentBroadcast.delete(oC) && PC.broadcastDeletes.add(oC), DC.forEachActiveView((CC => {
-        const DC = PC.pendingByView.get(CC.id);
-        if (DC?.has(oC)) return DC.delete(oC), void(AC = !0);
-        const KC = PC.sentByView.get(CC.id);
-        if (KC?.has(oC)) {
-          KC.delete(oC);
-          let DC = CC.changes.get(lC);
-          void 0 === DC && (DC = new Map, CC.changes.set(lC, DC)), DC.set(oC, aC.DELETE)
+    function tQ(ss, Qs, fs, Ts) {
+      const Ds = ss._stream;
+      if (void 0 === Ds) return !0;
+      let Ks = !1;
+      return Ds.broadcastPending.delete(Ts) ? Ks = !0 : Ds.sentBroadcast.delete(Ts) && Ds.broadcastDeletes.add(Ts), Qs.forEachActiveView((ss => {
+        const Qs = Ds.pendingByView.get(ss.id);
+        if (Qs?.has(Ts)) return Qs.delete(Ts), void(Ks = !0);
+        const ls = Ds.sentByView.get(ss.id);
+        if (ls?.has(Ts)) {
+          ls.delete(Ts);
+          let Qs = ss.changes.get(fs);
+          void 0 === Qs && (Qs = new Map, ss.changes.set(fs, Qs)), Qs.set(Ts, ws.DELETE)
         }
-      })), AC
+      })), Ks
     }
 
-    function ZD(CC, DC) {
-      const lC = CC._stream?.pendingByView;
-      if (void 0 === lC) return !1;
-      for (const [oC, aC] of lC)
-        if (aC.size > 0 && void 0 !== DC.activeViews.get(oC)?.deref()) return !0;
+    function JQ(ss, Qs) {
+      const fs = ss._stream?.pendingByView;
+      if (void 0 === fs) return !1;
+      for (const [Ts, ws] of fs)
+        if (ws.size > 0 && void 0 !== Qs.activeViews.get(Ts)?.deref()) return !0;
       return !1
     }
 
-    function UD(CC) {
-      const DC = CC._stream;
-      return void 0 !== DC && (DC.broadcastPending.size > 0 || DC.broadcastDeletes.size > 0)
+    function rQ(ss) {
+      const Qs = ss._stream;
+      return void 0 !== Qs && (Qs.broadcastPending.size > 0 || Qs.broadcastDeletes.size > 0)
     }
 
-    function TD(CC, DC, lC) {
-      const oC = SD(CC);
-      let aC = oC.pendingByView.get(DC);
-      void 0 === aC && (aC = new Set, oC.pendingByView.set(DC, aC)), aC.add(lC)
+    function uQ(ss, Qs, fs) {
+      const Ts = LQ(ss);
+      let ws = Ts.pendingByView.get(Qs);
+      void 0 === ws && (ws = new Set, Ts.pendingByView.set(Qs, ws)), ws.add(fs)
     }
 
-    function dD(CC, DC) {
-      const lC = CC._stream;
-      void 0 !== lC && (lC.pendingByView.delete(DC), lC.sentByView.delete(DC), lC.priorityByView?.delete(DC))
+    function IQ(ss, Qs) {
+      const fs = ss._stream;
+      void 0 !== fs && (fs.pendingByView.delete(Qs), fs.sentByView.delete(Qs), fs.priorityByView?.delete(Qs))
     }
-    const MD = {
+    const pQ = {
       8: "uint8",
       16: "uint16",
       32: "uint32"
     };
 
-    function ID(CC) {
-      if (null == CC || "object" !== typeof CC) throw new Error("t.quantized(): options object with { min, max } is required.");
+    function xQ(ss) {
+      if (null == ss || "object" !== typeof ss) throw new Error("t.quantized(): options object with { min, max } is required.");
       const {
-        min: DC,
-        max: lC
-      } = CC;
-      if ("number" !== typeof DC || "number" !== typeof lC || !(lC > DC) || !Number.isFinite(DC) || !Number.isFinite(lC)) throw new Error(`t.quantized(): require finite min < max (got min=${DC}, max=${lC}).`);
-      const oC = CC.bits ?? 16;
-      if (8 !== oC && 16 !== oC && 32 !== oC) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${oC}).`);
-      const aC = CC.mode ?? "clamp";
-      if ("clamp" !== aC && "wrap" !== aC) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(aC)}).`);
-      const PC = "wrap" === aC,
-        AC = Math.pow(2, oC);
+        min: Qs,
+        max: fs
+      } = ss;
+      if ("number" !== typeof Qs || "number" !== typeof fs || !(fs > Qs) || !Number.isFinite(Qs) || !Number.isFinite(fs)) throw new Error(`t.quantized(): require finite min < max (got min=${Qs}, max=${fs}).`);
+      const Ts = ss.bits ?? 16;
+      if (8 !== Ts && 16 !== Ts && 32 !== Ts) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${Ts}).`);
+      const ws = ss.mode ?? "clamp";
+      if ("clamp" !== ws && "wrap" !== ws) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(ws)}).`);
+      const Ds = "wrap" === ws,
+        Ks = Math.pow(2, Ts);
       return {
-        min: DC,
-        max: lC,
-        bits: oC,
-        wrap: PC,
-        wire: MD[oC],
-        range: lC - DC,
-        span: PC ? AC : DC === -lC ? AC - 2 : AC - 1
+        min: Qs,
+        max: fs,
+        bits: Ts,
+        wrap: Ds,
+        wire: pQ[Ts],
+        range: fs - Qs,
+        span: Ds ? Ks : Qs === -fs ? Ks - 2 : Ks - 1
       }
     }
 
-    function eD(CC) {
-      return null !== CC && "object" === typeof CC && void 0 !== CC.quantized
+    function qQ(ss) {
+      return null !== ss && "object" === typeof ss && void 0 !== ss.quantized
     }
 
-    function qD(CC, DC) {
-      if (CC.wrap) {
-        if (!Number.isFinite(DC)) return 0;
-        const lC = CC.range;
-        let oC = (DC - CC.min) % lC;
-        oC < 0 && (oC += lC);
-        const aC = CC.span;
-        return Math.floor(oC / lC * aC + .5) % aC
+    function mQ(ss, Qs) {
+      if (ss.wrap) {
+        if (!Number.isFinite(Qs)) return 0;
+        const fs = ss.range;
+        let Ts = (Qs - ss.min) % fs;
+        Ts < 0 && (Ts += fs);
+        const ws = ss.span;
+        return Math.floor(Ts / fs * ws + .5) % ws
       }
-      if (DC !== DC) return 0;
-      const lC = DC < CC.min ? CC.min : DC > CC.max ? CC.max : DC;
-      return Math.floor((lC - CC.min) / CC.range * CC.span + .5)
+      if (Qs !== Qs) return 0;
+      const fs = Qs < ss.min ? ss.min : Qs > ss.max ? ss.max : Qs;
+      return Math.floor((fs - ss.min) / ss.range * ss.span + .5)
     }
 
-    function tD(CC, DC) {
-      return CC.min + DC / CC.span * CC.range
+    function iQ(ss, Qs) {
+      return ss.min + Qs / ss.span * ss.range
     }
 
-    function FD(CC) {
-      const DC = DD[CC.wire];
-      return (lC, oC, aC) => DC(lC, qD(CC, oC), aC)
+    function VQ(ss) {
+      const Qs = TQ[ss.wire];
+      return (fs, Ts, ws) => Qs(fs, mQ(ss, Ts), ws)
     }
-    class JD {
+    class EQ {
       types = {};
       schemas = new Map;
       hasFilters = !1;
       static inheritedTypes = new WeakMap;
       static cachedContexts = new WeakMap;
-      static register(CC) {
-        const DC = Object.getPrototypeOf(CC);
-        if (DC !== Zo) {
-          let lC = JD.inheritedTypes.get(DC);
-          lC || (lC = new Set, JD.inheritedTypes.set(DC, lC)), lC.add(CC)
+      static register(ss) {
+        const Qs = Object.getPrototypeOf(ss);
+        if (Qs !== rT) {
+          let fs = EQ.inheritedTypes.get(Qs);
+          fs || (fs = new Set, EQ.inheritedTypes.set(Qs, fs)), fs.add(ss)
         }
       }
-      static cache(CC) {
-        let DC = JD.cachedContexts.get(CC);
-        return DC || (DC = new JD(CC), JD.cachedContexts.set(CC, DC)), DC
+      static cache(ss) {
+        let Qs = EQ.cachedContexts.get(ss);
+        return Qs || (Qs = new EQ(ss), EQ.cachedContexts.set(ss, Qs)), Qs
       }
-      constructor(CC) {
-        CC && this.discoverTypes(CC)
+      constructor(ss) {
+        ss && this.discoverTypes(ss)
       }
-      has(CC) {
-        return this.schemas.has(CC)
+      has(ss) {
+        return this.schemas.has(ss)
       }
-      get(CC) {
-        return this.types[CC]
+      get(ss) {
+        return this.types[ss]
       }
-      add(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
-        return !this.schemas.has(CC) && (this.types[DC] = CC, null == CC[Symbol.metadata] && GD.initialize(CC), this.schemas.set(CC, DC), !0)
+      add(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
+        return !this.schemas.has(ss) && (this.types[Qs] = ss, null == ss[Symbol.metadata] && RQ.initialize(ss), this.schemas.set(ss, Qs), !0)
       }
-      getTypeId(CC) {
-        return this.schemas.get(CC)
+      getTypeId(ss) {
+        return this.schemas.get(ss)
       }
-      discoverTypes(CC) {
-        if (!this.add(CC)) return;
-        JD.inheritedTypes.get(CC)?.forEach((CC => {
-          this.discoverTypes(CC)
+      discoverTypes(ss) {
+        if (!this.add(ss)) return;
+        EQ.inheritedTypes.get(ss)?.forEach((ss => {
+          this.discoverTypes(ss)
         }));
-        let DC = CC;
+        let Qs = ss;
         for (;
-          (DC = Object.getPrototypeOf(DC)) && DC !== Zo && DC !== Function.prototype;) this.discoverTypes(DC);
-        const lC = CC[Symbol.metadata];
-        (lC[sC] || lC[IC]) && (this.hasFilters = !0);
-        for (const oC in lC) {
-          const CC = lC[oC].type;
-          if ("string" !== typeof CC && !eD(CC))
-            if ("function" === typeof CC) this.discoverTypes(CC);
+          (Qs = Object.getPrototypeOf(Qs)) && Qs !== rT && Qs !== Function.prototype;) this.discoverTypes(Qs);
+        const fs = ss[Symbol.metadata];
+        (fs[ds] || fs[xs]) && (this.hasFilters = !0);
+        for (const Ts in fs) {
+          const ss = fs[Ts].type;
+          if ("string" !== typeof ss && !qQ(ss))
+            if ("function" === typeof ss) this.discoverTypes(ss);
             else {
-              const DC = Object.values(CC)[0];
-              if ("string" === typeof DC) continue;
-              this.discoverTypes(DC)
+              const Qs = Object.values(ss)[0];
+              if ("string" === typeof Qs) continue;
+              this.discoverTypes(Qs)
             }
         }
       }
@@ -2612,303 +2612,303 @@ export const modules = {
       }
     }
 
-    function OD(CC) {
-      const DC = HD(CC);
-      return DC ? {
-        complexTypeKlass: ED[DC],
-        childType: CC[DC]
+    function zQ(ss) {
+      const Qs = gQ(ss);
+      return Qs ? {
+        complexTypeKlass: GQ[Qs],
+        childType: ss[Qs]
       } : {
         complexTypeKlass: !1,
-        childType: CC
+        childType: ss
       }
     }
 
-    function VD(CC, DC) {
-      const lC = WD(CC),
-        oC = HD(lC),
-        aC = oC && HD(lC[oC]);
-      if (aC) throw new Error(`${DC?`${DC}: `:""}@colyseus/schema: nested collections are not supported ("${oC}" of "${aC}"). Collections can only hold primitive types or Schema classes, wrap the inner ${aC} in a Schema class.`);
-      return lC
+    function YQ(ss, Qs) {
+      const fs = bQ(ss),
+        Ts = gQ(fs),
+        ws = Ts && gQ(fs[Ts]);
+      if (ws) throw new Error(`${Qs?`${Qs}: `:""}@colyseus/schema: nested collections are not supported ("${Ts}" of "${ws}"). Collections can only hold primitive types or Schema classes, wrap the inner ${ws} in a Schema class.`);
+      return fs
     }
 
-    function HD(CC) {
-      return "object" === typeof CC && null !== CC ? Object.keys(CC).find((CC => void 0 !== ED[CC])) : void 0
+    function gQ(ss) {
+      return "object" === typeof ss && null !== ss ? Object.keys(ss).find((ss => void 0 !== GQ[ss])) : void 0
     }
 
-    function WD(CC) {
-      if ("object" !== typeof CC || null === CC) return CC;
-      if (Array.isArray(CC)) return {
-        array: WD(CC[0])
+    function bQ(ss) {
+      if ("object" !== typeof ss || null === ss) return ss;
+      if (Array.isArray(ss)) return {
+        array: bQ(ss[0])
       };
-      const DC = function(CC) {
-        const DC = Object.keys(CC),
-          lC = DC.filter((CC => /\d+/.test(CC)));
-        if (lC.length > 0 && lC.length === DC.length / 2 && CC[CC[lC[0]]] == lC[0]) return "number";
-        if (DC.length > 0 && DC.every((DC => CC[DC] === DC))) return "string"
-      }(CC);
-      if (DC) return DC;
-      if (eD(CC)) return "string" === typeof CC.quantized.wire ? CC : {
-        quantized: ID(CC.quantized)
+      const Qs = function(ss) {
+        const Qs = Object.keys(ss),
+          fs = Qs.filter((ss => /\d+/.test(ss)));
+        if (fs.length > 0 && fs.length === Qs.length / 2 && ss[ss[fs[0]]] == fs[0]) return "number";
+        if (Qs.length > 0 && Qs.every((Qs => ss[Qs] === Qs))) return "string"
+      }(ss);
+      if (Qs) return Qs;
+      if (qQ(ss)) return "string" === typeof ss.quantized.wire ? ss : {
+        quantized: xQ(ss.quantized)
       };
-      if (void 0 !== CC.type) return WD(CC.type);
-      const lC = HD(CC);
-      return lC && (CC[lC] = WD(CC[lC])), CC
+      if (void 0 !== ss.type) return bQ(ss.type);
+      const fs = gQ(ss);
+      return fs && (ss[fs] = bQ(ss[fs])), ss
     }
-    const mD = [BC, UC, TC, dC, MC, IC, jC];
+    const WQ = [Ls, rs, us, Is, ps, xs, hs];
 
-    function fD(CC, DC, lC) {
-      CC[DC] || Object.defineProperty(CC, DC, {
+    function XQ(ss, Qs, fs) {
+      ss[Qs] || Object.defineProperty(ss, Qs, {
         value: [],
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), CC[DC].push(lC)
+      }), ss[Qs].push(fs)
     }
-    const GD = {
-        addField(CC, DC, lC, oC, aC) {
-          if (DC >= 63) throw new Error(`Can't define field '${lC}'.\nSchema instances may only have up to 63 fields.`);
-          CC[DC] = Object.assign(CC[DC] || {}, {
-            type: oC,
-            index: DC,
-            name: lC
-          }), Object.defineProperty(CC, wC, {
-            value: CC[wC] || {},
+    const RQ = {
+        addField(ss, Qs, fs, Ts, ws) {
+          if (Qs >= 63) throw new Error(`Can't define field '${fs}'.\nSchema instances may only have up to 63 fields.`);
+          ss[Qs] = Object.assign(ss[Qs] || {}, {
+            type: Ts,
+            index: Qs,
+            name: fs
+          }), Object.defineProperty(ss, Cs, {
+            value: ss[Cs] || {},
             enumerable: !1,
             configurable: !0
-          }), CC[wC][lC] = aC || {
+          }), ss[Cs][fs] = ws || {
             value: void 0,
             writable: !0,
             enumerable: !0,
             configurable: !0
-          }, Object.defineProperty(CC, SC, {
-            value: DC,
+          }, Object.defineProperty(ss, Zs, {
+            value: Qs,
             enumerable: !1,
             configurable: !0
-          }), Object.defineProperty(CC, lC, {
-            value: DC,
+          }), Object.defineProperty(ss, fs, {
+            value: Qs,
             enumerable: !1,
             configurable: !0
-          }), "string" === typeof CC[DC].type || eD(CC[DC].type) || (void 0 === CC[BC] && Object.defineProperty(CC, BC, {
+          }), "string" === typeof ss[Qs].type || qQ(ss[Qs].type) || (void 0 === ss[Ls] && Object.defineProperty(ss, Ls, {
             value: [],
             enumerable: !1,
             configurable: !0
-          }), CC[BC].push(DC));
-          const PC = CC[DC].type;
-          if (PC && "object" === typeof PC && void 0 !== PC.stream) {
-            if (void 0 !== PC.array) throw new Error(uD);
-            CC[DC].stream = !0, CC[IC] || Object.defineProperty(CC, IC, {
+          }), ss[Ls].push(Qs));
+          const Ds = ss[Qs].type;
+          if (Ds && "object" === typeof Ds && void 0 !== Ds.stream) {
+            if (void 0 !== Ds.array) throw new Error(hQ);
+            ss[Qs].stream = !0, ss[xs] || Object.defineProperty(ss, xs, {
               value: [],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), CC[IC].includes(DC) || CC[IC].push(DC);
-            const aC = oC?.priority;
-            "function" === typeof aC && GD.setStreamPriority(CC, lC, aC)
+            }), ss[xs].includes(Qs) || ss[xs].push(Qs);
+            const ws = Ts?.priority;
+            "function" === typeof ws && RQ.setStreamPriority(ss, fs, ws)
           }
         },
-        setTag(CC, DC, lC) {
-          const oC = CC[DC];
-          if (CC[oC].tag = lC, CC[sC] || (Object.defineProperty(CC, sC, {
+        setTag(ss, Qs, fs) {
+          const Ts = ss[Qs];
+          if (ss[Ts].tag = fs, ss[ds] || (Object.defineProperty(ss, ds, {
               value: [],
               enumerable: !1,
               configurable: !0
-            }), Object.defineProperty(CC, ZC, {
+            }), Object.defineProperty(ss, ts, {
               value: {},
               enumerable: !1,
               configurable: !0
-            })), CC[sC].push(oC), lC < 0) CC[ZC][lC] || (CC[ZC][lC] = []), CC[ZC][lC].push(oC);
+            })), ss[ds].push(Ts), fs < 0) ss[ts][fs] || (ss[ts][fs] = []), ss[ts][fs].push(Ts);
           else
-            for (let aC = lC; aC > 0; aC &= aC - 1) {
-              const DC = aC & -aC;
-              CC[ZC][DC] || (CC[ZC][DC] = []), CC[ZC][DC].push(oC)
+            for (let ws = fs; ws > 0; ws &= ws - 1) {
+              const Qs = ws & -ws;
+              ss[ts][Qs] || (ss[ts][Qs] = []), ss[ts][Qs].push(Ts)
             }
         },
-        setUnreliable(CC, DC) {
-          const lC = CC[DC];
-          if ("string" !== typeof CC[lC].type) throw new Error(`@unreliable cannot be applied to ref-type field "${DC}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
-          CC[lC].unreliable = !0, CC[UC] || Object.defineProperty(CC, UC, {
+        setUnreliable(ss, Qs) {
+          const fs = ss[Qs];
+          if ("string" !== typeof ss[fs].type) throw new Error(`@unreliable cannot be applied to ref-type field "${Qs}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
+          ss[fs].unreliable = !0, ss[rs] || Object.defineProperty(ss, rs, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), CC[UC].push(lC)
+          }), ss[rs].push(fs)
         },
-        setPatchOnly(CC, DC) {
-          const lC = CC[DC];
-          if (CC[lC].fullStateOnly) throw new Error(`field "${DC}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          CC[lC].patchOnly = !0, fD(CC, TC, lC), fD(CC, dC, lC)
+        setPatchOnly(ss, Qs) {
+          const fs = ss[Qs];
+          if (ss[fs].fullStateOnly) throw new Error(`field "${Qs}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          ss[fs].patchOnly = !0, XQ(ss, us, fs), XQ(ss, Is, fs)
         },
-        setDeprecated(CC, DC) {
-          const lC = CC[DC];
-          CC[lC].deprecated = !0, fD(CC, dC, lC), Object.defineProperty(CC, lC, {
-            value: CC[lC],
+        setDeprecated(ss, Qs) {
+          const fs = ss[Qs];
+          ss[fs].deprecated = !0, XQ(ss, Is, fs), Object.defineProperty(ss, fs, {
+            value: ss[fs],
             enumerable: !1,
             configurable: !0
           })
         },
-        setFullStateOnly(CC, DC) {
-          const lC = CC[DC];
-          if (CC[lC].patchOnly) throw new Error(`field "${DC}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          CC[lC].fullStateOnly = !0, fD(CC, MC, lC)
+        setFullStateOnly(ss, Qs) {
+          const fs = ss[Qs];
+          if (ss[fs].patchOnly) throw new Error(`field "${Qs}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          ss[fs].fullStateOnly = !0, XQ(ss, ps, fs)
         },
-        setStream(CC, DC) {
-          const lC = CC[DC];
-          CC[lC].stream = !0, CC[IC] || Object.defineProperty(CC, IC, {
+        setStream(ss, Qs) {
+          const fs = ss[Qs];
+          ss[fs].stream = !0, ss[xs] || Object.defineProperty(ss, xs, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), CC[IC].push(lC)
+          }), ss[xs].push(fs)
         },
-        setStreamPriority(CC, DC, lC) {
-          const oC = CC[DC];
-          CC[eC] || Object.defineProperty(CC, eC, {
+        setStreamPriority(ss, Qs, fs) {
+          const Ts = ss[Qs];
+          ss[qs] || Object.defineProperty(ss, qs, {
             value: {},
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), CC[eC][oC] = lC
+          }), ss[qs][Ts] = fs
         },
-        getStreamPriority: (CC, DC) => CC?.[eC]?.[DC],
-        defineField(CC, DC, lC, oC, aC) {
-          const PC = VD(aC, `${CC.name}.${oC}`),
+        getStreamPriority: (ss, Qs) => ss?.[qs]?.[Qs],
+        defineField(ss, Qs, fs, Ts, ws) {
+          const Ds = YQ(ws, `${ss.name}.${Ts}`),
             {
-              complexTypeKlass: AC,
-              childType: KC
-            } = OD(PC);
-          GD.addField(DC, lC, oC, PC, wo(oC, lC, KC, AC)), DC[wC][oC] && Object.defineProperty(CC.prototype, oC, DC[wC][oC]), ("string" === typeof PC || eD(PC)) && (DC[jC] || Object.defineProperty(DC, jC, {
+              complexTypeKlass: Ks,
+              childType: ls
+            } = zQ(Ds);
+          RQ.addField(Qs, fs, Ts, Ds, hT(Ts, fs, ls, Ks)), Qs[Cs][Ts] && Object.defineProperty(ss.prototype, Ts, Qs[Cs][Ts]), ("string" === typeof Ds || qQ(Ds)) && (Qs[hs] || Object.defineProperty(Qs, hs, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), DC[jC][lC] = "string" === typeof PC ? DD[PC] : FD(PC.quantized))
+          }), Qs[hs][fs] = "string" === typeof Ds ? TQ[Ds] : VQ(Ds.quantized))
         },
-        setFields(CC, DC) {
-          const lC = CC.prototype.constructor;
-          JD.register(lC);
-          const oC = Object.getPrototypeOf(lC),
-            aC = oC && oC[Symbol.metadata],
-            PC = GD.initialize(lC);
-          lC[LC] || (lC[LC] = Zo[LC]), lC[vC] || (lC[vC] = Zo[vC]), lC[bC] || (lC[bC] = Zo[bC]), lC.prototype.toJSON || (lC.prototype.toJSON = Zo.prototype.toJSON);
-          let AC = PC[SC] ?? (aC && aC[SC]) ?? -1;
-          AC++, PC[jC] || Object.defineProperty(PC, jC, {
-            value: aC?.[jC] ? [...aC[jC]] : [],
+        setFields(ss, Qs) {
+          const fs = ss.prototype.constructor;
+          EQ.register(fs);
+          const Ts = Object.getPrototypeOf(fs),
+            ws = Ts && Ts[Symbol.metadata],
+            Ds = RQ.initialize(fs);
+          fs[Fs] || (fs[Fs] = rT[Fs]), fs[vs] || (fs[vs] = rT[vs]), fs[Us] || (fs[Us] = rT[Us]), fs.prototype.toJSON || (fs.prototype.toJSON = rT.prototype.toJSON);
+          let Ks = Ds[Zs] ?? (ws && ws[Zs]) ?? -1;
+          Ks++, Ds[hs] || Object.defineProperty(Ds, hs, {
+            value: ws?.[hs] ? [...ws[hs]] : [],
             enumerable: !1,
             configurable: !0,
             writable: !0
           });
-          for (const KC in DC) {
-            if (void 0 !== PC[KC]) throw new Error(`@colyseus/schema: Duplicate '${KC}' definition on '${lC.name||"(anonymous)"}'.`);
-            GD.defineField(lC, PC, AC, KC, DC[KC]), AC++
+          for (const ls in Qs) {
+            if (void 0 !== Ds[ls]) throw new Error(`@colyseus/schema: Duplicate '${ls}' definition on '${fs.name||"(anonymous)"}'.`);
+            RQ.defineField(fs, Ds, Ks, ls, Qs[ls]), Ks++
           }
-          return CC
+          return ss
         },
-        isDeprecated: (CC, DC) => !0 === CC[DC].deprecated,
-        initialize(CC) {
-          const DC = Object.getPrototypeOf(CC),
-            lC = DC[Symbol.metadata];
-          let oC = CC[Symbol.metadata] ?? Object.create(null);
-          if (DC !== Zo && oC === lC && (oC = Object.create(null), lC)) {
-            Object.setPrototypeOf(oC, lC), Object.defineProperty(oC, SC, {
-              value: lC[SC],
+        isDeprecated: (ss, Qs) => !0 === ss[Qs].deprecated,
+        initialize(ss) {
+          const Qs = Object.getPrototypeOf(ss),
+            fs = Qs[Symbol.metadata];
+          let Ts = ss[Symbol.metadata] ?? Object.create(null);
+          if (Qs !== rT && Ts === fs && (Ts = Object.create(null), fs)) {
+            Object.setPrototypeOf(Ts, fs), Object.defineProperty(Ts, Zs, {
+              value: fs[Zs],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), void 0 !== lC[sC] && (Object.defineProperty(oC, sC, {
-              value: [...lC[sC]],
+            }), void 0 !== fs[ds] && (Object.defineProperty(Ts, ds, {
+              value: [...fs[ds]],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), Object.defineProperty(oC, ZC, {
+            }), Object.defineProperty(Ts, ts, {
               value: {
-                ...lC[ZC]
+                ...fs[ts]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             }));
-            for (const CC of mD) {
-              const DC = lC[CC];
-              void 0 !== DC && Object.defineProperty(oC, CC, {
-                value: [...DC],
+            for (const ss of WQ) {
+              const Qs = fs[ss];
+              void 0 !== Qs && Object.defineProperty(Ts, ss, {
+                value: [...Qs],
                 enumerable: !1,
                 configurable: !0,
                 writable: !0
               })
             }
-            Object.defineProperty(oC, wC, {
+            Object.defineProperty(Ts, Cs, {
               value: {
-                ...lC[wC]
+                ...fs[Cs]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             })
           }
-          return Object.defineProperty(CC, Symbol.metadata, {
-            value: oC,
+          return Object.defineProperty(ss, Symbol.metadata, {
+            value: Ts,
             writable: !1,
             configurable: !0
-          }), oC
+          }), Ts
         },
-        isValidInstance: CC => CC.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(CC.constructor[Symbol.metadata], SC),
-        getFields(CC) {
-          const DC = CC[Symbol.metadata],
-            lC = {};
-          for (let oC = 0; oC <= DC[SC]; oC++) lC[DC[oC].name] = DC[oC].type;
-          return lC
+        isValidInstance: ss => ss.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(ss.constructor[Symbol.metadata], Zs),
+        getFields(ss) {
+          const Qs = ss[Symbol.metadata],
+            fs = {};
+          for (let Ts = 0; Ts <= Qs[Zs]; Ts++) fs[Qs[Ts].name] = Qs[Ts].type;
+          return fs
         },
-        hasViewTagAtIndex: (CC, DC) => CC?.[sC]?.includes(DC),
-        hasUnreliableAtIndex: (CC, DC) => CC?.[UC]?.includes(DC),
-        hasPatchOnlyAtIndex: (CC, DC) => CC?.[TC]?.includes(DC),
-        hasFullStateOnlyAtIndex: (CC, DC) => CC?.[MC]?.includes(DC),
-        hasStreamAtIndex: (CC, DC) => CC?.[IC]?.includes(DC)
+        hasViewTagAtIndex: (ss, Qs) => ss?.[ds]?.includes(Qs),
+        hasUnreliableAtIndex: (ss, Qs) => ss?.[rs]?.includes(Qs),
+        hasPatchOnlyAtIndex: (ss, Qs) => ss?.[us]?.includes(Qs),
+        hasFullStateOnlyAtIndex: (ss, Qs) => ss?.[ps]?.includes(Qs),
+        hasStreamAtIndex: (ss, Qs) => ss?.[xs]?.includes(Qs)
       },
-      gD = (CC, DC, lC) => CC(DC, lC);
-    class zD {
+      PQ = (ss, Qs, fs) => ss(Qs, fs);
+    class oQ {
       dirtyLow = 0;
       dirtyHigh = 0;
       ops;
-      constructor(CC) {
-        this.ops = new Uint8Array(Math.max(CC + 1, 1))
+      constructor(ss) {
+        this.ops = new Uint8Array(Math.max(ss + 1, 1))
       }
-      record(CC, DC) {
-        const lC = this.ops[CC];
-        0 === lC ? this.ops[CC] = DC : (lC === aC.DELETE || lC === aC.ADD && DC === aC.DELETE_AND_ADD) && (this.ops[CC] = aC.DELETE_AND_ADD), CC < 32 ? this.dirtyLow |= 1 << CC : this.dirtyHigh |= 1 << CC - 32
+      record(ss, Qs) {
+        const fs = this.ops[ss];
+        0 === fs ? this.ops[ss] = Qs : (fs === ws.DELETE || fs === ws.ADD && Qs === ws.DELETE_AND_ADD) && (this.ops[ss] = ws.DELETE_AND_ADD), ss < 32 ? this.dirtyLow |= 1 << ss : this.dirtyHigh |= 1 << ss - 32
       }
-      recordDelete(CC, DC) {
-        this.ops[CC] = DC, CC < 32 ? this.dirtyLow |= 1 << CC : this.dirtyHigh |= 1 << CC - 32
+      recordDelete(ss, Qs) {
+        this.ops[ss] = Qs, ss < 32 ? this.dirtyLow |= 1 << ss : this.dirtyHigh |= 1 << ss - 32
       }
-      recordRaw(CC, DC) {
-        this.record(CC, DC)
+      recordRaw(ss, Qs) {
+        this.record(ss, Qs)
       }
-      operationAt(CC) {
-        const DC = this.ops[CC];
-        return 0 === DC ? void 0 : DC
+      operationAt(ss) {
+        const Qs = this.ops[ss];
+        return 0 === Qs ? void 0 : Qs
       }
-      setOperationAt(CC, DC) {
-        this.ops[CC] = DC
+      setOperationAt(ss, Qs) {
+        this.ops[ss] = Qs
       }
-      forEach(CC) {
-        this.forEachWithCtx(CC, gD)
+      forEach(ss) {
+        this.forEachWithCtx(ss, PQ)
       }
-      forEachWithCtx(CC, DC) {
-        let lC = this.dirtyLow,
-          oC = this.dirtyHigh;
-        const aC = this.ops;
-        for (; 0 !== lC;) {
-          const oC = lC & -lC,
-            PC = 31 - Math.clz32(oC);
-          lC ^= oC, DC(CC, PC, aC[PC])
+      forEachWithCtx(ss, Qs) {
+        let fs = this.dirtyLow,
+          Ts = this.dirtyHigh;
+        const ws = this.ops;
+        for (; 0 !== fs;) {
+          const Ts = fs & -fs,
+            Ds = 31 - Math.clz32(Ts);
+          fs ^= Ts, Qs(ss, Ds, ws[Ds])
         }
-        for (; 0 !== oC;) {
-          const lC = oC & -oC,
-            PC = 31 - Math.clz32(lC) + 32;
-          oC ^= lC, DC(CC, PC, aC[PC])
+        for (; 0 !== Ts;) {
+          const fs = Ts & -Ts,
+            Ds = 31 - Math.clz32(fs) + 32;
+          Ts ^= fs, Qs(ss, Ds, ws[Ds])
         }
       }
       size() {
-        return ND(this.dirtyLow) + ND(this.dirtyHigh)
+        return sf(this.dirtyLow) + sf(this.dirtyHigh)
       }
       has() {
         return 0 !== (this.dirtyLow | this.dirtyHigh)
@@ -2917,359 +2917,359 @@ export const modules = {
         this.dirtyLow = 0, this.dirtyHigh = 0, this.ops.fill(0)
       }
     }
-    class YD {
-      HQ = new Map;
+    class SQ {
+      qO = new Map;
       pureOps = [];
-      record(CC, DC) {
-        const lC = this.HQ.get(CC);
-        void 0 === lC ? this.HQ.set(CC, DC) : (lC === aC.DELETE || lC === aC.ADD && DC === aC.DELETE_AND_ADD) && this.HQ.set(CC, aC.DELETE_AND_ADD)
+      record(ss, Qs) {
+        const fs = this.qO.get(ss);
+        void 0 === fs ? this.qO.set(ss, Qs) : (fs === ws.DELETE || fs === ws.ADD && Qs === ws.DELETE_AND_ADD) && this.qO.set(ss, ws.DELETE_AND_ADD)
       }
-      recordDelete(CC, DC) {
-        this.HQ.set(CC, DC)
+      recordDelete(ss, Qs) {
+        this.qO.set(ss, Qs)
       }
-      recordRaw(CC, DC) {
-        this.HQ.set(CC, DC)
+      recordRaw(ss, Qs) {
+        this.qO.set(ss, Qs)
       }
-      recordPure(CC) {
-        this.pureOps.push([this.HQ.size, CC])
+      recordPure(ss) {
+        this.pureOps.push([this.qO.size, ss])
       }
-      operationAt(CC) {
-        return this.HQ.get(CC)
+      operationAt(ss) {
+        return this.qO.get(ss)
       }
-      setOperationAt(CC, DC) {
-        this.HQ.has(CC) && this.HQ.set(CC, DC)
+      setOperationAt(ss, Qs) {
+        this.qO.has(ss) && this.qO.set(ss, Qs)
       }
-      forEach(CC) {
-        this.forEachWithCtx(CC, gD)
+      forEach(ss) {
+        this.forEachWithCtx(ss, PQ)
       }
-      forEachWithCtx(CC, DC) {
-        const lC = this.pureOps;
-        if (lC.length > 0) {
-          let oC = 0,
-            aC = 0;
-          for (const [PC, AC] of this.HQ) {
-            for (; oC < lC.length && lC[oC][0] <= aC;) {
-              const aC = lC[oC++][1];
-              DC(CC, -aC, aC)
+      forEachWithCtx(ss, Qs) {
+        const fs = this.pureOps;
+        if (fs.length > 0) {
+          let Ts = 0,
+            ws = 0;
+          for (const [Ds, Ks] of this.qO) {
+            for (; Ts < fs.length && fs[Ts][0] <= ws;) {
+              const ws = fs[Ts++][1];
+              Qs(ss, -ws, ws)
             }
-            DC(CC, PC, AC), aC++
+            Qs(ss, Ds, Ks), ws++
           }
-          for (; oC < lC.length;) {
-            const aC = lC[oC++][1];
-            DC(CC, -aC, aC)
+          for (; Ts < fs.length;) {
+            const ws = fs[Ts++][1];
+            Qs(ss, -ws, ws)
           }
         } else
-          for (const [oC, aC] of this.HQ) DC(CC, oC, aC)
+          for (const [Ts, ws] of this.qO) Qs(ss, Ts, ws)
       }
       size() {
-        return this.HQ.size + this.pureOps.length
+        return this.qO.size + this.pureOps.length
       }
       has() {
-        return this.HQ.size > 0 || this.pureOps.length > 0
+        return this.qO.size > 0 || this.pureOps.length > 0
       }
       reset() {
-        this.HQ.clear(), this.pureOps.length = 0
+        this.qO.clear(), this.pureOps.length = 0
       }
-      shift(CC) {
-        const DC = new Map;
-        for (const [lC, oC] of this.HQ) DC.set(lC + CC, oC);
-        this.HQ = DC
+      shift(ss) {
+        const Qs = new Map;
+        for (const [fs, Ts] of this.qO) Qs.set(fs + ss, Ts);
+        this.qO = Qs
       }
     }
 
-    function ND(CC) {
-      return 16843009 * ((CC = (858993459 & (CC -= CC >>> 1 & 1431655765)) + (CC >>> 2 & 858993459)) + (CC >>> 4) & 252645135) >>> 24
+    function sf(ss) {
+      return 16843009 * ((ss = (858993459 & (ss -= ss >>> 1 & 1431655765)) + (ss >>> 2 & 858993459)) + (ss >>> 4) & 252645135) >>> 24
     }
 
-    function pD(CC) {
-      if (void 0 === CC) return 0;
-      let DC = 0;
-      for (let lC = 0, oC = CC.length; lC < oC; lC++) {
-        const oC = CC[lC];
-        oC < 32 && (DC |= 1 << oC)
+    function Qf(ss) {
+      if (void 0 === ss) return 0;
+      let Qs = 0;
+      for (let fs = 0, Ts = ss.length; fs < Ts; fs++) {
+        const Ts = ss[fs];
+        Ts < 32 && (Qs |= 1 << Ts)
       }
-      return DC
+      return Qs
     }
 
-    function Cl(CC) {
-      const DC = CC.constructor;
-      if (Object.prototype.hasOwnProperty.call(DC, uC)) return DC[uC];
-      const lC = DC[Symbol.metadata],
-        oC = GD.isValidInstance(CC),
-        aC = (lC?.[sC]?.length ?? 0) > 0,
-        PC = function(CC) {
-          const DC = [],
-            lC = [],
-            oC = [],
-            aC = [],
-            PC = CC?.[SC];
-          if (void 0 === PC) return {
-            names: DC,
-            types: lC,
-            tags: oC,
-            encoders: aC
+    function ff(ss) {
+      const Qs = ss.constructor;
+      if (Object.prototype.hasOwnProperty.call(Qs, ks)) return Qs[ks];
+      const fs = Qs[Symbol.metadata],
+        Ts = RQ.isValidInstance(ss),
+        ws = (fs?.[ds]?.length ?? 0) > 0,
+        Ds = function(ss) {
+          const Qs = [],
+            fs = [],
+            Ts = [],
+            ws = [],
+            Ds = ss?.[Zs];
+          if (void 0 === Ds) return {
+            names: Qs,
+            types: fs,
+            tags: Ts,
+            encoders: ws
           };
-          const AC = CC[jC];
-          for (let KC = 0; KC <= PC; KC++) {
-            const PC = CC[KC];
-            void 0 !== PC ? (DC[KC] = PC.name, lC[KC] = PC.type, oC[KC] = PC.tag, aC[KC] = AC?.[KC]) : (DC[KC] = void 0, lC[KC] = void 0, oC[KC] = void 0, aC[KC] = void 0)
+          const Ks = ss[hs];
+          for (let ls = 0; ls <= Ds; ls++) {
+            const Ds = ss[ls];
+            void 0 !== Ds ? (Qs[ls] = Ds.name, fs[ls] = Ds.type, Ts[ls] = Ds.tag, ws[ls] = Ks?.[ls]) : (Qs[ls] = void 0, fs[ls] = void 0, Ts[ls] = void 0, ws[ls] = void 0)
           }
           return {
-            names: DC,
-            types: lC,
-            tags: oC,
-            encoders: aC
+            names: Qs,
+            types: fs,
+            tags: Ts,
+            encoders: ws
           }
-        }(lC),
-        AC = oC && !aC ? void 0 : DC[cC],
-        KC = {
-          encoder: DC[vC],
-          filter: AC,
-          metadata: lC,
-          isSchema: oC,
-          filterBitmask: oC ? pD(lC?.[sC]) : 0,
-          hasAnyFullStateOnly: (lC?.[MC]?.length ?? 0) > 0,
-          hasAnyUnreliable: (lC?.[UC]?.length ?? 0) > 0,
-          hasAnyStream: (lC?.[IC]?.length ?? 0) > 0,
-          hasAnyView: aC,
-          fullStateOnlyBitmask: pD(lC?.[MC]),
-          unreliableBitmask: pD(lC?.[UC]),
-          streamBitmask: pD(lC?.[IC]),
-          names: PC.names,
-          types: PC.types,
-          tags: PC.tags,
-          encoders: PC.encoders
+        }(fs),
+        Ks = Ts && !ws ? void 0 : Qs[Hs],
+        ls = {
+          encoder: Qs[vs],
+          filter: Ks,
+          metadata: fs,
+          isSchema: Ts,
+          filterBitmask: Ts ? Qf(fs?.[ds]) : 0,
+          hasAnyFullStateOnly: (fs?.[ps]?.length ?? 0) > 0,
+          hasAnyUnreliable: (fs?.[rs]?.length ?? 0) > 0,
+          hasAnyStream: (fs?.[xs]?.length ?? 0) > 0,
+          hasAnyView: ws,
+          fullStateOnlyBitmask: Qf(fs?.[ps]),
+          unreliableBitmask: Qf(fs?.[rs]),
+          streamBitmask: Qf(fs?.[xs]),
+          names: Ds.names,
+          types: Ds.types,
+          tags: Ds.tags,
+          encoders: Ds.encoders
         };
-      return Object.defineProperty(DC, uC, {
-        value: KC,
+      return Object.defineProperty(Qs, ks, {
+        value: ls,
         enumerable: !1,
         writable: !0,
         configurable: !0
-      }), KC
+      }), ls
     }
 
-    function Dl(CC, DC) {
-      if (void 0 !== CC.parentRef && DC(CC.parentRef, CC._parentIndex)) return !0;
-      for (let lC = CC.extraParents; void 0 !== lC; lC = lC.next)
-        if (DC(lC.ref, lC.index)) return !0;
+    function Tf(ss, Qs) {
+      if (void 0 !== ss.parentRef && Qs(ss.parentRef, ss._parentIndex)) return !0;
+      for (let fs = ss.extraParents; void 0 !== fs; fs = fs.next)
+        if (Qs(fs.ref, fs.index)) return !0;
       return !1
     }
-    const ll = (CC, DC) => {
-        CC.isFieldUnreliable(DC) ? CC.ensureUnreliableRecorder().record(DC, aC.ADD) : CC.record(DC, aC.ADD)
+    const wf = (ss, Qs) => {
+        ss.isFieldUnreliable(Qs) ? ss.ensureUnreliableRecorder().record(Qs, ws.ADD) : ss.record(Qs, ws.ADD)
       },
-      ol = (CC, DC) => CC(DC);
+      Df = (ss, Qs) => ss(Qs);
 
-    function al(CC, DC, lC) {
-      const oC = CC.refTarget;
-      if (void 0 !== oC[yC]) {
-        if (CC.isPatchOnly) return;
-        if (Array.isArray(oC.items)) {
-          const CC = oC.items;
-          for (let oC = 0, aC = CC.length; oC < aC; oC++) void 0 !== CC[oC] && lC(DC, oC)
-        } else if (void 0 !== oC.journal)
-          for (const [CC, aC] of oC.journal.keyByIndex) oC.$items.has(aC) && lC(DC, CC);
-        else if (void 0 !== oC.$items)
-          for (const CC of oC.$items.keys()) lC(DC, CC)
+    function Kf(ss, Qs, fs) {
+      const Ts = ss.refTarget;
+      if (void 0 !== Ts[Ms]) {
+        if (ss.isPatchOnly) return;
+        if (Array.isArray(Ts.items)) {
+          const ss = Ts.items;
+          for (let Ts = 0, ws = ss.length; Ts < ws; Ts++) void 0 !== ss[Ts] && fs(Qs, Ts)
+        } else if (void 0 !== Ts.journal)
+          for (const [ss, ws] of Ts.journal.keyByIndex) Ts.$items.has(ws) && fs(Qs, ss);
+        else if (void 0 !== Ts.$items)
+          for (const ss of Ts.$items.keys()) fs(Qs, ss)
       } else {
-        const aC = CC.metadata;
-        if (!aC) return;
-        const PC = aC[SC] ?? -1,
-          AC = aC[dC],
-          KC = CC.encDescriptor.names;
-        for (let CC = 0; CC <= PC; CC++) {
-          const aC = KC[CC];
-          if (void 0 === aC) continue;
-          if (AC && AC.includes(CC)) continue;
-          const PC = oC[aC];
-          void 0 !== PC && null !== PC && lC(DC, CC)
+        const ws = ss.metadata;
+        if (!ws) return;
+        const Ds = ws[Zs] ?? -1,
+          Ks = ws[Is],
+          ls = ss.encDescriptor.names;
+        for (let ss = 0; ss <= Ds; ss++) {
+          const ws = ls[ss];
+          if (void 0 === ws) continue;
+          if (Ks && Ks.includes(ss)) continue;
+          const Ds = Ts[ws];
+          void 0 !== Ds && null !== Ds && fs(Qs, ss)
         }
       }
     }
 
-    function Pl(CC, DC, lC, oC) {
-      ! function(CC, DC, lC) {
-        if (!DC) return;
-        const oC = DC[rC],
-          aC = !oC._isSchema;
-        let PC;
-        aC ? (DC = oC.parent, lC = oC.parentIndex, PC = DC?.[rC].metadata) : PC = oC.metadata;
-        const AC = (PC?.[TC]?.includes(lC) ? ul : 0) | (PC?.[MC]?.includes(lC) ? jl : 0),
-          KC = oC.flags & sl | AC,
-          LC = CC.flags;
-        CC.flags = LC | KC;
-        KC & ~LC & jl && (CC.reset(), CC.unreliableRecorder?.reset());
-        const vC = CC.root?.types;
-        if (!vC?.hasFilters) return;
-        const bC = PC?.[sC]?.includes(lC) ?? !1,
-          cC = PC?.[IC]?.includes(lC) ?? !1,
-          hC = oC.isFiltered || bC || cC;
-        if (CC.isFiltered = hC, cC && !aC) {
-          CC.isStreamCollection = !0;
-          const DC = SD(CC.ref);
-          if (void 0 === DC.priority) {
-            const CC = GD.getStreamPriority(PC, lC);
-            void 0 !== CC && (DC.priority = CC)
+    function lf(ss, Qs, fs, Ts) {
+      ! function(ss, Qs, fs) {
+        if (!Qs) return;
+        const Ts = Qs[As],
+          ws = !Ts._isSchema;
+        let Ds;
+        ws ? (Qs = Ts.parent, fs = Ts.parentIndex, Ds = Qs?.[As].metadata) : Ds = Ts.metadata;
+        const Ks = (Ds?.[us]?.includes(fs) ? Zf : 0) | (Ds?.[ps]?.includes(fs) ? Lf : 0),
+          ls = Ts.flags & Jf | Ks,
+          Fs = ss.flags;
+        ss.flags = Fs | ls;
+        ls & ~Fs & Lf && (ss.reset(), ss.unreliableRecorder?.reset());
+        const vs = ss.root?.types;
+        if (!vs?.hasFilters) return;
+        const Us = Ds?.[ds]?.includes(fs) ?? !1,
+          Hs = Ds?.[xs]?.includes(fs) ?? !1,
+          as = Ts.isFiltered || Us || Hs;
+        if (ss.isFiltered = as, Hs && !ws) {
+          ss.isStreamCollection = !0;
+          const Qs = LQ(ss.ref);
+          if (void 0 === Qs.priority) {
+            const ss = RQ.getStreamPriority(Ds, fs);
+            void 0 !== ss && (Qs.priority = ss)
           }
-          CC.root?.registerStream(CC.ref)
+          ss.root?.registerStream(ss.ref)
         }
-        if (hC) {
-          const DC = Kl(CC);
-          CC.isVisibilitySharedWithParent = oC.isFiltered && DC && !cC && (!bC || aC && PC[lC].tag !== ro)
+        if (as) {
+          const Qs = vf(ss);
+          ss.isVisibilitySharedWithParent = Ts.isFiltered && Qs && !Hs && (!Us || ws && Ds[fs].tag !== eT)
         }
-      }(CC, DC, lC), CC.isFullStateOnly || (CC.has() && CC.root?.enqueueChangeTree(CC), CC.unreliableRecorder?.has() && CC.root?.enqueueUnreliable(CC), CC.has() || CC.unreliableRecorder?.has() || CC.root?.enqueueChangeTree(CC))
+      }(ss, Qs, fs), ss.isFullStateOnly || (ss.has() && ss.root?.enqueueChangeTree(ss), ss.unreliableRecorder?.has() && ss.root?.enqueueUnreliable(ss), ss.has() || ss.unreliableRecorder?.has() || ss.root?.enqueueChangeTree(ss))
     }
 
-    function Al(CC) {
-      const DC = CC.pendingFilterRefresh;
-      for (let lC = 0; lC < DC.length; lC++) {
-        const CC = DC[lC];
-        0 !== (CC.flags & Bl) && Ll(CC)
+    function Ff(ss) {
+      const Qs = ss.pendingFilterRefresh;
+      for (let fs = 0; fs < Qs.length; fs++) {
+        const ss = Qs[fs];
+        0 !== (ss.flags & tf) && Uf(ss)
       }
-      DC.length = 0
+      Qs.length = 0
     }
 
-    function Kl(CC) {
-      return CC._isSchema || "string" !== typeof CC.refTarget[yC]
+    function vf(ss) {
+      return ss._isSchema || "string" !== typeof ss.refTarget[Ms]
     }
 
-    function Ll(CC) {
-      CC.flags &= ~Bl;
-      const DC = CC.root;
-      if (void 0 === DC || void 0 === CC.parentRef) return;
-      const lC = Kl(CC);
-      let oC = kl(CC, CC.parentRef, CC._parentIndex, lC);
-      for (let PC = CC.extraParents; void 0 !== PC && oC !== hl; PC = PC.next) oC |= kl(CC, PC.ref, PC.index, lC);
-      if (0 === oC) return;
-      CC.isVisibilitySharedWithParent = 0 !== (oC & cl);
-      const aC = 0 === (oC & bl);
-      aC !== CC.isFiltered && (CC.isFiltered = aC, aC || CC.isFullStateOnly || (CC.forEachLiveWithCtx(CC, ll), CC.has() && DC.enqueueChangeTree(CC), CC.unreliableRecorder?.has() && DC.enqueueUnreliable(CC)), CC.forEachChildWithCtx(CC, Ql))
+    function Uf(ss) {
+      ss.flags &= ~tf;
+      const Qs = ss.root;
+      if (void 0 === Qs || void 0 === ss.parentRef) return;
+      const fs = vf(ss);
+      let Ts = Af(ss, ss.parentRef, ss._parentIndex, fs);
+      for (let Ds = ss.extraParents; void 0 !== Ds && Ts !== Of; Ds = Ds.next) Ts |= Af(ss, Ds.ref, Ds.index, fs);
+      if (0 === Ts) return;
+      ss.isVisibilitySharedWithParent = 0 !== (Ts & Bf);
+      const ws = 0 === (Ts & af);
+      ws !== ss.isFiltered && (ss.isFiltered = ws, ws || ss.isFullStateOnly || (ss.forEachLiveWithCtx(ss, wf), ss.has() && Qs.enqueueChangeTree(ss), ss.unreliableRecorder?.has() && Qs.enqueueUnreliable(ss)), ss.forEachChildWithCtx(ss, Mf))
     }
-    const vl = 1,
-      bl = 2,
-      cl = 4,
-      hl = vl | bl | cl;
+    const Hf = 1,
+      af = 2,
+      Bf = 4,
+      Of = Hf | af | Bf;
 
-    function kl(CC, DC, lC, oC) {
-      const aC = DC[rC];
-      if (aC.root !== CC.root || ! function(CC, DC, lC) {
-          const oC = DC.refTarget;
-          if (DC.isArray) {
-            const DC = oC.items,
-              aC = DC[lC];
-            if (void 0 !== aC && aC[rC] === CC) return !0;
-            for (let lC = 0, oC = DC.length; lC < oC; lC++) {
-              const oC = DC[lC];
-              if (void 0 !== oC && oC[rC] === CC) return !0
+    function Af(ss, Qs, fs, Ts) {
+      const ws = Qs[As];
+      if (ws.root !== ss.root || ! function(ss, Qs, fs) {
+          const Ts = Qs.refTarget;
+          if (Qs.isArray) {
+            const Qs = Ts.items,
+              ws = Qs[fs];
+            if (void 0 !== ws && ws[As] === ss) return !0;
+            for (let fs = 0, Ts = Qs.length; fs < Ts; fs++) {
+              const Ts = Qs[fs];
+              if (void 0 !== Ts && Ts[As] === ss) return !0
             }
             return !1
           }
-          const aC = DC.getValue(lC);
-          return void 0 !== aC && aC[rC] === CC
-        }(CC, aC, lC)) return 0;
-      aC.flags & Bl && Ll(aC);
-      let PC = vl;
-      if (aC._isSchema) {
-        void 0 !== aC.encDescriptor.tags[lC] || aC.isFieldStream(lC) || (aC.isFiltered ? oC && (PC |= cl) : PC |= bl)
-      } else if (aC.isFiltered) {
-        if (oC && !aC.isStreamCollection) {
-          const CC = aC.parent?.[rC];
-          (CC?._isSchema ? CC.encDescriptor.tags[aC.parentIndex] : void 0) !== ro && (PC |= cl)
+          const ws = Qs.getValue(fs);
+          return void 0 !== ws && ws[As] === ss
+        }(ss, ws, fs)) return 0;
+      ws.flags & tf && Uf(ws);
+      let Ds = Hf;
+      if (ws._isSchema) {
+        void 0 !== ws.encDescriptor.tags[fs] || ws.isFieldStream(fs) || (ws.isFiltered ? Ts && (Ds |= Bf) : Ds |= af)
+      } else if (ws.isFiltered) {
+        if (Ts && !ws.isStreamCollection) {
+          const ss = ws.parent?.[As];
+          (ss?._isSchema ? ss.encDescriptor.tags[ws.parentIndex] : void 0) !== eT && (Ds |= Bf)
         }
-      } else PC |= bl;
-      return PC
+      } else Ds |= af;
+      return Ds
     }
-    const Ql = (CC, DC, lC) => {
-      Ll(DC)
+    const Mf = (ss, Qs, fs) => {
+      Uf(Qs)
     };
 
-    function rl(CC, DC, lC, oC) {
-      if (CC.addParent(DC, oC), !lC) return;
-      const aC = lC.add(CC);
-      lC !== CC.root && (CC.root = lC, Pl(CC, DC, oC));
-      const PC = DC?.[rC];
-      if (void 0 !== PC && void 0 !== PC.subscribedViews && void 0 !== DC[yC] && function(CC, DC, lC, oC) {
-          const aC = CC.subscribedViews;
-          if (void 0 === aC) return;
-          const PC = CC.isStreamCollection,
-            AC = PC ? CC.ref : void 0,
-            KC = PC ? void 0 : lC[rC];
-          for (let LC = 0, vC = aC.length; LC < vC; LC++) {
-            let CC = aC[LC];
-            for (; 0 !== CC;) {
-              const lC = CC & -CC;
-              CC ^= lC;
-              const vC = 32 * LC + (31 - Math.clz32(lC)),
-                bC = oC.activeViews.get(vC),
-                cC = bC?.deref();
-              void 0 !== cC ? PC ? TD(AC, vC, DC) : void 0 !== KC && cC.markVisible(KC) : aC[LC] &= ~lC
+    function yf(ss, Qs, fs, Ts) {
+      if (ss.addParent(Qs, Ts), !fs) return;
+      const ws = fs.add(ss);
+      fs !== ss.root && (ss.root = fs, lf(ss, Qs, Ts));
+      const Ds = Qs?.[As];
+      if (void 0 !== Ds && void 0 !== Ds.subscribedViews && void 0 !== Qs[Ms] && function(ss, Qs, fs, Ts) {
+          const ws = ss.subscribedViews;
+          if (void 0 === ws) return;
+          const Ds = ss.isStreamCollection,
+            Ks = Ds ? ss.ref : void 0,
+            ls = Ds ? void 0 : fs[As];
+          for (let Fs = 0, vs = ws.length; Fs < vs; Fs++) {
+            let ss = ws[Fs];
+            for (; 0 !== ss;) {
+              const fs = ss & -ss;
+              ss ^= fs;
+              const vs = 32 * Fs + (31 - Math.clz32(fs)),
+                Us = Ts.activeViews.get(vs),
+                Hs = Us?.deref();
+              void 0 !== Hs ? Ds ? uQ(Ks, vs, Qs) : void 0 !== ls && Hs.markVisible(ls) : ws[Fs] &= ~fs
             }
           }
-        }(PC, oC, CC.ref, lC), aC) {
-        let DC = Rl[El];
-        void 0 === DC && (DC = {
+        }(Ds, Ts, ss.ref, fs), ws) {
+        let Qs = Gf[jf];
+        void 0 === Qs && (Qs = {
           parentRef: void 0,
           root: void 0
-        }, Rl[El] = DC), DC.parentRef = CC.ref, DC.root = lC, El++, il(CC, DC, xl), El--
+        }, Gf[jf] = Qs), Qs.parentRef = ss.ref, Qs.root = fs, jf++, nf(ss, Qs, Cf), jf--
       }
     }
 
-    function yl(CC, DC, lC) {
-      CC(DC, lC)
+    function ef(ss, Qs, fs) {
+      ss(Qs, fs)
     }
 
-    function il(CC, DC, lC) {
-      const oC = CC.refTarget;
-      if (oC[yC]) {
-        if ("string" !== typeof oC[yC]) {
-          const CC = oC.items;
-          if (void 0 !== CC)
-            for (let oC = 0, aC = CC.length; oC < aC; oC++) {
-              const aC = CC[oC];
-              aC && lC(DC, aC[rC], oC)
+    function nf(ss, Qs, fs) {
+      const Ts = ss.refTarget;
+      if (Ts[Ms]) {
+        if ("string" !== typeof Ts[Ms]) {
+          const ss = Ts.items;
+          if (void 0 !== ss)
+            for (let Ts = 0, ws = ss.length; Ts < ws; Ts++) {
+              const ws = ss[Ts];
+              ws && fs(Qs, ws[As], Ts)
             } else {
-              const CC = oC.$items,
-                aC = oC._collectionIndexes;
-              for (const oC of CC.keys()) {
-                const PC = CC.get(oC);
-                PC && lC(DC, PC[rC], aC?.[oC] ?? oC)
+              const ss = Ts.$items,
+                ws = Ts._collectionIndexes;
+              for (const Ts of ss.keys()) {
+                const Ds = ss.get(Ts);
+                Ds && fs(Qs, Ds[As], ws?.[Ts] ?? Ts)
               }
             }
         }
       } else {
-        const aC = CC.metadata,
-          PC = aC?.[BC];
-        if (!PC) return;
-        const AC = CC.encDescriptor.names;
-        for (let CC = 0, KC = PC.length; CC < KC; CC++) {
-          const aC = PC[CC],
-            KC = oC[AC[aC]];
-          KC && lC(DC, KC[rC], aC)
+        const ws = ss.metadata,
+          Ds = ws?.[Ls];
+        if (!Ds) return;
+        const Ks = ss.encDescriptor.names;
+        for (let ss = 0, ls = Ds.length; ss < ls; ss++) {
+          const ws = Ds[ss],
+            ls = Ts[Ks[ws]];
+          ls && fs(Qs, ls[As], ws)
         }
       }
     }
 
-    function Xl(CC, DC, lC) {
-      DC.root !== CC ? DC.setRoot(CC) : CC.add(DC)
+    function Nf(ss, Qs, fs) {
+      Qs.root !== ss ? Qs.setRoot(ss) : ss.add(Qs)
     }
-    const Rl = [];
-    let El = 0;
+    const Gf = [];
+    let jf = 0;
 
-    function xl(CC, DC, lC) {
-      if (DC.root === CC.root) return CC.root.add(DC), void CC.root.moveNextToParent(DC);
-      DC.setParent(CC.parentRef, CC.root, lC)
+    function Cf(ss, Qs, fs) {
+      if (Qs.root === ss.root) return ss.root.add(Qs), void ss.root.moveNextToParent(Qs);
+      Qs.setParent(ss.parentRef, ss.root, fs)
     }
 
-    function nl(CC, DC, lC) {
-      const oC = (3 & lC) << 3;
-      return lC < 4 ? CC >>> oC & 255 : DC >>> oC & 255
+    function kf(ss, Qs, fs) {
+      const Ts = (3 & fs) << 3;
+      return fs < 4 ? ss >>> Ts & 255 : Qs >>> Ts & 255
     }
-    const wl = (CC, DC, lC) => CC(DC, lC);
-    const ul = 16,
-      jl = 32,
-      Sl = 128,
-      Bl = 256,
-      sl = ul | jl;
-    class Zl {
+    const hf = (ss, Qs, fs) => ss(Qs, fs);
+    const Zf = 16,
+      Lf = 32,
+      df = 128,
+      tf = 256,
+      Jf = Zf | Lf;
+    class rf {
       ref;
       refTarget;
       get isArray() {
@@ -3302,183 +3302,183 @@ export const modules = {
       get isFiltered() {
         return 0 !== (1 & this.flags)
       }
-      set isFiltered(CC) {
-        this.flags = CC ? 1 | this.flags : -2 & this.flags
+      set isFiltered(ss) {
+        this.flags = ss ? 1 | this.flags : -2 & this.flags
       }
       get isVisibilitySharedWithParent() {
         return 0 !== (2 & this.flags)
       }
-      set isVisibilitySharedWithParent(CC) {
-        this.flags = CC ? 2 | this.flags : -3 & this.flags
+      set isVisibilitySharedWithParent(ss) {
+        this.flags = ss ? 2 | this.flags : -3 & this.flags
       }
       get isNew() {
         return 0 !== (4 & this.flags)
       }
-      set isNew(CC) {
-        this.flags = CC ? 4 | this.flags : -5 & this.flags
+      set isNew(ss) {
+        this.flags = ss ? 4 | this.flags : -5 & this.flags
       }
       get isUnreliable() {
         return 0 !== (8 & this.flags)
       }
-      set isUnreliable(CC) {
-        this.flags = CC ? 8 | this.flags : -9 & this.flags
+      set isUnreliable(ss) {
+        this.flags = ss ? 8 | this.flags : -9 & this.flags
       }
       get isPatchOnly() {
-        return 0 !== (this.flags & ul)
+        return 0 !== (this.flags & Zf)
       }
-      set isPatchOnly(CC) {
-        this.flags = CC ? this.flags | ul : this.flags & ~ul
+      set isPatchOnly(ss) {
+        this.flags = ss ? this.flags | Zf : this.flags & ~Zf
       }
       get isFullStateOnly() {
-        return 0 !== (this.flags & jl)
+        return 0 !== (this.flags & Lf)
       }
-      set isFullStateOnly(CC) {
-        this.flags = CC ? this.flags | jl : this.flags & ~jl
+      set isFullStateOnly(ss) {
+        this.flags = ss ? this.flags | Lf : this.flags & ~Lf
       }
       get isStreamCollection() {
         return 0 !== (64 & this.flags)
       }
-      set isStreamCollection(CC) {
-        this.flags = CC ? 64 | this.flags : -65 & this.flags
+      set isStreamCollection(ss) {
+        this.flags = ss ? 64 | this.flags : -65 & this.flags
       }
       get needsRestage() {
-        return 0 !== (this.flags & Sl)
+        return 0 !== (this.flags & df)
       }
-      set needsRestage(CC) {
-        this.flags = CC ? this.flags | Sl : -129 & this.flags
+      set needsRestage(ss) {
+        this.flags = ss ? this.flags | df : -129 & this.flags
       }
       get hasFilteredFields() {
         return this.isFiltered || this.encDescriptor.hasAnyView
       }
       ensureUnreliableRecorder() {
-        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new zD(this.metadata?.[SC] ?? 0) : new YD), this.unreliableRecorder
+        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new oQ(this.metadata?.[Zs] ?? 0) : new SQ), this.unreliableRecorder
       }
-      isFieldUnreliable(CC) {
-        const DC = this.encDescriptor;
-        return !!DC.hasAnyUnreliable && (CC < 32 ? 0 !== (DC.unreliableBitmask & 1 << CC) : GD.hasUnreliableAtIndex(this.metadata, CC))
+      isFieldUnreliable(ss) {
+        const Qs = this.encDescriptor;
+        return !!Qs.hasAnyUnreliable && (ss < 32 ? 0 !== (Qs.unreliableBitmask & 1 << ss) : RQ.hasUnreliableAtIndex(this.metadata, ss))
       }
-      isFieldFullStateOnly(CC) {
+      isFieldFullStateOnly(ss) {
         if (this.isFullStateOnly) return !0;
-        const DC = this.encDescriptor;
-        return !!DC.hasAnyFullStateOnly && (CC < 32 ? 0 !== (DC.fullStateOnlyBitmask & 1 << CC) : GD.hasFullStateOnlyAtIndex(this.metadata, CC))
+        const Qs = this.encDescriptor;
+        return !!Qs.hasAnyFullStateOnly && (ss < 32 ? 0 !== (Qs.fullStateOnlyBitmask & 1 << ss) : RQ.hasFullStateOnlyAtIndex(this.metadata, ss))
       }
-      isFieldStream(CC) {
-        const DC = this.encDescriptor;
-        return !!DC.hasAnyStream && (CC < 32 ? 0 !== (DC.streamBitmask & 1 << CC) : GD.hasStreamAtIndex(this.metadata, CC))
+      isFieldStream(ss) {
+        const Qs = this.encDescriptor;
+        return !!Qs.hasAnyStream && (ss < 32 ? 0 !== (Qs.streamBitmask & 1 << ss) : RQ.hasStreamAtIndex(this.metadata, ss))
       }
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC;
-        this.ref = CC, this.refTarget = DC;
-        const lC = Cl(CC);
-        this.encDescriptor = lC, this.metadata = lC.metadata;
-        const oC = lC.isSchema;
-        if (this._isSchema = oC, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, oC) {
-          const CC = this.metadata?.[SC] ?? 0;
-          CC > 7 && (this.ops = new Uint8Array(CC + 1))
+      constructor(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
+        this.ref = ss, this.refTarget = Qs;
+        const fs = ff(ss);
+        this.encDescriptor = fs, this.metadata = fs.metadata;
+        const Ts = fs.isSchema;
+        if (this._isSchema = Ts, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, Ts) {
+          const ss = this.metadata?.[Zs] ?? 0;
+          ss > 7 && (this.ops = new Uint8Array(ss + 1))
         } else this.collDirty = new Map
       }
-      _opAt(CC) {
-        const DC = this.ops;
-        if (void 0 !== DC) return DC[CC];
-        const lC = (3 & CC) << 3;
-        return CC < 4 ? this.opsLow >>> lC & 255 : this.opsHigh >>> lC & 255
+      _opAt(ss) {
+        const Qs = this.ops;
+        if (void 0 !== Qs) return Qs[ss];
+        const fs = (3 & ss) << 3;
+        return ss < 4 ? this.opsLow >>> fs & 255 : this.opsHigh >>> fs & 255
       }
-      _opPut(CC, DC) {
-        const lC = this.ops;
-        if (void 0 !== lC) return void(lC[CC] = DC);
-        const oC = (3 & CC) << 3,
-          aC = ~(255 << oC);
-        CC < 4 ? this.opsLow = this.opsLow & aC | DC << oC : this.opsHigh = this.opsHigh & aC | DC << oC
+      _opPut(ss, Qs) {
+        const fs = this.ops;
+        if (void 0 !== fs) return void(fs[ss] = Qs);
+        const Ts = (3 & ss) << 3,
+          ws = ~(255 << Ts);
+        ss < 4 ? this.opsLow = this.opsLow & ws | Qs << Ts : this.opsHigh = this.opsHigh & ws | Qs << Ts
       }
-      _markDirty(CC) {
-        CC < 32 ? this.dirtyLow |= 1 << CC : this.dirtyHigh |= 1 << CC - 32
+      _markDirty(ss) {
+        ss < 32 ? this.dirtyLow |= 1 << ss : this.dirtyHigh |= 1 << ss - 32
       }
-      record(CC, DC) {
+      record(ss, Qs) {
         if (this._isSchema) {
-          const lC = this._opAt(CC);
-          0 === lC ? this._opPut(CC, DC) : (lC === aC.DELETE || lC === aC.ADD && DC === aC.DELETE_AND_ADD) && this._opPut(CC, aC.DELETE_AND_ADD), this._markDirty(CC)
+          const fs = this._opAt(ss);
+          0 === fs ? this._opPut(ss, Qs) : (fs === ws.DELETE || fs === ws.ADD && Qs === ws.DELETE_AND_ADD) && this._opPut(ss, ws.DELETE_AND_ADD), this._markDirty(ss)
         } else {
-          const lC = this.collDirty,
-            oC = lC.get(CC);
-          let PC;
-          PC = void 0 === oC ? DC : oC === aC.DELETE || oC === aC.ADD && DC === aC.DELETE_AND_ADD ? aC.DELETE_AND_ADD : oC, lC.set(CC, PC)
+          const fs = this.collDirty,
+            Ts = fs.get(ss);
+          let Ds;
+          Ds = void 0 === Ts ? Qs : Ts === ws.DELETE || Ts === ws.ADD && Qs === ws.DELETE_AND_ADD ? ws.DELETE_AND_ADD : Ts, fs.set(ss, Ds)
         }
       }
-      recordDelete(CC, DC) {
-        this._isSchema ? (this._opPut(CC, DC), this._markDirty(CC)) : this.collDirty.set(CC, DC)
+      recordDelete(ss, Qs) {
+        this._isSchema ? (this._opPut(ss, Qs), this._markDirty(ss)) : this.collDirty.set(ss, Qs)
       }
-      recordRaw(CC, DC) {
-        this._isSchema ? (this._opPut(CC, DC), this._markDirty(CC)) : this.collDirty.set(CC, DC)
+      recordRaw(ss, Qs) {
+        this._isSchema ? (this._opPut(ss, Qs), this._markDirty(ss)) : this.collDirty.set(ss, Qs)
       }
-      recordPure(CC) {
+      recordPure(ss) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): pure operations are not supported");
-        (this.collPureOps ??= []).push([this.collDirty.size, CC])
+        (this.collPureOps ??= []).push([this.collDirty.size, ss])
       }
-      operationAt(CC) {
+      operationAt(ss) {
         if (this._isSchema) {
-          const DC = this._opAt(CC);
-          return 0 === DC ? void 0 : DC
+          const Qs = this._opAt(ss);
+          return 0 === Qs ? void 0 : Qs
         }
-        return this.collDirty.get(CC)
+        return this.collDirty.get(ss)
       }
-      setOperationAt(CC, DC) {
-        if (this._isSchema) this._opPut(CC, DC);
+      setOperationAt(ss, Qs) {
+        if (this._isSchema) this._opPut(ss, Qs);
         else {
-          const lC = this.collDirty;
-          lC.has(CC) && lC.set(CC, DC)
+          const fs = this.collDirty;
+          fs.has(ss) && fs.set(ss, Qs)
         }
       }
-      forEach(CC) {
-        this.forEachWithCtx(CC, wl)
+      forEach(ss) {
+        this.forEachWithCtx(ss, hf)
       }
-      forEachWithCtx(CC, DC) {
+      forEachWithCtx(ss, Qs) {
         if (this._isSchema) {
-          let lC = this.dirtyLow,
-            oC = this.dirtyHigh;
-          const aC = this.ops;
-          if (void 0 !== aC) {
-            for (; 0 !== lC;) {
-              const oC = lC & -lC,
-                PC = 31 - Math.clz32(oC);
-              lC ^= oC, DC(CC, PC, aC[PC])
+          let fs = this.dirtyLow,
+            Ts = this.dirtyHigh;
+          const ws = this.ops;
+          if (void 0 !== ws) {
+            for (; 0 !== fs;) {
+              const Ts = fs & -fs,
+                Ds = 31 - Math.clz32(Ts);
+              fs ^= Ts, Qs(ss, Ds, ws[Ds])
             }
-            for (; 0 !== oC;) {
-              const lC = oC & -oC,
-                PC = 31 - Math.clz32(lC) + 32;
-              oC ^= lC, DC(CC, PC, aC[PC])
+            for (; 0 !== Ts;) {
+              const fs = Ts & -Ts,
+                Ds = 31 - Math.clz32(fs) + 32;
+              Ts ^= fs, Qs(ss, Ds, ws[Ds])
             }
           } else {
-            const oC = this.opsLow,
-              aC = this.opsHigh;
-            for (; 0 !== lC;) {
-              const PC = lC & -lC,
-                AC = 31 - Math.clz32(PC);
-              lC ^= PC, DC(CC, AC, nl(oC, aC, AC))
+            const Ts = this.opsLow,
+              ws = this.opsHigh;
+            for (; 0 !== fs;) {
+              const Ds = fs & -fs,
+                Ks = 31 - Math.clz32(Ds);
+              fs ^= Ds, Qs(ss, Ks, kf(Ts, ws, Ks))
             }
           }
           return
         }
-        const lC = this.collDirty,
-          oC = this.collPureOps;
-        if (void 0 !== oC && oC.length > 0) {
-          let aC = 0,
-            PC = 0;
-          for (const [AC, KC] of lC) {
-            for (; aC < oC.length && oC[aC][0] <= PC;) {
-              const lC = oC[aC++][1];
-              DC(CC, -lC, lC)
+        const fs = this.collDirty,
+          Ts = this.collPureOps;
+        if (void 0 !== Ts && Ts.length > 0) {
+          let ws = 0,
+            Ds = 0;
+          for (const [Ks, ls] of fs) {
+            for (; ws < Ts.length && Ts[ws][0] <= Ds;) {
+              const fs = Ts[ws++][1];
+              Qs(ss, -fs, fs)
             }
-            DC(CC, AC, KC), PC++
+            Qs(ss, Ks, ls), Ds++
           }
-          for (; aC < oC.length;) {
-            const lC = oC[aC++][1];
-            DC(CC, -lC, lC)
+          for (; ws < Ts.length;) {
+            const fs = Ts[ws++][1];
+            Qs(ss, -fs, fs)
           }
         } else
-          for (const [aC, PC] of lC) DC(CC, aC, PC)
+          for (const [ws, Ds] of fs) Qs(ss, ws, Ds)
       }
       size() {
-        return this._isSchema ? ND(this.dirtyLow) + ND(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
+        return this._isSchema ? sf(this.dirtyLow) + sf(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
       }
       has() {
         return this._isSchema ? 0 !== (this.dirtyLow | this.dirtyHigh) : this.collDirty.size > 0 || void 0 !== this.collPureOps && this.collPureOps.length > 0
@@ -3491,81 +3491,81 @@ export const modules = {
         if (void 0 !== this.root) throw new Error(`@colyseus/schema: cannot recycle an attached ChangeTree (${this.ref?.constructor?.name}). Remove the instance from its parent collection before releasing it to a pool.`);
         this.reset(), this.unreliableRecorder?.reset(), this.flags = 132, this._fullSyncGen = 0, this.parentRef = void 0, this._parentIndex = void 0, this.extraParents = void 0, this.changesNode = void 0, this.unreliableChangesNode = void 0, this.paused = !1, this.visibleViews = void 0, this.tagViews = void 0, this.subscribedViews = void 0
       }
-      insertAt(CC, DC) {
+      insertAt(ss, Qs) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): insertAt is not supported");
-        const lC = this.collDirty,
-          oC = new Map,
-          PC = !this.paused && !this.isFullStateOnly;
-        if (CC > 0)
-          for (const [aC, AC] of lC) aC < CC && oC.set(aC, AC);
-        if (PC)
-          for (let AC = 0; AC < DC; AC++) oC.set(CC + AC, aC.ADD);
-        for (const [aC, AC] of lC) aC >= CC && oC.set(aC + DC, AC);
-        this.collDirty = oC, PC && this.root?.enqueueChangeTree(this)
+        const fs = this.collDirty,
+          Ts = new Map,
+          Ds = !this.paused && !this.isFullStateOnly;
+        if (ss > 0)
+          for (const [ws, Ks] of fs) ws < ss && Ts.set(ws, Ks);
+        if (Ds)
+          for (let Ks = 0; Ks < Qs; Ks++) Ts.set(ss + Ks, ws.ADD);
+        for (const [ws, Ks] of fs) ws >= ss && Ts.set(ws + Qs, Ks);
+        this.collDirty = Ts, Ds && this.root?.enqueueChangeTree(this)
       }
-      removeAt(CC, DC) {
+      removeAt(ss, Qs) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): removeAt is not supported");
-        const lC = this.collDirty,
-          oC = CC + DC;
-        let aC = !1;
-        for (const AC of lC.keys())
-          if (AC >= oC) {
-            aC = !0;
+        const fs = this.collDirty,
+          Ts = ss + Qs;
+        let ws = !1;
+        for (const Ks of fs.keys())
+          if (Ks >= Ts) {
+            ws = !0;
             break
-          } if (!aC) {
-          for (let DC = CC; DC < oC; DC++) lC.delete(DC);
+          } if (!ws) {
+          for (let Qs = ss; Qs < Ts; Qs++) fs.delete(Qs);
           return
         }
-        const PC = new Map;
-        for (const [AC, KC] of lC) AC < CC ? PC.set(AC, KC) : AC >= oC && PC.set(AC - DC, KC);
-        this.collDirty = PC
+        const Ds = new Map;
+        for (const [Ks, ls] of fs) Ks < ss ? Ds.set(Ks, ls) : Ks >= Ts && Ds.set(Ks - Qs, ls);
+        this.collDirty = Ds
       }
-      unshift(CC) {
-        this.insertAt(0, CC)
+      unshift(ss) {
+        this.insertAt(0, ss)
       }
-      setRoot(CC) {
-        ! function(CC, DC) {
-          CC.root = DC;
-          const lC = DC.add(CC);
-          Pl(CC, CC.parent, CC.parentIndex), lC && il(CC, DC, Xl)
-        }(this, CC)
+      setRoot(ss) {
+        ! function(ss, Qs) {
+          ss.root = Qs;
+          const fs = Qs.add(ss);
+          lf(ss, ss.parent, ss.parentIndex), fs && nf(ss, Qs, Nf)
+        }(this, ss)
       }
-      setParent(CC, DC, lC) {
-        rl(this, CC, DC, lC)
+      setParent(ss, Qs, fs) {
+        yf(this, ss, Qs, fs)
       }
-      forEachChild(CC) {
-        il(this, CC, yl)
+      forEachChild(ss) {
+        nf(this, ss, ef)
       }
-      forEachChildWithCtx(CC, DC) {
-        il(this, CC, DC)
+      forEachChildWithCtx(ss, Qs) {
+        nf(this, ss, Qs)
       }
-      forEachLive(CC) {
-        al(this, CC, ol)
+      forEachLive(ss) {
+        Kf(this, ss, Df)
       }
-      forEachLiveWithCtx(CC, DC) {
-        al(this, CC, DC)
+      forEachLiveWithCtx(ss, Qs) {
+        Kf(this, ss, Qs)
       }
-      operation(CC) {
-        this.paused || this.isFullStateOnly || (this.recordPure(CC), this.root?.enqueueChangeTree(this))
+      operation(ss) {
+        this.paused || this.isFullStateOnly || (this.recordPure(ss), this.root?.enqueueChangeTree(this))
       }
-      _routeAndRecord(CC, DC, lC) {
-        if (!this.paused && !this.isFieldFullStateOnly(CC)) {
-          if (this.isFieldUnreliable(CC) && !this.isNew) {
-            const oC = this.ensureUnreliableRecorder();
-            return lC ? oC.recordRaw(CC, DC) : oC.record(CC, DC), void this.root?.enqueueUnreliable(this)
+      _routeAndRecord(ss, Qs, fs) {
+        if (!this.paused && !this.isFieldFullStateOnly(ss)) {
+          if (this.isFieldUnreliable(ss) && !this.isNew) {
+            const Ts = this.ensureUnreliableRecorder();
+            return fs ? Ts.recordRaw(ss, Qs) : Ts.record(ss, Qs), void this.root?.enqueueUnreliable(this)
           }
-          lC ? this.recordRaw(CC, DC) : this.record(CC, DC), this.root?.enqueueChangeTree(this)
+          fs ? this.recordRaw(ss, Qs) : this.record(ss, Qs), this.root?.enqueueChangeTree(this)
         }
       }
-      change(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aC.ADD;
-        this._routeAndRecord(CC, DC, !1)
+      change(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ws.ADD;
+        this._routeAndRecord(ss, Qs, !1)
       }
-      indexedOperation(CC, DC) {
-        this._routeAndRecord(CC, DC, !0)
+      indexedOperation(ss, Qs) {
+        this._routeAndRecord(ss, Qs, !0)
       }
-      getChange(CC) {
-        return this.operationAt(CC)
+      getChange(ss) {
+        return this.operationAt(ss)
       }
       pause() {
         this.paused = !0
@@ -3573,60 +3573,60 @@ export const modules = {
       resume() {
         this.paused = !1
       }
-      untracked(CC) {
-        const DC = this.paused;
+      untracked(ss) {
+        const Qs = this.paused;
         this.paused = !0;
         try {
-          return CC()
+          return ss()
         } finally {
-          this.paused = DC
+          this.paused = Qs
         }
       }
-      markDirty(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aC.ADD;
-        const lC = this.paused;
+      markDirty(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ws.ADD;
+        const fs = this.paused;
         this.paused = !1;
         try {
-          this.change(CC, DC)
+          this.change(ss, Qs)
         } finally {
-          this.paused = lC
+          this.paused = fs
         }
       }
-      getValue(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.refTarget[hC](CC, DC)
+      getValue(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.refTarget[as](ss, Qs)
       }
-      delete(CC, DC) {
-        if (void 0 === CC) {
+      delete(ss, Qs) {
+        if (void 0 === ss) {
           try {
-            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${CC}'`)
-          } catch (Ka) {
-            console.warn(Ka)
+            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${ss}'`)
+          } catch (vw) {
+            console.warn(vw)
           }
           return
         }
-        if (this.paused || this.isFieldFullStateOnly(CC)) return this.getValue(CC);
-        const lC = this.isFieldUnreliable(CC) && !this.isNew;
-        lC ? this.ensureUnreliableRecorder().recordDelete(CC, DC ?? aC.DELETE) : this.recordDelete(CC, DC ?? aC.DELETE);
-        const oC = this.getValue(CC);
-        return oC && oC[rC] && this.root?.remove(oC[rC]), lC ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), oC
+        if (this.paused || this.isFieldFullStateOnly(ss)) return this.getValue(ss);
+        const fs = this.isFieldUnreliable(ss) && !this.isNew;
+        fs ? this.ensureUnreliableRecorder().recordDelete(ss, Qs ?? ws.DELETE) : this.recordDelete(ss, Qs ?? ws.DELETE);
+        const Ts = this.getValue(ss);
+        return Ts && Ts[As] && this.root?.remove(Ts[As]), fs ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), Ts
       }
       endEncode() {
-        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[XC]?.(), this.isNew = !1
+        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[es]?.(), this.isNew = !1
       }
       endEncodeUnreliable() {
-        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[XC]?.()
+        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[es]?.()
       }
       discard() {
-        this._isSchema || this.refTarget[XC]?.(), this.reset(), this.unreliableRecorder?.reset()
+        this._isSchema || this.refTarget[es]?.(), this.reset(), this.unreliableRecorder?.reset()
       }
       discardAll() {
-        const CC = CC => {
-          if (CC < 0) return;
-          const DC = this.getValue(CC);
-          DC && DC[rC] && DC[rC].discardAll()
+        const ss = ss => {
+          if (ss < 0) return;
+          const Qs = this.getValue(ss);
+          Qs && Qs[As] && Qs[As].discardAll()
         };
-        this.forEach(CC), this.unreliableRecorder?.forEach(CC), this.discard()
+        this.forEach(ss), this.unreliableRecorder?.forEach(ss), this.discard()
       }
       get changed() {
         return this.has() || (this.unreliableRecorder?.has() ?? !1)
@@ -3637,89 +3637,89 @@ export const modules = {
       get parentIndex() {
         return this._parentIndex
       }
-      addParent(CC, DC) {
-        ! function(CC, DC, lC) {
-          if (CC.parentRef) {
-            if (CC.parentRef[rC] === DC[rC]) return void(CC._parentIndex = lC);
-            if (Dl(CC, ((CC, lC) => CC[rC] === DC[rC]))) return void(CC._parentIndex = lC)
+      addParent(ss, Qs) {
+        ! function(ss, Qs, fs) {
+          if (ss.parentRef) {
+            if (ss.parentRef[As] === Qs[As]) return void(ss._parentIndex = fs);
+            if (Tf(ss, ((ss, fs) => ss[As] === Qs[As]))) return void(ss._parentIndex = fs)
           }
-          void 0 === CC.parentRef ? (CC.parentRef = DC, CC._parentIndex = lC) : (CC.extraParents = {
-            ref: CC.parentRef,
-            index: CC._parentIndex,
-            next: CC.extraParents
-          }, CC.parentRef = DC, CC._parentIndex = lC)
-        }(this, CC, DC)
+          void 0 === ss.parentRef ? (ss.parentRef = Qs, ss._parentIndex = fs) : (ss.extraParents = {
+            ref: ss.parentRef,
+            index: ss._parentIndex,
+            next: ss.extraParents
+          }, ss.parentRef = Qs, ss._parentIndex = fs)
+        }(this, ss, Qs)
       }
-      setParentIndex(CC, DC) {
-        ! function(CC, DC, lC) {
-          if (void 0 !== CC.extraParents)
-            if (CC.parentRef[rC] !== DC[rC]) {
-              for (let oC = CC.extraParents; void 0 !== oC; oC = oC.next)
-                if (oC.ref[rC] === DC[rC]) return void(oC.index = lC)
-            } else CC._parentIndex = lC;
-          else CC._parentIndex = lC
-        }(this, CC, DC)
+      setParentIndex(ss, Qs) {
+        ! function(ss, Qs, fs) {
+          if (void 0 !== ss.extraParents)
+            if (ss.parentRef[As] !== Qs[As]) {
+              for (let Ts = ss.extraParents; void 0 !== Ts; Ts = Ts.next)
+                if (Ts.ref[As] === Qs[As]) return void(Ts.index = fs)
+            } else ss._parentIndex = fs;
+          else ss._parentIndex = fs
+        }(this, ss, Qs)
       }
       removeParent() {
-        return function(CC, DC) {
-          if (CC.parentRef && CC.parentRef[rC] === DC[rC]) return CC.extraParents ? (CC.parentRef = CC.extraParents.ref, CC._parentIndex = CC.extraParents.index, CC.extraParents = CC.extraParents.next) : (CC.parentRef = void 0, CC._parentIndex = void 0), !0;
-          let lC = CC.extraParents,
-            oC = null;
-          for (; lC;) {
-            if (lC.ref[rC] === DC[rC]) return oC ? oC.next = lC.next : CC.extraParents = lC.next, !0;
-            oC = lC, lC = lC.next
+        return function(ss, Qs) {
+          if (ss.parentRef && ss.parentRef[As] === Qs[As]) return ss.extraParents ? (ss.parentRef = ss.extraParents.ref, ss._parentIndex = ss.extraParents.index, ss.extraParents = ss.extraParents.next) : (ss.parentRef = void 0, ss._parentIndex = void 0), !0;
+          let fs = ss.extraParents,
+            Ts = null;
+          for (; fs;) {
+            if (fs.ref[As] === Qs[As]) return Ts ? Ts.next = fs.next : ss.extraParents = fs.next, !0;
+            Ts = fs, fs = fs.next
           }
-          return void 0 === CC.parentRef
+          return void 0 === ss.parentRef
         }(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.parent)
       }
-      findParent(CC) {
-        return function(CC, DC) {
-          if (void 0 !== CC.parentRef && DC(CC.parentRef, CC._parentIndex)) return {
-            ref: CC.parentRef,
-            index: CC._parentIndex
+      findParent(ss) {
+        return function(ss, Qs) {
+          if (void 0 !== ss.parentRef && Qs(ss.parentRef, ss._parentIndex)) return {
+            ref: ss.parentRef,
+            index: ss._parentIndex
           };
-          for (let lC = CC.extraParents; void 0 !== lC; lC = lC.next)
-            if (DC(lC.ref, lC.index)) return {
-              ref: lC.ref,
-              index: lC.index
+          for (let fs = ss.extraParents; void 0 !== fs; fs = fs.next)
+            if (Qs(fs.ref, fs.index)) return {
+              ref: fs.ref,
+              index: fs.index
             }
-        }(this, CC)
+        }(this, ss)
       }
-      hasParent(CC) {
-        return Dl(this, CC)
+      hasParent(ss) {
+        return Tf(this, ss)
       }
-      indexInParent(CC) {
-        return function(CC, DC) {
-          if (CC.parentRef && CC.parentRef[rC] === DC[rC]) return CC._parentIndex;
-          for (let lC = CC.extraParents; void 0 !== lC; lC = lC.next)
-            if (lC.ref[rC] === DC[rC]) return lC.index
-        }(this, CC)
+      indexInParent(ss) {
+        return function(ss, Qs) {
+          if (ss.parentRef && ss.parentRef[As] === Qs[As]) return ss._parentIndex;
+          for (let fs = ss.extraParents; void 0 !== fs; fs = fs.next)
+            if (fs.ref[As] === Qs[As]) return fs.index
+        }(this, ss)
       }
       getAllParents() {
-        return function(CC) {
-          const DC = [];
-          CC.parentRef && DC.push({
-            ref: CC.parentRef,
-            index: CC._parentIndex
+        return function(ss) {
+          const Qs = [];
+          ss.parentRef && Qs.push({
+            ref: ss.parentRef,
+            index: ss._parentIndex
           });
-          let lC = CC.extraParents;
-          for (; lC;) DC.push({
-            ref: lC.ref,
-            index: lC.index
-          }), lC = lC.next;
-          return DC
+          let fs = ss.extraParents;
+          for (; fs;) Qs.push({
+            ref: fs.ref,
+            index: fs.index
+          }), fs = fs.next;
+          return Qs
         }(this)
       }
     }
-    class Ul {
+    class uf {
       ref;
       root = void 0;
       parentRef = void 0;
       paused = !1;
       isNew = !1;
       flags = 0;
-      constructor(CC) {
-        this.ref = CC
+      constructor(ss) {
+        this.ref = ss
       }
       change() {}
       delete() {}
@@ -3738,606 +3738,606 @@ export const modules = {
       discardAll() {}
       pause() {}
       resume() {}
-      untracked(CC) {
-        return CC()
+      untracked(ss) {
+        return ss()
       }
       markDirty() {}
-      forEachChild(CC) {
-        const DC = this.ref;
-        if (DC[yC]) {
-          if ("string" !== typeof DC[yC])
-            for (const [lC, oC] of DC.entries()) oC && CC(oC[rC], DC._collectionIndexes?.[lC] ?? lC);
+      forEachChild(ss) {
+        const Qs = this.ref;
+        if (Qs[Ms]) {
+          if ("string" !== typeof Qs[Ms])
+            for (const [fs, Ts] of Qs.entries()) Ts && ss(Ts[As], Qs._collectionIndexes?.[fs] ?? fs);
           return
         }
-        const lC = DC.constructor,
-          oC = lC?.[Symbol.metadata];
-        if (!oC) return;
-        const aC = oC[BC] ?? [];
-        for (let PC = 0; PC < aC.length; PC++) {
-          const lC = aC[PC],
-            AC = DC[oC[lC].name];
-          AC && CC(AC[rC], lC)
+        const fs = Qs.constructor,
+          Ts = fs?.[Symbol.metadata];
+        if (!Ts) return;
+        const ws = Ts[Ls] ?? [];
+        for (let Ds = 0; Ds < ws.length; Ds++) {
+          const fs = ws[Ds],
+            Ks = Qs[Ts[fs].name];
+          Ks && ss(Ks[As], fs)
         }
       }
-      forEachChildWithCtx(CC, DC) {
-        this.forEachChild(((lC, oC) => DC(CC, lC, oC)))
+      forEachChildWithCtx(ss, Qs) {
+        this.forEachChild(((fs, Ts) => Qs(ss, fs, Ts)))
       }
       forEachLive() {}
       forEachLiveWithCtx() {}
       forEach() {}
     }
 
-    function Tl(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC;
-      var lC;
-      Object.defineProperty(CC, rC, {
-        value: (lC = DC, new Ul(lC)),
+    function If(ss) {
+      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
+      var fs;
+      Object.defineProperty(ss, As, {
+        value: (fs = Qs, new uf(fs)),
         enumerable: !1,
         writable: !0
       })
     }
 
-    function dl(CC, DC, lC, oC, PC, AC, LC) {
-      void 0 !== LC ? LC(DC, oC, AC) : "string" === typeof lC ? DD[lC]?.(DC, oC, AC) : null != lC[Symbol.metadata] ? (DD.number(DC, oC[KC], AC), (PC & aC.ADD) === aC.ADD && CC.tryEncodeTypeId(DC, lC, oC.constructor, AC)) : DD.number(DC, oC[KC], AC)
+    function pf(ss, Qs, fs, Ts, Ds, Ks, Fs) {
+      void 0 !== Fs ? Fs(Qs, Ts, Ks) : "string" === typeof fs ? TQ[fs]?.(Qs, Ts, Ks) : null != fs[Symbol.metadata] ? (TQ.number(Qs, Ts[ls], Ks), (Ds & ws.ADD) === ws.ADD && ss.tryEncodeTypeId(Qs, fs, Ts.constructor, Ks)) : TQ.number(Qs, Ts[ls], Ks)
     }
-    const Ml = function(CC, DC, lC, oC, PC, AC, KC, LC) {
-        if (DC[AC.offset++] = 255 & (oC | PC), PC === aC.DELETE) return;
-        const vC = lC.encDescriptor,
-          bC = lC.ref,
-          cC = bC[xC][oC] ?? bC[vC.names[oC]];
-        dl(CC, DC, vC.types[oC], cC, PC, AC, vC.encoders[oC])
+    const xf = function(ss, Qs, fs, Ts, Ds, Ks, ls, Fs) {
+        if (Qs[Ks.offset++] = 255 & (Ts | Ds), Ds === ws.DELETE) return;
+        const vs = fs.encDescriptor,
+          Us = fs.ref,
+          Hs = Us[cs][Ts] ?? Us[vs.names[Ts]];
+        pf(ss, Qs, vs.types[Ts], Hs, Ds, Ks, vs.encoders[Ts])
       },
-      Il = function(CC, DC, lC, oC, PC, AC) {
-        if (DC[AC.offset++] = 255 & PC, DD.number(DC, oC, AC), PC === aC.DELETE) return;
-        const KC = lC.ref;
-        if ((PC & aC.ADD) === aC.ADD) {
-          const CC = KC.$indexes.get(oC);
-          DD.string(DC, CC, AC)
+      qf = function(ss, Qs, fs, Ts, Ds, Ks) {
+        if (Qs[Ks.offset++] = 255 & Ds, TQ.number(Qs, Ts, Ks), Ds === ws.DELETE) return;
+        const ls = fs.ref;
+        if ((Ds & ws.ADD) === ws.ADD) {
+          const ss = ls.$indexes.get(Ts);
+          TQ.string(Qs, ss, Ks)
         }
-        dl(CC, DC, KC[yC], KC[hC](oC), PC, AC)
+        pf(ss, Qs, ls[Ms], ls[as](Ts), Ds, Ks)
       },
-      el = function(CC, DC, lC, oC, PC, AC) {
-        if (DC[AC.offset++] = 255 & PC, DD.number(DC, oC, AC), PC === aC.DELETE) return;
-        const KC = lC.ref;
-        dl(CC, DC, KC[yC], KC[hC](oC), PC, AC)
+      mf = function(ss, Qs, fs, Ts, Ds, Ks) {
+        if (Qs[Ks.offset++] = 255 & Ds, TQ.number(Qs, Ts, Ks), Ds === ws.DELETE) return;
+        const ls = fs.ref;
+        pf(ss, Qs, ls[Ms], ls[as](Ts), Ds, Ks)
       },
-      ql = function(CC, DC, lC, oC, PC, AC) {
-        const KC = lC.ref;
-        (PC & aC.ADD) === aC.ADD && "function" === typeof KC.set ? Il(CC, DC, lC, oC, PC, AC) : el(CC, DC, lC, oC, PC, AC)
+      Vf = function(ss, Qs, fs, Ts, Ds, Ks) {
+        const ls = fs.ref;
+        (Ds & ws.ADD) === ws.ADD && "function" === typeof ls.set ? qf(ss, Qs, fs, Ts, Ds, Ks) : mf(ss, Qs, fs, Ts, Ds, Ks)
       },
-      tl = function(CC, DC, lC, oC, PC, AC, LC, vC) {
-        const bC = lC.refTarget,
-          cC = bC[yC],
-          kC = "string" !== typeof cC;
-        let QC;
-        if (vC && lC.isFiltered && kC) {
-          const CC = bC.tmpItems[oC];
-          if (!CC) return;
-          if (QC = CC[KC], PC === aC.DELETE) PC = aC.DELETE_BY_REFID;
-          else if ((PC & aC.ADD) === aC.ADD) PC = aC.ADD_BY_REFID;
-          else if ((PC & aC.MOVE) === aC.MOVE) return
-        } else if (PC === aC.DELETE && kC) {
-          const CC = bC.tmpItems[oC];
-          if (!CC) return;
-          QC = CC[KC], PC = aC.DELETE_BY_REFID
-        } else QC = oC;
-        if (DC[AC.offset++] = 255 & PC, DD.number(DC, QC, AC), PC === aC.DELETE || PC === aC.DELETE_BY_REFID) return;
-        dl(CC, DC, cC, bC[hC](oC, LC), PC, AC)
+      Ef = function(ss, Qs, fs, Ts, Ds, Ks, Fs, vs) {
+        const Us = fs.refTarget,
+          Hs = Us[Ms],
+          Bs = "string" !== typeof Hs;
+        let Os;
+        if (vs && fs.isFiltered && Bs) {
+          const ss = Us.tmpItems[Ts];
+          if (!ss) return;
+          if (Os = ss[ls], Ds === ws.DELETE) Ds = ws.DELETE_BY_REFID;
+          else if ((Ds & ws.ADD) === ws.ADD) Ds = ws.ADD_BY_REFID;
+          else if ((Ds & ws.MOVE) === ws.MOVE) return
+        } else if (Ds === ws.DELETE && Bs) {
+          const ss = Us.tmpItems[Ts];
+          if (!ss) return;
+          Os = ss[ls], Ds = ws.DELETE_BY_REFID
+        } else Os = Ts;
+        if (Qs[Ks.offset++] = 255 & Ds, TQ.number(Qs, Os, Ks), Ds === ws.DELETE || Ds === ws.DELETE_BY_REFID) return;
+        pf(ss, Qs, Hs, Us[as](Ts, Fs), Ds, Ks)
       };
 
-    function Fl(CC, DC, lC, oC, PC, AC, LC) {
-      const vC = CC.resyncVisited;
-      let bC = vC.get(CC.currentRefId);
-      if (void 0 === bC && vC.set(CC.currentRefId, bC = new Set), bC.add(oC), void 0 !== PC && lC === aC.ADD && PC !== AC) {
-        const lC = PC[KC];
-        void 0 !== lC && (CC.root.removeRef(lC), LC?.push({
-          ref: DC,
-          refId: CC.currentRefId,
-          op: aC.DELETE,
-          dynamicIndex: oC,
+    function zf(ss, Qs, fs, Ts, Ds, Ks, Fs) {
+      const vs = ss.resyncVisited;
+      let Us = vs.get(ss.currentRefId);
+      if (void 0 === Us && vs.set(ss.currentRefId, Us = new Set), Us.add(Ts), void 0 !== Ds && fs === ws.ADD && Ds !== Ks) {
+        const fs = Ds[ls];
+        void 0 !== fs && (ss.root.removeRef(fs), Fs?.push({
+          ref: Qs,
+          refId: ss.currentRefId,
+          op: ws.DELETE,
+          dynamicIndex: Ts,
           value: void 0,
-          previousValue: PC
+          previousValue: Ds
         }))
       }
     }
 
-    function Jl(CC, DC, lC, oC) {
-      const aC = DC[KC];
-      if (void 0 === aC || lC.has(aC)) return;
-      lC.add(aC);
-      const PC = DC.constructor[Symbol.metadata],
-        AC = PC?.[BC];
-      if (void 0 === AC) return;
-      const LC = PC[TC];
-      for (let KC = 0; KC < AC.length; KC++) {
-        const aC = AC[KC];
-        if (void 0 !== LC && LC.includes(aC)) continue;
-        const vC = PC[aC],
-          bC = DC[vC.name];
-        bC && (Zo.is(vC.type) ? Jl(CC, bC, lC, oC) : Ol(CC, bC, lC, oC))
+    function Yf(ss, Qs, fs, Ts) {
+      const ws = Qs[ls];
+      if (void 0 === ws || fs.has(ws)) return;
+      fs.add(ws);
+      const Ds = Qs.constructor[Symbol.metadata],
+        Ks = Ds?.[Ls];
+      if (void 0 === Ks) return;
+      const Fs = Ds[us];
+      for (let ls = 0; ls < Ks.length; ls++) {
+        const ws = Ks[ls];
+        if (void 0 !== Fs && Fs.includes(ws)) continue;
+        const vs = Ds[ws],
+          Us = Qs[vs.name];
+        Us && (rT.is(vs.type) ? Yf(ss, Us, fs, Ts) : gf(ss, Us, fs, Ts))
       }
     }
 
-    function Ol(CC, DC, lC, oC) {
-      const PC = DC[iC] ?? DC,
-        AC = PC[KC];
-      if (void 0 === AC || lC.has(AC)) return;
-      lC.add(AC);
-      const LC = CC.resyncVisited.get(AC);
-      if (void 0 === LC) return;
-      const vC = CC.root;
-      PC[QC](LC, ((CC, lC) => {
-        oC?.push({
-          ref: DC,
-          refId: AC,
-          op: aC.DELETE,
-          dynamicIndex: lC,
+    function gf(ss, Qs, fs, Ts) {
+      const Ds = Qs[ys] ?? Qs,
+        Ks = Ds[ls];
+      if (void 0 === Ks || fs.has(Ks)) return;
+      fs.add(Ks);
+      const Fs = ss.resyncVisited.get(Ks);
+      if (void 0 === Fs) return;
+      const vs = ss.root;
+      Ds[Os](Fs, ((ss, fs) => {
+        Ts?.push({
+          ref: Qs,
+          refId: Ks,
+          op: ws.DELETE,
+          dynamicIndex: fs,
           value: void 0,
-          previousValue: CC
+          previousValue: ss
         });
-        const PC = CC?.[KC];
-        void 0 !== PC && vC.removeRef(PC)
-      }), (DC => {
-        Zo.isSchema(DC) && Jl(CC, DC, lC, oC)
+        const Ds = ss?.[ls];
+        void 0 !== Ds && vs.removeRef(Ds)
+      }), (Qs => {
+        rT.isSchema(Qs) && Yf(ss, Qs, fs, Ts)
       }))
     }
-    const Vl = 1,
-      Hl = 2,
-      Wl = 3,
-      ml = 4,
-      fl = 5;
+    const bf = 1,
+      Wf = 2,
+      Xf = 3,
+      Rf = 4,
+      Pf = 5;
 
-    function Gl(CC, DC, lC, oC, PC, AC, LC, vC, bC) {
-      const cC = CC.root;
-      let hC;
-      if ((DC & aC.DELETE) === aC.DELETE) {
-        const CC = PC?.[KC];
-        void 0 !== CC && cC.removeRef(CC), DC !== aC.DELETE_AND_ADD && lC[kC](oC), hC = void 0
+    function of(ss, Qs, fs, Ts, Ds, Ks, Fs, vs, Us) {
+      const Hs = ss.root;
+      let as;
+      if ((Qs & ws.DELETE) === ws.DELETE) {
+        const ss = Ds?.[ls];
+        void 0 !== ss && Hs.removeRef(ss), Qs !== ws.DELETE_AND_ADD && fs[Bs](Ts), as = void 0
       }
-      if (DC === aC.DELETE);
-      else if ("string" === typeof AC) hC = RD[AC](LC, vC);
-      else if (eD(AC)) hC = function(CC, DC, lC) {
-        return tD(CC, (0, RD[CC.wire])(DC, lC))
-      }(AC.quantized, LC, vC);
-      else if (Zo.is(AC)) {
-        const lC = RD.number(LC, vC);
-        if (hC = cC.refs.get(lC), (DC & aC.ADD) === aC.ADD) {
-          const oC = CC.getInstanceType(LC, vC, AC);
-          hC || (hC = CC.createInstanceOfType(oC)), cC.addRef(lC, hC, hC !== PC || DC === aC.DELETE_AND_ADD && hC === PC)
+      if (Qs === ws.DELETE);
+      else if ("string" === typeof Ks) as = cQ[Ks](Fs, vs);
+      else if (qQ(Ks)) as = function(ss, Qs, fs) {
+        return iQ(ss, (0, cQ[ss.wire])(Qs, fs))
+      }(Ks.quantized, Fs, vs);
+      else if (rT.is(Ks)) {
+        const fs = cQ.number(Fs, vs);
+        if (as = Hs.refs.get(fs), (Qs & ws.ADD) === ws.ADD) {
+          const Ts = ss.getInstanceType(Fs, vs, Ks);
+          as || (as = ss.createInstanceOfType(Ts)), Hs.addRef(fs, as, as !== Ds || Qs === ws.DELETE_AND_ADD && as === Ds)
         }
       } else {
-        const lC = (QC = Object.keys(AC)[0], ED[QC]),
-          oC = RD.number(LC, vC);
-        null !== CC.resyncVisited && function(CC, DC) {
-          const lC = CC.resyncVisited;
-          lC.has(DC) || lC.set(DC, new Set)
-        }(CC, oC);
-        const kC = cC.refs.has(oC) ? PC || cC.refs.get(oC) : lC.constructor.initializeForDecoder();
-        if (hC = kC.clone(!0), hC[yC] = Object.values(AC)[0], PC) {
-          let CC = PC[KC];
-          if (void 0 !== CC && oC !== CC) {
-            (DC & aC.DELETE) !== aC.DELETE && cC.removeRef(CC);
-            const lC = PC.entries();
-            let oC;
+        const fs = (Os = Object.keys(Ks)[0], GQ[Os]),
+          Ts = cQ.number(Fs, vs);
+        null !== ss.resyncVisited && function(ss, Qs) {
+          const fs = ss.resyncVisited;
+          fs.has(Qs) || fs.set(Qs, new Set)
+        }(ss, Ts);
+        const Bs = Hs.refs.has(Ts) ? Ds || Hs.refs.get(Ts) : fs.constructor.initializeForDecoder();
+        if (as = Bs.clone(!0), as[Ms] = Object.values(Ks)[0], Ds) {
+          let ss = Ds[ls];
+          if (void 0 !== ss && Ts !== ss) {
+            (Qs & ws.DELETE) !== ws.DELETE && Hs.removeRef(ss);
+            const fs = Ds.entries();
+            let Ts;
             for (;
-              (oC = lC.next()) && !oC.done;) {
-              const [DC, lC] = oC.value;
-              "object" === typeof lC && (CC = lC[KC]), bC?.push({
-                ref: PC,
-                refId: CC,
-                op: aC.DELETE,
-                field: DC,
+              (Ts = fs.next()) && !Ts.done;) {
+              const [Qs, fs] = Ts.value;
+              "object" === typeof fs && (ss = fs[ls]), Us?.push({
+                ref: Ds,
+                refId: ss,
+                op: ws.DELETE,
+                field: Qs,
                 value: void 0,
-                previousValue: lC
+                previousValue: fs
               })
             }
           }
         }
-        cC.addRef(oC, hC, kC !== PC || DC === aC.DELETE_AND_ADD && kC === PC)
+        Hs.addRef(Ts, as, Bs !== Ds || Qs === ws.DELETE_AND_ADD && Bs === Ds)
       }
-      var QC;
-      return hC
+      var Os;
+      return as
     }
-    const gl = function(CC, DC, lC, oC, aC) {
-        const PC = DC[lC.offset++],
-          AC = oC.constructor[Symbol.metadata],
-          KC = PC >> 6 << 6,
-          LC = PC % (KC || 255),
-          vC = AC[LC];
-        if (void 0 === vC) return console.warn("@colyseus/schema: field not defined at", {
-          index: LC,
-          ref: oC.constructor.name,
-          metadata: AC
+    const Sf = function(ss, Qs, fs, Ts, ws) {
+        const Ds = Qs[fs.offset++],
+          Ks = Ts.constructor[Symbol.metadata],
+          ls = Ds >> 6 << 6,
+          Fs = Ds % (ls || 255),
+          vs = Ks[Fs];
+        if (void 0 === vs) return console.warn("@colyseus/schema: field not defined at", {
+          index: Fs,
+          ref: Ts.constructor.name,
+          metadata: Ks
         }), -1;
-        const bC = !0 === vC.deprecated,
-          cC = bC ? void 0 : oC[hC](LC),
-          kC = Gl(CC, KC, oC, LC, cC, vC.type, DC, lC, aC);
-        bC || (null !== kC && void 0 !== kC && (oC[vC.name] = kC), cC !== kC && aC?.push({
-          ref: oC,
-          refId: CC.currentRefId,
-          op: KC,
-          field: vC.name,
-          value: kC,
-          previousValue: cC
+        const Us = !0 === vs.deprecated,
+          Hs = Us ? void 0 : Ts[as](Fs),
+          Bs = of(ss, ls, Ts, Fs, Hs, vs.type, Qs, fs, ws);
+        Us || (null !== Bs && void 0 !== Bs && (Ts[vs.name] = Bs), Hs !== Bs && ws?.push({
+          ref: Ts,
+          refId: ss.currentRefId,
+          op: ls,
+          field: vs.name,
+          value: Bs,
+          previousValue: Hs
         }))
       },
-      zl = function(CC, DC, lC, oC, PC) {
-        const AC = oC[iC] ?? oC,
-          KC = DC[lC.offset++];
-        if (KC === aC.CLEAR) return CC.removeChildRefs(AC, PC), void AC.clear();
-        const LC = RD.number(DC, lC),
-          vC = AC[yC],
-          bC = AC.constructor.COLLECTION_KIND;
-        let cC;
-        (KC & aC.ADD) === aC.ADD ? bC === Vl ? (cC = RD.string(DC, lC), AC.setIndex(LC, cC)) : cC = LC : cC = AC.getIndex(LC);
-        const kC = AC[hC](LC),
-          QC = Gl(CC, KC, oC, LC, kC, vC, DC, lC, PC);
-        if (null !== CC.resyncVisited && Fl(CC, oC, KC, cC, kC, QC, PC), null !== QC && void 0 !== QC) switch (bC) {
-          case Vl:
-            AC.$items.set(cC, QC);
+      sT = function(ss, Qs, fs, Ts, Ds) {
+        const Ks = Ts[ys] ?? Ts,
+          ls = Qs[fs.offset++];
+        if (ls === ws.CLEAR) return ss.removeChildRefs(Ks, Ds), void Ks.clear();
+        const Fs = cQ.number(Qs, fs),
+          vs = Ks[Ms],
+          Us = Ks.constructor.COLLECTION_KIND;
+        let Hs;
+        (ls & ws.ADD) === ws.ADD ? Us === bf ? (Hs = cQ.string(Qs, fs), Ks.setIndex(Fs, Hs)) : Hs = Fs : Hs = Ks.getIndex(Fs);
+        const Bs = Ks[as](Fs),
+          Os = of(ss, ls, Ts, Fs, Bs, vs, Qs, fs, Ds);
+        if (null !== ss.resyncVisited && zf(ss, Ts, ls, Hs, Bs, Os, Ds), null !== Os && void 0 !== Os) switch (Us) {
+          case bf:
+            Ks.$items.set(Hs, Os);
             break;
-          case Hl:
-            AC.$setAt(LC, QC, null !== CC.resyncVisited && KC === aC.ADD ? aC.REPLACE : KC);
+          case Wf:
+            Ks.$setAt(Fs, Os, null !== ss.resyncVisited && ls === ws.ADD ? ws.REPLACE : ls);
             break;
-          case Wl:
-          case ml:
-          case fl:
-            AC.$items.has(LC) || (AC.$items.set(LC, QC), "number" === typeof AC.$refId && LC >= AC.$refId && (AC.$refId = LC + 1));
+          case Xf:
+          case Rf:
+          case Pf:
+            Ks.$items.has(Fs) || (Ks.$items.set(Fs, Os), "number" === typeof Ks.$refId && Fs >= Ks.$refId && (Ks.$refId = Fs + 1));
             break;
           default:
-            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${AC.constructor?.name} \u2014 item at index ${LC} was not stored.`)
+            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${Ks.constructor?.name} \u2014 item at index ${Fs} was not stored.`)
         }
-        kC !== QC && PC?.push({
-          ref: oC,
-          refId: CC.currentRefId,
-          op: KC,
-          dynamicIndex: cC,
-          value: QC,
-          previousValue: kC
+        Bs !== Os && Ds?.push({
+          ref: Ts,
+          refId: ss.currentRefId,
+          op: ls,
+          dynamicIndex: Hs,
+          value: Os,
+          previousValue: Bs
         })
       },
-      Yl = function(CC, DC, lC, oC, PC) {
-        const AC = oC[iC] ?? oC;
-        let KC, LC = DC[lC.offset++];
-        if (LC === aC.CLEAR) return CC.removeChildRefs(AC, PC), void AC.clear();
-        if (LC === aC.REVERSE) return void AC.items.reverse();
-        if (LC === aC.DELETE_BY_REFID) {
-          const LC = RD.number(DC, lC),
-            vC = CC.root.refs.get(LC);
-          if (void 0 === vC) return;
-          if (CC.root.removeRef(LC), KC = AC.findIndex((CC => CC === vC)), -1 === KC) return;
-          return AC[kC](KC), void PC?.push({
-            ref: oC,
-            refId: CC.currentRefId,
-            op: aC.DELETE,
-            dynamicIndex: KC,
+      QT = function(ss, Qs, fs, Ts, Ds) {
+        const Ks = Ts[ys] ?? Ts;
+        let ls, Fs = Qs[fs.offset++];
+        if (Fs === ws.CLEAR) return ss.removeChildRefs(Ks, Ds), void Ks.clear();
+        if (Fs === ws.REVERSE) return void Ks.items.reverse();
+        if (Fs === ws.DELETE_BY_REFID) {
+          const Fs = cQ.number(Qs, fs),
+            vs = ss.root.refs.get(Fs);
+          if (void 0 === vs) return;
+          if (ss.root.removeRef(Fs), ls = Ks.findIndex((ss => ss === vs)), -1 === ls) return;
+          return Ks[Bs](ls), void Ds?.push({
+            ref: Ts,
+            refId: ss.currentRefId,
+            op: ws.DELETE,
+            dynamicIndex: ls,
             value: void 0,
-            previousValue: vC
+            previousValue: vs
           })
         }
-        if (LC === aC.ADD_BY_REFID) {
-          const oC = RD.number(DC, lC),
-            aC = CC.root.refs.get(oC);
-          aC && (KC = AC.findIndex((CC => CC === aC))), -1 !== KC && void 0 !== KC || (KC = AC.length)
-        } else KC = RD.number(DC, lC);
-        const vC = AC[yC];
-        let bC = KC;
-        const cC = AC.items[KC],
-          hC = Gl(CC, LC, oC, KC, cC, vC, DC, lC, PC);
-        null !== CC.resyncVisited && Fl(CC, oC, LC, KC, cC, hC, PC), null !== hC && void 0 !== hC && hC !== cC && AC.$setAt(KC, hC, null !== CC.resyncVisited && LC === aC.ADD ? aC.REPLACE : LC), cC !== hC && PC?.push({
-          ref: oC,
-          refId: CC.currentRefId,
-          op: LC,
-          dynamicIndex: bC,
-          value: hC,
-          previousValue: cC
+        if (Fs === ws.ADD_BY_REFID) {
+          const Ts = cQ.number(Qs, fs),
+            ws = ss.root.refs.get(Ts);
+          ws && (ls = Ks.findIndex((ss => ss === ws))), -1 !== ls && void 0 !== ls || (ls = Ks.length)
+        } else ls = cQ.number(Qs, fs);
+        const vs = Ks[Ms];
+        let Us = ls;
+        const Hs = Ks.items[ls],
+          as = of(ss, Fs, Ts, ls, Hs, vs, Qs, fs, Ds);
+        null !== ss.resyncVisited && zf(ss, Ts, Fs, ls, Hs, as, Ds), null !== as && void 0 !== as && as !== Hs && Ks.$setAt(ls, as, null !== ss.resyncVisited && Fs === ws.ADD ? ws.REPLACE : Fs), Hs !== as && Ds?.push({
+          ref: Ts,
+          refId: ss.currentRefId,
+          op: Fs,
+          dynamicIndex: Us,
+          value: as,
+          previousValue: Hs
         })
       };
-    class Nl extends Error {}
+    class fT extends Error {}
 
-    function pl(CC, DC, lC, oC) {
-      if (!(CC instanceof DC)) throw new Nl(`a '${DC.name}' was expected, but '${CC&&CC.constructor.name}' was provided in ${lC.constructor.name}#${oC}`)
+    function TT(ss, Qs, fs, Ts) {
+      if (!(ss instanceof Qs)) throw new fT(`a '${Qs.name}' was expected, but '${ss&&ss.constructor.name}' was provided in ${fs.constructor.name}#${Ts}`)
     }
-    const Co = (CC, DC) => {
-        const lC = CC.toString(),
-          oC = DC.toString();
-        return lC < oC ? -1 : lC > oC ? 1 : 0
+    const wT = (ss, Qs) => {
+        const fs = ss.toString(),
+          Ts = Qs.toString();
+        return fs < Ts ? -1 : fs > Ts ? 1 : 0
       },
-      Do = {
-        get: (CC, DC) => "symbol" === typeof DC || isNaN(DC) ? Reflect.get(CC, DC) : CC.items[DC],
-        set: (CC, DC, lC) => {
-          if ("symbol" !== typeof DC && !isNaN(DC)) {
-            if (void 0 === lC || null === lC) CC.$deleteAt(DC);
+      DT = {
+        get: (ss, Qs) => "symbol" === typeof Qs || isNaN(Qs) ? Reflect.get(ss, Qs) : ss.items[Qs],
+        set: (ss, Qs, fs) => {
+          if ("symbol" !== typeof Qs && !isNaN(Qs)) {
+            if (void 0 === fs || null === fs) ss.$deleteAt(Qs);
             else {
-              let oC;
-              if (lC[rC]) {
-                pl(lC, CC[yC], CC, DC);
-                const PC = CC.items[DC];
-                CC.isMovingItems ? (oC = CC.$wireIndex(Number(DC)), void 0 !== PC ? lC[rC].isNew ? CC[rC].indexedOperation(oC, aC.MOVE_AND_ADD) : (CC[rC].getChange(oC) & aC.DELETE) === aC.DELETE ? CC[rC].indexedOperation(oC, aC.DELETE_AND_MOVE) : CC[rC].indexedOperation(oC, aC.MOVE) : lC[rC].isNew && CC[rC].indexedOperation(oC, aC.ADD), lC[rC].setParent(CC, CC[rC].root, oC)) : oC = CC.$changeAt(Number(DC), lC), void 0 !== PC && PC[rC].root?.remove(PC[rC])
-              } else oC = CC.$changeAt(Number(DC), lC);
-              CC.items[DC] = lC, void 0 !== oC && (CC.tmpItems[oC] = lC)
+              let Ts;
+              if (fs[As]) {
+                TT(fs, ss[Ms], ss, Qs);
+                const Ds = ss.items[Qs];
+                ss.isMovingItems ? (Ts = ss.$wireIndex(Number(Qs)), void 0 !== Ds ? fs[As].isNew ? ss[As].indexedOperation(Ts, ws.MOVE_AND_ADD) : (ss[As].getChange(Ts) & ws.DELETE) === ws.DELETE ? ss[As].indexedOperation(Ts, ws.DELETE_AND_MOVE) : ss[As].indexedOperation(Ts, ws.MOVE) : fs[As].isNew && ss[As].indexedOperation(Ts, ws.ADD), fs[As].setParent(ss, ss[As].root, Ts)) : Ts = ss.$changeAt(Number(Qs), fs), void 0 !== Ds && Ds[As].root?.remove(Ds[As])
+              } else Ts = ss.$changeAt(Number(Qs), fs);
+              ss.items[Qs] = fs, void 0 !== Ts && (ss.tmpItems[Ts] = fs)
             }
             return !0
           }
-          return Reflect.set(CC, DC, lC)
+          return Reflect.set(ss, Qs, fs)
         },
-        deleteProperty: (CC, DC) => ("number" === typeof DC ? CC.$deleteAt(DC) : delete CC[DC], !0),
-        has: (CC, DC) => "symbol" === typeof DC || isNaN(Number(DC)) ? Reflect.has(CC, DC) : Reflect.has(CC.items, DC)
+        deleteProperty: (ss, Qs) => ("number" === typeof Qs ? ss.$deleteAt(Qs) : delete ss[Qs], !0),
+        has: (ss, Qs) => "symbol" === typeof Qs || isNaN(Number(Qs)) ? Reflect.has(ss, Qs) : Reflect.has(ss.items, Qs)
       };
-    class oo {
-      [rC];
-      [KC];
-      [iC];
-      [yC];
+    class KT {
+      [As];
+      [ls];
+      [ys];
+      [Ms];
       items = [];
       tmpItems = [];
       deletedIndexes = [];
       isMovingItems = !1;
       _needsCompaction = !1;
-      static[vC] = tl;
-      static[bC] = Yl;
-      static COLLECTION_KIND = Hl;
-      static[cC](CC, DC, lC) {
-        if (!lC) return !0;
-        const oC = CC[iC] ?? CC;
-        return "string" === typeof oC[yC] || lC.isChangeTreeVisible(oC.tmpItems[DC]?.[rC])
+      static[vs] = Ef;
+      static[Us] = QT;
+      static COLLECTION_KIND = Wf;
+      static[Hs](ss, Qs, fs) {
+        if (!fs) return !0;
+        const Ts = ss[ys] ?? ss;
+        return "string" === typeof Ts[Ms] || fs.isChangeTreeVisible(Ts.tmpItems[Qs]?.[As])
       }
-      static is(CC) {
-        return Array.isArray(CC) || void 0 !== CC.array
+      static is(ss) {
+        return Array.isArray(ss) || void 0 !== ss.array
       }
-      static from(CC) {
-        return new oo(...Array.from(CC))
+      static from(ss) {
+        return new KT(...Array.from(ss))
       }
       constructor() {
-        this[yC] = void 0, this[iC] = this;
-        const CC = new Proxy(this, Do);
-        return Object.defineProperty(this, rC, {
-          value: new Zl(CC, this),
+        this[Ms] = void 0, this[ys] = this;
+        const ss = new Proxy(this, DT);
+        return Object.defineProperty(this, As, {
+          value: new rf(ss, this),
           enumerable: !1,
           writable: !0
-        }), arguments.length > 0 && this.push(...arguments), CC
+        }), arguments.length > 0 && this.push(...arguments), ss
       }
       static initializeForDecoder() {
-        const CC = Object.create(oo.prototype);
-        CC.items = [], CC.isMovingItems = !1, CC._needsCompaction = !1, CC[yC] = void 0, CC[iC] = CC;
-        const DC = new Proxy(CC, Do);
-        return Tl(CC, DC), DC
+        const ss = Object.create(KT.prototype);
+        ss.items = [], ss.isMovingItems = !1, ss._needsCompaction = !1, ss[Ms] = void 0, ss[ys] = ss;
+        const Qs = new Proxy(ss, DT);
+        return If(ss, Qs), Qs
       }
-      set length(CC) {
-        0 === CC ? this.clear() : CC < this.items.length ? this.splice(CC, this.length - CC) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
+      set length(ss) {
+        0 === ss ? this.clear() : ss < this.items.length ? this.splice(ss, this.length - ss) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
       }
       get length() {
         return this.items.length
       }
       pauseTracking() {
-        this[rC].pause()
+        this[As].pause()
       }
       resumeTracking() {
-        this[rC].resume()
+        this[As].resume()
       }
-      untracked(CC) {
-        return this[rC].untracked(CC)
+      untracked(ss) {
+        return this[As].untracked(ss)
       }
       get isTrackingPaused() {
-        return this[rC].paused
+        return this[As].paused
       }
       push() {
-        const CC = this[iC],
-          DC = CC.items,
-          lC = CC.tmpItems,
-          oC = CC[rC],
-          PC = CC[yC];
-        let AC = lC.length;
-        for (let KC = 0, LC = arguments.length; KC < LC; KC++, AC++) {
-          const LC = KC < 0 || arguments.length <= KC ? void 0 : arguments[KC];
-          if (void 0 === LC || null === LC) return;
-          "object" === typeof LC && PC && pl(LC, PC, CC, KC), oC.indexedOperation(AC, aC.ADD), DC.push(LC), lC.push(LC), LC[rC]?.setParent(this, oC.root, AC)
+        const ss = this[ys],
+          Qs = ss.items,
+          fs = ss.tmpItems,
+          Ts = ss[As],
+          Ds = ss[Ms];
+        let Ks = fs.length;
+        for (let ls = 0, Fs = arguments.length; ls < Fs; ls++, Ks++) {
+          const Fs = ls < 0 || arguments.length <= ls ? void 0 : arguments[ls];
+          if (void 0 === Fs || null === Fs) return;
+          "object" === typeof Fs && Ds && TT(Fs, Ds, ss, ls), Ts.indexedOperation(Ks, ws.ADD), Qs.push(Fs), fs.push(Fs), Fs[As]?.setParent(this, Ts.root, Ks)
         }
-        return AC
+        return Ks
       }
       pop() {
-        const CC = this[iC],
-          DC = CC.tmpItems,
-          lC = CC.deletedIndexes;
-        let oC = -1;
-        for (let PC = DC.length - 1; PC >= 0; PC--)
-          if (!0 !== lC[PC]) {
-            oC = PC;
+        const ss = this[ys],
+          Qs = ss.tmpItems,
+          fs = ss.deletedIndexes;
+        let Ts = -1;
+        for (let Ds = Qs.length - 1; Ds >= 0; Ds--)
+          if (!0 !== fs[Ds]) {
+            Ts = Ds;
             break
-          } if (oC < 0) return;
-        const aC = CC.$isUnsentAdd(oC);
-        return CC[rC].delete(oC), aC ? CC.$cancelAdd(oC) : lC[oC] = !0, CC.items.pop()
+          } if (Ts < 0) return;
+        const ws = ss.$isUnsentAdd(Ts);
+        return ss[As].delete(Ts), ws ? ss.$cancelAdd(Ts) : fs[Ts] = !0, ss.items.pop()
       }
-      at(CC) {
-        return CC < 0 && (CC += this.length), this.items[CC]
+      at(ss) {
+        return ss < 0 && (ss += this.length), this.items[ss]
       }
-      $wireIndex(CC) {
-        const DC = this.deletedIndexes;
-        if (0 === DC.length) return CC;
-        const lC = this.tmpItems;
-        let oC = 0;
-        for (let aC = 0; aC < lC.length; aC++)
-          if (!0 !== DC[aC]) {
-            if (oC === CC) return aC;
-            oC++
-          } return lC.length + (CC - oC)
+      $wireIndex(ss) {
+        const Qs = this.deletedIndexes;
+        if (0 === Qs.length) return ss;
+        const fs = this.tmpItems;
+        let Ts = 0;
+        for (let ws = 0; ws < fs.length; ws++)
+          if (!0 !== Qs[ws]) {
+            if (Ts === ss) return ws;
+            Ts++
+          } return fs.length + (ss - Ts)
       }
-      $isUnsentAdd(CC) {
-        const DC = this[rC];
-        return 0 === (576 & DC.flags) && !DC.paused && "string" !== typeof this[yC] && DC.operationAt(CC) === aC.ADD
+      $isUnsentAdd(ss) {
+        const Qs = this[As];
+        return 0 === (576 & Qs.flags) && !Qs.paused && "string" !== typeof this[Ms] && Qs.operationAt(ss) === ws.ADD
       }
-      $cancelAdd(CC) {
-        let DC = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const lC = this[rC],
-          oC = this.tmpItems[CC];
-        this.tmpItems.splice(CC, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(CC, 1), lC.removeAt(CC, 1);
-        const aC = oC?.[rC];
-        void 0 !== aC && void 0 === aC.root && aC.removeParent(this), DC && this.$reindexChildren(CC)
+      $cancelAdd(ss) {
+        let Qs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const fs = this[As],
+          Ts = this.tmpItems[ss];
+        this.tmpItems.splice(ss, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(ss, 1), fs.removeAt(ss, 1);
+        const ws = Ts?.[As];
+        void 0 !== ws && void 0 === ws.root && ws.removeParent(this), Qs && this.$reindexChildren(ss)
       }
-      $reindexChildren(CC, DC) {
-        if (!this[rC].hasFilteredFields) return;
-        if ("string" === typeof this[yC]) return;
-        const lC = this.tmpItems,
-          oC = lC.length;
-        if (void 0 !== DC)
-          for (; CC < oC && lC[CC] === DC[CC];) CC++;
-        for (let aC = CC; aC < oC; aC++) lC[aC]?.[rC]?.setParentIndex(this, aC)
+      $reindexChildren(ss, Qs) {
+        if (!this[As].hasFilteredFields) return;
+        if ("string" === typeof this[Ms]) return;
+        const fs = this.tmpItems,
+          Ts = fs.length;
+        if (void 0 !== Qs)
+          for (; ss < Ts && fs[ss] === Qs[ss];) ss++;
+        for (let ws = ss; ws < Ts; ws++) fs[ws]?.[As]?.setParentIndex(this, ws)
       }
-      $changeAt(CC, DC) {
-        if (void 0 === DC || null === DC) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
-        if (this.items[CC] === DC) return;
-        const lC = void 0 !== this.items[CC] ? "object" === typeof DC ? aC.DELETE_AND_ADD : aC.REPLACE : aC.ADD,
-          oC = this.$wireIndex(CC),
-          PC = this[rC];
-        return PC.change(oC, lC), DC[rC]?.setParent(this, PC.root, oC), oC
+      $changeAt(ss, Qs) {
+        if (void 0 === Qs || null === Qs) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
+        if (this.items[ss] === Qs) return;
+        const fs = void 0 !== this.items[ss] ? "object" === typeof Qs ? ws.DELETE_AND_ADD : ws.REPLACE : ws.ADD,
+          Ts = this.$wireIndex(ss),
+          Ds = this[As];
+        return Ds.change(Ts, fs), Qs[As]?.setParent(this, Ds.root, Ts), Ts
       }
-      $deleteAt(CC, DC) {
-        this[rC].delete(this.$wireIndex(CC), DC)
+      $deleteAt(ss, Qs) {
+        this[As].delete(this.$wireIndex(ss), Qs)
       }
-      $setAt(CC, DC, lC) {
-        lC === aC.ADD && void 0 !== this.items[CC] ? this.items.splice(CC, 0, DC) : lC === aC.DELETE_AND_MOVE ? (this.items.splice(CC, 1), this.items[CC] = DC) : (CC > this.items.length && (this._needsCompaction = !0), this.items[CC] = DC)
+      $setAt(ss, Qs, fs) {
+        fs === ws.ADD && void 0 !== this.items[ss] ? this.items.splice(ss, 0, Qs) : fs === ws.DELETE_AND_MOVE ? (this.items.splice(ss, 1), this.items[ss] = Qs) : (ss > this.items.length && (this._needsCompaction = !0), this.items[ss] = Qs)
       }
       clear() {
-        const CC = this[iC];
-        if (0 === CC.items.length) return;
-        const DC = CC[rC];
-        DC.forEachChild(((CC, lC) => {
-          DC.root?.remove(CC)
-        })), DC.discard(), DC.operation(aC.CLEAR), CC.items.length = 0, CC.tmpItems.length = 0
-      } [RC]() {
-        const CC = this[iC] ?? this,
-          DC = CC[rC];
-        if (DC.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
-        const lC = CC.items;
-        for (let oC = 0; oC < lC.length; oC++) lC[oC]?.[RC]?.();
-        CC.items.length = 0, CC.tmpItems.length = 0, CC.deletedIndexes.length = 0, DC.recycle(), CC[KC] = void 0
+        const ss = this[ys];
+        if (0 === ss.items.length) return;
+        const Qs = ss[As];
+        Qs.forEachChild(((ss, fs) => {
+          Qs.root?.remove(ss)
+        })), Qs.discard(), Qs.operation(ws.CLEAR), ss.items.length = 0, ss.tmpItems.length = 0
+      } [ns]() {
+        const ss = this[ys] ?? this,
+          Qs = ss[As];
+        if (Qs.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
+        const fs = ss.items;
+        for (let Ts = 0; Ts < fs.length; Ts++) fs[Ts]?.[ns]?.();
+        ss.items.length = 0, ss.tmpItems.length = 0, ss.deletedIndexes.length = 0, Qs.recycle(), ss[ls] = void 0
       }
       concat() {
-        return new oo(...this.items.concat(...arguments))
+        return new KT(...this.items.concat(...arguments))
       }
-      join(CC) {
-        return this.items.join(CC)
+      join(ss) {
+        return this.items.join(ss)
       }
       reverse() {
-        const CC = this[iC],
-          DC = CC[rC];
-        if (DC.has() || CC.deletedIndexes.length > 0) {
-          const DC = CC.items.slice().reverse();
-          return this.clear(), this.push(...DC), this
+        const ss = this[ys],
+          Qs = ss[As];
+        if (Qs.has() || ss.deletedIndexes.length > 0) {
+          const Qs = ss.items.slice().reverse();
+          return this.clear(), this.push(...Qs), this
         }
-        return DC.operation(aC.REVERSE), CC.items.reverse(), CC.tmpItems.reverse(), CC.$reindexChildren(0), this
+        return Qs.operation(ws.REVERSE), ss.items.reverse(), ss.tmpItems.reverse(), ss.$reindexChildren(0), this
       }
       shift() {
-        const CC = this[iC],
-          DC = CC.items;
-        if (0 === DC.length) return;
-        const lC = CC[rC],
-          oC = CC.deletedIndexes;
-        let PC = 0;
-        for (; !0 === oC[PC];) PC++;
-        const AC = CC.$isUnsentAdd(PC);
-        return lC.delete(PC, aC.DELETE), AC ? CC.$cancelAdd(PC) : oC[PC] = !0, DC.shift()
+        const ss = this[ys],
+          Qs = ss.items;
+        if (0 === Qs.length) return;
+        const fs = ss[As],
+          Ts = ss.deletedIndexes;
+        let Ds = 0;
+        for (; !0 === Ts[Ds];) Ds++;
+        const Ks = ss.$isUnsentAdd(Ds);
+        return fs.delete(Ds, ws.DELETE), Ks ? ss.$cancelAdd(Ds) : Ts[Ds] = !0, Qs.shift()
       }
-      slice(CC, DC) {
-        const lC = new oo;
-        return lC.push(...this.items.slice(CC, DC)), lC
+      slice(ss, Qs) {
+        const fs = new KT;
+        return fs.push(...this.items.slice(ss, Qs)), fs
       }
       sort() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Co;
-        const DC = this[iC];
-        DC.isMovingItems = !0;
-        const lC = DC[rC];
-        return DC.items.sort(CC).forEach(((CC, DC) => lC.change(DC, aC.REPLACE))), DC.tmpItems.sort(CC), DC.$reindexChildren(0), DC.isMovingItems = !1, this
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : wT;
+        const Qs = this[ys];
+        Qs.isMovingItems = !0;
+        const fs = Qs[As];
+        return Qs.items.sort(ss).forEach(((ss, Qs) => fs.change(Qs, ws.REPLACE))), Qs.tmpItems.sort(ss), Qs.$reindexChildren(0), Qs.isMovingItems = !1, this
       }
-      splice(CC, DC) {
-        const lC = this[iC],
-          oC = lC[rC],
-          PC = lC.items,
-          AC = lC.tmpItems,
-          KC = lC.deletedIndexes,
-          LC = PC.length,
-          vC = AC.length;
-        for (var bC = arguments.length, cC = new Array(bC > 2 ? bC - 2 : 0), hC = 2; hC < bC; hC++) cC[hC - 2] = arguments[hC];
-        const kC = cC.length,
-          QC = [];
-        for (let aC = 0; aC < vC; aC++) !0 !== KC[aC] && QC.push(aC);
-        let yC;
-        if (LC > CC) {
-          void 0 === DC && (DC = LC - CC);
-          for (let PC = CC; PC < CC + DC; PC++) {
-            const CC = QC[PC],
-              DC = lC.$isUnsentAdd(CC);
-            oC.delete(CC, aC.DELETE), DC ? (yC ??= []).push(CC) : KC[CC] = !0
+      splice(ss, Qs) {
+        const fs = this[ys],
+          Ts = fs[As],
+          Ds = fs.items,
+          Ks = fs.tmpItems,
+          ls = fs.deletedIndexes,
+          Fs = Ds.length,
+          vs = Ks.length;
+        for (var Us = arguments.length, Hs = new Array(Us > 2 ? Us - 2 : 0), as = 2; as < Us; as++) Hs[as - 2] = arguments[as];
+        const Bs = Hs.length,
+          Os = [];
+        for (let ws = 0; ws < vs; ws++) !0 !== ls[ws] && Os.push(ws);
+        let Ms;
+        if (Fs > ss) {
+          void 0 === Qs && (Qs = Fs - ss);
+          for (let Ds = ss; Ds < ss + Qs; Ds++) {
+            const ss = Os[Ds],
+              Qs = fs.$isUnsentAdd(ss);
+            Ts.delete(ss, ws.DELETE), Qs ? (Ms ??= []).push(ss) : ls[ss] = !0
           }
-        } else DC = 0;
-        if (kC > 0) {
-          const PC = QC[CC] ?? LC,
-            vC = Math.min(kC, DC);
-          for (let CC = 0; CC < vC; CC++) {
-            const DC = PC + CC;
-            let lC;
-            const LC = void 0 !== yC ? yC.indexOf(DC) : -1; - 1 !== LC ? (yC.splice(LC, 1), lC = aC.ADD) : lC = KC[DC] ? aC.DELETE_AND_ADD : aC.ADD, oC.indexedOperation(DC, lC), AC[DC] = cC[CC], KC[DC] = !1, cC[CC][rC]?.setParent(this, oC.root, DC)
+        } else Qs = 0;
+        if (Bs > 0) {
+          const Ds = Os[ss] ?? Fs,
+            vs = Math.min(Bs, Qs);
+          for (let ss = 0; ss < vs; ss++) {
+            const Qs = Ds + ss;
+            let fs;
+            const Fs = void 0 !== Ms ? Ms.indexOf(Qs) : -1; - 1 !== Fs ? (Ms.splice(Fs, 1), fs = ws.ADD) : fs = ls[Qs] ? ws.DELETE_AND_ADD : ws.ADD, Ts.indexedOperation(Qs, fs), Ks[Qs] = Hs[ss], ls[Qs] = !1, Hs[ss][As]?.setParent(this, Ts.root, Qs)
           }
-          const bC = kC - vC;
-          if (bC > 0) {
-            const CC = PC + vC;
-            oC.insertAt(CC, bC);
-            for (let DC = 0; DC < bC; DC++) cC[vC + DC][rC]?.setParent(this, oC.root, CC + DC);
-            KC.length > 0 && KC.splice(CC, 0, ...new Array(bC).fill(!1)), AC.splice(CC, 0, ...cC.slice(vC)), lC.$reindexChildren(CC + bC)
+          const Us = Bs - vs;
+          if (Us > 0) {
+            const ss = Ds + vs;
+            Ts.insertAt(ss, Us);
+            for (let Qs = 0; Qs < Us; Qs++) Hs[vs + Qs][As]?.setParent(this, Ts.root, ss + Qs);
+            ls.length > 0 && ls.splice(ss, 0, ...new Array(Us).fill(!1)), Ks.splice(ss, 0, ...Hs.slice(vs)), fs.$reindexChildren(ss + Us)
           }
         }
-        if (void 0 !== yC && yC.length > 0) {
-          for (let CC = yC.length - 1; CC >= 0; CC--) lC.$cancelAdd(yC[CC], !1);
-          lC.$reindexChildren(yC[0])
+        if (void 0 !== Ms && Ms.length > 0) {
+          for (let ss = Ms.length - 1; ss >= 0; ss--) fs.$cancelAdd(Ms[ss], !1);
+          fs.$reindexChildren(Ms[0])
         }
-        return oC.root?.enqueueChangeTree(oC), PC.splice(CC, DC, ...cC)
+        return Ts.root?.enqueueChangeTree(Ts), Ds.splice(ss, Qs, ...Hs)
       }
       unshift() {
-        const CC = this[iC],
-          DC = CC[rC];
-        DC.unshift(arguments.length);
-        for (let oC = 0; oC < arguments.length; oC++)(oC < 0 || arguments.length <= oC ? void 0 : arguments[oC])?.[rC]?.setParent(this, DC.root, oC);
-        const lC = CC.deletedIndexes;
-        return lC.length > 0 && lC.unshift(...new Array(arguments.length).fill(!1)), CC.tmpItems.unshift(...arguments), CC.$reindexChildren(arguments.length), CC.items.unshift(...arguments)
+        const ss = this[ys],
+          Qs = ss[As];
+        Qs.unshift(arguments.length);
+        for (let Ts = 0; Ts < arguments.length; Ts++)(Ts < 0 || arguments.length <= Ts ? void 0 : arguments[Ts])?.[As]?.setParent(this, Qs.root, Ts);
+        const fs = ss.deletedIndexes;
+        return fs.length > 0 && fs.unshift(...new Array(arguments.length).fill(!1)), ss.tmpItems.unshift(...arguments), ss.$reindexChildren(arguments.length), ss.items.unshift(...arguments)
       }
-      indexOf(CC, DC) {
-        return this.items.indexOf(CC, DC)
+      indexOf(ss, Qs) {
+        return this.items.indexOf(ss, Qs)
       }
-      lastIndexOf(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
-        return this.items.lastIndexOf(CC, DC)
+      lastIndexOf(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
+        return this.items.lastIndexOf(ss, Qs)
       }
-      every(CC, DC) {
-        return this.items.every(CC, DC)
+      every(ss, Qs) {
+        return this.items.every(ss, Qs)
       }
-      some(CC, DC) {
-        return this.items.some(CC, DC)
+      some(ss, Qs) {
+        return this.items.some(ss, Qs)
       }
-      forEach(CC, DC) {
-        return this.items.forEach(CC, DC)
+      forEach(ss, Qs) {
+        return this.items.forEach(ss, Qs)
       }
-      map(CC, DC) {
-        return this.items.map(CC, DC)
+      map(ss, Qs) {
+        return this.items.map(ss, Qs)
       }
-      filter(CC, DC) {
-        return this.items.filter(CC, DC)
+      filter(ss, Qs) {
+        return this.items.filter(ss, Qs)
       }
-      reduce(CC, DC) {
+      reduce(ss, Qs) {
         return this.items.reduce.apply(this.items, arguments)
       }
-      reduceRight(CC, DC) {
+      reduceRight(ss, Qs) {
         return this.items.reduceRight.apply(this.items, arguments)
       }
-      find(CC, DC) {
-        return this.items.find(CC, DC)
+      find(ss, Qs) {
+        return this.items.find(ss, Qs)
       }
-      findIndex(CC, DC) {
-        return this.items.findIndex(CC, DC)
+      findIndex(ss, Qs) {
+        return this.items.findIndex(ss, Qs)
       }
-      fill(CC, DC, lC) {
+      fill(ss, Qs, fs) {
         throw new Error("ArraySchema#fill() not implemented")
       }
-      copyWithin(CC, DC, lC) {
+      copyWithin(ss, Qs, fs) {
         throw new Error("ArraySchema#copyWithin() not implemented")
       }
       toString() {
@@ -4349,7 +4349,7 @@ export const modules = {
         return this.items[Symbol.iterator]()
       }
       static get[Symbol.species]() {
-        return oo
+        return KT
       } [Symbol.unscopables];
       entries() {
         return this.items.entries()
@@ -4360,118 +4360,118 @@ export const modules = {
       values() {
         return this.items.values()
       }
-      includes(CC, DC) {
-        return this.items.includes(CC, DC)
+      includes(ss, Qs) {
+        return this.items.includes(ss, Qs)
       }
-      flatMap(CC, DC) {
+      flatMap(ss, Qs) {
         throw new Error("ArraySchema#flatMap() is not supported.")
       }
-      flat(CC) {
+      flat(ss) {
         throw new Error("ArraySchema#flat() is not supported.")
       }
       findLast() {
         return this.items.findLast.apply(this.items, arguments)
       }
       findLastIndex() {
-        for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
+        for (var ss = arguments.length, Qs = new Array(ss), fs = 0; fs < ss; fs++) Qs[fs] = arguments[fs];
         return this.items.findLastIndex.apply(this.items, arguments)
       }
-      with(CC, DC) {
-        const lC = this.items.slice();
-        return CC < 0 && (CC += this.length), lC[CC] = DC, new oo(...lC)
+      with(ss, Qs) {
+        const fs = this.items.slice();
+        return ss < 0 && (ss += this.length), fs[ss] = Qs, new KT(...fs)
       }
       toReversed() {
         return this.items.slice().reverse()
       }
-      toSorted(CC) {
-        return this.items.slice().sort(CC)
+      toSorted(ss) {
+        return this.items.slice().sort(ss)
       }
-      toSpliced(CC, DC) {
-        for (var lC = arguments.length, oC = new Array(lC > 2 ? lC - 2 : 0), aC = 2; aC < lC; aC++) oC[aC - 2] = arguments[aC];
-        const PC = this.items.slice();
-        return PC.splice.apply(PC, arguments), PC
+      toSpliced(ss, Qs) {
+        for (var fs = arguments.length, Ts = new Array(fs > 2 ? fs - 2 : 0), ws = 2; ws < fs; ws++) Ts[ws - 2] = arguments[ws];
+        const Ds = this.items.slice();
+        return Ds.splice.apply(Ds, arguments), Ds
       }
       shuffle() {
-        return this.move((CC => {
-          let DC = this.items.length;
-          for (; 0 != DC;) {
-            let CC = Math.floor(Math.random() * DC);
-            DC--, [this[DC], this[CC]] = [this[CC], this[DC]]
+        return this.move((ss => {
+          let Qs = this.items.length;
+          for (; 0 != Qs;) {
+            let ss = Math.floor(Math.random() * Qs);
+            Qs--, [this[Qs], this[ss]] = [this[ss], this[Qs]]
           }
         }))
       }
-      move(CC) {
-        return this.isMovingItems = !0, CC(this), this.isMovingItems = !1, this
-      } [hC](CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const lC = this[iC] ?? this;
-        return DC || lC.deletedIndexes[CC] ? lC.items[CC] : lC.tmpItems[CC] || lC.items[CC]
-      } [kC](CC) {
-        const DC = this[iC] ?? this;
-        DC.items[CC] = void 0, DC._needsCompaction = !0
-      } [XC]() {
-        const CC = this.tmpItems;
-        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, CC), this.deletedIndexes.length = 0)
-      } [EC]() {
-        const CC = this[iC] ?? this;
-        CC._needsCompaction && (CC._needsCompaction = !1, CC.items = CC.items.filter((CC => void 0 !== CC)))
-      } [QC](CC, DC, lC) {
-        const oC = this[iC] ?? this,
-          aC = oC.items;
-        let PC = !1;
-        for (let AC = 0; AC < aC.length; AC++) {
-          const KC = aC[AC];
-          CC.has(AC) ? lC(KC) : (PC = !0, DC(KC, AC), oC[kC](AC))
+      move(ss) {
+        return this.isMovingItems = !0, ss(this), this.isMovingItems = !1, this
+      } [as](ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const fs = this[ys] ?? this;
+        return Qs || fs.deletedIndexes[ss] ? fs.items[ss] : fs.tmpItems[ss] || fs.items[ss]
+      } [Bs](ss) {
+        const Qs = this[ys] ?? this;
+        Qs.items[ss] = void 0, Qs._needsCompaction = !0
+      } [es]() {
+        const ss = this.tmpItems;
+        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, ss), this.deletedIndexes.length = 0)
+      } [Ns]() {
+        const ss = this[ys] ?? this;
+        ss._needsCompaction && (ss._needsCompaction = !1, ss.items = ss.items.filter((ss => void 0 !== ss)))
+      } [Os](ss, Qs, fs) {
+        const Ts = this[ys] ?? this,
+          ws = Ts.items;
+        let Ds = !1;
+        for (let Ks = 0; Ks < ws.length; Ks++) {
+          const ls = ws[Ks];
+          ss.has(Ks) ? fs(ls) : (Ds = !0, Qs(ls, Ks), Ts[Bs](Ks))
         }
-        PC && oC[EC]()
+        Ds && Ts[Ns]()
       }
       toArray() {
         return this.items.slice(0)
       }
       toJSON() {
-        return this.toArray().map((CC => "function" === typeof CC.toJSON ? CC.toJSON() : CC))
+        return this.toArray().map((ss => "function" === typeof ss.toJSON ? ss.toJSON() : ss))
       }
-      clone(CC) {
-        let DC;
-        return CC ? (DC = new oo, DC.push(...this.items)) : DC = new oo(...this.map((CC => CC[rC] ? CC.clone() : CC))), DC
+      clone(ss) {
+        let Qs;
+        return ss ? (Qs = new KT, Qs.push(...this.items)) : Qs = new KT(...this.map((ss => ss[As] ? ss.clone() : ss))), Qs
       }
     }
-    nD("array", {
-      constructor: oo
+    CQ("array", {
+      constructor: KT
     });
-    class ao {
+    class lT {
       keyByIndex = new Map;
       indexByKey = Object.create(null);
       nextIndex = 0;
       snapshots;
-      indexOf(CC) {
-        const DC = this.indexByKey[CC];
-        return void 0 === DC ? void 0 : DC
+      indexOf(ss) {
+        const Qs = this.indexByKey[ss];
+        return void 0 === Qs ? void 0 : Qs
       }
-      assign(CC) {
-        const DC = this.nextIndex++;
-        return this.indexByKey[CC] = DC, this.keyByIndex.set(DC, CC), DC
+      assign(ss) {
+        const Qs = this.nextIndex++;
+        return this.indexByKey[ss] = Qs, this.keyByIndex.set(Qs, ss), Qs
       }
-      snapshot(CC, DC) {
-        (this.snapshots ??= new Map).set(CC, DC)
+      snapshot(ss, Qs) {
+        (this.snapshots ??= new Map).set(ss, Qs)
       }
-      forgetSnapshot(CC) {
-        this.snapshots?.delete(CC)
+      forgetSnapshot(ss) {
+        this.snapshots?.delete(ss)
       }
-      snapshotAt(CC) {
-        return this.snapshots?.get(CC)
+      snapshotAt(ss) {
+        return this.snapshots?.get(ss)
       }
-      setIndex(CC, DC) {
-        this.keyByIndex.set(CC, DC), this.indexByKey[DC] = CC
+      setIndex(ss, Qs) {
+        this.keyByIndex.set(ss, Qs), this.indexByKey[Qs] = ss
       }
-      keyOf(CC) {
-        return this.keyByIndex.get(CC)
+      keyOf(ss) {
+        return this.keyByIndex.get(ss)
       }
       cleanupAfterEncode() {
         if (void 0 !== this.snapshots) {
-          for (const [CC] of this.snapshots) {
-            const DC = this.keyByIndex.get(CC);
-            void 0 !== DC && (delete this.indexByKey[DC], this.keyByIndex.delete(CC))
+          for (const [ss] of this.snapshots) {
+            const Qs = this.keyByIndex.get(ss);
+            void 0 !== Qs && (delete this.indexByKey[Qs], this.keyByIndex.delete(ss))
           }
           this.snapshots.clear()
         }
@@ -4480,25 +4480,25 @@ export const modules = {
         this.indexByKey = Object.create(null), this.keyByIndex.clear(), this.snapshots?.clear(), this.nextIndex = 0
       }
     }
-    class Po {
-      [rC];
-      [KC];
+    class FT {
+      [As];
+      [ls];
       childType;
-      [yC];
+      [Ms];
       $items = new Map;
-      journal = new ao;
+      journal = new lT;
       _stream;
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(CC) {
-        (this._stream ??= jD()).maxPerTick = CC
+      set maxPerTick(ss) {
+        (this._stream ??= ZQ()).maxPerTick = ss
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(CC) {
-        (this._stream ??= jD()).priority = CC
+      set priority(ss) {
+        (this._stream ??= ZQ()).priority = ss
       }
       get $indexes() {
         return this.journal.keyByIndex
@@ -4506,30 +4506,30 @@ export const modules = {
       get _collectionIndexes() {
         return this.journal.indexByKey
       }
-      static[vC] = Il;
-      static[bC] = zl;
-      static COLLECTION_KIND = Vl;
-      static[cC](CC, DC, lC) {
-        if (!lC || "string" === typeof CC[yC]) return !0;
-        const oC = CC[hC](DC) ?? CC.journal.snapshotAt(DC);
-        return lC.isChangeTreeVisible(oC[rC])
+      static[vs] = qf;
+      static[Us] = sT;
+      static COLLECTION_KIND = bf;
+      static[Hs](ss, Qs, fs) {
+        if (!fs || "string" === typeof ss[Ms]) return !0;
+        const Ts = ss[as](Qs) ?? ss.journal.snapshotAt(Qs);
+        return fs.isChangeTreeVisible(Ts[As])
       }
-      static is(CC) {
-        return void 0 !== CC.map
+      static is(ss) {
+        return void 0 !== ss.map
       }
-      constructor(CC) {
-        if (Object.defineProperty(this, rC, {
-            value: new Zl(this),
+      constructor(ss) {
+        if (Object.defineProperty(this, As, {
+            value: new rf(this),
             enumerable: !1,
             writable: !0
-          }), this[yC] = void 0, CC)
-          if (CC instanceof Map || CC instanceof Po) CC.forEach(((CC, DC) => this.set(DC, CC)));
+          }), this[Ms] = void 0, ss)
+          if (ss instanceof Map || ss instanceof FT) ss.forEach(((ss, Qs) => this.set(Qs, ss)));
           else
-            for (const DC in CC) this.set(DC, CC[DC])
+            for (const Qs in ss) this.set(Qs, ss[Qs])
       }
       static initializeForDecoder() {
-        const CC = Object.create(Po.prototype);
-        return CC.$items = new Map, CC.journal = new ao, CC[yC] = void 0, Tl(CC), CC
+        const ss = Object.create(FT.prototype);
+        return ss.$items = new Map, ss.journal = new lT, ss[Ms] = void 0, If(ss), ss
       } [Symbol.iterator]() {
         return this.$items[Symbol.iterator]()
       }
@@ -4537,61 +4537,61 @@ export const modules = {
         return this.$items[Symbol.toStringTag]
       }
       static get[Symbol.species]() {
-        return Po
+        return FT
       }
-      set(CC, DC) {
-        if (void 0 === DC || null === DC) throw new Error(`MapSchema#set('${CC}', ${DC}): trying to set ${DC} value on '${CC}'.`);
-        "object" === typeof DC && this[yC] && pl(DC, this[yC], this, CC), CC = CC.toString();
-        const lC = this[rC],
-          oC = void 0 !== DC[rC],
-          PC = this.journal;
-        let AC, KC = PC.indexOf(CC);
-        if (void 0 !== KC) {
-          AC = aC.REPLACE;
-          const lC = this.$items.get(CC);
-          if (lC === DC) return;
-          oC && (AC = aC.DELETE_AND_ADD, void 0 !== lC && lC[rC].root?.remove(lC[rC])), void 0 !== PC.snapshotAt(KC) && PC.forgetSnapshot(KC)
-        } else KC = PC.assign(CC), AC = aC.ADD;
-        return this.$items.set(CC, DC), AC === aC.ADD && lC.isStreamCollection ? void 0 !== lC.root && BD(this, lC.root, KC) : lC.change(KC, AC), oC && DC[rC].setParent(this, lC.root, KC), this
+      set(ss, Qs) {
+        if (void 0 === Qs || null === Qs) throw new Error(`MapSchema#set('${ss}', ${Qs}): trying to set ${Qs} value on '${ss}'.`);
+        "object" === typeof Qs && this[Ms] && TT(Qs, this[Ms], this, ss), ss = ss.toString();
+        const fs = this[As],
+          Ts = void 0 !== Qs[As],
+          Ds = this.journal;
+        let Ks, ls = Ds.indexOf(ss);
+        if (void 0 !== ls) {
+          Ks = ws.REPLACE;
+          const fs = this.$items.get(ss);
+          if (fs === Qs) return;
+          Ts && (Ks = ws.DELETE_AND_ADD, void 0 !== fs && fs[As].root?.remove(fs[As])), void 0 !== Ds.snapshotAt(ls) && Ds.forgetSnapshot(ls)
+        } else ls = Ds.assign(ss), Ks = ws.ADD;
+        return this.$items.set(ss, Qs), Ks === ws.ADD && fs.isStreamCollection ? void 0 !== fs.root && dQ(this, fs.root, ls) : fs.change(ls, Ks), Ts && Qs[As].setParent(this, fs.root, ls), this
       }
-      get(CC) {
-        return this.$items.get(CC)
+      get(ss) {
+        return this.$items.get(ss)
       }
-      getOrInsert(CC, DC) {
-        return this.$items.has(CC) ? this.$items.get(CC) : (this.set(CC, DC), DC)
+      getOrInsert(ss, Qs) {
+        return this.$items.has(ss) ? this.$items.get(ss) : (this.set(ss, Qs), Qs)
       }
-      getOrInsertComputed(CC, DC) {
-        if (this.$items.has(CC)) return this.$items.get(CC);
-        const lC = DC(CC);
-        return this.set(CC, lC), lC
+      getOrInsertComputed(ss, Qs) {
+        if (this.$items.has(ss)) return this.$items.get(ss);
+        const fs = Qs(ss);
+        return this.set(ss, fs), fs
       }
-      delete(CC) {
-        if (!this.$items.has(CC)) return !1;
-        const DC = this.journal.indexOf(CC),
-          lC = this.$items.get(CC),
-          oC = this[rC];
-        if (oC.isStreamCollection) {
-          const aC = oC.root;
-          let PC = !1;
-          return void 0 !== aC && (PC = sD(this, aC, this[KC], DC)), void 0 !== lC?.[rC] && aC?.remove(lC[rC]), this.$items.delete(CC), PC || this.journal.snapshot(DC, lC), !0
+      delete(ss) {
+        if (!this.$items.has(ss)) return !1;
+        const Qs = this.journal.indexOf(ss),
+          fs = this.$items.get(ss),
+          Ts = this[As];
+        if (Ts.isStreamCollection) {
+          const ws = Ts.root;
+          let Ds = !1;
+          return void 0 !== ws && (Ds = tQ(this, ws, this[ls], Qs)), void 0 !== fs?.[As] && ws?.remove(fs[As]), this.$items.delete(ss), Ds || this.journal.snapshot(Qs, fs), !0
         }
-        return this.journal.snapshot(DC, lC), oC.delete(DC), this.$items.delete(CC)
+        return this.journal.snapshot(Qs, fs), Ts.delete(Qs), this.$items.delete(ss)
       }
       clear() {
-        const CC = this[rC];
-        CC.discard(), CC.forEachChild(((DC, lC) => {
-          CC.root?.remove(DC)
-        })), this.journal.reset(), this.$items.clear(), CC.operation(aC.CLEAR)
-      } [RC]() {
-        const CC = this[rC];
-        if (CC.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
-        this.$items.forEach((CC => CC?.[RC]?.())), this.$items.clear(), this.journal.reset(), CC.recycle(), this[KC] = void 0
+        const ss = this[As];
+        ss.discard(), ss.forEachChild(((Qs, fs) => {
+          ss.root?.remove(Qs)
+        })), this.journal.reset(), this.$items.clear(), ss.operation(ws.CLEAR)
+      } [ns]() {
+        const ss = this[As];
+        if (ss.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
+        this.$items.forEach((ss => ss?.[ns]?.())), this.$items.clear(), this.journal.reset(), ss.recycle(), this[ls] = void 0
       }
-      has(CC) {
-        return this.$items.has(CC)
+      has(ss) {
+        return this.$items.has(ss)
       }
-      forEach(CC) {
-        this.$items.forEach(CC)
+      forEach(ss) {
+        this.$items.forEach(ss)
       }
       entries() {
         return this.$items.entries()
@@ -4606,69 +4606,69 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[rC].pause()
+        this[As].pause()
       }
       resumeTracking() {
-        this[rC].resume()
+        this[As].resume()
       }
-      untracked(CC) {
-        return this[rC].untracked(CC)
+      untracked(ss) {
+        return this[As].untracked(ss)
       }
       get isTrackingPaused() {
-        return this[rC].paused
+        return this[As].paused
       }
-      setIndex(CC, DC) {
-        this.journal.setIndex(CC, DC)
+      setIndex(ss, Qs) {
+        this.journal.setIndex(ss, Qs)
       }
-      getIndex(CC) {
-        return this.journal.keyOf(CC)
-      } [hC](CC) {
-        const DC = this.journal.keyOf(CC);
-        return void 0 !== DC ? this.$items.get(DC) : void 0
-      } [kC](CC) {
-        const DC = this.journal.keyOf(CC);
-        void 0 !== DC && (this.$items.delete(DC), this.journal.keyByIndex.delete(CC))
-      } [QC](CC, DC, lC) {
-        let oC = null;
-        if (this.$items.forEach(((aC, PC) => {
-            CC.has(PC) ? lC(aC) : ((oC ??= new Set).add(PC), DC(aC, PC))
-          })), null !== oC) {
-          oC.forEach((CC => {
-            this.$items.delete(CC), delete this.journal.indexByKey[CC]
+      getIndex(ss) {
+        return this.journal.keyOf(ss)
+      } [as](ss) {
+        const Qs = this.journal.keyOf(ss);
+        return void 0 !== Qs ? this.$items.get(Qs) : void 0
+      } [Bs](ss) {
+        const Qs = this.journal.keyOf(ss);
+        void 0 !== Qs && (this.$items.delete(Qs), this.journal.keyByIndex.delete(ss))
+      } [Os](ss, Qs, fs) {
+        let Ts = null;
+        if (this.$items.forEach(((ws, Ds) => {
+            ss.has(Ds) ? fs(ws) : ((Ts ??= new Set).add(Ds), Qs(ws, Ds))
+          })), null !== Ts) {
+          Ts.forEach((ss => {
+            this.$items.delete(ss), delete this.journal.indexByKey[ss]
           }));
-          const CC = [];
-          this.journal.keyByIndex.forEach(((DC, lC) => {
-            oC.has(DC) && CC.push(lC)
+          const ss = [];
+          this.journal.keyByIndex.forEach(((Qs, fs) => {
+            Ts.has(Qs) && ss.push(fs)
           }));
-          for (let DC = 0; DC < CC.length; DC++) this.journal.keyByIndex.delete(CC[DC])
+          for (let Qs = 0; Qs < ss.length; Qs++) this.journal.keyByIndex.delete(ss[Qs])
         }
-      } [XC]() {
+      } [es]() {
         this.journal.cleanupAfterEncode()
       }
-      _dropView(CC) {
-        dD(this, CC)
+      _dropView(ss) {
+        IQ(this, ss)
       }
       _unregister() {}
       toJSON() {
-        return Object.fromEntries(Array.from(this, (CC => {
-          let [DC, lC] = CC;
-          return [DC, "function" === typeof lC.toJSON ? lC.toJSON() : lC]
+        return Object.fromEntries(Array.from(this, (ss => {
+          let [Qs, fs] = ss;
+          return [Qs, "function" === typeof fs.toJSON ? fs.toJSON() : fs]
         })))
       }
-      clone(CC) {
-        let DC;
-        return CC ? DC = Object.assign(new Po, this) : (DC = new Po, this.forEach(((CC, lC) => {
-          CC[rC] ? DC.set(lC, CC.clone()) : DC.set(lC, CC)
-        }))), DC
+      clone(ss) {
+        let Qs;
+        return ss ? Qs = Object.assign(new FT, this) : (Qs = new FT, this.forEach(((ss, fs) => {
+          ss[As] ? Qs.set(fs, ss.clone()) : Qs.set(fs, ss)
+        }))), Qs
       }
     }
-    nD("map", {
-      constructor: Po
+    CQ("map", {
+      constructor: FT
     });
-    class Ao {
-      [rC];
-      [KC];
-      [yC];
+    class vT {
+      [As];
+      [ls];
+      [Ms];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4676,79 +4676,79 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(CC) {
-        (this._stream ??= jD()).maxPerTick = CC
+      set maxPerTick(ss) {
+        (this._stream ??= ZQ()).maxPerTick = ss
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(CC) {
-        (this._stream ??= jD()).priority = CC
+      set priority(ss) {
+        (this._stream ??= ZQ()).priority = ss
       }
-      static[vC] = el;
-      static[bC] = zl;
-      static COLLECTION_KIND = ml;
-      static[cC](CC, DC, lC) {
-        return !lC || "string" === typeof CC[yC] || lC.isChangeTreeVisible((CC[hC](DC) ?? CC.deletedItems[DC])[rC])
+      static[vs] = mf;
+      static[Us] = sT;
+      static COLLECTION_KIND = Rf;
+      static[Hs](ss, Qs, fs) {
+        return !fs || "string" === typeof ss[Ms] || fs.isChangeTreeVisible((ss[as](Qs) ?? ss.deletedItems[Qs])[As])
       }
-      static is(CC) {
-        return void 0 !== CC.collection
+      static is(ss) {
+        return void 0 !== ss.collection
       }
-      constructor(CC) {
-        Object.defineProperty(this, rC, {
-          value: new Zl(this),
+      constructor(ss) {
+        Object.defineProperty(this, As, {
+          value: new rf(this),
           enumerable: !1,
           writable: !0
-        }), this[yC] = void 0, CC && CC.forEach((CC => this.add(CC)))
+        }), this[Ms] = void 0, ss && ss.forEach((ss => this.add(ss)))
       }
       static initializeForDecoder() {
-        const CC = Object.create(Ao.prototype);
-        return CC.$items = new Map, CC.deletedItems = {}, CC.$refId = 0, CC[yC] = void 0, Tl(CC), CC
+        const ss = Object.create(vT.prototype);
+        return ss.$items = new Map, ss.deletedItems = {}, ss.$refId = 0, ss[Ms] = void 0, If(ss), ss
       }
-      add(CC) {
-        const DC = this.$refId++,
-          lC = this[rC];
-        return this.$items.set(DC, CC), lC.isStreamCollection ? void 0 !== lC.root && BD(this, lC.root, DC) : lC.change(DC), void 0 !== CC[rC] && CC[rC].setParent(this, lC.root, DC), DC
+      add(ss) {
+        const Qs = this.$refId++,
+          fs = this[As];
+        return this.$items.set(Qs, ss), fs.isStreamCollection ? void 0 !== fs.root && dQ(this, fs.root, Qs) : fs.change(Qs), void 0 !== ss[As] && ss[As].setParent(this, fs.root, Qs), Qs
       }
-      at(CC) {
-        const DC = Array.from(this.$items.keys())[CC];
-        return this.$items.get(DC)
+      at(ss) {
+        const Qs = Array.from(this.$items.keys())[ss];
+        return this.$items.get(Qs)
       }
       entries() {
         return this.$items.entries()
       }
-      delete(CC) {
-        const DC = this.$items.entries();
-        let lC, oC;
+      delete(ss) {
+        const Qs = this.$items.entries();
+        let fs, Ts;
         for (;
-          (oC = DC.next()) && !oC.done;)
-          if (CC === oC.value[1]) {
-            lC = oC.value[0];
+          (Ts = Qs.next()) && !Ts.done;)
+          if (ss === Ts.value[1]) {
+            fs = Ts.value[0];
             break
-          } if (void 0 === lC) return !1;
-        const aC = this[rC];
-        if (aC.isStreamCollection) {
-          const CC = aC.root,
-            DC = this.$items.get(lC);
-          return void 0 !== CC && sD(this, CC, this[KC], lC), void 0 !== DC?.[rC] && CC?.remove(DC[rC]), this.deletedItems[lC] = DC, this.$items.delete(lC)
+          } if (void 0 === fs) return !1;
+        const ws = this[As];
+        if (ws.isStreamCollection) {
+          const ss = ws.root,
+            Qs = this.$items.get(fs);
+          return void 0 !== ss && tQ(this, ss, this[ls], fs), void 0 !== Qs?.[As] && ss?.remove(Qs[As]), this.deletedItems[fs] = Qs, this.$items.delete(fs)
         }
-        return this.deletedItems[lC] = aC.delete(lC), this.$items.delete(lC)
+        return this.deletedItems[fs] = ws.delete(fs), this.$items.delete(fs)
       }
       clear() {
-        const CC = this[rC];
-        CC.discard(), CC.forEachChild(((DC, lC) => {
-          CC.root?.remove(DC)
-        })), this.$items.clear(), CC.operation(aC.CLEAR)
-      } [RC]() {
-        const CC = this[rC];
-        if (CC.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
-        this.$items.forEach((CC => CC?.[RC]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, CC.recycle(), this[KC] = void 0
+        const ss = this[As];
+        ss.discard(), ss.forEachChild(((Qs, fs) => {
+          ss.root?.remove(Qs)
+        })), this.$items.clear(), ss.operation(ws.CLEAR)
+      } [ns]() {
+        const ss = this[As];
+        if (ss.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
+        this.$items.forEach((ss => ss?.[ns]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, ss.recycle(), this[ls] = void 0
       }
-      has(CC) {
-        return Array.from(this.$items.values()).some((DC => DC === CC))
+      has(ss) {
+        return Array.from(this.$items.values()).some((Qs => Qs === ss))
       }
-      forEach(CC) {
-        this.$items.forEach(((DC, lC, oC) => CC(DC, lC, this)))
+      forEach(ss) {
+        this.$items.forEach(((Qs, fs, Ts) => ss(Qs, fs, this)))
       }
       values() {
         return this.$items.values()
@@ -4757,62 +4757,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[rC].pause()
+        this[As].pause()
       }
       resumeTracking() {
-        this[rC].resume()
+        this[As].resume()
       }
-      untracked(CC) {
-        return this[rC].untracked(CC)
+      untracked(ss) {
+        return this[As].untracked(ss)
       }
       get isTrackingPaused() {
-        return this[rC].paused
+        return this[As].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(CC, DC) {}
-      getIndex(CC) {
-        return CC
-      } [hC](CC) {
-        return this.$items.get(CC)
-      } [kC](CC) {
-        this.$items.delete(CC)
-      } [QC](CC, DC, lC) {
-        let oC = null;
-        if (this.$items.forEach(((aC, PC) => {
-            CC.has(PC) ? lC(aC) : ((oC ??= []).push(PC), DC(aC, PC))
-          })), null !== oC)
-          for (let aC = 0; aC < oC.length; aC++) this[kC](oC[aC])
-      } [XC]() {
-        for (const CC in this.deletedItems) delete this.deletedItems[CC]
+      setIndex(ss, Qs) {}
+      getIndex(ss) {
+        return ss
+      } [as](ss) {
+        return this.$items.get(ss)
+      } [Bs](ss) {
+        this.$items.delete(ss)
+      } [Os](ss, Qs, fs) {
+        let Ts = null;
+        if (this.$items.forEach(((ws, Ds) => {
+            ss.has(Ds) ? fs(ws) : ((Ts ??= []).push(Ds), Qs(ws, Ds))
+          })), null !== Ts)
+          for (let ws = 0; ws < Ts.length; ws++) this[Bs](Ts[ws])
+      } [es]() {
+        for (const ss in this.deletedItems) delete this.deletedItems[ss]
       }
-      _dropView(CC) {
-        dD(this, CC)
+      _dropView(ss) {
+        IQ(this, ss)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const CC = [];
-        return this.forEach(((DC, lC) => {
-          CC.push("function" === typeof DC.toJSON ? DC.toJSON() : DC)
-        })), CC
+        const ss = [];
+        return this.forEach(((Qs, fs) => {
+          ss.push("function" === typeof Qs.toJSON ? Qs.toJSON() : Qs)
+        })), ss
       }
-      clone(CC) {
-        let DC;
-        return CC ? DC = Object.assign(new Ao, this) : (DC = new Ao, this.forEach((CC => {
-          CC[rC] ? DC.add(CC.clone()) : DC.add(CC)
-        }))), DC
+      clone(ss) {
+        let Qs;
+        return ss ? Qs = Object.assign(new vT, this) : (Qs = new vT, this.forEach((ss => {
+          ss[As] ? Qs.add(ss.clone()) : Qs.add(ss)
+        }))), Qs
       }
     }
-    nD("collection", {
-      constructor: Ao
+    CQ("collection", {
+      constructor: vT
     });
-    class Ko {
-      [rC];
-      [KC];
-      [yC];
+    class UT {
+      [As];
+      [ls];
+      [Ms];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4820,81 +4820,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(CC) {
-        (this._stream ??= jD()).maxPerTick = CC
+      set maxPerTick(ss) {
+        (this._stream ??= ZQ()).maxPerTick = ss
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(CC) {
-        (this._stream ??= jD()).priority = CC
+      set priority(ss) {
+        (this._stream ??= ZQ()).priority = ss
       }
-      static[vC] = el;
-      static[bC] = zl;
-      static COLLECTION_KIND = Wl;
-      static[cC](CC, DC, lC) {
-        return !lC || "string" === typeof CC[yC] || lC.isVisible((CC[hC](DC) ?? CC.deletedItems[DC])[rC])
+      static[vs] = mf;
+      static[Us] = sT;
+      static COLLECTION_KIND = Xf;
+      static[Hs](ss, Qs, fs) {
+        return !fs || "string" === typeof ss[Ms] || fs.isVisible((ss[as](Qs) ?? ss.deletedItems[Qs])[As])
       }
-      static is(CC) {
-        return void 0 !== CC.set
+      static is(ss) {
+        return void 0 !== ss.set
       }
-      constructor(CC) {
-        Object.defineProperty(this, rC, {
-          value: new Zl(this),
+      constructor(ss) {
+        Object.defineProperty(this, As, {
+          value: new rf(this),
           enumerable: !1,
           writable: !0
-        }), this[yC] = void 0, CC && CC.forEach((CC => this.add(CC)))
+        }), this[Ms] = void 0, ss && ss.forEach((ss => this.add(ss)))
       }
       static initializeForDecoder() {
-        const CC = Object.create(Ko.prototype);
-        return CC.$items = new Map, CC.deletedItems = {}, CC.$refId = 0, CC[yC] = void 0, Tl(CC), CC
+        const ss = Object.create(UT.prototype);
+        return ss.$items = new Map, ss.deletedItems = {}, ss.$refId = 0, ss[Ms] = void 0, If(ss), ss
       }
-      add(CC) {
-        if (this.has(CC)) return !1;
-        const DC = this.$refId++,
-          lC = this[rC];
-        return this.$items.set(DC, CC), lC.isStreamCollection ? void 0 !== lC.root && BD(this, lC.root, DC) : lC.change(DC, aC.ADD), void 0 !== CC[rC] && CC[rC].setParent(this, lC.root, DC), DC
+      add(ss) {
+        if (this.has(ss)) return !1;
+        const Qs = this.$refId++,
+          fs = this[As];
+        return this.$items.set(Qs, ss), fs.isStreamCollection ? void 0 !== fs.root && dQ(this, fs.root, Qs) : fs.change(Qs, ws.ADD), void 0 !== ss[As] && ss[As].setParent(this, fs.root, Qs), Qs
       }
       entries() {
         return this.$items.entries()
       }
-      delete(CC) {
-        const DC = this.$items.entries();
-        let lC, oC;
+      delete(ss) {
+        const Qs = this.$items.entries();
+        let fs, Ts;
         for (;
-          (oC = DC.next()) && !oC.done;)
-          if (CC === oC.value[1]) {
-            lC = oC.value[0];
+          (Ts = Qs.next()) && !Ts.done;)
+          if (ss === Ts.value[1]) {
+            fs = Ts.value[0];
             break
-          } if (void 0 === lC) return !1;
-        const aC = this[rC];
-        if (aC.isStreamCollection) {
-          const CC = aC.root,
-            DC = this.$items.get(lC);
-          return void 0 !== CC && sD(this, CC, this[KC], lC), void 0 !== DC?.[rC] && CC?.remove(DC[rC]), this.deletedItems[lC] = DC, this.$items.delete(lC)
+          } if (void 0 === fs) return !1;
+        const ws = this[As];
+        if (ws.isStreamCollection) {
+          const ss = ws.root,
+            Qs = this.$items.get(fs);
+          return void 0 !== ss && tQ(this, ss, this[ls], fs), void 0 !== Qs?.[As] && ss?.remove(Qs[As]), this.deletedItems[fs] = Qs, this.$items.delete(fs)
         }
-        return this.deletedItems[lC] = aC.delete(lC), this.$items.delete(lC)
+        return this.deletedItems[fs] = ws.delete(fs), this.$items.delete(fs)
       }
       clear() {
-        const CC = this[rC];
-        CC.discard(), this.$items.clear(), CC.operation(aC.CLEAR)
-      } [RC]() {
-        const CC = this[rC];
-        if (CC.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
-        this.$items.forEach((CC => CC?.[RC]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, CC.recycle(), this[KC] = void 0
+        const ss = this[As];
+        ss.discard(), this.$items.clear(), ss.operation(ws.CLEAR)
+      } [ns]() {
+        const ss = this[As];
+        if (ss.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
+        this.$items.forEach((ss => ss?.[ns]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, ss.recycle(), this[ls] = void 0
       }
-      has(CC) {
-        const DC = this.$items.values();
-        let lC, oC = !1;
+      has(ss) {
+        const Qs = this.$items.values();
+        let fs, Ts = !1;
         for (;
-          (lC = DC.next()) && !lC.done;)
-          if (CC === lC.value) {
-            oC = !0;
+          (fs = Qs.next()) && !fs.done;)
+          if (ss === fs.value) {
+            Ts = !0;
             break
-          } return oC
+          } return Ts
       }
-      forEach(CC) {
-        this.$items.forEach(((DC, lC, oC) => CC(DC, lC, this)))
+      forEach(ss) {
+        this.$items.forEach(((Qs, fs, Ts) => ss(Qs, fs, this)))
       }
       values() {
         return this.$items.values()
@@ -4903,62 +4903,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[rC].pause()
+        this[As].pause()
       }
       resumeTracking() {
-        this[rC].resume()
+        this[As].resume()
       }
-      untracked(CC) {
-        return this[rC].untracked(CC)
+      untracked(ss) {
+        return this[As].untracked(ss)
       }
       get isTrackingPaused() {
-        return this[rC].paused
+        return this[As].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(CC, DC) {}
-      getIndex(CC) {
-        return CC
-      } [hC](CC) {
-        return this.$items.get(CC)
-      } [kC](CC) {
-        this.$items.delete(CC)
-      } [QC](CC, DC, lC) {
-        let oC = null;
-        if (this.$items.forEach(((aC, PC) => {
-            CC.has(PC) ? lC(aC) : ((oC ??= []).push(PC), DC(aC, PC))
-          })), null !== oC)
-          for (let aC = 0; aC < oC.length; aC++) this[kC](oC[aC])
-      } [XC]() {
-        for (const CC in this.deletedItems) delete this.deletedItems[CC]
+      setIndex(ss, Qs) {}
+      getIndex(ss) {
+        return ss
+      } [as](ss) {
+        return this.$items.get(ss)
+      } [Bs](ss) {
+        this.$items.delete(ss)
+      } [Os](ss, Qs, fs) {
+        let Ts = null;
+        if (this.$items.forEach(((ws, Ds) => {
+            ss.has(Ds) ? fs(ws) : ((Ts ??= []).push(Ds), Qs(ws, Ds))
+          })), null !== Ts)
+          for (let ws = 0; ws < Ts.length; ws++) this[Bs](Ts[ws])
+      } [es]() {
+        for (const ss in this.deletedItems) delete this.deletedItems[ss]
       }
-      _dropView(CC) {
-        dD(this, CC)
+      _dropView(ss) {
+        IQ(this, ss)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const CC = [];
-        return this.forEach(((DC, lC) => {
-          CC.push("function" === typeof DC.toJSON ? DC.toJSON() : DC)
-        })), CC
+        const ss = [];
+        return this.forEach(((Qs, fs) => {
+          ss.push("function" === typeof Qs.toJSON ? Qs.toJSON() : Qs)
+        })), ss
       }
-      clone(CC) {
-        let DC;
-        return CC ? DC = Object.assign(new Ko, this) : (DC = new Ko, this.forEach((CC => {
-          CC[rC] ? DC.add(CC.clone()) : DC.add(CC)
-        }))), DC
+      clone(ss) {
+        let Qs;
+        return ss ? Qs = Object.assign(new UT, this) : (Qs = new UT, this.forEach((ss => {
+          ss[As] ? Qs.add(ss.clone()) : Qs.add(ss)
+        }))), Qs
       }
     }
-    nD("set", {
-      constructor: Ko
+    CQ("set", {
+      constructor: UT
     });
-    class Lo {
-      [rC];
-      [KC];
-      [yC];
+    class HT {
+      [As];
+      [ls];
+      [Ms];
       $items = new Map;
       $nextPosition = 0;
       _itemIndex = new Map;
@@ -4966,81 +4966,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(CC) {
-        (this._stream ??= jD()).maxPerTick = CC
+      set maxPerTick(ss) {
+        (this._stream ??= ZQ()).maxPerTick = ss
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(CC) {
-        (this._stream ??= jD()).priority = CC
+      set priority(ss) {
+        (this._stream ??= ZQ()).priority = ss
       }
       static $isStream = !0;
-      static[vC] = el;
-      static[bC] = zl;
-      static COLLECTION_KIND = fl;
-      static[cC](CC, DC, lC) {
-        if (!lC) return !0;
-        const oC = CC[hC](DC);
-        return void 0 !== oC && lC.isVisible(oC[rC])
+      static[vs] = mf;
+      static[Us] = sT;
+      static COLLECTION_KIND = Pf;
+      static[Hs](ss, Qs, fs) {
+        if (!fs) return !0;
+        const Ts = ss[as](Qs);
+        return void 0 !== Ts && fs.isVisible(Ts[As])
       }
-      static is(CC) {
-        return CC && void 0 !== CC.stream
+      static is(ss) {
+        return ss && void 0 !== ss.stream
       }
       constructor() {
-        Object.defineProperty(this, rC, {
-          value: new Zl(this),
+        Object.defineProperty(this, As, {
+          value: new rf(this),
           enumerable: !1,
           writable: !0
-        }), this[yC] = void 0
+        }), this[Ms] = void 0
       }
       static initializeForDecoder() {
-        const CC = Object.create(Lo.prototype);
-        return CC.$items = new Map, CC.$nextPosition = 0, CC._itemIndex = new Map, CC[yC] = void 0, Tl(CC), CC
+        const ss = Object.create(HT.prototype);
+        return ss.$items = new Map, ss.$nextPosition = 0, ss._itemIndex = new Map, ss[Ms] = void 0, If(ss), ss
       }
-      add(CC) {
-        if (this._itemIndex.has(CC)) return -1;
-        const DC = this.$nextPosition++;
-        this.$items.set(DC, CC), this._itemIndex.set(CC, DC);
-        const lC = this[rC].root;
-        return void 0 !== CC[rC] && CC[rC].setParent(this, lC, DC), void 0 !== lC && BD(this, lC, DC), DC
+      add(ss) {
+        if (this._itemIndex.has(ss)) return -1;
+        const Qs = this.$nextPosition++;
+        this.$items.set(Qs, ss), this._itemIndex.set(ss, Qs);
+        const fs = this[As].root;
+        return void 0 !== ss[As] && ss[As].setParent(this, fs, Qs), void 0 !== fs && dQ(this, fs, Qs), Qs
       }
-      remove(CC) {
-        const DC = this._itemIndex.get(CC);
-        if (void 0 === DC) return !1;
-        this._itemIndex.delete(CC), this.$items.delete(DC);
-        const lC = this[rC].root;
-        return void 0 !== lC && (sD(this, lC, this[KC], DC), void 0 !== CC[rC] && lC.remove(CC[rC])), !0
+      remove(ss) {
+        const Qs = this._itemIndex.get(ss);
+        if (void 0 === Qs) return !1;
+        this._itemIndex.delete(ss), this.$items.delete(Qs);
+        const fs = this[As].root;
+        return void 0 !== fs && (tQ(this, fs, this[ls], Qs), void 0 !== ss[As] && fs.remove(ss[As])), !0
       }
-      has(CC) {
-        return this._itemIndex.has(CC)
+      has(ss) {
+        return this._itemIndex.has(ss)
       }
       clear() {
-        const CC = this[rC].root;
-        if (void 0 !== CC) {
-          ! function(CC, DC, lC) {
-            const oC = CC._stream;
-            if (void 0 !== oC) {
-              oC.broadcastPending.clear();
-              for (const CC of oC.sentBroadcast) oC.broadcastDeletes.add(CC);
-              oC.sentBroadcast.clear(), DC.forEachActiveView((CC => {
-                oC.pendingByView.get(CC.id)?.clear();
-                const DC = oC.sentByView.get(CC.id);
-                if (void 0 !== DC && DC.size > 0) {
-                  let oC = CC.changes.get(lC);
-                  void 0 === oC && (oC = new Map, CC.changes.set(lC, oC));
-                  for (const CC of DC) oC.set(CC, aC.DELETE);
-                  DC.clear()
+        const ss = this[As].root;
+        if (void 0 !== ss) {
+          ! function(ss, Qs, fs) {
+            const Ts = ss._stream;
+            if (void 0 !== Ts) {
+              Ts.broadcastPending.clear();
+              for (const ss of Ts.sentBroadcast) Ts.broadcastDeletes.add(ss);
+              Ts.sentBroadcast.clear(), Qs.forEachActiveView((ss => {
+                Ts.pendingByView.get(ss.id)?.clear();
+                const Qs = Ts.sentByView.get(ss.id);
+                if (void 0 !== Qs && Qs.size > 0) {
+                  let Ts = ss.changes.get(fs);
+                  void 0 === Ts && (Ts = new Map, ss.changes.set(fs, Ts));
+                  for (const ss of Qs) Ts.set(ss, ws.DELETE);
+                  Qs.clear()
                 }
               }))
             }
-          }(this, CC, this[KC]);
-          for (const DC of this.$items.values()) void 0 !== DC[rC] && CC.remove(DC[rC])
+          }(this, ss, this[ls]);
+          for (const Qs of this.$items.values()) void 0 !== Qs[As] && ss.remove(Qs[As])
         }
         this.$items.clear(), this._itemIndex.clear()
       }
-      forEach(CC) {
-        for (const [DC, lC] of this.$items) CC(lC, DC, this)
+      forEach(ss) {
+        for (const [Qs, fs] of this.$items) ss(fs, Qs, this)
       }
       values() {
         return this.$items.values()
@@ -5056,43 +5056,43 @@ export const modules = {
       get length() {
         return this.$items.size
       }
-      setIndex(CC, DC) {}
-      getIndex(CC) {
-        return CC
-      } [hC](CC) {
-        return this.$items.get(CC)
-      } [kC](CC) {
-        const DC = this.$items.get(CC);
-        void 0 !== DC && (this._itemIndex.delete(DC), this.$items.delete(CC))
-      } [QC]() {} [XC]() {}
+      setIndex(ss, Qs) {}
+      getIndex(ss) {
+        return ss
+      } [as](ss) {
+        return this.$items.get(ss)
+      } [Bs](ss) {
+        const Qs = this.$items.get(ss);
+        void 0 !== Qs && (this._itemIndex.delete(Qs), this.$items.delete(ss))
+      } [Os]() {} [es]() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const CC = [];
-        return this.forEach((DC => {
-          CC.push("function" === typeof DC?.toJSON ? DC.toJSON() : DC)
-        })), CC
+        const ss = [];
+        return this.forEach((Qs => {
+          ss.push("function" === typeof Qs?.toJSON ? Qs.toJSON() : Qs)
+        })), ss
       }
-      clone(CC) {
-        if (CC) {
-          return Object.assign(new Lo, this)
+      clone(ss) {
+        if (ss) {
+          return Object.assign(new HT, this)
         }
-        const DC = new Lo;
-        return DC.maxPerTick = this.maxPerTick, this.forEach((CC => {
-          DC.add("function" === typeof CC?.clone ? CC.clone() : CC)
-        })), DC
+        const Qs = new HT;
+        return Qs.maxPerTick = this.maxPerTick, this.forEach((ss => {
+          Qs.add("function" === typeof ss?.clone ? ss.clone() : ss)
+        })), Qs
       }
-      _dropView(CC) {
-        dD(this, CC)
+      _dropView(ss) {
+        IQ(this, ss)
       }
       _unregister() {}
     }
-    nD("stream", {
-      constructor: Lo
+    CQ("stream", {
+      constructor: HT
     });
-    class vo {
-      [nC] = !0;
+    class aT {
+      [Gs] = !0;
       _type;
       _default = void 0;
       _hasDefault = !1;
@@ -5106,14 +5106,14 @@ export const modules = {
       _optional = !1;
       _noSync = !1;
       _streamPriority = void 0;
-      constructor(CC) {
-        this._type = CC
+      constructor(ss) {
+        this._type = ss
       }
-      default (CC) {
-        return this._default = CC, this._hasDefault = !0, this
+      default (ss) {
+        return this._default = ss, this._hasDefault = !0, this
       }
-      view(CC) {
-        return this._view = CC ?? -1, this
+      view(ss) {
+        return this._view = ss ?? -1, this
       }
       unreliable() {
         return this._unreliable = !0, this
@@ -5128,16 +5128,16 @@ export const modules = {
         return this._noSync = !0, this
       }
       stream() {
-        const CC = this._type;
-        if (CC && "object" === typeof CC && void 0 !== CC.array) throw new Error(uD);
+        const ss = this._type;
+        if (ss && "object" === typeof ss && void 0 !== ss.array) throw new Error(hQ);
         return this._stream = !0, this
       }
-      priority(CC) {
-        return this._streamPriority = CC, this
+      priority(ss) {
+        return this._streamPriority = ss, this
       }
       deprecated() {
-        let CC = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._deprecated = !0, this._deprecatedThrows = CC, this
+        let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._deprecated = !0, this._deprecatedThrows = ss, this
       }
       optional() {
         return this._optional = !0, this
@@ -5161,135 +5161,135 @@ export const modules = {
       }
     }
 
-    function bo(CC) {
-      return null != CC && !0 === CC[nC]
+    function BT(ss) {
+      return null != ss && !0 === ss[Gs]
     }
 
-    function co(CC) {
-      return () => new vo(CC)
+    function OT(ss) {
+      return () => new aT(ss)
     }
 
-    function ho(CC) {
-      if (bo(CC)) {
-        const DC = CC._type;
-        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof DC?`use the type name instead: t.array("${DC}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
+    function AT(ss) {
+      if (BT(ss)) {
+        const Qs = ss._type;
+        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof Qs?`use the type name instead: t.array("${Qs}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
       }
-      return CC
+      return ss
     }
 
-    function ko(CC) {
-      return new vo({
-        quantized: ID(CC)
+    function MT(ss) {
+      return new aT({
+        quantized: xQ(ss)
       })
     }
-    const Qo = Object.freeze({
-        string: co("string"),
-        number: co("number"),
-        boolean: co("boolean"),
-        int8: co("int8"),
-        uint8: co("uint8"),
-        int16: co("int16"),
-        uint16: co("uint16"),
-        int32: co("int32"),
-        uint32: co("uint32"),
-        int64: co("int64"),
-        uint64: co("uint64"),
-        float32: co("float32"),
-        float64: co("float64"),
-        bigint64: co("bigint64"),
-        biguint64: co("biguint64"),
-        ref: CC => new vo(CC),
-        array: CC => new vo({
-          array: ho(CC)
+    const yT = Object.freeze({
+        string: OT("string"),
+        number: OT("number"),
+        boolean: OT("boolean"),
+        int8: OT("int8"),
+        uint8: OT("uint8"),
+        int16: OT("int16"),
+        uint16: OT("uint16"),
+        int32: OT("int32"),
+        uint32: OT("uint32"),
+        int64: OT("int64"),
+        uint64: OT("uint64"),
+        float32: OT("float32"),
+        float64: OT("float64"),
+        bigint64: OT("bigint64"),
+        biguint64: OT("biguint64"),
+        ref: ss => new aT(ss),
+        array: ss => new aT({
+          array: AT(ss)
         }),
-        map: CC => new vo({
-          map: ho(CC)
+        map: ss => new aT({
+          map: AT(ss)
         }),
-        set: CC => new vo({
-          set: ho(CC)
+        set: ss => new aT({
+          set: AT(ss)
         }),
-        collection: CC => new vo({
-          collection: ho(CC)
+        collection: ss => new aT({
+          collection: AT(ss)
         }),
-        stream: CC => {
-          const DC = new vo({
-            stream: ho(CC)
+        stream: ss => {
+          const Qs = new aT({
+            stream: AT(ss)
           });
-          return DC._stream = !0, DC
+          return Qs._stream = !0, Qs
         },
-        quantized: ko,
-        angle: CC => ko({
+        quantized: MT,
+        angle: ss => MT({
           min: 0,
           max: 2 * Math.PI,
           mode: "wrap",
-          bits: CC?.bits ?? 16
+          bits: ss?.bits ?? 16
         })
       }),
-      ro = -1;
+      eT = -1;
 
-    function yo(CC) {
-      return JD.register(CC), CC
+    function nT(ss) {
+      return EQ.register(ss), ss
     }
 
-    function io() {
-      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ro;
-      return function(DC, lC) {
-        const oC = GD.initialize(DC.constructor);
-        GD.setTag(oC, lC, CC)
+    function NT() {
+      let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : eT;
+      return function(Qs, fs) {
+        const Ts = RQ.initialize(Qs.constructor);
+        RQ.setTag(Ts, fs, ss)
       }
     }
 
-    function Xo(CC, DC) {
-      const lC = GD.initialize(CC.constructor);
-      GD.setUnreliable(lC, DC)
+    function cT(ss, Qs) {
+      const fs = RQ.initialize(ss.constructor);
+      RQ.setUnreliable(fs, Qs)
     }
 
-    function Ro(CC, DC) {
-      const lC = GD.initialize(CC.constructor);
-      GD.setPatchOnly(lC, DC)
+    function GT(ss, Qs) {
+      const fs = RQ.initialize(ss.constructor);
+      RQ.setPatchOnly(fs, Qs)
     }
 
-    function Eo(CC, DC) {
-      const lC = GD.initialize(CC.constructor);
-      GD.setFullStateOnly(lC, DC)
+    function jT(ss, Qs) {
+      const fs = RQ.initialize(ss.constructor);
+      RQ.setFullStateOnly(fs, Qs)
     }
 
-    function xo(CC, DC) {
-      return function(lC, oC) {
-        const aC = lC.constructor;
-        if (!CC) throw new Error(`${aC.name}: @type() reference provided for "${oC}" is undefined. Make sure you don't have any circular dependencies.`);
-        CC = VD(CC, `${aC.name}.${oC}`), JD.register(aC);
-        const PC = Object.getPrototypeOf(aC)[Symbol.metadata],
-          AC = GD.initialize(aC);
-        let KC = AC[oC];
-        if (void 0 !== AC[KC]) {
-          if (AC[KC].deprecated) return;
-          if (void 0 !== AC[KC].type) {
-            const CC = new Error(`@colyseus/schema: Duplicate '${oC}' definition on '${aC.name}'.\nCheck @type() annotation`);
-            throw new Error(`${CC.message} ${CC.stack.split("\n")[4].trim()}`)
+    function CT(ss, Qs) {
+      return function(fs, Ts) {
+        const ws = fs.constructor;
+        if (!ss) throw new Error(`${ws.name}: @type() reference provided for "${Ts}" is undefined. Make sure you don't have any circular dependencies.`);
+        ss = YQ(ss, `${ws.name}.${Ts}`), EQ.register(ws);
+        const Ds = Object.getPrototypeOf(ws)[Symbol.metadata],
+          Ks = RQ.initialize(ws);
+        let ls = Ks[Ts];
+        if (void 0 !== Ks[ls]) {
+          if (Ks[ls].deprecated) return;
+          if (void 0 !== Ks[ls].type) {
+            const ss = new Error(`@colyseus/schema: Duplicate '${Ts}' definition on '${ws.name}'.\nCheck @type() annotation`);
+            throw new Error(`${ss.message} ${ss.stack.split("\n")[4].trim()}`)
           }
-        } else KC = AC[SC] ?? (PC && PC[SC]) ?? -1, KC++;
-        if (DC && DC.manual) GD.addField(AC, KC, oC, CC, {
+        } else ls = Ks[Zs] ?? (Ds && Ds[Zs]) ?? -1, ls++;
+        if (Qs && Qs.manual) RQ.addField(Ks, ls, Ts, ss, {
           enumerable: !0,
           configurable: !0,
           writable: !0
         });
         else {
           const {
-            complexTypeKlass: DC,
-            childType: lC
-          } = OD(CC);
-          GD.addField(AC, KC, oC, CC, wo(oC, KC, lC, DC))
+            complexTypeKlass: Qs,
+            childType: fs
+          } = zQ(ss);
+          RQ.addField(Ks, ls, Ts, ss, hT(Ts, ls, fs, Qs))
         }
-        AC[wC][oC] && Object.defineProperty(lC, oC, AC[wC][oC]), ("string" === typeof CC || eD(CC)) && (AC[jC] || Object.defineProperty(AC, jC, {
+        Ks[Cs][Ts] && Object.defineProperty(fs, Ts, Ks[Cs][Ts]), ("string" === typeof ss || qQ(ss)) && (Ks[hs] || Object.defineProperty(Ks, hs, {
           value: [],
           enumerable: !1,
           configurable: !0,
           writable: !0
-        }), AC[jC][KC] = "string" === typeof CC ? DD[CC] : FD(CC.quantized))
+        }), Ks[hs][ls] = "string" === typeof ss ? TQ[ss] : VQ(ss.quantized))
       }
     }
-    const no = {
+    const kT = {
       number: "number",
       int8: "number",
       uint8: "number",
@@ -5307,432 +5307,432 @@ export const modules = {
       boolean: "boolean"
     };
 
-    function wo(CC, DC, lC, oC) {
-      let PC;
-      return PC = oC ? function(CC, DC, lC, oC) {
-        const PC = oC.constructor === oo,
-          AC = oC.constructor === Po;
-        return function(CC) {
-          const oC = this[xC],
-            KC = oC[DC];
-          if (CC !== KC) {
-            if (void 0 !== CC && null !== CC) {
-              if (!PC || CC instanceof oo)
-                if (!AC || CC instanceof Po) CC[yC] = lC;
+    function hT(ss, Qs, fs, Ts) {
+      let Ds;
+      return Ds = Ts ? function(ss, Qs, fs, Ts) {
+        const Ds = Ts.constructor === KT,
+          Ks = Ts.constructor === FT;
+        return function(ss) {
+          const Ts = this[cs],
+            ls = Ts[Qs];
+          if (ss !== ls) {
+            if (void 0 !== ss && null !== ss) {
+              if (!Ds || ss instanceof KT)
+                if (!Ks || ss instanceof FT) ss[Ms] = fs;
                 else {
-                  const DC = new Po;
-                  if (DC[yC] = lC, CC instanceof Map) CC.forEach(((CC, lC) => DC.set(lC, CC)));
+                  const Qs = new FT;
+                  if (Qs[Ms] = fs, ss instanceof Map) ss.forEach(((ss, fs) => Qs.set(fs, ss)));
                   else
-                    for (const lC in CC) DC.set(lC, CC[lC]);
-                  CC = DC
+                    for (const fs in ss) Qs.set(fs, ss[fs]);
+                  ss = Qs
                 }
               else {
-                const DC = new oo;
-                DC[yC] = lC, DC.push(...CC), CC = DC
+                const Qs = new KT;
+                Qs[Ms] = fs, Qs.push(...ss), ss = Qs
               }
-              const oC = this[rC],
-                vC = this.constructor;
-              void 0 !== KC && null !== KC && KC[rC] ? (oC.root?.remove(KC[rC]), vC[LC](oC, DC, aC.DELETE_AND_ADD)) : vC[LC](oC, DC, aC.ADD), CC[rC]?.setParent(this, oC.root, DC)
-            } else void 0 !== KC && null !== KC && this[rC].delete(DC);
-            oC[DC] = CC
+              const Ts = this[As],
+                vs = this.constructor;
+              void 0 !== ls && null !== ls && ls[As] ? (Ts.root?.remove(ls[As]), vs[Fs](Ts, Qs, ws.DELETE_AND_ADD)) : vs[Fs](Ts, Qs, ws.ADD), ss[As]?.setParent(this, Ts.root, Qs)
+            } else void 0 !== ls && null !== ls && this[As].delete(Qs);
+            Ts[Qs] = ss
           }
         }
-      }(0, DC, lC, oC) : "string" === typeof lC ? function(CC, DC, lC) {
-        const oC = no[lC],
-          PC = "string" === lC,
-          AC = "boolean" === lC;
-        return function(lC) {
-          const KC = this[xC],
-            vC = KC[DC];
-          if (lC !== vC) {
-            if (void 0 !== lC && null !== lC) {
-              if (!AC && void 0 !== oC && typeof lC !== oC && (!PC || null !== lC)) {
-                const DC = lC && lC.constructor ? ` (${lC.constructor.name})` : "";
-                throw new Nl(`a '${oC}' was expected, but '${JSON.stringify(lC)}'${DC} was provided in ${this.constructor.name}#${CC}`)
+      }(0, Qs, fs, Ts) : "string" === typeof fs ? function(ss, Qs, fs) {
+        const Ts = kT[fs],
+          Ds = "string" === fs,
+          Ks = "boolean" === fs;
+        return function(fs) {
+          const ls = this[cs],
+            vs = ls[Qs];
+          if (fs !== vs) {
+            if (void 0 !== fs && null !== fs) {
+              if (!Ks && void 0 !== Ts && typeof fs !== Ts && (!Ds || null !== fs)) {
+                const Qs = fs && fs.constructor ? ` (${fs.constructor.name})` : "";
+                throw new fT(`a '${Ts}' was expected, but '${JSON.stringify(fs)}'${Qs} was provided in ${this.constructor.name}#${ss}`)
               }
-              this.constructor[LC](this[rC], DC, aC.ADD)
-            } else void 0 !== vC && null !== vC && this[rC].delete(DC);
-            KC[DC] = lC
+              this.constructor[Fs](this[As], Qs, ws.ADD)
+            } else void 0 !== vs && null !== vs && this[As].delete(Qs);
+            ls[Qs] = fs
           }
         }
-      }(CC, DC, lC) : eD(lC) ? function(CC, DC, lC) {
-        return function(oC) {
-          const PC = this[xC],
-            AC = PC[DC];
-          if (void 0 !== oC && null !== oC) {
-            if ("number" !== typeof oC) throw new Nl(`a 'number' was expected, but '${JSON.stringify(oC)}' was provided in ${this.constructor.name}#${CC}`);
-            if ((oC = tD(lC, qD(lC, oC))) === AC) return;
-            this.constructor[LC](this[rC], DC, aC.ADD)
+      }(ss, Qs, fs) : qQ(fs) ? function(ss, Qs, fs) {
+        return function(Ts) {
+          const Ds = this[cs],
+            Ks = Ds[Qs];
+          if (void 0 !== Ts && null !== Ts) {
+            if ("number" !== typeof Ts) throw new fT(`a 'number' was expected, but '${JSON.stringify(Ts)}' was provided in ${this.constructor.name}#${ss}`);
+            if ((Ts = iQ(fs, mQ(fs, Ts))) === Ks) return;
+            this.constructor[Fs](this[As], Qs, ws.ADD)
           } else {
-            if (oC === AC) return;
-            void 0 !== AC && null !== AC && this[rC].delete(DC)
+            if (Ts === Ks) return;
+            void 0 !== Ks && null !== Ks && this[As].delete(Qs)
           }
-          PC[DC] = oC
+          Ds[Qs] = Ts
         }
-      }(CC, DC, lC.quantized) : function(CC, DC, lC) {
-        return function(oC) {
-          const PC = this[xC],
-            AC = PC[DC];
-          if (oC !== AC) {
-            if (void 0 !== oC && null !== oC) {
-              pl(oC, lC, this, CC);
-              const PC = this[rC],
-                KC = this.constructor;
-              void 0 !== AC && null !== AC && AC[rC] ? (PC.root?.remove(AC[rC]), KC[LC](PC, DC, aC.DELETE_AND_ADD)) : KC[LC](PC, DC, aC.ADD), oC[rC]?.setParent(this, PC.root, DC)
-            } else void 0 !== AC && null !== AC && this[rC].delete(DC);
-            PC[DC] = oC
+      }(ss, Qs, fs.quantized) : function(ss, Qs, fs) {
+        return function(Ts) {
+          const Ds = this[cs],
+            Ks = Ds[Qs];
+          if (Ts !== Ks) {
+            if (void 0 !== Ts && null !== Ts) {
+              TT(Ts, fs, this, ss);
+              const Ds = this[As],
+                ls = this.constructor;
+              void 0 !== Ks && null !== Ks && Ks[As] ? (Ds.root?.remove(Ks[As]), ls[Fs](Ds, Qs, ws.DELETE_AND_ADD)) : ls[Fs](Ds, Qs, ws.ADD), Ts[As]?.setParent(this, Ds.root, Qs)
+            } else void 0 !== Ks && null !== Ks && this[As].delete(Qs);
+            Ds[Qs] = Ts
           }
         }
-      }(CC, DC, lC), {
+      }(ss, Qs, fs), {
         get: function() {
-          return this[xC][DC]
+          return this[cs][Qs]
         },
-        set: PC,
+        set: Ds,
         enumerable: !0,
         configurable: !0
       }
     }
 
-    function uo() {
-      let CC = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      return function(DC, lC) {
-        const oC = GD.initialize(DC.constructor);
-        GD.setDeprecated(oC, lC), CC && (oC[wC] ??= {}, oC[wC][lC] = {
+    function ZT() {
+      let ss = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      return function(Qs, fs) {
+        const Ts = RQ.initialize(Qs.constructor);
+        RQ.setDeprecated(Ts, fs), ss && (Ts[Cs] ??= {}, Ts[Cs][fs] = {
           get: function() {
-            throw new Error(`${lC} is deprecated.`)
+            throw new Error(`${fs} is deprecated.`)
           },
-          set: function(CC) {},
+          set: function(ss) {},
           enumerable: !1,
           configurable: !0
-        }, Object.defineProperty(DC, lC, oC[wC][lC]))
+        }, Object.defineProperty(Qs, fs, Ts[Cs][fs]))
       }
     }
-    let jo = !1;
+    let LT = !1;
 
-    function So(CC, DC, lC) {
-      jo || (jo = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
-      for (let oC in DC) xo(DC[oC], lC)(CC.prototype, oC);
-      return CC
+    function dT(ss, Qs, fs) {
+      LT || (LT = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
+      for (let Ts in Qs) CT(Qs[Ts], fs)(ss.prototype, Ts);
+      return ss
     }
 
-    function Bo(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Zo;
-      if (null == CC || "object" !== typeof CC) throw new Error(`schema(): first argument must be a fields object (got ${typeof CC}).`);
-      const oC = {},
-        aC = {},
-        PC = {},
-        AC = {},
-        KC = (CC, DC) => {
-          if (DC.hasDefault)((CC, DC) => {
-            "function" === typeof DC ? AC[CC] = DC : DC && "function" === typeof DC.clone ? AC[CC] = () => DC.clone() : PC[CC] = DC
-          })(CC, DC.default);
-          else if (!DC.optional) {
-            const lC = function(CC) {
-              if (CC && "object" === typeof CC) {
-                if (void 0 !== CC.array) return () => new oo;
-                if (void 0 !== CC.map) return () => new Po;
-                if (void 0 !== CC.set) return () => new Ko;
-                if (void 0 !== CC.collection) return () => new Ao;
-                if (void 0 !== CC.stream) return () => new Lo
-              } else if ("function" === typeof CC && Zo.is(CC) && (!CC.prototype.initialize || 0 === CC.prototype.initialize.length)) return () => new CC
-            }(DC.type);
-            lC && (AC[CC] = lC)
+    function tT(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rT;
+      if (null == ss || "object" !== typeof ss) throw new Error(`schema(): first argument must be a fields object (got ${typeof ss}).`);
+      const Ts = {},
+        ws = {},
+        Ds = {},
+        Ks = {},
+        ls = (ss, Qs) => {
+          if (Qs.hasDefault)((ss, Qs) => {
+            "function" === typeof Qs ? Ks[ss] = Qs : Qs && "function" === typeof Qs.clone ? Ks[ss] = () => Qs.clone() : Ds[ss] = Qs
+          })(ss, Qs.default);
+          else if (!Qs.optional) {
+            const fs = function(ss) {
+              if (ss && "object" === typeof ss) {
+                if (void 0 !== ss.array) return () => new KT;
+                if (void 0 !== ss.map) return () => new FT;
+                if (void 0 !== ss.set) return () => new UT;
+                if (void 0 !== ss.collection) return () => new vT;
+                if (void 0 !== ss.stream) return () => new HT
+              } else if ("function" === typeof ss && rT.is(ss) && (!ss.prototype.initialize || 0 === ss.prototype.initialize.length)) return () => new ss
+            }(Qs.type);
+            fs && (Ks[ss] = fs)
           }
         },
-        LC = {},
-        vC = [],
-        bC = [],
-        cC = {},
-        hC = [],
-        kC = [],
-        QC = {},
-        rC = [];
-      for (const xC in CC) {
-        const lC = CC[xC],
-          PC = `schema(${DC?`'${DC}'`:""}): field '${xC}'`;
-        if (bo(lC)) {
-          const CC = lC.toDefinition();
-          if (CC.noSync) {
-            if (void 0 !== CC.view || CC.unreliable || CC.patchOnly || CC.fullStateOnly || CC.stream) throw new Error(`${PC} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
-            KC(xC, CC);
+        Fs = {},
+        vs = [],
+        Us = [],
+        Hs = {},
+        as = [],
+        Bs = [],
+        Os = {},
+        As = [];
+      for (const cs in ss) {
+        const fs = ss[cs],
+          Ds = `schema(${Qs?`'${Qs}'`:""}): field '${cs}'`;
+        if (BT(fs)) {
+          const ss = fs.toDefinition();
+          if (ss.noSync) {
+            if (void 0 !== ss.view || ss.unreliable || ss.patchOnly || ss.fullStateOnly || ss.stream) throw new Error(`${Ds} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
+            ls(cs, ss);
             continue
           }
-          if (CC.patchOnly && CC.fullStateOnly) throw new Error(`${PC} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
-          const DC = VD(CC.type, PC);
-          if ("function" === typeof DC && !Zo.is(DC)) throw new Error(`${PC} is a synced ref to non-Schema class '${DC.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
-          oC[xC] = DC, void 0 !== CC.view && (LC[xC] = CC.view), CC.unreliable && vC.push(xC), CC.patchOnly && bC.push(xC), CC.deprecated && (cC[xC] = CC.deprecatedThrows), CC.fullStateOnly && hC.push(xC), CC.stream && kC.push(xC), void 0 !== CC.streamPriority && (QC[xC] = CC.streamPriority), CC.optional && rC.push(xC), KC(xC, CC)
+          if (ss.patchOnly && ss.fullStateOnly) throw new Error(`${Ds} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
+          const Qs = YQ(ss.type, Ds);
+          if ("function" === typeof Qs && !rT.is(Qs)) throw new Error(`${Ds} is a synced ref to non-Schema class '${Qs.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
+          Ts[cs] = Qs, void 0 !== ss.view && (Fs[cs] = ss.view), ss.unreliable && vs.push(cs), ss.patchOnly && Us.push(cs), ss.deprecated && (Hs[cs] = ss.deprecatedThrows), ss.fullStateOnly && as.push(cs), ss.stream && Bs.push(cs), void 0 !== ss.streamPriority && (Os[cs] = ss.streamPriority), ss.optional && As.push(cs), ls(cs, ss)
         } else {
-          if ("function" !== typeof lC) throw new Error(`${PC} must be a t.* builder, Schema subclass, or method (got ${typeof lC}).`);
-          Zo.is(lC) ? (oC[xC] = lC, lC.prototype.initialize && 0 !== lC.prototype.initialize.length || (AC[xC] = () => new lC)) : aC[xC] = lC
+          if ("function" !== typeof fs) throw new Error(`${Ds} must be a t.* builder, Schema subclass, or method (got ${typeof fs}).`);
+          rT.is(fs) ? (Ts[cs] = fs, fs.prototype.initialize && 0 !== fs.prototype.initialize.length || (Ks[cs] = () => new fs)) : ws[cs] = fs
         }
       }
-      const yC = CC => {
-          for (const DC in PC) CC[DC] = PC[DC];
-          for (const DC in AC) CC[DC] = AC[DC]()
+      const Ms = ss => {
+          for (const Qs in Ds) ss[Qs] = Ds[Qs];
+          for (const Qs in Ks) ss[Qs] = Ks[Qs]()
         },
-        iC = () => {
-          const CC = {};
-          return yC(CC), CC
+        ys = () => {
+          const ss = {};
+          return Ms(ss), ss
         },
-        XC = "function" === typeof aC.initialize,
-        RC = aC.initialize ?? lC._initialize,
-        EC = class extends lC {
+        es = "function" === typeof ws.initialize,
+        ns = ws.initialize ?? fs._initialize,
+        Ns = class extends fs {
           constructor() {
-            for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
-            const aC = DC[0];
-            void 0 === aC ? (super(), yC(this)) : super(Object.assign(iC(), XC ? (CC => {
-              const DC = Object.keys(oC),
-                lC = {};
-              for (const oC in CC) DC.includes(oC) || (lC[oC] = CC[oC]);
-              return lC
-            })(aC) : aC)), RC && new.target === EC && RC.apply(this, DC)
+            for (var ss = arguments.length, Qs = new Array(ss), fs = 0; fs < ss; fs++) Qs[fs] = arguments[fs];
+            const ws = Qs[0];
+            void 0 === ws ? (super(), Ms(this)) : super(Object.assign(ys(), es ? (ss => {
+              const Qs = Object.keys(Ts),
+                fs = {};
+              for (const Ts in ss) Qs.includes(Ts) || (fs[Ts] = ss[Ts]);
+              return fs
+            })(ws) : ws)), ns && new.target === Ns && ns.apply(this, Qs)
           }
         };
-      DC && Object.defineProperty(EC, "name", {
-        value: DC
-      }), GD.setFields(EC, oC), EC._getDefaultValues = iC, EC._initialize = RC, Object.assign(EC.prototype, aC);
-      for (const xC in LC) io(LC[xC])(EC.prototype, xC);
-      for (const xC of vC) Xo(EC.prototype, xC);
-      for (const xC of bC) Ro(EC.prototype, xC);
-      for (const xC in cC) uo(cC[xC])(EC.prototype, xC);
-      if (hC.length > 0 || kC.length > 0) {
-        const CC = EC[Symbol.metadata];
-        for (const DC of hC) GD.setFullStateOnly(CC, DC);
-        for (const DC of kC) GD.setStream(CC, DC);
-        for (const DC in QC) GD.setStreamPriority(CC, DC, QC[DC])
+      Qs && Object.defineProperty(Ns, "name", {
+        value: Qs
+      }), RQ.setFields(Ns, Ts), Ns._getDefaultValues = ys, Ns._initialize = ns, Object.assign(Ns.prototype, ws);
+      for (const cs in Fs) NT(Fs[cs])(Ns.prototype, cs);
+      for (const cs of vs) cT(Ns.prototype, cs);
+      for (const cs of Us) GT(Ns.prototype, cs);
+      for (const cs in Hs) ZT(Hs[cs])(Ns.prototype, cs);
+      if (as.length > 0 || Bs.length > 0) {
+        const ss = Ns[Symbol.metadata];
+        for (const Qs of as) RQ.setFullStateOnly(ss, Qs);
+        for (const Qs of Bs) RQ.setStream(ss, Qs);
+        for (const Qs in Os) RQ.setStreamPriority(ss, Qs, Os[Qs])
       }
-      if (rC.length > 0) {
-        const CC = EC[Symbol.metadata];
-        for (const DC of rC) CC[CC[DC]].optional = !0
+      if (As.length > 0) {
+        const ss = Ns[Symbol.metadata];
+        for (const Qs of As) ss[ss[Qs]].optional = !0
       }
-      return EC.extend = (CC, DC) => Bo(CC, DC, EC), EC
+      return Ns.extend = (ss, Qs) => tT(ss, Qs, Ns), Ns
     }
 
-    function so(CC) {
-      const DC = CC[rC].root,
-        lC = {
+    function JT(ss) {
+      const Qs = ss[As].root,
+        fs = {
           ops: {},
           refs: []
         };
-      let oC = DC.changes.next;
-      for (; oC;) {
-        const CC = oC.changeTree;
-        void 0 !== CC ? (lC.refs.push(`refId#${CC.ref[KC]}`), CC.forEach(((CC, DC) => {
-          if (CC < 0 || !DC) return;
-          const oC = aC[DC];
-          lC.ops[oC] || (lC.ops[oC] = 0), lC.ops[oC]++
-        })), oC = oC.next) : oC = oC.next
+      let Ts = Qs.changes.next;
+      for (; Ts;) {
+        const ss = Ts.changeTree;
+        void 0 !== ss ? (fs.refs.push(`refId#${ss.ref[ls]}`), ss.forEach(((ss, Qs) => {
+          if (ss < 0 || !Qs) return;
+          const Ts = ws[Qs];
+          fs.ops[Ts] || (fs.ops[Ts] = 0), fs.ops[Ts]++
+        })), Ts = Ts.next) : Ts = Ts.next
       }
-      return lC
+      return fs
     }
-    class Zo {
-      static[vC] = Ml;
-      static[bC] = gl;
-      [KC];
-      [xC];
-      static initialize(CC) {
-        Object.defineProperty(CC, rC, {
-          value: new Zl(CC),
+    class rT {
+      static[vs] = xf;
+      static[Us] = Sf;
+      [ls];
+      [cs];
+      static initialize(ss) {
+        Object.defineProperty(ss, As, {
+          value: new rf(ss),
           enumerable: !1,
           writable: !0
-        }), CC[xC] = []
+        }), ss[cs] = []
       }
       static initializeForDecoder() {
-        const CC = Object.create(this.prototype);
-        return Tl(CC), CC[xC] = [], CC
+        const ss = Object.create(this.prototype);
+        return If(ss), ss[cs] = [], ss
       }
-      static reset(CC) {
-        const DC = CC?.[rC];
-        if (void 0 === DC || "function" !== typeof DC.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
-        if (void 0 !== DC.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${CC.constructor.name}) with multiple parents.`);
-        CC[RC]()
-      } [RC]() {
-        const CC = this.constructor[Symbol.metadata],
-          DC = CC?.[BC] ?? [],
-          lC = this[xC];
-        for (let oC = 0; oC < DC.length; oC++) {
-          const CC = lC[DC[oC]];
-          CC?.[RC]?.()
+      static reset(ss) {
+        const Qs = ss?.[As];
+        if (void 0 === Qs || "function" !== typeof Qs.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
+        if (void 0 !== Qs.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${ss.constructor.name}) with multiple parents.`);
+        ss[ns]()
+      } [ns]() {
+        const ss = this.constructor[Symbol.metadata],
+          Qs = ss?.[Ls] ?? [],
+          fs = this[cs];
+        for (let Ts = 0; Ts < Qs.length; Ts++) {
+          const ss = fs[Qs[Ts]];
+          ss?.[ns]?.()
         }
-        this[rC].recycle(), this[KC] = void 0
+        this[As].recycle(), this[ls] = void 0
       }
-      static is(CC) {
-        const DC = CC[Symbol.metadata];
-        return "object" === typeof DC && null !== DC
+      static is(ss) {
+        const Qs = ss[Symbol.metadata];
+        return "object" === typeof Qs && null !== Qs
       }
-      static isSchema(CC) {
-        return "function" === typeof CC?.assign
+      static isSchema(ss) {
+        return "function" === typeof ss?.assign
       }
-      static[LC](CC, DC) {
-        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aC.ADD;
-        CC.change(DC, lC)
+      static[Fs](ss, Qs) {
+        let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ws.ADD;
+        ss.change(Qs, fs)
       }
-      static[cC](CC, DC, lC) {
-        const oC = CC.constructor[Symbol.metadata],
-          aC = oC[DC]?.tag;
-        return void 0 === lC ? void 0 === aC : void 0 === aC || (aC === ro ? lC.isChangeTreeVisible(CC[rC]) : lC.hasTagOnTree(CC[rC], aC))
+      static[Hs](ss, Qs, fs) {
+        const Ts = ss.constructor[Symbol.metadata],
+          ws = Ts[Qs]?.tag;
+        return void 0 === fs ? void 0 === ws : void 0 === ws || (ws === eT ? fs.isChangeTreeVisible(ss[As]) : fs.hasTagOnTree(ss[As], ws))
       }
-      constructor(CC) {
-        Zo.initialize(this), CC && Zo.assignProps(this, CC)
+      constructor(ss) {
+        rT.initialize(this), ss && rT.assignProps(this, ss)
       }
-      assign(CC) {
-        return Zo.assignProps(this, CC), this
+      assign(ss) {
+        return rT.assignProps(this, ss), this
       }
-      static assignProps(CC, DC) {
-        const lC = CC.constructor[Symbol.metadata];
-        if (lC && void 0 !== lC[SC])
-          for (let aC = 0; aC <= lC[SC]; aC++) {
-            const oC = lC[aC];
-            if (!oC) continue;
-            const PC = DC[oC.name];
-            void 0 !== PC && (CC[oC.name] = PC)
+      static assignProps(ss, Qs) {
+        const fs = ss.constructor[Symbol.metadata];
+        if (fs && void 0 !== fs[Zs])
+          for (let ws = 0; ws <= fs[Zs]; ws++) {
+            const Ts = fs[ws];
+            if (!Ts) continue;
+            const Ds = Qs[Ts.name];
+            void 0 !== Ds && (ss[Ts.name] = Ds)
           }
-        const oC = Object.keys(DC);
-        for (let aC = 0; aC < oC.length; aC++) {
-          const PC = oC[aC];
-          lC && void 0 !== lC[PC] || (CC[PC] = DC[PC])
+        const Ts = Object.keys(Qs);
+        for (let ws = 0; ws < Ts.length; ws++) {
+          const Ds = Ts[ws];
+          fs && void 0 !== fs[Ds] || (ss[Ds] = Qs[Ds])
         }
       }
-      restore(CC) {
-        const DC = this.constructor[Symbol.metadata];
-        for (const lC in DC) {
-          const oC = DC[lC],
-            aC = oC.name,
-            PC = oC.type,
-            AC = CC[aC];
-          if (void 0 !== AC && null !== AC)
-            if ("string" === typeof PC) this[aC] = AC;
-            else if (Zo.is(PC)) {
-            const CC = new PC;
-            CC.restore(AC), this[aC] = CC
-          } else if ("object" === typeof PC) {
-            const CC = Object.keys(PC)[0],
-              DC = PC[CC];
-            if ("map" === CC) {
-              const CC = this[aC];
-              for (const lC in AC)
-                if (Zo.is(DC)) {
-                  const oC = new DC;
-                  oC.restore(AC[lC]), CC.set(lC, oC)
-                } else CC.set(lC, AC[lC])
-            } else if ("array" === CC) {
-              const CC = this[aC];
-              for (let lC = 0; lC < AC.length; lC++)
-                if (Zo.is(DC)) {
-                  const oC = new DC;
-                  oC.restore(AC[lC]), CC.push(oC)
-                } else CC.push(AC[lC])
+      restore(ss) {
+        const Qs = this.constructor[Symbol.metadata];
+        for (const fs in Qs) {
+          const Ts = Qs[fs],
+            ws = Ts.name,
+            Ds = Ts.type,
+            Ks = ss[ws];
+          if (void 0 !== Ks && null !== Ks)
+            if ("string" === typeof Ds) this[ws] = Ks;
+            else if (rT.is(Ds)) {
+            const ss = new Ds;
+            ss.restore(Ks), this[ws] = ss
+          } else if ("object" === typeof Ds) {
+            const ss = Object.keys(Ds)[0],
+              Qs = Ds[ss];
+            if ("map" === ss) {
+              const ss = this[ws];
+              for (const fs in Ks)
+                if (rT.is(Qs)) {
+                  const Ts = new Qs;
+                  Ts.restore(Ks[fs]), ss.set(fs, Ts)
+                } else ss.set(fs, Ks[fs])
+            } else if ("array" === ss) {
+              const ss = this[ws];
+              for (let fs = 0; fs < Ks.length; fs++)
+                if (rT.is(Qs)) {
+                  const Ts = new Qs;
+                  Ts.restore(Ks[fs]), ss.push(Ts)
+                } else ss.push(Ks[fs])
             }
           }
         }
         return this
       }
-      setDirty(CC, DC) {
-        const lC = this.constructor[Symbol.metadata];
-        this[rC].change(lC[lC[CC]].index, DC)
+      setDirty(ss, Qs) {
+        const fs = this.constructor[Symbol.metadata];
+        this[As].change(fs[fs[ss]].index, Qs)
       }
       pauseTracking() {
-        this[rC].pause()
+        this[As].pause()
       }
       resumeTracking() {
-        this[rC].resume()
+        this[As].resume()
       }
-      untracked(CC) {
-        return this[rC].untracked(CC)
+      untracked(ss) {
+        return this[As].untracked(ss)
       }
       get isTrackingPaused() {
-        return this[rC].paused
+        return this[As].paused
       }
       clone() {
-        const CC = Object.create(this.constructor.prototype);
-        Zo.initialize(CC);
-        const DC = this.constructor[Symbol.metadata];
-        for (const lC in DC) {
-          const oC = DC[lC].name;
-          "object" === typeof this[oC] && "function" === typeof this[oC]?.clone ? CC[oC] = this[oC].clone() : CC[oC] = this[oC]
+        const ss = Object.create(this.constructor.prototype);
+        rT.initialize(ss);
+        const Qs = this.constructor[Symbol.metadata];
+        for (const fs in Qs) {
+          const Ts = Qs[fs].name;
+          "object" === typeof this[Ts] && "function" === typeof this[Ts]?.clone ? ss[Ts] = this[Ts].clone() : ss[Ts] = this[Ts]
         }
-        return CC
+        return ss
       }
       toJSON() {
-        const CC = {},
-          DC = this.constructor[Symbol.metadata];
-        for (const lC in DC) {
-          const oC = DC[lC],
-            aC = oC.name;
-          oC.deprecated || null === this[aC] || "undefined" === typeof this[aC] || (CC[aC] = "function" === typeof this[aC].toJSON ? this[aC].toJSON() : this[aC])
+        const ss = {},
+          Qs = this.constructor[Symbol.metadata];
+        for (const fs in Qs) {
+          const Ts = Qs[fs],
+            ws = Ts.name;
+          Ts.deprecated || null === this[ws] || "undefined" === typeof this[ws] || (ss[ws] = "function" === typeof this[ws].toJSON ? this[ws].toJSON() : this[ws])
         }
-        return CC
+        return ss
       }
       discardAllChanges() {
-        this[rC].discardAll()
-      } [hC](CC) {
-        return this[this.constructor[Symbol.metadata][CC].name]
-      } [kC](CC) {
-        this[this.constructor[Symbol.metadata][CC].name] = void 0
+        this[As].discardAll()
+      } [as](ss) {
+        return this[this.constructor[Symbol.metadata][ss].name]
+      } [Bs](ss) {
+        this[this.constructor[Symbol.metadata][ss].name] = void 0
       }
-      static debugRefIds(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          oC = arguments.length > 3 ? arguments[3] : void 0,
-          aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        const PC = DC ? ` - ${JSON.stringify(CC.toJSON())}` : "",
-          AC = CC[rC],
-          LC = CC[KC],
-          vC = oC ? oC.root.refCount[LC] : AC.refCount,
-          bC = vC > 1 ? ` [\xd7${vC}]` : "";
-        let cC = `${function(CC){return new Array(CC).fill(0).map(((DC,lC)=>lC===CC-1?"\u2514\u2500 ":"   ")).join("")}(lC)}${aC}${CC.constructor.name} (refId: ${LC})${bC}${PC}\n`;
-        return AC.forEachChild(((aC, PC) => {
-          let AC = PC;
-          "number" === typeof PC && CC.$indexes && (AC = CC.$indexes.get(PC) ?? PC);
-          const KC = void 0 !== CC.forEach && void 0 !== AC ? `["${AC}"]: ` : "";
-          cC += this.debugRefIds(aC.ref, DC, lC + 1, oC, KC)
-        })), cC
+      static debugRefIds(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Ts = arguments.length > 3 ? arguments[3] : void 0,
+          ws = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
+        const Ds = Qs ? ` - ${JSON.stringify(ss.toJSON())}` : "",
+          Ks = ss[As],
+          Fs = ss[ls],
+          vs = Ts ? Ts.root.refCount[Fs] : Ks.refCount,
+          Us = vs > 1 ? ` [\xd7${vs}]` : "";
+        let Hs = `${function(ss){return new Array(ss).fill(0).map(((Qs,fs)=>fs===ss-1?"\u2514\u2500 ":"   ")).join("")}(fs)}${ws}${ss.constructor.name} (refId: ${Fs})${Us}${Ds}\n`;
+        return Ks.forEachChild(((ws, Ds) => {
+          let Ks = Ds;
+          "number" === typeof Ds && ss.$indexes && (Ks = ss.$indexes.get(Ds) ?? Ds);
+          const ls = void 0 !== ss.forEach && void 0 !== Ks ? `["${Ks}"]: ` : "";
+          Hs += this.debugRefIds(ws.ref, Qs, fs + 1, Ts, ls)
+        })), Hs
       }
-      static debugRefIdEncodingOrder(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
-        const lC = [],
-          oC = CC[rC];
-        if ("changes" === DC) {
-          let CC = oC.root.changes?.next;
-          for (; CC;) CC.changeTree && lC.push(CC.changeTree.ref[KC]), CC = CC.next;
-          return lC
+      static debugRefIdEncodingOrder(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
+        const fs = [],
+          Ts = ss[As];
+        if ("changes" === Qs) {
+          let ss = Ts.root.changes?.next;
+          for (; ss;) ss.changeTree && fs.push(ss.changeTree.ref[ls]), ss = ss.next;
+          return fs
         }
-        const aC = "allFilteredChanges" === DC,
-          PC = new Set,
-          AC = CC => {
-            PC.has(CC) || (PC.add(CC), CC.isFiltered === aC && lC.push(CC.ref[KC]), CC.forEachChild(((CC, DC) => AC(CC))))
+        const ws = "allFilteredChanges" === Qs,
+          Ds = new Set,
+          Ks = ss => {
+            Ds.has(ss) || (Ds.add(ss), ss.isFiltered === ws && fs.push(ss.ref[ls]), ss.forEachChild(((ss, Qs) => Ks(ss))))
           };
-        return AC(oC), lC
+        return Ks(Ts), fs
       }
-      static debugRefIdsFromDecoder(CC) {
-        return this.debugRefIds(CC.state, !1, 0, CC)
+      static debugRefIdsFromDecoder(ss) {
+        return this.debugRefIds(ss.state, !1, 0, ss)
       }
-      static debugChanges(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const lC = CC[rC],
-          oC = DC ? "allChanges" : "changes";
-        let PC = `${CC.constructor.name} (${CC[KC]}) -> .${oC}:\n`;
-        return DC ? lC.forEachLive((CC => {
-          PC += `- [${CC}]: ADD (${JSON.stringify(lC.getValue(Number(CC),!0))})\n`
-        })) : lC.forEach(((CC, DC) => {
-          CC < 0 || !DC || (PC += `- [${CC}]: ${aC[DC]} (${JSON.stringify(lC.getValue(Number(CC),!1))})\n`)
-        })), PC
+      static debugChanges(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const fs = ss[As],
+          Ts = Qs ? "allChanges" : "changes";
+        let Ds = `${ss.constructor.name} (${ss[ls]}) -> .${Ts}:\n`;
+        return Qs ? fs.forEachLive((ss => {
+          Ds += `- [${ss}]: ADD (${JSON.stringify(fs.getValue(Number(ss),!0))})\n`
+        })) : fs.forEach(((ss, Qs) => {
+          ss < 0 || !Qs || (Ds += `- [${ss}]: ${ws[Qs]} (${JSON.stringify(fs.getValue(Number(ss),!1))})\n`)
+        })), Ds
       }
     }
-    PC(Zo);
-    const Uo = {
+    Ds(rT);
+    const uT = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class To {
+    class IT {
       types;
       nextUniqueId = 0;
       changeTrees = {};
       get refCount() {
-        const CC = {};
-        for (const DC in this.changeTrees) CC[DC] = this.changeTrees[DC].refCount;
-        return CC
+        const ss = {};
+        for (const Qs in this.changeTrees) ss[Qs] = this.changeTrees[Qs].refCount;
+        return ss
       }
       changes = {
         next: void 0,
@@ -5745,8 +5745,8 @@ export const modules = {
         nextPosition: 0
       };
       pendingFilterRefresh = [];
-      enqueueFilterRefresh(CC) {
-        this.types.hasFilters && (CC.flags & Bl || (CC.flags |= Bl, this.pendingFilterRefresh.push(CC)))
+      enqueueFilterRefresh(ss) {
+        this.types.hasFilters && (ss.flags & tf || (ss.flags |= tf, this.pendingFilterRefresh.push(ss)))
       }
       _nodePool = [];
       _nextViewId = 0;
@@ -5754,144 +5754,144 @@ export const modules = {
       acquireViewId() {
         return this._freeViewIds.length > 0 ? this._freeViewIds.pop() : this._nextViewId++
       }
-      releaseViewId(CC) {
-        this._freeViewIds.push(CC)
+      releaseViewId(ss) {
+        this._freeViewIds.push(ss)
       }
       activeViews = new Map;
       streamTrees = new Set;
-      registerView(CC) {
-        this.activeViews.set(CC.id, new WeakRef(CC))
+      registerView(ss) {
+        this.activeViews.set(ss.id, new WeakRef(ss))
       }
-      unregisterView(CC) {
-        this.activeViews.delete(CC.id);
-        const DC = CC.id;
-        for (const lC of this.streamTrees) lC._dropView(DC)
+      unregisterView(ss) {
+        this.activeViews.delete(ss.id);
+        const Qs = ss.id;
+        for (const fs of this.streamTrees) fs._dropView(Qs)
       }
-      forEachActiveView(CC) {
-        for (const [DC, lC] of this.activeViews) {
-          const oC = lC.deref();
-          if (void 0 !== oC) CC(oC);
+      forEachActiveView(ss) {
+        for (const [Qs, fs] of this.activeViews) {
+          const Ts = fs.deref();
+          if (void 0 !== Ts) ss(Ts);
           else {
-            this.activeViews.delete(DC);
-            for (const CC of this.streamTrees) CC._dropView(DC)
+            this.activeViews.delete(Qs);
+            for (const ss of this.streamTrees) ss._dropView(Qs)
           }
         }
       }
-      registerStream(CC) {
-        this.streamTrees.add(CC)
+      registerStream(ss) {
+        this.streamTrees.add(ss)
       }
-      unregisterStream(CC) {
-        this.streamTrees.delete(CC)
+      unregisterStream(ss) {
+        this.streamTrees.delete(ss)
       }
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.types = CC, this.nextUniqueId = DC
+      constructor(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.types = ss, this.nextUniqueId = Qs
       }
-      add(CC) {
-        const DC = CC.ref;
-        void 0 === DC[KC] && (Uo.value = this.nextUniqueId++, Object.defineProperty(DC, KC, Uo));
-        const lC = DC[KC],
-          oC = void 0 === this.changeTrees[lC];
-        oC && (this.changeTrees[lC] = CC), CC.needsRestage && (CC.needsRestage = !1, CC.forEachLiveWithCtx(CC, ll));
-        const aC = oC ? 0 : CC.refCount;
-        return CC.refCount = aC + 1, aC > 0 && this.enqueueFilterRefresh(CC), oC
+      add(ss) {
+        const Qs = ss.ref;
+        void 0 === Qs[ls] && (uT.value = this.nextUniqueId++, Object.defineProperty(Qs, ls, uT));
+        const fs = Qs[ls],
+          Ts = void 0 === this.changeTrees[fs];
+        Ts && (this.changeTrees[fs] = ss), ss.needsRestage && (ss.needsRestage = !1, ss.forEachLiveWithCtx(ss, wf));
+        const ws = Ts ? 0 : ss.refCount;
+        return ss.refCount = ws + 1, ws > 0 && this.enqueueFilterRefresh(ss), Ts
       }
-      remove(CC) {
-        const DC = CC.refCount - 1;
-        if (DC <= 0) {
-          if (CC.root = void 0, delete this.changeTrees[CC.ref[KC]], CC.isStreamCollection) {
-            const DC = CC.ref;
-            DC._unregister?.(), this.unregisterStream(DC)
+      remove(ss) {
+        const Qs = ss.refCount - 1;
+        if (Qs <= 0) {
+          if (ss.root = void 0, delete this.changeTrees[ss.ref[ls]], ss.isStreamCollection) {
+            const Qs = ss.ref;
+            Qs._unregister?.(), this.unregisterStream(Qs)
           }
-          this.removeFromQueue(CC), this.removeFromUnreliableQueue(CC), CC.refCount = 0, CC.needsRestage = !0, CC.forEachChild(((DC, lC) => {
-            DC.removeParent(CC.ref) && (void 0 === DC.parentRef || DC.refCount > 0 ? this.remove(DC) : this.moveNextToParent(DC))
+          this.removeFromQueue(ss), this.removeFromUnreliableQueue(ss), ss.refCount = 0, ss.needsRestage = !0, ss.forEachChild(((Qs, fs) => {
+            Qs.removeParent(ss.ref) && (void 0 === Qs.parentRef || Qs.refCount > 0 ? this.remove(Qs) : this.moveNextToParent(Qs))
           }))
-        } else CC.refCount = DC, this.enqueueFilterRefresh(CC), this.recursivelyMoveNextToParent(CC);
-        return DC
+        } else ss.refCount = Qs, this.enqueueFilterRefresh(ss), this.recursivelyMoveNextToParent(ss);
+        return Qs
       }
-      recursivelyMoveNextToParent(CC) {
-        this.moveNextToParent(CC), CC.forEachChild(((CC, DC) => this.recursivelyMoveNextToParent(CC)))
+      recursivelyMoveNextToParent(ss) {
+        this.moveNextToParent(ss), ss.forEachChild(((ss, Qs) => this.recursivelyMoveNextToParent(ss)))
       }
-      moveNextToParent(CC) {
-        CC.changesNode && this._moveNextToParentInList(this.changes, CC, CC.changesNode, "changesNode"), CC.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, CC, CC.unreliableChangesNode, "unreliableChangesNode")
+      moveNextToParent(ss) {
+        ss.changesNode && this._moveNextToParentInList(this.changes, ss, ss.changesNode, "changesNode"), ss.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, ss, ss.unreliableChangesNode, "unreliableChangesNode")
       }
-      _moveNextToParentInList(CC, DC, lC, oC) {
-        const aC = DC.parent;
-        if (!aC || !aC[rC]) return;
-        const PC = aC[rC][oC];
-        PC && PC !== lC && (lC.position > PC.position || (lC.prev ? lC.prev.next = lC.next : CC.next = lC.next, lC.next ? lC.next.prev = lC.prev : CC.tail = lC.prev, lC.prev = CC.tail, lC.next = void 0, CC.tail.next = lC, CC.tail = lC, lC.position = CC.nextPosition++))
+      _moveNextToParentInList(ss, Qs, fs, Ts) {
+        const ws = Qs.parent;
+        if (!ws || !ws[As]) return;
+        const Ds = ws[As][Ts];
+        Ds && Ds !== fs && (fs.position > Ds.position || (fs.prev ? fs.prev.next = fs.next : ss.next = fs.next, fs.next ? fs.next.prev = fs.prev : ss.tail = fs.prev, fs.prev = ss.tail, fs.next = void 0, ss.tail.next = fs, ss.tail = fs, fs.position = ss.nextPosition++))
       }
-      enqueueChangeTree(CC) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC.changesNode) || (CC.changesNode = this._appendToList(this.changes, CC))
+      enqueueChangeTree(ss) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss.changesNode) || (ss.changesNode = this._appendToList(this.changes, ss))
       }
-      enqueueUnreliable(CC) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC.unreliableChangesNode) || (CC.unreliableChangesNode = this._appendToList(this.unreliableChanges, CC))
+      enqueueUnreliable(ss) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss.unreliableChangesNode) || (ss.unreliableChangesNode = this._appendToList(this.unreliableChanges, ss))
       }
-      _appendToList(CC, DC) {
-        const lC = this._nodePool;
-        let oC;
-        return lC.length > 0 ? (oC = lC.pop(), oC.changeTree = DC, oC.next = void 0, oC.prev = void 0) : oC = {
-          changeTree: DC,
+      _appendToList(ss, Qs) {
+        const fs = this._nodePool;
+        let Ts;
+        return fs.length > 0 ? (Ts = fs.pop(), Ts.changeTree = Qs, Ts.next = void 0, Ts.prev = void 0) : Ts = {
+          changeTree: Qs,
           next: void 0,
           prev: void 0,
           position: 0
-        }, CC.next ? (oC.prev = CC.tail, CC.tail.next = oC, CC.tail = oC) : (CC.nextPosition = 0, CC.next = oC, CC.tail = oC), oC.position = CC.nextPosition++, oC
+        }, ss.next ? (Ts.prev = ss.tail, ss.tail.next = Ts, ss.tail = Ts) : (ss.nextPosition = 0, ss.next = Ts, ss.tail = Ts), Ts.position = ss.nextPosition++, Ts
       }
-      releaseNode(CC) {
-        CC.changeTree = void 0, CC.prev = void 0, CC.next = void 0, this._nodePool.push(CC)
+      releaseNode(ss) {
+        ss.changeTree = void 0, ss.prev = void 0, ss.next = void 0, this._nodePool.push(ss)
       }
-      removeFromQueue(CC) {
-        return this._removeNode(this.changes, CC, CC.changesNode, "changesNode")
+      removeFromQueue(ss) {
+        return this._removeNode(this.changes, ss, ss.changesNode, "changesNode")
       }
-      removeFromUnreliableQueue(CC) {
-        return this._removeNode(this.unreliableChanges, CC, CC.unreliableChangesNode, "unreliableChangesNode")
+      removeFromUnreliableQueue(ss) {
+        return this._removeNode(this.unreliableChanges, ss, ss.unreliableChangesNode, "unreliableChangesNode")
       }
-      _removeNode(CC, DC, lC, oC) {
-        return !(!lC || lC.changeTree !== DC) && (lC.prev ? lC.prev.next = lC.next : CC.next = lC.next, lC.next ? lC.next.prev = lC.prev : CC.tail = lC.prev, DC[oC] = void 0, this.releaseNode(lC), !0)
+      _removeNode(ss, Qs, fs, Ts) {
+        return !(!fs || fs.changeTree !== Qs) && (fs.prev ? fs.prev.next = fs.next : ss.next = fs.next, fs.next ? fs.next.prev = fs.prev : ss.tail = fs.prev, Qs[Ts] = void 0, this.releaseNode(fs), !0)
       }
     }
 
-    function Mo(CC, DC) {
-      if (-1 === DC || DC >= CC.length) return !1;
-      const lC = CC.length - 1;
-      for (let oC = DC; oC < lC; oC++) CC[oC] = CC[oC + 1];
-      return CC.length = lC, !0
+    function pT(ss, Qs) {
+      if (-1 === Qs || Qs >= ss.length) return !1;
+      const fs = ss.length - 1;
+      for (let Ts = Qs; Ts < fs; Ts++) ss[Ts] = ss[Ts + 1];
+      return ss.length = fs, !0
     }
 
-    function Io(CC, DC, lC) {
-      const oC = ~lC,
-        aC = CC.changeTrees;
-      for (const PC in aC) {
-        const CC = aC[PC],
-          lC = CC.visibleViews;
-        void 0 !== lC && DC < lC.length && (lC[DC] &= oC);
-        const AC = CC.subscribedViews;
-        void 0 !== AC && DC < AC.length && (AC[DC] &= oC);
-        const KC = CC.tagViews;
-        void 0 !== KC && KC.forEach((CC => {
-          DC < CC.length && (CC[DC] &= oC)
+    function xT(ss, Qs, fs) {
+      const Ts = ~fs,
+        ws = ss.changeTrees;
+      for (const Ds in ws) {
+        const ss = ws[Ds],
+          fs = ss.visibleViews;
+        void 0 !== fs && Qs < fs.length && (fs[Qs] &= Ts);
+        const Ks = ss.subscribedViews;
+        void 0 !== Ks && Qs < Ks.length && (Ks[Qs] &= Ts);
+        const ls = ss.tagViews;
+        void 0 !== ls && ls.forEach((ss => {
+          Qs < ss.length && (ss[Qs] &= Ts)
         }))
       }
     }
-    const eo = new FinalizationRegistry((CC => {
+    const qT = new FinalizationRegistry((ss => {
       let {
-        root: DC,
-        id: lC,
-        slot: oC,
-        bit: aC
-      } = CC;
-      Io(DC, oC, aC), DC.activeViews.delete(lC);
-      for (const PC of DC.streamTrees) PC._dropView(lC);
-      DC.releaseViewId(lC)
+        root: Qs,
+        id: fs,
+        slot: Ts,
+        bit: ws
+      } = ss;
+      xT(Qs, Ts, ws), Qs.activeViews.delete(fs);
+      for (const Ds of Qs.streamTrees) Ds._dropView(fs);
+      Qs.releaseViewId(fs)
     }));
 
-    function qo(CC) {
-      if (void 0 === CC) return "undefined";
-      if (null === CC) return "null";
-      const DC = typeof CC;
-      return "string" === DC ? JSON.stringify(CC.length > 30 ? `${CC.slice(0,30)}\u2026` : CC) : "object" !== DC && "function" !== DC ? `${DC} ${String(CC)}` : Array.isArray(CC) ? `Array(${CC.length})` : CC.constructor?.name ?? "Object"
+    function mT(ss) {
+      if (void 0 === ss) return "undefined";
+      if (null === ss) return "null";
+      const Qs = typeof ss;
+      return "string" === Qs ? JSON.stringify(ss.length > 30 ? `${ss.slice(0,30)}\u2026` : ss) : "object" !== Qs && "function" !== Qs ? `${Qs} ${String(ss)}` : Array.isArray(ss) ? `Array(${ss.length})` : ss.constructor?.name ?? "Object"
     }
-    class to {
+    class iT {
       iterable;
       items;
       id = -1;
@@ -5900,385 +5900,385 @@ export const modules = {
       _bit = 0;
       changes = new Map;
       constructor() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this.iterable = CC, CC && (this.items = [])
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this.iterable = ss, ss && (this.items = [])
       }
-      _bindRoot(CC) {
-        void 0 === this._root && (this._root = CC, this.id = CC.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), CC.registerView(this), eo.register(this, {
-          root: CC,
+      _bindRoot(ss) {
+        void 0 === this._root && (this._root = ss, this.id = ss.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), ss.registerView(this), qT.register(this, {
+          root: ss,
           id: this.id,
           slot: this._slot,
           bit: this._bit
         }, this))
       }
       dispose() {
-        void 0 !== this._root && (this._root.unregisterView(this), Io(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), eo.unregister(this), this._root = void 0, this.id = -1)
+        void 0 !== this._root && (this._root.unregisterView(this), xT(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), qT.unregister(this), this._root = void 0, this.id = -1)
       }
-      isVisible(CC) {
-        const DC = CC.visibleViews,
-          lC = this._slot;
-        return void 0 !== DC && lC < DC.length && 0 !== (DC[lC] & this._bit)
+      isVisible(ss) {
+        const Qs = ss.visibleViews,
+          fs = this._slot;
+        return void 0 !== Qs && fs < Qs.length && 0 !== (Qs[fs] & this._bit)
       }
-      markVisible(CC) {
-        const DC = this._slot;
-        let lC = CC.visibleViews;
-        for (void 0 === lC && (lC = CC.visibleViews = []); lC.length <= DC;) lC.push(0);
-        lC[DC] |= this._bit
+      markVisible(ss) {
+        const Qs = this._slot;
+        let fs = ss.visibleViews;
+        for (void 0 === fs && (fs = ss.visibleViews = []); fs.length <= Qs;) fs.push(0);
+        fs[Qs] |= this._bit
       }
-      unmarkVisible(CC) {
-        const DC = CC.visibleViews;
-        if (void 0 === DC) return;
-        const lC = this._slot;
-        lC < DC.length && (DC[lC] &= ~this._bit)
+      unmarkVisible(ss) {
+        const Qs = ss.visibleViews;
+        if (void 0 === Qs) return;
+        const fs = this._slot;
+        fs < Qs.length && (Qs[fs] &= ~this._bit)
       }
-      isSubscribed(CC) {
-        const DC = CC.subscribedViews,
-          lC = this._slot;
-        return void 0 !== DC && lC < DC.length && 0 !== (DC[lC] & this._bit)
+      isSubscribed(ss) {
+        const Qs = ss.subscribedViews,
+          fs = this._slot;
+        return void 0 !== Qs && fs < Qs.length && 0 !== (Qs[fs] & this._bit)
       }
-      _setSubscribed(CC) {
-        const DC = this._slot;
-        let lC = CC.subscribedViews;
-        for (void 0 === lC && (lC = CC.subscribedViews = []); lC.length <= DC;) lC.push(0);
-        lC[DC] |= this._bit
+      _setSubscribed(ss) {
+        const Qs = this._slot;
+        let fs = ss.subscribedViews;
+        for (void 0 === fs && (fs = ss.subscribedViews = []); fs.length <= Qs;) fs.push(0);
+        fs[Qs] |= this._bit
       }
-      _clearSubscribed(CC) {
-        const DC = CC.subscribedViews;
-        if (void 0 === DC) return;
-        const lC = this._slot;
-        lC < DC.length && (DC[lC] &= ~this._bit)
+      _clearSubscribed(ss) {
+        const Qs = ss.subscribedViews;
+        if (void 0 === Qs) return;
+        const fs = this._slot;
+        fs < Qs.length && (Qs[fs] &= ~this._bit)
       }
-      hasTagOnTree(CC, DC) {
-        const lC = CC.tagViews;
-        if (void 0 === lC) return !1;
-        const oC = this._slot,
-          aC = this._bit;
-        for (let PC = DC; 0 !== PC; PC &= PC - 1) {
-          const CC = lC.get(PC & -PC);
-          if (void 0 !== CC && oC < CC.length && 0 !== (CC[oC] & aC)) return !0
+      hasTagOnTree(ss, Qs) {
+        const fs = ss.tagViews;
+        if (void 0 === fs) return !1;
+        const Ts = this._slot,
+          ws = this._bit;
+        for (let Ds = Qs; 0 !== Ds; Ds &= Ds - 1) {
+          const ss = fs.get(Ds & -Ds);
+          if (void 0 !== ss && Ts < ss.length && 0 !== (ss[Ts] & ws)) return !0
         }
         return !1
       }
-      addTag(CC, DC) {
-        if (DC === ro) return;
-        let lC = CC.tagViews;
-        void 0 === lC && (lC = CC.tagViews = new Map);
-        const oC = this._slot,
-          aC = this._bit;
-        for (let PC = DC; PC > 0; PC &= PC - 1) {
-          const CC = PC & -PC;
-          let DC = lC.get(CC);
-          for (void 0 === DC && (DC = [], lC.set(CC, DC)); DC.length <= oC;) DC.push(0);
-          DC[oC] |= aC
+      addTag(ss, Qs) {
+        if (Qs === eT) return;
+        let fs = ss.tagViews;
+        void 0 === fs && (fs = ss.tagViews = new Map);
+        const Ts = this._slot,
+          ws = this._bit;
+        for (let Ds = Qs; Ds > 0; Ds &= Ds - 1) {
+          const ss = Ds & -Ds;
+          let Qs = fs.get(ss);
+          for (void 0 === Qs && (Qs = [], fs.set(ss, Qs)); Qs.length <= Ts;) Qs.push(0);
+          Qs[Ts] |= ws
         }
       }
-      removeTag(CC, DC) {
-        if (DC === ro) return;
-        const lC = CC.tagViews;
-        if (void 0 === lC) return;
-        const oC = this._slot,
-          aC = ~this._bit;
-        for (let PC = DC; PC > 0; PC &= PC - 1) {
-          const CC = lC.get(PC & -PC);
-          void 0 !== CC && oC < CC.length && (CC[oC] &= aC)
+      removeTag(ss, Qs) {
+        if (Qs === eT) return;
+        const fs = ss.tagViews;
+        if (void 0 === fs) return;
+        const Ts = this._slot,
+          ws = ~this._bit;
+        for (let Ds = Qs; Ds > 0; Ds &= Ds - 1) {
+          const ss = fs.get(Ds & -Ds);
+          void 0 !== ss && Ts < ss.length && (ss[Ts] &= ws)
         }
       }
-      removeAllTagsOnTree(CC) {
-        const DC = CC.tagViews;
-        if (void 0 === DC) return;
-        const lC = this._slot,
-          oC = ~this._bit;
-        DC.forEach((CC => {
-          lC < CC.length && (CC[lC] &= oC)
+      removeAllTagsOnTree(ss) {
+        const Qs = ss.tagViews;
+        if (void 0 === Qs) return;
+        const fs = this._slot,
+          Ts = ~this._bit;
+        Qs.forEach((ss => {
+          fs < ss.length && (ss[fs] &= Ts)
         }))
       }
-      add(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ro,
-          lC = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        return this._add(CC, DC, lC, !1)
+      add(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eT,
+          fs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        return this._add(ss, Qs, fs, !1)
       }
-      _addImmediate(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ro;
-        this._add(CC, DC, !0, !0)
+      _addImmediate(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eT;
+        this._add(ss, Qs, !0, !0)
       }
-      _add(CC, DC, lC, oC) {
-        const PC = CC?.[rC];
-        if (!PC) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${qo(CC)}`), !1;
-        const AC = PC.parent;
-        if (!AC && 0 !== CC[KC]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${PC.ref.constructor.name}" instance to the state before calling view.add()`);
-        void 0 === this._root && void 0 !== PC.root && this._bindRoot(PC.root);
-        const LC = AC?.[rC];
-        if (!oC && LC?.isStreamCollection) return TD(AC, this.id, PC.parentIndex), !0;
-        const vC = CC.constructor[Symbol.metadata],
-          bC = this.isVisible(PC);
-        if (!this.iterable || !lC || bC && -1 !== this.items.indexOf(CC) || this.items.push(CC), this.markVisible(PC), lC && AC && this.addParentOf(PC, DC), !oC && PC.isStreamCollection) return !0;
-        if (DC === ro && PC.isNew) return this._markSubtreeVisible(PC, DC), !1;
-        let cC = this.changes.get(CC[KC]);
-        void 0 === cC && (cC = new Map, this.changes.set(CC[KC], cC));
-        let hC = !1;
-        const kC = PC.encDescriptor.tags;
-        if (PC.forEachChild(((CC, lC) => {
-            const oC = kC[lC];
-            if (void 0 !== oC) {
-              if (!(oC === ro || DC !== ro && 0 !== (oC & DC))) return
+      _add(ss, Qs, fs, Ts) {
+        const Ds = ss?.[As];
+        if (!Ds) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${mT(ss)}`), !1;
+        const Ks = Ds.parent;
+        if (!Ks && 0 !== ss[ls]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${Ds.ref.constructor.name}" instance to the state before calling view.add()`);
+        void 0 === this._root && void 0 !== Ds.root && this._bindRoot(Ds.root);
+        const Fs = Ks?.[As];
+        if (!Ts && Fs?.isStreamCollection) return uQ(Ks, this.id, Ds.parentIndex), !0;
+        const vs = ss.constructor[Symbol.metadata],
+          Us = this.isVisible(Ds);
+        if (!this.iterable || !fs || Us && -1 !== this.items.indexOf(ss) || this.items.push(ss), this.markVisible(Ds), fs && Ks && this.addParentOf(Ds, Qs), !Ts && Ds.isStreamCollection) return !0;
+        if (Qs === eT && Ds.isNew) return this._markSubtreeVisible(Ds, Qs), !1;
+        let Hs = this.changes.get(ss[ls]);
+        void 0 === Hs && (Hs = new Map, this.changes.set(ss[ls], Hs));
+        let as = !1;
+        const Bs = Ds.encDescriptor.tags;
+        if (Ds.forEachChild(((ss, fs) => {
+            const Ts = Bs[fs];
+            if (void 0 !== Ts) {
+              if (!(Ts === eT || Qs !== eT && 0 !== (Ts & Qs))) return
             }
-            this.add(CC.ref, DC, !1) && (hC = !0)
-          })), DC !== ro) {
-          this.addTag(PC, DC);
-          const CC = vC?.[ZC];
-          if (void 0 !== CC)
-            for (let lC = DC; lC > 0; lC &= lC - 1) CC[lC & -lC]?.forEach((CC => {
-              PC.getChange(CC) !== aC.DELETE && cC.set(CC, aC.ADD)
+            this.add(ss.ref, Qs, !1) && (as = !0)
+          })), Qs !== eT) {
+          this.addTag(Ds, Qs);
+          const ss = vs?.[ts];
+          if (void 0 !== ss)
+            for (let fs = Qs; fs > 0; fs &= fs - 1) ss[fs & -fs]?.forEach((ss => {
+              Ds.getChange(ss) !== ws.DELETE && Hs.set(ss, ws.ADD)
             }))
         }
-        if ((DC === ro || !bC) && (!PC.isNew || hC))
-          if (PC.isArray && "string" !== typeof PC.refTarget[yC]) PC.refTarget.items.length > 0 && (cC.set(-1, aC.ADD), hC = !0);
+        if ((Qs === eT || !Us) && (!Ds.isNew || as))
+          if (Ds.isArray && "string" !== typeof Ds.refTarget[Ms]) Ds.refTarget.items.length > 0 && (Hs.set(-1, ws.ADD), as = !0);
           else {
-            const CC = PC.encDescriptor.tags;
-            PC.forEachLive((lC => {
-              const oC = CC[lC];
-              (void 0 === oC || oC === ro || DC !== ro && 0 !== (oC & DC)) && (cC.set(lC, aC.ADD), hC = !0)
+            const ss = Ds.encDescriptor.tags;
+            Ds.forEachLive((fs => {
+              const Ts = ss[fs];
+              (void 0 === Ts || Ts === eT || Qs !== eT && 0 !== (Ts & Qs)) && (Hs.set(fs, ws.ADD), as = !0)
             }))
-          } return hC
+          } return as
       }
-      _markSubtreeVisible(CC, DC) {
-        const lC = CC.encDescriptor.tags;
-        CC.forEachChild(((CC, oC) => {
-          const aC = lC[oC];
-          if (void 0 !== aC) {
-            if (!(aC === ro || DC !== ro && 0 !== (aC & DC))) return
+      _markSubtreeVisible(ss, Qs) {
+        const fs = ss.encDescriptor.tags;
+        ss.forEachChild(((ss, Ts) => {
+          const ws = fs[Ts];
+          if (void 0 !== ws) {
+            if (!(ws === eT || Qs !== eT && 0 !== (ws & Qs))) return
           }
-          CC.isNew ? (this.markVisible(CC), this._markSubtreeVisible(CC, DC)) : this._add(CC.ref, DC, !1, !1)
+          ss.isNew ? (this.markVisible(ss), this._markSubtreeVisible(ss, Qs)) : this._add(ss.ref, Qs, !1, !1)
         }))
       }
-      addParentOf(CC, DC) {
-        const lC = CC.parent[rC],
-          oC = CC.parentIndex;
-        this.isVisible(lC) || this.markVisible(lC);
-        const PC = lC.parent?.[rC];
-        if (PC && this.addParentOf(lC, DC), lC.hasFilteredFields && lC.getChange(oC) !== aC.DELETE) {
-          let PC = this.changes.get(lC.ref[KC]);
-          void 0 === PC && (PC = new Map, this.changes.set(lC.ref[KC], PC));
-          const AC = lC.encDescriptor.tags[oC];
-          void 0 !== AC && AC !== ro && 0 !== (AC & DC) && this.addTag(lC, DC), PC.set(lC.isArray ? CC : oC, aC.ADD)
+      addParentOf(ss, Qs) {
+        const fs = ss.parent[As],
+          Ts = ss.parentIndex;
+        this.isVisible(fs) || this.markVisible(fs);
+        const Ds = fs.parent?.[As];
+        if (Ds && this.addParentOf(fs, Qs), fs.hasFilteredFields && fs.getChange(Ts) !== ws.DELETE) {
+          let Ds = this.changes.get(fs.ref[ls]);
+          void 0 === Ds && (Ds = new Map, this.changes.set(fs.ref[ls], Ds));
+          const Ks = fs.encDescriptor.tags[Ts];
+          void 0 !== Ks && Ks !== eT && 0 !== (Ks & Qs) && this.addTag(fs, Qs), Ds.set(fs.isArray ? ss : Ts, ws.ADD)
         }
       }
-      _touchAncestorsOf(CC) {
-        let DC = CC.parent?.[rC];
-        if (void 0 === DC) return;
-        const lC = [];
-        for (; void 0 !== DC;) {
-          if (DC.hasFilteredFields) {
-            const CC = DC.ref[KC];
-            if (this.changes.has(CC)) break;
-            lC.push(DC)
+      _touchAncestorsOf(ss) {
+        let Qs = ss.parent?.[As];
+        if (void 0 === Qs) return;
+        const fs = [];
+        for (; void 0 !== Qs;) {
+          if (Qs.hasFilteredFields) {
+            const ss = Qs.ref[ls];
+            if (this.changes.has(ss)) break;
+            fs.push(Qs)
           }
-          DC = DC.parent?.[rC]
+          Qs = Qs.parent?.[As]
         }
-        for (let oC = lC.length - 1; oC >= 0; oC--) this.changes.set(lC[oC].ref[KC], new Map)
+        for (let Ts = fs.length - 1; Ts >= 0; Ts--) this.changes.set(fs[Ts].ref[ls], new Map)
       }
-      remove(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ro,
-          lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const oC = CC?.[rC];
-        if (!oC) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${qo(CC)}`), this;
-        const PC = oC.parent?.[rC];
-        if (PC?.isStreamCollection) return this.unmarkVisible(oC), this.iterable && !lC && Mo(this.items, this.items.indexOf(CC)),
-          function(CC, DC, lC, oC, PC) {
-            const AC = CC._stream;
-            if (void 0 === AC) return !1;
-            const KC = AC.pendingByView.get(DC);
-            if (KC?.has(oC)) return KC.delete(oC), !1;
-            const LC = AC.sentByView.get(DC);
-            if (LC?.has(oC)) {
-              LC.delete(oC);
-              let CC = PC.get(lC);
-              return void 0 === CC && (CC = new Map, PC.set(lC, CC)), CC.set(oC, aC.DELETE), !0
+      remove(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eT,
+          fs = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const Ts = ss?.[As];
+        if (!Ts) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${mT(ss)}`), this;
+        const Ds = Ts.parent?.[As];
+        if (Ds?.isStreamCollection) return this.unmarkVisible(Ts), this.iterable && !fs && pT(this.items, this.items.indexOf(ss)),
+          function(ss, Qs, fs, Ts, Ds) {
+            const Ks = ss._stream;
+            if (void 0 === Ks) return !1;
+            const ls = Ks.pendingByView.get(Qs);
+            if (ls?.has(Ts)) return ls.delete(Ts), !1;
+            const Fs = Ks.sentByView.get(Qs);
+            if (Fs?.has(Ts)) {
+              Fs.delete(Ts);
+              let ss = Ds.get(fs);
+              return void 0 === ss && (ss = new Map, Ds.set(fs, ss)), ss.set(Ts, ws.DELETE), !0
             }
-          }(oC.parent, this.id, oC.parent[KC], oC.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(oC), this;
-        if (oC.isStreamCollection) {
-          this.unmarkVisible(oC), this.iterable && !lC && Mo(this.items, this.items.indexOf(CC));
-          const DC = oC.ref,
-            PC = DC._stream;
-          if (void 0 !== PC) {
-            PC.pendingByView.get(this.id)?.clear();
-            const CC = PC.sentByView.get(this.id);
-            if (void 0 !== CC && CC.size > 0) {
-              const lC = DC[KC];
-              let oC = this.changes.get(lC);
-              void 0 === oC && (oC = new Map, this.changes.set(lC, oC));
-              for (const DC of CC) oC.set(DC, aC.DELETE);
-              CC.clear()
+          }(Ts.parent, this.id, Ts.parent[ls], Ts.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(Ts), this;
+        if (Ts.isStreamCollection) {
+          this.unmarkVisible(Ts), this.iterable && !fs && pT(this.items, this.items.indexOf(ss));
+          const Qs = Ts.ref,
+            Ds = Qs._stream;
+          if (void 0 !== Ds) {
+            Ds.pendingByView.get(this.id)?.clear();
+            const ss = Ds.sentByView.get(this.id);
+            if (void 0 !== ss && ss.size > 0) {
+              const fs = Qs[ls];
+              let Ts = this.changes.get(fs);
+              void 0 === Ts && (Ts = new Map, this.changes.set(fs, Ts));
+              for (const Qs of ss) Ts.set(Qs, ws.DELETE);
+              ss.clear()
             }
           }
           return this
         }
-        this.unmarkVisible(oC), this.iterable && !lC && Mo(this.items, this.items.indexOf(CC));
-        const AC = oC.ref,
-          LC = AC.constructor[Symbol.metadata],
-          vC = AC[KC];
-        this._touchAncestorsOf(oC);
-        let bC = this.changes.get(vC);
-        if (void 0 === bC && (bC = new Map, this.changes.set(vC, bC)), DC === ro) {
-          const CC = oC.parent;
-          if (CC && !GD.isValidInstance(CC) && oC.isFiltered) {
-            const DC = PC.isArray ? oC : oC.parentIndex,
-              lC = CC[KC];
-            let AC = this.changes.get(lC);
-            void 0 === AC ? (AC = new Map, this.changes.set(lC, AC)) : AC.get(DC) === aC.ADD && this._dropPendingEntries(oC), AC.set(DC, aC.DELETE), this._recursiveDeleteVisibleChangeTree(oC)
-          } else LC?.[sC]?.forEach((CC => this._removeViewField(oC, bC, CC)))
+        this.unmarkVisible(Ts), this.iterable && !fs && pT(this.items, this.items.indexOf(ss));
+        const Ks = Ts.ref,
+          Fs = Ks.constructor[Symbol.metadata],
+          vs = Ks[ls];
+        this._touchAncestorsOf(Ts);
+        let Us = this.changes.get(vs);
+        if (void 0 === Us && (Us = new Map, this.changes.set(vs, Us)), Qs === eT) {
+          const ss = Ts.parent;
+          if (ss && !RQ.isValidInstance(ss) && Ts.isFiltered) {
+            const Qs = Ds.isArray ? Ts : Ts.parentIndex,
+              fs = ss[ls];
+            let Ks = this.changes.get(fs);
+            void 0 === Ks ? (Ks = new Map, this.changes.set(fs, Ks)) : Ks.get(Qs) === ws.ADD && this._dropPendingEntries(Ts), Ks.set(Qs, ws.DELETE), this._recursiveDeleteVisibleChangeTree(Ts)
+          } else Fs?.[ds]?.forEach((ss => this._removeViewField(Ts, Us, ss)))
         } else {
-          const CC = LC?.[ZC];
-          if (void 0 !== CC)
-            for (let lC = DC; lC > 0; lC &= lC - 1) CC[lC & -lC]?.forEach((CC => this._removeViewField(oC, bC, CC)))
+          const ss = Fs?.[ts];
+          if (void 0 !== ss)
+            for (let fs = Qs; fs > 0; fs &= fs - 1) ss[fs & -fs]?.forEach((ss => this._removeViewField(Ts, Us, ss)))
         }
-        return void 0 === DC ? this.removeAllTagsOnTree(oC) : this.removeTag(oC, DC), this
+        return void 0 === Qs ? this.removeAllTagsOnTree(Ts) : this.removeTag(Ts, Qs), this
       }
-      has(CC) {
-        return this.isVisible(CC[rC])
+      has(ss) {
+        return this.isVisible(ss[As])
       }
-      hasTag(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ro;
-        return this.hasTagOnTree(CC[rC], DC)
+      hasTag(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : eT;
+        return this.hasTagOnTree(ss[As], Qs)
       }
-      subscribe(CC, DC) {
-        const lC = CC?.[rC];
-        if (!lC) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${qo(CC)}`), this;
-        if (void 0 === this._root && void 0 !== lC.root && this._bindRoot(lC.root), void 0 !== DC)
-          if (lC.isStreamCollection) {
-            const lC = SD(CC);
-            null === DC ? lC.priorityByView?.delete(this.id) : (lC.priorityByView ??= new Map).set(this.id, DC)
+      subscribe(ss, Qs) {
+        const fs = ss?.[As];
+        if (!fs) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${mT(ss)}`), this;
+        if (void 0 === this._root && void 0 !== fs.root && this._bindRoot(fs.root), void 0 !== Qs)
+          if (fs.isStreamCollection) {
+            const fs = LQ(ss);
+            null === Qs ? fs.priorityByView?.delete(this.id) : (fs.priorityByView ??= new Map).set(this.id, Qs)
           } else {
-            const DC = CC?.constructor?.name ?? "collection",
-              oC = lC.parent;
-            if (void 0 === oC) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${DC} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
+            const Qs = ss?.constructor?.name ?? "collection",
+              Ts = fs.parent;
+            if (void 0 === Ts) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${Qs} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
             else {
-              const CC = oC?.constructor?.[Symbol.metadata]?.[lC.parentIndex]?.name,
-                aC = CC ? `${oC.constructor.name}#${CC}` : DC;
-              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${aC} is a ${DC}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
+              const ss = Ts?.constructor?.[Symbol.metadata]?.[fs.parentIndex]?.name,
+                ws = ss ? `${Ts.constructor.name}#${ss}` : Qs;
+              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${ws} is a ${Qs}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
             }
-          } if (this.isSubscribed(lC)) return this;
-        const oC = void 0 !== lC.parent && !this.isVisible(lC);
-        if (oC ? (this.addParentOf(lC, ro), this._add(CC, ro, !1, !1)) : this.markVisible(lC), this._setSubscribed(lC), lC.isStreamCollection) {
-          const DC = CC;
-          lC.forEachChild(((CC, lC) => {
-            TD(DC, this.id, lC)
+          } if (this.isSubscribed(fs)) return this;
+        const Ts = void 0 !== fs.parent && !this.isVisible(fs);
+        if (Ts ? (this.addParentOf(fs, eT), this._add(ss, eT, !1, !1)) : this.markVisible(fs), this._setSubscribed(fs), fs.isStreamCollection) {
+          const Qs = ss;
+          fs.forEachChild(((ss, fs) => {
+            uQ(Qs, this.id, fs)
           }))
-        } else oC || lC.forEachChild((CC => {
-          this.markVisible(CC)
+        } else Ts || fs.forEachChild((ss => {
+          this.markVisible(ss)
         }));
         return this
       }
-      unsubscribe(CC) {
-        const DC = CC?.[rC];
-        if (!DC) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${qo(CC)}`), this;
-        if (!this.isSubscribed(DC)) return this;
-        this._clearSubscribed(DC);
-        const lC = DC.ref[KC];
-        if (DC.isStreamCollection) {
-          const DC = CC._stream;
-          if (void 0 !== DC) {
-            DC.pendingByView.get(this.id)?.clear();
-            const CC = DC.sentByView.get(this.id);
-            if (void 0 !== CC && CC.size > 0) {
-              let DC = this.changes.get(lC);
-              void 0 === DC && (DC = new Map, this.changes.set(lC, DC));
-              for (const lC of CC) DC.set(lC, aC.DELETE);
-              CC.clear()
+      unsubscribe(ss) {
+        const Qs = ss?.[As];
+        if (!Qs) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${mT(ss)}`), this;
+        if (!this.isSubscribed(Qs)) return this;
+        this._clearSubscribed(Qs);
+        const fs = Qs.ref[ls];
+        if (Qs.isStreamCollection) {
+          const Qs = ss._stream;
+          if (void 0 !== Qs) {
+            Qs.pendingByView.get(this.id)?.clear();
+            const ss = Qs.sentByView.get(this.id);
+            if (void 0 !== ss && ss.size > 0) {
+              let Qs = this.changes.get(fs);
+              void 0 === Qs && (Qs = new Map, this.changes.set(fs, Qs));
+              for (const fs of ss) Qs.set(fs, ws.DELETE);
+              ss.clear()
             }
           }
         } else {
-          const CC = DC.isArray;
-          let oC = this.changes.get(lC);
-          DC.forEachChild(((DC, PC) => {
-            void 0 === oC && (oC = new Map, this.changes.set(lC, oC)), oC.set(CC ? DC : PC, aC.DELETE), this.unmarkVisible(DC)
+          const ss = Qs.isArray;
+          let Ts = this.changes.get(fs);
+          Qs.forEachChild(((Qs, Ds) => {
+            void 0 === Ts && (Ts = new Map, this.changes.set(fs, Ts)), Ts.set(ss ? Qs : Ds, ws.DELETE), this.unmarkVisible(Qs)
           }))
         }
-        return this.unmarkVisible(DC), this
+        return this.unmarkVisible(Qs), this
       }
       clear() {
         if (!this.iterable) throw new Error("StateView#clear() is only available for iterable StateView's. Use StateView(iterable: true) constructor.");
-        for (let CC = 0, DC = this.items.length; CC < DC; CC++) this.remove(this.items[CC], ro, !0);
+        for (let ss = 0, Qs = this.items.length; ss < Qs; ss++) this.remove(this.items[ss], eT, !0);
         this.items.length = 0
       }
-      isChangeTreeVisible(CC) {
-        let DC = this.isVisible(CC);
-        if (!DC && CC.isVisibilitySharedWithParent)
-          if (this.isVisible(CC.parent[rC])) this.markVisible(CC), DC = !0;
+      isChangeTreeVisible(ss) {
+        let Qs = this.isVisible(ss);
+        if (!Qs && ss.isVisibilitySharedWithParent)
+          if (this.isVisible(ss.parent[As])) this.markVisible(ss), Qs = !0;
           else
-            for (let lC = CC.extraParents; void 0 !== lC; lC = lC.next) {
-              const oC = lC.ref[rC];
-              if (oC.isFiltered && this.isVisible(oC)) {
-                this.markVisible(CC), DC = !0;
+            for (let fs = ss.extraParents; void 0 !== fs; fs = fs.next) {
+              const Ts = fs.ref[As];
+              if (Ts.isFiltered && this.isVisible(Ts)) {
+                this.markVisible(ss), Qs = !0;
                 break
               }
             }
-        return DC
+        return Qs
       }
-      _recursiveDeleteVisibleChangeTree(CC) {
-        CC.forEachChild((CC => {
-          this.unmarkVisible(CC), this._recursiveDeleteVisibleChangeTree(CC)
+      _recursiveDeleteVisibleChangeTree(ss) {
+        ss.forEachChild((ss => {
+          this.unmarkVisible(ss), this._recursiveDeleteVisibleChangeTree(ss)
         }))
       }
-      _dropPendingEntries(CC) {
-        this.changes.delete(CC.ref[KC]), CC.forEachChild((CC => this._dropPendingEntries(CC)))
+      _dropPendingEntries(ss) {
+        this.changes.delete(ss.ref[ls]), ss.forEachChild((ss => this._dropPendingEntries(ss)))
       }
-      _removeViewField(CC, DC, lC) {
-        const oC = DC.get(lC) === aC.ADD;
-        DC.set(lC, aC.DELETE);
-        const PC = CC.ref[CC.encDescriptor.names[lC]],
-          AC = PC?.[rC];
-        AC && (this.unmarkVisible(AC), this._recursiveDeleteVisibleChangeTree(AC), oC && this._dropPendingEntries(AC))
+      _removeViewField(ss, Qs, fs) {
+        const Ts = Qs.get(fs) === ws.ADD;
+        Qs.set(fs, ws.DELETE);
+        const Ds = ss.ref[ss.encDescriptor.names[fs]],
+          Ks = Ds?.[As];
+        Ks && (this.unmarkVisible(Ks), this._recursiveDeleteVisibleChangeTree(Ks), Ts && this._dropPendingEntries(Ks))
       }
     }
 
-    function Fo(CC) {
-      CC.structSwitchEmitted || (CC.shouldEmitSwitch && (CC.buffer[CC.it.offset++] = 255, DD.number(CC.buffer, CC.ref[KC], CC.it)), CC.structSwitchEmitted = !0)
+    function VT(ss) {
+      ss.structSwitchEmitted || (ss.shouldEmitSwitch && (ss.buffer[ss.it.offset++] = 255, TQ.number(ss.buffer, ss.ref[ls], ss.it)), ss.structSwitchEmitted = !0)
     }
 
-    function Jo(CC, DC) {
-      Ho(CC, DC, aC.ADD)
+    function ET(ss, Qs) {
+      gT(ss, Qs, ws.ADD)
     }
 
-    function Oo(CC, DC) {
-      if (DC._fullSyncGen === CC.gen) return;
-      DC._fullSyncGen = CC.gen;
-      if (!CC.hasView || CC.view.isChangeTreeVisible(DC)) {
-        const lC = DC.encDescriptor;
-        CC.changeTree = DC, CC.ref = DC.ref, CC.encoder = lC.encoder, CC.filter = lC.filter, CC.metadata = lC.metadata, CC.treeIsFiltered = DC.isFiltered, CC.isSchema = lC.isSchema, CC.filterBitmask = lC.filterBitmask, CC.tags = lC.tags, CC.structSwitchEmitted = !1, CC.shouldEmitSwitch = CC.hasView || CC.it.offset > CC.initialOffset || DC !== CC.rootChangeTree, DC.isArray && DC.collDirty.size > 0 && (DC.flags |= 512), al(DC, CC, Jo)
+    function zT(ss, Qs) {
+      if (Qs._fullSyncGen === ss.gen) return;
+      Qs._fullSyncGen = ss.gen;
+      if (!ss.hasView || ss.view.isChangeTreeVisible(Qs)) {
+        const fs = Qs.encDescriptor;
+        ss.changeTree = Qs, ss.ref = Qs.ref, ss.encoder = fs.encoder, ss.filter = fs.filter, ss.metadata = fs.metadata, ss.treeIsFiltered = Qs.isFiltered, ss.isSchema = fs.isSchema, ss.filterBitmask = fs.filterBitmask, ss.tags = fs.tags, ss.structSwitchEmitted = !1, ss.shouldEmitSwitch = ss.hasView || ss.it.offset > ss.initialOffset || Qs !== ss.rootChangeTree, Qs.isArray && Qs.collDirty.size > 0 && (Qs.flags |= 512), Kf(Qs, ss, ET)
       }
-      il(DC, CC, Vo)
+      nf(Qs, ss, YT)
     }
 
-    function Vo(CC, DC, lC) {
-      Oo(CC, DC)
+    function YT(ss, Qs, fs) {
+      zT(ss, Qs)
     }
 
-    function Ho(CC, DC, lC) {
-      if (DC < 0) {
-        if (CC.treeIsFiltered !== CC.emitFiltered) return;
-        return Fo(CC), void(CC.buffer[CC.it.offset++] = 255 & Math.abs(DC))
+    function gT(ss, Qs, fs) {
+      if (Qs < 0) {
+        if (ss.treeIsFiltered !== ss.emitFiltered) return;
+        return VT(ss), void(ss.buffer[ss.it.offset++] = 255 & Math.abs(Qs))
       }
-      if ((CC.isSchema ? CC.treeIsFiltered || (DC < 32 ? 0 !== (CC.filterBitmask & 1 << DC) : void 0 !== CC.tags[DC]) : CC.treeIsFiltered) !== CC.emitFiltered) return;
-      const oC = CC.isEncodeAll ? aC.ADD : lC;
-      void 0 !== oC && (void 0 === CC.filter || CC.filter(CC.ref, DC, CC.view)) && (Fo(CC), CC.encoder(CC.self, CC.buffer, CC.changeTree, DC, oC, CC.it, CC.isEncodeAll, CC.hasView, CC.metadata))
+      if ((ss.isSchema ? ss.treeIsFiltered || (Qs < 32 ? 0 !== (ss.filterBitmask & 1 << Qs) : void 0 !== ss.tags[Qs]) : ss.treeIsFiltered) !== ss.emitFiltered) return;
+      const Ts = ss.isEncodeAll ? ws.ADD : fs;
+      void 0 !== Ts && (void 0 === ss.filter || ss.filter(ss.ref, Qs, ss.view)) && (VT(ss), ss.encoder(ss.self, ss.buffer, ss.changeTree, Qs, Ts, ss.it, ss.isEncodeAll, ss.hasView, ss.metadata))
     }
 
-    function Wo(CC, DC) {
-      const lC = new Uint8Array(CC.length + DC.length);
-      return lC.set(CC, 0), lC.set(DC, CC.length), lC
+    function bT(ss, Qs) {
+      const fs = new Uint8Array(ss.length + Qs.length);
+      return fs.set(ss, 0), fs.set(Qs, ss.length), fs
     }
-    class mo {
+    class WT {
       static BUFFER_SIZE = 16384;
-      sharedBuffer = new Uint8Array(mo.BUFFER_SIZE);
+      sharedBuffer = new Uint8Array(WT.BUFFER_SIZE);
       context;
       state;
       root;
-      constructor(CC, DC) {
-        this.context = JD.cache(CC.constructor), this.root = DC ?? new To(this.context), this.setState(CC)
+      constructor(ss, Qs) {
+        this.context = EQ.cache(ss.constructor), this.root = Qs ?? new IT(this.context), this.setState(ss)
       }
-      setState(CC) {
-        this.state = CC, this.state[rC].setRoot(this.root)
+      setState(ss) {
+        this.state = ss, this.state[As].setRoot(this.root)
       }
       _encodeCtx = {
         self: void 0,
@@ -6306,271 +6306,271 @@ export const modules = {
       };
       _fullSyncGen = 0;
       encode() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          DC = arguments.length > 1 ? arguments[1] : void 0,
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CC.offset;
-        return this._encodeChannel(CC, DC, lC, oC, !1)
+          Qs = arguments.length > 1 ? arguments[1] : void 0,
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ss.offset;
+        return this._encodeChannel(ss, Qs, fs, Ts, !1)
       }
       encodeUnreliable() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          DC = arguments.length > 1 ? arguments[1] : void 0,
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : CC.offset;
-        return this._encodeChannel(CC, DC, lC, oC, !0)
+          Qs = arguments.length > 1 ? arguments[1] : void 0,
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : ss.offset;
+        return this._encodeChannel(ss, Qs, fs, Ts, !0)
       }
-      _encodeChannel(CC, DC, lC, oC, aC) {
-        this.root.pendingFilterRefresh.length > 0 && Al(this.root);
-        const PC = void 0 !== DC,
-          AC = this.state[rC],
-          KC = this._encodeCtx;
-        KC.self = this, KC.buffer = lC, KC.it = CC, KC.view = DC, KC.isEncodeAll = !1, KC.hasView = PC, KC.emitFiltered = PC;
-        let LC = aC ? this.root.unreliableChanges : this.root.changes;
-        for (; LC = LC.next;) {
-          const lC = LC.changeTree;
-          if (PC && !DC.isChangeTreeVisible(lC)) continue;
-          const vC = aC ? lC.unreliableRecorder : lC;
-          if (!vC || !vC.has()) continue;
-          const bC = lC.encDescriptor;
-          KC.changeTree = lC, KC.ref = lC.ref, KC.encoder = bC.encoder, KC.filter = bC.filter, KC.metadata = bC.metadata, KC.treeIsFiltered = lC.isFiltered, KC.isSchema = bC.isSchema, KC.filterBitmask = bC.filterBitmask, KC.tags = bC.tags, KC.structSwitchEmitted = !1, KC.isRootTree = lC === AC, KC.shouldEmitSwitch = PC || CC.offset > oC || !KC.isRootTree, vC.forEachWithCtx(KC, Ho)
+      _encodeChannel(ss, Qs, fs, Ts, ws) {
+        this.root.pendingFilterRefresh.length > 0 && Ff(this.root);
+        const Ds = void 0 !== Qs,
+          Ks = this.state[As],
+          ls = this._encodeCtx;
+        ls.self = this, ls.buffer = fs, ls.it = ss, ls.view = Qs, ls.isEncodeAll = !1, ls.hasView = Ds, ls.emitFiltered = Ds;
+        let Fs = ws ? this.root.unreliableChanges : this.root.changes;
+        for (; Fs = Fs.next;) {
+          const fs = Fs.changeTree;
+          if (Ds && !Qs.isChangeTreeVisible(fs)) continue;
+          const vs = ws ? fs.unreliableRecorder : fs;
+          if (!vs || !vs.has()) continue;
+          const Us = fs.encDescriptor;
+          ls.changeTree = fs, ls.ref = fs.ref, ls.encoder = Us.encoder, ls.filter = Us.filter, ls.metadata = Us.metadata, ls.treeIsFiltered = fs.isFiltered, ls.isSchema = Us.isSchema, ls.filterBitmask = Us.filterBitmask, ls.tags = Us.tags, ls.structSwitchEmitted = !1, ls.isRootTree = fs === Ks, ls.shouldEmitSwitch = Ds || ss.offset > Ts || !ls.isRootTree, vs.forEachWithCtx(ls, gT)
         }
-        return aC || PC || !this._isStreamBroadcastMode || this._emitStreamBroadcast(lC, CC), CC.offset > lC.byteLength ? (lC = this._resizeBuffer(lC, CC.offset), CC.offset = oC, this._encodeChannel(CC, DC, lC, oC, aC)) : lC.subarray(0, CC.offset)
+        return ws || Ds || !this._isStreamBroadcastMode || this._emitStreamBroadcast(fs, ss), ss.offset > fs.byteLength ? (fs = this._resizeBuffer(fs, ss.offset), ss.offset = Ts, this._encodeChannel(ss, Qs, fs, Ts, ws)) : fs.subarray(0, ss.offset)
       }
-      encodeFullSync(CC, DC, lC, oC) {
-        let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : CC.offset;
-        this.root.pendingFilterRefresh.length > 0 && Al(this.root);
-        const PC = void 0 !== oC,
-          AC = this.state[rC],
-          KC = this._encodeCtx;
-        return KC.self = this, KC.buffer = DC, KC.it = CC, KC.view = oC, KC.isEncodeAll = !0, KC.hasView = PC, KC.emitFiltered = lC, KC.gen = ++this._fullSyncGen, KC.initialOffset = aC, KC.rootChangeTree = AC, Oo(KC, AC), CC.offset > DC.byteLength ? (DC = this._resizeBuffer(DC, CC.offset), CC.offset = aC, this.encodeFullSync(CC, DC, lC, oC, aC)) : DC.subarray(0, CC.offset)
+      encodeFullSync(ss, Qs, fs, Ts) {
+        let ws = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : ss.offset;
+        this.root.pendingFilterRefresh.length > 0 && Ff(this.root);
+        const Ds = void 0 !== Ts,
+          Ks = this.state[As],
+          ls = this._encodeCtx;
+        return ls.self = this, ls.buffer = Qs, ls.it = ss, ls.view = Ts, ls.isEncodeAll = !0, ls.hasView = Ds, ls.emitFiltered = fs, ls.gen = ++this._fullSyncGen, ls.initialOffset = ws, ls.rootChangeTree = Ks, zT(ls, Ks), ss.offset > Qs.byteLength ? (Qs = this._resizeBuffer(Qs, ss.offset), ss.offset = ws, this.encodeFullSync(ss, Qs, fs, Ts, ws)) : Qs.subarray(0, ss.offset)
       }
-      _resizeBuffer(CC, DC) {
-        const lC = Math.ceil(DC / mo.BUFFER_SIZE) * mo.BUFFER_SIZE,
-          oC = new Uint8Array(lC);
-        return oC.set(CC), CC === this.sharedBuffer && (this.sharedBuffer = oC), oC
+      _resizeBuffer(ss, Qs) {
+        const fs = Math.ceil(Qs / WT.BUFFER_SIZE) * WT.BUFFER_SIZE,
+          Ts = new Uint8Array(fs);
+        return Ts.set(ss), ss === this.sharedBuffer && (this.sharedBuffer = Ts), Ts
       }
       encodeAll() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
-        return this.encodeFullSync(CC, DC, !1)
+          Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
+        return this.encodeFullSync(ss, Qs, !1)
       }
-      encodeAllView(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const aC = lC.offset;
-        return oC = this.encodeFullSync(lC, oC, !0, CC, aC), Wo(oC.subarray(0, DC), oC.subarray(aC, lC.offset))
+      encodeAllView(ss, Qs, fs) {
+        let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const ws = fs.offset;
+        return Ts = this.encodeFullSync(fs, Ts, !0, ss, ws), bT(Ts.subarray(0, Qs), Ts.subarray(ws, fs.offset))
       }
-      ensureCapacity(CC, DC) {
-        if (DC + mo.BUFFER_SIZE <= CC.byteLength) return CC;
-        const lC = Math.ceil((DC + mo.BUFFER_SIZE) / mo.BUFFER_SIZE) * mo.BUFFER_SIZE,
-          oC = new Uint8Array(lC);
-        return oC.set(CC.subarray(0, DC)), CC === this.sharedBuffer && (this.sharedBuffer = oC), oC
+      ensureCapacity(ss, Qs) {
+        if (Qs + WT.BUFFER_SIZE <= ss.byteLength) return ss;
+        const fs = Math.ceil((Qs + WT.BUFFER_SIZE) / WT.BUFFER_SIZE) * WT.BUFFER_SIZE,
+          Ts = new Uint8Array(fs);
+        return Ts.set(ss.subarray(0, Qs)), ss === this.sharedBuffer && (this.sharedBuffer = Ts), Ts
       }
-      encodeView(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
-          PC = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        const AC = lC.offset;
-        this._emitStreamPriority(CC);
-        for (const LC of CC.changes.keys()) {
-          const DC = CC.changes.get(LC),
-            PC = this.root.changeTrees[LC];
-          if (void 0 === PC) {
-            CC.changes.delete(LC);
+      encodeView(ss, Qs, fs) {
+        let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
+          Ds = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        const Ks = fs.offset;
+        this._emitStreamPriority(ss);
+        for (const Fs of ss.changes.keys()) {
+          const Qs = ss.changes.get(Fs),
+            Ds = this.root.changeTrees[Fs];
+          if (void 0 === Ds) {
+            ss.changes.delete(Fs);
             continue
           }
-          if (0 === DC.size) continue;
-          const AC = PC.encDescriptor,
-            vC = AC.encoder,
-            bC = AC.metadata,
-            cC = PC.ref,
-            kC = PC.refTarget;
-          oC = this.ensureCapacity(oC, lC.offset), oC[lC.offset++] = 255, DD.number(oC, cC[KC], lC);
-          for (const [LC, QC] of DC) {
-            let DC;
-            if (-1 === LC) {
-              const CC = kC.tmpItems,
-                DC = kC.deletedIndexes;
-              for (let AC = 0; AC < CC.length; AC++) void 0 !== CC[AC] && !0 !== DC[AC] && vC(this, oC, PC, AC, aC.ADD, lC, !1, !0, bC);
+          if (0 === Qs.size) continue;
+          const Ks = Ds.encDescriptor,
+            vs = Ks.encoder,
+            Us = Ks.metadata,
+            Hs = Ds.ref,
+            Bs = Ds.refTarget;
+          Ts = this.ensureCapacity(Ts, fs.offset), Ts[fs.offset++] = 255, TQ.number(Ts, Hs[ls], fs);
+          for (const [Fs, Os] of Qs) {
+            let Qs;
+            if (-1 === Fs) {
+              const ss = Bs.tmpItems,
+                Qs = Bs.deletedIndexes;
+              for (let Ks = 0; Ks < ss.length; Ks++) void 0 !== ss[Ks] && !0 !== Qs[Ks] && vs(this, Ts, Ds, Ks, ws.ADD, fs, !1, !0, Us);
               continue
             }
-            if ("number" === typeof LC) DC = LC;
+            if ("number" === typeof Fs) Qs = Fs;
             else {
-              const lC = LC.indexInParent(cC);
-              if (void 0 === lC) continue;
-              if (DC = lC, QC === aC.ADD && PC.getChange(DC) === aC.DELETE) {
-                CC.changes.delete(LC.ref[KC]);
+              const fs = Fs.indexInParent(Hs);
+              if (void 0 === fs) continue;
+              if (Qs = fs, Os === ws.ADD && Ds.getChange(Qs) === ws.DELETE) {
+                ss.changes.delete(Fs.ref[ls]);
                 continue
               }
             }
-            vC(this, oC, PC, DC, void 0 !== kC[hC](DC) && QC || aC.DELETE, lC, !1, !0, bC)
+            vs(this, Ts, Ds, Qs, void 0 !== Bs[as](Qs) && Os || ws.DELETE, fs, !1, !0, Us)
           }
         }
-        return CC.changes.clear(), oC = this.encode(lC, CC, oC), PC ? Wo(oC.subarray(0, DC), oC.subarray(AC, lC.offset)) : oC.subarray(AC, lC.offset)
+        return ss.changes.clear(), Ts = this.encode(fs, ss, Ts), Ds ? bT(Ts.subarray(0, Qs), Ts.subarray(Ks, fs.offset)) : Ts.subarray(Ks, fs.offset)
       }
-      encodeUnreliableView(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const aC = lC.offset;
-        return oC = this.encodeUnreliable(lC, CC, oC, aC), Wo(oC.subarray(0, DC), oC.subarray(aC, lC.offset))
+      encodeUnreliableView(ss, Qs, fs) {
+        let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const ws = fs.offset;
+        return Ts = this.encodeUnreliable(fs, ss, Ts, ws), bT(Ts.subarray(0, Qs), Ts.subarray(ws, fs.offset))
       }
-      _emitStreamBroadcast(CC, DC) {
-        const lC = this.root.streamTrees;
-        for (const oC of lC) {
-          const lC = oC,
-            PC = lC[rC],
-            AC = lC[KC];
-          if (void 0 === AC) continue;
-          const LC = lC._stream,
-            vC = LC.broadcastDeletes,
-            bC = LC.broadcastPending,
-            cC = LC.sentBroadcast,
-            kC = vC.size > 0,
-            QC = bC.size > 0,
-            yC = PC.encDescriptor,
-            iC = yC.encoder,
-            XC = yC.metadata;
-          if (kC || QC) {
-            if (CC[DC.offset++] = 255, DD.number(CC, AC, DC), kC) {
-              for (const lC of vC) iC(this, CC, PC, lC, aC.DELETE, DC, !1, !1, XC);
-              vC.clear()
+      _emitStreamBroadcast(ss, Qs) {
+        const fs = this.root.streamTrees;
+        for (const Ts of fs) {
+          const fs = Ts,
+            Ds = fs[As],
+            Ks = fs[ls];
+          if (void 0 === Ks) continue;
+          const Fs = fs._stream,
+            vs = Fs.broadcastDeletes,
+            Us = Fs.broadcastPending,
+            Hs = Fs.sentBroadcast,
+            Bs = vs.size > 0,
+            Os = Us.size > 0,
+            Ms = Ds.encDescriptor,
+            ys = Ms.encoder,
+            es = Ms.metadata;
+          if (Bs || Os) {
+            if (ss[Qs.offset++] = 255, TQ.number(ss, Ks, Qs), Bs) {
+              for (const fs of vs) ys(this, ss, Ds, fs, ws.DELETE, Qs, !1, !1, es);
+              vs.clear()
             }
-            const oC = LC.maxPerTick,
-              QC = [];
-            let yC = 0;
-            const RC = [];
-            for (const AC of bC) {
-              if (yC >= oC) break;
-              const KC = lC[hC](AC);
-              void 0 !== KC ? (iC(this, CC, PC, AC, aC.ADD, DC, !1, !1, XC), cC.add(AC), QC.push(KC), RC.push(AC), yC++) : RC.push(AC)
+            const Ts = Fs.maxPerTick,
+              Os = [];
+            let Ms = 0;
+            const ns = [];
+            for (const Ks of Us) {
+              if (Ms >= Ts) break;
+              const ls = fs[as](Ks);
+              void 0 !== ls ? (ys(this, ss, Ds, Ks, ws.ADD, Qs, !1, !1, es), Hs.add(Ks), Os.push(ls), ns.push(Ks), Ms++) : ns.push(Ks)
             }
-            for (const CC of RC) bC.delete(CC);
-            for (const lC of QC) {
-              const oC = lC[rC];
-              if (void 0 === oC) continue;
-              const PC = lC[KC];
-              if (void 0 === PC) continue;
-              CC[DC.offset++] = 255, DD.number(CC, PC, DC);
-              const AC = oC.encDescriptor,
-                LC = AC.encoder,
-                vC = AC.metadata;
-              oC.forEachLive((lC => {
-                GD.hasUnreliableAtIndex(vC, lC) || LC(this, CC, oC, lC, aC.ADD, DC, !1, !1, vC)
+            for (const ss of ns) Us.delete(ss);
+            for (const fs of Os) {
+              const Ts = fs[As];
+              if (void 0 === Ts) continue;
+              const Ds = fs[ls];
+              if (void 0 === Ds) continue;
+              ss[Qs.offset++] = 255, TQ.number(ss, Ds, Qs);
+              const Ks = Ts.encDescriptor,
+                Fs = Ks.encoder,
+                vs = Ks.metadata;
+              Ts.forEachLive((fs => {
+                RQ.hasUnreliableAtIndex(vs, fs) || Fs(this, ss, Ts, fs, ws.ADD, Qs, !1, !1, vs)
               }))
             }
           }
-          for (const oC of cC) {
-            const aC = lC[hC](oC);
-            if (void 0 === aC) continue;
-            const PC = aC[rC];
-            if (void 0 === PC || !PC.has()) continue;
-            const AC = aC[KC];
-            if (void 0 === AC) continue;
-            CC[DC.offset++] = 255, DD.number(CC, AC, DC);
-            const LC = PC.encDescriptor,
-              vC = LC.encoder,
-              bC = LC.metadata;
-            PC.forEach(((lC, oC) => {
-              lC < 0 || GD.hasUnreliableAtIndex(bC, lC) || vC(this, CC, PC, lC, oC, DC, !1, !1, bC)
+          for (const Ts of Hs) {
+            const ws = fs[as](Ts);
+            if (void 0 === ws) continue;
+            const Ds = ws[As];
+            if (void 0 === Ds || !Ds.has()) continue;
+            const Ks = ws[ls];
+            if (void 0 === Ks) continue;
+            ss[Qs.offset++] = 255, TQ.number(ss, Ks, Qs);
+            const Fs = Ds.encDescriptor,
+              vs = Fs.encoder,
+              Us = Fs.metadata;
+            Ds.forEach(((fs, Ts) => {
+              fs < 0 || RQ.hasUnreliableAtIndex(Us, fs) || vs(this, ss, Ds, fs, Ts, Qs, !1, !1, Us)
             }))
           }
         }
       }
-      _emitStreamPriority(CC) {
-        const DC = this.root.streamTrees;
-        if (0 === DC.size) return;
-        const lC = CC.id;
-        for (const oC of DC) {
-          const DC = oC,
-            PC = DC._stream,
-            AC = PC.pendingByView.get(lC);
-          if (void 0 === AC || 0 === AC.size) continue;
-          const LC = PC.priorityByView?.get(lC),
-            vC = void 0 !== LC,
-            bC = PC.priority,
-            cC = PC.maxPerTick,
-            kC = [],
-            QC = [];
-          if (vC || void 0 !== bC) {
-            const lC = [],
-              oC = [];
-            let aC = 0;
-            for (const PC of AC) {
-              const AC = DC[hC](PC);
-              if (void 0 === AC) {
-                QC.push(PC);
+      _emitStreamPriority(ss) {
+        const Qs = this.root.streamTrees;
+        if (0 === Qs.size) return;
+        const fs = ss.id;
+        for (const Ts of Qs) {
+          const Qs = Ts,
+            Ds = Qs._stream,
+            Ks = Ds.pendingByView.get(fs);
+          if (void 0 === Ks || 0 === Ks.size) continue;
+          const Fs = Ds.priorityByView?.get(fs),
+            vs = void 0 !== Fs,
+            Us = Ds.priority,
+            Hs = Ds.maxPerTick,
+            Bs = [],
+            Os = [];
+          if (vs || void 0 !== Us) {
+            const fs = [],
+              Ts = [];
+            let ws = 0;
+            for (const Ds of Ks) {
+              const Ks = Qs[as](Ds);
+              if (void 0 === Ks) {
+                Os.push(Ds);
                 continue
               }
-              const KC = vC ? LC(AC) : bC(CC, AC);
-              if (aC < cC) {
-                let CC = aC++;
-                for (; CC > 0 && oC[CC - 1] < KC;) oC[CC] = oC[CC - 1], lC[CC] = lC[CC - 1], CC--;
-                oC[CC] = KC, lC[CC] = PC
-              } else if (KC > oC[cC - 1]) {
-                let CC = cC - 1;
-                for (; CC > 0 && oC[CC - 1] < KC;) oC[CC] = oC[CC - 1], lC[CC] = lC[CC - 1], CC--;
-                oC[CC] = KC, lC[CC] = PC
+              const ls = vs ? Fs(Ks) : Us(ss, Ks);
+              if (ws < Hs) {
+                let ss = ws++;
+                for (; ss > 0 && Ts[ss - 1] < ls;) Ts[ss] = Ts[ss - 1], fs[ss] = fs[ss - 1], ss--;
+                Ts[ss] = ls, fs[ss] = Ds
+              } else if (ls > Ts[Hs - 1]) {
+                let ss = Hs - 1;
+                for (; ss > 0 && Ts[ss - 1] < ls;) Ts[ss] = Ts[ss - 1], fs[ss] = fs[ss - 1], ss--;
+                Ts[ss] = ls, fs[ss] = Ds
               }
             }
-            for (let CC = 0; CC < aC; CC++) kC.push(lC[CC])
+            for (let ss = 0; ss < ws; ss++) Bs.push(fs[ss])
           } else
-            for (const CC of AC) {
-              if (kC.length >= cC) break;
-              kC.push(CC)
+            for (const ss of Ks) {
+              if (Bs.length >= Hs) break;
+              Bs.push(ss)
             }
-          for (const CC of QC) AC.delete(CC);
-          const yC = kC.length;
-          let iC = PC.sentByView.get(lC);
-          void 0 === iC && (iC = new Set, PC.sentByView.set(lC, iC));
-          for (let lC = 0; lC < yC; lC++) {
-            const oC = kC[lC],
-              PC = DC[hC](oC);
-            if (void 0 === PC) {
-              AC.delete(oC);
+          for (const ss of Os) Ks.delete(ss);
+          const Ms = Bs.length;
+          let ys = Ds.sentByView.get(fs);
+          void 0 === ys && (ys = new Set, Ds.sentByView.set(fs, ys));
+          for (let fs = 0; fs < Ms; fs++) {
+            const Ts = Bs[fs],
+              Ds = Qs[as](Ts);
+            if (void 0 === Ds) {
+              Ks.delete(Ts);
               continue
             }
-            CC._addImmediate(PC);
-            const LC = PC[rC];
-            if (void 0 !== LC) {
-              const DC = PC[KC];
-              let lC = CC.changes.get(DC);
-              void 0 === lC && (lC = new Map, CC.changes.set(DC, lC));
-              const oC = LC.metadata;
-              LC.forEachLive((CC => {
-                GD.hasUnreliableAtIndex(oC, CC) || lC.set(CC, aC.ADD)
+            ss._addImmediate(Ds);
+            const Fs = Ds[As];
+            if (void 0 !== Fs) {
+              const Qs = Ds[ls];
+              let fs = ss.changes.get(Qs);
+              void 0 === fs && (fs = new Map, ss.changes.set(Qs, fs));
+              const Ts = Fs.metadata;
+              Fs.forEachLive((ss => {
+                RQ.hasUnreliableAtIndex(Ts, ss) || fs.set(ss, ws.ADD)
               }))
             }
-            AC.delete(oC), iC.add(oC)
+            Ks.delete(Ts), ys.add(Ts)
           }
         }
       }
       discardChanges() {
-        const CC = this.root.changes;
-        let DC = CC.next;
-        const lC = this.root;
-        for (; DC;) {
-          const CC = DC.next;
-          DC.changeTree.endEncode(), lC.releaseNode(DC), DC = CC
+        const ss = this.root.changes;
+        let Qs = ss.next;
+        const fs = this.root;
+        for (; Qs;) {
+          const ss = Qs.next;
+          Qs.changeTree.endEncode(), fs.releaseNode(Qs), Qs = ss
         }
-        CC.next = void 0, CC.tail = void 0
+        ss.next = void 0, ss.tail = void 0
       }
       discardUnreliableChanges() {
-        const CC = this.root.unreliableChanges;
-        let DC = CC.next;
-        const lC = this.root;
-        for (; DC;) {
-          const CC = DC.next;
-          DC.changeTree.endEncodeUnreliable(), lC.releaseNode(DC), DC = CC
+        const ss = this.root.unreliableChanges;
+        let Qs = ss.next;
+        const fs = this.root;
+        for (; Qs;) {
+          const ss = Qs.next;
+          Qs.changeTree.endEncodeUnreliable(), fs.releaseNode(Qs), Qs = ss
         }
-        CC.next = void 0, CC.tail = void 0
+        ss.next = void 0, ss.tail = void 0
       }
-      tryEncodeTypeId(CC, DC, lC, oC) {
-        const aC = this.context.getTypeId(DC),
-          PC = this.context.getTypeId(lC);
-        void 0 !== PC ? aC !== PC && (CC[oC.offset++] = 213, DD.number(CC, PC, oC)) : console.warn(`@colyseus/schema WARNING: Class "${lC.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
+      tryEncodeTypeId(ss, Qs, fs, Ts) {
+        const ws = this.context.getTypeId(Qs),
+          Ds = this.context.getTypeId(fs);
+        void 0 !== Ds ? ws !== Ds && (ss[Ts.offset++] = 213, TQ.number(ss, Ds, Ts)) : console.warn(`@colyseus/schema WARNING: Class "${fs.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
       }
       get hasChanges() {
         return void 0 !== this.root.changes.next || this._hasStreamBacklog()
@@ -6579,28 +6579,28 @@ export const modules = {
         return 0 === this.root.activeViews.size && this.root.streamTrees.size > 0
       }
       _hasStreamBacklog() {
-        const CC = this.root;
-        if (0 === CC.streamTrees.size) return !1;
-        const DC = 0 === CC.activeViews.size;
-        for (const lC of CC.streamTrees)
-          if (DC ? UD(lC) : ZD(lC, CC)) return !0;
+        const ss = this.root;
+        if (0 === ss.streamTrees.size) return !1;
+        const Qs = 0 === ss.activeViews.size;
+        for (const fs of ss.streamTrees)
+          if (Qs ? rQ(fs) : JQ(fs, ss)) return !0;
         return !1
       }
       get hasUnreliableChanges() {
         return void 0 !== this.root.unreliableChanges.next
       }
     }
-    class fo extends Error {
-      constructor(CC) {
-        super(CC), this.name = "DecodingWarning"
+    class XT extends Error {
+      constructor(ss) {
+        super(ss), this.name = "DecodingWarning"
       }
     }
-    const Go = {
+    const RT = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class go {
+    class PT {
       refs = new Map;
       refCount = {};
       deletedRefs = new Set;
@@ -6609,1181 +6609,1181 @@ export const modules = {
       getNextUniqueId() {
         return this.nextUniqueId++
       }
-      addRef(CC, DC) {
-        let lC = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this.refs.set(CC, DC), void 0 === DC[KC] ? (Go.value = CC, Object.defineProperty(DC, KC, Go)) : DC[KC] !== CC && (DC[KC] = CC), lC && (this.refCount[CC] = (this.refCount[CC] || 0) + 1), this.deletedRefs.has(CC) && this.deletedRefs.delete(CC)
+      addRef(ss, Qs) {
+        let fs = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this.refs.set(ss, Qs), void 0 === Qs[ls] ? (RT.value = ss, Object.defineProperty(Qs, ls, RT)) : Qs[ls] !== ss && (Qs[ls] = ss), fs && (this.refCount[ss] = (this.refCount[ss] || 0) + 1), this.deletedRefs.has(ss) && this.deletedRefs.delete(ss)
       }
-      removeRef(CC) {
-        const DC = this.refCount[CC];
-        if (void 0 !== DC)
-          if (0 !== DC)(this.refCount[CC] = DC - 1) <= 0 && this.deletedRefs.add(CC);
+      removeRef(ss) {
+        const Qs = this.refCount[ss];
+        if (void 0 !== Qs)
+          if (0 !== Qs)(this.refCount[ss] = Qs - 1) <= 0 && this.deletedRefs.add(ss);
           else try {
-            const DC = this.refs.get(CC);
-            throw new fo(`trying to remove refId '${CC}' with 0 refCount (${DC.constructor.name}: ${JSON.stringify(DC)})`)
-          } catch (Ka) {
-            console.warn(Ka)
+            const Qs = this.refs.get(ss);
+            throw new XT(`trying to remove refId '${ss}' with 0 refCount (${Qs.constructor.name}: ${JSON.stringify(Qs)})`)
+          } catch (vw) {
+            console.warn(vw)
           } else try {
-            throw new fo("trying to remove refId that doesn't exist: " + CC)
-          } catch (Ka) {
-            console.warn(Ka)
+            throw new XT("trying to remove refId that doesn't exist: " + ss)
+          } catch (vw) {
+            console.warn(vw)
           }
       }
       clearRefs() {
         this.refs.clear(), this.deletedRefs.clear(), this.callbacks = {}, this.refCount = {}
       }
       garbageCollectDeletedRefs() {
-        this.deletedRefs.forEach((CC => {
-          if (this.refCount[CC] > 0) return;
-          const DC = this.refs.get(CC),
-            lC = DC.constructor[Symbol.metadata];
-          if (null != lC)
-            for (const oC in lC) {
-              const CC = DC[lC[oC].name];
-              if ("object" === typeof CC && CC) {
-                const DC = CC[KC];
-                void 0 === DC || this.deletedRefs.has(DC) || this.removeRef(DC)
+        this.deletedRefs.forEach((ss => {
+          if (this.refCount[ss] > 0) return;
+          const Qs = this.refs.get(ss),
+            fs = Qs.constructor[Symbol.metadata];
+          if (null != fs)
+            for (const Ts in fs) {
+              const ss = Qs[fs[Ts].name];
+              if ("object" === typeof ss && ss) {
+                const Qs = ss[ls];
+                void 0 === Qs || this.deletedRefs.has(Qs) || this.removeRef(Qs)
               }
-            } else "function" === typeof DC[yC] && Array.from(DC.values()).forEach((CC => {
-              const DC = CC[KC];
-              void 0 === DC || this.deletedRefs.has(DC) || this.removeRef(DC)
+            } else "function" === typeof Qs[Ms] && Array.from(Qs.values()).forEach((ss => {
+              const Qs = ss[ls];
+              void 0 === Qs || this.deletedRefs.has(Qs) || this.removeRef(Qs)
             }));
-          this.refs.delete(CC), delete this.refCount[CC], delete this.callbacks[CC]
+          this.refs.delete(ss), delete this.refCount[ss], delete this.callbacks[ss]
         })), this.deletedRefs.clear()
       }
-      addCallback(CC, DC, lC) {
-        if (void 0 === CC) {
-          const CC = "number" === typeof DC ? aC[DC] : DC;
-          throw new Error(`Can't addCallback on '${CC}' (refId is undefined)`)
+      addCallback(ss, Qs, fs) {
+        if (void 0 === ss) {
+          const ss = "number" === typeof Qs ? ws[Qs] : Qs;
+          throw new Error(`Can't addCallback on '${ss}' (refId is undefined)`)
         }
-        return this.callbacks[CC] || (this.callbacks[CC] = {}), this.callbacks[CC][DC] || (this.callbacks[CC][DC] = []), this.callbacks[CC][DC].push(lC), () => this.removeCallback(CC, DC, lC)
+        return this.callbacks[ss] || (this.callbacks[ss] = {}), this.callbacks[ss][Qs] || (this.callbacks[ss][Qs] = []), this.callbacks[ss][Qs].push(fs), () => this.removeCallback(ss, Qs, fs)
       }
-      removeCallback(CC, DC, lC) {
-        const oC = this.callbacks?.[CC]?.[DC]?.indexOf(lC);
-        void 0 !== oC && -1 !== oC && Mo(this.callbacks[CC][DC], oC)
+      removeCallback(ss, Qs, fs) {
+        const Ts = this.callbacks?.[ss]?.[Qs]?.indexOf(fs);
+        void 0 !== Ts && -1 !== Ts && pT(this.callbacks[ss][Qs], Ts)
       }
     }
-    class zo {
+    class oT {
       context;
       state;
       root;
       currentRefId = 0;
-      HO;
+      Aq;
       resyncVisited = null;
       resyncDamaged = !1;
-      constructor(CC, DC) {
-        this.setState(CC), this.context = DC || new JD(CC.constructor)
+      constructor(ss, Qs) {
+        this.setState(ss), this.context = Qs || new EQ(ss.constructor)
       }
-      setState(CC) {
-        this.state = CC, this.root = new go, this.root.addRef(0, CC)
+      setState(ss) {
+        this.state = ss, this.root = new PT, this.root.addRef(0, ss)
       }
-      decode(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decode(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
             offset: 0
           },
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
-        const aC = void 0 !== this.HO ? [] : null,
-          PC = this.root,
-          AC = CC.byteLength;
-        let KC = lC.constructor[bC];
-        for (this.currentRefId = 0; DC.offset < AC;) {
-          if (CC[DC.offset] == oC) {
-            DC.offset++, lC[EC]?.();
-            const oC = RD.number(CC, DC),
-              aC = PC.refs.get(oC);
-            aC ? (lC = aC, KC = lC.constructor[bC], this.currentRefId = oC) : (console.error(`"refId" not found: ${oC}`, {
-              previousRef: lC,
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
+        const ws = void 0 !== this.Aq ? [] : null,
+          Ds = this.root,
+          Ks = ss.byteLength;
+        let ls = fs.constructor[Us];
+        for (this.currentRefId = 0; Qs.offset < Ks;) {
+          if (ss[Qs.offset] == Ts) {
+            Qs.offset++, fs[Ns]?.();
+            const Ts = cQ.number(ss, Qs),
+              ws = Ds.refs.get(Ts);
+            ws ? (fs = ws, ls = fs.constructor[Us], this.currentRefId = Ts) : (console.error(`"refId" not found: ${Ts}`, {
+              previousRef: fs,
               previousRefId: this.currentRefId
-            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(CC, DC, AC));
+            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(ss, Qs, Ks));
             continue
-          } - 1 !== KC(this, CC, DC, lC, aC) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(CC, DC, AC))
+          } - 1 !== ls(this, ss, Qs, fs, ws) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(ss, Qs, Ks))
         }
-        return lC[EC]?.(), null !== this.resyncVisited && function(CC, DC) {
-          CC.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : Jl(CC, CC.state, new Set, DC)
-        }(this, aC), null !== aC && this.HO?.(aC), PC.garbageCollectDeletedRefs(), aC
+        return fs[Ns]?.(), null !== this.resyncVisited && function(ss, Qs) {
+          ss.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : Yf(ss, ss.state, new Set, Qs)
+        }(this, ws), null !== ws && this.Aq?.(ws), Ds.garbageCollectDeletedRefs(), ws
       }
-      decodeResync(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decodeResync(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
           offset: 0
         };
         this.resyncVisited = new Map, this.resyncDamaged = !1;
         try {
-          return this.decode(CC, DC)
+          return this.decode(ss, Qs)
         } finally {
           this.resyncVisited = null
         }
       }
-      skipCurrentStructure(CC, DC, lC) {
+      skipCurrentStructure(ss, Qs, fs) {
         null !== this.resyncVisited && (this.resyncDamaged = !0);
-        const aC = {
-          offset: DC.offset
+        const ws = {
+          offset: Qs.offset
         };
-        for (; DC.offset < lC && (CC[DC.offset] !== oC || (aC.offset = DC.offset + 1, !this.root.refs.has(RD.number(CC, aC))));) DC.offset++
+        for (; Qs.offset < fs && (ss[Qs.offset] !== Ts || (ws.offset = Qs.offset + 1, !this.root.refs.has(cQ.number(ss, ws))));) Qs.offset++
       }
-      getInstanceType(CC, DC, lC) {
-        let oC;
-        if (213 === CC[DC.offset]) {
-          DC.offset++;
-          const lC = RD.number(CC, DC);
-          oC = this.context.get(lC)
+      getInstanceType(ss, Qs, fs) {
+        let Ts;
+        if (213 === ss[Qs.offset]) {
+          Qs.offset++;
+          const fs = cQ.number(ss, Qs);
+          Ts = this.context.get(fs)
         }
-        return oC || lC
+        return Ts || fs
       }
-      createInstanceOfType(CC) {
-        return CC.initializeForDecoder()
+      createInstanceOfType(ss) {
+        return ss.initializeForDecoder()
       }
-      removeChildRefs(CC, DC) {
-        const lC = "string" !== typeof CC[yC],
-          oC = CC[KC];
-        CC.forEach(((PC, AC) => {
-          DC?.push({
-            ref: CC,
-            refId: oC,
-            op: aC.DELETE,
-            field: AC,
+      removeChildRefs(ss, Qs) {
+        const fs = "string" !== typeof ss[Ms],
+          Ts = ss[ls];
+        ss.forEach(((Ds, Ks) => {
+          Qs?.push({
+            ref: ss,
+            refId: Ts,
+            op: ws.DELETE,
+            field: Ks,
             value: void 0,
-            previousValue: PC
-          }), lC && this.root.removeRef(PC[KC])
+            previousValue: Ds
+          }), fs && this.root.removeRef(Ds[ls])
         }))
       }
     }
-    const Yo = Bo({
-        min: Qo.float64(),
-        max: Qo.float64(),
-        bits: Qo.uint8(),
-        mode: Qo.uint8()
+    const ST = tT({
+        min: yT.float64(),
+        max: yT.float64(),
+        bits: yT.uint8(),
+        mode: yT.uint8()
       }, "QuantizedDescriptor"),
-      No = Bo({
-        name: Qo.string(),
-        type: Qo.string(),
-        referencedType: Qo.number(),
-        childPrimitive: Qo.string(),
-        quantized: Qo.ref(Yo).optional()
+      sw = tT({
+        name: yT.string(),
+        type: yT.string(),
+        referencedType: yT.number(),
+        childPrimitive: yT.string(),
+        quantized: yT.ref(ST).optional()
       }, "ReflectionField"),
-      po = Bo({
-        id: Qo.number(),
-        extendsId: Qo.number(),
-        fields: Qo.array(No)
+      Qw = tT({
+        id: yT.number(),
+        extendsId: yT.number(),
+        fields: yT.array(sw)
       }, "ReflectionType"),
-      Ca = Bo({
-        types: Qo.array(po),
-        rootType: Qo.number()
+      fw = tT({
+        types: yT.array(Qw),
+        rootType: yT.number()
       }, "Reflection");
 
-    function Da(CC) {
-      const DC = CC.root,
-        lC = DC.callbacks,
-        oC = new WeakMap;
-      let PC;
+    function Tw(ss) {
+      const Qs = ss.root,
+        fs = Qs.callbacks,
+        Ts = new WeakMap;
+      let Ds;
 
-      function AC(CC, lC) {
-        let vC = lC.instance?.constructor[Symbol.metadata] || CC,
-          bC = lC.instance && "function" === typeof lC.instance.forEach || CC && !Zo.is(CC);
-        if (vC && !bC) {
-          const CC = function(CC, aC, AC, LC) {
-            return LC && void 0 !== lC.instance[aC] && !oC.has(PC) && AC(lC.instance[aC], void 0), DC.addCallback(CC[KC], aC, AC)
+      function Ks(ss, fs) {
+        let vs = fs.instance?.constructor[Symbol.metadata] || ss,
+          Us = fs.instance && "function" === typeof fs.instance.forEach || ss && !rT.is(ss);
+        if (vs && !Us) {
+          const ss = function(ss, ws, Ks, Fs) {
+            return Fs && void 0 !== fs.instance[ws] && !Ts.has(Ds) && Ks(fs.instance[ws], void 0), Qs.addCallback(ss[ls], ws, Ks)
           };
           return new Proxy({
-            listen: function(DC, aC) {
-              let AC = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-              if (lC.instance) return CC(lC.instance, DC, aC, AC);
+            listen: function(Qs, ws) {
+              let Ks = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+              if (fs.instance) return ss(fs.instance, Qs, ws, Ks);
               {
-                let KC = () => {};
-                return lC.onInstanceAvailable(((lC, LC) => {
-                  KC = CC(lC, DC, aC, AC && LC && !oC.has(PC))
-                })), () => KC()
+                let ls = () => {};
+                return fs.onInstanceAvailable(((fs, Fs) => {
+                  ls = ss(fs, Qs, ws, Ks && Fs && !Ts.has(Ds))
+                })), () => ls()
               }
             },
-            onChange: function(CC) {
-              return DC.addCallback(lC.instance[KC], aC.REPLACE, CC)
+            onChange: function(ss) {
+              return Qs.addCallback(fs.instance[ls], ws.REPLACE, ss)
             },
-            bindTo: function(CC, oC) {
-              return oC || (oC = Object.keys(vC).map((CC => vC[CC].name))), DC.addCallback(lC.instance[KC], aC.REPLACE, (() => {
-                oC.forEach((DC => CC[DC] = lC.instance[DC]))
+            bindTo: function(ss, Ts) {
+              return Ts || (Ts = Object.keys(vs).map((ss => vs[ss].name))), Qs.addCallback(fs.instance[ls], ws.REPLACE, (() => {
+                Ts.forEach((Qs => ss[Qs] = fs.instance[Qs]))
               }))
             }
           }, {
-            get(CC, DC) {
-              const oC = vC[vC[DC]];
-              if (oC) {
-                const CC = lC.instance?.[DC],
-                  aC = oC => {
-                    const aC = LC(lC.instance).listen(DC, ((CC, DC) => {
-                      oC(CC, !1), aC?.()
+            get(ss, Qs) {
+              const Ts = vs[vs[Qs]];
+              if (Ts) {
+                const ss = fs.instance?.[Qs],
+                  ws = Ts => {
+                    const ws = Fs(fs.instance).listen(Qs, ((ss, Qs) => {
+                      Ts(ss, !1), ws?.()
                     }), !1);
-                    void 0 !== CC?.[KC] && oC(CC, !0)
+                    void 0 !== ss?.[ls] && Ts(ss, !0)
                   };
-                return AC(oC.type, {
-                  instance: void 0 !== CC?.[KC] && CC,
-                  parentInstance: lC.instance,
-                  onInstanceAvailable: aC
+                return Ks(Ts.type, {
+                  instance: void 0 !== ss?.[ls] && ss,
+                  parentInstance: fs.instance,
+                  onInstanceAvailable: ws
                 })
               }
-              return CC[DC]
+              return ss[Qs]
             },
-            has: (CC, DC) => void 0 !== vC[DC],
-            set(CC, DC, lC) {
+            has: (ss, Qs) => void 0 !== vs[Qs],
+            set(ss, Qs, fs) {
               throw new Error("not allowed")
             },
-            deleteProperty(CC, DC) {
+            deleteProperty(ss, Qs) {
               throw new Error("not allowed")
             }
           })
         } {
-          const CC = function(CC, lC, AC) {
-              return AC && CC.forEach(((CC, DC) => lC(CC, DC))), DC.addCallback(CC[KC], aC.ADD, ((CC, DC) => {
-                oC.set(lC, !0), PC = lC, lC(CC, DC), oC.delete(lC), PC = void 0
+          const ss = function(ss, fs, Ks) {
+              return Ks && ss.forEach(((ss, Qs) => fs(ss, Qs))), Qs.addCallback(ss[ls], ws.ADD, ((ss, Qs) => {
+                Ts.set(fs, !0), Ds = fs, fs(ss, Qs), Ts.delete(fs), Ds = void 0
               }))
             },
-            AC = function(CC, lC) {
-              return DC.addCallback(CC[KC], aC.DELETE, lC)
+            Ks = function(ss, fs) {
+              return Qs.addCallback(ss[ls], ws.DELETE, fs)
             },
-            LC = function(CC, lC) {
-              return DC.addCallback(CC[KC], aC.REPLACE, lC)
+            Fs = function(ss, fs) {
+              return Qs.addCallback(ss[ls], ws.REPLACE, fs)
             };
           return new Proxy({
-            bZ: function(DC) {
-              let aC = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-              if (lC.instance) return CC(lC.instance, DC, aC && !oC.has(PC));
-              if (lC.onInstanceAvailable) {
-                let AC = () => {};
-                return lC.onInstanceAvailable(((lC, KC) => {
-                  AC = CC(lC, DC, aC && KC && !oC.has(PC))
-                })), () => AC()
+            zC: function(Qs) {
+              let ws = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+              if (fs.instance) return ss(fs.instance, Qs, ws && !Ts.has(Ds));
+              if (fs.onInstanceAvailable) {
+                let Ks = () => {};
+                return fs.onInstanceAvailable(((fs, ls) => {
+                  Ks = ss(fs, Qs, ws && ls && !Ts.has(Ds))
+                })), () => Ks()
               }
             },
-            VJ: function(CC) {
-              if (lC.instance) return AC(lC.instance, CC);
-              if (lC.onInstanceAvailable) {
-                let DC = () => {};
-                return lC.onInstanceAvailable((lC => {
-                  DC = AC(lC, CC)
-                })), () => DC()
+            Bx: function(ss) {
+              if (fs.instance) return Ks(fs.instance, ss);
+              if (fs.onInstanceAvailable) {
+                let Qs = () => {};
+                return fs.onInstanceAvailable((fs => {
+                  Qs = Ks(fs, ss)
+                })), () => Qs()
               }
             },
-            onChange: function(CC) {
-              if (lC.instance) return LC(lC.instance, CC);
-              if (lC.onInstanceAvailable) {
-                let DC = () => {};
-                return lC.onInstanceAvailable((lC => {
-                  DC = LC(lC, CC)
-                })), () => DC()
+            onChange: function(ss) {
+              if (fs.instance) return Fs(fs.instance, ss);
+              if (fs.onInstanceAvailable) {
+                let Qs = () => {};
+                return fs.onInstanceAvailable((fs => {
+                  Qs = Fs(fs, ss)
+                })), () => Qs()
               }
             }
           }, {
-            get(CC, DC) {
-              if (!CC[DC]) throw new Error(`Can't access '${DC}' through callback proxy. access the instance directly.`);
-              return CC[DC]
+            get(ss, Qs) {
+              if (!ss[Qs]) throw new Error(`Can't access '${Qs}' through callback proxy. access the instance directly.`);
+              return ss[Qs]
             },
-            has: (CC, DC) => void 0 !== CC[DC],
-            set(CC, DC, lC) {
+            has: (ss, Qs) => void 0 !== ss[Qs],
+            set(ss, Qs, fs) {
               throw new Error("not allowed")
             },
-            deleteProperty(CC, DC) {
+            deleteProperty(ss, Qs) {
               throw new Error("not allowed")
             }
           })
         }
       }
 
-      function LC(CC) {
-        return AC(void 0, {
-          instance: CC
+      function Fs(ss) {
+        return Ks(void 0, {
+          instance: ss
         })
       }
-      return CC.HO = function(CC) {
-        const DC = new Set;
-        for (let oC = 0, PC = CC.length; oC < PC; oC++) {
-          const PC = CC[oC],
-            AC = PC.refId,
-            LC = PC.ref,
-            vC = lC[AC];
-          if (vC) {
-            if ((PC.op & aC.DELETE) === aC.DELETE && Zo.isSchema(PC.previousValue)) {
-              const CC = lC[PC.previousValue[KC]]?.[aC.DELETE];
-              for (let DC = CC?.length - 1; DC >= 0; DC--) CC[DC]()
+      return ss.Aq = function(ss) {
+        const Qs = new Set;
+        for (let Ts = 0, Ds = ss.length; Ts < Ds; Ts++) {
+          const Ds = ss[Ts],
+            Ks = Ds.refId,
+            Fs = Ds.ref,
+            vs = fs[Ks];
+          if (vs) {
+            if ((Ds.op & ws.DELETE) === ws.DELETE && rT.isSchema(Ds.previousValue)) {
+              const ss = fs[Ds.previousValue[ls]]?.[ws.DELETE];
+              for (let Qs = ss?.length - 1; Qs >= 0; Qs--) ss[Qs]()
             }
-            if (Zo.isSchema(LC)) {
-              if (!DC.has(AC)) {
-                const CC = vC?.[aC.REPLACE];
-                for (let DC = CC?.length - 1; DC >= 0; DC--) CC[DC]()
+            if (rT.isSchema(Fs)) {
+              if (!Qs.has(Ks)) {
+                const ss = vs?.[ws.REPLACE];
+                for (let Qs = ss?.length - 1; Qs >= 0; Qs--) ss[Qs]()
               }
-              if (vC.hasOwnProperty(PC.field)) {
-                const CC = vC[PC.field];
-                for (let DC = CC?.length - 1; DC >= 0; DC--) CC[DC](PC.value, PC.previousValue)
+              if (vs.hasOwnProperty(Ds.field)) {
+                const ss = vs[Ds.field];
+                for (let Qs = ss?.length - 1; Qs >= 0; Qs--) ss[Qs](Ds.value, Ds.previousValue)
               }
             } else {
-              if ((PC.op & aC.DELETE) === aC.DELETE) {
-                if (void 0 !== PC.previousValue) {
-                  const CC = vC[aC.DELETE];
-                  for (let DC = CC?.length - 1; DC >= 0; DC--) CC[DC](PC.previousValue, PC.dynamicIndex ?? PC.field)
+              if ((Ds.op & ws.DELETE) === ws.DELETE) {
+                if (void 0 !== Ds.previousValue) {
+                  const ss = vs[ws.DELETE];
+                  for (let Qs = ss?.length - 1; Qs >= 0; Qs--) ss[Qs](Ds.previousValue, Ds.dynamicIndex ?? Ds.field)
                 }
-                if ((PC.op & aC.ADD) === aC.ADD) {
-                  const CC = vC[aC.ADD];
-                  for (let DC = CC?.length - 1; DC >= 0; DC--) CC[DC](PC.value, PC.dynamicIndex ?? PC.field)
+                if ((Ds.op & ws.ADD) === ws.ADD) {
+                  const ss = vs[ws.ADD];
+                  for (let Qs = ss?.length - 1; Qs >= 0; Qs--) ss[Qs](Ds.value, Ds.dynamicIndex ?? Ds.field)
                 }
-              } else if ((PC.op & aC.ADD) === aC.ADD && PC.previousValue !== PC.value) {
-                const CC = vC[aC.ADD];
-                for (let DC = CC?.length - 1; DC >= 0; DC--) CC[DC](PC.value, PC.dynamicIndex ?? PC.field)
+              } else if ((Ds.op & ws.ADD) === ws.ADD && Ds.previousValue !== Ds.value) {
+                const ss = vs[ws.ADD];
+                for (let Qs = ss?.length - 1; Qs >= 0; Qs--) ss[Qs](Ds.value, Ds.dynamicIndex ?? Ds.field)
               }
-              if (PC.value !== PC.previousValue && (void 0 !== PC.value || void 0 !== PC.previousValue)) {
-                const CC = vC[aC.REPLACE];
-                for (let DC = CC?.length - 1; DC >= 0; DC--) CC[DC](PC.value, PC.dynamicIndex ?? PC.field)
+              if (Ds.value !== Ds.previousValue && (void 0 !== Ds.value || void 0 !== Ds.previousValue)) {
+                const ss = vs[ws.REPLACE];
+                for (let Qs = ss?.length - 1; Qs >= 0; Qs--) ss[Qs](Ds.value, Ds.dynamicIndex ?? Ds.field)
               }
             }
-            DC.add(AC)
+            Qs.add(Ks)
           }
         }
-      }, LC
+      }, Fs
     }
 
-    function la(CC, DC) {
-      CC.HO = DC
+    function ww(ss, Qs) {
+      ss.Aq = Qs
     }
-    Ca.encode = function(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    fw.encode = function(ss) {
+      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
         offset: 0
       };
-      const lC = CC.context,
-        oC = new Ca,
-        aC = new mo(oC),
-        PC = lC.schemas.get(CC.state.constructor);
-      PC > 0 && (oC.rootType = PC);
-      const AC = new Set,
-        KC = {},
-        LC = CC => {
-          if (void 0 === CC.extendsId || AC.has(CC.extendsId)) {
-            AC.add(CC.id), oC.types.push(CC);
-            const DC = KC[CC.id];
-            void 0 !== DC && (delete KC[CC.id], DC.forEach((CC => LC(CC))))
-          } else void 0 === KC[CC.extendsId] && (KC[CC.extendsId] = []), KC[CC.extendsId].push(CC)
+      const fs = ss.context,
+        Ts = new fw,
+        ws = new WT(Ts),
+        Ds = fs.schemas.get(ss.state.constructor);
+      Ds > 0 && (Ts.rootType = Ds);
+      const Ks = new Set,
+        ls = {},
+        Fs = ss => {
+          if (void 0 === ss.extendsId || Ks.has(ss.extendsId)) {
+            Ks.add(ss.id), Ts.types.push(ss);
+            const Qs = ls[ss.id];
+            void 0 !== Qs && (delete ls[ss.id], Qs.forEach((ss => Fs(ss))))
+          } else void 0 === ls[ss.extendsId] && (ls[ss.extendsId] = []), ls[ss.extendsId].push(ss)
         };
-      lC.schemas.forEach(((CC, DC) => {
-        const oC = new po;
-        oC.id = Number(CC);
-        const aC = Object.getPrototypeOf(DC);
-        aC !== Zo && (oC.extendsId = lC.schemas.get(aC));
-        const PC = DC[Symbol.metadata];
-        if (PC !== aC[Symbol.metadata]) {
-          const CC = PC[SC] ?? -1;
-          for (let DC = 0; DC <= CC; DC++) {
-            const CC = PC[DC];
-            if (void 0 === CC) continue;
-            const aC = CC.name;
-            if (!Object.prototype.hasOwnProperty.call(PC, aC)) continue;
-            const AC = new No;
-            let KC;
-            if (AC.name = aC, "string" === typeof CC.type) KC = CC.type;
-            else if (eD(CC.type)) {
-              const DC = CC.type.quantized;
-              KC = "quantized";
-              const lC = new Yo;
-              lC.min = DC.min, lC.max = DC.max, lC.bits = DC.bits, lC.mode = DC.wrap ? 1 : 0, AC.quantized = lC
+      fs.schemas.forEach(((ss, Qs) => {
+        const Ts = new Qw;
+        Ts.id = Number(ss);
+        const ws = Object.getPrototypeOf(Qs);
+        ws !== rT && (Ts.extendsId = fs.schemas.get(ws));
+        const Ds = Qs[Symbol.metadata];
+        if (Ds !== ws[Symbol.metadata]) {
+          const ss = Ds[Zs] ?? -1;
+          for (let Qs = 0; Qs <= ss; Qs++) {
+            const ss = Ds[Qs];
+            if (void 0 === ss) continue;
+            const ws = ss.name;
+            if (!Object.prototype.hasOwnProperty.call(Ds, ws)) continue;
+            const Ks = new sw;
+            let ls;
+            if (Ks.name = ws, "string" === typeof ss.type) ls = ss.type;
+            else if (qQ(ss.type)) {
+              const Qs = ss.type.quantized;
+              ls = "quantized";
+              const fs = new ST;
+              fs.min = Qs.min, fs.max = Qs.max, fs.bits = Qs.bits, fs.mode = Qs.wrap ? 1 : 0, Ks.quantized = fs
             } else {
-              let DC;
-              Zo.is(CC.type) ? (KC = "ref", DC = CC.type) : (KC = Object.keys(CC.type)[0], "string" === typeof CC.type[KC] ? AC.childPrimitive = CC.type[KC] : DC = CC.type[KC]), AC.referencedType = DC ? lC.getTypeId(DC) : -1
+              let Qs;
+              rT.is(ss.type) ? (ls = "ref", Qs = ss.type) : (ls = Object.keys(ss.type)[0], "string" === typeof ss.type[ls] ? Ks.childPrimitive = ss.type[ls] : Qs = ss.type[ls]), Ks.referencedType = Qs ? fs.getTypeId(Qs) : -1
             }
-            AC.type = KC, oC.fields.push(AC)
+            Ks.type = ls, Ts.fields.push(Ks)
           }
         }
-        LC(oC)
+        Fs(Ts)
       }));
-      for (const vC in KC) KC[vC].forEach((CC => oC.types.push(CC)));
-      return aC.encodeAll(DC).slice(0, DC.offset)
-    }, Ca.decode = function(CC, DC) {
-      const lC = new Ca;
-      new zo(lC).decode(CC, DC);
-      const oC = new JD;
-      lC.types.forEach((CC => {
-        const DC = oC.get(CC.extendsId) ?? Zo,
-          lC = class extends DC {};
-        JD.register(lC), oC.add(lC, CC.id)
+      for (const vs in ls) ls[vs].forEach((ss => Ts.types.push(ss)));
+      return ws.encodeAll(Qs).slice(0, Qs.offset)
+    }, fw.decode = function(ss, Qs) {
+      const fs = new fw;
+      new oT(fs).decode(ss, Qs);
+      const Ts = new EQ;
+      fs.types.forEach((ss => {
+        const Qs = Ts.get(ss.extendsId) ?? rT,
+          fs = class extends Qs {};
+        EQ.register(fs), Ts.add(fs, ss.id)
       }), {});
-      lC.types.forEach((CC => {
-        const DC = oC.get(CC.id),
-          aC = GD.initialize(DC),
-          PC = [];
-        let AC = CC;
+      fs.types.forEach((ss => {
+        const Qs = Ts.get(ss.id),
+          ws = RQ.initialize(Qs),
+          Ds = [];
+        let Ks = ss;
         do {
-          PC.push(AC), AC = lC.types.find((CC => CC.id === AC.extendsId))
-        } while (AC);
-        let KC = 0;
-        PC.reverse().forEach((CC => {
-          ((CC, DC, lC) => {
-            DC.fields.forEach(((DC, aC) => {
-              const PC = lC + aC;
-              if (void 0 !== DC.quantized) {
-                const lC = DC.quantized;
-                GD.addField(CC, PC, DC.name, {
-                  quantized: ID({
-                    min: lC.min,
-                    max: lC.max,
-                    bits: lC.bits,
-                    mode: 1 === lC.mode ? "wrap" : "clamp"
+          Ds.push(Ks), Ks = fs.types.find((ss => ss.id === Ks.extendsId))
+        } while (Ks);
+        let ls = 0;
+        Ds.reverse().forEach((ss => {
+          ((ss, Qs, fs) => {
+            Qs.fields.forEach(((Qs, ws) => {
+              const Ds = fs + ws;
+              if (void 0 !== Qs.quantized) {
+                const fs = Qs.quantized;
+                RQ.addField(ss, Ds, Qs.name, {
+                  quantized: xQ({
+                    min: fs.min,
+                    max: fs.max,
+                    bits: fs.bits,
+                    mode: 1 === fs.mode ? "wrap" : "clamp"
                   })
                 })
-              } else if (void 0 !== DC.referencedType) {
-                const lC = DC.type,
-                  aC = oC.get(DC.referencedType) ?? DC.childPrimitive;
-                "ref" === lC ? GD.addField(CC, PC, DC.name, aC) : GD.addField(CC, PC, DC.name, {
-                  [lC]: aC
+              } else if (void 0 !== Qs.referencedType) {
+                const fs = Qs.type,
+                  ws = Ts.get(Qs.referencedType) ?? Qs.childPrimitive;
+                "ref" === fs ? RQ.addField(ss, Ds, Qs.name, ws) : RQ.addField(ss, Ds, Qs.name, {
+                  [fs]: ws
                 })
-              } else GD.addField(CC, PC, DC.name, DC.type)
+              } else RQ.addField(ss, Ds, Qs.name, Qs.type)
             }))
-          })(aC, CC, KC), KC += CC.fields.length
+          })(ws, ss, ls), ls += ss.fields.length
         }))
       }));
-      const aC = new(oC.get(lC.rootType || 0));
-      return new zo(aC, oC)
-    }, Ca.makeEncodable = function(CC) {
-      const DC = CC[Symbol.metadata];
-      if (!DC) return CC;
-      const lC = DC[SC];
-      if (void 0 === lC) return CC;
-      for (let oC = 0; oC <= lC; oC++) {
-        const lC = DC[oC];
-        lC && GD.defineField(CC, DC, oC, lC.name, lC.type)
+      const ws = new(Ts.get(fs.rootType || 0));
+      return new oT(ws, Ts)
+    }, fw.makeEncodable = function(ss) {
+      const Qs = ss[Symbol.metadata];
+      if (!Qs) return ss;
+      const fs = Qs[Zs];
+      if (void 0 === fs) return ss;
+      for (let Ts = 0; Ts <= fs; Ts++) {
+        const fs = Qs[Ts];
+        fs && RQ.defineField(ss, Qs, Ts, fs.name, fs.type)
       }
-      return Object.prototype.hasOwnProperty.call(CC, uC) && delete CC[uC], CC
+      return Object.prototype.hasOwnProperty.call(ss, ks) && delete ss[ks], ss
     };
-    class oa {
-      Ac;
+    class Dw {
+      lH;
       uniqueRefIds = new Set;
       isTriggering = !1;
-      constructor(CC) {
-        this.Ac = CC, this.Ac.HO = this.HO.bind(this)
+      constructor(ss) {
+        this.lH = ss, this.lH.Aq = this.Aq.bind(this)
       }
       get callbacks() {
-        return this.Ac.root.callbacks
+        return this.lH.root.callbacks
       }
       get state() {
-        return this.Ac.state
+        return this.lH.state
       }
-      addCallback(CC, DC, lC) {
-        return this.Ac.root.addCallback(CC, DC, lC)
+      addCallback(ss, Qs, fs) {
+        return this.lH.root.addCallback(ss, Qs, fs)
       }
-      addCallbackOrWaitCollectionAvailable(CC, DC, lC, oC) {
-        let PC = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          AC = () => {};
-        const LC = () => AC(),
-          vC = CC[DC];
-        if (vC && void 0 !== vC[KC]) return PC = PC && !1 === this.isTriggering, lC === aC.ADD && PC && vC.forEach(((CC, DC) => {
-          oC(CC, DC)
-        })), this.addCallback(vC[KC], lC, oC);
+      addCallbackOrWaitCollectionAvailable(ss, Qs, fs, Ts) {
+        let Ds = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          Ks = () => {};
+        const Fs = () => Ks(),
+          vs = ss[Qs];
+        if (vs && void 0 !== vs[ls]) return Ds = Ds && !1 === this.isTriggering, fs === ws.ADD && Ds && vs.forEach(((ss, Qs) => {
+          Ts(ss, Qs)
+        })), this.addCallback(vs[ls], fs, Ts);
         {
-          let aC;
-          return aC = this.addCallback(CC[KC], DC, ((CC, DC) => {
-            null !== CC && void 0 !== CC && (aC(), AC = this.addCallback(CC[KC], lC, oC))
-          })), AC = aC, LC
+          let ws;
+          return ws = this.addCallback(ss[ls], Qs, ((ss, Qs) => {
+            null !== ss && void 0 !== ss && (ws(), Ks = this.addCallback(ss[ls], fs, Ts))
+          })), Ks = ws, Fs
         }
       }
       listen() {
         return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.listenInstance(this.state, arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2]) : this.listenInstance(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2], arguments.length <= 3 ? void 0 : arguments[3])
       }
-      listenInstance(CC, DC, lC) {
-        let oC = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        oC = oC && !1 === this.isTriggering;
-        const aC = CC[DC];
-        return oC && null !== aC && void 0 !== aC && lC(aC, void 0), this.addCallback(CC[KC], DC, lC)
+      listenInstance(ss, Qs, fs) {
+        let Ts = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        Ts = Ts && !1 === this.isTriggering;
+        const ws = ss[Qs];
+        return Ts && null !== ws && void 0 !== ws && fs(ws, void 0), this.addCallback(ss[ls], Qs, fs)
       }
       onChange() {
         if (2 === arguments.length && "string" !== typeof(arguments.length <= 0 ? void 0 : arguments[0])) {
-          const CC = arguments.length <= 0 ? void 0 : arguments[0],
-            DC = arguments.length <= 1 ? void 0 : arguments[1];
-          return this.addCallback(CC[KC], aC.REPLACE, DC)
+          const ss = arguments.length <= 0 ? void 0 : arguments[0],
+            Qs = arguments.length <= 1 ? void 0 : arguments[1];
+          return this.addCallback(ss[ls], ws.REPLACE, Qs)
         }
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], aC.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], aC.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], ws.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], ws.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      bZ() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], aC.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], aC.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
+      zC() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], ws.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], ws.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
       }
-      VJ() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], aC.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], aC.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
+      Bx() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], ws.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], ws.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      bindTo(CC, DC, lC) {
-        let oC = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const PC = CC.constructor[Symbol.metadata];
-        lC || (lC = Object.keys(PC).filter((CC => !isNaN(Number(CC)))).map((CC => PC[CC].name)));
-        const AC = () => {
-          for (const oC of lC) {
-            const lC = CC[oC];
-            void 0 !== lC && (DC[oC] = lC)
+      bindTo(ss, Qs, fs) {
+        let Ts = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const Ds = ss.constructor[Symbol.metadata];
+        fs || (fs = Object.keys(Ds).filter((ss => !isNaN(Number(ss)))).map((ss => Ds[ss].name)));
+        const Ks = () => {
+          for (const Ts of fs) {
+            const fs = ss[Ts];
+            void 0 !== fs && (Qs[Ts] = fs)
           }
         };
-        return oC && AC(), this.addCallback(CC[KC], aC.REPLACE, AC)
+        return Ts && Ks(), this.addCallback(ss[ls], ws.REPLACE, Ks)
       }
-      HO(CC) {
+      Aq(ss) {
         this.uniqueRefIds.clear(), this.isTriggering = !0;
-        for (let DC = 0, lC = CC.length; DC < lC; DC++) {
-          const lC = CC[DC],
-            oC = lC.refId,
-            PC = lC.ref,
-            AC = this.callbacks[oC];
-          if (AC) {
-            if ((lC.op & aC.DELETE) === aC.DELETE && Zo.isSchema(lC.previousValue)) {
-              const CC = lC.previousValue[KC],
-                DC = this.callbacks[CC]?.[aC.DELETE];
-              if (DC)
-                for (let lC = DC.length - 1; lC >= 0; lC--) try {
-                  DC[lC]()
-                } catch (Ka) {
-                  console.error(Ka)
+        for (let Qs = 0, fs = ss.length; Qs < fs; Qs++) {
+          const fs = ss[Qs],
+            Ts = fs.refId,
+            Ds = fs.ref,
+            Ks = this.callbacks[Ts];
+          if (Ks) {
+            if ((fs.op & ws.DELETE) === ws.DELETE && rT.isSchema(fs.previousValue)) {
+              const ss = fs.previousValue[ls],
+                Qs = this.callbacks[ss]?.[ws.DELETE];
+              if (Qs)
+                for (let fs = Qs.length - 1; fs >= 0; fs--) try {
+                  Qs[fs]()
+                } catch (vw) {
+                  console.error(vw)
                 }
             }
-            if (Zo.isSchema(PC)) {
-              if (!this.uniqueRefIds.has(oC)) {
-                const CC = AC[aC.REPLACE];
-                if (CC)
-                  for (let DC = CC.length - 1; DC >= 0; DC--) try {
-                    CC[DC]()
-                  } catch (Ka) {
-                    console.error(Ka)
+            if (rT.isSchema(Ds)) {
+              if (!this.uniqueRefIds.has(Ts)) {
+                const ss = Ks[ws.REPLACE];
+                if (ss)
+                  for (let Qs = ss.length - 1; Qs >= 0; Qs--) try {
+                    ss[Qs]()
+                  } catch (vw) {
+                    console.error(vw)
                   }
               }
-              const CC = AC[lC.field];
-              if (CC)
-                for (let DC = CC.length - 1; DC >= 0; DC--) try {
-                  CC[DC](lC.value, lC.previousValue)
-                } catch (Ka) {
-                  console.error(Ka)
+              const ss = Ks[fs.field];
+              if (ss)
+                for (let Qs = ss.length - 1; Qs >= 0; Qs--) try {
+                  ss[Qs](fs.value, fs.previousValue)
+                } catch (vw) {
+                  console.error(vw)
                 }
             } else {
-              const CC = lC.dynamicIndex ?? lC.field;
-              if ((lC.op & aC.DELETE) === aC.DELETE) {
-                if (void 0 !== lC.previousValue) {
-                  const DC = AC[aC.DELETE];
-                  if (DC)
-                    for (let oC = DC.length - 1; oC >= 0; oC--) try {
-                      DC[oC](lC.previousValue, CC)
-                    } catch (Ka) {
-                      console.error(Ka)
+              const ss = fs.dynamicIndex ?? fs.field;
+              if ((fs.op & ws.DELETE) === ws.DELETE) {
+                if (void 0 !== fs.previousValue) {
+                  const Qs = Ks[ws.DELETE];
+                  if (Qs)
+                    for (let Ts = Qs.length - 1; Ts >= 0; Ts--) try {
+                      Qs[Ts](fs.previousValue, ss)
+                    } catch (vw) {
+                      console.error(vw)
                     }
                 }
-                if ((lC.op & aC.ADD) === aC.ADD) {
-                  const DC = AC[aC.ADD];
-                  if (DC)
-                    for (let oC = DC.length - 1; oC >= 0; oC--) try {
-                      DC[oC](lC.value, CC)
-                    } catch (Ka) {
-                      console.error(Ka)
+                if ((fs.op & ws.ADD) === ws.ADD) {
+                  const Qs = Ks[ws.ADD];
+                  if (Qs)
+                    for (let Ts = Qs.length - 1; Ts >= 0; Ts--) try {
+                      Qs[Ts](fs.value, ss)
+                    } catch (vw) {
+                      console.error(vw)
                     }
                 }
-              } else if ((lC.op & aC.ADD) === aC.ADD && lC.previousValue !== lC.value) {
-                const DC = AC[aC.ADD];
-                if (DC)
-                  for (let oC = DC.length - 1; oC >= 0; oC--) try {
-                    DC[oC](lC.value, CC)
-                  } catch (Ka) {
-                    console.error(Ka)
+              } else if ((fs.op & ws.ADD) === ws.ADD && fs.previousValue !== fs.value) {
+                const Qs = Ks[ws.ADD];
+                if (Qs)
+                  for (let Ts = Qs.length - 1; Ts >= 0; Ts--) try {
+                    Qs[Ts](fs.value, ss)
+                  } catch (vw) {
+                    console.error(vw)
                   }
               }
-              if (lC.value !== lC.previousValue) {
-                const DC = AC[aC.REPLACE];
-                if (DC)
-                  for (let oC = DC.length - 1; oC >= 0; oC--) try {
-                    DC[oC](CC, lC.value)
-                  } catch (Ka) {
-                    console.error(Ka)
+              if (fs.value !== fs.previousValue) {
+                const Qs = Ks[ws.REPLACE];
+                if (Qs)
+                  for (let Ts = Qs.length - 1; Ts >= 0; Ts--) try {
+                    Qs[Ts](ss, fs.value)
+                  } catch (vw) {
+                    console.error(vw)
                   }
               }
             }
-            this.uniqueRefIds.add(oC)
+            this.uniqueRefIds.add(Ts)
           }
         }
         this.isTriggering = !1
       }
     }
-    const aa = {
-      get(CC) {
-        if (CC instanceof zo) return new oa(CC);
-        if ("Ac" in CC.JR) return new oa(CC.JR.Ac);
+    const Kw = {
+      get(ss) {
+        if (ss instanceof oT) return new Dw(ss);
+        if ("lH" in ss.lN) return new Dw(ss.lN.lH);
         throw new Error("Invalid room or decoder")
       },
-      getLegacy(CC) {
-        if (CC instanceof zo) return Da(CC);
-        if ("Ac" in CC.JR) return Da(CC.JR.Ac);
+      getLegacy(ss) {
+        if (ss instanceof oT) return Tw(ss);
+        if ("lH" in ss.lN) return Tw(ss.lN.lH);
         throw new Error("Invalid room or decoder")
       },
-      getRawChanges: (CC, DC) => la(CC, DC)
+      getRawChanges: (ss, Qs) => ww(ss, Qs)
     };
-    class Pa {
+    class lw {
       _free = [];
       _factory;
       _maxSize;
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this._factory = CC, this._maxSize = DC.maxSize ?? 1 / 0;
-        const lC = DC.preallocate ?? 0;
-        for (let oC = 0; oC < lC; oC++) this._free.push(CC())
+      constructor(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this._factory = ss, this._maxSize = Qs.maxSize ?? 1 / 0;
+        const fs = Qs.preallocate ?? 0;
+        for (let Ts = 0; Ts < fs; Ts++) this._free.push(ss())
       }
       acquire() {
         return this._free.length > 0 ? this._free.pop() : this._factory()
       }
-      release(CC) {
-        Zo.reset(CC), this._free.length < this._maxSize && this._free.push(CC)
+      release(ss) {
+        rT.reset(ss), this._free.length < this._maxSize && this._free.push(ss)
       }
       get size() {
         return this._free.length
       }
     }
 
-    function Aa(CC) {
-      return new Pa((() => new CC), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
+    function Fw(ss) {
+      return new lw((() => new ss), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
     }
-    nD("map", {
-      constructor: Po
-    }), nD("array", {
-      constructor: oo
-    }), nD("set", {
-      constructor: Ko
-    }), nD("collection", {
-      constructor: Ao
+    CQ("map", {
+      constructor: FT
+    }), CQ("array", {
+      constructor: KT
+    }), CQ("set", {
+      constructor: UT
+    }), CQ("collection", {
+      constructor: vT
     })
   },
-  10571: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      __addDisposableResource: () => eC,
-      __assign: () => PC,
-      __asyncDelegator: () => jC,
-      __asyncGenerator: () => uC,
-      __asyncValues: () => SC,
-      __await: () => wC,
-      __awaiter: () => QC,
-      __classPrivateFieldGet: () => dC,
-      __classPrivateFieldIn: () => IC,
-      __classPrivateFieldSet: () => MC,
-      __createBinding: () => yC,
-      __decorate: () => KC,
-      __disposeResources: () => tC,
-      __esDecorate: () => vC,
-      __exportStar: () => iC,
-      __extends: () => aC,
-      __generator: () => rC,
-      __importDefault: () => TC,
-      __importStar: () => UC,
-      __makeTemplateObject: () => BC,
-      __metadata: () => kC,
-      __param: () => LC,
-      __propKey: () => cC,
-      __read: () => RC,
-      __rest: () => AC,
-      __rewriteRelativeImportExtension: () => FC,
-      __runInitializers: () => bC,
-      __setFunctionName: () => hC,
-      __spread: () => EC,
-      __spreadArray: () => nC,
-      __spreadArrays: () => xC,
-      __values: () => XC,
-      default: () => JC
+  10547: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      __addDisposableResource: () => qs,
+      __assign: () => Ds,
+      __asyncDelegator: () => hs,
+      __asyncGenerator: () => ks,
+      __asyncValues: () => Zs,
+      __await: () => Cs,
+      __awaiter: () => Os,
+      __classPrivateFieldGet: () => Is,
+      __classPrivateFieldIn: () => xs,
+      __classPrivateFieldSet: () => ps,
+      __createBinding: () => Ms,
+      __decorate: () => ls,
+      __disposeResources: () => is,
+      __esDecorate: () => vs,
+      __exportStar: () => ys,
+      __extends: () => ws,
+      __generator: () => As,
+      __importDefault: () => us,
+      __importStar: () => rs,
+      __makeTemplateObject: () => Ls,
+      __metadata: () => Bs,
+      __param: () => Fs,
+      __propKey: () => Hs,
+      __read: () => ns,
+      __rest: () => Ks,
+      __rewriteRelativeImportExtension: () => Vs,
+      __runInitializers: () => Us,
+      __setFunctionName: () => as,
+      __spread: () => Ns,
+      __spreadArray: () => Gs,
+      __spreadArrays: () => cs,
+      __values: () => es,
+      default: () => Es
     });
-    var oC = function(CC, DC) {
-      return oC = Object.setPrototypeOf || {
+    var Ts = function(ss, Qs) {
+      return Ts = Object.setPrototypeOf || {
         __proto__: []
       }
-      instanceof Array && function(CC, DC) {
-        CC.__proto__ = DC
-      } || function(CC, DC) {
-        for (var lC in DC) Object.prototype.hasOwnProperty.call(DC, lC) && (CC[lC] = DC[lC])
-      }, oC(CC, DC)
+      instanceof Array && function(ss, Qs) {
+        ss.__proto__ = Qs
+      } || function(ss, Qs) {
+        for (var fs in Qs) Object.prototype.hasOwnProperty.call(Qs, fs) && (ss[fs] = Qs[fs])
+      }, Ts(ss, Qs)
     };
 
-    function aC(CC, DC) {
-      if ("function" !== typeof DC && null !== DC) throw new TypeError("Class extends value " + String(DC) + " is not a constructor or null");
+    function ws(ss, Qs) {
+      if ("function" !== typeof Qs && null !== Qs) throw new TypeError("Class extends value " + String(Qs) + " is not a constructor or null");
 
-      function lC() {
-        this.constructor = CC
+      function fs() {
+        this.constructor = ss
       }
-      oC(CC, DC), CC.prototype = null === DC ? Object.create(DC) : (lC.prototype = DC.prototype, new lC)
+      Ts(ss, Qs), ss.prototype = null === Qs ? Object.create(Qs) : (fs.prototype = Qs.prototype, new fs)
     }
-    var PC = function() {
-      return PC = Object.assign || function(CC) {
-        for (var DC, lC = 1, oC = arguments.length; lC < oC; lC++)
-          for (var aC in DC = arguments[lC]) Object.prototype.hasOwnProperty.call(DC, aC) && (CC[aC] = DC[aC]);
-        return CC
-      }, PC.apply(this, arguments)
+    var Ds = function() {
+      return Ds = Object.assign || function(ss) {
+        for (var Qs, fs = 1, Ts = arguments.length; fs < Ts; fs++)
+          for (var ws in Qs = arguments[fs]) Object.prototype.hasOwnProperty.call(Qs, ws) && (ss[ws] = Qs[ws]);
+        return ss
+      }, Ds.apply(this, arguments)
     };
 
-    function AC(CC, DC) {
-      var lC = {};
-      for (var oC in CC) Object.prototype.hasOwnProperty.call(CC, oC) && DC.indexOf(oC) < 0 && (lC[oC] = CC[oC]);
-      if (null != CC && "function" === typeof Object.getOwnPropertySymbols) {
-        var aC = 0;
-        for (oC = Object.getOwnPropertySymbols(CC); aC < oC.length; aC++) DC.indexOf(oC[aC]) < 0 && Object.prototype.propertyIsEnumerable.call(CC, oC[aC]) && (lC[oC[aC]] = CC[oC[aC]])
+    function Ks(ss, Qs) {
+      var fs = {};
+      for (var Ts in ss) Object.prototype.hasOwnProperty.call(ss, Ts) && Qs.indexOf(Ts) < 0 && (fs[Ts] = ss[Ts]);
+      if (null != ss && "function" === typeof Object.getOwnPropertySymbols) {
+        var ws = 0;
+        for (Ts = Object.getOwnPropertySymbols(ss); ws < Ts.length; ws++) Qs.indexOf(Ts[ws]) < 0 && Object.prototype.propertyIsEnumerable.call(ss, Ts[ws]) && (fs[Ts[ws]] = ss[Ts[ws]])
       }
-      return lC
+      return fs
     }
 
-    function KC(CC, DC, lC, oC) {
-      var aC, PC = arguments.length,
-        AC = PC < 3 ? DC : null === oC ? oC = Object.getOwnPropertyDescriptor(DC, lC) : oC;
-      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) AC = Reflect.decorate(CC, DC, lC, oC);
+    function ls(ss, Qs, fs, Ts) {
+      var ws, Ds = arguments.length,
+        Ks = Ds < 3 ? Qs : null === Ts ? Ts = Object.getOwnPropertyDescriptor(Qs, fs) : Ts;
+      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) Ks = Reflect.decorate(ss, Qs, fs, Ts);
       else
-        for (var KC = CC.length - 1; KC >= 0; KC--)(aC = CC[KC]) && (AC = (PC < 3 ? aC(AC) : PC > 3 ? aC(DC, lC, AC) : aC(DC, lC)) || AC);
-      return PC > 3 && AC && Object.defineProperty(DC, lC, AC), AC
+        for (var ls = ss.length - 1; ls >= 0; ls--)(ws = ss[ls]) && (Ks = (Ds < 3 ? ws(Ks) : Ds > 3 ? ws(Qs, fs, Ks) : ws(Qs, fs)) || Ks);
+      return Ds > 3 && Ks && Object.defineProperty(Qs, fs, Ks), Ks
     }
 
-    function LC(CC, DC) {
-      return function(lC, oC) {
-        DC(lC, oC, CC)
+    function Fs(ss, Qs) {
+      return function(fs, Ts) {
+        Qs(fs, Ts, ss)
       }
     }
 
-    function vC(CC, DC, lC, oC, aC, PC) {
-      function AC(CC) {
-        if (void 0 !== CC && "function" !== typeof CC) throw new TypeError("Function expected");
-        return CC
+    function vs(ss, Qs, fs, Ts, ws, Ds) {
+      function Ks(ss) {
+        if (void 0 !== ss && "function" !== typeof ss) throw new TypeError("Function expected");
+        return ss
       }
-      for (var KC, LC = oC.kind, vC = "getter" === LC ? "get" : "setter" === LC ? "set" : "value", bC = !DC && CC ? oC.static ? CC : CC.prototype : null, cC = DC || (bC ? Object.getOwnPropertyDescriptor(bC, oC.name) : {}), hC = !1, kC = lC.length - 1; kC >= 0; kC--) {
-        var QC = {};
-        for (var rC in oC) QC[rC] = "access" === rC ? {} : oC[rC];
-        for (var rC in oC.access) QC.access[rC] = oC.access[rC];
-        QC.addInitializer = function(CC) {
-          if (hC) throw new TypeError("Cannot add initializers after decoration has completed");
-          PC.push(AC(CC || null))
+      for (var ls, Fs = Ts.kind, vs = "getter" === Fs ? "get" : "setter" === Fs ? "set" : "value", Us = !Qs && ss ? Ts.static ? ss : ss.prototype : null, Hs = Qs || (Us ? Object.getOwnPropertyDescriptor(Us, Ts.name) : {}), as = !1, Bs = fs.length - 1; Bs >= 0; Bs--) {
+        var Os = {};
+        for (var As in Ts) Os[As] = "access" === As ? {} : Ts[As];
+        for (var As in Ts.access) Os.access[As] = Ts.access[As];
+        Os.addInitializer = function(ss) {
+          if (as) throw new TypeError("Cannot add initializers after decoration has completed");
+          Ds.push(Ks(ss || null))
         };
-        var yC = (0, lC[kC])("accessor" === LC ? {
-          get: cC.get,
-          set: cC.set
-        } : cC[vC], QC);
-        if ("accessor" === LC) {
-          if (void 0 === yC) continue;
-          if (null === yC || "object" !== typeof yC) throw new TypeError("Object expected");
-          (KC = AC(yC.get)) && (cC.get = KC), (KC = AC(yC.set)) && (cC.set = KC), (KC = AC(yC.init)) && aC.unshift(KC)
-        } else(KC = AC(yC)) && ("field" === LC ? aC.unshift(KC) : cC[vC] = KC)
+        var Ms = (0, fs[Bs])("accessor" === Fs ? {
+          get: Hs.get,
+          set: Hs.set
+        } : Hs[vs], Os);
+        if ("accessor" === Fs) {
+          if (void 0 === Ms) continue;
+          if (null === Ms || "object" !== typeof Ms) throw new TypeError("Object expected");
+          (ls = Ks(Ms.get)) && (Hs.get = ls), (ls = Ks(Ms.set)) && (Hs.set = ls), (ls = Ks(Ms.init)) && ws.unshift(ls)
+        } else(ls = Ks(Ms)) && ("field" === Fs ? ws.unshift(ls) : Hs[vs] = ls)
       }
-      bC && Object.defineProperty(bC, oC.name, cC), hC = !0
+      Us && Object.defineProperty(Us, Ts.name, Hs), as = !0
     }
 
-    function bC(CC, DC, lC) {
-      for (var oC = arguments.length > 2, aC = 0; aC < DC.length; aC++) lC = oC ? DC[aC].call(CC, lC) : DC[aC].call(CC);
-      return oC ? lC : void 0
+    function Us(ss, Qs, fs) {
+      for (var Ts = arguments.length > 2, ws = 0; ws < Qs.length; ws++) fs = Ts ? Qs[ws].call(ss, fs) : Qs[ws].call(ss);
+      return Ts ? fs : void 0
     }
 
-    function cC(CC) {
-      return "symbol" === typeof CC ? CC : "".concat(CC)
+    function Hs(ss) {
+      return "symbol" === typeof ss ? ss : "".concat(ss)
     }
 
-    function hC(CC, DC, lC) {
-      return "symbol" === typeof DC && (DC = DC.description ? "[".concat(DC.description, "]") : ""), Object.defineProperty(CC, "name", {
+    function as(ss, Qs, fs) {
+      return "symbol" === typeof Qs && (Qs = Qs.description ? "[".concat(Qs.description, "]") : ""), Object.defineProperty(ss, "name", {
         configurable: !0,
-        value: lC ? "".concat(lC, " ", DC) : DC
+        value: fs ? "".concat(fs, " ", Qs) : Qs
       })
     }
 
-    function kC(CC, DC) {
-      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(CC, DC)
+    function Bs(ss, Qs) {
+      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(ss, Qs)
     }
 
-    function QC(CC, DC, lC, oC) {
-      return new(lC || (lC = Promise))((function(aC, PC) {
-        function AC(CC) {
+    function Os(ss, Qs, fs, Ts) {
+      return new(fs || (fs = Promise))((function(ws, Ds) {
+        function Ks(ss) {
           try {
-            LC(oC.next(CC))
-          } catch (DC) {
-            PC(DC)
+            Fs(Ts.next(ss))
+          } catch (Qs) {
+            Ds(Qs)
           }
         }
 
-        function KC(CC) {
+        function ls(ss) {
           try {
-            LC(oC.throw(CC))
-          } catch (DC) {
-            PC(DC)
+            Fs(Ts.throw(ss))
+          } catch (Qs) {
+            Ds(Qs)
           }
         }
 
-        function LC(CC) {
-          var DC;
-          CC.done ? aC(CC.value) : (DC = CC.value, DC instanceof lC ? DC : new lC((function(CC) {
-            CC(DC)
-          }))).then(AC, KC)
+        function Fs(ss) {
+          var Qs;
+          ss.done ? ws(ss.value) : (Qs = ss.value, Qs instanceof fs ? Qs : new fs((function(ss) {
+            ss(Qs)
+          }))).then(Ks, ls)
         }
-        LC((oC = oC.apply(CC, DC || [])).next())
+        Fs((Ts = Ts.apply(ss, Qs || [])).next())
       }))
     }
 
-    function rC(CC, DC) {
-      var lC, oC, aC, PC = {
+    function As(ss, Qs) {
+      var fs, Ts, ws, Ds = {
           label: 0,
           sent: function() {
-            if (1 & aC[0]) throw aC[1];
-            return aC[1]
+            if (1 & ws[0]) throw ws[1];
+            return ws[1]
           },
           trys: [],
           ops: []
         },
-        AC = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
-      return AC.next = KC(0), AC.throw = KC(1), AC.return = KC(2), "function" === typeof Symbol && (AC[Symbol.iterator] = function() {
+        Ks = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
+      return Ks.next = ls(0), Ks.throw = ls(1), Ks.return = ls(2), "function" === typeof Symbol && (Ks[Symbol.iterator] = function() {
         return this
-      }), AC;
+      }), Ks;
 
-      function KC(KC) {
-        return function(LC) {
-          return function(KC) {
-            if (lC) throw new TypeError("Generator is already executing.");
-            for (; AC && (AC = 0, KC[0] && (PC = 0)), PC;) try {
-              if (lC = 1, oC && (aC = 2 & KC[0] ? oC.return : KC[0] ? oC.throw || ((aC = oC.return) && aC.call(oC), 0) : oC.next) && !(aC = aC.call(oC, KC[1])).done) return aC;
-              switch (oC = 0, aC && (KC = [2 & KC[0], aC.value]), KC[0]) {
+      function ls(ls) {
+        return function(Fs) {
+          return function(ls) {
+            if (fs) throw new TypeError("Generator is already executing.");
+            for (; Ks && (Ks = 0, ls[0] && (Ds = 0)), Ds;) try {
+              if (fs = 1, Ts && (ws = 2 & ls[0] ? Ts.return : ls[0] ? Ts.throw || ((ws = Ts.return) && ws.call(Ts), 0) : Ts.next) && !(ws = ws.call(Ts, ls[1])).done) return ws;
+              switch (Ts = 0, ws && (ls = [2 & ls[0], ws.value]), ls[0]) {
                 case 0:
                 case 1:
-                  aC = KC;
+                  ws = ls;
                   break;
                 case 4:
-                  return PC.label++, {
-                    value: KC[1],
+                  return Ds.label++, {
+                    value: ls[1],
                     done: !1
                   };
                 case 5:
-                  PC.label++, oC = KC[1], KC = [0];
+                  Ds.label++, Ts = ls[1], ls = [0];
                   continue;
                 case 7:
-                  KC = PC.ops.pop(), PC.trys.pop();
+                  ls = Ds.ops.pop(), Ds.trys.pop();
                   continue;
                 default:
-                  if (!(aC = (aC = PC.trys).length > 0 && aC[aC.length - 1]) && (6 === KC[0] || 2 === KC[0])) {
-                    PC = 0;
+                  if (!(ws = (ws = Ds.trys).length > 0 && ws[ws.length - 1]) && (6 === ls[0] || 2 === ls[0])) {
+                    Ds = 0;
                     continue
                   }
-                  if (3 === KC[0] && (!aC || KC[1] > aC[0] && KC[1] < aC[3])) {
-                    PC.label = KC[1];
+                  if (3 === ls[0] && (!ws || ls[1] > ws[0] && ls[1] < ws[3])) {
+                    Ds.label = ls[1];
                     break
                   }
-                  if (6 === KC[0] && PC.label < aC[1]) {
-                    PC.label = aC[1], aC = KC;
+                  if (6 === ls[0] && Ds.label < ws[1]) {
+                    Ds.label = ws[1], ws = ls;
                     break
                   }
-                  if (aC && PC.label < aC[2]) {
-                    PC.label = aC[2], PC.ops.push(KC);
+                  if (ws && Ds.label < ws[2]) {
+                    Ds.label = ws[2], Ds.ops.push(ls);
                     break
                   }
-                  aC[2] && PC.ops.pop(), PC.trys.pop();
+                  ws[2] && Ds.ops.pop(), Ds.trys.pop();
                   continue
               }
-              KC = DC.call(CC, PC)
-            } catch (LC) {
-              KC = [6, LC], oC = 0
+              ls = Qs.call(ss, Ds)
+            } catch (Fs) {
+              ls = [6, Fs], Ts = 0
             } finally {
-              lC = aC = 0
+              fs = ws = 0
             }
-            if (5 & KC[0]) throw KC[1];
+            if (5 & ls[0]) throw ls[1];
             return {
-              value: KC[0] ? KC[1] : void 0,
+              value: ls[0] ? ls[1] : void 0,
               done: !0
             }
-          }([KC, LC])
+          }([ls, Fs])
         }
       }
     }
-    var yC = Object.create ? function(CC, DC, lC, oC) {
-      void 0 === oC && (oC = lC);
-      var aC = Object.getOwnPropertyDescriptor(DC, lC);
-      aC && !("get" in aC ? !DC.__esModule : aC.writable || aC.configurable) || (aC = {
+    var Ms = Object.create ? function(ss, Qs, fs, Ts) {
+      void 0 === Ts && (Ts = fs);
+      var ws = Object.getOwnPropertyDescriptor(Qs, fs);
+      ws && !("get" in ws ? !Qs.__esModule : ws.writable || ws.configurable) || (ws = {
         enumerable: !0,
         get: function() {
-          return DC[lC]
+          return Qs[fs]
         }
-      }), Object.defineProperty(CC, oC, aC)
-    } : function(CC, DC, lC, oC) {
-      void 0 === oC && (oC = lC), CC[oC] = DC[lC]
+      }), Object.defineProperty(ss, Ts, ws)
+    } : function(ss, Qs, fs, Ts) {
+      void 0 === Ts && (Ts = fs), ss[Ts] = Qs[fs]
     };
 
-    function iC(CC, DC) {
-      for (var lC in CC) "default" === lC || Object.prototype.hasOwnProperty.call(DC, lC) || yC(DC, CC, lC)
+    function ys(ss, Qs) {
+      for (var fs in ss) "default" === fs || Object.prototype.hasOwnProperty.call(Qs, fs) || Ms(Qs, ss, fs)
     }
 
-    function XC(CC) {
-      var DC = "function" === typeof Symbol && Symbol.iterator,
-        lC = DC && CC[DC],
-        oC = 0;
-      if (lC) return lC.call(CC);
-      if (CC && "number" === typeof CC.length) return {
+    function es(ss) {
+      var Qs = "function" === typeof Symbol && Symbol.iterator,
+        fs = Qs && ss[Qs],
+        Ts = 0;
+      if (fs) return fs.call(ss);
+      if (ss && "number" === typeof ss.length) return {
         next: function() {
-          return CC && oC >= CC.length && (CC = void 0), {
-            value: CC && CC[oC++],
-            done: !CC
+          return ss && Ts >= ss.length && (ss = void 0), {
+            value: ss && ss[Ts++],
+            done: !ss
           }
         }
       };
-      throw new TypeError(DC ? "Object is not iterable." : "Symbol.iterator is not defined.")
+      throw new TypeError(Qs ? "Object is not iterable." : "Symbol.iterator is not defined.")
     }
 
-    function RC(CC, DC) {
-      var lC = "function" === typeof Symbol && CC[Symbol.iterator];
-      if (!lC) return CC;
-      var oC, aC, PC = lC.call(CC),
-        AC = [];
+    function ns(ss, Qs) {
+      var fs = "function" === typeof Symbol && ss[Symbol.iterator];
+      if (!fs) return ss;
+      var Ts, ws, Ds = fs.call(ss),
+        Ks = [];
       try {
         for (;
-          (void 0 === DC || DC-- > 0) && !(oC = PC.next()).done;) AC.push(oC.value)
-      } catch (KC) {
-        aC = {
-          error: KC
+          (void 0 === Qs || Qs-- > 0) && !(Ts = Ds.next()).done;) Ks.push(Ts.value)
+      } catch (ls) {
+        ws = {
+          error: ls
         }
       } finally {
         try {
-          oC && !oC.done && (lC = PC.return) && lC.call(PC)
+          Ts && !Ts.done && (fs = Ds.return) && fs.call(Ds)
         } finally {
-          if (aC) throw aC.error
+          if (ws) throw ws.error
         }
       }
-      return AC
+      return Ks
     }
 
-    function EC() {
-      for (var CC = [], DC = 0; DC < arguments.length; DC++) CC = CC.concat(RC(arguments[DC]));
-      return CC
+    function Ns() {
+      for (var ss = [], Qs = 0; Qs < arguments.length; Qs++) ss = ss.concat(ns(arguments[Qs]));
+      return ss
     }
 
-    function xC() {
-      for (var CC = 0, DC = 0, lC = arguments.length; DC < lC; DC++) CC += arguments[DC].length;
-      var oC = Array(CC),
-        aC = 0;
-      for (DC = 0; DC < lC; DC++)
-        for (var PC = arguments[DC], AC = 0, KC = PC.length; AC < KC; AC++, aC++) oC[aC] = PC[AC];
-      return oC
+    function cs() {
+      for (var ss = 0, Qs = 0, fs = arguments.length; Qs < fs; Qs++) ss += arguments[Qs].length;
+      var Ts = Array(ss),
+        ws = 0;
+      for (Qs = 0; Qs < fs; Qs++)
+        for (var Ds = arguments[Qs], Ks = 0, ls = Ds.length; Ks < ls; Ks++, ws++) Ts[ws] = Ds[Ks];
+      return Ts
     }
 
-    function nC(CC, DC, lC) {
-      if (lC || 2 === arguments.length)
-        for (var oC, aC = 0, PC = DC.length; aC < PC; aC++) !oC && aC in DC || (oC || (oC = Array.prototype.slice.call(DC, 0, aC)), oC[aC] = DC[aC]);
-      return CC.concat(oC || Array.prototype.slice.call(DC))
+    function Gs(ss, Qs, fs) {
+      if (fs || 2 === arguments.length)
+        for (var Ts, ws = 0, Ds = Qs.length; ws < Ds; ws++) !Ts && ws in Qs || (Ts || (Ts = Array.prototype.slice.call(Qs, 0, ws)), Ts[ws] = Qs[ws]);
+      return ss.concat(Ts || Array.prototype.slice.call(Qs))
     }
 
-    function wC(CC) {
-      return this instanceof wC ? (this.v = CC, this) : new wC(CC)
+    function Cs(ss) {
+      return this instanceof Cs ? (this.v = ss, this) : new Cs(ss)
     }
 
-    function uC(CC, DC, lC) {
+    function ks(ss, Qs, fs) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var oC, aC = lC.apply(CC, DC || []),
-        PC = [];
-      return oC = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), AC("next"), AC("throw"), AC("return", (function(CC) {
-        return function(DC) {
-          return Promise.resolve(DC).then(CC, vC)
+      var Ts, ws = fs.apply(ss, Qs || []),
+        Ds = [];
+      return Ts = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), Ks("next"), Ks("throw"), Ks("return", (function(ss) {
+        return function(Qs) {
+          return Promise.resolve(Qs).then(ss, vs)
         }
-      })), oC[Symbol.asyncIterator] = function() {
+      })), Ts[Symbol.asyncIterator] = function() {
         return this
-      }, oC;
+      }, Ts;
 
-      function AC(CC, DC) {
-        aC[CC] && (oC[CC] = function(DC) {
-          return new Promise((function(lC, oC) {
-            PC.push([CC, DC, lC, oC]) > 1 || KC(CC, DC)
+      function Ks(ss, Qs) {
+        ws[ss] && (Ts[ss] = function(Qs) {
+          return new Promise((function(fs, Ts) {
+            Ds.push([ss, Qs, fs, Ts]) > 1 || ls(ss, Qs)
           }))
-        }, DC && (oC[CC] = DC(oC[CC])))
+        }, Qs && (Ts[ss] = Qs(Ts[ss])))
       }
 
-      function KC(CC, DC) {
+      function ls(ss, Qs) {
         try {
-          (lC = aC[CC](DC)).value instanceof wC ? Promise.resolve(lC.value.v).then(LC, vC) : bC(PC[0][2], lC)
-        } catch (oC) {
-          bC(PC[0][3], oC)
+          (fs = ws[ss](Qs)).value instanceof Cs ? Promise.resolve(fs.value.v).then(Fs, vs) : Us(Ds[0][2], fs)
+        } catch (Ts) {
+          Us(Ds[0][3], Ts)
         }
-        var lC
+        var fs
       }
 
-      function LC(CC) {
-        KC("next", CC)
+      function Fs(ss) {
+        ls("next", ss)
       }
 
-      function vC(CC) {
-        KC("throw", CC)
+      function vs(ss) {
+        ls("throw", ss)
       }
 
-      function bC(CC, DC) {
-        CC(DC), PC.shift(), PC.length && KC(PC[0][0], PC[0][1])
+      function Us(ss, Qs) {
+        ss(Qs), Ds.shift(), Ds.length && ls(Ds[0][0], Ds[0][1])
       }
     }
 
-    function jC(CC) {
-      var DC, lC;
-      return DC = {}, oC("next"), oC("throw", (function(CC) {
-        throw CC
-      })), oC("return"), DC[Symbol.iterator] = function() {
+    function hs(ss) {
+      var Qs, fs;
+      return Qs = {}, Ts("next"), Ts("throw", (function(ss) {
+        throw ss
+      })), Ts("return"), Qs[Symbol.iterator] = function() {
         return this
-      }, DC;
+      }, Qs;
 
-      function oC(oC, aC) {
-        DC[oC] = CC[oC] ? function(DC) {
-          return (lC = !lC) ? {
-            value: wC(CC[oC](DC)),
+      function Ts(Ts, ws) {
+        Qs[Ts] = ss[Ts] ? function(Qs) {
+          return (fs = !fs) ? {
+            value: Cs(ss[Ts](Qs)),
             done: !1
-          } : aC ? aC(DC) : DC
-        } : aC
+          } : ws ? ws(Qs) : Qs
+        } : ws
       }
     }
 
-    function SC(CC) {
+    function Zs(ss) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var DC, lC = CC[Symbol.asyncIterator];
-      return lC ? lC.call(CC) : (CC = XC(CC), DC = {}, oC("next"), oC("throw"), oC("return"), DC[Symbol.asyncIterator] = function() {
+      var Qs, fs = ss[Symbol.asyncIterator];
+      return fs ? fs.call(ss) : (ss = es(ss), Qs = {}, Ts("next"), Ts("throw"), Ts("return"), Qs[Symbol.asyncIterator] = function() {
         return this
-      }, DC);
+      }, Qs);
 
-      function oC(lC) {
-        DC[lC] = CC[lC] && function(DC) {
-          return new Promise((function(oC, aC) {
-            (function(CC, DC, lC, oC) {
-              Promise.resolve(oC).then((function(DC) {
-                CC({
-                  value: DC,
-                  done: lC
+      function Ts(fs) {
+        Qs[fs] = ss[fs] && function(Qs) {
+          return new Promise((function(Ts, ws) {
+            (function(ss, Qs, fs, Ts) {
+              Promise.resolve(Ts).then((function(Qs) {
+                ss({
+                  value: Qs,
+                  done: fs
                 })
-              }), DC)
-            })(oC, aC, (DC = CC[lC](DC)).done, DC.value)
+              }), Qs)
+            })(Ts, ws, (Qs = ss[fs](Qs)).done, Qs.value)
           }))
         }
       }
     }
 
-    function BC(CC, DC) {
-      return Object.defineProperty ? Object.defineProperty(CC, "raw", {
-        value: DC
-      }) : CC.raw = DC, CC
+    function Ls(ss, Qs) {
+      return Object.defineProperty ? Object.defineProperty(ss, "raw", {
+        value: Qs
+      }) : ss.raw = Qs, ss
     }
-    var sC = Object.create ? function(CC, DC) {
-        Object.defineProperty(CC, "default", {
+    var ds = Object.create ? function(ss, Qs) {
+        Object.defineProperty(ss, "default", {
           enumerable: !0,
-          value: DC
+          value: Qs
         })
-      } : function(CC, DC) {
-        CC.default = DC
+      } : function(ss, Qs) {
+        ss.default = Qs
       },
-      ZC = function(CC) {
-        return ZC = Object.getOwnPropertyNames || function(CC) {
-          var DC = [];
-          for (var lC in CC) Object.prototype.hasOwnProperty.call(CC, lC) && (DC[DC.length] = lC);
-          return DC
-        }, ZC(CC)
+      ts = function(ss) {
+        return ts = Object.getOwnPropertyNames || function(ss) {
+          var Qs = [];
+          for (var fs in ss) Object.prototype.hasOwnProperty.call(ss, fs) && (Qs[Qs.length] = fs);
+          return Qs
+        }, ts(ss)
       };
 
-    function UC(CC) {
-      if (CC && CC.__esModule) return CC;
-      var DC = {};
-      if (null != CC)
-        for (var lC = ZC(CC), oC = 0; oC < lC.length; oC++) "default" !== lC[oC] && yC(DC, CC, lC[oC]);
-      return sC(DC, CC), DC
+    function rs(ss) {
+      if (ss && ss.__esModule) return ss;
+      var Qs = {};
+      if (null != ss)
+        for (var fs = ts(ss), Ts = 0; Ts < fs.length; Ts++) "default" !== fs[Ts] && Ms(Qs, ss, fs[Ts]);
+      return ds(Qs, ss), Qs
     }
 
-    function TC(CC) {
-      return CC && CC.__esModule ? CC : {
-        default: CC
+    function us(ss) {
+      return ss && ss.__esModule ? ss : {
+        default: ss
       }
     }
 
-    function dC(CC, DC, lC, oC) {
-      if ("a" === lC && !oC) throw new TypeError("Private accessor was defined without a getter");
-      if ("function" === typeof DC ? CC !== DC || !oC : !DC.has(CC)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
-      return "m" === lC ? oC : "a" === lC ? oC.call(CC) : oC ? oC.value : DC.get(CC)
+    function Is(ss, Qs, fs, Ts) {
+      if ("a" === fs && !Ts) throw new TypeError("Private accessor was defined without a getter");
+      if ("function" === typeof Qs ? ss !== Qs || !Ts : !Qs.has(ss)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
+      return "m" === fs ? Ts : "a" === fs ? Ts.call(ss) : Ts ? Ts.value : Qs.get(ss)
     }
 
-    function MC(CC, DC, lC, oC, aC) {
-      if ("m" === oC) throw new TypeError("Private method is not writable");
-      if ("a" === oC && !aC) throw new TypeError("Private accessor was defined without a setter");
-      if ("function" === typeof DC ? CC !== DC || !aC : !DC.has(CC)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
-      return "a" === oC ? aC.call(CC, lC) : aC ? aC.value = lC : DC.set(CC, lC), lC
+    function ps(ss, Qs, fs, Ts, ws) {
+      if ("m" === Ts) throw new TypeError("Private method is not writable");
+      if ("a" === Ts && !ws) throw new TypeError("Private accessor was defined without a setter");
+      if ("function" === typeof Qs ? ss !== Qs || !ws : !Qs.has(ss)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
+      return "a" === Ts ? ws.call(ss, fs) : ws ? ws.value = fs : Qs.set(ss, fs), fs
     }
 
-    function IC(CC, DC) {
-      if (null === DC || "object" !== typeof DC && "function" !== typeof DC) throw new TypeError("Cannot use 'in' operator on non-object");
-      return "function" === typeof CC ? DC === CC : CC.has(DC)
+    function xs(ss, Qs) {
+      if (null === Qs || "object" !== typeof Qs && "function" !== typeof Qs) throw new TypeError("Cannot use 'in' operator on non-object");
+      return "function" === typeof ss ? Qs === ss : ss.has(Qs)
     }
 
-    function eC(CC, DC, lC) {
-      if (null !== DC && void 0 !== DC) {
-        if ("object" !== typeof DC && "function" !== typeof DC) throw new TypeError("Object expected.");
-        var oC, aC;
-        if (lC) {
+    function qs(ss, Qs, fs) {
+      if (null !== Qs && void 0 !== Qs) {
+        if ("object" !== typeof Qs && "function" !== typeof Qs) throw new TypeError("Object expected.");
+        var Ts, ws;
+        if (fs) {
           if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-          oC = DC[Symbol.asyncDispose]
+          Ts = Qs[Symbol.asyncDispose]
         }
-        if (void 0 === oC) {
+        if (void 0 === Ts) {
           if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-          oC = DC[Symbol.dispose], lC && (aC = oC)
+          Ts = Qs[Symbol.dispose], fs && (ws = Ts)
         }
-        if ("function" !== typeof oC) throw new TypeError("Object not disposable.");
-        aC && (oC = function() {
+        if ("function" !== typeof Ts) throw new TypeError("Object not disposable.");
+        ws && (Ts = function() {
           try {
-            aC.call(this)
-          } catch (CC) {
-            return Promise.reject(CC)
+            ws.call(this)
+          } catch (ss) {
+            return Promise.reject(ss)
           }
-        }), CC.stack.push({
-          value: DC,
-          dispose: oC,
-          async: lC
+        }), ss.stack.push({
+          value: Qs,
+          dispose: Ts,
+          async: fs
         })
-      } else lC && CC.stack.push({
+      } else fs && ss.stack.push({
         async: !0
       });
-      return DC
+      return Qs
     }
-    var qC = "function" === typeof SuppressedError ? SuppressedError : function(CC, DC, lC) {
-      var oC = new Error(lC);
-      return oC.name = "SuppressedError", oC.error = CC, oC.suppressed = DC, oC
+    var ms = "function" === typeof SuppressedError ? SuppressedError : function(ss, Qs, fs) {
+      var Ts = new Error(fs);
+      return Ts.name = "SuppressedError", Ts.error = ss, Ts.suppressed = Qs, Ts
     };
 
-    function tC(CC) {
-      function DC(DC) {
-        CC.error = CC.hasError ? new qC(DC, CC.error, "An error was suppressed during disposal.") : DC, CC.hasError = !0
+    function is(ss) {
+      function Qs(Qs) {
+        ss.error = ss.hasError ? new ms(Qs, ss.error, "An error was suppressed during disposal.") : Qs, ss.hasError = !0
       }
-      var lC, oC = 0;
-      return function aC() {
-        for (; lC = CC.stack.pop();) try {
-          if (!lC.async && 1 === oC) return oC = 0, CC.stack.push(lC), Promise.resolve().then(aC);
-          if (lC.dispose) {
-            var PC = lC.dispose.call(lC.value);
-            if (lC.async) return oC |= 2, Promise.resolve(PC).then(aC, (function(CC) {
-              return DC(CC), aC()
+      var fs, Ts = 0;
+      return function ws() {
+        for (; fs = ss.stack.pop();) try {
+          if (!fs.async && 1 === Ts) return Ts = 0, ss.stack.push(fs), Promise.resolve().then(ws);
+          if (fs.dispose) {
+            var Ds = fs.dispose.call(fs.value);
+            if (fs.async) return Ts |= 2, Promise.resolve(Ds).then(ws, (function(ss) {
+              return Qs(ss), ws()
             }))
-          } else oC |= 1
-        } catch (AC) {
-          DC(AC)
+          } else Ts |= 1
+        } catch (Ks) {
+          Qs(Ks)
         }
-        if (1 === oC) return CC.hasError ? Promise.reject(CC.error) : Promise.resolve();
-        if (CC.hasError) throw CC.error
+        if (1 === Ts) return ss.hasError ? Promise.reject(ss.error) : Promise.resolve();
+        if (ss.hasError) throw ss.error
       }()
     }
 
-    function FC(CC, DC) {
-      return "string" === typeof CC && /^\.\.?\//.test(CC) ? CC.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(CC, lC, oC, aC, PC) {
-        return lC ? DC ? ".jsx" : ".js" : !oC || aC && PC ? oC + aC + "." + PC.toLowerCase() + "js" : CC
-      })) : CC
+    function Vs(ss, Qs) {
+      return "string" === typeof ss && /^\.\.?\//.test(ss) ? ss.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(ss, fs, Ts, ws, Ds) {
+        return fs ? Qs ? ".jsx" : ".js" : !Ts || ws && Ds ? Ts + ws + "." + Ds.toLowerCase() + "js" : ss
+      })) : ss
     }
-    const JC = {
-      __extends: aC,
-      __assign: PC,
-      __rest: AC,
-      __decorate: KC,
-      __param: LC,
-      __esDecorate: vC,
-      __runInitializers: bC,
-      __propKey: cC,
-      __setFunctionName: hC,
-      __metadata: kC,
-      __awaiter: QC,
-      __generator: rC,
-      __createBinding: yC,
-      __exportStar: iC,
-      __values: XC,
-      __read: RC,
-      __spread: EC,
-      __spreadArrays: xC,
-      __spreadArray: nC,
-      __await: wC,
-      __asyncGenerator: uC,
-      __asyncDelegator: jC,
-      __asyncValues: SC,
-      __makeTemplateObject: BC,
-      __importStar: UC,
-      __importDefault: TC,
-      __classPrivateFieldGet: dC,
-      __classPrivateFieldSet: MC,
-      __classPrivateFieldIn: IC,
-      __addDisposableResource: eC,
-      __disposeResources: tC,
-      __rewriteRelativeImportExtension: FC
+    const Es = {
+      __extends: ws,
+      __assign: Ds,
+      __rest: Ks,
+      __decorate: ls,
+      __param: Fs,
+      __esDecorate: vs,
+      __runInitializers: Us,
+      __propKey: Hs,
+      __setFunctionName: as,
+      __metadata: Bs,
+      __awaiter: Os,
+      __generator: As,
+      __createBinding: Ms,
+      __exportStar: ys,
+      __values: es,
+      __read: ns,
+      __spread: Ns,
+      __spreadArrays: cs,
+      __spreadArray: Gs,
+      __await: Cs,
+      __asyncGenerator: ks,
+      __asyncDelegator: hs,
+      __asyncValues: Zs,
+      __makeTemplateObject: Ls,
+      __importStar: rs,
+      __importDefault: us,
+      __classPrivateFieldGet: Is,
+      __classPrivateFieldSet: ps,
+      __classPrivateFieldIn: xs,
+      __addDisposableResource: qs,
+      __disposeResources: is,
+      __rewriteRelativeImportExtension: Vs
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

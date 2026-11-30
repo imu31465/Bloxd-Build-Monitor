@@ -1,380 +1,380 @@
 export const id = 263;
 export const ids = [263];
 export const modules = {
-  43414: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      LobbyManageView: () => RD
+  43298: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      LobbyManageView: () => cQ
     });
-    var oC = lC(81),
-      aC = lC(1727),
-      PC = lC(39073),
-      AC = lC(3582),
-      KC = lC(3589),
-      LC = lC(3564),
-      vC = lC(38714);
+    var Ts = fs(53),
+      ws = fs(1636),
+      Ds = fs(38982),
+      Ks = fs(3534),
+      ls = fs(3542),
+      Fs = fs(3519),
+      vs = fs(38652);
 
-    function bC() {
-      const [CC, DC] = (0, oC.useState)(new Map);
+    function Us() {
+      const [ss, Qs] = (0, Ts.useState)(new Map);
       return {
-        get: DC => CC.get(DC),
-        hold: (0, oC.useCallback)(((CC, lC, oC) => {
-          DC((DC => new Map(DC).set(CC, lC))), oC.then((() => {
-            DC((DC => {
-              const lC = new Map(DC);
-              return lC.delete(CC), lC
+        get: Qs => ss.get(Qs),
+        hold: (0, Ts.useCallback)(((ss, fs, Ts) => {
+          Qs((Qs => new Map(Qs).set(ss, fs))), Ts.then((() => {
+            Qs((Qs => {
+              const fs = new Map(Qs);
+              return fs.delete(ss), fs
             }))
           }))
         }), [])
       }
     }
-    var cC = lC(1214),
-      hC = lC.n(cC),
-      kC = lC(1312),
-      QC = lC(1581),
-      rC = lC(1572),
-      yC = lC(3939),
-      iC = lC(4426),
-      XC = lC(4928);
-    var RC = lC(2256),
-      EC = lC(1700),
-      xC = lC(38723),
-      nC = lC(3930),
-      wC = lC(4027),
-      uC = lC(38842),
-      jC = lC(4563),
-      SC = lC(382);
+    var Hs = fs(1165),
+      as = fs.n(Hs),
+      Bs = fs(1260),
+      Os = fs(1500),
+      As = fs(1491),
+      Ms = fs(3877),
+      ys = fs(4408),
+      es = fs(4924);
+    var ns = fs(2192),
+      Ns = fs(1602),
+      cs = fs(38656),
+      Gs = fs(3869),
+      Cs = fs(3989),
+      ks = fs(38771),
+      hs = fs(4549),
+      Zs = fs(351);
 
-    function BC(CC, DC, lC) {
-      return DC.map((DC => {
-        if ("string" === typeof DC) return DC;
-        const oC = "str" in DC ? DC.str : DC;
-        return "string" === typeof oC ? oC : "entityName" in oC ? oC.entityName : "translationKey" in oC ? CC(oC.translationKey, (0, kC.s)(oC.params, lC)) : ""
+    function Ls(ss, Qs, fs) {
+      return Qs.map((Qs => {
+        if ("string" === typeof Qs) return Qs;
+        const Ts = "str" in Qs ? Qs.str : Qs;
+        return "string" === typeof Ts ? Ts : "entityName" in Ts ? Ts.entityName : "translationKey" in Ts ? ss(Ts.translationKey, (0, Bs.u)(Ts.params, fs)) : ""
       })).join("")
     }
 
-    function sC(CC, DC, lC, oC, aC) {
-      return aC - oC < 6e4 ? CC(`${lC}JustNow`) : CC(lC, {
-        time: (0, SC._)((0, kC.o)(DC, lC), oC, aC)
+    function ds(ss, Qs, fs, Ts, ws) {
+      return ws - Ts < 6e4 ? ss(`${fs}JustNow`) : ss(fs, {
+        time: (0, Zs.hb)((0, Bs.r)(Qs, fs), Ts, ws)
       })
     }
-    var ZC = lC(2186),
-      UC = lC(1929),
-      TC = lC(1431);
+    var ts = fs(2118),
+      rs = fs(1839),
+      us = fs(1357);
 
-    function dC(CC) {
+    function Is(ss) {
       let {
-        status: DC
-      } = CC;
-      return (0, TC.jsx)("span", {
-        className: hC()("LobbyManageStatus", {
-          LobbyManageStatusRefused: !DC.ok
+        status: Qs
+      } = ss;
+      return (0, us.jsx)("span", {
+        className: as()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !Qs.ok
         }),
-        children: (0, TC.jsx)(ZC.b, {
-          text: DC.text
+        children: (0, us.jsx)(ts.e, {
+          text: Qs.text
         })
       })
     }
 
-    function MC(CC) {
+    function ps(ss) {
       let {
-        names: DC,
-        cap: lC,
-        filterFrom: aC,
-        moreLabel: PC,
-        reveal: AC = null,
-        renderRow: KC
-      } = CC;
+        names: Qs,
+        cap: fs,
+        filterFrom: ws,
+        moreLabel: Ds,
+        reveal: Ks = null,
+        renderRow: ls
+      } = ss;
       const {
-        t: LC
-      } = (0, kC.E)(), [vC, bC] = (0, oC.useState)(!1), [cC, hC] = (0, oC.useState)(""), rC = vC || null !== AC && DC.indexOf(AC) >= lC, iC = (rC || DC.length <= lC) && null !== aC && DC.length > aC, XC = cC.trim().toLowerCase();
-      let RC = rC ? DC : DC.slice(0, lC);
-      return iC && "" !== XC && (RC = RC.filter((CC => CC.toLowerCase().includes(XC)))), (0, TC.jsxs)(TC.Fragment, {
-        children: [iC && (0, TC.jsx)(UC.c, {
+        t: Fs
+      } = (0, Bs.D)(), [vs, Us] = (0, Ts.useState)(!1), [Hs, as] = (0, Ts.useState)(""), As = vs || null !== Ks && Qs.indexOf(Ks) >= fs, ys = (As || Qs.length <= fs) && null !== ws && Qs.length > ws, es = Hs.trim().toLowerCase();
+      let ns = As ? Qs : Qs.slice(0, fs);
+      return ys && "" !== es && (ns = ns.filter((ss => ss.toLowerCase().includes(es)))), (0, us.jsxs)(us.Fragment, {
+        children: [ys && (0, us.jsx)(rs.e, {
           className: "LobbyManageFilter",
-          placeholderText: LC("lobbyManage:findName"),
-          ariaLabel: LC("lobbyManage:findName"),
-          onValueChange: CC => {
-            hC(CC)
+          placeholderText: Fs("lobbyManage:findName"),
+          ariaLabel: Fs("lobbyManage:findName"),
+          onValueChange: ss => {
+            as(ss)
           }
-        }), RC.length > 0 && (0, TC.jsx)("div", {
+        }), ns.length > 0 && (0, us.jsx)("div", {
           className: "PlayerRows",
-          children: RC.map(((CC, DC) => KC(CC, RC.length - DC)))
-        }), !rC && DC.length > lC && (0, TC.jsx)("div", {
+          children: ns.map(((ss, Qs) => ls(ss, ns.length - Qs)))
+        }), !As && Qs.length > fs && (0, us.jsx)("div", {
           className: "LobbyManageMore",
-          children: (0, TC.jsx)(yC.c, {
-            label: (0, TC.jsxs)(TC.Fragment, {
-              children: [PC, " ", (0, TC.jsx)(QC.b, {
+          children: (0, us.jsx)(Ms.d, {
+            label: (0, us.jsxs)(us.Fragment, {
+              children: [Ds, " ", (0, us.jsx)(Os.e, {
                 name: "angle-down"
               })]
             }),
             onClick: () => {
-              bC(!0)
+              Us(!0)
             }
           })
         })]
       })
     }
 
-    function IC(CC) {
+    function xs(ss) {
       let {
-        value: DC,
-        placeholder: lC,
-        ariaLabel: aC,
-        maxLength: PC,
-        wide: AC = !1,
-        onSave: KC
-      } = CC;
-      const LC = (0, oC.useRef)(null),
-        [vC, bC] = (0, oC.useState)(0),
-        cC = (0, oC.useRef)(!0),
-        kC = (0, oC.useRef)(null),
-        QC = (0, oC.useRef)({
-          value: DC,
-          onSave: KC
+        value: Qs,
+        placeholder: fs,
+        ariaLabel: ws,
+        maxLength: Ds,
+        wide: Ks = !1,
+        onSave: ls
+      } = ss;
+      const Fs = (0, Ts.useRef)(null),
+        [vs, Us] = (0, Ts.useState)(0),
+        Hs = (0, Ts.useRef)(!0),
+        Bs = (0, Ts.useRef)(null),
+        Os = (0, Ts.useRef)({
+          value: Qs,
+          onSave: ls
         });
-      QC.current = {
-        value: DC,
-        onSave: KC
+      Os.current = {
+        value: Qs,
+        onSave: ls
       };
-      const rC = () => {
-        const CC = kC.current;
-        kC.current = null, null !== CC && CC !== QC.current.value && QC.current.onSave(CC).then((() => {
-          cC.current && bC((CC => CC + 1))
+      const As = () => {
+        const ss = Bs.current;
+        Bs.current = null, null !== ss && ss !== Os.current.value && Os.current.onSave(ss).then((() => {
+          Hs.current && Us((ss => ss + 1))
         }))
       };
-      return (0, oC.useEffect)((() => {
-        null === kC.current && LC.current && (LC.current.value = DC)
-      }), [DC, vC]), (0, oC.useEffect)((() => () => {
-        cC.current = !1, rC()
-      }), []), (0, TC.jsx)("div", {
-        className: hC()("LobbyManageRuleInput", {
-          LobbyManageRuleInputWide: AC
+      return (0, Ts.useEffect)((() => {
+        null === Bs.current && Fs.current && (Fs.current.value = Qs)
+      }), [Qs, vs]), (0, Ts.useEffect)((() => () => {
+        Hs.current = !1, As()
+      }), []), (0, us.jsx)("div", {
+        className: as()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: Ks
         }),
-        onBlur: rC,
-        children: (0, TC.jsx)(UC.c, {
-          domRef: LC,
-          defaultValue: DC,
-          placeholderText: lC,
-          ariaLabel: aC,
-          maxLength: PC,
-          onValueChange: CC => {
-            kC.current = CC
+        onBlur: As,
+        children: (0, us.jsx)(rs.e, {
+          domRef: Fs,
+          defaultValue: Qs,
+          placeholderText: fs,
+          ariaLabel: ws,
+          maxLength: Ds,
+          onValueChange: ss => {
+            Bs.current = ss
           },
-          onEnter: rC
+          onEnter: As
         })
       })
     }
-    const eC = ["mod", "coOwner"],
-      qC = {
+    const qs = ["mod", "coOwner"],
+      ms = {
         coOwner: "lobbyManage:roleCanCoOwner",
         mod: "lobbyManage:roleCanMod",
         coder: "lobbyManage:roleCanCoder",
         builder: "lobbyManage:roleCanBuilder"
       };
 
-    function tC(CC) {
-      var DC, lC, PC;
+    function is(ss) {
+      var Qs, fs, Ds;
       let {
-        name: AC,
-        place: KC,
-        openedIn: LC,
-        isYou: vC,
-        manage: cC,
-        hiddenNames: hC,
-        zIndex: rC
-      } = CC;
+        name: Ks,
+        place: ls,
+        openedIn: Fs,
+        isYou: vs,
+        manage: Hs,
+        hiddenNames: as,
+        zIndex: As
+      } = ss;
       const {
-        t: yC,
-        selectedLanguage: iC
-      } = (0, kC.E)(), [XC, RC] = (0, oC.useState)(null), {
-        state: SC
-      } = cC, ZC = `player:${AC}`, UC = (0, xC.h)(KC, null !== SC.gamemodes), MC = cC.statusOf(ZC), IC = cC.isPending(ZC), tC = bC(), FC = Date.now(), JC = CC => {
-        var DC, lC;
-        return null !== (DC = null === (lC = (CC => SC.roles.find((DC => DC.role === CC)))(CC)) || void 0 === lC ? void 0 : lC.label) && void 0 !== DC ? DC : CC
-      }, OC = CC => {
-        const DC = qC[CC];
-        return void 0 === DC ? void 0 : yC(DC)
-      }, VC = "here" === KC.section || "away" === KC.section ? KC.player : null, HC = null !== (DC = tC.get("role")) && void 0 !== DC ? DC : null === VC || void 0 === VC ? void 0 : VC.role, WC = "here" === KC.section ? KC.player.id : null, {
-        playerSocialPreview: mC,
-        isFriend: fC
-      } = null === WC ? {
-        playerSocialPreview: (0, uC.l)(AC, null),
+        t: Ms,
+        selectedLanguage: ys
+      } = (0, Bs.D)(), [es, ns] = (0, Ts.useState)(null), {
+        state: Zs
+      } = Hs, ts = `player:${Ks}`, rs = (0, cs.g)(ls, null !== Zs.gamemodes), ps = Hs.statusOf(ts), xs = Hs.isPending(ts), is = Us(), Vs = Date.now(), Es = ss => {
+        var Qs, fs;
+        return null !== (Qs = null === (fs = (ss => Zs.roles.find((Qs => Qs.role === ss)))(ss)) || void 0 === fs ? void 0 : fs.label) && void 0 !== Qs ? Qs : ss
+      }, zs = ss => {
+        const Qs = ms[ss];
+        return void 0 === Qs ? void 0 : Ms(Qs)
+      }, Ys = "here" === ls.section || "away" === ls.section ? ls.player : null, gs = null !== (Qs = is.get("role")) && void 0 !== Qs ? Qs : null === Ys || void 0 === Ys ? void 0 : Ys.role, bs = "here" === ls.section ? ls.player.id : null, {
+        playerSocialPreview: Ws,
+        isFriend: Xs
+      } = null === bs ? {
+        playerSocialPreview: (0, ks.f)(Ks, null),
         isFriend: !1
-      } : (0, wC.e)(WC, AC), GC = function() {
-        cC.send(...arguments)
-      }, gC = (CC, DC) => {
-        tC.hold("role", CC, cC.send({
+      } : (0, Cs.h)(bs, Ks), Rs = function() {
+        Hs.send(...arguments)
+      }, Ps = (ss, Qs) => {
+        is.hold("role", ss, Hs.send({
           type: "setRole",
-          name: AC,
-          role: CC
-        }, ZC, DC))
+          name: Ks,
+          role: ss
+        }, ts, Qs))
       };
-      let zC = null;
-      if ("ban" === (null === XC || void 0 === XC ? void 0 : XC.kind)) zC = yC("lobbyManageEntry:banConfirm", {
-        playerName: AC
+      let os = null;
+      if ("ban" === (null === es || void 0 === es ? void 0 : es.kind)) os = Ms("lobbyManageEntry:banConfirm", {
+        playerName: Ks
       });
-      else if ("role" === (null === XC || void 0 === XC ? void 0 : XC.kind)) {
-        var YC;
-        zC = `${yC("lobbyManage:roleConfirm",{playerName:AC,role:JC(XC.role)})} ${null!==(YC=OC(XC.role))&&void 0!==YC?YC:""}`
-      } else if (MC) zC = (0, TC.jsx)(dC, {
-        status: MC
+      else if ("role" === (null === es || void 0 === es ? void 0 : es.kind)) {
+        var Ss;
+        os = `${Ms("lobbyManage:roleConfirm",{playerName:Ks,role:Es(es.role)})} ${null!==(Ss=zs(es.role))&&void 0!==Ss?Ss:""}`
+      } else if (ps) os = (0, us.jsx)(Is, {
+        status: ps
       });
-      else if (vC) zC = yC("lobbyManage:you");
-      else if ("here" === KC.section) "none" === KC.player.role && FC - KC.player.at < 6e5 && (zC = sC(yC, iC.code, "lobbyManage:joinedAgo", KC.player.at, FC));
-      else if ("away" === KC.section) {
-        if (KC.player.at > 0) {
-          const CC = "kicked" === KC.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
-          zC = sC(yC, iC.code, CC, KC.player.at, FC)
+      else if (vs) os = Ms("lobbyManage:you");
+      else if ("here" === ls.section) "none" === ls.player.role && Vs - ls.player.at < 6e5 && (os = ds(Ms, ys.code, "lobbyManage:joinedAgo", ls.player.at, Vs));
+      else if ("away" === ls.section) {
+        if (ls.player.at > 0) {
+          const ss = "kicked" === ls.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          os = ds(Ms, ys.code, ss, ls.player.at, Vs)
         }
-      } else "banned" === KC.section ? null !== KC.bannedAt && (zC = sC(yC, iC.code, "lobbyManage:bannedAgo", KC.bannedAt, FC)) : "banned" === LC && (zC = yC("lobbyManageEntry:unbanned"));
-      return (0, TC.jsx)("div", {
+      } else "banned" === ls.section ? null !== ls.bannedAt && (os = ds(Ms, ys.code, "lobbyManage:bannedAgo", ls.bannedAt, Vs)) : "banned" === Fs && (os = Ms("lobbyManageEntry:unbanned"));
+      return (0, us.jsx)("div", {
         className: "LobbyManagePlayerRow",
-        "data-lobby-manage-row": AC,
-        children: (0, TC.jsxs)(nC.d, {
-          playerSocialPreview: mC,
-          isFriend: fC,
-          status: zC,
-          opensProfileCard: !vC && (0, wC.g)(!0, AC, hC),
-          zIndex: rC,
-          children: [null !== XC && (0, TC.jsxs)("div", {
+        "data-lobby-manage-row": Ks,
+        children: (0, us.jsxs)(Gs.e, {
+          playerSocialPreview: Ws,
+          isFriend: Xs,
+          status: os,
+          opensProfileCard: !vs && (0, Cs.i)(!0, Ks, as),
+          zIndex: As,
+          children: [null !== es && (0, us.jsxs)("div", {
             className: "LobbyManageButtons",
-            children: ["ban" === XC.kind && (0, TC.jsxs)(EC.J, {
+            children: ["ban" === es.kind && (0, us.jsxs)(Ns.J, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.ban",
                 value: "row"
               },
               onClick: () => {
-                RC(null), GC({
+                ns(null), Rs({
                   type: "ban",
-                  name: AC
-                }, ZC)
+                  name: Ks
+                }, ts)
               },
-              children: [(0, TC.jsx)(QC.b, {
+              children: [(0, us.jsx)(Os.e, {
                 name: "gavel"
-              }), (0, TC.jsx)("span", {
+              }), (0, us.jsx)("span", {
                 className: "LobbyManageButtonLabel",
-                children: yC("lobbyManageEntry:ban")
+                children: Ms("lobbyManageEntry:ban")
               })]
-            }), "role" === XC.kind && (0, TC.jsx)(EC.f, {
+            }), "role" === es.kind && (0, us.jsx)(Ns.h, {
               className: "LobbyManageIconButton SmallTextLight",
               analyticsClick: {
                 id: "lobby_manage.set_role",
-                value: XC.role
+                value: es.role
               },
               onClick: () => {
-                RC(null), gC(XC.role)
+                ns(null), Ps(es.role)
               },
-              children: yC("lobbyManage:makeRole", {
-                role: JC(XC.role)
+              children: Ms("lobbyManage:makeRole", {
+                role: Es(es.role)
               })
-            }), (0, TC.jsx)(EC.h, {
+            }), (0, us.jsx)(Ns.k, {
               className: "LobbyManageIconButton SmallTextLight",
               onClick: () => {
-                RC(null)
+                ns(null)
               },
-              children: yC("general:cancel")
+              children: Ms("general:cancel")
             })]
-          }), null === XC && (0, TC.jsxs)(TC.Fragment, {
-            children: [(0, TC.jsxs)("div", {
+          }), null === es && (0, us.jsxs)(us.Fragment, {
+            children: [(0, us.jsxs)("div", {
               className: "LobbyManageChoices",
-              children: [UC.gamemode && null !== VC && (0, TC.jsx)(jC.b, {
-                options: (null !== (lC = SC.gamemodes) && void 0 !== lC ? lC : []).map((CC => ({
-                  value: CC.value,
-                  label: BC(yC, CC.label, hC)
+              children: [rs.gamemode && null !== Ys && (0, us.jsx)(hs.d, {
+                options: (null !== (fs = Zs.gamemodes) && void 0 !== fs ? fs : []).map((ss => ({
+                  value: ss.value,
+                  label: Ls(Ms, ss.label, as)
                 }))),
-                value: null !== (PC = tC.get("gamemode")) && void 0 !== PC ? PC : VC.gamemode,
-                disabled: IC,
+                value: null !== (Ds = is.get("gamemode")) && void 0 !== Ds ? Ds : Ys.gamemode,
+                disabled: xs,
                 revealOnOpen: !0,
-                onChange: CC => {
-                  (0, aC.reportAnalyticsClick)({
+                onChange: ss => {
+                  (0, ws.reportAnalyticsClick)({
                     id: "lobby_manage.set_gamemode",
-                    value: CC.value
-                  }), tC.hold("gamemode", CC.value, cC.send({
+                    value: ss.value
+                  }), is.hold("gamemode", ss.value, Hs.send({
                     type: "setGamemode",
-                    name: AC,
-                    gamemode: CC.value
-                  }, ZC))
+                    name: Ks,
+                    gamemode: ss.value
+                  }, ts))
                 }
-              }), UC.roles.length > 0 && null !== VC && (0, TC.jsx)(jC.b, {
-                options: [...SC.roles].reverse().filter((CC => UC.roles.includes(CC.role))).map((CC => ({
-                  value: CC.role,
-                  label: CC.label
+              }), rs.roles.length > 0 && null !== Ys && (0, us.jsx)(hs.d, {
+                options: [...Zs.roles].reverse().filter((ss => rs.roles.includes(ss.role))).map((ss => ({
+                  value: ss.role,
+                  label: ss.label
                 }))),
-                value: "none" === HC ? void 0 : HC,
-                placeholder: yC("lobbyManageEntry:giveRole"),
-                disabled: IC,
+                value: "none" === gs ? void 0 : gs,
+                placeholder: Ms("lobbyManageEntry:giveRole"),
+                disabled: xs,
                 revealOnOpen: !0,
-                onChange: CC => {
-                  var DC;
-                  (DC = CC.value) !== (null === VC || void 0 === VC ? void 0 : VC.role) && (eC.includes(DC) ? RC({
+                onChange: ss => {
+                  var Qs;
+                  (Qs = ss.value) !== (null === Ys || void 0 === Ys ? void 0 : Ys.role) && (qs.includes(Qs) ? ns({
                     kind: "role",
-                    role: DC
-                  }) : ((0, aC.reportAnalyticsClick)({
+                    role: Qs
+                  }) : ((0, ws.reportAnalyticsClick)({
                     id: "lobby_manage.set_role",
-                    value: DC
-                  }), gC(DC, OC(DC))))
+                    value: Qs
+                  }), Ps(Qs, zs(Qs))))
                 }
-              }), null !== UC.fixedRole && (0, TC.jsx)("div", {
+              }), null !== rs.fixedRole && (0, us.jsx)("div", {
                 className: "LobbyManageChoiceFixed",
-                children: JC(UC.fixedRole)
+                children: Es(rs.fixedRole)
               })]
-            }), (0, TC.jsxs)("div", {
+            }), (0, us.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [UC.kick && (0, TC.jsxs)(EC.h, {
+              children: [rs.kick && (0, us.jsxs)(Ns.k, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${yC("lobbyManageEntry:kick")} ${AC}`,
-                disabled: IC,
+                ariaLabel: `${Ms("lobbyManageEntry:kick")} ${Ks}`,
+                disabled: xs,
                 analyticsClick: {
                   id: "lobby_manage.kick",
                   value: "row"
                 },
                 onClick: () => {
-                  GC({
+                  Rs({
                     type: "kick",
-                    name: AC
-                  }, ZC)
+                    name: Ks
+                  }, ts)
                 },
-                children: [(0, TC.jsx)(QC.b, {
+                children: [(0, us.jsx)(Os.e, {
                   name: "person-falling-burst"
-                }), (0, TC.jsx)("span", {
+                }), (0, us.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: yC("lobbyManageEntry:kick")
+                  children: Ms("lobbyManageEntry:kick")
                 })]
-              }), UC.ban && (0, TC.jsxs)(EC.M, {
+              }), rs.ban && (0, us.jsxs)(Ns.M, {
                 className: "LobbyManageOutlineButton SmallTextLight",
-                ariaLabel: `${yC("lobbyManageEntry:ban")} ${AC}`,
-                disabled: IC,
+                ariaLabel: `${Ms("lobbyManageEntry:ban")} ${Ks}`,
+                disabled: xs,
                 padDestructive: !0,
                 onClick: () => {
-                  RC({
+                  ns({
                     kind: "ban"
                   })
                 },
-                children: [(0, TC.jsx)(QC.b, {
+                children: [(0, us.jsx)(Os.e, {
                   name: "gavel"
-                }), (0, TC.jsx)("span", {
+                }), (0, us.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: yC("lobbyManageEntry:ban")
+                  children: Ms("lobbyManageEntry:ban")
                 })]
-              }), UC.unban && (0, TC.jsxs)(EC.h, {
+              }), rs.unban && (0, us.jsxs)(Ns.k, {
                 className: "LobbyManageIconButton SmallTextLight",
-                ariaLabel: `${yC("lobbyManageEntry:unban")} ${AC}`,
-                disabled: IC,
+                ariaLabel: `${Ms("lobbyManageEntry:unban")} ${Ks}`,
+                disabled: xs,
                 analyticsClick: {
                   id: "lobby_manage.unban"
                 },
                 onClick: () => {
-                  GC({
+                  Rs({
                     type: "unban",
-                    name: AC
-                  }, ZC)
+                    name: Ks
+                  }, ts)
                 },
-                children: [(0, TC.jsx)(QC.b, {
+                children: [(0, us.jsx)(Os.e, {
                   name: "user-unlock"
-                }), (0, TC.jsx)("span", {
+                }), (0, us.jsx)("span", {
                   className: "LobbyManageButtonLabel",
-                  children: yC("lobbyManageEntry:unban")
+                  children: Ms("lobbyManageEntry:unban")
                 })]
               })]
             })]
@@ -383,770 +383,770 @@ export const modules = {
       })
     }
 
-    function FC(CC) {
-      var DC, lC, aC, PC;
+    function Vs(ss) {
+      var Qs, fs, ws, Ds;
       let {
-        manage: AC,
-        focusRequest: KC,
-        onFocused: LC
-      } = CC;
+        manage: Ks,
+        focusRequest: ls,
+        onFocused: Fs
+      } = ss;
       const {
-        t: vC
-      } = (0, kC.E)(), bC = (0, RC.g)("players"), cC = (0, RC.g)("hiddenPlayerNames"), hC = (0, oC.useRef)(null), {
-        state: rC
-      } = AC, iC = null === bC.localId ? null : null !== (DC = null === (lC = bC.byId[bC.localId]) || void 0 === lC ? void 0 : lC.name) && void 0 !== DC ? DC : null, [XC] = (0, oC.useState)((() => (0, xC.o)(rC, iC))), nC = (0, xC.m)(XC, rC, iC), [wC, uC] = (0, oC.useState)(!1), jC = (0, xC.g)(rC, iC), SC = AC.statusOf("kickAll");
-      (0, oC.useEffect)((() => {
-        var CC, DC;
-        if (null === KC) return;
-        const lC = null === (CC = hC.current) || void 0 === CC ? void 0 : CC.querySelector(`[data-lobby-manage-row="${CSS.escape(KC.name)}"]`);
-        null === lC || void 0 === lC || lC.scrollIntoView({
+        t: vs
+      } = (0, Bs.D)(), Us = (0, ns.f)("players"), Hs = (0, ns.f)("hiddenPlayerNames"), as = (0, Ts.useRef)(null), {
+        state: As
+      } = Ks, ys = null === Us.localId ? null : null !== (Qs = null === (fs = Us.byId[Us.localId]) || void 0 === fs ? void 0 : fs.name) && void 0 !== Qs ? Qs : null, [es] = (0, Ts.useState)((() => (0, cs.s)(As, ys))), Gs = (0, cs.l)(es, As, ys), [Cs, ks] = (0, Ts.useState)(!1), hs = (0, cs.d)(As, ys), Zs = Ks.statusOf("kickAll");
+      (0, Ts.useEffect)((() => {
+        var ss, Qs;
+        if (null === ls) return;
+        const fs = null === (ss = as.current) || void 0 === ss ? void 0 : ss.querySelector(`[data-lobby-manage-row="${CSS.escape(ls.name)}"]`);
+        null === fs || void 0 === fs || fs.scrollIntoView({
           block: "center"
-        }), null === lC || void 0 === lC || null === (DC = lC.querySelector(".ProfilePreview")) || void 0 === DC || DC.focus({
+        }), null === fs || void 0 === fs || null === (Qs = fs.querySelector(".ProfilePreview")) || void 0 === Qs || Qs.focus({
           preventScroll: !0
-        }), LC(KC.seq)
-      }), [null === KC || void 0 === KC ? void 0 : KC.seq]);
-      const BC = CC => (DC, lC) => (0, TC.jsx)(tC, {
-        name: DC,
-        place: (0, xC.d)(rC, DC),
-        openedIn: CC,
-        isYou: DC === iC,
-        manage: AC,
-        hiddenNames: cC,
-        zIndex: lC
-      }, DC);
-      return (0, TC.jsxs)("div", {
-        ref: hC,
+        }), Fs(ls.seq)
+      }), [null === ls || void 0 === ls ? void 0 : ls.seq]);
+      const Ls = ss => (Qs, fs) => (0, us.jsx)(is, {
+        name: Qs,
+        place: (0, cs.b)(As, Qs),
+        openedIn: ss,
+        isYou: Qs === ys,
+        manage: Ks,
+        hiddenNames: Hs,
+        zIndex: fs
+      }, Qs);
+      return (0, us.jsxs)("div", {
+        ref: as,
         className: "LobbyManagePage LobbyManagePlayers",
-        children: [nC.here.length > 0 && (0, TC.jsxs)("div", {
+        children: [Gs.here.length > 0 && (0, us.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, TC.jsxs)("div", {
+          children: [(0, us.jsxs)("div", {
             className: "LobbyManageBoxHeading",
-            children: [(0, TC.jsx)(yC.c, {
-              label: vC("lobbyManage:here"),
-              meta: rC.here.length
-            }), jC >= xC.n && !wC && (0, TC.jsxs)(EC.M, {
+            children: [(0, us.jsx)(Ms.d, {
+              label: vs("lobbyManage:here"),
+              meta: As.here.length
+            }), hs >= cs.o && !Cs && (0, us.jsxs)(Ns.M, {
               className: "LobbyManageTitleAction SmallTextLight",
               padDestructive: !0,
-              disabled: AC.isPending("kickAll"),
+              disabled: Ks.isPending("kickAll"),
               onClick: () => {
-                uC(!0)
+                ks(!0)
               },
-              children: [(0, TC.jsx)(QC.b, {
+              children: [(0, us.jsx)(Os.e, {
                 name: "person-falling-burst"
-              }), " ", vC("lobbyManage:kickAll")]
+              }), " ", vs("lobbyManage:kickAll")]
             })]
-          }), wC && jC >= xC.n && (0, TC.jsxs)("div", {
+          }), Cs && hs >= cs.o && (0, us.jsxs)("div", {
             className: "LobbyManageConfirm",
-            children: [(0, TC.jsx)("span", {
+            children: [(0, us.jsx)("span", {
               className: "LobbyManageConfirmText",
-              children: vC("lobbyManage:kickAllConfirm", {
-                count: jC
+              children: vs("lobbyManage:kickAllConfirm", {
+                count: hs
               })
-            }), (0, TC.jsxs)("div", {
+            }), (0, us.jsxs)("div", {
               className: "LobbyManageButtons",
-              children: [(0, TC.jsx)(EC.J, {
+              children: [(0, us.jsx)(Ns.J, {
                 className: "LobbyManageIconButton SmallTextLight",
                 analyticsClick: {
                   id: "lobby_manage.kick_all"
                 },
                 onClick: () => {
-                  uC(!1), AC.send({
+                  ks(!1), Ks.send({
                     type: "kickAll"
                   }, "kickAll")
                 },
-                children: vC("lobbyManage:kickAll")
-              }), (0, TC.jsx)(EC.h, {
+                children: vs("lobbyManage:kickAll")
+              }), (0, us.jsx)(Ns.k, {
                 className: "LobbyManageIconButton SmallTextLight",
                 onClick: () => {
-                  uC(!1)
+                  ks(!1)
                 },
-                children: vC("general:cancel")
+                children: vs("general:cancel")
               })]
             })]
-          }), SC && (0, TC.jsx)("div", {
+          }), Zs && (0, us.jsx)("div", {
             className: "LobbyManageBoxStatus",
-            children: (0, TC.jsx)(dC, {
-              status: SC
+            children: (0, us.jsx)(Is, {
+              status: Zs
             })
-          }), (0, TC.jsx)(MC, {
-            names: nC.here,
-            cap: nC.here.length,
+          }), (0, us.jsx)(ps, {
+            names: Gs.here,
+            cap: Gs.here.length,
             filterFrom: 20,
             moreLabel: "",
-            renderRow: BC("here")
+            renderRow: Ls("here")
           })]
-        }), nC.away.length > 0 && (0, TC.jsxs)("div", {
+        }), Gs.away.length > 0 && (0, us.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, TC.jsx)(yC.c, {
-            label: vC("lobbyManage:notHere"),
-            meta: nC.away.length
-          }), (0, TC.jsx)(MC, {
-            names: nC.away,
+          children: [(0, us.jsx)(Ms.d, {
+            label: vs("lobbyManage:notHere"),
+            meta: Gs.away.length
+          }), (0, us.jsx)(ps, {
+            names: Gs.away,
             cap: 5,
             filterFrom: null,
-            moreLabel: vC("lobbyManage:allCount", {
-              count: nC.away.length
+            moreLabel: vs("lobbyManage:allCount", {
+              count: Gs.away.length
             }),
-            reveal: null !== (aC = null === KC || void 0 === KC ? void 0 : KC.name) && void 0 !== aC ? aC : null,
-            renderRow: BC("away")
+            reveal: null !== (ws = null === ls || void 0 === ls ? void 0 : ls.name) && void 0 !== ws ? ws : null,
+            renderRow: Ls("away")
           })]
-        }), nC.banned.length > 0 && (0, TC.jsxs)("div", {
+        }), Gs.banned.length > 0 && (0, us.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, TC.jsx)(yC.c, {
-            label: vC("lobbyManage:banned"),
-            meta: nC.banned.length
-          }), (0, TC.jsx)(MC, {
-            names: nC.banned,
+          children: [(0, us.jsx)(Ms.d, {
+            label: vs("lobbyManage:banned"),
+            meta: Gs.banned.length
+          }), (0, us.jsx)(ps, {
+            names: Gs.banned,
             cap: 5,
             filterFrom: 20,
-            moreLabel: vC("lobbyManage:allCount", {
-              count: nC.banned.length
+            moreLabel: vs("lobbyManage:allCount", {
+              count: Gs.banned.length
             }),
-            reveal: null !== (PC = null === KC || void 0 === KC ? void 0 : KC.name) && void 0 !== PC ? PC : null,
-            renderRow: BC("banned")
+            reveal: null !== (Ds = null === ls || void 0 === ls ? void 0 : ls.name) && void 0 !== Ds ? Ds : null,
+            renderRow: Ls("banned")
           })]
         })]
       })
     }
-    var JC = lC(5671),
-      OC = lC(1887),
-      VC = lC(38824),
-      HC = lC(38839),
-      WC = lC(38836),
-      mC = lC(38829),
-      fC = lC(38855),
-      GC = lC(38847),
-      gC = lC(38849);
+    var Es = fs(5674),
+      zs = fs(1796),
+      Ys = fs(38751),
+      gs = fs(38767),
+      bs = fs(38760),
+      Ws = fs(38757),
+      Xs = fs(38784),
+      Rs = fs(38773),
+      Ps = fs(38778);
 
-    function zC(CC) {
-      const DC = new Set;
-      for (const lC of CC) DC.add(lC.toLowerCase());
-      return DC
+    function os(ss) {
+      const Qs = new Set;
+      for (const fs of ss) Qs.add(fs.toLowerCase());
+      return Qs
     }
 
-    function YC(CC) {
-      var DC, lC;
+    function Ss(ss) {
+      var Qs, fs;
       let {
-        state: aC,
-        lobbyName: PC,
-        listed: AC,
-        isListed: KC,
-        uE: LC,
-        bZ: vC,
-        statusOf: bC
-      } = CC;
+        state: ws,
+        lobbyName: Ds,
+        listed: Ks,
+        isListed: ls,
+        iN: Fs,
+        zC: vs,
+        statusOf: Us
+      } = ss;
       const {
-        t: cC,
-        selectedLanguage: hC
-      } = (0, kC.E)(), QC = (0, OC.i)(), rC = (0, RC.g)("players"), iC = null === rC.localId ? null : null !== (DC = null === (lC = rC.byId[rC.localId]) || void 0 === lC ? void 0 : lC.name) && void 0 !== DC ? DC : null, XC = (0, oC.useMemo)((() => (0, mC.l)(QC.friends, PC, aC.here.map((CC => CC.name)))), [QC.friends, PC, aC.here]), EC = new Map(XC.map((CC => [CC.friend.name.toLowerCase(), CC]))), xC = function(CC) {
+        t: Hs,
+        selectedLanguage: as
+      } = (0, Bs.D)(), Os = (0, zs.j)(), As = (0, ns.f)("players"), ys = null === As.localId ? null : null !== (Qs = null === (fs = As.byId[As.localId]) || void 0 === fs ? void 0 : fs.name) && void 0 !== Qs ? Qs : null, es = (0, Ts.useMemo)((() => (0, Ws.g)(Os.friends, Ds, ws.here.map((ss => ss.name)))), [Os.friends, Ds, ws.here]), Ns = new Map(es.map((ss => [ss.friend.name.toLowerCase(), ss]))), cs = function(ss) {
         let {
-          refused: DC,
-          listed: lC,
-          here: oC,
-          friends: aC,
-          excluded: PC
-        } = CC;
-        const AC = zC(PC),
-          KC = CC => CC.filter((CC => {
-            const DC = CC.toLowerCase();
-            return !AC.has(DC) && (AC.add(DC), !0)
+          refused: Qs,
+          listed: fs,
+          here: Ts,
+          friends: ws,
+          excluded: Ds
+        } = ss;
+        const Ks = os(Ds),
+          ls = ss => ss.filter((ss => {
+            const Qs = ss.toLowerCase();
+            return !Ks.has(Qs) && (Ks.add(Qs), !0)
           }));
         return {
           added: [],
-          refused: KC(DC),
-          listed: KC(lC),
-          suggested: KC([...oC, ...aC])
+          refused: ls(Qs),
+          listed: ls(fs),
+          suggested: ls([...Ts, ...ws])
         }
       }({
-        refused: aC.refused.map((CC => CC.name)),
-        listed: AC,
-        here: aC.here.map((CC => CC.name)),
-        friends: XC.flatMap((CC => "here" === CC.place ? [] : [CC.friend.name])),
-        excluded: [...null === iC ? [] : [iC], ...[...aC.here, ...aC.away].flatMap((CC => "none" === CC.role || (0, mC.o)(AC, CC.name) ? [] : [CC.name]))]
-      }), [nC] = (0, oC.useState)(xC), [jC, SC] = (0, oC.useState)([]), BC = function(CC, DC, lC) {
-        const oC = zC(lC),
-          aC = zC([...lC, ...CC.refused, ...CC.listed, ...CC.suggested]),
-          PC = lC => [...CC[lC].filter((CC => !oC.has(CC.toLowerCase()))), ...DC[lC].filter((CC => {
-            const DC = CC.toLowerCase();
-            return !aC.has(DC) && (aC.add(DC), !0)
+        refused: ws.refused.map((ss => ss.name)),
+        listed: Ks,
+        here: ws.here.map((ss => ss.name)),
+        friends: es.flatMap((ss => "here" === ss.place ? [] : [ss.friend.name])),
+        excluded: [...null === ys ? [] : [ys], ...[...ws.here, ...ws.away].flatMap((ss => "none" === ss.role || (0, Ws.j)(Ks, ss.name) ? [] : [ss.name]))]
+      }), [Gs] = (0, Ts.useState)(cs), [hs, Zs] = (0, Ts.useState)([]), Ls = function(ss, Qs, fs) {
+        const Ts = os(fs),
+          ws = os([...fs, ...ss.refused, ...ss.listed, ...ss.suggested]),
+          Ds = fs => [...ss[fs].filter((ss => !Ts.has(ss.toLowerCase()))), ...Qs[fs].filter((ss => {
+            const Qs = ss.toLowerCase();
+            return !ws.has(Qs) && (ws.add(Qs), !0)
           }))];
         return {
-          added: [...lC],
-          refused: PC("refused"),
-          listed: PC("listed"),
-          suggested: PC("suggested")
+          added: [...fs],
+          refused: Ds("refused"),
+          listed: Ds("listed"),
+          suggested: Ds("suggested")
         }
-      }(nC, xC, jC), ZC = (CC, DC) => {
-        var lC, oC;
-        const PC = CC.toLowerCase(),
-          AC = EC.get(PC),
-          vC = aC.here.find((CC => CC.name.toLowerCase() === PC)),
-          kC = aC.refused.find((CC => CC.name.toLowerCase() === PC)),
-          QC = null !== (lC = null === bC || void 0 === bC ? void 0 : bC(CC)) && void 0 !== lC ? lC : null;
-        let rC = null;
-        QC ? rC = (0, TC.jsx)(dC, {
-          status: QC
-        }) : kC ? rC = sC(cC, hC.code, "lobbyManage:triedToJoinAgo", kC.at, Date.now()) : AC && vC ? rC = cC("lobbyManage:friendHere") : AC ? rC = "online" === AC.place ? cC("lobbyManage:friendOnline") : cC("lobbyManage:friend") : vC && (rC = cC("lobbyManage:hereStatus"));
-        let yC = null !== (oC = null === AC || void 0 === AC ? void 0 : AC.friend) && void 0 !== oC ? oC : (0, uC.l)(CC, null);
-        return !AC && null !== vC && void 0 !== vC && vC.id && (yC = (0, wC.e)(vC.id, vC.name).playerSocialPreview), (0, TC.jsx)(GC.d, {
-          playerSocialPreview: yC,
-          isFriend: void 0 !== AC,
+      }(Gs, cs, hs), ts = (ss, Qs) => {
+        var fs, Ts;
+        const Ds = ss.toLowerCase(),
+          Ks = Ns.get(Ds),
+          vs = ws.here.find((ss => ss.name.toLowerCase() === Ds)),
+          Bs = ws.refused.find((ss => ss.name.toLowerCase() === Ds)),
+          Os = null !== (fs = null === Us || void 0 === Us ? void 0 : Us(ss)) && void 0 !== fs ? fs : null;
+        let As = null;
+        Os ? As = (0, us.jsx)(Is, {
+          status: Os
+        }) : Bs ? As = ds(Hs, as.code, "lobbyManage:triedToJoinAgo", Bs.at, Date.now()) : Ks && vs ? As = Hs("lobbyManage:friendHere") : Ks ? As = "online" === Ks.place ? Hs("lobbyManage:friendOnline") : Hs("lobbyManage:friend") : vs && (As = Hs("lobbyManage:hereStatus"));
+        let Ms = null !== (Ts = null === Ks || void 0 === Ks ? void 0 : Ks.friend) && void 0 !== Ts ? Ts : (0, ks.f)(ss, null);
+        return !Ks && null !== vs && void 0 !== vs && vs.id && (Ms = (0, Cs.h)(vs.id, vs.name).playerSocialPreview), (0, us.jsx)(Rs.e, {
+          playerSocialPreview: Ms,
+          isFriend: void 0 !== Ks,
           hideFriendBadge: !0,
-          status: rC,
-          zIndex: DC,
-          jc: {
-            on: KC(CC),
-            onChange: DC => {
-              LC(CC, DC)
+          status: As,
+          zIndex: Qs,
+          kH: {
+            on: ls(ss),
+            onChange: Qs => {
+              Fs(ss, Qs)
             }
           }
-        }, PC)
-      }, UC = [...BC.added, ...BC.refused];
-      return (0, TC.jsxs)("div", {
+        }, Ds)
+      }, rs = [...Ls.added, ...Ls.refused];
+      return (0, us.jsxs)("div", {
         className: "LobbyManageBox",
-        children: [(0, TC.jsx)(yC.c, {
-          label: cC("worldSocial:whitelist"),
-          meta: AC.length
-        }), (0, TC.jsx)(gC.b, {
-          label: cC("lobbyManage:add"),
+        children: [(0, us.jsx)(Ms.d, {
+          label: Hs("worldSocial:whitelist"),
+          meta: Ks.length
+        }), (0, us.jsx)(Ps.e, {
+          label: Hs("lobbyManage:add"),
           icon: "user-check",
-          placeholder: cC("socialBar:enterPlayerName"),
-          onSubmit: async CC => {
-            const DC = await vC(CC);
-            return DC.ok && SC((DC => [CC, ...DC])), DC
+          placeholder: Hs("socialBar:enterPlayerName"),
+          onSubmit: async ss => {
+            const Qs = await vs(ss);
+            return Qs.ok && Zs((Qs => [ss, ...Qs])), Qs
           }
-        }), UC.length > 0 && (0, TC.jsx)("div", {
+        }), rs.length > 0 && (0, us.jsx)("div", {
           className: "PlayerRows",
-          children: UC.map(((CC, DC) => ZC(CC, UC.length - DC)))
-        }), (0, TC.jsx)(MC, {
-          names: BC.listed,
+          children: rs.map(((ss, Qs) => ts(ss, rs.length - Qs)))
+        }), (0, us.jsx)(ps, {
+          names: Ls.listed,
           cap: 8,
           filterFrom: 8,
-          moreLabel: cC("lobbyManage:allOnWhitelist", {
-            count: BC.listed.length
+          moreLabel: Hs("lobbyManage:allOnWhitelist", {
+            count: Ls.listed.length
           }),
-          renderRow: ZC
-        }), (0, TC.jsx)(MC, {
-          names: BC.suggested,
+          renderRow: ts
+        }), (0, us.jsx)(ps, {
+          names: Ls.suggested,
           cap: 8,
           filterFrom: null,
-          moreLabel: cC("lobbyManage:allCount", {
-            count: BC.suggested.length
+          moreLabel: Hs("lobbyManage:allCount", {
+            count: Ls.suggested.length
           }),
-          renderRow: ZC
+          renderRow: ts
         })]
       })
     }
 
-    function NC(CC) {
+    function sQ(ss) {
       let {
-        manage: DC,
-        listing: lC
-      } = CC;
+        manage: Qs,
+        listing: fs
+      } = ss;
       const {
-        t: oC
-      } = (0, kC.E)(), PC = (CC, lC) => ((0, aC.reportAnalyticsClick)({
+        t: Ts
+      } = (0, Bs.D)(), Ds = (ss, fs) => ((0, ws.reportAnalyticsClick)({
         id: "lobby_manage.set_listing",
-        value: CC
-      }), DC.send({
+        value: ss
+      }), Qs.send({
         type: "setListing",
-        field: CC,
-        value: lC
-      }, `listing:${CC}`)), AC = CC => {
-        const lC = DC.statusOf(`listing:${CC}`);
-        return lC && !lC.ok && (0, TC.jsx)("div", {
+        field: ss,
+        value: fs
+      }, `listing:${ss}`)), Ks = ss => {
+        const fs = Qs.statusOf(`listing:${ss}`);
+        return fs && !fs.ok && (0, us.jsx)("div", {
           className: "LobbyManageFieldError",
-          children: (0, TC.jsx)(dC, {
-            status: lC
+          children: (0, us.jsx)(Is, {
+            status: fs
           })
         })
       };
-      return (0, TC.jsxs)("div", {
+      return (0, us.jsxs)("div", {
         className: "LobbyManageBox LobbyManageListing",
-        children: [(0, TC.jsx)(yC.c, {
-          label: oC("lobbyManage:inWorldsList")
-        }), (0, TC.jsxs)("div", {
+        children: [(0, us.jsx)(Ms.d, {
+          label: Ts("lobbyManage:inWorldsList")
+        }), (0, us.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, TC.jsx)("div", {
+          children: [(0, us.jsx)("div", {
             className: "SliderText",
-            children: oC("lobbyManage:description")
-          }), (0, TC.jsx)(IC, {
-            value: lC.description,
-            ariaLabel: oC("lobbyManage:description"),
+            children: Ts("lobbyManage:description")
+          }), (0, us.jsx)(xs, {
+            value: fs.description,
+            ariaLabel: Ts("lobbyManage:description"),
             wide: !0,
-            onSave: CC => PC("description", CC)
+            onSave: ss => Ds("description", ss)
           })]
-        }), AC("description"), (0, TC.jsxs)("div", {
+        }), Ks("description"), (0, us.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, TC.jsx)("div", {
+          children: [(0, us.jsx)("div", {
             className: "SliderText",
-            children: oC("lobbyManage:emojis")
-          }), (0, TC.jsx)(IC, {
-            value: lC.emojis,
-            ariaLabel: oC("lobbyManage:emojis"),
-            onSave: CC => PC("emojis", CC)
+            children: Ts("lobbyManage:emojis")
+          }), (0, us.jsx)(xs, {
+            value: fs.emojis,
+            ariaLabel: Ts("lobbyManage:emojis"),
+            onSave: ss => Ds("emojis", ss)
           })]
-        }), AC("emojis"), (0, TC.jsxs)("div", {
+        }), Ks("emojis"), (0, us.jsxs)("div", {
           className: "LobbyManageRuleRow",
-          children: [(0, TC.jsx)("div", {
+          children: [(0, us.jsx)("div", {
             className: "SliderText",
-            children: oC("lobbyManage:colour")
-          }), (0, TC.jsx)(pC, {
-            value: lC.colour,
-            ariaLabel: oC("lobbyManage:colour"),
-            onSave: CC => {
-              PC("colour", CC)
+            children: Ts("lobbyManage:colour")
+          }), (0, us.jsx)(QQ, {
+            value: fs.colour,
+            ariaLabel: Ts("lobbyManage:colour"),
+            onSave: ss => {
+              Ds("colour", ss)
             }
           })]
-        }), AC("colour")]
+        }), Ks("colour")]
       })
     }
 
-    function pC(CC) {
+    function QQ(ss) {
       let {
-        value: DC,
-        ariaLabel: lC,
-        onSave: aC
-      } = CC;
-      const PC = (0, oC.useRef)(null),
-        AC = (0, oC.useRef)({
-          value: DC,
-          onSave: aC
+        value: Qs,
+        ariaLabel: fs,
+        onSave: ws
+      } = ss;
+      const Ds = (0, Ts.useRef)(null),
+        Ks = (0, Ts.useRef)({
+          value: Qs,
+          onSave: ws
         });
-      AC.current = {
-        value: DC,
-        onSave: aC
+      Ks.current = {
+        value: Qs,
+        onSave: ws
       };
-      const KC = (0, oC.useRef)(null),
-        LC = (0, oC.useRef)(!1),
-        vC = CC => {
-          LC.current && CC.value !== AC.current.value && CC.value !== KC.current && (KC.current = CC.value, AC.current.onSave(CC.value))
+      const ls = (0, Ts.useRef)(null),
+        Fs = (0, Ts.useRef)(!1),
+        vs = ss => {
+          Fs.current && ss.value !== Ks.current.value && ss.value !== ls.current && (ls.current = ss.value, Ks.current.onSave(ss.value))
         };
-      return (0, oC.useEffect)((() => {
-        PC.current && document.activeElement !== PC.current && (PC.current.value = DC)
-      }), [DC]), (0, oC.useEffect)((() => {
-        const CC = PC.current,
-          DC = () => {
-            vC(CC)
+      return (0, Ts.useEffect)((() => {
+        Ds.current && document.activeElement !== Ds.current && (Ds.current.value = Qs)
+      }), [Qs]), (0, Ts.useEffect)((() => {
+        const ss = Ds.current,
+          Qs = () => {
+            vs(ss)
           };
-        return CC.addEventListener("change", DC), () => {
-          CC.removeEventListener("change", DC), vC(CC)
+        return ss.addEventListener("change", Qs), () => {
+          ss.removeEventListener("change", Qs), vs(ss)
         }
-      }), []), (0, TC.jsx)("input", {
-        ref: PC,
+      }), []), (0, us.jsx)("input", {
+        ref: Ds,
         type: "color",
         className: "LobbyManageColour",
-        defaultValue: DC,
-        "aria-label": lC,
+        defaultValue: Qs,
+        "aria-label": fs,
         onInput: () => {
-          LC.current = !0
+          Fs.current = !0
         },
-        onBlur: CC => {
-          vC(CC.currentTarget)
+        onBlur: ss => {
+          vs(ss.currentTarget)
         }
       })
     }
 
-    function CD(CC) {
+    function fQ(ss) {
       let {
-        manage: DC
-      } = CC;
+        manage: Qs
+      } = ss;
       const {
-        lobbyName: lC,
-        shownLobbyName: oC
-      } = (0, RC.g)("connectedGame");
-      return DC.state.you.canSetVisibility && null !== lC ? (0, TC.jsx)(lD, {
-        manage: DC,
-        lobbyName: lC,
-        worldCode: null !== oC && void 0 !== oC ? oC : lC
-      }, lC) : (0, TC.jsx)(oD, {
-        manage: DC,
-        lobbyName: null !== lC && void 0 !== lC ? lC : ""
+        lobbyName: fs,
+        shownLobbyName: Ts
+      } = (0, ns.f)("connectedGame");
+      return Qs.state.you.canSetVisibility && null !== fs ? (0, us.jsx)(wQ, {
+        manage: Qs,
+        lobbyName: fs,
+        worldCode: null !== Ts && void 0 !== Ts ? Ts : fs
+      }, fs) : (0, us.jsx)(DQ, {
+        manage: Qs,
+        lobbyName: null !== fs && void 0 !== fs ? fs : ""
       })
     }
 
-    function DD(CC) {
-      return CC.map((CC => CC.toLowerCase())).sort().join(",")
+    function TQ(ss) {
+      return ss.map((ss => ss.toLowerCase())).sort().join(",")
     }
 
-    function lD(CC) {
-      var DC;
+    function wQ(ss) {
+      var Qs;
       let {
-        manage: lC,
-        lobbyName: PC,
-        worldCode: AC
-      } = CC;
+        manage: fs,
+        lobbyName: Ds,
+        worldCode: Ks
+      } = ss;
       const {
-        t: KC
-      } = (0, kC.E)(), {
-        settings: LC,
-        loading: vC,
-        change: bC,
-        retry: cC,
-        refresh: hC
-      } = (0, VC.m)(PC), QC = (0, OC.i)(), {
-        state: iC
-      } = lC, XC = (0, oC.useRef)(LC);
-      XC.current = LC;
-      const RC = DD(null !== (DC = iC.whitelist) && void 0 !== DC ? DC : []),
-        xC = null !== iC.whitelist;
-      (0, oC.useEffect)((() => {
-        const CC = XC.current;
-        null !== CC && (CC.visibility !== iC.visibility || xC && DD(CC.whitelist) !== RC) && hC()
-      }), [iC.visibility, RC, xC, hC]);
-      const nC = async (CC, DC) => {
-        let lC = null;
-        return await bC(CC, DC, {
+        t: ls
+      } = (0, Bs.D)(), {
+        settings: Fs,
+        loading: vs,
+        change: Us,
+        retry: Hs,
+        refresh: as
+      } = (0, Ys.i)(Ds), Os = (0, zs.j)(), {
+        state: ys
+      } = fs, es = (0, Ts.useRef)(Fs);
+      es.current = Fs;
+      const ns = TQ(null !== (Qs = ys.whitelist) && void 0 !== Qs ? Qs : []),
+        cs = null !== ys.whitelist;
+      (0, Ts.useEffect)((() => {
+        const ss = es.current;
+        null !== ss && (ss.visibility !== ys.visibility || cs && TQ(ss.whitelist) !== ns) && as()
+      }), [ys.visibility, ns, cs, as]);
+      const Gs = async (ss, Qs) => {
+        let fs = null;
+        return await Us(ss, Qs, {
           quiet: !0,
-          onAnswer: CC => {
-            lC = CC
+          onAnswer: ss => {
+            fs = ss
           }
-        }), lC
-      }, wC = (CC, DC) => {
-        null !== DC && "error" in DC && lC.showStatus(CC, {
+        }), fs
+      }, Cs = (ss, Qs) => {
+        null !== Qs && "error" in Qs && fs.showStatus(ss, {
           ok: !1,
-          text: [KC(DC.error)]
+          text: [ls(Qs.error)]
         })
-      }, uC = async CC => {
-        if (null === LC || CC === LC.visibility) return;
-        (0, aC.reportAnalyticsClick)({
+      }, ks = async ss => {
+        if (null === Fs || ss === Fs.visibility) return;
+        (0, ws.reportAnalyticsClick)({
           id: "lobby_manage.set_mode",
-          value: CC
+          value: ss
         });
-        const DC = "whitelist" === CC ? (0, mC.i)((0, mC.l)(QC.friends, PC, iC.here.map((CC => CC.name))), (0, fC.d)(PC), LC.whitelist) : [],
-          lC = await nC({
-            setVisibility: CC
-          }, (DC => ({
-            ...DC,
-            visibility: CC
+        const Qs = "whitelist" === ss ? (0, Ws.c)((0, Ws.g)(Os.friends, Ds, ys.here.map((ss => ss.name))), (0, Xs.e)(Ds), Fs.whitelist) : [],
+          fs = await Gs({
+            setVisibility: ss
+          }, (Qs => ({
+            ...Qs,
+            visibility: ss
           })));
-        wC("mode", lC), null === lC || "error" in lC || await (async CC => {
-          for (const DC of (0, mC.r)(CC, JC.G))
-            if (!await bC({
-                whitelistAdd: DC
-              }, (CC => (0, mC.u)(CC, DC, !0)))) return !1;
+        Cs("mode", fs), null === fs || "error" in fs || await (async ss => {
+          for (const Qs of (0, Ws.n)(ss, Es.B))
+            if (!await Us({
+                whitelistAdd: Qs
+              }, (ss => (0, Ws.s)(ss, Qs, !0)))) return !1;
           return !0
-        })(DC)
-      }, jC = (0, oC.useMemo)((() => {
-        var CC;
-        if (null === LC) return [];
-        const DC = null !== (CC = iC.whitelist) && void 0 !== CC ? CC : [];
-        return [...DC.filter((CC => (0, mC.o)(LC.whitelist, CC))), ...LC.whitelist.filter((CC => !(0, mC.o)(DC, CC)))]
-      }), [LC, iC.whitelist]), SC = lC.statusOf("mode");
-      return (0, TC.jsxs)("div", {
+        })(Qs)
+      }, hs = (0, Ts.useMemo)((() => {
+        var ss;
+        if (null === Fs) return [];
+        const Qs = null !== (ss = ys.whitelist) && void 0 !== ss ? ss : [];
+        return [...Qs.filter((ss => (0, Ws.j)(Fs.whitelist, ss))), ...Fs.whitelist.filter((ss => !(0, Ws.j)(Qs, ss)))]
+      }), [Fs, ys.whitelist]), Zs = fs.statusOf("mode");
+      return (0, us.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, TC.jsxs)("div", {
+        children: [(0, us.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, TC.jsx)(yC.c, {
-            label: KC("worldSocial:whoCanJoin")
-          }), null === LC && vC && (0, TC.jsx)("div", {
+          children: [(0, us.jsx)(Ms.d, {
+            label: ls("worldSocial:whoCanJoin")
+          }), null === Fs && vs && (0, us.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, TC.jsx)(rC.e, {})
-          }), null === LC && !vC && (0, TC.jsx)(EC.h, {
+            children: (0, us.jsx)(As.c, {})
+          }), null === Fs && !vs && (0, us.jsx)(Ns.k, {
             className: "SmallTextLight",
-            onClick: cC,
-            children: KC("worldSocial:loadFailed")
-          }), null !== LC && (0, TC.jsx)(HC.d, {
-            visibility: LC.visibility,
-            onPick: CC => {
-              uC(CC)
+            onClick: Hs,
+            children: ls("worldSocial:loadFailed")
+          }), null !== Fs && (0, us.jsx)(gs.c, {
+            visibility: Fs.visibility,
+            onPick: ss => {
+              ks(ss)
             }
-          }), SC && (0, TC.jsx)("div", {
+          }), Zs && (0, us.jsx)("div", {
             className: "LobbyManageFieldError",
-            children: (0, TC.jsx)(dC, {
-              status: SC
+            children: (0, us.jsx)(Is, {
+              status: Zs
             })
-          }), null !== LC && "private" !== LC.visibility && (0, TC.jsx)(WC.e, {
-            worldCode: AC,
+          }), null !== Fs && "private" !== Fs.visibility && (0, us.jsx)(bs.c, {
+            worldCode: Ks,
             message: null
           })]
-        }), "whitelist" === (null === LC || void 0 === LC ? void 0 : LC.visibility) && (0, TC.jsx)(YC, {
-          state: iC,
-          lobbyName: PC,
-          listed: jC,
-          isListed: CC => (0, mC.o)(LC.whitelist, CC),
-          uE: (CC, DC) => {
-            (0, aC.reportAnalyticsClick)(DC ? {
+        }), "whitelist" === (null === Fs || void 0 === Fs ? void 0 : Fs.visibility) && (0, us.jsx)(Ss, {
+          state: ys,
+          lobbyName: Ds,
+          listed: hs,
+          isListed: ss => (0, Ws.j)(Fs.whitelist, ss),
+          iN: (ss, Qs) => {
+            (0, ws.reportAnalyticsClick)(Qs ? {
               id: "lobby_manage.whitelist_add",
-              value: "jc"
+              value: "kH"
             } : {
               id: "lobby_manage.whitelist_remove"
-            }), nC(DC ? {
-              whitelistAdd: [CC]
+            }), Gs(Qs ? {
+              whitelistAdd: [ss]
             } : {
-              whitelistRemove: CC
-            }, (lC => (0, mC.u)(lC, [CC], DC))).then((DC => {
-              wC(`whitelist:${CC.toLowerCase()}`, DC)
+              whitelistRemove: ss
+            }, (fs => (0, Ws.s)(fs, [ss], Qs))).then((Qs => {
+              Cs(`whitelist:${ss.toLowerCase()}`, Qs)
             }))
           },
-          bZ: async CC => {
-            (0, aC.reportAnalyticsClick)({
+          zC: async ss => {
+            (0, ws.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const DC = await nC({
-              whitelistAdd: [CC]
-            }, (DC => (0, mC.u)(DC, [CC], !0)));
-            return null === DC ? {
+            const Qs = await Gs({
+              whitelistAdd: [ss]
+            }, (Qs => (0, Ws.s)(Qs, [ss], !0)));
+            return null === Qs ? {
               ok: !1,
-              error: KC("worldSocial:changeFailed")
-            } : "error" in DC ? {
+              error: ls("worldSocial:changeFailed")
+            } : "error" in Qs ? {
               ok: !1,
-              error: KC(DC.error)
-            } : (0, mC.o)(DC.notFound, CC) ? {
+              error: ls(Qs.error)
+            } : (0, Ws.j)(Qs.notFound, ss) ? {
               ok: !1,
-              error: KC("lobbyManage:noPlayerCalled", {
-                playerName: CC
+              error: ls("lobbyManage:noPlayerCalled", {
+                playerName: ss
               })
             } : {
               ok: !0
             }
           },
-          statusOf: CC => lC.statusOf(`whitelist:${CC.toLowerCase()}`)
-        }), "public" === (null === LC || void 0 === LC ? void 0 : LC.visibility) && null !== iC.listing && (0, TC.jsx)(NC, {
-          manage: lC,
-          listing: iC.listing
+          statusOf: ss => fs.statusOf(`whitelist:${ss.toLowerCase()}`)
+        }), "public" === (null === Fs || void 0 === Fs ? void 0 : Fs.visibility) && null !== ys.listing && (0, us.jsx)(sQ, {
+          manage: fs,
+          listing: ys.listing
         })]
       })
     }
 
-    function oD(CC) {
-      var DC;
+    function DQ(ss) {
+      var Qs;
       let {
-        manage: lC,
-        lobbyName: oC
-      } = CC;
+        manage: fs,
+        lobbyName: Ts
+      } = ss;
       const {
-        t: PC
-      } = (0, kC.E)(), {
-        state: AC
-      } = lC, KC = bC(), LC = null !== (DC = AC.whitelist) && void 0 !== DC ? DC : [];
-      return (0, TC.jsxs)("div", {
+        t: Ds
+      } = (0, Bs.D)(), {
+        state: Ks
+      } = fs, ls = Us(), Fs = null !== (Qs = Ks.whitelist) && void 0 !== Qs ? Qs : [];
+      return (0, us.jsxs)("div", {
         className: "LobbyManagePage",
-        children: [(0, TC.jsxs)("div", {
+        children: [(0, us.jsxs)("div", {
           className: "LobbyManageBox",
-          children: [(0, TC.jsx)(yC.c, {
-            label: PC("worldSocial:whoCanJoin")
-          }), (0, TC.jsx)("div", {
+          children: [(0, us.jsx)(Ms.d, {
+            label: Ds("worldSocial:whoCanJoin")
+          }), (0, us.jsx)("div", {
             className: "LobbyManageModeText",
-            children: PC(`worldSocial:${AC.visibility}`)
+            children: Ds(`worldSocial:${Ks.visibility}`)
           })]
-        }), "whitelist" === AC.visibility && AC.you.canEditWhitelist && (0, TC.jsx)(YC, {
-          state: AC,
-          lobbyName: oC,
-          listed: LC,
-          isListed: CC => {
-            var DC;
-            return null !== (DC = KC.get(CC.toLowerCase())) && void 0 !== DC ? DC : (0, mC.o)(LC, CC)
+        }), "whitelist" === Ks.visibility && Ks.you.canEditWhitelist && (0, us.jsx)(Ss, {
+          state: Ks,
+          lobbyName: Ts,
+          listed: Fs,
+          isListed: ss => {
+            var Qs;
+            return null !== (Qs = ls.get(ss.toLowerCase())) && void 0 !== Qs ? Qs : (0, Ws.j)(Fs, ss)
           },
-          uE: (CC, DC) => {
-            (0, aC.reportAnalyticsClick)(DC ? {
+          iN: (ss, Qs) => {
+            (0, ws.reportAnalyticsClick)(Qs ? {
               id: "lobby_manage.whitelist_add",
-              value: "jc"
+              value: "kH"
             } : {
               id: "lobby_manage.whitelist_remove"
             });
-            const oC = CC.toLowerCase();
-            KC.hold(oC, DC, lC.send(DC ? {
+            const Ts = ss.toLowerCase();
+            ls.hold(Ts, Qs, fs.send(Qs ? {
               type: "whitelistAdd",
-              names: [CC]
+              names: [ss]
             } : {
               type: "whitelistRemove",
-              name: CC
-            }, `whitelist:${oC}`))
+              name: ss
+            }, `whitelist:${Ts}`))
           },
-          bZ: async CC => {
-            (0, aC.reportAnalyticsClick)({
+          zC: async ss => {
+            (0, ws.reportAnalyticsClick)({
               id: "lobby_manage.whitelist_add",
               value: "field"
             });
-            const DC = await lC.send({
+            const Qs = await fs.send({
               type: "whitelistAdd",
-              names: [CC]
+              names: [ss]
             }, "whitelist-field");
-            return DC.ok ? {
+            return Qs.ok ? {
               ok: !0
             } : {
               ok: !1,
-              error: (0, TC.jsx)(ZC.b, {
-                text: DC.message
+              error: (0, us.jsx)(ts.e, {
+                text: Qs.message
               })
             }
           },
-          statusOf: CC => lC.statusOf(`whitelist:${CC.toLowerCase()}`)
-        }), "public" === AC.visibility && null !== AC.listing && (0, TC.jsx)(NC, {
-          manage: lC,
-          listing: AC.listing
+          statusOf: ss => fs.statusOf(`whitelist:${ss.toLowerCase()}`)
+        }), "public" === Ks.visibility && null !== Ks.listing && (0, us.jsx)(sQ, {
+          manage: fs,
+          listing: Ks.listing
         })]
       })
     }
-    var aD = lC(6157),
-      PD = lC(1621);
-    const AD = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
-    const KD = (0, oC.memo)((function(CC) {
-      var DC;
+    var KQ = fs(6123),
+      lQ = fs(1531);
+    const FQ = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const vQ = (0, Ts.memo)((function(ss) {
+      var Qs;
       let {
-        rule: lC,
-        value: oC,
-        status: aC,
-        pending: PC,
-        hiddenNames: AC,
-        Aq: KC,
-        onAction: LC
-      } = CC;
+        rule: fs,
+        value: Ts,
+        status: ws,
+        pending: Ds,
+        hiddenNames: Ks,
+        vJ: ls,
+        onAction: Fs
+      } = ss;
       const {
-        t: vC
-      } = (0, kC.E)(), bC = CC => KC(lC, CC), cC = (CC, DC) => {
-        LC(lC, CC, DC)
-      }, hC = BC(vC, lC.label, AC), QC = lC.info ? BC(vC, lC.info, AC) : void 0, rC = lC.placeholder ? BC(vC, lC.placeholder, AC) : void 0, yC = (null !== (DC = lC.options) && void 0 !== DC ? DC : []).map((CC => ({
-        value: CC.value,
-        label: BC(vC, CC.label, AC)
-      }))), iC = Math.max(0, ...yC.map((CC => function(CC) {
-        let DC = 0;
-        for (const lC of CC) DC += AD.test(lC) ? 2 : 1;
-        return DC
-      }(CC.label)))), XC = aC && (0, TC.jsx)("div", {
+        t: vs
+      } = (0, Bs.D)(), Us = ss => ls(fs, ss), Hs = (ss, Qs) => {
+        Fs(fs, ss, Qs)
+      }, as = Ls(vs, fs.label, Ks), Os = fs.info ? Ls(vs, fs.info, Ks) : void 0, As = fs.placeholder ? Ls(vs, fs.placeholder, Ks) : void 0, Ms = (null !== (Qs = fs.options) && void 0 !== Qs ? Qs : []).map((ss => ({
+        value: ss.value,
+        label: Ls(vs, ss.label, Ks)
+      }))), ys = Math.max(0, ...Ms.map((ss => function(ss) {
+        let Qs = 0;
+        for (const fs of ss) Qs += FQ.test(fs) ? 2 : 1;
+        return Qs
+      }(ss.label)))), es = ws && (0, us.jsx)("div", {
         className: "LobbyManageRuleStatus",
-        children: (0, TC.jsx)(dC, {
-          status: aC
+        children: (0, us.jsx)(Is, {
+          status: ws
         })
-      }), RC = (0, TC.jsxs)("div", {
+      }), ns = (0, us.jsxs)("div", {
         className: "SliderText",
-        children: [hC, void 0 !== QC && (0, TC.jsx)(PD.d, {
+        children: [as, void 0 !== Os && (0, us.jsx)(lQ.d, {
           className: "SettingsTextInputCircleInfo",
-          hoverInfo: QC
+          hoverInfo: Os
         })]
       });
-      return "toggle" === lC.kind ? (0, TC.jsxs)(TC.Fragment, {
-        children: [(0, TC.jsx)(aD.c, {
-          label: hC,
-          checked: !0 === oC,
-          circleInfoText: QC,
-          disabled: PC,
-          onClick: bC
-        }), XC]
-      }) : "choice" === lC.kind && yC.length <= 3 ? (0, TC.jsxs)(TC.Fragment, {
-        children: [(0, TC.jsx)(aD.d, {
-          label: hC,
-          options: yC,
-          value: String(oC),
-          circleInfoText: QC,
-          onChange: bC
-        }), XC]
-      }) : (0, TC.jsxs)("div", {
+      return "toggle" === fs.kind ? (0, us.jsxs)(us.Fragment, {
+        children: [(0, us.jsx)(KQ.c, {
+          label: as,
+          checked: !0 === Ts,
+          circleInfoText: Os,
+          disabled: Ds,
+          onClick: Us
+        }), es]
+      }) : "choice" === fs.kind && Ms.length <= 3 ? (0, us.jsxs)(us.Fragment, {
+        children: [(0, us.jsx)(KQ.e, {
+          label: as,
+          options: Ms,
+          value: String(Ts),
+          circleInfoText: Os,
+          onChange: Us
+        }), es]
+      }) : (0, us.jsxs)("div", {
         className: "SettingBox LobbyManageRuleRow",
-        children: [RC, "choice" === lC.kind && (0, TC.jsx)("span", {
+        children: [ns, "choice" === fs.kind && (0, us.jsx)("span", {
           className: "LobbyManageRuleChoice",
           style: {
-            "--lobby-choice-chars": iC
+            "--lobby-choice-chars": ys
           },
-          children: (0, TC.jsx)(jC.b, {
-            options: yC,
-            value: String(oC),
-            disabled: PC,
+          children: (0, us.jsx)(hs.d, {
+            options: Ms,
+            value: String(Ts),
+            disabled: Ds,
             revealOnOpen: !0,
-            onChange: CC => {
-              bC(CC.value)
+            onChange: ss => {
+              Us(ss.value)
             }
           })
-        }), ("number" === lC.kind || "text" === lC.kind) && (0, TC.jsx)(IC, {
-          value: null === oC ? "" : String(oC),
-          placeholder: rC,
-          ariaLabel: hC,
-          onSave: CC => {
-            const DC = CC.trim(),
-              oC = Number(DC);
-            return bC("number" === lC.kind && "" !== DC && Number.isFinite(oC) ? oC : DC)
+        }), ("number" === fs.kind || "text" === fs.kind) && (0, us.jsx)(xs, {
+          value: null === Ts ? "" : String(Ts),
+          placeholder: As,
+          ariaLabel: as,
+          onSave: ss => {
+            const Qs = ss.trim(),
+              Ts = Number(Qs);
+            return Us("number" === fs.kind && "" !== Qs && Number.isFinite(Ts) ? Ts : Qs)
           }
-        }), "action" === lC.kind && (0, TC.jsxs)("div", {
+        }), "action" === fs.kind && (0, us.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [yC.length > 3 && (0, TC.jsx)(jC.b, {
-            options: yC,
+          children: [Ms.length > 3 && (0, us.jsx)(hs.d, {
+            options: Ms,
             value: {
               value: "",
-              label: null !== rC && void 0 !== rC ? rC : hC
+              label: null !== As && void 0 !== As ? As : as
             },
-            disabled: PC,
+            disabled: Ds,
             revealOnOpen: !0,
-            onChange: CC => {
-              cC(CC.value)
+            onChange: ss => {
+              Hs(ss.value)
             }
-          }), yC.length > 0 && yC.length <= 3 && yC.map((CC => (0, TC.jsx)(EC.h, {
+          }), Ms.length > 0 && Ms.length <= 3 && Ms.map((ss => (0, us.jsx)(Ns.k, {
             className: "SmallTextLight",
-            disabled: PC,
+            disabled: Ds,
             onClick: () => {
-              cC(CC.value)
+              Hs(ss.value)
             },
-            children: CC.label
-          }, CC.value))), 0 === yC.length && (0, TC.jsx)(EC.h, {
+            children: ss.label
+          }, ss.value))), 0 === Ms.length && (0, us.jsx)(Ns.k, {
             className: "SmallTextLight",
-            disabled: PC,
+            disabled: Ds,
             onClick: () => {
-              cC()
+              Hs()
             },
-            children: null !== rC && void 0 !== rC ? rC : hC
+            children: null !== As && void 0 !== As ? As : as
           })]
-        }), "names" === lC.kind && (0, TC.jsx)(LD, {
-          names: Array.isArray(oC) ? oC : [],
-          pending: PC,
-          onAction: cC
-        }), XC]
+        }), "names" === fs.kind && (0, us.jsx)(UQ, {
+          names: Array.isArray(Ts) ? Ts : [],
+          pending: Ds,
+          onAction: Hs
+        }), es]
       })
     }));
 
-    function LD(CC) {
+    function UQ(ss) {
       let {
-        names: DC,
-        pending: lC,
-        onAction: aC
-      } = CC;
+        names: Qs,
+        pending: fs,
+        onAction: ws
+      } = ss;
       const {
-        t: PC
-      } = (0, kC.E)(), AC = (0, oC.useRef)(null), [KC, LC] = (0, oC.useState)(""), vC = () => {
-        const CC = KC.trim();
-        "" !== CC && (aC(CC, "add"), AC.current && (AC.current.value = ""), LC(""))
+        t: Ds
+      } = (0, Bs.D)(), Ks = (0, Ts.useRef)(null), [ls, Fs] = (0, Ts.useState)(""), vs = () => {
+        const ss = ls.trim();
+        "" !== ss && (ws(ss, "add"), Ks.current && (Ks.current.value = ""), Fs(""))
       };
-      return (0, TC.jsxs)("div", {
+      return (0, us.jsxs)("div", {
         className: "LobbyManageNames",
-        children: [DC.map((CC => (0, TC.jsxs)("div", {
+        children: [Qs.map((ss => (0, us.jsxs)("div", {
           className: "LobbyManageName",
-          children: [(0, TC.jsx)("span", {
+          children: [(0, us.jsx)("span", {
             className: "LobbyManageNameText",
-            children: CC
-          }), (0, TC.jsx)(EC.h, {
+            children: ss
+          }), (0, us.jsx)(Ns.k, {
             className: "LobbyManageIconButton SmallTextLight",
-            ariaLabel: PC("lobbyManage:removeName", {
-              name: CC
+            ariaLabel: Ds("lobbyManage:removeName", {
+              name: ss
             }),
-            disabled: lC,
+            disabled: fs,
             onClick: () => {
-              aC(CC, "remove")
+              ws(ss, "remove")
             },
-            children: (0, TC.jsx)(QC.b, {
+            children: (0, us.jsx)(Os.e, {
               name: "xmark"
             })
           })]
-        }, CC))), (0, TC.jsxs)("div", {
+        }, ss))), (0, us.jsxs)("div", {
           className: "LobbyManageRuleInput",
-          children: [(0, TC.jsx)(UC.c, {
-            domRef: AC,
-            placeholderText: PC("lobbyManage:namePlaceholder"),
-            ariaLabel: PC("lobbyManage:namePlaceholder"),
+          children: [(0, us.jsx)(rs.e, {
+            domRef: Ks,
+            placeholderText: Ds("lobbyManage:namePlaceholder"),
+            ariaLabel: Ds("lobbyManage:namePlaceholder"),
             maxLength: 32,
-            onValueChange: CC => {
-              LC(CC)
+            onValueChange: ss => {
+              Fs(ss)
             },
-            onEnter: vC
-          }), (0, TC.jsx)(EC.h, {
+            onEnter: vs
+          }), (0, us.jsx)(Ns.k, {
             className: "SmallTextLight",
-            disabled: lC || "" === KC.trim(),
-            onClick: vC,
-            children: PC("lobbyManage:addHere")
+            disabled: fs || "" === ls.trim(),
+            onClick: vs,
+            children: Ds("lobbyManage:addHere")
           })]
         })]
       })
     }
-    const vD = [{
+    const HQ = [{
       group: "gameplay",
       title: "lobbyManage:gameplay"
     }, {
@@ -1154,125 +1154,125 @@ export const modules = {
       title: "lobbyManage:world"
     }];
 
-    function bD(CC, DC) {
-      return vD.map((lC => {
+    function aQ(ss, Qs) {
+      return HQ.map((fs => {
         let {
-          group: oC,
-          title: aC
-        } = lC;
-        const PC = CC.filter((CC => CC.group === oC && void 0 === CC.parent)).map((lC => {
-          const oC = !0 === DC(lC) ? CC.filter((CC => CC.parent === lC.key)) : [];
+          group: Ts,
+          title: ws
+        } = fs;
+        const Ds = ss.filter((ss => ss.group === Ts && void 0 === ss.parent)).map((fs => {
+          const Ts = !0 === Qs(fs) ? ss.filter((ss => ss.parent === fs.key)) : [];
           return {
-            rule: lC,
-            children: oC
+            rule: fs,
+            children: Ts
           }
         }));
         return {
-          group: oC,
-          title: aC,
-          items: PC
+          group: Ts,
+          title: ws,
+          items: Ds
         }
       }))
     }
 
-    function cD(CC) {
-      return CC.flatMap((CC => {
+    function BQ(ss) {
+      return ss.flatMap((ss => {
         let {
-          items: DC
-        } = CC;
-        return DC.flatMap((CC => {
+          items: Qs
+        } = ss;
+        return Qs.flatMap((ss => {
           let {
-            rule: DC,
-            children: lC
-          } = CC;
-          return [DC, ...lC]
+            rule: Qs,
+            children: fs
+          } = ss;
+          return [Qs, ...fs]
         }))
       }))
     }
 
-    function hD(CC) {
+    function OQ(ss) {
       let {
-        manage: DC,
-        rowsShown: lC
-      } = CC;
+        manage: Qs,
+        rowsShown: fs
+      } = ss;
       const {
-        t: PC
-      } = (0, kC.E)(), AC = (0, RC.g)("hiddenPlayerNames"), {
-        rules: KC
-      } = DC.state, LC = bC(), vC = CC => {
-        const DC = LC.get(CC.key);
-        return void 0 === DC ? CC.value : DC
-      }, cC = bD(KC, vC), [hC] = (0, oC.useState)((() => cD(cC).map((CC => CC.key)))), QC = lC === 1 / 0 ? null : new Set(hC.slice(0, lC)), rC = CC => null === QC || QC.has(CC.key), {
-        hold: iC
-      } = LC, XC = (0, oC.useCallback)(((CC, lC) => {
-        (0, aC.reportAnalyticsClick)({
+        t: Ds
+      } = (0, Bs.D)(), Ks = (0, ns.f)("hiddenPlayerNames"), {
+        rules: ls
+      } = Qs.state, Fs = Us(), vs = ss => {
+        const Qs = Fs.get(ss.key);
+        return void 0 === Qs ? ss.value : Qs
+      }, Hs = aQ(ls, vs), [as] = (0, Ts.useState)((() => BQ(Hs).map((ss => ss.key)))), Os = fs === 1 / 0 ? null : new Set(as.slice(0, fs)), As = ss => null === Os || Os.has(ss.key), {
+        hold: ys
+      } = Fs, es = (0, Ts.useCallback)(((ss, fs) => {
+        (0, ws.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: CC.key
+          value: ss.key
         });
-        const oC = DC.send({
+        const Ts = Qs.send({
           type: "setRule",
-          key: CC.key,
-          value: lC
-        }, `rule:${CC.key}`);
-        return iC(CC.key, lC, oC), oC
-      }), [DC, iC]), EC = (0, oC.useCallback)(((CC, lC, oC) => {
-        (0, aC.reportAnalyticsClick)({
+          key: ss.key,
+          value: fs
+        }, `rule:${ss.key}`);
+        return ys(ss.key, fs, Ts), Ts
+      }), [Qs, ys]), Ns = (0, Ts.useCallback)(((ss, fs, Ts) => {
+        (0, ws.reportAnalyticsClick)({
           id: "lobby_manage.set_rule",
-          value: CC.key
-        }), DC.send({
+          value: ss.key
+        }), Qs.send({
           type: "ruleAction",
-          key: CC.key,
-          ...void 0 === lC ? {} : {
-            arg: lC
+          key: ss.key,
+          ...void 0 === fs ? {} : {
+            arg: fs
           },
-          ...void 0 === oC ? {} : {
-            op: oC
+          ...void 0 === Ts ? {} : {
+            op: Ts
           }
-        }, `rule:${CC.key}`, void 0 === oC ? PC("lobbyManage:setJustNow") : void 0)
-      }), [DC, PC]), xC = CC => {
-        const lC = `rule:${CC.key}`;
-        return (0, TC.jsx)(KD, {
-          rule: CC,
-          value: vC(CC),
-          status: DC.statusOf(lC),
-          pending: DC.isPending(lC),
-          hiddenNames: AC,
-          Aq: XC,
-          onAction: EC
-        }, CC.key)
+        }, `rule:${ss.key}`, void 0 === Ts ? Ds("lobbyManage:setJustNow") : void 0)
+      }), [Qs, Ds]), cs = ss => {
+        const fs = `rule:${ss.key}`;
+        return (0, us.jsx)(vQ, {
+          rule: ss,
+          value: vs(ss),
+          status: Qs.statusOf(fs),
+          pending: Qs.isPending(fs),
+          hiddenNames: Ks,
+          vJ: es,
+          onAction: Ns
+        }, ss.key)
       };
-      return (0, TC.jsx)("div", {
+      return (0, us.jsx)("div", {
         className: "LobbyManagePage LobbyManageRules",
-        children: cC.map((CC => {
+        children: Hs.map((ss => {
           let {
-            group: DC,
-            title: lC,
-            items: aC
-          } = CC;
-          const AC = aC.filter((CC => {
+            group: Qs,
+            title: fs,
+            items: ws
+          } = ss;
+          const Ks = ws.filter((ss => {
             let {
-              rule: DC
-            } = CC;
-            return rC(DC)
+              rule: Qs
+            } = ss;
+            return As(Qs)
           }));
-          return 0 === AC.length ? null : (0, TC.jsxs)(oC.Fragment, {
-            children: [(0, TC.jsx)(yC.c, {
-              label: PC(lC)
-            }), AC.map((CC => {
+          return 0 === Ks.length ? null : (0, us.jsxs)(Ts.Fragment, {
+            children: [(0, us.jsx)(Ms.d, {
+              label: Ds(fs)
+            }), Ks.map((ss => {
               let {
-                rule: DC,
-                children: lC
-              } = CC;
-              return 0 === lC.length ? xC(DC) : (0, TC.jsxs)("div", {
+                rule: Qs,
+                children: fs
+              } = ss;
+              return 0 === fs.length ? cs(Qs) : (0, us.jsxs)("div", {
                 className: "SettingBoxGroup",
-                children: [xC(DC), lC.filter(rC).map(xC)]
-              }, DC.key)
+                children: [cs(Qs), fs.filter(As).map(cs)]
+              }, Qs.key)
             }))]
-          }, DC)
+          }, Qs)
         }))
       })
     }
-    const kD = {
+    const AQ = {
         players: {
           icon: "user-group",
           title: "lobbyManage:players"
@@ -1290,427 +1290,427 @@ export const modules = {
           title: "lobbyManage:leaderboard"
         }
       },
-      QD = 5,
-      rD = (0, oC.memo)((function(CC) {
+      MQ = 5,
+      yQ = (0, Ts.memo)((function(ss) {
         let {
-          page: DC,
-          manage: lC,
-          leaderboard: aC,
-          focusRequest: PC,
-          onFocused: AC,
-          ruleRowsShown: KC
-        } = CC;
-        return "leaderboard" === DC ? (0, TC.jsx)(oC.Suspense, {
-          fallback: (0, TC.jsx)("div", {
+          page: Qs,
+          manage: fs,
+          leaderboard: ws,
+          focusRequest: Ds,
+          onFocused: Ks,
+          ruleRowsShown: ls
+        } = ss;
+        return "leaderboard" === Qs ? (0, us.jsx)(Ts.Suspense, {
+          fallback: (0, us.jsx)("div", {
             className: "LobbyManageLoading",
-            children: (0, TC.jsx)(rC.e, {})
+            children: (0, us.jsx)(As.c, {})
           }),
-          children: aC
-        }) : "joining" === DC ? (0, TC.jsx)(CD, {
-          manage: lC
-        }) : "rules" === DC ? (0, TC.jsx)(hD, {
-          manage: lC,
-          rowsShown: KC
-        }) : (0, TC.jsx)(FC, {
-          manage: lC,
-          focusRequest: PC,
-          onFocused: AC
+          children: ws
+        }) : "joining" === Qs ? (0, us.jsx)(fQ, {
+          manage: fs
+        }) : "rules" === Qs ? (0, us.jsx)(OQ, {
+          manage: fs,
+          rowsShown: ls
+        }) : (0, us.jsx)(Vs, {
+          manage: fs,
+          focusRequest: Ds,
+          onFocused: Ks
         })
       }));
 
-    function yD(CC) {
+    function eQ(ss) {
       let {
-        page: DC
-      } = CC;
+        page: Qs
+      } = ss;
       const {
-        t: lC
-      } = (0, kC.E)(), oC = kD[DC];
-      return (0, TC.jsxs)(TC.Fragment, {
-        children: [(0, TC.jsx)(QC.b, {
-          name: oC.icon
-        }), " ", (0, TC.jsx)("span", {
+        t: fs
+      } = (0, Bs.D)(), Ts = AQ[Qs];
+      return (0, us.jsxs)(us.Fragment, {
+        children: [(0, us.jsx)(Os.e, {
+          name: Ts.icon
+        }), " ", (0, us.jsx)("span", {
           className: "LobbyManagePageTitle",
-          children: lC(oC.title)
+          children: fs(Ts.title)
         })]
       })
     }
 
-    function iD(CC) {
-      var DC;
+    function nQ(ss) {
+      var Qs;
       const {
-        t: lC
-      } = (0, kC.E)(), {
-        pages: PC,
-        landing: AC
-      } = CC, LC = (0, oC.useRef)(null), vC = (0, oC.useRef)(null), bC = (0, oC.useRef)(null), cC = (0, oC.useRef)(new Map), [QC, rC] = (0, oC.useState)(null), RC = (0, oC.useRef)(QC), EC = (0, oC.useRef)(0), [xC, nC] = (0, oC.useState)(PC[0]), wC = null !== QC && void 0 !== QC ? QC : PC.includes(xC) ? xC : PC[0], [uC] = (0, oC.useState)(null !== (DC = null === AC || void 0 === AC ? void 0 : AC.page) && void 0 !== DC ? DC : null), jC = null !== uC && PC.includes(uC) ? [uC, ...PC.filter((CC => CC !== uC))] : PC, [SC] = (0, oC.useState)((() => {
-        const DC = cD(bD(CC.manage.state.rules, (CC => CC.value)));
-        return Math.max(1, Math.ceil(DC.length / QD))
-      })), BC = jC.flatMap((CC => "rules" === CC ? Array(SC).fill(CC) : [CC])), sC = function(CC, DC) {
-        const [lC, aC] = (0, oC.useState)(CC), PC = lC >= DC;
-        return PC && lC !== 1 / 0 && aC(1 / 0), (0, oC.useLayoutEffect)((() => {
-          if (PC) return;
-          let CC = !0;
-          return (0, XC.f)().then((() => {
-            CC && aC((CC => CC + 1))
+        t: fs
+      } = (0, Bs.D)(), {
+        pages: Ds,
+        landing: Ks
+      } = ss, Fs = (0, Ts.useRef)(null), vs = (0, Ts.useRef)(null), Us = (0, Ts.useRef)(null), Hs = (0, Ts.useRef)(new Map), [Os, As] = (0, Ts.useState)(null), ns = (0, Ts.useRef)(Os), Ns = (0, Ts.useRef)(0), [cs, Gs] = (0, Ts.useState)(Ds[0]), Cs = null !== Os && void 0 !== Os ? Os : Ds.includes(cs) ? cs : Ds[0], [ks] = (0, Ts.useState)(null !== (Qs = null === Ks || void 0 === Ks ? void 0 : Ks.page) && void 0 !== Qs ? Qs : null), hs = null !== ks && Ds.includes(ks) ? [ks, ...Ds.filter((ss => ss !== ks))] : Ds, [Zs] = (0, Ts.useState)((() => {
+        const Qs = BQ(aQ(ss.manage.state.rules, (ss => ss.value)));
+        return Math.max(1, Math.ceil(Qs.length / MQ))
+      })), Ls = hs.flatMap((ss => "rules" === ss ? Array(Zs).fill(ss) : [ss])), ds = function(ss, Qs) {
+        const [fs, ws] = (0, Ts.useState)(ss), Ds = fs >= Qs;
+        return Ds && fs !== 1 / 0 && ws(1 / 0), (0, Ts.useLayoutEffect)((() => {
+          if (Ds) return;
+          let ss = !0;
+          return (0, es.g)().then((() => {
+            ss && ws((ss => ss + 1))
           })), () => {
-            CC = !1
+            ss = !1
           }
-        }), [lC, PC]), PC ? 1 / 0 : lC
-      }(1, BC.length), ZC = BC.slice(0, sC), UC = new Set(ZC), dC = sC < BC.length, MC = dC ? ZC.filter((CC => "rules" === CC)).length * QD : 1 / 0, IC = (0, oC.useRef)(CC.focusRequest);
-      IC.current = CC.focusRequest;
-      const eC = CC => {
-          RC.current = CC, rC(CC)
+        }), [fs, Ds]), Ds ? 1 / 0 : fs
+      }(1, Ls.length), ts = Ls.slice(0, ds), rs = new Set(ts), Is = ds < Ls.length, ps = Is ? ts.filter((ss => "rules" === ss)).length * MQ : 1 / 0, xs = (0, Ts.useRef)(ss.focusRequest);
+      xs.current = ss.focusRequest;
+      const qs = ss => {
+          ns.current = ss, As(ss)
         },
-        qC = () => {
-          var CC, DC;
-          LC.current.style.scrollPaddingTop = `${null!==(CC=null===(DC=bC.current)||void 0===DC?void 0:DC.offsetHeight)&&void 0!==CC?CC:0}px`
+        ms = () => {
+          var ss, Qs;
+          Fs.current.style.scrollPaddingTop = `${null!==(ss=null===(Qs=Us.current)||void 0===Qs?void 0:Qs.offsetHeight)&&void 0!==ss?ss:0}px`
         },
-        tC = CC => {
-          const DC = LC.current,
-            lC = cC.current.get(CC);
-          if (void 0 === lC) return;
-          const oC = document.activeElement,
-            aC = IC.current,
-            PC = null === aC ? null : lC.querySelector(`[data-lobby-manage-row="${CSS.escape(aC.name)}"]`);
-          qC(), oC instanceof HTMLElement && null !== PC && void 0 !== PC && PC.contains(oC) ? oC.scrollIntoView({
+        is = ss => {
+          const Qs = Fs.current,
+            fs = Hs.current.get(ss);
+          if (void 0 === fs) return;
+          const Ts = document.activeElement,
+            ws = xs.current,
+            Ds = null === ws ? null : fs.querySelector(`[data-lobby-manage-row="${CSS.escape(ws.name)}"]`);
+          ms(), Ts instanceof HTMLElement && null !== Ds && void 0 !== Ds && Ds.contains(Ts) ? Ts.scrollIntoView({
             block: "center"
-          }) : null === lC.previousElementSibling ? DC.scrollTop = 0 : lC.scrollIntoView({
+          }) : null === fs.previousElementSibling ? Qs.scrollTop = 0 : fs.scrollIntoView({
             block: "start"
-          }), EC.current = DC.scrollTop
+          }), Ns.current = Qs.scrollTop
         },
-        FC = CC => {
-          (0, aC.reportAnalyticsClick)({
+        Vs = ss => {
+          (0, ws.reportAnalyticsClick)({
             id: "lobby_manage.page",
-            value: CC
-          }), eC(CC), tC(CC)
+            value: ss
+          }), qs(ss), is(ss)
         },
-        JC = () => {
-          var CC, DC;
-          const lC = LC.current,
-            oC = lC.getBoundingClientRect().top + (null !== (CC = null === (DC = bC.current) || void 0 === DC ? void 0 : DC.offsetHeight) && void 0 !== CC ? CC : 0),
-            aC = PC.map((CC => {
-              var DC, lC;
-              return (null !== (DC = null === (lC = cC.current.get(CC)) || void 0 === lC ? void 0 : lC.getBoundingClientRect().top) && void 0 !== DC ? DC : 1 / 0) - oC
+        Es = () => {
+          var ss, Qs;
+          const fs = Fs.current,
+            Ts = fs.getBoundingClientRect().top + (null !== (ss = null === (Qs = Us.current) || void 0 === Qs ? void 0 : Qs.offsetHeight) && void 0 !== ss ? ss : 0),
+            ws = Ds.map((ss => {
+              var Qs, fs;
+              return (null !== (Qs = null === (fs = Hs.current.get(ss)) || void 0 === fs ? void 0 : fs.getBoundingClientRect().top) && void 0 !== Qs ? Qs : 1 / 0) - Ts
             })),
-            AC = !dC && lC.scrollTop + lC.clientHeight >= lC.scrollHeight - 1;
-          nC(PC[(0, KC.d)(aC, AC)])
+            Ks = !Is && fs.scrollTop + fs.clientHeight >= fs.scrollHeight - 1;
+          Gs(Ds[(0, ls.e)(ws, Ks)])
         },
-        OC = () => {
-          null !== RC.current && (eC(null), JC())
+        zs = () => {
+          null !== ns.current && (qs(null), Es())
         };
-      (0, oC.useLayoutEffect)((() => {
-        null !== AC && PC.includes(AC.page) && FC(AC.page)
-      }), [null === AC || void 0 === AC ? void 0 : AC.seq]), (0, oC.useLayoutEffect)((() => {
-        null === RC.current || PC.includes(RC.current) || OC()
+      (0, Ts.useLayoutEffect)((() => {
+        null !== Ks && Ds.includes(Ks.page) && Vs(Ks.page)
+      }), [null === Ks || void 0 === Ks ? void 0 : Ks.seq]), (0, Ts.useLayoutEffect)((() => {
+        null === ns.current || Ds.includes(ns.current) || zs()
       }));
       const {
-        onFocused: VC
-      } = CC, HC = (0, oC.useCallback)((CC => {
-        null !== RC.current && tC(RC.current), VC(CC)
-      }), [VC]);
-      (0, oC.useLayoutEffect)((() => {
-        const CC = RC.current;
-        null !== CC && (!dC || PC.indexOf(BC[sC - 1]) < PC.indexOf(CC)) && tC(CC)
-      }), [sC]), (0, oC.useEffect)((() => {
-        const CC = new ResizeObserver((() => {
-          null !== RC.current ? tC(RC.current) : qC()
+        onFocused: Ys
+      } = ss, gs = (0, Ts.useCallback)((ss => {
+        null !== ns.current && is(ns.current), Ys(ss)
+      }), [Ys]);
+      (0, Ts.useLayoutEffect)((() => {
+        const ss = ns.current;
+        null !== ss && (!Is || Ds.indexOf(Ls[ds - 1]) < Ds.indexOf(ss)) && is(ss)
+      }), [ds]), (0, Ts.useEffect)((() => {
+        const ss = new ResizeObserver((() => {
+          null !== ns.current ? is(ns.current) : ms()
         }));
-        return CC.observe(LC.current), CC.observe(vC.current), () => {
-          CC.disconnect()
+        return ss.observe(Fs.current), ss.observe(vs.current), () => {
+          ss.disconnect()
         }
-      }), []), (0, oC.useLayoutEffect)((() => {
-        const CC = bC.current,
-          DC = null === CC || void 0 === CC ? void 0 : CC.querySelector(".SegmentedToggleOptionSelected");
-        DC && (CC.scrollLeft = Math.min(DC.offsetLeft, Math.max(CC.scrollLeft, DC.offsetLeft + DC.offsetWidth - CC.clientWidth)))
-      }), [wC]);
-      return (0, TC.jsxs)("div", {
-        ref: LC,
+      }), []), (0, Ts.useLayoutEffect)((() => {
+        const ss = Us.current,
+          Qs = null === ss || void 0 === ss ? void 0 : ss.querySelector(".SegmentedToggleOptionSelected");
+        Qs && (ss.scrollLeft = Math.min(Qs.offsetLeft, Math.max(ss.scrollLeft, Qs.offsetLeft + Qs.offsetWidth - ss.clientWidth)))
+      }), [Cs]);
+      return (0, us.jsxs)("div", {
+        ref: Fs,
         className: "MenuBody LobbyManageBody",
         onScroll: () => {
-          null === RC.current ? JC() : Math.abs(LC.current.scrollTop - EC.current) > 1 && OC()
+          null === ns.current ? Es() : Math.abs(Fs.current.scrollTop - Ns.current) > 1 && zs()
         },
-        onClick: CC => {
-          var DC;
-          null !== (DC = bC.current) && void 0 !== DC && DC.contains(CC.target) || OC()
+        onClick: ss => {
+          var Qs;
+          null !== (Qs = Us.current) && void 0 !== Qs && Qs.contains(ss.target) || zs()
         },
-        onFocus: CC => {
-          var DC;
-          const lC = null === RC.current ? null : cC.current.get(RC.current);
-          !lC || lC.contains(CC.target) || null !== (DC = bC.current) && void 0 !== DC && DC.contains(CC.target) || OC()
+        onFocus: ss => {
+          var Qs;
+          const fs = null === ns.current ? null : Hs.current.get(ns.current);
+          !fs || fs.contains(ss.target) || null !== (Qs = Us.current) && void 0 !== Qs && Qs.contains(ss.target) || zs()
         },
-        children: [PC.length > 1 && (0, TC.jsx)("div", {
-          ref: bC,
+        children: [Ds.length > 1 && (0, us.jsx)("div", {
+          ref: Us,
           className: "LobbyManageChips",
-          children: (0, TC.jsx)(iC.b, {
-            options: PC.map((CC => ({
-              value: CC,
-              label: (0, TC.jsx)(yD, {
-                page: CC
+          children: (0, us.jsx)(ys.c, {
+            options: Ds.map((ss => ({
+              value: ss,
+              label: (0, us.jsx)(eQ, {
+                page: ss
               }),
-              ariaLabel: lC(kD[CC].title)
+              ariaLabel: fs(AQ[ss].title)
             }))),
-            value: wC,
+            value: Cs,
             padTabs: "2",
-            ariaLabel: lC("lobbyManageEntry:manageLobby"),
+            ariaLabel: fs("lobbyManageEntry:manageLobby"),
             reselectable: !0,
-            onChange: FC
+            onChange: Vs
           })
-        }), (0, TC.jsx)("div", {
-          ref: vC,
-          className: hC()("LobbyManageInner", {
-            Staging: dC
+        }), (0, us.jsx)("div", {
+          ref: vs,
+          className: as()("LobbyManageInner", {
+            Staging: Is
           }),
-          children: PC.filter((CC => UC.has(CC))).map((DC => {
-            const lC = DC === QC;
-            return (0, TC.jsxs)("section", {
-              ref: CC => {
-                CC ? cC.current.set(DC, CC) : cC.current.delete(DC)
+          children: Ds.filter((ss => rs.has(ss))).map((Qs => {
+            const fs = Qs === Os;
+            return (0, us.jsxs)("section", {
+              ref: ss => {
+                ss ? Hs.current.set(Qs, ss) : Hs.current.delete(Qs)
               },
               className: "LobbyManageSection",
-              "data-pad-initial-area": lC || void 0,
-              children: [PC.length > 1 && (0, TC.jsx)("div", {
+              "data-pad-initial-area": fs || void 0,
+              children: [Ds.length > 1 && (0, us.jsx)("div", {
                 className: "LobbyManageSectionHeading",
-                "data-pad-focusable": lC || void 0,
-                "data-pad-unavailable": lC || void 0,
-                children: (0, TC.jsx)(yC.c, {
-                  label: (0, TC.jsx)(yD, {
-                    page: DC
+                "data-pad-focusable": fs || void 0,
+                "data-pad-unavailable": fs || void 0,
+                children: (0, us.jsx)(Ms.d, {
+                  label: (0, us.jsx)(eQ, {
+                    page: Qs
                   })
                 })
-              }), (0, TC.jsx)(rD, {
-                page: DC,
-                manage: CC.manage,
-                leaderboard: CC.leaderboard,
-                focusRequest: CC.focusRequest,
-                onFocused: HC,
-                ruleRowsShown: "rules" === DC ? MC : 1 / 0
+              }), (0, us.jsx)(yQ, {
+                page: Qs,
+                manage: ss.manage,
+                leaderboard: ss.leaderboard,
+                focusRequest: ss.focusRequest,
+                onFocused: gs,
+                ruleRowsShown: "rules" === Qs ? ps : 1 / 0
               })]
-            }, DC)
+            }, Qs)
           }))
         })]
       })
     }
 
-    function XD(CC) {
-      return void 0 === (null === CC || void 0 === CC ? void 0 : CC.page) ? null : {
-        page: CC.page,
-        seq: CC.seq
+    function NQ(ss) {
+      return void 0 === (null === ss || void 0 === ss ? void 0 : ss.page) ? null : {
+        page: ss.page,
+        seq: ss.seq
       }
     }
 
-    function RD(CC) {
+    function cQ(ss) {
       let {
-        leaderboard: DC
-      } = CC;
-      const lC = function() {
-          const CC = (0, LC.h)("lobbyManage"),
-            [DC, lC] = (0, oC.useReducer)((CC => CC + 1), 0),
-            [aC] = (0, oC.useState)((() => new vC.b(lC)));
-          return (0, oC.useEffect)((() => {
-            const CC = aC.nextDeadline();
-            if (null === CC) return;
-            const DC = setTimeout((() => {
-              aC.expire(Date.now()), lC()
-            }), Math.max(0, CC - Date.now()));
+        leaderboard: Qs
+      } = ss;
+      const fs = function() {
+          const ss = (0, Fs.i)("lobbyManage"),
+            [Qs, fs] = (0, Ts.useReducer)((ss => ss + 1), 0),
+            [ws] = (0, Ts.useState)((() => new vs.c(fs)));
+          return (0, Ts.useEffect)((() => {
+            const ss = ws.nextDeadline();
+            if (null === ss) return;
+            const Qs = setTimeout((() => {
+              ws.expire(Date.now()), fs()
+            }), Math.max(0, ss - Date.now()));
             return () => {
-              clearTimeout(DC)
+              clearTimeout(Qs)
             }
-          })), (0, oC.useMemo)((() => null === CC ? null : {
-            state: CC,
-            send: (CC, DC, oC) => {
-              const PC = aC.send(CC, DC, null !== oC && void 0 !== oC ? oC : null);
-              return lC(), PC
+          })), (0, Ts.useMemo)((() => null === ss ? null : {
+            state: ss,
+            send: (ss, Qs, Ts) => {
+              const Ds = ws.send(ss, Qs, null !== Ts && void 0 !== Ts ? Ts : null);
+              return fs(), Ds
             },
-            statusOf: CC => aC.statusOf(CC, Date.now()),
-            showStatus: (CC, DC) => {
-              aC.show(CC, DC)
+            statusOf: ss => ws.statusOf(ss, Date.now()),
+            showStatus: (ss, Qs) => {
+              ws.show(ss, Qs)
             },
-            isPending: CC => aC.isPending(CC)
-          }), [CC, DC, aC])
+            isPending: ss => ws.isPending(ss)
+          }), [ss, Qs, ws])
         }(),
-        bC = (0, KC.f)((0, PC.b)()),
-        cC = (0, AC.h)(),
-        [hC, kC] = (0, oC.useState)((() => XD(cC))),
-        [QC, rC] = (0, oC.useState)(null);
-      return (0, oC.useEffect)((() => {
-        null === cC && (0, aC.reportAnalyticsClick)({
+        Us = (0, ls.h)((0, Ds.e)()),
+        Hs = (0, Ks.o)(),
+        [as, Bs] = (0, Ts.useState)((() => NQ(Hs))),
+        [Os, As] = (0, Ts.useState)(null);
+      return (0, Ts.useEffect)((() => {
+        null === Hs && (0, ws.reportAnalyticsClick)({
           id: "lobby_manage.open",
           value: "menu_tab"
         })
-      }), []), (0, oC.useEffect)((() => {
-        null !== cC && (kC((CC => (null === CC || void 0 === CC ? void 0 : CC.seq) === cC.seq ? CC : XD(cC))), void 0 !== cC.focusName && "players" === cC.page ? rC({
-          name: cC.focusName,
-          seq: cC.seq
-        }) : (0, AC.e)(cC.seq))
-      }), [null === cC || void 0 === cC ? void 0 : cC.seq]), null === lC ? null : (0, TC.jsx)("div", {
+      }), []), (0, Ts.useEffect)((() => {
+        null !== Hs && (Bs((ss => (null === ss || void 0 === ss ? void 0 : ss.seq) === Hs.seq ? ss : NQ(Hs))), void 0 !== Hs.focusName && "players" === Hs.page ? As({
+          name: Hs.focusName,
+          seq: Hs.seq
+        }) : (0, Ks.k)(Hs.seq))
+      }), [null === Hs || void 0 === Hs ? void 0 : Hs.seq]), null === fs ? null : (0, us.jsx)("div", {
         className: "LobbyManage Menu",
-        children: (0, TC.jsx)(iD, {
-          pages: (0, KC.c)(lC.state, bC),
-          manage: lC,
-          leaderboard: DC,
-          focusRequest: QC,
-          onFocused: AC.e,
-          landing: hC
+        children: (0, us.jsx)(nQ, {
+          pages: (0, ls.c)(fs.state, Us),
+          manage: fs,
+          leaderboard: Qs,
+          focusRequest: Os,
+          onFocused: Ks.k,
+          landing: as
         })
       })
     }
   },
-  38714: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => bC,
-      c: () => LC
+  38652: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Us,
+      e: () => Fs
     });
-    var oC = lC(1727),
-      aC = lC(2238),
-      PC = lC(2215);
-    const AC = 1e4;
-    let KC = 0;
+    var Ts = fs(1636),
+      ws = fs(2169),
+      Ds = fs(2147);
+    const Ks = 1e4;
+    let ls = 0;
 
-    function LC(CC) {
-      const DC = ++KC;
-      return new Promise((lC => {
-        const KC = DC => {
-            LC(), clearTimeout(vC), !1 === (null === DC || void 0 === DC ? void 0 : DC.ok) && (0, oC.reportAnalyticsClick)({
+    function Fs(ss) {
+      const Qs = ++ls;
+      return new Promise((fs => {
+        const ls = Qs => {
+            Fs(), clearTimeout(vs), !1 === (null === Qs || void 0 === Qs ? void 0 : Qs.ok) && (0, Ts.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: CC.type
-            }), lC(DC)
+              value: ss.type
+            }), fs(Qs)
           },
-          LC = aC.d.subscribe("lobbyManage", (CC => {
-            const lC = function(CC, DC) {
-              var lC;
-              return null !== (lC = null === CC || void 0 === CC ? void 0 : CC.results.find((CC => CC.requestId === DC))) && void 0 !== lC ? lC : null
-            }(CC, DC);
-            null !== lC && KC(lC)
+          Fs = ws.b.subscribe("lobbyManage", (ss => {
+            const fs = function(ss, Qs) {
+              var fs;
+              return null !== (fs = null === ss || void 0 === ss ? void 0 : ss.results.find((ss => ss.requestId === Qs))) && void 0 !== fs ? fs : null
+            }(ss, Qs);
+            null !== fs && ls(fs)
           })),
-          vC = setTimeout((() => {
-            KC(null)
-          }), AC);
-        PC.gameBridge.send("lobbyManage", {
-          ...CC,
-          requestId: DC
+          vs = setTimeout((() => {
+            ls(null)
+          }), Ks);
+        Ds.gameBridge.send("lobbyManage", {
+          ...ss,
+          requestId: Qs
         })
       }))
     }
-    const vC = [{
+    const vs = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class bC {
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : LC;
-        this.onChange = CC, this.sendAction = DC, this.pending = new Map, this.statuses = new Map
+    class Us {
+      constructor(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fs;
+        this.onChange = ss, this.sendAction = Qs, this.pending = new Map, this.statuses = new Map
       }
-      send(CC, DC, lC) {
-        var oC;
-        return this.statuses.delete(DC), this.pending.set(DC, (null !== (oC = this.pending.get(DC)) && void 0 !== oC ? oC : 0) + 1), this.sendAction(CC).then((CC => {
-          var oC;
-          const aC = null !== CC && void 0 !== CC ? CC : {
+      send(ss, Qs, fs) {
+        var Ts;
+        return this.statuses.delete(Qs), this.pending.set(Qs, (null !== (Ts = this.pending.get(Qs)) && void 0 !== Ts ? Ts : 0) + 1), this.sendAction(ss).then((ss => {
+          var Ts;
+          const ws = null !== ss && void 0 !== ss ? ss : {
               requestId: -1,
               ok: !1,
-              message: vC
+              message: vs
             },
-            PC = (null !== (oC = this.pending.get(DC)) && void 0 !== oC ? oC : 1) - 1;
-          PC > 0 ? this.pending.set(DC, PC) : this.pending.delete(DC);
-          const AC = !aC.ok || aC.message.length > 0 ? aC.message : null === lC ? null : [lC];
-          return null !== AC && this.statuses.set(DC, {
-            ok: aC.ok,
-            text: AC,
+            Ds = (null !== (Ts = this.pending.get(Qs)) && void 0 !== Ts ? Ts : 1) - 1;
+          Ds > 0 ? this.pending.set(Qs, Ds) : this.pending.delete(Qs);
+          const Ks = !ws.ok || ws.message.length > 0 ? ws.message : null === fs ? null : [fs];
+          return null !== Ks && this.statuses.set(Qs, {
+            ok: ws.ok,
+            text: Ks,
             until: Date.now() + 4e3
-          }), this.onChange(), aC
+          }), this.onChange(), ws
         }))
       }
-      show(CC, DC) {
-        this.statuses.set(CC, {
-          ...DC,
+      show(ss, Qs) {
+        this.statuses.set(ss, {
+          ...Qs,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(CC) {
-        for (const [DC, lC] of this.statuses) lC.until <= CC && this.statuses.delete(DC)
+      expire(ss) {
+        for (const [Qs, fs] of this.statuses) fs.until <= ss && this.statuses.delete(Qs)
       }
       nextDeadline() {
-        let CC = null;
-        for (const lC of this.statuses.values()) {
-          var DC;
-          CC = Math.min(null !== (DC = CC) && void 0 !== DC ? DC : 1 / 0, lC.until)
+        let ss = null;
+        for (const fs of this.statuses.values()) {
+          var Qs;
+          ss = Math.min(null !== (Qs = ss) && void 0 !== Qs ? Qs : 1 / 0, fs.until)
         }
-        return CC
+        return ss
       }
-      statusOf(CC, DC) {
-        const lC = this.statuses.get(CC);
-        return !lC || lC.until <= DC ? null : {
-          ok: lC.ok,
-          text: lC.text
+      statusOf(ss, Qs) {
+        const fs = this.statuses.get(ss);
+        return !fs || fs.until <= Qs ? null : {
+          ok: fs.ok,
+          text: fs.text
         }
       }
-      isPending(CC) {
-        return this.pending.has(CC)
+      isPending(ss) {
+        return this.pending.has(ss)
       }
     }
   },
-  38723: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => KC,
-      g: () => cC,
-      h: () => bC,
-      i: () => vC,
-      m: () => AC,
-      n: () => oC,
-      o: () => PC
+  38656: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => ls,
+      d: () => Hs,
+      g: () => Us,
+      i: () => vs,
+      l: () => Ks,
+      o: () => Ts,
+      s: () => Ds
     });
-    const oC = 2;
+    const Ts = 2;
 
-    function aC(CC, DC, lC) {
-      const oC = CC.filter((CC => CC.name !== DC)),
-        aC = oC.filter((CC => "none" === CC.role)).sort(((CC, DC) => DC.at - CC.at)),
-        PC = oC.filter((CC => "none" !== CC.role)).sort(((CC, DC) => lC.indexOf(CC.role) - lC.indexOf(DC.role) || DC.at - CC.at));
-      return [...CC.some((CC => CC.name === DC)) && null !== DC ? [DC] : [], ...[...aC, ...PC].map((CC => CC.name))]
+    function ws(ss, Qs, fs) {
+      const Ts = ss.filter((ss => ss.name !== Qs)),
+        ws = Ts.filter((ss => "none" === ss.role)).sort(((ss, Qs) => Qs.at - ss.at)),
+        Ds = Ts.filter((ss => "none" !== ss.role)).sort(((ss, Qs) => fs.indexOf(ss.role) - fs.indexOf(Qs.role) || Qs.at - ss.at));
+      return [...ss.some((ss => ss.name === Qs)) && null !== Qs ? [Qs] : [], ...[...ws, ...Ds].map((ss => ss.name))]
     }
 
-    function PC(CC, DC) {
-      const lC = CC.banned.map((CC => CC.name)),
-        oC = new Set(lC);
+    function Ds(ss, Qs) {
+      const fs = ss.banned.map((ss => ss.name)),
+        Ts = new Set(fs);
       return {
-        here: aC(CC.here, DC, CC.roles.map((CC => CC.role))),
-        away: CC.away.filter((CC => !oC.has(CC.name))).map((CC => CC.name)),
-        banned: lC
+        here: ws(ss.here, Qs, ss.roles.map((ss => ss.role))),
+        away: ss.away.filter((ss => !Ts.has(ss.name))).map((ss => ss.name)),
+        banned: fs
       }
     }
 
-    function AC(CC, DC, lC) {
-      const oC = new Set([...CC.here, ...CC.away, ...CC.banned]),
-        aC = PC(DC, lC),
-        AC = DC => {
-          const lC = aC[DC].filter((CC => !oC.has(CC)));
-          for (const CC of lC) oC.add(CC);
-          return [...CC[DC], ...lC]
+    function Ks(ss, Qs, fs) {
+      const Ts = new Set([...ss.here, ...ss.away, ...ss.banned]),
+        ws = Ds(Qs, fs),
+        Ks = Qs => {
+          const fs = ws[Qs].filter((ss => !Ts.has(ss)));
+          for (const ss of fs) Ts.add(ss);
+          return [...ss[Qs], ...fs]
         };
       return {
-        here: AC("here"),
-        away: AC("away"),
-        banned: AC("banned")
+        here: Ks("here"),
+        away: Ks("away"),
+        banned: Ks("banned")
       }
     }
 
-    function KC(CC, DC) {
-      const lC = CC.here.find((CC => CC.name === DC));
-      if (lC) return {
+    function ls(ss, Qs) {
+      const fs = ss.here.find((ss => ss.name === Qs));
+      if (fs) return {
         section: "here",
-        player: lC
+        player: fs
       };
-      const oC = CC.banned.find((CC => CC.name === DC));
-      if (oC) return {
+      const Ts = ss.banned.find((ss => ss.name === Qs));
+      if (Ts) return {
         section: "banned",
-        bannedAt: oC.at
+        bannedAt: Ts.at
       };
-      const aC = CC.away.find((CC => CC.name === DC));
-      return aC ? {
+      const ws = ss.away.find((ss => ss.name === Qs));
+      return ws ? {
         section: "away",
-        player: aC
+        player: ws
       } : {
         section: "gone"
       }
     }
-    const LC = {
+    const Fs = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -1719,221 +1719,221 @@ export const modules = {
       unban: !1
     };
 
-    function vC(CC) {
-      const DC = CC.can.roles.filter((DC => "none" !== DC || "none" !== CC.role));
-      return DC.some((DC => DC !== CC.role)) ? DC : []
+    function vs(ss) {
+      const Qs = ss.can.roles.filter((Qs => "none" !== Qs || "none" !== ss.role));
+      return Qs.some((Qs => Qs !== ss.role)) ? Qs : []
     }
 
-    function bC(CC, DC) {
-      if ("banned" === CC.section) return {
-        ...LC,
+    function Us(ss, Qs) {
+      if ("banned" === ss.section) return {
+        ...Fs,
         unban: !0
       };
-      if ("gone" === CC.section) return LC;
+      if ("gone" === ss.section) return Fs;
       const {
-        player: lC
-      } = CC, oC = "here" === CC.section, aC = vC(lC), PC = oC && DC && null !== lC.gamemode && lC.can.gamemode;
+        player: fs
+      } = ss, Ts = "here" === ss.section, ws = vs(fs), Ds = Ts && Qs && null !== fs.gamemode && fs.can.gamemode;
       return {
-        gamemode: PC,
-        roles: aC,
-        fixedRole: 0 !== aC.length || "none" === lC.role && !PC ? null : lC.role,
-        kick: oC && lC.can.kick,
-        ban: lC.can.ban,
+        gamemode: Ds,
+        roles: ws,
+        fixedRole: 0 !== ws.length || "none" === fs.role && !Ds ? null : fs.role,
+        kick: Ts && fs.can.kick,
+        ban: fs.can.ban,
         unban: !1
       }
     }
 
-    function cC(CC, DC) {
-      return CC.here.filter((CC => CC.name !== DC && "none" === CC.role && CC.can.kick)).length
+    function Hs(ss, Qs) {
+      return ss.here.filter((ss => ss.name !== Qs && "none" === ss.role && ss.can.kick)).length
     }
   },
-  38849: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => cC
+  38778: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Hs
     });
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(1929),
-      KC = lC(1700),
-      LC = lC(1572),
-      vC = lC(1581),
-      bC = lC(1431);
+    var Ts = fs(53),
+      ws = fs(1165),
+      Ds = fs.n(ws),
+      Ks = fs(1839),
+      ls = fs(1602),
+      Fs = fs(1491),
+      vs = fs(1500),
+      Us = fs(1357);
 
-    function cC(CC) {
+    function Hs(ss) {
       let {
-        label: DC,
-        icon: lC,
-        placeholder: aC,
-        onSubmit: cC
-      } = CC;
-      const hC = (0, oC.useRef)(null),
-        [kC, QC] = (0, oC.useState)(""),
-        [rC, yC] = (0, oC.useState)("Enter"),
-        [iC, XC] = (0, oC.useState)(null);
-      (0, oC.useEffect)((() => {
-        if ("Success" !== rC && "Error" !== rC) return;
-        const CC = setTimeout((() => {
-          "Success" === rC && hC.current && (hC.current.value = "", QC("")), yC("Enter")
-        }), "Success" === rC ? 1e3 : 4e3);
+        label: Qs,
+        icon: fs,
+        placeholder: ws,
+        onSubmit: Hs
+      } = ss;
+      const as = (0, Ts.useRef)(null),
+        [Bs, Os] = (0, Ts.useState)(""),
+        [As, Ms] = (0, Ts.useState)("Enter"),
+        [ys, es] = (0, Ts.useState)(null);
+      (0, Ts.useEffect)((() => {
+        if ("Success" !== As && "Error" !== As) return;
+        const ss = setTimeout((() => {
+          "Success" === As && as.current && (as.current.value = "", Os("")), Ms("Enter")
+        }), "Success" === As ? 1e3 : 4e3);
         return () => {
-          clearTimeout(CC)
+          clearTimeout(ss)
         }
-      }), [rC]);
-      const RC = () => {
-        const CC = kC.trim();
-        "" !== CC && "Enter" === rC && (yC("Loading"), cC(CC).then((CC => {
-          hC.current && ("error" in CC ? null === CC.error ? yC("Enter") : (XC(CC.error), yC("Error")) : yC("Success"))
+      }), [As]);
+      const ns = () => {
+        const ss = Bs.trim();
+        "" !== ss && "Enter" === As && (Ms("Loading"), Hs(ss).then((ss => {
+          as.current && ("error" in ss ? null === ss.error ? Ms("Enter") : (es(ss.error), Ms("Error")) : Ms("Success"))
         })))
       };
-      return (0, bC.jsxs)("div", {
+      return (0, Us.jsxs)("div", {
         className: "PlayerNameField",
-        onKeyDown: CC => {
-          CC.target === hC.current && "Escape" !== CC.key && CC.stopPropagation()
+        onKeyDown: ss => {
+          ss.target === as.current && "Escape" !== ss.key && ss.stopPropagation()
         },
-        children: [(0, bC.jsxs)("div", {
-          className: PC()("AddFriendBodyOverlay", `AddFriendBodyOverlay${rC}`),
-          children: ["Loading" === rC && (0, bC.jsx)(LC.e, {}), "Success" === rC && (0, bC.jsx)(vC.b, {
+        children: [(0, Us.jsxs)("div", {
+          className: Ds()("AddFriendBodyOverlay", `AddFriendBodyOverlay${As}`),
+          children: ["Loading" === As && (0, Us.jsx)(Fs.c, {}), "Success" === As && (0, Us.jsx)(vs.e, {
             name: "check"
-          }), "Error" === rC && iC]
-        }), (0, bC.jsxs)("div", {
+          }), "Error" === As && ys]
+        }), (0, Us.jsxs)("div", {
           className: "PlayerSearch",
-          children: [(0, bC.jsx)(AC.c, {
+          children: [(0, Us.jsx)(Ks.e, {
             className: "PlayerSearchInput",
-            domRef: hC,
+            domRef: as,
             maxLength: 32,
-            placeholderText: aC,
-            ariaLabel: aC,
+            placeholderText: ws,
+            ariaLabel: ws,
             stopPropagation: !1,
-            onValueChange: CC => {
-              QC(CC)
+            onValueChange: ss => {
+              Os(ss)
             },
-            onEnter: RC
-          }), (0, bC.jsxs)(KC.f, {
+            onEnter: ns
+          }), (0, Us.jsxs)(ls.h, {
             className: "PlayerSearchInputButton SmallTextLight",
-            disabled: "Enter" !== rC || "" === kC.trim(),
-            onClick: RC,
-            children: [(0, bC.jsx)(vC.b, {
-              name: lC
-            }), " ", DC]
+            disabled: "Enter" !== As || "" === Bs.trim(),
+            onClick: ns,
+            children: [(0, Us.jsx)(vs.e, {
+              name: fs
+            }), " ", Qs]
           })]
         })]
       })
     }
   },
-  38839: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => cC
+  38767: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Hs
     });
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(1312),
-      KC = lC(1581),
-      LC = lC(1431);
-    const vC = {
+    var Ts = fs(53),
+      ws = fs(1165),
+      Ds = fs.n(ws),
+      Ks = fs(1260),
+      ls = fs(1500),
+      Fs = fs(1357);
+    const vs = {
         unlisted: "link",
         public: "globe",
         whitelist: "user-check",
         private: "lock"
       },
-      bC = ["unlisted", "public", "whitelist", "private"];
+      Us = ["unlisted", "public", "whitelist", "private"];
 
-    function cC(CC) {
+    function Hs(ss) {
       let {
-        visibility: DC,
-        onPick: lC
-      } = CC;
+        visibility: Qs,
+        onPick: fs
+      } = ss;
       const {
-        t: aC
-      } = (0, AC.E)(), cC = (0, oC.useRef)([]);
-      return (0, LC.jsx)("div", {
+        t: ws
+      } = (0, Ks.D)(), Hs = (0, Ts.useRef)([]);
+      return (0, Fs.jsx)("div", {
         className: "WorldSocialTiles",
         role: "group",
-        "aria-label": aC("worldSocial:whoCanJoin"),
-        children: bC.map(((CC, oC) => {
-          const AC = CC === DC;
-          return (0, LC.jsxs)("button", {
-            ref: CC => {
-              cC.current[oC] = CC
+        "aria-label": ws("worldSocial:whoCanJoin"),
+        children: Us.map(((ss, Ts) => {
+          const Ks = ss === Qs;
+          return (0, Fs.jsxs)("button", {
+            ref: ss => {
+              Hs.current[Ts] = ss
             },
             type: "button",
-            className: PC()("WorldSocialTile", {
-              WorldSocialTileSelected: AC
+            className: Ds()("WorldSocialTile", {
+              WorldSocialTileSelected: Ks
             }),
-            "aria-pressed": AC,
-            tabIndex: AC ? 0 : -1,
-            onKeyDown: CC => {
-              ((CC, DC) => {
-                const lC = "ArrowRight" === CC.key || "ArrowDown" === CC.key ? 1 : "ArrowLeft" === CC.key || "ArrowUp" === CC.key ? -1 : 0;
-                var oC;
-                0 !== lC && (CC.preventDefault(), null === (oC = cC.current[(DC + lC + bC.length) % bC.length]) || void 0 === oC || oC.focus())
-              })(CC, oC)
+            "aria-pressed": Ks,
+            tabIndex: Ks ? 0 : -1,
+            onKeyDown: ss => {
+              ((ss, Qs) => {
+                const fs = "ArrowRight" === ss.key || "ArrowDown" === ss.key ? 1 : "ArrowLeft" === ss.key || "ArrowUp" === ss.key ? -1 : 0;
+                var Ts;
+                0 !== fs && (ss.preventDefault(), null === (Ts = Hs.current[(Qs + fs + Us.length) % Us.length]) || void 0 === Ts || Ts.focus())
+              })(ss, Ts)
             },
             onClick: () => {
-              lC(CC)
+              fs(ss)
             },
-            children: [(0, LC.jsx)("span", {
+            children: [(0, Fs.jsx)("span", {
               className: "WorldSocialTileIcon",
-              children: (0, LC.jsx)(KC.b, {
-                name: vC[CC]
+              children: (0, Fs.jsx)(ls.e, {
+                name: vs[ss]
               })
-            }), (0, LC.jsxs)("span", {
+            }), (0, Fs.jsxs)("span", {
               className: "WorldSocialTileText",
-              children: [(0, LC.jsx)("span", {
+              children: [(0, Fs.jsx)("span", {
                 className: "WorldSocialTileTitle",
-                children: aC(`worldSocial:${CC}`)
-              }), (0, LC.jsx)("span", {
+                children: ws(`worldSocial:${ss}`)
+              }), (0, Fs.jsx)("span", {
                 className: "WorldSocialTileDescription",
-                children: aC(`worldSocial:${CC}Description`)
+                children: ws(`worldSocial:${ss}Description`)
               })]
             })]
-          }, CC)
+          }, ss)
         }))
       })
     }
   },
-  38847: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => KC
+  38773: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => ls
     });
-    var oC = lC(1312),
-      aC = lC(3930),
-      PC = lC(5380),
-      AC = lC(1431);
+    var Ts = fs(1260),
+      ws = fs(3869),
+      Ds = fs(5372),
+      Ks = fs(1357);
 
-    function KC(CC) {
+    function ls(ss) {
       let {
-        jc: DC,
-        children: lC,
-        ...KC
-      } = CC;
+        kH: Qs,
+        children: fs,
+        ...ls
+      } = ss;
       const {
-        t: LC
-      } = (0, oC.E)();
-      return (0, AC.jsx)("div", {
+        t: Fs
+      } = (0, Ts.D)();
+      return (0, Ks.jsx)("div", {
         className: "WhitelistTickRow",
         onClick: () => {
-          DC.onChange(!DC.on)
+          Qs.onChange(!Qs.on)
         },
-        children: (0, AC.jsx)(aC.d, {
-          ...KC,
+        children: (0, Ks.jsx)(ws.e, {
+          ...ls,
           opensProfileCard: !1,
-          children: (0, AC.jsxs)("div", {
+          children: (0, Ks.jsxs)("div", {
             className: "WhitelistTickRowActions",
-            onClick: CC => {
-              CC.stopPropagation()
+            onClick: ss => {
+              ss.stopPropagation()
             },
-            children: [lC, (0, AC.jsx)("label", {
+            children: [fs, (0, Ks.jsx)("label", {
               className: "WhitelistTickRowTick",
-              children: (0, AC.jsx)(PC.c, {
-                checked: DC.on,
+              children: (0, Ks.jsx)(Ds.e, {
+                checked: Qs.on,
                 disabled: !1,
-                ariaLabel: LC("worldSocial:letJoin", {
-                  playerName: KC.playerSocialPreview.name
+                ariaLabel: Fs("worldSocial:letJoin", {
+                  playerName: ls.playerSocialPreview.name
                 }),
-                onChange: CC => {
-                  DC.onChange(CC.target.checked)
+                onChange: ss => {
+                  Qs.onChange(ss.target.checked)
                 }
               })
             })]
@@ -1942,395 +1942,395 @@ export const modules = {
       })
     }
   },
-  38836: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => QC
+  38760: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Os
     });
-    var oC = lC(81),
-      aC = lC(1312),
-      PC = lC(2139),
-      AC = lC(125),
-      KC = lC(22),
-      LC = lC(1727),
-      vC = lC(3963),
-      bC = lC(35711),
-      cC = lC(1700),
-      hC = lC(1581),
-      kC = lC(1431);
+    var Ts = fs(53),
+      ws = fs(1260),
+      Ds = fs(2075),
+      Ks = fs(101),
+      ls = fs(20),
+      Fs = fs(1636),
+      vs = fs(3907),
+      Us = fs(35608),
+      Hs = fs(1602),
+      as = fs(1500),
+      Bs = fs(1357);
 
-    function QC(CC) {
+    function Os(ss) {
       let {
-        worldCode: DC,
-        message: lC
-      } = CC;
+        worldCode: Qs,
+        message: fs
+      } = ss;
       const {
-        t: QC
-      } = (0, aC.E)(), {
-        isTouchScreen: rC
-      } = (0, KC.n)(["isTouchScreen"]), yC = AC.featureFlags.canUseInviteLinks, iC = (0, bC.h)(yC && null === lC), [XC, RC] = (0, vC.g)(), EC = (0, oC.useRef)(null);
-      if (null !== lC) return (0, kC.jsxs)("div", {
+        t: Os
+      } = (0, ws.D)(), {
+        isTouchScreen: As
+      } = (0, ls.o)(["isTouchScreen"]), Ms = Ks.featureFlags.canUseInviteLinks, ys = (0, Us.k)(Ms && null === fs), [es, ns] = (0, vs.f)(), Ns = (0, Ts.useRef)(null);
+      if (null !== fs) return (0, Bs.jsxs)("div", {
         className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
-        children: [(0, kC.jsx)(hC.b, {
+        children: [(0, Bs.jsx)(as.e, {
           name: "lock"
-        }), (0, kC.jsx)("span", {
-          children: lC
+        }), (0, Bs.jsx)("span", {
+          children: fs
         })]
       });
-      const xC = yC ? iC : DC,
-        nC = rC && yC && (0, vC.c)();
-      return (0, kC.jsxs)("div", {
+      const cs = Ms ? ys : Qs,
+        Gs = As && Ms && (0, vs.c)();
+      return (0, Bs.jsxs)("div", {
         className: "WorldSocialLinkRow",
-        children: [!yC && (0, kC.jsx)("span", {
+        children: [!Ms && (0, Bs.jsx)("span", {
           className: "WorldSocialCodeLabel",
-          children: QC("worldSocial:worldCode")
-        }), (0, kC.jsx)("input", {
-          ref: EC,
+          children: Os("worldSocial:worldCode")
+        }), (0, Bs.jsx)("input", {
+          ref: Ns,
           className: "WorldSocialLink",
           readOnly: !0,
-          value: null !== xC && void 0 !== xC ? xC : "",
-          "aria-label": QC(yC ? "worldSocial:worldLink" : "worldSocial:worldCode"),
-          onFocus: CC => {
-            CC.currentTarget.select()
+          value: null !== cs && void 0 !== cs ? cs : "",
+          "aria-label": Os(Ms ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: ss => {
+            ss.currentTarget.select()
           }
-        }), (0, kC.jsxs)(cC.f, {
+        }), (0, Bs.jsxs)(Hs.h, {
           className: "WorldSocialCopy",
-          disabled: null === xC,
+          disabled: null === cs,
           onClick: () => {
-            null !== xC && (0, vC.d)(xC, {
-              useShareSheet: nC,
-              onOutcome: CC => {
-                if ((0, LC.reportAnalyticsClick)({
+            null !== cs && (0, vs.e)(cs, {
+              useShareSheet: Gs,
+              onOutcome: ss => {
+                if ((0, Fs.reportAnalyticsClick)({
                     id: "world_social.copy_link",
-                    value: "copied" !== CC || yC ? CC : "code"
-                  }), "copied" === CC) RC();
-                else if ("failed" === CC) {
-                  var DC;
-                  null === (DC = EC.current) || void 0 === DC || DC.focus(), PC.k.showMessage({
+                    value: "copied" !== ss || Ms ? ss : "code"
+                  }), "copied" === ss) ns();
+                else if ("failed" === ss) {
+                  var Qs;
+                  null === (Qs = Ns.current) || void 0 === Qs || Qs.focus(), Ds.g.showMessage({
                     translationKey: "partyBar:copyFailed"
                   })
                 }
               }
             })
           },
-          children: [(0, kC.jsx)(hC.b, {
-            name: XC ? "check" : nC ? "up-from-bracket" : "copy"
-          }), " ", QC(XC ? "general:copied" : nC ? "worldSocial:share" : "general:copy")]
+          children: [(0, Bs.jsx)(as.e, {
+            name: es ? "check" : Gs ? "up-from-bracket" : "copy"
+          }), " ", Os(es ? "general:copied" : Gs ? "worldSocial:share" : "general:copy")]
         })]
       })
     }
   },
-  38842: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => kC,
-      i: () => hC,
-      l: () => cC
+  38771: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Bs,
+      d: () => as,
+      f: () => Hs
     });
-    var oC = lC(682),
-      aC = lC(1312),
-      PC = lC(1887),
-      AC = lC(3930),
-      KC = lC(3877),
-      LC = lC(1700),
-      vC = lC(38847),
-      bC = lC(1431);
+    var Ts = fs(629),
+      ws = fs(1260),
+      Ds = fs(1796),
+      Ks = fs(3869),
+      ls = fs(3814),
+      Fs = fs(1602),
+      vs = fs(38773),
+      Us = fs(1357);
 
-    function cC(CC, DC) {
-      var lC;
+    function Hs(ss, Qs) {
+      var fs;
       return {
         isError: !1,
-        name: CC,
+        name: ss,
         ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
-        cosmetics: null !== DC && void 0 !== DC ? DC : {},
-        nameColour: null !== (lC = null === DC || void 0 === DC ? void 0 : DC.nameColour) && void 0 !== lC ? lC : oC.b,
+        cosmetics: null !== Qs && void 0 !== Qs ? Qs : {},
+        nameColour: null !== (fs = null === Qs || void 0 === Qs ? void 0 : Qs.nameColour) && void 0 !== fs ? fs : Ts.b,
         location: {
           status: "offline"
         }
       }
     }
 
-    function hC(CC) {
+    function as(ss) {
       let {
-        player: DC,
-        isFriend: lC = !1,
-        status: oC,
-        showLocation: LC = void 0 === oC,
-        jc: cC,
-        onSendFriendRequest: hC,
-        actions: kC,
-        zIndex: QC
-      } = CC;
+        player: Qs,
+        isFriend: fs = !1,
+        status: Ts,
+        showLocation: Fs = void 0 === Ts,
+        kH: Hs,
+        onSendFriendRequest: as,
+        actions: Bs,
+        zIndex: Os
+      } = ss;
       const {
-        t: rC
-      } = (0, aC.E)();
-      let yC = oC;
-      null !== cC && void 0 !== cC && cC.on && (yC = (0, bC.jsxs)(bC.Fragment, {
-        children: [null !== oC && void 0 !== oC ? oC : (0, bC.jsx)(KC.c, {
-          socialPreview: DC
-        }), (0, bC.jsxs)("span", {
+        t: As
+      } = (0, ws.D)();
+      let Ms = Ts;
+      null !== Hs && void 0 !== Hs && Hs.on && (Ms = (0, Us.jsxs)(Us.Fragment, {
+        children: [null !== Ts && void 0 !== Ts ? Ts : (0, Us.jsx)(ls.d, {
+          socialPreview: Qs
+        }), (0, Us.jsxs)("span", {
           className: "WorldSocialCanJoin",
-          children: [" \xb7 ", rC("worldSocial:canJoin")]
+          children: [" \xb7 ", As("worldSocial:canJoin")]
         })]
       }));
-      const iC = {
-        playerSocialPreview: DC,
-        isFriend: lC,
+      const ys = {
+        playerSocialPreview: Qs,
+        isFriend: fs,
         hideFriendBadge: !0,
-        onFriendRemoved: lC ? CC => {
-          PC.d.removeFriendFromState(CC)
+        onFriendRemoved: fs ? ss => {
+          Ds.d.removeFriendFromState(ss)
         } : void 0,
-        status: yC,
-        showLocation: LC,
-        onSendFriendRequest: hC,
-        zIndex: QC
+        status: Ms,
+        showLocation: Fs,
+        onSendFriendRequest: as,
+        zIndex: Os
       };
-      return cC ? (0, bC.jsx)(vC.d, {
-        ...iC,
-        jc: cC,
-        children: kC
-      }) : (0, bC.jsx)(AC.d, {
-        ...iC,
+      return Hs ? (0, Us.jsx)(vs.e, {
+        ...ys,
+        kH: Hs,
+        children: Bs
+      }) : (0, Us.jsx)(Ks.e, {
+        ...ys,
         opensProfileCard: !1,
-        children: kC || void 0
+        children: Bs || void 0
       })
     }
 
-    function kC(CC) {
+    function Bs(ss) {
       let {
-        row: DC,
-        jc: lC,
-        canInvite: oC,
-        invited: PC,
-        onInvite: AC,
-        zIndex: KC
-      } = CC;
+        row: Qs,
+        kH: fs,
+        canInvite: Ts,
+        invited: Ds,
+        onInvite: Ks,
+        zIndex: ls
+      } = ss;
       const {
-        t: vC
-      } = (0, aC.E)(), cC = "online" === DC.place ? LC.f : LC.h;
-      return (0, bC.jsx)(hC, {
-        player: DC.friend,
+        t: vs
+      } = (0, ws.D)(), Hs = "online" === Qs.place ? Fs.h : Fs.k;
+      return (0, Us.jsx)(as, {
+        player: Qs.friend,
         isFriend: !0,
-        status: "here" === DC.place ? vC("worldSocial:inThisWorld") : void 0,
+        status: "here" === Qs.place ? vs("worldSocial:inThisWorld") : void 0,
         showLocation: !0,
-        jc: lC,
-        zIndex: KC,
-        actions: oC && (0, bC.jsx)(cC, {
+        kH: fs,
+        zIndex: ls,
+        actions: Ts && (0, Us.jsx)(Hs, {
           className: "WorldSocialInvite SmallTextLight",
-          disabled: PC,
-          onClick: AC,
-          ariaLabel: `${vC("worldSocial:invite")} ${DC.friend.name}`,
-          children: vC(PC ? "worldSocial:invited" : "worldSocial:invite")
+          disabled: Ds,
+          onClick: Ks,
+          ariaLabel: `${vs("worldSocial:invite")} ${Qs.friend.name}`,
+          children: vs(Ds ? "worldSocial:invited" : "worldSocial:invite")
         })
       })
     }
   },
-  38824: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => LC,
-      i: () => AC,
-      m: () => vC
+  38751: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Fs,
+      f: () => Ks,
+      i: () => vs
     });
-    var oC = lC(81),
-      aC = lC(5641),
-      PC = lC(2139);
+    var Ts = fs(53),
+      ws = fs(5632),
+      Ds = fs(2075);
 
-    function AC(CC) {
-      const DC = {
-        lobbyName: CC,
+    function Ks(ss) {
+      const Qs = {
+        lobbyName: ss,
         answer: null,
-        response: aC.b.getSocialSettings(CC)
+        response: ws.e.getSocialSettings(ss)
       };
-      return DC.response.then((CC => {
-        DC.answer = CC
-      })), DC
+      return Qs.response.then((ss => {
+        Qs.answer = ss
+      })), Qs
     }
-    const KC = new Map;
+    const ls = new Map;
 
-    function LC(CC) {
-      KC.set(CC.lobbyName, CC)
+    function Fs(ss) {
+      ls.set(ss.lobbyName, ss)
     }
 
-    function vC(CC) {
-      const [DC] = (0, oC.useState)((() => function(CC) {
-        var DC;
-        const lC = null !== (DC = KC.get(CC)) && void 0 !== DC ? DC : null;
-        return null !== lC && void 0 !== lC && lC.answer && "error" in lC.answer ? null : lC
-      }(CC))), [lC, AC] = (0, oC.useState)((() => null !== DC && void 0 !== DC && DC.answer && "settings" in DC.answer ? DC.answer.settings : null)), [LC, vC] = (0, oC.useState)(!0), [bC, cC] = (0, oC.useState)(null !== lC), hC = (0, oC.useRef)(lC);
-      hC.current = lC;
-      const kC = (0, oC.useRef)(0),
-        QC = (0, oC.useRef)(0),
-        rC = (0, oC.useRef)(!1),
-        yC = (0, oC.useRef)(!0),
-        iC = (0, oC.useCallback)((async DC => {
-          const lC = ++kC.current,
-            oC = await (null !== DC && void 0 !== DC ? DC : aC.b.getSocialSettings(CC));
-          yC.current && lC === kC.current && (cC(!0), vC(!1), "error" in oC || AC(oC.settings))
-        }), [CC]),
-        XC = (0, oC.useCallback)((() => {
-          vC(!0), iC()
-        }), [iC]),
-        RC = (0, oC.useCallback)((() => {
-          QC.current > 0 ? rC.current = !0 : iC()
-        }), [iC]);
-      (0, oC.useEffect)((() => (yC.current = !0, KC.delete(CC), vC(!0), iC(null === DC || void 0 === DC ? void 0 : DC.response), () => {
-        yC.current = !1
-      })), [iC, CC, DC]);
-      const EC = CC => {
-        kC.current++, vC(!1), hC.current = CC, AC(CC)
+    function vs(ss) {
+      const [Qs] = (0, Ts.useState)((() => function(ss) {
+        var Qs;
+        const fs = null !== (Qs = ls.get(ss)) && void 0 !== Qs ? Qs : null;
+        return null !== fs && void 0 !== fs && fs.answer && "error" in fs.answer ? null : fs
+      }(ss))), [fs, Ks] = (0, Ts.useState)((() => null !== Qs && void 0 !== Qs && Qs.answer && "settings" in Qs.answer ? Qs.answer.settings : null)), [Fs, vs] = (0, Ts.useState)(!0), [Us, Hs] = (0, Ts.useState)(null !== fs), as = (0, Ts.useRef)(fs);
+      as.current = fs;
+      const Bs = (0, Ts.useRef)(0),
+        Os = (0, Ts.useRef)(0),
+        As = (0, Ts.useRef)(!1),
+        Ms = (0, Ts.useRef)(!0),
+        ys = (0, Ts.useCallback)((async Qs => {
+          const fs = ++Bs.current,
+            Ts = await (null !== Qs && void 0 !== Qs ? Qs : ws.e.getSocialSettings(ss));
+          Ms.current && fs === Bs.current && (Hs(!0), vs(!1), "error" in Ts || Ks(Ts.settings))
+        }), [ss]),
+        es = (0, Ts.useCallback)((() => {
+          vs(!0), ys()
+        }), [ys]),
+        ns = (0, Ts.useCallback)((() => {
+          Os.current > 0 ? As.current = !0 : ys()
+        }), [ys]);
+      (0, Ts.useEffect)((() => (Ms.current = !0, ls.delete(ss), vs(!0), ys(null === Qs || void 0 === Qs ? void 0 : Qs.response), () => {
+        Ms.current = !1
+      })), [ys, ss, Qs]);
+      const Ns = ss => {
+        Bs.current++, vs(!1), as.current = ss, Ks(ss)
       };
       return {
-        settings: lC,
-        loading: LC,
-        answered: bC,
-        retry: XC,
-        refresh: RC,
-        change: async function(DC, lC) {
+        settings: fs,
+        loading: Fs,
+        answered: Us,
+        retry: es,
+        refresh: ns,
+        change: async function(Qs, fs) {
           let {
-            quiet: oC = !1,
-            onAnswer: AC
+            quiet: Ts = !1,
+            onAnswer: Ks
           } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-          const KC = hC.current;
-          if (null === KC) return !1;
-          EC(lC(KC)), QC.current > 0 && (rC.current = !0), QC.current++;
-          const LC = await aC.b.setSocialSettings(CC, DC);
-          QC.current--;
-          const vC = !("error" in LC);
-          if (!yC.current) return vC;
-          if (null === AC || void 0 === AC || AC(LC), oC);
-          else if ("error" in LC) PC.k.showMessage({
-            translationKey: LC.error
+          const ls = as.current;
+          if (null === ls) return !1;
+          Ns(fs(ls)), Os.current > 0 && (As.current = !0), Os.current++;
+          const Fs = await ws.e.setSocialSettings(ss, Qs);
+          Os.current--;
+          const vs = !("error" in Fs);
+          if (!Ms.current) return vs;
+          if (null === Ks || void 0 === Ks || Ks(Fs), Ts);
+          else if ("error" in Fs) Ds.g.showMessage({
+            translationKey: Fs.error
           });
           else
-            for (const CC of LC.notFound) PC.k.showMessage({
+            for (const ss of Fs.notFound) Ds.g.showMessage({
               translationKey: "worldSocial:notFound",
               params: {
-                playerName: CC
+                playerName: ss
               }
             });
-          if (QC.current > 0) return vC;
-          const bC = rC.current;
-          return rC.current = !1, !bC && "settings" in LC ? EC(LC.settings) : (bC || EC(KC), iC()), vC
+          if (Os.current > 0) return vs;
+          const Us = As.current;
+          return As.current = !1, !Us && "settings" in Fs ? Ns(Fs.settings) : (Us || Ns(ls), ys()), vs
         }
       }
     }
   },
-  38855: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC,
-      h: () => PC
+  38784: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ks,
+      h: () => Ds
     });
-    var oC = lC(191);
-    const aC = new Map;
+    var Ts = fs(155);
+    const ws = new Map;
 
-    function PC(CC, DC) {
-      var lC;
-      const oC = null !== (lC = aC.get(CC)) && void 0 !== lC ? lC : new Map;
-      oC.set(DC, Date.now()), aC.set(CC, oC)
+    function Ds(ss, Qs) {
+      var fs;
+      const Ts = null !== (fs = ws.get(ss)) && void 0 !== fs ? fs : new Map;
+      Ts.set(Qs, Date.now()), ws.set(ss, Ts)
     }
 
-    function AC(CC) {
-      const DC = aC.get(CC);
-      if (!DC) return [];
-      const lC = Date.now();
-      for (const [aC, PC] of DC) lC - PC >= oC.n && DC.delete(aC);
-      return [...DC.keys()]
+    function Ks(ss) {
+      const Qs = ws.get(ss);
+      if (!Qs) return [];
+      const fs = Date.now();
+      for (const [ws, Ds] of Qs) fs - Ds >= Ts.n && Qs.delete(ws);
+      return [...Qs.keys()]
     }
   },
-  38829: (CC, DC, lC) => {
-    function oC(CC, DC) {
-      const lC = DC.toLowerCase();
-      for (const oC of CC)
-        if (oC.toLowerCase() === lC) return !0;
+  38757: (ss, Qs, fs) => {
+    function Ts(ss, Qs) {
+      const fs = Qs.toLowerCase();
+      for (const Ts of ss)
+        if (Ts.toLowerCase() === fs) return !0;
       return !1
     }
 
-    function aC(CC, DC, lC) {
-      const aC = [],
-        PC = [],
-        AC = [];
-      for (const KC of CC) !KC.isError && KC.name && ("inGame" === KC.location.status && KC.location.inLobbyName === DC || oC(lC, KC.name) ? PC.push({
-        friend: KC,
+    function ws(ss, Qs, fs) {
+      const ws = [],
+        Ds = [],
+        Ks = [];
+      for (const ls of ss) !ls.isError && ls.name && ("inGame" === ls.location.status && ls.location.inLobbyName === Qs || Ts(fs, ls.name) ? Ds.push({
+        friend: ls,
         place: "here"
-      }) : "offline" === KC.location.status ? AC.push({
-        friend: KC,
+      }) : "offline" === ls.location.status ? Ks.push({
+        friend: ls,
         place: "offline"
-      }) : aC.push({
-        friend: KC,
+      }) : ws.push({
+        friend: ls,
         place: "online"
       }));
-      return [...aC, ...PC, ...AC]
+      return [...ws, ...Ds, ...Ks]
     }
 
-    function PC(CC, DC, lC) {
-      const aC = [],
-        PC = CC.flatMap((CC => "here" === CC.place ? [CC.friend.name] : []));
-      for (const AC of [...PC, ...DC]) oC(aC, AC) || oC(lC, AC) || aC.push(AC);
-      return aC
+    function Ds(ss, Qs, fs) {
+      const ws = [],
+        Ds = ss.flatMap((ss => "here" === ss.place ? [ss.friend.name] : []));
+      for (const Ks of [...Ds, ...Qs]) Ts(ws, Ks) || Ts(fs, Ks) || ws.push(Ks);
+      return ws
     }
 
-    function AC(CC, DC) {
-      return null === CC || void 0 === CC || !CC.canManage || oC(CC.whitelist, DC) ? "none" : "whitelist" === CC.visibility ? "required" : "quiet"
+    function Ks(ss, Qs) {
+      return null === ss || void 0 === ss || !ss.canManage || Ts(ss.whitelist, Qs) ? "none" : "whitelist" === ss.visibility ? "required" : "quiet"
     }
 
-    function KC(CC) {
-      if (null === CC) return !0;
+    function ls(ss) {
+      if (null === ss) return !0;
       const {
-        visibility: DC
-      } = CC;
-      return "public" === DC || "unlisted" === DC || "whitelist" === DC && CC.canManage
+        visibility: Qs
+      } = ss;
+      return "public" === Qs || "unlisted" === Qs || "whitelist" === Qs && ss.canManage
     }
 
-    function LC(CC, DC, lC) {
-      if (lC) {
-        const lC = DC.filter((DC => !oC(CC.whitelist, DC)));
+    function Fs(ss, Qs, fs) {
+      if (fs) {
+        const fs = Qs.filter((Qs => !Ts(ss.whitelist, Qs)));
         return {
-          ...CC,
-          whitelist: [...CC.whitelist, ...lC]
+          ...ss,
+          whitelist: [...ss.whitelist, ...fs]
         }
       }
       return {
-        ...CC,
-        whitelist: CC.whitelist.filter((CC => !oC(DC, CC)))
+        ...ss,
+        whitelist: ss.whitelist.filter((ss => !Ts(Qs, ss)))
       }
     }
 
-    function vC(CC, DC) {
-      const lC = [];
-      for (let oC = 0; oC < CC.length; oC += DC) lC.push(CC.slice(oC, oC + DC));
-      return lC
+    function vs(ss, Qs) {
+      const fs = [];
+      for (let Ts = 0; Ts < ss.length; Ts += Qs) fs.push(ss.slice(Ts, Ts + Qs));
+      return fs
     }
-    lC.d(DC, {
-      e: () => KC,
-      i: () => PC,
-      l: () => aC,
-      o: () => oC,
-      r: () => vC,
-      t: () => AC,
-      u: () => LC
+    fs.d(Qs, {
+      b: () => ls,
+      c: () => Ds,
+      g: () => ws,
+      j: () => Ts,
+      n: () => vs,
+      o: () => Ks,
+      s: () => Fs
     })
   },
-  39073: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => PC
+  38982: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ds
     });
-    var oC = lC(81),
-      aC = lC(3564);
+    var Ts = fs(53),
+      ws = fs(3519);
 
-    function PC() {
-      const CC = (0, aC.h)("lobbyLeaderboardInfo");
-      return (0, oC.useMemo)((() => function(CC) {
-        if (null === CC) return null;
-        const DC = Object.entries(CC),
-          lC = DC.filter((CC => {
-            let [, DC] = CC;
-            return void 0 !== DC
+    function Ds() {
+      const ss = (0, ws.i)("lobbyLeaderboardInfo");
+      return (0, Ts.useMemo)((() => function(ss) {
+        if (null === ss) return null;
+        const Qs = Object.entries(ss),
+          fs = Qs.filter((ss => {
+            let [, Qs] = ss;
+            return void 0 !== Qs
           }));
-        if (lC.length === DC.length) return CC;
-        const oC = Object.fromEntries(lC),
-          aC = Object.keys(CC).filter((CC => !Object.hasOwn(oC, CC)));
-        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${aC.join(", ")}`), oC
-      }(CC)), [CC])
+        if (fs.length === Qs.length) return ss;
+        const Ts = Object.fromEntries(fs),
+          ws = Object.keys(ss).filter((ss => !Object.hasOwn(Ts, ss)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${ws.join(", ")}`), Ts
+      }(ss)), [ss])
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

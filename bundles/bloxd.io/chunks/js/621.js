@@ -1,26 +1,26 @@
 export const id = 621;
 export const ids = [621];
 export const modules = {
-  54262: (CC, DC, lC) => {
-    function oC() {
-      return oC = Object.assign ? Object.assign.bind() : function(CC) {
-        for (var DC = 1; DC < arguments.length; DC++) {
-          var lC = arguments[DC];
-          for (var oC in lC)({}).hasOwnProperty.call(lC, oC) && (CC[oC] = lC[oC])
+  54227: (ss, Qs, fs) => {
+    function Ts() {
+      return Ts = Object.assign ? Object.assign.bind() : function(ss) {
+        for (var Qs = 1; Qs < arguments.length; Qs++) {
+          var fs = arguments[Qs];
+          for (var Ts in fs)({}).hasOwnProperty.call(fs, Ts) && (ss[Ts] = fs[Ts])
         }
-        return CC
-      }, oC.apply(null, arguments)
+        return ss
+      }, Ts.apply(null, arguments)
     }
-    lC.d(DC, {
-      e: () => hC,
-      f: () => KC
+    fs.d(Qs, {
+      b: () => as,
+      d: () => ls
     });
-    var aC = !1;
+    var ws = !1;
     try {
-      aC = "undefined" !== typeof localStorage
-    } catch (QC) {}
-    var PC = "undefined" !== typeof process,
-      AC = aC && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || PC && {
+      ws = "undefined" !== typeof localStorage
+    } catch (Os) {}
+    var Ds = "undefined" !== typeof process,
+      Ks = ws && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || Ds && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,141 +28,141 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(CC) {
+      }.DEBUG ? console.log : function(ss) {
         return ""
       };
 
-    function KC(CC, DC, lC, aC, PC) {
-      void 0 === aC && (aC = {});
-      var AC = oC({}, bC(lC), aC),
-        KC = function(CC, DC, lC, aC, PC) {
-          var AC = [].concat(DC),
-            KC = kC(CC, lC, aC),
-            LC = KC.compilerHost,
-            vC = KC.updateFile,
-            bC = KC.deleteFile,
-            cC = new Map,
-            hC = 0,
-            QC = oC({}, LC, {
+    function ls(ss, Qs, fs, ws, Ds) {
+      void 0 === ws && (ws = {});
+      var Ks = Ts({}, Us(fs), ws),
+        ls = function(ss, Qs, fs, ws, Ds) {
+          var Ks = [].concat(Qs),
+            ls = Bs(ss, fs, ws),
+            Fs = ls.compilerHost,
+            vs = ls.updateFile,
+            Us = ls.deleteFile,
+            Hs = new Map,
+            as = 0,
+            Os = Ts({}, Fs, {
               getProjectVersion: function() {
-                return hC.toString()
+                return as.toString()
               },
               getCompilationSettings: function() {
-                return lC
+                return fs
               },
               getCustomTransformers: function() {
-                return PC
+                return Ds
               },
               getScriptFileNames: function() {
-                return AC.slice()
+                return Ks.slice()
               },
-              getScriptSnapshot: function(DC) {
-                var lC = CC.readFile(DC);
-                if (lC && "string" === typeof lC) return aC.ScriptSnapshot.fromString(lC)
+              getScriptSnapshot: function(Qs) {
+                var fs = ss.readFile(Qs);
+                if (fs && "string" === typeof fs) return ws.ScriptSnapshot.fromString(fs)
               },
-              getScriptVersion: function(CC) {
-                return cC.get(CC) || "0"
+              getScriptVersion: function(ss) {
+                return Hs.get(ss) || "0"
               },
-              writeFile: CC.writeFile
+              writeFile: ss.writeFile
             }),
-            rC = {
-              languageServiceHost: QC,
-              updateFile: function(CC) {
-                hC++, cC.set(CC.fileName, hC.toString()), AC.includes(CC.fileName) || AC.push(CC.fileName), vC(CC)
+            As = {
+              languageServiceHost: Os,
+              updateFile: function(ss) {
+                as++, Hs.set(ss.fileName, as.toString()), Ks.includes(ss.fileName) || Ks.push(ss.fileName), vs(ss)
               },
-              deleteFile: function(CC) {
-                hC++, cC.set(CC.fileName, hC.toString());
-                var DC = AC.indexOf(CC.fileName); - 1 !== DC && AC.splice(DC, 1), bC(CC)
+              deleteFile: function(ss) {
+                as++, Hs.set(ss.fileName, as.toString());
+                var Qs = Ks.indexOf(ss.fileName); - 1 !== Qs && Ks.splice(Qs, 1), Us(ss)
               }
             };
-          return rC
-        }(CC, DC, AC, lC, PC),
-        LC = KC.languageServiceHost,
-        vC = KC.updateFile,
-        cC = KC.deleteFile,
-        hC = lC.createLanguageService(LC),
-        QC = hC.getCompilerOptionsDiagnostics();
-      if (QC.length) {
-        var rC = kC(CC, aC, lC);
-        throw new Error(lC.formatDiagnostics(QC, rC.compilerHost))
+          return As
+        }(ss, Qs, Ks, fs, Ds),
+        Fs = ls.languageServiceHost,
+        vs = ls.updateFile,
+        Hs = ls.deleteFile,
+        as = fs.createLanguageService(Fs),
+        Os = as.getCompilerOptionsDiagnostics();
+      if (Os.length) {
+        var As = Bs(ss, ws, fs);
+        throw new Error(fs.formatDiagnostics(Os, As.compilerHost))
       }
       return {
         name: "vfs",
-        sys: CC,
-        languageService: hC,
-        getSourceFile: function(CC) {
-          var DC;
-          return null == (DC = hC.getProgram()) ? void 0 : DC.getSourceFile(CC)
+        sys: ss,
+        languageService: as,
+        getSourceFile: function(ss) {
+          var Qs;
+          return null == (Qs = as.getProgram()) ? void 0 : Qs.getSourceFile(ss)
         },
-        createFile: function(CC, DC) {
-          vC(lC.createSourceFile(CC, DC, AC.target, !1))
+        createFile: function(ss, Qs) {
+          vs(fs.createSourceFile(ss, Qs, Ks.target, !1))
         },
-        updateFile: function(CC, DC, oC) {
-          var aC = hC.getProgram().getSourceFile(CC);
-          if (!aC) throw new Error("Did not find a source file for " + CC);
-          var PC = aC.text,
-            AC = null != oC ? oC : lC.createTextSpan(0, PC.length),
-            KC = PC.slice(0, AC.start) + DC + PC.slice(AC.start + AC.length),
-            LC = lC.updateSourceFile(aC, KC, {
-              span: AC,
-              newLength: DC.length
+        updateFile: function(ss, Qs, Ts) {
+          var ws = as.getProgram().getSourceFile(ss);
+          if (!ws) throw new Error("Did not find a source file for " + ss);
+          var Ds = ws.text,
+            Ks = null != Ts ? Ts : fs.createTextSpan(0, Ds.length),
+            ls = Ds.slice(0, Ks.start) + Qs + Ds.slice(Ks.start + Ks.length),
+            Fs = fs.updateSourceFile(ws, ls, {
+              span: Ks,
+              newLength: Qs.length
             });
-          vC(LC)
+          vs(Fs)
         },
-        deleteFile: function(CC) {
-          var DC = hC.getProgram().getSourceFile(CC);
-          DC && cC(DC)
+        deleteFile: function(ss) {
+          var Qs = as.getProgram().getSourceFile(ss);
+          Qs && Hs(Qs)
         }
       }
     }
 
-    function LC(CC) {
-      throw new Error("Method '" + CC + "' is not implemented.")
+    function Fs(ss) {
+      throw new Error("Method '" + ss + "' is not implemented.")
     }
 
-    function vC(CC, DC) {
+    function vs(ss, Qs) {
       return function() {
-        for (var lC = arguments.length, oC = new Array(lC), aC = 0; aC < lC; aC++) oC[aC] = arguments[aC];
-        var PC = DC.apply(void 0, oC),
-          KC = "string" === typeof PC ? PC.slice(0, 80) + "..." : PC;
-        return AC.apply(void 0, ["> " + CC].concat(oC)), AC("< " + KC), PC
+        for (var fs = arguments.length, Ts = new Array(fs), ws = 0; ws < fs; ws++) Ts[ws] = arguments[ws];
+        var Ds = Qs.apply(void 0, Ts),
+          ls = "string" === typeof Ds ? Ds.slice(0, 80) + "..." : Ds;
+        return Ks.apply(void 0, ["> " + ss].concat(Ts)), Ks("< " + ls), Ds
       }
     }
-    var bC = function(CC) {
-        return oC({}, CC.getDefaultCompilerOptions(), {
-          jsx: CC.JsxEmit.React,
+    var Us = function(ss) {
+        return Ts({}, ss.getDefaultCompilerOptions(), {
+          jsx: ss.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: CC.ModuleKind.ESNext,
+          module: ss.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, CC.versionMajorMinor && Number(CC.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, ss.versionMajorMinor && Number(ss.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: CC.ModuleResolutionKind.NodeJs
+          moduleResolution: ss.ModuleResolutionKind.NodeJs
         })
       },
-      cC = function(CC) {
-        return CC.replace("/", "/lib.").toLowerCase()
+      Hs = function(ss) {
+        return ss.replace("/", "/lib.").toLowerCase()
       };
 
-    function hC(CC) {
+    function as(ss) {
       return {
         args: [],
         createDirectory: function() {
-          return LC("createDirectory")
+          return Fs("createDirectory")
         },
-        directoryExists: vC("directoryExists", (function(DC) {
-          return Array.from(CC.keys()).some((function(CC) {
-            return CC.startsWith(DC)
+        directoryExists: vs("directoryExists", (function(Qs) {
+          return Array.from(ss.keys()).some((function(ss) {
+            return ss.startsWith(Qs)
           }))
         })),
         exit: function() {
-          return LC("exit")
+          return Fs("exit")
         },
-        fileExists: vC("fileExists", (function(DC) {
-          return CC.has(DC) || CC.has(cC(DC))
+        fileExists: vs("fileExists", (function(Qs) {
+          return ss.has(Qs) || ss.has(Hs(Qs))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -171,64 +171,64 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return LC("getExecutingFilePath")
+          return Fs("getExecutingFilePath")
         },
-        readDirectory: vC("readDirectory", (function(DC) {
-          return "/" === DC ? Array.from(CC.keys()) : []
+        readDirectory: vs("readDirectory", (function(Qs) {
+          return "/" === Qs ? Array.from(ss.keys()) : []
         })),
-        readFile: vC("readFile", (function(DC) {
-          var lC;
-          return null != (lC = CC.get(DC)) ? lC : CC.get(cC(DC))
+        readFile: vs("readFile", (function(Qs) {
+          var fs;
+          return null != (fs = ss.get(Qs)) ? fs : ss.get(Hs(Qs))
         })),
-        resolvePath: function(CC) {
-          return CC
+        resolvePath: function(ss) {
+          return ss
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return LC("write")
+          return Fs("write")
         },
-        writeFile: function(DC, lC) {
-          CC.set(DC, lC)
+        writeFile: function(Qs, fs) {
+          ss.set(Qs, fs)
         },
-        deleteFile: function(DC) {
-          CC.delete(DC)
+        deleteFile: function(Qs) {
+          ss.delete(Qs)
         }
       }
     }
 
-    function kC(CC, DC, lC) {
-      var aC = new Map;
+    function Bs(ss, Qs, fs) {
+      var ws = new Map;
       return {
-        compilerHost: oC({}, CC, {
-          getCanonicalFileName: function(CC) {
-            return CC
+        compilerHost: Ts({}, ss, {
+          getCanonicalFileName: function(ss) {
+            return ss
           },
           getDefaultLibFileName: function() {
-            return "/" + lC.getDefaultLibFileName(DC)
+            return "/" + fs.getDefaultLibFileName(Qs)
           },
           getNewLine: function() {
-            return CC.newLine
+            return ss.newLine
           },
-          getSourceFile: function(oC, PC) {
-            var AC, KC;
-            return aC.get(oC) || (KC = lC.createSourceFile(oC, CC.readFile(oC), null != (AC = null != PC ? PC : DC.target) ? AC : bC(lC).target, !1), aC.set(KC.fileName, KC), KC)
+          getSourceFile: function(Ts, Ds) {
+            var Ks, ls;
+            return ws.get(Ts) || (ls = fs.createSourceFile(Ts, ss.readFile(Ts), null != (Ks = null != Ds ? Ds : Qs.target) ? Ks : Us(fs).target, !1), ws.set(ls.fileName, ls), ls)
           },
           useCaseSensitiveFileNames: function() {
-            return CC.useCaseSensitiveFileNames
+            return ss.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(DC) {
-          var lC = aC.has(DC.fileName);
-          return CC.writeFile(DC.fileName, DC.text), aC.set(DC.fileName, DC), lC
+        updateFile: function(Qs) {
+          var fs = ws.has(Qs.fileName);
+          return ss.writeFile(Qs.fileName, Qs.text), ws.set(Qs.fileName, Qs), fs
         },
-        deleteFile: function(DC) {
-          var lC = aC.has(DC.fileName);
-          return aC.delete(DC.fileName), CC.deleteFile(DC.fileName), lC
+        deleteFile: function(Qs) {
+          var fs = ws.has(Qs.fileName);
+          return ws.delete(Qs.fileName), ss.deleteFile(Qs.fileName), fs
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

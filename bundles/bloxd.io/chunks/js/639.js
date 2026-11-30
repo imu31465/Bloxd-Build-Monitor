@@ -1,582 +1,582 @@
 export const id = 639;
 export const ids = [639];
 export const modules = {
-  54741: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      ReadExrDataAsync: () => cD,
-      _ExrTextureLoader: () => bD
+  54727: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      ReadExrDataAsync: () => BQ,
+      _ExrTextureLoader: () => aQ
     });
-    var oC = lC(40814),
-      aC = lC(39177),
-      PC = lC(42619);
-    const AC = 4,
-      KC = 4,
-      LC = 1,
-      vC = 2,
-      bC = 8,
-      cC = 65536,
-      hC = cC >> 3,
-      kC = 14,
-      QC = 65537,
-      rC = 1 << kC,
-      yC = rC - 1,
-      iC = 59,
-      XC = 63,
-      RC = 2 + XC - iC;
-    var EC, xC;
+    var Ts = fs(40759),
+      ws = fs(39085),
+      Ds = fs(42472);
+    const Ks = 4,
+      ls = 4,
+      Fs = 1,
+      vs = 2,
+      Us = 8,
+      Hs = 65536,
+      as = Hs >> 3,
+      Bs = 14,
+      Os = 65537,
+      As = 1 << Bs,
+      Ms = As - 1,
+      ys = 59,
+      es = 63,
+      ns = 2 + es - ys;
+    var Ns, cs;
 
-    function nC(CC, DC) {
-      const lC = new Uint8Array(CC);
-      let oC = 0;
-      for (; 0 != lC[DC.value + oC];) oC += 1;
-      const aC = (new TextDecoder).decode(lC.slice(DC.value, DC.value + oC));
-      return DC.value = DC.value + oC + 1, aC
+    function Gs(ss, Qs) {
+      const fs = new Uint8Array(ss);
+      let Ts = 0;
+      for (; 0 != fs[Qs.value + Ts];) Ts += 1;
+      const ws = (new TextDecoder).decode(fs.slice(Qs.value, Qs.value + Ts));
+      return Qs.value = Qs.value + Ts + 1, ws
     }
 
-    function wC(CC, DC) {
-      const lC = CC.getInt32(DC.value, !0);
-      return DC.value += AC, lC
+    function Cs(ss, Qs) {
+      const fs = ss.getInt32(Qs.value, !0);
+      return Qs.value += Ks, fs
     }
 
-    function uC(CC, DC) {
-      const lC = CC.getUint32(DC.value, !0);
-      return DC.value += AC, lC
+    function ks(ss, Qs) {
+      const fs = ss.getUint32(Qs.value, !0);
+      return Qs.value += Ks, fs
     }
 
-    function jC(CC, DC) {
-      const lC = CC.getUint8(DC.value);
-      return DC.value += LC, lC
+    function hs(ss, Qs) {
+      const fs = ss.getUint8(Qs.value);
+      return Qs.value += Fs, fs
     }
 
-    function SC(CC, DC) {
-      const lC = CC.getUint16(DC.value, !0);
-      return DC.value += vC, lC
+    function Zs(ss, Qs) {
+      const fs = ss.getUint16(Qs.value, !0);
+      return Qs.value += vs, fs
     }
 
-    function BC(CC, DC) {
-      const lC = CC[DC.value];
-      return DC.value += LC, lC
+    function Ls(ss, Qs) {
+      const fs = ss[Qs.value];
+      return Qs.value += Fs, fs
     }
 
-    function sC(CC, DC) {
-      let lC;
-      return lC = "getBigInt64" in DataView.prototype ? Number(CC.getBigInt64(DC.value, !0)) : CC.getUint32(DC.value + 4, !0) + Number(CC.getUint32(DC.value, !0) << 32), DC.value += bC, lC
+    function ds(ss, Qs) {
+      let fs;
+      return fs = "getBigInt64" in DataView.prototype ? Number(ss.getBigInt64(Qs.value, !0)) : ss.getUint32(Qs.value + 4, !0) + Number(ss.getUint32(Qs.value, !0) << 32), Qs.value += Us, fs
     }
 
-    function ZC(CC, DC) {
-      const lC = CC.getFloat32(DC.value, !0);
-      return DC.value += KC, lC
+    function ts(ss, Qs) {
+      const fs = ss.getFloat32(Qs.value, !0);
+      return Qs.value += ls, fs
     }
 
-    function UC(CC, DC) {
-      return (0, PC.d)(SC(CC, DC))
+    function rs(ss, Qs) {
+      return (0, Ds.c)(Zs(ss, Qs))
     }
 
-    function TC(CC, DC) {
-      return (0, PC.g)((0, aC.Clamp)(ZC(CC, DC), -PC.f, PC.f))
+    function us(ss, Qs) {
+      return (0, Ds.e)((0, ws.Clamp)(ts(ss, Qs), -Ds.d, Ds.d))
     }
 
-    function dC(CC, DC, lC, oC) {
-      switch (lC) {
+    function Is(ss, Qs, fs, Ts) {
+      switch (fs) {
         case "string":
         case "stringvector":
         case "iccProfile":
-          return function(CC, DC, lC) {
-            const oC = (new TextDecoder).decode(new Uint8Array(CC).slice(DC.value, DC.value + lC));
-            return DC.value = DC.value + lC, oC
-          }(CC.buffer, DC, oC);
+          return function(ss, Qs, fs) {
+            const Ts = (new TextDecoder).decode(new Uint8Array(ss).slice(Qs.value, Qs.value + fs));
+            return Qs.value = Qs.value + fs, Ts
+          }(ss.buffer, Qs, Ts);
         case "chlist":
-          return function(CC, DC, lC) {
-            const oC = DC.value,
-              aC = [];
-            for (; DC.value < oC + lC - 1;) {
-              const lC = nC(CC.buffer, DC),
-                oC = wC(CC, DC),
-                PC = jC(CC, DC);
-              DC.value += 3;
-              const AC = wC(CC, DC),
-                KC = wC(CC, DC);
-              aC.push({
-                name: lC,
-                pixelType: oC,
-                pLinear: PC,
-                xSampling: AC,
-                ySampling: KC
+          return function(ss, Qs, fs) {
+            const Ts = Qs.value,
+              ws = [];
+            for (; Qs.value < Ts + fs - 1;) {
+              const fs = Gs(ss.buffer, Qs),
+                Ts = Cs(ss, Qs),
+                Ds = hs(ss, Qs);
+              Qs.value += 3;
+              const Ks = Cs(ss, Qs),
+                ls = Cs(ss, Qs);
+              ws.push({
+                name: fs,
+                pixelType: Ts,
+                pLinear: Ds,
+                xSampling: Ks,
+                ySampling: ls
               })
             }
-            return DC.value += 1, aC
-          }(CC, DC, oC);
+            return Qs.value += 1, ws
+          }(ss, Qs, Ts);
         case "chromaticities":
-          return function(CC, DC) {
+          return function(ss, Qs) {
             return {
-              redX: ZC(CC, DC),
-              redY: ZC(CC, DC),
-              greenX: ZC(CC, DC),
-              greenY: ZC(CC, DC),
-              blueX: ZC(CC, DC),
-              blueY: ZC(CC, DC),
-              whiteX: ZC(CC, DC),
-              whiteY: ZC(CC, DC)
+              redX: ts(ss, Qs),
+              redY: ts(ss, Qs),
+              greenX: ts(ss, Qs),
+              greenY: ts(ss, Qs),
+              blueX: ts(ss, Qs),
+              blueY: ts(ss, Qs),
+              whiteX: ts(ss, Qs),
+              whiteY: ts(ss, Qs)
             }
-          }(CC, DC);
+          }(ss, Qs);
         case "compression":
-          return function(CC, DC) {
-            return jC(CC, DC)
-          }(CC, DC);
+          return function(ss, Qs) {
+            return hs(ss, Qs)
+          }(ss, Qs);
         case "box2i":
-          return function(CC, DC) {
+          return function(ss, Qs) {
             return {
-              xMin: wC(CC, DC),
-              yMin: wC(CC, DC),
-              xMax: wC(CC, DC),
-              yMax: wC(CC, DC)
+              xMin: Cs(ss, Qs),
+              yMin: Cs(ss, Qs),
+              xMax: Cs(ss, Qs),
+              yMax: Cs(ss, Qs)
             }
-          }(CC, DC);
+          }(ss, Qs);
         case "lineOrder":
-          return function(CC, DC) {
-            const lC = jC(CC, DC);
-            return xC[lC]
-          }(CC, DC);
+          return function(ss, Qs) {
+            const fs = hs(ss, Qs);
+            return cs[fs]
+          }(ss, Qs);
         case "float":
-          return ZC(CC, DC);
+          return ts(ss, Qs);
         case "v2f":
-          return function(CC, DC) {
-            return [ZC(CC, DC), ZC(CC, DC)]
-          }(CC, DC);
+          return function(ss, Qs) {
+            return [ts(ss, Qs), ts(ss, Qs)]
+          }(ss, Qs);
         case "v3f":
-          return function(CC, DC) {
-            return [ZC(CC, DC), ZC(CC, DC), ZC(CC, DC)]
-          }(CC, DC);
+          return function(ss, Qs) {
+            return [ts(ss, Qs), ts(ss, Qs), ts(ss, Qs)]
+          }(ss, Qs);
         case "int":
-          return wC(CC, DC);
+          return Cs(ss, Qs);
         case "rational":
-          return function(CC, DC) {
-            return [wC(CC, DC), uC(CC, DC)]
-          }(CC, DC);
+          return function(ss, Qs) {
+            return [Cs(ss, Qs), ks(ss, Qs)]
+          }(ss, Qs);
         case "timecode":
-          return function(CC, DC) {
-            return [uC(CC, DC), uC(CC, DC)]
-          }(CC, DC);
+          return function(ss, Qs) {
+            return [ks(ss, Qs), ks(ss, Qs)]
+          }(ss, Qs);
         case "preview":
-          return DC.value += oC, "skipped";
+          return Qs.value += Ts, "skipped";
         default:
-          return void(DC.value += oC)
+          return void(Qs.value += Ts)
       }
     }
 
-    function MC(CC) {
-      for (let DC = 1; DC < CC.length; DC++) {
-        const lC = CC[DC - 1] + CC[DC] - 128;
-        CC[DC] = lC
+    function ps(ss) {
+      for (let Qs = 1; Qs < ss.length; Qs++) {
+        const fs = ss[Qs - 1] + ss[Qs] - 128;
+        ss[Qs] = fs
       }
     }
 
-    function IC(CC, DC) {
-      let lC = 0,
-        oC = Math.floor((CC.length + 1) / 2),
-        aC = 0;
-      const PC = CC.length - 1;
-      for (; !(aC > PC) && (DC[aC++] = CC[lC++], !(aC > PC));) DC[aC++] = CC[oC++]
-    }! function(CC) {
-      CC[CC.NO_COMPRESSION = 0] = "NO_COMPRESSION", CC[CC.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", CC[CC.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", CC[CC.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", CC[CC.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", CC[CC.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
-    }(EC || (EC = {})),
-    function(CC) {
-      CC[CC.INCREASING_Y = 0] = "INCREASING_Y", CC[CC.DECREASING_Y = 1] = "DECREASING_Y"
-    }(xC || (xC = {}));
-    const eC = 20000630;
+    function xs(ss, Qs) {
+      let fs = 0,
+        Ts = Math.floor((ss.length + 1) / 2),
+        ws = 0;
+      const Ds = ss.length - 1;
+      for (; !(ws > Ds) && (Qs[ws++] = ss[fs++], !(ws > Ds));) Qs[ws++] = ss[Ts++]
+    }! function(ss) {
+      ss[ss.NO_COMPRESSION = 0] = "NO_COMPRESSION", ss[ss.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", ss[ss.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", ss[ss.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", ss[ss.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", ss[ss.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(Ns || (Ns = {})),
+    function(ss) {
+      ss[ss.INCREASING_Y = 0] = "INCREASING_Y", ss[ss.DECREASING_Y = 1] = "DECREASING_Y"
+    }(cs || (cs = {}));
+    const qs = 20000630;
 
-    function qC(CC, DC) {
-      if (CC.getUint32(0, !0) != eC) throw new Error("Incorrect OpenEXR format");
-      const lC = CC.getUint8(4),
-        aC = CC.getUint8(5),
-        PC = {
-          singleTile: !!(2 & aC),
-          longName: !!(4 & aC),
-          deepFormat: !!(8 & aC),
-          multiPart: !!(16 & aC)
+    function ms(ss, Qs) {
+      if (ss.getUint32(0, !0) != qs) throw new Error("Incorrect OpenEXR format");
+      const fs = ss.getUint8(4),
+        ws = ss.getUint8(5),
+        Ds = {
+          singleTile: !!(2 & ws),
+          longName: !!(4 & ws),
+          deepFormat: !!(8 & ws),
+          multiPart: !!(16 & ws)
         };
-      DC.value = 8;
-      const AC = {};
-      let KC = !0;
-      for (; KC;) {
-        const lC = nC(CC.buffer, DC);
-        if (lC) {
-          const aC = nC(CC.buffer, DC),
-            PC = dC(CC, DC, aC, uC(CC, DC));
-          void 0 === PC ? oC.c.Warn(`Unknown header attribute type ${aC}'.`) : AC[lC] = PC
-        } else KC = !1
+      Qs.value = 8;
+      const Ks = {};
+      let ls = !0;
+      for (; ls;) {
+        const fs = Gs(ss.buffer, Qs);
+        if (fs) {
+          const ws = Gs(ss.buffer, Qs),
+            Ds = Is(ss, Qs, ws, ks(ss, Qs));
+          void 0 === Ds ? Ts.e.Warn(`Unknown header attribute type ${ws}'.`) : Ks[fs] = Ds
+        } else ls = !1
       }
-      if (0 != (-5 & aC)) throw new Error("Unsupported file format");
+      if (0 != (-5 & ws)) throw new Error("Unsupported file format");
       return {
-        version: lC,
-        spec: PC,
-        ...AC
-      }
-    }
-    const tC = 32768,
-      FC = 65535;
-
-    function JC(CC, DC, lC, oC, aC) {
-      for (; lC < CC;) DC = DC << 8 | BC(oC, aC), lC += 8;
-      return {
-        l: DC >> (lC -= CC) & (1 << CC) - 1,
-        c: DC,
-        lc: lC
+        version: fs,
+        spec: Ds,
+        ...Ks
       }
     }
+    const is = 32768,
+      Vs = 65535;
 
-    function OC(CC, DC, lC, oC) {
+    function Es(ss, Qs, fs, Ts, ws) {
+      for (; fs < ss;) Qs = Qs << 8 | Ls(Ts, ws), fs += 8;
       return {
-        c: CC = CC << 8 | BC(lC, oC),
-        lc: DC += 8
+        l: Qs >> (fs -= ss) & (1 << ss) - 1,
+        c: Qs,
+        lc: fs
       }
     }
 
-    function VC(CC, DC, lC, oC, aC, PC, AC, KC, LC) {
-      if (CC == DC) {
-        if (oC < 8) {
-          const CC = OC(lC, oC, aC, PC);
-          lC = CC.c, oC = CC.lc
+    function zs(ss, Qs, fs, Ts) {
+      return {
+        c: ss = ss << 8 | Ls(fs, Ts),
+        lc: Qs += 8
+      }
+    }
+
+    function Ys(ss, Qs, fs, Ts, ws, Ds, Ks, ls, Fs) {
+      if (ss == Qs) {
+        if (Ts < 8) {
+          const ss = zs(fs, Ts, ws, Ds);
+          fs = ss.c, Ts = ss.lc
         }
-        let CC = lC >> (oC -= 8);
-        if (CC = new Uint8Array([CC])[0], KC.value + CC > LC) return null;
-        const DC = AC[KC.value - 1];
-        for (; CC-- > 0;) AC[KC.value++] = DC
+        let ss = fs >> (Ts -= 8);
+        if (ss = new Uint8Array([ss])[0], ls.value + ss > Fs) return null;
+        const Qs = Ks[ls.value - 1];
+        for (; ss-- > 0;) Ks[ls.value++] = Qs
       } else {
-        if (!(KC.value < LC)) return null;
-        AC[KC.value++] = CC
+        if (!(ls.value < Fs)) return null;
+        Ks[ls.value++] = ss
       }
       return {
-        c: lC,
-        lc: oC
+        c: fs,
+        lc: Ts
       }
     }
-    const HC = new Array(59);
+    const gs = new Array(59);
 
-    function WC(CC, DC, lC, oC, aC, PC) {
-      const AC = DC;
-      let KC = 0,
-        LC = 0;
-      for (; oC <= aC; oC++) {
-        if (AC.value - DC.value > lC) return;
-        let vC = JC(6, KC, LC, CC, AC);
-        const bC = vC.l;
-        if (KC = vC.c, LC = vC.lc, PC[oC] = bC, bC == XC) {
-          if (AC.value - DC.value > lC) throw new Error("Error in HufUnpackEncTable");
-          vC = JC(8, KC, LC, CC, AC);
-          let bC = vC.l + RC;
-          if (KC = vC.c, LC = vC.lc, oC + bC > aC + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; bC--;) PC[oC++] = 0;
-          oC--
-        } else if (bC >= iC) {
-          let CC = bC - iC + 2;
-          if (oC + CC > aC + 1) throw new Error("Error in HufUnpackEncTable");
-          for (; CC--;) PC[oC++] = 0;
-          oC--
+    function bs(ss, Qs, fs, Ts, ws, Ds) {
+      const Ks = Qs;
+      let ls = 0,
+        Fs = 0;
+      for (; Ts <= ws; Ts++) {
+        if (Ks.value - Qs.value > fs) return;
+        let vs = Es(6, ls, Fs, ss, Ks);
+        const Us = vs.l;
+        if (ls = vs.c, Fs = vs.lc, Ds[Ts] = Us, Us == es) {
+          if (Ks.value - Qs.value > fs) throw new Error("Error in HufUnpackEncTable");
+          vs = Es(8, ls, Fs, ss, Ks);
+          let Us = vs.l + ns;
+          if (ls = vs.c, Fs = vs.lc, Ts + Us > ws + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; Us--;) Ds[Ts++] = 0;
+          Ts--
+        } else if (Us >= ys) {
+          let ss = Us - ys + 2;
+          if (Ts + ss > ws + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; ss--;) Ds[Ts++] = 0;
+          Ts--
         }
-      }! function(CC) {
-        for (let lC = 0; lC <= 58; ++lC) HC[lC] = 0;
-        for (let lC = 0; lC < QC; ++lC) HC[CC[lC]] += 1;
-        let DC = 0;
-        for (let lC = 58; lC > 0; --lC) {
-          const CC = DC + HC[lC] >> 1;
-          HC[lC] = DC, DC = CC
+      }! function(ss) {
+        for (let fs = 0; fs <= 58; ++fs) gs[fs] = 0;
+        for (let fs = 0; fs < Os; ++fs) gs[ss[fs]] += 1;
+        let Qs = 0;
+        for (let fs = 58; fs > 0; --fs) {
+          const ss = Qs + gs[fs] >> 1;
+          gs[fs] = Qs, Qs = ss
         }
-        for (let lC = 0; lC < QC; ++lC) {
-          const DC = CC[lC];
-          DC > 0 && (CC[lC] = DC | HC[DC]++ << 6)
+        for (let fs = 0; fs < Os; ++fs) {
+          const Qs = ss[fs];
+          Qs > 0 && (ss[fs] = Qs | gs[Qs]++ << 6)
         }
-      }(PC)
+      }(Ds)
     }
 
-    function mC(CC) {
-      return 63 & CC
+    function Ws(ss) {
+      return 63 & ss
     }
 
-    function fC(CC) {
-      return CC >> 6
+    function Xs(ss) {
+      return ss >> 6
     }
 
-    function GC(CC, DC, lC, oC, aC, PC) {
-      const AC = lC.value,
-        KC = uC(DC, lC),
-        LC = uC(DC, lC);
-      lC.value += 4;
-      const vC = uC(DC, lC);
-      if (lC.value += 4, KC < 0 || KC >= QC || LC < 0 || LC >= QC) throw new Error("Wrong HUF_ENCSIZE");
-      const bC = new Array(QC),
-        cC = new Array(rC);
-      ! function(CC) {
-        for (let DC = 0; DC < rC; DC++) CC[DC] = {}, CC[DC].len = 0, CC[DC].lit = 0, CC[DC].p = null
-      }(cC);
-      if (WC(CC, lC, oC - (lC.value - AC), KC, LC, bC), vC > 8 * (oC - (lC.value - AC))) throw new Error("Wrong hufUncompress");
-      ! function(CC, DC, lC, oC) {
-        for (; DC <= lC; DC++) {
-          const lC = fC(CC[DC]),
-            aC = mC(CC[DC]);
-          if (lC >> aC) throw new Error("Invalid table entry");
-          if (aC > kC) {
-            const CC = oC[lC >> aC - kC];
-            if (CC.len) throw new Error("Invalid table entry");
-            if (CC.lit++, CC.p) {
-              const DC = CC.p;
-              CC.p = new Array(CC.lit);
-              for (let lC = 0; lC < CC.lit - 1; ++lC) CC.p[lC] = DC[lC]
-            } else CC.p = new Array(1);
-            CC.p[CC.lit - 1] = DC
-          } else if (aC) {
-            let CC = 0;
-            for (let PC = 1 << kC - aC; PC > 0; PC--) {
-              const PC = oC[(lC << kC - aC) + CC];
-              if (PC.len || PC.p) throw new Error("Invalid table entry");
-              PC.len = aC, PC.lit = DC, CC++
+    function Rs(ss, Qs, fs, Ts, ws, Ds) {
+      const Ks = fs.value,
+        ls = ks(Qs, fs),
+        Fs = ks(Qs, fs);
+      fs.value += 4;
+      const vs = ks(Qs, fs);
+      if (fs.value += 4, ls < 0 || ls >= Os || Fs < 0 || Fs >= Os) throw new Error("Wrong HUF_ENCSIZE");
+      const Us = new Array(Os),
+        Hs = new Array(As);
+      ! function(ss) {
+        for (let Qs = 0; Qs < As; Qs++) ss[Qs] = {}, ss[Qs].len = 0, ss[Qs].lit = 0, ss[Qs].p = null
+      }(Hs);
+      if (bs(ss, fs, Ts - (fs.value - Ks), ls, Fs, Us), vs > 8 * (Ts - (fs.value - Ks))) throw new Error("Wrong hufUncompress");
+      ! function(ss, Qs, fs, Ts) {
+        for (; Qs <= fs; Qs++) {
+          const fs = Xs(ss[Qs]),
+            ws = Ws(ss[Qs]);
+          if (fs >> ws) throw new Error("Invalid table entry");
+          if (ws > Bs) {
+            const ss = Ts[fs >> ws - Bs];
+            if (ss.len) throw new Error("Invalid table entry");
+            if (ss.lit++, ss.p) {
+              const Qs = ss.p;
+              ss.p = new Array(ss.lit);
+              for (let fs = 0; fs < ss.lit - 1; ++fs) ss.p[fs] = Qs[fs]
+            } else ss.p = new Array(1);
+            ss.p[ss.lit - 1] = Qs
+          } else if (ws) {
+            let ss = 0;
+            for (let Ds = 1 << Bs - ws; Ds > 0; Ds--) {
+              const Ds = Ts[(fs << Bs - ws) + ss];
+              if (Ds.len || Ds.p) throw new Error("Invalid table entry");
+              Ds.len = ws, Ds.lit = Qs, ss++
             }
           }
         }
-      }(bC, KC, LC, cC),
-      function(CC, DC, lC, oC, aC, PC, AC, KC, LC) {
-        let vC = 0,
-          bC = 0;
-        const cC = AC,
-          hC = Math.trunc(oC.value + (aC + 7) / 8);
-        for (; oC.value < hC;) {
-          let aC = OC(vC, bC, lC, oC);
-          for (vC = aC.c, bC = aC.lc; bC >= kC;) {
-            const AC = DC[vC >> bC - kC & yC];
-            if (AC.len) {
-              bC -= AC.len;
-              const CC = VC(AC.lit, PC, vC, bC, lC, oC, KC, LC, cC);
-              CC && (vC = CC.c, bC = CC.lc)
+      }(Us, ls, Fs, Hs),
+      function(ss, Qs, fs, Ts, ws, Ds, Ks, ls, Fs) {
+        let vs = 0,
+          Us = 0;
+        const Hs = Ks,
+          as = Math.trunc(Ts.value + (ws + 7) / 8);
+        for (; Ts.value < as;) {
+          let ws = zs(vs, Us, fs, Ts);
+          for (vs = ws.c, Us = ws.lc; Us >= Bs;) {
+            const Ks = Qs[vs >> Us - Bs & Ms];
+            if (Ks.len) {
+              Us -= Ks.len;
+              const ss = Ys(Ks.lit, Ds, vs, Us, fs, Ts, ls, Fs, Hs);
+              ss && (vs = ss.c, Us = ss.lc)
             } else {
-              if (!AC.p) throw new Error("hufDecode issues");
-              let DC;
-              for (DC = 0; DC < AC.lit; DC++) {
-                const kC = mC(CC[AC.p[DC]]);
-                for (; bC < kC && oC.value < hC;) aC = OC(vC, bC, lC, oC), vC = aC.c, bC = aC.lc;
-                if (bC >= kC && fC(CC[AC.p[DC]]) == (vC >> bC - kC & (1 << kC) - 1)) {
-                  bC -= kC;
-                  const CC = VC(AC.p[DC], PC, vC, bC, lC, oC, KC, LC, cC);
-                  CC && (vC = CC.c, bC = CC.lc);
+              if (!Ks.p) throw new Error("hufDecode issues");
+              let Qs;
+              for (Qs = 0; Qs < Ks.lit; Qs++) {
+                const Bs = Ws(ss[Ks.p[Qs]]);
+                for (; Us < Bs && Ts.value < as;) ws = zs(vs, Us, fs, Ts), vs = ws.c, Us = ws.lc;
+                if (Us >= Bs && Xs(ss[Ks.p[Qs]]) == (vs >> Us - Bs & (1 << Bs) - 1)) {
+                  Us -= Bs;
+                  const ss = Ys(Ks.p[Qs], Ds, vs, Us, fs, Ts, ls, Fs, Hs);
+                  ss && (vs = ss.c, Us = ss.lc);
                   break
                 }
               }
-              if (DC == AC.lit) throw new Error("HufDecode issues")
+              if (Qs == Ks.lit) throw new Error("HufDecode issues")
             }
           }
         }
-        const QC = 8 - aC & 7;
-        for (vC >>= QC, bC -= QC; bC > 0;) {
-          const CC = DC[vC << kC - bC & yC];
-          if (!CC.len) throw new Error("HufDecode issues");
+        const Os = 8 - ws & 7;
+        for (vs >>= Os, Us -= Os; Us > 0;) {
+          const ss = Qs[vs << Bs - Us & Ms];
+          if (!ss.len) throw new Error("HufDecode issues");
           {
-            bC -= CC.len;
-            const DC = VC(CC.lit, PC, vC, bC, lC, oC, KC, LC, cC);
-            DC && (vC = DC.c, bC = DC.lc)
+            Us -= ss.len;
+            const Qs = Ys(ss.lit, Ds, vs, Us, fs, Ts, ls, Fs, Hs);
+            Qs && (vs = Qs.c, Us = Qs.lc)
           }
         }
-      }(bC, cC, CC, lC, vC, LC, PC, aC, {
+      }(Us, Hs, ss, fs, vs, Fs, Ds, ws, {
         value: 0
       })
     }
 
-    function gC(CC) {
-      return 65535 & CC
+    function Ps(ss) {
+      return 65535 & ss
     }
 
-    function zC(CC) {
-      const DC = gC(CC);
-      return DC > 32767 ? DC - 65536 : DC
+    function os(ss) {
+      const Qs = Ps(ss);
+      return Qs > 32767 ? Qs - 65536 : Qs
     }
 
-    function YC(CC, DC) {
-      const lC = zC(CC),
-        oC = zC(DC),
-        aC = lC + (1 & oC) + (oC >> 1);
+    function Ss(ss, Qs) {
+      const fs = os(ss),
+        Ts = os(Qs),
+        ws = fs + (1 & Ts) + (Ts >> 1);
       return {
-        a: aC,
-        b: aC - oC
+        a: ws,
+        b: ws - Ts
       }
     }
 
-    function NC(CC, DC) {
-      const lC = gC(CC),
-        oC = gC(DC),
-        aC = lC - (oC >> 1) & FC;
+    function sQ(ss, Qs) {
+      const fs = Ps(ss),
+        Ts = Ps(Qs),
+        ws = fs - (Ts >> 1) & Vs;
       return {
-        a: oC + aC - tC & FC,
-        b: aC
+        a: Ts + ws - is & Vs,
+        b: ws
       }
     }
 
-    function pC(CC, DC, lC, oC, aC, PC, AC) {
-      const KC = AC < 16384,
-        LC = lC > aC ? aC : lC;
-      let vC, bC, cC = 1;
-      for (; cC <= LC;) cC <<= 1;
-      for (cC >>= 1, vC = cC, cC >>= 1; cC >= 1;) {
-        bC = 0;
-        const AC = bC + PC * (aC - vC),
-          LC = PC * cC,
-          hC = PC * vC,
-          kC = oC * cC,
-          QC = oC * vC;
-        let rC, yC, iC, XC;
-        for (; bC <= AC; bC += hC) {
-          let aC = bC;
-          const PC = bC + oC * (lC - vC);
-          for (; aC <= PC; aC += QC) {
-            const lC = aC + kC,
-              oC = aC + LC,
-              PC = oC + kC;
-            if (KC) {
-              let AC = YC(CC[aC + DC], CC[oC + DC]);
-              rC = AC.a, iC = AC.b, AC = YC(CC[lC + DC], CC[PC + DC]), yC = AC.a, XC = AC.b, AC = YC(rC, yC), CC[aC + DC] = AC.a, CC[lC + DC] = AC.b, AC = YC(iC, XC), CC[oC + DC] = AC.a, CC[PC + DC] = AC.b
+    function QQ(ss, Qs, fs, Ts, ws, Ds, Ks) {
+      const ls = Ks < 16384,
+        Fs = fs > ws ? ws : fs;
+      let vs, Us, Hs = 1;
+      for (; Hs <= Fs;) Hs <<= 1;
+      for (Hs >>= 1, vs = Hs, Hs >>= 1; Hs >= 1;) {
+        Us = 0;
+        const Ks = Us + Ds * (ws - vs),
+          Fs = Ds * Hs,
+          as = Ds * vs,
+          Bs = Ts * Hs,
+          Os = Ts * vs;
+        let As, Ms, ys, es;
+        for (; Us <= Ks; Us += as) {
+          let ws = Us;
+          const Ds = Us + Ts * (fs - vs);
+          for (; ws <= Ds; ws += Os) {
+            const fs = ws + Bs,
+              Ts = ws + Fs,
+              Ds = Ts + Bs;
+            if (ls) {
+              let Ks = Ss(ss[ws + Qs], ss[Ts + Qs]);
+              As = Ks.a, ys = Ks.b, Ks = Ss(ss[fs + Qs], ss[Ds + Qs]), Ms = Ks.a, es = Ks.b, Ks = Ss(As, Ms), ss[ws + Qs] = Ks.a, ss[fs + Qs] = Ks.b, Ks = Ss(ys, es), ss[Ts + Qs] = Ks.a, ss[Ds + Qs] = Ks.b
             } else {
-              let AC = NC(CC[aC + DC], CC[oC + DC]);
-              rC = AC.a, iC = AC.b, AC = NC(CC[lC + DC], CC[PC + DC]), yC = AC.a, XC = AC.b, AC = NC(rC, yC), CC[aC + DC] = AC.a, CC[lC + DC] = AC.b, AC = NC(iC, XC), CC[oC + DC] = AC.a, CC[PC + DC] = AC.b
+              let Ks = sQ(ss[ws + Qs], ss[Ts + Qs]);
+              As = Ks.a, ys = Ks.b, Ks = sQ(ss[fs + Qs], ss[Ds + Qs]), Ms = Ks.a, es = Ks.b, Ks = sQ(As, Ms), ss[ws + Qs] = Ks.a, ss[fs + Qs] = Ks.b, Ks = sQ(ys, es), ss[Ts + Qs] = Ks.a, ss[Ds + Qs] = Ks.b
             }
           }
-          if (lC & cC) {
-            const lC = aC + LC;
-            let oC;
-            oC = KC ? YC(CC[aC + DC], CC[lC + DC]) : NC(CC[aC + DC], CC[lC + DC]), rC = oC.a, CC[lC + DC] = oC.b, CC[aC + DC] = rC
+          if (fs & Hs) {
+            const fs = ws + Fs;
+            let Ts;
+            Ts = ls ? Ss(ss[ws + Qs], ss[fs + Qs]) : sQ(ss[ws + Qs], ss[fs + Qs]), As = Ts.a, ss[fs + Qs] = Ts.b, ss[ws + Qs] = As
           }
         }
-        if (aC & cC) {
-          let aC = bC;
-          const PC = bC + oC * (lC - vC);
-          for (; aC <= PC; aC += QC) {
-            const lC = aC + kC;
-            let oC;
-            oC = KC ? YC(CC[aC + DC], CC[lC + DC]) : NC(CC[aC + DC], CC[lC + DC]), rC = oC.a, CC[lC + DC] = oC.b, CC[aC + DC] = rC
+        if (ws & Hs) {
+          let ws = Us;
+          const Ds = Us + Ts * (fs - vs);
+          for (; ws <= Ds; ws += Os) {
+            const fs = ws + Bs;
+            let Ts;
+            Ts = ls ? Ss(ss[ws + Qs], ss[fs + Qs]) : sQ(ss[ws + Qs], ss[fs + Qs]), As = Ts.a, ss[fs + Qs] = Ts.b, ss[ws + Qs] = As
           }
         }
-        vC = cC, cC >>= 1
+        vs = Hs, Hs >>= 1
       }
-      return bC
+      return Us
     }
 
-    function CD(CC) {
-      return new DataView(CC.array.buffer, CC.offset.value, CC.size)
+    function fQ(ss) {
+      return new DataView(ss.array.buffer, ss.offset.value, ss.size)
     }
 
-    function DD(CC) {
-      const DC = CC.viewer.buffer.slice(CC.offset.value, CC.offset.value + CC.size),
-        lC = new Uint8Array(function(CC) {
-          let DC = CC.byteLength;
-          const lC = [];
-          let oC = 0;
-          const aC = new DataView(CC);
-          for (; DC > 0;) {
-            const CC = aC.getInt8(oC++);
-            if (CC < 0) {
-              const PC = -CC;
-              DC -= PC + 1;
-              for (let CC = 0; CC < PC; CC++) lC.push(aC.getUint8(oC++))
+    function TQ(ss) {
+      const Qs = ss.viewer.buffer.slice(ss.offset.value, ss.offset.value + ss.size),
+        fs = new Uint8Array(function(ss) {
+          let Qs = ss.byteLength;
+          const fs = [];
+          let Ts = 0;
+          const ws = new DataView(ss);
+          for (; Qs > 0;) {
+            const ss = ws.getInt8(Ts++);
+            if (ss < 0) {
+              const Ds = -ss;
+              Qs -= Ds + 1;
+              for (let ss = 0; ss < Ds; ss++) fs.push(ws.getUint8(Ts++))
             } else {
-              const PC = CC;
-              DC -= 2;
-              const AC = aC.getUint8(oC++);
-              for (let CC = 0; CC < PC + 1; CC++) lC.push(AC)
+              const Ds = ss;
+              Qs -= 2;
+              const Ks = ws.getUint8(Ts++);
+              for (let ss = 0; ss < Ds + 1; ss++) fs.push(Ks)
             }
           }
-          return lC
-        }(DC)),
-        oC = new Uint8Array(lC.length);
-      return MC(lC), IC(lC, oC), new DataView(oC.buffer)
+          return fs
+        }(Qs)),
+        Ts = new Uint8Array(fs.length);
+      return ps(fs), xs(fs, Ts), new DataView(Ts.buffer)
     }
 
-    function lD(CC) {
-      const DC = CC.array.slice(CC.offset.value, CC.offset.value + CC.size),
-        lC = fflate.unzlibSync(DC),
-        oC = new Uint8Array(lC.length);
-      return MC(lC), IC(lC, oC), new DataView(oC.buffer)
+    function wQ(ss) {
+      const Qs = ss.array.slice(ss.offset.value, ss.offset.value + ss.size),
+        fs = fflate.unzlibSync(Qs),
+        Ts = new Uint8Array(fs.length);
+      return ps(fs), xs(fs, Ts), new DataView(Ts.buffer)
     }
 
-    function oD(CC) {
-      const DC = CC.array.slice(CC.offset.value, CC.offset.value + CC.size),
-        lC = fflate.unzlibSync(DC),
-        oC = CC.lines * CC.channels * CC.width,
-        aC = 1 == CC.type ? new Uint16Array(oC) : new Uint32Array(oC);
-      let PC = 0,
-        AC = 0;
-      const KC = new Array(4);
-      for (let LC = 0; LC < CC.lines; LC++)
-        for (let DC = 0; DC < CC.channels; DC++) {
-          let DC = 0;
-          switch (CC.type) {
+    function DQ(ss) {
+      const Qs = ss.array.slice(ss.offset.value, ss.offset.value + ss.size),
+        fs = fflate.unzlibSync(Qs),
+        Ts = ss.lines * ss.channels * ss.width,
+        ws = 1 == ss.type ? new Uint16Array(Ts) : new Uint32Array(Ts);
+      let Ds = 0,
+        Ks = 0;
+      const ls = new Array(4);
+      for (let Fs = 0; Fs < ss.lines; Fs++)
+        for (let Qs = 0; Qs < ss.channels; Qs++) {
+          let Qs = 0;
+          switch (ss.type) {
             case 1:
-              KC[0] = PC, KC[1] = KC[0] + CC.width, PC = KC[1] + CC.width;
-              for (let oC = 0; oC < CC.width; ++oC) {
-                DC += lC[KC[0]++] << 8 | lC[KC[1]++], aC[AC] = DC, AC++
+              ls[0] = Ds, ls[1] = ls[0] + ss.width, Ds = ls[1] + ss.width;
+              for (let Ts = 0; Ts < ss.width; ++Ts) {
+                Qs += fs[ls[0]++] << 8 | fs[ls[1]++], ws[Ks] = Qs, Ks++
               }
               break;
             case 2:
-              KC[0] = PC, KC[1] = KC[0] + CC.width, KC[2] = KC[1] + CC.width, PC = KC[2] + CC.width;
-              for (let oC = 0; oC < CC.width; ++oC) {
-                DC += lC[KC[0]++] << 24 | lC[KC[1]++] << 16 | lC[KC[2]++] << 8, aC[AC] = DC, AC++
+              ls[0] = Ds, ls[1] = ls[0] + ss.width, ls[2] = ls[1] + ss.width, Ds = ls[2] + ss.width;
+              for (let Ts = 0; Ts < ss.width; ++Ts) {
+                Qs += fs[ls[0]++] << 24 | fs[ls[1]++] << 16 | fs[ls[2]++] << 8, ws[Ks] = Qs, Ks++
               }
           }
         }
-      return new DataView(aC.buffer)
+      return new DataView(ws.buffer)
     }
 
-    function aD(CC) {
-      const DC = CC.viewer,
-        lC = {
-          value: CC.offset.value
+    function KQ(ss) {
+      const Qs = ss.viewer,
+        fs = {
+          value: ss.offset.value
         },
-        oC = new Uint16Array(CC.width * CC.scanlineBlockSize * (CC.channels * CC.type)),
-        aC = new Uint8Array(hC);
-      let PC = 0;
-      const AC = new Array(CC.channels);
-      for (let vC = 0; vC < CC.channels; vC++) AC[vC] = {}, AC[vC].start = PC, AC[vC].end = AC[vC].start, AC[vC].nx = CC.width, AC[vC].ny = CC.lines, AC[vC].size = CC.type, PC += AC[vC].nx * AC[vC].ny * AC[vC].size;
-      const KC = SC(DC, lC),
-        LC = SC(DC, lC);
-      if (LC >= hC) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
-      if (KC <= LC)
-        for (let vC = 0; vC < LC - KC + 1; vC++) aC[vC + KC] = jC(DC, lC);
-      const bC = new Uint16Array(cC),
-        kC = function(CC, DC) {
-          let lC = 0;
-          for (let aC = 0; aC < cC; ++aC)(0 == aC || CC[aC >> 3] & 1 << (7 & aC)) && (DC[lC++] = aC);
-          const oC = lC - 1;
-          for (; lC < cC;) DC[lC++] = 0;
-          return oC
-        }(aC, bC),
-        QC = uC(DC, lC);
-      GC(CC.array, DC, lC, QC, oC, PC);
-      for (let vC = 0; vC < CC.channels; ++vC) {
-        const CC = AC[vC];
-        for (let DC = 0; DC < AC[vC].size; ++DC) pC(oC, CC.start + DC, CC.nx, CC.size, CC.ny, CC.nx * CC.size, kC)
-      }! function(CC, DC, lC) {
-        for (let oC = 0; oC < lC; ++oC) DC[oC] = CC[DC[oC]]
-      }(bC, oC, PC);
-      let rC = 0;
-      const yC = new Uint8Array(oC.buffer.byteLength);
-      for (let cC = 0; cC < CC.lines; cC++)
-        for (let DC = 0; DC < CC.channels; DC++) {
-          const CC = AC[DC],
-            lC = CC.nx * CC.size,
-            aC = new Uint8Array(oC.buffer, CC.end * vC, lC * vC);
-          yC.set(aC, rC), rC += lC * vC, CC.end += lC
+        Ts = new Uint16Array(ss.width * ss.scanlineBlockSize * (ss.channels * ss.type)),
+        ws = new Uint8Array(as);
+      let Ds = 0;
+      const Ks = new Array(ss.channels);
+      for (let vs = 0; vs < ss.channels; vs++) Ks[vs] = {}, Ks[vs].start = Ds, Ks[vs].end = Ks[vs].start, Ks[vs].nx = ss.width, Ks[vs].ny = ss.lines, Ks[vs].size = ss.type, Ds += Ks[vs].nx * Ks[vs].ny * Ks[vs].size;
+      const ls = Zs(Qs, fs),
+        Fs = Zs(Qs, fs);
+      if (Fs >= as) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (ls <= Fs)
+        for (let vs = 0; vs < Fs - ls + 1; vs++) ws[vs + ls] = hs(Qs, fs);
+      const Us = new Uint16Array(Hs),
+        Bs = function(ss, Qs) {
+          let fs = 0;
+          for (let ws = 0; ws < Hs; ++ws)(0 == ws || ss[ws >> 3] & 1 << (7 & ws)) && (Qs[fs++] = ws);
+          const Ts = fs - 1;
+          for (; fs < Hs;) Qs[fs++] = 0;
+          return Ts
+        }(ws, Us),
+        Os = ks(Qs, fs);
+      Rs(ss.array, Qs, fs, Os, Ts, Ds);
+      for (let vs = 0; vs < ss.channels; ++vs) {
+        const ss = Ks[vs];
+        for (let Qs = 0; Qs < Ks[vs].size; ++Qs) QQ(Ts, ss.start + Qs, ss.nx, ss.size, ss.ny, ss.nx * ss.size, Bs)
+      }! function(ss, Qs, fs) {
+        for (let Ts = 0; Ts < fs; ++Ts) Qs[Ts] = ss[Qs[Ts]]
+      }(Us, Ts, Ds);
+      let As = 0;
+      const Ms = new Uint8Array(Ts.buffer.byteLength);
+      for (let Hs = 0; Hs < ss.lines; Hs++)
+        for (let Qs = 0; Qs < ss.channels; Qs++) {
+          const ss = Ks[Qs],
+            fs = ss.nx * ss.size,
+            ws = new Uint8Array(Ts.buffer, ss.end * vs, fs * vs);
+          Ms.set(ws, As), As += fs * vs, ss.end += fs
         }
-      return new DataView(yC.buffer)
+      return new DataView(Ms.buffer)
     }
-    var PD, AD = lC(42651);
-    ! function(CC) {
-      CC[CC.Float = 0] = "Float", CC[CC.HalfFloat = 1] = "HalfFloat"
-    }(PD || (PD = {}));
-    class KD {}
-    async function LD(CC, DC, lC, oC) {
-      const aC = {
+    var lQ, FQ = fs(42490);
+    ! function(ss) {
+      ss[ss.Float = 0] = "Float", ss[ss.HalfFloat = 1] = "HalfFloat"
+    }(lQ || (lQ = {}));
+    class vQ {}
+    async function UQ(ss, Qs, fs, Ts) {
+      const ws = {
         size: 0,
-        viewer: DC,
-        array: new Uint8Array(DC.buffer),
-        offset: lC,
-        width: CC.dataWindow.xMax - CC.dataWindow.xMin + 1,
-        height: CC.dataWindow.yMax - CC.dataWindow.yMin + 1,
-        channels: CC.channels.length,
+        viewer: Qs,
+        array: new Uint8Array(Qs.buffer),
+        offset: fs,
+        width: ss.dataWindow.xMax - ss.dataWindow.xMin + 1,
+        height: ss.dataWindow.yMax - ss.dataWindow.yMin + 1,
+        channels: ss.channels.length,
         channelLineOffsets: {},
         scanOrder: () => 0,
         bytesPerLine: 0,
@@ -595,174 +595,174 @@ export const modules = {
         linearSpace: !1,
         textureType: 0
       };
-      switch (CC.compression) {
-        case EC.NO_COMPRESSION:
-          aC.lines = 1, aC.uncompress = CD;
+      switch (ss.compression) {
+        case Ns.NO_COMPRESSION:
+          ws.lines = 1, ws.uncompress = fQ;
           break;
-        case EC.RLE_COMPRESSION:
-          aC.lines = 1, aC.uncompress = DD;
+        case Ns.RLE_COMPRESSION:
+          ws.lines = 1, ws.uncompress = TQ;
           break;
-        case EC.ZIPS_COMPRESSION:
-          aC.lines = 1, aC.uncompress = lD, await AD.j.LoadScriptAsync(KD.FFLATEUrl);
+        case Ns.ZIPS_COMPRESSION:
+          ws.lines = 1, ws.uncompress = wQ, await FQ.k.LoadScriptAsync(vQ.FFLATEUrl);
           break;
-        case EC.ZIP_COMPRESSION:
-          aC.lines = 16, aC.uncompress = lD, await AD.j.LoadScriptAsync(KD.FFLATEUrl);
+        case Ns.ZIP_COMPRESSION:
+          ws.lines = 16, ws.uncompress = wQ, await FQ.k.LoadScriptAsync(vQ.FFLATEUrl);
           break;
-        case EC.PIZ_COMPRESSION:
-          aC.lines = 32, aC.uncompress = aD;
+        case Ns.PIZ_COMPRESSION:
+          ws.lines = 32, ws.uncompress = KQ;
           break;
-        case EC.PXR24_COMPRESSION:
-          aC.lines = 16, aC.uncompress = oD, await AD.j.LoadScriptAsync(KD.FFLATEUrl);
+        case Ns.PXR24_COMPRESSION:
+          ws.lines = 16, ws.uncompress = DQ, await FQ.k.LoadScriptAsync(vQ.FFLATEUrl);
           break;
         default:
-          throw new Error(EC[CC.compression] + " is unsupported")
+          throw new Error(Ns[ss.compression] + " is unsupported")
       }
-      aC.scanlineBlockSize = aC.lines;
-      const PC = {};
-      for (const KC of CC.channels) switch (KC.name) {
+      ws.scanlineBlockSize = ws.lines;
+      const Ds = {};
+      for (const ls of ss.channels) switch (ls.name) {
         case "R":
         case "G":
         case "B":
         case "A":
         case "Y":
-          PC[KC.name] = !0, aC.type = KC.pixelType
+          Ds[ls.name] = !0, ws.type = ls.pixelType
       }
-      let AC = !1;
-      if (PC.R && PC.G && PC.B && PC.A) aC.outputChannels = 4, aC.decodeChannels = {
+      let Ks = !1;
+      if (Ds.R && Ds.G && Ds.B && Ds.A) ws.outputChannels = 4, ws.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (PC.R && PC.G && PC.B) AC = !0, aC.outputChannels = 4, aC.decodeChannels = {
+      else if (Ds.R && Ds.G && Ds.B) Ks = !0, ws.outputChannels = 4, ws.decodeChannels = {
         R: 0,
         G: 1,
         B: 2,
         A: 3
       };
-      else if (PC.R && PC.G) aC.outputChannels = 2, aC.decodeChannels = {
+      else if (Ds.R && Ds.G) ws.outputChannels = 2, ws.decodeChannels = {
         R: 0,
         G: 1
       };
-      else if (PC.R) aC.outputChannels = 1, aC.decodeChannels = {
+      else if (Ds.R) ws.outputChannels = 1, ws.decodeChannels = {
         R: 0
       };
       else {
-        if (!PC.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
-        aC.outputChannels = 1, aC.decodeChannels = {
+        if (!Ds.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        ws.outputChannels = 1, ws.decodeChannels = {
           Y: 0
         }
       }
-      if (1 === aC.type) switch (oC) {
-        case PD.Float:
-          aC.getter = UC, aC.inputSize = vC;
+      if (1 === ws.type) switch (Ts) {
+        case lQ.Float:
+          ws.getter = rs, ws.inputSize = vs;
           break;
-        case PD.HalfFloat:
-          aC.getter = SC, aC.inputSize = vC
+        case lQ.HalfFloat:
+          ws.getter = Zs, ws.inputSize = vs
       } else {
-        if (2 !== aC.type) throw new Error("Unsupported pixelType " + aC.type + " for " + CC.compression);
-        switch (oC) {
-          case PD.Float:
-            aC.getter = ZC, aC.inputSize = KC;
+        if (2 !== ws.type) throw new Error("Unsupported pixelType " + ws.type + " for " + ss.compression);
+        switch (Ts) {
+          case lQ.Float:
+            ws.getter = ts, ws.inputSize = ls;
             break;
-          case PD.HalfFloat:
-            aC.getter = TC, aC.inputSize = KC
+          case lQ.HalfFloat:
+            ws.getter = us, ws.inputSize = ls
         }
       }
-      aC.blockCount = aC.height / aC.scanlineBlockSize;
-      for (let KC = 0; KC < aC.blockCount; KC++) sC(DC, lC);
-      const LC = aC.width * aC.height * aC.outputChannels;
-      switch (oC) {
-        case PD.Float:
-          aC.byteArray = new Float32Array(LC), aC.textureType = 1, AC && aC.byteArray.fill(1, 0, LC);
+      ws.blockCount = ws.height / ws.scanlineBlockSize;
+      for (let ls = 0; ls < ws.blockCount; ls++) ds(Qs, fs);
+      const Fs = ws.width * ws.height * ws.outputChannels;
+      switch (Ts) {
+        case lQ.Float:
+          ws.byteArray = new Float32Array(Fs), ws.textureType = 1, Ks && ws.byteArray.fill(1, 0, Fs);
           break;
-        case PD.HalfFloat:
-          aC.byteArray = new Uint16Array(LC), aC.textureType = 2, AC && aC.byteArray.fill(15360, 0, LC);
+        case lQ.HalfFloat:
+          ws.byteArray = new Uint16Array(Fs), ws.textureType = 2, Ks && ws.byteArray.fill(15360, 0, Fs);
           break;
         default:
-          throw new Error("Unsupported type: " + oC)
+          throw new Error("Unsupported type: " + Ts)
       }
-      let bC = 0;
-      for (const KC of CC.channels) void 0 !== aC.decodeChannels[KC.name] && (aC.channelLineOffsets[KC.name] = bC * aC.width), bC += 2 * KC.pixelType;
-      return aC.bytesPerLine = aC.width * bC, aC.outLineWidth = aC.width * aC.outputChannels, "INCREASING_Y" === CC.lineOrder ? aC.scanOrder = CC => CC : aC.scanOrder = CC => aC.height - 1 - CC, 4 == aC.outputChannels ? (aC.format = 5, aC.linearSpace = !0) : (aC.format = 6, aC.linearSpace = !1), aC
+      let Us = 0;
+      for (const ls of ss.channels) void 0 !== ws.decodeChannels[ls.name] && (ws.channelLineOffsets[ls.name] = Us * ws.width), Us += 2 * ls.pixelType;
+      return ws.bytesPerLine = ws.width * Us, ws.outLineWidth = ws.width * ws.outputChannels, "INCREASING_Y" === ss.lineOrder ? ws.scanOrder = ss => ss : ws.scanOrder = ss => ws.height - 1 - ss, 4 == ws.outputChannels ? (ws.format = 5, ws.linearSpace = !0) : (ws.format = 6, ws.linearSpace = !1), ws
     }
 
-    function vD(CC, DC, lC, oC) {
-      const aC = {
+    function HQ(ss, Qs, fs, Ts) {
+      const ws = {
         value: 0
       };
-      for (let PC = 0; PC < CC.height / CC.scanlineBlockSize; PC++) {
-        const AC = wC(lC, oC) - DC.dataWindow.yMin;
-        CC.size = uC(lC, oC), CC.lines = AC + CC.scanlineBlockSize > CC.height ? CC.height - AC : CC.scanlineBlockSize;
-        const KC = CC.size < CC.lines * CC.bytesPerLine && CC.uncompress ? CC.uncompress(CC) : CD(CC);
-        oC.value += CC.size;
-        for (let lC = 0; lC < CC.scanlineBlockSize; lC++) {
-          const oC = PC * CC.scanlineBlockSize,
-            AC = lC + CC.scanOrder(oC);
-          if (AC >= CC.height) continue;
-          const LC = lC * CC.bytesPerLine,
-            vC = (CC.height - 1 - AC) * CC.outLineWidth;
-          for (let lC = 0; lC < CC.channels; lC++) {
-            const oC = DC.channels[lC].name,
-              PC = CC.channelLineOffsets[oC],
-              AC = CC.decodeChannels[oC];
-            if (void 0 !== AC) {
-              aC.value = LC + PC;
-              for (let DC = 0; DC < CC.width; DC++) {
-                const lC = vC + DC * CC.outputChannels + AC;
-                CC.byteArray && (CC.byteArray[lC] = CC.getter(KC, aC))
+      for (let Ds = 0; Ds < ss.height / ss.scanlineBlockSize; Ds++) {
+        const Ks = Cs(fs, Ts) - Qs.dataWindow.yMin;
+        ss.size = ks(fs, Ts), ss.lines = Ks + ss.scanlineBlockSize > ss.height ? ss.height - Ks : ss.scanlineBlockSize;
+        const ls = ss.size < ss.lines * ss.bytesPerLine && ss.uncompress ? ss.uncompress(ss) : fQ(ss);
+        Ts.value += ss.size;
+        for (let fs = 0; fs < ss.scanlineBlockSize; fs++) {
+          const Ts = Ds * ss.scanlineBlockSize,
+            Ks = fs + ss.scanOrder(Ts);
+          if (Ks >= ss.height) continue;
+          const Fs = fs * ss.bytesPerLine,
+            vs = (ss.height - 1 - Ks) * ss.outLineWidth;
+          for (let fs = 0; fs < ss.channels; fs++) {
+            const Ts = Qs.channels[fs].name,
+              Ds = ss.channelLineOffsets[Ts],
+              Ks = ss.decodeChannels[Ts];
+            if (void 0 !== Ks) {
+              ws.value = Fs + Ds;
+              for (let Qs = 0; Qs < ss.width; Qs++) {
+                const fs = vs + Qs * ss.outputChannels + Ks;
+                ss.byteArray && (ss.byteArray[fs] = ss.getter(ls, ws))
               }
             }
           }
         }
       }
     }
-    KD.DefaultOutputType = PD.HalfFloat, KD.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
-    class bD {
+    vQ.DefaultOutputType = lQ.HalfFloat, vQ.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class aQ {
       constructor() {
         this.supportCascades = !1
       }
-      loadCubeData(CC, DC, lC, oC, aC) {
+      loadCubeData(ss, Qs, fs, Ts, ws) {
         throw ".exr not supported in Cube."
       }
-      loadData(CC, DC, lC) {
-        const aC = new DataView(CC.buffer),
-          PC = {
+      loadData(ss, Qs, fs) {
+        const ws = new DataView(ss.buffer),
+          Ds = {
             value: 0
           },
-          AC = qC(aC, PC);
-        LD(AC, aC, PC, KD.DefaultOutputType).then((CC => {
-          vD(CC, AC, aC, PC);
-          const oC = AC.dataWindow.xMax - AC.dataWindow.xMin + 1,
-            KC = AC.dataWindow.yMax - AC.dataWindow.yMin + 1;
-          lC(oC, KC, DC.generateMipMaps, !1, (() => {
-            const lC = DC.eQ();
-            DC.format = AC.format, DC.type = CC.textureType, DC.invertY = !1, DC._gammaSpace = !AC.linearSpace, CC.byteArray && lC._uploadDataToTextureDirectly(DC, CC.byteArray, 0, 0, void 0, !0)
+          Ks = ms(ws, Ds);
+        UQ(Ks, ws, Ds, vQ.DefaultOutputType).then((ss => {
+          HQ(ss, Ks, ws, Ds);
+          const Ts = Ks.dataWindow.xMax - Ks.dataWindow.xMin + 1,
+            ls = Ks.dataWindow.yMax - Ks.dataWindow.yMin + 1;
+          fs(Ts, ls, Qs.generateMipMaps, !1, (() => {
+            const fs = Qs.tO();
+            Qs.format = Ks.format, Qs.type = ss.textureType, Qs.invertY = !1, Qs._gammaSpace = !Ks.linearSpace, ss.byteArray && fs._uploadDataToTextureDirectly(Qs, ss.byteArray, 0, 0, void 0, !0)
           }))
-        })).catch((CC => {
-          oC.c.Error("Failed to load EXR texture: ", CC)
+        })).catch((ss => {
+          Ts.e.Error("Failed to load EXR texture: ", ss)
         }))
       }
     }
-    async function cD(CC) {
-      const DC = new DataView(CC),
-        lC = {
+    async function BQ(ss) {
+      const Qs = new DataView(ss),
+        fs = {
           value: 0
         },
-        aC = qC(DC, lC);
+        ws = ms(Qs, fs);
       try {
-        const CC = await LD(aC, DC, lC, PD.Float);
-        return vD(CC, aC, DC, lC), CC.byteArray ? {
-          width: aC.dataWindow.xMax - aC.dataWindow.xMin + 1,
-          height: aC.dataWindow.yMax - aC.dataWindow.yMin + 1,
-          data: new Float32Array(CC.byteArray)
-        } : (oC.c.Error("Failed to decode EXR data: No byte array available."), {
+        const ss = await UQ(ws, Qs, fs, lQ.Float);
+        return HQ(ss, ws, Qs, fs), ss.byteArray ? {
+          width: ws.dataWindow.xMax - ws.dataWindow.xMin + 1,
+          height: ws.dataWindow.yMax - ws.dataWindow.yMin + 1,
+          data: new Float32Array(ss.byteArray)
+        } : (Ts.e.Error("Failed to decode EXR data: No byte array available."), {
           width: 0,
           height: 0,
           data: null
         })
-      } catch (PC) {
-        oC.c.Error("Failed to load EXR data: ", PC)
+      } catch (Ds) {
+        Ts.e.Error("Failed to load EXR data: ", Ds)
       }
       return {
         width: 0,
@@ -773,4 +773,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

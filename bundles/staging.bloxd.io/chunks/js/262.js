@@ -1,170 +1,170 @@
 export const id = 262;
 export const ids = [262];
 export const modules = {
-  41208: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => KC,
-      g: () => PC
+  41180: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => ls,
+      e: () => Ds
     });
-    var oC = lC(3009);
-    let aC = null;
+    var Ts = fs(2915);
+    let ws = null;
 
-    function PC(CC) {
-      return null !== aC && CC === aC
+    function Ds(ss) {
+      return null !== ws && ss === ws
     }
 
-    function AC() {
-      this.ZN = !1, this.stopPropagation = !1, this.FN = !1, this.disabled = !1
+    function Ks() {
+      this.Q_ = !1, this.stopPropagation = !1, this.f_ = !1, this.disabled = !1
     }
-    class KC {
-      constructor(CC, DC) {
+    class ls {
+      constructor(ss, Qs) {
         this.version = "0.7.0";
-        var lC = Object.assign({}, new AC, DC || {});
-        this.element = CC || document, this.ZN = !!lC.ZN, this.stopPropagation = !!lC.stopPropagation, this.FN = !!lC.FN, this.disabled = !!lC.disabled, this.filterEvents = (CC, DC) => !0, this.ignoreEvent = CC => !1, this.down = new oC.EventEmitter, this.up = new oC.EventEmitter, this.state = {}, this.mN = {
+        var fs = Object.assign({}, new Ks, Qs || {});
+        this.element = ss || document, this.Q_ = !!fs.Q_, this.stopPropagation = !!fs.stopPropagation, this.f_ = !!fs.f_, this.disabled = !!fs.disabled, this.filterEvents = (ss, Qs) => !0, this.ignoreEvent = ss => !1, this.down = new Ts.EventEmitter, this.up = new Ts.EventEmitter, this.state = {}, this.T_ = {
           dx: 0,
           dy: 0,
-          OlC: 0,
-          VlC: 0,
-          HlC: 0
+          KTs: 0,
+          FTs: 0,
+          vTs: 0
         }, this.pressCount = {}, this.releaseCount = {}, this._keyBindmap = {}, this._keyStates = {}, this._bindPressCount = {}, this._touches = {
           lastX: 0,
           lastY: 0,
           currID: null
-        }, "loading" !== document.readyState ? vC(this) : document.addEventListener("DOMContentLoaded", (CC => {
-          vC(this)
+        }, "loading" !== document.readyState ? vs(this) : document.addEventListener("DOMContentLoaded", (ss => {
+          vs(this)
         }), {
           once: !0
         })
       }
-      bind(CC) {
-        for (var DC = arguments.length, lC = new Array(DC > 1 ? DC - 1 : 0), oC = 1; oC < DC; oC++) lC[oC - 1] = arguments[oC];
-        lC.forEach((DC => {
-          var lC = this._keyBindmap[DC] || [];
-          lC.includes(CC) || (lC.push(CC), this._keyBindmap[DC] = lC)
-        })), this.state[CC] = !!this.state[CC], this.pressCount[CC] = this.pressCount[CC] || 0, this.releaseCount[CC] = this.releaseCount[CC] || 0
+      bind(ss) {
+        for (var Qs = arguments.length, fs = new Array(Qs > 1 ? Qs - 1 : 0), Ts = 1; Ts < Qs; Ts++) fs[Ts - 1] = arguments[Ts];
+        fs.forEach((Qs => {
+          var fs = this._keyBindmap[Qs] || [];
+          fs.includes(ss) || (fs.push(ss), this._keyBindmap[Qs] = fs)
+        })), this.state[ss] = !!this.state[ss], this.pressCount[ss] = this.pressCount[ss] || 0, this.releaseCount[ss] = this.releaseCount[ss] || 0
       }
-      unbind(CC) {
-        for (var DC in this._keyBindmap) {
-          var lC = this._keyBindmap[DC],
-            oC = lC.indexOf(CC);
-          oC > -1 && lC.splice(oC, 1)
+      unbind(ss) {
+        for (var Qs in this._keyBindmap) {
+          var fs = this._keyBindmap[Qs],
+            Ts = fs.indexOf(ss);
+          Ts > -1 && fs.splice(Ts, 1)
         }
       }
       getBindings() {
-        var CC = {};
-        for (var DC in this._keyBindmap) {
-          this._keyBindmap[DC].forEach((lC => {
-            CC[lC] = CC[lC] || [], CC[lC].push(DC)
+        var ss = {};
+        for (var Qs in this._keyBindmap) {
+          this._keyBindmap[Qs].forEach((fs => {
+            ss[fs] = ss[fs] || [], ss[fs].push(Qs)
           }))
         }
-        return CC
+        return ss
       }
-      jc() {
-        LC(this.mN), LC(this.pressCount), LC(this.releaseCount)
+      kH() {
+        Fs(this.T_), Fs(this.pressCount), Fs(this.releaseCount)
       }
     }
 
-    function LC(CC) {
-      for (var DC in CC) CC[DC] = 0
+    function Fs(ss) {
+      for (var Qs in ss) ss[Qs] = 0
     }
 
-    function vC(CC) {
-      window.addEventListener("keydown", yC.bind(null, CC, !0), !1), window.addEventListener("keyup", yC.bind(null, CC, !1), !1);
-      var DC = {
+    function vs(ss) {
+      window.addEventListener("keydown", Ms.bind(null, ss, !0), !1), window.addEventListener("keyup", Ms.bind(null, ss, !1), !1);
+      var Qs = {
         passive: !0
       };
-      CC.element.addEventListener("touchstart", kC.bind(void 0, CC), {
+      ss.element.addEventListener("touchstart", Bs.bind(void 0, ss), {
         passive: !1
-      }), CC.element.addEventListener("touchend", rC.bind(void 0, CC), DC), CC.element.addEventListener("mousedown", iC.bind(null, CC, !0), DC), window.document.addEventListener("mouseup", iC.bind(null, CC, !1), DC), CC.element.addEventListener("touchmove", XC.bind(null, CC), DC), CC.element.addEventListener("mousemove", XC.bind(null, CC), DC), window.PointerEvent, CC.element.addEventListener("wheel", RC.bind(null, CC), DC), CC.element.addEventListener("contextmenu", EC.bind(null, CC), !1), window.addEventListener("blur", wC.bind(null, CC), !1)
+      }), ss.element.addEventListener("touchend", As.bind(void 0, ss), Qs), ss.element.addEventListener("mousedown", ys.bind(null, ss, !0), Qs), window.document.addEventListener("mouseup", ys.bind(null, ss, !1), Qs), ss.element.addEventListener("touchmove", es.bind(null, ss), Qs), ss.element.addEventListener("mousemove", es.bind(null, ss), Qs), window.PointerEvent, ss.element.addEventListener("wheel", ns.bind(null, ss), Qs), ss.element.addEventListener("contextmenu", Ns.bind(null, ss), !1), window.addEventListener("blur", Cs.bind(null, ss), !1)
     }
-    var bC = 0,
-      cC = 0,
-      hC = null;
+    var Us = 0,
+      Hs = 0,
+      as = null;
 
-    function kC(CC, DC) {
-      DC.preventDefault(), QC(DC)
+    function Bs(ss, Qs) {
+      Qs.preventDefault(), Os(Qs)
     }
 
-    function QC(CC) {
-      let DC = !1;
-      for (let lC = 0; lC < CC.touches.length; ++lC)
-        if (CC.touches[lC].identifier === hC) {
-          DC = !0;
+    function Os(ss) {
+      let Qs = !1;
+      for (let fs = 0; fs < ss.touches.length; ++fs)
+        if (ss.touches[fs].identifier === as) {
+          Qs = !0;
           break
-        } if (!DC) {
-        const DC = CC.changedTouches[0];
-        bC = DC.clientX, cC = DC.clientY, hC = DC.identifier
+        } if (!Qs) {
+        const Qs = ss.changedTouches[0];
+        Us = Qs.clientX, Hs = Qs.clientY, as = Qs.identifier
       }
     }
 
-    function rC(CC, DC) {
-      for (var lC = DC.changedTouches, oC = 0; oC < lC.length; ++oC) lC[oC].identifier === hC && (hC = null)
+    function As(ss, Qs) {
+      for (var fs = Qs.changedTouches, Ts = 0; Ts < fs.length; ++Ts) fs[Ts].identifier === as && (as = null)
     }
 
-    function yC(CC, DC, lC) {
-      if (!CC.ignoreEvent(lC)) try {
-        uC(CC, lC), DC && lC.isTrusted && !lC.repeat && CC._keyStates[lC.code] && jC(CC, lC.code)
+    function Ms(ss, Qs, fs) {
+      if (!ss.ignoreEvent(fs)) try {
+        ks(ss, fs), Qs && fs.isTrusted && !fs.repeat && ss._keyStates[fs.code] && hs(ss, fs.code)
       } finally {
-        SC(lC.code, DC, CC, lC)
+        Zs(fs.code, Qs, ss, fs)
       }
     }
 
-    function iC(CC, DC, lC) {
-      if (!CC.ignoreEvent(lC)) try {
-        uC(CC, lC)
+    function ys(ss, Qs, fs) {
+      if (!ss.ignoreEvent(fs)) try {
+        ks(ss, fs)
       } finally {
-        ! function(CC, DC, lC) {
-          if ("pointerId" in lC)
-            if (DC) {
-              if (null !== CC._touches.currID) return;
-              CC._touches.currID = lC.pointerId
+        ! function(ss, Qs, fs) {
+          if ("pointerId" in fs)
+            if (Qs) {
+              if (null !== ss._touches.currID) return;
+              ss._touches.currID = fs.pointerId
             } else {
-              if (CC._touches.currID !== lC.pointerId) return;
-              CC._touches.currID = null
-            } var oC = "button" in lC ? lC.button + 1 : 1;
-          SC("Mouse" + oC, DC, CC, lC)
-        }(CC, DC, lC)
+              if (ss._touches.currID !== fs.pointerId) return;
+              ss._touches.currID = null
+            } var Ts = "button" in fs ? fs.button + 1 : 1;
+          Zs("Mouse" + Ts, Qs, ss, fs)
+        }(ss, Qs, fs)
       }
     }
 
-    function XC(CC, DC) {
-      var lC = DC.movementX || DC.mozMovementX || 0,
-        oC = DC.movementY || DC.mozMovementY || 0;
-      if (DC.touches && 0 === (lC | oC)) {
-        var aC = function(CC) {
-          QC(CC);
-          for (let DC = 0; DC < CC.changedTouches.length; ++DC)
-            if (CC.changedTouches[DC].identifier == hC) {
-              const lC = CC.changedTouches[DC],
-                oC = [lC.clientX - bC, lC.clientY - cC];
-              return bC = lC.clientX, cC = lC.clientY, oC
-            } return console.error(`Did not find touch id ${hC}`), [0, 0]
-        }(DC);
-        lC = aC[0], oC = aC[1]
+    function es(ss, Qs) {
+      var fs = Qs.movementX || Qs.mozMovementX || 0,
+        Ts = Qs.movementY || Qs.mozMovementY || 0;
+      if (Qs.touches && 0 === (fs | Ts)) {
+        var ws = function(ss) {
+          Os(ss);
+          for (let Qs = 0; Qs < ss.changedTouches.length; ++Qs)
+            if (ss.changedTouches[Qs].identifier == as) {
+              const fs = ss.changedTouches[Qs],
+                Ts = [fs.clientX - Us, fs.clientY - Hs];
+              return Us = fs.clientX, Hs = fs.clientY, Ts
+            } return console.error(`Did not find touch id ${as}`), [0, 0]
+        }(Qs);
+        fs = ws[0], Ts = ws[1]
       }
-      CC.mN.dx += lC, CC.mN.dy += oC
+      ss.T_.dx += fs, ss.T_.dy += Ts
     }
 
-    function RC(CC, DC) {
-      uC(CC, DC);
-      var lC = 1;
-      switch (DC.deltaMode) {
+    function ns(ss, Qs) {
+      ks(ss, Qs);
+      var fs = 1;
+      switch (Qs.deltaMode) {
         case 0:
-          lC = 1;
+          fs = 1;
           break;
         case 1:
-          lC = 12;
+          fs = 12;
           break;
         case 2:
-          lC = CC.element.clientHeight || window.innerHeight
+          fs = ss.element.clientHeight || window.innerHeight
       }
-      CC.mN.OlC += (DC.deltaX || 0) * lC, CC.mN.VlC += (DC.deltaY || 0) * lC, CC.mN.HlC += (DC.deltaZ || 0) * lC
+      ss.T_.KTs += (Qs.deltaX || 0) * fs, ss.T_.FTs += (Qs.deltaY || 0) * fs, ss.T_.vTs += (Qs.deltaZ || 0) * fs
     }
 
-    function EC(CC, DC) {
-      if (!CC.FN) return DC.preventDefault(), !1
+    function Ns(ss, Qs) {
+      if (!ss.f_) return Qs.preventDefault(), !1
     }
-    var xC = {
+    var cs = {
       AltLeft: "altKey",
       AltRight: "altKey",
       ControlLeft: "ctrlKey",
@@ -175,228 +175,228 @@ export const modules = {
       MetaRight: "metaKey"
     };
 
-    function nC(CC, DC) {
-      return !!CC[xC[DC]] || ("AltRight" === DC || "ControlLeft" === DC) && "function" === typeof CC.getModifierState && !0 === CC.getModifierState("AltGraph")
+    function Gs(ss, Qs) {
+      return !!ss[cs[Qs]] || ("AltRight" === Qs || "ControlLeft" === Qs) && "function" === typeof ss.getModifierState && !0 === ss.getModifierState("AltGraph")
     }
 
-    function wC(CC, DC) {
-      for (var lC in CC._modifiersHeldThroughBlur = {}, xC) CC._keyStates[lC] && (CC._modifiersHeldThroughBlur[lC] = !0);
-      DC && DC.isTrusted && function() {
+    function Cs(ss, Qs) {
+      for (var fs in ss._modifiersHeldThroughBlur = {}, cs) ss._keyStates[fs] && (ss._modifiersHeldThroughBlur[fs] = !0);
+      Qs && Qs.isTrusted && function() {
         try {
           return window.self !== window.top
-        } catch (CC) {
+        } catch (ss) {
           return !0
         }
-      }() && (clearTimeout(CC._blurRelease), CC._blurRelease = setTimeout((function() {
+      }() && (clearTimeout(ss._blurRelease), ss._blurRelease = setTimeout((function() {
         if (!document.hasFocus())
-          for (var DC in CC._modifiersHeldThroughBlur = {}, CC._keyStates) CC._keyStates[DC] && !/^Mouse\d/.test(DC) && jC(CC, DC)
+          for (var Qs in ss._modifiersHeldThroughBlur = {}, ss._keyStates) ss._keyStates[Qs] && !/^Mouse\d/.test(Qs) && hs(ss, Qs)
       }), 0))
     }
 
-    function uC(CC, DC) {
-      var lC = CC._modifiersHeldThroughBlur;
-      if (lC && DC.isTrusted && document.hasFocus())
-        for (var oC in lC) delete lC[oC], CC._keyStates[oC] && oC !== DC.code && (nC(DC, oC) || jC(CC, oC))
+    function ks(ss, Qs) {
+      var fs = ss._modifiersHeldThroughBlur;
+      if (fs && Qs.isTrusted && document.hasFocus())
+        for (var Ts in fs) delete fs[Ts], ss._keyStates[Ts] && Ts !== Qs.code && (Gs(Qs, Ts) || hs(ss, Ts))
     }
 
-    function jC(CC, DC) {
-      const lC = {
-          code: DC,
+    function hs(ss, Qs) {
+      const fs = {
+          code: Qs,
           preventDefault: () => {},
           stopPropagation: () => {}
         },
-        oC = aC;
-      aC = lC;
+        Ts = ws;
+      ws = fs;
       try {
-        SC(DC, !1, CC, lC)
+        Zs(Qs, !1, ss, fs)
       } finally {
-        aC = oC
+        ws = Ts
       }
     }
 
-    function SC(CC, DC, lC, oC) {
-      var aC = lC._keyBindmap[CC];
-      aC && (BC(lC._keyStates[CC], DC) && (lC._keyStates[CC] = DC, aC.forEach((CC => {
-        (!lC.filterEvents || lC.filterEvents(oC, CC)) && function(CC, DC, lC, oC) {
-          var aC = DC ? lC.pressCount : lC.releaseCount;
-          aC[CC] = (aC[CC] || 0) + 1;
-          var PC = lC._bindPressCount[CC] || 0;
-          (PC += DC ? 1 : -1) < 0 && (PC = 0);
-          lC._bindPressCount[CC] = PC;
-          var AC = lC.state[CC];
-          if (BC(AC, PC)) {
-            lC.state[CC] = PC > 0;
-            var KC = DC ? lC.down : lC.up;
-            lC.disabled || KC.emit(CC, oC)
+    function Zs(ss, Qs, fs, Ts) {
+      var ws = fs._keyBindmap[ss];
+      ws && (Ls(fs._keyStates[ss], Qs) && (fs._keyStates[ss] = Qs, ws.forEach((ss => {
+        (!fs.filterEvents || fs.filterEvents(Ts, ss)) && function(ss, Qs, fs, Ts) {
+          var ws = Qs ? fs.pressCount : fs.releaseCount;
+          ws[ss] = (ws[ss] || 0) + 1;
+          var Ds = fs._bindPressCount[ss] || 0;
+          (Ds += Qs ? 1 : -1) < 0 && (Ds = 0);
+          fs._bindPressCount[ss] = Ds;
+          var Ks = fs.state[ss];
+          if (Ls(Ks, Ds)) {
+            fs.state[ss] = Ds > 0;
+            var ls = Qs ? fs.down : fs.up;
+            fs.disabled || ls.emit(ss, Ts)
           }
-        }(CC, DC, lC, oC)
-      }))), "button" in oC || (lC.ZN && !oC.defaultPrevented && oC.preventDefault(), lC.stopPropagation && oC.stopPropagation()))
+        }(ss, Qs, fs, Ts)
+      }))), "button" in Ts || (fs.Q_ && !Ts.defaultPrevented && Ts.preventDefault(), fs.stopPropagation && Ts.stopPropagation()))
     }
 
-    function BC(CC, DC) {
-      return CC ? !DC : DC
+    function Ls(ss, Qs) {
+      return ss ? !Qs : Qs
     }
   },
-  38794: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => rC,
-      e: () => yC
+  38711: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => As,
+      g: () => Ms
     });
-    var oC = lC(81),
-      aC = lC(1692),
-      PC = lC(2256),
-      AC = lC(38785),
-      KC = lC(702),
-      LC = lC(1214),
-      vC = lC.n(LC),
-      bC = lC(1431);
-    const cC = [hC()];
+    var Ts = fs(53),
+      ws = fs(1600),
+      Ds = fs(2192),
+      Ks = fs(38707),
+      ls = fs(641),
+      Fs = fs(1165),
+      vs = fs.n(Fs),
+      Us = fs(1357);
+    const Hs = [as()];
 
-    function hC() {
+    function as() {
       return {
         source: null,
         direction: null,
-        hG: null,
+        kY: null,
         timeout: void 0,
         writtenAngle: null
       }
     }
 
-    function kC(CC) {
-      return cC.find((DC => null !== DC.source && DC.source === CC))
+    function Bs(ss) {
+      return Hs.find((Qs => null !== Qs.source && Qs.source === ss))
     }
 
-    function QC(CC) {
-      clearTimeout(CC.timeout), CC.source = null, CC.direction = null, CC.writtenAngle = null, CC.hG && (CC.hG.style.rotate = "")
+    function Os(ss) {
+      clearTimeout(ss.timeout), ss.source = null, ss.direction = null, ss.writtenAngle = null, ss.kY && (ss.kY.style.rotate = "")
     }
-    const rC = (0, oC.memo)((function() {
-      const [, CC] = (0, oC.useReducer)((CC => CC + 1), 0);
-      return (0, aC.h)("damagedByOtherPlayer", (DC => {
+    const As = (0, Ts.memo)((function() {
+      const [, ss] = (0, Ts.useReducer)((ss => ss + 1), 0);
+      return (0, ws.f)("damagedByOtherPlayer", (Qs => {
         let {
-          ro: lC,
-          direction: oC
-        } = DC;
-        const aC = lC || "nonDirectional",
-          PC = function(CC) {
-            var DC;
-            const lC = null !== (DC = kC(CC)) && void 0 !== DC ? DC : cC.find((CC => null === CC.source));
-            if (lC) return lC;
-            const oC = {
+          jT: fs,
+          direction: Ts
+        } = Qs;
+        const ws = fs || "nonDirectional",
+          Ds = function(ss) {
+            var Qs;
+            const fs = null !== (Qs = Bs(ss)) && void 0 !== Qs ? Qs : Hs.find((ss => null === ss.source));
+            if (fs) return fs;
+            const Ts = {
               source: null,
               direction: null,
-              hG: null,
+              kY: null,
               timeout: void 0,
               writtenAngle: null
             };
-            return cC.push(oC), oC
-          }(aC);
-        clearTimeout(PC.timeout), PC.source = aC, PC.direction = oC, PC.timeout = setTimeout((() => {
-          QC(PC), CC()
-        }), 800), CC()
-      })), (0, PC.c)("kill", (DC => {
+            return Hs.push(Ts), Ts
+          }(ws);
+        clearTimeout(Ds.timeout), Ds.source = ws, Ds.direction = Ts, Ds.timeout = setTimeout((() => {
+          Os(Ds), ss()
+        }), 800), ss()
+      })), (0, Ds.b)("kill", (Qs => {
         let {
-          killer: lC,
-          victim: oC
-        } = DC;
-        const aC = lC.local && kC(oC.id);
-        aC && (QC(aC), CC())
-      })), (0, oC.useEffect)((() => {
-        const CC = (0, AC.d)("turnDamageIndicators", yC);
+          killer: fs,
+          victim: Ts
+        } = Qs;
+        const ws = fs.local && Bs(Ts.id);
+        ws && (Os(ws), ss())
+      })), (0, Ts.useEffect)((() => {
+        const ss = (0, Ks.h)("turnDamageIndicators", Ms);
         return () => {
-          CC(), cC.forEach(QC)
+          ss(), Hs.forEach(Os)
         }
-      }), []), (0, bC.jsx)("div", {
+      }), []), (0, Us.jsx)("div", {
         className: "DirectionalDamage",
-        children: cC.map(((CC, DC) => (0, bC.jsx)("div", {
-          ref: DC => {
-            CC.hG = DC
+        children: Hs.map(((ss, Qs) => (0, Us.jsx)("div", {
+          ref: Qs => {
+            ss.kY = Qs
           },
-          className: vC()("DamageIndicator", {
-            DamageIndicatorFullCircle: (0, KC.O)(CC.direction),
-            DamageIndicatorIdle: null === CC.source
+          className: vs()("DamageIndicator", {
+            DamageIndicatorFullCircle: (0, ls.O)(ss.direction),
+            DamageIndicatorIdle: null === ss.source
           })
-        }, DC)))
+        }, Qs)))
       })
     }));
 
-    function yC(CC) {
-      for (const DC of cC) {
-        if (null === DC.source || (0, KC.O)(DC.direction)) continue;
-        const lC = DC.direction - CC;
-        lC !== DC.writtenAngle && (DC.writtenAngle = lC, DC.hG.style.rotate = `${lC}rad`)
+    function Ms(ss) {
+      for (const Qs of Hs) {
+        if (null === Qs.source || (0, ls.O)(Qs.direction)) continue;
+        const fs = Qs.direction - ss;
+        fs !== Qs.writtenAngle && (Qs.writtenAngle = fs, Qs.kY.style.rotate = `${fs}rad`)
       }
     }
   },
-  38802: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => BC,
-      g: () => jC
+  38718: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ls,
+      e: () => hs
     });
-    var oC = lC(81),
-      aC = lC(22),
-      PC = lC(38785),
-      AC = lC(38804),
-      KC = lC(38529),
-      LC = lC(38660),
-      vC = lC(2215),
-      bC = lC(2256),
-      cC = lC(1431);
-    const hC = 20 * Math.PI / 180,
-      kC = new Map,
-      QC = 25 * Math.PI / 180,
-      rC = Array.from({
+    var Ts = fs(53),
+      ws = fs(20),
+      Ds = fs(38707),
+      Ks = fs(38725),
+      ls = fs(38487),
+      Fs = fs(38600),
+      vs = fs(2147),
+      Us = fs(2192),
+      Hs = fs(1357);
+    const as = 20 * Math.PI / 180,
+      Bs = new Map,
+      Os = 25 * Math.PI / 180,
+      As = Array.from({
         length: 6
       }, (() => ({
         kind: null,
         direction: 0,
         shownAt: 0,
-        hG: null,
+        kY: null,
         fade: null,
         timeout: void 0,
         writtenAngle: null,
         away: !1
       })));
-    let yC = null,
-      iC = null,
-      XC = [];
-    const RC = 2;
+    let Ms = null,
+      ys = null,
+      es = [];
+    const ns = 2;
 
-    function EC(CC) {
-      const DC = "combat" === CC.kind || "explosion" === CC.kind,
-        lC = null !== iC && null !== CC.writtenAngle && function(CC, DC, lC, oC) {
-          const aC = DC.width / 3.8,
-            PC = (oC ? .7 : .35) * aC + 1,
-            AC = (oC ? .175 : .1) * aC + 1,
-            KC = DC.width / 2 - AC,
-            LC = Math.sin(CC),
-            vC = Math.cos(CC),
-            bC = DC.left + DC.width / 2 + LC * KC,
-            cC = DC.top + DC.height / 2 - vC * KC,
-            hC = Math.abs(vC) * PC + Math.abs(LC) * AC,
-            kC = Math.abs(LC) * PC + Math.abs(vC) * AC;
-          return lC.some((CC => bC + hC > CC.left - RC && bC - hC < CC.right + RC && cC + kC > CC.top - RC && cC - kC < CC.bottom + RC))
-        }(CC.writtenAngle, iC, XC, DC);
-      lC !== CC.away && CC.hG && (CC.away = lC, CC.hG.classList.toggle("SoundCueAway", lC))
+    function Ns(ss) {
+      const Qs = "combat" === ss.kind || "explosion" === ss.kind,
+        fs = null !== ys && null !== ss.writtenAngle && function(ss, Qs, fs, Ts) {
+          const ws = Qs.width / 3.8,
+            Ds = (Ts ? .7 : .35) * ws + 1,
+            Ks = (Ts ? .175 : .1) * ws + 1,
+            ls = Qs.width / 2 - Ks,
+            Fs = Math.sin(ss),
+            vs = Math.cos(ss),
+            Us = Qs.left + Qs.width / 2 + Fs * ls,
+            Hs = Qs.top + Qs.height / 2 - vs * ls,
+            as = Math.abs(vs) * Ds + Math.abs(Fs) * Ks,
+            Bs = Math.abs(Fs) * Ds + Math.abs(vs) * Ks;
+          return fs.some((ss => Us + as > ss.left - ns && Us - as < ss.right + ns && Hs + Bs > ss.top - ns && Hs - Bs < ss.bottom + ns))
+        }(ss.writtenAngle, ys, es, Qs);
+      fs !== ss.away && ss.kY && (ss.away = fs, ss.kY.classList.toggle("SoundCueAway", fs))
     }
-    let xC = 0;
+    let cs = 0;
 
-    function nC(CC) {
-      var DC;
-      clearTimeout(CC.timeout), null === (DC = CC.fade) || void 0 === DC || DC.cancel(), CC.fade = null, CC.kind = null, CC.writtenAngle = null, CC.away = !1, CC.hG && (CC.hG.className = "SoundCue SoundCueIdle", CC.hG.style.rotate = "")
+    function Gs(ss) {
+      var Qs;
+      clearTimeout(ss.timeout), null === (Qs = ss.fade) || void 0 === Qs || Qs.cancel(), ss.fade = null, ss.kind = null, ss.writtenAngle = null, ss.away = !1, ss.kY && (ss.kY.className = "SoundCue SoundCueIdle", ss.kY.style.rotate = "")
     }
 
-    function wC(CC, DC) {
-      var lC, oC, aC;
-      const PC = performance.now();
-      if (Math.abs((0, AC.y)(xC, DC)) < hC || PC - (null !== (lC = kC.get(CC)) && void 0 !== lC ? lC : -1 / 0) < 250) return;
-      kC.set(CC, PC), null === (oC = yC) || void 0 === oC || oC();
-      const KC = function(CC, DC) {
-          const lC = rC.find((lC => lC.kind === CC && Math.abs((0, AC.y)(lC.direction, DC)) < QC));
-          if (lC) return lC;
-          return rC.find((CC => null === CC.kind)) || rC.reduce(((CC, DC) => DC.shownAt < CC.shownAt ? DC : CC))
-        }(CC, DC),
-        LC = KC.hG;
-      LC && (clearTimeout(KC.timeout), null === (aC = KC.fade) || void 0 === aC || aC.cancel(), KC.kind = CC, KC.direction = DC, KC.shownAt = PC, LC.className = `SoundCue SoundCue-${CC}`, KC.away = !1, uC(KC, xC), EC(KC), KC.fade = LC.animate([{
+    function Cs(ss, Qs) {
+      var fs, Ts, ws;
+      const Ds = performance.now();
+      if (Math.abs((0, Ks.C)(cs, Qs)) < as || Ds - (null !== (fs = Bs.get(ss)) && void 0 !== fs ? fs : -1 / 0) < 250) return;
+      Bs.set(ss, Ds), null === (Ts = Ms) || void 0 === Ts || Ts();
+      const ls = function(ss, Qs) {
+          const fs = As.find((fs => fs.kind === ss && Math.abs((0, Ks.C)(fs.direction, Qs)) < Os));
+          if (fs) return fs;
+          return As.find((ss => null === ss.kind)) || As.reduce(((ss, Qs) => Qs.shownAt < ss.shownAt ? Qs : ss))
+        }(ss, Qs),
+        Fs = ls.kY;
+      Fs && (clearTimeout(ls.timeout), null === (ws = ls.fade) || void 0 === ws || ws.cancel(), ls.kind = ss, ls.direction = Qs, ls.shownAt = Ds, Fs.className = `SoundCue SoundCue-${ss}`, ls.away = !1, ks(ls, cs), Ns(ls), ls.fade = Fs.animate([{
         opacity: 1
       }, {
         opacity: 1,
@@ -406,219 +406,219 @@ export const modules = {
       }], {
         duration: 1200,
         fill: "forwards"
-      }), KC.timeout = setTimeout((() => {
-        nC(KC)
+      }), ls.timeout = setTimeout((() => {
+        Gs(ls)
       }), 1200))
     }
 
-    function uC(CC, DC) {
-      const lC = CC.direction - DC;
-      lC !== CC.writtenAngle && CC.hG && (CC.writtenAngle = lC, CC.hG.style.rotate = `${lC}rad`, EC(CC))
+    function ks(ss, Qs) {
+      const fs = ss.direction - Qs;
+      fs !== ss.writtenAngle && ss.kY && (ss.writtenAngle = fs, ss.kY.style.rotate = `${fs}rad`, Ns(ss))
     }
 
-    function jC(CC) {
-      xC = CC;
-      for (const DC of rC) null !== DC.kind && uC(DC, CC)
+    function hs(ss) {
+      cs = ss;
+      for (const Qs of As) null !== Qs.kind && ks(Qs, ss)
     }
-    const SC = (0, oC.memo)((function() {
-        const CC = (0, oC.useRef)(null);
-        return (0, oC.useEffect)((() => {
-          const DC = CC.current,
-            lC = () => {
+    const Zs = (0, Ts.memo)((function() {
+        const ss = (0, Ts.useRef)(null);
+        return (0, Ts.useEffect)((() => {
+          const Qs = ss.current,
+            fs = () => {
               const {
-                anywhere: CC,
-                boxes: lC
-              } = (0, LC.d)();
-              DC.classList.toggle("SoundDirectionsHidden", CC), iC = DC.getBoundingClientRect(), XC = lC;
-              for (const DC of rC) EC(DC)
+                anywhere: ss,
+                boxes: fs
+              } = (0, Fs.c)();
+              Qs.classList.toggle("SoundDirectionsHidden", ss), ys = Qs.getBoundingClientRect(), es = fs;
+              for (const Qs of As) Ns(Qs)
             };
-          let oC = 0;
-          const aC = () => {
-            cancelAnimationFrame(oC), oC = requestAnimationFrame((() => {
-              oC = requestAnimationFrame(lC)
+          let Ts = 0;
+          const ws = () => {
+            cancelAnimationFrame(Ts), Ts = requestAnimationFrame((() => {
+              Ts = requestAnimationFrame(fs)
             }))
           };
-          lC(), yC = lC, window.addEventListener("resize", aC);
-          const PC = (0, LC.h)(lC),
-            AC = new ResizeObserver(lC);
-          return AC.observe(DC), () => {
-            AC.disconnect(), PC(), window.removeEventListener("resize", aC), cancelAnimationFrame(oC), yC = null, iC = null, XC = []
+          fs(), Ms = fs, window.addEventListener("resize", ws);
+          const Ds = (0, Fs.e)(fs),
+            Ks = new ResizeObserver(fs);
+          return Ks.observe(Qs), () => {
+            Ks.disconnect(), Ds(), window.removeEventListener("resize", ws), cancelAnimationFrame(Ts), Ms = null, ys = null, es = []
           }
-        }), []), (0, oC.useEffect)((() => {
-          const CC = (0, PC.d)("turnSoundCues", jC),
-            DC = (0, KC.b)(wC);
+        }), []), (0, Ts.useEffect)((() => {
+          const ss = (0, Ds.h)("turnSoundCues", hs),
+            Qs = (0, ls.d)(Cs);
           return () => {
-            DC(), CC(), rC.forEach(nC), kC.clear()
+            Qs(), ss(), As.forEach(Gs), Bs.clear()
           }
-        }), []), (0, cC.jsx)("div", {
-          ref: CC,
+        }), []), (0, Hs.jsx)("div", {
+          ref: ss,
           className: "SoundDirections",
-          children: rC.map(((CC, DC) => (0, cC.jsx)("div", {
-            ref: DC => {
-              CC.hG = DC
+          children: As.map(((ss, Qs) => (0, Hs.jsx)("div", {
+            ref: Qs => {
+              ss.kY = Qs
             },
             className: "SoundCue SoundCueIdle"
-          }, DC)))
+          }, Qs)))
         })
       })),
-      BC = (0, oC.memo)((function() {
+      Ls = (0, Ts.memo)((function() {
         const {
-          clientEscMenuOptions: CC
-        } = (0, aC.n)(["clientEscMenuOptions"]);
-        return CC.showSoundDirections ? (0, cC.jsxs)(cC.Fragment, {
-          children: [(0, cC.jsx)(SC, {}), (0, cC.jsx)(sC, {})]
+          clientEscMenuOptions: ss
+        } = (0, ws.o)(["clientEscMenuOptions"]);
+        return ss.showSoundDirections ? (0, Hs.jsxs)(Hs.Fragment, {
+          children: [(0, Hs.jsx)(Zs, {}), (0, Hs.jsx)(ds, {})]
         }) : null
       })),
-      sC = (0, oC.memo)((function() {
-        const [CC, DC] = (0, oC.useState)((() => {
-          var CC;
-          return null === (CC = vC.gameBridge.latest("localPlayerAlive")) || void 0 === CC || CC
+      ds = (0, Ts.memo)((function() {
+        const [ss, Qs] = (0, Ts.useState)((() => {
+          var ss;
+          return null === (ss = vs.gameBridge.latest("localPlayerAlive")) || void 0 === ss || ss
         }));
-        return (0, bC.c)("localPlayerAliveSet", DC), (0, LC.f)(!CC), null
+        return (0, Us.b)("localPlayerAliveSet", Qs), (0, Fs.d)(!ss), null
       }))
   },
-  38660: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => LC,
-      f: () => KC,
-      h: () => vC
+  38600: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Fs,
+      d: () => ls,
+      e: () => vs
     });
-    var oC = lC(81);
-    const aC = new Set,
-      PC = new Set;
+    var Ts = fs(53);
+    const ws = new Set,
+      Ds = new Set;
 
-    function AC() {
-      for (const CC of PC) CC()
+    function Ks() {
+      for (const ss of Ds) ss()
     }
 
-    function KC(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      (0, oC.useEffect)((() => CC ? function() {
-        const CC = {
+    function ls(ss) {
+      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      (0, Ts.useEffect)((() => ss ? function() {
+        const ss = {
           element: arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null
         };
-        return aC.add(CC), AC(), () => {
-          aC.delete(CC) && AC()
+        return ws.add(ss), Ks(), () => {
+          ws.delete(ss) && Ks()
         }
-      }(DC) : void 0), [CC, DC]), (0, oC.useEffect)((() => {
-        CC && AC()
-      }), [CC, lC])
+      }(Qs) : void 0), [ss, Qs]), (0, Ts.useEffect)((() => {
+        ss && Ks()
+      }), [ss, fs])
     }
 
-    function LC() {
-      const CC = [];
+    function Fs() {
+      const ss = [];
       for (const {
-          element: lC
+          element: fs
         }
-        of aC) {
-        var DC;
-        if (null === lC) return {
+        of ws) {
+        var Qs;
+        if (null === fs) return {
           anywhere: !0,
           boxes: []
         };
-        const oC = null === (DC = lC.current) || void 0 === DC ? void 0 : DC.getBoundingClientRect();
-        oC && oC.width > 0 && CC.push(oC)
+        const Ts = null === (Qs = fs.current) || void 0 === Qs ? void 0 : Qs.getBoundingClientRect();
+        Ts && Ts.width > 0 && ss.push(Ts)
       }
       return {
         anywhere: !1,
-        boxes: CC
+        boxes: ss
       }
     }
 
-    function vC(CC) {
-      return PC.add(CC), () => {
-        PC.delete(CC)
+    function vs(ss) {
+      return Ds.add(ss), () => {
+        Ds.delete(ss)
       }
     }
   },
-  38638: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => aC,
-      g: () => PC
+  38584: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => ws,
+      f: () => Ds
     });
-    let oC = !1;
+    let Ts = !1;
 
-    function aC() {
-      return oC
+    function ws() {
+      return Ts
     }
 
-    function PC(CC) {
-      return oC !== CC && (oC = CC, !0)
+    function Ds(ss) {
+      return Ts !== ss && (Ts = ss, !0)
     }
   },
-  43177: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      startPadGameplay: () => xC
+  43062: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      startPadGameplay: () => cs
     });
-    lC(43067);
-    var oC = lC(43072),
-      aC = lC(2656),
-      PC = lC(22),
-      AC = lC(41175),
-      KC = lC(2536),
-      LC = lC(41202),
-      vC = lC(29),
-      bC = lC(2551),
-      cC = lC(40506),
-      hC = lC(10238),
-      kC = lC(43075);
-    const QC = {
+    fs(42941);
+    var Ts = fs(42946),
+      ws = fs(2536),
+      Ds = fs(20),
+      Ks = fs(41138),
+      ls = fs(2421),
+      Fs = fs(41169),
+      vs = fs(28),
+      Us = fs(2438),
+      Hs = fs(40442),
+      as = fs(10239),
+      Bs = fs(42951);
+    const Os = {
       yawRadPerSec: 0,
       pitchRadPerSec: 0
     };
-    var rC = lC(43097),
-      yC = lC(10216),
-      iC = lC(41204);
-    const XC = CC => CC.padSneakToggled || !!PC.e.get("clientEscMenuOptions").crouchIsToggle && CC.crouchToggled,
-      RC = () => {
-        const CC = (() => {
-          const CC = (0, hC.b)();
-          let DC = QC;
-          const lC = new kC.e;
-          let oC = !1,
-            aC = 0;
-          const PC = () => {
-            const lC = performance.now(),
-              PC = 0 === aC ? 0 : lC - aC;
-            if (aC = lC, !oC) return CC.discardPending(), null;
-            const AC = (0, kC.l)(DC, PC),
-              KC = CC.drainLookDelta(),
-              LC = (0, cC.e)();
+    var As = fs(42969),
+      Ms = fs(10214),
+      ys = fs(41177);
+    const es = ss => ss.padSneakToggled || !!Ds.d.get("clientEscMenuOptions").crouchIsToggle && ss.crouchToggled,
+      ns = () => {
+        const ss = (() => {
+          const ss = (0, as.b)();
+          let Qs = Os;
+          const fs = new Bs.e;
+          let Ts = !1,
+            ws = 0;
+          const Ds = () => {
+            const fs = performance.now(),
+              Ds = 0 === ws ? 0 : fs - ws;
+            if (ws = fs, !Ts) return ss.discardPending(), null;
+            const Ks = (0, Bs.r)(Qs, Ds),
+              ls = ss.drainLookDelta(),
+              Fs = (0, Hs.h)();
             return {
-              mJ: (AC.mJ + KC.mJ) * LC,
-              GJ: (AC.GJ + KC.GJ) * LC
+              Qq: (Ks.Qq + ls.Qq) * Fs,
+              wq: (Ks.wq + ls.wq) * Fs
             }
           };
           return {
-            update: (CC, aC, AC, KC) => {
-              CC.camera.M_ !== PC && (CC.camera.M_ = PC), oC = !0, DC = (0, kC.n)(lC, aC, AC, KC, performance.now())
+            update: (ss, ws, Ks, ls) => {
+              ss.camera.o5 !== Ds && (ss.camera.o5 = Ds), Ts = !0, Qs = (0, Bs.v)(fs, ws, Ks, ls, performance.now())
             },
             release: () => {
-              oC = !1, DC = QC, lC.reset()
+              Ts = !1, Qs = Os, fs.reset()
             },
-            uninstall: CC => {
-              CC.camera.M_ === PC && (CC.camera.M_ = null)
+            uninstall: ss => {
+              ss.camera.o5 === Ds && (ss.camera.o5 = null)
             }
           }
         })();
         return {
-          update: (DC, lC, oC) => {
-            CC.update((0, bC.e)(), DC, lC, oC)
+          update: (Qs, fs, Ts) => {
+            ss.update((0, Us.h)(), Qs, fs, Ts)
           },
-          release: CC.release,
+          release: ss.release,
           uninstall: () => {
-            const DC = (0, bC.e)();
-            DC && CC.uninstall(DC)
+            const Qs = (0, Us.h)();
+            Qs && ss.uninstall(Qs)
           }
         }
       };
-    var EC = lC(43089);
-    lC(39772), lC(10130);
-    lC(10139).c;
-    const xC = () => {
-      const CC = (0, EC.b)((() => {
-          const CC = {
+    var Ns = fs(42963);
+    fs(39700), fs(10104);
+    fs(10123).c;
+    const cs = () => {
+      const ss = (0, Ns.b)((() => {
+          const ss = {
             x: 0,
             y: 0,
             magnitude: 0,
@@ -630,25 +630,25 @@ export const modules = {
             sprintHeld: !1
           };
           return {
-            bodies: () => (0, AC.d)(),
-            look: RC(),
-            move: (DC, lC) => {
-              const oC = (0, bC.e)(),
-                aC = oC.iZ.UoC();
-              if (CC.x = DC.x, CC.y = DC.y, CC.magnitude = DC.magnitude, CC.headingOffset = DC.headingOffset, CC.jumpHeld = DC.jumpHeld, DC.jumpPressed && (CC.jumpPressedSinceTick = !0), CC.running = DC.running, CC.sprintHeld = DC.sprintHeld, lC) {
-                const DC = (0, rC.f)({
-                  ...lC,
-                  descending: oC.iZ.qlC(oC.GV).shouldIgnoreCrouchingSpeedReduction(),
-                  canCrouch: !!oC.vx.canCrouch,
-                  toggled: XC(aC)
+            bodies: () => (0, Ks.b)(),
+            look: ns(),
+            move: (Qs, fs) => {
+              const Ts = (0, Us.h)(),
+                ws = Ts.YC.STs();
+              if (ss.x = Qs.x, ss.y = Qs.y, ss.magnitude = Qs.magnitude, ss.headingOffset = Qs.headingOffset, ss.jumpHeld = Qs.jumpHeld, Qs.jumpPressed && (ss.jumpPressedSinceTick = !0), ss.running = Qs.running, ss.sprintHeld = Qs.sprintHeld, fs) {
+                const Qs = (0, As.g)({
+                  ...fs,
+                  descending: Ts.YC.fTs(Ts.qm).shouldIgnoreCrouchingSpeedReduction(),
+                  canCrouch: !!Ts.aG.canCrouch,
+                  toggled: es(ws)
                 });
-                CC.crouchHeld = DC.crouchHeld, aC.padSneakToggled = DC.toggled, aC.crouchToggled = !1, (0, yC.d)(DC.toggled)
+                ss.crouchHeld = Qs.crouchHeld, ws.padSneakToggled = Qs.toggled, ws.crouchToggled = !1, (0, Ms.f)(Qs.toggled)
               }
-              aC.gamepad = CC
+              ws.gamepad = ss
             },
             stopMoving: () => {
-              var DC;
-              Object.assign(CC, {
+              var Qs;
+              Object.assign(ss, {
                 x: 0,
                 y: 0,
                 magnitude: 0,
@@ -659,182 +659,182 @@ export const modules = {
                 running: !1,
                 sprintHeld: !1
               });
-              const lC = null === (DC = (0, bC.e)()) || void 0 === DC ? void 0 : DC.iZ.UoC();
-              (null === lC || void 0 === lC ? void 0 : lC.gamepad) === CC && (lC.gamepad = null)
+              const fs = null === (Qs = (0, Us.h)()) || void 0 === Qs ? void 0 : Qs.YC.STs();
+              (null === fs || void 0 === fs ? void 0 : fs.gamepad) === ss && (fs.gamepad = null)
             },
             uninstall: () => {},
-            deviceChanged: CC => {
-              const DC = (0, bC.e)(),
-                lC = null === DC || void 0 === DC ? void 0 : DC.iZ.UoC();
-              "touch" === CC ? ((0, yC.d)(!1), null !== lC && void 0 !== lC && lC.padSneakToggled && (lC.padSneakToggled = !1, lC.isTouchscreen && !lC.gamepad && DC.iZ.ooC(DC.GV).setCrouching(!!DC.vx.canCrouch && lC.touchCrouch))) : "gamepad" === CC && lC && (0, yC.d)(XC(lC))
+            deviceChanged: ss => {
+              const Qs = (0, Us.h)(),
+                fs = null === Qs || void 0 === Qs ? void 0 : Qs.YC.STs();
+              "touch" === ss ? ((0, Ms.f)(!1), null !== fs && void 0 !== fs && fs.padSneakToggled && (fs.padSneakToggled = !1, fs.isTouchscreen && !fs.gamepad && Qs.YC.GTs(Qs.qm).setCrouching(!!Qs.aG.canCrouch && fs.touchCrouch))) : "gamepad" === ss && fs && (0, Ms.f)(es(fs))
             },
             hasPlayer: () => {
-              var CC;
-              return !(null === (CC = (0, bC.e)()) || void 0 === CC || !CC.GV)
+              var ss;
+              return !(null === (ss = (0, Us.h)()) || void 0 === ss || !ss.qm)
             },
             isPlayerDead: () => {
-              var CC;
-              const DC = (0, bC.e)();
-              return !1 === (null === (CC = DC.iZ.woC(DC.GV)) || void 0 === CC ? void 0 : CC.isAlive)
+              var ss;
+              const Qs = (0, Us.h)();
+              return !1 === (null === (ss = Qs.YC.gTs(Qs.qm)) || void 0 === ss ? void 0 : ss.isAlive)
             },
             isReplayMode: () => {
-              var CC, DC;
-              return !(null === (CC = (0, bC.d)()) || void 0 === CC || null === (DC = CC.client) || void 0 === DC || !DC.isReplayMode())
+              var ss, Qs;
+              return !(null === (ss = (0, Us.e)()) || void 0 === ss || null === (Qs = ss.client) || void 0 === Qs || !Qs.isReplayMode())
             },
             isFreeCameraOn: () => {
-              var CC, DC, lC;
-              return !(null === (CC = (0, bC.d)()) || void 0 === CC || null === (DC = CC.client) || void 0 === DC || null === (lC = DC.freeCameraController) || void 0 === lC || !lC.isEnabled())
+              var ss, Qs, fs;
+              return !(null === (ss = (0, Us.e)()) || void 0 === ss || null === (Qs = ss.client) || void 0 === Qs || null === (fs = Qs.freeCameraController) || void 0 === fs || !fs.isEnabled())
             },
-            targetsBlock: () => !!(0, bC.e)().KlC,
+            targetsBlock: () => !!(0, Us.h)().Cfs,
             selectedSlotEmpty: () => {
-              var CC;
-              const DC = (0, bC.e)();
-              return !(null !== (CC = DC.iZ.PoC(DC.GV)) && void 0 !== CC && CC.getItemAtSelectedSlot())
+              var ss;
+              const Qs = (0, Us.h)();
+              return !(null !== (ss = Qs.YC.CTs(Qs.qm)) && void 0 !== ss && ss.getItemAtSelectedSlot())
             },
             pickBlockAllowed: () => {
-              const CC = (0, bC.e)().vx;
-              return !!CC.creative && !!CC.canPickBlocks
+              const ss = (0, Us.h)().aG;
+              return !!ss.creative && !!ss.canPickBlocks
             },
-            zoomAllowed: () => !!(0, bC.e)().vx.canUseZoomKey,
-            scrollHotbar: CC => {
-              vC.h.zb("ScrollInventorySlot", CC)
+            zoomAllowed: () => !!(0, Us.h)().aG.canUseZoomKey,
+            scrollHotbar: ss => {
+              vs.k.oU("ScrollInventorySlot", ss)
             },
-            hasFullInventory: () => (0, LC.e)((0, bC.e)()),
-            hasLobbyTab: () => (0, iC.d)((0, bC.e)().vx),
+            hasFullInventory: () => (0, Fs.b)((0, Us.h)()),
+            hasLobbyTab: () => (0, ys.c)((0, Us.h)().aG),
             contextActionInputs: () => {
-              var CC, DC, lC, oC;
-              const aC = (0, bC.e)();
+              var ss, Qs, fs, Ts;
+              const ws = (0, Us.h)();
               return {
-                holdingGun: !(null === (CC = aC.iZ.uoC(aC.GV)) || void 0 === CC || null === (DC = CC.qB) || void 0 === DC || !DC.isGun()),
-                customButtons: null !== (lC = aC.vx.customButtons) && void 0 !== lC ? lC : null,
-                touchscreenActionButton: null !== (oC = aC.vx.touchscreenActionButton) && void 0 !== oC ? oC : null
+                holdingGun: !(null === (ss = ws.YC.bTs(ws.qm)) || void 0 === ss || null === (Qs = ss.uC) || void 0 === Qs || !Qs.isGun()),
+                customButtons: null !== (fs = ws.aG.customButtons) && void 0 !== fs ? fs : null,
+                touchscreenActionButton: null !== (Ts = ws.aG.touchscreenActionButton) && void 0 !== Ts ? Ts : null
               }
             },
-            pressTouchButton: CC => {
-              (0, KC.sendColyMessage)(aC.ek, CC)
+            pressTouchButton: ss => {
+              (0, ls.sendColyMessage)(ws.Xj, ss)
             }
           }
         })()),
-        DC = (0, oC.c)(),
-        lC = null,
-        PC = null;
+        Qs = (0, Ts.c)(),
+        fs = null,
+        Ds = null;
       return () => {
-        CC(), DC(), null === lC || void 0 === lC || lC(), null === PC || void 0 === PC || PC()
+        ss(), Qs(), null === fs || void 0 === fs || fs(), null === Ds || void 0 === Ds || Ds()
       }
     }
   },
-  38804: (CC, DC, lC) => {
-    lC.d(DC, {
-      B: () => bC,
-      c: () => oC,
-      f: () => kC,
-      i: () => hC,
-      j: () => AC,
-      m: () => rC,
-      n: () => cC,
-      o: () => LC,
-      s: () => yC,
-      v: () => vC,
-      y: () => KC
+  38725: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      C: () => ls,
+      E: () => Us,
+      c: () => Ts,
+      f: () => Bs,
+      h: () => as,
+      l: () => Ks,
+      p: () => As,
+      q: () => Hs,
+      s: () => Fs,
+      v: () => Ms,
+      z: () => vs
     });
-    const oC = Math.PI / 2 - .001,
-      aC = 2 * Math.PI,
-      PC = 1e-9;
+    const Ts = Math.PI / 2 - .001,
+      ws = 2 * Math.PI,
+      Ds = 1e-9;
 
-    function AC(CC, DC) {
-      DC.heading = CC.heading, DC.pitch = CC.pitch
+    function Ks(ss, Qs) {
+      Qs.heading = ss.heading, Qs.pitch = ss.pitch
     }
 
-    function KC(CC, DC) {
-      const lC = DC - CC;
-      return lC - aC * Math.floor((lC + Math.PI) / aC)
+    function ls(ss, Qs) {
+      const fs = Qs - ss;
+      return fs - ws * Math.floor((fs + Math.PI) / ws)
     }
 
-    function LC(CC, DC, lC) {
-      return CC + KC(CC, DC) * lC
+    function Fs(ss, Qs, fs) {
+      return ss + ls(ss, Qs) * fs
     }
 
-    function vC(CC) {
-      if (!Number.isFinite(CC)) return CC;
-      const DC = CC - aC * Math.floor(CC / aC);
-      return DC < aC ? DC : 0
+    function vs(ss) {
+      if (!Number.isFinite(ss)) return ss;
+      const Qs = ss - ws * Math.floor(ss / ws);
+      return Qs < ws ? Qs : 0
     }
 
-    function bC(CC, DC) {
-      return CC + KC(CC, DC)
+    function Us(ss, Qs) {
+      return ss + ls(ss, Qs)
     }
 
-    function cC(CC) {
-      return CC < .5 ? 4 * CC * CC * CC : 1 - (-2 * CC + 2) ** 3 / 2
+    function Hs(ss) {
+      return ss < .5 ? 4 * ss * ss * ss : 1 - (-2 * ss + 2) ** 3 / 2
     }
 
-    function hC(CC) {
-      return Math.max(-oC, Math.min(oC, CC))
+    function as(ss) {
+      return Math.max(-Ts, Math.min(Ts, ss))
     }
 
-    function kC(CC, DC, lC) {
-      const oC = Math.cos(DC);
-      return lC[0] = oC * Math.sin(CC), lC[1] = -Math.sin(DC), lC[2] = oC * Math.cos(CC), lC
+    function Bs(ss, Qs, fs) {
+      const Ts = Math.cos(Qs);
+      return fs[0] = Ts * Math.sin(ss), fs[1] = -Math.sin(Qs), fs[2] = Ts * Math.cos(ss), fs
     }
 
-    function QC(CC, DC, lC, oC) {
-      const aC = Math.sqrt(CC * CC + lC * lC);
-      return aC < PC && Math.abs(DC) < PC || (aC >= PC && (oC.heading = Math.atan2(CC, lC)), oC.pitch = hC(Math.atan2(-DC, aC) + 0)), oC
+    function Os(ss, Qs, fs, Ts) {
+      const ws = Math.sqrt(ss * ss + fs * fs);
+      return ws < Ds && Math.abs(Qs) < Ds || (ws >= Ds && (Ts.heading = Math.atan2(ss, fs)), Ts.pitch = as(Math.atan2(-Qs, ws) + 0)), Ts
     }
 
-    function rC(CC, DC) {
-      return QC(CC[0], CC[1], CC[2], DC)
+    function As(ss, Qs) {
+      return Os(ss[0], ss[1], ss[2], Qs)
     }
 
-    function yC(CC, DC, lC) {
-      return QC(DC[0] - CC[0], DC[1] - CC[1], DC[2] - CC[2], lC)
+    function Ms(ss, Qs, fs) {
+      return Os(Qs[0] - ss[0], Qs[1] - ss[1], Qs[2] - ss[2], fs)
     }
   },
-  38636: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => LC
+  38575: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Fs
     });
-    var oC = lC(368),
-      aC = lC(22),
-      PC = lC(38638),
-      AC = lC(1885),
-      KC = lC(2282);
+    var Ts = fs(340),
+      ws = fs(20),
+      Ds = fs(38584),
+      Ks = fs(1794),
+      ls = fs(2207);
 
-    function LC(CC, DC) {
-      var lC, LC, vC;
-      if (!aC.e.get("isKeydownEnabled") || CC.repeat) return;
-      const bC = CC.code;
-      "Escape" === CC.key ? (0, AC.f)(CC) : null !== (lC = KC.x.OpenSettings) && void 0 !== lC && lC.includes(bC) ? (0, AC.G)(CC, oC.n.SETTINGS) : null !== (LC = KC.x.OpenCharacterCustomization) && void 0 !== LC && LC.includes(bC) ? (0, PC.d)() || (0, AC.G)(CC, oC.n.CUSTOMISATION, DC()) : null !== (vC = KC.x.ShowDebugOverlay) && void 0 !== vC && vC.includes(bC) && aC.e.set({
-        showDebugOverlay: !aC.e.get("showDebugOverlay")
+    function Fs(ss, Qs) {
+      var fs, Fs, vs;
+      if (!ws.d.get("isKeydownEnabled") || ss.repeat) return;
+      const Us = ss.code;
+      "Escape" === ss.key ? (0, Ks.f)(ss) : null !== (fs = ls.s.OpenSettings) && void 0 !== fs && fs.includes(Us) ? (0, Ks.A)(ss, Ts.p.SETTINGS) : null !== (Fs = ls.s.OpenCharacterCustomization) && void 0 !== Fs && Fs.includes(Us) ? (0, Ds.c)() || (0, Ks.A)(ss, Ts.p.CUSTOMISATION, Qs()) : null !== (vs = ls.s.ShowDebugOverlay) && void 0 !== vs && vs.includes(Us) && ws.d.set({
+        showDebugOverlay: !ws.d.get("showDebugOverlay")
       })
     }
   },
-  41104: (CC, DC, lC) => {
-    function oC(CC, DC, lC, oC, aC) {
-      var PC = {};
-      return Object.keys(oC).forEach((function(CC) {
-        PC[CC] = oC[CC]
-      })), PC.enumerable = !!PC.enumerable, PC.configurable = !!PC.configurable, ("value" in PC || PC.initializer) && (PC.writable = !0), PC = lC.slice().reverse().reduce((function(lC, oC) {
-        return oC(CC, DC, lC) || lC
-      }), PC), aC && void 0 !== PC.initializer && (PC.value = PC.initializer ? PC.initializer.call(aC) : void 0, PC.initializer = void 0), void 0 === PC.initializer && (Object.defineProperty(CC, DC, PC), PC = null), PC
+  41063: (ss, Qs, fs) => {
+    function Ts(ss, Qs, fs, Ts, ws) {
+      var Ds = {};
+      return Object.keys(Ts).forEach((function(ss) {
+        Ds[ss] = Ts[ss]
+      })), Ds.enumerable = !!Ds.enumerable, Ds.configurable = !!Ds.configurable, ("value" in Ds || Ds.initializer) && (Ds.writable = !0), Ds = fs.slice().reverse().reduce((function(fs, Ts) {
+        return Ts(ss, Qs, fs) || fs
+      }), Ds), ws && void 0 !== Ds.initializer && (Ds.value = Ds.initializer ? Ds.initializer.call(ws) : void 0, Ds.initializer = void 0), void 0 === Ds.initializer && (Object.defineProperty(ss, Qs, Ds), Ds = null), Ds
     }
-    lC.d(DC, {
-      d: () => oC
+    fs.d(Qs, {
+      d: () => Ts
     })
   },
-  41098: (CC, DC, lC) => {
-    function oC(CC, DC, lC, oC) {
-      lC && Object.defineProperty(CC, DC, {
-        enumerable: lC.enumerable,
-        configurable: lC.configurable,
-        writable: lC.writable,
-        value: lC.initializer ? lC.initializer.call(oC) : void 0
+  41054: (ss, Qs, fs) => {
+    function Ts(ss, Qs, fs, Ts) {
+      fs && Object.defineProperty(ss, Qs, {
+        enumerable: fs.enumerable,
+        configurable: fs.configurable,
+        writable: fs.writable,
+        value: fs.initializer ? fs.initializer.call(Ts) : void 0
       })
     }
-    lC.d(DC, {
-      c: () => oC
+    fs.d(Qs, {
+      c: () => Ts
     })
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

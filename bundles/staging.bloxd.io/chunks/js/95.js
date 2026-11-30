@@ -1,272 +1,272 @@
 export const id = 95;
 export const ids = [95, 111];
 export const modules = {
-    5967: (CC, DC, lC) => {
-      lC.d(DC, {
-        b: () => yC,
-        d: () => iC
+    5958: (ss, Qs, fs) => {
+      fs.d(Qs, {
+        c: () => Ms,
+        f: () => ys
       });
-      var oC = lC(1214),
-        aC = lC.n(oC),
-        PC = lC(81),
-        AC = lC(1312),
-        KC = lC(5973),
-        LC = lC(2186),
-        vC = lC(3564),
-        bC = lC(5975),
-        cC = lC(1431);
-      const hC = new WeakMap;
-      let kC = 0;
+      var Ts = fs(1165),
+        ws = fs.n(Ts),
+        Ds = fs(53),
+        Ks = fs(1260),
+        ls = fs(5967),
+        Fs = fs(2118),
+        vs = fs(3519),
+        Us = fs(5969),
+        Hs = fs(1357);
+      const as = new WeakMap;
+      let Bs = 0;
 
-      function QC(CC) {
-        let DC = hC.get(CC);
-        return void 0 === DC && (DC = kC++, hC.set(CC, DC)), DC
+      function Os(ss) {
+        let Qs = as.get(ss);
+        return void 0 === Qs && (Qs = Bs++, as.set(ss, Qs)), Qs
       }
 
-      function rC(CC) {
+      function As(ss) {
         let {
-          piece: DC
-        } = CC;
-        return "space" === DC.kind ? (0, cC.jsx)(cC.Fragment, {
-          children: DC.text
-        }) : (0, cC.jsx)("span", {
+          piece: Qs
+        } = ss;
+        return "space" === Qs.kind ? (0, Hs.jsx)(Hs.Fragment, {
+          children: Qs.text
+        }) : (0, Hs.jsx)("span", {
           className: "DialogueWord",
           style: {
-            "--word-delay": `${DC.delayMs}ms`
+            "--word-delay": `${Qs.delayMs}ms`
           },
-          children: (0, cC.jsx)(KC.c, {
-            text: "icon" === DC.kind ? `[[${DC.icon}]]` : DC.text
+          children: (0, Hs.jsx)(ls.d, {
+            text: "icon" === Qs.kind ? `[[${Qs.icon}]]` : Qs.text
           })
         })
       }
 
-      function yC(CC) {
+      function Ms(ss) {
         let {
-          display: DC
-        } = CC;
+          display: Qs
+        } = ss;
         const {
-          selectedLanguage: lC
-        } = (0, AC.E)(), oC = (0, PC.useMemo)((() => (0, bC.c)((0, bC.g)(DC).plan.pieces)), [DC, lC.code]);
-        return (0, cC.jsxs)("div", {
-          className: aC()("Dialogue", {
-            DialogueAnimateIn: !1 !== DC.animateIn
+          selectedLanguage: fs
+        } = (0, Ks.D)(), Ts = (0, Ds.useMemo)((() => (0, Us.e)((0, Us.g)(Qs).plan.pieces)), [Qs, fs.code]);
+        return (0, Hs.jsxs)("div", {
+          className: ws()("Dialogue", {
+            DialogueAnimateIn: !1 !== Qs.animateIn
           }),
-          children: [DC.speakerName && (0, cC.jsx)(LC.b, {
-            text: DC.speakerName,
+          children: [Qs.speakerName && (0, Hs.jsx)(Fs.e, {
+            text: Qs.speakerName,
             className: "DialogueSpeaker"
-          }), (0, cC.jsx)("p", {
+          }), (0, Hs.jsx)("p", {
             className: "DialogueLine",
-            children: oC.map(((CC, DC) => 1 === CC.length && "space" === CC[0].kind ? CC[0].text : (0, cC.jsx)("span", {
+            children: Ts.map(((ss, Qs) => 1 === ss.length && "space" === ss[0].kind ? ss[0].text : (0, Hs.jsx)("span", {
               className: "DialogueGlue",
-              children: CC.map(((CC, DC) => (0, cC.jsx)(rC, {
-                piece: CC
-              }, DC)))
-            }, DC)))
+              children: ss.map(((ss, Qs) => (0, Hs.jsx)(As, {
+                piece: ss
+              }, Qs)))
+            }, Qs)))
           })]
         })
       }
-      const iC = (0, PC.memo)((function() {
-        const CC = (0, vC.h)("dialogue");
-        return (0, cC.jsx)("div", {
+      const ys = (0, Ds.memo)((function() {
+        const ss = (0, vs.i)("dialogue");
+        return (0, Hs.jsx)("div", {
           className: "DialogueAnchor",
           "data-camera-keeper": "",
           role: "status",
           "aria-live": "polite",
           "aria-atomic": "true",
-          children: CC && (0, cC.jsx)(yC, {
-            display: CC
-          }, QC(CC))
+          children: ss && (0, Hs.jsx)(Ms, {
+            display: ss
+          }, Os(ss))
         })
       }))
     },
-    5838: (CC, DC, lC) => {
-        lC.r(DC), lC.d(DC, {
-          default: () => DA
+    5838: (ss, Qs, fs) => {
+        fs.r(Qs), fs.d(Qs, {
+          default: () => wK
         });
-        var oC = lC(81),
-          aC = lC(1214),
-          PC = lC.n(aC),
-          AC = lC(1765),
-          KC = lC(1767),
-          LC = lC(22),
-          vC = lC(100),
-          bC = lC(5845),
-          cC = lC(5862),
-          hC = lC(5865),
-          kC = lC(5376),
-          QC = lC(1431);
-        const rC = "/textures/docs/icons";
+        var Ts = fs(53),
+          ws = fs(1165),
+          Ds = fs.n(ws),
+          Ks = fs(1678),
+          ls = fs(1685),
+          Fs = fs(20),
+          vs = fs(73),
+          Us = fs(5845),
+          Hs = fs(5859),
+          as = fs(5863),
+          Bs = fs(5364),
+          Os = fs(1357);
+        const As = "/textures/docs/icons";
 
-        function yC(CC) {
+        function Ms(ss) {
           let {
-            name: DC,
-            isTinted: lC,
-            className: oC,
-            style: aC
-          } = CC;
-          const AC = `${rC}/${DC}.png`;
-          return lC ? (0, QC.jsxs)("span", {
-            className: PC()("DocsPixelIcon", "Tinted", oC),
+            name: Qs,
+            isTinted: fs,
+            className: Ts,
+            style: ws
+          } = ss;
+          const Ks = `${As}/${Qs}.png`;
+          return fs ? (0, Os.jsxs)("span", {
+            className: Ds()("DocsPixelIcon", "Tinted", Ts),
             "aria-hidden": "true",
-            style: aC,
-            children: [(0, QC.jsx)("span", {
+            style: ws,
+            children: [(0, Os.jsx)("span", {
               className: "DocsPixelIconTint",
               style: {
-                maskImage: `url("${AC}")`,
-                WebkitMaskImage: `url("${AC}")`
+                maskImage: `url("${Ks}")`,
+                WebkitMaskImage: `url("${Ks}")`
               }
-            }), (0, QC.jsx)("img", {
-              src: AC,
+            }), (0, Os.jsx)("img", {
+              src: Ks,
               alt: ""
             })]
-          }) : (0, QC.jsx)("img", {
-            className: PC()("DocsPixelIcon", oC),
-            src: AC,
+          }) : (0, Os.jsx)("img", {
+            className: Ds()("DocsPixelIcon", Ts),
+            src: Ks,
             alt: "",
             "aria-hidden": "true",
-            style: aC
+            style: ws
           })
         }
-        const iC = 1500;
+        const ys = 1500;
 
-        function XC() {
-          const [CC, DC] = (0, oC.useState)(null);
-          (0, oC.useEffect)((() => {
-            if (null === CC) return;
-            const lC = setTimeout((() => {
-              DC(null)
-            }), iC);
+        function es() {
+          const [ss, Qs] = (0, Ts.useState)(null);
+          (0, Ts.useEffect)((() => {
+            if (null === ss) return;
+            const fs = setTimeout((() => {
+              Qs(null)
+            }), ys);
             return () => {
-              clearTimeout(lC)
+              clearTimeout(fs)
             }
-          }), [CC]);
-          return [CC, CC => {
-            (0, kC.b)(CC).then((() => {
-              DC({
-                text: CC,
+          }), [ss]);
+          return [ss, ss => {
+            (0, Bs.d)(ss).then((() => {
+              Qs({
+                text: ss,
                 failed: !1
               })
-            }), (lC => {
-              console.error("Could not copy to the clipboard", lC), DC({
-                text: CC,
+            }), (fs => {
+              console.error("Could not copy to the clipboard", fs), Qs({
+                text: ss,
                 failed: !0
               })
             }))
           }]
         }
 
-        function RC(CC) {
+        function ns(ss) {
           let {
-            text: DC,
-            label: lC,
-            className: oC
-          } = CC;
-          const [aC, AC] = XC(), KC = !1 === (null === aC || void 0 === aC ? void 0 : aC.failed);
-          return (0, QC.jsxs)("button", {
+            text: Qs,
+            label: fs,
+            className: Ts
+          } = ss;
+          const [ws, Ks] = es(), ls = !1 === (null === ws || void 0 === ws ? void 0 : ws.failed);
+          return (0, Os.jsxs)("button", {
             type: "button",
-            className: PC()("DocsCopyButton", oC, {
-              Copied: KC
+            className: Ds()("DocsCopyButton", Ts, {
+              Copied: ls
             }),
             title: "Copy to clipboard",
-            "aria-label": lC ? void 0 : `Copy ${DC}`,
-            onClick: CC => {
-              CC.stopPropagation(), AC(DC)
+            "aria-label": fs ? void 0 : `Copy ${Qs}`,
+            onClick: ss => {
+              ss.stopPropagation(), Ks(Qs)
             },
-            children: [(0, QC.jsx)(yC, {
-              name: KC ? "check" : "copy"
-            }), lC && (0, QC.jsx)("span", {
-              children: KC ? "Copied" : null !== aC && void 0 !== aC && aC.failed ? "Copy failed" : lC
+            children: [(0, Os.jsx)(Ms, {
+              name: ls ? "check" : "copy"
+            }), fs && (0, Os.jsx)("span", {
+              children: ls ? "Copied" : null !== ws && void 0 !== ws && ws.failed ? "Copy failed" : fs
             })]
           })
         }
-        bC.d.registerLanguage("javascript", cC.d), bC.d.registerLanguage("typescript", hC.d);
-        const EC = {
+        Us.c.registerLanguage("javascript", Hs.e), Us.c.registerLanguage("typescript", as.c);
+        const Ns = {
             js: "javascript",
             ts: "typescript",
             javascript: "javascript",
             typescript: "typescript"
           },
-          xC = {
+          cs = {
             javascript: "JavaScript",
             typescript: "TypeScript"
           },
-          nC = 24;
+          Gs = 24;
 
-        function wC(CC) {
+        function Cs(ss) {
           let {
-            code: DC,
-            lang: lC,
-            compact: aC = !1
-          } = CC;
-          const AC = (0, oC.useMemo)((() => function(CC, DC) {
-              const lC = EC[DC];
-              return lC ? bC.d.highlight(CC, {
-                language: lC
-              }).value : CC.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
-            }(DC, lC)), [DC, lC]),
-            KC = DC.split("\n").length,
-            LC = !aC && KC > nC + 6,
-            [vC, cC] = (0, oC.useState)(!1),
-            hC = EC[lC];
-          return (0, QC.jsxs)("div", {
-            className: PC()("DocsCodeBlock", {
-              Compact: aC,
-              Collapsed: LC && !vC
+            code: Qs,
+            lang: fs,
+            compact: ws = !1
+          } = ss;
+          const Ks = (0, Ts.useMemo)((() => function(ss, Qs) {
+              const fs = Ns[Qs];
+              return fs ? Us.c.highlight(ss, {
+                language: fs
+              }).value : ss.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+            }(Qs, fs)), [Qs, fs]),
+            ls = Qs.split("\n").length,
+            Fs = !ws && ls > Gs + 6,
+            [vs, Hs] = (0, Ts.useState)(!1),
+            as = Ns[fs];
+          return (0, Os.jsxs)("div", {
+            className: Ds()("DocsCodeBlock", {
+              Compact: ws,
+              Collapsed: Fs && !vs
             }),
-            children: [!aC && (0, QC.jsxs)("div", {
+            children: [!ws && (0, Os.jsxs)("div", {
               className: "DocsCodeBlockHeader",
-              children: [(0, QC.jsx)("span", {
+              children: [(0, Os.jsx)("span", {
                 className: "DocsCodeBlockLanguage",
-                children: hC ? xC[hC] : "Text"
-              }), (0, QC.jsx)(RC, {
-                text: DC,
+                children: as ? cs[as] : "Text"
+              }), (0, Os.jsx)(ns, {
+                text: Qs,
                 label: "Copy"
               })]
-            }), (0, QC.jsx)("pre", {
-              children: (0, QC.jsx)("code", {
+            }), (0, Os.jsx)("pre", {
+              children: (0, Os.jsx)("code", {
                 className: "hljs",
                 dangerouslySetInnerHTML: {
-                  __html: AC
+                  __html: Ks
                 }
               })
-            }), LC && (0, QC.jsxs)("button", {
+            }), Fs && (0, Os.jsxs)("button", {
               type: "button",
               className: "DocsCodeBlockExpand",
-              "aria-expanded": vC,
+              "aria-expanded": vs,
               onClick: () => {
-                cC(!vC)
+                Hs(!vs)
               },
-              children: [(0, QC.jsx)(yC, {
-                name: vC ? "chevron-up" : "chevron-down"
-              }), vC ? "Show less" : `Show all ${KC} lines`]
+              children: [(0, Os.jsx)(Ms, {
+                name: vs ? "chevron-up" : "chevron-down"
+              }), vs ? "Show less" : `Show all ${ls} lines`]
             })]
           })
         }
-        var uC = lC(5872);
-        var jC = lC(5878);
-        const SC = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
+        var ks = fs(5867);
+        var hs = fs(5871);
+        const Zs = /^(?:export\s+)?(?:declare\s+)?(?:type|interface|enum|const enum)\s+([A-Za-z_$][\w$]*)/;
 
-        function BC(CC) {
-          const DC = new Map;
-          let lC, oC = [],
-            aC = !1;
-          const PC = () => {
-            lC && DC.set(lC.name, lC.lines.join("\n").trimEnd())
+        function Ls(ss) {
+          const Qs = new Map;
+          let fs, Ts = [],
+            ws = !1;
+          const Ds = () => {
+            fs && Qs.set(fs.name, fs.lines.join("\n").trimEnd())
           };
-          for (const AC of CC.split("\n")) {
-            const CC = AC.match(SC);
-            aC || AC.startsWith("/*") ? (aC || (PC(), lC = void 0), oC.push(AC), aC = !AC.includes("*/")) : CC ? (PC(), lC = {
-              name: CC[1],
-              lines: [...oC, AC]
-            }, oC = []) : lC && (AC.startsWith(" ") || AC.startsWith("\t") || /^[}\])|]/.test(AC)) ? lC.lines.push(AC) : lC && "" !== AC.trim() && (PC(), lC = void 0)
+          for (const Ks of ss.split("\n")) {
+            const ss = Ks.match(Zs);
+            ws || Ks.startsWith("/*") ? (ws || (Ds(), fs = void 0), Ts.push(Ks), ws = !Ks.includes("*/")) : ss ? (Ds(), fs = {
+              name: ss[1],
+              lines: [...Ts, Ks]
+            }, Ts = []) : fs && (Ks.startsWith(" ") || Ks.startsWith("\t") || /^[}\])|]/.test(Ks)) ? fs.lines.push(Ks) : fs && "" !== Ks.trim() && (Ds(), fs = void 0)
           }
-          return PC(), DC
+          return Ds(), Qs
         }
 
-        function sC(CC) {
-          return "methods" === CC || "callbacks" === CC || "settings" === CC
+        function ds(ss) {
+          return "methods" === ss || "callbacks" === ss || "settings" === ss
         }
-        const ZC = {
+        const ts = {
             readme: {
               icon: "code-block",
               summary: "Code blocks, boards and World Code, and the globals your code can use.",
@@ -302,25 +302,25 @@ export const modules = {
               icon: "player",
               summary: "Per-player options such as speed, health and camera.",
               layout: "settings",
-              setterSnippet: (CC, DC) => `api.setClientOption(playerId, "${CC}", ${DC})`
+              setterSnippet: (ss, Qs) => `api.setClientOption(playerId, "${ss}", ${Qs})`
             },
             entitySettings: {
               icon: "eye",
               summary: "How one player sees and interacts with another entity.",
               layout: "settings",
-              setterSnippet: (CC, DC) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${CC}", ${DC})`
+              setterSnippet: (ss, Qs) => `api.setOtherEntitySetting(playerId, targetedEntityId, "${ss}", ${Qs})`
             },
             mobSettings: {
               icon: "mob",
               summary: "Health, movement, combat and AI settings for mobs.",
               layout: "settings",
-              setterSnippet: (CC, DC) => `api.setMobSetting(mobId, "${CC}", ${DC})`
+              setterSnippet: (ss, Qs) => `api.setMobSetting(mobId, "${ss}", ${Qs})`
             },
             vehicleSettings: {
               icon: "car",
               summary: "Movement, physics and camera settings for vehicles.",
               layout: "settings",
-              setterSnippet: (CC, DC) => `api.setVehicleSetting(vehicleId, "${CC}", ${DC})`
+              setterSnippet: (ss, Qs) => `api.setVehicleSetting(vehicleId, "${ss}", ${Qs})`
             },
             meshEntities: {
               icon: "mesh",
@@ -377,7 +377,7 @@ export const modules = {
               gallery: "items"
             }
           },
-          UC = {
+          rs = {
             Variations: {
               icon: "layers",
               summary: "Alternate versions of a custom game, and matchmaking players between them."
@@ -404,20 +404,20 @@ export const modules = {
             }
           };
 
-        function TC(CC) {
-          return CC.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
+        function us(ss) {
+          return ss.replace(/([a-z])([A-Z])/g, "$1-$2").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "")
         }
 
-        function dC(CC) {
-          let DC = !1;
-          return CC.split("\n").map((CC => (CC.startsWith("```") && (DC = !DC), !DC && /^#{3,} /.test(CC) ? CC.slice(1) : CC))).join("\n")
+        function Is(ss) {
+          let Qs = !1;
+          return ss.split("\n").map((ss => (ss.startsWith("```") && (Qs = !Qs), !Qs && /^#{3,} /.test(ss) ? ss.slice(1) : ss))).join("\n")
         }
 
-        function MC(CC) {
-          return "readme" === CC ? "getting-started" : TC(CC)
+        function ps(ss) {
+          return "readme" === ss ? "getting-started" : us(ss)
         }
-        const IC = "## Glossary of Referenced Types";
-        const eC = [{
+        const xs = "## Glossary of Referenced Types";
+        const qs = [{
             id: "welcome",
             slug: "",
             title: "Welcome",
@@ -425,28 +425,28 @@ export const modules = {
             summary: "Run JavaScript in Bloxd, from a single block to a whole custom game.",
             layout: "article",
             markdown: "# Welcome to the Bloxd Code API\n\nWrite JavaScript that runs inside Bloxd: make a block launch players into the sky, give your world its own shop, or build a whole custom game with rounds, teams and a winner.\n\n## New to coding in Bloxd?\n\nStart with [Getting started](#readme), which explains code blocks, boards and World Code, and where each one runs. Then copy something from [Snippets](#snippets) into a code block and change it to see what happens.\n\n## Building a game\n\n[Callbacks](#callbacks) let your World Code react to players joining, chatting, breaking blocks and more. The [How-Tos](#howTo) walk through bigger features step by step, from plugins to a complete team game.\n\n## Looking something up\n\nThe [API Reference](#apiReference) lists every method on `api`. Settings for players, entities, mobs and vehicles each have their own page, and the Assets pages list every block, item, sound, particle, icon and skin name you can use. Press Ctrl K, or \u2318 K on a Mac, to search all of it.\n\n## What's new\n\nThe [Changelog](#changelog) lists what has changed in the Code API, newest first.\n\n## Get help\n\nAsk questions, report problems and suggest features on [our Discord](https://discord.gg/playbloxd)."
-          }, ...jC.d.flatMap((CC => {
-            const DC = {
-              id: CC.id,
-              slug: MC(CC.id),
-              title: CC.title,
-              markdown: CC.content,
-              ...ZC[CC.id]
+          }, ...hs.b.flatMap((ss => {
+            const Qs = {
+              id: ss.id,
+              slug: ps(ss.id),
+              title: ss.title,
+              markdown: ss.content,
+              ...ts[ss.id]
             };
-            if ("readme" === CC.id) return function(CC) {
-              const DC = CC.markdown.indexOf(IC),
-                lC = CC.markdown.indexOf("\n```", DC),
-                oC = CC.markdown.indexOf("\n```", lC + 1);
-              if (-1 === DC || -1 === lC || -1 === oC) throw new Error(`Getting started has no "${IC}" section with a code block`);
-              const aC = CC.markdown.slice(DC + 31, lC).trim(),
-                PC = [...BC(CC.markdown.slice(CC.markdown.indexOf("\n", lC + 1) + 1, oC))].map((CC => {
-                  let [DC, lC] = CC;
-                  return `## ${DC}\n\n\`\`\`ts\n${lC}\n\`\`\`\n`
+            if ("readme" === ss.id) return function(ss) {
+              const Qs = ss.markdown.indexOf(xs),
+                fs = ss.markdown.indexOf("\n```", Qs),
+                Ts = ss.markdown.indexOf("\n```", fs + 1);
+              if (-1 === Qs || -1 === fs || -1 === Ts) throw new Error(`Getting started has no "${xs}" section with a code block`);
+              const ws = ss.markdown.slice(Qs + 31, fs).trim(),
+                Ds = [...Ls(ss.markdown.slice(ss.markdown.indexOf("\n", fs + 1) + 1, Ts))].map((ss => {
+                  let [Qs, fs] = ss;
+                  return `## ${Qs}\n\n\`\`\`ts\n${fs}\n\`\`\`\n`
                 })),
-                AC = CC.markdown.slice(CC.markdown.indexOf("\n", oC + 1) + 1);
+                Ks = ss.markdown.slice(ss.markdown.indexOf("\n", Ts + 1) + 1);
               return [{
-                ...CC,
-                markdown: `${CC.markdown.slice(0,DC)}${AC}`
+                ...ss,
+                markdown: `${ss.markdown.slice(0,Qs)}${Ks}`
               }, {
                 id: "types",
                 slug: "types",
@@ -454,57 +454,57 @@ export const modules = {
                 icon: "tag",
                 summary: "The types the API Reference's parameters and return values refer to.",
                 layout: "article",
-                markdown: `# Types\n\n${aC}\n\n${PC.join("\n")}`
+                markdown: `# Types\n\n${ws}\n\n${Ds.join("\n")}`
               }]
-            }(DC);
-            if ("howTo" === CC.id) {
+            }(Qs);
+            if ("howTo" === ss.id) {
               const {
-                parent: CC,
-                guides: lC
-              } = function(CC) {
-                const [DC, ...lC] = CC.markdown.split(/^(?=## )/m), oC = [DC], aC = [];
-                for (const AC of lC) {
-                  var PC;
-                  const DC = AC.indexOf("\n"),
-                    lC = AC.slice(3, DC).trim(),
-                    KC = AC.slice(DC + 1);
-                  if (!KC.includes("```")) {
-                    oC.push(AC);
+                parent: ss,
+                guides: fs
+              } = function(ss) {
+                const [Qs, ...fs] = ss.markdown.split(/^(?=## )/m), Ts = [Qs], ws = [];
+                for (const Ks of fs) {
+                  var Ds;
+                  const Qs = Ks.indexOf("\n"),
+                    fs = Ks.slice(3, Qs).trim(),
+                    ls = Ks.slice(Qs + 1);
+                  if (!ls.includes("```")) {
+                    Ts.push(Ks);
                     continue
                   }
-                  const LC = null !== (PC = UC[lC]) && void 0 !== PC ? PC : {
+                  const Fs = null !== (Ds = rs[fs]) && void 0 !== Ds ? Ds : {
                     icon: "lightbulb",
-                    summary: `How to use ${lC.toLowerCase()} in World Code.`
+                    summary: `How to use ${fs.toLowerCase()} in World Code.`
                   };
-                  aC.push({
-                    id: `${CC.id}${lC.split(/[^A-Za-z0-9]+/).map((CC=>CC.charAt(0).toUpperCase()+CC.slice(1))).join("")}`,
-                    slug: `${CC.slug}-${TC(lC)}`,
-                    title: lC,
+                  ws.push({
+                    id: `${ss.id}${fs.split(/[^A-Za-z0-9]+/).map((ss=>ss.charAt(0).toUpperCase()+ss.slice(1))).join("")}`,
+                    slug: `${ss.slug}-${us(fs)}`,
+                    title: fs,
                     layout: "article",
-                    sourceAnchor: (0, uC.v)(lC),
-                    markdown: `# ${lC}\n\n${dC(KC)}`,
-                    ...LC
+                    sourceAnchor: (0, ks.w)(fs),
+                    markdown: `# ${fs}\n\n${Is(ls)}`,
+                    ...Fs
                   })
                 }
                 return {
                   parent: {
-                    ...CC,
-                    markdown: oC.join(""),
-                    childPageIds: aC.map((CC => CC.id))
+                    ...ss,
+                    markdown: Ts.join(""),
+                    childPageIds: ws.map((ss => ss.id))
                   },
-                  guides: aC
+                  guides: ws
                 }
-              }(DC);
-              return [CC, ...lC]
+              }(Qs);
+              return [ss, ...fs]
             }
-            return [DC]
+            return [Qs]
           }))],
-          qC = [{
+          ms = [{
             title: "Get started",
             pageIds: ["welcome", "readme", "snippets", "changelog"]
           }, {
             title: "How-Tos",
-            pageIds: ["howTo", ...eC.filter((CC => void 0 !== CC.sourceAnchor)).map((CC => CC.id))]
+            pageIds: ["howTo", ...qs.filter((ss => void 0 !== ss.sourceAnchor)).map((ss => ss.id))]
           }, {
             title: "Reference",
             pageIds: ["apiReference", "callbacks", "clientOptions", "types"]
@@ -519,42 +519,42 @@ export const modules = {
             pageIds: ["particles", "sounds", "icons", "skins", "blockNames", "itemNames"]
           }];
 
-        function tC(CC) {
-          return eC.find((DC => DC.id === CC))
+        function is(ss) {
+          return qs.find((Qs => Qs.id === ss))
         }
-        const FC = new Map;
+        const Vs = new Map;
 
-        function JC(CC) {
-          let DC = FC.get(CC.id);
-          return DC || (DC = (0, uC.A)(CC.markdown, "changelog" === CC.layout ? 3 : 2), FC.set(CC.id, DC)), DC
-        }
-
-        function OC(CC, DC) {
-          return JC(CC).sections.some((CC => CC.heading.anchor === DC || CC.blocks.some((CC => "heading" === CC.kind && CC.anchor === DC))))
+        function Es(ss) {
+          let Qs = Vs.get(ss.id);
+          return Qs || (Qs = (0, ks.z)(ss.markdown, "changelog" === ss.layout ? 3 : 2), Vs.set(ss.id, Qs)), Qs
         }
 
-        function VC(CC) {
-          const [DC, ...lC] = CC.replace(/^#/, "").split("-"), oC = eC.find((CC => CC.id === DC));
-          if (!oC) return null;
-          const aC = lC.length > 0 ? (0, uC.v)(lC.join("-")) : "";
-          for (const AC of null !== (PC = oC.childPageIds) && void 0 !== PC ? PC : []) {
-            var PC;
-            const CC = tC(AC);
-            if (CC.sourceAnchor === aC) return {
-              page: CC,
+        function zs(ss, Qs) {
+          return Es(ss).sections.some((ss => ss.heading.anchor === Qs || ss.blocks.some((ss => "heading" === ss.kind && ss.anchor === Qs))))
+        }
+
+        function Ys(ss) {
+          const [Qs, ...fs] = ss.replace(/^#/, "").split("-"), Ts = qs.find((ss => ss.id === Qs));
+          if (!Ts) return null;
+          const ws = fs.length > 0 ? (0, ks.w)(fs.join("-")) : "";
+          for (const Ks of null !== (Ds = Ts.childPageIds) && void 0 !== Ds ? Ds : []) {
+            var Ds;
+            const ss = is(Ks);
+            if (ss.sourceAnchor === ws) return {
+              page: ss,
               anchor: ""
             };
-            if (OC(CC, aC)) return {
-              page: CC,
-              anchor: aC
+            if (zs(ss, ws)) return {
+              page: ss,
+              anchor: ws
             }
           }
           return {
-            page: oC,
-            anchor: aC
+            page: Ts,
+            anchor: ws
           }
         }
-        const HC = {
+        const gs = {
           Examples: {
             pageId: "snippets",
             anchor: ""
@@ -569,182 +569,182 @@ export const modules = {
           }
         };
 
-        function WC(CC, DC) {
-          let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-          const oC = DC.slug ? `${CC}/${DC.slug}` : CC;
-          return lC ? `${oC}#${lC}` : oC
+        function bs(ss, Qs) {
+          let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+          const Ts = Qs.slug ? `${ss}/${Qs.slug}` : ss;
+          return fs ? `${Ts}#${fs}` : Ts
         }
-        var mC = lC(5894);
-        const fC = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
-          GC = new Set(["GameApi", "Console", "_TypeOf"]),
-          gC = 4;
+        var Ws = fs(5888);
+        const Xs = /^export\s+(?:declare\s+)?(?:type|interface|enum|const enum|class)\s+([A-Za-z_$][\w$]*)/,
+          Rs = new Set(["GameApi", "Console", "_TypeOf"]),
+          Ps = 4;
 
-        function zC(CC) {
-          let DC = CC.length;
-          for (; DC > 0 && "" === CC[DC - 1].trim();) DC--;
-          return CC.slice(0, DC)
+        function os(ss) {
+          let Qs = ss.length;
+          for (; Qs > 0 && "" === ss[Qs - 1].trim();) Qs--;
+          return ss.slice(0, Qs)
         }
 
-        function YC(CC) {
-          var DC;
-          const lC = zC(CC);
-          if (null === (DC = lC.at(-1)) || void 0 === DC || !DC.trimEnd().endsWith("*/")) return {
-            lines: lC,
+        function Ss(ss) {
+          var Qs;
+          const fs = os(ss);
+          if (null === (Qs = fs.at(-1)) || void 0 === Qs || !Qs.trimEnd().endsWith("*/")) return {
+            lines: fs,
             doc: ""
           };
-          const oC = lC.findLastIndex((CC => CC.startsWith("/**")));
-          return -1 === oC ? {
-            lines: lC,
+          const Ts = fs.findLastIndex((ss => ss.startsWith("/**")));
+          return -1 === Ts ? {
+            lines: fs,
             doc: ""
           } : {
-            lines: zC(lC.slice(0, oC)),
-            doc: lC.slice(oC).join("\n")
+            lines: os(fs.slice(0, Ts)),
+            doc: fs.slice(Ts).join("\n")
           }
         }
 
-        function NC(CC) {
-          var DC;
-          const lC = CC.split("\n"),
-            oC = lC.flatMap(((CC, DC) => fC.test(CC) ? [DC] : []));
-          let aC = YC(lC.slice(0, null !== (DC = oC[0]) && void 0 !== DC ? DC : lC.length)).doc;
-          return oC.map(((CC, DC) => {
-            var PC;
-            const AC = YC(lC.slice(CC, null !== (PC = oC[DC + 1]) && void 0 !== PC ? PC : lC.length)),
-              KC = {
-                name: lC[CC].match(fC)[1],
-                doc: aC,
-                lines: AC.lines
+        function sQ(ss) {
+          var Qs;
+          const fs = ss.split("\n"),
+            Ts = fs.flatMap(((ss, Qs) => Xs.test(ss) ? [Qs] : []));
+          let ws = Ss(fs.slice(0, null !== (Qs = Ts[0]) && void 0 !== Qs ? Qs : fs.length)).doc;
+          return Ts.map(((ss, Qs) => {
+            var Ds;
+            const Ks = Ss(fs.slice(ss, null !== (Ds = Ts[Qs + 1]) && void 0 !== Ds ? Ds : fs.length)),
+              ls = {
+                name: fs[ss].match(Xs)[1],
+                doc: ws,
+                lines: Ks.lines
               };
-            return aC = AC.doc, KC
+            return ws = Ks.doc, ls
           }))
         }
 
-        function pC(CC) {
-          var DC;
-          const lC = CC.match(/^readonly \[([\s\S]*)\]$/);
-          return lC ? null !== (DC = lC[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== DC ? DC : [] : null
+        function QQ(ss) {
+          var Qs;
+          const fs = ss.match(/^readonly \[([\s\S]*)\]$/);
+          return fs ? null !== (Qs = fs[1].match(/"(?:[^"\\]|\\.)*"/g)) && void 0 !== Qs ? Qs : [] : null
         }
 
-        function CD(CC) {
-          if (!CC.startsWith("{") || !CC.endsWith("}")) return null;
-          const DC = {
+        function fQ(ss) {
+          if (!ss.startsWith("{") || !ss.endsWith("}")) return null;
+          const Qs = {
               keys: [],
               values: []
             },
-            lC = CC => {
-              const lC = CC.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
-              lC && (DC.keys.push(lC[1].startsWith('"') ? lC[1] : `"${lC[1]}"`), DC.values.push(lC[2].trim()))
+            fs = ss => {
+              const fs = ss.trim().match(/^(?:readonly\s+)?("[^"]*"|[\w$]+)\??:\s*([\s\S]*)$/);
+              fs && (Qs.keys.push(fs[1].startsWith('"') ? fs[1] : `"${fs[1]}"`), Qs.values.push(fs[2].trim()))
             };
-          let oC = 0,
-            aC = "";
-          for (const PC of CC.slice(1, -1)) "{[(".includes(PC) ? oC++ : "}])".includes(PC) && oC--, ";" === PC && 0 === oC ? (lC(aC), aC = "") : aC += PC;
-          return lC(aC), DC
+          let Ts = 0,
+            ws = "";
+          for (const Ds of ss.slice(1, -1)) "{[(".includes(Ds) ? Ts++ : "}])".includes(Ds) && Ts--, ";" === Ds && 0 === Ts ? (fs(ws), ws = "") : ws += Ds;
+          return fs(ws), Qs
         }
 
-        function DD(CC) {
-          return CC.length > gC ? `\n\t| ${CC.join("\n\t| ")}` : CC.join(" | ")
+        function TQ(ss) {
+          return ss.length > Ps ? `\n\t| ${ss.join("\n\t| ")}` : ss.join(" | ")
         }
 
-        function lD(CC, DC) {
-          const lC = function(CC, DC) {
-            return CC.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((CC, lC) => {
-              var oC;
-              const aC = null === (oC = DC.get(lC)) || void 0 === oC ? void 0 : oC.object;
-              return aC ? DD(aC.values) : CC
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((CC, lC) => {
-              var oC, aC;
-              const PC = null === (oC = DC.get(lC)) || void 0 === oC || null === (aC = oC.object) || void 0 === aC ? void 0 : aC.values.map(pC);
-              return null !== PC && void 0 !== PC && PC.every((CC => null !== CC)) ? DD([...new Set(PC.flat())]) : CC
-            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((CC, lC) => {
-              var oC;
-              const aC = null === (oC = DC.get(lC)) || void 0 === oC ? void 0 : oC.members;
-              return aC ? DD(aC) : CC
-            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((CC, lC) => {
-              var oC;
-              const aC = null === (oC = DC.get(lC)) || void 0 === oC ? void 0 : oC.object;
-              return aC ? DD(aC.keys) : CC
-            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((CC, lC) => {
-              var oC, aC;
-              return null !== (oC = null === (aC = DC.get(lC)) || void 0 === aC ? void 0 : aC.text) && void 0 !== oC ? oC : CC
+        function wQ(ss, Qs) {
+          const fs = function(ss, Qs) {
+            return ss.replace(/\(_TypeOf\["([\w$]+)"\]\)\[keyof _TypeOf\["\1"\]\]/g, ((ss, fs) => {
+              var Ts;
+              const ws = null === (Ts = Qs.get(fs)) || void 0 === Ts ? void 0 : Ts.object;
+              return ws ? TQ(ws.values) : ss
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[[A-Za-z_$][\w$]*\]\[number\]/g, ((ss, fs) => {
+              var Ts, ws;
+              const Ds = null === (Ts = Qs.get(fs)) || void 0 === Ts || null === (ws = Ts.object) || void 0 === ws ? void 0 : ws.values.map(QQ);
+              return null !== Ds && void 0 !== Ds && Ds.every((ss => null !== ss)) ? TQ([...new Set(Ds.flat())]) : ss
+            })).replace(/\(_TypeOf\["([\w$]+)"\]\)\[number\]/g, ((ss, fs) => {
+              var Ts;
+              const ws = null === (Ts = Qs.get(fs)) || void 0 === Ts ? void 0 : Ts.members;
+              return ws ? TQ(ws) : ss
+            })).replace(/keyof _TypeOf\["([\w$]+)"\]/g, ((ss, fs) => {
+              var Ts;
+              const ws = null === (Ts = Qs.get(fs)) || void 0 === Ts ? void 0 : Ts.object;
+              return ws ? TQ(ws.keys) : ss
+            })).replace(/_TypeOf\["([\w$]+)"\]/g, ((ss, fs) => {
+              var Ts, ws;
+              return null !== (Ts = null === (ws = Qs.get(fs)) || void 0 === ws ? void 0 : ws.text) && void 0 !== Ts ? Ts : ss
             }))
-          }(CC.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), DC);
-          return [CC.doc, lC].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
+          }(ss.lines.join("\n").replace(/^export\s+(?:declare\s+)?/, ""), Qs);
+          return [ss.doc, fs].filter(Boolean).join("\n").replace(/\\(`|\$\{)/g, "$1").replace(/ +\n/g, "\n")
         }
 
-        function oD(CC) {
-          const DC = NC(CC),
-            lC = function(CC) {
-              const DC = new Map,
-                lC = CC.find((CC => "_TypeOf" === CC.name));
-              let oC = null;
-              const aC = () => {
-                if (oC) {
-                  const CC = oC.lines.join("\n");
-                  DC.set(oC.name, {
-                    text: CC,
-                    members: pC(CC),
-                    object: CD(CC)
+        function DQ(ss) {
+          const Qs = sQ(ss),
+            fs = function(ss) {
+              const Qs = new Map,
+                fs = ss.find((ss => "_TypeOf" === ss.name));
+              let Ts = null;
+              const ws = () => {
+                if (Ts) {
+                  const ss = Ts.lines.join("\n");
+                  Qs.set(Ts.name, {
+                    text: ss,
+                    members: QQ(ss),
+                    object: fQ(ss)
                   })
                 }
               };
-              for (const PC of lC.lines.slice(1, -1)) {
-                const CC = PC.match(/^\t([\w$]+): (.+)$/);
-                CC ? (aC(), oC = {
-                  name: CC[1],
-                  lines: [CC[2]]
-                }) : oC && oC.lines.push(PC.replace(/^\t/, ""))
+              for (const Ds of fs.lines.slice(1, -1)) {
+                const ss = Ds.match(/^\t([\w$]+): (.+)$/);
+                ss ? (ws(), Ts = {
+                  name: ss[1],
+                  lines: [ss[2]]
+                }) : Ts && Ts.lines.push(Ds.replace(/^\t/, ""))
               }
-              return aC(), DC
-            }(DC),
-            oC = new Map;
-          for (const aC of DC) GC.has(aC.name) || oC.has(aC.name) || oC.set(aC.name, lD(aC, lC));
-          return oC
+              return ws(), Qs
+            }(Qs),
+            Ts = new Map;
+          for (const ws of Qs) Rs.has(ws.name) || Ts.has(ws.name) || Ts.set(ws.name, wQ(ws, fs));
+          return Ts
         }
-        let aD, PD, AD;
+        let KQ, lQ, FQ;
 
-        function KD() {
-          return PD ??= function(CC) {
-            const DC = NC(CC).find((CC => "GameApi" === CC.name)),
-              lC = new Map,
-              oC = DC.lines;
-            for (let PC = 0; PC < oC.length; PC++) {
-              var aC;
-              if (!oC[PC].trimStart().startsWith("/**")) continue;
-              const CC = PC;
-              for (; PC < oC.length && !oC[PC].includes("*/");) PC++;
-              const DC = null === (aC = oC[PC + 1]) || void 0 === aC ? void 0 : aC.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
-              if (!DC) continue;
-              let AC = null;
-              const KC = [];
-              let LC = "description",
-                vC = !1;
-              for (const lC of oC.slice(CC, PC + 1).join("\n").split("\n").map((CC => CC.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
-                const CC = lC.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
-                CC ? (AC = CC[1].trim(), LC = "deprecation") : lC.startsWith("@") ? (LC = "otherTag", vC = !0) : "" === lC.trim() ? vC || (LC = "description", KC.push(lC)) : "deprecation" !== LC || /^[A-Z]/.test(lC.trim()) ? "otherTag" !== LC && (LC = "description", KC.push(lC)) : AC = `${AC} ${lC.trim()}`.trim()
+        function vQ() {
+          return lQ ??= function(ss) {
+            const Qs = sQ(ss).find((ss => "GameApi" === ss.name)),
+              fs = new Map,
+              Ts = Qs.lines;
+            for (let Ds = 0; Ds < Ts.length; Ds++) {
+              var ws;
+              if (!Ts[Ds].trimStart().startsWith("/**")) continue;
+              const ss = Ds;
+              for (; Ds < Ts.length && !Ts[Ds].includes("*/");) Ds++;
+              const Qs = null === (ws = Ts[Ds + 1]) || void 0 === ws ? void 0 : ws.match(/^\s*([A-Za-z_$][\w$]*)\s*[<(]/);
+              if (!Qs) continue;
+              let Ks = null;
+              const ls = [];
+              let Fs = "description",
+                vs = !1;
+              for (const fs of Ts.slice(ss, Ds + 1).join("\n").split("\n").map((ss => ss.replace(/^\s*\/\*\*\s?/, "").replace(/\s*\*\/\s*$/, "").replace(/^\s*\*\s?/, "").replace(/\\(`|\$\{)/g, "$1")))) {
+                const ss = fs.match(/^@deprecated\s*(?:-\s*)?(.*)$/);
+                ss ? (Ks = ss[1].trim(), Fs = "deprecation") : fs.startsWith("@") ? (Fs = "otherTag", vs = !0) : "" === fs.trim() ? vs || (Fs = "description", ls.push(fs)) : "deprecation" !== Fs || /^[A-Z]/.test(fs.trim()) ? "otherTag" !== Fs && (Fs = "description", ls.push(fs)) : Ks = `${Ks} ${fs.trim()}`.trim()
               }
-              lC.set(DC[1], {
-                deprecation: AC,
-                description: KC.join("\n").trim()
+              fs.set(Qs[1], {
+                deprecation: Ks,
+                description: ls.join("\n").trim()
               })
             }
-            return lC
-          }(mC.default), PD
+            return fs
+          }(Ws.default), lQ
         }
 
-        function LD() {
-          if (!AD) {
-            AD = new Map;
-            for (const CC of eC) {
-              const DC = (0, uC.y)(JC(CC)).flatMap((CC => CC.blocks));
-              for (const CC of (0, uC.l)(DC))
-                if ("ts" === CC.lang || "typescript" === CC.lang)
-                  for (const [DC, lC] of BC(CC.code)) AD.set(DC, lC)
+        function UQ() {
+          if (!FQ) {
+            FQ = new Map;
+            for (const ss of qs) {
+              const Qs = (0, ks.x)(Es(ss)).flatMap((ss => ss.blocks));
+              for (const ss of (0, ks.p)(Qs))
+                if ("ts" === ss.lang || "typescript" === ss.lang)
+                  for (const [Qs, fs] of Ls(ss.code)) FQ.set(Qs, fs)
             }
-            for (const [CC, DC] of(aD ??= oD(mC.default), aD)) AD.has(CC) || AD.set(CC, DC)
+            for (const [ss, Qs] of(KQ ??= DQ(Ws.default), KQ)) FQ.has(ss) || FQ.set(ss, Qs)
           }
-          return AD
+          return FQ
         }
-        const vD = {
+        const HQ = {
           BlockName: "blockNames",
           BlockNameOrId: "blockNames",
           ItemName: "itemNames",
@@ -761,332 +761,332 @@ export const modules = {
           VehicleSetting: "vehicleSettings",
           SettableVehicleSetting: "vehicleSettings"
         };
-        let bD;
+        let aQ;
 
-        function cD() {
-          if (!bD) {
-            bD = new Map;
-            for (const CC of eC)
-              if (sC(CC.layout))
-                for (const DC of JC(CC).sections) bD.has(DC.heading.text) || bD.set(DC.heading.text, {
-                  pageId: CC.id,
-                  anchor: DC.heading.anchor
+        function BQ() {
+          if (!aQ) {
+            aQ = new Map;
+            for (const ss of qs)
+              if (ds(ss.layout))
+                for (const Qs of Es(ss).sections) aQ.has(Qs.heading.text) || aQ.set(Qs.heading.text, {
+                  pageId: ss.id,
+                  anchor: Qs.heading.anchor
                 })
           }
-          return bD
+          return aQ
         }
 
-        function hD(CC) {
-          const DC = CC.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
-          return DC ? cD().get(DC[1]) : void 0
+        function OQ(ss) {
+          const Qs = ss.trim().match(/^(?:api\.)?([A-Za-z_$][\w$]*)(?:\(.*\))?$/);
+          return Qs ? BQ().get(Qs[1]) : void 0
         }
-        var kD = lC(1426);
-        const QD = (0, oC.createContext)("/docs"),
-          rD = (0, oC.createContext)(null),
-          yD = (0, oC.createContext)(!1),
-          iD = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
+        var AQ = fs(1355);
+        const MQ = (0, Ts.createContext)("/docs"),
+          yQ = (0, Ts.createContext)(null),
+          eQ = (0, Ts.createContext)(!1),
+          nQ = /#(?=\d*[a-fA-F])[0-9a-fA-F]{6}\b/g;
 
-        function XD(CC) {
-          const DC = CC.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
-          return DC ? DC[1] : null
+        function NQ(ss) {
+          const Qs = ss.match(/^["']?(#[0-9a-fA-F]{6})["']?$/);
+          return Qs ? Qs[1] : null
         }
 
-        function RD(CC) {
+        function cQ(ss) {
           let {
-            colour: DC
-          } = CC;
-          return (0, QC.jsx)("span", {
+            colour: Qs
+          } = ss;
+          return (0, Os.jsx)("span", {
             className: "DocsColourSwatch",
             style: {
-              background: DC
+              background: Qs
             },
             "aria-hidden": "true"
           })
         }
 
-        function ED(CC) {
-          const DC = [];
-          let lC = 0;
-          for (const oC of CC.matchAll(iD)) DC.push(CC.slice(lC, oC.index), (0, QC.jsx)(RD, {
-            colour: oC[0]
-          }), oC[0]), lC = oC.index + oC[0].length;
-          return DC.push(CC.slice(lC)), DC
+        function GQ(ss) {
+          const Qs = [];
+          let fs = 0;
+          for (const Ts of ss.matchAll(nQ)) Qs.push(ss.slice(fs, Ts.index), (0, Os.jsx)(cQ, {
+            colour: Ts[0]
+          }), Ts[0]), fs = Ts.index + Ts[0].length;
+          return Qs.push(ss.slice(fs)), Qs
         }
 
-        function xD(CC) {
+        function jQ(ss) {
           let {
-            href: DC,
-            children: lC
-          } = CC;
-          const aC = (0, oC.useContext)(QD);
-          if (DC.startsWith("#")) {
-            const CC = VC(DC);
-            if (CC) return (0, QC.jsx)(AC.c, {
-              to: WC(aC, CC.page, CC.anchor),
-              children: (0, QC.jsx)(yD.Provider, {
+            href: Qs,
+            children: fs
+          } = ss;
+          const ws = (0, Ts.useContext)(MQ);
+          if (Qs.startsWith("#")) {
+            const ss = Ys(Qs);
+            if (ss) return (0, Os.jsx)(Ks.b, {
+              to: bs(ws, ss.page, ss.anchor),
+              children: (0, Os.jsx)(eQ.Provider, {
                 value: !0,
-                children: lC
+                children: fs
               })
             })
           }
-          return (0, QC.jsx)("a", {
-            href: DC,
+          return (0, Os.jsx)("a", {
+            href: Qs,
             target: "_blank",
             rel: "noopener noreferrer",
-            children: (0, QC.jsx)(yD.Provider, {
+            children: (0, Os.jsx)(eQ.Provider, {
               value: !0,
-              children: lC
+              children: fs
             })
           })
         }
 
-        function nD(CC) {
+        function CQ(ss) {
           let {
-            code: DC
-          } = CC;
-          const lC = (0, oC.useContext)(QD);
-          if ((0, oC.useContext)(yD)) return (0, QC.jsx)("code", {
+            code: Qs
+          } = ss;
+          const fs = (0, Ts.useContext)(MQ);
+          if ((0, Ts.useContext)(eQ)) return (0, Os.jsx)("code", {
             className: "DocsInlineCode",
-            children: DC
+            children: Qs
           });
-          if (LD().has(DC)) return (0, QC.jsx)(SD, {
-            type: DC
+          if (UQ().has(Qs)) return (0, Os.jsx)(LQ, {
+            type: Qs
           });
-          const aC = hD(DC);
-          if (aC) return (0, QC.jsx)(AC.c, {
+          const ws = OQ(Qs);
+          if (ws) return (0, Os.jsx)(Ks.b, {
             className: "DocsInlineCode DocsSymbolLink",
-            to: WC(lC, tC(aC.pageId), aC.anchor),
-            children: DC
+            to: bs(fs, is(ws.pageId), ws.anchor),
+            children: Qs
           });
-          const PC = XD(DC);
-          return (0, QC.jsxs)("code", {
+          const Ds = NQ(Qs);
+          return (0, Os.jsxs)("code", {
             className: "DocsInlineCode",
-            children: [PC && (0, QC.jsx)(RD, {
-              colour: PC
-            }), DC]
+            children: [Ds && (0, Os.jsx)(cQ, {
+              colour: Ds
+            }), Qs]
           })
         }
 
-        function wD(CC) {
+        function kQ(ss) {
           let {
-            text: DC
-          } = CC;
-          const lC = [];
-          let aC = 0;
-          for (const oC of DC.matchAll(uC.g)) {
-            oC.index > aC && lC.push(...ED(DC.slice(aC, oC.index)));
-            const [, CC, PC, AC, KC, LC] = oC;
-            CC ? lC.push((0, QC.jsx)(nD, {
-              code: (0, uC.n)(CC, PC)
-            })) : AC ? lC.push((0, QC.jsx)("strong", {
-              children: (0, QC.jsx)(wD, {
-                text: AC
+            text: Qs
+          } = ss;
+          const fs = [];
+          let ws = 0;
+          for (const Ts of Qs.matchAll(ks.i)) {
+            Ts.index > ws && fs.push(...GQ(Qs.slice(ws, Ts.index)));
+            const [, ss, Ds, Ks, ls, Fs] = Ts;
+            ss ? fs.push((0, Os.jsx)(CQ, {
+              code: (0, ks.r)(ss, Ds)
+            })) : Ks ? fs.push((0, Os.jsx)("strong", {
+              children: (0, Os.jsx)(kQ, {
+                text: Ks
               })
-            })) : lC.push((0, QC.jsx)(xD, {
-              href: LC,
-              children: (0, QC.jsx)(wD, {
-                text: KC
+            })) : fs.push((0, Os.jsx)(jQ, {
+              href: Fs,
+              children: (0, Os.jsx)(kQ, {
+                text: ls
               })
-            })), aC = oC.index + oC[0].length
+            })), ws = Ts.index + Ts[0].length
           }
-          return aC < DC.length && lC.push(...ED(DC.slice(aC))), (0, QC.jsx)(QC.Fragment, {
-            children: lC.map(((CC, DC) => (0, QC.jsx)(oC.Fragment, {
-              children: CC
-            }, DC)))
+          return ws < Qs.length && fs.push(...GQ(Qs.slice(ws))), (0, Os.jsx)(Os.Fragment, {
+            children: fs.map(((ss, Qs) => (0, Os.jsx)(Ts.Fragment, {
+              children: ss
+            }, Qs)))
           })
         }
-        const uD = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
-          jD = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
+        const hQ = /("[^"]*"|'[^']*'|`[^`]*`)|([A-Za-z_$][\w$]*)|(\d+(?:\.\d+)?)|(\s+)|([^\w\s"'`$]+)/g,
+          ZQ = new Set(["string", "number", "boolean", "null", "undefined", "void", "any", "unknown", "never", "object", "true", "false", "keyof", "typeof", "in", "extends", "readonly"]);
 
-        function SD(CC) {
+        function LQ(ss) {
           let {
-            type: DC
-          } = CC;
-          const lC = LD(),
-            aC = [];
-          for (const oC of DC.trim().matchAll(uD)) {
-            const [CC, DC, PC, AC, KC] = oC;
-            DC ? aC.push((0, QC.jsx)("span", {
+            type: Qs
+          } = ss;
+          const fs = UQ(),
+            ws = [];
+          for (const Ts of Qs.trim().matchAll(hQ)) {
+            const [ss, Qs, Ds, Ks, ls] = Ts;
+            Qs ? ws.push((0, Os.jsx)("span", {
               className: "DocsTypeString",
-              children: CC
-            })) : PC && lC.has(PC) ? aC.push((0, QC.jsx)(UD, {
-              name: PC,
-              definition: lC.get(PC)
-            })) : PC ? aC.push((0, QC.jsx)("span", {
-              className: jD.has(PC) ? "DocsTypeKeyword" : "DocsTypeName",
-              children: CC
-            })) : AC ? aC.push((0, QC.jsx)("span", {
+              children: ss
+            })) : Ds && fs.has(Ds) ? ws.push((0, Os.jsx)(rQ, {
+              name: Ds,
+              definition: fs.get(Ds)
+            })) : Ds ? ws.push((0, Os.jsx)("span", {
+              className: ZQ.has(Ds) ? "DocsTypeKeyword" : "DocsTypeName",
+              children: ss
+            })) : Ks ? ws.push((0, Os.jsx)("span", {
               className: "DocsTypeNumber",
-              children: CC
-            })) : KC ? aC.push(" ") : aC.push((0, QC.jsx)("span", {
+              children: ss
+            })) : ls ? ws.push(" ") : ws.push((0, Os.jsx)("span", {
               className: "DocsTypePunctuation",
-              children: CC
+              children: ss
             }))
           }
-          return (0, QC.jsx)("code", {
+          return (0, Os.jsx)("code", {
             className: "DocsInlineCode DocsTypeText",
-            children: aC.map(((CC, DC) => (0, QC.jsx)(oC.Fragment, {
-              children: CC
-            }, DC)))
+            children: ws.map(((ss, Qs) => (0, Os.jsx)(Ts.Fragment, {
+              children: ss
+            }, Qs)))
           })
         }
-        const BD = 480,
-          sD = 6;
-        let ZD = 0;
+        const dQ = 480,
+          tQ = 6;
+        let JQ = 0;
 
-        function UD(CC) {
+        function rQ(ss) {
           let {
-            name: DC,
-            definition: lC
-          } = CC;
-          const aC = (0, oC.useContext)(QD),
-            PC = vD[DC],
-            KC = (0, oC.useRef)(null),
-            LC = (0, oC.useRef)(null),
-            bC = (0, oC.useRef)(null),
-            [cC, hC] = (0, oC.useState)(!1),
-            [kC, rC] = (0, oC.useState)(null),
-            iC = (0, oC.useRef)(),
-            XC = (0, oC.useContext)(rD),
-            [RC] = (0, oC.useState)((() => "DocsTypePopover-" + ZD++)),
-            EC = () => {
-              clearTimeout(iC.current), hC(!0)
+            name: Qs,
+            definition: fs
+          } = ss;
+          const ws = (0, Ts.useContext)(MQ),
+            Ds = HQ[Qs],
+            ls = (0, Ts.useRef)(null),
+            Fs = (0, Ts.useRef)(null),
+            Us = (0, Ts.useRef)(null),
+            [Hs, as] = (0, Ts.useState)(!1),
+            [Bs, As] = (0, Ts.useState)(null),
+            ys = (0, Ts.useRef)(),
+            es = (0, Ts.useContext)(yQ),
+            [ns] = (0, Ts.useState)((() => "DocsTypePopover-" + JQ++)),
+            Ns = () => {
+              clearTimeout(ys.current), as(!0)
             },
-            xC = () => {
-              clearTimeout(iC.current), iC.current = setTimeout((() => {
-                hC(!1)
+            cs = () => {
+              clearTimeout(ys.current), ys.current = setTimeout((() => {
+                as(!1)
               }), 120)
             };
-          return (0, oC.useEffect)((() => {
-            if (!cC) return;
-            const CC = CC => {
-              if ("Escape" === CC.key) {
-                var DC, lC;
-                if (null !== (DC = LC.current) && void 0 !== DC && DC.contains(document.activeElement)) null === (lC = KC.current) || void 0 === lC || lC.focus();
-                hC(!1)
+          return (0, Ts.useEffect)((() => {
+            if (!Hs) return;
+            const ss = ss => {
+              if ("Escape" === ss.key) {
+                var Qs, fs;
+                if (null !== (Qs = Fs.current) && void 0 !== Qs && Qs.contains(document.activeElement)) null === (fs = ls.current) || void 0 === fs || fs.focus();
+                as(!1)
               }
             };
-            return document.addEventListener("keydown", CC), () => {
-              document.removeEventListener("keydown", CC)
+            return document.addEventListener("keydown", ss), () => {
+              document.removeEventListener("keydown", ss)
             }
-          }), [cC]), (0, oC.useEffect)((() => () => {
-            clearTimeout(iC.current)
-          }), []), (0, oC.useLayoutEffect)((() => {
-            if (!cC || !KC.current || !LC.current) return void rC(null);
-            const CC = KC.current.getBoundingClientRect(),
-              DC = LC.current.offsetHeight,
-              lC = Math.min(BD, window.innerWidth - 32),
-              oC = Math.min(Math.max(16, CC.left), window.innerWidth - lC - 16),
-              aC = CC.bottom + sD + DC < window.innerHeight;
-            rC({
-              left: oC,
-              top: aC ? CC.bottom + sD : Math.max(16, CC.top - sD - DC)
+          }), [Hs]), (0, Ts.useEffect)((() => () => {
+            clearTimeout(ys.current)
+          }), []), (0, Ts.useLayoutEffect)((() => {
+            if (!Hs || !ls.current || !Fs.current) return void As(null);
+            const ss = ls.current.getBoundingClientRect(),
+              Qs = Fs.current.offsetHeight,
+              fs = Math.min(dQ, window.innerWidth - 32),
+              Ts = Math.min(Math.max(16, ss.left), window.innerWidth - fs - 16),
+              ws = ss.bottom + tQ + Qs < window.innerHeight;
+            As({
+              left: Ts,
+              top: ws ? ss.bottom + tQ : Math.max(16, ss.top - tQ - Qs)
             })
-          }), [cC]), (0, QC.jsxs)(QC.Fragment, {
-            children: [(0, QC.jsx)("button", {
+          }), [Hs]), (0, Os.jsxs)(Os.Fragment, {
+            children: [(0, Os.jsx)("button", {
               type: "button",
-              ref: KC,
+              ref: ls,
               className: "DocsTypeLink",
-              "aria-expanded": cC,
-              "aria-describedby": cC ? RC : void 0,
-              onMouseEnter: EC,
-              onMouseLeave: xC,
-              onFocus: EC,
-              onBlur: xC,
-              onKeyDown: CC => {
-                "Tab" === CC.key && !CC.shiftKey && bC.current && (CC.preventDefault(), bC.current.focus())
+              "aria-expanded": Hs,
+              "aria-describedby": Hs ? ns : void 0,
+              onMouseEnter: Ns,
+              onMouseLeave: cs,
+              onFocus: Ns,
+              onBlur: cs,
+              onKeyDown: ss => {
+                "Tab" === ss.key && !ss.shiftKey && Us.current && (ss.preventDefault(), Us.current.focus())
               },
-              onClick: EC,
-              children: DC
-            }), cC && (0, vC.createPortal)((0, QC.jsxs)("span", {
-              ref: LC,
-              id: RC,
+              onClick: Ns,
+              children: Qs
+            }), Hs && (0, vs.createPortal)((0, Os.jsxs)("span", {
+              ref: Fs,
+              id: ns,
               className: "DocsTypePopover",
               role: "tooltip",
-              style: kC ? {
-                left: kC.left,
-                top: kC.top,
-                maxWidth: BD
+              style: Bs ? {
+                left: Bs.left,
+                top: Bs.top,
+                maxWidth: dQ
               } : {
                 visibility: "hidden"
               },
-              onMouseEnter: EC,
-              onMouseLeave: xC,
-              onFocus: EC,
-              onBlur: xC,
-              children: [(0, QC.jsxs)("span", {
+              onMouseEnter: Ns,
+              onMouseLeave: cs,
+              onFocus: Ns,
+              onBlur: cs,
+              children: [(0, Os.jsxs)("span", {
                 className: "DocsTypePopoverHeader",
-                children: [(0, QC.jsx)("span", {
+                children: [(0, Os.jsx)("span", {
                   className: "DocsTypePopoverTitle",
-                  children: DC
-                }), PC && (0, QC.jsxs)(AC.c, {
-                  ref: bC,
+                  children: Qs
+                }), Ds && (0, Os.jsxs)(Ks.b, {
+                  ref: Us,
                   className: "DocsTypePopoverLink",
-                  to: WC(aC, tC(PC)),
+                  to: bs(ws, is(Ds)),
                   onClick: () => {
-                    hC(!1)
+                    as(!1)
                   },
-                  onKeyDown: CC => {
-                    if ("Tab" === CC.key) {
-                      var DC;
-                      if (CC.preventDefault(), CC.shiftKey || !KC.current || ! function(CC, DC) {
-                          const lC = [...document.querySelectorAll(kD.e)],
-                            oC = lC.slice(lC.indexOf(CC) + 1).find((CC => CC.getClientRects().length > 0 && !(null !== DC && void 0 !== DC && DC.contains(CC))));
-                          return null === oC || void 0 === oC || oC.focus(), void 0 !== oC
-                        }(KC.current, LC.current)) null === (DC = KC.current) || void 0 === DC || DC.focus();
-                      CC.shiftKey || hC(!1)
+                  onKeyDown: ss => {
+                    if ("Tab" === ss.key) {
+                      var Qs;
+                      if (ss.preventDefault(), ss.shiftKey || !ls.current || ! function(ss, Qs) {
+                          const fs = [...document.querySelectorAll(AQ.b)],
+                            Ts = fs.slice(fs.indexOf(ss) + 1).find((ss => ss.getClientRects().length > 0 && !(null !== Qs && void 0 !== Qs && Qs.contains(ss))));
+                          return null === Ts || void 0 === Ts || Ts.focus(), void 0 !== Ts
+                        }(ls.current, Fs.current)) null === (Qs = ls.current) || void 0 === Qs || Qs.focus();
+                      ss.shiftKey || as(!1)
                     }
                   },
-                  children: [tC(PC).title, (0, QC.jsx)(yC, {
+                  children: [is(Ds).title, (0, Os.jsx)(Ms, {
                     name: "arrow-right"
                   })]
                 })]
-              }), (0, QC.jsx)(wC, {
+              }), (0, Os.jsx)(Cs, {
                 lang: "ts",
-                code: lC,
+                code: fs,
                 compact: !0
               })]
-            }), null !== XC && void 0 !== XC ? XC : document.body)]
+            }), null !== es && void 0 !== es ? es : document.body)]
           })
         }
-        var TD = lC(226),
-          dD = lC(5899),
-          MD = lC(5903),
-          ID = lC(5907);
-        const eD = {
+        var uQ = fs(192),
+          IQ = fs(5897),
+          pQ = fs(5899),
+          xQ = fs(5905);
+        const qQ = {
           progressBar: {
-            tl: 30,
-            Fl: .075,
-            Jl: 5,
-            Ol: !1,
+            Wf: 30,
+            Xf: .075,
+            Rf: 5,
+            Pf: !1,
             description: [{
               str: "Click repeatedly to complete!"
             }],
-            Vl: "fa-solid fa-computer-mouse",
+            Sf: "fa-solid fa-computer-mouse",
             scale: 3,
             rotation: 15
           },
           timedClick: {
-            Wl: 3e3,
+            QT: 3e3,
             icon: "fa-solid fa-computer-mouse",
             label: [{
               str: "Click to complete the QTE!"
             }],
-            ml: !0,
+            fT: !0,
             scale: 3,
             rotation: 15,
-            fl: !1
+            TT: !1
           },
           gravityBar: {
-            tl: 30,
-            gl: .25,
-            zl: 3,
-            Yl: .8,
+            Wf: 30,
+            DT: .25,
+            KT: 3,
+            lT: .8,
             gravity: 1,
-            Nl: 1.5,
-            pl: 8,
-            Co: 4,
-            Ol: !1,
+            FT: 1.5,
+            vT: 8,
+            UT: 4,
+            Pf: !1,
             description: [{
               str: "Hold to catch!"
             }],
@@ -1094,7 +1094,7 @@ export const modules = {
           },
           precisionBar: {
             speed: .5,
-            ao: .15,
+            aT: .15,
             label: [{
               str: "Click when the marker is within the green zone."
             }],
@@ -1103,30 +1103,30 @@ export const modules = {
             rotation: 0
           },
           rhythmClick: {
-            Ao: 5,
-            Ko: 1200,
-            vo: .15,
-            bo: 3,
+            AT: 5,
+            MT: 1200,
+            yT: .15,
+            eT: 3,
             label: [{
               str: "Click when the circles align!"
             }],
             icon: ""
           }
         };
-        var qD = lC(368),
-          tD = lC(2296);
+        var mQ = fs(340),
+          iQ = fs(2216);
 
-        function FD(CC) {
-          return CC.startsWith("fa-")
+        function VQ(ss) {
+          return ss.startsWith("fa-")
         }
-        const JD = {
+        const EQ = {
             text: "Text",
             icon: "Icon",
             progressBar: "Progress bar",
             keyBinding: "Key binding",
             other: "Other"
           },
-          OD = {
+          zQ = {
             text: "Text",
             icon: {
               icon: "Pixelated Heart"
@@ -1141,10 +1141,10 @@ export const modules = {
             }
           };
 
-        function VD(CC) {
-          return "string" === typeof CC ? "text" : "entityName" in CC || "translationKey" in CC ? "other" : (0, qD.vb)(CC) ? "progressBar" : (0, qD.ub)(CC) ? "keyBinding" : "icon" in CC ? "icon" : "str" in CC && "string" === typeof CC.str ? "text" : "other"
+        function YQ(ss) {
+          return "string" === typeof ss ? "text" : "entityName" in ss || "translationKey" in ss ? "other" : (0, mQ.Pb)(ss) ? "progressBar" : (0, mQ.Nb)(ss) ? "keyBinding" : "icon" in ss ? "icon" : "str" in ss && "string" === typeof ss.str ? "text" : "other"
         }
-        const HD = [{
+        const gQ = [{
             path: ["style", "color"],
             label: "Colour",
             field: {
@@ -1182,7 +1182,7 @@ export const modules = {
             },
             defaultText: "1"
           }],
-          WD = {
+          bQ = {
             text: [{
               path: ["str"],
               label: "Text",
@@ -1191,7 +1191,7 @@ export const modules = {
                 multiline: !0
               },
               isRequired: !0
-            }, ...HD],
+            }, ...gQ],
             icon: [{
               path: ["icon"],
               label: "Icon",
@@ -1262,360 +1262,360 @@ export const modules = {
               label: "Action",
               field: {
                 kind: "choice",
-                options: tD.m
+                options: iQ.l
               },
               isRequired: !0
-            }, ...HD],
+            }, ...gQ],
             other: []
           };
 
-        function mD(CC) {
-          return "string" === typeof CC ? {
-            str: CC
-          } : CC
+        function WQ(ss) {
+          return "string" === typeof ss ? {
+            str: ss
+          } : ss
         }
 
-        function fD(CC, DC) {
-          let lC = mD(CC);
-          for (const oC of DC) lC = lC && "object" === typeof lC ? lC[oC] : void 0;
-          return lC
+        function XQ(ss, Qs) {
+          let fs = WQ(ss);
+          for (const Ts of Qs) fs = fs && "object" === typeof fs ? fs[Ts] : void 0;
+          return fs
         }
 
-        function GD(CC, DC, lC) {
-          const oC = (CC, aC) => {
-            var PC;
-            const AC = DC[aC],
-              KC = {
-                ...CC
+        function RQ(ss, Qs, fs) {
+          const Ts = (ss, ws) => {
+            var Ds;
+            const Ks = Qs[ws],
+              ls = {
+                ...ss
               };
-            if (aC === DC.length - 1) return void 0 === lC ? delete KC[AC] : KC[AC] = lC, KC;
-            const LC = oC(null !== (PC = CC[AC]) && void 0 !== PC ? PC : {}, aC + 1);
-            return 0 === Object.keys(LC).length ? delete KC[AC] : KC[AC] = LC, KC
+            if (ws === Qs.length - 1) return void 0 === fs ? delete ls[Ks] : ls[Ks] = fs, ls;
+            const Fs = Ts(null !== (Ds = ss[Ks]) && void 0 !== Ds ? Ds : {}, ws + 1);
+            return 0 === Object.keys(Fs).length ? delete ls[Ks] : ls[Ks] = Fs, ls
           };
-          return function(CC) {
-            const DC = Object.keys(CC);
-            return "string" === typeof CC.str && 1 === DC.length ? CC.str : CC
-          }(oC(mD(CC), 0))
+          return function(ss) {
+            const Qs = Object.keys(ss);
+            return "string" === typeof ss.str && 1 === Qs.length ? ss.str : ss
+          }(Ts(WQ(ss), 0))
         }
 
-        function gD(CC, DC) {
-          const lC = VD(CC),
-            oC = WD[lC].find((CC => CC.path.join(".") === DC.join("."))),
-            aC = null !== oC && void 0 !== oC && oC.isRequired && "other" !== lC ? fD(OD[lC], DC) : void 0;
-          return GD(CC, DC, aC)
+        function PQ(ss, Qs) {
+          const fs = YQ(ss),
+            Ts = bQ[fs].find((ss => ss.path.join(".") === Qs.join("."))),
+            ws = null !== Ts && void 0 !== Ts && Ts.isRequired && "other" !== fs ? XQ(zQ[fs], Qs) : void 0;
+          return RQ(ss, Qs, ws)
         }
 
-        function zD(CC) {
-          switch (VD(CC)) {
+        function oQ(ss) {
+          switch (YQ(ss)) {
             case "text":
-              return String(fD(CC, ["str"]));
+              return String(XQ(ss, ["str"]));
             case "icon":
-              return String(fD(CC, ["icon"]));
+              return String(XQ(ss, ["icon"]));
             case "progressBar":
-              return `${Math.round(100*Number(fD(CC,["progress"])))}%`;
+              return `${Math.round(100*Number(XQ(ss,["progress"])))}%`;
             case "keyBinding":
-              return String(fD(CC, ["action"]));
+              return String(XQ(ss, ["action"]));
             case "other":
-              return JSON.stringify(CC)
+              return JSON.stringify(ss)
           }
         }
-        const YD = /^[A-Za-z_$][\w$]*$/;
+        const SQ = /^[A-Za-z_$][\w$]*$/;
 
-        function ND(CC) {
-          if (Array.isArray(CC)) return `[${CC.map(ND).join(", ")}]`;
-          if (CC && "object" === typeof CC) {
-            const DC = Object.entries(CC).map((CC => {
-              let [DC, lC] = CC;
-              return `${YD.test(DC)?DC:JSON.stringify(DC)}: ${ND(lC)}`
+        function sf(ss) {
+          if (Array.isArray(ss)) return `[${ss.map(sf).join(", ")}]`;
+          if (ss && "object" === typeof ss) {
+            const Qs = Object.entries(ss).map((ss => {
+              let [Qs, fs] = ss;
+              return `${SQ.test(Qs)?Qs:JSON.stringify(Qs)}: ${sf(fs)}`
             }));
-            return 0 === DC.length ? "{}" : `{ ${DC.join(", ")} }`
+            return 0 === Qs.length ? "{}" : `{ ${Qs.join(", ")} }`
           }
-          return JSON.stringify(CC)
+          return JSON.stringify(ss)
         }
 
-        function pD(CC) {
-          const DC = CC.map(ND),
-            lC = `[${DC.join(", ")}]`;
-          return lC.length <= 60 ? lC : `[\n${DC.map((CC=>`    ${CC},`)).join("\n")}\n]`
+        function Qf(ss) {
+          const Qs = ss.map(sf),
+            fs = `[${Qs.join(", ")}]`;
+          return fs.length <= 60 ? fs : `[\n${Qs.map((ss=>`    ${ss},`)).join("\n")}\n]`
         }
-        const Cl = {
+        const ff = {
           "\n": "\\n",
           "\r": "\\r",
           "\t": "\\t"
         };
 
-        function Dl(CC) {
-          let DC = "";
-          for (let aC = 0; aC < CC.length; aC++) {
-            const PC = CC[aC];
-            if ("\\" === PC) {
-              var lC;
-              const oC = null !== (lC = CC[aC + 1]) && void 0 !== lC ? lC : "";
-              DC += "'" === oC ? "'" : PC + oC, aC++
-            } else if ('"' === PC) DC += '\\"';
+        function Tf(ss) {
+          let Qs = "";
+          for (let ws = 0; ws < ss.length; ws++) {
+            const Ds = ss[ws];
+            if ("\\" === Ds) {
+              var fs;
+              const Ts = null !== (fs = ss[ws + 1]) && void 0 !== fs ? fs : "";
+              Qs += "'" === Ts ? "'" : Ds + Ts, ws++
+            } else if ('"' === Ds) Qs += '\\"';
             else {
-              var oC;
-              DC += null !== (oC = Cl[PC]) && void 0 !== oC ? oC : PC
+              var Ts;
+              Qs += null !== (Ts = ff[Ds]) && void 0 !== Ts ? Ts : Ds
             }
           }
-          return `"${DC}"`
+          return `"${Qs}"`
         }
 
-        function ll(CC) {
-          if ("string" === typeof CC) return !0;
-          if (!CC || "object" !== typeof CC || Array.isArray(CC)) return !1;
-          const DC = CC;
-          return "ProgressBar" === DC.type ? "number" === typeof DC.progress : "StyledKeyBinding" === DC.type ? tD.m.includes(DC.action) : "string" === typeof DC.icon || "string" === typeof DC.str || "string" === typeof DC.entityName || "string" === typeof DC.translationKey
+        function wf(ss) {
+          if ("string" === typeof ss) return !0;
+          if (!ss || "object" !== typeof ss || Array.isArray(ss)) return !1;
+          const Qs = ss;
+          return "ProgressBar" === Qs.type ? "number" === typeof Qs.progress : "StyledKeyBinding" === Qs.type ? iQ.l.includes(Qs.action) : "string" === typeof Qs.icon || "string" === typeof Qs.str || "string" === typeof Qs.entityName || "string" === typeof Qs.translationKey
         }
 
-        function ol(CC) {
-          let DC;
+        function Df(ss) {
+          let Qs;
           try {
-            DC = function(CC) {
-              let DC = "",
-                lC = "",
-                oC = 0;
-              const aC = () => {
-                DC += lC.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), lC = ""
+            Qs = function(ss) {
+              let Qs = "",
+                fs = "",
+                Ts = 0;
+              const ws = () => {
+                Qs += fs.replace(/([A-Za-z_$][\w$]*)\s*:/g, '"$1":').replace(/,(\s*[\]}])/g, "$1"), fs = ""
               };
-              for (; oC < CC.length;) {
-                const PC = CC.slice(oC).search(/["'`]|\/\//);
-                if (-1 === PC) {
-                  lC += CC.slice(oC);
+              for (; Ts < ss.length;) {
+                const Ds = ss.slice(Ts).search(/["'`]|\/\//);
+                if (-1 === Ds) {
+                  fs += ss.slice(Ts);
                   break
                 }
-                lC += CC.slice(oC, oC + PC);
-                const AC = oC + PC,
-                  KC = CC[AC];
-                if ("/" === KC) {
-                  const DC = CC.indexOf("\n", AC);
-                  oC = -1 === DC ? CC.length : DC;
+                fs += ss.slice(Ts, Ts + Ds);
+                const Ks = Ts + Ds,
+                  ls = ss[Ks];
+                if ("/" === ls) {
+                  const Qs = ss.indexOf("\n", Ks);
+                  Ts = -1 === Qs ? ss.length : Qs;
                   continue
                 }
-                if (aC(), "`" === KC) throw new Error("Use quotes rather than template strings.");
-                let LC = AC + 1;
-                for (; LC < CC.length && CC[LC] !== KC;) LC += "\\" === CC[LC] ? 2 : 1;
-                if (LC >= CC.length) throw new Error("A string is missing its closing quote.");
-                const vC = CC.slice(AC + 1, LC);
-                DC += Dl(vC), oC = LC + 1
+                if (ws(), "`" === ls) throw new Error("Use quotes rather than template strings.");
+                let Fs = Ks + 1;
+                for (; Fs < ss.length && ss[Fs] !== ls;) Fs += "\\" === ss[Fs] ? 2 : 1;
+                if (Fs >= ss.length) throw new Error("A string is missing its closing quote.");
+                const vs = ss.slice(Ks + 1, Fs);
+                Qs += Tf(vs), Ts = Fs + 1
               }
-              return aC(), JSON.parse(DC)
-            }(CC.trim())
-          } catch (oC) {
+              return ws(), JSON.parse(Qs)
+            }(ss.trim())
+          } catch (Ts) {
             return {
               parts: null,
-              error: oC instanceof SyntaxError ? "This isn't a valid array yet." : oC.message
+              error: Ts instanceof SyntaxError ? "This isn't a valid array yet." : Ts.message
             }
           }
-          if (!Array.isArray(DC)) return {
+          if (!Array.isArray(Qs)) return {
             parts: null,
             error: 'Styled text is an array, e.g. ["Hello ", { str: "world" }]'
           };
-          const lC = DC.findIndex((CC => !ll(CC)));
-          return -1 !== lC ? {
+          const fs = Qs.findIndex((ss => !wf(ss)));
+          return -1 !== fs ? {
             parts: null,
-            error: `Part ${lC+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
+            error: `Part ${fs+1} isn't one Bloxd draws: use a string, { str }, { icon }, a ProgressBar or a StyledKeyBinding.`
           } : {
-            parts: DC,
+            parts: Qs,
             error: null
           }
         }
-        const al = 1 / TD.c.clientTicksPerSecond,
-          Pl = 700,
-          Al = {
+        const Kf = 1 / uQ.i.clientTicksPerSecond,
+          lf = 700,
+          Ff = {
             type: null,
             parameters: null,
             state: null,
             isActive: !1
           },
-          Kl = {
-            progressBar: eD.progressBar.Vl,
-            timedClick: eD.timedClick.icon,
-            gravityBar: eD.gravityBar.icon,
-            precisionBar: eD.precisionBar.icon,
-            rhythmClick: eD.rhythmClick.icon
+          vf = {
+            progressBar: qQ.progressBar.Sf,
+            timedClick: qQ.timedClick.icon,
+            gravityBar: qQ.gravityBar.icon,
+            precisionBar: qQ.precisionBar.icon,
+            rhythmClick: qQ.rhythmClick.icon
           };
 
-        function Ll(CC) {
+        function Uf(ss) {
           let {
-            type: DC
-          } = CC;
-          const [lC, aC] = (0, oC.useState)("ready"), [AC, KC] = (0, oC.useState)(1), [LC, vC] = (0, oC.useState)(!0), bC = (0, oC.useRef)(null), cC = (0, oC.useRef)(null), hC = (0, oC.useRef)(null), kC = (0, oC.useRef)(new Set), rC = (0, oC.useRef)(!1), iC = Kl[DC], XC = (0, oC.useMemo)((() => ({
+            type: Qs
+          } = ss;
+          const [fs, ws] = (0, Ts.useState)("ready"), [Ks, ls] = (0, Ts.useState)(1), [Fs, vs] = (0, Ts.useState)(!0), Us = (0, Ts.useRef)(null), Hs = (0, Ts.useRef)(null), as = (0, Ts.useRef)(null), Bs = (0, Ts.useRef)(new Set), As = (0, Ts.useRef)(!1), ys = vf[Qs], es = (0, Ts.useMemo)((() => ({
             getState: () => {
-              var CC, DC;
-              return null !== (CC = null === (DC = hC.current) || void 0 === DC ? void 0 : DC.getState()) && void 0 !== CC ? CC : Al
+              var ss, Qs;
+              return null !== (ss = null === (Qs = as.current) || void 0 === Qs ? void 0 : Qs.getState()) && void 0 !== ss ? ss : Ff
             },
-            onFrame: CC => (kC.current.add(CC), () => {
-              kC.current.delete(CC)
+            onFrame: ss => (Bs.current.add(ss), () => {
+              Bs.current.delete(ss)
             })
           })), []);
-          (0, oC.useEffect)((() => {
-            const CC = bC.current,
-              DC = cC.current;
-            if (!CC || !DC) return;
-            const lC = new ResizeObserver((() => {
-              KC(CC.clientWidth / Math.max(1, DC.offsetWidth))
+          (0, Ts.useEffect)((() => {
+            const ss = Us.current,
+              Qs = Hs.current;
+            if (!ss || !Qs) return;
+            const fs = new ResizeObserver((() => {
+              ls(ss.clientWidth / Math.max(1, Qs.offsetWidth))
             }));
-            return lC.observe(CC), () => {
-              lC.disconnect()
+            return fs.observe(ss), () => {
+              fs.disconnect()
             }
-          }), []), (0, oC.useEffect)((() => {
-            var CC;
-            if ("playing" !== lC) return;
-            let oC = !1;
-            const PC = new ID.f[DC](eD[DC], (CC => {
-              oC = !0, vC(!1), aC(CC ? "succeeded" : "failed")
+          }), []), (0, Ts.useEffect)((() => {
+            var ss;
+            if ("playing" !== fs) return;
+            let Ts = !1;
+            const Ds = new xQ.d[Qs](qQ[Qs], (ss => {
+              Ts = !0, vs(!1), ws(ss ? "succeeded" : "failed")
             }), (() => {}));
-            hC.current = PC;
-            let AC = 0,
-              KC = performance.now(),
-              LC = requestAnimationFrame((function CC(DC) {
-                for (AC += Math.min(.25, (DC - KC) / 1e3), KC = DC; AC >= al && !oC;) AC -= al, PC.handleTick(al);
-                for (const lC of kC.current) lC();
-                oC || (LC = requestAnimationFrame(CC))
+            as.current = Ds;
+            let Ks = 0,
+              ls = performance.now(),
+              Fs = requestAnimationFrame((function ss(Qs) {
+                for (Ks += Math.min(.25, (Qs - ls) / 1e3), ls = Qs; Ks >= Kf && !Ts;) Ks -= Kf, Ds.handleTick(Kf);
+                for (const fs of Bs.current) fs();
+                Ts || (Fs = requestAnimationFrame(ss))
               }));
-            return null === (CC = bC.current) || void 0 === CC || CC.focus({
+            return null === (ss = Us.current) || void 0 === ss || ss.focus({
               preventScroll: !0
             }), () => {
-              cancelAnimationFrame(LC), PC.tearDown(), hC.current = null, rC.current = !1
+              cancelAnimationFrame(Fs), Ds.tearDown(), as.current = null, As.current = !1
             }
-          }), [lC, DC]), (0, oC.useEffect)((() => {
-            if (LC) return;
-            const CC = setTimeout((() => {
-              vC(!0)
-            }), Pl);
+          }), [fs, Qs]), (0, Ts.useEffect)((() => {
+            if (Fs) return;
+            const ss = setTimeout((() => {
+              vs(!0)
+            }), lf);
             return () => {
-              clearTimeout(CC)
+              clearTimeout(ss)
             }
-          }), [LC]);
-          const RC = CC => {
-            var DC;
-            "playing" === lC && rC.current !== CC && (rC.current = CC, null === (DC = hC.current) || void 0 === DC || DC.handleMouseInput(CC))
+          }), [Fs]);
+          const ns = ss => {
+            var Qs;
+            "playing" === fs && As.current !== ss && (As.current = ss, null === (Qs = as.current) || void 0 === Qs || Qs.handleMouseInput(ss))
           };
-          return (0, QC.jsxs)("div", {
+          return (0, Os.jsxs)("div", {
             className: "DocsQteDemo",
-            children: [(0, QC.jsxs)("div", {
-              ref: bC,
-              className: PC()("DocsQteStage", {
-                Playing: "playing" === lC
+            children: [(0, Os.jsxs)("div", {
+              ref: Us,
+              className: Ds()("DocsQteStage", {
+                Playing: "playing" === fs
               }),
-              tabIndex: "playing" === lC ? 0 : -1,
-              role: "playing" === lC ? "button" : void 0,
-              "aria-label": "playing" === lC ? `${DC} quick time event: click or press Space` : void 0,
-              onPointerDown: CC => {
-                0 === CC.button && RC(!0)
+              tabIndex: "playing" === fs ? 0 : -1,
+              role: "playing" === fs ? "button" : void 0,
+              "aria-label": "playing" === fs ? `${Qs} quick time event: click or press Space` : void 0,
+              onPointerDown: ss => {
+                0 === ss.button && ns(!0)
               },
               onPointerUp: () => {
-                RC(!1)
+                ns(!1)
               },
               onPointerLeave: () => {
-                RC(!1)
+                ns(!1)
               },
               onPointerCancel: () => {
-                RC(!1)
+                ns(!1)
               },
-              onKeyDown: CC => {
-                "playing" !== lC || " " !== CC.key && "Enter" !== CC.key || (CC.preventDefault(), RC(!0))
+              onKeyDown: ss => {
+                "playing" !== fs || " " !== ss.key && "Enter" !== ss.key || (ss.preventDefault(), ns(!0))
               },
-              onKeyUp: CC => {
-                "playing" !== lC || " " !== CC.key && "Enter" !== CC.key || RC(!1)
+              onKeyUp: ss => {
+                "playing" !== fs || " " !== ss.key && "Enter" !== ss.key || ns(!1)
               },
-              children: [(0, QC.jsx)("div", {
-                ref: cC,
+              children: [(0, Os.jsx)("div", {
+                ref: Hs,
                 className: "DocsQteScreen",
                 style: {
-                  transform: `scale(${AC})`
+                  transform: `scale(${Ks})`
                 },
-                children: "playing" === lC && (0, QC.jsx)(MD.b.Provider, {
-                  value: XC,
-                  children: (0, QC.jsx)(dD.c, {
+                children: "playing" === fs && (0, Os.jsx)(pQ.d.Provider, {
+                  value: es,
+                  children: (0, Os.jsx)(IQ.d, {
                     qte: {
-                      type: DC,
-                      parameters: eD[DC]
+                      type: Qs,
+                      parameters: qQ[Qs]
                     }
                   })
                 })
-              }), "playing" !== lC && (0, QC.jsxs)("div", {
+              }), "playing" !== fs && (0, Os.jsxs)("div", {
                 className: "DocsQteOverlay",
-                children: ["ready" !== lC && (0, QC.jsxs)("div", {
-                  className: PC()("DocsQteResult", "succeeded" === lC ? "Succeeded" : "Failed"),
-                  children: [(0, QC.jsx)(yC, {
-                    name: "succeeded" === lC ? "check" : "cross",
+                children: ["ready" !== fs && (0, Os.jsxs)("div", {
+                  className: Ds()("DocsQteResult", "succeeded" === fs ? "Succeeded" : "Failed"),
+                  children: [(0, Os.jsx)(Ms, {
+                    name: "succeeded" === fs ? "check" : "cross",
                     isTinted: !0
-                  }), (0, QC.jsx)("span", {
-                    children: "succeeded" === lC ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
+                  }), (0, Os.jsx)("span", {
+                    children: "succeeded" === fs ? "Succeeded: onPlayerFinishQTE gets true" : "Failed: onPlayerFinishQTE gets false"
                   })]
-                }), (0, QC.jsxs)("button", {
+                }), (0, Os.jsxs)("button", {
                   type: "button",
                   className: "DocsQtePlay",
-                  disabled: !LC,
+                  disabled: !Fs,
                   onClick: () => {
-                    aC("playing")
+                    ws("playing")
                   },
-                  children: [(0, QC.jsx)(yC, {
-                    name: "ready" === lC ? "play" : "replay"
-                  }), (0, QC.jsx)("span", {
-                    children: "ready" === lC ? `Try ${DC}` : "Play again"
+                  children: [(0, Os.jsx)(Ms, {
+                    name: "ready" === fs ? "play" : "replay"
+                  }), (0, Os.jsx)("span", {
+                    children: "ready" === fs ? `Try ${Qs}` : "Play again"
                   })]
                 })]
               })]
-            }), iC && !FD(iC) && (0, QC.jsxs)("p", {
+            }), ys && !VQ(ys) && (0, Os.jsxs)("p", {
               className: "DocsQteCaption",
-              children: ["The ", (0, QC.jsx)("code", {
-                children: iC
+              children: ["The ", (0, Os.jsx)("code", {
+                children: ys
               }), " icon is a Bloxd item, so it shows in game only."]
             })]
           })
         }
 
-        function vl(CC) {
+        function Hf(ss) {
           let {
-            level: DC,
-            text: lC,
-            anchor: oC,
-            className: aC
-          } = CC;
-          const AC = `h${Math.min(DC,6)}`;
-          return (0, QC.jsxs)(AC, {
-                id: oC,
-                className: PC()("DocsHeading", aC),
-                children: [(0, QC.jsx)(wD, {
-                      text: lC
-                    }), (0, QC.jsx)("a", {
+            level: Qs,
+            text: fs,
+            anchor: Ts,
+            className: ws
+          } = ss;
+          const Ks = `h${Math.min(Qs,6)}`;
+          return (0, Os.jsxs)(Ks, {
+                id: Ts,
+                className: Ds()("DocsHeading", ws),
+                children: [(0, Os.jsx)(kQ, {
+                      text: fs
+                    }), (0, Os.jsx)("a", {
                         className: "DocsHeadingAnchor",
-                        href: `#${oC}`,
-                        "aria-label": `Link to ${lC.replace(/`/g,"")}`,children:"#"})]})}function bl(CC){let{items:DC,ordered:lC}=CC;const oC=lC?"ol":"ul";return(0,QC.jsx)(oC,{className:"DocsList",children:DC.map(((CC,DC)=>(0,QC.jsxs)("li",{children:[(0,QC.jsx)(wD,{text:CC.text}),CC.children.length>0&&(0,QC.jsx)(bl,{items:CC.children,ordered:lC})]},DC)))})}function cl(CC){const DC=CC[0],lC="paragraph"===(null===DC||void 0===DC?void 0:DC.kind)?DC.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(lC)?"warning":/^\*\*(tip|prefer)/.test(lC)?"tip":"note"}function hl(CC){let{block:DC}=CC;switch(DC.kind){case"heading":return(0,QC.jsx)(vl,{level:DC.level,text:DC.text,anchor:DC.anchor});case"paragraph":return(0,QC.jsx)("p",{children:(0,QC.jsx)(wD,{text:DC.text})});case"code":{const CC="ts"===DC.lang?function(CC){const DC=CC.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return DC&&Object.hasOwn(eD,DC[1])?DC[1]:null}(DC.code):null;return(0,QC.jsxs)(QC.Fragment,{children:[(0,QC.jsx)(wC,{code:DC.code,lang:DC.lang}),CC&&(0,QC.jsx)(Ll,{type:CC})]})}case"table":return(0,QC.jsx)("div",{className:"DocsTableScroll",children:(0,QC.jsxs)("table",{className:"DocsTable",children:[(0,QC.jsx)("thead",{children:(0,QC.jsx)("tr",{children:DC.header.map(((CC,DC)=>(0,QC.jsx)("th",{children:(0,QC.jsx)(wD,{text:CC})},DC)))})}),(0,QC.jsx)("tbody",{children:DC.rows.map(((CC,DC)=>(0,QC.jsx)("tr",{children:CC.map(((CC,DC)=>(0,QC.jsx)("td",{children:(0,QC.jsx)(wD,{text:CC})},DC)))},DC)))})]})});case"list":return(0,QC.jsx)(bl,{items:DC.items,ordered:DC.ordered});case"quote":return(0,QC.jsx)("aside",{className:PC()("DocsCallout",cl(DC.blocks)),children:(0,QC.jsx)(kl,{blocks:DC.blocks})});case"rule":return(0,QC.jsx)("hr",{className:"DocsRule"})}}function kl(CC){let{blocks:DC}=CC;return(0,QC.jsx)(QC.Fragment,{children:DC.map(((CC,DC)=>(0,QC.jsx)(hl,{block:CC},DC)))})}var Ql=lC(5883),rl=lC(5888);function yl(CC){return"blocks"===CC||"items"===CC}const il=new Map;function Xl(CC){let DC=il.get(CC);return DC||(DC=function(CC){const DC={entries:[],legend:[],notes:[],examples:[]};let lC=!1;for(const PC of CC.split(/\r?\n/).slice(1)){if(PC.startsWith("#")){const CC=PC.replace(/^# ?/,""),oC=CC.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);oC?DC.legend.push({code:oC[1],meaning:oC[2],usage:oC[3].trim()}):/^Examples:/.test(CC.trim())?lC=!0:lC&&CC.trim()?DC.examples.push(CC.trim()):CC.trim()&&!/^\s/.test(CC)&&DC.notes.push(CC.trim());continue}const CC=PC.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var oC,aC;CC&&DC.entries.push({name:CC[1],variants:null!==(oC=null===(aC=CC[2])||void 0===aC?void 0:aC.split(","))&&void 0!==oC?oC:[]})}return DC}("blocks"===CC?Ql:rl),il.set(CC,DC)),DC}function Rl(CC){let{className:DC,value:lC,placeholder:oC,label:aC,onChange:PC,count:AC,children:KC}=CC;return(0,QC.jsxs)("div",{className:DC,children:[(0,QC.jsx)(yC,{name:"magnifying-glass"}),(0,QC.jsx)("input",{type:"search",value:lC,placeholder:oC,"aria-label":aC,onChange:CC=>{PC(CC.target.value)}}),KC,AC&&(0,QC.jsxs)("span",{className:"DocsFilterCount",children:[AC.visible," of ",AC.total]})]})}var El=lC(1581);function xl(CC){const DC=CC.trim().match(/^(` {
+                        href: `#${Ts}`,
+                        "aria-label": `Link to ${fs.replace(/`/g,"")}`,children:"#"})]})}function af(ss){let{items:Qs,ordered:fs}=ss;const Ts=fs?"ol":"ul";return(0,Os.jsx)(Ts,{className:"DocsList",children:Qs.map(((ss,Qs)=>(0,Os.jsxs)("li",{children:[(0,Os.jsx)(kQ,{text:ss.text}),ss.children.length>0&&(0,Os.jsx)(af,{items:ss.children,ordered:fs})]},Qs)))})}function Bf(ss){const Qs=ss[0],fs="paragraph"===(null===Qs||void 0===Qs?void 0:Qs.kind)?Qs.text.toLowerCase():"";return/^\*\*(warning|important|caution)/.test(fs)?"warning":/^\*\*(tip|prefer)/.test(fs)?"tip":"note"}function Of(ss){let{block:Qs}=ss;switch(Qs.kind){case"heading":return(0,Os.jsx)(Hf,{level:Qs.level,text:Qs.text,anchor:Qs.anchor});case"paragraph":return(0,Os.jsx)("p",{children:(0,Os.jsx)(kQ,{text:Qs.text})});case"code":{const ss="ts"===Qs.lang?function(ss){const Qs=ss.match(/^api\.addQTE\(playerId, \{\s*type: "(\w+)"/);return Qs&&Object.hasOwn(qQ,Qs[1])?Qs[1]:null}(Qs.code):null;return(0,Os.jsxs)(Os.Fragment,{children:[(0,Os.jsx)(Cs,{code:Qs.code,lang:Qs.lang}),ss&&(0,Os.jsx)(Uf,{type:ss})]})}case"table":return(0,Os.jsx)("div",{className:"DocsTableScroll",children:(0,Os.jsxs)("table",{className:"DocsTable",children:[(0,Os.jsx)("thead",{children:(0,Os.jsx)("tr",{children:Qs.header.map(((ss,Qs)=>(0,Os.jsx)("th",{children:(0,Os.jsx)(kQ,{text:ss})},Qs)))})}),(0,Os.jsx)("tbody",{children:Qs.rows.map(((ss,Qs)=>(0,Os.jsx)("tr",{children:ss.map(((ss,Qs)=>(0,Os.jsx)("td",{children:(0,Os.jsx)(kQ,{text:ss})},Qs)))},Qs)))})]})});case"list":return(0,Os.jsx)(af,{items:Qs.items,ordered:Qs.ordered});case"quote":return(0,Os.jsx)("aside",{className:Ds()("DocsCallout",Bf(Qs.blocks)),children:(0,Os.jsx)(Af,{blocks:Qs.blocks})});case"rule":return(0,Os.jsx)("hr",{className:"DocsRule"})}}function Af(ss){let{blocks:Qs}=ss;return(0,Os.jsx)(Os.Fragment,{children:Qs.map(((ss,Qs)=>(0,Os.jsx)(Of,{block:ss},Qs)))})}var Mf=fs(5874),yf=fs(5882);function ef(ss){return"blocks"===ss||"items"===ss}const nf=new Map;function Nf(ss){let Qs=nf.get(ss);return Qs||(Qs=function(ss){const Qs={entries:[],legend:[],notes:[],examples:[]};let fs=!1;for(const Ds of ss.split(/\r?\n/).slice(1)){if(Ds.startsWith("#")){const ss=Ds.replace(/^# ?/,""),Ts=ss.match(/^\s+([A-Z]+)\s+=\s+(\w+)\s+->\s+(.+)$/);Ts?Qs.legend.push({code:Ts[1],meaning:Ts[2],usage:Ts[3].trim()}):/^Examples:/.test(ss.trim())?fs=!0:fs&&ss.trim()?Qs.examples.push(ss.trim()):ss.trim()&&!/^\s/.test(ss)&&Qs.notes.push(ss.trim());continue}const ss=Ds.trim().match(/^(.+?)(?:\s+\[([A-Z,]+)\])?$/);var Ts,ws;ss&&Qs.entries.push({name:ss[1],variants:null!==(Ts=null===(ws=ss[2])||void 0===ws?void 0:ws.split(","))&&void 0!==Ts?Ts:[]})}return Qs}("blocks"===ss?Mf:yf),nf.set(ss,Qs)),Qs}function Gf(ss){let{className:Qs,value:fs,placeholder:Ts,label:ws,onChange:Ds,count:Ks,children:ls}=ss;return(0,Os.jsxs)("div",{className:Qs,children:[(0,Os.jsx)(Ms,{name:"magnifying-glass"}),(0,Os.jsx)("input",{type:"search",value:fs,placeholder:Ts,"aria-label":ws,onChange:ss=>{Ds(ss.target.value)}}),ls,Ks&&(0,Os.jsxs)("span",{className:"DocsFilterCount",children:[Ks.visible," of ",Ks.total]})]})}var jf=fs(1500);function Cf(ss){const Qs=ss.trim().match(/^(` {
                           1,
                           2
-                        })\ s * ([ ^ `]+?)\s*\1$/);return DC?DC[2]:null}function nl(CC){return"paragraph"===CC.kind&&""===CC.text.trim()}function wl(CC){const DC={name:CC.heading.text,description:[],params:[],returns:null};let lC="description";for(const aC of CC.blocks)if(!nl(aC))if("heading"===aC.kind&&/^Parameters:?$/.test(aC.text))lC="params";else if("heading"===aC.kind&&/^Returns:?$/.test(aC.text))lC="returns",DC.returns={type:"",description:[]};else if("params"!==lC||"table"!==aC.kind){if("returns"===lC&&"paragraph"===aC.kind&&""===DC.returns.type){const CC=xl(aC.text);if(null!==CC){DC.returns.type=CC.replaceAll("\\|","|");continue}}"returns"===lC?DC.returns.description.push(aC):DC.description.push(aC)}else for(const[CC,lC,PC]of aC.rows){var oC;DC.params.push({name:CC,type:null!==(oC=xl(lC))&&void 0!==oC?oC:lC,description:null!==PC&&void 0!==PC?PC:""})}return DC}const ul=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function jl(CC){return CC.filter((CC=>!nl(CC)))}const Sl=/^[\w][\w .'&!:()-]*$/,Bl=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function sl(CC){var DC;if("code"===CC.kind&&"text"===CC.lang){const DC=CC.code.split("\n").map((CC=>CC.trim())).filter(Boolean);return DC.length>0&&DC.every((CC=>Sl.test(CC)))?DC.map((CC=>({name:CC}))):null}return"paragraph"===CC.kind&&Bl.test(CC.text.trim())?[...CC.text.matchAll(/`([ ^ `]+)` / g)].flatMap((CC => CC[1].split(/,\s*/).map((CC => ({
-                              name: CC.trim()
-                            }))))): "table" === CC.kind && null !== (DC = CC.header[0]) && void 0 !== DC && DC.startsWith("Song") ? CC.rows.map((CC => {
-                              let [DC, lC] = CC;
+                        })\ s * ([ ^ `]+?)\s*\1$/);return Qs?Qs[2]:null}function kf(ss){return"paragraph"===ss.kind&&""===ss.text.trim()}function hf(ss){const Qs={name:ss.heading.text,description:[],params:[],returns:null};let fs="description";for(const ws of ss.blocks)if(!kf(ws))if("heading"===ws.kind&&/^Parameters:?$/.test(ws.text))fs="params";else if("heading"===ws.kind&&/^Returns:?$/.test(ws.text))fs="returns",Qs.returns={type:"",description:[]};else if("params"!==fs||"table"!==ws.kind){if("returns"===fs&&"paragraph"===ws.kind&&""===Qs.returns.type){const ss=Cf(ws.text);if(null!==ss){Qs.returns.type=ss.replaceAll("\\|","|");continue}}"returns"===fs?Qs.returns.description.push(ws):Qs.description.push(ws)}else for(const[ss,fs,Ds]of ws.rows){var Ts;Qs.params.push({name:ss,type:null!==(Ts=Cf(fs))&&void 0!==Ts?Ts:fs,description:null!==Ds&&void 0!==Ds?Ds:""})}return Qs}const Zf=/^\*\*(Type|Default|Example):\*\*\s*(.*)$/;function Lf(ss){return ss.filter((ss=>!kf(ss)))}const df=/^[\w][\w .'&!:()-]*$/,tf=/^` [ ^ `]+`( ? : [\s, ] * `[^`] + `)*$/;function Jf(ss){var Qs;if("code"===ss.kind&&"text"===ss.lang){const Qs=ss.code.split("\n").map((ss=>ss.trim())).filter(Boolean);return Qs.length>0&&Qs.every((ss=>df.test(ss)))?Qs.map((ss=>({name:ss}))):null}return"paragraph"===ss.kind&&tf.test(ss.text.trim())?[...ss.text.matchAll(/`([ ^ `]+)` / g)].flatMap((ss => ss[1].split(/,\s*/).map((ss => ({
+                              name: ss.trim()
+                            }))))): "table" === ss.kind && null !== (Qs = ss.header[0]) && void 0 !== Qs && Qs.startsWith("Song") ? ss.rows.map((ss => {
+                              let [Qs, fs] = ss;
                               return {
-                                name: DC.replace(/`/g, ""),
-                                caption: lC
+                                name: Qs.replace(/`/g, ""),
+                                caption: fs
                               }
                             })) : null
                           }
 
-                          function Zl(CC) {
-                            const DC = [];
-                            for (const lC of CC) {
-                              const CC = sl(lC),
-                                oC = DC.at(-1),
-                                aC = "table" === lC.kind;
-                              CC ? "names" === (null === oC || void 0 === oC ? void 0 : oC.kind) && oC.isSongs === aC ? oC.names.push(...CC) : DC.push({
+                          function rf(ss) {
+                            const Qs = [];
+                            for (const fs of ss) {
+                              const ss = Jf(fs),
+                                Ts = Qs.at(-1),
+                                ws = "table" === fs.kind;
+                              ss ? "names" === (null === Ts || void 0 === Ts ? void 0 : Ts.kind) && Ts.isSongs === ws ? Ts.names.push(...ss) : Qs.push({
                                 kind: "names",
-                                names: CC,
-                                isSongs: aC
-                              }) : DC.push({
+                                names: ss,
+                                isSongs: ws
+                              }) : Qs.push({
                                 kind: "block",
-                                block: lC
+                                block: fs
                               })
                             }
-                            return DC
+                            return Qs
                           }
-                          const Ul = {
+                          const uf = {
                             icons: "icon",
                             particles: "particle",
                             sounds: "sound",
@@ -1624,58 +1624,58 @@ export const modules = {
                             items: "item"
                           };
 
-                          function Tl(CC, DC) {
-                            return `${Ul[CC]}-${(0,uC.v)(DC)}`
+                          function If(ss, Qs) {
+                            return `${uf[ss]}-${(0,ks.w)(Qs)}`
                           }
-                          const dl = new WeakMap;
+                          const pf = new WeakMap;
 
-                          function Ml(CC, DC, lC) {
-                            let oC = dl.get(DC);
-                            if (!oC) {
-                              oC = new Map;
-                              const lC = new Set;
-                              for (const aC of (0, uC.y)(DC)) {
-                                const DC = Zl(jl(aC.blocks)).map((DC => {
-                                  if ("block" === DC.kind) return DC;
+                          function xf(ss, Qs, fs) {
+                            let Ts = pf.get(Qs);
+                            if (!Ts) {
+                              Ts = new Map;
+                              const fs = new Set;
+                              for (const ws of (0, ks.x)(Qs)) {
+                                const Qs = rf(Lf(ws.blocks)).map((Qs => {
+                                  if ("block" === Qs.kind) return Qs;
                                   return {
                                     kind: "names",
-                                    names: DC.names.map((DC => {
-                                      var oC, PC;
-                                      const AC = Tl(CC, DC.name);
-                                      let KC = AC;
-                                      for (let CC = 2; lC.has(KC); CC++) KC = `${AC}-${CC}`;
-                                      return lC.add(KC), {
-                                        ...DC,
-                                        anchor: KC,
-                                        heading: null !== (oC = null === (PC = aC.heading) || void 0 === PC ? void 0 : PC.text) && void 0 !== oC ? oC : ""
+                                    names: Qs.names.map((Qs => {
+                                      var Ts, Ds;
+                                      const Ks = If(ss, Qs.name);
+                                      let ls = Ks;
+                                      for (let ss = 2; fs.has(ls); ss++) ls = `${Ks}-${ss}`;
+                                      return fs.add(ls), {
+                                        ...Qs,
+                                        anchor: ls,
+                                        heading: null !== (Ts = null === (Ds = ws.heading) || void 0 === Ds ? void 0 : Ds.text) && void 0 !== Ts ? Ts : ""
                                       }
                                     })),
-                                    isSongs: DC.isSongs
+                                    isSongs: Qs.isSongs
                                   }
                                 }));
-                                oC.set(aC.blocks, DC)
+                                Ts.set(ws.blocks, Qs)
                               }
-                              dl.set(DC, oC)
+                              pf.set(Qs, Ts)
                             }
-                            const aC = oC.get(lC);
-                            if (!aC) throw new Error("Gallery blocks must be the page's intro or one of its sections");
-                            return aC
+                            const ws = Ts.get(fs);
+                            if (!ws) throw new Error("Gallery blocks must be the page's intro or one of its sections");
+                            return ws
                           }
-                          const Il = "/textures/docs/skinPreviews",
-                            el = [{
+                          const qf = "/textures/docs/skinPreviews",
+                            mf = [{
                               heading: "NPC Skins",
                               prefix: "npc"
                             }, {
                               heading: "Poses",
                               prefix: "pose"
                             }];
-                          var ql = lC(3160),
-                            tl = lC(3176);
+                          var Vf = fs(3035),
+                            Ef = fs(3052);
 
-                          function Fl(CC) {
-                            return Object.hasOwn(ql.d, CC) ? ql.d[CC] : null
+                          function zf(ss) {
+                            return Object.hasOwn(Vf.h, ss) ? Vf.h[ss] : null
                           }
-                          const Jl = {
+                          const Yf = {
                             dir1: [-1, -1, -1],
                             dir2: [1, 1, 1],
                             texture: "bubble",
@@ -1697,453 +1697,453 @@ export const modules = {
                               factor: 1,
                               factor2: 1
                             }],
-                            blendMode: tl.g.Standard
+                            blendMode: Ef.g.Standard
                           };
 
-                          function Ol(CC, DC, lC) {
-                            return DC + (lC - DC) * CC()
+                          function gf(ss, Qs, fs) {
+                            return Qs + (fs - Qs) * ss()
                           }
 
-                          function Vl(CC, DC, lC) {
-                            return CC + (DC - CC) * lC
+                          function bf(ss, Qs, fs) {
+                            return ss + (Qs - ss) * fs
                           }
 
-                          function Hl(CC) {
-                            return CC.length > 0 && "timeFraction" in CC[0]
+                          function Wf(ss) {
+                            return ss.length > 0 && "timeFraction" in ss[0]
                           }
 
-                          function Wl(CC, DC) {
-                            if (0 === CC.colorGradients.length) return [{
+                          function Xf(ss, Qs) {
+                            if (0 === ss.colorGradients.length) return [{
                               at: 0,
                               colour: [1, 1, 1, 1]
                             }];
-                            if (!Hl(CC.colorGradients)) {
-                              const lC = CC.colorGradients,
+                            if (!Wf(ss.colorGradients)) {
+                              const fs = ss.colorGradients,
                                 {
-                                  color: oC
-                                } = lC[Math.floor(DC() * lC.length) % lC.length];
+                                  color: Ts
+                                } = fs[Math.floor(Qs() * fs.length) % fs.length];
                               return [{
                                 at: 0,
-                                colour: [oC[0] / 255, oC[1] / 255, oC[2] / 255, 1]
+                                colour: [Ts[0] / 255, Ts[1] / 255, Ts[2] / 255, 1]
                               }]
                             }
-                            return [...CC.colorGradients].sort(((CC, DC) => CC.timeFraction - DC.timeFraction)).map((CC => {
-                              var lC, oC, aC;
-                              const PC = CC.minColor,
-                                AC = null !== (lC = CC.maxColor) && void 0 !== lC ? lC : PC,
-                                KC = DC(),
-                                LC = [Vl(PC[0], AC[0], KC) / 255, Vl(PC[1], AC[1], KC) / 255, Vl(PC[2], AC[2], KC) / 255, Vl(null !== (oC = PC[3]) && void 0 !== oC ? oC : 1, null !== (aC = AC[3]) && void 0 !== aC ? aC : 1, KC)];
+                            return [...ss.colorGradients].sort(((ss, Qs) => ss.timeFraction - Qs.timeFraction)).map((ss => {
+                              var fs, Ts, ws;
+                              const Ds = ss.minColor,
+                                Ks = null !== (fs = ss.maxColor) && void 0 !== fs ? fs : Ds,
+                                ls = Qs(),
+                                Fs = [bf(Ds[0], Ks[0], ls) / 255, bf(Ds[1], Ks[1], ls) / 255, bf(Ds[2], Ks[2], ls) / 255, bf(null !== (Ts = Ds[3]) && void 0 !== Ts ? Ts : 1, null !== (ws = Ks[3]) && void 0 !== ws ? ws : 1, ls)];
                               return {
-                                at: CC.timeFraction,
-                                colour: LC
+                                at: ss.timeFraction,
+                                colour: Fs
                               }
                             }))
                           }
 
-                          function ml(CC, DC, lC, oC) {
-                            const aC = Ol(oC, CC.minEmitPower, CC.maxEmitPower),
-                              PC = DC => Ol(oC, Math.min(CC.dir1[DC], CC.dir2[DC]), Math.max(CC.dir1[DC], CC.dir2[DC])) * aC,
-                              AC = [...CC.velocityGradients].sort(((CC, DC) => CC.timeFraction - DC.timeFraction)).map((CC => ({
-                                at: CC.timeFraction,
-                                factor: Ol(oC, CC.factor, CC.factor2)
+                          function Rf(ss, Qs, fs, Ts) {
+                            const ws = gf(Ts, ss.minEmitPower, ss.maxEmitPower),
+                              Ds = Qs => gf(Ts, Math.min(ss.dir1[Qs], ss.dir2[Qs]), Math.max(ss.dir1[Qs], ss.dir2[Qs])) * ws,
+                              Ks = [...ss.velocityGradients].sort(((ss, Qs) => ss.timeFraction - Qs.timeFraction)).map((ss => ({
+                                at: ss.timeFraction,
+                                factor: gf(Ts, ss.factor, ss.factor2)
                               })));
                             return {
-                              pos: [Ol(oC, DC[0], lC[0]), Ol(oC, DC[1], lC[1]), Ol(oC, DC[2], lC[2])],
-                              dir: [PC(0), PC(1), PC(2)],
+                              pos: [gf(Ts, Qs[0], fs[0]), gf(Ts, Qs[1], fs[1]), gf(Ts, Qs[2], fs[2])],
+                              dir: [Ds(0), Ds(1), Ds(2)],
                               age: 0,
-                              life: Ol(oC, CC.minLifeTime, CC.maxLifeTime),
-                              size: Ol(oC, CC.minSize, CC.maxSize),
-                              colours: Wl(CC, oC),
-                              velocityFactors: AC
+                              life: gf(Ts, ss.minLifeTime, ss.maxLifeTime),
+                              size: gf(Ts, ss.minSize, ss.maxSize),
+                              colours: Xf(ss, Ts),
+                              velocityFactors: Ks
                             }
                           }
 
-                          function fl(CC, DC, lC, oC) {
-                            if (DC < CC[0].at) return lC(Math.min(1, CC.length - 1));
-                            for (let aC = 0; aC < CC.length - 1; aC++)
-                              if (DC <= CC[aC + 1].at) {
-                                const PC = CC[aC + 1].at - CC[aC].at;
-                                return oC(lC(aC), lC(aC + 1), PC > 0 ? (DC - CC[aC].at) / PC : 1)
-                              } return lC(CC.length - 1)
+                          function Pf(ss, Qs, fs, Ts) {
+                            if (Qs < ss[0].at) return fs(Math.min(1, ss.length - 1));
+                            for (let ws = 0; ws < ss.length - 1; ws++)
+                              if (Qs <= ss[ws + 1].at) {
+                                const Ds = ss[ws + 1].at - ss[ws].at;
+                                return Ts(fs(ws), fs(ws + 1), Ds > 0 ? (Qs - ss[ws].at) / Ds : 1)
+                              } return fs(ss.length - 1)
                           }
 
-                          function Gl(CC) {
-                            return fl(CC.colours, CC.age / CC.life, (DC => CC.colours[DC].colour), ((CC, DC, lC) => [Vl(CC[0], DC[0], lC), Vl(CC[1], DC[1], lC), Vl(CC[2], DC[2], lC), Vl(CC[3], DC[3], lC)]))
+                          function of(ss) {
+                            return Pf(ss.colours, ss.age / ss.life, (Qs => ss.colours[Qs].colour), ((ss, Qs, fs) => [bf(ss[0], Qs[0], fs), bf(ss[1], Qs[1], fs), bf(ss[2], Qs[2], fs), bf(ss[3], Qs[3], fs)]))
                           }
 
-                          function gl(CC, DC, lC) {
-                            if (CC.age += lC, CC.age >= CC.life) return !1;
-                            const oC = function(CC) {
-                              return 0 === CC.velocityFactors.length ? 1 : fl(CC.velocityFactors, CC.age / CC.life, (DC => CC.velocityFactors[DC].factor), Vl)
-                            }(CC) * lC;
-                            for (let PC = 0; PC < 3; PC++) {
-                              var aC;
-                              CC.pos[PC] += CC.dir[PC] * oC, CC.dir[PC] += (null !== (aC = DC[PC]) && void 0 !== aC ? aC : 0) * lC
+                          function Sf(ss, Qs, fs) {
+                            if (ss.age += fs, ss.age >= ss.life) return !1;
+                            const Ts = function(ss) {
+                              return 0 === ss.velocityFactors.length ? 1 : Pf(ss.velocityFactors, ss.age / ss.life, (Qs => ss.velocityFactors[Qs].factor), bf)
+                            }(ss) * fs;
+                            for (let Ds = 0; Ds < 3; Ds++) {
+                              var ws;
+                              ss.pos[Ds] += ss.dir[Ds] * Ts, ss.dir[Ds] += (null !== (ws = Qs[Ds]) && void 0 !== ws ? ws : 0) * fs
                             }
                             return !0
                           }
 
-                          function zl(CC) {
-                            return String(Math.round(1e6 * CC) / 1e6)
+                          function sT(ss) {
+                            return String(Math.round(1e6 * ss) / 1e6)
                           }
 
-                          function Yl(CC) {
-                            return `[${CC.map(zl).join(", ")}]`
+                          function QT(ss) {
+                            return `[${ss.map(sT).join(", ")}]`
                           }
 
-                          function Nl(CC, DC) {
-                            const lC = `${DC}    `;
-                            return `[\n${(Hl(CC)?CC.map((CC=>{const DC=[`${lC}    timeFraction: ${zl(CC.timeFraction)},`,`${lC}    minColor: ${Yl(CC.minColor)},`];return CC.maxColor&&DC.push(`${lC}    maxColor: ${Yl(CC.maxColor)},`),`${lC}{\n${DC.join("\n")}\n${lC}},`})):CC.map((CC=>`
+                          function fT(ss, Qs) {
+                            const fs = `${Qs}    `;
+                            return `[\n${(Wf(ss)?ss.map((ss=>{const Qs=[`${fs}    timeFraction: ${sT(ss.timeFraction)},`,`${fs}    minColor: ${QT(ss.minColor)},`];return ss.maxColor&&Qs.push(`${fs}    maxColor: ${QT(ss.maxColor)},`),`${fs}{\n${Qs.join("\n")}\n${fs}},`})):ss.map((ss=>`
                             $ {
-                              lC
+                              fs
                             } {
                               color: $ {
-                                Yl(CC.color)
+                                QT(ss.color)
                               }
-                            }, `))).join("\n")}\n${DC}]`
+                            }, `))).join("\n")}\n${Qs}]`
                           }
-                          const pl = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
-                            Co = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
-                          const Do = .6;
+                          const TT = "let [x, y, z] = thisPos\ny += 1\napi.playParticleEffect({\n",
+                            wT = "    pos1: [x, y, z],\n    pos2: [x + 1, y + 1, z + 1],";
+                          const DT = .6;
 
-                          function oo(CC, DC) {
-                            return `${DC?"song":"sound"}:${CC}`
+                          function KT(ss, Qs) {
+                            return `${Qs?"song":"sound"}:${ss}`
                           }
-                          let ao = {
+                          let lT = {
                               track: null,
-                              volume: Do
+                              volume: DT
                             },
-                            Po = null,
-                            Ao = 0,
-                            Ko = 0;
-                          const Lo = new Set;
+                            FT = null,
+                            vT = 0,
+                            UT = 0;
+                          const HT = new Set;
 
-                          function vo(CC) {
-                            ao = {
-                              ...ao,
-                              ...CC
-                            }, Lo.forEach((CC => {
-                              CC()
+                          function aT(ss) {
+                            lT = {
+                              ...lT,
+                              ...ss
+                            }, HT.forEach((ss => {
+                              ss()
                             }))
                           }
 
-                          function bo(CC) {
-                            ao.track && vo({
+                          function BT(ss) {
+                            lT.track && aT({
                               track: {
-                                ...ao.track,
-                                ...CC
+                                ...lT.track,
+                                ...ss
                               }
                             })
                           }
 
-                          function co(CC) {
-                            const [DC, lC] = (0, oC.useState)((() => CC(ao))), aC = (0, oC.useRef)(CC);
-                            return aC.current = CC, (0, oC.useEffect)((() => {
-                              const CC = () => {
-                                lC((() => aC.current(ao)))
+                          function OT(ss) {
+                            const [Qs, fs] = (0, Ts.useState)((() => ss(lT))), ws = (0, Ts.useRef)(ss);
+                            return ws.current = ss, (0, Ts.useEffect)((() => {
+                              const ss = () => {
+                                fs((() => ws.current(lT)))
                               };
-                              return Lo.add(CC), CC(), () => {
-                                Lo.delete(CC)
+                              return HT.add(ss), ss(), () => {
+                                HT.delete(ss)
                               }
-                            }), []), DC
+                            }), []), Qs
                           }
 
-                          function ho() {
-                            Ao++;
-                            const CC = Po;
-                            Po = null, null === CC || void 0 === CC || CC.stop()
+                          function AT() {
+                            vT++;
+                            const ss = FT;
+                            FT = null, null === ss || void 0 === ss || ss.stop()
                           }
 
-                          function ko(CC, DC) {
-                            let oC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-                            ho();
-                            const aC = Ao,
+                          function MT(ss, Qs) {
+                            let Ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+                            AT();
+                            const ws = vT,
                               {
-                                track: PC
-                              } = ao,
-                              AC = PC && PC.name === CC && PC.isSong === DC ? PC.duration : 0;
-                            Ko = oC, vo({
+                                track: Ds
+                              } = lT,
+                              Ks = Ds && Ds.name === ss && Ds.isSong === Qs ? Ds.duration : 0;
+                            UT = Ts, aT({
                               track: {
-                                name: CC,
-                                isSong: DC,
+                                name: ss,
+                                isSong: Qs,
                                 status: "loading",
-                                duration: AC
+                                duration: Ks
                               }
-                            }), Promise.all([lC.e(261), lC.e(291)]).then((() => lC(42337))).then((lC => {
+                            }), Promise.all([fs.e(261), fs.e(291)]).then((() => fs(42203))).then((fs => {
                               let {
-                                playDocsSound: PC
-                              } = lC;
-                              aC === Ao && (Po = PC(CC, DC, ao.volume, oC, {
-                                onPlay: CC => {
-                                  aC === Ao && bo({
+                                playDocsSound: Ds
+                              } = fs;
+                              ws === vT && (FT = Ds(ss, Qs, lT.volume, Ts, {
+                                onPlay: ss => {
+                                  ws === vT && BT({
                                     status: "playing",
-                                    duration: CC
+                                    duration: ss
                                   })
                                 },
-                                onEnd: CC => {
-                                  var DC, lC;
-                                  aC === Ao && (Po = null, CC ? vo({
+                                onEnd: ss => {
+                                  var Qs, fs;
+                                  ws === vT && (FT = null, ss ? aT({
                                     track: null
-                                  }) : (Ko = null !== (DC = null === (lC = ao.track) || void 0 === lC ? void 0 : lC.duration) && void 0 !== DC ? DC : 0, bo({
+                                  }) : (UT = null !== (Qs = null === (fs = lT.track) || void 0 === fs ? void 0 : fs.duration) && void 0 !== Qs ? Qs : 0, BT({
                                     status: "paused"
                                   })))
                                 }
                               }))
-                            })).catch((DC => {
-                              console.error(`Could not play docs sound ${CC}`, DC), aC === Ao && vo({
+                            })).catch((Qs => {
+                              console.error(`Could not play docs sound ${ss}`, Qs), ws === vT && aT({
                                 track: null
                               })
                             }))
                           }
 
-                          function Qo() {
+                          function yT() {
                             const {
-                              track: CC
-                            } = ao;
-                            if (!CC) return;
-                            if ("playing" === CC.status && Po) return Ko = Po.ZE(), Po.pause(), void bo({
+                              track: ss
+                            } = lT;
+                            if (!ss) return;
+                            if ("playing" === ss.status && FT) return UT = FT.oN(), FT.pause(), void BT({
                               status: "paused"
                             });
-                            if ("loading" === CC.status) return ho(), void bo({
+                            if ("loading" === ss.status) return AT(), void BT({
                               status: "paused"
                             });
-                            if (Po) return void Po.resume();
-                            const DC = CC.duration > 0 && Ko >= CC.duration - .05;
-                            ko(CC.name, CC.isSong, DC ? 0 : Ko)
+                            if (FT) return void FT.resume();
+                            const Qs = ss.duration > 0 && UT >= ss.duration - .05;
+                            MT(ss.name, ss.isSong, Qs ? 0 : UT)
                           }
 
-                          function ro() {
-                            var CC;
-                            return Po && "playing" === (null === (CC = ao.track) || void 0 === CC ? void 0 : CC.status) ? Po.ZE() : Ko
+                          function eT() {
+                            var ss;
+                            return FT && "playing" === (null === (ss = lT.track) || void 0 === ss ? void 0 : ss.status) ? FT.oN() : UT
                           }
 
-                          function yo(CC) {
-                            var DC;
-                            null === (DC = Po) || void 0 === DC || DC.setVolume(CC), vo({
-                              volume: CC
+                          function nT(ss) {
+                            var Qs;
+                            null === (Qs = FT) || void 0 === Qs || Qs.setVolume(ss), aT({
+                              volume: ss
                             })
                           }
 
-                          function io() {
-                            ho(), Ko = 0, vo({
+                          function NT() {
+                            AT(), UT = 0, aT({
                               track: null
                             })
                           }
-                          const Xo = (0, oC.createContext)(null);
-                          let Ro = null;
+                          const cT = (0, Ts.createContext)(null);
+                          let GT = null;
 
-                          function Eo() {
-                            const [CC, DC] = (0, oC.useState)(null);
-                            return (0, oC.useEffect)((() => {
-                              let CC = !1;
-                              return Ro ??= Promise.all([lC.e(86), lC.e(90), lC.e(87), lC.e(88), lC.e(89), lC.e(213), lC.e(36), lC.e(266)]).then((() => lC(42331))), Ro.then((lC => {
-                                CC || DC(lC)
-                              }), (CC => {
-                                console.error("Could not load the docs gallery's textures", CC), Ro = null
+                          function jT() {
+                            const [ss, Qs] = (0, Ts.useState)(null);
+                            return (0, Ts.useEffect)((() => {
+                              let ss = !1;
+                              return GT ??= Promise.all([fs.e(86), fs.e(90), fs.e(87), fs.e(88), fs.e(89), fs.e(213), fs.e(36), fs.e(266)]).then((() => fs(42196))), GT.then((fs => {
+                                ss || Qs(fs)
+                              }), (ss => {
+                                console.error("Could not load the docs gallery's textures", ss), GT = null
                               })), () => {
-                                CC = !0
+                                ss = !0
                               }
-                            }), []), CC
+                            }), []), ss
                           }
-                          const xo = 24,
-                            no = /^[a-z]+_(\d+(_\d+)?|none)$/;
+                          const CT = 24,
+                            kT = /^[a-z]+_(\d+(_\d+)?|none)$/;
 
-                          function wo(CC, DC) {
-                            const lC = "skins" === CC ? function(CC, DC) {
-                              const lC = el.find((DC => CC.startsWith(DC.heading)));
-                              return lC ? function(CC, DC) {
-                                return `${CC}-${DC}`
-                              }(lC.prefix, DC) : null
-                            }(DC.heading, DC.name) : null;
-                            return null === lC ? null : `${Il}/${lC}.webp`
+                          function hT(ss, Qs) {
+                            const fs = "skins" === ss ? function(ss, Qs) {
+                              const fs = mf.find((Qs => ss.startsWith(Qs.heading)));
+                              return fs ? function(ss, Qs) {
+                                return `${ss}-${Qs}`
+                              }(fs.prefix, Qs) : null
+                            }(Qs.heading, Qs.name) : null;
+                            return null === fs ? null : `${qf}/${fs}.webp`
                           }
 
-                          function uo(CC) {
+                          function ZT(ss) {
                             let {
-                              kind: DC,
-                              entry: lC,
-                              assets: aC,
-                              renderedUrl: AC
-                            } = CC;
+                              kind: Qs,
+                              entry: fs,
+                              assets: ws,
+                              renderedUrl: Ks
+                            } = ss;
                             const {
-                              name: KC
-                            } = lC, [LC, vC] = (0, oC.useState)(!1);
-                            if ("icons" === DC && FD(KC)) return (0, QC.jsx)(El.b, {
+                              name: ls
+                            } = fs, [Fs, vs] = (0, Ts.useState)(!1);
+                            if ("icons" === Qs && VQ(ls)) return (0, Os.jsx)(jf.e, {
                               className: "DocsTileIcon",
-                              name: KC
+                              name: ls
                             });
-                            let bC = null;
-                            var cC;
-                            if ("icons" === DC) bC = null !== (cC = null === aC || void 0 === aC ? void 0 : aC.getIngameIconUrl(KC)) && void 0 !== cC ? cC : null;
-                            else if ("particles" === DC) {
-                              var hC, kC, rC;
-                              bC = null !== (hC = null === aC || void 0 === aC ? void 0 : aC.getParticleTextureUrl(null !== (kC = null === (rC = Fl(KC)) || void 0 === rC ? void 0 : rC.texture) && void 0 !== kC ? kC : KC)) && void 0 !== hC ? hC : null
-                            } else "skins" === DC && (bC = null !== AC && void 0 !== AC ? AC : no.test(KC) ? `/textures/charSkins/previews/${KC}_preview.png` : null);
-                            return !bC || LC ? (0, QC.jsx)(yC, {
+                            let Us = null;
+                            var Hs;
+                            if ("icons" === Qs) Us = null !== (Hs = null === ws || void 0 === ws ? void 0 : ws.getIngameIconUrl(ls)) && void 0 !== Hs ? Hs : null;
+                            else if ("particles" === Qs) {
+                              var as, Bs, As;
+                              Us = null !== (as = null === ws || void 0 === ws ? void 0 : ws.getParticleTextureUrl(null !== (Bs = null === (As = zf(ls)) || void 0 === As ? void 0 : As.texture) && void 0 !== Bs ? Bs : ls)) && void 0 !== as ? as : null
+                            } else "skins" === Qs && (Us = null !== Ks && void 0 !== Ks ? Ks : kT.test(ls) ? `/textures/charSkins/previews/${ls}_preview.png` : null);
+                            return !Us || Fs ? (0, Os.jsx)(Ms, {
                               className: "DocsTileIcon Placeholder",
-                              name: "skins" === DC ? "person" : "image"
-                            }) : (0, QC.jsx)("img", {
-                              className: PC()("DocsTileImage", {
-                                Pixelated: "skins" !== DC
+                              name: "skins" === Qs ? "person" : "image"
+                            }) : (0, Os.jsx)("img", {
+                              className: Ds()("DocsTileImage", {
+                                Pixelated: "skins" !== Qs
                               }),
-                              src: bC,
-                              srcSet: bC === AC ? `${bC} 2x` : void 0,
+                              src: Us,
+                              srcSet: Us === Ks ? `${Us} 2x` : void 0,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs gallery: could not load ${bC}`), vC(!0)
+                                console.warn(`Docs gallery: could not load ${Us}`), vs(!0)
                               }
                             })
                           }
 
-                          function jo(CC) {
+                          function LT(ss) {
                             let {
-                              entry: DC,
-                              isSong: lC
-                            } = CC;
-                            const oC = co((CC => {
+                              entry: Qs,
+                              isSong: fs
+                            } = ss;
+                            const Ts = OT((ss => {
                                 let {
-                                  track: oC
-                                } = CC;
-                                return (null === oC || void 0 === oC ? void 0 : oC.name) === DC.name && oC.isSong === lC ? oC.status : null
+                                  track: Ts
+                                } = ss;
+                                return (null === Ts || void 0 === Ts ? void 0 : Ts.name) === Qs.name && Ts.isSong === fs ? Ts.status : null
                               })),
-                              aC = null !== oC && "paused" !== oC;
-                            return (0, QC.jsxs)("button", {
+                              ws = null !== Ts && "paused" !== Ts;
+                            return (0, Os.jsxs)("button", {
                               type: "button",
-                              id: DC.anchor,
-                              className: PC()("DocsSoundTile", {
-                                Playing: aC
+                              id: Qs.anchor,
+                              className: Ds()("DocsSoundTile", {
+                                Playing: ws
                               }),
-                              "data-docs-track": oo(DC.name, lC),
-                              "aria-label": aC ? `Pause ${DC.name}` : `Play ${DC.name}`,
+                              "data-docs-track": KT(Qs.name, fs),
+                              "aria-label": ws ? `Pause ${Qs.name}` : `Play ${Qs.name}`,
                               onClick: () => {
-                                null !== oC ? Qo() : ko(DC.name, lC)
+                                null !== Ts ? yT() : MT(Qs.name, fs)
                               },
-                              children: [(0, QC.jsx)("span", {
+                              children: [(0, Os.jsx)("span", {
                                 className: "DocsSoundPlay",
-                                children: (0, QC.jsx)(yC, {
-                                  name: aC ? "pause" : "play"
+                                children: (0, Os.jsx)(Ms, {
+                                  name: ws ? "pause" : "play"
                                 })
-                              }), (0, QC.jsx)("code", {
+                              }), (0, Os.jsx)("code", {
                                 className: "DocsSoundName",
-                                children: DC.name
-                              }), DC.caption && (0, QC.jsx)("span", {
+                                children: Qs.name
+                              }), Qs.caption && (0, Os.jsx)("span", {
                                 className: "DocsSoundCaption",
-                                children: DC.caption
+                                children: Qs.caption
                               })]
                             })
                           }
 
-                          function So(CC) {
+                          function dT(ss) {
                             let {
-                              kind: DC,
-                              names: lC,
-                              isSongs: aC
-                            } = CC;
-                            const AC = Eo(),
-                              [KC, LC] = XC(),
-                              vC = !1 === (null === KC || void 0 === KC ? void 0 : KC.failed) ? KC.text : null,
-                              bC = (0, oC.useContext)(Xo),
-                              [cC, hC] = (0, oC.useState)(""),
-                              kC = cC.trim().toLowerCase(),
-                              rC = kC ? lC.filter((CC => CC.name.toLowerCase().includes(kC))) : lC;
-                            return (0, QC.jsxs)("div", {
+                              kind: Qs,
+                              names: fs,
+                              isSongs: ws
+                            } = ss;
+                            const Ks = jT(),
+                              [ls, Fs] = es(),
+                              vs = !1 === (null === ls || void 0 === ls ? void 0 : ls.failed) ? ls.text : null,
+                              Us = (0, Ts.useContext)(cT),
+                              [Hs, as] = (0, Ts.useState)(""),
+                              Bs = Hs.trim().toLowerCase(),
+                              As = Bs ? fs.filter((ss => ss.name.toLowerCase().includes(Bs))) : fs;
+                            return (0, Os.jsxs)("div", {
                               className: "DocsGallery",
-                              children: [lC.length > xo && (0, QC.jsx)(Rl, {
+                              children: [fs.length > CT && (0, Os.jsx)(Gf, {
                                 className: "DocsGalleryFilter",
-                                value: cC,
-                                placeholder: `Filter ${lC.length} names\u2026`,
+                                value: Hs,
+                                placeholder: `Filter ${fs.length} names\u2026`,
                                 label: "Filter names",
-                                onChange: hC,
-                                count: kC ? {
-                                  visible: rC.length,
-                                  total: lC.length
+                                onChange: as,
+                                count: Bs ? {
+                                  visible: As.length,
+                                  total: fs.length
                                 } : null
-                              }), (0, QC.jsx)("div", {
-                                className: PC()("DocsGalleryGrid", `Kind-${DC}`, {
-                                  Songs: aC
+                              }), (0, Os.jsx)("div", {
+                                className: Ds()("DocsGalleryGrid", `Kind-${Qs}`, {
+                                  Songs: ws
                                 }),
-                                children: rC.map((CC => {
-                                  if ("sounds" === DC) return (0, QC.jsx)(jo, {
-                                    entry: CC,
-                                    isSong: aC
-                                  }, CC.anchor);
-                                  if (bC && "particles" === DC && Fl(CC.name)) return (0, QC.jsxs)("button", {
+                                children: As.map((ss => {
+                                  if ("sounds" === Qs) return (0, Os.jsx)(LT, {
+                                    entry: ss,
+                                    isSong: ws
+                                  }, ss.anchor);
+                                  if (Us && "particles" === Qs && zf(ss.name)) return (0, Os.jsxs)("button", {
                                     type: "button",
-                                    id: CC.anchor,
-                                    className: PC()("DocsTile Previewable", {
-                                      Copied: vC === CC.name
+                                    id: ss.anchor,
+                                    className: Ds()("DocsTile Previewable", {
+                                      Copied: vs === ss.name
                                     }),
-                                    title: `Play "${CC.name}" in the playground and copy its name`,
+                                    title: `Play "${ss.name}" in the playground and copy its name`,
                                     onClick: () => {
-                                      bC(CC.name), LC(CC.name)
+                                      Us(ss.name), Fs(ss.name)
                                     },
-                                    children: [(0, QC.jsxs)("span", {
+                                    children: [(0, Os.jsxs)("span", {
                                       className: "DocsTilePreview",
-                                      children: [(0, QC.jsx)(uo, {
-                                        kind: DC,
-                                        entry: CC,
-                                        assets: AC,
+                                      children: [(0, Os.jsx)(ZT, {
+                                        kind: Qs,
+                                        entry: ss,
+                                        assets: Ks,
                                         renderedUrl: null
-                                      }), (0, QC.jsx)("span", {
+                                      }), (0, Os.jsx)("span", {
                                         className: "DocsTilePlayBadge",
-                                        children: (0, QC.jsx)(yC, {
+                                        children: (0, Os.jsx)(Ms, {
                                           name: "play"
                                         })
                                       })]
-                                    }), (0, QC.jsx)("span", {
+                                    }), (0, Os.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: vC === CC.name ? "Copied!" : CC.name
+                                      children: vs === ss.name ? "Copied!" : ss.name
                                     })]
-                                  }, CC.anchor);
-                                  const lC = wo(DC, CC);
-                                  return (0, QC.jsxs)("button", {
+                                  }, ss.anchor);
+                                  const fs = hT(Qs, ss);
+                                  return (0, Os.jsxs)("button", {
                                     type: "button",
-                                    id: CC.anchor,
-                                    className: PC()("DocsTile", {
-                                      Copied: vC === CC.name
+                                    id: ss.anchor,
+                                    className: Ds()("DocsTile", {
+                                      Copied: vs === ss.name
                                     }),
-                                    title: `Copy "${CC.name}"`,
+                                    title: `Copy "${ss.name}"`,
                                     onClick: () => {
-                                      LC(CC.name)
+                                      Fs(ss.name)
                                     },
-                                    children: [(0, QC.jsx)("span", {
-                                      className: PC()("DocsTilePreview", {
-                                        Rendered: null !== lC
+                                    children: [(0, Os.jsx)("span", {
+                                      className: Ds()("DocsTilePreview", {
+                                        Rendered: null !== fs
                                       }),
-                                      children: (0, QC.jsx)(uo, {
-                                        kind: DC,
-                                        entry: CC,
-                                        assets: AC,
-                                        renderedUrl: lC
+                                      children: (0, Os.jsx)(ZT, {
+                                        kind: Qs,
+                                        entry: ss,
+                                        assets: Ks,
+                                        renderedUrl: fs
                                       })
-                                    }), (0, QC.jsx)("span", {
+                                    }), (0, Os.jsx)("span", {
                                       className: "DocsTileName",
-                                      children: vC === CC.name ? "Copied!" : CC.name
+                                      children: vs === ss.name ? "Copied!" : ss.name
                                     })]
-                                  }, CC.anchor)
+                                  }, ss.anchor)
                                 }))
                               })]
                             })
                           }
 
-                          function Bo(CC) {
+                          function tT(ss) {
                             let {
-                              kind: DC,
-                              content: lC,
-                              blocks: oC
-                            } = CC;
-                            return (0, QC.jsx)(QC.Fragment, {
-                              children: Ml(DC, lC, oC).map(((CC, lC) => "block" === CC.kind ? (0, QC.jsx)(hl, {
-                                block: CC.block
-                              }, lC) : (0, QC.jsx)(So, {
-                                kind: DC,
-                                names: CC.names,
-                                isSongs: CC.isSongs
-                              }, lC)))
+                              kind: Qs,
+                              content: fs,
+                              blocks: Ts
+                            } = ss;
+                            return (0, Os.jsx)(Os.Fragment, {
+                              children: xf(Qs, fs, Ts).map(((ss, fs) => "block" === ss.kind ? (0, Os.jsx)(Of, {
+                                block: ss.block
+                              }, fs) : (0, Os.jsx)(dT, {
+                                kind: Qs,
+                                names: ss.names,
+                                isSongs: ss.isSongs
+                              }, fs)))
                             })
                           }
-                          const so = [{
+                          const JT = [{
                             pageId: "readme"
                           }, {
                             pageId: "snippets",
@@ -2161,789 +2161,789 @@ export const modules = {
                             countNoun: "options"
                           }];
 
-                          function Zo(CC) {
+                          function rT(ss) {
                             let {
-                              cards: DC = so,
-                              label: lC = "Start here"
-                            } = CC;
-                            const aC = (0, oC.useContext)(QD);
-                            return (0, QC.jsx)("nav", {
+                              cards: Qs = JT,
+                              label: fs = "Start here"
+                            } = ss;
+                            const ws = (0, Ts.useContext)(MQ);
+                            return (0, Os.jsx)("nav", {
                               className: "DocsLandingCards",
-                              "aria-label": lC,
-                              children: DC.map((CC => {
+                              "aria-label": fs,
+                              children: Qs.map((ss => {
                                 let {
-                                  pageId: DC,
-                                  countNoun: lC
-                                } = CC;
-                                const oC = tC(DC);
-                                return (0, QC.jsxs)(AC.c, {
-                                  to: WC(aC, oC),
+                                  pageId: Qs,
+                                  countNoun: fs
+                                } = ss;
+                                const Ts = is(Qs);
+                                return (0, Os.jsxs)(Ks.b, {
+                                  to: bs(ws, Ts),
                                   className: "DocsLandingCard",
-                                  children: [(0, QC.jsx)("span", {
+                                  children: [(0, Os.jsx)("span", {
                                     className: "DocsLandingCardIcon",
-                                    children: (0, QC.jsx)(yC, {
-                                      name: oC.icon
+                                    children: (0, Os.jsx)(Ms, {
+                                      name: Ts.icon
                                     })
-                                  }), (0, QC.jsx)("span", {
+                                  }), (0, Os.jsx)("span", {
                                     className: "DocsLandingCardTitle",
-                                    children: oC.title
-                                  }), (0, QC.jsx)("span", {
+                                    children: Ts.title
+                                  }), (0, Os.jsx)("span", {
                                     className: "DocsLandingCardSummary",
-                                    children: oC.summary
-                                  }), lC && (0, QC.jsxs)("span", {
+                                    children: Ts.summary
+                                  }), fs && (0, Os.jsxs)("span", {
                                     className: "DocsLandingCardCount",
-                                    children: [JC(oC).sections.length, " ", lC]
+                                    children: [Es(Ts).sections.length, " ", fs]
                                   })]
-                                }, DC)
+                                }, Qs)
                               }))
                             })
                           }
-                          const Uo = 240;
+                          const uT = 240;
 
-                          function To(CC) {
+                          function IT(ss) {
                             let {
-                              faces: DC
-                            } = CC;
-                            return (0, QC.jsxs)("span", {
+                              faces: Qs
+                            } = ss;
+                            return (0, Os.jsxs)("span", {
                               className: "DocsCube",
                               "aria-hidden": "true",
-                              children: [(0, QC.jsx)("span", {
+                              children: [(0, Os.jsx)("span", {
                                 className: "DocsCubeFace Top",
                                 style: {
-                                  backgroundImage: `url("${DC.top}")`
+                                  backgroundImage: `url("${Qs.top}")`
                                 }
-                              }), (0, QC.jsx)("span", {
+                              }), (0, Os.jsx)("span", {
                                 className: "DocsCubeFace Left",
                                 style: {
-                                  backgroundImage: `url("${DC.left}")`
+                                  backgroundImage: `url("${Qs.left}")`
                                 }
-                              }), (0, QC.jsx)("span", {
+                              }), (0, Os.jsx)("span", {
                                 className: "DocsCubeFace Right",
                                 style: {
-                                  backgroundImage: `url("${DC.right}")`
+                                  backgroundImage: `url("${Qs.right}")`
                                 }
                               })]
                             })
                           }
 
-                          function Mo(CC) {
+                          function pT(ss) {
                             let {
-                              src: DC
-                            } = CC;
-                            const [lC, aC] = (0, oC.useState)(!1);
-                            return lC ? null : (0, QC.jsx)("img", {
-                              src: DC,
+                              src: Qs
+                            } = ss;
+                            const [fs, ws] = (0, Ts.useState)(!1);
+                            return fs ? null : (0, Os.jsx)("img", {
+                              src: Qs,
                               alt: "",
                               loading: "lazy",
                               onError: () => {
-                                console.warn(`Docs catalogue: could not load ${DC}`), aC(!0)
+                                console.warn(`Docs catalogue: could not load ${Qs}`), ws(!0)
                               }
                             })
                           }
 
-                          function Io(CC) {
+                          function xT(ss) {
                             let {
-                              kind: DC
-                            } = CC;
-                            const lC = Xl(DC),
-                              aC = Eo(),
-                              AC = (0, KC.r)(),
-                              [LC, vC] = (0, oC.useState)(""),
-                              [bC, cC] = (0, oC.useState)(null),
-                              [hC, kC] = (0, oC.useState)(Uo),
-                              [rC, iC] = (0, oC.useState)(null),
-                              XC = (0, oC.useRef)(null),
-                              EC = LC.trim().toLowerCase();
-                            (0, oC.useEffect)((() => {
-                              const CC = (0, uC.r)(AC.hash),
-                                oC = lC.entries.find((lC => Tl(DC, lC.name) === CC));
-                              if (oC) XC.current = oC.name, vC(oC.name), cC(null), iC(oC.name);
-                              else if (null !== XC.current) {
-                                const CC = XC.current;
-                                XC.current = null, vC((DC => DC === CC ? "" : DC)), iC(null)
+                              kind: Qs
+                            } = ss;
+                            const fs = Nf(Qs),
+                              ws = jT(),
+                              Ks = (0, ls.s)(),
+                              [Fs, vs] = (0, Ts.useState)(""),
+                              [Us, Hs] = (0, Ts.useState)(null),
+                              [as, Bs] = (0, Ts.useState)(uT),
+                              [As, ys] = (0, Ts.useState)(null),
+                              es = (0, Ts.useRef)(null),
+                              Ns = Fs.trim().toLowerCase();
+                            (0, Ts.useEffect)((() => {
+                              const ss = (0, ks.v)(Ks.hash),
+                                Ts = fs.entries.find((fs => If(Qs, fs.name) === ss));
+                              if (Ts) es.current = Ts.name, vs(Ts.name), Hs(null), ys(Ts.name);
+                              else if (null !== es.current) {
+                                const ss = es.current;
+                                es.current = null, vs((Qs => Qs === ss ? "" : Qs)), ys(null)
                               }
-                            }), [lC, DC, AC.hash, AC.key]), (0, oC.useEffect)((() => {
-                              var CC;
-                              null !== rC && (null === (CC = document.getElementById(Tl(DC, rC))) || void 0 === CC || CC.scrollIntoView({
+                            }), [fs, Qs, Ks.hash, Ks.key]), (0, Ts.useEffect)((() => {
+                              var ss;
+                              null !== As && (null === (ss = document.getElementById(If(Qs, As))) || void 0 === ss || ss.scrollIntoView({
                                 block: "center"
                               }))
-                            }), [DC, rC]);
-                            const xC = lC.entries.filter((CC => (!EC || CC.name.toLowerCase().includes(EC)) && (!bC || CC.variants.includes(bC))));
-                            return (0, QC.jsxs)("div", {
+                            }), [Qs, As]);
+                            const cs = fs.entries.filter((ss => (!Ns || ss.name.toLowerCase().includes(Ns)) && (!Us || ss.variants.includes(Us))));
+                            return (0, Os.jsxs)("div", {
                               className: "DocsCatalogue",
-                              children: [lC.notes.length > 0 && (0, QC.jsx)("div", {
+                              children: [fs.notes.length > 0 && (0, Os.jsx)("div", {
                                 className: "DocsProse",
-                                children: lC.notes.map((CC => (0, QC.jsx)("p", {
-                                  children: CC
-                                }, CC)))
-                              }), lC.legend.length > 0 && (0, QC.jsx)("div", {
+                                children: fs.notes.map((ss => (0, Os.jsx)("p", {
+                                  children: ss
+                                }, ss)))
+                              }), fs.legend.length > 0 && (0, Os.jsx)("div", {
                                 className: "DocsTableScroll",
-                                children: (0, QC.jsxs)("table", {
+                                children: (0, Os.jsxs)("table", {
                                   className: "DocsTable DocsVariantLegend",
-                                  children: [(0, QC.jsx)("thead", {
-                                    children: (0, QC.jsxs)("tr", {
-                                      children: [(0, QC.jsx)("th", {
+                                  children: [(0, Os.jsx)("thead", {
+                                    children: (0, Os.jsxs)("tr", {
+                                      children: [(0, Os.jsx)("th", {
                                         children: "Code"
-                                      }), (0, QC.jsx)("th", {
+                                      }), (0, Os.jsx)("th", {
                                         children: "Variant"
-                                      }), (0, QC.jsx)("th", {
+                                      }), (0, Os.jsx)("th", {
                                         children: "Name to use"
                                       })]
                                     })
-                                  }), (0, QC.jsx)("tbody", {
-                                    children: lC.legend.map((CC => (0, QC.jsxs)("tr", {
-                                      children: [(0, QC.jsx)("td", {
-                                        children: (0, QC.jsx)("button", {
+                                  }), (0, Os.jsx)("tbody", {
+                                    children: fs.legend.map((ss => (0, Os.jsxs)("tr", {
+                                      children: [(0, Os.jsx)("td", {
+                                        children: (0, Os.jsx)("button", {
                                           type: "button",
-                                          className: PC()("DocsVariantChip", {
-                                            Active: bC === CC.code
+                                          className: Ds()("DocsVariantChip", {
+                                            Active: Us === ss.code
                                           }),
-                                          "aria-pressed": bC === CC.code,
-                                          title: `Show only ${DC} with ${CC.meaning} variants`,
+                                          "aria-pressed": Us === ss.code,
+                                          title: `Show only ${Qs} with ${ss.meaning} variants`,
                                           onClick: () => {
-                                            cC(bC === CC.code ? null : CC.code)
+                                            Hs(Us === ss.code ? null : ss.code)
                                           },
-                                          children: CC.code
+                                          children: ss.code
                                         })
-                                      }), (0, QC.jsx)("td", {
-                                        children: CC.meaning
-                                      }), (0, QC.jsx)("td", {
-                                        children: (0, QC.jsx)("code", {
+                                      }), (0, Os.jsx)("td", {
+                                        children: ss.meaning
+                                      }), (0, Os.jsx)("td", {
+                                        children: (0, Os.jsx)("code", {
                                           className: "DocsInlineCode",
-                                          children: CC.usage
+                                          children: ss.usage
                                         })
                                       })]
-                                    }, CC.code)))
+                                    }, ss.code)))
                                   })]
                                 })
-                              }), lC.examples.length > 0 && (0, QC.jsx)(wC, {
+                              }), fs.examples.length > 0 && (0, Os.jsx)(Cs, {
                                 lang: "text",
-                                code: lC.examples.join("\n")
-                              }), (0, QC.jsx)(Rl, {
+                                code: fs.examples.join("\n")
+                              }), (0, Os.jsx)(Gf, {
                                 className: "DocsFilterBar",
-                                value: LC,
-                                placeholder: `Search ${lC.entries.length} ${DC}\u2026`,
-                                label: `Search ${DC}`,
-                                onChange: CC => {
-                                  vC(CC), kC(Uo)
+                                value: Fs,
+                                placeholder: `Search ${fs.entries.length} ${Qs}\u2026`,
+                                label: `Search ${Qs}`,
+                                onChange: ss => {
+                                  vs(ss), Bs(uT)
                                 },
-                                count: EC || bC ? {
-                                  visible: xC.length,
-                                  total: lC.entries.length
+                                count: Ns || Us ? {
+                                  visible: cs.length,
+                                  total: fs.entries.length
                                 } : null,
-                                children: bC && (0, QC.jsxs)("button", {
+                                children: Us && (0, Os.jsxs)("button", {
                                   type: "button",
                                   className: "DocsVariantChip Active",
                                   onClick: () => {
-                                    cC(null)
+                                    Hs(null)
                                   },
-                                  children: [bC, " ", (0, QC.jsx)(yC, {
+                                  children: [Us, " ", (0, Os.jsx)(Ms, {
                                     name: "cross"
                                   })]
                                 })
-                              }), (0, QC.jsx)("div", {
+                              }), (0, Os.jsx)("div", {
                                 className: "DocsCatalogueGrid",
-                                children: xC.slice(0, hC).map((CC => {
-                                  const lC = "blocks" === DC ? null === aC || void 0 === aC ? void 0 : aC.getBlockFaces(CC.name) : null,
-                                    oC = aC && !lC ? aC.getItemTextureUrl(CC.name) : null;
-                                  return (0, QC.jsxs)("div", {
-                                    id: Tl(DC, CC.name),
-                                    className: PC()("DocsCatalogueTile", {
-                                      Linked: CC.name === rC
+                                children: cs.slice(0, as).map((ss => {
+                                  const fs = "blocks" === Qs ? null === ws || void 0 === ws ? void 0 : ws.getBlockFaces(ss.name) : null,
+                                    Ts = ws && !fs ? ws.getItemTextureUrl(ss.name) : null;
+                                  return (0, Os.jsxs)("div", {
+                                    id: If(Qs, ss.name),
+                                    className: Ds()("DocsCatalogueTile", {
+                                      Linked: ss.name === As
                                     }),
-                                    children: [(0, QC.jsxs)("span", {
+                                    children: [(0, Os.jsxs)("span", {
                                       className: "DocsCatalogueTexture",
-                                      children: [lC && (0, QC.jsx)(To, {
-                                        faces: lC
-                                      }), oC && (0, QC.jsx)(Mo, {
-                                        src: oC
+                                      children: [fs && (0, Os.jsx)(IT, {
+                                        faces: fs
+                                      }), Ts && (0, Os.jsx)(pT, {
+                                        src: Ts
                                       })]
-                                    }), (0, QC.jsx)("span", {
+                                    }), (0, Os.jsx)("span", {
                                       className: "DocsCatalogueName",
-                                      children: CC.name
-                                    }), CC.variants.length > 0 && (0, QC.jsx)("span", {
+                                      children: ss.name
+                                    }), ss.variants.length > 0 && (0, Os.jsx)("span", {
                                       className: "DocsCatalogueVariants",
-                                      children: CC.variants.map((CC => (0, QC.jsx)("span", {
-                                        children: CC
-                                      }, CC)))
-                                    }), (0, QC.jsx)(RC, {
-                                      text: CC.name,
+                                      children: ss.variants.map((ss => (0, Os.jsx)("span", {
+                                        children: ss
+                                      }, ss)))
+                                    }), (0, Os.jsx)(ns, {
+                                      text: ss.name,
                                       className: "DocsCatalogueCopy"
                                     })]
-                                  }, CC.name)
+                                  }, ss.name)
                                 }))
-                              }), xC.length > hC && (0, QC.jsxs)("button", {
+                              }), cs.length > as && (0, Os.jsxs)("button", {
                                 type: "button",
                                 className: "DocsShowMore",
                                 onClick: () => {
-                                  kC(xC.length)
+                                  Bs(cs.length)
                                 },
-                                children: ["Show all ", xC.length]
-                              }), 0 === xC.length && (0, QC.jsxs)("p", {
+                                children: ["Show all ", cs.length]
+                              }), 0 === cs.length && (0, Os.jsxs)("p", {
                                 className: "DocsEmpty",
-                                children: ["No ", DC, " match."]
+                                children: ["No ", Qs, " match."]
                               })]
                             })
                           }
-                          var eo = lC(5956),
-                            qo = lC(1844);
-                          const to = .95 * eo.c;
+                          var qT = fs(5954),
+                            mT = fs(1754);
+                          const iT = .95 * qT.d;
 
-                          function Fo(CC) {
-                            return /^\s*```/.test(CC)
+                          function VT(ss) {
+                            return /^\s*```/.test(ss)
                           }
 
-                          function Jo(CC, DC) {
-                            const lC = [
+                          function ET(ss, Qs) {
+                            const fs = [
                               []
                             ];
-                            let oC = !1;
-                            for (const aC of CC.split("\n")) !oC && DC(aC) && lC.at(-1).length > 0 && lC.push([]), Fo(aC) && (oC = !oC), lC.at(-1).push(aC);
-                            return lC.map((CC => CC.join("\n").trim())).filter(Boolean)
+                            let Ts = !1;
+                            for (const ws of ss.split("\n")) !Ts && Qs(ws) && fs.at(-1).length > 0 && fs.push([]), VT(ws) && (Ts = !Ts), fs.at(-1).push(ws);
+                            return fs.map((ss => ss.join("\n").trim())).filter(Boolean)
                           }
 
-                          function Oo(CC, DC) {
-                            const lC = `${"#".repeat(DC)} `,
-                              oC = [];
-                            let aC = !1;
-                            for (const PC of CC.split("\n")) Fo(PC) ? aC = !aC : !aC && PC.startsWith(lC) && oC.push(PC.slice(lC.length).trim());
-                            return oC
+                          function zT(ss, Qs) {
+                            const fs = `${"#".repeat(Qs)} `,
+                              Ts = [];
+                            let ws = !1;
+                            for (const Ds of ss.split("\n")) VT(Ds) ? ws = !ws : !ws && Ds.startsWith(fs) && Ts.push(Ds.slice(fs.length).trim());
+                            return Ts
                           }
 
-                          function Vo(CC) {
-                            return CC.markdown.replace(/^\s*# .*\n/, "").trim()
+                          function YT(ss) {
+                            return ss.markdown.replace(/^\s*# .*\n/, "").trim()
                           }
-                          class Ho {
-                            constructor(CC, DC) {
-                              this.origin = DC, this.pages = void 0, this.partPaths = new Map;
-                              const lC = CC.map((CC => {
-                                const DC = DC => this.resolveLinks(CC, DC).length,
-                                  lC = function(CC, DC) {
-                                    const lC = CC.map((CC => DC(CC.markdown) + 2)),
-                                      oC = lC.reduce(((CC, DC) => CC + DC), 0),
-                                      aC = oC / Math.ceil(oC / to),
-                                      PC = [];
-                                    let AC = 0;
-                                    return CC.forEach(((CC, DC) => {
-                                      const oC = lC[DC];
-                                      (0 === PC.length || AC + oC > to || AC + oC / 2 > aC) && (PC.push([]), AC = 0), PC.at(-1).push(CC), AC += oC
-                                    })), PC
-                                  }(function(CC, DC) {
-                                    return Jo(CC, (CC => CC.startsWith("## "))).flatMap((CC => {
-                                      var lC;
-                                      const oC = null !== (lC = Oo(CC, 2)[0]) && void 0 !== lC ? lC : "";
-                                      if (DC(CC) <= to) return [{
-                                        markdown: CC,
-                                        section: oC
+                          class gT {
+                            constructor(ss, Qs) {
+                              this.origin = Qs, this.pages = void 0, this.partPaths = new Map;
+                              const fs = ss.map((ss => {
+                                const Qs = Qs => this.resolveLinks(ss, Qs).length,
+                                  fs = function(ss, Qs) {
+                                    const fs = ss.map((ss => Qs(ss.markdown) + 2)),
+                                      Ts = fs.reduce(((ss, Qs) => ss + Qs), 0),
+                                      ws = Ts / Math.ceil(Ts / iT),
+                                      Ds = [];
+                                    let Ks = 0;
+                                    return ss.forEach(((ss, Qs) => {
+                                      const Ts = fs[Qs];
+                                      (0 === Ds.length || Ks + Ts > iT || Ks + Ts / 2 > ws) && (Ds.push([]), Ks = 0), Ds.at(-1).push(ss), Ks += Ts
+                                    })), Ds
+                                  }(function(ss, Qs) {
+                                    return ET(ss, (ss => ss.startsWith("## "))).flatMap((ss => {
+                                      var fs;
+                                      const Ts = null !== (fs = zT(ss, 2)[0]) && void 0 !== fs ? fs : "";
+                                      if (Qs(ss) <= iT) return [{
+                                        markdown: ss,
+                                        section: Ts
                                       }];
-                                      let aC = !1,
-                                        PC = "";
-                                      return Jo(CC, (CC => {
-                                        const DC = aC && "" !== CC.trim();
-                                        return aC = "" === CC.trim(), DC
-                                      })).map((CC => {
-                                        var DC;
-                                        const lC = Oo(CC, 3),
-                                          aC = CC.startsWith("### ") ? lC[0] : PC;
-                                        return PC = null !== (DC = lC.at(-1)) && void 0 !== DC ? DC : PC, {
-                                          markdown: CC,
-                                          section: oC || aC
+                                      let ws = !1,
+                                        Ds = "";
+                                      return ET(ss, (ss => {
+                                        const Qs = ws && "" !== ss.trim();
+                                        return ws = "" === ss.trim(), Qs
+                                      })).map((ss => {
+                                        var Qs;
+                                        const fs = zT(ss, 3),
+                                          ws = ss.startsWith("### ") ? fs[0] : Ds;
+                                        return Ds = null !== (Qs = fs.at(-1)) && void 0 !== Qs ? Qs : Ds, {
+                                          markdown: ss,
+                                          section: Ts || ws
                                         }
                                       }))
                                     }))
-                                  }(Vo(CC), DC), DC);
+                                  }(YT(ss), Qs), Qs);
                                 return {
-                                  page: CC,
-                                  groups: lC.length > 1 ? lC : []
+                                  page: ss,
+                                  groups: fs.length > 1 ? fs : []
                                 }
                               }));
                               for (const {
-                                  page: oC,
-                                  groups: aC
+                                  page: Ts,
+                                  groups: ws
                                 }
-                                of lC) aC.forEach(((CC, DC) => {
-                                const lC = (0, eo.w)(oC.slug, DC);
-                                for (const aC of CC.flatMap((CC => [...Oo(CC.markdown, 2), ...Oo(CC.markdown, 3)]))) {
-                                  const CC = `${oC.id}#${(0,uC.v)(aC)}`;
-                                  this.partPaths.has(CC) || this.partPaths.set(CC, lC)
+                                of fs) ws.forEach(((ss, Qs) => {
+                                const fs = (0, qT.v)(Ts.slug, Qs);
+                                for (const ws of ss.flatMap((ss => [...zT(ss.markdown, 2), ...zT(ss.markdown, 3)]))) {
+                                  const ss = `${Ts.id}#${(0,ks.w)(ws)}`;
+                                  this.partPaths.has(ss) || this.partPaths.set(ss, fs)
                                 }
                               }));
-                              this.pages = lC.map((CC => {
+                              this.pages = fs.map((ss => {
                                 let {
-                                  page: DC,
-                                  groups: lC
-                                } = CC;
+                                  page: Qs,
+                                  groups: fs
+                                } = ss;
                                 return {
-                                  page: DC,
-                                  path: (0, eo.s)(DC.slug),
-                                  markdown: `# ${DC.title}\n\n${this.resolveLinks(DC,Vo(DC))}\n`,
-                                  parts: lC.map(((CC, oC) => this.renderPart(DC, CC, oC, lC.length)))
+                                  page: Qs,
+                                  path: (0, qT.t)(Qs.slug),
+                                  markdown: `# ${Qs.title}\n\n${this.resolveLinks(Qs,YT(Qs))}\n`,
+                                  parts: fs.map(((ss, Ts) => this.renderPart(Qs, ss, Ts, fs.length)))
                                 }
                               }))
                             }
-                            url(CC) {
-                              return `${this.origin}${CC}`
+                            url(ss) {
+                              return `${this.origin}${ss}`
                             }
-                            getPage(CC) {
-                              return this.pages.find((DC => DC.page.id === CC))
+                            getPage(ss) {
+                              return this.pages.find((Qs => Qs.page.id === ss))
                             }
                             oversizedFiles() {
-                              return this.pages.flatMap((CC => (CC.parts.length > 0 ? CC.parts : [{
-                                path: CC.path,
+                              return this.pages.flatMap((ss => (ss.parts.length > 0 ? ss.parts : [{
+                                path: ss.path,
                                 label: "",
-                                markdown: CC.markdown
-                              }]).filter((CC => CC.markdown.length > eo.c))))
+                                markdown: ss.markdown
+                              }]).filter((ss => ss.markdown.length > qT.d))))
                             }
-                            markdownUrl(CC, DC) {
-                              const lC = DC && this.partPaths.get(`${CC.id}#${DC}`) || (0, eo.s)(CC.slug);
-                              return this.url(DC ? `${lC}#${DC}` : lC)
+                            markdownUrl(ss, Qs) {
+                              const fs = Qs && this.partPaths.get(`${ss.id}#${Qs}`) || (0, qT.t)(ss.slug);
+                              return this.url(Qs ? `${fs}#${Qs}` : fs)
                             }
-                            resolveLinks(CC, DC) {
-                              return DC.replace(/\]\((#[^)]+)\)/g, ((DC, lC) => {
-                                var oC;
-                                const aC = null !== (oC = VC(lC)) && void 0 !== oC ? oC : this.samePageTarget(CC, lC);
-                                return aC ? `](${this.markdownUrl(aC.page,aC.anchor)})` : DC
+                            resolveLinks(ss, Qs) {
+                              return Qs.replace(/\]\((#[^)]+)\)/g, ((Qs, fs) => {
+                                var Ts;
+                                const ws = null !== (Ts = Ys(fs)) && void 0 !== Ts ? Ts : this.samePageTarget(ss, fs);
+                                return ws ? `](${this.markdownUrl(ws.page,ws.anchor)})` : Qs
                               }))
                             }
-                            samePageTarget(CC, DC) {
-                              const lC = (0, uC.v)(DC.slice(1));
-                              return OC(CC, lC) ? {
-                                page: CC,
-                                anchor: lC
+                            samePageTarget(ss, Qs) {
+                              const fs = (0, ks.w)(Qs.slice(1));
+                              return zs(ss, fs) ? {
+                                page: ss,
+                                anchor: fs
                               } : null
                             }
-                            renderPart(CC, DC, lC, oC) {
-                              const aC = function(CC) {
-                                  const DC = CC.map((CC => CC.section)).filter(Boolean);
-                                  if (0 === DC.length) return "";
-                                  const lC = DC[0],
-                                    oC = DC.at(-1);
-                                  return lC === oC ? lC : `${lC} to ${oC}`
-                                }(DC),
-                                PC = DC.map((CC => CC.markdown)).join("\n\n"),
-                                AC = aC ? `It covers ${aC}. ` : "",
-                                KC = `Part ${lC+1} of ${oC} of [${CC.title}](${this.url((0,eo.s)(CC.slug))}). ${AC}[llms.txt](${this.url(eo.g)}) lists every part.`;
+                            renderPart(ss, Qs, fs, Ts) {
+                              const ws = function(ss) {
+                                  const Qs = ss.map((ss => ss.section)).filter(Boolean);
+                                  if (0 === Qs.length) return "";
+                                  const fs = Qs[0],
+                                    Ts = Qs.at(-1);
+                                  return fs === Ts ? fs : `${fs} to ${Ts}`
+                                }(Qs),
+                                Ds = Qs.map((ss => ss.markdown)).join("\n\n"),
+                                Ks = ws ? `It covers ${ws}. ` : "",
+                                ls = `Part ${fs+1} of ${Ts} of [${ss.title}](${this.url((0,qT.t)(ss.slug))}). ${Ks}[llms.txt](${this.url(qT.i)}) lists every part.`;
                               return {
-                                path: (0, eo.w)(CC.slug, lC),
-                                label: aC,
-                                markdown: `# ${CC.title}, part ${lC+1} of ${oC}\n\n${KC}\n\n${this.resolveLinks(CC,PC)}\n`
+                                path: (0, qT.v)(ss.slug, fs),
+                                label: ws,
+                                markdown: `# ${ss.title}, part ${fs+1} of ${Ts}\n\n${ls}\n\n${this.resolveLinks(ss,Ds)}\n`
                               }
                             }
-                            llmsTxt(CC) {
-                              const DC = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${Wo(eo.c)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
-                              for (const lC of qC) {
-                                DC.push("", `## ${lC.title}`, "");
-                                for (const CC of lC.pageIds) {
-                                  const lC = this.getPage(CC),
+                            llmsTxt(ss) {
+                              const Qs = ["# Bloxd Code API", "", "> JavaScript that runs inside Bloxd, in code blocks, boards and World Code: from a block that launches players into the sky to a whole custom game. Code calls methods on the `api` object and defines callbacks that react to game events.", "", `Each link is a page of the docs as Markdown. A page longer than about ${bT(qT.d)} tokens is also split into parts, listed under it, so that each fits a small context window. People read the same docs at ${this.url("/docs")}.`];
+                              for (const fs of ms) {
+                                Qs.push("", `## ${fs.title}`, "");
+                                for (const ss of fs.pageIds) {
+                                  const fs = this.getPage(ss),
                                     {
-                                      page: oC,
-                                      parts: aC
-                                    } = lC,
-                                    PC = `About ${Wo(lC.markdown.length)} tokens${aC.length>0?`, in ${aC.length} parts:`:"."}`;
-                                  DC.push(`- [${oC.title}](${this.url(lC.path)}): ${oC.summary} ${PC}`), aC.forEach(((CC, lC) => {
-                                    DC.push(`  - [Part ${lC+1}${CC.label?`: ${CC.label}`:""}](${this.url(CC.path)})`)
+                                      page: Ts,
+                                      parts: ws
+                                    } = fs,
+                                    Ds = `About ${bT(fs.markdown.length)} tokens${ws.length>0?`, in ${ws.length} parts:`:"."}`;
+                                  Qs.push(`- [${Ts.title}](${this.url(fs.path)}): ${Ts.summary} ${Ds}`), ws.forEach(((ss, fs) => {
+                                    Qs.push(`  - [Part ${fs+1}${ss.label?`: ${ss.label}`:""}](${this.url(ss.path)})`)
                                   }))
                                 }
                               }
-                              return DC.push("", "## Optional", "", `- [Every page in one file](${this.url(eo.f)}): About ${Wo(CC.length)} tokens, for a model with a large context window.`, ""), DC.join("\n")
+                              return Qs.push("", "## Optional", "", `- [Every page in one file](${this.url(qT.f)}): About ${bT(ss.length)} tokens, for a model with a large context window.`, ""), Qs.join("\n")
                             }
                             llmsFullTxt() {
-                              return qC.flatMap((CC => CC.pageIds.map((CC => this.getPage(CC).markdown)))).join("\n---\n\n")
+                              return ms.flatMap((ss => ss.pageIds.map((ss => this.getPage(ss).markdown)))).join("\n---\n\n")
                             }
                             files() {
-                              const CC = this.llmsFullTxt(),
-                                DC = this.llmsTxt(CC),
-                                lC = new Map([
-                                  [eo.n, DC],
-                                  [eo.g, DC],
-                                  [eo.f, CC]
+                              const ss = this.llmsFullTxt(),
+                                Qs = this.llmsTxt(ss),
+                                fs = new Map([
+                                  [qT.o, Qs],
+                                  [qT.i, Qs],
+                                  [qT.f, ss]
                                 ]);
-                              for (const oC of this.pages) {
-                                lC.set(oC.path, oC.markdown);
-                                for (const CC of oC.parts) lC.set(CC.path, CC.markdown)
+                              for (const Ts of this.pages) {
+                                fs.set(Ts.path, Ts.markdown);
+                                for (const ss of Ts.parts) fs.set(ss.path, ss.markdown)
                               }
-                              return lC
+                              return fs
                             }
                           }
 
-                          function Wo(CC) {
-                            return `${Math.max(1,Math.round(CC/4e3))}K`
+                          function bT(ss) {
+                            return `${Math.max(1,Math.round(ss/4e3))}K`
                           }
-                          let mo = null;
+                          let WT = null;
 
-                          function fo() {
-                            return mo ??= new Ho(eC, qo.d), mo
+                          function XT() {
+                            return WT ??= new gT(qs, mT.d), WT
                           }
-                          var Go = lC(5962);
-                          const go = [Go.f, Go.o];
+                          var RT = fs(5956);
+                          const PT = [RT.e, RT.l];
 
-                          function zo(CC) {
-                            return fo().getPage(CC.id).parts.length > 0 ? `Read ${eo.j}, then the parts of the Bloxd Code API's ${CC.title} page it lists, so I can ask questions about it.` : `Read ${qo.d}${(0,eo.s)(CC.slug)} so I can ask questions about it. ${Go.l}`
+                          function oT(ss) {
+                            return XT().getPage(ss.id).parts.length > 0 ? `Read ${qT.k}, then the parts of the Bloxd Code API's ${ss.title} page it lists, so I can ask questions about it.` : `Read ${mT.d}${(0,qT.t)(ss.slug)} so I can ask questions about it. ${RT.k}`
                           }
 
-                          function Yo(CC) {
+                          function ST(ss) {
                             let {
-                              page: DC
-                            } = CC;
-                            const [lC, oC] = XC();
-                            return (0, QC.jsxs)("div", {
+                              page: Qs
+                            } = ss;
+                            const [fs, Ts] = es();
+                            return (0, Os.jsxs)("div", {
                               className: "DocsPageAgentActions",
-                              children: [(0, QC.jsxs)("button", {
+                              children: [(0, Os.jsxs)("button", {
                                 type: "button",
                                 className: "DocsPageAgentAction",
                                 onClick: () => {
-                                  oC(fo().getPage(DC.id).markdown)
+                                  Ts(XT().getPage(Qs.id).markdown)
                                 },
-                                children: [(0, QC.jsx)(yC, {
-                                  name: !1 === (null === lC || void 0 === lC ? void 0 : lC.failed) ? "check" : "copy"
-                                }), (0, QC.jsx)("span", {
-                                  children: lC ? lC.failed ? "Copy failed" : "Copied" : "Copy page"
+                                children: [(0, Os.jsx)(Ms, {
+                                  name: !1 === (null === fs || void 0 === fs ? void 0 : fs.failed) ? "check" : "copy"
+                                }), (0, Os.jsx)("span", {
+                                  children: fs ? fs.failed ? "Copy failed" : "Copied" : "Copy page"
                                 })]
-                              }), go.map((CC => (0, QC.jsxs)("a", {
+                              }), PT.map((ss => (0, Os.jsxs)("a", {
                                 className: "DocsPageAgentAction",
-                                href: (0, Go.d)(CC, zo(DC)),
+                                href: (0, RT.b)(ss, oT(Qs)),
                                 target: "_blank",
                                 rel: "noreferrer",
-                                children: [(0, QC.jsx)(yC, {
+                                children: [(0, Os.jsx)(Ms, {
                                   name: "external-link"
-                                }), (0, QC.jsxs)("span", {
-                                  children: ["Open in ", CC.name]
+                                }), (0, Os.jsxs)("span", {
+                                  children: ["Open in ", ss.name]
                                 })]
-                              }, CC.name)))]
+                              }, ss.name)))]
                             })
                           }
 
-                          function No(CC) {
-                            return `#${[0,1,2].map((DC=>Math.round(Math.min(255,Math.max(0,CC[DC]))).toString(16).padStart(2,"0"))).join("")}`
+                          function sw(ss) {
+                            return `#${[0,1,2].map((Qs=>Math.round(Math.min(255,Math.max(0,ss[Qs]))).toString(16).padStart(2,"0"))).join("")}`
                           }
 
-                          function po(CC) {
-                            return [parseInt(CC.slice(1, 3), 16), parseInt(CC.slice(3, 5), 16), parseInt(CC.slice(5, 7), 16)]
+                          function Qw(ss) {
+                            return [parseInt(ss.slice(1, 3), 16), parseInt(ss.slice(3, 5), 16), parseInt(ss.slice(5, 7), 16)]
                           }
 
-                          function Ca(CC) {
+                          function fw(ss) {
                             let {
-                              label: DC,
-                              min: lC,
-                              max: oC,
-                              step: aC,
-                              low: PC,
-                              high: AC,
-                              onChange: KC
-                            } = CC;
-                            return (0, QC.jsxs)("div", {
+                              label: Qs,
+                              min: fs,
+                              max: Ts,
+                              step: ws,
+                              low: Ds,
+                              high: Ks,
+                              onChange: ls
+                            } = ss;
+                            return (0, Os.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, QC.jsxs)("div", {
+                              children: [(0, Os.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, QC.jsx)("span", {
-                                  children: DC
-                                }), (0, QC.jsx)("span", {
+                                children: [(0, Os.jsx)("span", {
+                                  children: Qs
+                                }), (0, Os.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: PC === AC ? PC : `${PC}\u2013${AC}`
+                                  children: Ds === Ks ? Ds : `${Ds}\u2013${Ks}`
                                 })]
-                              }), (0, QC.jsxs)("div", {
+                              }), (0, Os.jsxs)("div", {
                                 className: "DocsParticleRange",
-                                children: [(0, QC.jsx)("input", {
+                                children: [(0, Os.jsx)("input", {
                                   type: "range",
-                                  min: lC,
-                                  max: oC,
-                                  step: aC,
-                                  value: Math.min(oC, PC),
-                                  "aria-label": `Minimum ${DC.toLowerCase()}`,
-                                  onChange: CC => {
-                                    const DC = Number(CC.target.value);
-                                    KC(DC, Math.max(DC, AC))
+                                  min: fs,
+                                  max: Ts,
+                                  step: ws,
+                                  value: Math.min(Ts, Ds),
+                                  "aria-label": `Minimum ${Qs.toLowerCase()}`,
+                                  onChange: ss => {
+                                    const Qs = Number(ss.target.value);
+                                    ls(Qs, Math.max(Qs, Ks))
                                   }
-                                }), (0, QC.jsx)("input", {
+                                }), (0, Os.jsx)("input", {
                                   type: "range",
-                                  min: lC,
-                                  max: oC,
-                                  step: aC,
-                                  value: Math.min(oC, AC),
-                                  "aria-label": `Maximum ${DC.toLowerCase()}`,
-                                  onChange: CC => {
-                                    const DC = Number(CC.target.value);
-                                    KC(Math.min(DC, PC), DC)
+                                  min: fs,
+                                  max: Ts,
+                                  step: ws,
+                                  value: Math.min(Ts, Ks),
+                                  "aria-label": `Maximum ${Qs.toLowerCase()}`,
+                                  onChange: ss => {
+                                    const Qs = Number(ss.target.value);
+                                    ls(Math.min(Qs, Ds), Qs)
                                   }
                                 })]
                               })]
                             })
                           }
 
-                          function Da(CC) {
+                          function Tw(ss) {
                             let {
-                              label: DC,
-                              min: lC,
-                              max: oC,
-                              step: aC,
-                              value: PC,
-                              onChange: AC,
-                              format: KC = String
-                            } = CC;
-                            return (0, QC.jsxs)("div", {
+                              label: Qs,
+                              min: fs,
+                              max: Ts,
+                              step: ws,
+                              value: Ds,
+                              onChange: Ks,
+                              format: ls = String
+                            } = ss;
+                            return (0, Os.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, QC.jsxs)("div", {
+                              children: [(0, Os.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, QC.jsx)("span", {
-                                  children: DC
-                                }), (0, QC.jsx)("span", {
+                                children: [(0, Os.jsx)("span", {
+                                  children: Qs
+                                }), (0, Os.jsx)("span", {
                                   className: "DocsControlValue",
-                                  children: KC(PC)
+                                  children: ls(Ds)
                                 })]
-                              }), (0, QC.jsx)("input", {
+                              }), (0, Os.jsx)("input", {
                                 type: "range",
-                                min: lC,
-                                max: oC,
-                                step: aC,
-                                value: Math.min(oC, Math.max(lC, PC)),
-                                "aria-label": DC,
-                                onChange: CC => {
-                                  AC(Number(CC.target.value))
+                                min: fs,
+                                max: Ts,
+                                step: ws,
+                                value: Math.min(Ts, Math.max(fs, Ds)),
+                                "aria-label": Qs,
+                                onChange: ss => {
+                                  Ks(Number(ss.target.value))
                                 }
                               })]
                             })
                           }
 
-                          function la(CC) {
+                          function ww(ss) {
                             let {
-                              opts: DC,
-                              onChange: lC
-                            } = CC;
-                            const oC = DC.colorGradients;
-                            if (!Hl(oC)) return (0, QC.jsxs)("div", {
+                              opts: Qs,
+                              onChange: fs
+                            } = ss;
+                            const Ts = Qs.colorGradients;
+                            if (!Wf(Ts)) return (0, Os.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, QC.jsx)("div", {
+                              children: [(0, Os.jsx)("div", {
                                 className: "DocsControlLabel",
-                                children: (0, QC.jsx)("span", {
+                                children: (0, Os.jsx)("span", {
                                   children: "Colours, one per particle"
                                 })
-                              }), (0, QC.jsx)("div", {
+                              }), (0, Os.jsx)("div", {
                                 className: "DocsParticleSwatches",
-                                children: oC.map(((CC, DC) => (0, QC.jsx)("input", {
+                                children: Ts.map(((ss, Qs) => (0, Os.jsx)("input", {
                                   type: "color",
-                                  value: No(CC.color),
-                                  "aria-label": `Colour ${DC+1}`,
-                                  onChange: CC => {
-                                    const aC = [...oC];
-                                    aC[DC] = {
-                                      color: po(CC.target.value)
-                                    }, lC(aC)
+                                  value: sw(ss.color),
+                                  "aria-label": `Colour ${Qs+1}`,
+                                  onChange: ss => {
+                                    const ws = [...Ts];
+                                    ws[Qs] = {
+                                      color: Qw(ss.target.value)
+                                    }, fs(ws)
                                   }
-                                }, DC)))
+                                }, Qs)))
                               })]
                             });
-                            const aC = (CC, DC) => {
-                              const aC = [...oC];
-                              aC[CC] = DC, lC(aC)
+                            const ws = (ss, Qs) => {
+                              const ws = [...Ts];
+                              ws[ss] = Qs, fs(ws)
                             };
-                            return (0, QC.jsxs)("div", {
+                            return (0, Os.jsxs)("div", {
                               className: "DocsControl",
-                              children: [(0, QC.jsxs)("div", {
+                              children: [(0, Os.jsxs)("div", {
                                 className: "DocsControlLabel",
-                                children: [(0, QC.jsx)("span", {
+                                children: [(0, Os.jsx)("span", {
                                   children: "Colour over lifetime"
-                                }), (0, QC.jsx)("span", {
+                                }), (0, Os.jsx)("span", {
                                   className: "DocsControlValue",
                                   children: "min \xb7 max"
                                 })]
-                              }), oC.map(((CC, DC) => {
-                                var lC;
-                                const oC = null !== (lC = CC.maxColor) && void 0 !== lC ? lC : CC.minColor;
-                                return (0, QC.jsxs)("div", {
+                              }), Ts.map(((ss, Qs) => {
+                                var fs;
+                                const Ts = null !== (fs = ss.maxColor) && void 0 !== fs ? fs : ss.minColor;
+                                return (0, Os.jsxs)("div", {
                                   className: "DocsParticleStop",
-                                  children: [(0, QC.jsxs)("span", {
+                                  children: [(0, Os.jsxs)("span", {
                                     className: "DocsParticleStopTime",
-                                    children: [Math.round(100 * CC.timeFraction), "%"]
-                                  }), (0, QC.jsx)("span", {
+                                    children: [Math.round(100 * ss.timeFraction), "%"]
+                                  }), (0, Os.jsx)("span", {
                                     className: "DocsParticleStopBar",
                                     style: {
-                                      background: `linear-gradient(90deg, ${No(CC.minColor)}, ${No(oC)})`
+                                      background: `linear-gradient(90deg, ${sw(ss.minColor)}, ${sw(Ts)})`
                                     }
-                                  }), (0, QC.jsx)("input", {
+                                  }), (0, Os.jsx)("input", {
                                     type: "color",
-                                    value: No(CC.minColor),
-                                    "aria-label": `Minimum colour at ${Math.round(100*CC.timeFraction)}%`,
-                                    onChange: lC => {
-                                      aC(DC, {
-                                        ...CC,
-                                        minColor: [...po(lC.target.value), CC.minColor[3]]
+                                    value: sw(ss.minColor),
+                                    "aria-label": `Minimum colour at ${Math.round(100*ss.timeFraction)}%`,
+                                    onChange: fs => {
+                                      ws(Qs, {
+                                        ...ss,
+                                        minColor: [...Qw(fs.target.value), ss.minColor[3]]
                                       })
                                     }
-                                  }), (0, QC.jsx)("input", {
+                                  }), (0, Os.jsx)("input", {
                                     type: "color",
-                                    value: No(oC),
-                                    "aria-label": `Maximum colour at ${Math.round(100*CC.timeFraction)}%`,
-                                    onChange: lC => {
-                                      aC(DC, {
-                                        ...CC,
-                                        maxColor: [...po(lC.target.value), oC[3]]
+                                    value: sw(Ts),
+                                    "aria-label": `Maximum colour at ${Math.round(100*ss.timeFraction)}%`,
+                                    onChange: fs => {
+                                      ws(Qs, {
+                                        ...ss,
+                                        maxColor: [...Qw(fs.target.value), Ts[3]]
                                       })
                                     }
                                   })]
-                                }, DC)
+                                }, Qs)
                               }))]
                             })
                           }
-                          const oa = [-.5, -.5, -.5],
-                            aa = [.5, .5, .5],
-                            Pa = [0, 1, 2, 3, 4, 5, 6, 7].map((CC => [1 & CC ? aa[0] : oa[0], 2 & CC ? aa[1] : oa[1], 4 & CC ? aa[2] : oa[2]]));class Aa {
+                          const Dw = [-.5, -.5, -.5],
+                            Kw = [.5, .5, .5],
+                            lw = [0, 1, 2, 3, 4, 5, 6, 7].map((ss => [1 & ss ? Kw[0] : Dw[0], 2 & ss ? Kw[1] : Dw[1], 4 & ss ? Kw[2] : Dw[2]]));class Fw {
                             constructor() {
                               this.tints = new WeakMap
                             }
-                            get(CC, DC, lC, oC) {
-                              const aC = Math.round(31 * DC),
-                                PC = Math.round(31 * lC),
-                                AC = Math.round(31 * oC),
-                                KC = `${aC}|${PC}|${AC}`;
-                              let LC = this.tints.get(CC);
-                              (!LC || LC.size > 2e3) && (LC = new Map, this.tints.set(CC, LC));
-                              let vC = LC.get(KC);
-                              if (vC) return vC;
-                              vC = document.createElement("canvas"), vC.width = CC.naturalWidth || 16, vC.height = CC.naturalHeight || 16;
-                              const bC = vC.getContext("2d");
-                              return bC ? (bC.imageSmoothingEnabled = !1, bC.drawImage(CC, 0, 0, vC.width, vC.height), bC.globalCompositeOperation = "multiply", bC.fillStyle = `rgb(${aC/31*255}, ${PC/31*255}, ${AC/31*255})`, bC.fillRect(0, 0, vC.width, vC.height), bC.globalCompositeOperation = "destination-in", bC.drawImage(CC, 0, 0, vC.width, vC.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), LC.set(KC, vC), vC
+                            get(ss, Qs, fs, Ts) {
+                              const ws = Math.round(31 * Qs),
+                                Ds = Math.round(31 * fs),
+                                Ks = Math.round(31 * Ts),
+                                ls = `${ws}|${Ds}|${Ks}`;
+                              let Fs = this.tints.get(ss);
+                              (!Fs || Fs.size > 2e3) && (Fs = new Map, this.tints.set(ss, Fs));
+                              let vs = Fs.get(ls);
+                              if (vs) return vs;
+                              vs = document.createElement("canvas"), vs.width = ss.naturalWidth || 16, vs.height = ss.naturalHeight || 16;
+                              const Us = vs.getContext("2d");
+                              return Us ? (Us.imageSmoothingEnabled = !1, Us.drawImage(ss, 0, 0, vs.width, vs.height), Us.globalCompositeOperation = "multiply", Us.fillStyle = `rgb(${ws/31*255}, ${Ds/31*255}, ${Ks/31*255})`, Us.fillRect(0, 0, vs.width, vs.height), Us.globalCompositeOperation = "destination-in", Us.drawImage(ss, 0, 0, vs.width, vs.height)) : console.warn("Particle preview: no 2D canvas context to tint a texture with"), Fs.set(ls, vs), vs
                             }
                           }
 
-                          function Ka(CC) {
+                          function vw(ss) {
                             let {
-                              opts: DC,
-                              textureUrl: lC,
-                              burst: aC,
-                              paused: PC
-                            } = CC;
-                            const AC = (0, oC.useRef)(null),
-                              KC = (0, oC.useRef)(DC);
-                            KC.current = DC;
-                            const LC = (0, oC.useRef)(PC);
-                            LC.current = PC;
-                            const vC = (0, oC.useRef)(null),
-                              bC = (0, oC.useRef)(null),
-                              cC = (0, oC.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(CC) {
-                                let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
-                                const lC = [-.5, -.5, -.5],
-                                  oC = [.5, .5, .5];
-                                let aC = .5;
-                                for (let PC = 0; PC < 40; PC++) {
-                                  const PC = ml(CC, lC, oC, DC),
-                                    AC = Math.max(PC.life / 30, .001);
-                                  for (; gl(PC, CC.gravity, AC);) aC = Math.max(aC, Math.hypot(PC.pos[0], PC.pos[1], PC.pos[2]) + PC.size / 2)
+                              opts: Qs,
+                              textureUrl: fs,
+                              burst: ws,
+                              paused: Ds
+                            } = ss;
+                            const Ks = (0, Ts.useRef)(null),
+                              ls = (0, Ts.useRef)(Qs);
+                            ls.current = Qs;
+                            const Fs = (0, Ts.useRef)(Ds);
+                            Fs.current = Ds;
+                            const vs = (0, Ts.useRef)(null),
+                              Us = (0, Ts.useRef)(null),
+                              Hs = (0, Ts.useMemo)((() => Math.min(16, Math.max(1.6, 1.05 * function(ss) {
+                                let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Math.random;
+                                const fs = [-.5, -.5, -.5],
+                                  Ts = [.5, .5, .5];
+                                let ws = .5;
+                                for (let Ds = 0; Ds < 40; Ds++) {
+                                  const Ds = Rf(ss, fs, Ts, Qs),
+                                    Ks = Math.max(Ds.life / 30, .001);
+                                  for (; Sf(Ds, ss.gravity, Ks);) ws = Math.max(ws, Math.hypot(Ds.pos[0], Ds.pos[1], Ds.pos[2]) + Ds.size / 2)
                                 }
-                                return aC
-                              }(DC)))), [DC]),
-                              hC = (0, oC.useRef)(cC);
-                            return hC.current = cC, (0, oC.useEffect)((() => {
-                              if (vC.current = null, !lC) return;
-                              const CC = new Image;
-                              let DC = !1;
-                              return CC.onload = () => {
-                                DC || (vC.current = CC)
-                              }, CC.onerror = () => {
-                                console.warn(`Particle preview: could not load the texture ${lC}`)
-                              }, CC.src = lC, () => {
-                                DC = !0
+                                return ws
+                              }(Qs)))), [Qs]),
+                              as = (0, Ts.useRef)(Hs);
+                            return as.current = Hs, (0, Ts.useEffect)((() => {
+                              if (vs.current = null, !fs) return;
+                              const ss = new Image;
+                              let Qs = !1;
+                              return ss.onload = () => {
+                                Qs || (vs.current = ss)
+                              }, ss.onerror = () => {
+                                console.warn(`Particle preview: could not load the texture ${fs}`)
+                              }, ss.src = fs, () => {
+                                Qs = !0
                               }
-                            }), [lC]), (0, oC.useEffect)((() => {
-                              var CC;
-                              null === (CC = bC.current) || void 0 === CC || CC.call(bC)
-                            }), [DC, aC]), (0, oC.useEffect)((() => {
-                              const CC = AC.current,
-                                DC = null === CC || void 0 === CC ? void 0 : CC.getContext("2d");
-                              if (!CC || !DC) return void console.warn("Particle preview: no 2D canvas context to draw on");
-                              const lC = new Aa;
-                              let oC = [],
-                                aC = 0,
-                                PC = -.7,
-                                cC = hC.current,
-                                kC = performance.now(),
-                                QC = 0,
-                                rC = !0,
-                                yC = null;
-                              const iC = () => {
-                                const CC = KC.current,
-                                  DC = Math.min(400, Math.max(0, Math.ceil(CC.manualEmitCount)));
-                                oC = [];
-                                for (let lC = 0; lC < DC; lC++) oC.push(ml(CC, oa, aa, Math.random));
-                                aC = 0
+                            }), [fs]), (0, Ts.useEffect)((() => {
+                              var ss;
+                              null === (ss = Us.current) || void 0 === ss || ss.call(Us)
+                            }), [Qs, ws]), (0, Ts.useEffect)((() => {
+                              const ss = Ks.current,
+                                Qs = null === ss || void 0 === ss ? void 0 : ss.getContext("2d");
+                              if (!ss || !Qs) return void console.warn("Particle preview: no 2D canvas context to draw on");
+                              const fs = new Fw;
+                              let Ts = [],
+                                ws = 0,
+                                Ds = -.7,
+                                Hs = as.current,
+                                Bs = performance.now(),
+                                Os = 0,
+                                As = !0,
+                                Ms = null;
+                              const ys = () => {
+                                const ss = ls.current,
+                                  Qs = Math.min(400, Math.max(0, Math.ceil(ss.manualEmitCount)));
+                                Ts = [];
+                                for (let fs = 0; fs < Qs; fs++) Ts.push(Rf(ss, Dw, Kw, Math.random));
+                                ws = 0
                               };
-                              bC.current = iC, iC();
-                              const XC = AC => {
-                                QC = requestAnimationFrame(XC);
-                                const bC = Math.min(.05, (AC - kC) / 1e3);
-                                if (kC = AC, !rC) return;
-                                const RC = window.devicePixelRatio || 1,
-                                  EC = Math.round(CC.clientWidth * RC),
-                                  xC = Math.round(CC.clientHeight * RC);
-                                if (0 === EC || 0 === xC) return;
-                                CC.width === EC && CC.height === xC || (CC.width = EC, CC.height = xC);
-                                const nC = KC.current;
-                                null === yC && (PC += .18 * bC), cC += (hC.current - cC) * Math.min(1, 4 * bC);
-                                const wC = .6 * bC;
-                                oC = oC.filter((CC => gl(CC, nC.gravity, wC))), 0 !== oC.length || LC.current || (aC += bC, aC > .6 && iC());
-                                const uC = function(CC, DC, lC, oC) {
-                                  const aC = 3.2 * oC,
-                                    PC = .44 * Math.min(CC, DC) * aC / oC,
-                                    AC = Math.cos(lC),
-                                    KC = Math.sin(lC),
-                                    LC = Math.cos(.42),
-                                    vC = Math.sin(.42);
-                                  return (lC, oC, bC) => {
-                                    const cC = lC * KC + bC * AC,
-                                      hC = aC - (oC * vC + cC * LC);
-                                    if (hC < .05) return null;
-                                    const kC = PC / hC;
+                              Us.current = ys, ys();
+                              const es = Ks => {
+                                Os = requestAnimationFrame(es);
+                                const Us = Math.min(.05, (Ks - Bs) / 1e3);
+                                if (Bs = Ks, !As) return;
+                                const ns = window.devicePixelRatio || 1,
+                                  Ns = Math.round(ss.clientWidth * ns),
+                                  cs = Math.round(ss.clientHeight * ns);
+                                if (0 === Ns || 0 === cs) return;
+                                ss.width === Ns && ss.height === cs || (ss.width = Ns, ss.height = cs);
+                                const Gs = ls.current;
+                                null === Ms && (Ds += .18 * Us), Hs += (as.current - Hs) * Math.min(1, 4 * Us);
+                                const Cs = .6 * Us;
+                                Ts = Ts.filter((ss => Sf(ss, Gs.gravity, Cs))), 0 !== Ts.length || Fs.current || (ws += Us, ws > .6 && ys());
+                                const ks = function(ss, Qs, fs, Ts) {
+                                  const ws = 3.2 * Ts,
+                                    Ds = .44 * Math.min(ss, Qs) * ws / Ts,
+                                    Ks = Math.cos(fs),
+                                    ls = Math.sin(fs),
+                                    Fs = Math.cos(.42),
+                                    vs = Math.sin(.42);
+                                  return (fs, Ts, Us) => {
+                                    const Hs = fs * ls + Us * Ks,
+                                      as = ws - (Ts * vs + Hs * Fs);
+                                    if (as < .05) return null;
+                                    const Bs = Ds / as;
                                     return {
-                                      x: CC / 2 + (lC * AC - bC * KC) * kC,
-                                      y: DC / 2 - (oC * LC - cC * vC) * kC,
-                                      scale: kC,
-                                      depth: hC
+                                      x: ss / 2 + (fs * Ks - Us * ls) * Bs,
+                                      y: Qs / 2 - (Ts * Fs - Hs * vs) * Bs,
+                                      scale: Bs,
+                                      depth: as
                                     }
                                   }
-                                }(EC, xC, PC, cC);
-                                ! function(CC, DC, lC, oC, aC) {
-                                  const PC = CC.createLinearGradient(0, 0, 0, lC);
-                                  PC.addColorStop(0, "#23262d"), PC.addColorStop(1, "#16181c"), CC.globalCompositeOperation = "source-over", CC.globalAlpha = 1, CC.fillStyle = PC, CC.fillRect(0, 0, DC, lC);
-                                  const AC = (DC, lC) => {
-                                      const aC = oC(DC[0], DC[1], DC[2]),
-                                        PC = oC(lC[0], lC[1], lC[2]);
-                                      aC && PC && (CC.beginPath(), CC.moveTo(aC.x, aC.y), CC.lineTo(PC.x, PC.y), CC.stroke())
+                                }(Ns, cs, Ds, Hs);
+                                ! function(ss, Qs, fs, Ts, ws) {
+                                  const Ds = ss.createLinearGradient(0, 0, 0, fs);
+                                  Ds.addColorStop(0, "#23262d"), Ds.addColorStop(1, "#16181c"), ss.globalCompositeOperation = "source-over", ss.globalAlpha = 1, ss.fillStyle = Ds, ss.fillRect(0, 0, Qs, fs);
+                                  const Ks = (Qs, fs) => {
+                                      const ws = Ts(Qs[0], Qs[1], Qs[2]),
+                                        Ds = Ts(fs[0], fs[1], fs[2]);
+                                      ws && Ds && (ss.beginPath(), ss.moveTo(ws.x, ws.y), ss.lineTo(Ds.x, Ds.y), ss.stroke())
                                     },
-                                    KC = Math.ceil(aC) + 1,
-                                    LC = oa[1];
-                                  CC.lineWidth = 1, CC.strokeStyle = "rgba(255, 255, 255, 0.07)";
-                                  for (let vC = -KC; vC <= KC; vC++) AC([vC + .5, LC, .5 - KC], [vC + .5, LC, KC + .5]), AC([.5 - KC, LC, vC + .5], [KC + .5, LC, vC + .5]);
-                                  CC.strokeStyle = "rgba(255, 255, 255, 0.28)", CC.setLineDash([4, 4]);
-                                  for (const vC of Pa)
-                                    for (const CC of Pa) {
-                                      const DC = [0, 1, 2].filter((DC => vC[DC] !== CC[DC]));
-                                      1 === DC.length && vC[DC[0]] < CC[DC[0]] && AC(vC, CC)
+                                    ls = Math.ceil(ws) + 1,
+                                    Fs = Dw[1];
+                                  ss.lineWidth = 1, ss.strokeStyle = "rgba(255, 255, 255, 0.07)";
+                                  for (let vs = -ls; vs <= ls; vs++) Ks([vs + .5, Fs, .5 - ls], [vs + .5, Fs, ls + .5]), Ks([.5 - ls, Fs, vs + .5], [ls + .5, Fs, vs + .5]);
+                                  ss.strokeStyle = "rgba(255, 255, 255, 0.28)", ss.setLineDash([4, 4]);
+                                  for (const vs of lw)
+                                    for (const ss of lw) {
+                                      const Qs = [0, 1, 2].filter((Qs => vs[Qs] !== ss[Qs]));
+                                      1 === Qs.length && vs[Qs[0]] < ss[Qs[0]] && Ks(vs, ss)
                                     }
-                                  CC.setLineDash([])
-                                }(DC, EC, xC, uC, cC);
-                                const jC = vC.current,
-                                  SC = oC.map((CC => ({
-                                    particle: CC,
-                                    at: uC(CC.pos[0], CC.pos[1], CC.pos[2])
-                                  }))).filter((CC => null !== CC.at)).sort(((CC, DC) => DC.at.depth - CC.at.depth));
-                                DC.imageSmoothingEnabled = !1;
-                                for (const CC of function(CC) {
-                                    switch (CC) {
-                                      case tl.g.OneOne:
+                                  ss.setLineDash([])
+                                }(Qs, Ns, cs, ks, Hs);
+                                const hs = vs.current,
+                                  Zs = Ts.map((ss => ({
+                                    particle: ss,
+                                    at: ks(ss.pos[0], ss.pos[1], ss.pos[2])
+                                  }))).filter((ss => null !== ss.at)).sort(((ss, Qs) => Qs.at.depth - ss.at.depth));
+                                Qs.imageSmoothingEnabled = !1;
+                                for (const ss of function(ss) {
+                                    switch (ss) {
+                                      case Ef.g.OneOne:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !1
                                         }];
-                                      case tl.g.Add:
+                                      case Ef.g.Add:
                                         return [{
                                           operation: "lighter",
                                           usesAlpha: !0
                                         }];
-                                      case tl.g.Multiply:
+                                      case Ef.g.Multiply:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
                                         }];
-                                      case tl.g.MultiplyAdd:
+                                      case Ef.g.MultiplyAdd:
                                         return [{
                                           operation: "multiply",
                                           usesAlpha: !0
@@ -2957,665 +2957,665 @@ export const modules = {
                                           usesAlpha: !0
                                         }]
                                     }
-                                  }(nC.blendMode)) {
-                                  DC.globalCompositeOperation = CC.operation;
+                                  }(Gs.blendMode)) {
+                                  Qs.globalCompositeOperation = ss.operation;
                                   for (const {
-                                      particle: oC,
-                                      at: aC
+                                      particle: Ts,
+                                      at: ws
                                     }
-                                    of SC) {
-                                    const [PC, AC, KC, LC] = Gl(oC), vC = Math.max(1, oC.size * aC.scale);
-                                    DC.globalAlpha = CC.usesAlpha ? Math.min(1, Math.max(0, LC)) : 1, jC ? DC.drawImage(lC.get(jC, PC, AC, KC), aC.x - vC / 2, aC.y - vC / 2, vC, vC) : (DC.fillStyle = `rgb(${255*PC}, ${255*AC}, ${255*KC})`, DC.fillRect(aC.x - vC / 2, aC.y - vC / 2, vC, vC))
+                                    of Zs) {
+                                    const [Ds, Ks, ls, Fs] = of(Ts), vs = Math.max(1, Ts.size * ws.scale);
+                                    Qs.globalAlpha = ss.usesAlpha ? Math.min(1, Math.max(0, Fs)) : 1, hs ? Qs.drawImage(fs.get(hs, Ds, Ks, ls), ws.x - vs / 2, ws.y - vs / 2, vs, vs) : (Qs.fillStyle = `rgb(${255*Ds}, ${255*Ks}, ${255*ls})`, Qs.fillRect(ws.x - vs / 2, ws.y - vs / 2, vs, vs))
                                   }
                                 }
-                                DC.globalCompositeOperation = "source-over", DC.globalAlpha = 1
+                                Qs.globalCompositeOperation = "source-over", Qs.globalAlpha = 1
                               };
-                              QC = requestAnimationFrame(XC);
-                              const RC = new IntersectionObserver((CC => {
-                                let [DC] = CC;
-                                rC = DC.isIntersecting
+                              Os = requestAnimationFrame(es);
+                              const ns = new IntersectionObserver((ss => {
+                                let [Qs] = ss;
+                                As = Qs.isIntersecting
                               }));
-                              RC.observe(CC);
-                              const EC = DC => {
-                                  yC = DC.clientX, CC.setPointerCapture(DC.pointerId)
+                              ns.observe(ss);
+                              const Ns = Qs => {
+                                  Ms = Qs.clientX, ss.setPointerCapture(Qs.pointerId)
                                 },
-                                xC = CC => {
-                                  null !== yC && (PC += .01 * (CC.clientX - yC), yC = CC.clientX)
+                                cs = ss => {
+                                  null !== Ms && (Ds += .01 * (ss.clientX - Ms), Ms = ss.clientX)
                                 },
-                                nC = () => {
-                                  yC = null
+                                Gs = () => {
+                                  Ms = null
                                 };
-                              return CC.addEventListener("pointerdown", EC), CC.addEventListener("pointermove", xC), CC.addEventListener("pointerup", nC), CC.addEventListener("pointercancel", nC), () => {
-                                cancelAnimationFrame(QC), RC.disconnect(), bC.current = null, CC.removeEventListener("pointerdown", EC), CC.removeEventListener("pointermove", xC), CC.removeEventListener("pointerup", nC), CC.removeEventListener("pointercancel", nC)
+                              return ss.addEventListener("pointerdown", Ns), ss.addEventListener("pointermove", cs), ss.addEventListener("pointerup", Gs), ss.addEventListener("pointercancel", Gs), () => {
+                                cancelAnimationFrame(Os), ns.disconnect(), Us.current = null, ss.removeEventListener("pointerdown", Ns), ss.removeEventListener("pointermove", cs), ss.removeEventListener("pointerup", Gs), ss.removeEventListener("pointercancel", Gs)
                               }
-                            }), []), (0, QC.jsx)("canvas", {
-                              ref: AC,
+                            }), []), (0, Os.jsx)("canvas", {
+                              ref: Ks,
                               className: "DocsParticleCanvas",
                               role: "img",
-                              "aria-label": `Preview of a ${DC.texture} particle effect. Drag to turn the view.`
+                              "aria-label": `Preview of a ${Qs.texture} particle effect. Drag to turn the view.`
                             })
                           }
-                          const La = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
-                            va = [{
-                              mode: tl.g.OneOne,
+                          const Uw = ["aura", "stomp", "brainRot", "mobTameSuccess", "mango", "redFirecrackerLarge"],
+                            Hw = [{
+                              mode: Ef.g.OneOne,
                               label: "0 \xb7 OneOne (glow)"
                             }, {
-                              mode: tl.g.Standard,
+                              mode: Ef.g.Standard,
                               label: "1 \xb7 Standard"
                             }, {
-                              mode: tl.g.Add,
+                              mode: Ef.g.Add,
                               label: "2 \xb7 Add"
                             }, {
-                              mode: tl.g.Multiply,
+                              mode: Ef.g.Multiply,
                               label: "3 \xb7 Multiply"
                             }, {
-                              mode: tl.g.MultiplyAdd,
+                              mode: Ef.g.MultiplyAdd,
                               label: "4 \xb7 MultiplyAdd"
                             }],
-                            ba = (0, oC.forwardRef)((function(CC, DC) {
-                              var lC, aC;
+                            aw = (0, Ts.forwardRef)((function(ss, Qs) {
+                              var fs, ws;
                               let {
-                                textures: AC
-                              } = CC;
-                              const KC = Eo(),
-                                LC = (0, oC.useRef)(null),
-                                [vC, bC] = (0, oC.useState)(Jl),
-                                [cC, hC] = (0, oC.useState)("example"),
-                                [kC, rC] = (0, oC.useState)(0),
-                                [iC, XC] = (0, oC.useState)(!1),
-                                EC = CC => {
-                                  const DC = "example" === CC ? Jl : Fl(CC);
-                                  DC && (bC(DC), hC(CC))
+                                textures: Ks
+                              } = ss;
+                              const ls = jT(),
+                                Fs = (0, Ts.useRef)(null),
+                                [vs, Us] = (0, Ts.useState)(Yf),
+                                [Hs, as] = (0, Ts.useState)("example"),
+                                [Bs, As] = (0, Ts.useState)(0),
+                                [ys, es] = (0, Ts.useState)(!1),
+                                Ns = ss => {
+                                  const Qs = "example" === ss ? Yf : zf(ss);
+                                  Qs && (Us(Qs), as(ss))
                                 };
-                              (0, oC.useImperativeHandle)(DC, (() => ({
-                                preview: CC => {
-                                  var DC;
-                                  EC(CC), null === (DC = LC.current) || void 0 === DC || DC.scrollIntoView({
+                              (0, Ts.useImperativeHandle)(Qs, (() => ({
+                                preview: ss => {
+                                  var Qs;
+                                  Ns(ss), null === (Qs = Fs.current) || void 0 === Qs || Qs.scrollIntoView({
                                     behavior: "smooth",
                                     block: "start"
                                   })
                                 }
                               })));
-                              const xC = CC => {
-                                  bC({
-                                    ...vC,
-                                    ...CC
-                                  }), hC(null)
+                              const cs = ss => {
+                                  Us({
+                                    ...vs,
+                                    ...ss
+                                  }), as(null)
                                 },
-                                nC = function(CC, DC) {
-                                  if (null !== DC) return `${pl}    presetId: "${DC}",\n${Co}\n})`;
-                                  const lC = CC.velocityGradients.map((CC => `        {\n            timeFraction: ${zl(CC.timeFraction)},\n            factor: ${zl(CC.factor)},\n            factor2: ${zl(CC.factor2)},\n        },`)),
-                                    oC = [`    dir1: ${Yl(CC.dir1)},`, `    dir2: ${Yl(CC.dir2)},`, Co, `    texture: "${CC.texture}",`, `    minLifeTime: ${zl(CC.minLifeTime)},`, `    maxLifeTime: ${zl(CC.maxLifeTime)},`, `    minEmitPower: ${zl(CC.minEmitPower)},`, `    maxEmitPower: ${zl(CC.maxEmitPower)},`, `    minSize: ${zl(CC.minSize)},`, `    maxSize: ${zl(CC.maxSize)},`, `    manualEmitCount: ${zl(CC.manualEmitCount)},`, `    gravity: ${Yl(CC.gravity)},`, `    colorGradients: ${Nl(CC.colorGradients,"    ")},`, `    velocityGradients: ${lC.length>0?`[\n${lC.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${zl(CC.blendMode)},`];
-                                  return void 0 !== CC.hideDist && oC.push(`    hideDist: ${zl(CC.hideDist)},`), `${pl}${oC.join("\n")}\n})`
-                                }(vC, null === cC || "example" === cC ? null : cC),
-                                uC = AC.includes(vC.texture) ? AC : [...AC, vC.texture];
-                              return (0, QC.jsxs)("section", {
-                                ref: LC,
+                                Gs = function(ss, Qs) {
+                                  if (null !== Qs) return `${TT}    presetId: "${Qs}",\n${wT}\n})`;
+                                  const fs = ss.velocityGradients.map((ss => `        {\n            timeFraction: ${sT(ss.timeFraction)},\n            factor: ${sT(ss.factor)},\n            factor2: ${sT(ss.factor2)},\n        },`)),
+                                    Ts = [`    dir1: ${QT(ss.dir1)},`, `    dir2: ${QT(ss.dir2)},`, wT, `    texture: "${ss.texture}",`, `    minLifeTime: ${sT(ss.minLifeTime)},`, `    maxLifeTime: ${sT(ss.maxLifeTime)},`, `    minEmitPower: ${sT(ss.minEmitPower)},`, `    maxEmitPower: ${sT(ss.maxEmitPower)},`, `    minSize: ${sT(ss.minSize)},`, `    maxSize: ${sT(ss.maxSize)},`, `    manualEmitCount: ${sT(ss.manualEmitCount)},`, `    gravity: ${QT(ss.gravity)},`, `    colorGradients: ${fT(ss.colorGradients,"    ")},`, `    velocityGradients: ${fs.length>0?`[\n${fs.join("\n")}\n    ]`:"[]"},`, `    blendMode: ${sT(ss.blendMode)},`];
+                                  return void 0 !== ss.hideDist && Ts.push(`    hideDist: ${sT(ss.hideDist)},`), `${TT}${Ts.join("\n")}\n})`
+                                }(vs, null === Hs || "example" === Hs ? null : Hs),
+                                ks = Ks.includes(vs.texture) ? Ks : [...Ks, vs.texture];
+                              return (0, Os.jsxs)("section", {
+                                ref: Fs,
                                 className: "DocsPlayground DocsParticlePlayground",
                                 "aria-label": "Particle effect playground",
-                                children: [(0, QC.jsxs)("header", {
+                                children: [(0, Os.jsxs)("header", {
                                   className: "DocsPlaygroundHeader",
-                                  children: [(0, QC.jsxs)("div", {
-                                    children: [(0, QC.jsx)("div", {
+                                  children: [(0, Os.jsxs)("div", {
+                                    children: [(0, Os.jsx)("div", {
                                       className: "DocsPlaygroundTitle",
                                       children: "Try it: particle effects"
-                                    }), (0, QC.jsx)("div", {
+                                    }), (0, Os.jsx)("div", {
                                       className: "DocsPlaygroundHint",
                                       children: "Pick a preset or change the settings, and the burst replays. Drag the preview to turn it."
                                     })]
-                                  }), (0, QC.jsx)(RC, {
-                                    text: nC,
+                                  }), (0, Os.jsx)(ns, {
+                                    text: Gs,
                                     label: "Copy code"
                                   })]
-                                }), (0, QC.jsxs)("div", {
+                                }), (0, Os.jsxs)("div", {
                                   className: "DocsPlaygroundPresets",
-                                  children: [(0, QC.jsx)("button", {
+                                  children: [(0, Os.jsx)("button", {
                                     type: "button",
-                                    className: PC()("DocsVariantChip", {
-                                      Active: "example" === cC
+                                    className: Ds()("DocsVariantChip", {
+                                      Active: "example" === Hs
                                     }),
                                     onClick: () => {
-                                      EC("example")
+                                      Ns("example")
                                     },
                                     children: "Example"
-                                  }), La.filter((CC => null !== Fl(CC))).map((CC => (0, QC.jsx)("button", {
+                                  }), Uw.filter((ss => null !== zf(ss))).map((ss => (0, Os.jsx)("button", {
                                     type: "button",
-                                    className: PC()("DocsVariantChip", {
-                                      Active: cC === CC
+                                    className: Ds()("DocsVariantChip", {
+                                      Active: Hs === ss
                                     }),
                                     onClick: () => {
-                                      EC(CC)
+                                      Ns(ss)
                                     },
-                                    children: CC
-                                  }, CC))), (0, QC.jsxs)("select", {
+                                    children: ss
+                                  }, ss))), (0, Os.jsxs)("select", {
                                     className: "DocsParticleSelect",
-                                    value: null !== cC && void 0 !== cC ? cC : "custom",
+                                    value: null !== Hs && void 0 !== Hs ? Hs : "custom",
                                     "aria-label": "Preset",
-                                    onChange: CC => {
-                                      EC(CC.target.value)
+                                    onChange: ss => {
+                                      Ns(ss.target.value)
                                     },
-                                    children: [(0, QC.jsx)("option", {
+                                    children: [(0, Os.jsx)("option", {
                                       value: "example",
                                       children: "Example effect"
-                                    }), null === cC && (0, QC.jsx)("option", {
+                                    }), null === Hs && (0, Os.jsx)("option", {
                                       value: "custom",
                                       children: "Custom"
-                                    }), ql.c.map((CC => (0, QC.jsx)("option", {
-                                      value: CC,
-                                      children: CC
-                                    }, CC)))]
+                                    }), Vf.d.map((ss => (0, Os.jsx)("option", {
+                                      value: ss,
+                                      children: ss
+                                    }, ss)))]
                                   })]
-                                }), (0, QC.jsxs)("div", {
+                                }), (0, Os.jsxs)("div", {
                                   className: "DocsParticleBody",
-                                  children: [(0, QC.jsxs)("div", {
+                                  children: [(0, Os.jsxs)("div", {
                                     className: "DocsParticleStageWrap",
-                                    children: [(0, QC.jsx)(Ka, {
-                                      opts: vC,
-                                      textureUrl: null !== (lC = null === KC || void 0 === KC ? void 0 : KC.getParticleTextureUrl(vC.texture)) && void 0 !== lC ? lC : null,
-                                      burst: kC,
-                                      paused: iC
-                                    }), (0, QC.jsxs)("div", {
+                                    children: [(0, Os.jsx)(vw, {
+                                      opts: vs,
+                                      textureUrl: null !== (fs = null === ls || void 0 === ls ? void 0 : ls.getParticleTextureUrl(vs.texture)) && void 0 !== fs ? fs : null,
+                                      burst: Bs,
+                                      paused: ys
+                                    }), (0, Os.jsxs)("div", {
                                       className: "DocsParticleStageButtons",
-                                      children: [(0, QC.jsxs)("button", {
+                                      children: [(0, Os.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
                                         onClick: () => {
-                                          rC(kC + 1)
+                                          As(Bs + 1)
                                         },
-                                        children: [(0, QC.jsx)(yC, {
+                                        children: [(0, Os.jsx)(Ms, {
                                           name: "replay"
-                                        }), (0, QC.jsx)("span", {
+                                        }), (0, Os.jsx)("span", {
                                           children: "Replay"
                                         })]
-                                      }), (0, QC.jsxs)("button", {
+                                      }), (0, Os.jsxs)("button", {
                                         type: "button",
                                         className: "DocsParticleStageButton",
-                                        "aria-pressed": iC,
+                                        "aria-pressed": ys,
                                         onClick: () => {
-                                          XC(!iC)
+                                          es(!ys)
                                         },
-                                        children: [(0, QC.jsx)(yC, {
-                                          name: iC ? "play" : "pause"
-                                        }), (0, QC.jsx)("span", {
-                                          children: iC ? "Loop" : "Stop looping"
+                                        children: [(0, Os.jsx)(Ms, {
+                                          name: ys ? "play" : "pause"
+                                        }), (0, Os.jsx)("span", {
+                                          children: ys ? "Loop" : "Stop looping"
                                         })]
                                       })]
                                     })]
-                                  }), (0, QC.jsxs)("div", {
+                                  }), (0, Os.jsxs)("div", {
                                     className: "DocsParticleControls",
-                                    children: [(0, QC.jsxs)("div", {
+                                    children: [(0, Os.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, QC.jsxs)("div", {
+                                      children: [(0, Os.jsxs)("div", {
                                         className: "DocsControlLabel",
-                                        children: [(0, QC.jsx)("span", {
+                                        children: [(0, Os.jsx)("span", {
                                           children: "Texture"
-                                        }), (0, QC.jsx)("code", {
+                                        }), (0, Os.jsx)("code", {
                                           className: "DocsControlValue",
-                                          children: vC.texture
+                                          children: vs.texture
                                         })]
-                                      }), (0, QC.jsx)("div", {
+                                      }), (0, Os.jsx)("div", {
                                         className: "DocsParticleTextures",
-                                        children: uC.map((CC => {
-                                          var DC;
-                                          const lC = null !== (DC = null === KC || void 0 === KC ? void 0 : KC.getParticleTextureUrl(CC)) && void 0 !== DC ? DC : null;
-                                          return (0, QC.jsx)("button", {
+                                        children: ks.map((ss => {
+                                          var Qs;
+                                          const fs = null !== (Qs = null === ls || void 0 === ls ? void 0 : ls.getParticleTextureUrl(ss)) && void 0 !== Qs ? Qs : null;
+                                          return (0, Os.jsx)("button", {
                                             type: "button",
-                                            className: PC()("DocsParticleTexture", {
-                                              Active: vC.texture === CC
+                                            className: Ds()("DocsParticleTexture", {
+                                              Active: vs.texture === ss
                                             }),
-                                            title: CC,
-                                            "aria-label": CC,
-                                            "aria-pressed": vC.texture === CC,
+                                            title: ss,
+                                            "aria-label": ss,
+                                            "aria-pressed": vs.texture === ss,
                                             onClick: () => {
-                                              xC({
-                                                texture: CC
+                                              cs({
+                                                texture: ss
                                               })
                                             },
-                                            children: lC ? (0, QC.jsx)("img", {
-                                              src: lC,
+                                            children: fs ? (0, Os.jsx)("img", {
+                                              src: fs,
                                               alt: ""
-                                            }) : (0, QC.jsx)(yC, {
+                                            }) : (0, Os.jsx)(Ms, {
                                               name: "image"
                                             })
-                                          }, CC)
+                                          }, ss)
                                         }))
                                       })]
-                                    }), (0, QC.jsx)(Da, {
+                                    }), (0, Os.jsx)(Tw, {
                                       label: "Particles",
                                       min: 1,
                                       max: 400,
                                       step: 1,
-                                      value: vC.manualEmitCount,
-                                      onChange: CC => {
-                                        xC({
-                                          manualEmitCount: CC
+                                      value: vs.manualEmitCount,
+                                      onChange: ss => {
+                                        cs({
+                                          manualEmitCount: ss
                                         })
                                       }
-                                    }), (0, QC.jsx)(Ca, {
+                                    }), (0, Os.jsx)(fw, {
                                       label: "Lifetime",
                                       min: .05,
                                       max: 3,
                                       step: .05,
-                                      low: vC.minLifeTime,
-                                      high: vC.maxLifeTime,
-                                      onChange: (CC, DC) => {
-                                        xC({
-                                          minLifeTime: CC,
-                                          maxLifeTime: DC
+                                      low: vs.minLifeTime,
+                                      high: vs.maxLifeTime,
+                                      onChange: (ss, Qs) => {
+                                        cs({
+                                          minLifeTime: ss,
+                                          maxLifeTime: Qs
                                         })
                                       }
-                                    }), (0, QC.jsx)(Ca, {
+                                    }), (0, Os.jsx)(fw, {
                                       label: "Emit power",
                                       min: 0,
                                       max: 40,
                                       step: .5,
-                                      low: vC.minEmitPower,
-                                      high: vC.maxEmitPower,
-                                      onChange: (CC, DC) => {
-                                        xC({
-                                          minEmitPower: CC,
-                                          maxEmitPower: DC
+                                      low: vs.minEmitPower,
+                                      high: vs.maxEmitPower,
+                                      onChange: (ss, Qs) => {
+                                        cs({
+                                          minEmitPower: ss,
+                                          maxEmitPower: Qs
                                         })
                                       }
-                                    }), (0, QC.jsx)(Ca, {
+                                    }), (0, Os.jsx)(fw, {
                                       label: "Size",
                                       min: .05,
                                       max: 2,
                                       step: .05,
-                                      low: vC.minSize,
-                                      high: vC.maxSize,
-                                      onChange: (CC, DC) => {
-                                        xC({
-                                          minSize: CC,
-                                          maxSize: DC
+                                      low: vs.minSize,
+                                      high: vs.maxSize,
+                                      onChange: (ss, Qs) => {
+                                        cs({
+                                          minSize: ss,
+                                          maxSize: Qs
                                         })
                                       }
-                                    }), (0, QC.jsx)(Da, {
+                                    }), (0, Os.jsx)(Tw, {
                                       label: "Gravity (up)",
                                       min: -40,
                                       max: 40,
                                       step: 1,
-                                      value: null !== (aC = vC.gravity[1]) && void 0 !== aC ? aC : 0,
-                                      onChange: CC => {
-                                        var DC, lC;
-                                        xC({
-                                          gravity: [null !== (DC = vC.gravity[0]) && void 0 !== DC ? DC : 0, CC, null !== (lC = vC.gravity[2]) && void 0 !== lC ? lC : 0]
+                                      value: null !== (ws = vs.gravity[1]) && void 0 !== ws ? ws : 0,
+                                      onChange: ss => {
+                                        var Qs, fs;
+                                        cs({
+                                          gravity: [null !== (Qs = vs.gravity[0]) && void 0 !== Qs ? Qs : 0, ss, null !== (fs = vs.gravity[2]) && void 0 !== fs ? fs : 0]
                                         })
                                       }
-                                    }), (0, QC.jsxs)("div", {
+                                    }), (0, Os.jsxs)("div", {
                                       className: "DocsControl",
-                                      children: [(0, QC.jsx)("div", {
+                                      children: [(0, Os.jsx)("div", {
                                         className: "DocsControlLabel",
-                                        children: (0, QC.jsx)("span", {
+                                        children: (0, Os.jsx)("span", {
                                           children: "Blend mode"
                                         })
-                                      }), (0, QC.jsx)("select", {
+                                      }), (0, Os.jsx)("select", {
                                         className: "DocsParticleSelect",
-                                        value: vC.blendMode,
+                                        value: vs.blendMode,
                                         "aria-label": "Blend mode",
-                                        onChange: CC => {
-                                          xC({
-                                            blendMode: Number(CC.target.value)
+                                        onChange: ss => {
+                                          cs({
+                                            blendMode: Number(ss.target.value)
                                           })
                                         },
-                                        children: va.map((CC => {
+                                        children: Hw.map((ss => {
                                           let {
-                                            mode: DC,
-                                            label: lC
-                                          } = CC;
-                                          return (0, QC.jsx)("option", {
-                                            value: DC,
-                                            children: lC
-                                          }, DC)
+                                            mode: Qs,
+                                            label: fs
+                                          } = ss;
+                                          return (0, Os.jsx)("option", {
+                                            value: Qs,
+                                            children: fs
+                                          }, Qs)
                                         }))
                                       })]
-                                    }), (0, QC.jsx)(la, {
-                                      opts: vC,
-                                      onChange: CC => {
-                                        xC({
-                                          colorGradients: CC
+                                    }), (0, Os.jsx)(ww, {
+                                      opts: vs,
+                                      onChange: ss => {
+                                        cs({
+                                          colorGradients: ss
                                         })
                                       }
                                     })]
                                   })]
-                                }), (0, QC.jsx)(wC, {
-                                  code: nC,
+                                }), (0, Os.jsx)(Cs, {
+                                  code: Gs,
                                   lang: "ts"
                                 })]
                               })
                             }));
-                          var ca = lC(5516),
-                            ha = lC(2186);
+                          var Bw = fs(5513),
+                            Ow = fs(2118);
 
-                          function ka(CC, DC) {
-                            return CC ? ca.e.includes(DC) ? CC.getIngameIconUrl(DC) : CC.getItemIconUrl(DC) : null
+                          function Aw(ss, Qs) {
+                            return ss ? Bw.e.includes(Qs) ? ss.getIngameIconUrl(Qs) : ss.getItemIconUrl(Qs) : null
                           }
 
-                          function Qa(CC) {
-                            var DC, lC, oC;
+                          function Mw(ss) {
+                            var Qs, fs, Ts;
                             let {
-                              part: aC,
-                              assets: AC
-                            } = CC;
-                            const KC = ka(AC, aC.icon),
-                              LC = null !== (DC = null === (lC = aC.style) || void 0 === lC ? void 0 : lC.fontSize) && void 0 !== DC ? DC : "1.8em",
-                              vC = (0, qD.Zb)(aC.style);
-                            return (0, QC.jsxs)("span", {
-                              className: PC()("DocsBloxdTextIcon", {
-                                Missing: !KC
+                              part: ws,
+                              assets: Ks
+                            } = ss;
+                            const ls = Aw(Ks, ws.icon),
+                              Fs = null !== (Qs = null === (fs = ws.style) || void 0 === fs ? void 0 : fs.fontSize) && void 0 !== Qs ? Qs : "1.8em",
+                              vs = (0, mQ.nc)(ws.style);
+                            return (0, Os.jsxs)("span", {
+                              className: Ds()("DocsBloxdTextIcon", {
+                                Missing: !ls
                               }),
                               style: {
-                                width: LC,
-                                height: LC,
-                                opacity: null === (oC = aC.style) || void 0 === oC ? void 0 : oC.opacity
+                                width: Fs,
+                                height: Fs,
+                                opacity: null === (Ts = ws.style) || void 0 === Ts ? void 0 : Ts.opacity
                               },
-                              title: KC ? void 0 : "No Bloxd icon, item or block has this name",
-                              children: [KC && vC && (0, QC.jsx)("span", {
+                              title: ls ? void 0 : "No Bloxd icon, item or block has this name",
+                              children: [ls && vs && (0, Os.jsx)("span", {
                                 className: "DocsBloxdTextIconTint",
                                 style: {
-                                  background: vC,
-                                  maskImage: `url("${KC}")`,
-                                  WebkitMaskImage: `url("${KC}")`
+                                  background: vs,
+                                  maskImage: `url("${ls}")`,
+                                  WebkitMaskImage: `url("${ls}")`
                                 }
-                              }), KC ? (0, QC.jsx)("img", {
-                                src: KC,
+                              }), ls ? (0, Os.jsx)("img", {
+                                src: ls,
                                 alt: "",
-                                className: PC()({
-                                  Tinted: vC
+                                className: Ds()({
+                                  Tinted: vs
                                 })
-                              }) : (0, QC.jsx)(yC, {
+                              }) : (0, Os.jsx)(Ms, {
                                 name: "image"
                               })]
                             })
                           }
 
-                          function ra(CC) {
+                          function yw(ss) {
                             let {
-                              parts: DC,
-                              className: lC
-                            } = CC;
-                            const oC = Eo(),
-                              aC = [];
-                            let AC = [];
-                            const KC = CC => {
-                              AC.length > 0 && (aC.push((0, QC.jsx)(ha.b, {
-                                text: AC
-                              }, `run-${CC}`)), AC = [])
+                              parts: Qs,
+                              className: fs
+                            } = ss;
+                            const Ts = jT(),
+                              ws = [];
+                            let Ks = [];
+                            const ls = ss => {
+                              Ks.length > 0 && (ws.push((0, Os.jsx)(Ow.e, {
+                                text: Ks
+                              }, `run-${ss}`)), Ks = [])
                             };
-                            return DC.forEach(((CC, DC) => {
-                              "icon" !== VD(CC) || FD(CC.icon) ? AC.push(CC) : (KC(DC), aC.push((0, QC.jsx)(Qa, {
-                                part: CC,
-                                assets: oC
-                              }, `icon-${DC}`)))
-                            })), KC(DC.length), (0, QC.jsx)("div", {
-                              className: PC()("DocsStyledTextPreview", lC),
-                              children: aC
+                            return Qs.forEach(((ss, Qs) => {
+                              "icon" !== YQ(ss) || VQ(ss.icon) ? Ks.push(ss) : (ls(Qs), ws.push((0, Os.jsx)(Mw, {
+                                part: ss,
+                                assets: Ts
+                              }, `icon-${Qs}`)))
+                            })), ls(Qs.length), (0, Os.jsx)("div", {
+                              className: Ds()("DocsStyledTextPreview", fs),
+                              children: ws
                             })
                           }
-                          const ya = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
-                          let ia = null;
+                          const ew = ["0.75em", "1em", "1.25em", "1.5em", "2em", "3em"];
+                          let nw = null;
 
-                          function Xa(CC) {
-                            if (ia ??= document.createElement("canvas").getContext("2d"), !ia) return "#000000";
-                            ia.fillStyle = "#000000", ia.fillStyle = CC;
-                            const DC = ia.fillStyle;
-                            return DC.startsWith("#") ? DC : "#000000"
+                          function Nw(ss) {
+                            if (nw ??= document.createElement("canvas").getContext("2d"), !nw) return "#000000";
+                            nw.fillStyle = "#000000", nw.fillStyle = ss;
+                            const Qs = nw.fillStyle;
+                            return Qs.startsWith("#") ? Qs : "#000000"
                           }
 
-                          function Ra(CC) {
+                          function Gw(ss) {
                             let {
-                              value: DC,
-                              label: lC,
-                              onChange: oC
-                            } = CC;
-                            return (0, QC.jsxs)("span", {
+                              value: Qs,
+                              label: fs,
+                              onChange: Ts
+                            } = ss;
+                            return (0, Os.jsxs)("span", {
                               className: "DocsColourInput",
-                              children: [(0, QC.jsx)("input", {
+                              children: [(0, Os.jsx)("input", {
                                 type: "color",
-                                value: Xa(DC),
-                                "aria-label": `${lC} picker`,
-                                onChange: CC => {
-                                  oC(CC.target.value)
+                                value: Nw(Qs),
+                                "aria-label": `${fs} picker`,
+                                onChange: ss => {
+                                  Ts(ss.target.value)
                                 }
-                              }), (0, QC.jsx)("input", {
+                              }), (0, Os.jsx)("input", {
                                 type: "text",
-                                value: DC,
+                                value: Qs,
                                 placeholder: "#ffb914 or gold",
-                                "aria-label": lC,
+                                "aria-label": fs,
                                 spellCheck: !1,
-                                onChange: CC => {
-                                  oC(CC.target.value)
+                                onChange: ss => {
+                                  Ts(ss.target.value)
                                 }
                               })]
                             })
                           }
 
-                          function Ea(CC) {
+                          function jw(ss) {
                             let {
-                              value: DC,
-                              fontAwesomeIcons: lC,
-                              onChange: aC
-                            } = CC;
-                            const AC = Eo(),
-                              [KC, LC] = (0, oC.useState)(FD(DC) ? "fontAwesome" : "bloxd"),
-                              [vC, bC] = (0, oC.useState)(""),
-                              cC = vC.trim().toLowerCase(),
-                              hC = "bloxd" === KC ? ca.e : lC,
-                              kC = cC ? hC.filter((CC => CC.toLowerCase().includes(cC))) : hC;
-                            return (0, QC.jsxs)("div", {
+                              value: Qs,
+                              fontAwesomeIcons: fs,
+                              onChange: ws
+                            } = ss;
+                            const Ks = jT(),
+                              [ls, Fs] = (0, Ts.useState)(VQ(Qs) ? "fontAwesome" : "bloxd"),
+                              [vs, Us] = (0, Ts.useState)(""),
+                              Hs = vs.trim().toLowerCase(),
+                              as = "bloxd" === ls ? Bw.e : fs,
+                              Bs = Hs ? as.filter((ss => ss.toLowerCase().includes(Hs))) : as;
+                            return (0, Os.jsxs)("div", {
                               className: "DocsIconPicker",
-                              children: [(0, QC.jsx)("input", {
+                              children: [(0, Os.jsx)("input", {
                                 type: "text",
-                                value: DC,
+                                value: Qs,
                                 "aria-label": "Icon name",
                                 spellCheck: !1,
-                                onChange: CC => {
-                                  aC(CC.target.value)
+                                onChange: ss => {
+                                  ws(ss.target.value)
                                 }
-                              }), (0, QC.jsx)("p", {
+                              }), (0, Os.jsx)("p", {
                                 className: "DocsTextFieldHint",
                                 children: "Pick one below, or type any item or block name."
-                              }), (0, QC.jsxs)("div", {
+                              }), (0, Os.jsxs)("div", {
                                 className: "DocsIconPickerTabs",
                                 role: "tablist",
                                 children: [
-                                  ["bloxd", "fontAwesome"].map((CC => (0, QC.jsx)("button", {
+                                  ["bloxd", "fontAwesome"].map((ss => (0, Os.jsx)("button", {
                                     type: "button",
                                     role: "tab",
-                                    "aria-selected": KC === CC,
-                                    className: PC()("DocsVariantChip", {
-                                      Active: KC === CC
+                                    "aria-selected": ls === ss,
+                                    className: Ds()("DocsVariantChip", {
+                                      Active: ls === ss
                                     }),
                                     onClick: () => {
-                                      LC(CC)
+                                      Fs(ss)
                                     },
-                                    children: "bloxd" === CC ? `Bloxd icons (${ca.e.length})` : `Font Awesome (${lC.length})`
-                                  }, CC))), (0, QC.jsx)("input", {
+                                    children: "bloxd" === ss ? `Bloxd icons (${Bw.e.length})` : `Font Awesome (${fs.length})`
+                                  }, ss))), (0, Os.jsx)("input", {
                                     type: "search",
-                                    value: vC,
+                                    value: vs,
                                     placeholder: "Filter\u2026",
                                     "aria-label": "Filter icons",
-                                    onChange: CC => {
-                                      bC(CC.target.value)
+                                    onChange: ss => {
+                                      Us(ss.target.value)
                                     }
                                   })
                                 ]
-                              }), (0, QC.jsxs)("div", {
+                              }), (0, Os.jsxs)("div", {
                                 className: "DocsIconPickerGrid",
                                 role: "tabpanel",
-                                children: [kC.map((CC => {
-                                  const lC = "bloxd" === KC ? ka(AC, CC) : null;
-                                  return (0, QC.jsx)("button", {
+                                children: [Bs.map((ss => {
+                                  const fs = "bloxd" === ls ? Aw(Ks, ss) : null;
+                                  return (0, Os.jsx)("button", {
                                     type: "button",
-                                    title: CC,
-                                    "aria-label": CC,
-                                    "aria-pressed": CC === DC,
-                                    className: PC()("DocsIconPickerOption", {
-                                      Active: CC === DC
+                                    title: ss,
+                                    "aria-label": ss,
+                                    "aria-pressed": ss === Qs,
+                                    className: Ds()("DocsIconPickerOption", {
+                                      Active: ss === Qs
                                     }),
                                     onClick: () => {
-                                      aC(CC)
+                                      ws(ss)
                                     },
-                                    children: "fontAwesome" === KC ? (0, QC.jsx)(El.b, {
-                                      name: CC
-                                    }) : lC ? (0, QC.jsx)("img", {
-                                      src: lC,
+                                    children: "fontAwesome" === ls ? (0, Os.jsx)(jf.e, {
+                                      name: ss
+                                    }) : fs ? (0, Os.jsx)("img", {
+                                      src: fs,
                                       alt: ""
-                                    }) : (0, QC.jsx)(yC, {
+                                    }) : (0, Os.jsx)(Ms, {
                                       name: "image"
                                     })
-                                  }, CC)
-                                })), 0 === kC.length && (0, QC.jsxs)("p", {
+                                  }, ss)
+                                })), 0 === Bs.length && (0, Os.jsxs)("p", {
                                   className: "DocsTextFieldHint",
-                                  children: ["No icons match \u201c", vC, "\u201d."]
+                                  children: ["No icons match \u201c", vs, "\u201d."]
                                 })]
                               })]
                             })
                           }
 
-                          function xa(CC) {
+                          function Cw(ss) {
                             let {
-                              property: DC,
-                              value: lC,
-                              fontAwesomeIcons: oC,
-                              onChange: aC
-                            } = CC;
+                              property: Qs,
+                              value: fs,
+                              fontAwesomeIcons: Ts,
+                              onChange: ws
+                            } = ss;
                             const {
-                              field: PC,
-                              label: AC
-                            } = DC, KC = CC => "" !== CC || DC.isRequired ? CC : void 0;
-                            switch (PC.kind) {
+                              field: Ds,
+                              label: Ks
+                            } = Qs, ls = ss => "" !== ss || Qs.isRequired ? ss : void 0;
+                            switch (Ds.kind) {
                               case "text":
-                                return PC.multiline ? (0, QC.jsx)("textarea", {
-                                  value: String(null !== lC && void 0 !== lC ? lC : ""),
+                                return Ds.multiline ? (0, Os.jsx)("textarea", {
+                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
                                   rows: 2,
-                                  "aria-label": AC,
-                                  onChange: CC => {
-                                    aC(CC.target.value)
+                                  "aria-label": Ks,
+                                  onChange: ss => {
+                                    ws(ss.target.value)
                                   }
-                                }) : (0, QC.jsx)("input", {
+                                }) : (0, Os.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== lC && void 0 !== lC ? lC : ""),
-                                  "aria-label": AC,
-                                  onChange: CC => {
-                                    aC(KC(CC.target.value))
+                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
+                                  "aria-label": Ks,
+                                  onChange: ss => {
+                                    ws(ls(ss.target.value))
                                   }
                                 });
                               case "size":
-                                return (0, QC.jsx)("input", {
+                                return (0, Os.jsx)("input", {
                                   type: "text",
-                                  value: String(null !== lC && void 0 !== lC ? lC : ""),
-                                  placeholder: DC.defaultText,
+                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
+                                  placeholder: Qs.defaultText,
                                   list: "DocsTextSizeSuggestions",
-                                  "aria-label": AC,
+                                  "aria-label": Ks,
                                   spellCheck: !1,
-                                  onChange: CC => {
-                                    aC(KC(CC.target.value.trim()))
+                                  onChange: ss => {
+                                    ws(ls(ss.target.value.trim()))
                                   }
                                 });
                               case "colour":
-                                return (0, QC.jsx)(Ra, {
-                                  value: String(null !== lC && void 0 !== lC ? lC : ""),
-                                  label: AC,
-                                  onChange: CC => {
-                                    aC(KC(CC))
+                                return (0, Os.jsx)(Gw, {
+                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
+                                  label: Ks,
+                                  onChange: ss => {
+                                    ws(ls(ss))
                                   }
                                 });
                               case "colours": {
-                                const CC = Array.isArray(lC) ? lC : [],
-                                  DC = CC => {
-                                    aC(CC.length > 0 ? CC : void 0)
+                                const ss = Array.isArray(fs) ? fs : [],
+                                  Qs = ss => {
+                                    ws(ss.length > 0 ? ss : void 0)
                                   };
-                                return (0, QC.jsxs)("div", {
+                                return (0, Os.jsxs)("div", {
                                   className: "DocsColourList",
-                                  children: [CC.map(((lC, oC) => (0, QC.jsxs)("span", {
+                                  children: [ss.map(((fs, Ts) => (0, Os.jsxs)("span", {
                                     className: "DocsColourListRow",
-                                    children: [(0, QC.jsx)(Ra, {
-                                      value: lC,
-                                      label: `${AC} ${oC+1}`,
-                                      onChange: lC => {
-                                        DC(CC.map(((CC, DC) => DC === oC ? lC : CC)))
+                                    children: [(0, Os.jsx)(Gw, {
+                                      value: fs,
+                                      label: `${Ks} ${Ts+1}`,
+                                      onChange: fs => {
+                                        Qs(ss.map(((ss, Qs) => Qs === Ts ? fs : ss)))
                                       }
-                                    }), (0, QC.jsx)("button", {
+                                    }), (0, Os.jsx)("button", {
                                       type: "button",
                                       className: "DocsTextIconButton",
-                                      "aria-label": `Remove colour ${oC+1}`,
+                                      "aria-label": `Remove colour ${Ts+1}`,
                                       onClick: () => {
-                                        DC(CC.filter(((CC, DC) => DC !== oC)))
+                                        Qs(ss.filter(((ss, Qs) => Qs !== Ts)))
                                       },
-                                      children: (0, QC.jsx)(yC, {
+                                      children: (0, Os.jsx)(Ms, {
                                         name: "cross"
                                       })
                                     })]
-                                  }, oC))), (0, QC.jsxs)("button", {
+                                  }, Ts))), (0, Os.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextAddButton",
                                     onClick: () => {
-                                      var lC;
-                                      DC([...CC, null !== (lC = CC.at(-1)) && void 0 !== lC ? lC : "#ffffff"])
+                                      var fs;
+                                      Qs([...ss, null !== (fs = ss.at(-1)) && void 0 !== fs ? fs : "#ffffff"])
                                     },
-                                    children: [(0, QC.jsx)(yC, {
+                                    children: [(0, Os.jsx)(Ms, {
                                       name: "plus"
-                                    }), 0 === CC.length ? "Add a colour" : "Add a colour to the gradient"]
+                                    }), 0 === ss.length ? "Add a colour" : "Add a colour to the gradient"]
                                   })]
                                 })
                               }
                               case "fraction": {
-                                var LC;
-                                const CC = "number" === typeof lC ? lC : Number(null !== (LC = DC.defaultText) && void 0 !== LC ? LC : 0);
-                                return (0, QC.jsxs)("span", {
+                                var Fs;
+                                const ss = "number" === typeof fs ? fs : Number(null !== (Fs = Qs.defaultText) && void 0 !== Fs ? Fs : 0);
+                                return (0, Os.jsxs)("span", {
                                   className: "DocsFractionInput",
-                                  children: [(0, QC.jsx)("input", {
+                                  children: [(0, Os.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: CC,
-                                    "aria-label": AC,
-                                    onChange: CC => {
-                                      aC(Number(CC.target.value))
+                                    value: ss,
+                                    "aria-label": Ks,
+                                    onChange: ss => {
+                                      ws(Number(ss.target.value))
                                     }
-                                  }), (0, QC.jsx)("output", {
-                                    children: CC.toFixed(2)
+                                  }), (0, Os.jsx)("output", {
+                                    children: ss.toFixed(2)
                                   })]
                                 })
                               }
                               case "choice":
-                                return (0, QC.jsxs)("select", {
-                                  value: String(null !== lC && void 0 !== lC ? lC : ""),
-                                  "aria-label": AC,
-                                  onChange: CC => {
-                                    aC(KC(CC.target.value))
+                                return (0, Os.jsxs)("select", {
+                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
+                                  "aria-label": Ks,
+                                  onChange: ss => {
+                                    ws(ls(ss.target.value))
                                   },
-                                  children: [!DC.isRequired && (0, QC.jsxs)("option", {
+                                  children: [!Qs.isRequired && (0, Os.jsxs)("option", {
                                     value: "",
-                                    children: ["Default (", DC.defaultText, ")"]
-                                  }), PC.options.map((CC => (0, QC.jsx)("option", {
-                                    value: CC,
-                                    children: CC
-                                  }, CC)))]
+                                    children: ["Default (", Qs.defaultText, ")"]
+                                  }), Ds.options.map((ss => (0, Os.jsx)("option", {
+                                    value: ss,
+                                    children: ss
+                                  }, ss)))]
                                 });
                               case "icon":
-                                return (0, QC.jsx)(Ea, {
-                                  value: String(null !== lC && void 0 !== lC ? lC : ""),
-                                  fontAwesomeIcons: oC,
-                                  onChange: aC
+                                return (0, Os.jsx)(jw, {
+                                  value: String(null !== fs && void 0 !== fs ? fs : ""),
+                                  fontAwesomeIcons: Ts,
+                                  onChange: ws
                                 })
                             }
                           }
 
-                          function na(CC) {
-                            let DC;
+                          function kw(ss) {
+                            let Qs;
                             try {
-                              DC = JSON.parse(CC)
-                            } catch (lC) {
+                              Qs = JSON.parse(ss)
+                            } catch (fs) {
                               return {
                                 part: null,
-                                error: `Not valid JSON yet: ${lC.message}`
+                                error: `Not valid JSON yet: ${fs.message}`
                               }
                             }
-                            return ll(DC) ? {
-                              part: DC,
+                            return wf(Qs) ? {
+                              part: Qs,
                               error: null
                             } : {
                               part: null,
@@ -3623,150 +3623,150 @@ export const modules = {
                             }
                           }
 
-                          function wa(CC) {
+                          function hw(ss) {
                             let {
-                              parts: DC,
-                              index: lC,
-                              fontAwesomeIcons: aC,
-                              onChange: PC,
-                              VJ: AC,
-                              onClose: KC
-                            } = CC;
-                            const LC = (0, oC.useContext)(rD),
-                              bC = (0, oC.useRef)(null),
-                              cC = DC[lC],
-                              hC = VD(cC),
-                              [kC, rC] = (0, oC.useState)((() => JSON.stringify(cC, null, 2))),
-                              iC = (0, oC.useMemo)((() => "other" === hC ? na(kC).error : null), [hC, kC]);
-                            (0, oC.useEffect)((() => {
-                              var CC;
-                              null === (CC = bC.current) || void 0 === CC || CC.focus()
+                              parts: Qs,
+                              index: fs,
+                              fontAwesomeIcons: ws,
+                              onChange: Ds,
+                              Bx: Ks,
+                              onClose: ls
+                            } = ss;
+                            const Fs = (0, Ts.useContext)(yQ),
+                              Us = (0, Ts.useRef)(null),
+                              Hs = Qs[fs],
+                              as = YQ(Hs),
+                              [Bs, As] = (0, Ts.useState)((() => JSON.stringify(Hs, null, 2))),
+                              ys = (0, Ts.useMemo)((() => "other" === as ? kw(Bs).error : null), [as, Bs]);
+                            (0, Ts.useEffect)((() => {
+                              var ss;
+                              null === (ss = Us.current) || void 0 === ss || ss.focus()
                             }), []);
-                            const XC = (0, QC.jsx)("div", {
+                            const es = (0, Os.jsx)("div", {
                               className: "DocsTextDialogOverlay",
-                              onMouseDown: CC => {
-                                CC.target === CC.currentTarget && KC()
+                              onMouseDown: ss => {
+                                ss.target === ss.currentTarget && ls()
                               },
-                              children: (0, QC.jsxs)("div", {
-                                ref: bC,
+                              children: (0, Os.jsxs)("div", {
+                                ref: Us,
                                 className: "DocsTextDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
-                                "aria-label": `Edit part ${lC+1}: ${JD[hC]}`,
+                                "aria-label": `Edit part ${fs+1}: ${EQ[as]}`,
                                 tabIndex: -1,
-                                onKeyDown: CC => {
-                                  "Escape" === CC.key ? (CC.stopPropagation(), KC()) : "Tab" === CC.key && bC.current && function(CC, DC) {
-                                    const lC = Array.from(CC.querySelectorAll(kD.e)),
-                                      oC = lC[0],
-                                      aC = lC.at(-1);
-                                    if (!oC || !aC) return;
-                                    const PC = document.activeElement;
-                                    !DC.shiftKey || PC !== oC && PC !== CC ? DC.shiftKey || PC !== aC || (DC.preventDefault(), oC.focus()) : (DC.preventDefault(), aC.focus())
-                                  }(bC.current, CC)
+                                onKeyDown: ss => {
+                                  "Escape" === ss.key ? (ss.stopPropagation(), ls()) : "Tab" === ss.key && Us.current && function(ss, Qs) {
+                                    const fs = Array.from(ss.querySelectorAll(AQ.b)),
+                                      Ts = fs[0],
+                                      ws = fs.at(-1);
+                                    if (!Ts || !ws) return;
+                                    const Ds = document.activeElement;
+                                    !Qs.shiftKey || Ds !== Ts && Ds !== ss ? Qs.shiftKey || Ds !== ws || (Qs.preventDefault(), Ts.focus()) : (Qs.preventDefault(), ws.focus())
+                                  }(Us.current, ss)
                                 },
-                                children: [(0, QC.jsxs)("header", {
+                                children: [(0, Os.jsxs)("header", {
                                   className: "DocsTextDialogHeader",
-                                  children: [(0, QC.jsxs)("div", {
-                                    children: [(0, QC.jsxs)("div", {
+                                  children: [(0, Os.jsxs)("div", {
+                                    children: [(0, Os.jsxs)("div", {
                                       className: "DocsTextDialogKind",
-                                      children: ["Part ", lC + 1]
-                                    }), (0, QC.jsx)("div", {
+                                      children: ["Part ", fs + 1]
+                                    }), (0, Os.jsx)("div", {
                                       className: "DocsTextDialogTitle",
-                                      children: JD[hC]
+                                      children: EQ[as]
                                     })]
-                                  }), (0, QC.jsx)("button", {
+                                  }), (0, Os.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextIconButton",
                                     "aria-label": "Close",
-                                    onClick: KC,
-                                    children: (0, QC.jsx)(yC, {
+                                    onClick: ls,
+                                    children: (0, Os.jsx)(Ms, {
                                       name: "cross"
                                     })
                                   })]
-                                }), (0, QC.jsx)(ra, {
-                                  parts: DC,
+                                }), (0, Os.jsx)(yw, {
+                                  parts: Qs,
                                   className: "DocsTextDialogPreview"
-                                }), (0, QC.jsx)("div", {
+                                }), (0, Os.jsx)("div", {
                                   className: "DocsTextDialogFields",
-                                  children: "other" === hC ? (0, QC.jsxs)("label", {
+                                  children: "other" === as ? (0, Os.jsxs)("label", {
                                     className: "DocsTextField",
-                                    children: [(0, QC.jsx)("span", {
+                                    children: [(0, Os.jsx)("span", {
                                       className: "DocsTextFieldLabel",
                                       children: "JSON"
-                                    }), (0, QC.jsx)("textarea", {
+                                    }), (0, Os.jsx)("textarea", {
                                       className: "DocsTextJson",
-                                      value: kC,
+                                      value: Bs,
                                       rows: 6,
                                       spellCheck: !1,
-                                      onChange: CC => {
-                                        rC(CC.target.value);
-                                        const DC = na(CC.target.value);
-                                        null !== DC.part && PC(DC.part)
+                                      onChange: ss => {
+                                        As(ss.target.value);
+                                        const Qs = kw(ss.target.value);
+                                        null !== Qs.part && Ds(Qs.part)
                                       }
-                                    }), iC && (0, QC.jsx)("span", {
+                                    }), ys && (0, Os.jsx)("span", {
                                       className: "DocsTextFieldError",
-                                      children: iC
+                                      children: ys
                                     })]
-                                  }) : WD[hC].map((CC => {
-                                    const DC = fD(cC, CC.path),
-                                      lC = CC.isRequired ? JSON.stringify(gD(cC, CC.path)) === JSON.stringify(cC) : void 0 === DC;
-                                    return (0, QC.jsxs)("div", {
+                                  }) : bQ[as].map((ss => {
+                                    const Qs = XQ(Hs, ss.path),
+                                      fs = ss.isRequired ? JSON.stringify(PQ(Hs, ss.path)) === JSON.stringify(Hs) : void 0 === Qs;
+                                    return (0, Os.jsxs)("div", {
                                       className: "DocsTextField",
-                                      children: [(0, QC.jsxs)("div", {
+                                      children: [(0, Os.jsxs)("div", {
                                         className: "DocsTextFieldLabel",
-                                        children: [(0, QC.jsx)("span", {
-                                          children: CC.label
-                                        }), (0, QC.jsxs)("button", {
+                                        children: [(0, Os.jsx)("span", {
+                                          children: ss.label
+                                        }), (0, Os.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextResetButton",
-                                          disabled: lC,
-                                          "aria-label": `Reset ${CC.label.toLowerCase()} to default`,
+                                          disabled: fs,
+                                          "aria-label": `Reset ${ss.label.toLowerCase()} to default`,
                                           onClick: () => {
-                                            PC(gD(cC, CC.path))
+                                            Ds(PQ(Hs, ss.path))
                                           },
-                                          children: [(0, QC.jsx)(yC, {
+                                          children: [(0, Os.jsx)(Ms, {
                                             name: "replay"
                                           }), "Reset"]
                                         })]
-                                      }), (0, QC.jsx)(xa, {
-                                        property: CC,
-                                        value: DC,
-                                        fontAwesomeIcons: aC,
-                                        onChange: DC => {
-                                          PC(GD(cC, CC.path, DC))
+                                      }), (0, Os.jsx)(Cw, {
+                                        property: ss,
+                                        value: Qs,
+                                        fontAwesomeIcons: ws,
+                                        onChange: Qs => {
+                                          Ds(RQ(Hs, ss.path, Qs))
                                         }
-                                      }), !CC.isRequired && (0, QC.jsxs)("span", {
+                                      }), !ss.isRequired && (0, Os.jsxs)("span", {
                                         className: "DocsTextFieldHint",
-                                        children: ["Default: ", CC.defaultText]
+                                        children: ["Default: ", ss.defaultText]
                                       })]
-                                    }, CC.path.join("."))
+                                    }, ss.path.join("."))
                                   }))
-                                }), (0, QC.jsxs)("footer", {
+                                }), (0, Os.jsxs)("footer", {
                                   className: "DocsTextDialogFooter",
-                                  children: [(0, QC.jsxs)("button", {
+                                  children: [(0, Os.jsxs)("button", {
                                     type: "button",
                                     className: "DocsTextRemoveButton",
-                                    onClick: AC,
-                                    children: [(0, QC.jsx)(yC, {
+                                    onClick: Ks,
+                                    children: [(0, Os.jsx)(Ms, {
                                       name: "trash"
                                     }), "Remove part"]
-                                  }), (0, QC.jsx)("button", {
+                                  }), (0, Os.jsx)("button", {
                                     type: "button",
                                     className: "DocsTextDoneButton",
-                                    onClick: KC,
+                                    onClick: ls,
                                     children: "Done"
                                   })]
-                                }), (0, QC.jsx)("datalist", {
+                                }), (0, Os.jsx)("datalist", {
                                   id: "DocsTextSizeSuggestions",
-                                  children: ya.map((CC => (0, QC.jsx)("option", {
-                                    value: CC
-                                  }, CC)))
+                                  children: ew.map((ss => (0, Os.jsx)("option", {
+                                    value: ss
+                                  }, ss)))
                                 })]
                               })
                             });
-                            return LC ? (0, vC.createPortal)(XC, LC) : XC
+                            return Fs ? (0, vs.createPortal)(es, Fs) : es
                           }
-                          const ua = [{
+                          const Zw = [{
                               label: "Icon and text",
                               parts: [{
                                 icon: "Pixelated Heart"
@@ -3810,265 +3810,265 @@ export const modules = {
                                 action: "jump"
                               }]
                             }],
-                            ja = Object.keys(OD);
+                            Lw = Object.keys(zQ);
 
-                          function Sa(CC) {
+                          function dw(ss) {
                             let {
-                              fontAwesomeIcons: DC
-                            } = CC;
-                            const [lC, aC] = (0, oC.useState)(ua[0].parts), [AC, KC] = (0, oC.useState)((() => pD(ua[0].parts))), [LC, vC] = (0, oC.useState)(null), [bC, cC] = (0, oC.useState)(!1), [hC, kC] = (0, oC.useState)(null), [rC, iC] = (0, oC.useState)(!1), [XC, RC] = (0, oC.useState)(null), EC = (0, oC.useRef)(null), xC = pD(lC);
-                            (0, oC.useLayoutEffect)((() => {
-                              var CC;
-                              if (!XC) return;
-                              const DC = CC => {
-                                  var DC;
-                                  return null === (DC = EC.current) || void 0 === DC ? void 0 : DC.querySelector(`[data-focus-key="${CC}"]`)
+                              fontAwesomeIcons: Qs
+                            } = ss;
+                            const [fs, ws] = (0, Ts.useState)(Zw[0].parts), [Ks, ls] = (0, Ts.useState)((() => Qf(Zw[0].parts))), [Fs, vs] = (0, Ts.useState)(null), [Us, Hs] = (0, Ts.useState)(!1), [as, Bs] = (0, Ts.useState)(null), [As, ys] = (0, Ts.useState)(!1), [es, ns] = (0, Ts.useState)(null), Ns = (0, Ts.useRef)(null), cs = Qf(fs);
+                            (0, Ts.useLayoutEffect)((() => {
+                              var ss;
+                              if (!es) return;
+                              const Qs = ss => {
+                                  var Qs;
+                                  return null === (Qs = Ns.current) || void 0 === Qs ? void 0 : Qs.querySelector(`[data-focus-key="${ss}"]`)
                                 },
-                                lC = DC(XC.key);
-                              null === (CC = lC && !lC.disabled ? lC : DC(XC.fallback)) || void 0 === CC || CC.focus(), RC(null)
-                            }), [XC]);
-                            const nC = CC => {
-                                aC(CC), KC(pD(CC)), vC(null)
+                                fs = Qs(es.key);
+                              null === (ss = fs && !fs.disabled ? fs : Qs(es.fallback)) || void 0 === ss || ss.focus(), ns(null)
+                            }), [es]);
+                            const Gs = ss => {
+                                ws(ss), ls(Qf(ss)), vs(null)
                               },
-                              uC = CC => {
-                                nC(lC.filter(((DC, lC) => lC !== CC))), RC({
-                                  key: `edit-${Math.min(CC,lC.length-2)}`,
+                              ks = ss => {
+                                Gs(fs.filter(((Qs, fs) => fs !== ss))), ns({
+                                  key: `edit-${Math.min(ss,fs.length-2)}`,
                                   fallback: "add"
                                 })
                               },
-                              jC = (CC, DC) => {
-                                const oC = [...lC],
-                                  [aC] = oC.splice(CC, 1);
-                                oC.splice(CC + DC, 0, aC), nC(oC);
-                                RC({
-                                  key: `${DC<0?"up":"down"}-${CC+DC}`,
-                                  fallback: `edit-${CC+DC}`
+                              hs = (ss, Qs) => {
+                                const Ts = [...fs],
+                                  [ws] = Ts.splice(ss, 1);
+                                Ts.splice(ss + Qs, 0, ws), Gs(Ts);
+                                ns({
+                                  key: `${Qs<0?"up":"down"}-${ss+Qs}`,
+                                  fallback: `edit-${ss+Qs}`
                                 })
                               };
-                            return (0, QC.jsxs)("section", {
-                              ref: EC,
+                            return (0, Os.jsxs)("section", {
+                              ref: Ns,
                               className: "DocsPlayground DocsTextEditor",
                               "aria-label": "Styled text editor",
-                              children: [(0, QC.jsx)("header", {
+                              children: [(0, Os.jsx)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: (0, QC.jsxs)("div", {
-                                  children: [(0, QC.jsx)("div", {
+                                children: (0, Os.jsxs)("div", {
+                                  children: [(0, Os.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Styled text editor"
-                                  }), (0, QC.jsx)("div", {
+                                  }), (0, Os.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Add parts, click one to style it, and copy the code. The preview draws it as the game does."
                                   })]
                                 })
-                              }), (0, QC.jsx)("div", {
+                              }), (0, Os.jsx)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: ua.map((CC => (0, QC.jsx)("button", {
+                                children: Zw.map((ss => (0, Os.jsx)("button", {
                                   type: "button",
-                                  className: PC()("DocsVariantChip", {
-                                    Active: xC === pD(CC.parts)
+                                  className: Ds()("DocsVariantChip", {
+                                    Active: cs === Qf(ss.parts)
                                   }),
                                   onClick: () => {
-                                    nC(CC.parts)
+                                    Gs(ss.parts)
                                   },
-                                  children: CC.label
-                                }, CC.label)))
-                              }), (0, QC.jsx)(ra, {
-                                parts: lC,
+                                  children: ss.label
+                                }, ss.label)))
+                              }), (0, Os.jsx)(yw, {
+                                parts: fs,
                                 className: "DocsTextEditorPreview"
-                              }), (0, QC.jsxs)("div", {
+                              }), (0, Os.jsxs)("div", {
                                 className: "DocsTextEditorBody",
-                                children: [(0, QC.jsxs)("div", {
+                                children: [(0, Os.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, QC.jsx)("div", {
+                                  children: [(0, Os.jsx)("div", {
                                     className: "DocsTextEditorPanelTitle",
                                     children: "Parts"
-                                  }), (0, QC.jsxs)("ol", {
+                                  }), (0, Os.jsxs)("ol", {
                                     className: "DocsTextParts",
-                                    children: [lC.map(((CC, DC) => {
-                                      const oC = VD(CC);
-                                      return (0, QC.jsxs)("li", {
+                                    children: [fs.map(((ss, Qs) => {
+                                      const Ts = YQ(ss);
+                                      return (0, Os.jsxs)("li", {
                                         className: "DocsTextPart",
-                                        children: [(0, QC.jsxs)("button", {
+                                        children: [(0, Os.jsxs)("button", {
                                           type: "button",
                                           className: "DocsTextPartMain",
-                                          "data-focus-key": `edit-${DC}`,
-                                          "aria-label": `Edit part ${DC+1}, ${JD[oC]}`,
+                                          "data-focus-key": `edit-${Qs}`,
+                                          "aria-label": `Edit part ${Qs+1}, ${EQ[Ts]}`,
                                           onClick: () => {
-                                            kC(DC)
+                                            Bs(Qs)
                                           },
-                                          children: [(0, QC.jsx)("span", {
+                                          children: [(0, Os.jsx)("span", {
                                             className: "DocsTextPartKind",
-                                            children: JD[oC]
-                                          }), (0, QC.jsx)(ra, {
-                                            parts: [CC],
+                                            children: EQ[Ts]
+                                          }), (0, Os.jsx)(yw, {
+                                            parts: [ss],
                                             className: "DocsTextPartPreview"
-                                          }), "text" !== oC && (0, QC.jsx)("code", {
+                                          }), "text" !== Ts && (0, Os.jsx)("code", {
                                             className: "DocsTextPartName",
-                                            children: zD(CC)
+                                            children: oQ(ss)
                                           })]
-                                        }), (0, QC.jsxs)("span", {
+                                        }), (0, Os.jsxs)("span", {
                                           className: "DocsTextPartActions",
-                                          children: [(0, QC.jsx)("button", {
+                                          children: [(0, Os.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${DC+1} up`,
-                                            "data-focus-key": `up-${DC}`,
-                                            disabled: 0 === DC,
+                                            "aria-label": `Move part ${Qs+1} up`,
+                                            "data-focus-key": `up-${Qs}`,
+                                            disabled: 0 === Qs,
                                             onClick: () => {
-                                              jC(DC, -1)
+                                              hs(Qs, -1)
                                             },
-                                            children: (0, QC.jsx)(yC, {
+                                            children: (0, Os.jsx)(Ms, {
                                               name: "chevron-up"
                                             })
-                                          }), (0, QC.jsx)("button", {
+                                          }), (0, Os.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Move part ${DC+1} down`,
-                                            "data-focus-key": `down-${DC}`,
-                                            disabled: DC === lC.length - 1,
+                                            "aria-label": `Move part ${Qs+1} down`,
+                                            "data-focus-key": `down-${Qs}`,
+                                            disabled: Qs === fs.length - 1,
                                             onClick: () => {
-                                              jC(DC, 1)
+                                              hs(Qs, 1)
                                             },
-                                            children: (0, QC.jsx)(yC, {
+                                            children: (0, Os.jsx)(Ms, {
                                               name: "chevron-down"
                                             })
-                                          }), (0, QC.jsx)("button", {
+                                          }), (0, Os.jsx)("button", {
                                             type: "button",
                                             className: "DocsTextIconButton",
-                                            "aria-label": `Remove part ${DC+1}`,
+                                            "aria-label": `Remove part ${Qs+1}`,
                                             onClick: () => {
-                                              uC(DC)
+                                              ks(Qs)
                                             },
-                                            children: (0, QC.jsx)(yC, {
+                                            children: (0, Os.jsx)(Ms, {
                                               name: "cross"
                                             })
                                           })]
                                         })]
-                                      }, DC)
-                                    })), 0 === lC.length && (0, QC.jsx)("li", {
+                                      }, Qs)
+                                    })), 0 === fs.length && (0, Os.jsx)("li", {
                                       className: "DocsTextPartsEmpty",
                                       children: "No parts yet. Add one below."
                                     })]
-                                  }), (0, QC.jsxs)("div", {
+                                  }), (0, Os.jsxs)("div", {
                                     className: "DocsTextAddPart",
-                                    onKeyDown: CC => {
-                                      "Escape" === CC.key && rC && (CC.stopPropagation(), iC(!1), RC({
+                                    onKeyDown: ss => {
+                                      "Escape" === ss.key && As && (ss.stopPropagation(), ys(!1), ns({
                                         key: "add",
                                         fallback: "add"
                                       }))
                                     },
-                                    children: [(0, QC.jsxs)("button", {
+                                    children: [(0, Os.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextAddPartButton",
                                       "data-focus-key": "add",
-                                      "aria-expanded": rC,
+                                      "aria-expanded": As,
                                       "aria-controls": "DocsTextAddPartMenu",
                                       onClick: () => {
-                                        iC(!rC)
+                                        ys(!As)
                                       },
-                                      children: [(0, QC.jsx)(yC, {
+                                      children: [(0, Os.jsx)(Ms, {
                                         name: "plus"
-                                      }), "Add a part", (0, QC.jsx)(yC, {
-                                        name: rC ? "chevron-up" : "chevron-down"
+                                      }), "Add a part", (0, Os.jsx)(Ms, {
+                                        name: As ? "chevron-up" : "chevron-down"
                                       })]
-                                    }), rC && (0, QC.jsx)("ul", {
+                                    }), As && (0, Os.jsx)("ul", {
                                       id: "DocsTextAddPartMenu",
                                       className: "DocsTextAddPartMenu",
-                                      children: ja.map((CC => (0, QC.jsx)("li", {
-                                        children: (0, QC.jsx)("button", {
+                                      children: Lw.map((ss => (0, Os.jsx)("li", {
+                                        children: (0, Os.jsx)("button", {
                                           type: "button",
                                           onClick: () => {
-                                            (CC => {
-                                              nC([...lC, OD[CC]]), iC(!1), kC(lC.length)
-                                            })(CC)
+                                            (ss => {
+                                              Gs([...fs, zQ[ss]]), ys(!1), Bs(fs.length)
+                                            })(ss)
                                           },
-                                          children: JD[CC]
+                                          children: EQ[ss]
                                         })
-                                      }, CC)))
+                                      }, ss)))
                                     })]
                                   })]
-                                }), (0, QC.jsxs)("div", {
+                                }), (0, Os.jsxs)("div", {
                                   className: "DocsTextEditorPanel",
-                                  children: [(0, QC.jsxs)("div", {
+                                  children: [(0, Os.jsxs)("div", {
                                     className: "DocsTextEditorPanelTitle",
-                                    children: ["Code", (0, QC.jsxs)("button", {
+                                    children: ["Code", (0, Os.jsxs)("button", {
                                       type: "button",
                                       className: "DocsTextEditCodeButton",
-                                      "aria-pressed": bC,
+                                      "aria-pressed": Us,
                                       onClick: () => {
-                                        cC(!bC)
+                                        Hs(!Us)
                                       },
-                                      children: [(0, QC.jsx)(yC, {
-                                        name: bC ? "check" : "pencil"
-                                      }), bC ? "Done" : "Edit"]
+                                      children: [(0, Os.jsx)(Ms, {
+                                        name: Us ? "check" : "pencil"
+                                      }), Us ? "Done" : "Edit"]
                                     })]
-                                  }), bC ? (0, QC.jsxs)(QC.Fragment, {
-                                    children: [(0, QC.jsx)("textarea", {
+                                  }), Us ? (0, Os.jsxs)(Os.Fragment, {
+                                    children: [(0, Os.jsx)("textarea", {
                                       className: "DocsPlaygroundInput",
-                                      value: AC,
+                                      value: Ks,
                                       spellCheck: !1,
                                       "aria-label": "Styled text as code",
-                                      onChange: CC => {
-                                        KC(CC.target.value);
-                                        const DC = ol(CC.target.value);
-                                        vC(DC.error), DC.parts && aC(DC.parts)
+                                      onChange: ss => {
+                                        ls(ss.target.value);
+                                        const Qs = Df(ss.target.value);
+                                        vs(Qs.error), Qs.parts && ws(Qs.parts)
                                       }
-                                    }), LC && (0, QC.jsx)("p", {
+                                    }), Fs && (0, Os.jsx)("p", {
                                       className: "DocsPlaygroundError",
-                                      children: LC
+                                      children: Fs
                                     })]
-                                  }) : (0, QC.jsx)(wC, {
+                                  }) : (0, Os.jsx)(Cs, {
                                     lang: "js",
-                                    code: `api.sendMessage(playerId, ${xC})`
+                                    code: `api.sendMessage(playerId, ${cs})`
                                   })]
                                 })]
-                              }), null !== hC && hC < lC.length && (0, QC.jsx)(wa, {
-                                parts: lC,
-                                index: hC,
-                                fontAwesomeIcons: DC,
-                                onChange: CC => {
-                                  ((CC, DC) => {
-                                    nC(lC.map(((lC, oC) => oC === CC ? DC : lC)))
-                                  })(hC, CC)
+                              }), null !== as && as < fs.length && (0, Os.jsx)(hw, {
+                                parts: fs,
+                                index: as,
+                                fontAwesomeIcons: Qs,
+                                onChange: ss => {
+                                  ((ss, Qs) => {
+                                    Gs(fs.map(((fs, Ts) => Ts === ss ? Qs : fs)))
+                                  })(as, ss)
                                 },
-                                VJ: () => {
-                                  uC(hC), kC(null)
+                                Bx: () => {
+                                  ks(as), Bs(null)
                                 },
                                 onClose: () => {
-                                  kC(null), RC({
-                                    key: `edit-${hC}`,
+                                  Bs(null), ns({
+                                    key: `edit-${as}`,
                                     fallback: "add"
                                   })
                                 }
                               })]
                             })
                           }
-                          var Ba = lC(5977),
-                            sa = lC(5967),
-                            Za = lC(5975),
-                            Ua = lC(5982);
-                          const Ta = 40,
-                            da = 800,
-                            Ma = 150,
-                            Ia = 8e3,
-                            ea = 2e3;
+                          var tw = fs(5971),
+                            Jw = fs(5958),
+                            rw = fs(5969),
+                            uw = fs(5980);
+                          const Iw = 40,
+                            pw = 800,
+                            xw = 150,
+                            qw = 8e3,
+                            mw = 2e3;
 
-                          function qa(CC, DC) {
-                            return 12 * Math.log2(DC / CC)
+                          function iw(ss, Qs) {
+                            return 12 * Math.log2(Qs / ss)
                           }
 
-                          function ta(CC, DC) {
-                            return Math.round(CC * 2 ** (DC / 12) * 10) / 10
+                          function Vw(ss, Qs) {
+                            return Math.round(ss * 2 ** (Qs / 12) * 10) / 10
                           }
 
-                          function Fa(CC) {
-                            return `${CC} ms`
+                          function Ew(ss) {
+                            return `${ss} ms`
                           }
 
-                          function Ja(CC) {
-                            return `${CC} st`
+                          function zw(ss) {
+                            return `${ss} st`
                           }
-                          const Oa = [{
+                          const Yw = [{
                             key: "variationSemitones",
                             label: "Word variation",
                             max: 6
@@ -4086,769 +4086,769 @@ export const modules = {
                             max: 12
                           }];
 
-                          function Va(CC) {
+                          function gw(ss) {
                             let {
-                              synth: DC,
-                              onChange: lC
-                            } = CC;
-                            const oC = (0, Ba.h)(DC);
-                            return (0, QC.jsxs)("div", {
+                              synth: Qs,
+                              onChange: fs
+                            } = ss;
+                            const Ts = (0, tw.n)(Qs);
+                            return (0, Os.jsxs)("div", {
                               className: "DocsVoiceControls",
-                              children: [(0, QC.jsxs)("div", {
+                              children: [(0, Os.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, QC.jsx)("div", {
+                                children: [(0, Os.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Voice"
-                                }), (0, QC.jsxs)("div", {
+                                }), (0, Os.jsxs)("div", {
                                   className: "DocsControl",
-                                  children: [(0, QC.jsx)("div", {
+                                  children: [(0, Os.jsx)("div", {
                                     className: "DocsControlLabel",
-                                    children: (0, QC.jsx)("span", {
+                                    children: (0, Os.jsx)("span", {
                                       children: "Tone"
                                     })
-                                  }), (0, QC.jsx)("div", {
+                                  }), (0, Os.jsx)("div", {
                                     className: "DocsVoiceWaveforms",
-                                    children: Ba.d.map((CC => (0, QC.jsx)("button", {
+                                    children: tw.f.map((ss => (0, Os.jsx)("button", {
                                       type: "button",
-                                      className: PC()("DocsVariantChip", {
-                                        Active: DC.waveform === CC
+                                      className: Ds()("DocsVariantChip", {
+                                        Active: Qs.waveform === ss
                                       }),
-                                      "aria-pressed": DC.waveform === CC,
+                                      "aria-pressed": Qs.waveform === ss,
                                       onClick: () => {
-                                        lC({
-                                          waveform: CC
+                                        fs({
+                                          waveform: ss
                                         })
                                       },
-                                      children: CC
-                                    }, CC)))
+                                      children: ss
+                                    }, ss)))
                                   })]
-                                }), (0, QC.jsx)(Da, {
+                                }), (0, Os.jsx)(Tw, {
                                   label: "Pitch",
                                   min: 0,
-                                  max: qa(Ta, da),
+                                  max: iw(Iw, pw),
                                   step: .1,
-                                  value: qa(Ta, DC.pitchHz),
-                                  format: () => `${DC.pitchHz} Hz`,
-                                  onChange: CC => {
-                                    lC({
-                                      pitchHz: ta(Ta, CC)
+                                  value: iw(Iw, Qs.pitchHz),
+                                  format: () => `${Qs.pitchHz} Hz`,
+                                  onChange: ss => {
+                                    fs({
+                                      pitchHz: Vw(Iw, ss)
                                     })
                                   }
-                                }), (0, QC.jsx)(Da, {
+                                }), (0, Os.jsx)(Tw, {
                                   label: "Time per syllable",
                                   min: 25,
                                   max: 200,
                                   step: 1,
-                                  value: DC.syllableMs,
-                                  format: Fa,
-                                  onChange: CC => {
-                                    lC({
-                                      syllableMs: CC
+                                  value: Qs.syllableMs,
+                                  format: Ew,
+                                  onChange: ss => {
+                                    fs({
+                                      syllableMs: ss
                                     })
                                   }
-                                }), (0, QC.jsx)(Da, {
+                                }), (0, Os.jsx)(Tw, {
                                   label: "Volume",
                                   min: 0,
                                   max: 2,
                                   step: .05,
-                                  value: DC.volume,
-                                  onChange: CC => {
-                                    lC({
-                                      volume: CC
+                                  value: Qs.volume,
+                                  onChange: ss => {
+                                    fs({
+                                      volume: ss
                                     })
                                   }
                                 })]
-                              }), (0, QC.jsxs)("div", {
+                              }), (0, Os.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, QC.jsx)("div", {
+                                children: [(0, Os.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Each blip"
-                                }), (0, QC.jsx)(Da, {
+                                }), (0, Os.jsx)(Tw, {
                                   label: "Length",
                                   min: 10,
                                   max: 300,
                                   step: 1,
-                                  value: DC.durationMs,
-                                  format: Fa,
-                                  onChange: CC => {
-                                    lC({
-                                      durationMs: CC
+                                  value: Qs.durationMs,
+                                  format: Ew,
+                                  onChange: ss => {
+                                    fs({
+                                      durationMs: ss
                                     })
                                   }
-                                }), (0, QC.jsx)(Da, {
+                                }), (0, Os.jsx)(Tw, {
                                   label: "Fade in",
                                   min: 0,
-                                  max: oC.durationMs,
+                                  max: Ts.durationMs,
                                   step: 1,
-                                  value: oC.attackMs,
-                                  format: Fa,
-                                  onChange: CC => {
-                                    lC({
-                                      attackMs: CC
+                                  value: Ts.attackMs,
+                                  format: Ew,
+                                  onChange: ss => {
+                                    fs({
+                                      attackMs: ss
                                     })
                                   }
-                                }), (0, QC.jsx)(Da, {
+                                }), (0, Os.jsx)(Tw, {
                                   label: "Fade out",
                                   min: 0,
-                                  max: oC.durationMs - oC.attackMs,
+                                  max: Ts.durationMs - Ts.attackMs,
                                   step: 1,
-                                  value: oC.releaseMs,
-                                  format: Fa,
-                                  onChange: CC => {
-                                    lC({
-                                      releaseMs: CC
+                                  value: Ts.releaseMs,
+                                  format: Ew,
+                                  onChange: ss => {
+                                    fs({
+                                      releaseMs: ss
                                     })
                                   }
-                                }), (0, QC.jsx)(Da, {
+                                }), (0, Os.jsx)(Tw, {
                                   label: "Glide",
                                   min: -12,
                                   max: 12,
                                   step: .1,
-                                  value: DC.glideSemitones,
-                                  format: Ja,
-                                  onChange: CC => {
-                                    lC({
-                                      glideSemitones: CC
+                                  value: Qs.glideSemitones,
+                                  format: zw,
+                                  onChange: ss => {
+                                    fs({
+                                      glideSemitones: ss
                                     })
                                   }
-                                }), (0, QC.jsxs)("label", {
+                                }), (0, Os.jsxs)("label", {
                                   className: "DocsVoiceToggle",
-                                  children: [(0, QC.jsx)("input", {
+                                  children: [(0, Os.jsx)("input", {
                                     type: "checkbox",
-                                    checked: null !== DC.lowpassHz,
-                                    onChange: CC => {
-                                      lC({
-                                        lowpassHz: CC.target.checked ? ea : null
+                                    checked: null !== Qs.lowpassHz,
+                                    onChange: ss => {
+                                      fs({
+                                        lowpassHz: ss.target.checked ? mw : null
                                       })
                                     }
-                                  }), (0, QC.jsx)("span", {
+                                  }), (0, Os.jsx)("span", {
                                     children: "Muffle with a filter"
                                   })]
-                                }), null !== DC.lowpassHz && (0, QC.jsx)(Da, {
+                                }), null !== Qs.lowpassHz && (0, Os.jsx)(Tw, {
                                   label: "Filter",
                                   min: 0,
-                                  max: qa(Ma, Ia),
+                                  max: iw(xw, qw),
                                   step: .1,
-                                  value: qa(Ma, DC.lowpassHz),
-                                  format: () => `${DC.lowpassHz} Hz`,
-                                  onChange: CC => {
-                                    lC({
-                                      lowpassHz: ta(Ma, CC)
+                                  value: iw(xw, Qs.lowpassHz),
+                                  format: () => `${Qs.lowpassHz} Hz`,
+                                  onChange: ss => {
+                                    fs({
+                                      lowpassHz: Vw(xw, ss)
                                     })
                                   }
                                 })]
-                              }), (0, QC.jsxs)("div", {
+                              }), (0, Os.jsxs)("div", {
                                 className: "DocsVoiceGroup",
-                                children: [(0, QC.jsx)("div", {
+                                children: [(0, Os.jsx)("div", {
                                   className: "DocsVoiceGroupTitle",
                                   children: "Intonation"
-                                }), Oa.map((CC => {
+                                }), Yw.map((ss => {
                                   let {
-                                    key: oC,
-                                    label: aC,
-                                    max: PC
-                                  } = CC;
-                                  return (0, QC.jsx)(Da, {
-                                    label: aC,
+                                    key: Ts,
+                                    label: ws,
+                                    max: Ds
+                                  } = ss;
+                                  return (0, Os.jsx)(Tw, {
+                                    label: ws,
                                     min: 0,
-                                    max: PC,
+                                    max: Ds,
                                     step: .1,
-                                    value: DC.intonation[oC],
-                                    format: Ja,
-                                    onChange: CC => {
-                                      lC({
+                                    value: Qs.intonation[Ts],
+                                    format: zw,
+                                    onChange: ss => {
+                                      fs({
                                         intonation: {
-                                          ...DC.intonation,
-                                          [oC]: CC
+                                          ...Qs.intonation,
+                                          [Ts]: ss
                                         }
                                       })
                                     }
-                                  }, oC)
+                                  }, Ts)
                                 }))]
                               })]
                             })
                           }
-                          const Ha = Object.keys(Ba.g),
-                            Wa = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
+                          const bw = Object.keys(tw.j),
+                            Ww = ["Welcome, traveller. The road ahead is long.", "Have you seen my lost sheep anywhere?", "Watch out, the bridge is about to collapse!"];
 
-                          function ma(CC) {
-                            var DC;
-                            const lC = JSON.stringify((0, Ba.h)(CC));
-                            return null !== (DC = Ha.find((CC => JSON.stringify((0, Ba.h)(Ba.g[CC])) === lC))) && void 0 !== DC ? DC : null
+                          function Xw(ss) {
+                            var Qs;
+                            const fs = JSON.stringify((0, tw.n)(ss));
+                            return null !== (Qs = bw.find((ss => JSON.stringify((0, tw.n)(tw.j[ss])) === fs))) && void 0 !== Qs ? Qs : null
                           }
 
-                          function fa(CC) {
-                            let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-                            if ("object" !== typeof CC || null === CC) return JSON.stringify(CC);
-                            return `{\n${Object.entries(CC).map((CC=>{let[lC,oC]=CC;return`${DC}    ${lC}: ${fa(oC,`${DC}    `)},`})).join("\n")}\n${DC}}`
+                          function Rw(ss) {
+                            let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+                            if ("object" !== typeof ss || null === ss) return JSON.stringify(ss);
+                            return `{\n${Object.entries(ss).map((ss=>{let[fs,Ts]=ss;return`${Qs}    ${fs}: ${Rw(Ts,`${Qs}    `)},`})).join("\n")}\n${Qs}}`
                           }
 
-                          function Ga(CC, DC, lC) {
-                            const oC = ma(CC),
-                              aC = [`    line: ${JSON.stringify(DC)},`];
-                            return lC && aC.push(`    speakerName: ${JSON.stringify(lC)},`), aC.push("    voice,"), `const voice = ${oC?JSON.stringify(oC):fa((0,Ba.h)(CC))}\n\napi.setClientOption(playerId, "dialogue", {\n${aC.join("\n")}\n})`
+                          function Pw(ss, Qs, fs) {
+                            const Ts = Xw(ss),
+                              ws = [`    line: ${JSON.stringify(Qs)},`];
+                            return fs && ws.push(`    speakerName: ${JSON.stringify(fs)},`), ws.push("    voice,"), `const voice = ${Ts?JSON.stringify(Ts):Rw((0,tw.n)(ss))}\n\napi.setClientOption(playerId, "dialogue", {\n${ws.join("\n")}\n})`
                           }
-                          const ga = 400,
-                            za = 90;
-                          let Ya = null;
+                          const ow = 400,
+                            Sw = 90;
+                          let sD = null;
 
-                          function Na(CC, DC, lC) {
-                            return Ya ??= new AudioContext, Ya.resume(), (0, Ua.c)(Ya, Ya.destination, CC, DC, lC, (() => {}))
+                          function QD(ss, Qs, fs) {
+                            return sD ??= new AudioContext, sD.resume(), (0, uw.c)(sD, sD.destination, ss, Qs, fs, (() => {}))
                           }
 
-                          function pa() {
-                            const [CC, DC] = (0, oC.useState)(Ba.g.regular), [lC, aC] = (0, oC.useState)(Wa[0]), [AC, KC] = (0, oC.useState)("Innkeeper"), [LC, vC] = (0, oC.useState)(0), bC = co((CC => CC.volume)), cC = (0, oC.useRef)(null), hC = (0, oC.useRef)(0), kC = (0, oC.useRef)(0), rC = () => {
-                              var CC;
-                              null === (CC = cC.current) || void 0 === CC || CC.call(cC), cC.current = null
+                          function fD() {
+                            const [ss, Qs] = (0, Ts.useState)(tw.j.regular), [fs, ws] = (0, Ts.useState)(Ww[0]), [Ks, ls] = (0, Ts.useState)("Innkeeper"), [Fs, vs] = (0, Ts.useState)(0), Us = OT((ss => ss.volume)), Hs = (0, Ts.useRef)(null), as = (0, Ts.useRef)(0), Bs = (0, Ts.useRef)(0), As = () => {
+                              var ss;
+                              null === (ss = Hs.current) || void 0 === ss || ss.call(Hs), Hs.current = null
                             };
-                            (0, oC.useEffect)((() => () => {
-                              var CC;
-                              null === (CC = cC.current) || void 0 === CC || CC.call(cC), window.clearTimeout(hC.current)
+                            (0, Ts.useEffect)((() => () => {
+                              var ss;
+                              null === (ss = Hs.current) || void 0 === ss || ss.call(Hs), window.clearTimeout(as.current)
                             }), []);
-                            const iC = (0, oC.useMemo)((() => ({
-                                line: lC,
-                                speakerName: AC || void 0,
-                                voice: CC
-                              })), [lC, AC, CC]),
-                              XC = (0, oC.useRef)(iC);
-                            XC.current = iC;
-                            const EC = ma(CC),
-                              xC = CC => {
-                                window.clearTimeout(hC.current), rC();
+                            const ys = (0, Ts.useMemo)((() => ({
+                                line: fs,
+                                speakerName: Ks || void 0,
+                                voice: ss
+                              })), [fs, Ks, ss]),
+                              es = (0, Ts.useRef)(ys);
+                            es.current = ys;
+                            const Ns = Xw(ss),
+                              cs = ss => {
+                                window.clearTimeout(as.current), As();
                                 const {
-                                  plan: DC,
-                                  synth: lC
-                                } = (0, Za.g)(CC);
-                                lC && (cC.current = Na(lC, DC.blips, bC)), vC((CC => CC + 1))
+                                  plan: Qs,
+                                  synth: fs
+                                } = (0, rw.g)(ss);
+                                fs && (Hs.current = QD(fs, Qs.blips, Us)), vs((ss => ss + 1))
                               },
-                              nC = Ga(CC, lC, AC);
-                            return (0, QC.jsxs)("section", {
+                              Gs = Pw(ss, fs, Ks);
+                            return (0, Os.jsxs)("section", {
                               className: "DocsPlayground DocsVoicePlayground",
                               "aria-label": "Voice playground",
-                              children: [(0, QC.jsxs)("header", {
+                              children: [(0, Os.jsxs)("header", {
                                 className: "DocsPlaygroundHeader",
-                                children: [(0, QC.jsxs)("div", {
-                                  children: [(0, QC.jsx)("div", {
+                                children: [(0, Os.jsxs)("div", {
+                                  children: [(0, Os.jsx)("div", {
                                     className: "DocsPlaygroundTitle",
                                     children: "Try it: voices"
-                                  }), (0, QC.jsx)("div", {
+                                  }), (0, Os.jsx)("div", {
                                     className: "DocsPlaygroundHint",
                                     children: "Start from a preset and change it to suit your character. The line replays as you go."
                                   })]
-                                }), (0, QC.jsx)(RC, {
-                                  text: nC,
+                                }), (0, Os.jsx)(ns, {
+                                  text: Gs,
                                   label: "Copy code"
                                 })]
-                              }), (0, QC.jsxs)("div", {
+                              }), (0, Os.jsxs)("div", {
                                 className: "DocsPlaygroundPresets",
-                                children: [Ha.map((CC => (0, QC.jsx)("button", {
+                                children: [bw.map((ss => (0, Os.jsx)("button", {
                                   type: "button",
-                                  className: PC()("DocsVariantChip", {
-                                    Active: EC === CC
+                                  className: Ds()("DocsVariantChip", {
+                                    Active: Ns === ss
                                   }),
-                                  "aria-pressed": EC === CC,
+                                  "aria-pressed": Ns === ss,
                                   onClick: () => {
-                                    (CC => {
-                                      const lC = Ba.g[CC];
-                                      DC(lC), xC({
-                                        ...iC,
-                                        voice: lC
+                                    (ss => {
+                                      const fs = tw.j[ss];
+                                      Qs(fs), cs({
+                                        ...ys,
+                                        voice: fs
                                       })
-                                    })(CC)
+                                    })(ss)
                                   },
-                                  children: CC
-                                }, CC))), !EC && (0, QC.jsx)("span", {
+                                  children: ss
+                                }, ss))), !Ns && (0, Os.jsx)("span", {
                                   className: "DocsVariantChip Active DocsVoiceCustomChip",
                                   children: "custom"
                                 })]
-                              }), (0, QC.jsxs)("div", {
+                              }), (0, Os.jsxs)("div", {
                                 className: "DocsVoiceBody",
-                                children: [(0, QC.jsxs)("div", {
+                                children: [(0, Os.jsxs)("div", {
                                   className: "DocsVoiceScene",
-                                  children: [(0, QC.jsx)("div", {
+                                  children: [(0, Os.jsx)("div", {
                                     className: "DocsVoiceStage",
-                                    children: (0, QC.jsx)(sa.b, {
-                                      display: iC
-                                    }, LC)
-                                  }), (0, QC.jsxs)("form", {
+                                    children: (0, Os.jsx)(Jw.c, {
+                                      display: ys
+                                    }, Fs)
+                                  }), (0, Os.jsxs)("form", {
                                     className: "DocsVoiceLineRow",
-                                    onSubmit: CC => {
-                                      CC.preventDefault(), xC(iC)
+                                    onSubmit: ss => {
+                                      ss.preventDefault(), cs(ys)
                                     },
-                                    children: [(0, QC.jsx)("input", {
-                                      value: lC,
+                                    children: [(0, Os.jsx)("input", {
+                                      value: fs,
                                       "aria-label": "Line",
                                       placeholder: "Type a line to hear it",
-                                      onChange: CC => {
-                                        aC(CC.target.value)
+                                      onChange: ss => {
+                                        ws(ss.target.value)
                                       }
-                                    }), (0, QC.jsxs)("button", {
+                                    }), (0, Os.jsxs)("button", {
                                       type: "submit",
                                       className: "DocsVoiceSpeakButton",
-                                      children: [(0, QC.jsx)(yC, {
+                                      children: [(0, Os.jsx)(Ms, {
                                         name: "play"
-                                      }), (0, QC.jsx)("span", {
+                                      }), (0, Os.jsx)("span", {
                                         children: "Speak"
                                       })]
                                     })]
-                                  }), (0, QC.jsx)("div", {
+                                  }), (0, Os.jsx)("div", {
                                     className: "DocsVoiceSamples",
-                                    children: Wa.map((CC => (0, QC.jsx)("button", {
+                                    children: Ww.map((ss => (0, Os.jsx)("button", {
                                       type: "button",
-                                      className: PC()("DocsVariantChip", {
-                                        Active: lC === CC
+                                      className: Ds()("DocsVariantChip", {
+                                        Active: fs === ss
                                       }),
                                       onClick: () => {
-                                        var DC;
-                                        aC(DC = CC), xC({
-                                          ...iC,
-                                          line: DC
+                                        var Qs;
+                                        ws(Qs = ss), cs({
+                                          ...ys,
+                                          line: Qs
                                         })
                                       },
-                                      children: CC
-                                    }, CC)))
-                                  }), (0, QC.jsxs)("label", {
+                                      children: ss
+                                    }, ss)))
+                                  }), (0, Os.jsxs)("label", {
                                     className: "DocsVoiceSpeaker",
-                                    children: [(0, QC.jsx)("span", {
+                                    children: [(0, Os.jsx)("span", {
                                       children: "Speaker"
-                                    }), (0, QC.jsx)("input", {
-                                      value: AC,
+                                    }), (0, Os.jsx)("input", {
+                                      value: Ks,
                                       placeholder: "No name",
-                                      onChange: CC => {
-                                        KC(CC.target.value)
+                                      onChange: ss => {
+                                        ls(ss.target.value)
                                       }
                                     })]
                                   })]
-                                }), (0, QC.jsx)(Va, {
-                                  synth: CC,
-                                  onChange: lC => {
-                                    const oC = {
-                                      ...CC,
-                                      ...lC
+                                }), (0, Os.jsx)(gw, {
+                                  synth: ss,
+                                  onChange: fs => {
+                                    const Ts = {
+                                      ...ss,
+                                      ...fs
                                     };
-                                    DC(oC);
-                                    const aC = {
-                                        ...iC,
-                                        voice: oC
+                                    Qs(Ts);
+                                    const ws = {
+                                        ...ys,
+                                        voice: Ts
                                       },
-                                      PC = performance.now();
-                                    if (PC - kC.current >= za) {
-                                      kC.current = PC, rC();
-                                      const CC = (0, Za.g)(aC).plan.blips[0];
-                                      CC && (cC.current = Na((0, Ba.h)(oC), [{
-                                        ...CC,
+                                      Ds = performance.now();
+                                    if (Ds - Bs.current >= Sw) {
+                                      Bs.current = Ds, As();
+                                      const ss = (0, rw.g)(ws).plan.blips[0];
+                                      ss && (Hs.current = QD((0, tw.n)(Ts), [{
+                                        ...ss,
                                         atMs: 0
-                                      }], bC))
+                                      }], Us))
                                     }
-                                    window.clearTimeout(hC.current), hC.current = window.setTimeout((() => {
-                                      xC(XC.current)
-                                    }), ga)
+                                    window.clearTimeout(as.current), as.current = window.setTimeout((() => {
+                                      cs(es.current)
+                                    }), ow)
                                   }
                                 })]
-                              }), (0, QC.jsx)(wC, {
-                                code: nC,
+                              }), (0, Os.jsx)(Cs, {
+                                code: Gs,
                                 lang: "ts"
                               })]
                             })
                           }
-                          var CP = lC(6006);
-                          const DP = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
-                            lP = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
-                            oP = [
-                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${lP}`, "g"), CP.o],
+                          var TD = fs(6004);
+                          const wD = /(`{1,2})\s*(.+?)\s*\1(?!`)/g,
+                            DD = String.raw`(?:async\s+)?(?:function\b|\(|[A-Za-z_$][\w$]*\s*=>)`,
+                            KD = [
+                              [new RegExp(String.raw`([A-Za-z_$][\w$]*)\s*(?:=(?![=>])|:)\s*${DD}`, "g"), TD.n],
                               [/\bfunction\s+([A-Za-z_$][\w$]*)\s*\(/g],
-                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, CP.o]
+                              [/([A-Za-z_$][\w$]*)\s*\([^()]*\)\s*\{/g, TD.n]
                             ];
 
-                          function aP(CC) {
-                            return `${CC.pageId}#${CC.anchor}`
+                          function lD(ss) {
+                            return `${ss.pageId}#${ss.anchor}`
                           }
-                          let PP, AP, KP;
+                          let FD, vD, UD;
 
-                          function LP(CC) {
-                            const DC = (0, uC.k)(CC),
-                              lC = new Set;
-                            for (const [, , oC] of DC.matchAll(uC.e)) {
-                              const CC = oC.startsWith("#") ? VC(oC) : null,
-                                DC = CC ? aP({
-                                  pageId: CC.page.id,
-                                  anchor: CC.anchor
+                          function HD(ss) {
+                            const Qs = (0, ks.m)(ss),
+                              fs = new Set;
+                            for (const [, , Ts] of Qs.matchAll(ks.e)) {
+                              const ss = Ts.startsWith("#") ? Ys(Ts) : null,
+                                Qs = ss ? lD({
+                                  pageId: ss.page.id,
+                                  anchor: ss.anchor
                                 }) : null;
-                              null !== DC && (PP || (PP = new Set(eC.flatMap((CC => sC(CC.layout) ? JC(CC).sections.map((DC => aP({
-                                pageId: CC.id,
-                                anchor: DC.heading.anchor
-                              }))) : [])))), PP).has(DC) && lC.add(DC)
+                              null !== Qs && (FD || (FD = new Set(qs.flatMap((ss => ds(ss.layout) ? Es(ss).sections.map((Qs => lD({
+                                pageId: ss.id,
+                                anchor: Qs.heading.anchor
+                              }))) : [])))), FD).has(Qs) && fs.add(Qs)
                             }
-                            for (const [, , oC] of DC.matchAll(DP)) {
-                              const CC = hD(oC);
-                              CC && lC.add(aP(CC))
+                            for (const [, , Ts] of Qs.matchAll(wD)) {
+                              const ss = OQ(Ts);
+                              ss && fs.add(lD(ss))
                             }
-                            return lC
+                            return fs
                           }
 
-                          function vP(CC, DC) {
-                            const lC = new Set,
-                              oC = function(CC) {
-                                return CC.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
-                              }(CC);
-                            for (const [, aC] of oC.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) lC.add(aC);
-                            for (const [aC, PC] of oP)
-                              for (const [, CC] of(0, CP.e)(oC, aC, PC)) DC.has(CC) && lC.add(CC);
-                            return lC
+                          function aD(ss, Qs) {
+                            const fs = new Set,
+                              Ts = function(ss) {
+                                return ss.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\/\/.*$/gm, "").replace(/"(?:[^"\\\n]|\\.)*"|'(?:[^'\\\n]|\\.)*'/g, '""')
+                              }(ss);
+                            for (const [, ws] of Ts.matchAll(/\bapi\.([A-Za-z_$][\w$]*)/g)) fs.add(ws);
+                            for (const [ws, Ds] of KD)
+                              for (const [, ss] of(0, TD.f)(Ts, ws, Ds)) Qs.has(ss) && fs.add(ss);
+                            return fs
                           }
 
-                          function bP(CC, DC, lC, oC) {
-                            const aC = CC.get(DC);
-                            aC ? !oC && aC.some((CC => CC.pageId === lC.pageId)) || aC.push(lC) : CC.set(DC, [lC])
+                          function BD(ss, Qs, fs, Ts) {
+                            const ws = ss.get(Qs);
+                            ws ? !Ts && ws.some((ss => ss.pageId === fs.pageId)) || ws.push(fs) : ss.set(Qs, [fs])
                           }
-                          const cP = /^[A-Za-z_$][\w$]*$/;
+                          const OD = /^[A-Za-z_$][\w$]*$/;
 
-                          function hP(CC) {
-                            return cP.test(CC.name) ? CC.name : "options"
-                          }
-
-                          function kP(CC, DC) {
-                            const lC = CC.params.map(hP).join(", ");
-                            return DC ? `${CC.name} = (${lC}) => {\n\t\n}` : `api.${CC.name}(${lC})`
+                          function AD(ss) {
+                            return OD.test(ss.name) ? ss.name : "options"
                           }
 
-                          function QP(CC) {
+                          function MD(ss, Qs) {
+                            const fs = ss.params.map(AD).join(", ");
+                            return Qs ? `${ss.name} = (${fs}) => {\n\t\n}` : `api.${ss.name}(${fs})`
+                          }
+
+                          function yD(ss) {
                             let {
-                              method: DC,
-                              isCallback: lC
-                            } = CC;
-                            return (0, QC.jsxs)("div", {
+                              method: Qs,
+                              isCallback: fs
+                            } = ss;
+                            return (0, Os.jsxs)("div", {
                               className: "DocsSignature",
-                              children: [(0, QC.jsxs)("span", {
+                              children: [(0, Os.jsxs)("span", {
                                 className: "DocsSignatureCode",
-                                children: [lC ? (0, QC.jsxs)(QC.Fragment, {
-                                  children: [(0, QC.jsx)("span", {
+                                children: [fs ? (0, Os.jsxs)(Os.Fragment, {
+                                  children: [(0, Os.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: DC.name
-                                  }), (0, QC.jsx)("span", {
+                                    children: Qs.name
+                                  }), (0, Os.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: " = ("
                                   })]
-                                }) : (0, QC.jsxs)(QC.Fragment, {
-                                  children: [(0, QC.jsx)("span", {
+                                }) : (0, Os.jsxs)(Os.Fragment, {
+                                  children: [(0, Os.jsx)("span", {
                                     className: "DocsSignatureObject",
                                     children: "api."
-                                  }), (0, QC.jsx)("span", {
+                                  }), (0, Os.jsx)("span", {
                                     className: "DocsSignatureName",
-                                    children: DC.name
-                                  }), (0, QC.jsx)("span", {
+                                    children: Qs.name
+                                  }), (0, Os.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: "("
                                   })]
-                                }), DC.params.map(((CC, lC) => (0, QC.jsxs)(oC.Fragment, {
-                                  children: [lC > 0 && (0, QC.jsx)("span", {
+                                }), Qs.params.map(((ss, fs) => (0, Os.jsxs)(Ts.Fragment, {
+                                  children: [fs > 0 && (0, Os.jsx)("span", {
                                     className: "DocsTypePunctuation",
                                     children: ", "
-                                  }), (0, QC.jsx)("a", {
+                                  }), (0, Os.jsx)("a", {
                                     className: "DocsSignatureParam",
-                                    href: `#${DC.name}-${hP(CC)}`,
-                                    children: CC.name
+                                    href: `#${Qs.name}-${AD(ss)}`,
+                                    children: ss.name
                                   })]
-                                }, CC.name))), (0, QC.jsx)("span", {
+                                }, ss.name))), (0, Os.jsx)("span", {
                                   className: "DocsTypePunctuation",
-                                  children: lC ? ") => " : ")"
-                                }), lC && !DC.returns && (0, QC.jsx)("span", {
+                                  children: fs ? ") => " : ")"
+                                }), fs && !Qs.returns && (0, Os.jsx)("span", {
                                   className: "DocsTypeKeyword",
                                   children: "void"
                                 })]
-                              }), DC.returns && DC.returns.type && (0, QC.jsxs)("span", {
+                              }), Qs.returns && Qs.returns.type && (0, Os.jsxs)("span", {
                                 className: "DocsSignatureReturns",
-                                children: [!lC && (0, QC.jsx)("span", {
+                                children: [!fs && (0, Os.jsx)("span", {
                                   className: "DocsSignatureArrow",
                                   children: "\u2192"
-                                }), (0, QC.jsx)(SD, {
-                                  type: DC.returns.type
+                                }), (0, Os.jsx)(LQ, {
+                                  type: Qs.returns.type
                                 })]
                               })]
                             })
                           }
 
-                          function rP(CC) {
+                          function eD(ss) {
                             let {
-                              title: DC,
-                              references: lC
-                            } = CC;
-                            const aC = (0, oC.useContext)(QD);
-                            return (0, QC.jsxs)("div", {
+                              title: Qs,
+                              references: fs
+                            } = ss;
+                            const ws = (0, Ts.useContext)(MQ);
+                            return (0, Os.jsxs)("div", {
                               className: "DocsCardReferences",
-                              children: [(0, QC.jsx)("span", {
+                              children: [(0, Os.jsx)("span", {
                                 className: "DocsCardReferencesTitle",
-                                children: DC
-                              }), lC.map((CC => (0, QC.jsx)(AC.c, {
-                                to: WC(aC, tC(CC.pageId), CC.anchor),
-                                children: CC.label
-                              }, `${CC.pageId}#${CC.anchor}`)))]
+                                children: Qs
+                              }), fs.map((ss => (0, Os.jsx)(Ks.b, {
+                                to: bs(ws, is(ss.pageId), ss.anchor),
+                                children: ss.label
+                              }, `${ss.pageId}#${ss.anchor}`)))]
                             })
                           }
 
-                          function yP(CC) {
-                            var DC, lC;
+                          function nD(ss) {
+                            var Qs, fs;
                             let {
-                              pageId: oC,
-                              anchor: aC
-                            } = CC;
-                            const PC = aP({
-                                pageId: oC,
-                                anchor: aC
+                              pageId: Ts,
+                              anchor: ws
+                            } = ss;
+                            const Ds = lD({
+                                pageId: Ts,
+                                anchor: ws
                               }),
-                              AC = null !== (DC = function() {
-                                if (!KP) {
-                                  KP = new Map;
-                                  const oC = new Set(eC.filter((CC => "callbacks" === CC.layout)).flatMap((CC => JC(CC).sections.map((CC => CC.heading.text)))));
-                                  for (const aC of eC)
-                                    if ("article" === aC.layout || "snippets" === aC.layout)
-                                      for (const PC of (0, uC.y)(JC(aC)))
+                              Ks = null !== (Qs = function() {
+                                if (!UD) {
+                                  UD = new Map;
+                                  const Ts = new Set(qs.filter((ss => "callbacks" === ss.layout)).flatMap((ss => Es(ss).sections.map((ss => ss.heading.text)))));
+                                  for (const ws of qs)
+                                    if ("article" === ws.layout || "snippets" === ws.layout)
+                                      for (const Ds of (0, ks.x)(Es(ws)))
                                         for (const {
-                                            code: AC
+                                            code: Ks
                                           }
-                                          of(0, uC.l)(PC.blocks))
-                                          for (const KC of vP(AC, oC)) {
-                                            const oC = cD().get(KC);
-                                            if (oC) {
-                                              var CC, DC, lC;
-                                              const AC = {
-                                                pageId: aC.id,
-                                                anchor: null !== (CC = null === (DC = PC.heading) || void 0 === DC ? void 0 : DC.anchor) && void 0 !== CC ? CC : "",
-                                                label: null !== (lC = aC.navTitle) && void 0 !== lC ? lC : aC.title
+                                          of(0, ks.p)(Ds.blocks))
+                                          for (const ls of aD(Ks, Ts)) {
+                                            const Ts = BQ().get(ls);
+                                            if (Ts) {
+                                              var ss, Qs, fs;
+                                              const Ks = {
+                                                pageId: ws.id,
+                                                anchor: null !== (ss = null === (Qs = Ds.heading) || void 0 === Qs ? void 0 : Qs.anchor) && void 0 !== ss ? ss : "",
+                                                label: null !== (fs = ws.navTitle) && void 0 !== fs ? fs : ws.title
                                               };
-                                              bP(KP, aP(oC), AC, !1)
+                                              BD(UD, lD(Ts), Ks, !1)
                                             }
                                           }
                                 }
-                                return KP
-                              }().get(PC)) && void 0 !== DC ? DC : [],
-                              KC = null !== (lC = function() {
-                                if (!AP) {
-                                  AP = new Map;
-                                  const CC = tC("changelog");
-                                  for (const DC of JC(CC).sections) {
-                                    const lC = new Set(DC.blocks.flatMap((CC => [...LP(CC)])));
-                                    for (const oC of lC) {
-                                      const lC = {
-                                        pageId: CC.id,
-                                        anchor: DC.heading.anchor,
-                                        label: DC.heading.text
+                                return UD
+                              }().get(Ds)) && void 0 !== Qs ? Qs : [],
+                              ls = null !== (fs = function() {
+                                if (!vD) {
+                                  vD = new Map;
+                                  const ss = is("changelog");
+                                  for (const Qs of Es(ss).sections) {
+                                    const fs = new Set(Qs.blocks.flatMap((ss => [...HD(ss)])));
+                                    for (const Ts of fs) {
+                                      const fs = {
+                                        pageId: ss.id,
+                                        anchor: Qs.heading.anchor,
+                                        label: Qs.heading.text
                                       };
-                                      bP(AP, oC, lC, !0)
+                                      BD(vD, Ts, fs, !0)
                                     }
                                   }
                                 }
-                                return AP
-                              }().get(PC)) && void 0 !== lC ? lC : [];
-                            return 0 === AC.length && 0 === KC.length ? null : (0, QC.jsxs)("footer", {
+                                return vD
+                              }().get(Ds)) && void 0 !== fs ? fs : [];
+                            return 0 === Ks.length && 0 === ls.length ? null : (0, Os.jsxs)("footer", {
                               className: "DocsCardFooter",
-                              children: [AC.length > 0 && (0, QC.jsx)(rP, {
+                              children: [Ks.length > 0 && (0, Os.jsx)(eD, {
                                 title: "Used in",
-                                references: AC
-                              }), KC.length > 0 && (0, QC.jsx)(rP, {
+                                references: Ks
+                              }), ls.length > 0 && (0, Os.jsx)(eD, {
                                 title: "Changelog",
-                                references: KC
+                                references: ls
                               })]
                             })
                           }
 
-                          function iP(CC) {
+                          function ND(ss) {
                             let {
-                              method: DC,
-                              pageId: lC,
-                              anchor: oC,
-                              isCallback: aC
-                            } = CC;
-                            const PC = aC ? void 0 : KD().get(DC.name),
-                              AC = DC.description.length > 0 || null === PC || void 0 === PC || !PC.description ? DC.description : (0, uC.D)(PC.description);
-                            return (0, QC.jsxs)("article", {
+                              method: Qs,
+                              pageId: fs,
+                              anchor: Ts,
+                              isCallback: ws
+                            } = ss;
+                            const Ds = ws ? void 0 : vQ().get(Qs.name),
+                              Ks = Qs.description.length > 0 || null === Ds || void 0 === Ds || !Ds.description ? Qs.description : (0, ks.D)(Ds.description);
+                            return (0, Os.jsxs)("article", {
                               className: "DocsCard DocsMethodCard",
-                              children: [(0, QC.jsxs)("header", {
+                              children: [(0, Os.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, QC.jsx)(vl, {
+                                children: [(0, Os.jsx)(Hf, {
                                   level: 2,
-                                  text: DC.name,
-                                  anchor: oC,
+                                  text: Qs.name,
+                                  anchor: Ts,
                                   className: "DocsCardTitle"
-                                }), (0, QC.jsx)(RC, {
-                                  text: kP(DC, aC),
-                                  label: aC ? "Copy handler" : "Copy call",
+                                }), (0, Os.jsx)(ns, {
+                                  text: MD(Qs, ws),
+                                  label: ws ? "Copy handler" : "Copy call",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, QC.jsx)(QP, {
-                                method: DC,
-                                isCallback: aC
-                              }), PC && null !== PC.deprecation && (0, QC.jsxs)("aside", {
+                              }), (0, Os.jsx)(yD, {
+                                method: Qs,
+                                isCallback: ws
+                              }), Ds && null !== Ds.deprecation && (0, Os.jsxs)("aside", {
                                 className: "DocsCallout warning DocsDeprecation",
-                                children: [(0, QC.jsx)("strong", {
+                                children: [(0, Os.jsx)("strong", {
                                   children: "Deprecated"
-                                }), PC.deprecation && (0, QC.jsxs)(QC.Fragment, {
-                                  children: [": ", (0, QC.jsx)(wD, {
-                                    text: (KC = PC.deprecation, (0, CP.y)(KC, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, CP.l)("`\\w"), (CC => {
-                                      let [DC] = CC;
-                                      return cD().has(DC) ? `\`${DC}\`` : DC
+                                }), Ds.deprecation && (0, Os.jsxs)(Os.Fragment, {
+                                  children: [": ", (0, Os.jsx)(kQ, {
+                                    text: (ls = Ds.deprecation, (0, TD.t)(ls, /[a-z][\w$]*[A-Z][\w$]*\b/g, (0, TD.l)("`\\w"), (ss => {
+                                      let [Qs] = ss;
+                                      return BQ().has(Qs) ? `\`${Qs}\`` : Qs
                                     })))
                                   })]
                                 })]
-                              }), AC.length > 0 && (0, QC.jsx)("div", {
+                              }), Ks.length > 0 && (0, Os.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, QC.jsx)(kl, {
-                                  blocks: AC
+                                children: (0, Os.jsx)(Af, {
+                                  blocks: Ks
                                 })
-                              }), DC.params.length > 0 && (0, QC.jsxs)("section", {
+                              }), Qs.params.length > 0 && (0, Os.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, QC.jsx)("h3", {
+                                children: [(0, Os.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Parameters"
-                                }), (0, QC.jsx)("dl", {
+                                }), (0, Os.jsx)("dl", {
                                   className: "DocsParamList",
-                                  children: DC.params.map((CC => (0, QC.jsxs)("div", {
-                                    id: `${DC.name}-${hP(CC)}`,
+                                  children: Qs.params.map((ss => (0, Os.jsxs)("div", {
+                                    id: `${Qs.name}-${AD(ss)}`,
                                     className: "DocsParam",
-                                    children: [(0, QC.jsxs)("dt", {
-                                      children: [(0, QC.jsx)("code", {
+                                    children: [(0, Os.jsxs)("dt", {
+                                      children: [(0, Os.jsx)("code", {
                                         className: "DocsParamName",
-                                        children: CC.name
-                                      }), (0, QC.jsx)(SD, {
-                                        type: CC.type
+                                        children: ss.name
+                                      }), (0, Os.jsx)(LQ, {
+                                        type: ss.type
                                       })]
-                                    }), CC.description && (0, QC.jsx)("dd", {
-                                      children: (0, QC.jsx)(wD, {
-                                        text: CC.description
+                                    }), ss.description && (0, Os.jsx)("dd", {
+                                      children: (0, Os.jsx)(kQ, {
+                                        text: ss.description
                                       })
                                     })]
-                                  }, CC.name)))
+                                  }, ss.name)))
                                 })]
-                              }), DC.returns && (DC.returns.type || DC.returns.description.length > 0) && (0, QC.jsxs)("section", {
+                              }), Qs.returns && (Qs.returns.type || Qs.returns.description.length > 0) && (0, Os.jsxs)("section", {
                                 className: "DocsCardPart",
-                                children: [(0, QC.jsx)("h3", {
+                                children: [(0, Os.jsx)("h3", {
                                   className: "DocsCardPartTitle",
                                   children: "Returns"
-                                }), (0, QC.jsxs)("div", {
+                                }), (0, Os.jsxs)("div", {
                                   className: "DocsReturns",
-                                  children: [DC.returns.type && (0, QC.jsx)(SD, {
-                                    type: DC.returns.type
-                                  }), DC.returns.description.length > 0 && (0, QC.jsx)("div", {
+                                  children: [Qs.returns.type && (0, Os.jsx)(LQ, {
+                                    type: Qs.returns.type
+                                  }), Qs.returns.description.length > 0 && (0, Os.jsx)("div", {
                                     className: "DocsProse",
-                                    children: (0, QC.jsx)(kl, {
-                                      blocks: DC.returns.description
+                                    children: (0, Os.jsx)(Af, {
+                                      blocks: Qs.returns.description
                                     })
                                   })]
                                 })]
-                              }), (0, QC.jsx)(yP, {
-                                pageId: lC,
-                                anchor: oC
+                              }), (0, Os.jsx)(nD, {
+                                pageId: fs,
+                                anchor: Ts
                               })]
                             });
-                            var KC
+                            var ls
                           }
 
-                          function XP(CC) {
-                            var DC;
-                            return null !== CC.defaultValue && "undefined" !== CC.defaultValue ? CC.defaultValue : null !== (DC = CC.example) && void 0 !== DC ? DC : "value"
+                          function cD(ss) {
+                            var Qs;
+                            return null !== ss.defaultValue && "undefined" !== ss.defaultValue ? ss.defaultValue : null !== (Qs = ss.example) && void 0 !== Qs ? Qs : "value"
                           }
 
-                          function RP(CC) {
+                          function GD(ss) {
                             let {
-                              setting: DC,
-                              pageId: lC,
-                              anchor: oC,
-                              setterSnippet: aC
-                            } = CC;
-                            const PC = null === DC.defaultValue ? null : XD(DC.defaultValue);
-                            return (0, QC.jsxs)("article", {
+                              setting: Qs,
+                              pageId: fs,
+                              anchor: Ts,
+                              setterSnippet: ws
+                            } = ss;
+                            const Ds = null === Qs.defaultValue ? null : NQ(Qs.defaultValue);
+                            return (0, Os.jsxs)("article", {
                               className: "DocsCard DocsSettingCard",
-                              children: [(0, QC.jsxs)("header", {
+                              children: [(0, Os.jsxs)("header", {
                                 className: "DocsCardHeader",
-                                children: [(0, QC.jsx)(vl, {
+                                children: [(0, Os.jsx)(Hf, {
                                   level: 2,
-                                  text: DC.name,
-                                  anchor: oC,
+                                  text: Qs.name,
+                                  anchor: Ts,
                                   className: "DocsCardTitle"
-                                }), (0, QC.jsx)(RC, {
-                                  text: aC(DC.name, XP(DC)),
+                                }), (0, Os.jsx)(ns, {
+                                  text: ws(Qs.name, cD(Qs)),
                                   label: "Copy setter",
                                   className: "DocsCardCopy"
                                 })]
-                              }), (0, QC.jsxs)("dl", {
+                              }), (0, Os.jsxs)("dl", {
                                 className: "DocsSettingFacts",
-                                children: [(0, QC.jsxs)("div", {
-                                  children: [(0, QC.jsx)("dt", {
+                                children: [(0, Os.jsxs)("div", {
+                                  children: [(0, Os.jsx)("dt", {
                                     children: "Type"
-                                  }), (0, QC.jsx)("dd", {
-                                    children: (0, QC.jsx)(SD, {
-                                      type: DC.type
+                                  }), (0, Os.jsx)("dd", {
+                                    children: (0, Os.jsx)(LQ, {
+                                      type: Qs.type
                                     })
                                   })]
-                                }), null !== DC.defaultValue && (0, QC.jsxs)("div", {
-                                  children: [(0, QC.jsx)("dt", {
+                                }), null !== Qs.defaultValue && (0, Os.jsxs)("div", {
+                                  children: [(0, Os.jsx)("dt", {
                                     children: "Default"
-                                  }), (0, QC.jsx)("dd", {
-                                    children: (0, QC.jsxs)("code", {
+                                  }), (0, Os.jsx)("dd", {
+                                    children: (0, Os.jsxs)("code", {
                                       className: "DocsInlineCode DocsDefaultValue",
-                                      children: [PC && (0, QC.jsx)(RD, {
-                                        colour: PC
-                                      }), DC.defaultValue]
+                                      children: [Ds && (0, Os.jsx)(cQ, {
+                                        colour: Ds
+                                      }), Qs.defaultValue]
                                     })
                                   })]
-                                }), null !== DC.example && (0, QC.jsxs)("div", {
-                                  children: [(0, QC.jsx)("dt", {
+                                }), null !== Qs.example && (0, Os.jsxs)("div", {
+                                  children: [(0, Os.jsx)("dt", {
                                     children: "Example"
-                                  }), (0, QC.jsx)("dd", {
-                                    children: (0, QC.jsx)("code", {
+                                  }), (0, Os.jsx)("dd", {
+                                    children: (0, Os.jsx)("code", {
                                       className: "DocsInlineCode",
-                                      children: DC.example
+                                      children: Qs.example
                                     })
                                   })]
                                 })]
-                              }), DC.description.length > 0 && (0, QC.jsx)("div", {
+                              }), Qs.description.length > 0 && (0, Os.jsx)("div", {
                                 className: "DocsProse DocsCardBody",
-                                children: (0, QC.jsx)(kl, {
-                                  blocks: DC.description
+                                children: (0, Os.jsx)(Af, {
+                                  blocks: Qs.description
                                 })
-                              }), (0, QC.jsx)(yP, {
-                                pageId: lC,
-                                anchor: oC
+                              }), (0, Os.jsx)(nD, {
+                                pageId: fs,
+                                anchor: Ts
                               })]
                             })
                           }
 
-                          function EP(CC) {
+                          function jD(ss) {
                             let {
-                              section: DC
-                            } = CC;
-                            return (0, QC.jsxs)("article", {
+                              section: Qs
+                            } = ss;
+                            return (0, Os.jsxs)("article", {
                               className: "DocsCard DocsSnippetCard",
-                              children: [(0, QC.jsx)(vl, {
+                              children: [(0, Os.jsx)(Hf, {
                                 level: 2,
-                                text: DC.heading.text,
-                                anchor: DC.heading.anchor,
+                                text: Qs.heading.text,
+                                anchor: Qs.heading.anchor,
                                 className: "DocsCardTitle"
-                              }), (0, QC.jsx)("div", {
+                              }), (0, Os.jsx)("div", {
                                 className: "DocsProse",
-                                children: (0, QC.jsx)(kl, {
-                                  blocks: DC.blocks
+                                children: (0, Os.jsx)(Af, {
+                                  blocks: Qs.blocks
                                 })
                               })]
                             })
                           }
 
-                          function xP(CC) {
+                          function CD(ss) {
                             let {
-                              section: DC
-                            } = CC;
-                            return (0, QC.jsxs)("section", {
+                              section: Qs
+                            } = ss;
+                            return (0, Os.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, QC.jsx)(vl, {
-                                level: DC.heading.level,
-                                text: DC.heading.text,
-                                anchor: DC.heading.anchor
-                              }), (0, QC.jsx)(kl, {
-                                blocks: DC.blocks
+                              children: [(0, Os.jsx)(Hf, {
+                                level: Qs.heading.level,
+                                text: Qs.heading.text,
+                                anchor: Qs.heading.anchor
+                              }), (0, Os.jsx)(Af, {
+                                blocks: Qs.blocks
                               })]
                             })
                           }
-                          const nP = {
+                          const kD = {
                             methods: "methods",
                             callbacks: "callbacks",
                             settings: "settings",
@@ -4857,337 +4857,337 @@ export const modules = {
                             article: "sections"
                           };
 
-                          function wP(CC) {
+                          function hD(ss) {
                             let {
-                              page: DC,
-                              section: lC
-                            } = CC;
-                            if ("methods" === DC.layout || "callbacks" === DC.layout) return (0, QC.jsx)(iP, {
-                              method: wl(lC),
-                              pageId: DC.id,
-                              anchor: lC.heading.anchor,
-                              isCallback: "callbacks" === DC.layout
+                              page: Qs,
+                              section: fs
+                            } = ss;
+                            if ("methods" === Qs.layout || "callbacks" === Qs.layout) return (0, Os.jsx)(ND, {
+                              method: hf(fs),
+                              pageId: Qs.id,
+                              anchor: fs.heading.anchor,
+                              isCallback: "callbacks" === Qs.layout
                             });
-                            if ("settings" === DC.layout) {
-                              const CC = function(CC) {
-                                const DC = {
-                                  name: CC.heading.text,
+                            if ("settings" === Qs.layout) {
+                              const ss = function(ss) {
+                                const Qs = {
+                                  name: ss.heading.text,
                                   type: "",
                                   defaultValue: null,
                                   example: null,
                                   description: []
                                 };
-                                for (const oC of CC.blocks) {
-                                  var lC;
-                                  if (nl(oC)) continue;
-                                  const CC = "paragraph" === oC.kind ? oC.text.match(ul) : null;
-                                  if (!CC) {
-                                    DC.description.push(oC);
+                                for (const Ts of ss.blocks) {
+                                  var fs;
+                                  if (kf(Ts)) continue;
+                                  const ss = "paragraph" === Ts.kind ? Ts.text.match(Zf) : null;
+                                  if (!ss) {
+                                    Qs.description.push(Ts);
                                     continue
                                   }
-                                  const aC = null !== (lC = xl(CC[2])) && void 0 !== lC ? lC : CC[2];
-                                  "Type" === CC[1] ? DC.type = aC : "Default" === CC[1] ? DC.defaultValue = aC : "" !== aC && (DC.example = aC)
+                                  const ws = null !== (fs = Cf(ss[2])) && void 0 !== fs ? fs : ss[2];
+                                  "Type" === ss[1] ? Qs.type = ws : "Default" === ss[1] ? Qs.defaultValue = ws : "" !== ws && (Qs.example = ws)
                                 }
-                                return DC.type ? DC : null
-                              }(lC);
-                              if (CC) return (0, QC.jsx)(RP, {
-                                setting: CC,
-                                pageId: DC.id,
-                                anchor: lC.heading.anchor,
-                                setterSnippet: DC.setterSnippet
+                                return Qs.type ? Qs : null
+                              }(fs);
+                              if (ss) return (0, Os.jsx)(GD, {
+                                setting: ss,
+                                pageId: Qs.id,
+                                anchor: fs.heading.anchor,
+                                setterSnippet: Qs.setterSnippet
                               })
                             }
-                            return "snippets" === DC.layout ? (0, QC.jsx)(EP, {
-                              section: lC
-                            }) : "changelog" === DC.layout ? (0, QC.jsxs)("section", {
+                            return "snippets" === Qs.layout ? (0, Os.jsx)(jD, {
+                              section: fs
+                            }) : "changelog" === Qs.layout ? (0, Os.jsxs)("section", {
                               className: "DocsChangelogEntry",
-                              children: [(0, QC.jsx)("div", {
+                              children: [(0, Os.jsx)("div", {
                                 className: "DocsChangelogDate",
-                                children: (0, QC.jsx)(vl, {
+                                children: (0, Os.jsx)(Hf, {
                                   level: 2,
-                                  text: lC.heading.text,
-                                  anchor: lC.heading.anchor
+                                  text: fs.heading.text,
+                                  anchor: fs.heading.anchor
                                 })
-                              }), (0, QC.jsx)("div", {
+                              }), (0, Os.jsx)("div", {
                                 className: "DocsProse DocsChangelogBody",
-                                children: (0, QC.jsx)(kl, {
-                                  blocks: jl(lC.blocks)
+                                children: (0, Os.jsx)(Af, {
+                                  blocks: Lf(fs.blocks)
                                 })
                               })]
-                            }) : DC.gallery ? (0, QC.jsxs)("section", {
+                            }) : Qs.gallery ? (0, Os.jsxs)("section", {
                               className: "DocsProse DocsArticleSection",
-                              children: [(0, QC.jsx)(vl, {
-                                level: lC.heading.level,
-                                text: lC.heading.text,
-                                anchor: lC.heading.anchor
-                              }), (0, QC.jsx)(Bo, {
-                                kind: DC.gallery,
-                                content: JC(DC),
-                                blocks: lC.blocks
+                              children: [(0, Os.jsx)(Hf, {
+                                level: fs.heading.level,
+                                text: fs.heading.text,
+                                anchor: fs.heading.anchor
+                              }), (0, Os.jsx)(tT, {
+                                kind: Qs.gallery,
+                                content: Es(Qs),
+                                blocks: fs.blocks
                               })]
-                            }) : (0, QC.jsx)(xP, {
-                              section: lC
+                            }) : (0, Os.jsx)(CD, {
+                              section: fs
                             })
                           }
 
-                          function uP(CC) {
+                          function ZD(ss) {
                             let {
-                              page: DC,
-                              onTocChange: lC
-                            } = CC;
-                            const aC = JC(DC),
-                              [PC, AC] = (0, oC.useState)(""),
-                              KC = "article" !== DC.layout,
-                              LC = yl(DC.gallery) ? DC.gallery : null,
-                              vC = null !== LC,
-                              bC = PC.trim().toLowerCase(),
-                              cC = (0, oC.useRef)(null),
-                              hC = (0, oC.useCallback)((CC => {
-                                var DC;
-                                null === (DC = cC.current) || void 0 === DC || DC.preview(CC)
+                              page: Qs,
+                              onTocChange: fs
+                            } = ss;
+                            const ws = Es(Qs),
+                              [Ds, Ks] = (0, Ts.useState)(""),
+                              ls = "article" !== Qs.layout,
+                              Fs = ef(Qs.gallery) ? Qs.gallery : null,
+                              vs = null !== Fs,
+                              Us = Ds.trim().toLowerCase(),
+                              Hs = (0, Ts.useRef)(null),
+                              as = (0, Ts.useCallback)((ss => {
+                                var Qs;
+                                null === (Qs = Hs.current) || void 0 === Qs || Qs.preview(ss)
                               }), []),
-                              kC = (0, oC.useMemo)((() => {
-                                if (!DC.hasParticlePlayground) return [];
-                                const CC = Zl(aC.intro).find((CC => "names" === CC.kind && !CC.names.some((CC => null !== Fl(CC.name)))));
-                                return "names" === (null === CC || void 0 === CC ? void 0 : CC.kind) ? CC.names.map((CC => CC.name)) : []
-                              }), [DC, aC]),
-                              rC = (0, oC.useMemo)((() => {
-                                if (!DC.hasTextPlayground) return [];
-                                const CC = aC.sections.flatMap((CC => CC.blocks.flatMap((CC => {
-                                  var DC;
-                                  return (null !== (DC = sl(CC)) && void 0 !== DC ? DC : []).flatMap((CC => FD(CC.name) ? [CC.name] : []))
+                              Bs = (0, Ts.useMemo)((() => {
+                                if (!Qs.hasParticlePlayground) return [];
+                                const ss = rf(ws.intro).find((ss => "names" === ss.kind && !ss.names.some((ss => null !== zf(ss.name)))));
+                                return "names" === (null === ss || void 0 === ss ? void 0 : ss.kind) ? ss.names.map((ss => ss.name)) : []
+                              }), [Qs, ws]),
+                              As = (0, Ts.useMemo)((() => {
+                                if (!Qs.hasTextPlayground) return [];
+                                const ss = ws.sections.flatMap((ss => ss.blocks.flatMap((ss => {
+                                  var Qs;
+                                  return (null !== (Qs = Jf(ss)) && void 0 !== Qs ? Qs : []).flatMap((ss => VQ(ss.name) ? [ss.name] : []))
                                 }))));
-                                return [...new Set(CC)]
-                              }), [DC, aC]),
-                              yC = (0, oC.useMemo)((() => bC ? aC.sections.filter((CC => function(CC, DC) {
-                                return !!CC.heading.text.toLowerCase().includes(DC) || CC.blocks.some((CC => (0, uC.k)(CC).toLowerCase().includes(DC)))
-                              }(CC, bC))) : aC.sections), [aC, bC]),
-                              iC = (0, oC.useMemo)((() => function(CC, DC) {
-                                return "article" !== CC.layout ? DC.map((CC => ({
-                                  anchor: CC.heading.anchor,
-                                  text: CC.heading.text,
+                                return [...new Set(ss)]
+                              }), [Qs, ws]),
+                              Ms = (0, Ts.useMemo)((() => Us ? ws.sections.filter((ss => function(ss, Qs) {
+                                return !!ss.heading.text.toLowerCase().includes(Qs) || ss.blocks.some((ss => (0, ks.m)(ss).toLowerCase().includes(Qs)))
+                              }(ss, Us))) : ws.sections), [ws, Us]),
+                              ys = (0, Ts.useMemo)((() => function(ss, Qs) {
+                                return "article" !== ss.layout ? Qs.map((ss => ({
+                                  anchor: ss.heading.anchor,
+                                  text: ss.heading.text,
                                   level: 2
-                                }))) : DC.flatMap((CC => {
-                                  const DC = CC.blocks.flatMap((CC => "heading" === CC.kind && 3 === CC.level ? [{
-                                    anchor: CC.anchor,
-                                    text: CC.text,
+                                }))) : Qs.flatMap((ss => {
+                                  const Qs = ss.blocks.flatMap((ss => "heading" === ss.kind && 3 === ss.level ? [{
+                                    anchor: ss.anchor,
+                                    text: ss.text,
                                     level: 3
                                   }] : []));
                                   return [{
-                                    anchor: CC.heading.anchor,
-                                    text: CC.heading.text,
+                                    anchor: ss.heading.anchor,
+                                    text: ss.heading.text,
                                     level: 2
-                                  }, ...DC]
+                                  }, ...Qs]
                                 }))
-                              }(DC, yC)), [DC, yC]);
-                            return (0, oC.useEffect)((() => {
-                              lC(iC)
-                            }), [iC, lC]), (0, QC.jsxs)("article", {
+                              }(Qs, Ms)), [Qs, Ms]);
+                            return (0, Ts.useEffect)((() => {
+                              fs(ys)
+                            }), [ys, fs]), (0, Os.jsxs)("article", {
                               className: "DocsPage",
-                              children: [(0, QC.jsxs)("header", {
+                              children: [(0, Os.jsxs)("header", {
                                 className: "DocsPageHeader",
-                                children: [(0, QC.jsx)("h1", {
+                                children: [(0, Os.jsx)("h1", {
                                   className: "DocsPageTitle",
-                                  children: aC.title || DC.title
-                                }), (0, QC.jsx)("p", {
+                                  children: ws.title || Qs.title
+                                }), (0, Os.jsx)("p", {
                                   className: "DocsPageSummary",
-                                  children: DC.summary
-                                }), (0, QC.jsx)(Yo, {
-                                  page: DC
-                                }), KC && (0, QC.jsx)("div", {
+                                  children: Qs.summary
+                                }), (0, Os.jsx)(ST, {
+                                  page: Qs
+                                }), ls && (0, Os.jsx)("div", {
                                   className: "DocsPageStats",
-                                  children: (0, QC.jsxs)("span", {
-                                    children: [(0, QC.jsx)("strong", {
-                                      children: aC.sections.length
-                                    }), " ", nP[DC.layout]]
+                                  children: (0, Os.jsxs)("span", {
+                                    children: [(0, Os.jsx)("strong", {
+                                      children: ws.sections.length
+                                    }), " ", kD[Qs.layout]]
                                   })
                                 })]
-                              }), "" === DC.slug && (0, QC.jsx)(Zo, {}), LC && (0, QC.jsx)(Io, {
-                                kind: LC
-                              }, LC), DC.hasParticlePlayground && (0, QC.jsx)(ba, {
-                                ref: cC,
-                                textures: kC
-                              }), !vC && aC.intro.length > 0 && (0, QC.jsx)("div", {
+                              }), "" === Qs.slug && (0, Os.jsx)(rT, {}), Fs && (0, Os.jsx)(xT, {
+                                kind: Fs
+                              }, Fs), Qs.hasParticlePlayground && (0, Os.jsx)(aw, {
+                                ref: Hs,
+                                textures: Bs
+                              }), !vs && ws.intro.length > 0 && (0, Os.jsx)("div", {
                                 className: "DocsProse DocsPageIntro",
-                                children: DC.gallery ? (0, QC.jsx)(Xo.Provider, {
-                                  value: DC.hasParticlePlayground ? hC : null,
-                                  children: (0, QC.jsx)(Bo, {
-                                    kind: DC.gallery,
-                                    content: aC,
-                                    blocks: aC.intro
+                                children: Qs.gallery ? (0, Os.jsx)(cT.Provider, {
+                                  value: Qs.hasParticlePlayground ? as : null,
+                                  children: (0, Os.jsx)(tT, {
+                                    kind: Qs.gallery,
+                                    content: ws,
+                                    blocks: ws.intro
                                   })
-                                }) : (0, QC.jsx)(kl, {
-                                  blocks: jl(aC.intro)
+                                }) : (0, Os.jsx)(Af, {
+                                  blocks: Lf(ws.intro)
                                 })
-                              }), DC.hasTextPlayground && (0, QC.jsx)(Sa, {
-                                fontAwesomeIcons: rC
-                              }), DC.hasVoicePlayground && (0, QC.jsx)(pa, {}), DC.childPageIds && (0, QC.jsx)(Zo, {
-                                cards: DC.childPageIds.map((CC => ({
-                                  pageId: CC
+                              }), Qs.hasTextPlayground && (0, Os.jsx)(dw, {
+                                fontAwesomeIcons: As
+                              }), Qs.hasVoicePlayground && (0, Os.jsx)(fD, {}), Qs.childPageIds && (0, Os.jsx)(rT, {
+                                cards: Qs.childPageIds.map((ss => ({
+                                  pageId: ss
                                 }))),
-                                label: DC.title
-                              }), KC && (0, QC.jsx)(Rl, {
+                                label: Qs.title
+                              }), ls && (0, Os.jsx)(Gf, {
                                 className: "DocsFilterBar",
-                                value: PC,
-                                placeholder: `Filter ${aC.sections.length} ${nP[DC.layout]}\u2026`,
-                                label: `Filter ${nP[DC.layout]}`,
-                                onChange: AC,
-                                count: bC ? {
-                                  visible: yC.length,
-                                  total: aC.sections.length
+                                value: Ds,
+                                placeholder: `Filter ${ws.sections.length} ${kD[Qs.layout]}\u2026`,
+                                label: `Filter ${kD[Qs.layout]}`,
+                                onChange: Ks,
+                                count: Us ? {
+                                  visible: Ms.length,
+                                  total: ws.sections.length
                                 } : null
-                              }), !vC && (0, QC.jsxs)("div", {
-                                className: `DocsSections Layout-${DC.layout}`,
-                                children: [yC.map((CC => (0, QC.jsx)(wP, {
-                                  page: DC,
-                                  section: CC
-                                }, CC.heading.anchor))), 0 === yC.length && (0, QC.jsxs)("p", {
+                              }), !vs && (0, Os.jsxs)("div", {
+                                className: `DocsSections Layout-${Qs.layout}`,
+                                children: [Ms.map((ss => (0, Os.jsx)(hD, {
+                                  page: Qs,
+                                  section: ss
+                                }, ss.heading.anchor))), 0 === Ms.length && (0, Os.jsxs)("p", {
                                   className: "DocsEmpty",
-                                  children: ["No ", nP[DC.layout], " match \u201c", PC, "\u201d."]
+                                  children: ["No ", kD[Qs.layout], " match \u201c", Ds, "\u201d."]
                                 })]
                               })]
                             })
                           }
-                          const jP = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
+                          const LD = /^(\d+)(?:st|nd|rd|th)?\s+([A-Za-z]+)\s+(\d{4})$/;
 
-                          function SP(CC) {
+                          function dD(ss) {
                             let {
-                              entry: DC,
-                              isActive: lC,
-                              onNavigate: oC,
-                              label: aC,
-                              children: AC
-                            } = CC;
-                            return (0, QC.jsx)("a", {
-                              href: `#${DC.anchor}`,
-                              "aria-label": aC,
-                              className: PC()(`Level${DC.level}`, {
-                                Active: lC
+                              entry: Qs,
+                              isActive: fs,
+                              onNavigate: Ts,
+                              label: ws,
+                              children: Ks
+                            } = ss;
+                            return (0, Os.jsx)("a", {
+                              href: `#${Qs.anchor}`,
+                              "aria-label": ws,
+                              className: Ds()(`Level${Qs.level}`, {
+                                Active: fs
                               }),
-                              "aria-current": lC ? "location" : void 0,
-                              onClick: CC => {
-                                CC.preventDefault(), oC(DC.anchor)
+                              "aria-current": fs ? "location" : void 0,
+                              onClick: ss => {
+                                ss.preventDefault(), Ts(Qs.anchor)
                               },
-                              children: AC
+                              children: Ks
                             })
                           }
 
-                          function BP(CC) {
+                          function tD(ss) {
                             let {
-                              toc: DC,
-                              activeAnchor: lC,
-                              onNavigate: aC
-                            } = CC;
-                            const AC = Math.max(0, DC.findIndex((CC => CC.anchor === lC))),
-                              KC = (0, oC.useRef)(null),
-                              LC = (0, oC.useRef)(!1);
-                            (0, oC.useEffect)((() => {
-                              var CC, lC;
-                              const oC = null === (CC = KC.current) || void 0 === CC ? void 0 : CC.closest(".DocsToc"),
-                                aC = null === (lC = KC.current) || void 0 === lC ? void 0 : lC.querySelector(".DocsTimelineNotch.Active");
-                              if (!oC || !aC) return;
-                              let PC = 0;
-                              if (AC === DC.length - 1) PC = oC.scrollHeight;
-                              else if (AC > 0) {
-                                const CC = oC.getBoundingClientRect(),
-                                  DC = aC.getBoundingClientRect();
-                                PC = oC.scrollTop + DC.top + DC.height / 2 - (CC.top + oC.clientHeight / 2)
+                              toc: Qs,
+                              activeAnchor: fs,
+                              onNavigate: ws
+                            } = ss;
+                            const Ks = Math.max(0, Qs.findIndex((ss => ss.anchor === fs))),
+                              ls = (0, Ts.useRef)(null),
+                              Fs = (0, Ts.useRef)(!1);
+                            (0, Ts.useEffect)((() => {
+                              var ss, fs;
+                              const Ts = null === (ss = ls.current) || void 0 === ss ? void 0 : ss.closest(".DocsToc"),
+                                ws = null === (fs = ls.current) || void 0 === fs ? void 0 : fs.querySelector(".DocsTimelineNotch.Active");
+                              if (!Ts || !ws) return;
+                              let Ds = 0;
+                              if (Ks === Qs.length - 1) Ds = Ts.scrollHeight;
+                              else if (Ks > 0) {
+                                const ss = Ts.getBoundingClientRect(),
+                                  Qs = ws.getBoundingClientRect();
+                                Ds = Ts.scrollTop + Qs.top + Qs.height / 2 - (ss.top + Ts.clientHeight / 2)
                               }
-                              oC.scrollTo({
-                                top: PC,
-                                behavior: LC.current ? "smooth" : "auto"
-                              }), LC.current = !0
-                            }), [AC, DC.length]);
-                            const vC = [];
-                            return DC.forEach(((CC, DC) => {
-                              var lC, oC, aC;
-                              const PC = function(CC) {
-                                  const DC = CC.trim().match(jP);
-                                  return DC ? {
-                                    day: DC[1],
-                                    month: `${DC[2]} ${DC[3]}`
+                              Ts.scrollTo({
+                                top: Ds,
+                                behavior: Fs.current ? "smooth" : "auto"
+                              }), Fs.current = !0
+                            }), [Ks, Qs.length]);
+                            const vs = [];
+                            return Qs.forEach(((ss, Qs) => {
+                              var fs, Ts, ws;
+                              const Ds = function(ss) {
+                                  const Qs = ss.trim().match(LD);
+                                  return Qs ? {
+                                    day: Qs[1],
+                                    month: `${Qs[2]} ${Qs[3]}`
                                   } : null
-                                }(CC.text),
-                                AC = null !== (lC = null === PC || void 0 === PC ? void 0 : PC.month) && void 0 !== lC ? lC : null;
-                              null !== AC && (null === (oC = vC.at(-1)) || void 0 === oC ? void 0 : oC.month) === AC || vC.push({
-                                month: AC,
+                                }(ss.text),
+                                Ks = null !== (fs = null === Ds || void 0 === Ds ? void 0 : Ds.month) && void 0 !== fs ? fs : null;
+                              null !== Ks && (null === (Ts = vs.at(-1)) || void 0 === Ts ? void 0 : Ts.month) === Ks || vs.push({
+                                month: Ks,
                                 entries: []
-                              }), vC.at(-1).entries.push({
-                                entry: CC,
-                                day: null !== (aC = null === PC || void 0 === PC ? void 0 : PC.day) && void 0 !== aC ? aC : null,
-                                index: DC
+                              }), vs.at(-1).entries.push({
+                                entry: ss,
+                                day: null !== (ws = null === Ds || void 0 === Ds ? void 0 : Ds.day) && void 0 !== ws ? ws : null,
+                                index: Qs
                               })
-                            })), (0, QC.jsx)("ol", {
-                              ref: KC,
+                            })), (0, Os.jsx)("ol", {
+                              ref: ls,
                               className: "DocsTimeline",
-                              children: vC.map((CC => {
+                              children: vs.map((ss => {
                                 let {
-                                  month: DC,
-                                  entries: lC
-                                } = CC;
-                                return (0, QC.jsxs)("li", {
+                                  month: Qs,
+                                  entries: fs
+                                } = ss;
+                                return (0, Os.jsxs)("li", {
                                   className: "DocsTimelineMonth",
-                                  children: [DC && (0, QC.jsx)("span", {
+                                  children: [Qs && (0, Os.jsx)("span", {
                                     className: "DocsTimelineMonthName",
-                                    children: DC
-                                  }), (0, QC.jsx)("ol", {
-                                    children: lC.map((CC => {
+                                    children: Qs
+                                  }), (0, Os.jsx)("ol", {
+                                    children: fs.map((ss => {
                                       let {
-                                        entry: DC,
-                                        day: lC,
-                                        index: oC
-                                      } = CC;
-                                      return (0, QC.jsx)("li", {
-                                        className: PC()("DocsTimelineNotch", {
-                                          Passed: oC < AC,
-                                          Active: oC === AC
+                                        entry: Qs,
+                                        day: fs,
+                                        index: Ts
+                                      } = ss;
+                                      return (0, Os.jsx)("li", {
+                                        className: Ds()("DocsTimelineNotch", {
+                                          Passed: Ts < Ks,
+                                          Active: Ts === Ks
                                         }),
-                                        children: (0, QC.jsx)(SP, {
-                                          entry: DC,
-                                          isActive: oC === AC,
-                                          onNavigate: aC,
-                                          label: DC.text,
-                                          children: (0, QC.jsx)("span", {
+                                        children: (0, Os.jsx)(dD, {
+                                          entry: Qs,
+                                          isActive: Ts === Ks,
+                                          onNavigate: ws,
+                                          label: Qs.text,
+                                          children: (0, Os.jsx)("span", {
                                             className: "DocsTimelineDay",
-                                            children: null !== lC && void 0 !== lC ? lC : DC.text
+                                            children: null !== fs && void 0 !== fs ? fs : Qs.text
                                           })
                                         })
-                                      }, DC.anchor)
+                                      }, Qs.anchor)
                                     }))
                                   })]
-                                }, lC[0].entry.anchor)
+                                }, fs[0].entry.anchor)
                               }))
                             })
                           }
 
-                          function sP(CC) {
+                          function JD(ss) {
                             let {
-                              isChangelog: DC,
-                              toc: lC,
-                              activeAnchor: oC,
-                              onNavigate: aC
-                            } = CC;
-                            return 0 === lC.length ? null : (0, QC.jsxs)(QC.Fragment, {
-                              children: [(0, QC.jsx)("div", {
+                              isChangelog: Qs,
+                              toc: fs,
+                              activeAnchor: Ts,
+                              onNavigate: ws
+                            } = ss;
+                            return 0 === fs.length ? null : (0, Os.jsxs)(Os.Fragment, {
+                              children: [(0, Os.jsx)("div", {
                                 className: "DocsTocTitle",
-                                children: DC ? "Updates" : "On this page"
-                              }), DC ? (0, QC.jsx)(BP, {
-                                toc: lC,
-                                activeAnchor: oC,
-                                onNavigate: aC
-                              }) : (0, QC.jsx)("ul", {
-                                children: lC.map((CC => (0, QC.jsx)("li", {
-                                  children: (0, QC.jsx)(SP, {
-                                    entry: CC,
-                                    isActive: CC.anchor === oC,
-                                    onNavigate: aC,
-                                    children: CC.text.replace(/`/g, "")
+                                children: Qs ? "Updates" : "On this page"
+                              }), Qs ? (0, Os.jsx)(tD, {
+                                toc: fs,
+                                activeAnchor: Ts,
+                                onNavigate: ws
+                              }) : (0, Os.jsx)("ul", {
+                                children: fs.map((ss => (0, Os.jsx)("li", {
+                                  children: (0, Os.jsx)(dD, {
+                                    entry: ss,
+                                    isActive: ss.anchor === Ts,
+                                    onNavigate: ws,
+                                    children: ss.text.replace(/`/g, "")
                                   })
-                                }, CC.anchor)))
+                                }, ss.anchor)))
                               })]
                             })
                           }
-                          const ZP = {
+                          const rD = {
                               methods: "Method",
                               callbacks: "Callback",
                               settings: "Setting",
@@ -5195,7 +5195,7 @@ export const modules = {
                               snippets: "Snippet",
                               article: "Section"
                             },
-                            UP = {
+                            uD = {
                               icons: "Icon",
                               particles: "Particle",
                               sounds: "Sound",
@@ -5203,1086 +5203,1086 @@ export const modules = {
                               blocks: "Block",
                               items: "Item"
                             },
-                            TP = 20,
-                            dP = 10,
-                            MP = 40,
-                            IP = 120;
-                          let eP;
+                            ID = 20,
+                            pD = 10,
+                            xD = 40,
+                            qD = 120;
+                          let mD;
 
-                          function qP(CC) {
-                            const DC = CC.gallery;
-                            if (!DC) return [];
-                            if (yl(DC)) return function(CC) {
-                              return Xl(CC).entries.map((CC => CC.name))
-                            }(DC).map((lC => ({
-                              page: CC,
-                              anchor: Tl(DC, lC),
-                              title: lC,
-                              kind: UP[DC],
+                          function iD(ss) {
+                            const Qs = ss.gallery;
+                            if (!Qs) return [];
+                            if (ef(Qs)) return function(ss) {
+                              return Nf(ss).entries.map((ss => ss.name))
+                            }(Qs).map((fs => ({
+                              page: ss,
+                              anchor: If(Qs, fs),
+                              title: fs,
+                              kind: uD[Qs],
                               text: "",
-                              listedUnder: CC.title
+                              listedUnder: ss.title
                             })));
-                            const lC = JC(CC);
-                            return (0, uC.y)(lC).flatMap((oC => {
-                              const aC = oC.heading ? `${CC.title} \u203a ${oC.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : CC.title;
-                              return Ml(DC, lC, oC.blocks).flatMap((lC => "names" !== lC.kind ? [] : lC.names.map((oC => {
-                                const PC = lC.isSongs ? "Song" : UP[DC];
+                            const fs = Es(ss);
+                            return (0, ks.x)(fs).flatMap((Ts => {
+                              const ws = Ts.heading ? `${ss.title} \u203a ${Ts.heading.text.replace(/\s*\(\d+[^)]*\)$/,"")}` : ss.title;
+                              return xf(Qs, fs, Ts.blocks).flatMap((fs => "names" !== fs.kind ? [] : fs.names.map((Ts => {
+                                const Ds = fs.isSongs ? "Song" : uD[Qs];
                                 return {
-                                  page: CC,
-                                  anchor: oC.anchor,
-                                  title: oC.name,
-                                  kind: PC,
+                                  page: ss,
+                                  anchor: Ts.anchor,
+                                  title: Ts.name,
+                                  kind: Ds,
                                   text: "",
-                                  listedUnder: aC
+                                  listedUnder: ws
                                 }
                               }))))
                             }))
                           }
 
-                          function tP(CC, DC, lC) {
-                            const oC = CC.title.toLowerCase();
-                            let aC = 0;
-                            if (oC === DC) aC = 100;
-                            else if (oC.startsWith(DC)) aC = 80;
-                            else if (oC.includes(DC)) aC = 60;
-                            else if (lC.every((CC => oC.includes(CC)))) aC = 45;
+                          function VD(ss, Qs, fs) {
+                            const Ts = ss.title.toLowerCase();
+                            let ws = 0;
+                            if (Ts === Qs) ws = 100;
+                            else if (Ts.startsWith(Qs)) ws = 80;
+                            else if (Ts.includes(Qs)) ws = 60;
+                            else if (fs.every((ss => Ts.includes(ss)))) ws = 45;
                             else {
-                              if (!CC.text.toLowerCase().includes(DC)) return 0;
-                              aC = 20
+                              if (!ss.text.toLowerCase().includes(Qs)) return 0;
+                              ws = 20
                             }
-                            return aC - Math.min(oC.length / 10, 9) + ("Page" === CC.kind ? 8 : "Method" === CC.kind ? 3 : 0) - (CC.listedUnder ? TP : 0)
+                            return ws - Math.min(Ts.length / 10, 9) + ("Page" === ss.kind ? 8 : "Method" === ss.kind ? 3 : 0) - (ss.listedUnder ? ID : 0)
                           }
 
-                          function FP(CC, DC) {
-                            const lC = CC.toLowerCase().indexOf(DC),
-                              oC = Math.max(0, lC - IP / 3);
-                            return `${oC>0?"\u2026":""}${CC.slice(oC,oC+IP)}${oC+IP<CC.length?"\u2026":""}`
+                          function ED(ss, Qs) {
+                            const fs = ss.toLowerCase().indexOf(Qs),
+                              Ts = Math.max(0, fs - qD / 3);
+                            return `${Ts>0?"\u2026":""}${ss.slice(Ts,Ts+qD)}${Ts+qD<ss.length?"\u2026":""}`
                           }
 
-                          function JP(CC) {
+                          function zD(ss) {
                             let {
-                              text: DC,
-                              query: lC
-                            } = CC;
-                            const oC = lC ? DC.toLowerCase().indexOf(lC) : -1;
-                            return -1 === oC ? (0, QC.jsx)(QC.Fragment, {
-                              children: DC
-                            }) : (0, QC.jsxs)(QC.Fragment, {
-                              children: [DC.slice(0, oC), (0, QC.jsx)("mark", {
-                                children: DC.slice(oC, oC + lC.length)
-                              }), DC.slice(oC + lC.length)]
+                              text: Qs,
+                              query: fs
+                            } = ss;
+                            const Ts = fs ? Qs.toLowerCase().indexOf(fs) : -1;
+                            return -1 === Ts ? (0, Os.jsx)(Os.Fragment, {
+                              children: Qs
+                            }) : (0, Os.jsxs)(Os.Fragment, {
+                              children: [Qs.slice(0, Ts), (0, Os.jsx)("mark", {
+                                children: Qs.slice(Ts, Ts + fs.length)
+                              }), Qs.slice(Ts + fs.length)]
                             })
                           }
 
-                          function OP(CC) {
+                          function YD(ss) {
                             let {
-                              basePath: DC,
-                              onClose: lC
-                            } = CC;
-                            const aC = (0, KC.v)(),
-                              [AC, LC] = (0, oC.useState)(""),
-                              [vC, bC] = (0, oC.useState)(0),
-                              cC = (0, oC.useRef)(null),
-                              hC = (0, oC.useRef)(null),
-                              kC = AC.trim().toLowerCase(),
-                              rC = (0, oC.useMemo)((() => {
-                                const CC = (eP || (eP = eC.flatMap((CC => {
-                                  const DC = JC(CC);
+                              basePath: Qs,
+                              onClose: fs
+                            } = ss;
+                            const ws = (0, ls.v)(),
+                              [Ks, Fs] = (0, Ts.useState)(""),
+                              [vs, Us] = (0, Ts.useState)(0),
+                              Hs = (0, Ts.useRef)(null),
+                              as = (0, Ts.useRef)(null),
+                              Bs = Ks.trim().toLowerCase(),
+                              As = (0, Ts.useMemo)((() => {
+                                const ss = (mD || (mD = qs.flatMap((ss => {
+                                  const Qs = Es(ss);
                                   return [{
-                                    page: CC,
+                                    page: ss,
                                     anchor: "",
-                                    title: CC.title,
+                                    title: ss.title,
                                     kind: "Page",
-                                    text: CC.summary
-                                  }, ...DC.sections.flatMap((DC => {
-                                    const lC = DC.blocks.filter((CC => "paragraph" === CC.kind)).map(uC.k).join(" ").replace(/[`*]/g, ""),
-                                      oC = {
-                                        page: CC,
-                                        anchor: DC.heading.anchor,
-                                        title: DC.heading.text.replace(/`/g, ""),
-                                        kind: ZP[CC.layout],
-                                        text: lC
+                                    text: ss.summary
+                                  }, ...Qs.sections.flatMap((Qs => {
+                                    const fs = Qs.blocks.filter((ss => "paragraph" === ss.kind)).map(ks.m).join(" ").replace(/[`*]/g, ""),
+                                      Ts = {
+                                        page: ss,
+                                        anchor: Qs.heading.anchor,
+                                        title: Qs.heading.text.replace(/`/g, ""),
+                                        kind: rD[ss.layout],
+                                        text: fs
                                       },
-                                      aC = DC.blocks.flatMap((DC => "article" === CC.layout && "heading" === DC.kind && 3 === DC.level ? [{
-                                        page: CC,
-                                        anchor: DC.anchor,
-                                        title: DC.text.replace(/`/g, ""),
+                                      ws = Qs.blocks.flatMap((Qs => "article" === ss.layout && "heading" === Qs.kind && 3 === Qs.level ? [{
+                                        page: ss,
+                                        anchor: Qs.anchor,
+                                        title: Qs.text.replace(/`/g, ""),
                                         kind: "Section",
-                                        text: oC.title
+                                        text: Ts.title
                                       }] : []));
-                                    return [oC, ...aC]
-                                  })), ...qP(CC)]
-                                }))), eP);
-                                if (!kC) return CC.filter((CC => "Page" === CC.kind));
-                                const DC = kC.split(/\s+/);
-                                let lC = 0;
-                                return CC.map((CC => ({
-                                  entry: CC,
-                                  score: tP(CC, kC, DC)
-                                }))).filter((CC => CC.score > 0)).sort(((CC, DC) => DC.score - CC.score)).filter((CC => !CC.entry.listedUnder || (lC++, lC <= dP))).slice(0, MP).map((CC => CC.entry))
-                              }), [kC]);
-                            (0, oC.useEffect)((() => {
-                              bC(0)
-                            }), [kC]), (0, oC.useEffect)((() => {
-                              const CC = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+                                    return [Ts, ...ws]
+                                  })), ...iD(ss)]
+                                }))), mD);
+                                if (!Bs) return ss.filter((ss => "Page" === ss.kind));
+                                const Qs = Bs.split(/\s+/);
+                                let fs = 0;
+                                return ss.map((ss => ({
+                                  entry: ss,
+                                  score: VD(ss, Bs, Qs)
+                                }))).filter((ss => ss.score > 0)).sort(((ss, Qs) => Qs.score - ss.score)).filter((ss => !ss.entry.listedUnder || (fs++, fs <= pD))).slice(0, xD).map((ss => ss.entry))
+                              }), [Bs]);
+                            (0, Ts.useEffect)((() => {
+                              Us(0)
+                            }), [Bs]), (0, Ts.useEffect)((() => {
+                              const ss = document.activeElement instanceof HTMLElement ? document.activeElement : null;
                               return () => {
-                                null === CC || void 0 === CC || CC.focus()
+                                null === ss || void 0 === ss || ss.focus()
                               }
-                            }), []), (0, oC.useEffect)((() => {
-                              var CC, DC;
-                              null === (CC = cC.current) || void 0 === CC || null === (DC = CC.querySelector(".Active")) || void 0 === DC || DC.scrollIntoView({
+                            }), []), (0, Ts.useEffect)((() => {
+                              var ss, Qs;
+                              null === (ss = Hs.current) || void 0 === ss || null === (Qs = ss.querySelector(".Active")) || void 0 === Qs || Qs.scrollIntoView({
                                 block: "nearest"
                               })
-                            }), [vC]);
-                            const iC = CC => {
-                              aC(WC(DC, CC.page, CC.anchor)), lC()
+                            }), [vs]);
+                            const ys = ss => {
+                              ws(bs(Qs, ss.page, ss.anchor)), fs()
                             };
-                            return (0, QC.jsx)("div", {
+                            return (0, Os.jsx)("div", {
                               className: "DocsSearchOverlay",
-                              onMouseDown: CC => {
-                                CC.target === CC.currentTarget && lC()
+                              onMouseDown: ss => {
+                                ss.target === ss.currentTarget && fs()
                               },
-                              children: (0, QC.jsxs)("div", {
+                              children: (0, Os.jsxs)("div", {
                                 className: "DocsSearchDialog",
                                 role: "dialog",
                                 "aria-modal": "true",
                                 "aria-label": "Search the docs",
-                                onMouseDown: CC => {
-                                  CC.target !== hC.current && CC.preventDefault()
+                                onMouseDown: ss => {
+                                  ss.target !== as.current && ss.preventDefault()
                                 },
-                                onKeyDown: CC => {
-                                  if ("Escape" === CC.key) lC();
-                                  else if ("Tab" === CC.key) {
-                                    var DC;
-                                    CC.preventDefault(), null === (DC = hC.current) || void 0 === DC || DC.focus()
+                                onKeyDown: ss => {
+                                  if ("Escape" === ss.key) fs();
+                                  else if ("Tab" === ss.key) {
+                                    var Qs;
+                                    ss.preventDefault(), null === (Qs = as.current) || void 0 === Qs || Qs.focus()
                                   }
                                 },
-                                children: [(0, QC.jsxs)("div", {
+                                children: [(0, Os.jsxs)("div", {
                                   className: "DocsSearchInputRow",
-                                  children: [(0, QC.jsx)(yC, {
+                                  children: [(0, Os.jsx)(Ms, {
                                     name: "magnifying-glass"
-                                  }), (0, QC.jsx)("input", {
-                                    ref: hC,
+                                  }), (0, Os.jsx)("input", {
+                                    ref: as,
                                     autoFocus: !0,
-                                    value: AC,
+                                    value: Ks,
                                     placeholder: "Search methods, callbacks, settings and guides\u2026",
                                     "aria-label": "Search the docs",
                                     "aria-controls": "DocsSearchResults",
-                                    "aria-activedescendant": rC.length > 0 ? `DocsSearchResult-${vC}` : void 0,
-                                    onChange: CC => {
-                                      LC(CC.target.value)
+                                    "aria-activedescendant": As.length > 0 ? `DocsSearchResult-${vs}` : void 0,
+                                    onChange: ss => {
+                                      Fs(ss.target.value)
                                     },
-                                    onKeyDown: CC => {
-                                      if ("ArrowDown" === CC.key || "ArrowUp" === CC.key) {
-                                        CC.preventDefault();
-                                        const DC = "ArrowDown" === CC.key ? 1 : -1;
-                                        bC((vC + DC + rC.length) % Math.max(rC.length, 1))
-                                      } else "Enter" === CC.key && rC[vC] && iC(rC[vC])
+                                    onKeyDown: ss => {
+                                      if ("ArrowDown" === ss.key || "ArrowUp" === ss.key) {
+                                        ss.preventDefault();
+                                        const Qs = "ArrowDown" === ss.key ? 1 : -1;
+                                        Us((vs + Qs + As.length) % Math.max(As.length, 1))
+                                      } else "Enter" === ss.key && As[vs] && ys(As[vs])
                                     }
-                                  }), (0, QC.jsx)("kbd", {
+                                  }), (0, Os.jsx)("kbd", {
                                     children: "Esc"
                                   })]
-                                }), (0, QC.jsxs)("ul", {
+                                }), (0, Os.jsxs)("ul", {
                                   id: "DocsSearchResults",
-                                  ref: cC,
+                                  ref: Hs,
                                   className: "DocsSearchResults",
                                   role: "listbox",
-                                  children: [!kC && (0, QC.jsx)("li", {
+                                  children: [!Bs && (0, Os.jsx)("li", {
                                     className: "DocsSearchHint",
                                     children: "Jump to a page"
-                                  }), rC.map(((CC, DC) => {
-                                    var lC;
-                                    return (0, QC.jsxs)("li", {
-                                      id: `DocsSearchResult-${DC}`,
+                                  }), As.map(((ss, Qs) => {
+                                    var fs;
+                                    return (0, Os.jsxs)("li", {
+                                      id: `DocsSearchResult-${Qs}`,
                                       role: "option",
-                                      "aria-selected": DC === vC,
-                                      className: PC()("DocsSearchResult", {
-                                        Active: DC === vC
+                                      "aria-selected": Qs === vs,
+                                      className: Ds()("DocsSearchResult", {
+                                        Active: Qs === vs
                                       }),
                                       onMouseMove: () => {
-                                        bC(DC)
+                                        Us(Qs)
                                       },
                                       onClick: () => {
-                                        iC(CC)
+                                        ys(ss)
                                       },
-                                      children: [(0, QC.jsx)(yC, {
-                                        name: CC.page.icon
-                                      }), (0, QC.jsxs)("div", {
+                                      children: [(0, Os.jsx)(Ms, {
+                                        name: ss.page.icon
+                                      }), (0, Os.jsxs)("div", {
                                         className: "DocsSearchResultText",
-                                        children: [(0, QC.jsx)("div", {
+                                        children: [(0, Os.jsx)("div", {
                                           className: "DocsSearchResultTitle",
-                                          children: (0, QC.jsx)(JP, {
-                                            text: CC.title,
-                                            query: kC
+                                          children: (0, Os.jsx)(zD, {
+                                            text: ss.title,
+                                            query: Bs
                                           })
-                                        }), CC.text && (0, QC.jsx)("div", {
+                                        }), ss.text && (0, Os.jsx)("div", {
                                           className: "DocsSearchResultSnippet",
-                                          children: (0, QC.jsx)(JP, {
-                                            text: FP(CC.text, kC),
-                                            query: kC
+                                          children: (0, Os.jsx)(zD, {
+                                            text: ED(ss.text, Bs),
+                                            query: Bs
                                           })
                                         })]
-                                      }), (0, QC.jsx)("span", {
+                                      }), (0, Os.jsx)("span", {
                                         className: "DocsSearchResultMeta",
-                                        children: "Page" === CC.kind ? "Page" : null !== (lC = CC.listedUnder) && void 0 !== lC ? lC : `${CC.kind} \xb7 ${CC.page.title}`
+                                        children: "Page" === ss.kind ? "Page" : null !== (fs = ss.listedUnder) && void 0 !== fs ? fs : `${ss.kind} \xb7 ${ss.page.title}`
                                       })]
-                                    }, `${CC.page.id}#${CC.anchor}`)
-                                  })), kC && 0 === rC.length && (0, QC.jsxs)("li", {
+                                    }, `${ss.page.id}#${ss.anchor}`)
+                                  })), Bs && 0 === As.length && (0, Os.jsxs)("li", {
                                     className: "DocsSearchHint",
-                                    children: ["Nothing matches \u201c", AC, "\u201d."]
+                                    children: ["Nothing matches \u201c", Ks, "\u201d."]
                                   })]
                                 })]
                               })
                             })
                           }
 
-                          function VP(CC, DC) {
-                            if (DC < 10) return `${CC.toFixed(1)}s`;
-                            const lC = Math.floor(CC);
-                            return `${Math.floor(lC/60)}:${String(lC%60).padStart(2,"0")}`
+                          function gD(ss, Qs) {
+                            if (Qs < 10) return `${ss.toFixed(1)}s`;
+                            const fs = Math.floor(ss);
+                            return `${Math.floor(fs/60)}:${String(fs%60).padStart(2,"0")}`
                           }
 
-                          function HP() {
-                            const CC = co((CC => CC.track)),
-                              DC = co((CC => CC.volume)),
-                              [lC, aC] = (0, oC.useState)(0),
-                              AC = (0, oC.useRef)(Do);
-                            if ((0, oC.useEffect)((() => {
-                                if (!CC) return;
-                                if (aC(ro()), "playing" !== CC.status) return;
-                                let DC = 0;
-                                const lC = () => {
-                                  aC(ro()), DC = requestAnimationFrame(lC)
+                          function bD() {
+                            const ss = OT((ss => ss.track)),
+                              Qs = OT((ss => ss.volume)),
+                              [fs, ws] = (0, Ts.useState)(0),
+                              Ks = (0, Ts.useRef)(DT);
+                            if ((0, Ts.useEffect)((() => {
+                                if (!ss) return;
+                                if (ws(eT()), "playing" !== ss.status) return;
+                                let Qs = 0;
+                                const fs = () => {
+                                  ws(eT()), Qs = requestAnimationFrame(fs)
                                 };
-                                return DC = requestAnimationFrame(lC), () => {
-                                  cancelAnimationFrame(DC)
+                                return Qs = requestAnimationFrame(fs), () => {
+                                  cancelAnimationFrame(Qs)
                                 }
-                              }), [CC]), !CC) return null;
-                            const KC = "paused" !== CC.status,
-                              LC = Math.min(lC, CC.duration);
-                            return (0, QC.jsx)("div", {
+                              }), [ss]), !ss) return null;
+                            const ls = "paused" !== ss.status,
+                              Fs = Math.min(fs, ss.duration);
+                            return (0, Os.jsx)("div", {
                               className: "DocsSoundPlayerDock",
-                              children: (0, QC.jsxs)("section", {
+                              children: (0, Os.jsxs)("section", {
                                 className: "DocsSoundPlayer",
                                 "aria-label": "Sound player",
-                                children: [(0, QC.jsx)("button", {
+                                children: [(0, Os.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerToggle",
-                                  "aria-label": KC ? `Pause ${CC.name}` : `Play ${CC.name}`,
-                                  onClick: Qo,
-                                  children: (0, QC.jsx)(yC, {
-                                    name: KC ? "pause" : "play"
+                                  "aria-label": ls ? `Pause ${ss.name}` : `Play ${ss.name}`,
+                                  onClick: yT,
+                                  children: (0, Os.jsx)(Ms, {
+                                    name: ls ? "pause" : "play"
                                   })
-                                }), (0, QC.jsxs)("div", {
+                                }), (0, Os.jsxs)("div", {
                                   className: "DocsSoundPlayerTrack",
-                                  children: [(0, QC.jsxs)("div", {
+                                  children: [(0, Os.jsxs)("div", {
                                     className: "DocsSoundPlayerTitle",
-                                    children: [(0, QC.jsx)("code", {
-                                      children: CC.name
-                                    }), (0, QC.jsx)("span", {
-                                      children: CC.isSong ? "Song" : "Sound"
+                                    children: [(0, Os.jsx)("code", {
+                                      children: ss.name
+                                    }), (0, Os.jsx)("span", {
+                                      children: ss.isSong ? "Song" : "Sound"
                                     })]
-                                  }), (0, QC.jsxs)("div", {
+                                  }), (0, Os.jsxs)("div", {
                                     className: "DocsSoundPlayerScrubber",
-                                    children: [(0, QC.jsx)("span", {
-                                      children: VP(LC, CC.duration)
-                                    }), (0, QC.jsx)("input", {
+                                    children: [(0, Os.jsx)("span", {
+                                      children: gD(Fs, ss.duration)
+                                    }), (0, Os.jsx)("input", {
                                       type: "range",
                                       min: 0,
-                                      max: CC.duration || 1,
+                                      max: ss.duration || 1,
                                       step: .01,
-                                      value: LC,
-                                      disabled: 0 === CC.duration,
+                                      value: Fs,
+                                      disabled: 0 === ss.duration,
                                       "aria-label": "Position",
-                                      "aria-valuetext": `${VP(LC,CC.duration)} of ${VP(CC.duration,CC.duration)}`,
-                                      onChange: CC => {
-                                        const DC = Number(CC.target.value);
-                                        ! function(CC) {
-                                          var DC;
-                                          Ko = CC, null === (DC = Po) || void 0 === DC || DC.seek(CC)
-                                        }(DC), aC(DC)
+                                      "aria-valuetext": `${gD(Fs,ss.duration)} of ${gD(ss.duration,ss.duration)}`,
+                                      onChange: ss => {
+                                        const Qs = Number(ss.target.value);
+                                        ! function(ss) {
+                                          var Qs;
+                                          UT = ss, null === (Qs = FT) || void 0 === Qs || Qs.seek(ss)
+                                        }(Qs), ws(Qs)
                                       }
-                                    }), (0, QC.jsx)("span", {
-                                      children: CC.duration > 0 ? VP(CC.duration, CC.duration) : "\u2013"
+                                    }), (0, Os.jsx)("span", {
+                                      children: ss.duration > 0 ? gD(ss.duration, ss.duration) : "\u2013"
                                     })]
                                   })]
-                                }), (0, QC.jsxs)("div", {
+                                }), (0, Os.jsxs)("div", {
                                   className: "DocsSoundPlayerVolume",
-                                  children: [(0, QC.jsx)("button", {
+                                  children: [(0, Os.jsx)("button", {
                                     type: "button",
-                                    "aria-label": 0 === DC ? "Unmute" : "Mute",
+                                    "aria-label": 0 === Qs ? "Unmute" : "Mute",
                                     onClick: () => {
-                                      0 === DC ? yo(AC.current) : (AC.current = DC, yo(0))
+                                      0 === Qs ? nT(Ks.current) : (Ks.current = Qs, nT(0))
                                     },
-                                    children: (0, QC.jsx)(yC, {
+                                    children: (0, Os.jsx)(Ms, {
                                       name: "volume",
-                                      className: PC()({
-                                        Muted: 0 === DC
+                                      className: Ds()({
+                                        Muted: 0 === Qs
                                       })
                                     })
-                                  }), (0, QC.jsx)("input", {
+                                  }), (0, Os.jsx)("input", {
                                     type: "range",
                                     min: 0,
                                     max: 1,
                                     step: .01,
-                                    value: DC,
+                                    value: Qs,
                                     "aria-label": "Volume",
-                                    onChange: CC => {
-                                      yo(Number(CC.target.value))
+                                    onChange: ss => {
+                                      nT(Number(ss.target.value))
                                     }
                                   })]
-                                }), (0, QC.jsx)("button", {
+                                }), (0, Os.jsx)("button", {
                                   type: "button",
                                   className: "DocsSoundPlayerClose",
                                   "aria-label": "Close the player",
                                   onClick: () => {
-                                    var DC;
-                                    null === (DC = document.querySelector(`[data-docs-track="${CSS.escape(oo(CC.name,CC.isSong))}"]`)) || void 0 === DC || DC.focus(), io()
+                                    var Qs;
+                                    null === (Qs = document.querySelector(`[data-docs-track="${CSS.escape(KT(ss.name,ss.isSong))}"]`)) || void 0 === Qs || Qs.focus(), NT()
                                   },
-                                  children: (0, QC.jsx)(yC, {
+                                  children: (0, Os.jsx)(Ms, {
                                     name: "cross"
                                   })
                                 })]
                               })
                             })
                           }
-                          var WP = lC(46);
-                          const mP = "docsTheme",
-                            fP = window.matchMedia("(prefers-color-scheme: light)");
+                          var WD = fs(34);
+                          const XD = "docsTheme",
+                            RD = window.matchMedia("(prefers-color-scheme: light)");
 
-                          function GP(CC) {
+                          function PD(ss) {
                             let {
-                              theme: DC,
-                              onChange: lC
-                            } = CC;
-                            const oC = "dark" === DC ? "light" : "dark";
-                            return (0, QC.jsx)("button", {
+                              theme: Qs,
+                              onChange: fs
+                            } = ss;
+                            const Ts = "dark" === Qs ? "light" : "dark";
+                            return (0, Os.jsx)("button", {
                               type: "button",
                               className: "DocsIconButton DocsThemeToggle",
-                              "aria-label": `Switch to ${oC} theme`,
-                              title: `Switch to ${oC} theme`,
+                              "aria-label": `Switch to ${Ts} theme`,
+                              title: `Switch to ${Ts} theme`,
                               onClick: () => {
-                                lC(oC)
+                                fs(Ts)
                               },
-                              children: (0, QC.jsx)(yC, {
-                                name: "dark" === DC ? "moon" : "sun"
+                              children: (0, Os.jsx)(Ms, {
+                                name: "dark" === Qs ? "moon" : "sun"
                               })
                             })
                           }
-                          const gP = "https://github.com/Bloxdy/code-api",
-                            zP = "https://discord.gg/playbloxd",
-                            YP = 180,
-                            NP = /Mac|iPhone|iPad/.test(navigator.userAgent);
+                          const oD = "https://github.com/Bloxdy/code-api",
+                            SD = "https://discord.gg/playbloxd",
+                            sK = 180,
+                            QK = /Mac|iPhone|iPad/.test(navigator.userAgent);
 
-                          function pP(CC) {
+                          function fK(ss) {
                             let {
-                              basePath: DC,
-                              activePageId: lC,
-                              onNavigate: oC
-                            } = CC;
-                            return (0, QC.jsx)("nav", {
+                              basePath: Qs,
+                              activePageId: fs,
+                              onNavigate: Ts
+                            } = ss;
+                            return (0, Os.jsx)("nav", {
                               className: "DocsNav",
                               "aria-label": "Documentation",
-                              children: qC.map((CC => (0, QC.jsxs)("div", {
+                              children: ms.map((ss => (0, Os.jsxs)("div", {
                                 className: "DocsNavGroup",
-                                children: [(0, QC.jsx)("div", {
+                                children: [(0, Os.jsx)("div", {
                                   className: "DocsNavGroupTitle",
-                                  children: CC.title
-                                }), CC.pageIds.map((CC => {
-                                  var aC;
-                                  const KC = tC(CC);
-                                  return (0, QC.jsxs)(AC.c, {
-                                    to: WC(DC, KC),
-                                    className: PC()("DocsNavLink", {
-                                      Active: KC.id === lC
+                                  children: ss.title
+                                }), ss.pageIds.map((ss => {
+                                  var ws;
+                                  const ls = is(ss);
+                                  return (0, Os.jsxs)(Ks.b, {
+                                    to: bs(Qs, ls),
+                                    className: Ds()("DocsNavLink", {
+                                      Active: ls.id === fs
                                     }),
-                                    "aria-current": KC.id === lC ? "page" : void 0,
-                                    onClick: oC,
-                                    children: [(0, QC.jsx)(yC, {
-                                      name: KC.icon
-                                    }), (0, QC.jsx)("span", {
-                                      children: null !== (aC = KC.navTitle) && void 0 !== aC ? aC : KC.title
+                                    "aria-current": ls.id === fs ? "page" : void 0,
+                                    onClick: Ts,
+                                    children: [(0, Os.jsx)(Ms, {
+                                      name: ls.icon
+                                    }), (0, Os.jsx)("span", {
+                                      children: null !== (ws = ls.navTitle) && void 0 !== ws ? ws : ls.title
                                     })]
-                                  }, KC.id)
+                                  }, ls.id)
                                 }))]
-                              }, CC.title)))
+                              }, ss.title)))
                             })
                           }
 
-                          function CA(CC) {
+                          function TK(ss) {
                             let {
-                              basePath: DC,
-                              pageId: lC
-                            } = CC;
-                            const oC = qC.flatMap((CC => CC.pageIds)),
-                              aC = oC.indexOf(lC),
-                              PC = aC > 0 ? tC(oC[aC - 1]) : null,
-                              KC = aC < oC.length - 1 ? tC(oC[aC + 1]) : null;
-                            return (0, QC.jsxs)("nav", {
+                              basePath: Qs,
+                              pageId: fs
+                            } = ss;
+                            const Ts = ms.flatMap((ss => ss.pageIds)),
+                              ws = Ts.indexOf(fs),
+                              Ds = ws > 0 ? is(Ts[ws - 1]) : null,
+                              ls = ws < Ts.length - 1 ? is(Ts[ws + 1]) : null;
+                            return (0, Os.jsxs)("nav", {
                               className: "DocsPager",
                               "aria-label": "Pages",
-                              children: [PC ? (0, QC.jsxs)(AC.c, {
+                              children: [Ds ? (0, Os.jsxs)(Ks.b, {
                                 className: "DocsPagerLink Previous",
-                                to: WC(DC, PC),
-                                children: [(0, QC.jsx)("span", {
+                                to: bs(Qs, Ds),
+                                children: [(0, Os.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Previous"
-                                }), (0, QC.jsx)("span", {
+                                }), (0, Os.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: PC.title
+                                  children: Ds.title
                                 })]
-                              }) : (0, QC.jsx)("span", {}), KC && (0, QC.jsxs)(AC.c, {
+                              }) : (0, Os.jsx)("span", {}), ls && (0, Os.jsxs)(Ks.b, {
                                 className: "DocsPagerLink Next",
-                                to: WC(DC, KC),
-                                children: [(0, QC.jsx)("span", {
+                                to: bs(Qs, ls),
+                                children: [(0, Os.jsx)("span", {
                                   className: "DocsPagerLabel",
                                   children: "Next"
-                                }), (0, QC.jsx)("span", {
+                                }), (0, Os.jsx)("span", {
                                   className: "DocsPagerTitle",
-                                  children: KC.title
+                                  children: ls.title
                                 })]
                               })]
                             })
                           }
 
-                          function DA(CC) {
+                          function wK(ss) {
                             let {
-                              basePath: DC,
-                              embedded: lC = !1
-                            } = CC;
+                              basePath: Qs,
+                              embedded: fs = !1
+                            } = ss;
                             const {
-                              pageSlug: aC = ""
-                            } = (0, KC.z)(), vC = (0, KC.r)(), bC = (0, KC.v)(), cC = (hC = aC, eC.find((CC => CC.slug === hC)));
-                            var hC;
-                            const [kC, rC] = function() {
-                              const [CC, DC] = (0, oC.useState)((() => {
-                                const CC = WP.i.getItem(mP);
-                                return "dark" === CC || "light" === CC ? CC : null
-                              })), [lC, aC] = (0, oC.useState)(fP.matches ? "light" : "dark");
-                              return (0, oC.useEffect)((() => {
-                                const CC = () => {
-                                  aC(fP.matches ? "light" : "dark")
+                              pageSlug: ws = ""
+                            } = (0, ls.B)(), vs = (0, ls.s)(), Us = (0, ls.v)(), Hs = (as = ws, qs.find((ss => ss.slug === as)));
+                            var as;
+                            const [Bs, As] = function() {
+                              const [ss, Qs] = (0, Ts.useState)((() => {
+                                const ss = WD.k.getItem(XD);
+                                return "dark" === ss || "light" === ss ? ss : null
+                              })), [fs, ws] = (0, Ts.useState)(RD.matches ? "light" : "dark");
+                              return (0, Ts.useEffect)((() => {
+                                const ss = () => {
+                                  ws(RD.matches ? "light" : "dark")
                                 };
-                                return fP.addEventListener("change", CC), () => {
-                                  fP.removeEventListener("change", CC)
+                                return RD.addEventListener("change", ss), () => {
+                                  RD.removeEventListener("change", ss)
                                 }
-                              }), []), [null !== CC && void 0 !== CC ? CC : lC, CC => {
-                                WP.i.setItem(mP, CC), DC(CC)
+                              }), []), [null !== ss && void 0 !== ss ? ss : fs, ss => {
+                                WD.k.setItem(XD, ss), Qs(ss)
                               }]
-                            }(), [iC, XC] = (0, oC.useState)(null), [RC, EC] = (0, oC.useState)(!1), [xC, nC] = (0, oC.useState)(!1), [wC, jC] = (0, oC.useState)([]), SC = function(CC, DC) {
-                              const [lC, aC] = (0, oC.useState)("");
-                              return (0, oC.useEffect)((() => {
-                                if (!DC) return;
-                                let lC = 0;
-                                const oC = () => {
-                                    var oC, PC;
-                                    lC = 0;
-                                    const AC = DC.getBoundingClientRect().top + YP;
-                                    let KC = null !== (oC = null === (PC = CC[0]) || void 0 === PC ? void 0 : PC.anchor) && void 0 !== oC ? oC : "";
-                                    for (const DC of CC) {
-                                      const CC = document.getElementById(DC.anchor);
-                                      CC && CC.getBoundingClientRect().top <= AC && (KC = DC.anchor)
+                            }(), [ys, es] = (0, Ts.useState)(null), [ns, Ns] = (0, Ts.useState)(!1), [cs, Gs] = (0, Ts.useState)(!1), [Cs, hs] = (0, Ts.useState)([]), Zs = function(ss, Qs) {
+                              const [fs, ws] = (0, Ts.useState)("");
+                              return (0, Ts.useEffect)((() => {
+                                if (!Qs) return;
+                                let fs = 0;
+                                const Ts = () => {
+                                    var Ts, Ds;
+                                    fs = 0;
+                                    const Ks = Qs.getBoundingClientRect().top + sK;
+                                    let ls = null !== (Ts = null === (Ds = ss[0]) || void 0 === Ds ? void 0 : Ds.anchor) && void 0 !== Ts ? Ts : "";
+                                    for (const Qs of ss) {
+                                      const ss = document.getElementById(Qs.anchor);
+                                      ss && ss.getBoundingClientRect().top <= Ks && (ls = Qs.anchor)
                                     }
-                                    DC.scrollTop + DC.clientHeight >= DC.scrollHeight - 2 && DC.scrollTop > 0 && CC.length > 0 && (KC = CC[CC.length - 1].anchor), aC(KC)
+                                    Qs.scrollTop + Qs.clientHeight >= Qs.scrollHeight - 2 && Qs.scrollTop > 0 && ss.length > 0 && (ls = ss[ss.length - 1].anchor), ws(ls)
                                   },
-                                  PC = () => {
-                                    lC || (lC = requestAnimationFrame(oC))
+                                  Ds = () => {
+                                    fs || (fs = requestAnimationFrame(Ts))
                                   };
-                                return oC(), DC.addEventListener("scroll", PC, {
+                                return Ts(), Qs.addEventListener("scroll", Ds, {
                                   passive: !0
                                 }), () => {
-                                  cancelAnimationFrame(lC), DC.removeEventListener("scroll", PC)
+                                  cancelAnimationFrame(fs), Qs.removeEventListener("scroll", Ds)
                                 }
-                              }), [CC, DC]), lC
-                            }(wC, iC), BC = "" === aC && vC.hash ? function(CC) {
-                              const DC = (0, uC.r)(CC);
-                              if (OC(tC("welcome"), DC)) return null;
-                              const lC = Object.hasOwn(HC, DC) ? HC[DC] : null;
-                              if (lC) return {
-                                page: tC(lC.pageId),
-                                anchor: lC.anchor
+                              }), [ss, Qs]), fs
+                            }(Cs, ys), Ls = "" === ws && vs.hash ? function(ss) {
+                              const Qs = (0, ks.v)(ss);
+                              if (zs(is("welcome"), Qs)) return null;
+                              const fs = Object.hasOwn(gs, Qs) ? gs[Qs] : null;
+                              if (fs) return {
+                                page: is(fs.pageId),
+                                anchor: fs.anchor
                               };
-                              const oC = tC("readme");
-                              return OC(oC, DC) ? {
-                                page: oC,
-                                anchor: DC
-                              } : VC(`#${DC}`)
-                            }(vC.hash) : null;
-                            (0, oC.useEffect)((() => (LC.e.set({
+                              const Ts = is("readme");
+                              return zs(Ts, Qs) ? {
+                                page: Ts,
+                                anchor: Qs
+                              } : Ys(`#${Qs}`)
+                            }(vs.hash) : null;
+                            (0, Ts.useEffect)((() => (Fs.d.set({
                               musicOnFromPage: !1
                             }), () => {
-                              LC.e.set({
+                              Fs.d.set({
                                 musicOnFromPage: !0
-                              }), io()
-                            })), []), (0, oC.useEffect)((() => {
-                              const CC = CC => {
-                                const DC = CC.target;
-                                if (DC.closest(".DocsTextDialog")) return;
-                                const lC = DC.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(DC.tagName);
-                                "k" === CC.key && (CC.metaKey || CC.ctrlKey) || "/" === CC.key && !lC ? (CC.preventDefault(), nC(!0)) : "Escape" === CC.key && EC(!1)
+                              }), NT()
+                            })), []), (0, Ts.useEffect)((() => {
+                              const ss = ss => {
+                                const Qs = ss.target;
+                                if (Qs.closest(".DocsTextDialog")) return;
+                                const fs = Qs.isContentEditable || ["INPUT", "TEXTAREA", "SELECT"].includes(Qs.tagName);
+                                "k" === ss.key && (ss.metaKey || ss.ctrlKey) || "/" === ss.key && !fs ? (ss.preventDefault(), Gs(!0)) : "Escape" === ss.key && Ns(!1)
                               };
-                              return window.addEventListener("keydown", CC), () => {
-                                window.removeEventListener("keydown", CC)
+                              return window.addEventListener("keydown", ss), () => {
+                                window.removeEventListener("keydown", ss)
                               }
                             }), []);
-                            const sC = (0, oC.useRef)(null);
-                            (0, oC.useLayoutEffect)((() => {
-                              var CC, DC;
-                              if (!iC) return;
-                              const lC = sC.current === vC.pathname;
-                              sC.current = vC.pathname;
-                              const oC = (0, uC.r)(vC.hash),
-                                aC = oC ? document.getElementById(oC) : null;
-                              if (null === (CC = iC.querySelector(".DocsTargeted")) || void 0 === CC || CC.classList.remove("DocsTargeted"), null === aC || void 0 === aC || null === (DC = aC.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === DC || DC.classList.add("DocsTargeted"), aC) {
-                                var PC;
-                                const CC = aC.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
-                                (null !== (PC = aC.closest(".DocsChangelogEntry")) && void 0 !== PC ? PC : aC).scrollIntoView({
-                                  block: CC ? "center" : "start",
-                                  behavior: lC ? "smooth" : "auto"
+                            const ds = (0, Ts.useRef)(null);
+                            (0, Ts.useLayoutEffect)((() => {
+                              var ss, Qs;
+                              if (!ys) return;
+                              const fs = ds.current === vs.pathname;
+                              ds.current = vs.pathname;
+                              const Ts = (0, ks.v)(vs.hash),
+                                ws = Ts ? document.getElementById(Ts) : null;
+                              if (null === (ss = ys.querySelector(".DocsTargeted")) || void 0 === ss || ss.classList.remove("DocsTargeted"), null === ws || void 0 === ws || null === (Qs = ws.closest(".DocsCard, .DocsParam, .DocsTile, .DocsSoundTile")) || void 0 === Qs || Qs.classList.add("DocsTargeted"), ws) {
+                                var Ds;
+                                const ss = ws.matches(".DocsTile, .DocsSoundTile, .DocsCatalogueTile");
+                                (null !== (Ds = ws.closest(".DocsChangelogEntry")) && void 0 !== Ds ? Ds : ws).scrollIntoView({
+                                  block: ss ? "center" : "start",
+                                  behavior: fs ? "smooth" : "auto"
                                 })
-                              } else lC || iC.scrollTo({
+                              } else fs || ys.scrollTo({
                                 top: 0
                               })
-                            }), [iC, vC.pathname, vC.hash, vC.key]);
-                            const ZC = (0, oC.useCallback)((() => {
-                                EC(!1)
+                            }), [ys, vs.pathname, vs.hash, vs.key]);
+                            const ts = (0, Ts.useCallback)((() => {
+                                Ns(!1)
                               }), []),
-                              UC = (0, oC.useCallback)((CC => {
-                                bC({
-                                  hash: CC
+                              rs = (0, Ts.useCallback)((ss => {
+                                Us({
+                                  hash: ss
                                 })
-                              }), [bC]);
-                            if (BC) return (0, QC.jsx)(KC.e, {
+                              }), [Us]);
+                            if (Ls) return (0, Os.jsx)(ls.e, {
                               replace: !0,
-                              to: WC(DC, BC.page, BC.anchor)
+                              to: bs(Qs, Ls.page, Ls.anchor)
                             });
-                            if (!cC) return (0, QC.jsx)(KC.e, {
+                            if (!Hs) return (0, Os.jsx)(ls.e, {
                               replace: !0,
-                              to: DC
+                              to: Qs
                             });
-                            const TC = lC ? "div" : "main";
-                            return (0, QC.jsx)(QD.Provider, {
-                              value: DC,
-                              children: (0, QC.jsx)(rD.Provider, {
-                                value: iC,
-                                children: (0, QC.jsxs)("div", {
-                                  ref: XC,
-                                  className: PC()("DocsSite", {
-                                    Embedded: lC,
-                                    NavOpen: RC
+                            const us = fs ? "div" : "main";
+                            return (0, Os.jsx)(MQ.Provider, {
+                              value: Qs,
+                              children: (0, Os.jsx)(yQ.Provider, {
+                                value: ys,
+                                children: (0, Os.jsxs)("div", {
+                                  ref: es,
+                                  className: Ds()("DocsSite", {
+                                    Embedded: fs,
+                                    NavOpen: ns
                                   }),
-                                  "data-theme": kC,
-                                  children: [(0, QC.jsxs)("header", {
+                                  "data-theme": Bs,
+                                  children: [(0, Os.jsxs)("header", {
                                     className: "DocsTopBar",
-                                    children: [(0, QC.jsx)("button", {
+                                    children: [(0, Os.jsx)("button", {
                                       type: "button",
                                       className: "DocsIconButton DocsMenuButton",
-                                      "aria-label": RC ? "Close menu" : "Open menu",
-                                      "aria-expanded": RC,
+                                      "aria-label": ns ? "Close menu" : "Open menu",
+                                      "aria-expanded": ns,
                                       onClick: () => {
-                                        EC(!RC)
+                                        Ns(!ns)
                                       },
-                                      children: (0, QC.jsx)(yC, {
-                                        name: RC ? "cross" : "menu"
+                                      children: (0, Os.jsx)(Ms, {
+                                        name: ns ? "cross" : "menu"
                                       })
-                                    }), (0, QC.jsxs)(AC.c, {
-                                      to: DC,
+                                    }), (0, Os.jsxs)(Ks.b, {
+                                      to: Qs,
                                       className: "DocsBrand",
-                                      children: [(0, QC.jsx)("img", {
+                                      children: [(0, Os.jsx)("img", {
                                         src: "/favicon.svg",
                                         alt: "",
                                         width: 28,
                                         height: 28
-                                      }), (0, QC.jsx)("span", {
+                                      }), (0, Os.jsx)("span", {
                                         className: "DocsBrandName",
                                         children: "Bloxd"
-                                      }), (0, QC.jsx)("span", {
+                                      }), (0, Os.jsx)("span", {
                                         className: "DocsBrandTag",
                                         children: "Code API"
                                       })]
-                                    }), (0, QC.jsxs)("button", {
+                                    }), (0, Os.jsxs)("button", {
                                       type: "button",
                                       className: "DocsSearchTrigger",
                                       onClick: () => {
-                                        nC(!0)
+                                        Gs(!0)
                                       },
-                                      children: [(0, QC.jsx)(yC, {
+                                      children: [(0, Os.jsx)(Ms, {
                                         name: "magnifying-glass"
-                                      }), (0, QC.jsx)("span", {
+                                      }), (0, Os.jsx)("span", {
                                         className: "DocsSearchTriggerLabel",
                                         children: "Search docs"
-                                      }), (0, QC.jsxs)("kbd", {
-                                        children: [NP ? "\u2318" : "Ctrl", " K"]
+                                      }), (0, Os.jsxs)("kbd", {
+                                        children: [QK ? "\u2318" : "Ctrl", " K"]
                                       })]
-                                    }), (0, QC.jsxs)("div", {
+                                    }), (0, Os.jsxs)("div", {
                                       className: "DocsTopBarLinks",
-                                      children: [(0, QC.jsxs)("a", {
-                                        href: zP,
+                                      children: [(0, Os.jsxs)("a", {
+                                        href: SD,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, QC.jsx)(yC, {
+                                        children: [(0, Os.jsx)(Ms, {
                                           name: "discord"
-                                        }), (0, QC.jsx)("span", {
+                                        }), (0, Os.jsx)("span", {
                                           children: "Discord"
                                         })]
-                                      }), (0, QC.jsxs)("a", {
-                                        href: gP,
+                                      }), (0, Os.jsxs)("a", {
+                                        href: oD,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: "DocsTopBarLink",
-                                        children: [(0, QC.jsx)(yC, {
+                                        children: [(0, Os.jsx)(Ms, {
                                           name: "external-link"
-                                        }), (0, QC.jsx)("span", {
+                                        }), (0, Os.jsx)("span", {
                                           children: "GitHub"
                                         })]
-                                      }), !lC && (0, QC.jsxs)(AC.c, {
+                                      }), !fs && (0, Os.jsxs)(Ks.b, {
                                         to: "/",
                                         className: "DocsTopBarLink DocsPlayLink",
-                                        children: [(0, QC.jsx)(yC, {
+                                        children: [(0, Os.jsx)(Ms, {
                                           name: "play"
-                                        }), (0, QC.jsx)("span", {
+                                        }), (0, Os.jsx)("span", {
                                           children: "Play Bloxd"
                                         })]
-                                      }), (0, QC.jsx)(GP, {
-                                        theme: kC,
-                                        onChange: rC
+                                      }), (0, Os.jsx)(PD, {
+                                        theme: Bs,
+                                        onChange: As
                                       })]
                                     })]
-                                  }), (0, QC.jsxs)("div", {
+                                  }), (0, Os.jsxs)("div", {
                                     className: "DocsSiteBody",
-                                    children: [(0, QC.jsx)("aside", {
+                                    children: [(0, Os.jsx)("aside", {
                                       className: "DocsSidebar",
-                                      children: (0, QC.jsx)(pP, {
-                                        basePath: DC,
-                                        activePageId: cC.id,
-                                        onNavigate: ZC
+                                      children: (0, Os.jsx)(fK, {
+                                        basePath: Qs,
+                                        activePageId: Hs.id,
+                                        onNavigate: ts
                                       })
-                                    }), (0, QC.jsx)("div", {
+                                    }), (0, Os.jsx)("div", {
                                       className: "DocsNavScrim",
-                                      onClick: ZC
-                                    }), (0, QC.jsxs)(TC, {
+                                      onClick: ts
+                                    }), (0, Os.jsxs)(us, {
                                       className: "DocsMain",
-                                      children: [(0, QC.jsx)(uP, {
-                                        page: cC,
-                                        onTocChange: jC
-                                      }, cC.id), (0, QC.jsx)(CA, {
-                                        basePath: DC,
-                                        pageId: cC.id
+                                      children: [(0, Os.jsx)(ZD, {
+                                        page: Hs,
+                                        onTocChange: hs
+                                      }, Hs.id), (0, Os.jsx)(TK, {
+                                        basePath: Qs,
+                                        pageId: Hs.id
                                       })]
-                                    }), (0, QC.jsx)("aside", {
-                                      className: PC()("DocsToc", {
-                                        Timeline: "changelog" === cC.layout
+                                    }), (0, Os.jsx)("aside", {
+                                      className: Ds()("DocsToc", {
+                                        Timeline: "changelog" === Hs.layout
                                       }),
                                       "aria-label": "On this page",
-                                      children: (0, QC.jsx)(sP, {
-                                        isChangelog: "changelog" === cC.layout,
-                                        toc: wC,
-                                        activeAnchor: SC,
-                                        onNavigate: UC
+                                      children: (0, Os.jsx)(JD, {
+                                        isChangelog: "changelog" === Hs.layout,
+                                        toc: Cs,
+                                        activeAnchor: Zs,
+                                        onNavigate: rs
                                       })
                                     })]
-                                  }), (0, QC.jsx)(HP, {}), xC && (0, QC.jsx)(OP, {
-                                    basePath: DC,
+                                  }), (0, Os.jsx)(bD, {}), cs && (0, Os.jsx)(YD, {
+                                    basePath: Qs,
                                     onClose: () => {
-                                      nC(!1)
+                                      Gs(!1)
                                     }
                                   })]
                                 })
                               })
                             })
                           }
-                        }, 5872: (CC, DC, lC) => {
-                          lC.d(DC, {
-                            A: () => kC,
-                            D: () => hC,
-                            e: () => oC,
-                            g: () => AC,
-                            k: () => yC,
-                            l: () => rC,
-                            n: () => KC,
-                            r: () => aC,
-                            v: () => PC,
-                            y: () => QC
+                        }, 5867: (ss, Qs, fs) => {
+                          fs.d(Qs, {
+                            D: () => as,
+                            e: () => Ts,
+                            i: () => Ks,
+                            m: () => Ms,
+                            p: () => As,
+                            r: () => ls,
+                            v: () => ws,
+                            w: () => Ds,
+                            x: () => Os,
+                            z: () => Bs
                           });
-                          const oC = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
+                          const Ts = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
 
-                          function aC(CC) {
+                          function ws(ss) {
                             try {
-                              return decodeURIComponent(CC.slice(1))
+                              return decodeURIComponent(ss.slice(1))
                             } catch {
-                              return CC.slice(1)
+                              return ss.slice(1)
                             }
                           }
 
-                          function PC(CC) {
-                            return CC.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
+                          function Ds(ss) {
+                            return ss.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
                           }
-                          const AC = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${oC.source}`, "g");
+                          const Ks = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${Ts.source}`, "g");
 
-                          function KC(CC, DC) {
-                            return 2 === CC.length ? DC.replace(/^ (.*) $/, "$1") : DC
-                          }
-
-                          function LC(CC) {
-                            return "" === CC.trim()
+                          function ls(ss, Qs) {
+                            return 2 === ss.length ? Qs.replace(/^ (.*) $/, "$1") : Qs
                           }
 
-                          function vC(CC) {
-                            const DC = [];
-                            for (const lC of CC.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) DC.length > 0 && DC[DC.length - 1].endsWith("\\") ? DC[DC.length - 1] += `|${lC}` : DC.push(lC);
-                            return DC.map((CC => CC.trim().replaceAll("\\|", "|")))
+                          function Fs(ss) {
+                            return "" === ss.trim()
                           }
-                          const bC = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
 
-                          function cC(CC) {
-                            const DC = [],
-                              lC = [{
+                          function vs(ss) {
+                            const Qs = [];
+                            for (const fs of ss.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) Qs.length > 0 && Qs[Qs.length - 1].endsWith("\\") ? Qs[Qs.length - 1] += `|${fs}` : Qs.push(fs);
+                            return Qs.map((ss => ss.trim().replaceAll("\\|", "|")))
+                          }
+                          const Us = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
+
+                          function Hs(ss) {
+                            const Qs = [],
+                              fs = [{
                                 indent: -1,
-                                items: DC
+                                items: Qs
                               }];
-                            let oC = null;
-                            for (const aC of CC) {
-                              const CC = aC.match(bC);
-                              if (!CC) {
-                                oC && (oC.text += ` ${aC.trim()}`);
+                            let Ts = null;
+                            for (const ws of ss) {
+                              const ss = ws.match(Us);
+                              if (!ss) {
+                                Ts && (Ts.text += ` ${ws.trim()}`);
                                 continue
                               }
-                              const DC = CC[1].replace(/\t/g, "  ").length;
-                              for (; DC <= lC[lC.length - 1].indent;) lC.pop();
-                              oC = {
-                                text: CC[3].trim(),
+                              const Qs = ss[1].replace(/\t/g, "  ").length;
+                              for (; Qs <= fs[fs.length - 1].indent;) fs.pop();
+                              Ts = {
+                                text: ss[3].trim(),
                                 children: []
-                              }, lC[lC.length - 1].items.push(oC), lC.push({
-                                indent: DC,
-                                items: oC.children
+                              }, fs[fs.length - 1].items.push(Ts), fs.push({
+                                indent: Qs,
+                                items: Ts.children
                               })
                             }
-                            return DC
+                            return Qs
                           }
 
-                          function hC(CC) {
-                            const DC = CC.replace(/\r\n/g, "\n").split("\n"),
-                              lC = [];
-                            let oC = 0;
-                            for (; oC < DC.length;) {
-                              const CC = DC[oC];
-                              if (LC(CC)) {
-                                oC++;
+                          function as(ss) {
+                            const Qs = ss.replace(/\r\n/g, "\n").split("\n"),
+                              fs = [];
+                            let Ts = 0;
+                            for (; Ts < Qs.length;) {
+                              const ss = Qs[Ts];
+                              if (Fs(ss)) {
+                                Ts++;
                                 continue
                               }
-                              const aC = CC.match(/^\s*```\s*(\w*)\s*$/);
-                              if (aC) {
-                                const CC = [];
-                                for (oC++; oC < DC.length && !/^\s*```\s*$/.test(DC[oC]);) CC.push(DC[oC]), oC++;
-                                oC++, lC.push({
+                              const ws = ss.match(/^\s*```\s*(\w*)\s*$/);
+                              if (ws) {
+                                const ss = [];
+                                for (Ts++; Ts < Qs.length && !/^\s*```\s*$/.test(Qs[Ts]);) ss.push(Qs[Ts]), Ts++;
+                                Ts++, fs.push({
                                   kind: "code",
-                                  lang: aC[1] || "text",
-                                  code: CC.join("\n").replace(/\s+$/, "")
+                                  lang: ws[1] || "text",
+                                  code: ss.join("\n").replace(/\s+$/, "")
                                 });
                                 continue
                               }
-                              const AC = CC.match(/^(#{1,6})\s+(.+?)\s*#*$/);
-                              if (AC) {
-                                const CC = AC[2].trim();
-                                lC.push({
+                              const Ks = ss.match(/^(#{1,6})\s+(.+?)\s*#*$/);
+                              if (Ks) {
+                                const ss = Ks[2].trim();
+                                fs.push({
                                   kind: "heading",
-                                  level: AC[1].length,
-                                  text: CC,
-                                  anchor: PC(CC)
-                                }), oC++;
+                                  level: Ks[1].length,
+                                  text: ss,
+                                  anchor: Ds(ss)
+                                }), Ts++;
                                 continue
                               }
-                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(CC)) {
-                                lC.push({
+                              if (/^\s*(-{3,}|\*{3,})\s*$/.test(ss)) {
+                                fs.push({
                                   kind: "rule"
-                                }), oC++;
+                                }), Ts++;
                                 continue
                               }
-                              if (CC.trim().startsWith("|") && oC + 1 < DC.length && /^\s*\|[\s:|-]+\|\s*$/.test(DC[oC + 1])) {
-                                const aC = vC(CC),
-                                  PC = [];
-                                for (oC += 2; oC < DC.length && DC[oC].trim().startsWith("|");) PC.push(vC(DC[oC])), oC++;
-                                lC.push({
+                              if (ss.trim().startsWith("|") && Ts + 1 < Qs.length && /^\s*\|[\s:|-]+\|\s*$/.test(Qs[Ts + 1])) {
+                                const ws = vs(ss),
+                                  Ds = [];
+                                for (Ts += 2; Ts < Qs.length && Qs[Ts].trim().startsWith("|");) Ds.push(vs(Qs[Ts])), Ts++;
+                                fs.push({
                                   kind: "table",
-                                  header: aC,
-                                  rows: PC
+                                  header: ws,
+                                  rows: Ds
                                 });
                                 continue
                               }
-                              if (CC.startsWith(">")) {
-                                const CC = [];
-                                for (; oC < DC.length && DC[oC].startsWith(">");) CC.push(DC[oC].replace(/^>\s?/, "")), oC++;
-                                lC.push({
+                              if (ss.startsWith(">")) {
+                                const ss = [];
+                                for (; Ts < Qs.length && Qs[Ts].startsWith(">");) ss.push(Qs[Ts].replace(/^>\s?/, "")), Ts++;
+                                fs.push({
                                   kind: "quote",
-                                  blocks: hC(CC.join("\n"))
+                                  blocks: as(ss.join("\n"))
                                 });
                                 continue
                               }
-                              if (bC.test(CC)) {
-                                const aC = [],
-                                  PC = /^\s*\d+\./.test(CC);
-                                for (; oC < DC.length && !LC(DC[oC]) && (bC.test(DC[oC]) || /^\s+\S/.test(DC[oC]));) aC.push(DC[oC]), oC++;
-                                lC.push({
+                              if (Us.test(ss)) {
+                                const ws = [],
+                                  Ds = /^\s*\d+\./.test(ss);
+                                for (; Ts < Qs.length && !Fs(Qs[Ts]) && (Us.test(Qs[Ts]) || /^\s+\S/.test(Qs[Ts]));) ws.push(Qs[Ts]), Ts++;
+                                fs.push({
                                   kind: "list",
-                                  ordered: PC,
-                                  items: cC(aC)
+                                  ordered: Ds,
+                                  items: Hs(ws)
                                 });
                                 continue
                               }
-                              const KC = [];
-                              for (; oC < DC.length && !LC(DC[oC]) && !/^\s*```/.test(DC[oC]) && !/^#{1,6}\s/.test(DC[oC]) && !DC[oC].startsWith(">") && !bC.test(DC[oC]) && (!DC[oC].trim().startsWith("|") || 0 !== KC.length);) KC.push(DC[oC].trim()), oC++;
-                              0 === KC.length && (KC.push(DC[oC].trim()), oC++), lC.push({
+                              const ls = [];
+                              for (; Ts < Qs.length && !Fs(Qs[Ts]) && !/^\s*```/.test(Qs[Ts]) && !/^#{1,6}\s/.test(Qs[Ts]) && !Qs[Ts].startsWith(">") && !Us.test(Qs[Ts]) && (!Qs[Ts].trim().startsWith("|") || 0 !== ls.length);) ls.push(Qs[Ts].trim()), Ts++;
+                              0 === ls.length && (ls.push(Qs[Ts].trim()), Ts++), fs.push({
                                 kind: "paragraph",
-                                text: KC.join(" ")
+                                text: ls.join(" ")
                               })
                             }
-                            return lC
+                            return fs
                           }
 
-                          function kC(CC) {
-                            let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-                            const lC = hC(CC);
-                            let oC = "";
-                            const aC = [],
-                              PC = [],
-                              AC = new Map;
-                            for (const vC of lC) {
-                              if ("heading" === vC.kind) {
-                                var KC;
-                                const CC = (null !== (KC = AC.get(vC.anchor)) && void 0 !== KC ? KC : 0) + 1;
-                                AC.set(vC.anchor, CC), CC > 1 && (vC.anchor = `${vC.anchor}-${CC}`)
+                          function Bs(ss) {
+                            let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+                            const fs = as(ss);
+                            let Ts = "";
+                            const ws = [],
+                              Ds = [],
+                              Ks = new Map;
+                            for (const vs of fs) {
+                              if ("heading" === vs.kind) {
+                                var ls;
+                                const ss = (null !== (ls = Ks.get(vs.anchor)) && void 0 !== ls ? ls : 0) + 1;
+                                Ks.set(vs.anchor, ss), ss > 1 && (vs.anchor = `${vs.anchor}-${ss}`)
                               }
-                              if ("heading" === vC.kind && 1 === vC.level && !oC) {
-                                oC = vC.text;
+                              if ("heading" === vs.kind && 1 === vs.level && !Ts) {
+                                Ts = vs.text;
                                 continue
                               }
-                              if ("heading" === vC.kind && vC.level <= DC) {
-                                PC.push({
-                                  heading: vC,
+                              if ("heading" === vs.kind && vs.level <= Qs) {
+                                Ds.push({
+                                  heading: vs,
                                   blocks: []
                                 });
                                 continue
                               }
-                              const CC = PC.at(-1);
-                              CC ? CC.blocks.push(vC) : aC.push(vC)
+                              const ss = Ds.at(-1);
+                              ss ? ss.blocks.push(vs) : ws.push(vs)
                             }
-                            const LC = CC => {
+                            const Fs = ss => {
                               for (;
-                                "rule" === (null === (DC = CC.at(-1)) || void 0 === DC ? void 0 : DC.kind);) {
-                                var DC;
-                                CC.pop()
+                                "rule" === (null === (Qs = ss.at(-1)) || void 0 === Qs ? void 0 : Qs.kind);) {
+                                var Qs;
+                                ss.pop()
                               }
                             };
-                            LC(aC);
-                            for (const vC of PC) LC(vC.blocks);
+                            Fs(ws);
+                            for (const vs of Ds) Fs(vs.blocks);
                             return {
-                              title: oC,
-                              intro: aC,
-                              sections: PC
+                              title: Ts,
+                              intro: ws,
+                              sections: Ds
                             }
                           }
 
-                          function QC(CC) {
+                          function Os(ss) {
                             return [{
                               heading: null,
-                              blocks: CC.intro
-                            }, ...CC.sections.map((CC => ({
-                              heading: CC.heading,
-                              blocks: CC.blocks
+                              blocks: ss.intro
+                            }, ...ss.sections.map((ss => ({
+                              heading: ss.heading,
+                              blocks: ss.blocks
                             })))]
                           }
 
-                          function rC(CC) {
-                            return CC.flatMap((CC => "code" === CC.kind ? [CC] : "quote" === CC.kind ? rC(CC.blocks) : []))
+                          function As(ss) {
+                            return ss.flatMap((ss => "code" === ss.kind ? [ss] : "quote" === ss.kind ? As(ss.blocks) : []))
                           }
 
-                          function yC(CC) {
-                            switch (CC.kind) {
+                          function Ms(ss) {
+                            switch (ss.kind) {
                               case "heading":
                               case "paragraph":
-                                return CC.text;
+                                return ss.text;
                               case "code":
-                                return CC.code;
+                                return ss.code;
                               case "table":
-                                return [CC.header, ...CC.rows].map((CC => CC.join(" "))).join(" ");
+                                return [ss.header, ...ss.rows].map((ss => ss.join(" "))).join(" ");
                               case "list": {
-                                const DC = CC => CC.map((CC => `${CC.text} ${DC(CC.children)}`)).join(" ");
-                                return DC(CC.items)
+                                const Qs = ss => ss.map((ss => `${ss.text} ${Qs(ss.children)}`)).join(" ");
+                                return Qs(ss.items)
                               }
                               case "quote":
-                                return CC.blocks.map(yC).join(" ");
+                                return ss.blocks.map(Ms).join(" ");
                               case "rule":
                                 return ""
                             }
                           }
-                        }, 5973: (CC, DC, lC) => {
-                          lC.d(DC, {
-                            c: () => KC
+                        }, 5967: (ss, Qs, fs) => {
+                          fs.d(Qs, {
+                            d: () => ls
                           });
-                          var oC = lC(81),
-                            aC = lC(368),
-                            PC = lC(2203),
-                            AC = lC(1431);
+                          var Ts = fs(53),
+                            ws = fs(340),
+                            Ds = fs(2137),
+                            Ks = fs(1357);
 
-                          function KC(CC) {
+                          function ls(ss) {
                             let {
-                              text: DC
-                            } = CC;
-                            const lC = [];
-                            let KC = "";
-                            return (0, aC.fc)(DC).forEach(((CC, DC) => {
-                              if ("string" === typeof CC || !(0, PC.d)(CC.icon)) return void(KC += "string" === typeof CC ? CC : CC.icon);
-                              const aC = Math.max(0, KC.trimEnd().search(/\S{1,12}$/));
-                              lC.push((0, AC.jsxs)(oC.Fragment, {
-                                children: [KC.slice(0, aC), (0, AC.jsxs)("span", {
+                              text: Qs
+                            } = ss;
+                            const fs = [];
+                            let ls = "";
+                            return (0, ws.sc)(Qs).forEach(((ss, Qs) => {
+                              if ("string" === typeof ss || !(0, Ds.f)(ss.icon)) return void(ls += "string" === typeof ss ? ss : ss.icon);
+                              const ws = Math.max(0, ls.trimEnd().search(/\S{1,12}$/));
+                              fs.push((0, Ks.jsxs)(Ts.Fragment, {
+                                children: [ls.slice(0, ws), (0, Ks.jsxs)("span", {
                                   className: "InlineIconTextGlue",
-                                  children: [KC.slice(aC), (0, AC.jsx)("span", {
+                                  children: [ls.slice(ws), (0, Ks.jsx)("span", {
                                     className: "InlineIconTextIcon",
                                     role: "img",
-                                    "aria-label": CC.icon,
-                                    children: (0, AC.jsx)(PC.c, {
-                                      itemName: CC.icon,
+                                    "aria-label": ss.icon,
+                                    children: (0, Ks.jsx)(Ds.e, {
+                                      itemName: ss.icon,
                                       amount: 0
                                     })
                                   })]
                                 })]
-                              }, DC)), KC = ""
-                            })), lC.push(KC), (0, AC.jsx)(AC.Fragment, {
-                              children: lC
+                              }, Qs)), ls = ""
+                            })), fs.push(ls), (0, Ks.jsx)(Ks.Fragment, {
+                              children: fs
                             })
                           }
-                        }, 5899: (CC, DC, lC) => {
-                          lC.d(DC, {
-                            g: () => XC,
-                            c: () => iC
+                        }, 5897: (ss, Qs, fs) => {
+                          fs.d(Qs, {
+                            g: () => es,
+                            d: () => ys
                           });
-                          var oC = lC(81),
-                            aC = lC(1692),
-                            PC = lC(2186),
-                            AC = lC(5903),
-                            KC = lC(1431);
-                          const LC = (0, oC.memo)((function(CC) {
+                          var Ts = fs(53),
+                            ws = fs(1600),
+                            Ds = fs(2118),
+                            Ks = fs(5899),
+                            ls = fs(1357);
+                          const Fs = (0, Ts.memo)((function(ss) {
                             let {
-                              initialParameters: DC
-                            } = CC;
-                            const lC = (0, oC.useRef)(null),
-                              aC = (0, oC.useRef)(null),
-                              LC = (0, oC.useRef)(0),
-                              vC = (0, oC.useRef)(null),
-                              bC = DC.description,
-                              cC = DC.Vl,
+                              initialParameters: Qs
+                            } = ss;
+                            const fs = (0, Ts.useRef)(null),
+                              ws = (0, Ts.useRef)(null),
+                              Fs = (0, Ts.useRef)(0),
+                              vs = (0, Ts.useRef)(null),
+                              Us = Qs.description,
+                              Hs = Qs.Sf,
                               {
-                                scale: hC,
-                                rotation: kC
-                              } = null !== DC && void 0 !== DC ? DC : {},
-                              QC = (0, AC.f)();
-                            return (0, oC.useEffect)((() => {
-                              const CC = QC.onFrame((() => {
-                                const CC = QC.getState();
-                                if (!CC.isActive || !lC.current || !aC.current) return;
-                                const DC = CC.state;
-                                if (lC.current.value = DC.progress, DC.clickCount > LC.current) {
-                                  LC.current = DC.clickCount;
-                                  const CC = aC.current;
-                                  CC.classList.add("pulse"), vC.current = setTimeout((() => {
-                                    CC.classList.remove("pulse")
+                                scale: as,
+                                rotation: Bs
+                              } = null !== Qs && void 0 !== Qs ? Qs : {},
+                              Os = (0, Ks.f)();
+                            return (0, Ts.useEffect)((() => {
+                              const ss = Os.onFrame((() => {
+                                const ss = Os.getState();
+                                if (!ss.isActive || !fs.current || !ws.current) return;
+                                const Qs = ss.state;
+                                if (fs.current.value = Qs.progress, Qs.clickCount > Fs.current) {
+                                  Fs.current = Qs.clickCount;
+                                  const ss = ws.current;
+                                  ss.classList.add("pulse"), vs.current = setTimeout((() => {
+                                    ss.classList.remove("pulse")
                                   }), 100)
                                 }
                               }));
                               return () => {
-                                clearTimeout(vC.current), CC()
+                                clearTimeout(vs.current), ss()
                               }
-                            }), [QC]), (0, KC.jsx)(KC.Fragment, {
-                              children: (0, KC.jsxs)("div", {
+                            }), [Os]), (0, ls.jsx)(ls.Fragment, {
+                              children: (0, ls.jsxs)("div", {
                                 className: "QTEProgressBarWrapper",
                                 style: {
-                                  ...null !== hC && {
-                                    "--scale": hC
+                                  ...null !== as && {
+                                    "--scale": as
                                   },
-                                  ...null !== kC && {
-                                    "--rotation": `${kC}deg`
+                                  ...null !== Bs && {
+                                    "--rotation": `${Bs}deg`
                                   }
                                 },
-                                children: [(0, KC.jsx)("progress", {
+                                children: [(0, ls.jsx)("progress", {
                                   id: "catch",
                                   max: 100,
                                   className: "QTEProgressBar",
-                                  ref: lC
-                                }), (0, KC.jsx)("span", {
+                                  ref: fs
+                                }), (0, ls.jsx)("span", {
                                   className: "QTEProgressBarInteractionIndicator",
-                                  ref: aC,
-                                  children: (0, KC.jsx)(PC.b, {
+                                  ref: ws,
+                                  children: (0, ls.jsx)(Ds.e, {
                                     text: [{
-                                      icon: cC
+                                      icon: Hs
                                     }]
                                   })
-                                }), (0, KC.jsx)("div", {
+                                }), (0, ls.jsx)("div", {
                                   className: "QTEProgressBarDescription",
-                                  children: (0, KC.jsx)(PC.b, {
-                                    text: bC
+                                  children: (0, ls.jsx)(Ds.e, {
+                                    text: Us
                                   })
                                 })]
                               })
                             })
                           }));
-                          var vC = lC(1214),
-                            bC = lC.n(vC);
-                          const cC = 2 * Math.PI * 90,
-                            hC = (0, oC.memo)((function(CC) {
+                          var vs = fs(1165),
+                            Us = fs.n(vs);
+                          const Hs = 2 * Math.PI * 90,
+                            as = (0, Ts.memo)((function(ss) {
                               let {
-                                initialParameters: DC
-                              } = CC;
-                              const lC = (0, oC.useRef)(null),
-                                aC = (0, oC.useRef)(null),
-                                LC = (0, oC.useRef)(null),
-                                vC = DC.label,
-                                hC = DC.icon,
-                                kC = DC.ml,
+                                initialParameters: Qs
+                              } = ss;
+                              const fs = (0, Ts.useRef)(null),
+                                ws = (0, Ts.useRef)(null),
+                                Fs = (0, Ts.useRef)(null),
+                                vs = Qs.label,
+                                as = Qs.icon,
+                                Bs = Qs.fT,
                                 {
-                                  scale: QC,
-                                  rotation: rC,
-                                  fl: yC
-                                } = null !== DC && void 0 !== DC ? DC : {},
-                                iC = (0, AC.f)();
-                              return (0, oC.useEffect)((() => {
-                                const CC = iC.onFrame((() => {
-                                  var CC, DC;
-                                  const oC = iC.getState();
-                                  if (!oC.isActive || !aC.current) return;
-                                  const PC = oC.state,
-                                    AC = null !== (CC = PC.timeRemaining) && void 0 !== CC ? CC : 0,
-                                    KC = null !== (DC = PC.Wl) && void 0 !== DC ? DC : 1,
-                                    vC = cC * (1 - AC / KC);
-                                  aC.current.style.strokeDashoffset = `${vC}`, lC.current && (lC.current.style.opacity = AC > 0 ? "1" : "0"), LC.current && kC && (LC.current.textContent = `${(AC/1e3).toFixed(1)}s`)
+                                  scale: Os,
+                                  rotation: As,
+                                  TT: Ms
+                                } = null !== Qs && void 0 !== Qs ? Qs : {},
+                                ys = (0, Ks.f)();
+                              return (0, Ts.useEffect)((() => {
+                                const ss = ys.onFrame((() => {
+                                  var ss, Qs;
+                                  const Ts = ys.getState();
+                                  if (!Ts.isActive || !ws.current) return;
+                                  const Ds = Ts.state,
+                                    Ks = null !== (ss = Ds.timeRemaining) && void 0 !== ss ? ss : 0,
+                                    ls = null !== (Qs = Ds.QT) && void 0 !== Qs ? Qs : 1,
+                                    vs = Hs * (1 - Ks / ls);
+                                  ws.current.style.strokeDashoffset = `${vs}`, fs.current && (fs.current.style.opacity = Ks > 0 ? "1" : "0"), Fs.current && Bs && (Fs.current.textContent = `${(Ks/1e3).toFixed(1)}s`)
                                 }));
                                 return () => {
-                                  CC()
+                                  ss()
                                 }
-                              }), [iC, kC]), (0, KC.jsxs)("div", {
+                              }), [ys, Bs]), (0, ls.jsxs)("div", {
                                 className: "QTETimedClick",
-                                ref: lC,
+                                ref: fs,
                                 style: {
-                                  ...null !== QC && {
-                                    "--scale": QC
+                                  ...null !== Os && {
+                                    "--scale": Os
                                   },
-                                  ...null !== rC && {
-                                    "--rotation": `${rC}deg`
+                                  ...null !== As && {
+                                    "--rotation": `${As}deg`
                                   }
                                 },
-                                children: [(0, KC.jsxs)("div", {
+                                children: [(0, ls.jsxs)("div", {
                                   className: "QTETimedClickCircleContainer",
-                                  children: [(0, KC.jsxs)("svg", {
+                                  children: [(0, ls.jsxs)("svg", {
                                     className: "QTETimedClickCircularProgress",
                                     viewBox: "0 0 200 200",
-                                    children: [(0, KC.jsx)("circle", {
+                                    children: [(0, ls.jsx)("circle", {
                                       className: "QTETimedClickProgressTrack",
                                       cx: "100",
                                       cy: "100",
                                       r: 90,
                                       fill: "none",
                                       strokeWidth: "12"
-                                    }), (0, KC.jsx)("circle", {
+                                    }), (0, ls.jsx)("circle", {
                                       className: "QTETimedClickProgressArc",
                                       cx: "100",
                                       cy: "100",
@@ -6290,80 +6290,80 @@ export const modules = {
                                       fill: "none",
                                       strokeWidth: "12",
                                       strokeLinecap: "square",
-                                      strokeDasharray: cC,
-                                      ref: aC
+                                      strokeDasharray: Hs,
+                                      ref: ws
                                     })]
-                                  }), (0, KC.jsx)("div", {
+                                  }), (0, ls.jsx)("div", {
                                     className: "QTETimedClickCenterContent",
-                                    children: (0, KC.jsx)(PC.b, {
+                                    children: (0, ls.jsx)(Ds.e, {
                                       text: [{
-                                        icon: hC
+                                        icon: as
                                       }],
-                                      className: bC()("QTETimedClickInnerText", {
-                                        QTETimedClickBreathe: yC
+                                      className: Us()("QTETimedClickInnerText", {
+                                        QTETimedClickBreathe: Ms
                                       })
                                     })
                                   })]
-                                }), (0, KC.jsxs)("div", {
+                                }), (0, ls.jsxs)("div", {
                                   className: "QTETimedClickRightTextContainer",
-                                  children: [(0, KC.jsx)(PC.b, {
-                                    text: vC,
+                                  children: [(0, ls.jsx)(Ds.e, {
+                                    text: vs,
                                     className: "QTETimedClickLabelText"
-                                  }), kC && (0, KC.jsx)("span", {
+                                  }), Bs && (0, ls.jsx)("span", {
                                     className: "QTETimedClickTimeText",
-                                    ref: LC
+                                    ref: Fs
                                   })]
                                 })]
                               })
                             })),
-                            kC = (0, oC.memo)((function(CC) {
+                            Bs = (0, Ts.memo)((function(ss) {
                               let {
-                                initialParameters: DC
-                              } = CC;
-                              const lC = (0, oC.useRef)(null),
-                                aC = (0, oC.useRef)(null),
-                                LC = (0, oC.useRef)(null),
-                                vC = (0, oC.useRef)(!1),
-                                bC = DC.description,
-                                cC = null === DC || void 0 === DC ? void 0 : DC.icon,
-                                hC = (0, AC.f)();
-                              return (0, oC.useEffect)((() => {
-                                const CC = hC.onFrame((() => {
-                                  const CC = hC.getState();
-                                  if (!CC.isActive) return;
-                                  const DC = CC.state;
-                                  if (lC.current) {
-                                    const CC = 100 * (DC.catchZonePosition - DC.gl / 2);
-                                    lC.current.style.left = `${CC}%`, lC.current.style.width = 100 * DC.gl + "%", DC.isCatching !== vC.current && (vC.current = DC.isCatching, DC.isCatching ? lC.current.classList.add("catching") : lC.current.classList.remove("catching"))
+                                initialParameters: Qs
+                              } = ss;
+                              const fs = (0, Ts.useRef)(null),
+                                ws = (0, Ts.useRef)(null),
+                                Fs = (0, Ts.useRef)(null),
+                                vs = (0, Ts.useRef)(!1),
+                                Us = Qs.description,
+                                Hs = null === Qs || void 0 === Qs ? void 0 : Qs.icon,
+                                as = (0, Ks.f)();
+                              return (0, Ts.useEffect)((() => {
+                                const ss = as.onFrame((() => {
+                                  const ss = as.getState();
+                                  if (!ss.isActive) return;
+                                  const Qs = ss.state;
+                                  if (fs.current) {
+                                    const ss = 100 * (Qs.catchZonePosition - Qs.DT / 2);
+                                    fs.current.style.left = `${ss}%`, fs.current.style.width = 100 * Qs.DT + "%", Qs.isCatching !== vs.current && (vs.current = Qs.isCatching, Qs.isCatching ? fs.current.classList.add("catching") : fs.current.classList.remove("catching"))
                                   }
-                                  aC.current && (aC.current.style.left = 100 * DC.moverPosition + "%"), LC.current && (LC.current.value = DC.progress)
+                                  ws.current && (ws.current.style.left = 100 * Qs.moverPosition + "%"), Fs.current && (Fs.current.value = Qs.progress)
                                 }));
                                 return () => {
-                                  CC()
+                                  ss()
                                 }
-                              }), [hC]), (0, KC.jsxs)("div", {
+                              }), [as]), (0, ls.jsxs)("div", {
                                 className: "QTEGravityBar",
-                                children: [(0, KC.jsx)("div", {
+                                children: [(0, ls.jsx)("div", {
                                   className: "QTEGravityBarDescription",
-                                  children: (0, KC.jsx)(PC.b, {
-                                    text: bC
+                                  children: (0, ls.jsx)(Ds.e, {
+                                    text: Us
                                   })
-                                }), (0, KC.jsx)("progress", {
+                                }), (0, ls.jsx)("progress", {
                                   max: 100,
                                   className: "QTEGravityBarProgress",
-                                  ref: LC
-                                }), (0, KC.jsxs)("div", {
+                                  ref: Fs
+                                }), (0, ls.jsxs)("div", {
                                   className: "QTEGravityBarTrack",
-                                  children: [(0, KC.jsx)("div", {
+                                  children: [(0, ls.jsx)("div", {
                                     className: "QTEGravityBarCatchZone",
-                                    ref: lC
-                                  }), (0, KC.jsx)("div", {
+                                    ref: fs
+                                  }), (0, ls.jsx)("div", {
                                     className: "QTEGravityBarMover",
-                                    ref: aC,
-                                    children: (0, KC.jsx)("span", {
-                                      children: cC && (0, KC.jsx)(PC.b, {
+                                    ref: ws,
+                                    children: (0, ls.jsx)("span", {
+                                      children: Hs && (0, ls.jsx)(Ds.e, {
                                         text: [{
-                                          icon: cC,
+                                          icon: Hs,
                                           style: {
                                             fontSize: "4rem"
                                           }
@@ -6374,782 +6374,782 @@ export const modules = {
                                 })]
                               })
                             }));
-                          var QC = lC(702);
-                          const rC = (0, oC.memo)((function(CC) {
+                          var Os = fs(641);
+                          const As = (0, Ts.memo)((function(ss) {
                               let {
-                                initialParameters: DC
-                              } = CC;
-                              const lC = (0, oC.useRef)(null),
-                                aC = DC.label,
-                                LC = DC.ao,
+                                initialParameters: Qs
+                              } = ss;
+                              const fs = (0, Ts.useRef)(null),
+                                ws = Qs.label,
+                                Fs = Qs.aT,
                                 {
-                                  icon: vC,
-                                  scale: bC,
-                                  rotation: cC
-                                } = null !== DC && void 0 !== DC ? DC : {},
-                                hC = 100 * (.5 - LC / 2),
-                                kC = 100 * LC,
-                                rC = (0, AC.f)();
-                              return (0, oC.useEffect)((() => {
-                                const CC = rC.onFrame((() => {
-                                  const CC = rC.getState();
-                                  if (!CC.isActive || !lC.current) return;
-                                  const DC = CC.state;
-                                  lC.current.style.left = 100 * DC.markerPosition + "%"
+                                  icon: vs,
+                                  scale: Us,
+                                  rotation: Hs
+                                } = null !== Qs && void 0 !== Qs ? Qs : {},
+                                as = 100 * (.5 - Fs / 2),
+                                Bs = 100 * Fs,
+                                As = (0, Ks.f)();
+                              return (0, Ts.useEffect)((() => {
+                                const ss = As.onFrame((() => {
+                                  const ss = As.getState();
+                                  if (!ss.isActive || !fs.current) return;
+                                  const Qs = ss.state;
+                                  fs.current.style.left = 100 * Qs.markerPosition + "%"
                                 }));
                                 return () => {
-                                  CC()
+                                  ss()
                                 }
-                              }), [rC]), (0, KC.jsxs)("div", {
+                              }), [As]), (0, ls.jsxs)("div", {
                                 className: "QTEPrecisionBarWrapper",
                                 style: {
-                                  ...!(0, QC.O)(bC) && {
-                                    "--scale": bC
+                                  ...!(0, Os.O)(Us) && {
+                                    "--scale": Us
                                   },
-                                  ...!(0, QC.O)(cC) && {
-                                    "--rotation": `${cC}deg`
+                                  ...!(0, Os.O)(Hs) && {
+                                    "--rotation": `${Hs}deg`
                                   }
                                 },
-                                children: [vC && (0, KC.jsx)(PC.b, {
+                                children: [vs && (0, ls.jsx)(Ds.e, {
                                   text: [{
-                                    icon: vC
+                                    icon: vs
                                   }],
                                   className: "QTEPrecisionBarIcon"
-                                }), (0, KC.jsxs)("div", {
+                                }), (0, ls.jsxs)("div", {
                                   className: "QTEPrecisionBarTrack",
-                                  children: [(0, KC.jsx)("div", {
+                                  children: [(0, ls.jsx)("div", {
                                     className: "QTEPrecisionBarSuccessZone",
                                     style: {
-                                      left: `${hC}%`,
-                                      width: `${kC}%`
+                                      left: `${as}%`,
+                                      width: `${Bs}%`
                                     }
-                                  }), (0, KC.jsx)("div", {
+                                  }), (0, ls.jsx)("div", {
                                     className: "QTEPrecisionBarMarker",
-                                    ref: lC
+                                    ref: fs
                                   })]
-                                }), (0, KC.jsx)("div", {
+                                }), (0, ls.jsx)("div", {
                                   className: "QTEPrecisionBarLabel",
-                                  children: (0, KC.jsx)(PC.b, {
-                                    text: aC
+                                  children: (0, ls.jsx)(Ds.e, {
+                                    text: ws
                                   })
                                 })]
                               })
                             })),
-                            yC = (0, oC.memo)((function(CC) {
+                            Ms = (0, Ts.memo)((function(ss) {
                               let {
-                                initialParameters: DC
-                              } = CC;
-                              const lC = (0, oC.useRef)(null),
-                                [aC, LC] = (0, oC.useState)((() => new Array(DC.Ao).fill("pending"))),
-                                [vC, bC] = (0, oC.useState)((() => {
-                                  const CC = DC.bo;
-                                  return (0, QC.O)(CC) || CC <= 0 ? [] : new Array(CC).fill("pending")
+                                initialParameters: Qs
+                              } = ss;
+                              const fs = (0, Ts.useRef)(null),
+                                [ws, Fs] = (0, Ts.useState)((() => new Array(Qs.AT).fill("pending"))),
+                                [vs, Us] = (0, Ts.useState)((() => {
+                                  const ss = Qs.eT;
+                                  return (0, Os.O)(ss) || ss <= 0 ? [] : new Array(ss).fill("pending")
                                 })),
-                                cC = DC.label,
+                                Hs = Qs.label,
                                 {
-                                  icon: hC
-                                } = DC,
-                                kC = (0, oC.useRef)(0),
-                                rC = (0, oC.useRef)(0),
-                                yC = (0, oC.useRef)([]),
-                                iC = (0, AC.f)();
-                              return (0, oC.useEffect)((() => {
-                                const CC = iC.onFrame((() => {
-                                  const CC = iC.getState();
-                                  if (!CC.isActive || !lC.current) return;
-                                  const DC = CC.state,
-                                    oC = 30 + 60 * DC.outerCircleProgress;
-                                  if (lC.current.setAttribute("r", String(oC)), !0 === DC.lastClickResult && DC.successes > kC.current) {
-                                    lC.current.classList.remove("QTERhythmClickOuterCircle--miss"), lC.current.classList.add("QTERhythmClickOuterCircle--hit");
-                                    const CC = setTimeout((() => {
-                                      var CC;
-                                      null === (CC = lC.current) || void 0 === CC || CC.classList.remove("QTERhythmClickOuterCircle--hit")
+                                  icon: as
+                                } = Qs,
+                                Bs = (0, Ts.useRef)(0),
+                                As = (0, Ts.useRef)(0),
+                                Ms = (0, Ts.useRef)([]),
+                                ys = (0, Ks.f)();
+                              return (0, Ts.useEffect)((() => {
+                                const ss = ys.onFrame((() => {
+                                  const ss = ys.getState();
+                                  if (!ss.isActive || !fs.current) return;
+                                  const Qs = ss.state,
+                                    Ts = 30 + 60 * Qs.outerCircleProgress;
+                                  if (fs.current.setAttribute("r", String(Ts)), !0 === Qs.lastClickResult && Qs.successes > Bs.current) {
+                                    fs.current.classList.remove("QTERhythmClickOuterCircle--miss"), fs.current.classList.add("QTERhythmClickOuterCircle--hit");
+                                    const ss = setTimeout((() => {
+                                      var ss;
+                                      null === (ss = fs.current) || void 0 === ss || ss.classList.remove("QTERhythmClickOuterCircle--hit")
                                     }), 200);
-                                    yC.current.push(CC)
-                                  } else if (!1 === DC.lastClickResult && DC.misses > rC.current) {
-                                    lC.current.classList.remove("QTERhythmClickOuterCircle--hit"), lC.current.classList.add("QTERhythmClickOuterCircle--miss");
-                                    const CC = setTimeout((() => {
-                                      var CC;
-                                      null === (CC = lC.current) || void 0 === CC || CC.classList.remove("QTERhythmClickOuterCircle--miss")
+                                    Ms.current.push(ss)
+                                  } else if (!1 === Qs.lastClickResult && Qs.misses > As.current) {
+                                    fs.current.classList.remove("QTERhythmClickOuterCircle--hit"), fs.current.classList.add("QTERhythmClickOuterCircle--miss");
+                                    const ss = setTimeout((() => {
+                                      var ss;
+                                      null === (ss = fs.current) || void 0 === ss || ss.classList.remove("QTERhythmClickOuterCircle--miss")
                                     }), 200);
-                                    yC.current.push(CC)
+                                    Ms.current.push(ss)
                                   }
-                                  DC.successes === kC.current && DC.misses === rC.current || (kC.current = DC.successes, rC.current = DC.misses, LC((CC => {
-                                    const lC = [...CC];
-                                    for (let oC = 0; oC < DC.Ao; oC++) lC[oC] = oC < DC.successes ? "success" : "pending";
-                                    return lC
-                                  })), bC((CC => {
-                                    if (0 === CC.length) return CC;
-                                    const lC = [...CC];
-                                    for (let oC = 0; oC < lC.length; oC++) lC[oC] = oC < DC.misses ? "miss" : "pending";
-                                    return lC
+                                  Qs.successes === Bs.current && Qs.misses === As.current || (Bs.current = Qs.successes, As.current = Qs.misses, Fs((ss => {
+                                    const fs = [...ss];
+                                    for (let Ts = 0; Ts < Qs.AT; Ts++) fs[Ts] = Ts < Qs.successes ? "success" : "pending";
+                                    return fs
+                                  })), Us((ss => {
+                                    if (0 === ss.length) return ss;
+                                    const fs = [...ss];
+                                    for (let Ts = 0; Ts < fs.length; Ts++) fs[Ts] = Ts < Qs.misses ? "miss" : "pending";
+                                    return fs
                                   })))
                                 }));
                                 return () => {
-                                  CC();
-                                  for (const CC of yC.current) clearTimeout(CC);
-                                  yC.current = []
+                                  ss();
+                                  for (const ss of Ms.current) clearTimeout(ss);
+                                  Ms.current = []
                                 }
-                              }), [iC]), (0, KC.jsxs)("div", {
+                              }), [ys]), (0, ls.jsxs)("div", {
                                 className: "QTERhythmClickWrapper",
-                                children: [(0, KC.jsx)("div", {
+                                children: [(0, ls.jsx)("div", {
                                   className: "QTERhythmClickProgress",
-                                  children: aC.map(((CC, DC) => (0, KC.jsx)("div", {
-                                    className: "QTERhythmClickDot" + ("success" === CC ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
-                                  }, DC)))
-                                }), (0, KC.jsxs)("div", {
+                                  children: ws.map(((ss, Qs) => (0, ls.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("success" === ss ? " QTERhythmClickDot--success" : " QTERhythmClickDot--pendingSuccess")
+                                  }, Qs)))
+                                }), (0, ls.jsxs)("div", {
                                   className: "QTERhythmClickCircleContainer",
-                                  children: [(0, KC.jsxs)("svg", {
+                                  children: [(0, ls.jsxs)("svg", {
                                     className: "QTERhythmClickSvg",
                                     viewBox: "0 0 200 200",
-                                    children: [(0, KC.jsx)("circle", {
+                                    children: [(0, ls.jsx)("circle", {
                                       className: "QTERhythmClickInnerCircle",
                                       cx: "100",
                                       cy: "100",
                                       r: 30
-                                    }), (0, KC.jsx)("circle", {
+                                    }), (0, ls.jsx)("circle", {
                                       className: "QTERhythmClickOuterCircle",
                                       cx: "100",
                                       cy: "100",
                                       r: 90,
-                                      ref: lC
+                                      ref: fs
                                     })]
-                                  }), hC && (0, KC.jsx)("div", {
+                                  }), as && (0, ls.jsx)("div", {
                                     className: "QTERhythmClickCenterContent",
-                                    children: (0, KC.jsx)(PC.b, {
+                                    children: (0, ls.jsx)(Ds.e, {
                                       text: [{
-                                        icon: hC
+                                        icon: as
                                       }],
                                       className: "QTERhythmClickIcon"
                                     })
                                   })]
-                                }), vC.length > 0 && (0, KC.jsx)("div", {
+                                }), vs.length > 0 && (0, ls.jsx)("div", {
                                   className: "QTERhythmClickProgress",
-                                  children: vC.map(((CC, DC) => (0, KC.jsx)("div", {
-                                    className: "QTERhythmClickDot" + ("miss" === CC ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
-                                  }, DC)))
-                                }), (0, KC.jsx)("div", {
+                                  children: vs.map(((ss, Qs) => (0, ls.jsx)("div", {
+                                    className: "QTERhythmClickDot" + ("miss" === ss ? " QTERhythmClickDot--miss" : " QTERhythmClickDot--pendingMiss")
+                                  }, Qs)))
+                                }), (0, ls.jsx)("div", {
                                   className: "QTERhythmClickLabel",
-                                  children: (0, KC.jsx)(PC.b, {
-                                    text: cC
+                                  children: (0, ls.jsx)(Ds.e, {
+                                    text: Hs
                                   })
                                 })]
                               })
                             }));
 
-                          function iC(CC) {
+                          function ys(ss) {
                             let {
-                              qte: DC
-                            } = CC;
-                            switch (DC.type) {
+                              qte: Qs
+                            } = ss;
+                            switch (Qs.type) {
                               case "progressBar":
-                                return (0, KC.jsx)(LC, {
-                                  initialParameters: DC.parameters
+                                return (0, ls.jsx)(Fs, {
+                                  initialParameters: Qs.parameters
                                 });
                               case "timedClick":
-                                return (0, KC.jsx)(hC, {
-                                  initialParameters: DC.parameters
+                                return (0, ls.jsx)(as, {
+                                  initialParameters: Qs.parameters
                                 });
                               case "gravityBar":
-                                return (0, KC.jsx)(kC, {
-                                  initialParameters: DC.parameters
+                                return (0, ls.jsx)(Bs, {
+                                  initialParameters: Qs.parameters
                                 });
                               case "precisionBar":
-                                return (0, KC.jsx)(rC, {
-                                  initialParameters: DC.parameters
+                                return (0, ls.jsx)(As, {
+                                  initialParameters: Qs.parameters
                                 });
                               case "rhythmClick":
-                                return (0, KC.jsx)(yC, {
-                                  initialParameters: DC.parameters
+                                return (0, ls.jsx)(Ms, {
+                                  initialParameters: Qs.parameters
                                 });
                               default:
                                 return console.warn("Unknown QTE type"), null
                             }
                           }
-                          const XC = (0, oC.memo)((function() {
-                            const [CC, DC] = (0, oC.useState)({
+                          const es = (0, Ts.memo)((function() {
+                            const [ss, Qs] = (0, Ts.useState)({
                               type: null,
                               parameters: null,
                               state: null,
                               isActive: !1
                             });
-                            return (0, aC.h)("qteStateUpdated", (CC => {
-                              DC(CC)
-                            })), CC.isActive && CC.type ? (0, KC.jsx)("div", {
+                            return (0, ws.f)("qteStateUpdated", (ss => {
+                              Qs(ss)
+                            })), ss.isActive && ss.type ? (0, ls.jsx)("div", {
                               className: "QTE",
                               "data-camera-keeper": "",
-                              children: (0, KC.jsx)(iC, {
-                                qte: CC
+                              children: (0, ls.jsx)(ys, {
+                                qte: ss
                               })
                             }) : null
                           }))
-                        }, 5903: (CC, DC, lC) => {
-                          lC.d(DC, {
-                            b: () => KC,
-                            f: () => LC
+                        }, 5899: (ss, Qs, fs) => {
+                          fs.d(Qs, {
+                            d: () => ls,
+                            f: () => Fs
                           });
-                          var oC = lC(81),
-                            aC = lC(1450),
-                            PC = lC(5907);
-                          const AC = {
-                              getState: () => PC.e.getCurrentState(),
-                              onFrame: aC.K
+                          var Ts = fs(53),
+                            ws = fs(1380),
+                            Ds = fs(5905);
+                          const Ks = {
+                              getState: () => Ds.b.getCurrentState(),
+                              onFrame: ws.K
                             },
-                            KC = (0, oC.createContext)(AC);
+                            ls = (0, Ts.createContext)(Ks);
 
-                          function LC() {
-                            return (0, oC.useContext)(KC)
+                          function Fs() {
+                            return (0, Ts.useContext)(ls)
                           }
-                        }, 5975: (CC, DC, lC) => {
-                          lC.d(DC, {
-                            c: () => MC,
-                            g: () => dC
+                        }, 5969: (ss, Qs, fs) => {
+                          fs.d(Qs, {
+                            e: () => ps,
+                            g: () => Is
                           });
-                          var oC = lC(5977),
-                            aC = lC(368);
-                          const PC = 120,
-                            AC = 260,
-                            KC = 1.15,
-                            LC = 1.2,
-                            vC = 2,
-                            bC = 1.08,
-                            cC = .8,
-                            hC = .95,
-                            kC = 8,
-                            QC = "[\"')\\]\u300d\u300f\uff09]*",
-                            rC = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${QC}$`),
-                            yC = new RegExp(`[?\uff1f]${QC}$`),
-                            iC = new RegExp(`[!\uff01]${QC}$`),
-                            XC = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-                            RC = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-                            EC = new RegExp(`[${RC}]`),
-                            xC = new RegExp(`[${RC}]|[^${RC}]+`, "g"),
-                            nC = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+                          var Ts = fs(5971),
+                            ws = fs(340);
+                          const Ds = 120,
+                            Ks = 260,
+                            ls = 1.15,
+                            Fs = 1.2,
+                            vs = 2,
+                            Us = 1.08,
+                            Hs = .8,
+                            as = .95,
+                            Bs = 8,
+                            Os = "[\"')\\]\u300d\u300f\uff09]*",
+                            As = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Os}$`),
+                            Ms = new RegExp(`[?\uff1f]${Os}$`),
+                            ys = new RegExp(`[!\uff01]${Os}$`),
+                            es = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+                            ns = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+                            Ns = new RegExp(`[${ns}]`),
+                            cs = new RegExp(`[${ns}]|[^${ns}]+`, "g"),
+                            Gs = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-                          function wC(CC) {
-                            let DC = 2166136261;
-                            for (let lC = 0; lC < CC.length; lC++) DC ^= CC.charCodeAt(lC), DC = Math.imul(DC, 16777619);
-                            return (DC >>> 0) / 4294967295 * 2 - 1
+                          function Cs(ss) {
+                            let Qs = 2166136261;
+                            for (let fs = 0; fs < ss.length; fs++) Qs ^= ss.charCodeAt(fs), Qs = Math.imul(Qs, 16777619);
+                            return (Qs >>> 0) / 4294967295 * 2 - 1
                           }
 
-                          function uC(CC) {
-                            var DC;
-                            if (EC.test(CC)) return 1;
-                            const lC = CC.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-                              oC = lC.replace(/[^0-9]/g, "");
-                            if (oC.length > 0 && !/\p{L}/u.test(lC)) return Math.min(oC.length, 4);
-                            const aC = null !== (DC = lC.match(nC)) && void 0 !== DC ? DC : [];
-                            if (0 === aC.length) {
-                              var PC, AC;
-                              const CC = null !== (PC = null === (AC = lC.match(/\p{L}/gu)) || void 0 === AC ? void 0 : AC.length) && void 0 !== PC ? PC : 0;
-                              return 0 === CC ? 0 : Math.min(Math.max(1, Math.round(CC / 2.5)), kC)
+                          function ks(ss) {
+                            var Qs;
+                            if (Ns.test(ss)) return 1;
+                            const fs = ss.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+                              Ts = fs.replace(/[^0-9]/g, "");
+                            if (Ts.length > 0 && !/\p{L}/u.test(fs)) return Math.min(Ts.length, 4);
+                            const ws = null !== (Qs = fs.match(Gs)) && void 0 !== Qs ? Qs : [];
+                            if (0 === ws.length) {
+                              var Ds, Ks;
+                              const ss = null !== (Ds = null === (Ks = fs.match(/\p{L}/gu)) || void 0 === Ks ? void 0 : Ks.length) && void 0 !== Ds ? Ds : 0;
+                              return 0 === ss ? 0 : Math.min(Math.max(1, Math.round(ss / 2.5)), Bs)
                             }
-                            const KC = lC.replace(/[^\p{L}]/gu, ""),
-                              LC = aC.length > 1 && "e" === aC.at(-1) && KC.endsWith("e") && !KC.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(CC.replace(/[^\p{L}]/gu, ""));
-                            return Math.min(aC.length - (LC ? 1 : 0), kC)
+                            const ls = fs.replace(/[^\p{L}]/gu, ""),
+                              Fs = ws.length > 1 && "e" === ws.at(-1) && ls.endsWith("e") && !ls.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ss.replace(/[^\p{L}]/gu, ""));
+                            return Math.min(ws.length - (Fs ? 1 : 0), Bs)
                           }
 
-                          function jC(CC) {
-                            return CC.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+                          function hs(ss) {
+                            return ss.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
                           }
 
-                          function SC(CC) {
-                            const DC = CC.replace(/[^\p{L}]/gu, "");
-                            return DC.length >= 2 && DC === DC.toUpperCase() && DC !== DC.toLowerCase()
+                          function Zs(ss) {
+                            const Qs = ss.replace(/[^\p{L}]/gu, "");
+                            return Qs.length >= 2 && Qs === Qs.toUpperCase() && Qs !== Qs.toLowerCase()
                           }
 
-                          function BC(CC, DC) {
-                            var lC;
-                            const kC = DC && (0, oC.h)(DC),
-                              QC = null !== (lC = null === kC || void 0 === kC ? void 0 : kC.syllableMs) && void 0 !== lC ? lC : oC.b,
-                              RC = function(CC) {
-                                const DC = [];
-                                for (const oC of (0, aC.fc)(CC))
-                                  if ("string" === typeof oC)
-                                    for (const CC of oC.split(/(\s+)/)) {
-                                      if ("" === CC) continue;
-                                      if (/^\s+$/.test(CC)) {
-                                        DC.push({
+                          function Ls(ss, Qs) {
+                            var fs;
+                            const Bs = Qs && (0, Ts.n)(Qs),
+                              Os = null !== (fs = null === Bs || void 0 === Bs ? void 0 : Bs.syllableMs) && void 0 !== fs ? fs : Ts.d,
+                              ns = function(ss) {
+                                const Qs = [];
+                                for (const Ts of (0, ws.sc)(ss))
+                                  if ("string" === typeof Ts)
+                                    for (const ss of Ts.split(/(\s+)/)) {
+                                      if ("" === ss) continue;
+                                      if (/^\s+$/.test(ss)) {
+                                        Qs.push({
                                           kind: "space",
-                                          text: CC
+                                          text: ss
                                         });
                                         continue
                                       }
-                                      if (!EC.test(CC)) {
-                                        DC.push({
+                                      if (!Ns.test(ss)) {
+                                        Qs.push({
                                           kind: "word",
-                                          text: CC,
+                                          text: ss,
                                           delayMs: 0
                                         });
                                         continue
                                       }
-                                      let oC = !0;
-                                      for (const aC of null !== (lC = CC.match(xC)) && void 0 !== lC ? lC : []) {
-                                        var lC;
-                                        const CC = DC.at(-1);
-                                        oC || "word" !== (null === CC || void 0 === CC ? void 0 : CC.kind) || EC.test(aC) || /[\p{L}\p{N}]/u.test(aC) ? (oC || DC.push({
+                                      let Ts = !0;
+                                      for (const ws of null !== (fs = ss.match(cs)) && void 0 !== fs ? fs : []) {
+                                        var fs;
+                                        const ss = Qs.at(-1);
+                                        Ts || "word" !== (null === ss || void 0 === ss ? void 0 : ss.kind) || Ns.test(ws) || /[\p{L}\p{N}]/u.test(ws) ? (Ts || Qs.push({
                                           kind: "space",
                                           text: "\u200b"
-                                        }), DC.push({
+                                        }), Qs.push({
                                           kind: "word",
-                                          text: aC,
+                                          text: ws,
                                           delayMs: 0
-                                        }), oC = !1) : CC.text += aC
+                                        }), Ts = !1) : ss.text += ws
                                       }
-                                    } else DC.push({
+                                    } else Qs.push({
                                       kind: "icon",
-                                      text: oC.icon,
+                                      text: Ts.icon,
                                       delayMs: 0
                                     });
-                                return DC
-                              }(CC),
-                              nC = [];
-                            let BC = [];
-                            for (const oC of RC) "space" !== oC.kind && (BC.push(oC), rC.test(oC.text) && (nC.push(BC), BC = []));
-                            nC.push(BC);
-                            const sC = [];
-                            let ZC = 0;
-                            for (const oC of nC) {
-                              var UC, TC;
-                              const CC = null !== (UC = null === (TC = oC.at(-1)) || void 0 === TC ? void 0 : TC.text) && void 0 !== UC ? UC : "",
-                                DC = yC.test(CC),
-                                lC = iC.test(CC),
-                                aC = oC.map((CC => "word" === CC.kind ? uC(CC.text) : 1)),
-                                RC = aC.findLastIndex((CC => CC > 0));
-                              for (const [yC, iC] of oC.entries()) {
-                                const CC = "word" === iC.kind,
-                                  oC = aC[yC];
-                                iC.delayMs = ZC;
-                                for (let aC = 0; kC && aC < oC; aC++) {
+                                return Qs
+                              }(ss),
+                              Gs = [];
+                            let Ls = [];
+                            for (const Ts of ns) "space" !== Ts.kind && (Ls.push(Ts), As.test(Ts.text) && (Gs.push(Ls), Ls = []));
+                            Gs.push(Ls);
+                            const ds = [];
+                            let ts = 0;
+                            for (const Ts of Gs) {
+                              var rs, us;
+                              const ss = null !== (rs = null === (us = Ts.at(-1)) || void 0 === us ? void 0 : us.text) && void 0 !== rs ? rs : "",
+                                Qs = Ms.test(ss),
+                                fs = ys.test(ss),
+                                ws = Ts.map((ss => "word" === ss.kind ? ks(ss.text) : 1)),
+                                ns = ws.findLastIndex((ss => ss > 0));
+                              for (const [Ms, ys] of Ts.entries()) {
+                                const ss = "word" === ys.kind,
+                                  Ts = ws[Ms];
+                                ys.delayMs = ts;
+                                for (let ws = 0; Bs && ws < Ts; ws++) {
                                   const {
-                                    intonation: PC
-                                  } = kC;
-                                  let AC = RC > 0 ? -PC.declineSemitones * (yC / RC) : 0;
-                                  AC += wC(`${jC(iC.text)}|${aC}`) * PC.variationSemitones;
-                                  const rC = Math.min(1, PC.variationSemitones);
-                                  let XC = kC.glideSemitones,
-                                    EC = 1;
-                                  lC && (AC += PC.exclaimLiftSemitones, EC *= KC), DC && yC === RC && (AC += PC.questionRiseSemitones * (oC > 1 ? .5 + .5 * aC / (oC - 1) : 1), aC === oC - 1 && (XC = Math.abs(XC) + PC.questionRiseSemitones / 2)), CC && SC(iC.text) && (AC += vC * rC, EC *= LC), oC > 1 && 0 === aC && (AC += cC * rC, EC *= bC), sC.push({
-                                    atMs: ZC + aC * QC,
-                                    semitones: AC,
-                                    glideSemitones: XC,
-                                    durationMs: aC < oC - 1 ? Math.min(kC.durationMs, QC * hC) : kC.durationMs,
-                                    level: EC
+                                    intonation: Ds
+                                  } = Bs;
+                                  let Ks = ns > 0 ? -Ds.declineSemitones * (Ms / ns) : 0;
+                                  Ks += Cs(`${hs(ys.text)}|${ws}`) * Ds.variationSemitones;
+                                  const As = Math.min(1, Ds.variationSemitones);
+                                  let es = Bs.glideSemitones,
+                                    Ns = 1;
+                                  fs && (Ks += Ds.exclaimLiftSemitones, Ns *= ls), Qs && Ms === ns && (Ks += Ds.questionRiseSemitones * (Ts > 1 ? .5 + .5 * ws / (Ts - 1) : 1), ws === Ts - 1 && (es = Math.abs(es) + Ds.questionRiseSemitones / 2)), ss && Zs(ys.text) && (Ks += vs * As, Ns *= Fs), Ts > 1 && 0 === ws && (Ks += Hs * As, Ns *= Us), ds.push({
+                                    atMs: ts + ws * Os,
+                                    semitones: Ks,
+                                    glideSemitones: es,
+                                    durationMs: ws < Ts - 1 ? Math.min(Bs.durationMs, Os * as) : Bs.durationMs,
+                                    level: Ns
                                   })
                                 }
-                                ZC += oC * QC + (rC.test(iC.text) ? AC : XC.test(iC.text) ? PC : 0)
+                                ts += Ts * Os + (As.test(ys.text) ? Ks : es.test(ys.text) ? Ds : 0)
                               }
                             }
                             return {
-                              pieces: RC.map((CC => "space" === CC.kind ? CC : "icon" === CC.kind ? {
+                              pieces: ns.map((ss => "space" === ss.kind ? ss : "icon" === ss.kind ? {
                                 kind: "icon",
-                                icon: CC.text,
-                                delayMs: CC.delayMs
+                                icon: ss.text,
+                                delayMs: ss.delayMs
                               } : {
                                 kind: "word",
-                                text: CC.text,
-                                delayMs: CC.delayMs
+                                text: ss.text,
+                                delayMs: ss.delayMs
                               })),
-                              blips: sC
+                              blips: ds
                             }
                           }
-                          var sC = lC(1312),
-                            ZC = lC(1386),
-                            UC = lC(2220);
+                          var ds = fs(1260),
+                            ts = fs(1326),
+                            rs = fs(2153);
 
-                          function TC(CC) {
-                            if ("string" === typeof CC) return CC;
-                            const DC = ZC.e.get().getCurrentLanguageCode();
-                            return (0, sC.t)(DC, CC.translationKey, (0, sC.s)(CC.params, UC.e.shown))
+                          function us(ss) {
+                            if ("string" === typeof ss) return ss;
+                            const Qs = ts.e.get().getCurrentLanguageCode();
+                            return (0, ds.v)(Qs, ss.translationKey, (0, ds.u)(ss.params, rs.d.shown))
                           }
 
-                          function dC(CC) {
-                            const DC = void 0 === CC.voice ? null : (0, oC.l)(CC.voice),
-                              lC = DC && (0, oC.h)(DC);
+                          function Is(ss) {
+                            const Qs = void 0 === ss.voice ? null : (0, Ts.r)(ss.voice),
+                              fs = Qs && (0, Ts.n)(Qs);
                             return {
-                              plan: BC(TC(CC.line), lC),
-                              synth: lC
+                              plan: Ls(us(ss.line), fs),
+                              synth: fs
                             }
                           }
 
-                          function MC(CC) {
-                            const DC = [];
-                            let lC = [];
-                            for (const [aC, PC] of CC.entries()) {
-                              var oC;
-                              "space" === PC.kind && (" " !== PC.text || "icon" !== (null === (oC = CC[aC + 1]) || void 0 === oC ? void 0 : oC.kind)) ? (lC.length > 0 && DC.push(lC), DC.push([PC]), lC = []) : lC.push(PC)
+                          function ps(ss) {
+                            const Qs = [];
+                            let fs = [];
+                            for (const [ws, Ds] of ss.entries()) {
+                              var Ts;
+                              "space" === Ds.kind && (" " !== Ds.text || "icon" !== (null === (Ts = ss[ws + 1]) || void 0 === Ts ? void 0 : Ts.kind)) ? (fs.length > 0 && Qs.push(fs), Qs.push([Ds]), fs = []) : fs.push(Ds)
                             }
-                            return lC.length > 0 && DC.push(lC), DC
+                            return fs.length > 0 && Qs.push(fs), Qs
                           }
-                        }, 5982: (CC, DC, lC) => {
-                          lC.d(DC, {
-                            c: () => bC,
-                            d: () => cC
+                        }, 5980: (ss, Qs, fs) => {
+                          fs.d(Qs, {
+                            c: () => Us,
+                            d: () => Hs
                           });
-                          var oC = lC(5990),
-                            aC = lC(22);
-                          const PC = .25,
-                            AC = .85,
-                            KC = .02,
-                            LC = .01;
+                          var Ts = fs(5988),
+                            ws = fs(20);
+                          const Ds = .25,
+                            Ks = .85,
+                            ls = .02,
+                            Fs = .01;
 
-                          function vC(CC, DC, lC, oC, aC, PC, KC) {
+                          function vs(ss, Qs, fs, Ts, ws, Ds, ls) {
                             const {
-                              waveform: LC,
-                              pitchHz: vC,
-                              attackMs: bC,
-                              releaseMs: cC,
-                              lowpassHz: hC
-                            } = lC, kC = aC + oC.durationMs / 1e3, QC = vC * 2 ** (oC.semitones / 12), rC = CC.createOscillator();
-                            rC.type = LC, rC.frequency.setValueAtTime(QC, aC), rC.frequency.exponentialRampToValueAtTime(QC * 2 ** (oC.glideSemitones / 12), kC);
-                            const yC = aC + Math.min(bC, oC.durationMs) / 1e3,
-                              iC = CC.createGain();
-                            iC.gain.setValueAtTime(0, aC), iC.gain.linearRampToValueAtTime(PC, yC), iC.gain.linearRampToValueAtTime(PC * AC, Math.max(yC, kC - cC / 1e3)), iC.gain.linearRampToValueAtTime(0, kC);
-                            const XC = [rC];
-                            if (null !== hC) {
-                              const DC = CC.createBiquadFilter();
-                              DC.type = "lowpass", DC.frequency.value = hC, XC.push(DC)
+                              waveform: Fs,
+                              pitchHz: vs,
+                              attackMs: Us,
+                              releaseMs: Hs,
+                              lowpassHz: as
+                            } = fs, Bs = ws + Ts.durationMs / 1e3, Os = vs * 2 ** (Ts.semitones / 12), As = ss.createOscillator();
+                            As.type = Fs, As.frequency.setValueAtTime(Os, ws), As.frequency.exponentialRampToValueAtTime(Os * 2 ** (Ts.glideSemitones / 12), Bs);
+                            const Ms = ws + Math.min(Us, Ts.durationMs) / 1e3,
+                              ys = ss.createGain();
+                            ys.gain.setValueAtTime(0, ws), ys.gain.linearRampToValueAtTime(Ds, Ms), ys.gain.linearRampToValueAtTime(Ds * Ks, Math.max(Ms, Bs - Hs / 1e3)), ys.gain.linearRampToValueAtTime(0, Bs);
+                            const es = [As];
+                            if (null !== as) {
+                              const Qs = ss.createBiquadFilter();
+                              Qs.type = "lowpass", Qs.frequency.value = as, es.push(Qs)
                             }
-                            XC.push(iC, DC);
-                            for (let AC = 1; AC < XC.length; AC++) XC[AC - 1].connect(XC[AC]);
-                            return rC.onended = () => {
-                              for (const CC of XC.slice(0, -1)) CC.disconnect();
-                              KC()
-                            }, rC.start(aC), rC.stop(kC), rC
+                            es.push(ys, Qs);
+                            for (let Ks = 1; Ks < es.length; Ks++) es[Ks - 1].connect(es[Ks]);
+                            return As.onended = () => {
+                              for (const ss of es.slice(0, -1)) ss.disconnect();
+                              ls()
+                            }, As.start(ws), As.stop(Bs), As
                           }
 
-                          function bC(CC, DC, lC, oC, aC, AC) {
-                            if (0 === oC.length) return AC(), () => {};
-                            const bC = PC * lC.volume * aC,
-                              cC = CC.createGain();
-                            cC.connect(DC);
-                            const hC = CC.currentTime + KC,
-                              kC = new Set;
-                            for (const PC of oC) {
-                              const DC = vC(CC, cC, lC, PC, hC + PC.atMs / 1e3, bC * PC.level, (() => {
-                                kC.delete(DC), 0 === kC.size && (cC.disconnect(), AC())
+                          function Us(ss, Qs, fs, Ts, ws, Ks) {
+                            if (0 === Ts.length) return Ks(), () => {};
+                            const Us = Ds * fs.volume * ws,
+                              Hs = ss.createGain();
+                            Hs.connect(Qs);
+                            const as = ss.currentTime + ls,
+                              Bs = new Set;
+                            for (const Ds of Ts) {
+                              const Qs = vs(ss, Hs, fs, Ds, as + Ds.atMs / 1e3, Us * Ds.level, (() => {
+                                Bs.delete(Qs), 0 === Bs.size && (Hs.disconnect(), Ks())
                               }));
-                              kC.add(DC)
+                              Bs.add(Qs)
                             }
                             return () => {
-                              const DC = CC.currentTime;
-                              cC.gain.setTargetAtTime(0, DC, LC);
-                              for (const CC of kC) try {
-                                CC.stop(DC + 5 * LC)
+                              const Qs = ss.currentTime;
+                              Hs.gain.setTargetAtTime(0, Qs, Fs);
+                              for (const ss of Bs) try {
+                                ss.stop(Qs + 5 * Fs)
                               } catch {}
                             }
                           }
 
-                          function cC(CC, DC) {
-                            var lC;
-                            const PC = oC.Howler.ctx,
-                              AC = oC.Howler.masterGain;
-                            if (!PC || !AC || !aC.e.get("soundOnFromAd")) return () => {};
-                            const KC = oC.Howler;
-                            return null === (lC = KC._autoResume) || void 0 === lC || lC.call(KC), bC(PC, AC, CC, DC, aC.e.get("soundVolume"), (() => {
-                              var CC;
-                              null === (CC = KC._autoSuspend) || void 0 === CC || CC.call(KC)
+                          function Hs(ss, Qs) {
+                            var fs;
+                            const Ds = Ts.Howler.ctx,
+                              Ks = Ts.Howler.masterGain;
+                            if (!Ds || !Ks || !ws.d.get("soundOnFromAd")) return () => {};
+                            const ls = Ts.Howler;
+                            return null === (fs = ls._autoResume) || void 0 === fs || fs.call(ls), Us(Ds, Ks, ss, Qs, ws.d.get("soundVolume"), (() => {
+                              var ss;
+                              null === (ss = ls._autoSuspend) || void 0 === ss || ss.call(ls)
                             }))
                           }
-                        }, 5962: (CC, DC, lC) => {
-                          lC.d(DC, {
-                            d: () => KC,
-                            f: () => aC,
-                            h: () => LC,
-                            l: () => AC,
-                            o: () => PC
+                        }, 5956: (ss, Qs, fs) => {
+                          fs.d(Qs, {
+                            b: () => ls,
+                            e: () => ws,
+                            h: () => Fs,
+                            k: () => Ks,
+                            l: () => Ds
                           });
-                          var oC = lC(5956);
-                          const aC = {
+                          var Ts = fs(5954);
+                          const ws = {
                               name: "ChatGPT",
                               url: "https://chatgpt.com/?hints=search&q="
                             },
-                            PC = {
+                            Ds = {
                               name: "Claude",
                               url: "https://claude.ai/new?q="
                             },
-                            AC = `${oC.j} lists every page of the Bloxd Code API docs.`;
+                            Ks = `${Ts.k} lists every page of the Bloxd Code API docs.`;
 
-                          function KC(CC, DC) {
-                            return `${CC.url}${encodeURIComponent(DC.toWellFormed())}`
+                          function ls(ss, Qs) {
+                            return `${ss.url}${encodeURIComponent(Qs.toWellFormed())}`
                           }
 
-                          function LC(CC) {
-                            const DC = KC(aC, CC);
-                            return DC.length <= 3e4 ? {
-                              url: DC,
+                          function Fs(ss) {
+                            const Qs = ls(ws, ss);
+                            return Qs.length <= 3e4 ? {
+                              url: Qs,
                               sendsPrompt: !0
                             } : {
-                              url: new URL(aC.url).origin,
+                              url: new URL(ws.url).origin,
                               sendsPrompt: !1
                             }
                           }
-                        }, 5990: (CC, DC, lC) => {
-                          lC.r(DC), lC.d(DC, {
-                            Howl: () => aC.Howl,
-                            Howler: () => aC.Howler,
-                            musicOutput: () => yC,
-                            readyAudioContext: () => iC
+                        }, 5988: (ss, Qs, fs) => {
+                          fs.r(Qs), fs.d(Qs, {
+                            Howl: () => ws.Howl,
+                            Howler: () => ws.Howler,
+                            musicOutput: () => Ms,
+                            readyAudioContext: () => ys
                           });
-                          var oC, aC = lC(5998),
-                            PC = lC(4928),
-                            AC = lC(5717);
-                          const KC = aC.Howler;
+                          var Ts, ws = fs(5996),
+                            Ds = fs(4924),
+                            Ks = fs(5735);
+                          const ls = ws.Howler;
 
-                          function LC() {
-                            var CC, DC;
-                            if (KC.ctx || !KC.usingWebAudio || "undefined" === typeof AudioContext || !(0, AC.f)()) return;
-                            const lC = navigator.audioSession;
-                            let oC;
-                            "auto" === (null === lC || void 0 === lC ? void 0 : lC.type) && (lC.type = "ambient");
+                          function Fs() {
+                            var ss, Qs;
+                            if (ls.ctx || !ls.usingWebAudio || "undefined" === typeof AudioContext || !(0, Ks.i)()) return;
+                            const fs = navigator.audioSession;
+                            let Ts;
+                            "auto" === (null === fs || void 0 === fs ? void 0 : fs.type) && (fs.type = "ambient");
                             try {
-                              oC = new AudioContext({
+                              Ts = new AudioContext({
                                 sampleRate: 44100
                               })
                             } catch {
                               return
                             }
-                            const aC = oC.createGain();
-                            aC.gain.setValueAtTime(KC._muted ? 0 : null !== (CC = KC._volume) && void 0 !== CC ? CC : 1, oC.currentTime), aC.connect(oC.destination), KC.ctx = oC, KC.masterGain = aC, null === (DC = KC._setup) || void 0 === DC || DC.call(KC)
+                            const ws = Ts.createGain();
+                            ws.gain.setValueAtTime(ls._muted ? 0 : null !== (ss = ls._volume) && void 0 !== ss ? ss : 1, Ts.currentTime), ws.connect(Ts.destination), ls.ctx = Ts, ls.masterGain = ws, null === (Qs = ls._setup) || void 0 === Qs || Qs.call(ls)
                           }
-                          KC._mobileUnloaded = !0;
-                          const vC = KC.volume.bind(aC.Howler);
-                          KC.volume = function() {
-                            return LC(), vC(...arguments)
+                          ls._mobileUnloaded = !0;
+                          const vs = ls.volume.bind(ws.Howler);
+                          ls.volume = function() {
+                            return Fs(), vs(...arguments)
                           };
-                          const bC = KC.mute.bind(aC.Howler);
-                          KC.mute = CC => (LC(), bC(CC));
-                          const cC = aC.Howl.prototype,
-                            hC = cC.init;
+                          const Us = ls.mute.bind(ws.Howler);
+                          ls.mute = ss => (Fs(), Us(ss));
+                          const Hs = ws.Howl.prototype,
+                            as = Hs.init;
 
-                          function kC() {
-                            for (; KC._html5AudioPool.length < KC.html5PoolSize;) {
-                              const CC = new Audio;
-                              CC._unlocked = !0, KC._releaseHtml5Audio(CC)
+                          function Bs() {
+                            for (; ls._html5AudioPool.length < ls.html5PoolSize;) {
+                              const ss = new Audio;
+                              ss._unlocked = !0, ls._releaseHtml5Audio(ss)
                             }
-                            for (const DC of KC._howls)
-                              if (!DC._webAudio)
-                                for (const lC of DC._getSoundIds()) {
-                                  var CC;
-                                  const oC = null === (CC = DC._soundById(lC)) || void 0 === CC ? void 0 : CC._node;
-                                  oC && !oC._unlocked && (oC._unlocked = !0, oC.load())
+                            for (const Qs of ls._howls)
+                              if (!Qs._webAudio)
+                                for (const fs of Qs._getSoundIds()) {
+                                  var ss;
+                                  const Ts = null === (ss = Qs._soundById(fs)) || void 0 === ss ? void 0 : ss._node;
+                                  Ts && !Ts._unlocked && (Ts._unlocked = !0, Ts.load())
                                 }
                           }
-                          cC.init = function(CC) {
-                            return LC(), hC.call(this, CC)
-                          }, (0, AC.f)() && (KC._unlockAudio = () => {
-                            const CC = KC.ctx;
-                            if (KC._audioUnlocked || !CC) return;
-                            KC.autoUnlock = !1;
-                            const DC = CC.createBuffer(1, 1, 22050);
-                            KC._scratchBuffer = DC;
-                            const lC = new AbortController;
-                            let oC = "afterPaint";
-                            const aC = () => {
-                                var oC;
-                                if (KC._audioUnlocked) return;
-                                null === (oC = KC._autoResume) || void 0 === oC || oC.call(KC);
-                                const aC = CC.createBufferSource();
-                                aC.buffer = DC, aC.connect(CC.destination), aC.start(0), CC.resume().catch((() => {})), aC.onended = () => {
-                                  aC.disconnect(0), KC._audioUnlocked = !0, lC.abort();
-                                  for (const CC of KC._howls) CC._emit("unlock")
+                          Hs.init = function(ss) {
+                            return Fs(), as.call(this, ss)
+                          }, (0, Ks.i)() && (ls._unlockAudio = () => {
+                            const ss = ls.ctx;
+                            if (ls._audioUnlocked || !ss) return;
+                            ls.autoUnlock = !1;
+                            const Qs = ss.createBuffer(1, 1, 22050);
+                            ls._scratchBuffer = Qs;
+                            const fs = new AbortController;
+                            let Ts = "afterPaint";
+                            const ws = () => {
+                                var Ts;
+                                if (ls._audioUnlocked) return;
+                                null === (Ts = ls._autoResume) || void 0 === Ts || Ts.call(ls);
+                                const ws = ss.createBufferSource();
+                                ws.buffer = Qs, ws.connect(ss.destination), ws.start(0), ss.resume().catch((() => {})), ws.onended = () => {
+                                  ws.disconnect(0), ls._audioUnlocked = !0, fs.abort();
+                                  for (const ss of ls._howls) ss._emit("unlock")
                                 }
                               },
-                              LC = () => {
-                                kC(), aC()
+                              Fs = () => {
+                                Bs(), ws()
                               },
-                              vC = DC => {
-                                if (kC(), "inTap" === oC) {
-                                  if ("running" === CC.state) return;
-                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), aC()
-                                } else "afterPaint" === oC && (oC = "queued", (0, PC.e)(DC.timeStamp, (() => {
-                                  oC = "inTap", aC()
+                              vs = Qs => {
+                                if (Bs(), "inTap" === Ts) {
+                                  if ("running" === ss.state) return;
+                                  console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), ws()
+                                } else "afterPaint" === Ts && (Ts = "queued", (0, Ds.e)(Qs.timeStamp, (() => {
+                                  Ts = "inTap", ws()
                                 })))
                               };
-                            for (const PC of ["touchstart", "touchend"]) document.addEventListener(PC, LC, {
+                            for (const Ds of ["touchstart", "touchend"]) document.addEventListener(Ds, Fs, {
                               capture: !0,
-                              signal: lC.signal
+                              signal: fs.signal
                             });
-                            for (const PC of AC.b) document.addEventListener(PC, vC, {
+                            for (const Ds of Ks.e) document.addEventListener(Ds, vs, {
                               capture: !0,
-                              signal: lC.signal
+                              signal: fs.signal
                             })
                           });
-                          let QC = 0;
-                          const rC = null === (oC = KC._autoSuspend) || void 0 === oC ? void 0 : oC.bind(aC.Howler);
+                          let Os = 0;
+                          const As = null === (Ts = ls._autoSuspend) || void 0 === Ts ? void 0 : Ts.bind(ws.Howler);
 
-                          function yC() {
-                            iC();
+                          function Ms() {
+                            ys();
                             const {
-                              ctx: CC,
-                              masterGain: DC
-                            } = KC;
-                            return CC && DC ? {
-                              ctx: CC,
-                              destination: DC,
-                              holdAwake: CC => {
-                                var DC, lC;
-                                (QC += CC ? 1 : -1, CC) ? null === (DC = KC._autoResume) || void 0 === DC || DC.call(KC): null === (lC = KC._autoSuspend) || void 0 === lC || lC.call(KC)
+                              ctx: ss,
+                              masterGain: Qs
+                            } = ls;
+                            return ss && Qs ? {
+                              ctx: ss,
+                              destination: Qs,
+                              holdAwake: ss => {
+                                var Qs, fs;
+                                (Os += ss ? 1 : -1, ss) ? null === (Qs = ls._autoResume) || void 0 === Qs || Qs.call(ls): null === (fs = ls._autoSuspend) || void 0 === fs || fs.call(ls)
                               },
                               wake: () => {
-                                var DC;
-                                "running" !== CC.state && (null === (DC = KC._autoResume) || void 0 === DC || DC.call(KC), CC.resume().catch((() => {})))
+                                var Qs;
+                                "running" !== ss.state && (null === (Qs = ls._autoResume) || void 0 === Qs || Qs.call(ls), ss.resume().catch((() => {})))
                               }
                             } : null
                           }
 
-                          function iC() {
-                            var CC;
-                            (KC.volume(), KC.ctx && KC.autoUnlock) && (null === (CC = KC._unlockAudio) || void 0 === CC || CC.call(KC))
+                          function ys() {
+                            var ss;
+                            (ls.volume(), ls.ctx && ls.autoUnlock) && (null === (ss = ls._unlockAudio) || void 0 === ss || ss.call(ls))
                           }
-                          rC && (KC._autoSuspend = () => QC > 0 ? aC.Howler : rC())
-                        }, 6006: (CC, DC, lC) => {
-                          function oC(CC) {
+                          As && (ls._autoSuspend = () => Os > 0 ? ws.Howler : As())
+                        }, 6004: (ss, Qs, fs) => {
+                          function Ts(ss) {
                             return {
-                              notAfter: CC
+                              notAfter: ss
                             }
                           }
-                          lC.d(DC, {
-                            B: () => cC,
-                            b: () => LC,
-                            e: () => vC,
-                            i: () => KC,
-                            l: () => oC,
-                            o: () => aC,
-                            r: () => PC,
-                            v: () => AC,
-                            y: () => bC
+                          fs.d(Qs, {
+                            e: () => Fs,
+                            f: () => vs,
+                            h: () => ls,
+                            l: () => Ts,
+                            n: () => ws,
+                            q: () => Ds,
+                            s: () => Ks,
+                            t: () => Us,
+                            v: () => Hs
                           });
-                          const aC = oC("\\w$."),
-                            PC = oC("\\w.,");
+                          const ws = Ts("\\w$."),
+                            Ds = Ts("\\w.,");
 
-                          function AC(CC) {
-                            return DC => LC(DC, CC)
+                          function Ks(ss) {
+                            return Qs => Fs(Qs, ss)
                           }
 
-                          function KC(CC) {
-                            return DC => !CC.test(DC.input.slice(0, DC.index))
+                          function ls(ss) {
+                            return Qs => !ss.test(Qs.input.slice(0, Qs.index))
                           }
 
-                          function LC(CC, DC) {
-                            return CC.index > 0 && new RegExp(`[${DC}]`).test(CC.input[CC.index - 1])
+                          function Fs(ss, Qs) {
+                            return ss.index > 0 && new RegExp(`[${Qs}]`).test(ss.input[ss.index - 1])
                           }
 
-                          function vC(CC, DC, lC) {
-                            return function(CC) {
-                              return void 0 !== CC && "function" !== typeof CC
-                            }(lC) ? function(CC, DC, lC) {
-                              const oC = DC.flags.replace(/[gy]/g, ""),
-                                aC = new RegExp(`[^${lC}](?:${DC.source})`, `${oC}g`),
-                                PC = [],
-                                AC = lC => {
-                                  const oC = lC.index + lC[0].length;
-                                  return ("" === lC[0] ? hC(CC, DC, oC) : oC) - 1
+                          function vs(ss, Qs, fs) {
+                            return function(ss) {
+                              return void 0 !== ss && "function" !== typeof ss
+                            }(fs) ? function(ss, Qs, fs) {
+                              const Ts = Qs.flags.replace(/[gy]/g, ""),
+                                ws = new RegExp(`[^${fs}](?:${Qs.source})`, `${Ts}g`),
+                                Ds = [],
+                                Ks = fs => {
+                                  const Ts = fs.index + fs[0].length;
+                                  return ("" === fs[0] ? as(ss, Qs, Ts) : Ts) - 1
                                 },
-                                KC = new RegExp(`(?:${DC.source})`, `${oC}y`).exec(CC);
-                              if (KC) {
-                                if (PC.push(KC), !DC.global) return PC;
-                                aC.lastIndex = AC(KC)
+                                ls = new RegExp(`(?:${Qs.source})`, `${Ts}y`).exec(ss);
+                              if (ls) {
+                                if (Ds.push(ls), !Qs.global) return Ds;
+                                ws.lastIndex = Ks(ls)
                               }
-                              for (let LC = aC.exec(CC); LC; LC = aC.exec(CC)) {
-                                const lC = hC(CC, DC, LC.index) - LC.index;
-                                if (LC[0] = LC[0].slice(lC), LC.index += lC, PC.push(LC), !DC.global) break;
-                                aC.lastIndex = AC(LC)
+                              for (let Fs = ws.exec(ss); Fs; Fs = ws.exec(ss)) {
+                                const fs = as(ss, Qs, Fs.index) - Fs.index;
+                                if (Fs[0] = Fs[0].slice(fs), Fs.index += fs, Ds.push(Fs), !Qs.global) break;
+                                ws.lastIndex = Ks(Fs)
                               }
-                              return PC
-                            }(CC, DC, lC.notAfter) : function(CC, DC, lC) {
-                              const oC = new RegExp(DC.source, `${DC.flags.replace(/[gy]/g,"")}g`),
-                                aC = [];
-                              for (let PC = oC.exec(CC); PC; PC = oC.exec(CC))
-                                if (!lC || lC(PC)) {
-                                  if (aC.push(PC), !DC.global) break;
-                                  "" === PC[0] && (oC.lastIndex = hC(CC, DC, oC.lastIndex))
-                                } else oC.lastIndex = hC(CC, DC, PC.index);
-                              return aC
-                            }(CC, DC, lC)
+                              return Ds
+                            }(ss, Qs, fs.notAfter) : function(ss, Qs, fs) {
+                              const Ts = new RegExp(Qs.source, `${Qs.flags.replace(/[gy]/g,"")}g`),
+                                ws = [];
+                              for (let Ds = Ts.exec(ss); Ds; Ds = Ts.exec(ss))
+                                if (!fs || fs(Ds)) {
+                                  if (ws.push(Ds), !Qs.global) break;
+                                  "" === Ds[0] && (Ts.lastIndex = as(ss, Qs, Ts.lastIndex))
+                                } else Ts.lastIndex = as(ss, Qs, Ds.index);
+                              return ws
+                            }(ss, Qs, fs)
                           }
 
-                          function bC(CC, DC, lC, oC) {
-                            let aC = "",
-                              PC = 0;
-                            for (const AC of vC(CC, DC, lC)) aC += CC.slice(PC, AC.index) + oC(AC), PC = AC.index + AC[0].length;
-                            return aC + CC.slice(PC)
+                          function Us(ss, Qs, fs, Ts) {
+                            let ws = "",
+                              Ds = 0;
+                            for (const Ks of vs(ss, Qs, fs)) ws += ss.slice(Ds, Ks.index) + Ts(Ks), Ds = Ks.index + Ks[0].length;
+                            return ws + ss.slice(Ds)
                           }
 
-                          function cC(CC, DC, lC) {
-                            const oC = [];
-                            let aC = 0;
-                            for (const PC of vC(CC, DC, lC)) oC.push(CC.slice(aC, PC.index)), aC = PC.index + PC[0].length;
-                            return [...oC, CC.slice(aC)]
+                          function Hs(ss, Qs, fs) {
+                            const Ts = [];
+                            let ws = 0;
+                            for (const Ds of vs(ss, Qs, fs)) Ts.push(ss.slice(ws, Ds.index)), ws = Ds.index + Ds[0].length;
+                            return [...Ts, ss.slice(ws)]
                           }
 
-                          function hC(CC, DC, lC) {
-                            var oC;
-                            return lC + (DC.unicode && (null !== (oC = CC.codePointAt(lC)) && void 0 !== oC ? oC : 0) > 65535 ? 2 : 1)
+                          function as(ss, Qs, fs) {
+                            var Ts;
+                            return fs + (Qs.unicode && (null !== (Ts = ss.codePointAt(fs)) && void 0 !== Ts ? Ts : 0) > 65535 ? 2 : 1)
                           }
-                        }, 5956: (CC, DC, lC) => {
-                          lC.d(DC, {
-                            A: () => kC,
-                            c: () => aC,
-                            f: () => LC,
-                            g: () => PC,
-                            j: () => AC,
-                            n: () => KC,
-                            q: () => yC,
-                            s: () => bC,
-                            w: () => cC,
-                            z: () => rC
+                        }, 5954: (ss, Qs, fs) => {
+                          fs.d(Qs, {
+                            D: () => Bs,
+                            d: () => ws,
+                            f: () => Fs,
+                            i: () => Ds,
+                            k: () => Ks,
+                            o: () => ls,
+                            r: () => Ms,
+                            t: () => Us,
+                            v: () => Hs,
+                            z: () => As
                           });
-                          var oC = lC(1844);
-                          const aC = 24e3,
-                            PC = "/docs/llms.txt",
-                            AC = `${oC.d}${PC}`,
-                            KC = "/llms.txt",
-                            LC = "/docs/llms-full.txt";
+                          var Ts = fs(1754);
+                          const ws = 24e3,
+                            Ds = "/docs/llms.txt",
+                            Ks = `${Ts.d}${Ds}`,
+                            ls = "/llms.txt",
+                            Fs = "/docs/llms-full.txt";
 
-                          function vC(CC) {
-                            return CC || "index"
+                          function vs(ss) {
+                            return ss || "index"
                           }
 
-                          function bC(CC) {
-                            return `/docs/${vC(CC)}.md`
+                          function Us(ss) {
+                            return `/docs/${vs(ss)}.md`
                           }
 
-                          function cC(CC, DC) {
-                            return `/docs/${vC(CC)}/${DC+1}.md`
+                          function Hs(ss, Qs) {
+                            return `/docs/${vs(ss)}/${Qs+1}.md`
                           }
-                          const hC = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
+                          const as = /^\/docs\/([a-z0-9-]+)(?:\/(\d+))?\.md$/;
 
-                          function kC(CC) {
-                            const DC = hC.exec(CC);
-                            return null === DC ? null : {
-                              name: DC[1],
-                              part: void 0 === DC[2] ? null : Number(DC[2])
+                          function Bs(ss) {
+                            const Qs = as.exec(ss);
+                            return null === Qs ? null : {
+                              name: Qs[1],
+                              part: void 0 === Qs[2] ? null : Number(Qs[2])
                             }
                           }
-                          const QC = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
+                          const Os = /^(?:\/studio)?\/docs(?:\/([a-z0-9-]+)(?:\/(\d+))?)?\/?$/;
 
-                          function rC(CC) {
-                            const DC = QC.exec(CC);
-                            if (null === DC) return null;
-                            const [, lC = "", oC] = DC;
-                            return void 0 === oC ? bC(lC) : cC(lC, Number(oC) - 1)
+                          function As(ss) {
+                            const Qs = Os.exec(ss);
+                            if (null === Qs) return null;
+                            const [, fs = "", Ts] = Qs;
+                            return void 0 === Ts ? Us(fs) : Hs(fs, Number(Ts) - 1)
                           }
 
-                          function yC(CC) {
-                            return `/docsHtml/${vC(CC)}.html`
+                          function Ms(ss) {
+                            return `/docsHtml/${vs(ss)}.html`
                           }
-                        }, 5977: (CC, DC, lC) => {
-                          lC.d(DC, {
-                            b: () => aC,
-                            d: () => oC,
-                            g: () => PC,
-                            h: () => LC,
-                            l: () => AC
+                        }, 5971: (ss, Qs, fs) => {
+                          fs.d(Qs, {
+                            d: () => ws,
+                            f: () => Ts,
+                            j: () => Ds,
+                            n: () => Fs,
+                            r: () => Ks
                           });
-                          const oC = ["sine", "triangle", "square", "sawtooth"],
-                            aC = 55,
-                            PC = {
+                          const Ts = ["sine", "triangle", "square", "sawtooth"],
+                            ws = 55,
+                            Ds = {
                               soft: {
                                 waveform: "sine",
                                 pitchHz: 300,
@@ -7288,38 +7288,38 @@ export const modules = {
                               }
                             };
 
-                          function AC(CC) {
-                            return "string" !== typeof CC ? CC : Object.hasOwn(PC, CC) ? PC[CC] : null
+                          function Ks(ss) {
+                            return "string" !== typeof ss ? ss : Object.hasOwn(Ds, ss) ? Ds[ss] : null
                           }
 
-                          function KC(CC, DC, lC) {
-                            return Math.min(lC, Math.max(DC, CC))
+                          function ls(ss, Qs, fs) {
+                            return Math.min(fs, Math.max(Qs, ss))
                           }
 
-                          function LC(CC) {
-                            const DC = KC(CC.durationMs, 10, 500),
-                              lC = KC(CC.attackMs, 0, DC),
+                          function Fs(ss) {
+                            const Qs = ls(ss.durationMs, 10, 500),
+                              fs = ls(ss.attackMs, 0, Qs),
                               {
-                                intonation: aC
-                              } = CC;
+                                intonation: ws
+                              } = ss;
                             return {
-                              waveform: oC.includes(CC.waveform) ? CC.waveform : "sine",
-                              pitchHz: KC(CC.pitchHz, 20, 4e3),
-                              glideSemitones: KC(CC.glideSemitones, -24, 24),
-                              durationMs: DC,
-                              attackMs: lC,
-                              releaseMs: KC(CC.releaseMs, 0, DC - lC),
-                              lowpassHz: null === CC.lowpassHz ? null : KC(CC.lowpassHz, 20, 2e4),
-                              volume: KC(CC.volume, 0, 2),
+                              waveform: Ts.includes(ss.waveform) ? ss.waveform : "sine",
+                              pitchHz: ls(ss.pitchHz, 20, 4e3),
+                              glideSemitones: ls(ss.glideSemitones, -24, 24),
+                              durationMs: Qs,
+                              attackMs: fs,
+                              releaseMs: ls(ss.releaseMs, 0, Qs - fs),
+                              lowpassHz: null === ss.lowpassHz ? null : ls(ss.lowpassHz, 20, 2e4),
+                              volume: ls(ss.volume, 0, 2),
                               intonation: {
-                                variationSemitones: KC(aC.variationSemitones, 0, 6),
-                                declineSemitones: KC(aC.declineSemitones, 0, 12),
-                                questionRiseSemitones: KC(aC.questionRiseSemitones, 0, 12),
-                                exclaimLiftSemitones: KC(aC.exclaimLiftSemitones, 0, 12)
+                                variationSemitones: ls(ws.variationSemitones, 0, 6),
+                                declineSemitones: ls(ws.declineSemitones, 0, 12),
+                                questionRiseSemitones: ls(ws.questionRiseSemitones, 0, 12),
+                                exclaimLiftSemitones: ls(ws.exclaimLiftSemitones, 0, 12)
                               },
-                              syllableMs: KC(CC.syllableMs, 25, 200)
+                              syllableMs: ls(ss.syllableMs, 25, 200)
                             }
                           }
                         }
                       }; Object.freeze(modules);
-                      for (const CC in modules) Object.freeze(modules[CC]);
+                      for (const ss in modules) Object.freeze(modules[ss]);

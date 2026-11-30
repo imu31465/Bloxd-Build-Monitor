@@ -1,17 +1,17 @@
 export const id = 680;
 export const ids = [680];
 export const modules = {
-  65143: (CC, DC, lC) => {
-    lC.d(DC, {
-      allocateF64Mat4: () => aC
+  65232: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      allocateF64Mat4: () => ws
     });
-    var oC = lC(54585);
+    var Ts = fs(54566);
 
-    function aC() {
-      return new oC.c(16)
+    function ws() {
+      return new Ts.h(16)
     }
-    aC["@@MAT4_STORAGE_F64@@"] = !0
+    ws["@@MAT4_STORAGE_F64@@"] = !0
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

@@ -1,166 +1,166 @@
 export const id = 237;
 export const ids = [237];
 export const modules = {
-  35992: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      packDisplayName: () => rC,
-      packModelMessage: () => yC,
-      packModelSummary: () => XC,
-      refusedPackModels: () => iC
+  35880: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      packDisplayName: () => As,
+      packModelMessage: () => Ms,
+      packModelSummary: () => es,
+      refusedPackModels: () => ys
     });
-    var oC = lC(35997),
-      aC = lC(36004);
-    const PC = "DRACO",
-      AC = 0,
-      KC = 1,
-      LC = 0,
-      vC = 1,
-      bC = 32768;
+    var Ts = fs(35886),
+      ws = fs(35892);
+    const Ds = "DRACO",
+      Ks = 0,
+      ls = 1,
+      Fs = 0,
+      vs = 1,
+      Us = 32768;
 
-    function cC(CC) {
-      const DC = new DataView(CC.buffer, CC.byteOffset, CC.byteLength);
-      let lC = 0;
-      const oC = () => {
-          if (lC >= CC.byteLength) throw new RangeError("past the stream");
-          return CC[lC++]
+    function Hs(ss) {
+      const Qs = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+      let fs = 0;
+      const Ts = () => {
+          if (fs >= ss.byteLength) throw new RangeError("past the stream");
+          return ss[fs++]
         },
-        aC = () => {
-          if (lC + 4 > CC.byteLength) throw new RangeError("past the stream");
-          const oC = DC.getUint32(lC, !0);
-          return lC += 4, oC
+        ws = () => {
+          if (fs + 4 > ss.byteLength) throw new RangeError("past the stream");
+          const Ts = Qs.getUint32(fs, !0);
+          return fs += 4, Ts
         },
-        cC = () => {
-          let CC = 0;
-          for (let DC = 0; DC < 35; DC += 7) {
-            const lC = oC();
-            if (CC += (127 & lC) * 2 ** DC, 0 === (128 & lC)) return CC
+        Hs = () => {
+          let ss = 0;
+          for (let Qs = 0; Qs < 35; Qs += 7) {
+            const fs = Ts();
+            if (ss += (127 & fs) * 2 ** Qs, 0 === (128 & fs)) return ss
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let CC = 0; CC < PC.length; CC++)
-          if (oC() !== PC.charCodeAt(CC)) return null;
-        const DC = oC(),
-          hC = oC(),
-          kC = oC(),
-          QC = oC(),
-          rC = oC() | oC() << 8;
-        if (2 !== DC) return null;
-        0 !== (rC & bC) && function(CC, DC, lC) {
-          const oC = () => {
-              DC(lC())
+        for (let ss = 0; ss < Ds.length; ss++)
+          if (Ts() !== Ds.charCodeAt(ss)) return null;
+        const Qs = Ts(),
+          as = Ts(),
+          Bs = Ts(),
+          Os = Ts(),
+          As = Ts() | Ts() << 8;
+        if (2 !== Qs) return null;
+        0 !== (As & Us) && function(ss, Qs, fs) {
+          const Ts = () => {
+              Qs(fs())
             },
-            aC = () => {
-              let lC = 1,
-                aC = !0;
-              for (; lC > 0;) {
-                lC--, aC || oC(), aC = !1;
-                const PC = CC();
-                for (let lC = 0; lC < PC; lC++) oC(), DC(CC());
-                lC += CC()
+            ws = () => {
+              let fs = 1,
+                ws = !0;
+              for (; fs > 0;) {
+                fs--, ws || Ts(), ws = !1;
+                const Ds = ss();
+                for (let fs = 0; fs < Ds; fs++) Ts(), Qs(ss());
+                fs += ss()
               }
             },
-            PC = CC();
-          for (let AC = 0; AC < PC; AC++) CC(), aC();
-          aC()
-        }(cC, (DC => {
-          if (lC + DC > CC.byteLength) throw new RangeError("past the stream");
-          lC += DC
-        }), oC);
-        const yC = hC < 2 ? aC : cC;
-        if (kC === AC) return {
+            Ds = ss();
+          for (let Ks = 0; Ks < Ds; Ks++) ss(), ws();
+          ws()
+        }(Hs, (Qs => {
+          if (fs + Qs > ss.byteLength) throw new RangeError("past the stream");
+          fs += Qs
+        }), Ts);
+        const Ms = as < 2 ? ws : Hs;
+        if (Bs === Ks) return {
           faces: 0,
-          vertices: aC(),
-          minor: hC
+          vertices: ws(),
+          minor: as
         };
-        if (kC !== KC) return null;
-        if (QC === LC) {
+        if (Bs !== ls) return null;
+        if (Os === Fs) {
           return {
-            faces: yC(),
-            vertices: yC(),
-            minor: hC
+            faces: Ms(),
+            vertices: Ms(),
+            minor: as
           }
         }
-        if (QC !== vC) return null;
-        oC(), hC < 2 && cC();
-        const iC = cC();
+        if (Os !== vs) return null;
+        Ts(), as < 2 && Hs();
+        const ys = Hs();
         return {
-          faces: cC(),
-          vertices: iC,
-          minor: hC
+          faces: Hs(),
+          vertices: ys,
+          minor: as
         }
       } catch {
         return null
       }
     }
 
-    function hC(CC, DC, lC) {
-      var oC, aC;
-      if (null === (oC = null === (aC = CC.extensionsUsed) || void 0 === aC ? void 0 : aC.includes("KHR_draco_mesh_compression")) || void 0 === oC || !oC) return null;
-      for (const rC of null !== (PC = CC.meshes) && void 0 !== PC ? PC : []) {
-        var PC;
-        for (const oC of rC.primitives) {
-          var AC, KC, LC, vC, bC, hC;
-          const aC = null === (AC = oC.extensions) || void 0 === AC ? void 0 : AC.KHR_draco_mesh_compression;
-          if ("object" !== typeof aC || null === aC) continue;
-          const PC = null === (KC = CC.bufferViews) || void 0 === KC ? void 0 : KC[aC.bufferView];
-          if (null === DC || void 0 === PC) return kC;
-          const rC = null !== (LC = PC.byteOffset) && void 0 !== LC ? LC : 0,
-            yC = cC(DC.subarray(rC, rC + PC.byteLength));
-          if (null === yC && !lC) continue;
-          const iC = null !== (vC = CC.accessors) && void 0 !== vC ? vC : [],
-            XC = null === (bC = iC[oC.attributes.POSITION]) || void 0 === bC ? void 0 : bC.count,
-            RC = void 0 === oC.indices ? 0 : null === (hC = iC[oC.indices]) || void 0 === hC ? void 0 : hC.count;
-          if (null === yC || void 0 === XC || void 0 === RC || 3 * yC.faces !== RC || yC.vertices > XC) return kC;
-          if (lC && yC.minor < 2) return QC
+    function as(ss, Qs, fs) {
+      var Ts, ws;
+      if (null === (Ts = null === (ws = ss.extensionsUsed) || void 0 === ws ? void 0 : ws.includes("KHR_draco_mesh_compression")) || void 0 === Ts || !Ts) return null;
+      for (const As of null !== (Ds = ss.meshes) && void 0 !== Ds ? Ds : []) {
+        var Ds;
+        for (const Ts of As.primitives) {
+          var Ks, ls, Fs, vs, Us, as;
+          const ws = null === (Ks = Ts.extensions) || void 0 === Ks ? void 0 : Ks.KHR_draco_mesh_compression;
+          if ("object" !== typeof ws || null === ws) continue;
+          const Ds = null === (ls = ss.bufferViews) || void 0 === ls ? void 0 : ls[ws.bufferView];
+          if (null === Qs || void 0 === Ds) return Bs;
+          const As = null !== (Fs = Ds.byteOffset) && void 0 !== Fs ? Fs : 0,
+            Ms = Hs(Qs.subarray(As, As + Ds.byteLength));
+          if (null === Ms && !fs) continue;
+          const ys = null !== (vs = ss.accessors) && void 0 !== vs ? vs : [],
+            es = null === (Us = ys[Ts.attributes.POSITION]) || void 0 === Us ? void 0 : Us.count,
+            ns = void 0 === Ts.indices ? 0 : null === (as = ys[Ts.indices]) || void 0 === as ? void 0 : as.count;
+          if (null === Ms || void 0 === es || void 0 === ns || 3 * Ms.faces !== ns || Ms.vertices > es) return Bs;
+          if (fs && Ms.minor < 2) return Os
         }
       }
       return null
     }
-    const kC = "has a Draco stream whose counts don't match its accessors",
-      QC = "has a Draco stream too old to decode: export it again";
+    const Bs = "has a Draco stream whose counts don't match its accessors",
+      Os = "has a Draco stream too old to decode: export it again";
 
-    function rC(CC) {
-      var DC;
-      return null !== (DC = CC.name) && void 0 !== DC ? DC : CC.fromFolderName || CC.id
+    function As(ss) {
+      var Qs;
+      return null !== (Qs = ss.name) && void 0 !== Qs ? Qs : ss.fromFolderName || ss.id
     }
 
-    function yC(CC, DC, lC) {
-      return `Texture pack "${CC}": model "${DC}" was not loaded because it ${lC}. The default model is used instead.`
+    function Ms(ss, Qs, fs) {
+      return `Texture pack "${ss}": model "${Qs}" was not loaded because it ${fs}. The default model is used instead.`
     }
 
-    function iC(CC, DC, lC) {
+    function ys(ss, Qs, fs) {
       let {
-        strictDraco: PC = !1
+        strictDraco: Ds = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const AC = {};
-      for (const [KC, LC] of Object.entries(DC)) {
-        let DC;
-        if (LC.startsWith("data:")) try {
-          const CC = new Uint8Array((0, aC.q)(LC));
-          if (DC = (0, oC.d)(CC), null === DC) {
+      const Ks = {};
+      for (const [ls, Fs] of Object.entries(Qs)) {
+        let Qs;
+        if (Fs.startsWith("data:")) try {
+          const ss = new Uint8Array((0, ws.p)(Fs));
+          if (Qs = (0, Ts.e)(ss), null === Qs) {
             const {
-              json: lC,
-              bin: oC
-            } = (0, aC.w)(CC);
-            DC = hC(lC, oC, PC)
+              json: fs,
+              bin: Ts
+            } = (0, ws.w)(ss);
+            Qs = as(fs, Ts, Ds)
           }
         } catch {
-          DC = "is not a binary glTF 2.0 file"
-        } else DC = "loads data from outside the file";
-        DC && (AC[KC] = DC, lC && console.warn(yC(CC, KC, DC)))
+          Qs = "is not a binary glTF 2.0 file"
+        } else Qs = "loads data from outside the file";
+        Qs && (Ks[ls] = Qs, fs && console.warn(Ms(ss, ls, Qs)))
       }
-      return AC
+      return Ks
     }
 
-    function XC(CC, DC) {
-      const lC = Object.keys(DC);
-      if (0 === lC.length) return null;
-      if (1 === lC.length) return yC(CC, lC[0], DC[lC[0]]);
-      const oC = lC.map((CC => `"${CC}" ${DC[CC]}`)).join("; ");
-      return `Texture pack "${CC}": ${lC.length} models were not loaded (${oC}). The default models are used instead.`
+    function es(ss, Qs) {
+      const fs = Object.keys(Qs);
+      if (0 === fs.length) return null;
+      if (1 === fs.length) return Ms(ss, fs[0], Qs[fs[0]]);
+      const Ts = fs.map((ss => `"${ss}" ${Qs[ss]}`)).join("; ");
+      return `Texture pack "${ss}": ${fs.length} models were not loaded (${Ts}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

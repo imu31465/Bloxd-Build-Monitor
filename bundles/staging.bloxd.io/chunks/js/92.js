@@ -1,509 +1,509 @@
 export const id = 92;
 export const ids = [92];
 export const modules = {
-  5801: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => OD,
-      e: () => cl,
-      g: () => YD,
-      h: () => Dl,
-      k: () => GD,
-      o: () => ND,
-      s: () => qD,
-      t: () => WD,
-      w: () => sD,
-      z: () => bl,
-      D: () => vl,
-      H: () => mD,
-      L: () => eD
+  5802: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => zQ,
+      g: () => Bf,
+      i: () => SQ,
+      j: () => Tf,
+      m: () => RQ,
+      q: () => sf,
+      u: () => mQ,
+      w: () => bQ,
+      x: () => tQ,
+      y: () => af,
+      C: () => Hf,
+      D: () => WQ,
+      G: () => qQ
     });
-    var oC = lC(2567);
-    const aC = Function.prototype.toString,
-      PC = RegExp.prototype.exec,
-      AC = Reflect.apply,
-      KC = Function.prototype.call,
-      LC = Function.prototype.apply,
-      vC = Function.prototype.bind,
-      bC = Object.defineProperty,
-      cC = Uint8Array;
-    let hC, kC;
+    var Ts = fs(2454);
+    const ws = Function.prototype.toString,
+      Ds = RegExp.prototype.exec,
+      Ks = Reflect.apply,
+      ls = Function.prototype.call,
+      Fs = Function.prototype.apply,
+      vs = Function.prototype.bind,
+      Us = Object.defineProperty,
+      Hs = Uint8Array;
+    let as, Bs;
     try {
-      hC = globalThis.crypto, kC = void 0 === hC || null === hC ? void 0 : hC.getRandomValues
+      as = globalThis.crypto, Bs = void 0 === as || null === as ? void 0 : as.getRandomValues
     } catch {}
-    const QC = "bloxdBindApply";
-    let rC;
+    const Os = "bloxdBindApply";
+    let As;
     try {
-      const CC = KC;
-      bC(CC, QC, {
+      const ss = ls;
+      Us(ss, Os, {
         __proto__: null,
-        value: vC,
+        value: vs,
         configurable: !0
       });
       try {
-        rC = CC[QC](LC)
+        As = ss[Os](Fs)
       } finally {
-        delete CC[QC]
+        delete ss[Os]
       }
     } catch {}
-    const yC = 16,
-      iC = 256,
-      XC = 0,
-      RC = 1,
-      EC = 2,
-      xC = 3;
-    let nC, wC = XC,
-      uC = AC,
-      jC = 0;
+    const Ms = 16,
+      ys = 256,
+      es = 0,
+      ns = 1,
+      Ns = 2,
+      cs = 3;
+    let Gs, Cs = es,
+      ks = Ks,
+      hs = 0;
 
-    function SC(CC, DC) {
-      return CC === `function ${DC}() { [native code] }` || CC === `function ${DC}() {\n    [native code]\n}`
+    function Zs(ss, Qs) {
+      return ss === `function ${Qs}() { [native code] }` || ss === `function ${Qs}() {\n    [native code]\n}`
     }
-    const BC = 0,
-      sC = 1,
-      ZC = 2;
-    let UC = BC;
+    const Ls = 0,
+      ds = 1,
+      ts = 2;
+    let rs = Ls;
 
-    function TC(CC, DC, lC) {
-      if (UC === ZC && wC === RC && ! function() {
-          const CC = nC;
-          return jC >= iC && (uC(kC, hC, [CC]), jC = 0), CC[jC++] < 256 / yC
-        }()) return function(CC, DC, lC) {
-        return uC(CC, DC, lC ?? 0)
+    function us(ss, Qs, fs) {
+      if (rs === ts && Cs === ns && ! function() {
+          const ss = Gs;
+          return hs >= ys && (ks(Bs, as, [ss]), hs = 0), ss[hs++] < 256 / Ms
+        }()) return function(ss, Qs, fs) {
+        return ks(ss, Qs, fs ?? 0)
       }(...arguments);
-      if (UC === BC || wC === EC) return AC(CC, DC, lC);
-      let oC;
-      UC = BC;
+      if (rs === Ls || Cs === Ns) return Ks(ss, Qs, fs);
+      let Ts;
+      rs = Ls;
       try {
-        wC === XC && (wC = xC, wC = function() {
-          const CC = AC(aC, AC, []);
-          if (SC(CC, "apply")) return EC;
-          if (null === AC(PC, /\(\.\.\.arguments\)/, [CC]) && null === AC(PC, /^function\s*\(\.\.\.[\w$]+\)/, [CC])) return EC;
-          if ("function" !== typeof rC || "function" !== typeof KC || "function" !== typeof LC || "function" !== typeof vC || "function" !== typeof bC || "function" !== typeof kC || "function" !== typeof cC || !SC(AC(aC, KC, []), "call") || !SC(AC(aC, LC, []), "apply") || !SC(AC(aC, vC, []), "bind") || !SC(AC(aC, bC, []), "defineProperty") || !SC(AC(aC, kC, []), "getRandomValues") || !SC(AC(aC, cC, []), "Uint8Array")) return EC;
-          const DC = rC,
-            lC = {},
-            oC = function(CC) {
-              return this === lC && CC === lC
+        Cs === es && (Cs = cs, Cs = function() {
+          const ss = Ks(ws, Ks, []);
+          if (Zs(ss, "apply")) return Ns;
+          if (null === Ks(Ds, /\(\.\.\.arguments\)/, [ss]) && null === Ks(Ds, /^function\s*\(\.\.\.[\w$]+\)/, [ss])) return Ns;
+          if ("function" !== typeof As || "function" !== typeof ls || "function" !== typeof Fs || "function" !== typeof vs || "function" !== typeof Us || "function" !== typeof Bs || "function" !== typeof Hs || !Zs(Ks(ws, ls, []), "call") || !Zs(Ks(ws, Fs, []), "apply") || !Zs(Ks(ws, vs, []), "bind") || !Zs(Ks(ws, Us, []), "defineProperty") || !Zs(Ks(ws, Bs, []), "getRandomValues") || !Zs(Ks(ws, Hs, []), "Uint8Array")) return Ns;
+          const Qs = As,
+            fs = {},
+            Ts = function(ss) {
+              return this === fs && ss === fs
             };
           try {
-            if (!0 !== DC(oC, lC, [lC])) return EC;
-            const CC = new cC(iC);
-            DC(kC, hC, [CC]), nC = CC
+            if (!0 !== Qs(Ts, fs, [fs])) return Ns;
+            const ss = new Hs(ys);
+            Qs(Bs, as, [ss]), Gs = ss
           } catch {
-            return EC
+            return Ns
           }
-          return uC = DC, RC
-        }()), oC = AC(CC, DC, lC)
-      } catch (QC) {
-        throw wC = EC, QC
+          return ks = Qs, ns
+        }()), Ts = Ks(ss, Qs, fs)
+      } catch (Os) {
+        throw Cs = Ns, Os
       }
-      return UC = ZC, oC
+      return rs = ts, Ts
     }
-    let dC = AC;
+    let Is = Ks;
 
-    function MC() {
-      return (dC === AC ? 0 : 3) + UC
-    }
-
-    function IC() {
-      const CC = MC();
-      return dC = AC, CC
+    function ps() {
+      return (Is === Ks ? 0 : 3) + rs
     }
 
-    function eC(CC) {
-      dC = CC >= 3 ? TC : AC, UC = CC % 3
-    }
-    const qC = Function.prototype.toString,
-      tC = Object.getOwnPropertyDescriptor,
-      FC = Object.prototype.hasOwnProperty,
-      JC = RegExp.prototype.exec,
-      OC = TextEncoder.prototype.encodeInto,
-      VC = String.prototype.startsWith,
-      HC = Number.prototype.toString,
-      WC = WeakMap.prototype.get,
-      mC = WeakMap.prototype.set,
-      fC = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
-      GC = new TextEncoder,
-      gC = new Uint8Array(1024),
-      zC = 9999999,
-      YC = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
-      NC = new WeakMap;
-
-    function pC(CC) {
-      if ("function" !== typeof CC) return "#a0.0";
-      const DC = dC(WC, NC, [CC]);
-      if (void 0 !== DC) return DC;
-      const lC = dC(qC, CC, []),
-        oC = lC.length > zC ? zC : lC.length,
-        aC = `#${function(CC,DC){const lC=dC(JC,fC,[DC]);if(null===lC)return"s";const oC=lC[1];if("ProxyObject"===oC)return"p";if(""!==oC)return dC(VC,oC,["bound "])?"b":"n";try{const DC=tC(CC,"name"),lC=void 0!==DC&&dC(FC,DC,["value"])?DC.value:void 0;return"string"===typeof lC&&dC(VC,lC,["bound "])?"b":"p"}catch{return"p"}}(CC,lC)}${oC}.${function(CC){const{written:DC}=dC(OC,GC,[CC,gC]);let lC=2166136261;for(let oC=0;oC<DC;oC++)lC=(lC^gC[oC])>>>0,lC=lC+(lC<<1)+(lC<<4)+(lC<<7)+(lC<<8)+(lC<<24)>>>0;return dC(HC,lC,[36])}(lC)}`;
-      return dC(mC, NC, [CC, aC]), aC
+    function xs() {
+      const ss = ps();
+      return Is = Ks, ss
     }
 
-    function CD(CC) {
-      const DC = dC(JC, YC, [CC]);
-      return null === DC ? CC : DC[1]
+    function qs(ss) {
+      Is = ss >= 3 ? us : Ks, rs = ss % 3
     }
-    var DD = lC(2586);
-    const lD = Function.prototype.toString,
-      oD = Object.getOwnPropertyDescriptor,
-      aD = RegExp.prototype.exec,
-      PD = Object.prototype.hasOwnProperty,
-      AD = Set.prototype.has,
-      KD = WeakMap.prototype.get,
-      LD = WeakMap.prototype.set,
-      vD = Reflect.get,
-      bD = Object.getPrototypeOf,
-      cD = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+    const ms = Function.prototype.toString,
+      is = Object.getOwnPropertyDescriptor,
+      Vs = Object.prototype.hasOwnProperty,
+      Es = RegExp.prototype.exec,
+      zs = TextEncoder.prototype.encodeInto,
+      Ys = String.prototype.startsWith,
+      gs = Number.prototype.toString,
+      bs = WeakMap.prototype.get,
+      Ws = WeakMap.prototype.set,
+      Xs = /^function ([\w$ ]*)\(\) \{\s*\[native code\]\s*\}$/,
+      Rs = new TextEncoder,
+      Ps = new Uint8Array(1024),
+      os = 9999999,
+      Ss = /^(wh:[^#]+)#[abnps]\d{1,7}\.[0-9a-z]{1,7}$/,
+      sQ = new WeakMap;
 
-    function hD(CC, DC, lC) {
+    function QQ(ss) {
+      if ("function" !== typeof ss) return "#a0.0";
+      const Qs = Is(bs, sQ, [ss]);
+      if (void 0 !== Qs) return Qs;
+      const fs = Is(ms, ss, []),
+        Ts = fs.length > os ? os : fs.length,
+        ws = `#${function(ss,Qs){const fs=Is(Es,Xs,[Qs]);if(null===fs)return"s";const Ts=fs[1];if("ProxyObject"===Ts)return"p";if(""!==Ts)return Is(Ys,Ts,["bound "])?"b":"n";try{const Qs=is(ss,"name"),fs=void 0!==Qs&&Is(Vs,Qs,["value"])?Qs.value:void 0;return"string"===typeof fs&&Is(Ys,fs,["bound "])?"b":"p"}catch{return"p"}}(ss,fs)}${Ts}.${function(ss){const{written:Qs}=Is(zs,Rs,[ss,Ps]);let fs=2166136261;for(let Ts=0;Ts<Qs;Ts++)fs=(fs^Ps[Ts])>>>0,fs=fs+(fs<<1)+(fs<<4)+(fs<<7)+(fs<<8)+(fs<<24)>>>0;return Is(gs,fs,[36])}(fs)}`;
+      return Is(Ws, sQ, [ss, ws]), ws
+    }
+
+    function fQ(ss) {
+      const Qs = Is(Es, Ss, [ss]);
+      return null === Qs ? ss : Qs[1]
+    }
+    var TQ = fs(2471);
+    const wQ = Function.prototype.toString,
+      DQ = Object.getOwnPropertyDescriptor,
+      KQ = RegExp.prototype.exec,
+      lQ = Object.prototype.hasOwnProperty,
+      FQ = Set.prototype.has,
+      vQ = WeakMap.prototype.get,
+      UQ = WeakMap.prototype.set,
+      HQ = Reflect.get,
+      aQ = Object.getPrototypeOf,
+      BQ = "undefined" === typeof WebAssembly ? void 0 : WebAssembly;
+
+    function OQ(ss, Qs, fs) {
       return {
-        code: CC,
-        holder: DC,
-        key: lC,
+        code: ss,
+        holder: Qs,
+        key: fs,
         ...arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {},
-        native: new RegExp(`^function (get )?${lC}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
+        native: new RegExp(`^function (get )?${fs}\\(\\) \\{\\s*\\[native code\\]\\s*\\}$`)
       }
     }
 
-    function kD() {
-      return cD
+    function AQ() {
+      return BQ
     }
-    const QD = cD?.Instance.prototype,
-      rD = cD?.Memory.prototype;
+    const MQ = BQ?.Instance.prototype,
+      yQ = BQ?.Memory.prototype;
 
-    function yD() {
-      return rD
+    function eQ() {
+      return yQ
     }
-    let iD, XD;
+    let nQ, NQ;
     try {
-      const CC = globalThis.crypto,
-        DC = CC?.subtle;
-      iD = CC ? bD(CC) : void 0, XD = DC ? bD(DC) : void 0
+      const ss = globalThis.crypto,
+        Qs = ss?.subtle;
+      nQ = ss ? aQ(ss) : void 0, NQ = Qs ? aQ(Qs) : void 0
     } catch {}
 
-    function RD(CC, DC) {
-      for (let lC = CC; void 0 !== lC && null !== lC; lC = bD(lC)) {
-        const CC = oD(lC, DC);
-        if (CC) return CC
+    function cQ(ss, Qs) {
+      for (let fs = ss; void 0 !== fs && null !== fs; fs = aQ(fs)) {
+        const ss = DQ(fs, Qs);
+        if (ss) return ss
       }
     }
-    const ED = [hD("in", kD, "instantiate", {
+    const GQ = [OQ("in", AQ, "instantiate", {
       tier: "weighted",
       onNamespace: !0
-    }), hD("is", kD, "instantiateStreaming", {
+    }), OQ("is", AQ, "instantiateStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), hD("co", kD, "compile", {
+    }), OQ("co", AQ, "compile", {
       tier: "weighted",
       onNamespace: !0
-    }), hD("cs", kD, "compileStreaming", {
+    }), OQ("cs", AQ, "compileStreaming", {
       tier: "weighted",
       onNamespace: !0
-    }), hD("mo", kD, "Module", {
+    }), OQ("mo", AQ, "Module", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), hD("it", kD, "Instance", {
+    }), OQ("it", AQ, "Instance", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), hD("me", kD, "Memory", {
+    }), OQ("me", AQ, "Memory", {
       isConstructor: !0,
       tier: "punished",
       onNamespace: !0
-    }), hD("ex", (function() {
-      return QD
+    }), OQ("ex", (function() {
+      return MQ
     }), "exports", {
       isGetter: !0,
       tier: "punished"
-    }), hD("bu", yD, "buffer", {
+    }), OQ("bu", eQ, "buffer", {
       isGetter: !0,
       tier: "punished"
-    }), hD("gr", yD, "grow", {
+    }), OQ("gr", eQ, "grow", {
       tier: "punished"
-    }), hD("rc", (function() {
+    }), OQ("rc", (function() {
       return "undefined" === typeof Response ? void 0 : Response.prototype
-    }), "clone"), hD("cr", (function() {
+    }), "clone"), OQ("cr", (function() {
       return globalThis
     }), "crypto", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), hD("su", (function() {
-      return iD
+    }), OQ("su", (function() {
+      return nQ
     }), "subtle", {
       isGetter: !0,
       tier: "punished",
       inSecureContext: !0
-    }), hD("dg", (function() {
-      return XD
+    }), OQ("dg", (function() {
+      return NQ
     }), "digest", {
       tier: "punished",
       inSecureContext: !0
     })];
 
-    function xD(CC) {
-      let DC;
+    function jQ(ss) {
+      let Qs;
       try {
-        const lC = vD(globalThis, CC);
-        DC = "function" === typeof lC ? lC.prototype : void 0
+        const fs = HQ(globalThis, ss);
+        Qs = "function" === typeof fs ? fs.prototype : void 0
       } catch {}
-      return () => DC
+      return () => Qs
     }
 
-    function nD(CC, DC, lC) {
-      return lC.map((lC => hD(CC, DC, lC)))
+    function CQ(ss, Qs, fs) {
+      return fs.map((fs => OQ(ss, Qs, fs)))
     }
-    const wD = hD("rx", xD("HTMLCanvasElement"), "getContext"),
-      uD = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
-      jD = {
-        webgpu: [...nD("gd", xD("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...nD("gq", xD("GPUQueue"), ["submit", "writeBuffer"]), ...nD("ge", xD("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...nD("gp", xD("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), wD],
-        webgl: [...nD("g2", xD("WebGL2RenderingContext"), [...uD, "drawArraysInstanced", "drawElementsInstanced"]), wD],
-        webgl1: [...nD("g1", xD("WebGLRenderingContext"), uD), wD]
+    const kQ = OQ("rx", jQ("HTMLCanvasElement"), "getContext"),
+      hQ = ["createShader", "shaderSource", "compileShader", "createProgram", "linkProgram", "useProgram", "drawArrays", "drawElements", "depthFunc", "depthMask", "enable", "disable", "blendFuncSeparate", "colorMask"],
+      ZQ = {
+        webgpu: [...CQ("gd", jQ("GPUDevice"), ["createShaderModule", "createRenderPipeline", "createCommandEncoder"]), ...CQ("gq", jQ("GPUQueue"), ["submit", "writeBuffer"]), ...CQ("ge", jQ("GPUCommandEncoder"), ["beginRenderPass", "finish"]), ...CQ("gp", jQ("GPURenderPassEncoder"), ["setPipeline", "setBindGroup", "draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect", "executeBundles"]), kQ],
+        webgl: [...CQ("g2", jQ("WebGL2RenderingContext"), [...hQ, "drawArraysInstanced", "drawElementsInstanced"]), kQ],
+        webgl1: [...CQ("g1", jQ("WebGLRenderingContext"), hQ), kQ]
       };
-    let SD = [];
-    const BD = new WeakMap;
+    let LQ = [];
+    const dQ = new WeakMap;
 
-    function sD(CC, DC) {
-      const lC = IC();
+    function tQ(ss, Qs) {
+      const fs = xs();
       try {
-        dC(LD, BD, [CC, DC])
+        Is(UQ, dQ, [ss, Qs])
       } finally {
-        eC(lC)
+        qs(fs)
       }
     }
 
-    function ZD(CC) {
+    function JQ(ss) {
       try {
-        const DC = Kl(CC),
-          lC = dC(KD, BD, [DC]);
-        return Cl(lC, CC) ? UD(CC, !0) : `${UD(CC,!1)}${pC(lC??DC)}`
+        const Qs = vf(ss),
+          fs = Is(vQ, dQ, [Qs]);
+        return ff(fs, ss) ? rQ(ss, !0) : `${rQ(ss,!1)}${QQ(fs??Qs)}`
       } catch {
-        return `${UD(CC,!1)}${pC(void 0)}`
+        return `${rQ(ss,!1)}${QQ(void 0)}`
       }
     }
 
-    function UD(CC, DC) {
+    function rQ(ss, Qs) {
       let {
-        code: lC,
-        key: oC
-      } = CC;
-      return `wh:${lC}${DC?"-dbg":""}:${oC}`
+        code: fs,
+        key: Ts
+      } = ss;
+      return `wh:${fs}${Qs?"-dbg":""}:${Ts}`
     }
 
-    function TD(CC) {
-      return Object.values(jD).flatMap((DC => DC.map((DC => UD(DC, CC)))))
+    function uQ(ss) {
+      return Object.values(ZQ).flatMap((Qs => Qs.map((Qs => rQ(Qs, ss)))))
     }
-    const dD = new Set(TD(!0)),
-      MD = new Set([...TD(!1), ...dD]),
-      ID = UD(wD, !1);
+    const IQ = new Set(uQ(!0)),
+      pQ = new Set([...uQ(!1), ...IQ]),
+      xQ = rQ(kQ, !1);
 
-    function eD(CC) {
-      SD = jD[CC]
+    function qQ(ss) {
+      LQ = ZQ[ss]
     }
 
-    function qD(CC) {
-      const DC = IC();
+    function mQ(ss) {
+      const Qs = xs();
       try {
-        return tD(CC) || tD(CD(CC))
+        return iQ(ss) || iQ(fQ(ss))
       } finally {
-        eC(DC)
+        qs(Qs)
       }
     }
 
-    function tD(CC) {
-      return dC(AD, MD, [CC])
+    function iQ(ss) {
+      return Is(FQ, pQ, [ss])
     }
 
-    function FD(CC) {
-      return new Set(ED.filter((DC => DC.tier === CC)).map((CC => `wh:${CC.code}`)))
+    function VQ(ss) {
+      return new Set(GQ.filter((Qs => Qs.tier === ss)).map((ss => `wh:${ss.code}`)))
     }
-    const JD = FD("punished"),
-      OD = !1,
-      VD = new Set(DD.c),
-      HD = FD("weighted");
+    const EQ = VQ("punished"),
+      zQ = !1,
+      YQ = new Set(TQ.e),
+      gQ = VQ("weighted");
 
-    function WD(CC) {
-      const DC = IC();
+    function bQ(ss) {
+      const Qs = xs();
       try {
-        return fD(CD(CC))
+        return XQ(fQ(ss))
       } finally {
-        eC(DC)
+        qs(Qs)
       }
     }
 
-    function mD(CC) {
-      const DC = IC();
+    function WQ(ss) {
+      const Qs = xs();
       try {
-        return CD(CC)
+        return fQ(ss)
       } finally {
-        eC(DC)
+        qs(Qs)
       }
     }
 
-    function fD(CC) {
-      return dC(AD, HD, [CC])
+    function XQ(ss) {
+      return Is(FQ, gQ, [ss])
     }
 
-    function GD(CC) {
-      const DC = IC();
+    function RQ(ss) {
+      const Qs = xs();
       try {
-        return gD(CC)
+        return PQ(ss)
       } finally {
-        eC(DC)
+        qs(Qs)
       }
     }
 
-    function gD(CC) {
-      return dC(AD, VD, [CC])
+    function PQ(ss) {
+      return Is(FQ, YQ, [ss])
     }
 
-    function zD(CC) {
-      return "wb" === CC || dC(AD, JD, [CC])
+    function oQ(ss) {
+      return "wb" === ss || Is(FQ, EQ, [ss])
     }
 
-    function YD(CC) {
-      const DC = IC();
+    function SQ(ss) {
+      const Qs = xs();
       try {
-        return zD(CC) || gD(CC)
+        return oQ(ss) || PQ(ss)
       } finally {
-        eC(DC)
+        qs(Qs)
       }
     }
 
-    function ND(CC) {
-      const DC = IC();
+    function sf(ss) {
+      const Qs = xs();
       try {
-        return "wb" === CC || OD && zD(CC)
+        return "wb" === ss || zQ && oQ(ss)
       } finally {
-        eC(DC)
+        qs(Qs)
       }
     }
 
-    function pD(CC, DC) {
+    function Qf(ss, Qs) {
       let {
-        isGetter: lC
-      } = DC;
-      const oC = oD(CC, lC ? "get" : "value");
-      return void 0 === oC ? void 0 : oC.value
+        isGetter: fs
+      } = Qs;
+      const Ts = DQ(ss, fs ? "get" : "value");
+      return void 0 === Ts ? void 0 : Ts.value
     }
 
-    function Cl(CC, DC) {
+    function ff(ss, Qs) {
       let {
-        isConstructor: lC,
-        native: oC
-      } = DC;
-      return "function" === typeof CC && (!(!lC && dC(PD, CC, ["prototype"])) && null !== dC(aD, oC, [dC(lD, CC, [])]))
+        isConstructor: fs,
+        native: Ts
+      } = Qs;
+      return "function" === typeof ss && (!(!fs && Is(lQ, ss, ["prototype"])) && null !== Is(KQ, Ts, [Is(wQ, ss, [])]))
     }
 
-    function Dl(CC, DC) {
-      return Cl(CC, hD("", (() => {}), DC, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
+    function Tf(ss, Qs) {
+      return ff(ss, OQ("", (() => {}), Qs, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? {
         isConstructor: !0
       } : {}))
     }
-    let ll = null,
-      ol = !1;
+    let wf = null,
+      Df = !1;
 
-    function al() {
+    function Kf() {
       try {
-        return globalThis.WebAssembly === cD
+        return globalThis.WebAssembly === BQ
       } catch {
         return !1
       }
     }
 
-    function Pl(CC) {
+    function lf(ss) {
       try {
-        return function(CC) {
+        return function(ss) {
           const {
-            holder: DC,
-            key: lC,
-            onNamespace: oC,
-            inSecureContext: aC
-          } = CC, PC = DC(), AC = RD(PC, lC);
-          if (!AC) return !(aC && !0 === globalThis.isSecureContext);
-          const KC = pD(AC, CC);
-          if (!Cl(KC, CC)) return !1;
-          if (oC) {
-            const DC = globalThis.WebAssembly;
-            if (DC !== PC && null !== DC && ("object" === typeof DC || "function" === typeof DC)) {
-              const oC = vD(DC, lC);
-              return oC === KC || void 0 === oC || Cl(oC, CC)
+            holder: Qs,
+            key: fs,
+            onNamespace: Ts,
+            inSecureContext: ws
+          } = ss, Ds = Qs(), Ks = cQ(Ds, fs);
+          if (!Ks) return !(ws && !0 === globalThis.isSecureContext);
+          const ls = Qf(Ks, ss);
+          if (!ff(ls, ss)) return !1;
+          if (Ts) {
+            const Qs = globalThis.WebAssembly;
+            if (Qs !== Ds && null !== Qs && ("object" === typeof Qs || "function" === typeof Qs)) {
+              const Ts = HQ(Qs, fs);
+              return Ts === ls || void 0 === Ts || ff(Ts, ss)
             }
           }
           return !0
-        }(CC)
+        }(ss)
       } catch {
         return !1
       }
     }
 
-    function Al(CC) {
-      const DC = `wh:${CC.code}`;
-      if ("punished" === CC.tier) return DC;
+    function Ff(ss) {
+      const Qs = `wh:${ss.code}`;
+      if ("punished" === ss.tier) return Qs;
       try {
-        return `${DC}${pC(Kl(CC))}`
+        return `${Qs}${QQ(vf(ss))}`
       } catch {
-        return `${DC}${pC(void 0)}`
+        return `${Qs}${QQ(void 0)}`
       }
     }
 
-    function Kl(CC) {
-      const DC = RD(CC.holder(), CC.key),
-        lC = void 0 === DC ? void 0 : pD(DC, CC);
-      return CC.onNamespace && !al() && Cl(lC, CC) ? vD(globalThis.WebAssembly, CC.key) : lC
+    function vf(ss) {
+      const Qs = cQ(ss.holder(), ss.key),
+        fs = void 0 === Qs ? void 0 : Qf(Qs, ss);
+      return ss.onNamespace && !Kf() && ff(fs, ss) ? HQ(globalThis.WebAssembly, ss.key) : fs
     }
 
-    function Ll(CC) {
-      if (zD(CC)) return 5;
-      const DC = CD(CC);
-      return fD(DC) ? 4 : gD(CC) ? 3 : tD(DC) ? function(CC) {
-        return dC(AD, dD, [CC])
-      }(DC) ? -1 : DC === ID ? 0 : 1 : 2
+    function Uf(ss) {
+      if (oQ(ss)) return 5;
+      const Qs = fQ(ss);
+      return XQ(Qs) ? 4 : PQ(ss) ? 3 : iQ(Qs) ? function(ss) {
+        return Is(FQ, IQ, [ss])
+      }(Qs) ? -1 : Qs === xQ ? 0 : 1 : 2
     }
 
-    function vl() {
-      const CC = function() {
-        const CC = MC();
-        return wC === XC || wC === RC ? (dC = TC, UC = sC) : dC = AC, CC
+    function Hf() {
+      const ss = function() {
+        const ss = ps();
+        return Cs === es || Cs === ns ? (Is = us, rs = ds) : Is = Ks, ss
       }();
       try {
-        if (null === ll || !zD(ll)) {
-          const CC = function() {
-            if (void 0 === cD) return null;
-            let CC = al() ? null : "wh:wa";
-            const DC = DC => {
-              null !== DC && (null === CC || Ll(DC) > Ll(CC)) && (CC = DC)
+        if (null === wf || !oQ(wf)) {
+          const ss = function() {
+            if (void 0 === BQ) return null;
+            let ss = Kf() ? null : "wh:wa";
+            const Qs = Qs => {
+              null !== Qs && (null === ss || Uf(Qs) > Uf(ss)) && (ss = Qs)
             };
-            for (let lC = 0; lC < ED.length; lC++) {
-              const CC = ED[lC];
-              void 0 === CC || Pl(CC) || DC(Al(CC))
+            for (let fs = 0; fs < GQ.length; fs++) {
+              const ss = GQ[fs];
+              void 0 === ss || lf(ss) || Qs(Ff(ss))
             }
-            DC((0, DD.n)());
-            for (let lC = 0; lC < SD.length; lC++) {
-              const CC = SD[lC];
-              void 0 === CC || Pl(CC) || DC(ZD(CC))
+            Qs((0, TQ.n)());
+            for (let fs = 0; fs < LQ.length; fs++) {
+              const ss = LQ[fs];
+              void 0 === ss || lf(ss) || Qs(JQ(ss))
             }
-            return CC
+            return ss
           }();
-          (null === ll || null !== CC && Ll(CC) > Ll(ll)) && (ll = CC)
+          (null === wf || null !== ss && Uf(ss) > Uf(wf)) && (wf = ss)
         }
       } finally {
-        eC(CC)
+        qs(ss)
       }
     }
 
-    function bl() {
-      ol = !0
+    function af() {
+      Df = !0
     }
 
-    function cl() {
-      if (ol) return "wb";
-      if ((!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) && vl(), null !== ll) return ll;
-      if (void 0 === cD) return "wn:unsupported";
-      const CC = (0, oC.r)();
-      return null === CC ? null : `wn:${CC}`
+    function Bf() {
+      if (Df) return "wb";
+      if ((!(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0]) && Hf(), null !== wf) return wf;
+      if (void 0 === BQ) return "wn:unsupported";
+      const ss = (0, Ts.t)();
+      return null === ss ? null : `wn:${ss}`
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

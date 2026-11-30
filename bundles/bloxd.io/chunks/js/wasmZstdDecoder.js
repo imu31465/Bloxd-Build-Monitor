@@ -1,477 +1,477 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var CC = __webpack_require__.u,
-        DC = __webpack_require__.e,
-        lC = {},
-        oC = {};
-      __webpack_require__.u = function(DC) {
-        return CC(DC) + (lC.hasOwnProperty(DC) ? "?" + lC[DC] : "")
-      }, __webpack_require__.e = function(aC) {
-        return DC(aC).catch((function(DC) {
-          var PC = oC.hasOwnProperty(aC) ? oC[aC] : 4;
-          if (PC < 1) {
-            var AC = CC(aC);
-            if (DC.message = "Loading chunk " + aC + " failed after 4 retries.\n(" + AC + ")", DC.request = AC, lC[aC] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete oC[aC]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === DC.code) {
-              var KC = __webpack_require__.miniCssF(aC);
-              DC.message = DC.message.replace("Loading chunk", "Loading CSS chunk").replace(AC, KC), DC.request = KC
+      var ss = __webpack_require__.u,
+        Qs = __webpack_require__.e,
+        fs = {},
+        Ts = {};
+      __webpack_require__.u = function(Qs) {
+        return ss(Qs) + (fs.hasOwnProperty(Qs) ? "?" + fs[Qs] : "")
+      }, __webpack_require__.e = function(ws) {
+        return Qs(ws).catch((function(Qs) {
+          var Ds = Ts.hasOwnProperty(ws) ? Ts[ws] : 4;
+          if (Ds < 1) {
+            var Ks = ss(ws);
+            if (Qs.message = "Loading chunk " + ws + " failed after 4 retries.\n(" + Ks + ")", Qs.request = Ks, fs[ws] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete Ts[ws]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === Qs.code) {
+              var ls = __webpack_require__.miniCssF(ws);
+              Qs.message = Qs.message.replace("Loading chunk", "Loading CSS chunk").replace(Ks, ls), Qs.request = ls
             }
-            throw DC
+            throw Qs
           }
-          return new Promise((function(CC) {
-            var DC = 4 - PC + 1;
+          return new Promise((function(ss) {
+            var Qs = 4 - Ds + 1;
             setTimeout((function() {
-              var DC = "cache-bust=" + Date.now();
-              lC[aC] = DC, oC[aC] = PC - 1, CC(__webpack_require__.e(aC))
-            }), function(CC) {
-              return 500 * Math.pow(2, CC)
-            }(DC))
+              var Qs = "cache-bust=" + Date.now();
+              fs[ws] = Qs, Ts[ws] = Ds - 1, ss(__webpack_require__.e(ws))
+            }), function(ss) {
+              return 500 * Math.pow(2, ss)
+            }(Qs))
           }))
         }))
       }
     }
   })();
 
-  function CC(CC) {
-    return CC instanceof Error ? CC.message : String(CC)
+  function ss(ss) {
+    return ss instanceof Error ? ss.message : String(ss)
   }
-  const DC = ArrayBuffer,
-    lC = Uint8Array,
-    oC = Uint16Array,
-    aC = Int16Array,
-    PC = Int32Array,
-    AC = (CC, DC, oC) => {
-      if (lC.prototype.slice) return lC.prototype.slice.call(CC, DC, oC);
-      (null == DC || DC < 0) && (DC = 0), (null == oC || oC > CC.length) && (oC = CC.length);
-      const aC = new lC(oC - DC);
-      return aC.set(CC.subarray(DC, oC)), aC
+  const Qs = ArrayBuffer,
+    fs = Uint8Array,
+    Ts = Uint16Array,
+    ws = Int16Array,
+    Ds = Int32Array,
+    Ks = (ss, Qs, Ts) => {
+      if (fs.prototype.slice) return fs.prototype.slice.call(ss, Qs, Ts);
+      (null == Qs || Qs < 0) && (Qs = 0), (null == Ts || Ts > ss.length) && (Ts = ss.length);
+      const ws = new fs(Ts - Qs);
+      return ws.set(ss.subarray(Qs, Ts)), ws
     },
-    KC = (CC, DC, oC, aC) => {
-      if (lC.prototype.fill) return lC.prototype.fill.call(CC, DC, oC, aC);
-      for ((null == oC || oC < 0) && (oC = 0), (null == aC || aC > CC.length) && (aC = CC.length); oC < aC; ++oC) CC[oC] = DC;
-      return CC
+    ls = (ss, Qs, Ts, ws) => {
+      if (fs.prototype.fill) return fs.prototype.fill.call(ss, Qs, Ts, ws);
+      for ((null == Ts || Ts < 0) && (Ts = 0), (null == ws || ws > ss.length) && (ws = ss.length); Ts < ws; ++Ts) ss[Ts] = Qs;
+      return ss
     },
-    LC = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    vC = (CC, DC, lC) => {
-      const oC = new Error(DC || LC[CC]);
-      if (oC.code = CC, Error.captureStackTrace && Error.captureStackTrace(oC, vC), !lC) throw oC;
-      return oC
+    Fs = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    vs = (ss, Qs, fs) => {
+      const Ts = new Error(Qs || Fs[ss]);
+      if (Ts.code = ss, Error.captureStackTrace && Error.captureStackTrace(Ts, vs), !fs) throw Ts;
+      return Ts
     },
-    bC = (CC, DC, lC) => {
-      let oC = 0,
-        aC = 0;
-      for (; oC < lC; ++oC) aC |= CC[DC++] << (oC << 3);
-      return aC
+    Us = (ss, Qs, fs) => {
+      let Ts = 0,
+        ws = 0;
+      for (; Ts < fs; ++Ts) ws |= ss[Qs++] << (Ts << 3);
+      return ws
     },
-    cC = (CC, DC) => {
-      const oC = CC[0] | CC[1] << 8 | CC[2] << 16;
-      if (3126568 == oC && 253 == CC[3]) {
-        const oC = CC[4],
-          aC = oC >> 5 & 1,
-          AC = oC >> 2 & 1,
-          KC = 3 & oC,
-          LC = oC >> 6;
-        8 & oC && vC(0);
-        let cC = 6 - aC;
-        const hC = 3 == KC ? 4 : KC,
-          kC = bC(CC, cC, hC);
-        cC += hC;
-        const QC = LC ? 1 << LC : aC,
-          rC = bC(CC, cC, QC) + (1 == LC && 256);
-        let yC = rC;
-        if (!aC) {
-          const DC = 1 << 10 + (CC[5] >> 3);
-          yC = DC + (DC >> 3) * (7 & CC[5])
+    Hs = (ss, Qs) => {
+      const Ts = ss[0] | ss[1] << 8 | ss[2] << 16;
+      if (3126568 == Ts && 253 == ss[3]) {
+        const Ts = ss[4],
+          ws = Ts >> 5 & 1,
+          Ks = Ts >> 2 & 1,
+          ls = 3 & Ts,
+          Fs = Ts >> 6;
+        8 & Ts && vs(0);
+        let Hs = 6 - ws;
+        const as = 3 == ls ? 4 : ls,
+          Bs = Us(ss, Hs, as);
+        Hs += as;
+        const Os = Fs ? 1 << Fs : ws,
+          As = Us(ss, Hs, Os) + (1 == Fs && 256);
+        let Ms = As;
+        if (!ws) {
+          const Qs = 1 << 10 + (ss[5] >> 3);
+          Ms = Qs + (Qs >> 3) * (7 & ss[5])
         }
-        yC > 2145386496 && vC(1);
-        const iC = new lC((1 == DC ? rC || yC : DC ? 0 : yC) + 12);
-        return iC[0] = 1, iC[4] = 4, iC[8] = 8, {
-          b: cC + QC,
+        Ms > 2145386496 && vs(1);
+        const ys = new fs((1 == Qs ? As || Ms : Qs ? 0 : Ms) + 12);
+        return ys[0] = 1, ys[4] = 4, ys[8] = 8, {
+          b: Hs + Os,
           y: 0,
           l: 0,
-          d: kC,
-          w: DC && 1 != DC ? DC : iC.subarray(12),
-          e: yC,
-          o: new PC(iC.buffer, 0, 3),
-          u: rC,
-          c: AC,
-          m: Math.min(131072, yC)
+          d: Bs,
+          w: Qs && 1 != Qs ? Qs : ys.subarray(12),
+          e: Ms,
+          o: new Ds(ys.buffer, 0, 3),
+          u: As,
+          c: Ks,
+          m: Math.min(131072, Ms)
         }
       }
-      if (25481893 == (oC >> 4 | CC[3] << 20)) return 8 + (((aC = CC)[AC = 4] | aC[AC + 1] << 8 | aC[AC + 2] << 16 | aC[AC + 3] << 24) >>> 0);
-      var aC, AC;
-      vC(0)
+      if (25481893 == (Ts >> 4 | ss[3] << 20)) return 8 + (((ws = ss)[Ks = 4] | ws[Ks + 1] << 8 | ws[Ks + 2] << 16 | ws[Ks + 3] << 24) >>> 0);
+      var ws, Ks;
+      vs(0)
     },
-    hC = CC => {
-      let DC = 0;
-      for (; 1 << DC <= CC; ++DC);
-      return DC - 1
+    as = ss => {
+      let Qs = 0;
+      for (; 1 << Qs <= ss; ++Qs);
+      return Qs - 1
     },
-    kC = (CC, PC, AC) => {
-      let KC = 4 + (PC << 3);
-      const LC = 5 + (15 & CC[PC]);
-      LC > AC && vC(3);
-      const bC = 1 << LC;
-      let cC = bC,
-        kC = -1,
-        QC = -1,
-        rC = -1,
-        yC = bC;
-      const iC = new DC(512 + (bC << 2)),
-        XC = new aC(iC, 0, 256),
-        RC = new oC(iC, 0, 256),
-        EC = new oC(iC, 512, bC),
-        xC = 512 + (bC << 1),
-        nC = new lC(iC, xC, bC),
-        wC = new lC(iC, xC + bC);
-      for (; kC < 255 && cC > 0;) {
-        const DC = hC(cC + 1),
-          lC = KC >> 3,
-          oC = (1 << DC + 1) - 1;
-        let aC = (CC[lC] | CC[lC + 1] << 8 | CC[lC + 2] << 16) >> (7 & KC) & oC;
-        const PC = (1 << DC) - 1,
-          AC = oC - cC - 1,
-          LC = aC & PC;
-        if (LC < AC ? (KC += DC, aC = LC) : (KC += DC + 1, aC > PC && (aC -= AC)), XC[++kC] = --aC, -1 == aC ? (cC += aC, nC[--yC] = kC) : cC -= aC, !aC)
+    Bs = (ss, Ds, Ks) => {
+      let ls = 4 + (Ds << 3);
+      const Fs = 5 + (15 & ss[Ds]);
+      Fs > Ks && vs(3);
+      const Us = 1 << Fs;
+      let Hs = Us,
+        Bs = -1,
+        Os = -1,
+        As = -1,
+        Ms = Us;
+      const ys = new Qs(512 + (Us << 2)),
+        es = new ws(ys, 0, 256),
+        ns = new Ts(ys, 0, 256),
+        Ns = new Ts(ys, 512, Us),
+        cs = 512 + (Us << 1),
+        Gs = new fs(ys, cs, Us),
+        Cs = new fs(ys, cs + Us);
+      for (; Bs < 255 && Hs > 0;) {
+        const Qs = as(Hs + 1),
+          fs = ls >> 3,
+          Ts = (1 << Qs + 1) - 1;
+        let ws = (ss[fs] | ss[fs + 1] << 8 | ss[fs + 2] << 16) >> (7 & ls) & Ts;
+        const Ds = (1 << Qs) - 1,
+          Ks = Ts - Hs - 1,
+          Fs = ws & Ds;
+        if (Fs < Ks ? (ls += Qs, ws = Fs) : (ls += Qs + 1, ws > Ds && (ws -= Ks)), es[++Bs] = --ws, -1 == ws ? (Hs += ws, Gs[--Ms] = Bs) : Hs -= ws, !ws)
           do {
-            const DC = KC >> 3;
-            QC = (CC[DC] | CC[DC + 1] << 8) >> (7 & KC) & 3, KC += 2, kC += QC
-          } while (3 == QC)
-      }(kC > 255 || cC) && vC(0);
-      let uC = 0;
-      const jC = (bC >> 1) + (bC >> 3) + 3,
-        SC = bC - 1;
-      for (let DC = 0; DC <= kC; ++DC) {
-        const CC = XC[DC];
-        if (CC < 1) RC[DC] = -CC;
+            const Qs = ls >> 3;
+            Os = (ss[Qs] | ss[Qs + 1] << 8) >> (7 & ls) & 3, ls += 2, Bs += Os
+          } while (3 == Os)
+      }(Bs > 255 || Hs) && vs(0);
+      let ks = 0;
+      const hs = (Us >> 1) + (Us >> 3) + 3,
+        Zs = Us - 1;
+      for (let Qs = 0; Qs <= Bs; ++Qs) {
+        const ss = es[Qs];
+        if (ss < 1) ns[Qs] = -ss;
         else
-          for (rC = 0; rC < CC; ++rC) {
-            nC[uC] = DC;
+          for (As = 0; As < ss; ++As) {
+            Gs[ks] = Qs;
             do {
-              uC = uC + jC & SC
-            } while (uC >= yC)
+              ks = ks + hs & Zs
+            } while (ks >= Ms)
           }
       }
-      for (uC && vC(0), rC = 0; rC < bC; ++rC) {
-        const CC = RC[nC[rC]]++,
-          DC = wC[rC] = LC - hC(CC);
-        EC[rC] = (CC << DC) - bC
+      for (ks && vs(0), As = 0; As < Us; ++As) {
+        const ss = ns[Gs[As]]++,
+          Qs = Cs[As] = Fs - as(ss);
+        Ns[As] = (ss << Qs) - Us
       }
-      return [KC + 7 >> 3, {
-        b: LC,
-        s: nC,
-        n: wC,
-        t: EC
+      return [ls + 7 >> 3, {
+        b: Fs,
+        s: Gs,
+        n: Cs,
+        t: Ns
       }]
     },
-    QC = kC(new lC([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    rC = kC(new lC([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    yC = kC(new lC([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    iC = (CC, DC) => {
-      const lC = CC.length,
-        oC = new PC(lC);
-      for (let aC = 0; aC < lC; ++aC) oC[aC] = DC, DC += 1 << CC[aC];
-      return oC
+    Os = Bs(new fs([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    As = Bs(new fs([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    Ms = Bs(new fs([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    ys = (ss, Qs) => {
+      const fs = ss.length,
+        Ts = new Ds(fs);
+      for (let ws = 0; ws < fs; ++ws) Ts[ws] = Qs, Qs += 1 << ss[ws];
+      return Ts
     },
-    XC = new lC(new PC([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    RC = iC(XC, 0),
-    EC = new lC(new PC([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    xC = iC(EC, 3),
-    nC = (CC, DC, lC) => {
-      const oC = CC.length,
-        aC = DC.length,
-        PC = CC[oC - 1],
-        AC = (1 << lC.b) - 1,
-        KC = -lC.b;
-      PC || vC(0);
-      let LC = 0,
-        bC = lC.b,
-        cC = (oC << 3) - 8 + hC(PC) - bC,
-        kC = -1;
-      for (; cC > KC && kC < aC;) {
-        const oC = cC >> 3;
-        LC = (LC << bC | (CC[oC] | CC[oC + 1] << 8 | CC[oC + 2] << 16) >> (7 & cC)) & AC, DC[++kC] = lC.s[LC], cC -= bC = lC.n[LC]
+    es = new fs(new Ds([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    ns = ys(es, 0),
+    Ns = new fs(new Ds([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    cs = ys(Ns, 3),
+    Gs = (ss, Qs, fs) => {
+      const Ts = ss.length,
+        ws = Qs.length,
+        Ds = ss[Ts - 1],
+        Ks = (1 << fs.b) - 1,
+        ls = -fs.b;
+      Ds || vs(0);
+      let Fs = 0,
+        Us = fs.b,
+        Hs = (Ts << 3) - 8 + as(Ds) - Us,
+        Bs = -1;
+      for (; Hs > ls && Bs < ws;) {
+        const Ts = Hs >> 3;
+        Fs = (Fs << Us | (ss[Ts] | ss[Ts + 1] << 8 | ss[Ts + 2] << 16) >> (7 & Hs)) & Ks, Qs[++Bs] = fs.s[Fs], Hs -= Us = fs.n[Fs]
       }
-      cC == KC && kC + 1 == aC || vC(0)
+      Hs == ls && Bs + 1 == ws || vs(0)
     },
-    wC = (CC, DC, lC) => {
-      let oC = 6;
-      const aC = DC.length + 3 >> 2,
-        PC = aC << 1,
-        AC = aC + PC;
-      nC(CC.subarray(oC, oC += CC[0] | CC[1] << 8), DC.subarray(0, aC), lC), nC(CC.subarray(oC, oC += CC[2] | CC[3] << 8), DC.subarray(aC, PC), lC), nC(CC.subarray(oC, oC += CC[4] | CC[5] << 8), DC.subarray(PC, AC), lC), nC(CC.subarray(oC), DC.subarray(AC), lC)
+    Cs = (ss, Qs, fs) => {
+      let Ts = 6;
+      const ws = Qs.length + 3 >> 2,
+        Ds = ws << 1,
+        Ks = ws + Ds;
+      Gs(ss.subarray(Ts, Ts += ss[0] | ss[1] << 8), Qs.subarray(0, ws), fs), Gs(ss.subarray(Ts, Ts += ss[2] | ss[3] << 8), Qs.subarray(ws, Ds), fs), Gs(ss.subarray(Ts, Ts += ss[4] | ss[5] << 8), Qs.subarray(Ds, Ks), fs), Gs(ss.subarray(Ts), Qs.subarray(Ks), fs)
     },
-    uC = (CC, DC, aC) => {
-      let PC = DC.b;
-      const LC = CC[PC],
-        bC = LC >> 1 & 3;
-      DC.l = 1 & LC;
-      const cC = LC >> 3 | CC[PC + 1] << 5 | CC[PC + 2] << 13,
-        iC = (PC += 3) + cC;
-      if (1 == bC) {
-        if (PC >= CC.length) return;
-        return DC.b = PC + 1, aC ? (KC(aC, CC[PC], DC.y, DC.y += cC), aC) : KC(new lC(cC), CC[PC])
+    ks = (ss, Qs, ws) => {
+      let Ds = Qs.b;
+      const Fs = ss[Ds],
+        Us = Fs >> 1 & 3;
+      Qs.l = 1 & Fs;
+      const Hs = Fs >> 3 | ss[Ds + 1] << 5 | ss[Ds + 2] << 13,
+        ys = (Ds += 3) + Hs;
+      if (1 == Us) {
+        if (Ds >= ss.length) return;
+        return Qs.b = Ds + 1, ws ? (ls(ws, ss[Ds], Qs.y, Qs.y += Hs), ws) : ls(new fs(Hs), ss[Ds])
       }
-      if (!(iC > CC.length)) {
-        if (0 == bC) return DC.b = iC, aC ? (aC.set(CC.subarray(PC, iC), DC.y), DC.y += cC, aC) : AC(CC, PC, iC);
-        if (2 == bC) {
-          const LC = CC[PC],
-            bC = 3 & LC,
-            cC = LC >> 2 & 3;
-          let uC = LC >> 4,
-            jC = 0,
-            SC = 0;
-          bC < 2 ? 1 & cC ? uC |= CC[++PC] << 4 | (2 & cC && CC[++PC] << 12) : uC = LC >> 3 : (SC = cC, cC < 2 ? (uC |= (63 & CC[++PC]) << 4, jC = CC[PC] >> 6 | CC[++PC] << 2) : 2 == cC ? (uC |= CC[++PC] << 4 | (3 & CC[++PC]) << 12, jC = CC[PC] >> 2 | CC[++PC] << 6) : (uC |= CC[++PC] << 4 | (63 & CC[++PC]) << 12, jC = CC[PC] >> 6 | CC[++PC] << 2 | CC[++PC] << 10)), ++PC;
-          let BC = aC ? aC.subarray(DC.y, DC.y + DC.m) : new lC(DC.m),
-            sC = BC.length - uC;
-          if (sC < 0 && vC(0), 0 == bC) BC.set(CC.subarray(PC, PC += uC), sC);
-          else if (1 == bC) KC(BC, CC[PC++], sC);
+      if (!(ys > ss.length)) {
+        if (0 == Us) return Qs.b = ys, ws ? (ws.set(ss.subarray(Ds, ys), Qs.y), Qs.y += Hs, ws) : Ks(ss, Ds, ys);
+        if (2 == Us) {
+          const Fs = ss[Ds],
+            Us = 3 & Fs,
+            Hs = Fs >> 2 & 3;
+          let ks = Fs >> 4,
+            hs = 0,
+            Zs = 0;
+          Us < 2 ? 1 & Hs ? ks |= ss[++Ds] << 4 | (2 & Hs && ss[++Ds] << 12) : ks = Fs >> 3 : (Zs = Hs, Hs < 2 ? (ks |= (63 & ss[++Ds]) << 4, hs = ss[Ds] >> 6 | ss[++Ds] << 2) : 2 == Hs ? (ks |= ss[++Ds] << 4 | (3 & ss[++Ds]) << 12, hs = ss[Ds] >> 2 | ss[++Ds] << 6) : (ks |= ss[++Ds] << 4 | (63 & ss[++Ds]) << 12, hs = ss[Ds] >> 6 | ss[++Ds] << 2 | ss[++Ds] << 10)), ++Ds;
+          let Ls = ws ? ws.subarray(Qs.y, Qs.y + Qs.m) : new fs(Qs.m),
+            ds = Ls.length - ks;
+          if (ds < 0 && vs(0), 0 == Us) Ls.set(ss.subarray(Ds, Ds += ks), ds);
+          else if (1 == Us) ls(Ls, ss[Ds++], ds);
           else {
-            let aC = DC.h;
-            if (2 == bC) {
-              const AC = ((CC, DC) => {
-                let aC = 0,
-                  PC = -1;
-                const AC = new lC(292),
-                  LC = CC[DC],
-                  bC = AC.subarray(0, 256),
-                  cC = AC.subarray(256, 268),
-                  QC = new oC(AC.buffer, 268);
-                if (LC < 128) {
-                  const [lC, oC] = kC(CC, DC + 1, 6), aC = lC << 3, AC = CC[DC += LC];
-                  AC || vC(0);
-                  let KC = 0,
-                    cC = 0,
-                    QC = oC.b,
-                    rC = QC,
-                    yC = (++DC << 3) - 8 + hC(AC);
-                  for (; PC > 254 && vC(0), yC -= QC, !(yC < aC);) {
-                    let DC = yC >> 3;
-                    if (KC += (CC[DC] | CC[DC + 1] << 8) >> (7 & yC) & (1 << QC) - 1, bC[++PC] = oC.s[KC], yC -= rC, yC < aC) break;
-                    DC = yC >> 3, cC += (CC[DC] | CC[DC + 1] << 8) >> (7 & yC) & (1 << rC) - 1, bC[++PC] = oC.s[cC], QC = oC.n[KC], KC = oC.t[KC], rC = oC.n[cC], cC = oC.t[cC]
-                  }++PC > 255 && vC(0)
+            let ws = Qs.h;
+            if (2 == Us) {
+              const Ks = ((ss, Qs) => {
+                let ws = 0,
+                  Ds = -1;
+                const Ks = new fs(292),
+                  Fs = ss[Qs],
+                  Us = Ks.subarray(0, 256),
+                  Hs = Ks.subarray(256, 268),
+                  Os = new Ts(Ks.buffer, 268);
+                if (Fs < 128) {
+                  const [fs, Ts] = Bs(ss, Qs + 1, 6), ws = fs << 3, Ks = ss[Qs += Fs];
+                  Ks || vs(0);
+                  let ls = 0,
+                    Hs = 0,
+                    Os = Ts.b,
+                    As = Os,
+                    Ms = (++Qs << 3) - 8 + as(Ks);
+                  for (; Ds > 254 && vs(0), Ms -= Os, !(Ms < ws);) {
+                    let Qs = Ms >> 3;
+                    if (ls += (ss[Qs] | ss[Qs + 1] << 8) >> (7 & Ms) & (1 << Os) - 1, Us[++Ds] = Ts.s[ls], Ms -= As, Ms < ws) break;
+                    Qs = Ms >> 3, Hs += (ss[Qs] | ss[Qs + 1] << 8) >> (7 & Ms) & (1 << As) - 1, Us[++Ds] = Ts.s[Hs], Os = Ts.n[ls], ls = Ts.t[ls], As = Ts.n[Hs], Hs = Ts.t[Hs]
+                  }++Ds > 255 && vs(0)
                 } else {
-                  for (PC = LC - 127; aC < PC; aC += 2) {
-                    const lC = CC[++DC];
-                    bC[aC] = lC >> 4, bC[aC + 1] = 15 & lC
-                  }++DC
+                  for (Ds = Fs - 127; ws < Ds; ws += 2) {
+                    const fs = ss[++Qs];
+                    Us[ws] = fs >> 4, Us[ws + 1] = 15 & fs
+                  }++Qs
                 }
-                let rC = 0;
-                for (aC = 0; aC < PC; ++aC) {
-                  const CC = bC[aC];
-                  CC > 11 && vC(0), rC += CC && 1 << CC - 1
+                let As = 0;
+                for (ws = 0; ws < Ds; ++ws) {
+                  const ss = Us[ws];
+                  ss > 11 && vs(0), As += ss && 1 << ss - 1
                 }
-                const yC = hC(rC) + 1,
-                  iC = 1 << yC,
-                  XC = iC - rC;
-                for (XC & XC - 1 && vC(0), bC[PC++] = hC(XC) + 1, aC = 0; aC < PC; ++aC) {
-                  const CC = bC[aC];
-                  ++cC[bC[aC] = CC && yC + 1 - CC]
+                const Ms = as(As) + 1,
+                  ys = 1 << Ms,
+                  es = ys - As;
+                for (es & es - 1 && vs(0), Us[Ds++] = as(es) + 1, ws = 0; ws < Ds; ++ws) {
+                  const ss = Us[ws];
+                  ++Hs[Us[ws] = ss && Ms + 1 - ss]
                 }
-                const RC = new lC(iC << 1),
-                  EC = RC.subarray(0, iC),
-                  xC = RC.subarray(iC);
-                for (QC[yC] = 0, aC = yC; aC > 0; --aC) {
-                  const CC = QC[aC];
-                  KC(xC, aC, CC, QC[aC - 1] = CC + cC[aC] * (1 << yC - aC))
+                const ns = new fs(ys << 1),
+                  Ns = ns.subarray(0, ys),
+                  cs = ns.subarray(ys);
+                for (Os[Ms] = 0, ws = Ms; ws > 0; --ws) {
+                  const ss = Os[ws];
+                  ls(cs, ws, ss, Os[ws - 1] = ss + Hs[ws] * (1 << Ms - ws))
                 }
-                for (QC[0] != iC && vC(0), aC = 0; aC < PC; ++aC) {
-                  const CC = bC[aC];
-                  if (CC) {
-                    const DC = QC[CC];
-                    KC(EC, aC, DC, QC[CC] = DC + (1 << yC - CC))
+                for (Os[0] != ys && vs(0), ws = 0; ws < Ds; ++ws) {
+                  const ss = Us[ws];
+                  if (ss) {
+                    const Qs = Os[ss];
+                    ls(Ns, ws, Qs, Os[ss] = Qs + (1 << Ms - ss))
                   }
                 }
-                return [DC, {
-                  n: xC,
-                  b: yC,
-                  s: EC
+                return [Qs, {
+                  n: cs,
+                  b: Ms,
+                  s: Ns
                 }]
-              })(CC, PC);
-              jC += PC - (PC = AC[0]), DC.h = aC = AC[1]
-            } else aC || vC(0);
-            (SC ? wC : nC)(CC.subarray(PC, PC += jC), BC.subarray(sC), aC)
+              })(ss, Ds);
+              hs += Ds - (Ds = Ks[0]), Qs.h = ws = Ks[1]
+            } else ws || vs(0);
+            (Zs ? Cs : Gs)(ss.subarray(Ds, Ds += hs), Ls.subarray(ds), ws)
           }
-          let ZC = CC[PC++];
-          if (ZC) {
-            255 == ZC ? ZC = 32512 + (CC[PC++] | CC[PC++] << 8) : ZC > 127 && (ZC = ZC - 128 << 8 | CC[PC++]);
-            const KC = CC[PC++];
-            3 & KC && vC(0);
-            const LC = [rC, yC, QC];
-            for (let aC = 2; aC > -1; --aC) {
-              const AC = KC >> 2 + (aC << 1) & 3;
-              if (1 == AC) {
-                const DC = new lC([0, 0, CC[PC++]]);
-                LC[aC] = {
-                  s: DC.subarray(2, 3),
-                  n: DC.subarray(0, 1),
-                  t: new oC(DC.buffer, 0, 1),
+          let ts = ss[Ds++];
+          if (ts) {
+            255 == ts ? ts = 32512 + (ss[Ds++] | ss[Ds++] << 8) : ts > 127 && (ts = ts - 128 << 8 | ss[Ds++]);
+            const ls = ss[Ds++];
+            3 & ls && vs(0);
+            const Fs = [As, Ms, Os];
+            for (let ws = 2; ws > -1; --ws) {
+              const Ks = ls >> 2 + (ws << 1) & 3;
+              if (1 == Ks) {
+                const Qs = new fs([0, 0, ss[Ds++]]);
+                Fs[ws] = {
+                  s: Qs.subarray(2, 3),
+                  n: Qs.subarray(0, 1),
+                  t: new Ts(Qs.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == AC ? [PC, LC[aC]] = kC(CC, PC, 9 - (1 & aC)) : 3 == AC && (DC.t || vC(0), LC[aC] = DC.t[aC])
+              } else 2 == Ks ? [Ds, Fs[ws]] = Bs(ss, Ds, 9 - (1 & ws)) : 3 == Ks && (Qs.t || vs(0), Fs[ws] = Qs.t[ws])
             }
-            const [bC, cC, nC] = DC.t = LC, wC = CC[iC - 1];
-            wC || vC(0);
-            let uC = (iC << 3) - 8 + hC(wC) - nC.b,
-              jC = uC >> 3,
-              SC = 0,
-              UC = (CC[jC] | CC[jC + 1] << 8) >> (7 & uC) & (1 << nC.b) - 1;
-            jC = (uC -= cC.b) >> 3;
-            let TC = (CC[jC] | CC[jC + 1] << 8) >> (7 & uC) & (1 << cC.b) - 1;
-            jC = (uC -= bC.b) >> 3;
-            let dC = (CC[jC] | CC[jC + 1] << 8) >> (7 & uC) & (1 << bC.b) - 1;
-            for (++ZC; --ZC;) {
-              const lC = nC.s[UC],
-                oC = nC.n[UC],
-                aC = bC.s[dC],
-                PC = bC.n[dC],
-                AC = cC.s[TC],
-                KC = cC.n[TC];
-              jC = (uC -= AC) >> 3;
-              const LC = 1 << AC;
-              let hC = LC + ((CC[jC] | CC[jC + 1] << 8 | CC[jC + 2] << 16 | CC[jC + 3] << 24) >>> (7 & uC) & LC - 1);
-              jC = (uC -= EC[aC]) >> 3;
-              let kC = xC[aC] + ((CC[jC] | CC[jC + 1] << 8 | CC[jC + 2] << 16) >> (7 & uC) & (1 << EC[aC]) - 1);
-              jC = (uC -= XC[lC]) >> 3;
-              const QC = RC[lC] + ((CC[jC] | CC[jC + 1] << 8 | CC[jC + 2] << 16) >> (7 & uC) & (1 << XC[lC]) - 1);
-              if ((uC < 0 || sC + QC > BC.length || SC + QC + kC > BC.length) && vC(0), jC = (uC -= oC) >> 3, UC = nC.t[UC] + ((CC[jC] | CC[jC + 1] << 8) >> (7 & uC) & (1 << oC) - 1), jC = (uC -= PC) >> 3, dC = bC.t[dC] + ((CC[jC] | CC[jC + 1] << 8) >> (7 & uC) & (1 << PC) - 1), jC = (uC -= KC) >> 3, TC = cC.t[TC] + ((CC[jC] | CC[jC + 1] << 8) >> (7 & uC) & (1 << KC) - 1), hC > 3) DC.o[2] = DC.o[1], DC.o[1] = DC.o[0], DC.o[0] = hC -= 3;
+            const [Us, Hs, Gs] = Qs.t = Fs, Cs = ss[ys - 1];
+            Cs || vs(0);
+            let ks = (ys << 3) - 8 + as(Cs) - Gs.b,
+              hs = ks >> 3,
+              Zs = 0,
+              rs = (ss[hs] | ss[hs + 1] << 8) >> (7 & ks) & (1 << Gs.b) - 1;
+            hs = (ks -= Hs.b) >> 3;
+            let us = (ss[hs] | ss[hs + 1] << 8) >> (7 & ks) & (1 << Hs.b) - 1;
+            hs = (ks -= Us.b) >> 3;
+            let Is = (ss[hs] | ss[hs + 1] << 8) >> (7 & ks) & (1 << Us.b) - 1;
+            for (++ts; --ts;) {
+              const fs = Gs.s[rs],
+                Ts = Gs.n[rs],
+                ws = Us.s[Is],
+                Ds = Us.n[Is],
+                Ks = Hs.s[us],
+                ls = Hs.n[us];
+              hs = (ks -= Ks) >> 3;
+              const Fs = 1 << Ks;
+              let as = Fs + ((ss[hs] | ss[hs + 1] << 8 | ss[hs + 2] << 16 | ss[hs + 3] << 24) >>> (7 & ks) & Fs - 1);
+              hs = (ks -= Ns[ws]) >> 3;
+              let Bs = cs[ws] + ((ss[hs] | ss[hs + 1] << 8 | ss[hs + 2] << 16) >> (7 & ks) & (1 << Ns[ws]) - 1);
+              hs = (ks -= es[fs]) >> 3;
+              const Os = ns[fs] + ((ss[hs] | ss[hs + 1] << 8 | ss[hs + 2] << 16) >> (7 & ks) & (1 << es[fs]) - 1);
+              if ((ks < 0 || ds + Os > Ls.length || Zs + Os + Bs > Ls.length) && vs(0), hs = (ks -= Ts) >> 3, rs = Gs.t[rs] + ((ss[hs] | ss[hs + 1] << 8) >> (7 & ks) & (1 << Ts) - 1), hs = (ks -= Ds) >> 3, Is = Us.t[Is] + ((ss[hs] | ss[hs + 1] << 8) >> (7 & ks) & (1 << Ds) - 1), hs = (ks -= ls) >> 3, us = Hs.t[us] + ((ss[hs] | ss[hs + 1] << 8) >> (7 & ks) & (1 << ls) - 1), as > 3) Qs.o[2] = Qs.o[1], Qs.o[1] = Qs.o[0], Qs.o[0] = as -= 3;
               else {
-                const CC = hC - (0 != QC);
-                CC ? (hC = 3 == CC ? DC.o[0] - 1 : DC.o[CC], CC > 1 && (DC.o[2] = DC.o[1]), DC.o[1] = DC.o[0], DC.o[0] = hC) : hC = DC.o[0]
+                const ss = as - (0 != Os);
+                ss ? (as = 3 == ss ? Qs.o[0] - 1 : Qs.o[ss], ss > 1 && (Qs.o[2] = Qs.o[1]), Qs.o[1] = Qs.o[0], Qs.o[0] = as) : as = Qs.o[0]
               }
-              for (let CC = 0; CC < QC; ++CC) BC[SC + CC] = BC[sC + CC];
-              SC += QC, sC += QC;
-              let rC = SC - hC;
-              if (rC < 0) {
-                let CC = -rC;
-                const lC = DC.e + rC;
-                lC < 0 && vC(4), CC > kC && (CC = kC);
-                for (let oC = 0; oC < CC; ++oC) BC[SC + oC] = DC.w[lC + oC];
-                SC += CC, kC -= CC, rC = 0
+              for (let ss = 0; ss < Os; ++ss) Ls[Zs + ss] = Ls[ds + ss];
+              Zs += Os, ds += Os;
+              let As = Zs - as;
+              if (As < 0) {
+                let ss = -As;
+                const fs = Qs.e + As;
+                fs < 0 && vs(4), ss > Bs && (ss = Bs);
+                for (let Ts = 0; Ts < ss; ++Ts) Ls[Zs + Ts] = Qs.w[fs + Ts];
+                Zs += ss, Bs -= ss, As = 0
               }
-              for (let CC = 0; CC < kC; ++CC) BC[SC + CC] = BC[rC + CC];
-              SC += kC
+              for (let ss = 0; ss < Bs; ++ss) Ls[Zs + ss] = Ls[As + ss];
+              Zs += Bs
             }
-            if (SC != sC)
-              for (; sC < BC.length;) BC[SC++] = BC[sC++];
-            else SC = BC.length;
-            aC ? DC.y += SC : BC = AC(BC, 0, SC)
-          } else if (aC) {
-            if (DC.y += uC, sC)
-              for (let CC = 0; CC < uC; ++CC) BC[CC] = BC[sC + CC]
-          } else sC && (BC = AC(BC, sC));
-          return DC.b = iC, BC
+            if (Zs != ds)
+              for (; ds < Ls.length;) Ls[Zs++] = Ls[ds++];
+            else Zs = Ls.length;
+            ws ? Qs.y += Zs : Ls = Ks(Ls, 0, Zs)
+          } else if (ws) {
+            if (Qs.y += ks, ds)
+              for (let ss = 0; ss < ks; ++ss) Ls[ss] = Ls[ds + ss]
+          } else ds && (Ls = Ks(Ls, ds));
+          return Qs.b = ys, Ls
         }
-        vC(2)
+        vs(2)
       }
     };
-  class jC {
+  class hs {
     output = null;
     decoded = 0;
     done = !1;
     st = null;
     parts = [];
-    eK = 0;
+    Vl = 0;
     needed = 18;
     size;
-    constructor(CC) {
-      this.size = CC
+    constructor(ss) {
+      this.size = ss
     }
-    push(CC) {
+    push(ss) {
       if (this.done) return;
-      if (this.parts.push(CC), this.eK += CC.length, this.eK < this.needed) return;
-      const DC = ((CC, DC) => {
-        if (1 == CC.length) return CC[0];
-        const oC = new lC(DC);
-        for (let lC = 0, aC = 0; lC < CC.length; ++lC) {
-          const DC = CC[lC];
-          oC.set(DC, aC), aC += DC.length
+      if (this.parts.push(ss), this.Vl += ss.length, this.Vl < this.needed) return;
+      const Qs = ((ss, Qs) => {
+        if (1 == ss.length) return ss[0];
+        const Ts = new fs(Qs);
+        for (let fs = 0, ws = 0; fs < ss.length; ++fs) {
+          const Qs = ss[fs];
+          Ts.set(Qs, ws), ws += Qs.length
         }
-        return oC
-      })(this.parts, this.eK);
-      let oC = this.st;
-      if (!oC) {
-        const CC = cC(DC, new lC(0));
-        "number" != typeof CC && CC.u === this.size || vC(0, `not a zstd frame of ${this.size} bytes`), oC = this.st = cC(DC, 1), oC.e = 0, this.output = oC.w
+        return Ts
+      })(this.parts, this.Vl);
+      let Ts = this.st;
+      if (!Ts) {
+        const ss = Hs(Qs, new fs(0));
+        "number" != typeof ss && ss.u === this.size || vs(0, `not a zstd frame of ${this.size} bytes`), Ts = this.st = Hs(Qs, 1), Ts.e = 0, this.output = Ts.w
       }
       for (;;) {
-        const CC = DC.length - oC.b;
-        if (CC < 3) {
+        const ss = Qs.length - Ts.b;
+        if (ss < 3) {
           this.needed = 3;
           break
         }
-        const lC = DC[oC.b],
-          aC = lC >> 1 & 3;
-        3 == aC && vC(2);
-        const PC = lC >> 3 | DC[oC.b + 1] << 5 | DC[oC.b + 2] << 13;
-        PC > oC.m && vC(0), 0 == aC && oC.y + PC > oC.u && vC(0);
-        const AC = 1 == aC ? 4 : 3 + PC;
-        if (CC < AC) {
-          this.needed = AC;
+        const fs = Qs[Ts.b],
+          ws = fs >> 1 & 3;
+        3 == ws && vs(2);
+        const Ds = fs >> 3 | Qs[Ts.b + 1] << 5 | Qs[Ts.b + 2] << 13;
+        Ds > Ts.m && vs(0), 0 == ws && Ts.y + Ds > Ts.u && vs(0);
+        const Ks = 1 == ws ? 4 : 3 + Ds;
+        if (ss < Ks) {
+          this.needed = Ks;
           break
         }
-        if (uC(DC, oC, oC.w) || vC(5), oC.e = oC.y, (oC.y > oC.u || oC.l && oC.y != oC.u) && vC(0), oC.l) {
+        if (ks(Qs, Ts, Ts.w) || vs(5), Ts.e = Ts.y, (Ts.y > Ts.u || Ts.l && Ts.y != Ts.u) && vs(0), Ts.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = oC.y;
-      const aC = DC.subarray(oC.b);
-      this.parts = aC.length ? [aC] : [], this.eK = aC.length, oC.b = 0
+      this.decoded = Ts.y;
+      const ws = Qs.subarray(Ts.b);
+      this.parts = ws.length ? [ws] : [], this.Vl = ws.length, Ts.b = 0
     }
   }
-  class SC {
+  class Zs {
     post;
     href = "";
-    Ac = null;
+    lH = null;
     given = 0;
     stopped = !1;
-    constructor(CC) {
-      this.post = CC
+    constructor(ss) {
+      this.post = ss
     }
-    take(DC) {
+    take(Qs) {
       if (!this.stopped) try {
-        this.answer(DC)
-      } catch (lC) {
-        this.stop(lC instanceof RangeError ? `out of memory decoding ${this.href}: ${CC(lC)}` : `${this.href} did not decode: ${CC(lC)}`)
+        this.answer(Qs)
+      } catch (fs) {
+        this.stop(fs instanceof RangeError ? `out of memory decoding ${this.href}: ${ss(fs)}` : `${this.href} did not decode: ${ss(fs)}`)
       }
     }
-    answer(CC) {
-      if (null === this.Ac) {
-        const [DC, lC] = CC;
-        return this.href = DC, void(this.Ac = new jC(lC))
+    answer(ss) {
+      if (null === this.lH) {
+        const [Qs, fs] = ss;
+        return this.href = Qs, void(this.lH = new hs(fs))
       }
-      if (null === CC) return void this.stop(`${this.href} ended before its module did`);
-      const DC = this.Ac;
-      DC.push(CC);
+      if (null === ss) return void this.stop(`${this.href} ended before its module did`);
+      const Qs = this.lH;
+      Qs.push(ss);
       const {
-        output: lC,
-        decoded: oC
-      } = DC;
-      if (null !== lC && oC > this.given) {
-        const CC = lC.slice(this.given, oC).buffer;
-        this.given = oC, this.post(CC, [CC])
+        output: fs,
+        decoded: Ts
+      } = Qs;
+      if (null !== fs && Ts > this.given) {
+        const ss = fs.slice(this.given, Ts).buffer;
+        this.given = Ts, this.post(ss, [ss])
       }
-      DC.done && this.stop(!0)
+      Qs.done && this.stop(!0)
     }
-    stop(CC) {
-      this.stopped = !0, this.post(CC)
+    stop(ss) {
+      this.stopped = !0, this.post(ss)
     }
   }
-  const BC = globalThis.WorkerGlobalScope;
-  if (void 0 !== BC && globalThis instanceof BC) {
-    const CC = globalThis,
-      DC = new SC((function(DC) {
-        let lC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        CC.postMessage(DC, lC)
+  const Ls = globalThis.WorkerGlobalScope;
+  if (void 0 !== Ls && globalThis instanceof Ls) {
+    const ss = globalThis,
+      Qs = new Zs((function(Qs) {
+        let fs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        ss.postMessage(Qs, fs)
       }));
-    CC.addEventListener("message", (CC => {
+    ss.addEventListener("message", (ss => {
       let {
-        data: lC
-      } = CC;
-      DC.take(lC)
+        data: fs
+      } = ss;
+      Qs.take(fs)
     }))
   }
 })();

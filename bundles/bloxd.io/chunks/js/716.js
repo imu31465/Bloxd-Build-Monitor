@@ -1,197 +1,197 @@
 export const id = 716;
 export const ids = [716];
 export const modules = {
-  65669: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      rebuildScenePbrPipelines: () => KC,
-      rebuildSceneRenderables: () => LC
+  65724: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      rebuildScenePbrPipelines: () => ls,
+      rebuildSceneRenderables: () => Fs
     });
-    var oC = lC(54572),
-      aC = (CC, DC) => CC.order - DC.order,
-      PC = 8,
-      AC = CC => LC(CC);
-    async function KC(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      await vC(CC, "pbr", DC)
+    var Ts = fs(54558),
+      ws = (ss, Qs) => ss.order - Qs.order,
+      Ds = 8,
+      Ks = ss => Fs(ss);
+    async function ls(ss) {
+      let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      await vs(ss, "pbr", Qs)
     }
-    async function LC(CC) {
-      await vC(CC, void 0, !1)
+    async function Fs(ss) {
+      await vs(ss, void 0, !1)
     }
-    async function vC(CC, DC, KC) {
-      const LC = CC;
-      if (!LC._built && !KC) return;
-      const vC = LC._lightListVersion ?? 0,
-        bC = LC.surface.engine,
-        cC = CC => {
-          LC._z ? CC.forEach((CC => CC())) : (0, oC.f)(bC, (() => CC.forEach((CC => CC()))))
+    async function vs(ss, Qs, ls) {
+      const Fs = ss;
+      if (!Fs._built && !ls) return;
+      const vs = Fs._lightListVersion ?? 0,
+        Us = Fs.surface.engine,
+        Hs = ss => {
+          Fs._z ? ss.forEach((ss => ss())) : (0, Ts.e)(Us, (() => ss.forEach((ss => ss()))))
         };
-      let hC = !1,
-        kC = !1,
-        QC = !1,
-        rC = !1;
+      let as = !1,
+        Bs = !1,
+        Os = !1,
+        As = !1;
       try {
-        for (let CC = 1;; CC++) {
-          if (void 0 !== DC) {
-            await yC();
+        for (let ss = 1;; ss++) {
+          if (void 0 !== Qs) {
+            await Ms();
             break
           }
-          if (XC(LC), await yC(), !iC(LC)) break;
-          if (CC >= PC) {
-            LC._rebuildHook = AC, rC = !0, kC = !0;
+          if (es(Fs), await Ms(), !ys(Fs)) break;
+          if (ss >= Ds) {
+            Fs._rebuildHook = Ks, As = !0, Bs = !0;
             break
           }
         }
-        QC = !0
+        Os = !0
       } finally {
-        if (hC && (LC._renderables.sort(aC), LC._renderableVersion++, LC._materialEpoch++, LC._built && LC._frameGraph.build()), void 0 === DC && QC && !kC && (LC._lightListVersion ?? 0) === vC) {
-          const CC = LC._pendingTopologyRetirements?.splice(0);
-          CC?.length && cC(CC), rC || (LC._rebuildHook = void 0)
+        if (as && (Fs._renderables.sort(ws), Fs._renderableVersion++, Fs._materialEpoch++, Fs._built && Fs._frameGraph.build()), void 0 === Qs && Os && !Bs && (Fs._lightListVersion ?? 0) === vs) {
+          const ss = Fs._pendingTopologyRetirements?.splice(0);
+          ss?.length && Hs(ss), As || (Fs._rebuildHook = void 0)
         }
       }
-      async function yC() {
-        for (const [CC, oC] of LC._groups) {
-          if (void 0 !== DC && CC._materialFamily !== DC) continue;
-          if (0 === oC.length) {
-            (oC.o || oC.r) && (RC(CC, oC), hC = !0);
+      async function Ms() {
+        for (const [ss, Ts] of Fs._groups) {
+          if (void 0 !== Qs && ss._materialFamily !== Qs) continue;
+          if (0 === Ts.length) {
+            (Ts.o || Ts.r) && (ns(ss, Ts), as = !0);
             continue
           }
-          const aC = LC._runtimeBuilds;
-          await (aC?.wait(oC));
-          let PC = !1;
-          const KC = async () => {
-            const DC = LC._runtimeBuilds,
-              lC = [...oC].filter((DC => LC.meshes.includes(DC) && DC.material?._buildGroup === CC));
-            if (0 === lC.length) return void RC(CC, oC);
-            const AC = !!oC.r,
-              KC = LC._disposables.length,
-              vC = new Map,
-              bC = new Map(lC.map((CC => [CC, CC.material])));
-            for (const CC of lC) {
-              const lC = LC._meshDisposables.get(CC);
-              lC && (vC.set(CC, lC), LC._meshDisposables.delete(CC), DC?.holdPendingDisposers(CC, lC))
+          const ws = Fs._runtimeBuilds;
+          await (ws?.wait(Ts));
+          let Ds = !1;
+          const ls = async () => {
+            const Qs = Fs._runtimeBuilds,
+              fs = [...Ts].filter((Qs => Fs.meshes.includes(Qs) && Qs.material?._buildGroup === ss));
+            if (0 === fs.length) return void ns(ss, Ts);
+            const Ks = !!Ts.r,
+              ls = Fs._disposables.length,
+              vs = new Map,
+              Us = new Map(fs.map((ss => [ss, ss.material])));
+            for (const ss of fs) {
+              const fs = Fs._meshDisposables.get(ss);
+              fs && (vs.set(ss, fs), Fs._meshDisposables.delete(ss), Qs?.holdPendingDisposers(ss, fs))
             }
-            let hC, kC;
-            LC._p = CC => (kC = CC, !0);
+            let as, Bs;
+            Fs._p = ss => (Bs = ss, !0);
             try {
-              hC = await CC(LC, lC)
-            } catch (nC) {
-              kC?.[1]();
-              for (const aC of lC) {
-                const lC = vC.get(aC),
-                  PC = LC._meshDisposables.get(aC);
-                if (PC && PC !== lC)
-                  for (const CC of PC) CC();
-                const AC = LC.meshes.includes(aC) && aC.material === bC.get(aC) && aC.material?._buildGroup === CC && oC.includes(aC);
-                lC && AC ? LC._meshDisposables.set(aC, lC) : (LC._meshDisposables.delete(aC), lC && cC(lC)), lC && DC?.releasePendingDisposers(aC, lC)
+              as = await ss(Fs, fs)
+            } catch (Gs) {
+              Bs?.[1]();
+              for (const ws of fs) {
+                const fs = vs.get(ws),
+                  Ds = Fs._meshDisposables.get(ws);
+                if (Ds && Ds !== fs)
+                  for (const ss of Ds) ss();
+                const Ks = Fs.meshes.includes(ws) && ws.material === Us.get(ws) && ws.material?._buildGroup === ss && Ts.includes(ws);
+                fs && Ks ? Fs._meshDisposables.set(ws, fs) : (Fs._meshDisposables.delete(ws), fs && Hs(fs)), fs && Qs?.releasePendingDisposers(ws, fs)
               }
-              throw nC
+              throw Gs
             } finally {
-              delete LC._p
+              delete Fs._p
             }
-            if (LC._z || aC?._d()) {
-              kC?.[1]();
-              for (const DC of lC) {
-                const CC = LC._meshDisposables.get(DC),
-                  lC = vC.get(DC);
-                if (CC && CC !== lC)
-                  for (const DC of CC) DC();
-                LC._meshDisposables.delete(DC)
+            if (Fs._z || ws?._d()) {
+              Bs?.[1]();
+              for (const Qs of fs) {
+                const ss = Fs._meshDisposables.get(Qs),
+                  fs = vs.get(Qs);
+                if (ss && ss !== fs)
+                  for (const Qs of ss) Qs();
+                Fs._meshDisposables.delete(Qs)
               }
-              for (const DC of LC._disposables.splice(0)) DC();
-              const CC = [...vC.values()].flat();
-              cC(CC);
-              for (const [lC, oC] of vC) DC?.releasePendingDisposers(lC, oC);
+              for (const Qs of Fs._disposables.splice(0)) Qs();
+              const ss = [...vs.values()].flat();
+              Hs(ss);
+              for (const [fs, Ts] of vs) Qs?.releasePendingDisposers(fs, Ts);
               return
             }
-            kC?.[0](), CC._rebuildSingle = hC.rebuildSingle, oC.r = LC._runtimeBuilds?.base(CC, hC.rebuildSingle) ?? hC.rebuildSingle, "pbr" === CC._materialFamily && hC._G && (oC._w = null), AC && EC(LC, KC);
-            const QC = new Set(lC.filter((DC => LC.meshes.includes(DC) && DC.material === bC.get(DC) && DC.material?._buildGroup === CC && oC.includes(DC))));
-            if (QC.size !== lC.length && hC.renderables.some((CC => !CC.mesh))) {
-              for (const CC of lC) {
-                const lC = LC._meshDisposables.get(CC),
-                  oC = vC.get(CC);
-                if (lC && lC !== oC)
-                  for (const CC of lC) CC();
-                oC && LC.meshes.includes(CC) ? LC._meshDisposables.set(CC, oC) : (LC._meshDisposables.delete(CC), oC && cC(oC)), oC && DC?.releasePendingDisposers(CC, oC)
+            Bs?.[0](), ss._rebuildSingle = as.rebuildSingle, Ts.r = Fs._runtimeBuilds?.base(ss, as.rebuildSingle) ?? as.rebuildSingle, "pbr" === ss._materialFamily && as._G && (Ts._w = null), Ks && Ns(Fs, ls);
+            const Os = new Set(fs.filter((Qs => Fs.meshes.includes(Qs) && Qs.material === Us.get(Qs) && Qs.material?._buildGroup === ss && Ts.includes(Qs))));
+            if (Os.size !== fs.length && as.renderables.some((ss => !ss.mesh))) {
+              for (const ss of fs) {
+                const fs = Fs._meshDisposables.get(ss),
+                  Ts = vs.get(ss);
+                if (fs && fs !== Ts)
+                  for (const ss of fs) ss();
+                Ts && Fs.meshes.includes(ss) ? Fs._meshDisposables.set(ss, Ts) : (Fs._meshDisposables.delete(ss), Ts && Hs(Ts)), Ts && Qs?.releasePendingDisposers(ss, Ts)
               }
-              return void(PC = !0)
+              return void(Ds = !0)
             }
-            const rC = new Set;
-            for (const CC of lC)
-              if (QC.has(CC)) rC.add(CC.material), LC._runtimeBuilds?.reset(CC);
+            const As = new Set;
+            for (const ss of fs)
+              if (Os.has(ss)) As.add(ss.material), Fs._runtimeBuilds?.reset(ss);
               else {
-                const lC = vC.get(CC),
-                  oC = LC._meshDisposables.get(CC);
-                if (oC && oC !== lC)
-                  for (const CC of oC) CC();
-                lC && LC.meshes.includes(CC) ? (LC._meshDisposables.set(CC, lC), vC.delete(CC), DC?.releasePendingDisposers(CC, lC)) : LC._meshDisposables.delete(CC)
-              } for (const CC of rC) CC._csmGen = (CC._csmGen ?? 0) + 1;
-            const yC = oC.o,
-              iC = yC?.length ? new Set(yC) : null;
-            for (let CC = LC._renderables.length - 1; CC >= 0; CC--) {
-              const DC = LC._renderables[CC];
-              (QC.has(DC.mesh) || iC?.has(DC)) && LC._renderables.splice(CC, 1)
+                const fs = vs.get(ss),
+                  Ts = Fs._meshDisposables.get(ss);
+                if (Ts && Ts !== fs)
+                  for (const ss of Ts) ss();
+                fs && Fs.meshes.includes(ss) ? (Fs._meshDisposables.set(ss, fs), vs.delete(ss), Qs?.releasePendingDisposers(ss, fs)) : Fs._meshDisposables.delete(ss)
+              } for (const ss of As) ss._csmGen = (ss._csmGen ?? 0) + 1;
+            const Ms = Ts.o,
+              ys = Ms?.length ? new Set(Ms) : null;
+            for (let ss = Fs._renderables.length - 1; ss >= 0; ss--) {
+              const Qs = Fs._renderables[ss];
+              (Os.has(Qs.mesh) || ys?.has(Qs)) && Fs._renderables.splice(ss, 1)
             }
-            const XC = hC.renderables.filter((CC => !CC.mesh || QC.has(CC.mesh)));
-            LC._renderables.push(...XC), oC.o = XC;
-            const xC = [...vC.values()].flat();
-            cC(xC);
-            for (const [CC, oC] of vC) DC?.releasePendingDisposers(CC, oC)
+            const es = as.renderables.filter((ss => !ss.mesh || Os.has(ss.mesh)));
+            Fs._renderables.push(...es), Ts.o = es;
+            const cs = [...vs.values()].flat();
+            Hs(cs);
+            for (const [ss, Ts] of vs) Qs?.releasePendingDisposers(ss, Ts)
           }, {
-            X: vC
-          } = await Promise.resolve().then((() => lC(65176))), bC = 3;
-          for (let DC = 1;; DC++) {
-            if (PC = !1, await vC(LC, CC, KC), LC._z || aC?._d()) return void(kC = !0);
-            if (!PC) break;
-            if (DC >= bC) {
-              RC(CC, oC), LC._rebuildHook = AC, rC = !0, kC = !0;
+            X: vs
+          } = await Promise.resolve().then((() => fs(65265))), Us = 3;
+          for (let Qs = 1;; Qs++) {
+            if (Ds = !1, await vs(Fs, ss, ls), Fs._z || ws?._d()) return void(Bs = !0);
+            if (!Ds) break;
+            if (Qs >= Us) {
+              ns(ss, Ts), Fs._rebuildHook = Ks, As = !0, Bs = !0;
               break
             }
           }
-          PC ? hC = !0 : hC = !0
+          Ds ? as = !0 : as = !0
         }
       }
 
-      function iC(CC) {
-        for (const DC of CC.meshes) {
-          const lC = DC.material?._buildGroup;
-          if (lC && !CC._groups.get(lC)?.includes(DC)) return !0
+      function ys(ss) {
+        for (const Qs of ss.meshes) {
+          const fs = Qs.material?._buildGroup;
+          if (fs && !ss._groups.get(fs)?.includes(Qs)) return !0
         }
         return !1
       }
 
-      function XC(CC) {
-        const DC = new Map;
-        for (const lC of CC.meshes) {
-          const CC = lC.material?._buildGroup;
-          if (!CC) continue;
-          const oC = DC.get(CC);
-          oC ? oC.push(lC) : DC.set(CC, [lC])
+      function es(ss) {
+        const Qs = new Map;
+        for (const fs of ss.meshes) {
+          const ss = fs.material?._buildGroup;
+          if (!ss) continue;
+          const Ts = Qs.get(ss);
+          Ts ? Ts.push(fs) : Qs.set(ss, [fs])
         }
-        for (const [lC, oC] of CC._groups) {
-          const CC = DC.get(lC) ?? [];
-          (oC.length !== CC.length || CC.some(((CC, DC) => oC[DC] !== CC))) && (oC.length = 0, oC.push(...CC)), DC.delete(lC)
+        for (const [fs, Ts] of ss._groups) {
+          const ss = Qs.get(fs) ?? [];
+          (Ts.length !== ss.length || ss.some(((ss, Qs) => Ts[Qs] !== ss))) && (Ts.length = 0, Ts.push(...ss)), Qs.delete(fs)
         }
-        for (const [lC, oC] of DC) {
-          const DC = oC;
-          CC._groups.set(lC, DC)
+        for (const [fs, Ts] of Qs) {
+          const Qs = Ts;
+          ss._groups.set(fs, Qs)
         }
       }
 
-      function RC(CC, DC) {
-        const lC = DC.o;
-        if (lC?.length) {
-          const CC = new Set(lC);
-          for (let DC = LC._renderables.length - 1; DC >= 0; DC--) CC.has(LC._renderables[DC]) && LC._renderables.splice(DC, 1)
+      function ns(ss, Qs) {
+        const fs = Qs.o;
+        if (fs?.length) {
+          const ss = new Set(fs);
+          for (let Qs = Fs._renderables.length - 1; Qs >= 0; Qs--) ss.has(Fs._renderables[Qs]) && Fs._renderables.splice(Qs, 1)
         }
-        DC.o = void 0, DC.r = void 0, LC._runtimeBuilds?.dropBase(CC), LC._rebuildHook = AC, rC = !0
+        Qs.o = void 0, Qs.r = void 0, Fs._runtimeBuilds?.dropBase(ss), Fs._rebuildHook = Ks, As = !0
       }
 
-      function EC(CC, DC) {
-        const lC = new Set(CC._disposables.slice(0, DC));
-        for (let oC = CC._disposables.length - 1; oC >= DC; oC--) lC.has(CC._disposables[oC]) && CC._disposables.splice(oC, 1)
+      function Ns(ss, Qs) {
+        const fs = new Set(ss._disposables.slice(0, Qs));
+        for (let Ts = ss._disposables.length - 1; Ts >= Qs; Ts--) fs.has(ss._disposables[Ts]) && ss._disposables.splice(Ts, 1)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

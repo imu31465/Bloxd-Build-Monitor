@@ -1,75 +1,75 @@
 export const id = 20;
 export const ids = [20];
 export const modules = {
-  35823: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => PC
+  35709: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ds
     });
-    var oC = lC(5590),
-      aC = lC(5593);
+    var Ts = fs(5587),
+      ws = fs(5591);
 
-    function PC(CC) {
+    function Ds(ss) {
       let {
-        children: DC,
-        showing: lC,
-        globallyUniqueKey: PC,
-        alwaysMountChildren: AC = !1,
-        doGameplayStartStopOnShow: KC = !0,
-        keepsMovement: LC = !1
-      } = CC;
-      return (0, aC.c)(!0, lC, PC, LC), (0, oC.c)(KC, lC), lC || AC ? DC : null
+        children: Qs,
+        showing: fs,
+        globallyUniqueKey: Ds,
+        alwaysMountChildren: Ks = !1,
+        doGameplayStartStopOnShow: ls = !0,
+        keepsMovement: Fs = !1
+      } = ss;
+      return (0, ws.b)(!0, fs, Ds, Fs), (0, Ts.b)(ls, fs), fs || Ks ? Qs : null
     }
   },
-  38770: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC,
-      e: () => aC,
-      i: () => PC
+  38694: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ks,
+      f: () => ws,
+      i: () => Ds
     });
-    var oC = lC(81);
+    var Ts = fs(53);
 
-    function aC(CC) {
-      return KC(CC, LC)
+    function ws(ss) {
+      return ls(ss, Fs)
     }
 
-    function PC(CC) {
-      return KC(CC, vC)
+    function Ds(ss) {
+      return ls(ss, vs)
     }
 
-    function AC(CC) {
-      return `${Math.floor(CC/60)}:${String(CC%60).padStart(2,"0")}`
+    function Ks(ss) {
+      return `${Math.floor(ss/60)}:${String(ss%60).padStart(2,"0")}`
     }
 
-    function KC(CC, DC) {
-      const [, lC] = (0, oC.useState)(null);
-      return (0, oC.useEffect)((() => {
-        if (0 === CC) return;
-        const oC = window.setInterval((() => {
-          const oC = DC(CC);
-          lC((DC => (null === DC || void 0 === DC ? void 0 : DC.endsAt) === CC && DC.value === oC ? DC : {
-            endsAt: CC,
-            value: oC
+    function ls(ss, Qs) {
+      const [, fs] = (0, Ts.useState)(null);
+      return (0, Ts.useEffect)((() => {
+        if (0 === ss) return;
+        const Ts = window.setInterval((() => {
+          const Ts = Qs(ss);
+          fs((Qs => (null === Qs || void 0 === Qs ? void 0 : Qs.endsAt) === ss && Qs.value === Ts ? Qs : {
+            endsAt: ss,
+            value: Ts
           }))
         }), 250);
         return () => {
-          window.clearInterval(oC)
+          window.clearInterval(Ts)
         }
-      }), [CC, DC]), DC(CC)
+      }), [ss, Qs]), Qs(ss)
     }
 
-    function LC(CC) {
-      return (CC - performance.now()) / 1e3
+    function Fs(ss) {
+      return (ss - performance.now()) / 1e3
     }
 
-    function vC(CC) {
-      return Math.max(0, Math.ceil(LC(CC)))
+    function vs(ss) {
+      return Math.max(0, Math.ceil(Fs(ss)))
     }
   },
-  38808: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => aC
+  38734: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => ws
     });
-    const oC = [{
+    const Ts = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -86,79 +86,79 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function aC(CC, DC, lC) {
-      const aC = Math.abs(CC - DC),
-        PC = Date.now() - lC;
-      for (const AC of oC)
-        if (CC < AC.maxDist) return aC >= AC.hardUpdateDist || PC > AC.timeBetweenSoftChecks && aC >= AC.softUpdateDist;
+    function ws(ss, Qs, fs) {
+      const ws = Math.abs(ss - Qs),
+        Ds = Date.now() - fs;
+      for (const Ks of Ts)
+        if (ss < Ks.maxDist) return ws >= Ks.hardUpdateDist || Ds > Ks.timeBetweenSoftChecks && ws >= Ks.softUpdateDist;
       return !1
     }
   },
-  40557: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC,
-      h: () => KC
+  40500: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ks,
+      f: () => ls
     });
-    var oC = lC(382),
-      aC = lC(35846),
-      PC = lC(4738);
+    var Ts = fs(351),
+      ws = fs(35737),
+      Ds = fs(4740);
 
-    function AC(CC) {
-      const DC = (0, PC.c)(CC);
-      return (0, oC.ac)(CC, void 0 === DC ? void 0 : (0, aC.displayNameOf)(DC))
+    function Ks(ss) {
+      const Qs = (0, Ds.e)(ss);
+      return (0, Ts.lc)(ss, void 0 === Qs ? void 0 : (0, ws.displayNameOf)(Qs))
     }
 
-    function KC(CC, DC) {
-      return CC(AC(DC))
+    function ls(ss, Qs) {
+      return ss(Ks(Qs))
     }
   },
-  40566: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => PC,
-      h: () => KC,
-      k: () => AC
+  40509: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ds,
+      f: () => ls,
+      h: () => Ks
     });
-    var oC = lC(850);
-    const aC = "(max-height: 420px), (max-width: 650px)";
+    var Ts = fs(807);
+    const ws = "(max-height: 420px), (max-width: 650px)";
 
-    function PC() {
-      return (0, oC.b)(aC)
+    function Ds() {
+      return (0, Ts.b)(ws)
     }
 
-    function AC(CC) {
-      return (0, oC.h)(aC, CC)
+    function Ks(ss) {
+      return (0, Ts.h)(ws, ss)
     }
 
-    function KC() {
-      return (0, oC.f)(aC)
+    function ls() {
+      return (0, Ts.f)(ws)
     }
   },
-  40568: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => AC,
-      f: () => PC
+  40512: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ks,
+      f: () => Ds
     });
-    const oC = new WeakMap;
+    const Ts = new WeakMap;
 
-    function aC(CC) {
-      let DC = oC.get(CC);
-      return DC || (DC = {
-        hidden: CC.hidden,
+    function ws(ss) {
+      let Qs = Ts.get(ss);
+      return Qs || (Qs = {
+        hidden: ss.hidden,
         x: NaN,
         y: NaN
-      }, oC.set(CC, DC)), DC
+      }, Ts.set(ss, Qs)), Qs
     }
 
-    function PC(CC, DC) {
-      const lC = aC(CC);
-      lC.hidden !== DC && (lC.hidden = DC, CC.hidden = DC)
+    function Ds(ss, Qs) {
+      const fs = ws(ss);
+      fs.hidden !== Qs && (fs.hidden = Qs, ss.hidden = Qs)
     }
 
-    function AC(CC, DC, lC) {
-      const oC = aC(CC);
-      oC.x === DC && oC.y === lC || (oC.x = DC, oC.y = lC, CC.style.translate = `${DC}vw ${lC}vh`)
+    function Ks(ss, Qs, fs) {
+      const Ts = ws(ss);
+      Ts.x === Qs && Ts.y === fs || (Ts.x = Qs, Ts.y = fs, ss.style.translate = `${Qs}vw ${fs}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

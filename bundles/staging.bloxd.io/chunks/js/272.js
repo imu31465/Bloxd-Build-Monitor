@@ -1,39 +1,39 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  39268: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => cC,
-      f: () => hC,
-      g: () => rC,
-      j: () => kC
+  39168: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Hs,
+      e: () => as,
+      h: () => As,
+      l: () => Bs
     });
-    var oC = lC(39150),
-      aC = lC(39147),
-      PC = lC(39177),
-      AC = lC(39182);
+    var Ts = fs(39060),
+      ws = fs(39054),
+      Ds = fs(39085),
+      Ks = fs(39095);
 
-    function KC(CC) {
-      return Math.pow(CC, aC.i)
+    function ls(ss) {
+      return Math.pow(ss, ws.h)
     }
 
-    function LC(CC) {
-      return CC <= .04045 ? .0773993808 * CC : Math.pow(.947867299 * (CC + .055), 2.4)
+    function Fs(ss) {
+      return ss <= .04045 ? .0773993808 * ss : Math.pow(.947867299 * (ss + .055), 2.4)
     }
 
-    function vC(CC) {
-      return Math.pow(CC, aC.e)
+    function vs(ss) {
+      return Math.pow(ss, ws.g)
     }
 
-    function bC(CC) {
-      return CC <= .0031308 ? 12.92 * CC : 1.055 * Math.pow(CC, .41666) - .055
+    function Us(ss) {
+      return ss <= .0031308 ? 12.92 * ss : 1.055 * Math.pow(ss, .41666) - .055
     }
-    class cC {
+    class Hs {
       constructor() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.r = CC, this.g = DC, this.b = lC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        this.r = ss, this.g = Qs, this.b = fs
       }
       toString() {
         return "{R: " + this.r + " G:" + this.g + " B:" + this.b + "}"
@@ -42,416 +42,416 @@ export const modules = {
         return "Color3"
       }
       getHashCode() {
-        let CC = 255 * this.r | 0;
-        return CC = 397 * CC ^ 255 * this.g, CC = 397 * CC ^ 255 * this.b, CC
+        let ss = 255 * this.r | 0;
+        return ss = 397 * ss ^ 255 * this.g, ss = 397 * ss ^ 255 * this.b, ss
       }
-      toArray(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return CC[DC] = this.r, CC[DC + 1] = this.g, CC[DC + 2] = this.b, this
+      toArray(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[Qs] = this.r, ss[Qs + 1] = this.g, ss[Qs + 2] = this.b, this
       }
-      Nb(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return cC.FromArrayToRef(CC, DC, this), this
+      sH(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Hs.FromArrayToRef(ss, Qs, this), this
       }
       toColor4() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        return new hC(this.r, this.g, this.b, CC)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+        return new as(this.r, this.g, this.b, ss)
       }
-      OaC() {
+      aDs() {
         return [this.r, this.g, this.b]
       }
       toLuminance() {
         return .3 * this.r + .59 * this.g + .11 * this.b
       }
-      multiply(CC) {
-        return new cC(this.r * CC.r, this.g * CC.g, this.b * CC.b)
+      multiply(ss) {
+        return new Hs(this.r * ss.r, this.g * ss.g, this.b * ss.b)
       }
-      multiplyToRef(CC, DC) {
-        return DC.r = this.r * CC.r, DC.g = this.g * CC.g, DC.b = this.b * CC.b, DC
+      multiplyToRef(ss, Qs) {
+        return Qs.r = this.r * ss.r, Qs.g = this.g * ss.g, Qs.b = this.b * ss.b, Qs
       }
-      multiplyInPlace(CC) {
-        return this.r *= CC.r, this.g *= CC.g, this.b *= CC.b, this
+      multiplyInPlace(ss) {
+        return this.r *= ss.r, this.g *= ss.g, this.b *= ss.b, this
       }
-      multiplyByFloats(CC, DC, lC) {
-        return new cC(this.r * CC, this.g * DC, this.b * lC)
+      multiplyByFloats(ss, Qs, fs) {
+        return new Hs(this.r * ss, this.g * Qs, this.b * fs)
       }
-      divide(CC) {
+      divide(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideToRef(CC, DC) {
+      divideToRef(ss, Qs) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideInPlace(CC) {
+      divideInPlace(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      minimizeInPlace(CC) {
-        return this.minimizeInPlaceFromFloats(CC.r, CC.g, CC.b)
+      minimizeInPlace(ss) {
+        return this.minimizeInPlaceFromFloats(ss.r, ss.g, ss.b)
       }
-      maximizeInPlace(CC) {
-        return this.maximizeInPlaceFromFloats(CC.r, CC.g, CC.b)
+      maximizeInPlace(ss) {
+        return this.maximizeInPlaceFromFloats(ss.r, ss.g, ss.b)
       }
-      minimizeInPlaceFromFloats(CC, DC, lC) {
-        return this.r = Math.min(CC, this.r), this.g = Math.min(DC, this.g), this.b = Math.min(lC, this.b), this
+      minimizeInPlaceFromFloats(ss, Qs, fs) {
+        return this.r = Math.min(ss, this.r), this.g = Math.min(Qs, this.g), this.b = Math.min(fs, this.b), this
       }
-      maximizeInPlaceFromFloats(CC, DC, lC) {
-        return this.r = Math.max(CC, this.r), this.g = Math.max(DC, this.g), this.b = Math.max(lC, this.b), this
+      maximizeInPlaceFromFloats(ss, Qs, fs) {
+        return this.r = Math.max(ss, this.r), this.g = Math.max(Qs, this.g), this.b = Math.max(fs, this.b), this
       }
-      floorToRef(CC) {
+      floorToRef(ss) {
         throw new ReferenceError("Can not floor a color")
       }
       floor() {
         throw new ReferenceError("Can not floor a color")
       }
-      fractToRef(CC) {
+      fractToRef(ss) {
         throw new ReferenceError("Can not fract a color")
       }
       fract() {
         throw new ReferenceError("Can not fract a color")
       }
-      equals(CC) {
-        return CC && this.r === CC.r && this.g === CC.g && this.b === CC.b
+      equals(ss) {
+        return ss && this.r === ss.r && this.g === ss.g && this.b === ss.b
       }
-      equalsFloats(CC, DC, lC) {
-        return this.ILC(CC, DC, lC)
+      equalsFloats(ss, Qs, fs) {
+        return this.Dvs(ss, Qs, fs)
       }
-      ILC(CC, DC, lC) {
-        return this.r === CC && this.g === DC && this.b === lC
+      Dvs(ss, Qs, fs) {
+        return this.r === ss && this.g === Qs && this.b === fs
       }
-      equalsWithEpsilon(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aC.c;
-        return (0, PC.WithinEpsilon)(this.r, CC.r, DC) && (0, PC.WithinEpsilon)(this.g, CC.g, DC) && (0, PC.WithinEpsilon)(this.b, CC.b, DC)
+      equalsWithEpsilon(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ws.e;
+        return (0, Ds.WithinEpsilon)(this.r, ss.r, Qs) && (0, Ds.WithinEpsilon)(this.g, ss.g, Qs) && (0, Ds.WithinEpsilon)(this.b, ss.b, Qs)
       }
-      gr() {
+      GA() {
         throw new ReferenceError("Can not negate a color")
       }
       negateInPlace() {
         throw new ReferenceError("Can not negate a color")
       }
-      negateToRef(CC) {
+      negateToRef(ss) {
         throw new ReferenceError("Can not negate a color")
       }
-      scale(CC) {
-        return new cC(this.r * CC, this.g * CC, this.b * CC)
+      scale(ss) {
+        return new Hs(this.r * ss, this.g * ss, this.b * ss)
       }
-      scaleInPlace(CC) {
-        return this.r *= CC, this.g *= CC, this.b *= CC, this
+      scaleInPlace(ss) {
+        return this.r *= ss, this.g *= ss, this.b *= ss, this
       }
-      scaleToRef(CC, DC) {
-        return DC.r = this.r * CC, DC.g = this.g * CC, DC.b = this.b * CC, DC
+      scaleToRef(ss, Qs) {
+        return Qs.r = this.r * ss, Qs.g = this.g * ss, Qs.b = this.b * ss, Qs
       }
-      scaleAndAddToRef(CC, DC) {
-        return DC.r += this.r * CC, DC.g += this.g * CC, DC.b += this.b * CC, DC
+      scaleAndAddToRef(ss, Qs) {
+        return Qs.r += this.r * ss, Qs.g += this.g * ss, Qs.b += this.b * ss, Qs
       }
       clampToRef() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          lC = arguments.length > 2 ? arguments[2] : void 0;
-        return lC.r = (0, PC.Clamp)(this.r, CC, DC), lC.g = (0, PC.Clamp)(this.g, CC, DC), lC.b = (0, PC.Clamp)(this.b, CC, DC), lC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          fs = arguments.length > 2 ? arguments[2] : void 0;
+        return fs.r = (0, Ds.Clamp)(this.r, ss, Qs), fs.g = (0, Ds.Clamp)(this.g, ss, Qs), fs.b = (0, Ds.Clamp)(this.b, ss, Qs), fs
       }
-      add(CC) {
-        return new cC(this.r + CC.r, this.g + CC.g, this.b + CC.b)
+      add(ss) {
+        return new Hs(this.r + ss.r, this.g + ss.g, this.b + ss.b)
       }
-      addInPlace(CC) {
-        return this.r += CC.r, this.g += CC.g, this.b += CC.b, this
+      addInPlace(ss) {
+        return this.r += ss.r, this.g += ss.g, this.b += ss.b, this
       }
-      addInPlaceFromFloats(CC, DC, lC) {
-        return this.r += CC, this.g += DC, this.b += lC, this
+      addInPlaceFromFloats(ss, Qs, fs) {
+        return this.r += ss, this.g += Qs, this.b += fs, this
       }
-      addToRef(CC, DC) {
-        return DC.r = this.r + CC.r, DC.g = this.g + CC.g, DC.b = this.b + CC.b, DC
+      addToRef(ss, Qs) {
+        return Qs.r = this.r + ss.r, Qs.g = this.g + ss.g, Qs.b = this.b + ss.b, Qs
       }
-      subtract(CC) {
-        return new cC(this.r - CC.r, this.g - CC.g, this.b - CC.b)
+      subtract(ss) {
+        return new Hs(this.r - ss.r, this.g - ss.g, this.b - ss.b)
       }
-      subtractToRef(CC, DC) {
-        return DC.r = this.r - CC.r, DC.g = this.g - CC.g, DC.b = this.b - CC.b, DC
+      subtractToRef(ss, Qs) {
+        return Qs.r = this.r - ss.r, Qs.g = this.g - ss.g, Qs.b = this.b - ss.b, Qs
       }
-      fKC(CC) {
-        return this.r -= CC.r, this.g -= CC.g, this.b -= CC.b, this
+      MFs(ss) {
+        return this.r -= ss.r, this.g -= ss.g, this.b -= ss.b, this
       }
-      subtractFromFloats(CC, DC, lC) {
-        return new cC(this.r - CC, this.g - DC, this.b - lC)
+      subtractFromFloats(ss, Qs, fs) {
+        return new Hs(this.r - ss, this.g - Qs, this.b - fs)
       }
-      subtractFromFloatsToRef(CC, DC, lC, oC) {
-        return oC.r = this.r - CC, oC.g = this.g - DC, oC.b = this.b - lC, oC
+      subtractFromFloatsToRef(ss, Qs, fs, Ts) {
+        return Ts.r = this.r - ss, Ts.g = this.g - Qs, Ts.b = this.b - fs, Ts
       }
       clone() {
-        return new cC(this.r, this.g, this.b)
+        return new Hs(this.r, this.g, this.b)
       }
-      mF(CC) {
-        return this.r = CC.r, this.g = CC.g, this.b = CC.b, this
+      RJ(ss) {
+        return this.r = ss.r, this.g = ss.g, this.b = ss.b, this
       }
-      ZDC(CC, DC, lC) {
-        return this.r = CC, this.g = DC, this.b = lC, this
+      WQs(ss, Qs, fs) {
+        return this.r = ss, this.g = Qs, this.b = fs, this
       }
-      set(CC, DC, lC) {
-        return this.ZDC(CC, DC, lC)
+      set(ss, Qs, fs) {
+        return this.WQs(ss, Qs, fs)
       }
-      pCC(CC) {
-        return this.r = this.g = this.b = CC, this
+      yQs(ss) {
+        return this.r = this.g = this.b = ss, this
       }
       toHexString() {
-        const CC = Math.round(255 * this.r),
-          DC = Math.round(255 * this.g),
-          lC = Math.round(255 * this.b);
-        return "#" + (0, PC.ToHex)(CC) + (0, PC.ToHex)(DC) + (0, PC.ToHex)(lC)
+        const ss = Math.round(255 * this.r),
+          Qs = Math.round(255 * this.g),
+          fs = Math.round(255 * this.b);
+        return "#" + (0, Ds.ToHex)(ss) + (0, Ds.ToHex)(Qs) + (0, Ds.ToHex)(fs)
       }
-      fromHexString(CC) {
-        return "#" !== CC.substring(0, 1) || 7 !== CC.length || (this.r = parseInt(CC.substring(1, 3), 16) / 255, this.g = parseInt(CC.substring(3, 5), 16) / 255, this.b = parseInt(CC.substring(5, 7), 16) / 255), this
+      fromHexString(ss) {
+        return "#" !== ss.substring(0, 1) || 7 !== ss.length || (this.r = parseInt(ss.substring(1, 3), 16) / 255, this.g = parseInt(ss.substring(3, 5), 16) / 255, this.b = parseInt(ss.substring(5, 7), 16) / 255), this
       }
       toHSV() {
-        return this.toHSVToRef(new cC)
+        return this.toHSVToRef(new Hs)
       }
-      toHSVToRef(CC) {
-        const DC = this.r,
-          lC = this.g,
-          oC = this.b,
-          aC = Math.max(DC, lC, oC),
-          PC = Math.min(DC, lC, oC);
-        let AC = 0,
-          KC = 0;
-        const LC = aC,
-          vC = aC - PC;
-        return 0 !== aC && (KC = vC / aC), aC != PC && (aC == DC ? (AC = (lC - oC) / vC, lC < oC && (AC += 6)) : aC == lC ? AC = (oC - DC) / vC + 2 : aC == oC && (AC = (DC - lC) / vC + 4), AC *= 60), CC.r = AC, CC.g = KC, CC.b = LC, CC
+      toHSVToRef(ss) {
+        const Qs = this.r,
+          fs = this.g,
+          Ts = this.b,
+          ws = Math.max(Qs, fs, Ts),
+          Ds = Math.min(Qs, fs, Ts);
+        let Ks = 0,
+          ls = 0;
+        const Fs = ws,
+          vs = ws - Ds;
+        return 0 !== ws && (ls = vs / ws), ws != Ds && (ws == Qs ? (Ks = (fs - Ts) / vs, fs < Ts && (Ks += 6)) : ws == fs ? Ks = (Ts - Qs) / vs + 2 : ws == Ts && (Ks = (Qs - fs) / vs + 4), Ks *= 60), ss.r = Ks, ss.g = ls, ss.b = Fs, ss
       }
       toLinearSpace() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DC = new cC;
-        return this.toLinearSpaceToRef(DC, CC), DC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Qs = new Hs;
+        return this.toLinearSpaceToRef(Qs, ss), Qs
       }
-      toLinearSpaceToRef(CC) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (CC.r = LC(this.r), CC.g = LC(this.g), CC.b = LC(this.b)) : (CC.r = KC(this.r), CC.g = KC(this.g), CC.b = KC(this.b)), this
+      toLinearSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = Fs(this.r), ss.g = Fs(this.g), ss.b = Fs(this.b)) : (ss.r = ls(this.r), ss.g = ls(this.g), ss.b = ls(this.b)), this
       }
       toGammaSpace() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DC = new cC;
-        return this.toGammaSpaceToRef(DC, CC), DC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Qs = new Hs;
+        return this.toGammaSpaceToRef(Qs, ss), Qs
       }
-      toGammaSpaceToRef(CC) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (CC.r = bC(this.r), CC.g = bC(this.g), CC.b = bC(this.b)) : (CC.r = vC(this.r), CC.g = vC(this.g), CC.b = vC(this.b)), this
+      toGammaSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = Us(this.r), ss.g = Us(this.g), ss.b = Us(this.b)) : (ss.r = vs(this.r), ss.g = vs(this.g), ss.b = vs(this.b)), this
       }
-      static HSVtoRGBToRef(CC, DC, lC, oC) {
-        const aC = lC * DC,
-          PC = CC / 60,
-          AC = aC * (1 - Math.abs(PC % 2 - 1));
-        let KC = 0,
-          LC = 0,
-          vC = 0;
-        PC >= 0 && PC <= 1 ? (KC = aC, LC = AC) : PC >= 1 && PC <= 2 ? (KC = AC, LC = aC) : PC >= 2 && PC <= 3 ? (LC = aC, vC = AC) : PC >= 3 && PC <= 4 ? (LC = AC, vC = aC) : PC >= 4 && PC <= 5 ? (KC = AC, vC = aC) : PC >= 5 && PC <= 6 && (KC = aC, vC = AC);
-        const bC = lC - aC;
-        return oC.r = KC + bC, oC.g = LC + bC, oC.b = vC + bC, oC
+      static HSVtoRGBToRef(ss, Qs, fs, Ts) {
+        const ws = fs * Qs,
+          Ds = ss / 60,
+          Ks = ws * (1 - Math.abs(Ds % 2 - 1));
+        let ls = 0,
+          Fs = 0,
+          vs = 0;
+        Ds >= 0 && Ds <= 1 ? (ls = ws, Fs = Ks) : Ds >= 1 && Ds <= 2 ? (ls = Ks, Fs = ws) : Ds >= 2 && Ds <= 3 ? (Fs = ws, vs = Ks) : Ds >= 3 && Ds <= 4 ? (Fs = Ks, vs = ws) : Ds >= 4 && Ds <= 5 ? (ls = Ks, vs = ws) : Ds >= 5 && Ds <= 6 && (ls = ws, vs = Ks);
+        const Us = fs - ws;
+        return Ts.r = ls + Us, Ts.g = Fs + Us, Ts.b = vs + Us, Ts
       }
-      static FromHSV(CC, DC, lC) {
-        const oC = new cC(0, 0, 0);
-        return cC.HSVtoRGBToRef(CC, DC, lC, oC), oC
+      static FromHSV(ss, Qs, fs) {
+        const Ts = new Hs(0, 0, 0);
+        return Hs.HSVtoRGBToRef(ss, Qs, fs, Ts), Ts
       }
-      static FromHexString(CC) {
-        return new cC(0, 0, 0).fromHexString(CC)
+      static FromHexString(ss) {
+        return new Hs(0, 0, 0).fromHexString(ss)
       }
-      static FromArray(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new cC(CC[DC], CC[DC + 1], CC[DC + 2])
+      static FromArray(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new Hs(ss[Qs], ss[Qs + 1], ss[Qs + 2])
       }
-      static FromArrayToRef(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          lC = arguments.length > 2 ? arguments[2] : void 0;
-        lC.r = CC[DC], lC.g = CC[DC + 1], lC.b = CC[DC + 2]
+      static FromArrayToRef(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          fs = arguments.length > 2 ? arguments[2] : void 0;
+        fs.r = ss[Qs], fs.g = ss[Qs + 1], fs.b = ss[Qs + 2]
       }
-      static FromInts(CC, DC, lC) {
-        return new cC(CC / 255, DC / 255, lC / 255)
+      static FromInts(ss, Qs, fs) {
+        return new Hs(ss / 255, Qs / 255, fs / 255)
       }
-      static Lerp(CC, DC, lC) {
-        const oC = new cC(0, 0, 0);
-        return cC.LerpToRef(CC, DC, lC, oC), oC
+      static Lerp(ss, Qs, fs) {
+        const Ts = new Hs(0, 0, 0);
+        return Hs.LerpToRef(ss, Qs, fs, Ts), Ts
       }
-      static LerpToRef(CC, DC, lC, oC) {
-        oC.r = CC.r + (DC.r - CC.r) * lC, oC.g = CC.g + (DC.g - CC.g) * lC, oC.b = CC.b + (DC.b - CC.b) * lC
+      static LerpToRef(ss, Qs, fs, Ts) {
+        Ts.r = ss.r + (Qs.r - ss.r) * fs, Ts.g = ss.g + (Qs.g - ss.g) * fs, Ts.b = ss.b + (Qs.b - ss.b) * fs
       }
-      static Hermite(CC, DC, lC, oC, aC) {
-        const PC = aC * aC,
-          AC = aC * PC,
-          KC = 2 * AC - 3 * PC + 1,
-          LC = -2 * AC + 3 * PC,
-          vC = AC - 2 * PC + aC,
-          bC = AC - PC,
-          hC = CC.r * KC + lC.r * LC + DC.r * vC + oC.r * bC,
-          kC = CC.g * KC + lC.g * LC + DC.g * vC + oC.g * bC,
-          QC = CC.b * KC + lC.b * LC + DC.b * vC + oC.b * bC;
-        return new cC(hC, kC, QC)
+      static Hermite(ss, Qs, fs, Ts, ws) {
+        const Ds = ws * ws,
+          Ks = ws * Ds,
+          ls = 2 * Ks - 3 * Ds + 1,
+          Fs = -2 * Ks + 3 * Ds,
+          vs = Ks - 2 * Ds + ws,
+          Us = Ks - Ds,
+          as = ss.r * ls + fs.r * Fs + Qs.r * vs + Ts.r * Us,
+          Bs = ss.g * ls + fs.g * Fs + Qs.g * vs + Ts.g * Us,
+          Os = ss.b * ls + fs.b * Fs + Qs.b * vs + Ts.b * Us;
+        return new Hs(as, Bs, Os)
       }
-      static Hermite1stDerivative(CC, DC, lC, oC, aC) {
-        const PC = cC.Black();
-        return this.Hermite1stDerivativeToRef(CC, DC, lC, oC, aC, PC), PC
+      static Hermite1stDerivative(ss, Qs, fs, Ts, ws) {
+        const Ds = Hs.Black();
+        return this.Hermite1stDerivativeToRef(ss, Qs, fs, Ts, ws, Ds), Ds
       }
-      static Hermite1stDerivativeToRef(CC, DC, lC, oC, aC, PC) {
-        const AC = aC * aC;
-        PC.r = 6 * (AC - aC) * CC.r + (3 * AC - 4 * aC + 1) * DC.r + 6 * (-AC + aC) * lC.r + (3 * AC - 2 * aC) * oC.r, PC.g = 6 * (AC - aC) * CC.g + (3 * AC - 4 * aC + 1) * DC.g + 6 * (-AC + aC) * lC.g + (3 * AC - 2 * aC) * oC.g, PC.b = 6 * (AC - aC) * CC.b + (3 * AC - 4 * aC + 1) * DC.b + 6 * (-AC + aC) * lC.b + (3 * AC - 2 * aC) * oC.b
+      static Hermite1stDerivativeToRef(ss, Qs, fs, Ts, ws, Ds) {
+        const Ks = ws * ws;
+        Ds.r = 6 * (Ks - ws) * ss.r + (3 * Ks - 4 * ws + 1) * Qs.r + 6 * (-Ks + ws) * fs.r + (3 * Ks - 2 * ws) * Ts.r, Ds.g = 6 * (Ks - ws) * ss.g + (3 * Ks - 4 * ws + 1) * Qs.g + 6 * (-Ks + ws) * fs.g + (3 * Ks - 2 * ws) * Ts.g, Ds.b = 6 * (Ks - ws) * ss.b + (3 * Ks - 4 * ws + 1) * Qs.b + 6 * (-Ks + ws) * fs.b + (3 * Ks - 2 * ws) * Ts.b
       }
       static Red() {
-        return new cC(1, 0, 0)
+        return new Hs(1, 0, 0)
       }
       static Green() {
-        return new cC(0, 1, 0)
+        return new Hs(0, 1, 0)
       }
       static Blue() {
-        return new cC(0, 0, 1)
+        return new Hs(0, 0, 1)
       }
       static Black() {
-        return new cC(0, 0, 0)
+        return new Hs(0, 0, 0)
       }
       static get BlackReadOnly() {
-        return cC._BlackReadOnly
+        return Hs._BlackReadOnly
       }
       static White() {
-        return new cC(1, 1, 1)
+        return new Hs(1, 1, 1)
       }
       static Purple() {
-        return new cC(.5, 0, .5)
+        return new Hs(.5, 0, .5)
       }
       static Magenta() {
-        return new cC(1, 0, 1)
+        return new Hs(1, 0, 1)
       }
       static Yellow() {
-        return new cC(1, 1, 0)
+        return new Hs(1, 1, 0)
       }
       static Gray() {
-        return new cC(.5, .5, .5)
+        return new Hs(.5, .5, .5)
       }
       static Teal() {
-        return new cC(0, 1, 1)
+        return new Hs(0, 1, 1)
       }
       static Random() {
-        return new cC(Math.random(), Math.random(), Math.random())
+        return new Hs(Math.random(), Math.random(), Math.random())
       }
     }
-    cC._V8PerformanceHack = new cC(.5, .5, .5), cC._BlackReadOnly = cC.Black();
-    class hC {
+    Hs._V8PerformanceHack = new Hs(.5, .5, .5), Hs._BlackReadOnly = Hs.Black();
+    class as {
       constructor() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this.r = CC, this.g = DC, this.b = lC, this.a = oC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
+        this.r = ss, this.g = Qs, this.b = fs, this.a = Ts
       }
-      OaC() {
+      aDs() {
         return [this.r, this.g, this.b, this.a]
       }
-      toArray(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return CC[DC] = this.r, CC[DC + 1] = this.g, CC[DC + 2] = this.b, CC[DC + 3] = this.a, this
+      toArray(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return ss[Qs] = this.r, ss[Qs + 1] = this.g, ss[Qs + 2] = this.b, ss[Qs + 3] = this.a, this
       }
-      Nb(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.r = CC[DC], this.g = CC[DC + 1], this.b = CC[DC + 2], this.a = CC[DC + 3], this
+      sH(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.r = ss[Qs], this.g = ss[Qs + 1], this.b = ss[Qs + 2], this.a = ss[Qs + 3], this
       }
-      equals(CC) {
-        return CC && this.r === CC.r && this.g === CC.g && this.b === CC.b && this.a === CC.a
+      equals(ss) {
+        return ss && this.r === ss.r && this.g === ss.g && this.b === ss.b && this.a === ss.a
       }
-      add(CC) {
-        return new hC(this.r + CC.r, this.g + CC.g, this.b + CC.b, this.a + CC.a)
+      add(ss) {
+        return new as(this.r + ss.r, this.g + ss.g, this.b + ss.b, this.a + ss.a)
       }
-      addToRef(CC, DC) {
-        return DC.r = this.r + CC.r, DC.g = this.g + CC.g, DC.b = this.b + CC.b, DC.a = this.a + CC.a, DC
+      addToRef(ss, Qs) {
+        return Qs.r = this.r + ss.r, Qs.g = this.g + ss.g, Qs.b = this.b + ss.b, Qs.a = this.a + ss.a, Qs
       }
-      addInPlace(CC) {
-        return this.r += CC.r, this.g += CC.g, this.b += CC.b, this.a += CC.a, this
+      addInPlace(ss) {
+        return this.r += ss.r, this.g += ss.g, this.b += ss.b, this.a += ss.a, this
       }
-      addInPlaceFromFloats(CC, DC, lC, oC) {
-        return this.r += CC, this.g += DC, this.b += lC, this.a += oC, this
+      addInPlaceFromFloats(ss, Qs, fs, Ts) {
+        return this.r += ss, this.g += Qs, this.b += fs, this.a += Ts, this
       }
-      subtract(CC) {
-        return new hC(this.r - CC.r, this.g - CC.g, this.b - CC.b, this.a - CC.a)
+      subtract(ss) {
+        return new as(this.r - ss.r, this.g - ss.g, this.b - ss.b, this.a - ss.a)
       }
-      subtractToRef(CC, DC) {
-        return DC.r = this.r - CC.r, DC.g = this.g - CC.g, DC.b = this.b - CC.b, DC.a = this.a - CC.a, DC
+      subtractToRef(ss, Qs) {
+        return Qs.r = this.r - ss.r, Qs.g = this.g - ss.g, Qs.b = this.b - ss.b, Qs.a = this.a - ss.a, Qs
       }
-      fKC(CC) {
-        return this.r -= CC.r, this.g -= CC.g, this.b -= CC.b, this.a -= CC.a, this
+      MFs(ss) {
+        return this.r -= ss.r, this.g -= ss.g, this.b -= ss.b, this.a -= ss.a, this
       }
-      subtractFromFloats(CC, DC, lC, oC) {
-        return new hC(this.r - CC, this.g - DC, this.b - lC, this.a - oC)
+      subtractFromFloats(ss, Qs, fs, Ts) {
+        return new as(this.r - ss, this.g - Qs, this.b - fs, this.a - Ts)
       }
-      subtractFromFloatsToRef(CC, DC, lC, oC, aC) {
-        return aC.r = this.r - CC, aC.g = this.g - DC, aC.b = this.b - lC, aC.a = this.a - oC, aC
+      subtractFromFloatsToRef(ss, Qs, fs, Ts, ws) {
+        return ws.r = this.r - ss, ws.g = this.g - Qs, ws.b = this.b - fs, ws.a = this.a - Ts, ws
       }
-      scale(CC) {
-        return new hC(this.r * CC, this.g * CC, this.b * CC, this.a * CC)
+      scale(ss) {
+        return new as(this.r * ss, this.g * ss, this.b * ss, this.a * ss)
       }
-      scaleInPlace(CC) {
-        return this.r *= CC, this.g *= CC, this.b *= CC, this.a *= CC, this
+      scaleInPlace(ss) {
+        return this.r *= ss, this.g *= ss, this.b *= ss, this.a *= ss, this
       }
-      scaleToRef(CC, DC) {
-        return DC.r = this.r * CC, DC.g = this.g * CC, DC.b = this.b * CC, DC.a = this.a * CC, DC
+      scaleToRef(ss, Qs) {
+        return Qs.r = this.r * ss, Qs.g = this.g * ss, Qs.b = this.b * ss, Qs.a = this.a * ss, Qs
       }
-      scaleAndAddToRef(CC, DC) {
-        return DC.r += this.r * CC, DC.g += this.g * CC, DC.b += this.b * CC, DC.a += this.a * CC, DC
+      scaleAndAddToRef(ss, Qs) {
+        return Qs.r += this.r * ss, Qs.g += this.g * ss, Qs.b += this.b * ss, Qs.a += this.a * ss, Qs
       }
       clampToRef() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          lC = arguments.length > 2 ? arguments[2] : void 0;
-        return lC.r = (0, PC.Clamp)(this.r, CC, DC), lC.g = (0, PC.Clamp)(this.g, CC, DC), lC.b = (0, PC.Clamp)(this.b, CC, DC), lC.a = (0, PC.Clamp)(this.a, CC, DC), lC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
+          fs = arguments.length > 2 ? arguments[2] : void 0;
+        return fs.r = (0, Ds.Clamp)(this.r, ss, Qs), fs.g = (0, Ds.Clamp)(this.g, ss, Qs), fs.b = (0, Ds.Clamp)(this.b, ss, Qs), fs.a = (0, Ds.Clamp)(this.a, ss, Qs), fs
       }
-      multiply(CC) {
-        return new hC(this.r * CC.r, this.g * CC.g, this.b * CC.b, this.a * CC.a)
+      multiply(ss) {
+        return new as(this.r * ss.r, this.g * ss.g, this.b * ss.b, this.a * ss.a)
       }
-      multiplyToRef(CC, DC) {
-        return DC.r = this.r * CC.r, DC.g = this.g * CC.g, DC.b = this.b * CC.b, DC.a = this.a * CC.a, DC
+      multiplyToRef(ss, Qs) {
+        return Qs.r = this.r * ss.r, Qs.g = this.g * ss.g, Qs.b = this.b * ss.b, Qs.a = this.a * ss.a, Qs
       }
-      multiplyInPlace(CC) {
-        return this.r *= CC.r, this.g *= CC.g, this.b *= CC.b, this.a *= CC.a, this
+      multiplyInPlace(ss) {
+        return this.r *= ss.r, this.g *= ss.g, this.b *= ss.b, this.a *= ss.a, this
       }
-      multiplyByFloats(CC, DC, lC, oC) {
-        return new hC(this.r * CC, this.g * DC, this.b * lC, this.a * oC)
+      multiplyByFloats(ss, Qs, fs, Ts) {
+        return new as(this.r * ss, this.g * Qs, this.b * fs, this.a * Ts)
       }
-      divide(CC) {
+      divide(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideToRef(CC, DC) {
+      divideToRef(ss, Qs) {
         throw new ReferenceError("Can not divide a color")
       }
-      divideInPlace(CC) {
+      divideInPlace(ss) {
         throw new ReferenceError("Can not divide a color")
       }
-      minimizeInPlace(CC) {
-        return this.r = Math.min(this.r, CC.r), this.g = Math.min(this.g, CC.g), this.b = Math.min(this.b, CC.b), this.a = Math.min(this.a, CC.a), this
+      minimizeInPlace(ss) {
+        return this.r = Math.min(this.r, ss.r), this.g = Math.min(this.g, ss.g), this.b = Math.min(this.b, ss.b), this.a = Math.min(this.a, ss.a), this
       }
-      maximizeInPlace(CC) {
-        return this.r = Math.max(this.r, CC.r), this.g = Math.max(this.g, CC.g), this.b = Math.max(this.b, CC.b), this.a = Math.max(this.a, CC.a), this
+      maximizeInPlace(ss) {
+        return this.r = Math.max(this.r, ss.r), this.g = Math.max(this.g, ss.g), this.b = Math.max(this.b, ss.b), this.a = Math.max(this.a, ss.a), this
       }
-      minimizeInPlaceFromFloats(CC, DC, lC, oC) {
-        return this.r = Math.min(CC, this.r), this.g = Math.min(DC, this.g), this.b = Math.min(lC, this.b), this.a = Math.min(oC, this.a), this
+      minimizeInPlaceFromFloats(ss, Qs, fs, Ts) {
+        return this.r = Math.min(ss, this.r), this.g = Math.min(Qs, this.g), this.b = Math.min(fs, this.b), this.a = Math.min(Ts, this.a), this
       }
-      maximizeInPlaceFromFloats(CC, DC, lC, oC) {
-        return this.r = Math.max(CC, this.r), this.g = Math.max(DC, this.g), this.b = Math.max(lC, this.b), this.a = Math.max(oC, this.a), this
+      maximizeInPlaceFromFloats(ss, Qs, fs, Ts) {
+        return this.r = Math.max(ss, this.r), this.g = Math.max(Qs, this.g), this.b = Math.max(fs, this.b), this.a = Math.max(Ts, this.a), this
       }
-      floorToRef(CC) {
+      floorToRef(ss) {
         throw new ReferenceError("Can not floor a color")
       }
       floor() {
         throw new ReferenceError("Can not floor a color")
       }
-      fractToRef(CC) {
+      fractToRef(ss) {
         throw new ReferenceError("Can not fract a color")
       }
       fract() {
         throw new ReferenceError("Can not fract a color")
       }
-      gr() {
+      GA() {
         throw new ReferenceError("Can not negate a color")
       }
       negateInPlace() {
         throw new ReferenceError("Can not negate a color")
       }
-      negateToRef(CC) {
+      negateToRef(ss) {
         throw new ReferenceError("Can not negate a color")
       }
-      equalsWithEpsilon(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aC.c;
-        return (0, PC.WithinEpsilon)(this.r, CC.r, DC) && (0, PC.WithinEpsilon)(this.g, CC.g, DC) && (0, PC.WithinEpsilon)(this.b, CC.b, DC) && (0, PC.WithinEpsilon)(this.a, CC.a, DC)
+      equalsWithEpsilon(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ws.e;
+        return (0, Ds.WithinEpsilon)(this.r, ss.r, Qs) && (0, Ds.WithinEpsilon)(this.g, ss.g, Qs) && (0, Ds.WithinEpsilon)(this.b, ss.b, Qs) && (0, Ds.WithinEpsilon)(this.a, ss.a, Qs)
       }
-      ILC(CC, DC, lC, oC) {
-        return this.r === CC && this.g === DC && this.b === lC && this.a === oC
+      Dvs(ss, Qs, fs, Ts) {
+        return this.r === ss && this.g === Qs && this.b === fs && this.a === Ts
       }
       toString() {
         return "{R: " + this.r + " G:" + this.g + " B:" + this.b + " A:" + this.a + "}"
@@ -460,346 +460,346 @@ export const modules = {
         return "Color4"
       }
       getHashCode() {
-        let CC = 255 * this.r | 0;
-        return CC = 397 * CC ^ 255 * this.g, CC = 397 * CC ^ 255 * this.b, CC = 397 * CC ^ 255 * this.a, CC
+        let ss = 255 * this.r | 0;
+        return ss = 397 * ss ^ 255 * this.g, ss = 397 * ss ^ 255 * this.b, ss = 397 * ss ^ 255 * this.a, ss
       }
       clone() {
-        return (new hC).mF(this)
+        return (new as).RJ(this)
       }
-      mF(CC) {
-        return this.r = CC.r, this.g = CC.g, this.b = CC.b, this.a = CC.a, this
+      RJ(ss) {
+        return this.r = ss.r, this.g = ss.g, this.b = ss.b, this.a = ss.a, this
       }
-      ZDC(CC, DC, lC, oC) {
-        return this.r = CC, this.g = DC, this.b = lC, this.a = oC, this
+      WQs(ss, Qs, fs, Ts) {
+        return this.r = ss, this.g = Qs, this.b = fs, this.a = Ts, this
       }
-      set(CC, DC, lC, oC) {
-        return this.ZDC(CC, DC, lC, oC)
+      set(ss, Qs, fs, Ts) {
+        return this.WQs(ss, Qs, fs, Ts)
       }
-      pCC(CC) {
-        return this.r = this.g = this.b = this.a = CC, this
+      yQs(ss) {
+        return this.r = this.g = this.b = this.a = ss, this
       }
       toHexString() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DC = Math.round(255 * this.r),
-          lC = Math.round(255 * this.g),
-          oC = Math.round(255 * this.b);
-        if (CC) return "#" + (0, PC.ToHex)(DC) + (0, PC.ToHex)(lC) + (0, PC.ToHex)(oC);
-        const aC = Math.round(255 * this.a);
-        return "#" + (0, PC.ToHex)(DC) + (0, PC.ToHex)(lC) + (0, PC.ToHex)(oC) + (0, PC.ToHex)(aC)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Qs = Math.round(255 * this.r),
+          fs = Math.round(255 * this.g),
+          Ts = Math.round(255 * this.b);
+        if (ss) return "#" + (0, Ds.ToHex)(Qs) + (0, Ds.ToHex)(fs) + (0, Ds.ToHex)(Ts);
+        const ws = Math.round(255 * this.a);
+        return "#" + (0, Ds.ToHex)(Qs) + (0, Ds.ToHex)(fs) + (0, Ds.ToHex)(Ts) + (0, Ds.ToHex)(ws)
       }
-      fromHexString(CC) {
-        return "#" !== CC.substring(0, 1) || 9 !== CC.length && 7 !== CC.length || (this.r = parseInt(CC.substring(1, 3), 16) / 255, this.g = parseInt(CC.substring(3, 5), 16) / 255, this.b = parseInt(CC.substring(5, 7), 16) / 255, 9 === CC.length && (this.a = parseInt(CC.substring(7, 9), 16) / 255)), this
+      fromHexString(ss) {
+        return "#" !== ss.substring(0, 1) || 9 !== ss.length && 7 !== ss.length || (this.r = parseInt(ss.substring(1, 3), 16) / 255, this.g = parseInt(ss.substring(3, 5), 16) / 255, this.b = parseInt(ss.substring(5, 7), 16) / 255, 9 === ss.length && (this.a = parseInt(ss.substring(7, 9), 16) / 255)), this
       }
       toLinearSpace() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DC = new hC;
-        return this.toLinearSpaceToRef(DC, CC), DC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Qs = new as;
+        return this.toLinearSpaceToRef(Qs, ss), Qs
       }
-      toLinearSpaceToRef(CC) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (CC.r = LC(this.r), CC.g = LC(this.g), CC.b = LC(this.b)) : (CC.r = KC(this.r), CC.g = KC(this.g), CC.b = KC(this.b)), CC.a = this.a, this
+      toLinearSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = Fs(this.r), ss.g = Fs(this.g), ss.b = Fs(this.b)) : (ss.r = ls(this.r), ss.g = ls(this.g), ss.b = ls(this.b)), ss.a = this.a, this
       }
       toGammaSpace() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DC = new hC;
-        return this.toGammaSpaceToRef(DC, CC), DC
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const Qs = new as;
+        return this.toGammaSpaceToRef(Qs, ss), Qs
       }
-      toGammaSpaceToRef(CC) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (CC.r = bC(this.r), CC.g = bC(this.g), CC.b = bC(this.b)) : (CC.r = vC(this.r), CC.g = vC(this.g), CC.b = vC(this.b)), CC.a = this.a, this
+      toGammaSpaceToRef(ss) {
+        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (ss.r = Us(this.r), ss.g = Us(this.g), ss.b = Us(this.b)) : (ss.r = vs(this.r), ss.g = vs(this.g), ss.b = vs(this.b)), ss.a = this.a, this
       }
-      static FromHexString(CC) {
-        return "#" !== CC.substring(0, 1) || 9 !== CC.length && 7 !== CC.length ? new hC(0, 0, 0, 0) : new hC(0, 0, 0, 1).fromHexString(CC)
+      static FromHexString(ss) {
+        return "#" !== ss.substring(0, 1) || 9 !== ss.length && 7 !== ss.length ? new as(0, 0, 0, 0) : new as(0, 0, 0, 1).fromHexString(ss)
       }
-      static Lerp(CC, DC, lC) {
-        return hC.LerpToRef(CC, DC, lC, new hC)
+      static Lerp(ss, Qs, fs) {
+        return as.LerpToRef(ss, Qs, fs, new as)
       }
-      static LerpToRef(CC, DC, lC, oC) {
-        return oC.r = CC.r + (DC.r - CC.r) * lC, oC.g = CC.g + (DC.g - CC.g) * lC, oC.b = CC.b + (DC.b - CC.b) * lC, oC.a = CC.a + (DC.a - CC.a) * lC, oC
+      static LerpToRef(ss, Qs, fs, Ts) {
+        return Ts.r = ss.r + (Qs.r - ss.r) * fs, Ts.g = ss.g + (Qs.g - ss.g) * fs, Ts.b = ss.b + (Qs.b - ss.b) * fs, Ts.a = ss.a + (Qs.a - ss.a) * fs, Ts
       }
-      static Hermite(CC, DC, lC, oC, aC) {
-        const PC = aC * aC,
-          AC = aC * PC,
-          KC = 2 * AC - 3 * PC + 1,
-          LC = -2 * AC + 3 * PC,
-          vC = AC - 2 * PC + aC,
-          bC = AC - PC,
-          cC = CC.r * KC + lC.r * LC + DC.r * vC + oC.r * bC,
-          kC = CC.g * KC + lC.g * LC + DC.g * vC + oC.g * bC,
-          QC = CC.b * KC + lC.b * LC + DC.b * vC + oC.b * bC,
-          rC = CC.a * KC + lC.a * LC + DC.a * vC + oC.a * bC;
-        return new hC(cC, kC, QC, rC)
+      static Hermite(ss, Qs, fs, Ts, ws) {
+        const Ds = ws * ws,
+          Ks = ws * Ds,
+          ls = 2 * Ks - 3 * Ds + 1,
+          Fs = -2 * Ks + 3 * Ds,
+          vs = Ks - 2 * Ds + ws,
+          Us = Ks - Ds,
+          Hs = ss.r * ls + fs.r * Fs + Qs.r * vs + Ts.r * Us,
+          Bs = ss.g * ls + fs.g * Fs + Qs.g * vs + Ts.g * Us,
+          Os = ss.b * ls + fs.b * Fs + Qs.b * vs + Ts.b * Us,
+          As = ss.a * ls + fs.a * Fs + Qs.a * vs + Ts.a * Us;
+        return new as(Hs, Bs, Os, As)
       }
-      static Hermite1stDerivative(CC, DC, lC, oC, aC) {
-        const PC = new hC;
-        return this.Hermite1stDerivativeToRef(CC, DC, lC, oC, aC, PC), PC
+      static Hermite1stDerivative(ss, Qs, fs, Ts, ws) {
+        const Ds = new as;
+        return this.Hermite1stDerivativeToRef(ss, Qs, fs, Ts, ws, Ds), Ds
       }
-      static Hermite1stDerivativeToRef(CC, DC, lC, oC, aC, PC) {
-        const AC = aC * aC;
-        PC.r = 6 * (AC - aC) * CC.r + (3 * AC - 4 * aC + 1) * DC.r + 6 * (-AC + aC) * lC.r + (3 * AC - 2 * aC) * oC.r, PC.g = 6 * (AC - aC) * CC.g + (3 * AC - 4 * aC + 1) * DC.g + 6 * (-AC + aC) * lC.g + (3 * AC - 2 * aC) * oC.g, PC.b = 6 * (AC - aC) * CC.b + (3 * AC - 4 * aC + 1) * DC.b + 6 * (-AC + aC) * lC.b + (3 * AC - 2 * aC) * oC.b, PC.a = 6 * (AC - aC) * CC.a + (3 * AC - 4 * aC + 1) * DC.a + 6 * (-AC + aC) * lC.a + (3 * AC - 2 * aC) * oC.a
+      static Hermite1stDerivativeToRef(ss, Qs, fs, Ts, ws, Ds) {
+        const Ks = ws * ws;
+        Ds.r = 6 * (Ks - ws) * ss.r + (3 * Ks - 4 * ws + 1) * Qs.r + 6 * (-Ks + ws) * fs.r + (3 * Ks - 2 * ws) * Ts.r, Ds.g = 6 * (Ks - ws) * ss.g + (3 * Ks - 4 * ws + 1) * Qs.g + 6 * (-Ks + ws) * fs.g + (3 * Ks - 2 * ws) * Ts.g, Ds.b = 6 * (Ks - ws) * ss.b + (3 * Ks - 4 * ws + 1) * Qs.b + 6 * (-Ks + ws) * fs.b + (3 * Ks - 2 * ws) * Ts.b, Ds.a = 6 * (Ks - ws) * ss.a + (3 * Ks - 4 * ws + 1) * Qs.a + 6 * (-Ks + ws) * fs.a + (3 * Ks - 2 * ws) * Ts.a
       }
-      static FromColor3(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new hC(CC.r, CC.g, CC.b, DC)
+      static FromColor3(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        return new as(ss.r, ss.g, ss.b, Qs)
       }
-      static FromArray(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new hC(CC[DC], CC[DC + 1], CC[DC + 2], CC[DC + 3])
+      static FromArray(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return new as(ss[Qs], ss[Qs + 1], ss[Qs + 2], ss[Qs + 3])
       }
-      static FromArrayToRef(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          lC = arguments.length > 2 ? arguments[2] : void 0;
-        lC.r = CC[DC], lC.g = CC[DC + 1], lC.b = CC[DC + 2], lC.a = CC[DC + 3]
+      static FromArrayToRef(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          fs = arguments.length > 2 ? arguments[2] : void 0;
+        fs.r = ss[Qs], fs.g = ss[Qs + 1], fs.b = ss[Qs + 2], fs.a = ss[Qs + 3]
       }
-      static FromInts(CC, DC, lC, oC) {
-        return new hC(CC / 255, DC / 255, lC / 255, oC / 255)
+      static FromInts(ss, Qs, fs, Ts) {
+        return new as(ss / 255, Qs / 255, fs / 255, Ts / 255)
       }
-      static CheckColors4(CC, DC) {
-        if (CC.length === 3 * DC) {
-          const DC = [];
-          for (let lC = 0; lC < CC.length; lC += 3) {
-            const oC = lC / 3 * 4;
-            DC[oC] = CC[lC], DC[oC + 1] = CC[lC + 1], DC[oC + 2] = CC[lC + 2], DC[oC + 3] = 1
+      static CheckColors4(ss, Qs) {
+        if (ss.length === 3 * Qs) {
+          const Qs = [];
+          for (let fs = 0; fs < ss.length; fs += 3) {
+            const Ts = fs / 3 * 4;
+            Qs[Ts] = ss[fs], Qs[Ts + 1] = ss[fs + 1], Qs[Ts + 2] = ss[fs + 2], Qs[Ts + 3] = 1
           }
-          return DC
+          return Qs
         }
-        return CC
+        return ss
       }
     }
-    hC._V8PerformanceHack = new hC(.5, .5, .5, .5);
-    class kC {}
-    kC.Color3 = (0, oC.d)(3, cC.Black), kC.Color4 = (0, oC.d)(3, (() => new hC(0, 0, 0, 0)));
-    let QC = !1;
+    as._V8PerformanceHack = new as(.5, .5, .5, .5);
+    class Bs {}
+    Bs.Color3 = (0, Ts.c)(3, Hs.Black), Bs.Color4 = (0, Ts.c)(3, (() => new as(0, 0, 0, 0)));
+    let Os = !1;
 
-    function rC() {
-      QC || (QC = !0, Object.defineProperties(cC.prototype, {
+    function As() {
+      Os || (Os = !0, Object.defineProperties(Hs.prototype, {
         dimension: {
           value: [3]
         },
         rank: {
           value: 1
         }
-      }), Object.defineProperties(hC.prototype, {
+      }), Object.defineProperties(as.prototype, {
         dimension: {
           value: [4]
         },
         rank: {
           value: 1
         }
-      }), (0, AC.f)("BABYLON.Color3", cC), (0, AC.f)("BABYLON.Color4", hC))
+      }), (0, Ks.h)("BABYLON.Color3", Hs), (0, Ks.h)("BABYLON.Color4", as))
     }
   },
-  39147: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC,
-      e: () => oC,
-      i: () => aC
+  39054: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ds,
+      g: () => Ts,
+      h: () => ws
     });
-    const oC = 1 / 2.2,
-      aC = 2.2;
+    const Ts = 1 / 2.2,
+      ws = 2.2;
     Math.sqrt(5);
-    let PC = .001
+    let Ds = .001
   },
-  39177: (CC, DC, lC) => {
-    function oC(CC) {
-      return parseInt(CC.toString().replace(/\W/g, ""))
+  39085: (ss, Qs, fs) => {
+    function Ts(ss) {
+      return parseInt(ss.toString().replace(/\W/g, ""))
     }
 
-    function aC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
-      return Math.abs(CC - DC) <= lC
+    function ws(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(ss - Qs) <= fs
     }
 
-    function PC(CC, DC, lC) {
-      let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
-      return CC < DC - oC || CC > lC + oC
+    function Ds(ss, Qs, fs) {
+      let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return ss < Qs - Ts || ss > fs + Ts
     }
 
-    function AC(CC, DC) {
-      return CC === DC ? CC : Math.random() * (DC - CC) + CC
+    function Ks(ss, Qs) {
+      return ss === Qs ? ss : Math.random() * (Qs - ss) + ss
     }
 
-    function KC(CC, DC, lC) {
-      return CC + (DC - CC) * lC
+    function ls(ss, Qs, fs) {
+      return ss + (Qs - ss) * fs
     }
 
-    function LC(CC, DC, lC) {
-      let oC = yC(DC - CC, 360);
-      return oC > 180 && (oC -= 360), CC + oC * hC(lC)
+    function Fs(ss, Qs, fs) {
+      let Ts = Ms(Qs - ss, 360);
+      return Ts > 180 && (Ts -= 360), ss + Ts * as(fs)
     }
 
-    function vC(CC, DC, lC) {
-      let oC;
-      return oC = CC != DC ? hC((lC - CC) / (DC - CC)) : 0, oC
+    function vs(ss, Qs, fs) {
+      let Ts;
+      return Ts = ss != Qs ? as((fs - ss) / (Qs - ss)) : 0, Ts
     }
 
-    function bC(CC, DC, lC, oC, aC) {
-      const PC = aC * aC,
-        AC = aC * PC;
-      return CC * (2 * AC - 3 * PC + 1) + lC * (-2 * AC + 3 * PC) + DC * (AC - 2 * PC + aC) + oC * (AC - PC)
+    function Us(ss, Qs, fs, Ts, ws) {
+      const Ds = ws * ws,
+        Ks = ws * Ds;
+      return ss * (2 * Ks - 3 * Ds + 1) + fs * (-2 * Ks + 3 * Ds) + Qs * (Ks - 2 * Ds + ws) + Ts * (Ks - Ds)
     }
 
-    function cC(CC, DC, lC, oC, aC) {
-      const PC = aC * aC;
-      return 6 * (PC - aC) * CC + (3 * PC - 4 * aC + 1) * DC + 6 * (-PC + aC) * lC + (3 * PC - 2 * aC) * oC
+    function Hs(ss, Qs, fs, Ts, ws) {
+      const Ds = ws * ws;
+      return 6 * (Ds - ws) * ss + (3 * Ds - 4 * ws + 1) * Qs + 6 * (-Ds + ws) * fs + (3 * Ds - 2 * ws) * Ts
     }
 
-    function hC(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Math.min(lC, Math.max(DC, CC))
+    function as(ss) {
+      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(fs, Math.max(Qs, ss))
     }
 
-    function kC(CC) {
-      return CC -= 2 * Math.PI * Math.floor((CC + Math.PI) / (2 * Math.PI))
+    function Bs(ss) {
+      return ss -= 2 * Math.PI * Math.floor((ss + Math.PI) / (2 * Math.PI))
     }
 
-    function QC(CC) {
-      const DC = CC.toString(16);
-      return CC <= 15 ? ("0" + DC).toUpperCase() : DC.toUpperCase()
+    function Os(ss) {
+      const Qs = ss.toString(16);
+      return ss <= 15 ? ("0" + Qs).toUpperCase() : Qs.toUpperCase()
     }
 
-    function rC(CC) {
-      if (Math.log2) return Math.floor(Math.log2(CC));
-      if (CC < 0) return NaN;
-      if (0 === CC) return -1 / 0;
-      let DC = 0;
-      if (CC < 1) {
-        for (; CC < 1;) DC++, CC *= 2;
-        DC = -DC
-      } else if (CC > 1)
-        for (; CC > 1;) DC++, CC = Math.floor(CC / 2);
-      return DC
+    function As(ss) {
+      if (Math.log2) return Math.floor(Math.log2(ss));
+      if (ss < 0) return NaN;
+      if (0 === ss) return -1 / 0;
+      let Qs = 0;
+      if (ss < 1) {
+        for (; ss < 1;) Qs++, ss *= 2;
+        Qs = -Qs
+      } else if (ss > 1)
+        for (; ss > 1;) Qs++, ss = Math.floor(ss / 2);
+      return Qs
     }
 
-    function yC(CC, DC) {
-      return CC - Math.floor(CC / DC) * DC
+    function Ms(ss, Qs) {
+      return ss - Math.floor(ss / Qs) * Qs
     }
 
-    function iC(CC, DC, lC) {
-      return (CC - DC) / (lC - DC)
+    function ys(ss, Qs, fs) {
+      return (ss - Qs) / (fs - Qs)
     }
 
-    function XC(CC, DC, lC) {
-      return CC * (lC - DC) + DC
+    function es(ss, Qs, fs) {
+      return ss * (fs - Qs) + Qs
     }
 
-    function RC(CC, DC) {
-      let lC = yC(DC - CC, 360);
-      return lC > 180 && (lC -= 360), lC
+    function ns(ss, Qs) {
+      let fs = Ms(Qs - ss, 360);
+      return fs > 180 && (fs -= 360), fs
     }
 
-    function EC(CC, DC) {
-      const lC = yC(CC, 2 * DC);
-      return DC - Math.abs(lC - DC)
+    function Ns(ss, Qs) {
+      const fs = Ms(ss, 2 * Qs);
+      return Qs - Math.abs(fs - Qs)
     }
 
-    function xC(CC, DC, lC) {
-      let oC = hC(lC);
-      return oC = -2 * oC * oC * oC + 3 * oC * oC, DC * oC + CC * (1 - oC)
+    function cs(ss, Qs, fs) {
+      let Ts = as(fs);
+      return Ts = -2 * Ts * Ts * Ts + 3 * Ts * Ts, Qs * Ts + ss * (1 - Ts)
     }
 
-    function nC(CC, DC, lC) {
-      let oC;
-      return oC = Math.abs(DC - CC) <= lC ? DC : CC + Math.sign(DC - CC) * lC, oC
+    function Gs(ss, Qs, fs) {
+      let Ts;
+      return Ts = Math.abs(Qs - ss) <= fs ? Qs : ss + Math.sign(Qs - ss) * fs, Ts
     }
 
-    function wC(CC, DC, lC) {
-      const oC = RC(CC, DC);
-      let aC;
-      return aC = -lC < oC && oC < lC ? DC : nC(CC, DC = CC + oC, lC), aC
+    function Cs(ss, Qs, fs) {
+      const Ts = ns(ss, Qs);
+      let ws;
+      return ws = -fs < Ts && Ts < fs ? Qs : Gs(ss, Qs = ss + Ts, fs), ws
     }
 
-    function uC(CC, DC, lC) {
-      return (CC - DC) / (lC - DC)
+    function ks(ss, Qs, fs) {
+      return (ss - Qs) / (fs - Qs)
     }
 
-    function jC(CC, DC, lC) {
-      return (lC - DC) * CC + DC
+    function hs(ss, Qs, fs) {
+      return (fs - Qs) * ss + Qs
     }
 
-    function SC(CC, DC) {
-      const lC = CC % DC;
-      return 0 === lC ? DC : SC(DC, lC)
+    function Zs(ss, Qs) {
+      const fs = ss % Qs;
+      return 0 === fs ? Qs : Zs(Qs, fs)
     }
-    lC.r(DC), lC.d(DC, {
-      Clamp: () => hC,
-      DeltaAngle: () => RC,
-      Denormalize: () => XC,
-      ExtractAsInt: () => oC,
-      Hermite: () => bC,
-      Hermite1stDerivative: () => cC,
-      HighestCommonFactor: () => SC,
-      ILog2: () => rC,
-      InverseLerp: () => vC,
-      Lerp: () => KC,
-      LerpAngle: () => LC,
-      MoveTowards: () => nC,
-      MoveTowardsAngle: () => wC,
-      Normalize: () => iC,
-      NormalizeRadians: () => kC,
-      OutsideRange: () => PC,
-      PercentToRange: () => jC,
-      PingPong: () => EC,
-      RandomRange: () => AC,
-      RangeToPercent: () => uC,
-      Repeat: () => yC,
-      SmoothStep: () => xC,
-      ToHex: () => QC,
-      WithinEpsilon: () => aC
+    fs.r(Qs), fs.d(Qs, {
+      Clamp: () => as,
+      DeltaAngle: () => ns,
+      Denormalize: () => es,
+      ExtractAsInt: () => Ts,
+      Hermite: () => Us,
+      Hermite1stDerivative: () => Hs,
+      HighestCommonFactor: () => Zs,
+      ILog2: () => As,
+      InverseLerp: () => vs,
+      Lerp: () => ls,
+      LerpAngle: () => Fs,
+      MoveTowards: () => Gs,
+      MoveTowardsAngle: () => Cs,
+      Normalize: () => ys,
+      NormalizeRadians: () => Bs,
+      OutsideRange: () => Ds,
+      PercentToRange: () => hs,
+      PingPong: () => Ns,
+      RandomRange: () => Ks,
+      RangeToPercent: () => ks,
+      Repeat: () => Ms,
+      SmoothStep: () => cs,
+      ToHex: () => Os,
+      WithinEpsilon: () => ws
     })
   },
-  39150: (CC, DC, lC) => {
-    function oC(CC, DC) {
-      const lC = [];
-      for (let oC = 0; oC < CC; ++oC) lC.push(DC());
-      return lC
+  39060: (ss, Qs, fs) => {
+    function Ts(ss, Qs) {
+      const fs = [];
+      for (let Ts = 0; Ts < ss; ++Ts) fs.push(Qs());
+      return fs
     }
 
-    function aC(CC, DC) {
-      return oC(CC, DC)
+    function ws(ss, Qs) {
+      return Ts(ss, Qs)
     }
-    lC.d(DC, {
-      d: () => oC,
-      h: () => aC,
-      i: () => AC
+    fs.d(Qs, {
+      c: () => Ts,
+      f: () => ws,
+      j: () => Ks
     });
-    const PC = ["push", "splice", "pop", "shift", "unshift"];
+    const Ds = ["push", "splice", "pop", "shift", "unshift"];
 
-    function AC(CC, DC) {
-      const lC = PC.map((lC => function(CC, DC, lC) {
-        const oC = CC[DC];
-        if ("function" !== typeof oC) return null;
-        const aC = function() {
-          const oC = CC.length,
-            PC = aC.previous.apply(CC, arguments);
-          return lC(DC, oC), PC
+    function Ks(ss, Qs) {
+      const fs = Ds.map((fs => function(ss, Qs, fs) {
+        const Ts = ss[Qs];
+        if ("function" !== typeof Ts) return null;
+        const ws = function() {
+          const Ts = ss.length,
+            Ds = ws.previous.apply(ss, arguments);
+          return fs(Qs, Ts), Ds
         };
-        return oC.next = aC, aC.previous = oC, CC[DC] = aC, () => {
-          const lC = aC.previous;
-          if (!lC) return;
-          const oC = aC.next;
-          oC ? (lC.next = oC, oC.previous = lC) : (lC.next = void 0, CC[DC] = lC), aC.next = void 0, aC.previous = void 0
+        return Ts.next = ws, ws.previous = Ts, ss[Qs] = ws, () => {
+          const fs = ws.previous;
+          if (!fs) return;
+          const Ts = ws.next;
+          Ts ? (fs.next = Ts, Ts.previous = fs) : (fs.next = void 0, ss[Qs] = fs), ws.next = void 0, ws.previous = void 0
         }
-      }(CC, lC, DC)));
+      }(ss, fs, Qs)));
       return () => {
-        for (const CC of lC) CC?.()
+        for (const ss of fs) ss?.()
       }
     }
   },
-  39182: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => PC,
-      f: () => aC
+  39095: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ds,
+      h: () => ws
     });
-    const oC = {};
+    const Ts = {};
 
-    function aC(CC, DC) {
-      oC[CC] = DC
+    function ws(ss, Qs) {
+      Ts[ss] = Qs
     }
 
-    function PC(CC) {
-      return oC[CC]
+    function Ds(ss) {
+      return Ts[ss]
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

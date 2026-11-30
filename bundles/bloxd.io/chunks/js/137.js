@@ -1,92 +1,92 @@
 export const id = 137;
 export const ids = [137];
 export const modules = {
-  38783: (CC, DC, lC) => {
-    function oC(CC, DC, lC, oC) {
-      return !(lC && !CC.aimable) && (!DC || CC.gun && "head" !== oC)
+  38704: (ss, Qs, fs) => {
+    function Ts(ss, Qs, fs, Ts) {
+      return !(fs && !ss.aimable) && (!Qs || ss.gun && "head" !== Ts)
     }
 
-    function aC(CC) {
-      return Math.max(.1 * CC, 1)
+    function ws(ss) {
+      return Math.max(.1 * ss, 1)
     }
 
-    function PC(CC, DC) {
-      return !CC && DC
+    function Ds(ss, Qs) {
+      return !ss && Qs
     }
-    lC.d(DC, {
-      e: () => PC,
-      h: () => aC,
-      j: () => oC
+    fs.d(Qs, {
+      d: () => Ds,
+      e: () => ws,
+      i: () => Ts
     })
   },
-  38785: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => KC,
-      d: () => AC
+  38707: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => ls,
+      h: () => Ks
     });
-    let oC = null;
-    const aC = {
+    let Ts = null;
+    const ws = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      PC = {
-        crosshairAccuracy: CC => {
-          const DC = aC.crosshairAccuracy.at(-1);
-          DC ? DC.hook(CC) : oC = CC
+      Ds = {
+        crosshairAccuracy: ss => {
+          const Qs = ws.crosshairAccuracy.at(-1);
+          Qs ? Qs.hook(ss) : Ts = ss
         },
-        turnDamageIndicators: CC => {
-          var DC;
-          null === (DC = aC.turnDamageIndicators.at(-1)) || void 0 === DC || DC.hook(CC)
+        turnDamageIndicators: ss => {
+          var Qs;
+          null === (Qs = ws.turnDamageIndicators.at(-1)) || void 0 === Qs || Qs.hook(ss)
         },
-        turnSoundCues: CC => {
-          var DC;
-          null === (DC = aC.turnSoundCues.at(-1)) || void 0 === DC || DC.hook(CC)
+        turnSoundCues: ss => {
+          var Qs;
+          null === (Qs = ws.turnSoundCues.at(-1)) || void 0 === Qs || Qs.hook(ss)
         }
       };
 
-    function AC(CC, DC) {
-      const lC = {
-          hook: DC
+    function Ks(ss, Qs) {
+      const fs = {
+          hook: Qs
         },
-        AC = aC[CC];
-      if (AC.push(lC), "crosshairAccuracy" === CC && null !== oC) {
-        const CC = oC;
-        oC = null, PC.crosshairAccuracy(CC)
+        Ks = ws[ss];
+      if (Ks.push(fs), "crosshairAccuracy" === ss && null !== Ts) {
+        const ss = Ts;
+        Ts = null, Ds.crosshairAccuracy(ss)
       }
       return () => {
-        const CC = AC.indexOf(lC); - 1 !== CC && AC.splice(CC, 1)
+        const ss = Ks.indexOf(fs); - 1 !== ss && Ks.splice(ss, 1)
       }
     }
 
-    function KC() {
-      return PC
+    function ls() {
+      return Ds
     }
   },
-  35772: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => PC,
-      d: () => aC
+  35667: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ds,
+      c: () => ws
     });
-    var oC = lC(22);
+    var Ts = fs(20);
 
-    function aC(CC, DC) {
-      return CC && !DC
+    function ws(ss, Qs) {
+      return ss && !Qs
     }
 
-    function PC() {
-      return aC(oC.e.get("isTouchScreen"), oC.e.get("clientEscMenuOptions").touchActionButtons)
+    function Ds() {
+      return ws(Ts.d.get("isTouchScreen"), Ts.d.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  39914: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => cC,
-      f: () => AC
+  39818: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Hs,
+      f: () => Ks
     });
-    var oC = lC(10727),
-      aC = lC(10709),
-      PC = lC(382);
-    const AC = {
+    var Ts = fs(10692),
+      ws = fs(10664),
+      Ds = fs(351);
+    const Ks = {
       "Maple Door": {
         positions: [{
           block: "Maple Door",
@@ -3025,52 +3025,52 @@ export const modules = {
           z: 0
         }]
       },
-      ...KC("White"),
-      ...KC("Orange"),
-      ...KC("Magenta"),
-      ...KC("Light Blue"),
-      ...KC("Yellow"),
-      ...KC("Lime"),
-      ...KC("Pink"),
-      ...KC("Gray"),
-      ...KC("Light Gray"),
-      ...KC("Cyan"),
-      ...KC("Purple"),
-      ...KC("Blue"),
-      ...KC("Brown"),
-      ...KC("Green"),
-      ...KC("Red"),
-      ...KC("Black"),
-      ...KC("Draugr"),
-      ...KC("Skull"),
-      ...KC("Rainbow"),
-      ...LC("Sheep"),
-      ...LC("Cow"),
-      ...LC("Pig"),
-      ...LC("Horse"),
-      ...LC("Camel"),
-      ...LC("Wolf"),
-      ...LC("Deer"),
-      ...LC("Wildcat"),
-      ...vC("Radar"),
-      ...vC("Inactive Radar"),
-      ...vC("Active Radar"),
-      ...bC("Magenta"),
-      ...bC("Light Gray"),
-      ...bC("Red"),
-      ...bC("White"),
-      ...bC("Orange"),
-      ...bC("Light Blue"),
-      ...bC("Yellow"),
-      ...bC("Lime"),
-      ...bC("Pink"),
-      ...bC("Gray"),
-      ...bC("Cyan"),
-      ...bC("Purple"),
-      ...bC("Blue"),
-      ...bC("Brown"),
-      ...bC("Green"),
-      ...bC("Black"),
+      ...ls("White"),
+      ...ls("Orange"),
+      ...ls("Magenta"),
+      ...ls("Light Blue"),
+      ...ls("Yellow"),
+      ...ls("Lime"),
+      ...ls("Pink"),
+      ...ls("Gray"),
+      ...ls("Light Gray"),
+      ...ls("Cyan"),
+      ...ls("Purple"),
+      ...ls("Blue"),
+      ...ls("Brown"),
+      ...ls("Green"),
+      ...ls("Red"),
+      ...ls("Black"),
+      ...ls("Draugr"),
+      ...ls("Skull"),
+      ...ls("Rainbow"),
+      ...Fs("Sheep"),
+      ...Fs("Cow"),
+      ...Fs("Pig"),
+      ...Fs("Horse"),
+      ...Fs("Camel"),
+      ...Fs("Wolf"),
+      ...Fs("Deer"),
+      ...Fs("Wildcat"),
+      ...vs("Radar"),
+      ...vs("Inactive Radar"),
+      ...vs("Active Radar"),
+      ...Us("Magenta"),
+      ...Us("Light Gray"),
+      ...Us("Red"),
+      ...Us("White"),
+      ...Us("Orange"),
+      ...Us("Light Blue"),
+      ...Us("Yellow"),
+      ...Us("Lime"),
+      ...Us("Pink"),
+      ...Us("Gray"),
+      ...Us("Cyan"),
+      ...Us("Purple"),
+      ...Us("Blue"),
+      ...Us("Brown"),
+      ...Us("Green"),
+      ...Us("Black"),
       "Auto Miner": {
         positions: [{
           block: "Auto Miner",
@@ -3184,11 +3184,11 @@ export const modules = {
         }]
       },
       ... function() {
-        const CC = "Lunite Auto Miner";
+        const ss = "Lunite Auto Miner";
         return {
-          [CC]: {
+          [ss]: {
             positions: [{
-              block: CC,
+              block: ss,
               x: 0,
               y: 0,
               z: 0
@@ -3214,9 +3214,9 @@ export const modules = {
               z: -2
             }]
           },
-          [`${CC}|meta|rot2`]: {
+          [`${ss}|meta|rot2`]: {
             positions: [{
-              block: `${CC}|meta|rot2`,
+              block: `${ss}|meta|rot2`,
               x: 0,
               y: 0,
               z: 0
@@ -3242,9 +3242,9 @@ export const modules = {
               z: 0
             }]
           },
-          [`${CC}|meta|rot3`]: {
+          [`${ss}|meta|rot3`]: {
             positions: [{
-              block: `${CC}|meta|rot3`,
+              block: `${ss}|meta|rot3`,
               x: 0,
               y: 0,
               z: 0
@@ -3270,9 +3270,9 @@ export const modules = {
               z: 2
             }]
           },
-          [`${CC}|meta|rot4`]: {
+          [`${ss}|meta|rot4`]: {
             positions: [{
-              block: `${CC}|meta|rot4`,
+              block: `${ss}|meta|rot4`,
               x: 0,
               y: 0,
               z: 0
@@ -3301,74 +3301,74 @@ export const modules = {
         }
       }(),
       ... function() {
-        const CC = {
-            1: CC => ({
+        const ss = {
+            1: ss => ({
               x: 0,
-              z: CC
+              z: ss
             }),
-            2: CC => ({
-              x: CC,
+            2: ss => ({
+              x: ss,
               z: 0
             }),
-            3: CC => ({
+            3: ss => ({
               x: 0,
-              z: -CC
+              z: -ss
             }),
-            4: CC => ({
-              x: -CC,
+            4: ss => ({
+              x: -ss,
               z: 0
             })
           },
-          DC = {};
-        for (let lC = 1; lC <= 4; lC++) {
-          const aC = 1 === lC ? "" : `|meta|rot${lC}`;
-          DC[`${oC.b[0].block}${aC}`] = {
-            positions: oC.b.map((DC => {
+          Qs = {};
+        for (let fs = 1; fs <= 4; fs++) {
+          const ws = 1 === fs ? "" : `|meta|rot${fs}`;
+          Qs[`${Ts.e[0].block}${ws}`] = {
+            positions: Ts.e.map((Qs => {
               let {
-                block: oC,
-                y: PC,
-                z: AC
-              } = DC;
+                block: Ts,
+                y: Ds,
+                z: Ks
+              } = Qs;
               return {
-                block: `${oC}${aC}`,
-                y: PC,
-                ...CC[lC](AC)
+                block: `${Ts}${ws}`,
+                y: Ds,
+                ...ss[fs](Ks)
               }
             }))
           }
         }
-        return DC
+        return Qs
       }(),
       ... function() {
-        const CC = {};
-        for (let DC = 1; DC <= oC.m; DC++) {
-          const lC = (0, oC.Yb)(DC),
-            aC = oC.q[DC - 1],
-            PC = [{
-              block: lC,
+        const ss = {};
+        for (let Qs = 1; Qs <= Ts.p; Qs++) {
+          const fs = (0, Ts.lc)(Qs),
+            ws = Ts.s[Qs - 1],
+            Ds = [{
+              block: fs,
               x: 0,
               y: 0,
               z: 0
             }];
-          for (const CC of oC.g)
-            for (let DC = 1; DC <= aC; DC++) {
-              if ("southwest" === CC && 1 === DC) continue;
+          for (const ss of Ts.l)
+            for (let Qs = 1; Qs <= ws; Qs++) {
+              if ("southwest" === ss && 1 === Qs) continue;
               const {
-                x: lC,
-                z: aC
-              } = oC.k[CC];
-              PC.push({
-                block: (0, oC.Wb)(CC, DC),
-                x: lC,
-                y: DC - 1,
-                z: aC
+                x: fs,
+                z: ws
+              } = Ts.m[ss];
+              Ds.push({
+                block: (0, Ts.kc)(ss, Qs),
+                x: fs,
+                y: Qs - 1,
+                z: ws
               })
             }
-          CC[lC] = {
-            positions: PC
+          ss[fs] = {
+            positions: Ds
           }
         }
-        return CC
+        return ss
       }(),
       "Solar Panel": {
         positions: [{
@@ -3482,159 +3482,159 @@ export const modules = {
       }
     };
 
-    function KC(CC) {
+    function ls(ss) {
       return {
-        [`${CC} Banner`]: {
+        [`${ss} Banner`]: {
           positions: [{
-            block: `${CC} Banner`,
+            block: `${ss} Banner`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot1|bot`,
+            block: `_${ss} Banner Flag|meta|rot1|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot2|bot`]: {
+        [`${ss} Banner|meta|rot2|bot`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot2|bot`,
+            block: `${ss} Banner|meta|rot2|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot2|bot`,
+            block: `_${ss} Banner Flag|meta|rot2|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot3|bot`]: {
+        [`${ss} Banner|meta|rot3|bot`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot3|bot`,
+            block: `${ss} Banner|meta|rot3|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot3|bot`,
+            block: `_${ss} Banner Flag|meta|rot3|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot4|bot`]: {
+        [`${ss} Banner|meta|rot4|bot`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot4|bot`,
+            block: `${ss} Banner|meta|rot4|bot`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot4|bot`,
+            block: `_${ss} Banner Flag|meta|rot4|bot`,
             x: 0,
             y: 1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot1|side`]: {
+        [`${ss} Banner|meta|rot1|side`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot1|side`,
+            block: `${ss} Banner|meta|rot1|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot1|side`,
+            block: `_${ss} Banner Flag|meta|rot1|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot2|side`]: {
+        [`${ss} Banner|meta|rot2|side`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot2|side`,
+            block: `${ss} Banner|meta|rot2|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot2|side`,
+            block: `_${ss} Banner Flag|meta|rot2|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot3|side`]: {
+        [`${ss} Banner|meta|rot3|side`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot3|side`,
+            block: `${ss} Banner|meta|rot3|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot3|side`,
+            block: `_${ss} Banner Flag|meta|rot3|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot4|side`]: {
+        [`${ss} Banner|meta|rot4|side`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot4|side`,
+            block: `${ss} Banner|meta|rot4|side`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot4|side`,
+            block: `_${ss} Banner Flag|meta|rot4|side`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot1|top`]: {
+        [`${ss} Banner|meta|rot1|top`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot1|top`,
+            block: `${ss} Banner|meta|rot1|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag`,
+            block: `_${ss} Banner Flag`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot2|top`]: {
+        [`${ss} Banner|meta|rot2|top`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot2|top`,
+            block: `${ss} Banner|meta|rot2|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot2|top`,
+            block: `_${ss} Banner Flag|meta|rot2|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot3|top`]: {
+        [`${ss} Banner|meta|rot3|top`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot3|top`,
+            block: `${ss} Banner|meta|rot3|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot3|top`,
+            block: `_${ss} Banner Flag|meta|rot3|top`,
             x: 0,
             y: -1,
             z: 0
           }]
         },
-        [`${CC} Banner|meta|rot4|top`]: {
+        [`${ss} Banner|meta|rot4|top`]: {
           positions: [{
-            block: `${CC} Banner|meta|rot4|top`,
+            block: `${ss} Banner|meta|rot4|top`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${CC} Banner Flag|meta|rot4|top`,
+            block: `_${ss} Banner Flag|meta|rot4|top`,
             x: 0,
             y: -1,
             z: 0
@@ -3643,96 +3643,96 @@ export const modules = {
       }
     }
 
-    function LC(CC) {
-      const DC = (0, PC.ec)(CC);
+    function Fs(ss) {
+      const Qs = (0, Ds.mc)(ss);
       return {
-        [DC]: {
+        [Qs]: {
           positions: [{
-            block: DC,
+            block: Qs,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${DC} Top Left`,
+            block: `_${Qs} Top Left`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${DC} Top Right`,
+            block: `_${Qs} Top Right`,
             x: -1,
             y: 1,
             z: 0
           }, {
-            block: `_${DC} Bottom Right`,
+            block: `_${Qs} Bottom Right`,
             x: -1,
             y: 0,
             z: 0
           }]
         },
-        [`${DC}|meta|rot2`]: {
+        [`${Qs}|meta|rot2`]: {
           positions: [{
-            block: `${DC}|meta|rot2`,
+            block: `${Qs}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${DC} Top Left|meta|rot2`,
+            block: `_${Qs} Top Left|meta|rot2`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${DC} Top Right|meta|rot2`,
+            block: `_${Qs} Top Right|meta|rot2`,
             x: 0,
             y: 1,
             z: 1
           }, {
-            block: `_${DC} Bottom Right|meta|rot2`,
+            block: `_${Qs} Bottom Right|meta|rot2`,
             x: 0,
             y: 0,
             z: 1
           }]
         },
-        [`${DC}|meta|rot3`]: {
+        [`${Qs}|meta|rot3`]: {
           positions: [{
-            block: `${DC}|meta|rot3`,
+            block: `${Qs}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${DC} Top Left|meta|rot3`,
+            block: `_${Qs} Top Left|meta|rot3`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${DC} Top Right|meta|rot3`,
+            block: `_${Qs} Top Right|meta|rot3`,
             x: 1,
             y: 1,
             z: 0
           }, {
-            block: `_${DC} Bottom Right|meta|rot3`,
+            block: `_${Qs} Bottom Right|meta|rot3`,
             x: 1,
             y: 0,
             z: 0
           }]
         },
-        [`${DC}|meta|rot4`]: {
+        [`${Qs}|meta|rot4`]: {
           positions: [{
-            block: `${DC}|meta|rot4`,
+            block: `${Qs}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_${DC} Top Left|meta|rot4`,
+            block: `_${Qs} Top Left|meta|rot4`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_${DC} Top Right|meta|rot4`,
+            block: `_${Qs} Top Right|meta|rot4`,
             x: 0,
             y: 1,
             z: -1
           }, {
-            block: `_${DC} Bottom Right|meta|rot4`,
+            block: `_${Qs} Bottom Right|meta|rot4`,
             x: 0,
             y: 0,
             z: -1
@@ -3741,77 +3741,77 @@ export const modules = {
       }
     }
 
-    function vC(CC) {
-      const DC = `_${CC} Back`,
-        lC = `_${CC} Dish`;
+    function vs(ss) {
+      const Qs = `_${ss} Back`,
+        fs = `_${ss} Dish`;
       return {
-        [CC]: {
+        [ss]: {
           positions: [{
-            block: CC,
+            block: ss,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: DC,
+            block: Qs,
             x: 0,
             y: 0,
             z: -1
           }, {
-            block: lC,
+            block: fs,
             x: 0,
             y: 1,
             z: -1
           }]
         },
-        [`${CC}|meta|rot2`]: {
+        [`${ss}|meta|rot2`]: {
           positions: [{
-            block: `${CC}|meta|rot2`,
+            block: `${ss}|meta|rot2`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${DC}|meta|rot2`,
+            block: `${Qs}|meta|rot2`,
             x: -1,
             y: 0,
             z: 0
           }, {
-            block: `${lC}|meta|rot2`,
+            block: `${fs}|meta|rot2`,
             x: -1,
             y: 1,
             z: 0
           }]
         },
-        [`${CC}|meta|rot3`]: {
+        [`${ss}|meta|rot3`]: {
           positions: [{
-            block: `${CC}|meta|rot3`,
+            block: `${ss}|meta|rot3`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${DC}|meta|rot3`,
+            block: `${Qs}|meta|rot3`,
             x: 0,
             y: 0,
             z: 1
           }, {
-            block: `${lC}|meta|rot3`,
+            block: `${fs}|meta|rot3`,
             x: 0,
             y: 1,
             z: 1
           }]
         },
-        [`${CC}|meta|rot4`]: {
+        [`${ss}|meta|rot4`]: {
           positions: [{
-            block: `${CC}|meta|rot4`,
+            block: `${ss}|meta|rot4`,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `${DC}|meta|rot4`,
+            block: `${Qs}|meta|rot4`,
             x: 1,
             y: 0,
             z: 0
           }, {
-            block: `${lC}|meta|rot4`,
+            block: `${fs}|meta|rot4`,
             x: 1,
             y: 1,
             z: 0
@@ -3820,22 +3820,22 @@ export const modules = {
       }
     }
 
-    function bC(CC) {
-      const DC = `Small ${CC} Pod`;
+    function Us(ss) {
+      const Qs = `Small ${ss} Pod`;
       return {
-        [DC]: {
+        [Qs]: {
           positions: [{
-            block: DC,
+            block: Qs,
             x: 0,
             y: 0,
             z: 0
           }, {
-            block: `_Small ${CC} Pod Mid`,
+            block: `_Small ${ss} Pod Mid`,
             x: 0,
             y: 1,
             z: 0
           }, {
-            block: `_Small ${CC} Pod Top`,
+            block: `_Small ${ss} Pod Top`,
             x: 0,
             y: 2,
             z: 0
@@ -3843,286 +3843,286 @@ export const modules = {
         }
       }
     }
-    for (const hC in AC) {
-      for (const CC of AC[hC].positions)
-        if (CC.id = aC.j[CC.block].id, hC === CC.block && (0 !== CC.x || 0 !== CC.y || 0 !== CC.z)) throw new Error(`Multiblock "${hC}" has main block "${CC.block}" at non-origin position (${CC.x}, ${CC.y}, ${CC.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
-      AC[aC.j[hC].id] = AC[hC]
+    for (const as in Ks) {
+      for (const ss of Ks[as].positions)
+        if (ss.id = ws.i[ss.block].id, as === ss.block && (0 !== ss.x || 0 !== ss.y || 0 !== ss.z)) throw new Error(`Multiblock "${as}" has main block "${ss.block}" at non-origin position (${ss.x}, ${ss.y}, ${ss.z}) - if you need to do something like this, you'll need to rethink your approach: Banners are a good template to follow.`);
+      Ks[ws.i[as].id] = Ks[as]
     }
-    const cC = {};
-    for (const hC in AC)
+    const Hs = {};
+    for (const as in Ks)
       for (const {
-          block: CC,
-          x: DC,
-          y: lC,
-          z: oC
+          block: ss,
+          x: Qs,
+          y: fs,
+          z: Ts
         }
-        of AC[hC].positions) {
-        const PC = {
-          mainMultiblock: hC,
-          compX: DC,
-          compY: lC,
-          compZ: oC
+        of Ks[as].positions) {
+        const Ds = {
+          mainMultiblock: as,
+          compX: Qs,
+          compY: fs,
+          compZ: Ts
         };
-        cC[CC] = PC, cC[aC.j[CC].id] = PC
+        Hs[ss] = Ds, Hs[ws.i[ss].id] = Ds
       }
   },
-  40292: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => LC,
-      f: () => KC
+  40239: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Fs,
+      f: () => ls
     });
-    var oC = lC(10709),
-      aC = lC(10756),
-      PC = lC(10758);
-    const AC = aC.n.map((CC => {
+    var Ts = fs(10664),
+      ws = fs(10717),
+      Ds = fs(10719);
+    const Ks = ws.p.map((ss => {
       let {
-        dx: DC,
-        dz: lC
-      } = CC;
-      return [DC, 0, lC]
+        dx: Qs,
+        dz: fs
+      } = ss;
+      return [Qs, 0, fs]
     }));
 
-    function KC(CC) {
-      const DC = oC.j[CC];
-      return !!DC && CC !== oC.e && !DC.model && !DC.Bk && !1 !== DC.solid && !DC.jy
+    function ls(ss) {
+      const Qs = Ts.i[ss];
+      return !!Qs && ss !== Ts.e && !Qs.model && !Qs.CB && !1 !== Qs.solid && !Qs.KM
     }
-    class LC {
-      constructor(CC) {
-        this.model = CC, this.reshapeOffsets = [...AC, [0, -1, 0]]
+    class Fs {
+      constructor(ss) {
+        this.model = ss, this.reshapeOffsets = [...Ks, [0, -1, 0]]
       }
-      handles(CC) {
-        const DC = oC.j[CC];
-        return (null === DC || void 0 === DC ? void 0 : DC.model) === this.model && void 0 !== DC.attachedTop
+      handles(ss) {
+        const Qs = Ts.i[ss];
+        return (null === Qs || void 0 === Qs ? void 0 : Qs.model) === this.model && void 0 !== Qs.attachedTop
       }
-      affects(CC) {
-        return this.handles(CC) || KC(CC) || (0, PC.u)(oC.j[CC])
+      affects(ss) {
+        return this.handles(ss) || ls(ss) || (0, Ds.v)(Ts.i[ss])
       }
-      shape(CC, DC, lC, AC, LC) {
-        let vC = this.handles(CC(DC, lC + 1, AC)) ? aC.g : 0;
-        return aC.n.forEach(((LC, bC) => {
+      shape(ss, Qs, fs, Ks, Fs) {
+        let vs = this.handles(ss(Qs, fs + 1, Ks)) ? ws.h : 0;
+        return ws.p.forEach(((Fs, Us) => {
           let {
-            dx: cC,
-            dz: hC
-          } = LC;
-          const kC = CC(DC + cC, lC, AC + hC);
-          (this.handles(kC) || KC(kC) || function(CC, DC) {
-            const lC = oC.j[CC];
-            return (0, PC.u)(lC) && (0, PC.p)(lC.meta.rot) === (0 !== aC.n[DC].dx)
-          }(kC, bC)) && (vC |= 1 << bC)
-        })), (0, oC.m)((0, aC.i)(oC.j[LC].meta.rootName, vC))
+            dx: Hs,
+            dz: as
+          } = Fs;
+          const Bs = ss(Qs + Hs, fs, Ks + as);
+          (this.handles(Bs) || ls(Bs) || function(ss, Qs) {
+            const fs = Ts.i[ss];
+            return (0, Ds.v)(fs) && (0, Ds.p)(fs.meta.rot) === (0 !== ws.p[Qs].dx)
+          }(Bs, Us)) && (vs |= 1 << Us)
+        })), (0, Ts.l)((0, ws.j)(Ts.i[Fs].meta.rootName, vs))
       }
     }
   },
-  40090: (CC, DC, lC) => {
-    function oC(CC, DC) {
-      var lC;
-      DC || (DC = {});
-      const oC = null !== (lC = DC.customAttributes) && void 0 !== lC ? lC : {};
-      var aC, PC, AC;
-      "Gun" === (null === CC || void 0 === CC ? void 0 : CC.type) && (oC.shotsLeft = null !== (aC = null !== (PC = oC.shotsLeft) && void 0 !== PC ? PC : null === (AC = oC.gunStats) || void 0 === AC ? void 0 : AC.clipSize) && void 0 !== aC ? aC : CC.clipSize);
-      if (oC.enchantmentTier && (oC.enchantmentTier = oC.enchantmentTier.toString()), oC.enchantments)
-        for (const cC in oC.enchantments) {
-          const CC = oC.enchantments[cC];
-          if ("number" !== typeof CC) {
-            const DC = parseInt(CC);
-            isNaN(DC) || DC < 0 ? oC.enchantments[cC] = void 0 : oC.enchantments[cC] = DC > 1e9 ? 1e9 : DC
+  40010: (ss, Qs, fs) => {
+    function Ts(ss, Qs) {
+      var fs;
+      Qs || (Qs = {});
+      const Ts = null !== (fs = Qs.customAttributes) && void 0 !== fs ? fs : {};
+      var ws, Ds, Ks;
+      "Gun" === (null === ss || void 0 === ss ? void 0 : ss.type) && (Ts.shotsLeft = null !== (ws = null !== (Ds = Ts.shotsLeft) && void 0 !== Ds ? Ds : null === (Ks = Ts.gunStats) || void 0 === Ks ? void 0 : Ks.clipSize) && void 0 !== ws ? ws : ss.clipSize);
+      if (Ts.enchantmentTier && (Ts.enchantmentTier = Ts.enchantmentTier.toString()), Ts.enchantments)
+        for (const Hs in Ts.enchantments) {
+          const ss = Ts.enchantments[Hs];
+          if ("number" !== typeof ss) {
+            const Qs = parseInt(ss);
+            isNaN(Qs) || Qs < 0 ? Ts.enchantments[Hs] = void 0 : Ts.enchantments[Hs] = Qs > 1e9 ? 1e9 : Qs
           }
         }
-      if (oC.enchantmentData)
-        for (const cC in oC.enchantmentData) {
-          const CC = oC.enchantmentData[cC];
-          if (!CC) continue;
-          if ("object" !== typeof CC) {
-            oC.enchantmentData[cC] = void 0;
+      if (Ts.enchantmentData)
+        for (const Hs in Ts.enchantmentData) {
+          const ss = Ts.enchantmentData[Hs];
+          if (!ss) continue;
+          if ("object" !== typeof ss) {
+            Ts.enchantmentData[Hs] = void 0;
             continue
           }
-          const DC = CC.icon,
-            lC = CC.description;
-          var KC, LC, vC, bC;
-          if ("string" !== typeof DC) oC.enchantmentData[cC].icon = null !== (KC = null === DC || void 0 === DC || null === (LC = DC.toString) || void 0 === LC ? void 0 : LC.call(DC)) && void 0 !== KC ? KC : void 0;
-          if ("string" !== typeof lC) oC.enchantmentData[cC].description = null !== (vC = null === lC || void 0 === lC || null === (bC = lC.toString) || void 0 === bC ? void 0 : bC.call(lC)) && void 0 !== vC ? vC : void 0
+          const Qs = ss.icon,
+            fs = ss.description;
+          var ls, Fs, vs, Us;
+          if ("string" !== typeof Qs) Ts.enchantmentData[Hs].icon = null !== (ls = null === Qs || void 0 === Qs || null === (Fs = Qs.toString) || void 0 === Fs ? void 0 : Fs.call(Qs)) && void 0 !== ls ? ls : void 0;
+          if ("string" !== typeof fs) Ts.enchantmentData[Hs].description = null !== (vs = null === fs || void 0 === fs || null === (Us = fs.toString) || void 0 === Us ? void 0 : Us.call(fs)) && void 0 !== vs ? vs : void 0
         }
-      return DC.customAttributes = oC, DC
+      return Qs.customAttributes = Ts, Qs
     }
-    lC.d(DC, {
-      d: () => oC
+    fs.d(Qs, {
+      b: () => Ts
     })
   },
-  40285: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => wC,
-      f: () => iC,
-      g: () => LC,
-      h: () => cC,
-      j: () => uC
+  40236: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Cs,
+      h: () => ys,
+      j: () => Fs,
+      l: () => Hs,
+      n: () => ks
     });
-    var oC = lC(10709),
-      aC = lC(10737),
-      PC = lC(40292);
-    const AC = (0, oC.m)("Noticeboard"),
-      KC = (0, oC.m)("Standing Noticeboard|meta|rot4|lrud");
+    var Ts = fs(10664),
+      ws = fs(10707),
+      Ds = fs(40239);
+    const Ks = (0, Ts.l)("Noticeboard"),
+      ls = (0, Ts.l)("Standing Noticeboard|meta|rot4|lrud");
 
-    function LC(CC) {
-      return AC <= CC && CC <= KC
+    function Fs(ss) {
+      return Ks <= ss && ss <= ls
     }
-    const vC = new Uint8Array(KC - AC + 1);
-    for (let jC = AC; jC <= KC; jC++) vC[jC - AC] = (0, aC.q)(oC.j[jC].meta.metaStr);
-    const bC = 64,
-      cC = bC * bC,
-      [hC, kC, QC, rC] = [0, 1, 2, 3];
+    const vs = new Uint8Array(ls - Ks + 1);
+    for (let hs = Ks; hs <= ls; hs++) vs[hs - Ks] = (0, ws.q)(Ts.i[hs].meta.metaStr);
+    const Us = 64,
+      Hs = Us * Us,
+      [as, Bs, Os, As] = [0, 1, 2, 3];
 
-    function yC(CC) {
-      var DC, lC;
-      return "string" === typeof(null === CC || void 0 === CC || null === (DC = CC.persisted) || void 0 === DC || null === (lC = DC.shared) || void 0 === lC ? void 0 : lC.text)
-    }
-
-    function iC(CC) {
-      return yC(CC) && "" !== CC.persisted.shared.text.trim()
+    function Ms(ss) {
+      var Qs, fs;
+      return "string" === typeof(null === ss || void 0 === ss || null === (Qs = ss.persisted) || void 0 === Qs || null === (fs = Qs.shared) || void 0 === fs ? void 0 : fs.text)
     }
 
-    function XC(CC, DC) {
-      let [lC, , oC] = DC;
-      const [PC, , AC] = aC.x[CC][kC];
-      return lC * PC + oC * AC
+    function ys(ss) {
+      return Ms(ss) && "" !== ss.persisted.shared.text.trim()
     }
 
-    function RC(CC, DC, lC) {
-      return lC[1] - DC[1] || XC(CC, DC) - XC(CC, lC)
+    function es(ss, Qs) {
+      let [fs, , Ts] = Qs;
+      const [Ds, , Ks] = ws.x[ss][Bs];
+      return fs * Ds + Ts * Ks
     }
 
-    function EC(CC, DC, lC, PC, KC) {
-      var LC;
-      let bC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : CC(DC[0], DC[1], DC[2]);
-      if (!(vC[bC - AC] & 1 << lC)) return null;
-      const [cC, hC, kC] = aC.x[KC][lC], QC = [DC[0] + cC, DC[1] + hC, DC[2] + kC], rC = CC(QC[0], QC[1], QC[2]), yC = null === (LC = oC.j[rC]) || void 0 === LC ? void 0 : LC.meta;
-      return (null === yC || void 0 === yC ? void 0 : yC.rootId) === PC && yC.rot === KC && vC[rC - AC] & 1 << (1 ^ lC) ? QC : null
+    function ns(ss, Qs, fs) {
+      return fs[1] - Qs[1] || es(ss, Qs) - es(ss, fs)
     }
 
-    function xC(CC, DC, lC, PC) {
-      const AC = CC(DC, lC, PC);
-      if (!LC(AC)) return null;
+    function Ns(ss, Qs, fs, Ds, ls) {
+      var Fs;
+      let Us = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : ss(Qs[0], Qs[1], Qs[2]);
+      if (!(vs[Us - Ks] & 1 << fs)) return null;
+      const [Hs, as, Bs] = ws.x[ls][fs], Os = [Qs[0] + Hs, Qs[1] + as, Qs[2] + Bs], As = ss(Os[0], Os[1], Os[2]), Ms = null === (Fs = Ts.i[As]) || void 0 === Fs ? void 0 : Fs.meta;
+      return (null === Ms || void 0 === Ms ? void 0 : Ms.rootId) === Ds && Ms.rot === ls && vs[As - Ks] & 1 << (1 ^ fs) ? Os : null
+    }
+
+    function cs(ss, Qs, fs, Ds) {
+      const Ks = ss(Qs, fs, Ds);
+      if (!Fs(Ks)) return null;
       const {
-        rootId: KC,
-        rot: vC
-      } = oC.j[AC].meta, cC = (DC, lC) => {
-        let oC = DC,
-          aC = 1;
-        for (let PC = EC(CC, oC, lC, KC, vC); PC && aC < bC; PC = EC(CC, oC, lC, KC, vC)) oC = PC, aC++;
+        rootId: ls,
+        rot: vs
+      } = Ts.i[Ks].meta, Hs = (Qs, fs) => {
+        let Ts = Qs,
+          ws = 1;
+        for (let Ds = Ns(ss, Ts, fs, ls, vs); Ds && ws < Us; Ds = Ns(ss, Ts, fs, ls, vs)) Ts = Ds, ws++;
         return {
-          end: oC,
-          cells: aC
+          end: Ts,
+          cells: ws
         }
-      }, yC = cC(cC([DC, lC, PC], hC).end, QC).end, iC = cC(yC, kC).cells, [XC, , RC] = aC.x[vC][kC];
-      let xC = 1;
-      CC: for (; xC < bC; xC++)
-        for (let DC = 0; DC < iC; DC++)
-          if (!EC(CC, [yC[0] + XC * DC, yC[1] - xC + 1, yC[2] + RC * DC], rC, KC, vC)) break CC;
+      }, Ms = Hs(Hs([Qs, fs, Ds], as).end, Os).end, ys = Hs(Ms, Bs).cells, [es, , ns] = ws.x[vs][Bs];
+      let cs = 1;
+      ss: for (; cs < Us; cs++)
+        for (let Qs = 0; Qs < ys; Qs++)
+          if (!Ns(ss, [Ms[0] + es * Qs, Ms[1] - cs + 1, Ms[2] + ns * Qs], As, ls, vs)) break ss;
       return {
-        anchor: yC,
-        rootId: KC,
-        rot: vC,
-        width: iC,
-        height: xC
+        anchor: Ms,
+        rootId: ls,
+        rot: vs,
+        width: ys,
+        height: cs
       }
     }
 
-    function nC(CC, DC) {
-      for (const lC of function(CC) {
+    function Gs(ss, Qs) {
+      for (const fs of function(ss) {
           let {
-            anchor: DC,
-            rot: lC,
-            width: oC,
-            height: PC
-          } = CC;
-          const [AC, , KC] = aC.x[lC][kC], LC = [];
-          for (let aC = 0; aC < PC; aC++)
-            for (let CC = 0; CC < oC; CC++) LC.push([DC[0] + AC * CC, DC[1] - aC, DC[2] + KC * CC]);
-          return LC
-        }(CC))
-        if (yC(DC(lC[0], lC[1], lC[2]))) return lC;
+            anchor: Qs,
+            rot: fs,
+            width: Ts,
+            height: Ds
+          } = ss;
+          const [Ks, , ls] = ws.x[fs][Bs], Fs = [];
+          for (let ws = 0; ws < Ds; ws++)
+            for (let ss = 0; ss < Ts; ss++) Fs.push([Qs[0] + Ks * ss, Qs[1] - ws, Qs[2] + ls * ss]);
+          return Fs
+        }(ss))
+        if (Ms(Qs(fs[0], fs[1], fs[2]))) return fs;
       return null
     }
 
-    function wC(CC, DC, lC, aC, PC) {
-      const AC = CC(lC, aC, PC);
-      if (!LC(AC)) return null;
+    function Cs(ss, Qs, fs, ws, Ds) {
+      const Ks = ss(fs, ws, Ds);
+      if (!Fs(Ks)) return null;
       const {
-        rootId: KC,
-        rot: vC
-      } = oC.j[AC].meta, bC = [
-        [lC, aC, PC]
-      ], hC = new Set([bC[0].join()]);
-      let kC = bC[0],
-        QC = null;
-      for (let oC = 0; oC < bC.length; oC++) {
-        const lC = bC[oC];
-        if (RC(vC, lC, kC) < 0 && (kC = lC), yC(DC(lC[0], lC[1], lC[2]))) {
-          const DC = xC(CC, lC[0], lC[1], lC[2]);
-          (!QC || RC(vC, DC.anchor, QC.anchor) < 0) && (QC = DC)
+        rootId: ls,
+        rot: vs
+      } = Ts.i[Ks].meta, Us = [
+        [fs, ws, Ds]
+      ], as = new Set([Us[0].join()]);
+      let Bs = Us[0],
+        Os = null;
+      for (let Ts = 0; Ts < Us.length; Ts++) {
+        const fs = Us[Ts];
+        if (ns(vs, fs, Bs) < 0 && (Bs = fs), Ms(Qs(fs[0], fs[1], fs[2]))) {
+          const Qs = cs(ss, fs[0], fs[1], fs[2]);
+          (!Os || ns(vs, Qs.anchor, Os.anchor) < 0) && (Os = Qs)
         }
-        for (let DC = 0; DC < 4 && bC.length < cC; DC++) {
-          const oC = EC(CC, lC, DC, KC, vC);
-          oC && !hC.has(oC.join()) && (hC.add(oC.join()), bC.push(oC))
+        for (let Qs = 0; Qs < 4 && Us.length < Hs; Qs++) {
+          const Ts = Ns(ss, fs, Qs, ls, vs);
+          Ts && !as.has(Ts.join()) && (as.add(Ts.join()), Us.push(Ts))
         }
       }
-      return QC ??= xC(CC, kC[0], kC[1], kC[2]), {
-        cells: bC,
-        topLeft: kC,
-        rect: QC,
-        textCell: nC(QC, DC)
+      return Os ??= cs(ss, Bs[0], Bs[1], Bs[2]), {
+        cells: Us,
+        topLeft: Bs,
+        rect: Os,
+        textCell: Gs(Os, Qs)
       }
     }
 
-    function uC(CC, DC, lC, AC, KC) {
-      if (null !== lC && LC(lC)) {
+    function ks(ss, Qs, fs, Ks, ls) {
+      if (null !== fs && Fs(fs)) {
         const {
-          rootName: CC,
-          rot: DC
-        } = oC.j[lC].meta;
-        if (aC.x[DC].some((CC => {
-            let [DC, lC, oC] = CC;
-            return DC === AC[0] && lC === AC[1] && oC === AC[2]
+          rootName: ss,
+          rot: Qs
+        } = Ts.i[fs].meta;
+        if (ws.x[Qs].some((ss => {
+            let [Qs, fs, Ts] = ss;
+            return Qs === Ks[0] && fs === Ks[1] && Ts === Ks[2]
           }))) return {
-          root: CC,
-          rot: DC
+          root: ss,
+          rot: Qs
         }
       }
-      const [vC, bC] = aC.l[KC], cC = CC(DC[0] - vC, DC[1], DC[2] - bC);
+      const [vs, Us] = ws.l[ls], Hs = ss(Qs[0] - vs, Qs[1], Qs[2] - Us);
       return {
-        root: (0, PC.f)(cC) ? aC.F : aC.B,
-        rot: KC
+        root: (0, Ds.f)(Hs) ? ws.C : ws.y,
+        rot: ls
       }
     }
   },
-  40283: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => iC,
-      f: () => EC,
-      i: () => wC,
-      k: () => uC,
-      n: () => QC,
-      p: () => cC,
-      r: () => kC,
-      u: () => jC,
-      x: () => SC,
-      z: () => hC
+  40230: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => ys,
+      g: () => Ns,
+      i: () => Cs,
+      k: () => ks,
+      m: () => Os,
+      p: () => Hs,
+      s: () => Bs,
+      t: () => hs,
+      u: () => Zs,
+      w: () => as
     });
-    var oC = lC(7668),
-      aC = lC(39108),
-      PC = lC(10709);
-    const AC = (0, PC.m)("Water"),
-      KC = (0, PC.m)("Lava"),
-      LC = (0, PC.m)("Air"),
-      vC = {
+    var Ts = fs(7623),
+      ws = fs(39013),
+      Ds = fs(10664);
+    const Ks = (0, Ds.l)("Water"),
+      ls = (0, Ds.l)("Lava"),
+      Fs = (0, Ds.l)("Air"),
+      vs = {
         physicsState: {
-          type: oC.k.CAR,
-          tier: oC.g.KART
+          type: Ts.s.CAR,
+          tier: Ts.k.KART
         },
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null
       },
-      bC = {
+      Us = {
         validBlockIds: "solidBlocks",
         meshSize: 4,
         placeSound: null,
@@ -4131,41 +4131,41 @@ export const modules = {
           localOffset: [0, .75, -.35]
         }]
       },
-      cC = {
+      Hs = {
         Boat: {
           meshItemName: "INTERNAL_MESH_Boat",
           physicsState: {
-            type: oC.k.BOAT,
-            tier: oC.d.WOOD
+            type: Ts.s.BOAT,
+            tier: Ts.g.WOOD
           },
-          validBlockIds: [AC, KC],
+          validBlockIds: [Ks, ls],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         "Obsidian Boat": {
           meshItemName: "INTERNAL_MESH_Obsidian Boat",
           physicsState: {
-            type: oC.k.BOAT,
-            tier: oC.d.OBSIDIAN
+            type: Ts.s.BOAT,
+            tier: Ts.g.OBSIDIAN
           },
-          validBlockIds: [AC, KC],
+          validBlockIds: [Ks, ls],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Speedboat: {
           meshItemName: "INTERNAL_MESH_Speedboat",
           physicsState: {
-            type: oC.k.BOAT,
-            tier: oC.d.SPEED
+            type: Ts.s.BOAT,
+            tier: Ts.g.SPEED
           },
-          validBlockIds: [AC],
+          validBlockIds: [Ks],
           meshSize: 1.2,
           placeSound: "splash1"
         },
         Hovercraft: {
           meshItemName: "INTERNAL_MESH_Hovercraft",
           physicsState: {
-            type: oC.k.HOVERCRAFT,
+            type: Ts.s.HOVERCRAFT,
             tier: null
           },
           validBlockIds: "solidBlocksOrFluid",
@@ -4173,74 +4173,74 @@ export const modules = {
           placeSound: null
         },
         "Yellow Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Yellow Kart"
         },
         "White Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_White Kart"
         },
         "Red Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Red Kart"
         },
         "Purple Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Purple Kart"
         },
         "Pink Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Pink Kart"
         },
         "Orange Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Orange Kart"
         },
         "Magenta Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Magenta Kart"
         },
         "Lime Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Lime Kart"
         },
         "Light Gray Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Light Gray Kart"
         },
         "Light Blue Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Light Blue Kart"
         },
         "Green Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Green Kart"
         },
         "Gray Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Gray Kart"
         },
         "Cyan Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Cyan Kart"
         },
         "Brown Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Brown Kart"
         },
         "Blue Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Blue Kart"
         },
         "Black Kart": {
-          ...vC,
+          ...vs,
           meshItemName: "INTERNAL_MESH_Black Kart"
         },
         "Off Roader": {
           meshItemName: "INTERNAL_MESH_Off Roader",
           physicsState: {
-            type: oC.k.CAR,
-            tier: oC.g.OFF_ROADER
+            type: Ts.s.CAR,
+            tier: Ts.k.OFF_ROADER
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4254,42 +4254,42 @@ export const modules = {
           }]
         },
         "Gold Mining Drill": {
-          ...bC,
+          ...Us,
           meshItemName: "INTERNAL_MESH_Gold Mining Drill",
           physicsState: {
-            type: oC.k.CAR,
-            tier: oC.g.GOLD_MINING_DRILL
+            type: Ts.s.CAR,
+            tier: Ts.k.GOLD_MINING_DRILL
           }
         },
         "Iron Mining Drill": {
-          ...bC,
+          ...Us,
           meshItemName: "INTERNAL_MESH_Iron Mining Drill",
           physicsState: {
-            type: oC.k.CAR,
-            tier: oC.g.IRON_MINING_DRILL
+            type: Ts.s.CAR,
+            tier: Ts.k.IRON_MINING_DRILL
           }
         },
         "Diamond Mining Drill": {
-          ...bC,
+          ...Us,
           meshItemName: "INTERNAL_MESH_Diamond Mining Drill",
           physicsState: {
-            type: oC.k.CAR,
-            tier: oC.g.DIAMOND_MINING_DRILL
+            type: Ts.s.CAR,
+            tier: Ts.k.DIAMOND_MINING_DRILL
           }
         },
         "Moonstone Mining Drill": {
-          ...bC,
+          ...Us,
           meshItemName: "INTERNAL_MESH_Moonstone Mining Drill",
           physicsState: {
-            type: oC.k.CAR,
-            tier: oC.g.MOONSTONE_MINING_DRILL
+            type: Ts.s.CAR,
+            tier: Ts.k.MOONSTONE_MINING_DRILL
           }
         },
         "Armored Car": {
           meshItemName: "INTERNAL_MESH_Armored Car",
           physicsState: {
-            type: oC.k.CAR,
-            tier: oC.g.ARMORED_CAR
+            type: Ts.s.CAR,
+            tier: Ts.k.ARMORED_CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
@@ -4305,275 +4305,275 @@ export const modules = {
         "Light Blue Car": {
           meshItemName: "INTERNAL_MESH_Car",
           physicsState: {
-            type: oC.k.CAR,
-            tier: oC.g.CAR
+            type: Ts.s.CAR,
+            tier: Ts.k.CAR
           },
           validBlockIds: "solidBlocks",
           meshSize: 4,
           placeSound: null
         }
       },
-      hC = Object.values(cC).map((CC => CC.meshItemName));
+      as = Object.values(Hs).map((ss => ss.meshItemName));
 
-    function kC(CC) {
-      for (const DC of aC.c)
-        if (cC[DC].meshItemName === CC) return DC;
+    function Bs(ss) {
+      for (const Qs of ws.c)
+        if (Hs[Qs].meshItemName === ss) return Qs;
       return null
     }
 
-    function QC(CC, DC) {
-      const lC = CC.validBlockIds;
-      if (Array.isArray(lC)) return lC.includes(DC);
-      if (DC === LC) return !1;
-      if ("solidBlocks" === lC) return !0 !== PC.j[DC].Bk;
-      if ("solidBlocksOrFluid" === lC) return !0;
-      throw new Error(`Unsupported validBlockIds for ${DC}: ${JSON.stringify(lC)}`)
+    function Os(ss, Qs) {
+      const fs = ss.validBlockIds;
+      if (Array.isArray(fs)) return fs.includes(Qs);
+      if (Qs === Fs) return !1;
+      if ("solidBlocks" === fs) return !0 !== Ds.i[Qs].CB;
+      if ("solidBlocksOrFluid" === fs) return !0;
+      throw new Error(`Unsupported validBlockIds for ${Qs}: ${JSON.stringify(fs)}`)
     }
-    const rC = {
+    const As = {
         meshAttachment: {
           size: .12,
           offset: [0, 1.8, -.24],
           rotation: [0, 0, 0]
         }
       },
-      yC = {
+      Ms = {
         "Yellow Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.YELLOW
+            type: Ts.s.BALLOON,
+            tier: Ts.d.YELLOW
           }
         },
         "White Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.WHITE
+            type: Ts.s.BALLOON,
+            tier: Ts.d.WHITE
           }
         },
         "Red Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.RED
+            type: Ts.s.BALLOON,
+            tier: Ts.d.RED
           }
         },
         "Purple Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.PURPLE
+            type: Ts.s.BALLOON,
+            tier: Ts.d.PURPLE
           }
         },
         "Pink Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.PINK
+            type: Ts.s.BALLOON,
+            tier: Ts.d.PINK
           }
         },
         "Orange Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.ORANGE
+            type: Ts.s.BALLOON,
+            tier: Ts.d.ORANGE
           }
         },
         "Magenta Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.MAGENTA
+            type: Ts.s.BALLOON,
+            tier: Ts.d.MAGENTA
           }
         },
         "Lime Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.LIME
+            type: Ts.s.BALLOON,
+            tier: Ts.d.LIME
           }
         },
         "Light Gray Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.LIGHT_GRAY
+            type: Ts.s.BALLOON,
+            tier: Ts.d.LIGHT_GRAY
           }
         },
         "Light Blue Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.LIGHT_BLUE
+            type: Ts.s.BALLOON,
+            tier: Ts.d.LIGHT_BLUE
           }
         },
         "Green Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.GREEN
+            type: Ts.s.BALLOON,
+            tier: Ts.d.GREEN
           }
         },
         "Gray Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.GRAY
+            type: Ts.s.BALLOON,
+            tier: Ts.d.GRAY
           }
         },
         "Cyan Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.CYAN
+            type: Ts.s.BALLOON,
+            tier: Ts.d.CYAN
           }
         },
         "Brown Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.BROWN
+            type: Ts.s.BALLOON,
+            tier: Ts.d.BROWN
           }
         },
         "Blue Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.BLUE
+            type: Ts.s.BALLOON,
+            tier: Ts.d.BLUE
           }
         },
         "Black Balloon": {
-          ...rC,
+          ...As,
           physicsState: {
-            type: oC.k.BALLOON,
-            tier: oC.c.BLACK
+            type: Ts.s.BALLOON,
+            tier: Ts.d.BLACK
           }
         }
       };
 
-    function iC(CC) {
-      var DC;
-      return null === CC || void 0 === CC ? null : null !== (DC = yC[CC]) && void 0 !== DC ? DC : null
+    function ys(ss) {
+      var Qs;
+      return null === ss || void 0 === ss ? null : null !== (Qs = Ms[ss]) && void 0 !== Qs ? Qs : null
     }
-    const XC = {
+    const es = {
         meshAttachment: {
           size: 3,
           offset: [0, .72, .3],
           rotation: [-Math.PI / 2, Math.PI, Math.PI]
         }
       },
-      RC = {
+      ns = {
         "Wood Hang Glider": {
-          ...XC,
+          ...es,
           physicsState: {
-            type: oC.k.GLIDER,
-            tier: oC.i.WOOD
+            type: Ts.s.GLIDER,
+            tier: Ts.n.WOOD
           }
         },
         "Iron Hang Glider": {
-          ...XC,
+          ...es,
           physicsState: {
-            type: oC.k.GLIDER,
-            tier: oC.i.IRON
+            type: Ts.s.GLIDER,
+            tier: Ts.n.IRON
           }
         },
         "Gold Hang Glider": {
-          ...XC,
+          ...es,
           physicsState: {
-            type: oC.k.GLIDER,
-            tier: oC.i.GOLD
+            type: Ts.s.GLIDER,
+            tier: Ts.n.GOLD
           }
         },
         "Diamond Hang Glider": {
-          ...XC,
+          ...es,
           physicsState: {
-            type: oC.k.GLIDER,
-            tier: oC.i.DIAMOND
+            type: Ts.s.GLIDER,
+            tier: Ts.n.DIAMOND
           }
         }
       };
 
-    function EC(CC) {
-      var DC;
-      return null === CC || void 0 === CC ? null : null !== (DC = RC[CC]) && void 0 !== DC ? DC : null
+    function Ns(ss) {
+      var Qs;
+      return null === ss || void 0 === ss ? null : null !== (Qs = ns[ss]) && void 0 !== Qs ? Qs : null
     }
-    const xC = new Set(Object.values(yC).map((CC => CC.physicsState.type))),
-      nC = new Set(Object.values(RC).map((CC => CC.physicsState.type)));
+    const cs = new Set(Object.values(Ms).map((ss => ss.physicsState.type))),
+      Gs = new Set(Object.values(ns).map((ss => ss.physicsState.type)));
 
-    function wC(CC) {
-      return xC.has(CC)
-    }
-
-    function uC(CC) {
-      return nC.has(CC)
+    function Cs(ss) {
+      return cs.has(ss)
     }
 
-    function jC(CC) {
-      return CC === oC.k.DEFAULT || function(CC) {
-        return xC.has(CC) || nC.has(CC)
-      }(CC)
+    function ks(ss) {
+      return Gs.has(ss)
     }
 
-    function SC(CC) {
-      return !jC(CC) && CC !== oC.k.SLEEPING
+    function hs(ss) {
+      return ss === Ts.s.DEFAULT || function(ss) {
+        return cs.has(ss) || Gs.has(ss)
+      }(ss)
+    }
+
+    function Zs(ss) {
+      return !hs(ss) && ss !== Ts.s.SLEEPING
     }
   },
-  7668: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC,
-      d: () => aC,
-      g: () => LC,
-      i: () => PC,
-      j: () => vC,
-      k: () => oC,
-      l: () => KC
+  7623: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ks,
+      g: () => ws,
+      k: () => Fs,
+      n: () => Ds,
+      o: () => vs,
+      s: () => Ts,
+      u: () => ls
     });
-    let oC = function(CC) {
-        return CC[CC.DEFAULT = 0] = "DEFAULT", CC[CC.BOAT = 1] = "BOAT", CC[CC.GLIDER = 2] = "GLIDER", CC[CC.BALLOON = 3] = "BALLOON", CC[CC.SLEEPING = 4] = "SLEEPING", CC[CC.RIDING_MOB = 5] = "RIDING_MOB", CC[CC.CAR = 6] = "CAR", CC[CC.HOVERCRAFT = 7] = "HOVERCRAFT", CC
+    let Ts = function(ss) {
+        return ss[ss.DEFAULT = 0] = "DEFAULT", ss[ss.BOAT = 1] = "BOAT", ss[ss.GLIDER = 2] = "GLIDER", ss[ss.BALLOON = 3] = "BALLOON", ss[ss.SLEEPING = 4] = "SLEEPING", ss[ss.RIDING_MOB = 5] = "RIDING_MOB", ss[ss.CAR = 6] = "CAR", ss[ss.HOVERCRAFT = 7] = "HOVERCRAFT", ss
       }({}),
-      aC = function(CC) {
-        return CC[CC.WOOD = 0] = "WOOD", CC[CC.OBSIDIAN = 1] = "OBSIDIAN", CC[CC.SPEED = 2] = "SPEED", CC
+      ws = function(ss) {
+        return ss[ss.WOOD = 0] = "WOOD", ss[ss.OBSIDIAN = 1] = "OBSIDIAN", ss[ss.SPEED = 2] = "SPEED", ss
       }({}),
-      PC = function(CC) {
-        return CC[CC.WOOD = 0] = "WOOD", CC[CC.IRON = 1] = "IRON", CC[CC.GOLD = 2] = "GOLD", CC[CC.DIAMOND = 3] = "DIAMOND", CC
+      Ds = function(ss) {
+        return ss[ss.WOOD = 0] = "WOOD", ss[ss.IRON = 1] = "IRON", ss[ss.GOLD = 2] = "GOLD", ss[ss.DIAMOND = 3] = "DIAMOND", ss
       }({}),
-      AC = function(CC) {
-        return CC[CC.YELLOW = 0] = "YELLOW", CC[CC.WHITE = 1] = "WHITE", CC[CC.RED = 2] = "RED", CC[CC.PURPLE = 3] = "PURPLE", CC[CC.PINK = 4] = "PINK", CC[CC.ORANGE = 5] = "ORANGE", CC[CC.MAGENTA = 6] = "MAGENTA", CC[CC.LIME = 7] = "LIME", CC[CC.LIGHT_GRAY = 8] = "LIGHT_GRAY", CC[CC.LIGHT_BLUE = 9] = "LIGHT_BLUE", CC[CC.GREEN = 10] = "GREEN", CC[CC.GRAY = 11] = "GRAY", CC[CC.CYAN = 12] = "CYAN", CC[CC.BROWN = 13] = "BROWN", CC[CC.BLUE = 14] = "BLUE", CC[CC.BLACK = 15] = "BLACK", CC
+      Ks = function(ss) {
+        return ss[ss.YELLOW = 0] = "YELLOW", ss[ss.WHITE = 1] = "WHITE", ss[ss.RED = 2] = "RED", ss[ss.PURPLE = 3] = "PURPLE", ss[ss.PINK = 4] = "PINK", ss[ss.ORANGE = 5] = "ORANGE", ss[ss.MAGENTA = 6] = "MAGENTA", ss[ss.LIME = 7] = "LIME", ss[ss.LIGHT_GRAY = 8] = "LIGHT_GRAY", ss[ss.LIGHT_BLUE = 9] = "LIGHT_BLUE", ss[ss.GREEN = 10] = "GREEN", ss[ss.GRAY = 11] = "GRAY", ss[ss.CYAN = 12] = "CYAN", ss[ss.BROWN = 13] = "BROWN", ss[ss.BLUE = 14] = "BLUE", ss[ss.BLACK = 15] = "BLACK", ss
       }({}),
-      KC = function(CC) {
-        return CC[CC.ROTATION_1 = 0] = "ROTATION_1", CC[CC.ROTATION_2 = 1] = "ROTATION_2", CC[CC.ROTATION_3 = 2] = "ROTATION_3", CC[CC.ROTATION_4 = 3] = "ROTATION_4", CC
+      ls = function(ss) {
+        return ss[ss.ROTATION_1 = 0] = "ROTATION_1", ss[ss.ROTATION_2 = 1] = "ROTATION_2", ss[ss.ROTATION_3 = 2] = "ROTATION_3", ss[ss.ROTATION_4 = 3] = "ROTATION_4", ss
       }({}),
-      LC = function(CC) {
-        return CC[CC.KART = 0] = "KART", CC[CC.OFF_ROADER = 1] = "OFF_ROADER", CC[CC.CAR = 2] = "CAR", CC[CC.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", CC[CC.ARMORED_CAR = 4] = "ARMORED_CAR", CC[CC.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", CC[CC.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", CC[CC.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", CC
+      Fs = function(ss) {
+        return ss[ss.KART = 0] = "KART", ss[ss.OFF_ROADER = 1] = "OFF_ROADER", ss[ss.CAR = 2] = "CAR", ss[ss.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", ss[ss.ARMORED_CAR = 4] = "ARMORED_CAR", ss[ss.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", ss[ss.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", ss[ss.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", ss
       }({});
-    oC.DEFAULT, oC.BOAT, aC.SPEED, oC.GLIDER, PC.DIAMOND, oC.BALLOON, AC.BLACK, oC.SLEEPING, KC.ROTATION_4, oC.RIDING_MOB, oC.CAR, LC.MOONSTONE_MINING_DRILL, oC.HOVERCRAFT;
-    let vC = function(CC) {
-      return CC[CC.NORMAL = 0] = "NORMAL", CC[CC.GLIDING = 1] = "GLIDING", CC[CC.FLOATING = 2] = "FLOATING", CC
+    Ts.DEFAULT, Ts.BOAT, ws.SPEED, Ts.GLIDER, Ds.DIAMOND, Ts.BALLOON, Ks.BLACK, Ts.SLEEPING, ls.ROTATION_4, Ts.RIDING_MOB, Ts.CAR, Fs.MOONSTONE_MINING_DRILL, Ts.HOVERCRAFT;
+    let vs = function(ss) {
+      return ss[ss.NORMAL = 0] = "NORMAL", ss[ss.GLIDING = 1] = "GLIDING", ss[ss.FLOATING = 2] = "FLOATING", ss
     }({})
   },
-  40301: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => PC,
-      e: () => AC,
-      f: () => aC,
-      i: () => KC
+  40242: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ds,
+      i: () => Ks,
+      l: () => ws,
+      p: () => ls
     });
-    var oC = lC(386);
-    const aC = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...lC(693).u.map((CC => `${CC} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...oC.e, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
-      PC = ["Obby RPG"];
+    var Ts = fs(360);
+    const ws = ["Snowball", "Snowball Launcher", "Pebble", "Reinforced Pebble", "Ball", "Reinforced Ball", "Mango", "Moonstone Orb", ...fs(636).x.map((ss => `${ss} Spawn Orb`)), "Fireball", "RPG", "Obby RPG", "Super RPG", "Grenade Launcher", "Iceball", "Bouncy Bomb", "Coconut", "Splash Speed Potion", "Splash Speed Potion II", "Splash Defense Potion", "Splash Defense Potion II", "Splash Strength Potion", "Splash Strength Potion II", "Splash Invisibility Potion", "Splash Jump Potion", "Splash Jump Potion II", "Splash Knockback Potion", "Splash Knockback Potion II", "Splash Poison Potion", "Splash Poison Potion II", "Splash Slowness Potion", "Splash Slowness Potion II", "Splash Weakness Potion", "Splash Weakness Potion II", "Splash Milk Potion", "Splash Instant Damage Potion", "Splash Instant Damage Potion II", "Splash Regeneration Potion", "Splash Regeneration Potion II", "Splash Instant Healing Potion", "Splash Instant Healing Potion II", "Splash Haste Potion", "Splash Haste Potion II", "Splash Shield Potion", "Splash Shield Potion II", "Splash Double Jump Potion", "Splash Heat Resistance Potion", "Splash X-Ray Vision Potion", "Splash Mining Yield Potion", "Splash Mining Yield Potion II", "Splash Brain Rot Potion", "Yellow Paintball Gun", "White Paintball Gun", "Red Paintball Gun", "Purple Paintball Gun", "Pink Paintball Gun", "Orange Paintball Gun", "Magenta Paintball Gun", "Lime Paintball Gun", "Light Gray Paintball Gun", "Light Blue Paintball Gun", "Green Paintball Gun", "Gray Paintball Gun", "Cyan Paintball Gun", "Brown Paintball Gun", "Blue Paintball Gun", "Black Paintball Gun", "Yellow Heavy Paintball Gun", "White Heavy Paintball Gun", "Red Heavy Paintball Gun", "Purple Heavy Paintball Gun", "Pink Heavy Paintball Gun", "Orange Heavy Paintball Gun", "Magenta Heavy Paintball Gun", "Lime Heavy Paintball Gun", "Light Gray Heavy Paintball Gun", "Light Blue Heavy Paintball Gun", "Green Heavy Paintball Gun", "Gray Heavy Paintball Gun", "Cyan Heavy Paintball Gun", "Brown Heavy Paintball Gun", "Blue Heavy Paintball Gun", "Black Heavy Paintball Gun", "Toxin Ball", "Splash Aura XP Potion", "Splash Aura XP Potion II", "Firecracker", "Rainbow Firecracker", "White Firecracker", "Orange Firecracker", "Magenta Firecracker", "Light Blue Firecracker", "Yellow Firecracker", "Lime Firecracker", "Pink Firecracker", "Gray Firecracker", "Light Gray Firecracker", "Cyan Firecracker", "Purple Firecracker", "Blue Firecracker", "Brown Firecracker", "Green Firecracker", "Red Firecracker", "Black Firecracker", "Firecracker Pebble", "Rainbow Firecracker Pebble", "White Firecracker Pebble", "Orange Firecracker Pebble", "Magenta Firecracker Pebble", "Light Blue Firecracker Pebble", "Yellow Firecracker Pebble", "Lime Firecracker Pebble", "Pink Firecracker Pebble", "Gray Firecracker Pebble", "Light Gray Firecracker Pebble", "Cyan Firecracker Pebble", "Purple Firecracker Pebble", "Blue Firecracker Pebble", "Brown Firecracker Pebble", "Green Firecracker Pebble", "Red Firecracker Pebble", "Black Firecracker Pebble", "Blinding Pebble", "Poop", "Wood Boomerang", "Stone Boomerang", "Iron Boomerang", "Gold Boomerang", "Diamond Boomerang", "Moonstone Boomerang", ...Ts.g, "67 Base Projectile", "67 Boosted Projectile", "Capitano Grenade", "Scatter Pellet", "Lucky Bomb", "Unlucky Bomb", "Swap Orb"],
+      Ds = ["Obby RPG"];
 
-    function AC(CC) {
-      const DC = CC.indexOf("|");
-      return -1 === DC ? {
-        item: CC,
+    function Ks(ss) {
+      const Qs = ss.indexOf("|");
+      return -1 === Qs ? {
+        item: ss,
         clientPredictedThrower: null
       } : {
-        item: CC.slice(0, DC),
-        clientPredictedThrower: CC.slice(DC + 1)
+        item: ss.slice(0, Qs),
+        clientPredictedThrower: ss.slice(Qs + 1)
       }
     }
-    const KC = [...aC, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
+    const ls = [...ws, "Arrow", "Arrow of Speed", "Arrow of Slowness", "Arrow of Poison", "Arrow of Weakness", "Arrow of Knockback", "Arrow of Strength", "Arrow of Defense", "Arrow of Invisibility", "Arrow of Jumping", "Arrow of Milk", "Arrow of Instant Damage", "Arrow of Regeneration", "Arrow of Instant Healing", "Arrow of Haste", "Arrow of Shield", "Arrow of Double Jump", "Arrow of Heat Resistance", "Arrow of X-Ray Vision", "Arrow of Mining Yield", "Arrow of Brain Rot", "Arrow of Aura XP", "Bullet"]
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

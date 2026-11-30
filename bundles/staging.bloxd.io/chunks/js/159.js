@@ -1,145 +1,145 @@
 export const id = 159;
 export const ids = [159];
 export const modules = {
-  54607: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      compilePagePack: () => vC,
-      prefetchCompiler: () => KC,
-      reconcileHint: () => LC
+  54591: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      compilePagePack: () => vs,
+      prefetchCompiler: () => ls,
+      reconcileHint: () => Fs
     });
-    var oC = lC(7851),
-      aC = lC(7886),
-      PC = lC(7869),
-      AC = lC(7882);
+    var Ts = fs(7778),
+      ws = fs(7818),
+      Ds = fs(7797),
+      Ks = fs(7815);
 
-    function KC() {
-      (0, oC.loadPageShaderPackCompiler)()
+    function ls() {
+      (0, Ts.loadPageShaderPackCompiler)()
     }
-    async function LC() {
-      const CC = await (0, oC.loadPageShaderPackCompiler)();
-      await (CC ? (0, aC.reconcileStoredShaderPackHint)(CC) : (0, aC.forgetShaderPackActiveHint)())
+    async function Fs() {
+      const ss = await (0, Ts.loadPageShaderPackCompiler)();
+      await (ss ? (0, ws.reconcileStoredShaderPackHint)(ss) : (0, ws.forgetShaderPackActiveHint)())
     }
-    async function vC(CC) {
-      const DC = await (0, oC.loadPageShaderPackCompiler)();
-      if (!DC) return {
+    async function vs(ss) {
+      const Qs = await (0, Ts.loadPageShaderPackCompiler)();
+      if (!Qs) return {
         status: "none"
       };
-      const lC = await (0, AC.e)(CC, DC),
-        KC = (0, aC.storedPackOutcome)(lC, DC);
-      if ("none" === KC.kind) return {
+      const fs = await (0, Ks.d)(ss, Qs),
+        ls = (0, ws.storedPackOutcome)(fs, Qs);
+      if ("none" === ls.kind) return {
         status: "none"
       };
-      const LC = DC.FDC((0, aC.storedShaderPackFiles)(lC), (0, PC.shaderPackTextures)());
-      if ("blocked" === KC.kind) return {
+      const Fs = Qs.ffs((0, ws.storedShaderPackFiles)(fs), (0, Ds.shaderPackTextures)());
+      if ("blocked" === ls.kind) return {
         status: "blocked",
-        messageKey: KC.messageKey,
-        variants: 0 === LC.errors.length ? LC.variants : null
+        messageKey: ls.messageKey,
+        variants: 0 === Fs.errors.length ? Fs.variants : null
       };
-      if (LC.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", LC.errors), {
+      if (Fs.errors.length > 0) return console.error("Shader pack failed to compile after passing validation", Fs.errors), {
         status: "none"
       };
       const {
-        name: vC,
-        keepCircleShadows: bC
-      } = lC.manifest;
+        name: vs,
+        keepCircleShadows: Us
+      } = fs.manifest;
       return {
         status: "active",
         pack: {
-          name: vC,
-          variants: LC.variants,
-          keepCircleShadows: !0 === bC
+          name: vs,
+          variants: Fs.variants,
+          keepCircleShadows: !0 === Us
         }
       }
     }
   },
-  7886: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      forgetShaderPackActiveHint: () => sC,
-      isOtherApiVersion: () => uC,
-      isShaderPackActive: () => EC,
-      isShaderPackChangePending: () => wC,
-      markShaderPackChangePending: () => nC,
-      pageShaderPackValidationVersion: () => jC,
-      reconcileStoredShaderPackHint: () => BC,
-      removeShaderPack: () => RC,
-      replaceShaderPack: () => yC,
-      saveShaderPack: () => rC,
-      shaderPackNeedsCheck: () => SC,
-      storedPackOutcome: () => xC,
-      storedShaderPackFiles: () => hC,
-      toStoredShaderPack: () => cC
+  7818: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      forgetShaderPackActiveHint: () => ds,
+      isOtherApiVersion: () => ks,
+      isShaderPackActive: () => Ns,
+      isShaderPackChangePending: () => Cs,
+      markShaderPackChangePending: () => Gs,
+      pageShaderPackValidationVersion: () => hs,
+      reconcileStoredShaderPackHint: () => Ls,
+      removeShaderPack: () => ns,
+      replaceShaderPack: () => Ms,
+      saveShaderPack: () => As,
+      shaderPackNeedsCheck: () => Zs,
+      storedPackOutcome: () => cs,
+      storedShaderPackFiles: () => as,
+      toStoredShaderPack: () => Hs
     });
-    var oC = lC(6206),
-      aC = lC(6198),
-      PC = lC(46),
-      AC = lC(4965),
-      KC = lC(7893),
-      LC = lC(7869);
-    const vC = "shaderPackChangePending";
-    let bC = null;
+    var Ts = fs(6175),
+      ws = fs(6171),
+      Ds = fs(34),
+      Ks = fs(4952),
+      ls = fs(7827),
+      Fs = fs(7797);
+    const vs = "shaderPackChangePending";
+    let Us = null;
 
-    function cC(CC, DC, lC) {
+    function Hs(ss, Qs, fs) {
       return {
-        manifest: CC.manifest,
-        files: (0, oC.A)(CC.files),
-        validation: DC,
-        ...lC && {
-          listing: lC
+        manifest: ss.manifest,
+        files: (0, Ts.x)(ss.files),
+        validation: Qs,
+        ...fs && {
+          listing: fs
         }
       }
     }
 
-    function hC(CC) {
-      return Object.keys(CC.files).map((DC => ({
-        path: DC,
-        source: CC.files[DC]
+    function as(ss) {
+      return Object.keys(ss.files).map((Qs => ({
+        path: Qs,
+        source: ss.files[Qs]
       })))
     }
-    let kC = Promise.resolve();
+    let Bs = Promise.resolve();
 
-    function QC(CC) {
-      const DC = kC.then(CC);
-      return kC = DC.catch((() => {})), DC
-    }
-
-    function rC(CC, DC) {
-      return QC((() => iC(CC, DC)))
+    function Os(ss) {
+      const Qs = Bs.then(ss);
+      return Bs = Qs.catch((() => {})), Qs
     }
 
-    function yC(CC, DC, lC) {
-      return QC((async () => JSON.stringify(await (0, KC.h)()) === JSON.stringify(CC) && (null === DC ? (await XC(), !0) : iC(DC, lC))))
-    }
-    async function iC(CC, DC) {
-      const lC = await PC.h.setItem(KC.d, CC);
-      return lC && ZC(CC, DC), lC
-    }
-    async function XC() {
-      await PC.h.removeItem(KC.d), PC.i.removeItem(AC.e)
+    function As(ss, Qs) {
+      return Os((() => ys(ss, Qs)))
     }
 
-    function RC() {
-      return QC(XC)
+    function Ms(ss, Qs, fs) {
+      return Os((async () => JSON.stringify(await (0, ls.e)()) === JSON.stringify(ss) && (null === Qs ? (await es(), !0) : ys(Qs, fs))))
+    }
+    async function ys(ss, Qs) {
+      const fs = await Ds.g.setItem(ls.d, ss);
+      return fs && ts(ss, Qs), fs
+    }
+    async function es() {
+      await Ds.g.removeItem(ls.d), Ds.k.removeItem(Ks.d)
     }
 
-    function EC(CC, DC) {
-      return "active" === xC(CC, DC).kind
+    function ns() {
+      return Os(es)
     }
 
-    function xC(CC, DC) {
-      var lC;
-      return null === CC ? {
+    function Ns(ss, Qs) {
+      return "active" === cs(ss, Qs).kind
+    }
+
+    function cs(ss, Qs) {
+      var fs;
+      return null === ss ? {
         kind: "none",
         reason: "nothingStored"
-      } : uC(CC) ? {
+      } : ks(ss) ? {
         kind: "none",
         reason: "otherApiVersion"
-      } : !1 !== (null === (lC = CC.validation) || void 0 === lC ? void 0 : lC.ok) || CC.validation.fromRecheck ? null === DC ? {
+      } : !1 !== (null === (fs = ss.validation) || void 0 === fs ? void 0 : fs.ok) || ss.validation.fromRecheck ? null === Qs ? {
         kind: "none",
         reason: "noCompiler"
-      } : SC(CC, DC) ? {
+      } : Zs(ss, Qs) ? {
         kind: "blocked",
         messageKey: "shaderPack:failedUnchecked"
-      } : CC.validation.ok ? {
+      } : ss.validation.ok ? {
         kind: "active"
       } : {
         kind: "blocked",
@@ -150,124 +150,124 @@ export const modules = {
       }
     }
 
-    function nC() {
-      PC.m.setItem(vC, performance.timeOrigin)
+    function Gs() {
+      Ds.o.setItem(vs, performance.timeOrigin)
     }
 
-    function wC() {
-      return PC.m.getItem(vC) === performance.timeOrigin
+    function Cs() {
+      return Ds.o.getItem(vs) === performance.timeOrigin
     }
 
-    function uC(CC) {
-      return !(0, aC.i)(CC.manifest.apiVersion)
+    function ks(ss) {
+      return !(0, ws.h)(ss.manifest.apiVersion)
     }
 
-    function jC(CC) {
-      return bC ??= CC.tV((0, LC.shaderPackTextures)()), bC
+    function hs(ss) {
+      return Us ??= ss.Km((0, Fs.shaderPackTextures)()), Us
     }
 
-    function SC(CC, DC) {
-      var lC;
-      return (null === (lC = CC.validation) || void 0 === lC ? void 0 : lC.headerVersion) !== jC(DC)
+    function Zs(ss, Qs) {
+      var fs;
+      return (null === (fs = ss.validation) || void 0 === fs ? void 0 : fs.headerVersion) !== hs(Qs)
     }
 
-    function BC(CC) {
-      return QC((async () => {
-        ZC(await (0, KC.h)(!0), CC)
+    function Ls(ss) {
+      return Os((async () => {
+        ts(await (0, ls.e)(!0), ss)
       }))
     }
 
-    function sC() {
-      return QC((async () => {
-        PC.i.removeItem(AC.e)
+    function ds() {
+      return Os((async () => {
+        Ds.k.removeItem(Ks.d)
       }))
     }
 
-    function ZC(CC, DC) {
-      EC(CC, DC) ? PC.i.setItem(AC.e, !0) : PC.i.removeItem(AC.e)
+    function ts(ss, Qs) {
+      Ns(ss, Qs) ? Ds.k.setItem(Ks.d, !0) : Ds.k.removeItem(Ks.d)
     }
   },
-  7882: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => LC,
-      i: () => KC
+  7815: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Fs,
+      e: () => ls
     });
-    var oC = lC(7886),
-      aC = lC(7869),
-      PC = lC(143);
-    const AC = 100;
-    async function KC(CC, DC) {
-      var lC;
-      let oC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (lC = navigator.gpu) && void 0 !== lC ? lC : null;
-      const AC = CC.FDC(DC, (0, aC.shaderPackTextures)());
-      if (AC.errors.length > 0) return vC(CC, AC.errors, AC.offInStrict);
-      const KC = await async function(CC) {
-        if (!CC) return null;
+    var Ts = fs(7818),
+      ws = fs(7797),
+      Ds = fs(115);
+    const Ks = 100;
+    async function ls(ss, Qs) {
+      var fs;
+      let Ts = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (fs = navigator.gpu) && void 0 !== fs ? fs : null;
+      const Ks = ss.ffs(Qs, (0, ws.shaderPackTextures)());
+      if (Ks.errors.length > 0) return vs(ss, Ks.errors, Ks.offInStrict);
+      const ls = await async function(ss) {
+        if (!ss) return null;
         try {
-          const DC = await (0, PC.z)(CC);
-          return DC ? await DC.requestDevice() : null
-        } catch (DC) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", DC), null
+          const Qs = await (0, Ds.w)(ss);
+          return Qs ? await Qs.requestDevice() : null
+        } catch (Qs) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", Qs), null
         }
-      }(oC);
-      if (!KC) return null;
-      let LC = !1;
-      KC.lost.then((() => {
-        LC = !0
+      }(Ts);
+      if (!ls) return null;
+      let Fs = !1;
+      ls.lost.then((() => {
+        Fs = !0
       }));
       try {
-        const DC = await Promise.all(AC.validationModules.map((DC => async function(CC, DC, lC) {
-          DC.pushErrorScope("validation");
-          const oC = DC.createShaderModule({
-              code: lC.code
+        const Qs = await Promise.all(Ks.validationModules.map((Qs => async function(ss, Qs, fs) {
+          Qs.pushErrorScope("validation");
+          const Ts = Qs.createShaderModule({
+              code: fs.code
             }),
-            aC = DC.popErrorScope(),
+            ws = Qs.popErrorScope(),
             {
-              messages: PC
-            } = await oC.getCompilationInfo(),
-            AC = PC.filter((CC => "error" === CC.type)).map((DC => CC.mapValidationMessage(lC, DC))),
-            KC = await aC;
-          KC && 0 === AC.length && AC.push({
+              messages: Ds
+            } = await Ts.getCompilationInfo(),
+            Ks = Ds.filter((ss => "error" === ss.type)).map((Qs => ss.mapValidationMessage(fs, Qs))),
+            ls = await ws;
+          ls && 0 === Ks.length && Ks.push({
             file: null,
             line: 0,
-            message: KC.message,
-            variants: [lC.key]
+            message: ls.message,
+            variants: [fs.key]
           });
-          return AC
-        }(CC, KC, DC))));
-        return LC ? null : vC(CC, CC.BaC(DC.flat()), AC.offInStrict)
-      } catch (bC) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", bC), null
+          return Ks
+        }(ss, ls, Qs))));
+        return Fs ? null : vs(ss, ss.Sws(Qs.flat()), Ks.offInStrict)
+      } catch (Us) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Us), null
       } finally {
-        KC.destroy()
+        ls.destroy()
       }
     }
-    async function LC(CC, DC) {
-      var lC;
-      if (!(0, oC.shaderPackNeedsCheck)(CC, DC) || (0, oC.isOtherApiVersion)(CC)) return CC;
-      const aC = await KC(DC, (0, oC.storedShaderPackFiles)(CC));
-      if (!aC) return CC;
-      const PC = !1 === (null === (lC = CC.validation) || void 0 === lC ? void 0 : lC.ok) && !CC.validation.fromRecheck,
-        AC = {
-          ...CC,
-          validation: PC ? aC : {
-            ...aC,
+    async function Fs(ss, Qs) {
+      var fs;
+      if (!(0, Ts.shaderPackNeedsCheck)(ss, Qs) || (0, Ts.isOtherApiVersion)(ss)) return ss;
+      const ws = await ls(Qs, (0, Ts.storedShaderPackFiles)(ss));
+      if (!ws) return ss;
+      const Ds = !1 === (null === (fs = ss.validation) || void 0 === fs ? void 0 : fs.ok) && !ss.validation.fromRecheck,
+        Ks = {
+          ...ss,
+          validation: Ds ? ws : {
+            ...ws,
             fromRecheck: !0
           }
         };
-      return await (0, oC.replaceShaderPack)(CC, AC, DC) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), AC
+      return await (0, Ts.replaceShaderPack)(ss, Ks, Qs) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Ks
     }
 
-    function vC(CC, DC, lC) {
+    function vs(ss, Qs, fs) {
       return {
-        headerVersion: (0, oC.pageShaderPackValidationVersion)(CC),
-        ok: 0 === DC.length,
-        errors: DC.slice(0, AC),
-        moreErrors: Math.max(0, DC.length - AC),
-        offInStrict: lC
+        headerVersion: (0, Ts.pageShaderPackValidationVersion)(ss),
+        ok: 0 === Qs.length,
+        errors: Qs.slice(0, Ks),
+        moreErrors: Math.max(0, Qs.length - Ks),
+        offInStrict: fs
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

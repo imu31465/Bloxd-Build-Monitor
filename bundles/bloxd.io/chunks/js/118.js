@@ -1,79 +1,79 @@
 export const id = 118;
 export const ids = [118];
 export const modules = {
-  6051: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => hC
+  6043: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => as
     });
-    var oC = lC(1214),
-      aC = lC.n(oC),
-      PC = lC(1581),
-      AC = lC(1572),
-      KC = lC(5039),
-      LC = lC(157),
-      vC = lC(5103),
-      bC = lC(5075),
-      cC = lC(1431);
+    var Ts = fs(1165),
+      ws = fs.n(Ts),
+      Ds = fs(1500),
+      Ks = fs(1491),
+      ls = fs(5045),
+      Fs = fs(128),
+      vs = fs(5101),
+      Us = fs(5080),
+      Hs = fs(1357);
 
-    function hC(CC) {
+    function as(ss) {
       let {
-        game: DC
-      } = CC;
-      const lC = (0, LC.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        oC = (0, vC.h)(DC, lC),
-        hC = (0, KC.h)(oC),
-        kC = void 0 !== hC.blurhash;
-      return (0, cC.jsxs)("div", {
+        game: Qs
+      } = ss;
+      const fs = (0, Fs.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        Ts = (0, vs.d)(Qs, fs),
+        as = (0, ls.i)(Ts),
+        Bs = void 0 !== as.blurhash;
+      return (0, Hs.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [hC.isLoading && !kC && (0, cC.jsx)(AC.e, {
+        children: [as.isLoading && !Bs && (0, Hs.jsx)(Ks.c, {
           loaderType: "Secondary"
-        }), !hC.failed && (null !== hC.src || kC) && (0, cC.jsx)("div", {
-          className: aC()("SchematicImage", bC.j, {
-            SchematicImageFadeIn: hC.fadeIn && !kC
+        }), !as.failed && (null !== as.src || Bs) && (0, Hs.jsx)("div", {
+          className: ws()("SchematicImage", Us.f, {
+            SchematicImageFadeIn: as.fadeIn && !Bs
           }),
-          style: (0, bC.i)(hC),
-          children: (0, cC.jsx)(bC.e, {
-            image: hC
+          style: (0, Us.d)(as),
+          children: (0, Hs.jsx)(Us.b, {
+            image: as
           })
-        }), hC.failed && (0, cC.jsx)("div", {
+        }), as.failed && (0, Hs.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, cC.jsx)(PC.b, {
+          children: (0, Hs.jsx)(Ds.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  7739: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      default: () => tC
+  7674: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      default: () => is
     });
-    lC(6044);
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(368),
-      KC = lC(1194),
-      LC = lC(1355),
-      vC = lC(1177),
-      bC = lC(1312),
-      cC = lC(1750),
-      hC = lC(5108),
-      kC = lC(1228),
-      QC = lC(6051),
-      rC = lC(3877),
-      yC = lC(1700),
-      iC = lC(5622),
-      XC = lC(6056),
-      RC = lC(1572),
-      EC = lC(1763),
-      xC = lC(5614),
-      nC = lC(3720),
-      wC = lC(6060),
-      uC = lC(7612),
-      jC = lC(1790),
-      SC = lC(1431);
-    const BC = [{
+    fs(6036);
+    var Ts = fs(53),
+      ws = fs(1165),
+      Ds = fs.n(ws),
+      Ks = fs(340),
+      ls = fs(1146),
+      Fs = fs(1303),
+      vs = fs(1128),
+      Us = fs(1260),
+      Hs = fs(1653),
+      as = fs(5106),
+      Bs = fs(1183),
+      Os = fs(6043),
+      As = fs(3814),
+      Ms = fs(1602),
+      ys = fs(5612),
+      es = fs(6052),
+      ns = fs(1491),
+      Ns = fs(1672),
+      cs = fs(5610),
+      Gs = fs(3681),
+      Cs = fs(6054),
+      ks = fs(7556),
+      hs = fs(1702),
+      Zs = fs(1357);
+    const Ls = [{
         scope: "customGames",
         title: "studio:leaderboardCustomGames"
       }, {
@@ -83,407 +83,407 @@ export const modules = {
         scope: "dormantGames",
         title: "studio:leaderboardDormantGames"
       }],
-      sC = 25,
-      ZC = "scope",
-      UC = "category",
-      TC = "customGames";
-    const dC = 7,
-      MC = {
+      ds = 25,
+      ts = "scope",
+      rs = "category",
+      us = "customGames";
+    const Is = 7,
+      ps = {
         playsPerDay: null,
         avgPlaytimeMinutes: null,
         retention: null
       };
 
-    function IC(CC) {
+    function xs(ss) {
       let {
-        position: DC
-      } = CC;
-      const lC = uC.e[DC];
-      return (0, SC.jsxs)("td", {
-        className: PC()("StudioLeaderboardPosition", {
-          StudioLeaderboardTopPosition: void 0 !== lC,
-          [`StudioLeaderboardTopPosition${DC}`]: void 0 !== lC
+        position: Qs
+      } = ss;
+      const fs = ks.e[Qs];
+      return (0, Zs.jsxs)("td", {
+        className: Ds()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== fs,
+          [`StudioLeaderboardTopPosition${Qs}`]: void 0 !== fs
         }),
-        children: [void 0 !== lC && (0, SC.jsx)("img", {
+        children: [void 0 !== fs && (0, Zs.jsx)("img", {
           className: "StudioLeaderboardPositionItem",
-          src: lC,
+          src: fs,
           alt: ""
-        }), DC]
+        }), Qs]
       })
     }
 
-    function eC(CC) {
+    function qs(ss) {
       let {
-        discoverability: DC
-      } = CC;
+        discoverability: Qs
+      } = ss;
       const {
-        playsPerDay: lC,
-        avgPlaytimeMinutes: aC,
-        retention: PC
-      } = null === DC ? MC : (0, hC.m)(DC);
-      return (0, SC.jsxs)(oC.Fragment, {
-        children: [(0, SC.jsx)("td", {
-          children: null !== lC ? (0, hC.e)(lC) : "-"
-        }), (0, SC.jsx)("td", {
-          children: null !== aC ? (0, hC.f)(aC) : "-"
-        }), (0, SC.jsx)("td", {
-          children: null !== PC ? (0, hC.i)(PC) : "-"
+        playsPerDay: fs,
+        avgPlaytimeMinutes: ws,
+        retention: Ds
+      } = null === Qs ? ps : (0, as.m)(Qs);
+      return (0, Zs.jsxs)(Ts.Fragment, {
+        children: [(0, Zs.jsx)("td", {
+          children: null !== fs ? (0, as.c)(fs) : "-"
+        }), (0, Zs.jsx)("td", {
+          children: null !== ws ? (0, as.e)(ws) : "-"
+        }), (0, Zs.jsx)("td", {
+          children: null !== Ds ? (0, as.i)(Ds) : "-"
         })]
       })
     }
 
-    function qC(CC) {
+    function ms(ss) {
       let {
-        discoverability: DC
-      } = CC;
-      return (0, SC.jsx)("td", {
+        discoverability: Qs
+      } = ss;
+      return (0, Zs.jsx)("td", {
         className: "StudioLeaderboardEngagementScore",
-        children: void 0 !== (null === DC || void 0 === DC ? void 0 : DC.engagementScore) ? (0, LC.I)(Math.round(DC.engagementScore)) : "-"
+        children: void 0 !== (null === Qs || void 0 === Qs ? void 0 : Qs.engagementScore) ? (0, Fs.R)(Math.round(Qs.engagementScore)) : "-"
       })
     }
 
-    function tC() {
-      var CC, DC;
+    function is() {
+      var ss, Qs;
       const {
-        t: lC
-      } = (0, bC.E)(), aC = (0, EC.useNavigatePreserveSearch)(), {
-        userContext: PC,
-        isUserContextUpdating: uC
-      } = (0, kC.b)(), MC = (0, nC.p)(), [tC, FC] = (0, xC.m)(), JC = (OC = tC.get(ZC), BC.some((CC => CC.scope === OC)) ? OC : TC);
-      var OC;
-      const VC = function(CC) {
-          return AC.W.includes(CC) ? CC : null
-        }(tC.get(UC)),
-        HC = (0, xC.e)(tC.get(xC.c)),
-        [WC, mC] = (0, oC.useState)(null),
-        [fC, GC] = (0, oC.useState)(!1);
+        t: fs
+      } = (0, Us.D)(), ws = (0, Ns.useNavigatePreserveSearch)(), {
+        userContext: Ds,
+        isUserContextUpdating: ks
+      } = (0, Bs.e)(), ps = (0, Gs.q)(), [is, Vs] = (0, cs.l)(), Es = (zs = is.get(ts), Ls.some((ss => ss.scope === zs)) ? zs : us);
+      var zs;
+      const Ys = function(ss) {
+          return Ks.kb.includes(ss) ? ss : null
+        }(is.get(rs)),
+        gs = (0, cs.e)(is.get(cs.c)),
+        [bs, Ws] = (0, Ts.useState)(null),
+        [Xs, Rs] = (0, Ts.useState)(!1);
 
-      function gC(CC) {
-        FC((DC => {
-          (0, xC.h)(DC, ZC, CC.scope === TC ? null : CC.scope), (0, xC.h)(DC, UC, CC.category), (0, xC.l)(DC, CC.page)
+      function Ps(ss) {
+        Vs((Qs => {
+          (0, cs.h)(Qs, ts, ss.scope === us ? null : ss.scope), (0, cs.h)(Qs, rs, ss.category), (0, cs.i)(Qs, ss.page)
         }))
       }
-      const zC = !uC && PC.playerHasRank("developer"),
-        YC = zC && "allGames" === JC,
-        NC = zC && "dormantGames" === JC;
-      (0, oC.useEffect)((() => {
-        if (uC) return;
-        let CC = !1;
-        return mC(null), GC(!1), cC.e.getPublishedGamePreviews(PC, {
+      const os = !ks && Ds.playerHasRank("developer"),
+        Ss = os && "allGames" === Es,
+        sQ = os && "dormantGames" === Es;
+      (0, Ts.useEffect)((() => {
+        if (ks) return;
+        let ss = !1;
+        return Ws(null), Rs(!1), Hs.c.getPublishedGamePreviews(Ds, {
           searchQuery: null,
-          pageNumber: HC,
-          pageSize: sC,
+          pageNumber: gs,
+          pageSize: ds,
           onlyFavouriteGames: !1,
           onlyOwnedGames: !1,
           onlyApprovedGames: !1,
           schematicIdsToExclude: [],
-          gameCategories: null !== VC ? [VC] : [],
+          gameCategories: null !== Ys ? [Ys] : [],
           upAndComing: !1,
-          dormantGames: NC,
+          dormantGames: sQ,
           sortByEngagementScore: !0,
-          firstPartyGameNames: YC ? vC.b : void 0,
+          firstPartyGameNames: Ss ? vs.d : void 0,
           includeOwners: !0
-        }).then((DC => {
-          CC || mC(DC)
-        })).catch((DC => {
-          console.error("Failed to load the studio leaderboard", DC), CC || GC(!0)
+        }).then((Qs => {
+          ss || Ws(Qs)
+        })).catch((Qs => {
+          console.error("Failed to load the studio leaderboard", Qs), ss || Rs(!0)
         })), () => {
-          CC = !0
+          ss = !0
         }
-      }), [uC, YC, NC, VC, HC, PC]);
-      const pC = null !== (CC = null === WC || void 0 === WC ? void 0 : WC.results) && void 0 !== CC ? CC : null,
-        CD = function(CC, DC, lC) {
-          const [aC, PC] = (0, oC.useState)({}), AC = lC ? (null !== CC && void 0 !== CC ? CC : []).flatMap((CC => "firstPartyGame" === CC.type ? [(0, KC.f)(CC.gameNameWithVariation, !0)] : [])).join(",") : "", LC = (0, oC.useMemo)((() => "" === AC ? [] : AC.split(",")), [AC]);
-          return (0, oC.useEffect)((() => {
-            if (0 === LC.length) return void PC({});
-            let CC = !1;
-            return cC.e.getGamesByAnalyticsIds(DC, LC).then((DC => {
-              CC || PC(DC)
-            })).catch((CC => {
-              console.error("Failed to load first party discoverability for the studio leaderboard", CC)
+      }), [ks, Ss, sQ, Ys, gs, Ds]);
+      const QQ = null !== (ss = null === bs || void 0 === bs ? void 0 : bs.results) && void 0 !== ss ? ss : null,
+        fQ = function(ss, Qs, fs) {
+          const [ws, Ds] = (0, Ts.useState)({}), Ks = fs ? (null !== ss && void 0 !== ss ? ss : []).flatMap((ss => "firstPartyGame" === ss.type ? [(0, ls.d)(ss.gameNameWithVariation, !0)] : [])).join(",") : "", Fs = (0, Ts.useMemo)((() => "" === Ks ? [] : Ks.split(",")), [Ks]);
+          return (0, Ts.useEffect)((() => {
+            if (0 === Fs.length) return void Ds({});
+            let ss = !1;
+            return Hs.c.getGamesByAnalyticsIds(Qs, Fs).then((Qs => {
+              ss || Ds(Qs)
+            })).catch((ss => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", ss)
             })), () => {
-              CC = !0
+              ss = !0
             }
-          }), [LC, DC]), aC
-        }(pC, PC, zC),
-        DD = null !== pC ? function(CC, DC, lC, oC, aC) {
-          return CC.map(((CC, PC) => {
-            var AC;
-            const LC = oC + PC + 1;
-            if ("customGame" === CC.type) {
-              const DC = CC.preview;
+          }), [Fs, Qs]), ws
+        }(QQ, Ds, os),
+        TQ = null !== QQ ? function(ss, Qs, fs, Ts, ws) {
+          return ss.map(((ss, Ds) => {
+            var Ks;
+            const Fs = Ts + Ds + 1;
+            if ("customGame" === ss.type) {
+              const Qs = ss.preview;
               return {
-                key: DC.schematicId,
-                position: LC,
-                thumbnail: (0, SC.jsx)(QC.d, {
-                  game: DC
+                key: Qs.schematicId,
+                position: Fs,
+                thumbnail: (0, Zs.jsx)(Os.e, {
+                  game: Qs
                 }),
-                name: DC.name,
-                owner: CC.owner,
-                category: DC.gameCategory,
-                ccu: DC.ccu,
-                favourites: DC.favourites,
-                discoverability: (0, hC.n)(DC) ? DC : null,
-                url: (0, jC.r)((0, KC.d)(DC.schematicId))
+                name: Qs.name,
+                owner: ss.owner,
+                category: Qs.gameCategory,
+                ccu: Qs.ccu,
+                favourites: Qs.favourites,
+                discoverability: (0, as.o)(Qs) ? Qs : null,
+                url: (0, hs.r)((0, ls.b)(Qs.schematicId))
               }
             }
-            const vC = CC.gameNameWithVariation,
-              bC = (0, KC.f)(vC, !0);
+            const vs = ss.gameNameWithVariation,
+              Us = (0, ls.d)(vs, !0);
             return {
-              key: vC,
-              position: LC,
-              thumbnail: (0, SC.jsx)(wC.b, {
-                game: vC
+              key: vs,
+              position: Fs,
+              thumbnail: (0, Zs.jsx)(Cs.b, {
+                game: vs
               }),
-              name: (0, jC.p)(vC, aC),
+              name: (0, hs.p)(vs, ws),
               owner: null,
-              category: (0, jC.g)(vC),
-              ccu: (0, nC.e)(vC, DC),
+              category: (0, hs.j)(vs),
+              ccu: (0, Gs.d)(vs, Qs),
               favourites: null,
-              discoverability: null !== (AC = lC[bC]) && void 0 !== AC ? AC : null,
-              url: (0, jC.r)(bC)
+              discoverability: null !== (Ks = fs[Us]) && void 0 !== Ks ? Ks : null,
+              url: (0, hs.r)(Us)
             }
           }))
-        }(pC, MC, CD, (HC - 1) * sC, lC) : [],
-        lD = !fC && null === WC,
-        oD = !lD && !fC && 0 === DD.length,
-        aD = null !== (DC = null === WC || void 0 === WC ? void 0 : WC.totalPages) && void 0 !== DC ? DC : 1;
-      return (0, SC.jsxs)("div", {
+        }(QQ, ps, fQ, (gs - 1) * ds, fs) : [],
+        wQ = !Xs && null === bs,
+        DQ = !wQ && !Xs && 0 === TQ.length,
+        KQ = null !== (Qs = null === bs || void 0 === bs ? void 0 : bs.totalPages) && void 0 !== Qs ? Qs : 1;
+      return (0, Zs.jsxs)("div", {
         className: "StudioPage StudioLeaderboard",
-        children: [(0, SC.jsx)("div", {
+        children: [(0, Zs.jsx)("div", {
           className: "StudioPageHeader",
-          children: (0, SC.jsx)("h1", {
+          children: (0, Zs.jsx)("h1", {
             className: "StudioPageTitle",
-            children: lC("studio:leaderboard")
+            children: fs("studio:leaderboard")
           })
-        }), (0, SC.jsxs)("div", {
+        }), (0, Zs.jsxs)("div", {
           className: "StudioLeaderboardBanner",
-          children: [!NC && (0, SC.jsx)("div", {
-            children: lC("studio:leaderboardBanner")
-          }), NC && (0, SC.jsx)("div", {
-            children: lC("studio:leaderboardDormantBanner")
-          }), (0, SC.jsx)("div", {
-            children: lC("studio:leaderboardMetricsBanner", {
-              days: dC
+          children: [!sQ && (0, Zs.jsx)("div", {
+            children: fs("studio:leaderboardBanner")
+          }), sQ && (0, Zs.jsx)("div", {
+            children: fs("studio:leaderboardDormantBanner")
+          }), (0, Zs.jsx)("div", {
+            children: fs("studio:leaderboardMetricsBanner", {
+              days: Is
             })
           })]
-        }), zC && (0, SC.jsx)("div", {
+        }), os && (0, Zs.jsx)("div", {
           className: "StudioLeaderboardScopes",
-          children: BC.map((CC => (0, SC.jsx)(yC.P, {
-            active: JC === CC.scope,
+          children: Ls.map((ss => (0, Zs.jsx)(Ms.P, {
+            active: Es === ss.scope,
             onClick: () => {
-              gC({
-                scope: CC.scope,
-                category: VC,
+              Ps({
+                scope: ss.scope,
+                category: Ys,
                 page: 1
               })
             },
-            children: lC(CC.title)
-          }, CC.scope)))
-        }), (0, SC.jsxs)("div", {
+            children: fs(ss.title)
+          }, ss.scope)))
+        }), (0, Zs.jsxs)("div", {
           className: "StudioLeaderboardCategories",
-          children: [(0, SC.jsx)(yC.P, {
-            active: null === VC,
+          children: [(0, Zs.jsx)(Ms.P, {
+            active: null === Ys,
             onClick: () => {
-              gC({
-                scope: JC,
+              Ps({
+                scope: Es,
                 category: null,
                 page: 1
               })
             },
-            children: lC("studio:leaderboardAllCategories")
-          }), AC.W.map((CC => (0, SC.jsx)(yC.P, {
-            active: VC === CC,
+            children: fs("studio:leaderboardAllCategories")
+          }), Ks.kb.map((ss => (0, Zs.jsx)(Ms.P, {
+            active: Ys === ss,
             onClick: () => {
-              gC({
-                scope: JC,
-                category: CC,
+              Ps({
+                scope: Es,
+                category: ss,
                 page: 1
               })
             },
-            children: (0, AC.kb)(CC)
-          }, CC)))]
-        }), lD && (0, SC.jsx)("div", {
+            children: (0, Ks.xb)(ss)
+          }, ss)))]
+        }), wQ && (0, Zs.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, SC.jsx)(RC.e, {})
-        }), fC && (0, SC.jsx)("div", {
+          children: (0, Zs.jsx)(ns.c, {})
+        }), Xs && (0, Zs.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: lC("studio:failedToLoadLeaderboard")
-        }), oD && (0, SC.jsx)("div", {
+          children: fs("studio:failedToLoadLeaderboard")
+        }), DQ && (0, Zs.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: lC("studio:leaderboardEmpty")
-        }), !lD && !fC && !oD && (0, SC.jsx)("div", {
+          children: fs("studio:leaderboardEmpty")
+        }), !wQ && !Xs && !DQ && (0, Zs.jsx)("div", {
           className: "StudioLeaderboardTableScroll AnimFadeIn",
-          children: (0, SC.jsx)(XC.c, {
+          children: (0, Zs.jsx)(es.c, {
             className: "StudioTable",
             columns: [{
               key: "position",
               header: "#"
             }, {
               key: "game",
-              header: lC("general:game")
+              header: fs("general:game")
             }, {
               key: "owner",
-              header: lC("general:owner")
-            }, ...null === VC ? [{
+              header: fs("general:owner")
+            }, ...null === Ys ? [{
               key: "category",
-              header: lC("general:category")
-            }] : [], ...zC ? [{
+              header: fs("general:category")
+            }] : [], ...os ? [{
               key: "engagementScore",
               header: "engagementScore"
             }] : [], {
               key: "playsPerDay",
-              header: lC("studio:leaderboardPlaysPerDay")
+              header: fs("studio:leaderboardPlaysPerDay")
             }, {
               key: "sessionLength",
-              header: lC("studio:leaderboardSessionLength")
+              header: fs("studio:leaderboardSessionLength")
             }, {
               key: "retention",
-              header: lC("studio:leaderboardSessionsPerPlayer")
-            }, ...NC ? [] : [{
+              header: fs("studio:leaderboardSessionsPerPlayer")
+            }, ...sQ ? [] : [{
               key: "ccu",
-              header: lC("studio:metricCcu")
+              header: fs("studio:metricCcu")
             }], {
               key: "favourites",
-              header: lC("general:favourites")
+              header: fs("general:favourites")
             }],
-            rows: DD,
-            getRowKey: CC => CC.key,
-            renderRow: CC => (0, SC.jsxs)("tr", {
+            rows: TQ,
+            getRowKey: ss => ss.key,
+            renderRow: ss => (0, Zs.jsxs)("tr", {
               onClick: () => {
-                aC(CC.url)
+                ws(ss.url)
               },
-              children: [(0, SC.jsx)(IC, {
-                position: CC.position
-              }), (0, SC.jsx)("td", {
-                children: (0, SC.jsx)(wC.f, {
-                  thumbnail: CC.thumbnail,
-                  name: CC.name
+              children: [(0, Zs.jsx)(xs, {
+                position: ss.position
+              }), (0, Zs.jsx)("td", {
+                children: (0, Zs.jsx)(Cs.f, {
+                  thumbnail: ss.thumbnail,
+                  name: ss.name
                 })
-              }), (0, SC.jsxs)("td", {
+              }), (0, Zs.jsxs)("td", {
                 className: "StudioLeaderboardOwner",
-                children: [null === CC.owner && "-", null !== CC.owner && (0, SC.jsx)(rC.g, {
-                  playerSocialPreview: CC.owner,
+                children: [null === ss.owner && "-", null !== ss.owner && (0, Zs.jsx)(As.e, {
+                  playerSocialPreview: ss.owner,
                   showLocation: !1,
                   opensProfileCard: !1
                 })]
-              }), null === VC && (0, SC.jsx)("td", {
-                children: (0, AC.kb)(CC.category)
-              }), zC && (0, SC.jsx)(qC, {
-                discoverability: CC.discoverability
-              }), (0, SC.jsx)(eC, {
-                discoverability: CC.discoverability
-              }), !NC && (0, SC.jsx)("td", {
-                children: null !== CC.ccu ? (0, LC.I)(CC.ccu) : "-"
-              }), (0, SC.jsx)("td", {
-                children: null !== CC.favourites ? (0, LC.I)(CC.favourites) : "-"
+              }), null === Ys && (0, Zs.jsx)("td", {
+                children: (0, Ks.xb)(ss.category)
+              }), os && (0, Zs.jsx)(ms, {
+                discoverability: ss.discoverability
+              }), (0, Zs.jsx)(qs, {
+                discoverability: ss.discoverability
+              }), !sQ && (0, Zs.jsx)("td", {
+                children: null !== ss.ccu ? (0, Fs.R)(ss.ccu) : "-"
+              }), (0, Zs.jsx)("td", {
+                children: null !== ss.favourites ? (0, Fs.R)(ss.favourites) : "-"
               })]
             })
           })
-        }), !fC && (0, SC.jsx)(iC.b, {
+        }), !Xs && (0, Zs.jsx)(ys.b, {
           className: "AnimFadeIn",
-          page: HC,
-          totalPages: aD,
-          onSetPage: CC => {
-            gC({
-              scope: JC,
-              category: VC,
-              page: CC
+          page: gs,
+          totalPages: KQ,
+          onSetPage: ss => {
+            Ps({
+              scope: Es,
+              category: Ys,
+              page: ss
             })
           }
         })]
       })
     }
   },
-  6060: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC,
-      f: () => PC
+  6054: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ks,
+      f: () => Ds
     });
-    var oC = lC(1790),
-      aC = lC(1431);
+    var Ts = fs(1702),
+      ws = fs(1357);
 
-    function PC(CC) {
+    function Ds(ss) {
       let {
-        thumbnail: DC,
-        name: lC
-      } = CC;
-      return (0, aC.jsxs)("div", {
+        thumbnail: Qs,
+        name: fs
+      } = ss;
+      return (0, ws.jsxs)("div", {
         className: "StudioTableGameCell",
-        children: [(0, aC.jsx)("div", {
+        children: [(0, ws.jsx)("div", {
           className: "StudioTableThumbnail",
-          children: DC
-        }), (0, aC.jsx)("span", {
+          children: Qs
+        }), (0, ws.jsx)("span", {
           className: "StudioTableGameName",
-          children: lC
+          children: fs
         })]
       })
     }
 
-    function AC(CC) {
+    function Ks(ss) {
       let {
-        game: DC
-      } = CC;
-      return (0, aC.jsx)("img", {
+        game: Qs
+      } = ss;
+      return (0, ws.jsx)("img", {
         className: "StudioTableThumbnailImage",
-        src: (0, oC.m)(DC),
+        src: (0, Ts.n)(Qs),
         alt: ""
       })
     }
   },
-  7612: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => oC
+  7556: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ts
     });
-    const oC = {
-      1: lC(7621),
-      2: lC(7627),
-      3: lC(7633)
+    const Ts = {
+      1: fs(7565),
+      2: fs(7573),
+      3: fs(7579)
     }
   },
-  6056: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => KC
+  6052: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => ls
     });
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(1431);
+    var Ts = fs(53),
+      ws = fs(1165),
+      Ds = fs.n(ws),
+      Ks = fs(1357);
 
-    function KC(CC) {
+    function ls(ss) {
       let {
-        columns: DC,
-        rows: lC,
-        getRowKey: aC,
-        renderRow: KC,
-        className: LC
-      } = CC;
-      return (0, AC.jsxs)("table", {
-        className: PC()("Table", LC),
-        children: [(0, AC.jsx)("thead", {
-          children: (0, AC.jsx)("tr", {
-            children: DC.map((CC => (0, AC.jsx)("th", {
-              children: CC.header
-            }, CC.key)))
+        columns: Qs,
+        rows: fs,
+        getRowKey: ws,
+        renderRow: ls,
+        className: Fs
+      } = ss;
+      return (0, Ks.jsxs)("table", {
+        className: Ds()("Table", Fs),
+        children: [(0, Ks.jsx)("thead", {
+          children: (0, Ks.jsx)("tr", {
+            children: Qs.map((ss => (0, Ks.jsx)("th", {
+              children: ss.header
+            }, ss.key)))
           })
-        }), (0, AC.jsx)("tbody", {
-          children: lC.map(((CC, DC) => (0, AC.jsx)(oC.Fragment, {
-            children: KC(CC, DC)
-          }, aC(CC))))
+        }), (0, Ks.jsx)("tbody", {
+          children: fs.map(((ss, Qs) => (0, Ks.jsx)(Ts.Fragment, {
+            children: ls(ss, Qs)
+          }, ws(ss))))
         })]
       })
     }
   },
-  6044: () => {},
-  7621: CC => {
-    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  6036: () => {},
+  7565: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
   },
-  7627: CC => {
-    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  7573: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
   },
-  7633: CC => {
-    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
+  7579: ss => {
+    ss.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

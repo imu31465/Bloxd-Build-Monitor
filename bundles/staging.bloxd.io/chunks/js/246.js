@@ -1,312 +1,312 @@
 export const id = 246;
 export const ids = [246];
 export const modules = {
-  38051: (CC, DC, lC) => {
-    function oC(CC, DC, lC) {
-      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(CC, DC).getContext("2d", lC);
-      const oC = document.createElement("canvas");
-      return oC.width = CC, oC.height = DC, oC.getContext("2d", lC)
+  37989: (ss, Qs, fs) => {
+    function Ts(ss, Qs, fs) {
+      if ("undefined" !== typeof OffscreenCanvas) return new OffscreenCanvas(ss, Qs).getContext("2d", fs);
+      const Ts = document.createElement("canvas");
+      return Ts.width = ss, Ts.height = Qs, Ts.getContext("2d", fs)
     }
 
-    function aC(CC, DC) {
-      return CC.getContext("2d", DC)
+    function ws(ss, Qs) {
+      return ss.getContext("2d", Qs)
     }
-    lC.d(DC, {
-      e: () => aC,
-      g: () => oC
+    fs.d(Qs, {
+      b: () => ws,
+      d: () => Ts
     })
   },
-  38294: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => KC
+  38249: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => ls
     });
-    const oC = 1 << 20,
-      aC = 1 << 21,
-      PC = 1024,
-      AC = 2048;
+    const Ts = 1 << 20,
+      ws = 1 << 21,
+      Ds = 1024,
+      Ks = 2048;
 
-    function KC(CC, DC, lC) {
-      const KC = CC + oC,
-        LC = DC + PC,
-        vC = lC + oC;
-      return KC < 0 || KC >= aC || vC < 0 || vC >= aC || LC < 0 || LC >= AC ? -1 : (KC * aC + vC) * AC + LC
+    function ls(ss, Qs, fs) {
+      const ls = ss + Ts,
+        Fs = Qs + Ds,
+        vs = fs + Ts;
+      return ls < 0 || ls >= ws || vs < 0 || vs >= ws || Fs < 0 || Fs >= Ks ? -1 : (ls * ws + vs) * Ks + Fs
     }
   },
-  38291: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => oC,
-      d: () => AC,
-      g: () => aC,
-      j: () => PC,
-      k: () => bC,
-      o: () => vC,
-      r: () => LC,
-      v: () => KC
+  38243: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ts,
+      e: () => Ks,
+      h: () => ws,
+      l: () => Ds,
+      p: () => Us,
+      t: () => vs,
+      w: () => Fs,
+      y: () => ls
     });
-    lC(4968);
-    lC(38294);
+    fs(4961);
+    fs(38249);
 
-    function oC(CC) {}
+    function Ts(ss) {}
 
-    function aC(CC) {}
+    function ws(ss) {}
 
-    function PC(CC) {}
+    function Ds(ss) {}
 
-    function AC(CC) {}
+    function Ks(ss) {}
 
-    function KC(CC) {}
+    function ls(ss) {}
 
-    function LC(CC, DC, lC) {}
+    function Fs(ss, Qs, fs) {}
 
-    function vC(CC) {}
+    function vs(ss) {}
 
-    function bC(CC) {}
+    function Us(ss) {}
   },
-  38282: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => xC,
-      e: () => yC,
-      f: () => zC,
-      i: () => ZC,
-      k: () => fC,
-      m: () => dC,
-      o: () => MC,
-      p: () => EC,
-      q: () => XC,
-      r: () => RC,
-      s: () => sC,
-      v: () => HC,
-      y: () => uC,
-      C: () => FC,
-      D: () => gC,
-      G: () => IC,
-      J: () => qC
+  38232: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => cs,
+      d: () => Ms,
+      f: () => os,
+      g: () => ts,
+      i: () => Xs,
+      m: () => Is,
+      p: () => ps,
+      q: () => Ns,
+      t: () => es,
+      w: () => ns,
+      A: () => ds,
+      C: () => gs,
+      D: () => ks,
+      G: () => Vs,
+      I: () => Ps,
+      L: () => xs,
+      N: () => ms
     });
-    var oC = lC(5928),
-      aC = lC(38286),
-      PC = (lC(38291), lC(9));
-    class AC {
-      constructor(CC, DC) {
-        this.memory = CC, this.access = DC, this.cursor = 0, this.dropped = 0, this.buffer = null, this.ptr = 0, this.mc = 0, this.u32 = new PC.g(0), this.f32 = new PC.d(0), this.u8 = new PC.c(0), this.dataView = new PC.e(new ArrayBuffer(0)), this.refresh()
+    var Ts = fs(5926),
+      ws = fs(38240),
+      Ds = (fs(38243), fs(8));
+    class Ks {
+      constructor(ss, Qs) {
+        this.memory = ss, this.access = Qs, this.cursor = 0, this.dropped = 0, this.buffer = null, this.ptr = 0, this.gH = 0, this.u32 = new Ds.k(0), this.f32 = new Ds.f(0), this.u8 = new Ds.e(0), this.dataView = new Ds.i(new ArrayBuffer(0)), this.refresh()
       }
       refresh() {
-        this.ptr = this.access.ptr(), this.mc = this.access.mc(), this.buffer = (0, PC.I)(this.memory()), this.u32 = new PC.g(this.buffer, this.ptr, this.mc >>> 2), this.f32 = new PC.d(this.buffer, this.ptr, this.mc >>> 2), this.u8 = new PC.c(this.buffer, this.ptr, this.mc), this.dataView = new PC.e(this.buffer, this.ptr, this.mc)
+        this.ptr = this.access.ptr(), this.gH = this.access.gH(), this.buffer = (0, Ds.D)(this.memory()), this.u32 = new Ds.k(this.buffer, this.ptr, this.gH >>> 2), this.f32 = new Ds.f(this.buffer, this.ptr, this.gH >>> 2), this.u8 = new Ds.e(this.buffer, this.ptr, this.gH), this.dataView = new Ds.i(this.buffer, this.ptr, this.gH)
       }
       ensureViews() {
-        (0, PC.I)(this.memory()) !== this.buffer && this.refresh()
+        (0, Ds.D)(this.memory()) !== this.buffer && this.refresh()
       }
       get view() {
         return this.ensureViews(), this.dataView
       }
-      room(CC) {
-        return !!this.fits(CC) || (this.dropped++, !1)
+      room(ss) {
+        return !!this.fits(ss) || (this.dropped++, !1)
       }
-      fits(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.cursor;
+      fits(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.cursor;
         this.ensureViews();
-        const lC = DC + CC;
-        return lC <= this.mc || lC <= oC.Kc && 0 !== this.access.reserve(lC) && (this.refresh(), lC <= this.mc)
+        const fs = Qs + ss;
+        return fs <= this.gH || fs <= Ts.Uc && 0 !== this.access.reserve(fs) && (this.refresh(), fs <= this.gH)
       }
-      consume(CC) {
-        const DC = this.cursor - CC;
-        DC > 0 && CC > 0 && (this.ensureViews(), this.u8.copyWithin(0, CC, this.cursor)), this.cursor = DC > 0 ? DC : 0
+      consume(ss) {
+        const Qs = this.cursor - ss;
+        Qs > 0 && ss > 0 && (this.ensureViews(), this.u8.copyWithin(0, ss, this.cursor)), this.cursor = Qs > 0 ? Qs : 0
       }
-      writeRecord(CC, DC, lC, aC, PC) {
-        if (!this.room(oC.qb)) return !1;
-        const AC = this.cursor >>> 2;
-        return this.u32[AC] = 65535 & CC | (65535 & DC) << 16, this.f32[AC + 1] = lC, this.f32[AC + 2] = aC, this.u32[AC + 3] = PC >>> 0, this.cursor += oC.qb, !0
+      writeRecord(ss, Qs, fs, ws, Ds) {
+        if (!this.room(Ts.pb)) return !1;
+        const Ks = this.cursor >>> 2;
+        return this.u32[Ks] = 65535 & ss | (65535 & Qs) << 16, this.f32[Ks + 1] = fs, this.f32[Ks + 2] = ws, this.u32[Ks + 3] = Ds >>> 0, this.cursor += Ts.pb, !0
       }
-      writeOptions(CC, DC) {
-        const lC = DC.byteLength,
-          aC = oC.qb + (0, oC.pe)(lC);
-        if (!this.fits(aC)) return !1;
-        const PC = this.cursor,
-          AC = PC >>> 2;
-        this.u32[AC] = oC.ub.Options, this.u32[AC + 1] = lC, this.u32[AC + 2] = 0, this.u32[AC + 3] = CC >>> 0;
-        const KC = PC + oC.qb;
-        return this.u8.set(DC, KC), this.u8.fill(0, KC + lC, PC + aC), this.cursor += aC, !0
+      writeOptions(ss, Qs) {
+        const fs = Qs.byteLength,
+          ws = Ts.pb + (0, Ts.Ne)(fs);
+        if (!this.fits(ws)) return !1;
+        const Ds = this.cursor,
+          Ks = Ds >>> 2;
+        this.u32[Ks] = Ts.sb.Options, this.u32[Ks + 1] = fs, this.u32[Ks + 2] = 0, this.u32[Ks + 3] = ss >>> 0;
+        const ls = Ds + Ts.pb;
+        return this.u8.set(Qs, ls), this.u8.fill(0, ls + fs, Ds + ws), this.cursor += ws, !0
       }
-      writeWorkerRecord(CC, DC, lC, aC, PC, AC) {
-        const KC = AC.byteLength,
-          LC = oC.Pd + (0, oC.pe)(KC);
-        if (KC > oC.Md) return this.dropped++, !1;
-        if (!this.room(LC)) return !1;
-        const vC = this.cursor,
-          bC = vC >>> 2;
-        this.u32[bC] = CC >>> 0, this.u32[bC + 1] = 65535 & DC | (65535 & lC) << 16, this.u32[bC + 2] = aC >>> 0, this.u32[bC + 3] = PC >>> 0, this.u32[bC + 4] = KC;
-        const cC = vC + oC.Pd;
-        return this.u8.set(AC, cC), this.u8.fill(0, cC + KC, vC + LC), this.cursor += LC, !0
+      writeWorkerRecord(ss, Qs, fs, ws, Ds, Ks) {
+        const ls = Ks.byteLength,
+          Fs = Ts.$d + (0, Ts.Ne)(ls);
+        if (ls > Ts.Xd) return this.dropped++, !1;
+        if (!this.room(Fs)) return !1;
+        const vs = this.cursor,
+          Us = vs >>> 2;
+        this.u32[Us] = ss >>> 0, this.u32[Us + 1] = 65535 & Qs | (65535 & fs) << 16, this.u32[Us + 2] = ws >>> 0, this.u32[Us + 3] = Ds >>> 0, this.u32[Us + 4] = ls;
+        const Hs = vs + Ts.$d;
+        return this.u8.set(Ks, Hs), this.u8.fill(0, Hs + ls, vs + Fs), this.cursor += Fs, !0
       }
       written() {
         return this.ensureViews(), this.u8.subarray(0, this.cursor)
       }
-      writeFrame(CC, DC) {
-        return this.writeNet(oC.Ub.Frame, CC, DC)
+      writeFrame(ss, Qs) {
+        return this.writeNet(Ts.gc.Frame, ss, Qs)
       }
-      writeOpen(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.writeNet(oC.Ub.Open, CC, LC(DC))
+      writeOpen(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(Ts.gc.Open, ss, Fs(Qs))
       }
-      writeClose(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.writeNet(oC.Ub.Close, CC, LC(DC))
+      writeClose(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return this.writeNet(Ts.gc.Close, ss, Fs(Qs))
       }
-      writeNet(CC, DC, lC) {
-        const aC = lC.byteLength,
-          PC = oC.Sb + (0, oC.pe)(aC);
-        if (aC > oC.Pb) return this.dropped++, !1;
-        if (!this.room(PC)) return !1;
-        const AC = this.cursor;
-        this.u32[AC >>> 2] = aC, this.u32[1 + (AC >>> 2)] = (0, oC.le)(CC, DC);
-        const KC = AC + oC.Sb;
-        return this.u8.set(lC, KC), this.u8.fill(0, KC + aC, AC + PC), this.cursor += PC, !0
+      writeNet(ss, Qs, fs) {
+        const ws = fs.byteLength,
+          Ds = Ts.cc + (0, Ts.Ne)(ws);
+        if (ws > Ts.Wb) return this.dropped++, !1;
+        if (!this.room(Ds)) return !1;
+        const Ks = this.cursor;
+        this.u32[Ks >>> 2] = ws, this.u32[1 + (Ks >>> 2)] = (0, Ts.Ie)(ss, Qs);
+        const ls = Ks + Ts.cc;
+        return this.u8.set(fs, ls), this.u8.fill(0, ls + ws, Ks + Ds), this.cursor += Ds, !0
       }
-      rc(CC, DC, lC) {
-        const aC = oC.q + (0, oC.pe)(lC);
-        if (!this.room(aC)) return -1;
-        const PC = this.cursor;
-        this.u32[PC >>> 2] = 65535 & CC | (65535 & DC) << 16, this.u32[1 + (PC >>> 2)] = lC;
-        const AC = PC + oC.q;
-        return this.u8.fill(0, AC, PC + aC), this.cursor += aC, AC
+      AH(ss, Qs, fs) {
+        const ws = Ts.p + (0, Ts.Ne)(fs);
+        if (!this.room(ws)) return -1;
+        const Ds = this.cursor;
+        this.u32[Ds >>> 2] = 65535 & ss | (65535 & Qs) << 16, this.u32[1 + (Ds >>> 2)] = fs;
+        const Ks = Ds + Ts.p;
+        return this.u8.fill(0, Ks, Ds + ws), this.cursor += ws, Ks
       }
-      growForCmd(CC) {
-        return this.fits(oC.q + (0, oC.pe)(CC), 0)
+      growForCmd(ss) {
+        return this.fits(Ts.p + (0, Ts.Ne)(ss), 0)
       }
-      writeCmd(CC, DC, lC) {
-        const oC = this.rc(CC, DC, lC.byteLength);
-        return !(oC < 0) && (this.u8.set(lC, oC), !0)
+      writeCmd(ss, Qs, fs) {
+        const Ts = this.AH(ss, Qs, fs.byteLength);
+        return !(Ts < 0) && (this.u8.set(fs, Ts), !0)
       }
-      copyWritten(CC, DC) {
-        return this.ensureViews(), this.u8.slice(CC, CC + DC)
+      copyWritten(ss, Qs) {
+        return this.ensureViews(), this.u8.slice(ss, ss + Qs)
       }
     }
-    const KC = new PC.c(0);
+    const ls = new Ds.e(0);
 
-    function LC(CC) {
-      if (0 === CC) return KC;
-      const DC = new PC.c(oC.Qb);
-      for (let lC = 0; lC < oC.Qb; lC++) DC[lC] = CC >>> 8 * lC & 255;
-      return DC
+    function Fs(ss) {
+      if (0 === ss) return ls;
+      const Qs = new Ds.e(Ts._b);
+      for (let fs = 0; fs < Ts._b; fs++) Qs[fs] = ss >>> 8 * fs & 255;
+      return Qs
     }
-    class vC {
-      constructor(CC, DC) {
-        this.input = void 0, this.net = void 0, this.worker = void 0, this.cmd = void 0, this.input = new AC(DC, {
-          ptr: () => CC.Kh(),
-          mc: () => CC.ZPC(),
-          reserve: DC => CC.oAC(DC)
-        }), this.net = new AC(DC, {
-          ptr: () => CC.VPC(),
-          mc: () => CC.JPC(),
-          reserve: DC => CC.aAC(DC)
-        }), this.worker = new AC(DC, {
-          ptr: () => CC.eAC(),
-          mc: () => CC.IAC(),
-          reserve: DC => CC.PAC(DC)
-        }), this.cmd = new AC(DC, {
-          ptr: () => CC.cPC(),
-          mc: () => CC.vPC(),
-          reserve: DC => CC.bPC(DC)
+    class vs {
+      constructor(ss, Qs) {
+        this.input = void 0, this.net = void 0, this.worker = void 0, this.cmd = void 0, this.input = new Ks(Qs, {
+          ptr: () => ss.Ka(),
+          gH: () => ss.sKs(),
+          reserve: Qs => ss.jKs(Qs)
+        }), this.net = new Ks(Qs, {
+          ptr: () => ss.UKs(),
+          gH: () => ss.vKs(),
+          reserve: Qs => ss.CKs(Qs)
+        }), this.worker = new Ks(Qs, {
+          ptr: () => ss.sls(),
+          gH: () => ss.SKs(),
+          reserve: Qs => ss.kKs(Qs)
+        }), this.cmd = new Ks(Qs, {
+          ptr: () => ss.pDs(),
+          gH: () => ss.rDs(),
+          reserve: Qs => ss.uDs(Qs)
         })
       }
-      reset(CC, DC, lC) {
-        this.input.consume(CC), this.worker.consume(DC), this.cmd.consume(lC)
+      reset(ss, Qs, fs) {
+        this.input.consume(ss), this.worker.consume(Qs), this.cmd.consume(fs)
       }
     }
-    var bC = lC(4224),
-      cC = lC(37988),
-      hC = lC(3541),
-      kC = lC(5920),
-      QC = lC(38297);
-    const rC = 1 << 24,
-      yC = "coreFrame",
-      iC = "fatalStatus",
-      XC = "otherCall",
-      RC = "coreRings",
-      EC = "netIn",
-      xC = "abi",
-      nC = "netOut",
-      wC = "workerOut",
-      uC = "worldgenHost",
-      jC = "eventWalker",
-      SC = "netEvent",
-      BC = "envEvent",
-      sC = "sharedTables",
-      ZC = "inputAction",
-      UC = "frameSends",
-      TC = new Set([jC, SC, BC, UC, ZC, sC]),
-      dC = "wasmMemory",
-      MC = "meshHost";
+    var Us = fs(4222),
+      Hs = fs(37912),
+      as = fs(3487),
+      Bs = fs(5918),
+      Os = fs(38251);
+    const As = 1 << 24,
+      Ms = "coreFrame",
+      ys = "fatalStatus",
+      es = "otherCall",
+      ns = "coreRings",
+      Ns = "netIn",
+      cs = "abi",
+      Gs = "netOut",
+      Cs = "workerOut",
+      ks = "worldgenHost",
+      hs = "eventWalker",
+      Zs = "netEvent",
+      Ls = "envEvent",
+      ds = "sharedTables",
+      ts = "inputAction",
+      rs = "frameSends",
+      us = new Set([hs, Zs, Ls, rs, ts, ds]),
+      Is = "wasmMemory",
+      ps = "meshHost";
 
-    function IC(CC, DC) {
-      CC.forEachWorkerOut(((lC, aC, PC) => {
-        if ((0, oC.fe)(lC)) try {
-          var AC;
-          null === (AC = DC.worldgen) || void 0 === AC || AC.take(lC, PC)
-        } catch (LC) {
-          CC.crash(uC, LC)
+    function xs(ss, Qs) {
+      ss.forEachWorkerOut(((fs, ws, Ds) => {
+        if ((0, Ts.ze)(fs)) try {
+          var Ks;
+          null === (Ks = Qs.worldgen) || void 0 === Ks || Ks.take(fs, Ds)
+        } catch (Fs) {
+          ss.crash(ks, Fs)
         } else try {
-          var KC;
-          null === (KC = DC.mesh) || void 0 === KC || KC.take(lC, aC, PC)
-        } catch (LC) {
-          CC.crash(MC, LC)
+          var ls;
+          null === (ls = Qs.mesh) || void 0 === ls || ls.take(fs, ws, Ds)
+        } catch (Fs) {
+          ss.crash(ps, Fs)
         }
       }))
     }
-    const eC = 1048576;
+    const qs = 1048576;
 
-    function qC(CC, DC) {
-      let lC = !1;
-      const oC = () => {
-        lC = !1, DC()
+    function ms(ss, Qs) {
+      let fs = !1;
+      const Ts = () => {
+        fs = !1, Qs()
       };
       return () => {
-        !lC && CC.cursor >= eC && (lC = !0, queueMicrotask(oC))
+        !fs && ss.cursor >= qs && (fs = !0, queueMicrotask(Ts))
       }
     }
-    const tC = new Set([iC, XC, uC, MC]);
+    const is = new Set([ys, es, ks, ps]);
 
-    function FC(CC) {
-      return TC.has(CC.site) ? CC.error instanceof WebAssembly.RuntimeError || (0, aC.j)(CC.error) : !tC.has(CC.site) && CC.error instanceof Error
+    function Vs(ss) {
+      return us.has(ss.site) ? ss.error instanceof WebAssembly.RuntimeError || (0, ws.m)(ss.error) : !is.has(ss.site) && ss.error instanceof Error
     }
-    const JC = "events",
-      OC = [],
-      VC = "debugLog",
-      HC = "terrainTextures",
-      WC = "sunShadowTextures",
-      mC = "joinWarm",
-      fC = {
+    const Es = "events",
+      zs = [],
+      Ys = "debugLog",
+      gs = "terrainTextures",
+      bs = "sunShadowTextures",
+      Ws = "joinWarm",
+      Xs = {
         Home: 0,
         Play: 1,
         Joined: 2
       },
-      GC = new TextDecoder;
+      Rs = new TextDecoder;
 
-    function gC(CC, DC) {
+    function Ps(ss, Qs) {
       const {
-        site: lC,
-        error: aC,
-        header: PC
-      } = CC, AC = PC ? (0, oC.ae)(PC.lastError) : "noFrame", KC = `CORE-${lC===iC?AC:lC}`, LC = null === aC || void 0 === aC ? "" : ` ${(0,cC.l)(aC)}`, vC = {
-        site: lC,
-        wasmBuild: DC.wasm,
-        clientVersion: DC.client
+        site: fs,
+        error: ws,
+        header: Ds
+      } = ss, Ks = Ds ? (0, Ts.ve)(Ds.lastError) : "noFrame", ls = `CORE-${fs===ys?Ks:fs}`, Fs = null === ws || void 0 === ws ? "" : ` ${(0,Hs.j)(ws)}`, vs = {
+        site: fs,
+        wasmBuild: Qs.wasm,
+        clientVersion: Qs.client
       };
-      return PC && (vC.status = String(PC.status), vC.lastError = AC, vC.lastErrorCode = String(PC.lastError), vC.lastErrorDetail = String(PC.lastErrorDetail), vC.errorCount = String(PC.errorCount), vC.frameIndex = String(PC.frameIndex), vC.tickIndex = String(PC.tickIndex)), {
-        code: KC,
-        message: `core ${lC}, last error ${AC};${LC}`,
-        details: vC
+      return Ds && (vs.status = String(Ds.status), vs.lastError = Ks, vs.lastErrorCode = String(Ds.lastError), vs.lastErrorDetail = String(Ds.lastErrorDetail), vs.errorCount = String(Ds.errorCount), vs.frameIndex = String(Ds.frameIndex), vs.tickIndex = String(Ds.tickIndex)), {
+        code: ls,
+        message: `core ${fs}, last error ${Ks};${Fs}`,
+        details: vs
       }
     }
-    class zC {
-      constructor(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        this.core = CC, this.memory = DC, this.handlers = lC, this.webGpu = oC, this.rings = void 0, this.lastHeader = null, this.lastFrameKind = "none", this.stopped = !1, this.netKept = 0, this.keptFrames = 0, this.headerBuffer = null, this.header = new Uint32Array(0), this.loadCountsBuffer = null, this.loadCounts = new Uint32Array(0), this.unsentUiPrefs = null, this.eventWalker = null, this.netOffsets = [], this.frameEvents = {
+    class os {
+      constructor(ss, Qs, fs) {
+        let Ts = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        this.core = ss, this.memory = Qs, this.handlers = fs, this.webGpu = Ts, this.rings = void 0, this.lastHeader = null, this.lastFrameKind = "none", this.stopped = !1, this.netKept = 0, this.keptFrames = 0, this.headerBuffer = null, this.header = new Uint32Array(0), this.loadCountsBuffer = null, this.loadCounts = new Uint32Array(0), this.unsentUiPrefs = null, this.eventWalker = null, this.netOffsets = [], this.frameEvents = {
           ptr: 0,
           len: 0,
-          net: OC,
+          net: zs,
           netOffsets: this.netOffsets,
           kind: "none"
-        }, this.unsentEnvPrefs = null, this.unsentLookPrefs = null, this.envEvents = [], this.graceEvents = [], this.unsentOptions = [], this.optionsDropped = 0, this.drawsHeld = !1, this.gameHost = null, this.atSendsStop = !1, this.rings = new vC(CC, DC)
+        }, this.unsentEnvPrefs = null, this.unsentLookPrefs = null, this.envEvents = [], this.graceEvents = [], this.unsentOptions = [], this.optionsDropped = 0, this.drawsHeld = !1, this.gameHost = null, this.atSendsStop = !1, this.rings = new vs(ss, Qs)
       }
       get netKeptFrames() {
         return this.keptFrames
@@ -317,676 +317,676 @@ export const modules = {
       hasPendingCommands() {
         return this.rings.cmd.cursor > 0
       }
-      framePaces(CC) {
+      framePaces(ss) {
         if (this.stopped || this.drawsHeld) return !1;
         try {
-          return this.core.SPC(CC)
-        } catch (DC) {
-          return this.crash(yC, DC), !1
+          return this.core.PDs(ss)
+        } catch (Qs) {
+          return this.crash(Ms, Qs), !1
         }
       }
-      renderMid(CC) {
-        if (this.stopped || this.drawsHeld || !this.writePendingInput()) return oC.Kb.Refused;
+      renderMid(ss) {
+        if (this.stopped || this.drawsHeld || !this.writePendingInput()) return Ts.Pb.Refused;
         try {
-          return this.core.Pi(CC, this.rings.input.cursor)
-        } catch (DC) {
-          return this.crash(yC, DC), oC.Kb.Refused
+          return this.core.bM(ss, this.rings.input.cursor)
+        } catch (Qs) {
+          return this.crash(Ms, Qs), Ts.Pb.Refused
         }
       }
-      midRefusal(CC) {
-        if (this.stopped || this.drawsHeld || void 0 === this.core.FPC) return rC;
+      midRefusal(ss) {
+        if (this.stopped || this.drawsHeld || void 0 === this.core.FKs) return As;
         try {
-          return this.core.FPC(CC)
-        } catch (DC) {
-          return this.crash(yC, DC), rC
+          return this.core.FKs(ss)
+        } catch (Qs) {
+          return this.crash(Ms, Qs), As
         }
       }
       get isStopped() {
         return this.stopped
       }
-      frame(CC, DC) {
-        var lC;
-        let PC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      frame(ss, Qs) {
+        var fs;
+        let Ds = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
         if (this.stopped) return !1;
         if (!this.writePendingInput()) return !1;
         const {
-          input: AC,
-          net: KC,
-          worker: LC,
-          cmd: vC
-        } = this.rings, bC = KC.cursor, cC = DC && !this.drawsHeld;
-        let hC = oC.K.Fatal;
-        const rC = AC.cursor,
-          XC = LC.cursor,
-          RC = vC.cursor;
-        let xC, nC = null;
-        const wC = this.handlers.onSends;
+          input: Ks,
+          net: ls,
+          worker: Fs,
+          cmd: vs
+        } = this.rings, Us = ls.cursor, Hs = Qs && !this.drawsHeld;
+        let as = Ts.E.Fatal;
+        const As = Ks.cursor,
+          es = Fs.cursor,
+          ns = vs.cursor;
+        let cs, Gs = null;
+        const Cs = this.handlers.onSends;
         try {
-          const DC = (cC ? oC.ab.Draws : 0) | (PC ? oC.ab.NetAll : 0) | (wC ? oC.ab.StopForSends : 0);
-          hC = (0, QC.g)((() => {
-            let lC = this.core.frame(CC, rC, KC.cursor, XC, DC, RC);
-            for (; lC === oC.sd && wC;) {
-              var aC;
-              if (xC ??= null === (aC = this.gameHost) || void 0 === aC ? void 0 : aC.takeFault(), void 0 === xC && !this.takeSends(wC)) return oC.K.Fatal;
-              lC = this.core.Qi()
+          const Qs = (Hs ? Ts.Y.Draws : 0) | (Ds ? Ts.Y.NetAll : 0) | (Cs ? Ts.Y.StopForSends : 0);
+          as = (0, Os.f)((() => {
+            let fs = this.core.frame(ss, As, ls.cursor, es, Qs, ns);
+            for (; fs === Ts.vd && Cs;) {
+              var ws;
+              if (cs ??= null === (ws = this.gameHost) || void 0 === ws ? void 0 : ws.takeFault(), void 0 === cs && !this.takeSends(Cs)) return Ts.E.Fatal;
+              fs = this.core.sy()
             }
-            return lC
+            return fs
           }))
-        } catch (HC) {
-          nC = {
-            error: HC
+        } catch (gs) {
+          Gs = {
+            error: gs
           }
         }
-        xC ??= null === (lC = this.gameHost) || void 0 === lC ? void 0 : lC.takeFault();
-        const uC = this.stopped || null !== nC || void 0 !== xC;
-        this.rings.reset(uC ? AC.cursor : rC, uC ? LC.cursor : XC, uC ? vC.cursor : RC);
-        const BC = null === nC && void 0 === xC,
-          sC = BC && !this.stopped && hC === oC.K.Fatal && 0 === this.core.qk(),
-          ZC = BC && !sC ? this.headerView() : null,
-          UC = sC ? {
-            ...null !== (TC = this.lastHeader) && void 0 !== TC ? TC : (0, oC.te)(new Uint32Array(oC.cb)),
-            status: oC.K.Fatal,
-            lastError: oC.J.CoreBusy,
+        cs ??= null === (fs = this.gameHost) || void 0 === fs ? void 0 : fs.takeFault();
+        const ks = this.stopped || null !== Gs || void 0 !== cs;
+        this.rings.reset(ks ? Ks.cursor : As, ks ? Fs.cursor : es, ks ? vs.cursor : ns);
+        const Ls = null === Gs && void 0 === cs,
+          ds = Ls && !this.stopped && as === Ts.E.Fatal && 0 === this.core.JB(),
+          ts = Ls && !ds ? this.headerView() : null,
+          rs = ds ? {
+            ...null !== (us = this.lastHeader) && void 0 !== us ? us : (0, Ts.Re)(new Uint32Array(Ts.bb)),
+            status: Ts.E.Fatal,
+            lastError: Ts.B.CoreBusy,
             lastErrorDetail: 0
-          } : null === ZC ? null : (0, oC.te)(ZC);
-        var TC;
-        null !== UC && (this.lastHeader = UC);
-        const dC = null !== UC && hC !== oC.K.Fatal,
-          MC = dC && null !== ZC ? ZC[oC.gb.NetInKept] : 0,
-          IC = dC && MC <= bC && MC % 4 === 0 ? MC : null;
-        var eC, qC;
-        null !== UC && null !== IC && hC === oC.K.Errors && (null === (eC = (qC = this.handlers).onErrors) || void 0 === eC || eC.call(qC, UC));
-        const tC = null === IC ? OC : this.readEvents(bC);
-        if (KC.consume(bC - (null !== IC && void 0 !== IC ? IC : 0)), this.netKept = null !== IC && void 0 !== IC ? IC : 0, this.keptFrames = this.netKept > 0 ? this.keptFrames + 1 : 0, null !== nC) return this.crash(yC, void 0 === xC || xC instanceof aC.d ? nC.error : xC), !1;
-        if (void 0 !== xC || null === UC) return this.crashOn(yC, xC), !1;
-        if (sC) return this.crash(iC, null), !1;
-        const FC = this.headerView()[oC.gb.FrameDraw];
-        if (this.lastFrameKind = (0, kC.c)(cC, FC), hC === oC.K.Fatal) return this.crash(iC, null), !1;
-        if (null === IC) return this.crash(EC, `the core kept ${MC} of ${bC} net-in bytes`), !1;
+          } : null === ts ? null : (0, Ts.Re)(ts);
+        var us;
+        null !== rs && (this.lastHeader = rs);
+        const Is = null !== rs && as !== Ts.E.Fatal,
+          ps = Is && null !== ts ? ts[Ts.eb.NetInKept] : 0,
+          xs = Is && ps <= Us && ps % 4 === 0 ? ps : null;
+        var qs, ms;
+        null !== rs && null !== xs && as === Ts.E.Errors && (null === (qs = (ms = this.handlers).onErrors) || void 0 === qs || qs.call(ms, rs));
+        const is = null === xs ? zs : this.readEvents(Us);
+        if (ls.consume(Us - (null !== xs && void 0 !== xs ? xs : 0)), this.netKept = null !== xs && void 0 !== xs ? xs : 0, this.keptFrames = this.netKept > 0 ? this.keptFrames + 1 : 0, null !== Gs) return this.crash(Ms, void 0 === cs || cs instanceof ws.d ? Gs.error : cs), !1;
+        if (void 0 !== cs || null === rs) return this.crashOn(Ms, cs), !1;
+        if (ds) return this.crash(ys, null), !1;
+        const Vs = this.headerView()[Ts.eb.FrameDraw];
+        if (this.lastFrameKind = (0, Bs.c)(Hs, Vs), as === Ts.E.Fatal) return this.crash(ys, null), !1;
+        if (null === xs) return this.crash(Ns, `the core kept ${ps} of ${Us} net-in bytes`), !1;
         if (this.eventWalker) {
           if (this.stopped) return !1;
-          const CC = this.frameEvents,
-            DC = this.headerView();
-          CC.ptr = DC[oC.gb.EventsPtr], CC.len = DC[oC.gb.EventsLen], CC.net = tC, CC.kind = this.lastFrameKind;
+          const ss = this.frameEvents,
+            Qs = this.headerView();
+          ss.ptr = Qs[Ts.eb.EventsPtr], ss.len = Qs[Ts.eb.EventsLen], ss.net = is, ss.kind = this.lastFrameKind;
           try {
-            this.eventWalker(CC)
-          } catch (HC) {
-            return this.crashOn(jC, HC), !1
+            this.eventWalker(ss)
+          } catch (gs) {
+            return this.crashOn(hs, gs), !1
           }
           return this.handEnvEvents()
         }
-        for (const oC of tC) {
+        for (const Ts of is) {
           if (this.stopped) return !1;
           try {
-            var JC, VC;
-            null === (JC = (VC = this.handlers).onNetEvent) || void 0 === JC || JC.call(VC, oC)
-          } catch (HC) {
-            return this.crashOn(SC, HC), !1
+            var Es, Ys;
+            null === (Es = (Ys = this.handlers).onNetEvent) || void 0 === Es || Es.call(Ys, Ts)
+          } catch (gs) {
+            return this.crashOn(Zs, gs), !1
           }
         }
         return this.handEnvEvents()
       }
       handEnvEvents() {
-        for (const PC of this.graceEvents) {
+        for (const Ds of this.graceEvents) {
           if (this.stopped) return !1;
           try {
-            var CC, DC;
-            null === (CC = (DC = this.handlers).onReconnectGrace) || void 0 === CC || CC.call(DC, PC)
-          } catch (aC) {
-            return this.crashOn(SC, aC), !1
+            var ss, Qs;
+            null === (ss = (Qs = this.handlers).onReconnectGrace) || void 0 === ss || ss.call(Qs, Ds)
+          } catch (ws) {
+            return this.crashOn(Zs, ws), !1
           }
         }
-        for (const PC of this.envEvents) {
+        for (const Ds of this.envEvents) {
           if (this.stopped) return !1;
           try {
-            var lC, oC;
-            null === (lC = (oC = this.handlers).onEnvEvent) || void 0 === lC || lC.call(oC, PC)
-          } catch (aC) {
-            return this.crashOn(BC, aC), !1
+            var fs, Ts;
+            null === (fs = (Ts = this.handlers).onEnvEvent) || void 0 === fs || fs.call(Ts, Ds)
+          } catch (ws) {
+            return this.crashOn(Ls, ws), !1
           }
         }
         return !this.stopped
       }
-      setEventWalker(CC) {
-        this.eventWalker = CC
+      setEventWalker(ss) {
+        this.eventWalker = ss
       }
       writePendingInput() {
         if (this.stopped) return !1;
         const {
-          input: CC
+          input: ss
         } = this.rings;
         try {
-          const DC = this.unsentUiPrefs;
-          DC && CC.writeRecord(oC.ub.UiPrefs, 0, DC.nametagCutDistance, 0, (0, oC.xe)(DC)) && (this.unsentUiPrefs = null);
-          const lC = this.unsentEnvPrefs;
-          lC && CC.writeRecord(oC.ub.EnvPrefs, (0, oC.de)(lC), lC.fogChunks, 0, 0) && (this.unsentEnvPrefs = null);
-          const aC = this.unsentLookPrefs;
-          aC && CC.writeRecord(oC.ub.Sensitivity, 0, aC.mouse, aC.touch, (0, hC.g)(aC.fovPercent)) && (this.unsentLookPrefs = null);
-          let PC = 0;
+          const Qs = this.unsentUiPrefs;
+          Qs && ss.writeRecord(Ts.sb.UiPrefs, 0, Qs.nametagCutDistance, 0, (0, Ts.Ue)(Qs)) && (this.unsentUiPrefs = null);
+          const fs = this.unsentEnvPrefs;
+          fs && ss.writeRecord(Ts.sb.EnvPrefs, (0, Ts.we)(fs), fs.fogChunks, 0, 0) && (this.unsentEnvPrefs = null);
+          const ws = this.unsentLookPrefs;
+          ws && ss.writeRecord(Ts.sb.Sensitivity, 0, ws.mouse, ws.touch, (0, as.m)(ws.fovPercent)) && (this.unsentLookPrefs = null);
+          let Ds = 0;
           for (const {
-              aux: oC,
-              payload: AC
+              aux: Ts,
+              payload: Ks
             }
             of this.unsentOptions) {
-            if (!CC.writeOptions(oC, AC)) {
-              if (CC.cursor > 0) break;
+            if (!ss.writeOptions(Ts, Ks)) {
+              if (ss.cursor > 0) break;
               this.optionsDropped++
             }
-            PC++
+            Ds++
           }
-          PC > 0 && this.unsentOptions.splice(0, PC)
-        } catch (DC) {
-          return this.crash(RC, DC), !1
+          Ds > 0 && this.unsentOptions.splice(0, Ds)
+        } catch (Qs) {
+          return this.crash(ns, Qs), !1
         }
         return !0
       }
-      setHoldDraws(CC) {
-        this.drawsHeld = CC
+      setHoldDraws(ss) {
+        this.drawsHeld = ss
       }
-      setUiPrefs(CC) {
+      setUiPrefs(ss) {
         this.unsentUiPrefs = {
-          ...CC
+          ...ss
         }
       }
-      setEnvPrefs(CC) {
+      setEnvPrefs(ss) {
         this.unsentEnvPrefs = {
-          ...CC
+          ...ss
         }
       }
-      setLookPrefs(CC) {
+      setLookPrefs(ss) {
         this.unsentLookPrefs = {
-          ...CC
+          ...ss
         }
       }
-      queueOptions(CC, DC) {
-        return !this.isStopped && (DC.byteLength > oC.$b.PayloadMaxBytes ? (this.optionsDropped++, !1) : (this.unsentOptions.push({
-          aux: CC,
-          payload: DC
+      queueOptions(ss, Qs) {
+        return !this.isStopped && (Qs.byteLength > Ts.jc.PayloadMaxBytes ? (this.optionsDropped++, !1) : (this.unsentOptions.push({
+          aux: ss,
+          payload: Qs
         }), !0))
       }
-      setChunkCap(CC) {
-        return this.callCore("setChunkCap", null, (DC => DC.rAC(CC)))
+      setChunkCap(ss) {
+        return this.callCore("setChunkCap", null, (Qs => Qs.uKs(ss)))
       }
-      shedMemory(CC) {
-        const DC = this.callCore("shedMemory", null, (DC => DC.BAC(CC)));
-        return 0 === DC ? null : DC
+      shedMemory(ss) {
+        const Qs = this.callCore("shedMemory", null, (Qs => Qs.bKs(ss)));
+        return 0 === Qs ? null : Qs
       }
       releaseLeftGame() {
-        this.callCore("releaseLeftGame", void 0, (CC => {
-          CC.zPC()
+        this.callCore("releaseLeftGame", void 0, (ss => {
+          ss.yKs()
         }))
       }
       addDistanceInUse() {
-        const CC = this.callCore("addDistanceInUse", null, (CC => CC.DPC()));
-        return 0 === CC ? null : CC
+        const ss = this.callCore("addDistanceInUse", null, (ss => ss.kDs()));
+        return 0 === ss ? null : ss
       }
-      setChunkAddDistance(CC, DC) {
-        return this.callCore("setChunkAddDistance", !1, (lC => lC.kAC(CC, DC)))
+      setChunkAddDistance(ss, Qs) {
+        return this.callCore("setChunkAddDistance", !1, (fs => fs.rKs(ss, Qs)))
       }
-      setGameHost(CC) {
-        return this.callCore("setGameHost", !1, (DC => (DC.jPC(CC), this.gameHost = CC, !0)))
+      setGameHost(ss) {
+        return this.callCore("setGameHost", !1, (Qs => (Qs.RDs(ss), this.gameHost = ss, !0)))
       }
-      setAntiCheatProbes(CC) {
-        return this.callCore("setAntiCheatProbes", !1, (DC => DC.cAC(CC)))
+      setAntiCheatProbes(ss) {
+        return this.callCore("setAntiCheatProbes", !1, (Qs => Qs.tKs(ss)))
       }
-      setAmbientOcclusion(CC) {
-        this.callCore("setAmbientOcclusion", void 0, (DC => {
-          DC.bAC(CC)
+      setAmbientOcclusion(ss) {
+        this.callCore("setAmbientOcclusion", void 0, (Qs => {
+          Qs.dKs(ss)
         }))
       }
-      setPoseLod(CC) {
-        this.callCore("setPoseLod", void 0, (DC => {
-          DC.RAC(CC)
+      setPoseLod(ss) {
+        this.callCore("setPoseLod", void 0, (Qs => {
+          Qs.qKs(ss)
         }))
       }
-      setDebugLog(CC, DC) {
-        this.callCore(VC, void 0, (lC => {
-          lC.Ki(CC, DC)
+      setDebugLog(ss, Qs) {
+        this.callCore(Ys, void 0, (fs => {
+          fs.XM(ss, Qs)
         }))
       }
-      takeDebugLog(CC) {
-        return this.callCore(VC, [], (DC => DC.Li(CC)))
+      takeDebugLog(ss) {
+        return this.callCore(Ys, [], (Qs => Qs.RM(ss)))
       }
-      setTextureLayers(CC) {
-        return this.callCore("setTextureLayers", !1, (DC => DC.SAC(CC)))
+      setTextureLayers(ss) {
+        return this.callCore("setTextureLayers", !1, (Qs => Qs.gKs(ss)))
       }
-      setBlockColours(CC) {
+      setBlockColours(ss) {
         let {
-          blocks: DC,
-          counts: lC,
-          values: oC
-        } = CC;
-        return this.callCore("setBlockColours", !1, (CC => CC.UaC(DC, lC, oC)))
+          blocks: Qs,
+          counts: fs,
+          values: Ts
+        } = ss;
+        return this.callCore("setBlockColours", !1, (ss => ss.fDs(Qs, fs, Ts)))
       }
       terrainTextureNames() {
-        return this.callCore(HC, [], (CC => CC.dAC()))
+        return this.callCore(gs, [], (ss => ss.oKs()))
       }
-      setTerrainTextures(CC, DC, lC, oC) {
-        return this.callCore(HC, !1, (aC => aC.jAC(CC, lC, DC, oC)))
+      setTerrainTextures(ss, Qs, fs, Ts) {
+        return this.callCore(gs, !1, (ws => ws.zKs(ss, fs, Qs, Ts)))
       }
-      setShaderPack(CC, DC, lC, oC, aC, PC) {
-        return this.callCore("setShaderPack", !1, (AC => {
-          var KC, LC;
-          return null !== (KC = null === (LC = AC.nAC) || void 0 === LC ? void 0 : LC.call(AC, CC, DC, lC, oC, aC, PC)) && void 0 !== KC && KC
+      setShaderPack(ss, Qs, fs, Ts, ws, Ds) {
+        return this.callCore("setShaderPack", !1, (Ks => {
+          var ls, Fs;
+          return null !== (ls = null === (Fs = Ks.VKs) || void 0 === Fs ? void 0 : Fs.call(Ks, ss, Qs, fs, Ts, ws, Ds)) && void 0 !== ls && ls
         }))
       }
-      warmBeforeJoin(CC, DC) {
-        DC !== fC.Joined && (0, bC.c)(this.webGpu) || this.callCore(mC, void 0, (lC => {
-          var oC;
-          null === (oC = lC.uPC) || void 0 === oC || oC.call(lC, CC, DC)
+      warmBeforeJoin(ss, Qs) {
+        Qs !== Xs.Joined && (0, Us.i)(this.webGpu) || this.callCore(Ws, void 0, (fs => {
+          var Ts;
+          null === (Ts = fs.XDs) || void 0 === Ts || Ts.call(fs, ss, Qs)
         }))
       }
       firstViewTerrainCodes() {
-        return this.callCore(mC, null, (CC => {
-          var DC, lC;
-          return null !== (DC = null === (lC = CC.daC) || void 0 === lC ? void 0 : lC.call(CC)) && void 0 !== DC ? DC : null
+        return this.callCore(Ws, null, (ss => {
+          var Qs, fs;
+          return null !== (Qs = null === (fs = ss.wDs) || void 0 === fs ? void 0 : fs.call(ss)) && void 0 !== Qs ? Qs : null
         }))
       }
       sunShadowWantedTextures() {
-        return this.callCore(WC, null, (CC => {
-          var DC, lC;
-          return null !== (DC = null === (lC = CC.sAC) || void 0 === lC ? void 0 : lC.call(CC)) && void 0 !== DC ? DC : null
+        return this.callCore(bs, null, (ss => {
+          var Qs, fs;
+          return null !== (Qs = null === (fs = ss.WKs) || void 0 === fs ? void 0 : fs.call(ss)) && void 0 !== Qs ? Qs : null
         }))
       }
-      setSunShadowTexture(CC, DC, lC, oC, aC) {
-        this.callCore(WC, void 0, (PC => {
-          var AC;
-          null === (AC = PC.wAC) || void 0 === AC || AC.call(PC, CC, DC, lC, oC, aC)
+      setSunShadowTexture(ss, Qs, fs, Ts, ws) {
+        this.callCore(bs, void 0, (Ds => {
+          var Ks;
+          null === (Ks = Ds.EKs) || void 0 === Ks || Ks.call(Ds, ss, Qs, fs, Ts, ws)
         }))
       }
       takeSunShadowWarnings() {
-        return this.callCore(WC, [], (CC => {
-          var DC, lC;
-          return null !== (DC = null === (lC = CC.UAC) || void 0 === lC ? void 0 : lC.call(CC)) && void 0 !== DC ? DC : []
+        return this.callCore(bs, [], (ss => {
+          var Qs, fs;
+          return null !== (Qs = null === (fs = ss.RKs) || void 0 === fs ? void 0 : fs.call(ss)) && void 0 !== Qs ? Qs : []
         }))
       }
       sunShadowsHeld() {
-        return this.callCore(WC, null, (CC => {
-          var DC, lC;
-          return null !== (DC = null === (lC = CC.ZAC) || void 0 === lC ? void 0 : lC.call(CC)) && void 0 !== DC ? DC : null
+        return this.callCore(bs, null, (ss => {
+          var Qs, fs;
+          return null !== (Qs = null === (fs = ss.XKs) || void 0 === fs ? void 0 : fs.call(ss)) && void 0 !== Qs ? Qs : null
         }))
       }
-      callCore(CC, DC, lC) {
-        if (this.stopped) return DC;
+      callCore(ss, Qs, fs) {
+        if (this.stopped) return Qs;
         try {
-          return lC(this.core)
-        } catch (oC) {
-          return this.crash(CC, oC), DC
+          return fs(this.core)
+        } catch (Ts) {
+          return this.crash(ss, Ts), Qs
         }
       }
-      readEvents(CC) {
+      readEvents(ss) {
         this.netOffsets.length = 0;
-        const DC = this.headerView(),
-          lC = DC[oC.gb.EventsPtr],
-          aC = DC[oC.gb.EventsLen];
-        if (this.envEvents.length = 0, this.graceEvents.length = 0, 0 === aC) return OC;
-        const PC = [],
-          AC = this.memory().buffer;
-        if (lC % 4 !== 0 || lC + aC > AC.byteLength) return this.crash(JC, `events of ${aC} bytes at ${lC} outside ${AC.byteLength} bytes of memory`), OC;
-        const KC = new DataView(AC, lC, aC),
-          LC = this.rings.net,
-          vC = (DC, lC) => DC + lC <= CC ? LC.copyWritten(DC, lC) : null;
-        let bC = 0;
-        for (; bC < aC;) {
-          const CC = bC + oC.T,
-            DC = CC <= aC ? KC.getUint32(bC, !0) : -1,
-            LC = DC >>> 16;
-          if (DC < 0 || LC > aC - CC) return this.crash(JC, `event record at ${bC} overruns its ${aC} bytes`), OC;
-          const BC = 65535 & DC,
-            sC = DC => KC.getUint32(CC + 4 * DC, !0);
-          if (BC === oC.V.RawMessage) {
-            const CC = LC >= oC.Mc.BYTES ? 65535 & sC(1) : -1,
-              DC = CC === oC.Mc.STRING_TYPE,
-              lC = LC === (DC ? oC.Mc.STRING_TYPE_BYTES : oC.Mc.BYTES) ? vC(sC(2), sC(3)) : null,
-              aC = DC && lC ? vC(sC(4), sC(5)) : null;
-            if (!lC || DC && !aC) return this.crash(JC, `RawMessage at ${bC} of ${LC} bytes names bytes outside net-in`), OC;
-            this.netOffsets.push(bC), PC.push({
+        const Qs = this.headerView(),
+          fs = Qs[Ts.eb.EventsPtr],
+          ws = Qs[Ts.eb.EventsLen];
+        if (this.envEvents.length = 0, this.graceEvents.length = 0, 0 === ws) return zs;
+        const Ds = [],
+          Ks = this.memory().buffer;
+        if (fs % 4 !== 0 || fs + ws > Ks.byteLength) return this.crash(Es, `events of ${ws} bytes at ${fs} outside ${Ks.byteLength} bytes of memory`), zs;
+        const ls = new DataView(Ks, fs, ws),
+          Fs = this.rings.net,
+          vs = (Qs, fs) => Qs + fs <= ss ? Fs.copyWritten(Qs, fs) : null;
+        let Us = 0;
+        for (; Us < ws;) {
+          const ss = Us + Ts.O,
+            Qs = ss <= ws ? ls.getUint32(Us, !0) : -1,
+            Fs = Qs >>> 16;
+          if (Qs < 0 || Fs > ws - ss) return this.crash(Es, `event record at ${Us} overruns its ${ws} bytes`), zs;
+          const Ls = 65535 & Qs,
+            ds = Qs => ls.getUint32(ss + 4 * Qs, !0);
+          if (Ls === Ts.R.RawMessage) {
+            const ss = Fs >= Ts.Xc.BYTES ? 65535 & ds(1) : -1,
+              Qs = ss === Ts.Xc.STRING_TYPE,
+              fs = Fs === (Qs ? Ts.Xc.STRING_TYPE_BYTES : Ts.Xc.BYTES) ? vs(ds(2), ds(3)) : null,
+              ws = Qs && fs ? vs(ds(4), ds(5)) : null;
+            if (!fs || Qs && !ws) return this.crash(Es, `RawMessage at ${Us} of ${Fs} bytes names bytes outside net-in`), zs;
+            this.netOffsets.push(Us), Ds.push({
               type: "message",
-              conn: sC(0),
-              IA: CC,
-              payloadKind: sC(1) >>> 16,
-              payload: lC,
-              stringType: aC ? GC.decode(aC) : null
+              conn: ds(0),
+              iK: ss,
+              payloadKind: ds(1) >>> 16,
+              payload: fs,
+              stringType: ws ? Rs.decode(ws) : null
             })
-          } else if (BC === oC.V.CoreErrors) {
-            var cC, hC;
-            const CC = LC >= 4 ? sC(0) : -1;
-            if (CC < 0 || CC > oC.F.PAIRS_MAX || LC !== 4 * (oC.F.FIXED_WORDS + oC.F.PAIR_WORDS * CC)) return this.crash(JC, `CoreErrors at ${bC} of ${LC} bytes`), OC;
-            const DC = [];
-            for (let lC = 0; lC < CC; lC++) DC.push({
-              code: sC(1 + 2 * lC),
-              detail: sC(2 + 2 * lC)
+          } else if (Ls === Ts.R.CoreErrors) {
+            var Hs, as;
+            const ss = Fs >= 4 ? ds(0) : -1;
+            if (ss < 0 || ss > Ts.z.PAIRS_MAX || Fs !== 4 * (Ts.z.FIXED_WORDS + Ts.z.PAIR_WORDS * ss)) return this.crash(Es, `CoreErrors at ${Us} of ${Fs} bytes`), zs;
+            const Qs = [];
+            for (let fs = 0; fs < ss; fs++) Qs.push({
+              code: ds(1 + 2 * fs),
+              detail: ds(2 + 2 * fs)
             });
-            null === (cC = (hC = this.handlers).onCoreErrors) || void 0 === cC || cC.call(hC, DC, sC(1 + 2 * CC))
-          } else if (BC === oC.V.RenderReload) {
-            var kC, QC;
-            if (LC !== oC.Yc.BYTES) return this.crash(JC, `RenderReload at ${bC} of ${LC} bytes`), OC;
-            null === (kC = (QC = this.handlers).onRenderReload) || void 0 === kC || kC.call(QC, sC(0), sC(1), sC(2))
-          } else if (BC === oC.V.JoinPreloadEnded) {
-            var rC, yC;
-            if (LC !== oC.Ab.BYTES) return this.crash(JC, `JoinPreloadEnded at ${bC} of ${LC} bytes`), OC;
-            null === (rC = (yC = this.handlers).onJoinPreloadEnded) || void 0 === rC || rC.call(yC, {
-              chunks: sC(oC.Ab.CHUNKS),
-              bytes: sC(oC.Ab.BYTES_HELD),
-              asked: sC(oC.Ab.ASKED),
-              replaced: sC(oC.Ab.REPLACED),
-              dropped: sC(oC.Ab.DROPPED)
+            null === (Hs = (as = this.handlers).onCoreErrors) || void 0 === Hs || Hs.call(as, Qs, ds(1 + 2 * ss))
+          } else if (Ls === Ts.R.RenderReload) {
+            var Bs, Os;
+            if (Fs !== Ts.gd.BYTES) return this.crash(Es, `RenderReload at ${Us} of ${Fs} bytes`), zs;
+            null === (Bs = (Os = this.handlers).onRenderReload) || void 0 === Bs || Bs.call(Os, ds(0), ds(1), ds(2))
+          } else if (Ls === Ts.R.JoinPreloadEnded) {
+            var As, Ms;
+            if (Fs !== Ts.xb.BYTES) return this.crash(Es, `JoinPreloadEnded at ${Us} of ${Fs} bytes`), zs;
+            null === (As = (Ms = this.handlers).onJoinPreloadEnded) || void 0 === As || As.call(Ms, {
+              chunks: ds(Ts.xb.CHUNKS),
+              bytes: ds(Ts.xb.BYTES_HELD),
+              asked: ds(Ts.xb.ASKED),
+              replaced: ds(Ts.xb.REPLACED),
+              dropped: ds(Ts.xb.DROPPED)
             })
-          } else if (BC === oC.V.Images) {
-            var iC, XC;
-            null === (iC = (XC = this.handlers).onImages) || void 0 === iC || iC.call(XC, new Uint8Array(AC.slice(lC + CC, lC + CC + LC)))
-          } else if (BC === oC.V.ModelRequests)
-            for (let lC = 0; lC < LC >>> 2; lC++) {
-              var RC, EC;
-              null === (RC = (EC = this.handlers).onModelRequest) || void 0 === RC || RC.call(EC, sC(lC))
-            } else if (BC === oC.V.ModelTaken) {
-              var xC, nC;
-              if (LC < 4) return this.crash(JC, `ModelTaken at ${bC} of ${LC} bytes`), OC;
-              const CC = new Uint32Array((LC >>> 2) - 1);
-              for (let DC = 0; DC < CC.length; DC++) CC[DC] = sC(1 + DC);
-              null === (xC = (nC = this.handlers).onModelTaken) || void 0 === xC || xC.call(nC, sC(0), CC)
-            } else if (BC === oC.V.TerrainTexturesWanted) {
-            var wC, uC;
-            if (0 !== LC) return this.crash(JC, `TerrainTexturesWanted at ${bC} of ${LC} bytes`), OC;
-            null === (wC = (uC = this.handlers).onTerrainTexturesWanted) || void 0 === wC || wC.call(uC)
-          } else if (BC === oC.V.KeepAliveDue) {
-            var jC, SC;
-            if (LC > oC.Db) return this.crash(JC, `KeepAliveDue at ${bC} of ${LC} bytes`), OC;
-            null === (jC = (SC = this.handlers).onKeepAlive) || void 0 === jC || jC.call(SC, new Uint8Array(AC, lC + CC, LC).slice())
-          } else if (BC === oC.V.ConnectionState) {
-            if (LC !== oC.u) return this.crash(JC, `ConnectionState at ${bC} of ${LC} bytes`), OC;
-            this.netOffsets.push(bC), PC.push({
+          } else if (Ls === Ts.R.Images) {
+            var ys, es;
+            null === (ys = (es = this.handlers).onImages) || void 0 === ys || ys.call(es, new Uint8Array(Ks.slice(fs + ss, fs + ss + Fs)))
+          } else if (Ls === Ts.R.ModelRequests)
+            for (let fs = 0; fs < Fs >>> 2; fs++) {
+              var ns, Ns;
+              null === (ns = (Ns = this.handlers).onModelRequest) || void 0 === ns || ns.call(Ns, ds(fs))
+            } else if (Ls === Ts.R.ModelTaken) {
+              var cs, Gs;
+              if (Fs < 4) return this.crash(Es, `ModelTaken at ${Us} of ${Fs} bytes`), zs;
+              const ss = new Uint32Array((Fs >>> 2) - 1);
+              for (let Qs = 0; Qs < ss.length; Qs++) ss[Qs] = ds(1 + Qs);
+              null === (cs = (Gs = this.handlers).onModelTaken) || void 0 === cs || cs.call(Gs, ds(0), ss)
+            } else if (Ls === Ts.R.TerrainTexturesWanted) {
+            var Cs, ks;
+            if (0 !== Fs) return this.crash(Es, `TerrainTexturesWanted at ${Us} of ${Fs} bytes`), zs;
+            null === (Cs = (ks = this.handlers).onTerrainTexturesWanted) || void 0 === Cs || Cs.call(ks)
+          } else if (Ls === Ts.R.KeepAliveDue) {
+            var hs, Zs;
+            if (Fs > Ts.zb) return this.crash(Es, `KeepAliveDue at ${Us} of ${Fs} bytes`), zs;
+            null === (hs = (Zs = this.handlers).onKeepAlive) || void 0 === hs || hs.call(Zs, new Uint8Array(Ks, fs + ss, Fs).slice())
+          } else if (Ls === Ts.R.ConnectionState) {
+            if (Fs !== Ts.q) return this.crash(Es, `ConnectionState at ${Us} of ${Fs} bytes`), zs;
+            this.netOffsets.push(Us), Ds.push({
               type: "connection",
-              conn: sC(0),
-              phase: sC(1),
-              code: 0 | sC(2)
+              conn: ds(0),
+              phase: ds(1),
+              code: 0 | ds(2)
             })
-          } else if (BC === oC.V.EnvLighting || BC === oC.V.SkyImages) {
-            if (LC !== (BC === oC.V.EnvLighting ? oC.S : oC.xd)) return this.crash(JC, `event ${BC} at ${bC} of ${LC} bytes`), OC;
+          } else if (Ls === Ts.R.EnvLighting || Ls === Ts.R.SkyImages) {
+            if (Fs !== (Ls === Ts.R.EnvLighting ? Ts.K : Ts.Dd)) return this.crash(Es, `event ${Ls} at ${Us} of ${Fs} bytes`), zs;
             this.envEvents.push({
-              kind: BC,
-              payload: new Uint8Array(AC.slice(lC + CC, lC + CC + LC))
+              kind: Ls,
+              payload: new Uint8Array(Ks.slice(fs + ss, fs + ss + Fs))
             })
-          } else if (BC === oC.V.ReconnectGrace) {
-            if (LC !== oC.oc) return this.crash(JC, `ReconnectGrace at ${bC} of ${LC} bytes`), OC;
-            const CC = sC(2);
+          } else if (Ls === Ts.R.ReconnectGrace) {
+            if (Fs !== Ts.xc) return this.crash(Es, `ReconnectGrace at ${Us} of ${Fs} bytes`), zs;
+            const ss = ds(2);
             this.graceEvents.push({
-              conn: sC(0),
-              graceMs: sC(1),
-              sessionBased: 0 !== (CC & oC.Qc.SessionBased),
-              replayOffer: 0 !== (CC & oC.Qc.ReplayOffer)
+              conn: ds(0),
+              graceMs: ds(1),
+              sessionBased: 0 !== (ss & Ts.Zc.SessionBased),
+              replayOffer: 0 !== (ss & Ts.Zc.ReplayOffer)
             })
           }
-          bC = CC + (0, oC.pe)(LC)
+          Us = ss + (0, Ts.Ne)(Fs)
         }
-        return PC
+        return Ds
       }
-      takeSends(CC) {
+      takeSends(ss) {
         this.atSendsStop = !0;
         try {
-          CC()
-        } catch (DC) {
-          this.crashOn(UC, DC)
+          ss()
+        } catch (Qs) {
+          this.crashOn(rs, Qs)
         } finally {
           this.atSendsStop = !1
         }
         return !this.stopped
       }
-      forEachNetOut(CC) {
-        this.forEachOut(nC, "net-out", oC.gb.NetOutPtr, oC.gb.NetOutLen, oC.Sb, 0, ((DC, lC, aC, PC) => {
-          const AC = (0, oC.je)(lC);
-          AC === oC.Ub.Frame ? CC((0, oC.ie)(lC), aC) : this.crash(nC, `net-out record at ${PC} is kind ${AC}, not a frame`)
+      forEachNetOut(ss) {
+        this.forEachOut(Gs, "net-out", Ts.eb.NetOutPtr, Ts.eb.NetOutLen, Ts.cc, 0, ((Qs, fs, ws, Ds) => {
+          const Ks = (0, Ts.Ee)(fs);
+          Ks === Ts.gc.Frame ? ss((0, Ts.Ce)(fs), ws) : this.crash(Gs, `net-out record at ${Ds} is kind ${Ks}, not a frame`)
         }))
       }
-      forEachWorkerOut(CC) {
-        this.forEachOut(wC, "worker-out", oC.gb.WorkerOutPtr, oC.gb.WorkerOutLen, oC.Jd, 4, ((DC, lC, aC, PC) => {
-          const AC = 255 & DC,
-            KC = AC === oC.Vd.Init ? this.initOf(aC, PC) : aC;
-          null !== KC && CC(AC, DC >>> 8 & 16777215, KC)
+      forEachWorkerOut(ss) {
+        this.forEachOut(Cs, "worker-out", Ts.eb.WorkerOutPtr, Ts.eb.WorkerOutLen, Ts.Ud, 4, ((Qs, fs, ws, Ds) => {
+          const Ks = 255 & Qs,
+            ls = Ks === Ts.je.Init ? this.initOf(ws, Ds) : ws;
+          null !== ls && ss(Ks, Qs >>> 8 & 16777215, ls)
         }))
       }
-      initOf(CC, DC) {
-        const lC = this.memory().buffer;
-        if (CC.byteLength !== oC.kb) return this.crash(wC, `worker-out Init record at ${DC} is ${CC.byteLength} bytes, not a view`), null;
-        const aC = new DataView(CC.buffer, CC.byteOffset, oC.kb),
-          PC = aC.getUint32(0, !0),
-          AC = aC.getUint32(4, !0);
-        return PC + AC > lC.byteLength ? (this.crash(wC, `worker-out Init record at ${DC} names ${AC} bytes at ${PC} outside ${lC.byteLength} bytes of memory`), null) : new Uint8Array(lC, PC, AC)
+      initOf(ss, Qs) {
+        const fs = this.memory().buffer;
+        if (ss.byteLength !== Ts.ib) return this.crash(Cs, `worker-out Init record at ${Qs} is ${ss.byteLength} bytes, not a view`), null;
+        const ws = new DataView(ss.buffer, ss.byteOffset, Ts.ib),
+          Ds = ws.getUint32(0, !0),
+          Ks = ws.getUint32(4, !0);
+        return Ds + Ks > fs.byteLength ? (this.crash(Cs, `worker-out Init record at ${Qs} names ${Ks} bytes at ${Ds} outside ${fs.byteLength} bytes of memory`), null) : new Uint8Array(fs, Ds, Ks)
       }
-      forEachOut(CC, DC, lC, aC, PC, AC, KC) {
+      forEachOut(ss, Qs, fs, ws, Ds, Ks, ls) {
         if (!this.headerReadable()) return;
-        const LC = this.headerView(),
-          vC = LC[lC],
-          bC = LC[aC];
-        if (0 === bC) return;
-        const cC = this.memory().buffer;
-        if (vC % 4 !== 0 || vC + bC > cC.byteLength) return void this.crash(CC, `${DC} of ${bC} bytes at ${vC} outside ${cC.byteLength} bytes of memory`);
-        const hC = new DataView(cC, vC, bC);
-        let kC = 0;
-        for (; kC < bC;) {
-          const lC = kC + PC,
-            aC = lC <= bC ? hC.getUint32(kC + AC, !0) : -1;
-          if (aC < 0 || aC > bC - lC) return void this.crash(CC, `${DC} record at ${kC} overruns its ${bC} bytes`);
-          if (KC(hC.getUint32(kC, !0), hC.getUint32(kC + 4, !0), new Uint8Array(cC, vC + lC, aC), kC), this.stopped) return;
-          kC = lC + (0, oC.pe)(aC)
+        const Fs = this.headerView(),
+          vs = Fs[fs],
+          Us = Fs[ws];
+        if (0 === Us) return;
+        const Hs = this.memory().buffer;
+        if (vs % 4 !== 0 || vs + Us > Hs.byteLength) return void this.crash(ss, `${Qs} of ${Us} bytes at ${vs} outside ${Hs.byteLength} bytes of memory`);
+        const as = new DataView(Hs, vs, Us);
+        let Bs = 0;
+        for (; Bs < Us;) {
+          const fs = Bs + Ds,
+            ws = fs <= Us ? as.getUint32(Bs + Ks, !0) : -1;
+          if (ws < 0 || ws > Us - fs) return void this.crash(ss, `${Qs} record at ${Bs} overruns its ${Us} bytes`);
+          if (ls(as.getUint32(Bs, !0), as.getUint32(Bs + 4, !0), new Uint8Array(Hs, vs + fs, ws), Bs), this.stopped) return;
+          Bs = fs + (0, Ts.Ne)(ws)
         }
       }
-      forEachEvent(CC) {
+      forEachEvent(ss) {
         if (this.stopped || null === this.lastHeader) return;
-        const DC = this.headerView(),
-          lC = DC[oC.gb.EventsPtr],
-          aC = DC[oC.gb.EventsLen];
-        if (0 === aC) return;
-        const PC = this.memory().buffer;
-        if (lC % 4 !== 0 || lC + aC > PC.byteLength) return void this.crash(JC, `events of ${aC} bytes at ${lC} outside ${PC.byteLength} bytes of memory`);
-        const AC = new DataView(PC, lC, aC);
-        let KC = 0;
-        for (; KC < aC;) {
-          const DC = KC + oC.T,
-            lC = DC <= aC ? AC.getUint32(KC, !0) : -1,
-            PC = lC >>> 16;
-          if (lC < 0 || PC > aC - DC) return void this.crash(JC, `event record at ${KC} overruns its ${aC} bytes`);
-          CC(65535 & lC, AC, DC, PC), KC = DC + (0, oC.pe)(PC)
+        const Qs = this.headerView(),
+          fs = Qs[Ts.eb.EventsPtr],
+          ws = Qs[Ts.eb.EventsLen];
+        if (0 === ws) return;
+        const Ds = this.memory().buffer;
+        if (fs % 4 !== 0 || fs + ws > Ds.byteLength) return void this.crash(Es, `events of ${ws} bytes at ${fs} outside ${Ds.byteLength} bytes of memory`);
+        const Ks = new DataView(Ds, fs, ws);
+        let ls = 0;
+        for (; ls < ws;) {
+          const Qs = ls + Ts.O,
+            fs = Qs <= ws ? Ks.getUint32(ls, !0) : -1,
+            Ds = fs >>> 16;
+          if (fs < 0 || Ds > ws - Qs) return void this.crash(Es, `event record at ${ls} overruns its ${ws} bytes`);
+          ss(65535 & fs, Ks, Qs, Ds), ls = Qs + (0, Ts.Ne)(Ds)
         }
       }
-      crashOn(CC, DC) {
-        DC instanceof aC.d ? this.crash(JC, DC.message) : this.crash(CC, DC)
+      crashOn(ss, Qs) {
+        Qs instanceof ws.d ? this.crash(Es, Qs.message) : this.crash(ss, Qs)
       }
-      crash(CC, DC) {
+      crash(ss, Qs) {
         this.stopped || (this.stopped = !0, this.handlers.onCrash({
-          site: CC,
-          error: DC,
+          site: ss,
+          error: Qs,
           header: this.lastHeader
         }))
       }
-      headerWord(CC) {
-        return this.headerReadable() ? this.headerView()[CC] : 0
+      headerWord(ss) {
+        return this.headerReadable() ? this.headerView()[ss] : 0
       }
       headerReadable() {
         return !this.stopped && (null !== this.lastHeader || this.atSendsStop)
       }
-      readLoadCounts(CC) {
-        const DC = this.loadCountWords();
-        return null !== DC && (CC.chunksReceived = DC[oC.Jb.ChunksReceived], CC.chunksCancelled = this.headerView()[oC.gb.ChunksCancelled], CC.chunksStored = DC[oC.Jb.ChunksStored], CC.jobsSent = DC[oC.Jb.JobsSent], CC.jobsDone = DC[oC.Jb.JobsDone], CC.jobsInFlight = DC[oC.Jb.JobsInFlight], CC.workersLive = DC[oC.Jb.WorkersLive], CC.workersRetired = DC[oC.Jb.WorkersRetired], !0)
+      readLoadCounts(ss) {
+        const Qs = this.loadCountWords();
+        return null !== Qs && (ss.chunksReceived = Qs[Ts.Lb.ChunksReceived], ss.chunksCancelled = this.headerView()[Ts.eb.ChunksCancelled], ss.chunksStored = Qs[Ts.Lb.ChunksStored], ss.jobsSent = Qs[Ts.Lb.JobsSent], ss.jobsDone = Qs[Ts.Lb.JobsDone], ss.jobsInFlight = Qs[Ts.Lb.JobsInFlight], ss.workersLive = Qs[Ts.Lb.WorkersLive], ss.workersRetired = Qs[Ts.Lb.WorkersRetired], !0)
       }
       readViewQueuedPrograms() {
-        var CC, DC;
-        const lC = null !== (CC = null === (DC = this.loadCountWords()) || void 0 === DC ? void 0 : DC[oC.Jb.ViewQueuedPrograms]) && void 0 !== CC ? CC : 0;
-        return 0 === lC ? null : lC - 1
+        var ss, Qs;
+        const fs = null !== (ss = null === (Qs = this.loadCountWords()) || void 0 === Qs ? void 0 : Qs[Ts.Lb.ViewQueuedPrograms]) && void 0 !== ss ? ss : 0;
+        return 0 === fs ? null : fs - 1
       }
-      readFirstViewWait(CC, DC) {
-        const lC = this.loadCountWords();
-        return null === lC ? null : [lC[oC.Jb.FirstViewLinkMs], lC[oC.Jb.FirstViewTerrainMs], lC[oC.Jb.FirstViewHeldMs], lC[oC.Jb.FirstViewOtherMs], lC[oC.Jb.FirstViewGaps], lC[oC.Jb.FirstViewGapMs], CC, DC]
+      readFirstViewWait(ss, Qs) {
+        const fs = this.loadCountWords();
+        return null === fs ? null : [fs[Ts.Lb.FirstViewLinkMs], fs[Ts.Lb.FirstViewTerrainMs], fs[Ts.Lb.FirstViewHeldMs], fs[Ts.Lb.FirstViewOtherMs], fs[Ts.Lb.FirstViewGaps], fs[Ts.Lb.FirstViewGapMs], ss, Qs]
       }
       loadCountWords() {
         if (this.stopped || null === this.lastHeader) return null;
-        const CC = this.core.Ai();
-        if (0 === CC) return null;
-        const DC = this.memory().buffer;
-        return DC !== this.loadCountsBuffer && (this.loadCountsBuffer = DC, this.loadCounts = new Uint32Array(DC, CC, oC.Eb)), this.loadCounts
+        const ss = this.core.WM();
+        if (0 === ss) return null;
+        const Qs = this.memory().buffer;
+        return Qs !== this.loadCountsBuffer && (this.loadCountsBuffer = Qs, this.loadCounts = new Uint32Array(Qs, ss, Ts.Db)), this.loadCounts
       }
       headerView() {
-        const CC = this.memory().buffer;
-        return CC !== this.headerBuffer && (this.headerBuffer = CC, this.header = new Uint32Array(CC, this.core.qk(), oC.cb)), this.header
+        const ss = this.memory().buffer;
+        return ss !== this.headerBuffer && (this.headerBuffer = ss, this.header = new Uint32Array(ss, this.core.JB(), Ts.bb)), this.header
       }
     }
   },
-  38297: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC,
-      g: () => PC
+  38251: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ks,
+      f: () => Ds
     });
-    var oC = lC(5801);
-    let aC = null;
+    var Ts = fs(5802);
+    let ws = null;
 
-    function PC(CC) {
-      aC = {
+    function Ds(ss) {
+      ws = {
         scanned: !1
       };
       try {
-        return CC()
+        return ss()
       } finally {
-        aC = null
+        ws = null
       }
     }
 
-    function AC() {
-      const CC = aC;
-      if (null === CC) return (0, oC.e)();
-      const DC = (0, oC.e)(!CC.scanned);
-      return CC.scanned = !0, DC
+    function Ks() {
+      const ss = ws;
+      if (null === ss) return (0, Ts.g)();
+      const Qs = (0, Ts.g)(!ss.scanned);
+      return ss.scanned = !0, Qs
     }
   },
-  38373: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => oC
+  38334: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ts
     });
-    const oC = {
+    const Ts = {
       webgpu: "rust_webgpu",
       webgl: "rust_webgl2",
       webgl1: "rust_webgl1"
     }
   },
-  38156: (CC, DC, lC) => {
-    function oC() {
-      return lC(38164)
+  38112: (ss, Qs, fs) => {
+    function Ts() {
+      return fs(38114)
     }
 
-    function aC() {
-      return lC(38168)
+    function ws() {
+      return fs(38123)
     }
 
-    function PC(CC) {
-      return ["pl", "ru", "tr", "uk", "vi"].includes(CC)
+    function Ds(ss) {
+      return ["pl", "ru", "tr", "uk", "vi"].includes(ss)
     }
-    lC.d(DC, {
-      d: () => PC,
-      h: () => oC,
-      k: () => aC
+    fs.d(Qs, {
+      c: () => Ds,
+      f: () => Ts,
+      i: () => ws
     })
   },
-  37988: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => KC,
-      f: () => vC,
-      j: () => AC,
-      l: () => cC
+  37912: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => ls,
+      d: () => vs,
+      h: () => Ks,
+      j: () => Hs
     });
-    var oC = lC(37977),
-      aC = lC(9);
-    const PC = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+    var Ts = fs(37898),
+      ws = fs(8);
+    const Ds = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
 
-    function AC(CC) {
-      if (CC instanceof WebAssembly.RuntimeError) return !0;
-      const DC = CC instanceof Error ? CC.stack : void 0;
-      return "string" === typeof DC && PC.test(DC)
+    function Ks(ss) {
+      if (ss instanceof WebAssembly.RuntimeError) return !0;
+      const Qs = ss instanceof Error ? ss.stack : void 0;
+      return "string" === typeof Qs && Ds.test(Qs)
     }
 
-    function KC(CC, DC, lC) {
-      var aC;
-      const AC = CC instanceof Error ? CC.name : "thrown",
-        KC = (CC instanceof Error && null !== (aC = CC.stack) && void 0 !== aC ? aC : "").split("\n").filter((CC => PC.test(CC))).slice(0, 8).map((CC => CC.trim())),
-        LC = null === DC ? "wasm memory unknown" : `wasm memory ${Math.round(DC/2**20)} MB`,
-        vC = null === lC.panic ? "" : `, panic: ${(0,oC.h)(lC.panic)}`,
-        bC = `${AC}: ${CC instanceof Error?CC.message:String(CC)}`;
-      return `${(0,oC.l)(lC.kind,lC.refusedBytes)} ${bC} (${LC})${vC}${KC.length>0?` | ${KC.join(" < ")}`:""}`
+    function ls(ss, Qs, fs) {
+      var ws;
+      const Ks = ss instanceof Error ? ss.name : "thrown",
+        ls = (ss instanceof Error && null !== (ws = ss.stack) && void 0 !== ws ? ws : "").split("\n").filter((ss => Ds.test(ss))).slice(0, 8).map((ss => ss.trim())),
+        Fs = null === Qs ? "wasm memory unknown" : `wasm memory ${Math.round(Qs/2**20)} MB`,
+        vs = null === fs.panic ? "" : `, panic: ${(0,Ts.g)(fs.panic)}`,
+        Us = `${Ks}: ${ss instanceof Error?ss.message:String(ss)}`;
+      return `${(0,Ts.n)(fs.kind,fs.refusedBytes)} ${Us} (${Fs})${vs}${ls.length>0?` | ${ls.join(" < ")}`:""}`
     }
-    const LC = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
+    const Fs = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function vC(CC) {
-      var DC;
-      let lC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
-      if (!(CC instanceof Error) || !LC.test(CC.message)) return {};
-      if (!("detached" in lC)) return {
+    function vs(ss) {
+      var Qs;
+      let fs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(ss instanceof Error) || !Fs.test(ss.message)) return {};
+      if (!("detached" in fs)) return {
         arrayBufferDetached: "absent"
       };
       return {
-        arrayBufferDetached: (0, aC.U)(null === (DC = (0, aC.O)(lC, "detached")) || void 0 === DC ? void 0 : DC.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+        arrayBufferDetached: (0, ws.O)(null === (Qs = (0, ws.H)(fs, "detached")) || void 0 === Qs ? void 0 : Qs.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
       }
     }
-    const bC = 500;
+    const Us = 500;
 
-    function cC(CC) {
-      let DC = "[object Object]";
+    function Hs(ss) {
+      let Qs = "[object Object]";
       try {
-        DC = String(CC)
+        Qs = String(ss)
       } catch {}
-      if ("[object Object]" !== DC) return DC;
+      if ("[object Object]" !== Qs) return Qs;
       try {
-        var lC, oC;
-        return null !== (lC = null === (oC = JSON.stringify(CC)) || void 0 === oC ? void 0 : oC.slice(0, bC)) && void 0 !== lC ? lC : DC
+        var fs, Ts;
+        return null !== (fs = null === (Ts = JSON.stringify(ss)) || void 0 === Ts ? void 0 : Ts.slice(0, Us)) && void 0 !== fs ? fs : Qs
       } catch {
-        return DC
+        return Qs
       }
     }
   },
-  38164: (CC, DC, lC) => {
-    CC.exports = lC.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
+  38114: (ss, Qs, fs) => {
+    ss.exports = fs.p + "static/media/JetBrainsMonoNL-ExtraBold-latin.68689f5c710b4650e4b8.woff2"
   },
-  38168: (CC, DC, lC) => {
-    CC.exports = lC.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
+  38123: (ss, Qs, fs) => {
+    ss.exports = fs.p + "static/media/JetBrainsMonoNL-ExtraBold-rest.d152b95e9e75f7dca56d.woff2"
   },
-  37977: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => oC,
-      e: () => PC,
-      h: () => LC,
-      k: () => AC,
-      l: () => aC
+  37898: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ts,
+      f: () => Ds,
+      g: () => Fs,
+      k: () => Ks,
+      n: () => ws
     });
-    const oC = /^alloc_failed (\d+) bytes$/;
+    const Ts = /^alloc_failed (\d+) bytes$/;
 
-    function aC(CC, DC) {
-      return PC(CC, DC) ? `trap=alloc_failed ${DC} bytes` : `trap=${CC}`
+    function ws(ss, Qs) {
+      return Ds(ss, Qs) ? `trap=alloc_failed ${Qs} bytes` : `trap=${ss}`
     }
 
-    function PC(CC, DC) {
-      return "unreachable" === CC && DC > 0
+    function Ds(ss, Qs) {
+      return "unreachable" === ss && Qs > 0
     }
 
-    function AC(CC, DC, lC) {
-      const oC = function(CC) {
-        return CC instanceof WebAssembly.RuntimeError ? /unreachable/i.test(CC.message) ? "unreachable" : /out of bounds/i.test(CC.message) ? "out_of_bounds" : "runtime_error" : (CC instanceof RangeError || CC instanceof Error && "InternalError" === CC.name) && /call stack|recursion/i.test(CC.message) ? "stack_overflow" : "js_error"
-      }(CC);
-      if ("unreachable" !== oC) return {
-        kind: oC,
+    function Ks(ss, Qs, fs) {
+      const Ts = function(ss) {
+        return ss instanceof WebAssembly.RuntimeError ? /unreachable/i.test(ss.message) ? "unreachable" : /out of bounds/i.test(ss.message) ? "out_of_bounds" : "runtime_error" : (ss instanceof RangeError || ss instanceof Error && "InternalError" === ss.name) && /call stack|recursion/i.test(ss.message) ? "stack_overflow" : "js_error"
+      }(ss);
+      if ("unreachable" !== Ts) return {
+        kind: Ts,
         panic: null,
         refusedBytes: 0
       };
-      const aC = DC(),
-        PC = lC();
+      const ws = Qs(),
+        Ds = fs();
       return {
-        kind: oC,
-        panic: PC > 0 ? null : aC,
-        refusedBytes: PC
+        kind: Ts,
+        panic: Ds > 0 ? null : ws,
+        refusedBytes: Ds
       }
     }
-    const KC = 300;
+    const ls = 300;
 
-    function LC(CC) {
-      return CC.replace(/\s*\n\s*/g, " / ").slice(0, KC)
+    function Fs(ss) {
+      return ss.replace(/\s*\n\s*/g, " / ").slice(0, ls)
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

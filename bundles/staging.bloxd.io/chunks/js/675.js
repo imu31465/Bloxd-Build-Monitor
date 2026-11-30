@@ -1,68 +1,68 @@
 export const id = 675;
 export const ids = [675];
 export const modules = {
-  55399: (CC, DC, lC) => {
-    function oC(CC) {
-      return Math.floor(CC / 8)
+  55383: (ss, Qs, fs) => {
+    function Ts(ss) {
+      return Math.floor(ss / 8)
     }
 
-    function aC(CC) {
-      return 1 << CC % 8
+    function ws(ss) {
+      return 1 << ss % 8
     }
-    lC.d(DC, {
-      OptimizeIndices: () => AC
+    fs.d(Qs, {
+      OptimizeIndices: () => Ks
     });
-    class PC {
-      constructor(CC) {
-        this.size = CC, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class Ds {
+      constructor(ss) {
+        this.size = ss, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(CC) {
-        if (CC >= this.size) throw new RangeError("Bit index out of range");
-        const DC = oC(CC),
-          lC = aC(CC);
-        return 0 !== (this._byteArray[DC] & lC)
+      get(ss) {
+        if (ss >= this.size) throw new RangeError("Bit index out of range");
+        const Qs = Ts(ss),
+          fs = ws(ss);
+        return 0 !== (this._byteArray[Qs] & fs)
       }
-      set(CC, DC) {
-        if (CC >= this.size) throw new RangeError("Bit index out of range");
-        const lC = oC(CC),
-          PC = aC(CC);
-        DC ? this._byteArray[lC] |= PC : this._byteArray[lC] &= ~PC
+      set(ss, Qs) {
+        if (ss >= this.size) throw new RangeError("Bit index out of range");
+        const fs = Ts(ss),
+          Ds = ws(ss);
+        Qs ? this._byteArray[fs] |= Ds : this._byteArray[fs] &= ~Ds
       }
     }
 
-    function AC(CC) {
-      const DC = [],
-        lC = CC.length / 3;
-      for (let PC = 0; PC < lC; PC++) DC.push([CC[3 * PC], CC[3 * PC + 1], CC[3 * PC + 2]]);
-      const oC = new Map;
-      for (let PC = 0; PC < DC.length; PC++) {
-        const CC = DC[PC];
-        for (const DC of CC) {
-          let CC = oC.get(DC);
-          CC || oC.set(DC, CC = []), CC.push(PC)
+    function Ks(ss) {
+      const Qs = [],
+        fs = ss.length / 3;
+      for (let Ds = 0; Ds < fs; Ds++) Qs.push([ss[3 * Ds], ss[3 * Ds + 1], ss[3 * Ds + 2]]);
+      const Ts = new Map;
+      for (let Ds = 0; Ds < Qs.length; Ds++) {
+        const ss = Qs[Ds];
+        for (const Qs of ss) {
+          let ss = Ts.get(Qs);
+          ss || Ts.set(Qs, ss = []), ss.push(Ds)
         }
       }
-      const aC = new PC(lC),
-        AC = [],
-        KC = CC => {
-          const lC = [CC];
-          for (; lC.length > 0;) {
-            const CC = lC.pop();
-            if (!aC.get(CC)) {
-              aC.set(CC, !0), AC.push(DC[CC]);
-              for (const PC of DC[CC]) {
-                const CC = oC.get(PC);
-                if (!CC) return;
-                for (const DC of CC) aC.get(DC) || lC.push(DC)
+      const ws = new Ds(fs),
+        Ks = [],
+        ls = ss => {
+          const fs = [ss];
+          for (; fs.length > 0;) {
+            const ss = fs.pop();
+            if (!ws.get(ss)) {
+              ws.set(ss, !0), Ks.push(Qs[ss]);
+              for (const Ds of Qs[ss]) {
+                const ss = Ts.get(Ds);
+                if (!ss) return;
+                for (const Qs of ss) ws.get(Qs) || fs.push(Qs)
               }
             }
           }
         };
-      for (let PC = 0; PC < lC; PC++) aC.get(PC) || KC(PC);
-      let LC = 0;
-      for (const PC of AC) CC[LC++] = PC[0], CC[LC++] = PC[1], CC[LC++] = PC[2]
+      for (let Ds = 0; Ds < fs; Ds++) ws.get(Ds) || ls(Ds);
+      let Fs = 0;
+      for (const Ds of Ks) ss[Fs++] = Ds[0], ss[Fs++] = Ds[1], ss[Fs++] = Ds[2]
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

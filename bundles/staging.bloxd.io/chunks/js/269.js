@@ -1,127 +1,127 @@
 export const id = 269;
 export const ids = [269, 275, 279];
 export const modules = {
-  42781: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC,
-      d: () => KC
+  42624: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ks,
+      f: () => ls
     });
-    var oC = lC(40814),
-      aC = lC(42557),
-      PC = lC(42756),
-      AC = {};
-    class KC {
-      constructor(CC) {
-        this.attachedToElement = !1, this.attached = {}, this.camera = CC, this.checkInputs = () => {}
+    var Ts = fs(40759),
+      ws = fs(42422),
+      Ds = fs(42593),
+      Ks = {};
+    class ls {
+      constructor(ss) {
+        this.attachedToElement = !1, this.attached = {}, this.camera = ss, this.checkInputs = () => {}
       }
-      add(CC) {
-        const DC = CC.getSimpleName();
-        this.attached[DC] ? oC.c.Warn("camera input of type " + DC + " already exists on camera") : (this.attached[DC] = CC, CC.camera = this.camera, CC.checkInputs && (this.checkInputs = this._addCheckInputs(CC.checkInputs.bind(CC))), this.attachedToElement && CC.attachControl(this.noPreventDefault))
+      add(ss) {
+        const Qs = ss.getSimpleName();
+        this.attached[Qs] ? Ts.e.Warn("camera input of type " + Qs + " already exists on camera") : (this.attached[Qs] = ss, ss.camera = this.camera, ss.checkInputs && (this.checkInputs = this._addCheckInputs(ss.checkInputs.bind(ss))), this.attachedToElement && ss.attachControl(this.noPreventDefault))
       }
-      remove(CC) {
-        for (const DC in this.attached) {
-          const lC = this.attached[DC];
-          if (lC === CC) return lC.detachControl(), lC.camera = null, delete this.attached[DC], void this.rebuildInputCheck()
+      remove(ss) {
+        for (const Qs in this.attached) {
+          const fs = this.attached[Qs];
+          if (fs === ss) return fs.detachControl(), fs.camera = null, delete this.attached[Qs], void this.rebuildInputCheck()
         }
       }
-      removeByType(CC) {
-        for (const DC in this.attached) {
-          const lC = this.attached[DC];
-          lC.getClassName() === CC && (lC.detachControl(), lC.camera = null, delete this.attached[DC], this.rebuildInputCheck())
+      removeByType(ss) {
+        for (const Qs in this.attached) {
+          const fs = this.attached[Qs];
+          fs.getClassName() === ss && (fs.detachControl(), fs.camera = null, delete this.attached[Qs], this.rebuildInputCheck())
         }
       }
-      _addCheckInputs(CC) {
-        const DC = this.checkInputs;
+      _addCheckInputs(ss) {
+        const Qs = this.checkInputs;
         return () => {
-          DC(), CC()
+          Qs(), ss()
         }
       }
-      attachInput(CC) {
-        this.attachedToElement && CC.attachControl(this.noPreventDefault)
+      attachInput(ss) {
+        this.attachedToElement && ss.attachControl(this.noPreventDefault)
       }
       attachElement() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
         if (!this.attachedToElement) {
-          CC = !PC.d.ForceAttachControlToAlwaysPreventDefault && CC, this.attachedToElement = !0, this.noPreventDefault = CC;
-          for (const DC in this.attached) this.attached[DC].attachControl(CC)
+          ss = !Ds.b.ForceAttachControlToAlwaysPreventDefault && ss, this.attachedToElement = !0, this.noPreventDefault = ss;
+          for (const Qs in this.attached) this.attached[Qs].attachControl(ss)
         }
       }
       detachElement() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        for (const DC in this.attached) this.attached[DC].detachControl(), CC && (this.attached[DC].camera = null);
+        let ss = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const Qs in this.attached) this.attached[Qs].detachControl(), ss && (this.attached[Qs].camera = null);
         this.attachedToElement = !1
       }
       rebuildInputCheck() {
         this.checkInputs = () => {};
-        for (const CC in this.attached) {
-          const DC = this.attached[CC];
-          DC.checkInputs && (this.checkInputs = this._addCheckInputs(DC.checkInputs.bind(DC)))
+        for (const ss in this.attached) {
+          const Qs = this.attached[ss];
+          Qs.checkInputs && (this.checkInputs = this._addCheckInputs(Qs.checkInputs.bind(Qs)))
         }
       }
       clear() {
         this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
       }
-      serialize(CC) {
-        const DC = {};
-        for (const lC in this.attached) {
-          const CC = this.attached[lC],
-            oC = aC.e.Serialize(CC);
-          DC[CC.getClassName()] = oC
+      serialize(ss) {
+        const Qs = {};
+        for (const fs in this.attached) {
+          const ss = this.attached[fs],
+            Ts = ws.e.Serialize(ss);
+          Qs[ss.getClassName()] = Ts
         }
-        CC.inputsmgr = DC
+        ss.inputsmgr = Qs
       }
-      parse(CC) {
-        const DC = CC.inputsmgr;
-        if (DC) {
+      parse(ss) {
+        const Qs = ss.inputsmgr;
+        if (Qs) {
           this.clear();
-          for (const CC in DC) {
-            const lC = AC[CC];
-            if (lC) {
-              const oC = DC[CC],
-                PC = aC.e.Parse((() => new lC), oC, null);
-              this.add(PC)
+          for (const ss in Qs) {
+            const fs = Ks[ss];
+            if (fs) {
+              const Ts = Qs[ss],
+                Ds = ws.e.Parse((() => new fs), Ts, null);
+              this.add(Ds)
             }
           }
         } else
-          for (const lC in this.attached) {
-            const DC = AC[this.attached[lC].getClassName()];
-            if (DC) {
-              const oC = aC.e.Parse((() => new DC), CC, null);
-              this.remove(this.attached[lC]), this.add(oC)
+          for (const fs in this.attached) {
+            const Qs = Ks[this.attached[fs].getClassName()];
+            if (Qs) {
+              const Ts = ws.e.Parse((() => new Qs), ss, null);
+              this.remove(this.attached[fs]), this.add(Ts)
             }
           }
       }
     }
   },
-  42788: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => oC.d
+  42632: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Ts.c
     });
-    var oC = lC(42796);
-    (0, oC.h)()
+    var Ts = fs(42641);
+    (0, Ts.e)()
   },
-  42796: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => bC,
-      h: () => hC
+  42641: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Us,
+      e: () => as
     });
-    var oC = lC(42530),
-      aC = lC(42534),
-      PC = lC(39144),
-      AC = lC(39268),
-      KC = lC(42801),
-      LC = lC(42763),
-      vC = lC(39182);
-    let bC = (() => {
-        var CC;
-        let DC, lC, LC = KC.e,
-          vC = [],
-          bC = [],
-          cC = [],
-          hC = [];
-        return CC = class extends LC {
-          constructor(CC, DC, lC, aC) {
-            super(CC, lC, aC), this.groundColor = (0, oC.k)(this, vC, new AC.e(0, 0, 0)), this.direction = ((0, oC.k)(this, bC), (0, oC.k)(this, cC, void 0)), (0, oC.k)(this, hC), this.direction = DC || PC.k.Up()
+    var Ts = fs(42400),
+      ws = fs(42406),
+      Ds = fs(39049),
+      Ks = fs(39168),
+      ls = fs(42644),
+      Fs = fs(42601),
+      vs = fs(39095);
+    let Us = (() => {
+        var ss;
+        let Qs, fs, Fs = ls.c,
+          vs = [],
+          Us = [],
+          Hs = [],
+          as = [];
+        return ss = class extends Fs {
+          constructor(ss, Qs, fs, ws) {
+            super(ss, fs, ws), this.groundColor = (0, Ts.l)(this, vs, new Ks.d(0, 0, 0)), this.direction = ((0, Ts.l)(this, Us), (0, Ts.l)(this, Hs, void 0)), (0, Ts.l)(this, as), this.direction = Qs || Ds.m.Up()
           }
           _buildUniformLayout() {
             this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
@@ -129,499 +129,499 @@ export const modules = {
           getClassName() {
             return "HemisphericLight"
           }
-          setDirectionToTarget(CC) {
-            return this.direction = PC.k.Normalize(CC.subtract(PC.k.Zero())), this.direction
+          setDirectionToTarget(ss) {
+            return this.direction = Ds.m.Normalize(ss.subtract(Ds.m.Zero())), this.direction
           }
           getShadowGenerator() {
             return null
           }
-          transferToEffect(CC, DC) {
-            const lC = PC.k.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", lC.x, lC.y, lC.z, 0, DC), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), DC), this
+          transferToEffect(ss, Qs) {
+            const fs = Ds.m.Normalize(this.direction);
+            return this._uniformBuffer.updateFloat4("vLightData", fs.x, fs.y, fs.z, 0, Qs), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), Qs), this
           }
-          transferToNodeMaterialEffect(CC, DC) {
-            const lC = PC.k.Normalize(this.direction);
-            return CC.setFloat3(DC, lC.x, lC.y, lC.z), this
+          transferToNodeMaterialEffect(ss, Qs) {
+            const fs = Ds.m.Normalize(this.direction);
+            return ss.setFloat3(Qs, fs.x, fs.y, fs.z), this
           }
           computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = PC.d.Identity()), this._worldMatrix
+            return this._worldMatrix || (this._worldMatrix = Ds.c.Identity()), this._worldMatrix
           }
           getTypeID() {
-            return KC.e.LIGHTTYPEID_HEMISPHERICLIGHT
+            return ls.c.LIGHTTYPEID_HEMISPHERICLIGHT
           }
-          prepareLightSpecificDefines(CC, DC) {
-            CC["HEMILIGHT" + DC] = !0
+          prepareLightSpecificDefines(ss, Qs) {
+            ss["HEMILIGHT" + Qs] = !0
           }
         }, (() => {
-          const PC = "function" === typeof Symbol && Symbol.metadata ? Object.create(LC[Symbol.metadata] ?? null) : void 0;
-          DC = [(0, aC.l)()], lC = [(0, aC.F)()], (0, oC.g)(null, null, DC, {
+          const Ds = "function" === typeof Symbol && Symbol.metadata ? Object.create(Fs[Symbol.metadata] ?? null) : void 0;
+          Qs = [(0, ws.p)()], fs = [(0, ws.F)()], (0, Ts.i)(null, null, Qs, {
             kind: "field",
             name: "groundColor",
             static: !1,
             private: !1,
             access: {
-              has: CC => "groundColor" in CC,
-              get: CC => CC.groundColor,
-              set: (CC, DC) => {
-                CC.groundColor = DC
+              has: ss => "groundColor" in ss,
+              get: ss => ss.groundColor,
+              set: (ss, Qs) => {
+                ss.groundColor = Qs
               }
             },
-            metadata: PC
-          }, vC, bC), (0, oC.g)(null, null, lC, {
+            metadata: Ds
+          }, vs, Us), (0, Ts.i)(null, null, fs, {
             kind: "field",
             name: "direction",
             static: !1,
             private: !1,
             access: {
-              has: CC => "direction" in CC,
-              get: CC => CC.direction,
-              set: (CC, DC) => {
-                CC.direction = DC
+              has: ss => "direction" in ss,
+              get: ss => ss.direction,
+              set: (ss, Qs) => {
+                ss.direction = Qs
               }
             },
-            metadata: PC
-          }, cC, hC), PC && Object.defineProperty(CC, Symbol.metadata, {
+            metadata: Ds
+          }, Hs, as), Ds && Object.defineProperty(ss, Symbol.metadata, {
             enumerable: !0,
             configurable: !0,
             writable: !0,
-            value: PC
+            value: Ds
           })
-        })(), CC
+        })(), ss
       })(),
-      cC = !1;
+      Hs = !1;
 
-    function hC() {
-      cC || (cC = !0, LC.c.AddNodeConstructor("Light_Type_3", ((CC, DC) => () => new bC(CC, PC.k.Zero(), DC))), (0, vC.f)("BABYLON.HemisphericLight", bC))
+    function as() {
+      Hs || (Hs = !0, Fs.b.AddNodeConstructor("Light_Type_3", ((ss, Qs) => () => new Us(ss, Ds.m.Zero(), Qs))), (0, vs.h)("BABYLON.HemisphericLight", Us))
     }
   },
-  39266: (CC, DC, lC) => {
-    lC.d(DC, {
-      Color3: () => oC.e,
-      e: () => oC.f
+  39164: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      Color3: () => Ts.d,
+      e: () => Ts.e
     });
-    var oC = lC(39268);
-    (0, oC.g)()
+    var Ts = fs(39168);
+    (0, Ts.h)()
   },
-  39847: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => aC
+  39764: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => ws
     });
-    var oC = lC(39854);
-    class aC {
-      static GetPlanes(CC) {
-        const DC = [];
-        for (let lC = 0; lC < 6; lC++) DC.push(new oC.c(0, 0, 0, 0));
-        return aC.GetPlanesToRef(CC, DC), DC
+    var Ts = fs(39771);
+    class ws {
+      static GetPlanes(ss) {
+        const Qs = [];
+        for (let fs = 0; fs < 6; fs++) Qs.push(new Ts.c(0, 0, 0, 0));
+        return ws.GetPlanesToRef(ss, Qs), Qs
       }
-      static GetNearPlaneToRef(CC, DC) {
-        const lC = CC.m;
-        DC.normal.x = lC[3] + lC[2], DC.normal.y = lC[7] + lC[6], DC.normal.z = lC[11] + lC[10], DC.d = lC[15] + lC[14], DC.normalize()
+      static GetNearPlaneToRef(ss, Qs) {
+        const fs = ss.m;
+        Qs.normal.x = fs[3] + fs[2], Qs.normal.y = fs[7] + fs[6], Qs.normal.z = fs[11] + fs[10], Qs.d = fs[15] + fs[14], Qs.normalize()
       }
-      static GetFarPlaneToRef(CC, DC) {
-        const lC = CC.m;
-        DC.normal.x = lC[3] - lC[2], DC.normal.y = lC[7] - lC[6], DC.normal.z = lC[11] - lC[10], DC.d = lC[15] - lC[14], DC.normalize()
+      static GetFarPlaneToRef(ss, Qs) {
+        const fs = ss.m;
+        Qs.normal.x = fs[3] - fs[2], Qs.normal.y = fs[7] - fs[6], Qs.normal.z = fs[11] - fs[10], Qs.d = fs[15] - fs[14], Qs.normalize()
       }
-      static GetLeftPlaneToRef(CC, DC) {
-        const lC = CC.m;
-        DC.normal.x = lC[3] + lC[0], DC.normal.y = lC[7] + lC[4], DC.normal.z = lC[11] + lC[8], DC.d = lC[15] + lC[12], DC.normalize()
+      static GetLeftPlaneToRef(ss, Qs) {
+        const fs = ss.m;
+        Qs.normal.x = fs[3] + fs[0], Qs.normal.y = fs[7] + fs[4], Qs.normal.z = fs[11] + fs[8], Qs.d = fs[15] + fs[12], Qs.normalize()
       }
-      static GetRightPlaneToRef(CC, DC) {
-        const lC = CC.m;
-        DC.normal.x = lC[3] - lC[0], DC.normal.y = lC[7] - lC[4], DC.normal.z = lC[11] - lC[8], DC.d = lC[15] - lC[12], DC.normalize()
+      static GetRightPlaneToRef(ss, Qs) {
+        const fs = ss.m;
+        Qs.normal.x = fs[3] - fs[0], Qs.normal.y = fs[7] - fs[4], Qs.normal.z = fs[11] - fs[8], Qs.d = fs[15] - fs[12], Qs.normalize()
       }
-      static GetTopPlaneToRef(CC, DC) {
-        const lC = CC.m;
-        DC.normal.x = lC[3] - lC[1], DC.normal.y = lC[7] - lC[5], DC.normal.z = lC[11] - lC[9], DC.d = lC[15] - lC[13], DC.normalize()
+      static GetTopPlaneToRef(ss, Qs) {
+        const fs = ss.m;
+        Qs.normal.x = fs[3] - fs[1], Qs.normal.y = fs[7] - fs[5], Qs.normal.z = fs[11] - fs[9], Qs.d = fs[15] - fs[13], Qs.normalize()
       }
-      static GetBottomPlaneToRef(CC, DC) {
-        const lC = CC.m;
-        DC.normal.x = lC[3] + lC[1], DC.normal.y = lC[7] + lC[5], DC.normal.z = lC[11] + lC[9], DC.d = lC[15] + lC[13], DC.normalize()
+      static GetBottomPlaneToRef(ss, Qs) {
+        const fs = ss.m;
+        Qs.normal.x = fs[3] + fs[1], Qs.normal.y = fs[7] + fs[5], Qs.normal.z = fs[11] + fs[9], Qs.d = fs[15] + fs[13], Qs.normalize()
       }
-      static GetPlanesToRef(CC, DC) {
-        aC.GetNearPlaneToRef(CC, DC[0]), aC.GetFarPlaneToRef(CC, DC[1]), aC.GetLeftPlaneToRef(CC, DC[2]), aC.GetRightPlaneToRef(CC, DC[3]), aC.GetTopPlaneToRef(CC, DC[4]), aC.GetBottomPlaneToRef(CC, DC[5])
+      static GetPlanesToRef(ss, Qs) {
+        ws.GetNearPlaneToRef(ss, Qs[0]), ws.GetFarPlaneToRef(ss, Qs[1]), ws.GetLeftPlaneToRef(ss, Qs[2]), ws.GetRightPlaneToRef(ss, Qs[3]), ws.GetTopPlaneToRef(ss, Qs[4]), ws.GetBottomPlaneToRef(ss, Qs[5])
       }
-      static IsPointInFrustum(CC, DC) {
-        for (let lC = 0; lC < 6; lC++)
-          if (DC[lC].dotCoordinate(CC) < 0) return !1;
+      static IsPointInFrustum(ss, Qs) {
+        for (let fs = 0; fs < 6; fs++)
+          if (Qs[fs].dotCoordinate(ss) < 0) return !1;
         return !0
       }
     }
   },
-  39854: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => aC
+  39771: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => ws
     });
-    var oC = lC(39144);
-    class aC {
-      constructor(CC, DC, lC, aC) {
-        this.normal = new oC.k(CC, DC, lC), this.d = aC
+    var Ts = fs(39049);
+    class ws {
+      constructor(ss, Qs, fs, ws) {
+        this.normal = new Ts.m(ss, Qs, fs), this.d = ws
       }
-      OaC() {
+      aDs() {
         return [this.normal.x, this.normal.y, this.normal.z, this.d]
       }
       clone() {
-        return new aC(this.normal.x, this.normal.y, this.normal.z, this.d)
+        return new ws(this.normal.x, this.normal.y, this.normal.z, this.d)
       }
       getClassName() {
         return "Plane"
       }
       getHashCode() {
-        let CC = this.normal.getHashCode();
-        return CC = 397 * CC ^ this.d, CC
+        let ss = this.normal.getHashCode();
+        return ss = 397 * ss ^ this.d, ss
       }
       normalize() {
-        const CC = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
-        let DC = 0;
-        return 0 !== CC && (DC = 1 / CC), this.normal.x *= DC, this.normal.y *= DC, this.normal.z *= DC, this.d *= DC, this
+        const ss = Math.sqrt(this.normal.x * this.normal.x + this.normal.y * this.normal.y + this.normal.z * this.normal.z);
+        let Qs = 0;
+        return 0 !== ss && (Qs = 1 / ss), this.normal.x *= Qs, this.normal.y *= Qs, this.normal.z *= Qs, this.d *= Qs, this
       }
-      transform(CC) {
-        const DC = aC._TmpMatrix;
-        CC.invertToRef(DC);
-        const lC = DC.m,
-          oC = this.normal.x,
-          PC = this.normal.y,
-          AC = this.normal.z,
-          KC = this.d,
-          LC = oC * lC[0] + PC * lC[1] + AC * lC[2] + KC * lC[3],
-          vC = oC * lC[4] + PC * lC[5] + AC * lC[6] + KC * lC[7],
-          bC = oC * lC[8] + PC * lC[9] + AC * lC[10] + KC * lC[11],
-          cC = oC * lC[12] + PC * lC[13] + AC * lC[14] + KC * lC[15];
-        return new aC(LC, vC, bC, cC)
+      transform(ss) {
+        const Qs = ws._TmpMatrix;
+        ss.invertToRef(Qs);
+        const fs = Qs.m,
+          Ts = this.normal.x,
+          Ds = this.normal.y,
+          Ks = this.normal.z,
+          ls = this.d,
+          Fs = Ts * fs[0] + Ds * fs[1] + Ks * fs[2] + ls * fs[3],
+          vs = Ts * fs[4] + Ds * fs[5] + Ks * fs[6] + ls * fs[7],
+          Us = Ts * fs[8] + Ds * fs[9] + Ks * fs[10] + ls * fs[11],
+          Hs = Ts * fs[12] + Ds * fs[13] + Ks * fs[14] + ls * fs[15];
+        return new ws(Fs, vs, Us, Hs)
       }
-      dotCoordinate(CC) {
-        return this.normal.x * CC.x + this.normal.y * CC.y + this.normal.z * CC.z + this.d
+      dotCoordinate(ss) {
+        return this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z + this.d
       }
-      copyFromPoints(CC, DC, lC) {
-        const oC = DC.x - CC.x,
-          aC = DC.y - CC.y,
-          PC = DC.z - CC.z,
-          AC = lC.x - CC.x,
-          KC = lC.y - CC.y,
-          LC = lC.z - CC.z,
-          vC = aC * LC - PC * KC,
-          bC = PC * AC - oC * LC,
-          cC = oC * KC - aC * AC,
-          hC = Math.sqrt(vC * vC + bC * bC + cC * cC);
-        let kC;
-        return kC = 0 !== hC ? 1 / hC : 0, this.normal.x = vC * kC, this.normal.y = bC * kC, this.normal.z = cC * kC, this.d = -(this.normal.x * CC.x + this.normal.y * CC.y + this.normal.z * CC.z), this
+      copyFromPoints(ss, Qs, fs) {
+        const Ts = Qs.x - ss.x,
+          ws = Qs.y - ss.y,
+          Ds = Qs.z - ss.z,
+          Ks = fs.x - ss.x,
+          ls = fs.y - ss.y,
+          Fs = fs.z - ss.z,
+          vs = ws * Fs - Ds * ls,
+          Us = Ds * Ks - Ts * Fs,
+          Hs = Ts * ls - ws * Ks,
+          as = Math.sqrt(vs * vs + Us * Us + Hs * Hs);
+        let Bs;
+        return Bs = 0 !== as ? 1 / as : 0, this.normal.x = vs * Bs, this.normal.y = Us * Bs, this.normal.z = Hs * Bs, this.d = -(this.normal.x * ss.x + this.normal.y * ss.y + this.normal.z * ss.z), this
       }
-      isFrontFacingTo(CC, DC) {
-        return oC.k.Dot(this.normal, CC) <= DC
+      isFrontFacingTo(ss, Qs) {
+        return Ts.m.Dot(this.normal, ss) <= Qs
       }
-      signedDistanceTo(CC) {
-        return oC.k.Dot(CC, this.normal) + this.d
+      signedDistanceTo(ss) {
+        return Ts.m.Dot(ss, this.normal) + this.d
       }
-      static FromArray(CC) {
-        return new aC(CC[0], CC[1], CC[2], CC[3])
+      static FromArray(ss) {
+        return new ws(ss[0], ss[1], ss[2], ss[3])
       }
-      static FromPoints(CC, DC, lC) {
-        const oC = new aC(0, 0, 0, 0);
-        return oC.copyFromPoints(CC, DC, lC), oC
+      static FromPoints(ss, Qs, fs) {
+        const Ts = new ws(0, 0, 0, 0);
+        return Ts.copyFromPoints(ss, Qs, fs), Ts
       }
-      static FromPositionAndNormal(CC, DC) {
-        const lC = new aC(0, 0, 0, 0);
-        return this.FromPositionAndNormalToRef(CC, DC, lC)
+      static FromPositionAndNormal(ss, Qs) {
+        const fs = new ws(0, 0, 0, 0);
+        return this.FromPositionAndNormalToRef(ss, Qs, fs)
       }
-      static FromPositionAndNormalToRef(CC, DC, lC) {
-        return lC.normal.mF(DC), lC.normal.normalize(), lC.d = -CC.dot(lC.normal), lC
+      static FromPositionAndNormalToRef(ss, Qs, fs) {
+        return fs.normal.RJ(Qs), fs.normal.normalize(), fs.d = -ss.dot(fs.normal), fs
       }
-      static SignedDistanceToPlaneFromPositionAndNormal(CC, DC, lC) {
-        const aC = -(DC.x * CC.x + DC.y * CC.y + DC.z * CC.z);
-        return oC.k.Dot(lC, DC) + aC
+      static SignedDistanceToPlaneFromPositionAndNormal(ss, Qs, fs) {
+        const ws = -(Qs.x * ss.x + Qs.y * ss.y + Qs.z * ss.z);
+        return Ts.m.Dot(fs, Qs) + ws
       }
     }
-    aC._TmpMatrix = oC.d.Identity()
+    ws._TmpMatrix = Ts.c.Identity()
   },
-  39136: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      Matrix: () => oC.d,
-      Quaternion: () => oC.e,
-      RegisterMathVector: () => oC.f,
-      TmpVectors: () => oC.g,
-      Vector2: () => oC.i,
-      tQ: () => oC.k,
-      Vector4: () => oC.l
+  39044: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      Matrix: () => Ts.c,
+      Quaternion: () => Ts.d,
+      RegisterMathVector: () => Ts.g,
+      TmpVectors: () => Ts.i,
+      Vector2: () => Ts.k,
+      rO: () => Ts.m,
+      Vector4: () => Ts.n
     });
-    var oC = lC(39144);
-    (0, oC.f)()
+    var Ts = fs(39049);
+    (0, Ts.g)()
   },
-  40182: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => oC
+  40111: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ts
     });
-    class oC {
-      constructor(CC, DC, lC, oC) {
-        this.x = CC, this.y = DC, this.width = lC, this.height = oC
+    class Ts {
+      constructor(ss, Qs, fs, Ts) {
+        this.x = ss, this.y = Qs, this.width = fs, this.height = Ts
       }
-      toGlobal(CC, DC) {
-        return new oC(this.x * CC, this.y * DC, this.width * CC, this.height * DC)
+      toGlobal(ss, Qs) {
+        return new Ts(this.x * ss, this.y * Qs, this.width * ss, this.height * Qs)
       }
-      toGlobalToRef(CC, DC, lC) {
-        return lC.x = this.x * CC, lC.y = this.y * DC, lC.width = this.width * CC, lC.height = this.height * DC, this
+      toGlobalToRef(ss, Qs, fs) {
+        return fs.x = this.x * ss, fs.y = this.y * Qs, fs.width = this.width * ss, fs.height = this.height * Qs, this
       }
       clone() {
-        return new oC(this.x, this.y, this.width, this.height)
+        return new Ts(this.x, this.y, this.width, this.height)
       }
     }
   },
-  42937: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => vC
+  42783: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => vs
     });
-    var oC = lC(39144),
-      aC = lC(39268),
-      PC = lC(42942),
-      AC = lC(42951),
-      KC = lC(42964);
+    var Ts = fs(39049),
+      ws = fs(39168),
+      Ds = fs(42789),
+      Ks = fs(42802),
+      ls = fs(42819);
 
-    function LC(CC) {
-      let DC = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
-      const lC = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
-        PC = [],
-        LC = CC.width || CC.size || 1,
-        vC = CC.height || CC.size || 1,
-        bC = CC.depth || CC.size || 1,
-        cC = CC.wrap || !1;
-      let hC = void 0 === CC.topBaseAt ? 1 : CC.topBaseAt,
-        kC = void 0 === CC.bottomBaseAt ? 0 : CC.bottomBaseAt;
-      hC = (hC + 4) % 4, kC = (kC + 4) % 4;
-      let QC = [2, 0, 3, 1][hC],
-        rC = [2, 0, 1, 3][kC],
-        yC = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
-      if (cC) {
-        DC = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], yC = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
-        let CC = [
+    function Fs(ss) {
+      let Qs = [0, 1, 2, 0, 2, 3, 4, 5, 6, 4, 6, 7, 8, 9, 10, 8, 10, 11, 12, 13, 14, 12, 14, 15, 16, 17, 18, 16, 18, 19, 20, 21, 22, 20, 22, 23];
+      const fs = [0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0, 0, -1, 0],
+        Ds = [],
+        Fs = ss.width || ss.size || 1,
+        vs = ss.height || ss.size || 1,
+        Us = ss.depth || ss.size || 1,
+        Hs = ss.wrap || !1;
+      let as = void 0 === ss.topBaseAt ? 1 : ss.topBaseAt,
+        Bs = void 0 === ss.bottomBaseAt ? 0 : ss.bottomBaseAt;
+      as = (as + 4) % 4, Bs = (Bs + 4) % 4;
+      let Os = [2, 0, 3, 1][as],
+        As = [2, 0, 1, 3][Bs],
+        Ms = [1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, -1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, -1, 1, -1, 1, 1, -1, 1, 1, 1, 1, -1, 1, 1, -1, -1, -1, -1, -1, -1, -1, 1];
+      if (Hs) {
+        Qs = [2, 3, 0, 2, 0, 1, 4, 5, 6, 4, 6, 7, 9, 10, 11, 9, 11, 8, 12, 14, 15, 12, 13, 14], Ms = [-1, 1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, 1, 1, -1, -1, 1, -1, -1, -1, -1, 1, -1, -1, 1, 1, 1, 1, 1, -1, 1, -1, -1, 1, -1, 1, -1, 1, -1, -1, 1, 1, -1, -1, 1, -1, -1, -1];
+        let ss = [
             [1, 1, 1],
             [-1, 1, 1],
             [-1, 1, -1],
             [1, 1, -1]
           ],
-          lC = [
+          fs = [
             [-1, -1, 1],
             [1, -1, 1],
             [1, -1, -1],
             [-1, -1, -1]
           ];
-        const oC = [17, 18, 19, 16],
-          aC = [22, 23, 20, 21];
-        for (; QC > 0;) CC.unshift(CC.pop()), oC.unshift(oC.pop()), QC--;
-        for (; rC > 0;) lC.unshift(lC.pop()), aC.unshift(aC.pop()), rC--;
-        CC = CC.flat(), lC = lC.flat(), yC = yC.concat(CC).concat(lC), DC.push(oC[0], oC[2], oC[3], oC[0], oC[1], oC[2]), DC.push(aC[0], aC[2], aC[3], aC[0], aC[1], aC[2])
+        const Ts = [17, 18, 19, 16],
+          ws = [22, 23, 20, 21];
+        for (; Os > 0;) ss.unshift(ss.pop()), Ts.unshift(Ts.pop()), Os--;
+        for (; As > 0;) fs.unshift(fs.pop()), ws.unshift(ws.pop()), As--;
+        ss = ss.flat(), fs = fs.flat(), Ms = Ms.concat(ss).concat(fs), Qs.push(Ts[0], Ts[2], Ts[3], Ts[0], Ts[1], Ts[2]), Qs.push(ws[0], ws[2], ws[3], ws[0], ws[1], ws[2])
       }
-      const iC = [LC / 2, vC / 2, bC / 2],
-        XC = yC.reduce(((CC, DC, lC) => CC.concat(DC * iC[lC % 3])), []),
-        RC = 0 === CC.sideOrientation ? 0 : CC.sideOrientation || AC.e.DEFAULTSIDE,
-        EC = CC.faceUV || new Array(6),
-        xC = CC.faceColors,
-        nC = [];
-      for (let AC = 0; AC < 6; AC++) void 0 === EC[AC] && (EC[AC] = new oC.l(0, 0, 1, 1)), xC && void 0 === xC[AC] && (xC[AC] = new aC.f(1, 1, 1, 1));
-      for (let oC = 0; oC < 6; oC++)
-        if (PC.push(EC[oC].z, KC.d ? 1 - EC[oC].w : EC[oC].w), PC.push(EC[oC].x, KC.d ? 1 - EC[oC].w : EC[oC].w), PC.push(EC[oC].x, KC.d ? 1 - EC[oC].y : EC[oC].y), PC.push(EC[oC].z, KC.d ? 1 - EC[oC].y : EC[oC].y), xC)
-          for (let CC = 0; CC < 4; CC++) nC.push(xC[oC].r, xC[oC].g, xC[oC].b, xC[oC].a);
-      AC.e._ComputeSides(RC, XC, DC, lC, PC, CC.frontUVs, CC.backUVs);
-      const wC = new AC.e;
-      if (wC.indices = DC, wC.positions = XC, wC.normals = lC, wC.uvs = PC, xC) {
-        const CC = RC === AC.e.DOUBLESIDE ? nC.concat(nC) : nC;
-        wC.colors = CC
+      const ys = [Fs / 2, vs / 2, Us / 2],
+        es = Ms.reduce(((ss, Qs, fs) => ss.concat(Qs * ys[fs % 3])), []),
+        ns = 0 === ss.sideOrientation ? 0 : ss.sideOrientation || Ks.d.DEFAULTSIDE,
+        Ns = ss.faceUV || new Array(6),
+        cs = ss.faceColors,
+        Gs = [];
+      for (let Ks = 0; Ks < 6; Ks++) void 0 === Ns[Ks] && (Ns[Ks] = new Ts.n(0, 0, 1, 1)), cs && void 0 === cs[Ks] && (cs[Ks] = new ws.e(1, 1, 1, 1));
+      for (let Ts = 0; Ts < 6; Ts++)
+        if (Ds.push(Ns[Ts].z, ls.b ? 1 - Ns[Ts].w : Ns[Ts].w), Ds.push(Ns[Ts].x, ls.b ? 1 - Ns[Ts].w : Ns[Ts].w), Ds.push(Ns[Ts].x, ls.b ? 1 - Ns[Ts].y : Ns[Ts].y), Ds.push(Ns[Ts].z, ls.b ? 1 - Ns[Ts].y : Ns[Ts].y), cs)
+          for (let ss = 0; ss < 4; ss++) Gs.push(cs[Ts].r, cs[Ts].g, cs[Ts].b, cs[Ts].a);
+      Ks.d._ComputeSides(ns, es, Qs, fs, Ds, ss.frontUVs, ss.backUVs);
+      const Cs = new Ks.d;
+      if (Cs.indices = Qs, Cs.positions = es, Cs.normals = fs, Cs.uvs = Ds, cs) {
+        const ss = ns === Ks.d.DOUBLESIDE ? Gs.concat(Gs) : Gs;
+        Cs.colors = ss
       }
-      return wC
+      return Cs
     }
 
-    function vC(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const oC = new PC.b(CC, lC);
-      DC.sideOrientation = PC.b._GetDefaultSideOrientation(DC.sideOrientation), oC._originalBuilderSideOrientation = DC.sideOrientation;
-      return LC(DC).applyToMesh(oC, DC.updatable), oC
+    function vs(ss) {
+      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Ts = new Ds.d(ss, fs);
+      Qs.sideOrientation = Ds.d._GetDefaultSideOrientation(Qs.sideOrientation), Ts._originalBuilderSideOrientation = Qs.sideOrientation;
+      return Fs(Qs).applyToMesh(Ts, Qs.updatable), Ts
     }
-    let bC = !1;
-    bC || (bC = !0, AC.e.CreateBox = LC, PC.b.CreateBox = function(CC, DC) {
-      return vC(CC, {
-        size: DC,
+    let Us = !1;
+    Us || (Us = !0, Ks.d.CreateBox = Fs, Ds.d.CreateBox = function(ss, Qs) {
+      return vs(ss, {
+        size: Qs,
         sideOrientation: arguments.length > 4 ? arguments[4] : void 0,
         updatable: arguments.length > 3 ? arguments[3] : void 0
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     })
   },
-  42983: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => cC
+  42845: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Hs
     });
-    var oC = lC(39144),
-      aC = lC(42942),
-      PC = lC(42951),
-      AC = lC(42991),
-      KC = lC(42704),
-      LC = lC(40814);
+    var Ts = fs(39049),
+      ws = fs(42789),
+      Ds = fs(42802),
+      Ks = fs(42847),
+      ls = fs(42534),
+      Fs = fs(40759);
 
-    function vC(CC) {
-      const DC = [],
-        lC = [],
-        oC = CC.lines,
-        aC = CC.colors,
-        AC = [];
-      let KC = 0;
-      for (let PC = 0; PC < oC.length; PC++) {
-        const CC = oC[PC];
-        for (let oC = 0; oC < CC.length; oC++) {
+    function vs(ss) {
+      const Qs = [],
+        fs = [],
+        Ts = ss.lines,
+        ws = ss.colors,
+        Ks = [];
+      let ls = 0;
+      for (let Ds = 0; Ds < Ts.length; Ds++) {
+        const ss = Ts[Ds];
+        for (let Ts = 0; Ts < ss.length; Ts++) {
           const {
-            x: LC,
-            y: vC,
-            z: bC
-          } = CC[oC];
-          if (lC.push(LC, vC, bC), aC) {
-            const CC = aC[PC],
+            x: Fs,
+            y: vs,
+            z: Us
+          } = ss[Ts];
+          if (fs.push(Fs, vs, Us), ws) {
+            const ss = ws[Ds],
               {
-                r: DC,
-                g: lC,
-                b: KC,
-                a: LC
-              } = CC[oC];
-            AC.push(DC, lC, KC, LC)
+                r: Qs,
+                g: fs,
+                b: ls,
+                a: Fs
+              } = ss[Ts];
+            Ks.push(Qs, fs, ls, Fs)
           }
-          oC > 0 && (DC.push(KC - 1), DC.push(KC)), KC++
+          Ts > 0 && (Qs.push(ls - 1), Qs.push(ls)), ls++
         }
       }
-      const LC = new PC.e;
-      return LC.indices = DC, LC.positions = lC, aC && (LC.colors = AC), LC
+      const Fs = new Ds.d;
+      return Fs.indices = Qs, Fs.positions = fs, ws && (Fs.colors = Ks), Fs
     }
 
-    function bC(CC) {
-      const DC = CC.dashSize || 3,
-        lC = CC.gapSize || 1,
-        aC = CC.dashNb || 200,
-        AC = CC.points,
-        KC = [],
-        LC = [],
-        vC = oC.k.Zero();
-      let bC, cC, hC, kC = 0,
-        QC = 0;
-      for (hC = 0; hC < AC.length - 1; hC++) AC[hC + 1].subtractToRef(AC[hC], vC), kC += vC.length();
-      const rC = kC / aC,
-        yC = DC * rC / (DC + lC);
-      for (hC = 0; hC < AC.length - 1; hC++) {
-        AC[hC + 1].subtractToRef(AC[hC], vC), bC = Math.floor(vC.length() / rC), vC.normalize();
-        for (let CC = 0; CC < bC; CC++) cC = rC * CC, KC.push(AC[hC].x + cC * vC.x, AC[hC].y + cC * vC.y, AC[hC].z + cC * vC.z), KC.push(AC[hC].x + (cC + yC) * vC.x, AC[hC].y + (cC + yC) * vC.y, AC[hC].z + (cC + yC) * vC.z), LC.push(QC, QC + 1), QC += 2
+    function Us(ss) {
+      const Qs = ss.dashSize || 3,
+        fs = ss.gapSize || 1,
+        ws = ss.dashNb || 200,
+        Ks = ss.points,
+        ls = [],
+        Fs = [],
+        vs = Ts.m.Zero();
+      let Us, Hs, as, Bs = 0,
+        Os = 0;
+      for (as = 0; as < Ks.length - 1; as++) Ks[as + 1].subtractToRef(Ks[as], vs), Bs += vs.length();
+      const As = Bs / ws,
+        Ms = Qs * As / (Qs + fs);
+      for (as = 0; as < Ks.length - 1; as++) {
+        Ks[as + 1].subtractToRef(Ks[as], vs), Us = Math.floor(vs.length() / As), vs.normalize();
+        for (let ss = 0; ss < Us; ss++) Hs = As * ss, ls.push(Ks[as].x + Hs * vs.x, Ks[as].y + Hs * vs.y, Ks[as].z + Hs * vs.z), ls.push(Ks[as].x + (Hs + Ms) * vs.x, Ks[as].y + (Hs + Ms) * vs.y, Ks[as].z + (Hs + Ms) * vs.z), Fs.push(Os, Os + 1), Os += 2
       }
-      const iC = new PC.e;
-      return iC.positions = KC, iC.indices = LC, iC
+      const ys = new Ds.d;
+      return ys.positions = ls, ys.indices = Fs, ys
     }
 
-    function cC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const oC = DC.instance,
-        aC = DC.lines,
-        PC = DC.colors;
-      if (oC) {
-        const CC = oC.getVerticesData(KC.l.PositionKind);
-        let DC, lC;
-        PC && (DC = oC.getVerticesData(KC.l.ColorKind));
-        let AC = 0,
-          LC = 0;
-        for (let oC = 0; oC < aC.length; oC++) {
-          const KC = aC[oC];
-          for (let aC = 0; aC < KC.length; aC++) CC[AC] = KC[aC].x, CC[AC + 1] = KC[aC].y, CC[AC + 2] = KC[aC].z, PC && DC && (lC = PC[oC], DC[LC] = lC[aC].r, DC[LC + 1] = lC[aC].g, DC[LC + 2] = lC[aC].b, DC[LC + 3] = lC[aC].a, LC += 4), AC += 3
+    function Hs(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Ts = Qs.instance,
+        ws = Qs.lines,
+        Ds = Qs.colors;
+      if (Ts) {
+        const ss = Ts.getVerticesData(ls.n.PositionKind);
+        let Qs, fs;
+        Ds && (Qs = Ts.getVerticesData(ls.n.ColorKind));
+        let Ks = 0,
+          Fs = 0;
+        for (let Ts = 0; Ts < ws.length; Ts++) {
+          const ls = ws[Ts];
+          for (let ws = 0; ws < ls.length; ws++) ss[Ks] = ls[ws].x, ss[Ks + 1] = ls[ws].y, ss[Ks + 2] = ls[ws].z, Ds && Qs && (fs = Ds[Ts], Qs[Fs] = fs[ws].r, Qs[Fs + 1] = fs[ws].g, Qs[Fs + 2] = fs[ws].b, Qs[Fs + 3] = fs[ws].a, Fs += 4), Ks += 3
         }
-        return oC.updateVerticesData(KC.l.PositionKind, CC, !1, !1), PC && DC && oC.updateVerticesData(KC.l.ColorKind, DC, !1, !1), oC.refreshBoundingInfo(), oC
+        return Ts.updateVerticesData(ls.n.PositionKind, ss, !1, !1), Ds && Qs && Ts.updateVerticesData(ls.n.ColorKind, Qs, !1, !1), Ts.refreshBoundingInfo(), Ts
       }
-      const LC = !!PC,
-        bC = new AC.c(CC, lC, null, void 0, void 0, LC, DC.useVertexAlpha, DC.material);
-      return vC(DC).applyToMesh(bC, DC.updatable), bC
+      const Fs = !!Ds,
+        Us = new Ks.d(ss, fs, null, void 0, void 0, Fs, Qs.useVertexAlpha, Qs.material);
+      return vs(Qs).applyToMesh(Us, Qs.updatable), Us
     }
 
-    function hC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const oC = DC.colors ? [DC.colors] : null;
-      return cC(CC, {
-        lines: [DC.points],
-        updatable: DC.updatable,
-        instance: DC.instance,
-        colors: oC,
-        useVertexAlpha: DC.useVertexAlpha,
-        material: DC.material
-      }, lC)
+    function as(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Ts = Qs.colors ? [Qs.colors] : null;
+      return Hs(ss, {
+        lines: [Qs.points],
+        updatable: Qs.updatable,
+        instance: Qs.instance,
+        colors: Ts,
+        useVertexAlpha: Qs.useVertexAlpha,
+        material: Qs.material
+      }, fs)
     }
 
-    function kC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const PC = DC.points,
-        KC = DC.instance,
-        vC = DC.gapSize || 1,
-        cC = DC.dashSize || 3;
-      if (KC) {
-        const CC = CC => {
-          const DC = oC.k.Zero(),
-            lC = CC.length / 6;
-          let aC, AC, LC, vC, bC = 0,
-            cC = 0;
-          for (LC = 0; LC < PC.length - 1; LC++) PC[LC + 1].subtractToRef(PC[LC], DC), bC += DC.length();
-          const hC = bC / lC,
-            kC = KC._creationDataStorage.dashSize,
-            QC = kC * hC / (kC + KC._creationDataStorage.gapSize);
-          for (LC = 0; LC < PC.length - 1; LC++)
-            for (PC[LC + 1].subtractToRef(PC[LC], DC), aC = Math.floor(DC.length() / hC), DC.normalize(), vC = 0; vC < aC && cC < CC.length;) AC = hC * vC, CC[cC] = PC[LC].x + AC * DC.x, CC[cC + 1] = PC[LC].y + AC * DC.y, CC[cC + 2] = PC[LC].z + AC * DC.z, CC[cC + 3] = PC[LC].x + (AC + QC) * DC.x, CC[cC + 4] = PC[LC].y + (AC + QC) * DC.y, CC[cC + 5] = PC[LC].z + (AC + QC) * DC.z, cC += 6, vC++;
-          for (; cC < CC.length;) CC[cC] = PC[LC].x, CC[cC + 1] = PC[LC].y, CC[cC + 2] = PC[LC].z, cC += 3
+    function Bs(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const Ds = Qs.points,
+        ls = Qs.instance,
+        vs = Qs.gapSize || 1,
+        Hs = Qs.dashSize || 3;
+      if (ls) {
+        const ss = ss => {
+          const Qs = Ts.m.Zero(),
+            fs = ss.length / 6;
+          let ws, Ks, Fs, vs, Us = 0,
+            Hs = 0;
+          for (Fs = 0; Fs < Ds.length - 1; Fs++) Ds[Fs + 1].subtractToRef(Ds[Fs], Qs), Us += Qs.length();
+          const as = Us / fs,
+            Bs = ls._creationDataStorage.dashSize,
+            Os = Bs * as / (Bs + ls._creationDataStorage.gapSize);
+          for (Fs = 0; Fs < Ds.length - 1; Fs++)
+            for (Ds[Fs + 1].subtractToRef(Ds[Fs], Qs), ws = Math.floor(Qs.length() / as), Qs.normalize(), vs = 0; vs < ws && Hs < ss.length;) Ks = as * vs, ss[Hs] = Ds[Fs].x + Ks * Qs.x, ss[Hs + 1] = Ds[Fs].y + Ks * Qs.y, ss[Hs + 2] = Ds[Fs].z + Ks * Qs.z, ss[Hs + 3] = Ds[Fs].x + (Ks + Os) * Qs.x, ss[Hs + 4] = Ds[Fs].y + (Ks + Os) * Qs.y, ss[Hs + 5] = Ds[Fs].z + (Ks + Os) * Qs.z, Hs += 6, vs++;
+          for (; Hs < ss.length;) ss[Hs] = Ds[Fs].x, ss[Hs + 1] = Ds[Fs].y, ss[Hs + 2] = Ds[Fs].z, Hs += 3
         };
-        return (DC.dashNb || DC.dashSize || DC.gapSize || DC.useVertexAlpha || DC.material) && LC.c.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), KC.updateMeshPositions(CC, !1), KC
+        return (Qs.dashNb || Qs.dashSize || Qs.gapSize || Qs.useVertexAlpha || Qs.material) && Fs.e.Warn("You have used an option other than points with the instance option. Please be aware that these other options will be ignored."), ls.updateMeshPositions(ss, !1), ls
       }
-      const hC = new AC.c(CC, lC, null, void 0, void 0, void 0, DC.useVertexAlpha, DC.material);
-      return bC(DC).applyToMesh(hC, DC.updatable), hC._creationDataStorage = new aC.j, hC._creationDataStorage.dashSize = cC, hC._creationDataStorage.gapSize = vC, hC
+      const as = new Ks.d(ss, fs, null, void 0, void 0, void 0, Qs.useVertexAlpha, Qs.material);
+      return Us(Qs).applyToMesh(as, Qs.updatable), as._creationDataStorage = new ws.g, as._creationDataStorage.dashSize = Hs, as._creationDataStorage.gapSize = vs, as
     }
-    let QC = !1;
-    QC || (QC = !0, PC.e.CreateLineSystem = vC, PC.e.CreateDashedLines = bC, aC.b.CreateLines = function(CC, DC) {
-      return hC(CC, {
-        points: DC,
+    let Os = !1;
+    Os || (Os = !0, Ds.d.CreateLineSystem = vs, Ds.d.CreateDashedLines = Us, ws.d.CreateLines = function(ss, Qs) {
+      return as(ss, {
+        points: Qs,
         updatable: arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
         instance: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
       }, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
-    }, aC.b.CreateDashedLines = function(CC, DC, lC, oC, aC) {
-      return kC(CC, {
-        points: DC,
-        dashSize: lC,
-        gapSize: oC,
-        dashNb: aC,
+    }, ws.d.CreateDashedLines = function(ss, Qs, fs, Ts, ws) {
+      return Bs(ss, {
+        points: Qs,
+        dashSize: fs,
+        gapSize: Ts,
+        dashNb: ws,
         updatable: arguments.length > 6 ? arguments[6] : void 0,
         instance: arguments.length > 7 ? arguments[7] : void 0
       }, arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null)
     })
   },
-  42991: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => hC,
-      g: () => rC
+  42847: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => as,
+      h: () => As
     });
-    var oC, aC, PC = lC(39268),
-      AC = lC(42704),
-      KC = lC(42942),
-      LC = lC(42998),
-      vC = lC(42843),
-      bC = lC(43001),
-      cC = lC(42405);
-    class hC extends KC.b {
-      _isShaderMaterial(CC) {
-        return !!CC && "ShaderMaterial" === CC.getClassName()
+    var Ts, ws, Ds = fs(39168),
+      Ks = fs(42534),
+      ls = fs(42789),
+      Fs = fs(42851),
+      vs = fs(42676),
+      Us = fs(42853),
+      Hs = fs(42282);
+    class as extends ls.d {
+      _isShaderMaterial(ss) {
+        return !!ss && "ShaderMaterial" === ss.getClassName()
       }
-      constructor(CC) {
-        let DC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          oC = arguments.length > 5 ? arguments[5] : void 0,
-          aC = arguments.length > 6 ? arguments[6] : void 0,
-          KC = arguments.length > 7 ? arguments[7] : void 0;
-        super(CC, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, DC, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = oC, this.useVertexAlpha = aC, this.color = new PC.e(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, DC && (this.color = DC.color.clone(), this.alpha = DC.alpha, this.useVertexColor = DC.useVertexColor, this.useVertexAlpha = DC.useVertexAlpha), this.intersectionThreshold = .1;
-        const LC = {
-          attributes: [AC.l.PositionKind],
+      constructor(ss) {
+        let Qs = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
+          Ts = arguments.length > 5 ? arguments[5] : void 0,
+          ws = arguments.length > 6 ? arguments[6] : void 0,
+          ls = arguments.length > 7 ? arguments[7] : void 0;
+        super(ss, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, Qs, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = Ts, this.useVertexAlpha = ws, this.color = new Ds.d(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, Qs && (this.color = Qs.color.clone(), this.alpha = Qs.alpha, this.useVertexColor = Qs.useVertexColor, this.useVertexAlpha = Qs.useVertexAlpha), this.intersectionThreshold = .1;
+        const Fs = {
+          attributes: [Ks.n.PositionKind],
           uniforms: ["world", "viewProjection"],
           needAlphaBlending: !0,
           defines: [],
           useClipPlane: null,
           shaderLanguage: 0
         };
-        if (this.useVertexAlpha ? LC.defines.push("#define VERTEXALPHA") : LC.needAlphaBlending = !1, this.useVertexColor ? (LC.defines.push("#define VERTEXCOLOR"), LC.attributes.push(AC.l.ColorKind)) : (LC.uniforms.push("color"), this._color4 = new PC.f), KC) this.material = KC;
+        if (this.useVertexAlpha ? Fs.defines.push("#define VERTEXALPHA") : Fs.needAlphaBlending = !1, this.useVertexColor ? (Fs.defines.push("#define VERTEXCOLOR"), Fs.attributes.push(Ks.n.ColorKind)) : (Fs.uniforms.push("color"), this._color4 = new Ds.e), ls) this.material = ls;
         else {
-          this.YV().eQ().isWebGPU && !hC.ForceGLSL && (this._shaderLanguage = 1), LC.shaderLanguage = this._shaderLanguage, LC.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([lC.e(668).then((() => lC(55406))), lC.e(674).then((() => lC(55415)))]) : await Promise.all([lC.e(650).then((() => lC(55424))), lC.e(656).then((() => lC(55432)))])
+          this.Rm().tO().isWebGPU && !as.ForceGLSL && (this._shaderLanguage = 1), Fs.shaderLanguage = this._shaderLanguage, Fs.extraInitializationsAsync = async () => {
+            1 === this._shaderLanguage ? await Promise.all([fs.e(668).then((() => fs(55386))), fs.e(674).then((() => fs(55389)))]) : await Promise.all([fs.e(650).then((() => fs(55396))), fs.e(656).then((() => fs(55402)))])
           };
-          const CC = new bC.o("colorShader", this.YV(), "color", LC, !1);
-          CC.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(CC)
+          const ss = new Us.t("colorShader", this.Rm(), "color", Fs, !1);
+          ss.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(ss)
         }
       }
       getClassName() {
@@ -630,193 +630,193 @@ export const modules = {
       get material() {
         return this._internalAbstractMeshDataInfo._material
       }
-      set material(CC) {
-        const DC = this.material;
-        if (DC === CC) return;
-        const lC = DC && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(CC), lC && DC?.dispose()
+      set material(ss) {
+        const Qs = this.material;
+        if (Qs === ss) return;
+        const fs = Qs && this._ownsMaterial;
+        this._ownsMaterial = !1, this._setInternalMaterial(ss), fs && Qs?.dispose()
       }
-      _setInternalMaterial(CC) {
-        this._setMaterial(CC), this.material && (this.material.fillMode = vC.b.LineListDrawMode, this.material.disableLighting = !0)
+      _setInternalMaterial(ss) {
+        this._setMaterial(ss), this.material && (this.material.fillMode = vs.c.LineListDrawMode, this.material.disableLighting = !0)
       }
       get checkCollisions() {
         return !1
       }
-      set checkCollisions(CC) {}
-      _bind(CC, DC) {
+      set checkCollisions(ss) {}
+      _bind(ss, Qs) {
         if (!this._geometry) return this;
-        const lC = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(DC, lC) : this._geometry._bind(DC, lC, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
+        const fs = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
+        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(Qs, fs) : this._geometry._bind(Qs, fs, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
           const {
-            r: CC,
-            g: DC,
-            b: lC
+            r: ss,
+            g: Qs,
+            b: fs
           } = this.color;
-          this._color4.set(CC, DC, lC, this.alpha), this.material.setColor4("color", this._color4)
+          this._color4.set(ss, Qs, fs, this.alpha), this.material.setColor4("color", this._color4)
         }
         return this
       }
-      _draw(CC, DC, lC) {
+      _draw(ss, Qs, fs) {
         if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const oC = this.YV().eQ();
-        return this._unIndexed ? oC.drawArraysType(vC.b.LineListDrawMode, CC.verticesStart, CC.verticesCount, lC) : oC.drawElementsType(vC.b.LineListDrawMode, CC.indexStart, CC.indexCount, lC), this
+        const Ts = this.Rm().tO();
+        return this._unIndexed ? Ts.drawArraysType(vs.c.LineListDrawMode, ss.verticesStart, ss.verticesCount, fs) : Ts.drawElementsType(vs.c.LineListDrawMode, ss.indexStart, ss.indexCount, fs), this
       }
-      dispose(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || DC) && this.material?.dispose(!1, !1, !0), super.dispose(CC)
+      dispose(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || Qs) && this.material?.dispose(!1, !1, !0), super.dispose(ss)
       }
-      clone(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          lC = arguments.length > 2 ? arguments[2] : void 0;
-        if (DC && void 0 === DC._addToSceneRootNodes) {
-          const lC = DC;
-          return lC.source = this, new hC(CC, this.YV(), lC.parent, lC.source, lC.doNotCloneChildren)
+      clone(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          fs = arguments.length > 2 ? arguments[2] : void 0;
+        if (Qs && void 0 === Qs._addToSceneRootNodes) {
+          const fs = Qs;
+          return fs.source = this, new as(ss, this.Rm(), fs.parent, fs.source, fs.doNotCloneChildren)
         }
-        return new hC(CC, this.YV(), DC, this, lC)
+        return new as(ss, this.Rm(), Qs, this, fs)
       }
-      createInstance(CC) {
-        const DC = new kC(CC, this);
-        if (this.vW) {
-          DC.vW = {};
-          for (const CC in this.vW) DC.vW[CC] = this.vW[CC]
+      createInstance(ss) {
+        const Qs = new Bs(ss, this);
+        if (this.YV) {
+          Qs.YV = {};
+          for (const ss in this.YV) Qs.YV[ss] = this.YV[ss]
         }
-        return DC
+        return Qs
       }
-      serialize(CC) {
-        super.serialize(CC), CC.color = this.color.OaC(), CC.alpha = this.alpha
+      serialize(ss) {
+        super.serialize(ss), ss.color = this.color.aDs(), ss.alpha = this.alpha
       }
-      static Parse(CC, DC) {
-        const lC = new hC(CC.name, DC);
-        return lC.color = PC.e.FromArray(CC.color), lC.alpha = CC.alpha, lC
+      static Parse(ss, Qs) {
+        const fs = new as(ss.name, Qs);
+        return fs.color = Ds.d.FromArray(ss.color), fs.alpha = ss.alpha, fs
       }
     }
-    hC.ForceGLSL = !1;
-    class kC extends LC.c {
-      constructor(CC, DC) {
-        super(CC, DC), this.intersectionThreshold = DC.intersectionThreshold
+    as.ForceGLSL = !1;
+    class Bs extends Fs.b {
+      constructor(ss, Qs) {
+        super(ss, Qs), this.intersectionThreshold = Qs.intersectionThreshold
       }
       getClassName() {
         return "InstancedLinesMesh"
       }
     }
-    let QC = !1;
+    let Os = !1;
 
-    function rC() {
-      QC || (QC = !0, KC.b._LinesMeshParser = (CC, DC) => hC.Parse(CC, DC))
-    }(oC = hC.prototype).enableEdgesRendering ?? (oC.enableEdgesRendering = (0, cC.i)("LinesMesh", "enableEdgesRendering")), (aC = kC.prototype).enableEdgesRendering ?? (aC.enableEdgesRendering = (0, cC.i)("InstancedLinesMesh", "enableEdgesRendering"))
+    function As() {
+      Os || (Os = !0, ls.d._LinesMeshParser = (ss, Qs) => as.Parse(ss, Qs))
+    }(Ts = as.prototype).enableEdgesRendering ?? (Ts.enableEdgesRendering = (0, Hs.h)("LinesMesh", "enableEdgesRendering")), (ws = Bs.prototype).enableEdgesRendering ?? (ws.enableEdgesRendering = (0, Hs.h)("InstancedLinesMesh", "enableEdgesRendering"))
   },
-  40806: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC
+  40750: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ds
     });
-    var oC = lC(40814);
-    const aC = (CC, DC, lC) => CC ? CC.getClassName && "Mesh" === CC.getClassName() ? null : !CC.getClassName || "SubMesh" !== CC.getClassName() && "PhysicsBody" !== CC.getClassName() ? CC.clone ? CC.clone() : Array.isArray(CC) ? CC.slice() : lC && "object" === typeof CC ? {
-      ...CC
-    } : null : CC.clone(DC) : null;
-    class PC {
-      static DeepCopy(CC, DC, lC, PC) {
-        let AC = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const KC = function(CC) {
-          const DC = [];
+    var Ts = fs(40759);
+    const ws = (ss, Qs, fs) => ss ? ss.getClassName && "Mesh" === ss.getClassName() ? null : !ss.getClassName || "SubMesh" !== ss.getClassName() && "PhysicsBody" !== ss.getClassName() ? ss.clone ? ss.clone() : Array.isArray(ss) ? ss.slice() : fs && "object" === typeof ss ? {
+      ...ss
+    } : null : ss.clone(Qs) : null;
+    class Ds {
+      static DeepCopy(ss, Qs, fs, Ds) {
+        let Ks = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+        const ls = function(ss) {
+          const Qs = [];
           do {
-            const lC = Object.getOwnPropertyNames(CC);
-            for (const CC of lC) - 1 === DC.indexOf(CC) && DC.push(CC)
-          } while (CC = Object.getPrototypeOf(CC));
-          return DC
-        }(CC);
-        for (const vC of KC) {
-          if ("_" === vC[0] && (!PC || -1 === PC.indexOf(vC))) continue;
-          if (vC.endsWith("Observable")) continue;
-          if (lC && -1 !== lC.indexOf(vC)) continue;
-          const KC = CC[vC],
-            bC = typeof KC;
-          if ("function" !== bC) try {
-            if ("object" === bC)
-              if (KC instanceof Uint8Array) DC[vC] = Uint8Array.from(KC);
-              else if (KC instanceof Array) {
-              if (DC[vC] = [], KC.length > 0)
-                if ("object" == typeof KC[0])
-                  for (let CC = 0; CC < KC.length; CC++) {
-                    const lC = aC(KC[CC], DC, AC); - 1 === DC[vC].indexOf(lC) && DC[vC].push(lC)
-                  } else DC[vC] = KC.slice(0)
-            } else DC[vC] = aC(KC, DC, AC);
-            else DC[vC] = KC
-          } catch (LC) {
-            oC.c.Warn(LC.message)
+            const fs = Object.getOwnPropertyNames(ss);
+            for (const ss of fs) - 1 === Qs.indexOf(ss) && Qs.push(ss)
+          } while (ss = Object.getPrototypeOf(ss));
+          return Qs
+        }(ss);
+        for (const vs of ls) {
+          if ("_" === vs[0] && (!Ds || -1 === Ds.indexOf(vs))) continue;
+          if (vs.endsWith("Observable")) continue;
+          if (fs && -1 !== fs.indexOf(vs)) continue;
+          const ls = ss[vs],
+            Us = typeof ls;
+          if ("function" !== Us) try {
+            if ("object" === Us)
+              if (ls instanceof Uint8Array) Qs[vs] = Uint8Array.from(ls);
+              else if (ls instanceof Array) {
+              if (Qs[vs] = [], ls.length > 0)
+                if ("object" == typeof ls[0])
+                  for (let ss = 0; ss < ls.length; ss++) {
+                    const fs = ws(ls[ss], Qs, Ks); - 1 === Qs[vs].indexOf(fs) && Qs[vs].push(fs)
+                  } else Qs[vs] = ls.slice(0)
+            } else Qs[vs] = ws(ls, Qs, Ks);
+            else Qs[vs] = ls
+          } catch (Fs) {
+            Ts.e.Warn(Fs.message)
           }
         }
       }
     }
   },
-  40003: (CC, DC, lC) => {
-    function oC() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (CC => {
-        const DC = 16 * Math.random() | 0;
-        return ("x" === CC ? DC : 3 & DC | 8).toString(16)
+  39913: (ss, Qs, fs) => {
+    function Ts() {
+      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (ss => {
+        const Qs = 16 * Math.random() | 0;
+        return ("x" === ss ? Qs : 3 & Qs | 8).toString(16)
       }))
     }
-    lC.d(DC, {
-      e: () => oC
+    fs.d(Qs, {
+      e: () => Ts
     })
   },
-  40814: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => oC
+  40759: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => Ts
     });
-    class oC {
-      static _CheckLimit(CC, DC) {
-        let lC = oC._LogLimitOutputs[CC];
-        return lC ? lC.current++ : (lC = {
-          limit: DC,
+    class Ts {
+      static _CheckLimit(ss, Qs) {
+        let fs = Ts._LogLimitOutputs[ss];
+        return fs ? fs.current++ : (fs = {
+          limit: Qs,
           current: 1
-        }, oC._LogLimitOutputs[CC] = lC), lC.current <= lC.limit
+        }, Ts._LogLimitOutputs[ss] = fs), fs.current <= fs.limit
       }
-      static _GenerateLimitMessage(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const lC = oC._LogLimitOutputs[CC];
-        if (!lC || !oC.MessageLimitReached) return;
-        const aC = this._Levels[DC];
-        lC.current === lC.limit && oC[aC.name](oC.MessageLimitReached.replace(/%LIMIT%/g, "" + lC.limit).replace(/%TYPE%/g, aC.name ?? ""))
+      static _GenerateLimitMessage(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        const fs = Ts._LogLimitOutputs[ss];
+        if (!fs || !Ts.MessageLimitReached) return;
+        const ws = this._Levels[Qs];
+        fs.current === fs.limit && Ts[ws.name](Ts.MessageLimitReached.replace(/%LIMIT%/g, "" + fs.limit).replace(/%TYPE%/g, ws.name ?? ""))
       }
-      static _AddLogEntry(CC) {
-        oC._LogCache = CC + oC._LogCache, oC.OnNewCacheEntry && oC.OnNewCacheEntry(CC)
+      static _AddLogEntry(ss) {
+        Ts._LogCache = ss + Ts._LogCache, Ts.OnNewCacheEntry && Ts.OnNewCacheEntry(ss)
       }
-      static _FormatMessage(CC) {
-        const DC = CC => CC < 10 ? "0" + CC : "" + CC,
-          lC = new Date;
-        return "[" + DC(lC.getHours()) + ":" + DC(lC.getMinutes()) + ":" + DC(lC.getSeconds()) + "]: " + CC
+      static _FormatMessage(ss) {
+        const Qs = ss => ss < 10 ? "0" + ss : "" + ss,
+          fs = new Date;
+        return "[" + Qs(fs.getHours()) + ":" + Qs(fs.getMinutes()) + ":" + Qs(fs.getSeconds()) + "]: " + ss
       }
-      static _LogDisabled(CC, DC) {}
+      static _LogDisabled(ss, Qs) {}
       static _LogEnabled() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          DC = arguments.length > 1 ? arguments[1] : void 0,
-          lC = arguments.length > 2 ? arguments[2] : void 0;
-        const aC = Array.isArray(DC) ? DC[0] : DC;
-        if (void 0 !== lC && !oC._CheckLimit(aC, lC)) return;
-        const PC = oC._FormatMessage(aC),
-          AC = this._Levels[CC],
-          KC = Array.isArray(DC) ? DC.slice(1) : [];
-        AC.logFunc && AC.logFunc("BJS - " + PC, ...KC);
-        const LC = `<div style='color:${AC.color}'>${PC}</div><br>`;
-        oC._AddLogEntry(LC), oC._GenerateLimitMessage(aC, CC)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
+          Qs = arguments.length > 1 ? arguments[1] : void 0,
+          fs = arguments.length > 2 ? arguments[2] : void 0;
+        const ws = Array.isArray(Qs) ? Qs[0] : Qs;
+        if (void 0 !== fs && !Ts._CheckLimit(ws, fs)) return;
+        const Ds = Ts._FormatMessage(ws),
+          Ks = this._Levels[ss],
+          ls = Array.isArray(Qs) ? Qs.slice(1) : [];
+        Ks.logFunc && Ks.logFunc("BJS - " + Ds, ...ls);
+        const Fs = `<div style='color:${Ks.color}'>${Ds}</div><br>`;
+        Ts._AddLogEntry(Fs), Ts._GenerateLimitMessage(ws, ss)
       }
       static get LogCache() {
-        return oC._LogCache
+        return Ts._LogCache
       }
       static ClearLogCache() {
-        oC._LogCache = "", oC._LogLimitOutputs = {}, oC.errorsCount = 0
+        Ts._LogCache = "", Ts._LogLimitOutputs = {}, Ts.errorsCount = 0
       }
-      static set LogLevels(CC) {
-        oC.Log = oC._LogDisabled, oC.Warn = oC._LogDisabled, oC.Error = oC._LogDisabled;
-        const DC = [oC.MessageLogLevel, oC.WarningLogLevel, oC.ErrorLogLevel];
-        for (const lC of DC)
-          if ((CC & lC) === lC) {
-            const CC = this._Levels[lC];
-            oC[CC.name] = oC._LogEnabled.bind(oC, lC)
+      static set LogLevels(ss) {
+        Ts.Log = Ts._LogDisabled, Ts.Warn = Ts._LogDisabled, Ts.Error = Ts._LogDisabled;
+        const Qs = [Ts.MessageLogLevel, Ts.WarningLogLevel, Ts.ErrorLogLevel];
+        for (const fs of Qs)
+          if ((ss & fs) === fs) {
+            const ss = this._Levels[fs];
+            Ts[ss.name] = Ts._LogEnabled.bind(Ts, fs)
           }
       }
     }
-    oC.NoneLogLevel = 0, oC.MessageLogLevel = 1, oC.WarningLogLevel = 2, oC.ErrorLogLevel = 4, oC.AllLogLevel = 7, oC.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", oC._LogCache = "", oC._LogLimitOutputs = {}, oC._Levels = [{}, {
+    Ts.NoneLogLevel = 0, Ts.MessageLogLevel = 1, Ts.WarningLogLevel = 2, Ts.ErrorLogLevel = 4, Ts.AllLogLevel = 7, Ts.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", Ts._LogCache = "", Ts._LogLimitOutputs = {}, Ts._Levels = [{}, {
       color: "white",
       logFunc: console.log,
       name: "Log"
@@ -828,15 +828,15 @@ export const modules = {
       color: "red",
       logFunc: console.error,
       name: "Error"
-    }], oC.errorsCount = 0, oC.Log = oC._LogEnabled.bind(oC, oC.MessageLogLevel), oC.Warn = oC._LogEnabled.bind(oC, oC.WarningLogLevel), oC.Error = oC._LogEnabled.bind(oC, oC.ErrorLogLevel)
+    }], Ts.errorsCount = 0, Ts.Log = Ts._LogEnabled.bind(Ts, Ts.MessageLogLevel), Ts.Warn = Ts._LogEnabled.bind(Ts, Ts.WarningLogLevel), Ts.Error = Ts._LogEnabled.bind(Ts, Ts.ErrorLogLevel)
   },
-  42639: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => oC.e
+  42484: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      d: () => Ts.d
     });
-    var oC = lC(42644);
-    (0, oC.b)()
+    var Ts = fs(42486);
+    (0, Ts.c)()
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

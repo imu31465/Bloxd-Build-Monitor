@@ -1,377 +1,377 @@
 export const id = 97;
 export const ids = [97];
 export const modules = {
-  5872: (CC, DC, lC) => {
-    lC.d(DC, {
-      A: () => kC,
-      D: () => hC,
-      e: () => oC,
-      g: () => AC,
-      k: () => yC,
-      l: () => rC,
-      n: () => KC,
-      r: () => aC,
-      v: () => PC,
-      y: () => QC
+  5867: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      D: () => as,
+      e: () => Ts,
+      i: () => Ks,
+      m: () => Ms,
+      p: () => As,
+      r: () => ls,
+      v: () => ws,
+      w: () => Ds,
+      x: () => Os,
+      z: () => Bs
     });
-    const oC = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
+    const Ts = /\[([^\]]+)\]\((#[^)]+|[^)\s]+)\)/g;
 
-    function aC(CC) {
+    function ws(ss) {
       try {
-        return decodeURIComponent(CC.slice(1))
+        return decodeURIComponent(ss.slice(1))
       } catch {
-        return CC.slice(1)
+        return ss.slice(1)
       }
     }
 
-    function PC(CC) {
-      return CC.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
+    function Ds(ss) {
+      return ss.replace(/`/g, "").trim().replace(/[^\w{}$-]+/g, "-").replace(/^-+|-+$/g, "")
     }
-    const AC = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${oC.source}`, "g");
+    const Ks = new RegExp(`${/(`{1,2})(.+?)\1(?!`)|\*\*(.+?)\*\*|/.source}${Ts.source}`, "g");
 
-    function KC(CC, DC) {
-      return 2 === CC.length ? DC.replace(/^ (.*) $/, "$1") : DC
-    }
-
-    function LC(CC) {
-      return "" === CC.trim()
+    function ls(ss, Qs) {
+      return 2 === ss.length ? Qs.replace(/^ (.*) $/, "$1") : Qs
     }
 
-    function vC(CC) {
-      const DC = [];
-      for (const lC of CC.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) DC.length > 0 && DC[DC.length - 1].endsWith("\\") ? DC[DC.length - 1] += `|${lC}` : DC.push(lC);
-      return DC.map((CC => CC.trim().replaceAll("\\|", "|")))
+    function Fs(ss) {
+      return "" === ss.trim()
     }
-    const bC = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
 
-    function cC(CC) {
-      const DC = [],
-        lC = [{
+    function vs(ss) {
+      const Qs = [];
+      for (const fs of ss.trim().replace(/^\|/, "").replace(/\|$/, "").split("|")) Qs.length > 0 && Qs[Qs.length - 1].endsWith("\\") ? Qs[Qs.length - 1] += `|${fs}` : Qs.push(fs);
+      return Qs.map((ss => ss.trim().replaceAll("\\|", "|")))
+    }
+    const Us = /^([ \t]*)([-*]|\d+\.)[ \t]+(.*)$/;
+
+    function Hs(ss) {
+      const Qs = [],
+        fs = [{
           indent: -1,
-          items: DC
+          items: Qs
         }];
-      let oC = null;
-      for (const aC of CC) {
-        const CC = aC.match(bC);
-        if (!CC) {
-          oC && (oC.text += ` ${aC.trim()}`);
+      let Ts = null;
+      for (const ws of ss) {
+        const ss = ws.match(Us);
+        if (!ss) {
+          Ts && (Ts.text += ` ${ws.trim()}`);
           continue
         }
-        const DC = CC[1].replace(/\t/g, "  ").length;
-        for (; DC <= lC[lC.length - 1].indent;) lC.pop();
-        oC = {
-          text: CC[3].trim(),
+        const Qs = ss[1].replace(/\t/g, "  ").length;
+        for (; Qs <= fs[fs.length - 1].indent;) fs.pop();
+        Ts = {
+          text: ss[3].trim(),
           children: []
-        }, lC[lC.length - 1].items.push(oC), lC.push({
-          indent: DC,
-          items: oC.children
+        }, fs[fs.length - 1].items.push(Ts), fs.push({
+          indent: Qs,
+          items: Ts.children
         })
       }
-      return DC
+      return Qs
     }
 
-    function hC(CC) {
-      const DC = CC.replace(/\r\n/g, "\n").split("\n"),
-        lC = [];
-      let oC = 0;
-      for (; oC < DC.length;) {
-        const CC = DC[oC];
-        if (LC(CC)) {
-          oC++;
+    function as(ss) {
+      const Qs = ss.replace(/\r\n/g, "\n").split("\n"),
+        fs = [];
+      let Ts = 0;
+      for (; Ts < Qs.length;) {
+        const ss = Qs[Ts];
+        if (Fs(ss)) {
+          Ts++;
           continue
         }
-        const aC = CC.match(/^\s*```\s*(\w*)\s*$/);
-        if (aC) {
-          const CC = [];
-          for (oC++; oC < DC.length && !/^\s*```\s*$/.test(DC[oC]);) CC.push(DC[oC]), oC++;
-          oC++, lC.push({
+        const ws = ss.match(/^\s*```\s*(\w*)\s*$/);
+        if (ws) {
+          const ss = [];
+          for (Ts++; Ts < Qs.length && !/^\s*```\s*$/.test(Qs[Ts]);) ss.push(Qs[Ts]), Ts++;
+          Ts++, fs.push({
             kind: "code",
-            lang: aC[1] || "text",
-            code: CC.join("\n").replace(/\s+$/, "")
+            lang: ws[1] || "text",
+            code: ss.join("\n").replace(/\s+$/, "")
           });
           continue
         }
-        const AC = CC.match(/^(#{1,6})\s+(.+?)\s*#*$/);
-        if (AC) {
-          const CC = AC[2].trim();
-          lC.push({
+        const Ks = ss.match(/^(#{1,6})\s+(.+?)\s*#*$/);
+        if (Ks) {
+          const ss = Ks[2].trim();
+          fs.push({
             kind: "heading",
-            level: AC[1].length,
-            text: CC,
-            anchor: PC(CC)
-          }), oC++;
+            level: Ks[1].length,
+            text: ss,
+            anchor: Ds(ss)
+          }), Ts++;
           continue
         }
-        if (/^\s*(-{3,}|\*{3,})\s*$/.test(CC)) {
-          lC.push({
+        if (/^\s*(-{3,}|\*{3,})\s*$/.test(ss)) {
+          fs.push({
             kind: "rule"
-          }), oC++;
+          }), Ts++;
           continue
         }
-        if (CC.trim().startsWith("|") && oC + 1 < DC.length && /^\s*\|[\s:|-]+\|\s*$/.test(DC[oC + 1])) {
-          const aC = vC(CC),
-            PC = [];
-          for (oC += 2; oC < DC.length && DC[oC].trim().startsWith("|");) PC.push(vC(DC[oC])), oC++;
-          lC.push({
+        if (ss.trim().startsWith("|") && Ts + 1 < Qs.length && /^\s*\|[\s:|-]+\|\s*$/.test(Qs[Ts + 1])) {
+          const ws = vs(ss),
+            Ds = [];
+          for (Ts += 2; Ts < Qs.length && Qs[Ts].trim().startsWith("|");) Ds.push(vs(Qs[Ts])), Ts++;
+          fs.push({
             kind: "table",
-            header: aC,
-            rows: PC
+            header: ws,
+            rows: Ds
           });
           continue
         }
-        if (CC.startsWith(">")) {
-          const CC = [];
-          for (; oC < DC.length && DC[oC].startsWith(">");) CC.push(DC[oC].replace(/^>\s?/, "")), oC++;
-          lC.push({
+        if (ss.startsWith(">")) {
+          const ss = [];
+          for (; Ts < Qs.length && Qs[Ts].startsWith(">");) ss.push(Qs[Ts].replace(/^>\s?/, "")), Ts++;
+          fs.push({
             kind: "quote",
-            blocks: hC(CC.join("\n"))
+            blocks: as(ss.join("\n"))
           });
           continue
         }
-        if (bC.test(CC)) {
-          const aC = [],
-            PC = /^\s*\d+\./.test(CC);
-          for (; oC < DC.length && !LC(DC[oC]) && (bC.test(DC[oC]) || /^\s+\S/.test(DC[oC]));) aC.push(DC[oC]), oC++;
-          lC.push({
+        if (Us.test(ss)) {
+          const ws = [],
+            Ds = /^\s*\d+\./.test(ss);
+          for (; Ts < Qs.length && !Fs(Qs[Ts]) && (Us.test(Qs[Ts]) || /^\s+\S/.test(Qs[Ts]));) ws.push(Qs[Ts]), Ts++;
+          fs.push({
             kind: "list",
-            ordered: PC,
-            items: cC(aC)
+            ordered: Ds,
+            items: Hs(ws)
           });
           continue
         }
-        const KC = [];
-        for (; oC < DC.length && !LC(DC[oC]) && !/^\s*```/.test(DC[oC]) && !/^#{1,6}\s/.test(DC[oC]) && !DC[oC].startsWith(">") && !bC.test(DC[oC]) && (!DC[oC].trim().startsWith("|") || 0 !== KC.length);) KC.push(DC[oC].trim()), oC++;
-        0 === KC.length && (KC.push(DC[oC].trim()), oC++), lC.push({
+        const ls = [];
+        for (; Ts < Qs.length && !Fs(Qs[Ts]) && !/^\s*```/.test(Qs[Ts]) && !/^#{1,6}\s/.test(Qs[Ts]) && !Qs[Ts].startsWith(">") && !Us.test(Qs[Ts]) && (!Qs[Ts].trim().startsWith("|") || 0 !== ls.length);) ls.push(Qs[Ts].trim()), Ts++;
+        0 === ls.length && (ls.push(Qs[Ts].trim()), Ts++), fs.push({
           kind: "paragraph",
-          text: KC.join(" ")
+          text: ls.join(" ")
         })
       }
-      return lC
+      return fs
     }
 
-    function kC(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
-      const lC = hC(CC);
-      let oC = "";
-      const aC = [],
-        PC = [],
-        AC = new Map;
-      for (const vC of lC) {
-        if ("heading" === vC.kind) {
-          var KC;
-          const CC = (null !== (KC = AC.get(vC.anchor)) && void 0 !== KC ? KC : 0) + 1;
-          AC.set(vC.anchor, CC), CC > 1 && (vC.anchor = `${vC.anchor}-${CC}`)
+    function Bs(ss) {
+      let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 2;
+      const fs = as(ss);
+      let Ts = "";
+      const ws = [],
+        Ds = [],
+        Ks = new Map;
+      for (const vs of fs) {
+        if ("heading" === vs.kind) {
+          var ls;
+          const ss = (null !== (ls = Ks.get(vs.anchor)) && void 0 !== ls ? ls : 0) + 1;
+          Ks.set(vs.anchor, ss), ss > 1 && (vs.anchor = `${vs.anchor}-${ss}`)
         }
-        if ("heading" === vC.kind && 1 === vC.level && !oC) {
-          oC = vC.text;
+        if ("heading" === vs.kind && 1 === vs.level && !Ts) {
+          Ts = vs.text;
           continue
         }
-        if ("heading" === vC.kind && vC.level <= DC) {
-          PC.push({
-            heading: vC,
+        if ("heading" === vs.kind && vs.level <= Qs) {
+          Ds.push({
+            heading: vs,
             blocks: []
           });
           continue
         }
-        const CC = PC.at(-1);
-        CC ? CC.blocks.push(vC) : aC.push(vC)
+        const ss = Ds.at(-1);
+        ss ? ss.blocks.push(vs) : ws.push(vs)
       }
-      const LC = CC => {
+      const Fs = ss => {
         for (;
-          "rule" === (null === (DC = CC.at(-1)) || void 0 === DC ? void 0 : DC.kind);) {
-          var DC;
-          CC.pop()
+          "rule" === (null === (Qs = ss.at(-1)) || void 0 === Qs ? void 0 : Qs.kind);) {
+          var Qs;
+          ss.pop()
         }
       };
-      LC(aC);
-      for (const vC of PC) LC(vC.blocks);
+      Fs(ws);
+      for (const vs of Ds) Fs(vs.blocks);
       return {
-        title: oC,
-        intro: aC,
-        sections: PC
+        title: Ts,
+        intro: ws,
+        sections: Ds
       }
     }
 
-    function QC(CC) {
+    function Os(ss) {
       return [{
         heading: null,
-        blocks: CC.intro
-      }, ...CC.sections.map((CC => ({
-        heading: CC.heading,
-        blocks: CC.blocks
+        blocks: ss.intro
+      }, ...ss.sections.map((ss => ({
+        heading: ss.heading,
+        blocks: ss.blocks
       })))]
     }
 
-    function rC(CC) {
-      return CC.flatMap((CC => "code" === CC.kind ? [CC] : "quote" === CC.kind ? rC(CC.blocks) : []))
+    function As(ss) {
+      return ss.flatMap((ss => "code" === ss.kind ? [ss] : "quote" === ss.kind ? As(ss.blocks) : []))
     }
 
-    function yC(CC) {
-      switch (CC.kind) {
+    function Ms(ss) {
+      switch (ss.kind) {
         case "heading":
         case "paragraph":
-          return CC.text;
+          return ss.text;
         case "code":
-          return CC.code;
+          return ss.code;
         case "table":
-          return [CC.header, ...CC.rows].map((CC => CC.join(" "))).join(" ");
+          return [ss.header, ...ss.rows].map((ss => ss.join(" "))).join(" ");
         case "list": {
-          const DC = CC => CC.map((CC => `${CC.text} ${DC(CC.children)}`)).join(" ");
-          return DC(CC.items)
+          const Qs = ss => ss.map((ss => `${ss.text} ${Qs(ss.children)}`)).join(" ");
+          return Qs(ss.items)
         }
         case "quote":
-          return CC.blocks.map(yC).join(" ");
+          return ss.blocks.map(Ms).join(" ");
         case "rule":
           return ""
       }
     }
   },
-  7691: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => cC,
-      i: () => AC,
-      l: () => KC
+  7640: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Hs,
+      d: () => Ks,
+      e: () => ls
     });
-    lC(7684);
-    var oC = lC(81),
-      aC = lC(5872),
-      PC = lC(1431);
-    const AC = /\[([^\][\n]{1,200})\]\(([^)\s]{1,500})\)|\*\*([^*]+)\*\*|__([^_]+)__|\*([^*\s][^*]*)\*|`([^`]+)`/g;
+    fs(7637);
+    var Ts = fs(53),
+      ws = fs(5867),
+      Ds = fs(1357);
+    const Ks = /\[([^\][\n]{1,200})\]\(([^)\s]{1,500})\)|\*\*([^*]+)\*\*|__([^_]+)__|\*([^*\s][^*]*)\*|`([^`]+)`/g;
 
-    function KC(CC, DC) {
-      return CC === DC ? CC : `${CC} (${DC})`
+    function ls(ss, Qs) {
+      return ss === Qs ? ss : `${ss} (${Qs})`
     }
 
-    function LC(CC) {
-      const DC = [];
-      let lC = 0;
-      for (const oC of CC.matchAll(AC)) {
-        oC.index > lC && DC.push(CC.slice(lC, oC.index));
-        const [, aC, AC, LC, vC, bC, cC] = oC;
-        void 0 !== aC ? DC.push(KC(aC, AC)) : void 0 !== LC || void 0 !== vC ? DC.push((0, PC.jsx)("strong", {
-          children: null !== LC && void 0 !== LC ? LC : vC
-        }, oC.index)) : void 0 !== bC ? DC.push((0, PC.jsx)("em", {
-          children: bC
-        }, oC.index)) : DC.push((0, PC.jsx)("code", {
-          children: cC
-        }, oC.index)), lC = oC.index + oC[0].length
+    function Fs(ss) {
+      const Qs = [];
+      let fs = 0;
+      for (const Ts of ss.matchAll(Ks)) {
+        Ts.index > fs && Qs.push(ss.slice(fs, Ts.index));
+        const [, ws, Ks, Fs, vs, Us, Hs] = Ts;
+        void 0 !== ws ? Qs.push(ls(ws, Ks)) : void 0 !== Fs || void 0 !== vs ? Qs.push((0, Ds.jsx)("strong", {
+          children: null !== Fs && void 0 !== Fs ? Fs : vs
+        }, Ts.index)) : void 0 !== Us ? Qs.push((0, Ds.jsx)("em", {
+          children: Us
+        }, Ts.index)) : Qs.push((0, Ds.jsx)("code", {
+          children: Hs
+        }, Ts.index)), fs = Ts.index + Ts[0].length
       }
-      return lC < CC.length && DC.push(CC.slice(lC)), DC
+      return fs < ss.length && Qs.push(ss.slice(fs)), Qs
     }
 
-    function vC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      const oC = CC.map(((CC, DC) => (0, PC.jsxs)("li", {
-        children: [LC(CC.text), CC.children.length > 0 && vC(CC.children, !1)]
-      }, DC)));
-      return DC ? (0, PC.jsx)("ol", {
-        start: lC,
-        children: oC
-      }) : (0, PC.jsx)("ul", {
-        children: oC
+    function vs(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      const Ts = ss.map(((ss, Qs) => (0, Ds.jsxs)("li", {
+        children: [Fs(ss.text), ss.children.length > 0 && vs(ss.children, !1)]
+      }, Qs)));
+      return Qs ? (0, Ds.jsx)("ol", {
+        start: fs,
+        children: Ts
+      }) : (0, Ds.jsx)("ul", {
+        children: Ts
       })
     }
 
-    function bC(CC, DC) {
-      switch (CC.kind) {
+    function Us(ss, Qs) {
+      switch (ss.kind) {
         case "heading":
-          return CC.level <= 2 ? (0, PC.jsx)("h3", {
-            children: LC(CC.text)
-          }, DC) : (0, PC.jsx)("h4", {
-            children: LC(CC.text)
-          }, DC);
+          return ss.level <= 2 ? (0, Ds.jsx)("h3", {
+            children: Fs(ss.text)
+          }, Qs) : (0, Ds.jsx)("h4", {
+            children: Fs(ss.text)
+          }, Qs);
         case "paragraph":
-          return (0, PC.jsx)("p", {
-            children: LC(CC.text)
-          }, DC);
+          return (0, Ds.jsx)("p", {
+            children: Fs(ss.text)
+          }, Qs);
         case "list":
-          return (0, PC.jsx)(oC.Fragment, {
-            children: vC(CC.items, CC.ordered)
-          }, DC);
+          return (0, Ds.jsx)(Ts.Fragment, {
+            children: vs(ss.items, ss.ordered)
+          }, Qs);
         case "quote":
-          return (0, PC.jsx)("blockquote", {
-            children: CC.blocks.map(((CC, DC) => bC(CC, DC)))
-          }, DC);
+          return (0, Ds.jsx)("blockquote", {
+            children: ss.blocks.map(((ss, Qs) => Us(ss, Qs)))
+          }, Qs);
         case "code":
-          return (0, PC.jsx)("pre", {
-            children: (0, PC.jsx)("code", {
-              children: CC.code
+          return (0, Ds.jsx)("pre", {
+            children: (0, Ds.jsx)("code", {
+              children: ss.code
             })
-          }, DC);
+          }, Qs);
         case "table":
-          return (0, PC.jsxs)("table", {
-            children: [(0, PC.jsx)("thead", {
-              children: (0, PC.jsx)("tr", {
-                children: CC.header.map(((CC, DC) => (0, PC.jsx)("th", {
-                  children: LC(CC)
-                }, DC)))
+          return (0, Ds.jsxs)("table", {
+            children: [(0, Ds.jsx)("thead", {
+              children: (0, Ds.jsx)("tr", {
+                children: ss.header.map(((ss, Qs) => (0, Ds.jsx)("th", {
+                  children: Fs(ss)
+                }, Qs)))
               })
-            }), (0, PC.jsx)("tbody", {
-              children: CC.rows.map(((CC, DC) => (0, PC.jsx)("tr", {
-                children: CC.map(((CC, DC) => (0, PC.jsx)("td", {
-                  children: LC(CC)
-                }, DC)))
-              }, DC)))
+            }), (0, Ds.jsx)("tbody", {
+              children: ss.rows.map(((ss, Qs) => (0, Ds.jsx)("tr", {
+                children: ss.map(((ss, Qs) => (0, Ds.jsx)("td", {
+                  children: Fs(ss)
+                }, Qs)))
+              }, Qs)))
             })]
-          }, DC);
+          }, Qs);
         case "rule":
-          return (0, PC.jsx)("hr", {}, DC)
+          return (0, Ds.jsx)("hr", {}, Qs)
       }
     }
 
-    function cC(CC) {
+    function Hs(ss) {
       let {
-        markdown: DC
-      } = CC, lC = 0;
-      return (0, PC.jsx)("div", {
+        markdown: Qs
+      } = ss, fs = 0;
+      return (0, Ds.jsx)("div", {
         className: "StudioAiAnswerText",
-        children: (0, aC.D)(DC).map(((CC, DC) => {
-          if ("list" !== CC.kind || !CC.ordered) return lC = 0, bC(CC, DC);
-          const aC = lC + 1;
-          return lC += CC.items.length, (0, PC.jsx)(oC.Fragment, {
-            children: vC(CC.items, !0, aC)
-          }, DC)
+        children: (0, ws.D)(Qs).map(((ss, Qs) => {
+          if ("list" !== ss.kind || !ss.ordered) return fs = 0, Us(ss, Qs);
+          const ws = fs + 1;
+          return fs += ss.items.length, (0, Ds.jsx)(Ts.Fragment, {
+            children: vs(ss.items, !0, ws)
+          }, Qs)
         }))
       })
     }
   },
-  7682: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => XC,
-      k: () => RC,
-      i: () => xC,
-      m: () => QC
+  7631: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => es,
+      f: () => ns,
+      e: () => cs,
+      h: () => Os
     });
-    var oC = lC(1331),
-      aC = lC(7647),
-      PC = lC(6006);
-    const AC = /\b(the prompt (says|asks|wants|tells)|the user (wants|asks|said)|my instructions(?! (?:below|above|here|in step))|the instructions (say|ask)|as instructed(?! (?:below|above|here|in step|by (?!the (?:prompt|user|system)\b))))\b/i;
+    var Ts = fs(1284),
+      ws = fs(7591),
+      Ds = fs(6004);
+    const Ks = /\b(the prompt (says|asks|wants|tells)|the user (wants|asks|said)|my instructions(?! (?:below|above|here|in step))|the instructions (say|ask)|as instructed(?! (?:below|above|here|in step|by (?!the (?:prompt|user|system)\b))))\b/i;
 
-    function KC(CC) {
-      return (0, PC.e)(CC, AC, (DC => !/^my/i.test(DC[0]) || !/follow $/i.test(CC.slice(0, DC.index)))).length > 0
+    function ls(ss) {
+      return (0, Ds.f)(ss, Ks, (Qs => !/^my/i.test(Qs[0]) || !/follow $/i.test(ss.slice(0, Qs.index)))).length > 0
     }
-    const LC = /\byou(?:r|'re|'ll)?\b/i,
-      vC = /^(?:[-*]\s+|\d+\.\s+)?(actually,|wait[,.!]|hmm\b|let me (think|re-?read|re-?check|reconsider)\b|let's (assume|think|re-?read|reconsider|go with)\b|i will\b|i'll (suggest|go with|pick)\b|i need to\b|i should\b|i don't have\b|since i (can|cannot|can't|don't)\b|okay,? so\b)/i,
-      bC = 2;
+    const Fs = /\byou(?:r|'re|'ll)?\b/i,
+      vs = /^(?:[-*]\s+|\d+\.\s+)?(actually,|wait[,.!]|hmm\b|let me (think|re-?read|re-?check|reconsider)\b|let's (assume|think|re-?read|reconsider|go with)\b|i will\b|i'll (suggest|go with|pick)\b|i need to\b|i should\b|i don't have\b|since i (can|cannot|can't|don't)\b|okay,? so\b)/i,
+      Us = 2;
 
-    function cC(CC) {
-      return function(CC) {
-        const DC = [];
-        let lC = !1;
-        for (const oC of CC.split("\n")) {
-          if (/^\s*(```|~~~)/.test(oC)) {
-            lC = !lC;
+    function Hs(ss) {
+      return function(ss) {
+        const Qs = [];
+        let fs = !1;
+        for (const Ts of ss.split("\n")) {
+          if (/^\s*(```|~~~)/.test(Ts)) {
+            fs = !fs;
             continue
           }
-          if (lC || /^\s*>/.test(oC)) continue;
-          const CC = oC.replace(/`[^`]*`/g, "code").replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, '"quote"').trim();
-          DC.push(...(0, aC.r)(CC))
+          if (fs || /^\s*>/.test(Ts)) continue;
+          const ss = Ts.replace(/`[^`]*`/g, "code").replace(/"[^"]*"|\u201c[^\u201d]*\u201d/g, '"quote"').trim();
+          Qs.push(...(0, ws.r)(ss))
         }
-        return DC
-      }(CC).filter((CC => KC(CC) || vC.test(CC) && !LC.test(CC)))
+        return Qs
+      }(ss).filter((ss => ls(ss) || vs.test(ss) && !Fs.test(ss)))
     }
-    const hC = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
-      kC = [{
+    const as = "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
+      Bs = [{
         name: "Qwen3.6-27B",
         temperature: .7,
         reasoningEffort: "none"
@@ -384,317 +384,317 @@ export const modules = {
         temperature: .15
       }];
 
-    function QC(CC) {
-      const DC = kC.findIndex((DC => DC.name === CC));
-      return -1 === DC ? kC.length : DC
+    function Os(ss) {
+      const Qs = Bs.findIndex((Qs => Qs.name === ss));
+      return -1 === Qs ? Bs.length : Qs
     }
-    const rC = 2500,
-      yC = 12e4;
-    class iC extends Error {
-      constructor(CC) {
-        super(`Studio AI chat ${CC}`), this.reason = CC
+    const As = 2500,
+      Ms = 12e4;
+    class ys extends Error {
+      constructor(ss) {
+        super(`Studio AI chat ${ss}`), this.reason = ss
       }
     }
 
-    function XC(CC, DC) {
-      const lC = new AbortController,
-        oC = () => {
-          lC.abort()
+    function es(ss, Qs) {
+      const fs = new AbortController,
+        Ts = () => {
+          fs.abort()
         },
-        aC = setTimeout(oC, CC);
-      return null !== DC && void 0 !== DC && DC.aborted && oC(), null === DC || void 0 === DC || DC.addEventListener("abort", oC, {
+        ws = setTimeout(Ts, ss);
+      return null !== Qs && void 0 !== Qs && Qs.aborted && Ts(), null === Qs || void 0 === Qs || Qs.addEventListener("abort", Ts, {
         once: !0
       }), {
-        signal: lC.signal,
+        signal: fs.signal,
         clear: () => {
-          clearTimeout(aC), null === DC || void 0 === DC || DC.removeEventListener("abort", oC)
+          clearTimeout(ws), null === Qs || void 0 === Qs || Qs.removeEventListener("abort", Ts)
         }
       }
     }
 
-    function RC(CC, DC, lC) {
-      return new Promise(((aC, PC) => {
-        const AC = new AbortController,
-          KC = () => {
-            AC.abort(), PC((0, oC.i)(lC))
+    function ns(ss, Qs, fs) {
+      return new Promise(((ws, Ds) => {
+        const Ks = new AbortController,
+          ls = () => {
+            Ks.abort(), Ds((0, Ts.d)(fs))
           };
-        if (null !== lC && void 0 !== lC && lC.aborted) return void KC();
-        null === lC || void 0 === lC || lC.addEventListener("abort", KC, {
+        if (null !== fs && void 0 !== fs && fs.aborted) return void ls();
+        null === fs || void 0 === fs || fs.addEventListener("abort", ls, {
           once: !0
         });
-        const LC = kC.map((() => !1));
-        let vC = null;
-        const bC = kC.map((() => !1)),
-          cC = kC.map((() => !1));
-        kC.forEach(((oC, hC) => {
-          const QC = XC(yC, AC.signal);
-          nC(oC, [{
+        const Fs = Bs.map((() => !1));
+        let vs = null;
+        const Us = Bs.map((() => !1)),
+          Hs = Bs.map((() => !1));
+        Bs.forEach(((Ts, as) => {
+          const Os = es(Ms, Ks.signal);
+          Gs(Ts, [{
             role: "user",
-            content: CC
-          }], QC.signal).then((CC => {
-            AC.signal.aborted || ("busy" === CC || "failed" === CC ? (bC[hC] = "busy" === CC, cC[hC] = !0) : null !== CC && (null === vC || hC < vC.rank) && (vC = {
-              rank: hC,
+            content: ss
+          }], Os.signal).then((ss => {
+            Ks.signal.aborted || ("busy" === ss || "failed" === ss ? (Us[as] = "busy" === ss, Hs[as] = !0) : null !== ss && (null === vs || as < vs.rank) && (vs = {
+              rank: as,
               answer: {
-                text: CC.text,
-                model: oC.name
+                text: ss.text,
+                model: Ts.name
               }
-            }, DC(vC.answer)))
-          }), (CC => {
-            AC.signal.aborted || (cC[hC] = !0, console.warn(`Studio AI: ${oC.name} couldn't be reached`, CC))
+            }, Qs(vs.answer)))
+          }), (ss => {
+            Ks.signal.aborted || (Hs[as] = !0, console.warn(`Studio AI: ${Ts.name} couldn't be reached`, ss))
           })).finally((() => {
-            QC.clear(), LC[hC] = !0, AC.signal.aborted || (() => {
-              var CC, DC;
-              const oC = null !== (CC = null === (DC = vC) || void 0 === DC ? void 0 : DC.rank) && void 0 !== CC ? CC : kC.length;
-              LC.slice(0, oC).includes(!1) || (null === lC || void 0 === lC || lC.removeEventListener("abort", KC), AC.abort(), null !== vC ? aC({
-                ...vC.answer,
-                isFinal: !cC.slice(0, vC.rank).includes(!0)
-              }) : PC(new iC(bC.includes(!0) ? "busy" : "failed")))
+            Os.clear(), Fs[as] = !0, Ks.signal.aborted || (() => {
+              var ss, Qs;
+              const Ts = null !== (ss = null === (Qs = vs) || void 0 === Qs ? void 0 : Qs.rank) && void 0 !== ss ? ss : Bs.length;
+              Fs.slice(0, Ts).includes(!1) || (null === fs || void 0 === fs || fs.removeEventListener("abort", ls), Ks.abort(), null !== vs ? ws({
+                ...vs.answer,
+                isFinal: !Hs.slice(0, vs.rank).includes(!0)
+              }) : Ds(new ys(Us.includes(!0) ? "busy" : "failed")))
             })()
-          })).catch((CC => {
-            console.error("Studio AI: showing an answer failed", CC)
+          })).catch((ss => {
+            console.error("Studio AI: showing an answer failed", ss)
           }))
         }))
       }))
     }
 
-    function EC(CC) {
-      var DC, lC;
-      return "length" === (null === CC || void 0 === CC || null === (DC = CC.choices) || void 0 === DC || null === (lC = DC[0]) || void 0 === lC ? void 0 : lC.finish_reason)
+    function Ns(ss) {
+      var Qs, fs;
+      return "length" === (null === ss || void 0 === ss || null === (Qs = ss.choices) || void 0 === Qs || null === (fs = Qs[0]) || void 0 === fs ? void 0 : fs.finish_reason)
     }
-    async function xC(CC, DC, lC) {
-      const oC = kC.find((DC => DC.name === CC));
-      if (void 0 === oC) return "failed";
-      const aC = XC(yC, lC);
+    async function cs(ss, Qs, fs) {
+      const Ts = Bs.find((Qs => Qs.name === ss));
+      if (void 0 === Ts) return "failed";
+      const ws = es(Ms, fs);
       try {
-        const CC = await nC(oC, DC, aC.signal);
-        return null !== CC && "object" === typeof CC ? CC.isCutOff ? (console.warn(`Studio AI: ${oC.name}'s answer was cut off at the token limit`), null) : {
-          text: CC.text
-        } : CC
+        const ss = await Gs(Ts, Qs, ws.signal);
+        return null !== ss && "object" === typeof ss ? ss.isCutOff ? (console.warn(`Studio AI: ${Ts.name}'s answer was cut off at the token limit`), null) : {
+          text: ss.text
+        } : ss
       } finally {
-        aC.clear()
+        ws.clear()
       }
     }
-    async function nC(CC, DC, lC) {
-      const oC = await fetch(hC, {
+    async function Gs(ss, Qs, fs) {
+      const Ts = await fetch(as, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
         },
         body: JSON.stringify({
-          model: CC.name,
-          messages: DC,
-          max_tokens: rC,
-          temperature: CC.temperature,
-          reasoning_effort: CC.reasoningEffort
+          model: ss.name,
+          messages: Qs,
+          max_tokens: As,
+          temperature: ss.temperature,
+          reasoning_effort: ss.reasoningEffort
         }),
         credentials: "omit",
         referrerPolicy: "no-referrer",
-        signal: lC
+        signal: fs
       });
-      if (429 === oC.status) return "busy";
-      if (!oC.ok) return console.warn(`Studio AI: ${CC.name} answered ${oC.status}`), "failed";
-      const aC = await oC.json().catch((() => null)),
-        PC = function(CC) {
-          var DC, lC, oC;
-          const aC = null === CC || void 0 === CC || null === (DC = CC.choices) || void 0 === DC || null === (lC = DC[0]) || void 0 === lC || null === (oC = lC.message) || void 0 === oC ? void 0 : oC.content;
-          if ("string" !== typeof aC) return null;
-          const PC = aC.replace(/<think>[\s\S]*?<\/think>/g, "").trim();
-          return "" === PC ? null : PC
-        }(aC);
-      return null !== PC && function(CC) {
-        const DC = cC(CC);
-        return DC.length >= bC || DC.some((CC => KC(CC)))
-      }(PC) ? (console.warn(`Studio AI: ${CC.name} thought out loud instead of answering`), "failed") : null === PC ? null : {
-        text: PC,
-        isCutOff: EC(aC)
+      if (429 === Ts.status) return "busy";
+      if (!Ts.ok) return console.warn(`Studio AI: ${ss.name} answered ${Ts.status}`), "failed";
+      const ws = await Ts.json().catch((() => null)),
+        Ds = function(ss) {
+          var Qs, fs, Ts;
+          const ws = null === ss || void 0 === ss || null === (Qs = ss.choices) || void 0 === Qs || null === (fs = Qs[0]) || void 0 === fs || null === (Ts = fs.message) || void 0 === Ts ? void 0 : Ts.content;
+          if ("string" !== typeof ws) return null;
+          const Ds = ws.replace(/<think>[\s\S]*?<\/think>/g, "").trim();
+          return "" === Ds ? null : Ds
+        }(ws);
+      return null !== Ds && function(ss) {
+        const Qs = Hs(ss);
+        return Qs.length >= Us || Qs.some((ss => ls(ss)))
+      }(Ds) ? (console.warn(`Studio AI: ${ss.name} thought out loud instead of answering`), "failed") : null === Ds ? null : {
+        text: Ds,
+        isCutOff: Ns(ws)
       }
     }
   },
-  7647: (CC, DC, lC) => {
-    lC.d(DC, {
-      A: () => EC,
-      E: () => nC,
-      G: () => yC,
-      J: () => RC,
-      L: () => xC,
-      P: () => XC,
-      Q: () => cC,
-      R: () => vC,
-      V: () => kC,
-      c: () => QC,
-      g: () => KC,
-      j: () => AC,
-      m: () => rC,
-      o: () => hC,
-      r: () => bC,
-      t: () => PC,
-      x: () => aC
+  7591: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      A: () => Gs,
+      E: () => Ms,
+      I: () => ns,
+      K: () => cs,
+      O: () => es,
+      Q: () => Hs,
+      U: () => vs,
+      W: () => Bs,
+      c: () => Os,
+      e: () => ls,
+      i: () => Ks,
+      m: () => As,
+      p: () => as,
+      r: () => Us,
+      t: () => Ds,
+      v: () => ws,
+      x: () => Ns
     });
-    var oC = lC(6006);
-    const aC = 2e3,
-      PC = 2e4;
+    var Ts = fs(6004);
+    const ws = 2e3,
+      Ds = 2e4;
 
-    function AC(CC) {
-      return CC.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    function Ks(ss) {
+      return ss.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
     }
 
-    function KC(CC) {
-      return CC.replace(/\$/g, "\\$")
+    function ls(ss) {
+      return ss.replace(/\$/g, "\\$")
     }
-    const LC = /[.!?](?=\s|\*|_|$)|\n|$/g;
+    const Fs = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-    function vC(CC, DC) {
-      LC.lastIndex = DC;
-      const lC = LC.exec(CC);
-      return lC.index + lC[0].length
-    }
-
-    function bC(CC) {
-      return (0, oC.B)(CC, /\s+/g, (0, oC.v)(".!?")).flatMap((CC => CC.split("\n")))
+    function vs(ss, Qs) {
+      Fs.lastIndex = Qs;
+      const fs = Fs.exec(ss);
+      return fs.index + fs[0].length
     }
 
-    function cC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : DC;
-      const oC = [...CC.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((CC => CC.index)),
-        aC = oC.filter((CC => CC < DC)),
-        PC = oC.find((CC => CC >= lC));
-      return [0 === aC.length ? 0 : aC.at(-1) + 1, void 0 === PC ? CC.length : PC + 1]
+    function Us(ss) {
+      return (0, Ts.v)(ss, /\s+/g, (0, Ts.s)(".!?")).flatMap((ss => ss.split("\n")))
     }
 
-    function hC(CC, DC) {
-      const lC = CC.charCodeAt(DC - 1);
-      return CC.slice(0, DC > 0 && DC < CC.length && lC >= 55296 && lC <= 56319 ? DC - 1 : DC)
+    function Hs(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Qs;
+      const Ts = [...ss.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((ss => ss.index)),
+        ws = Ts.filter((ss => ss < Qs)),
+        Ds = Ts.find((ss => ss >= fs));
+      return [0 === ws.length ? 0 : ws.at(-1) + 1, void 0 === Ds ? ss.length : Ds + 1]
     }
 
-    function kC(CC, DC) {
-      return `${DC}${CC.replace(/\\/g,"\\\\").split(DC).join(`\\${DC}`)}${DC}`
+    function as(ss, Qs) {
+      const fs = ss.charCodeAt(Qs - 1);
+      return ss.slice(0, Qs > 0 && Qs < ss.length && fs >= 55296 && fs <= 56319 ? Qs - 1 : Qs)
     }
 
-    function QC(CC) {
-      return CC.charAt(0).toUpperCase() + CC.slice(1)
+    function Bs(ss, Qs) {
+      return `${Qs}${ss.replace(/\\/g,"\\\\").split(Qs).join(`\\${Qs}`)}${Qs}`
     }
 
-    function rC(CC) {
-      return Math.round(CC).toLocaleString("en-US")
+    function Os(ss) {
+      return ss.charAt(0).toUpperCase() + ss.slice(1)
     }
 
-    function yC(CC) {
-      return CC.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((CC => "" !== CC))
-    }
-    const iC = 3;
-
-    function XC(CC, DC) {
-      return yC(CC).filter((CC => CC.length >= iC && !/\d/.test(CC))).map((CC => `${CC} ${DC}`))
+    function As(ss) {
+      return Math.round(ss).toLocaleString("en-US")
     }
 
-    function RC(CC) {
-      return CC.split(/[\s:_]+/).filter((CC => "" !== CC)).map(AC).join("[`:_\\s]+")
+    function Ms(ss) {
+      return ss.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((ss => "" !== ss))
+    }
+    const ys = 3;
+
+    function es(ss, Qs) {
+      return Ms(ss).filter((ss => ss.length >= ys && !/\d/.test(ss))).map((ss => `${ss} ${Qs}`))
     }
 
-    function EC(CC) {
-      return yC(CC.split(".").pop())
+    function ns(ss) {
+      return ss.split(/[\s:_]+/).filter((ss => "" !== ss)).map(Ks).join("[`:_\\s]+")
     }
 
-    function xC(CC) {
-      return CC.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    function Ns(ss) {
+      return Ms(ss.split(".").pop())
     }
 
-    function nC(CC) {
-      let DC = null;
+    function cs(ss) {
+      return ss.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    }
+
+    function Gs(ss) {
+      let Qs = null;
       return () => {
-        const lC = DC ??= CC();
-        return lC.catch((() => {
-          DC === lC && (DC = null)
-        })), lC
+        const fs = Qs ??= ss();
+        return fs.catch((() => {
+          Qs === fs && (Qs = null)
+        })), fs
       }
     }
   },
-  6006: (CC, DC, lC) => {
-    function oC(CC) {
+  6004: (ss, Qs, fs) => {
+    function Ts(ss) {
       return {
-        notAfter: CC
+        notAfter: ss
       }
     }
-    lC.d(DC, {
-      B: () => cC,
-      b: () => LC,
-      e: () => vC,
-      i: () => KC,
-      l: () => oC,
-      o: () => aC,
-      r: () => PC,
-      v: () => AC,
-      y: () => bC
+    fs.d(Qs, {
+      e: () => Fs,
+      f: () => vs,
+      h: () => ls,
+      l: () => Ts,
+      n: () => ws,
+      q: () => Ds,
+      s: () => Ks,
+      t: () => Us,
+      v: () => Hs
     });
-    const aC = oC("\\w$."),
-      PC = oC("\\w.,");
+    const ws = Ts("\\w$."),
+      Ds = Ts("\\w.,");
 
-    function AC(CC) {
-      return DC => LC(DC, CC)
+    function Ks(ss) {
+      return Qs => Fs(Qs, ss)
     }
 
-    function KC(CC) {
-      return DC => !CC.test(DC.input.slice(0, DC.index))
+    function ls(ss) {
+      return Qs => !ss.test(Qs.input.slice(0, Qs.index))
     }
 
-    function LC(CC, DC) {
-      return CC.index > 0 && new RegExp(`[${DC}]`).test(CC.input[CC.index - 1])
+    function Fs(ss, Qs) {
+      return ss.index > 0 && new RegExp(`[${Qs}]`).test(ss.input[ss.index - 1])
     }
 
-    function vC(CC, DC, lC) {
-      return function(CC) {
-        return void 0 !== CC && "function" !== typeof CC
-      }(lC) ? function(CC, DC, lC) {
-        const oC = DC.flags.replace(/[gy]/g, ""),
-          aC = new RegExp(`[^${lC}](?:${DC.source})`, `${oC}g`),
-          PC = [],
-          AC = lC => {
-            const oC = lC.index + lC[0].length;
-            return ("" === lC[0] ? hC(CC, DC, oC) : oC) - 1
+    function vs(ss, Qs, fs) {
+      return function(ss) {
+        return void 0 !== ss && "function" !== typeof ss
+      }(fs) ? function(ss, Qs, fs) {
+        const Ts = Qs.flags.replace(/[gy]/g, ""),
+          ws = new RegExp(`[^${fs}](?:${Qs.source})`, `${Ts}g`),
+          Ds = [],
+          Ks = fs => {
+            const Ts = fs.index + fs[0].length;
+            return ("" === fs[0] ? as(ss, Qs, Ts) : Ts) - 1
           },
-          KC = new RegExp(`(?:${DC.source})`, `${oC}y`).exec(CC);
-        if (KC) {
-          if (PC.push(KC), !DC.global) return PC;
-          aC.lastIndex = AC(KC)
+          ls = new RegExp(`(?:${Qs.source})`, `${Ts}y`).exec(ss);
+        if (ls) {
+          if (Ds.push(ls), !Qs.global) return Ds;
+          ws.lastIndex = Ks(ls)
         }
-        for (let LC = aC.exec(CC); LC; LC = aC.exec(CC)) {
-          const lC = hC(CC, DC, LC.index) - LC.index;
-          if (LC[0] = LC[0].slice(lC), LC.index += lC, PC.push(LC), !DC.global) break;
-          aC.lastIndex = AC(LC)
+        for (let Fs = ws.exec(ss); Fs; Fs = ws.exec(ss)) {
+          const fs = as(ss, Qs, Fs.index) - Fs.index;
+          if (Fs[0] = Fs[0].slice(fs), Fs.index += fs, Ds.push(Fs), !Qs.global) break;
+          ws.lastIndex = Ks(Fs)
         }
-        return PC
-      }(CC, DC, lC.notAfter) : function(CC, DC, lC) {
-        const oC = new RegExp(DC.source, `${DC.flags.replace(/[gy]/g,"")}g`),
-          aC = [];
-        for (let PC = oC.exec(CC); PC; PC = oC.exec(CC))
-          if (!lC || lC(PC)) {
-            if (aC.push(PC), !DC.global) break;
-            "" === PC[0] && (oC.lastIndex = hC(CC, DC, oC.lastIndex))
-          } else oC.lastIndex = hC(CC, DC, PC.index);
-        return aC
-      }(CC, DC, lC)
+        return Ds
+      }(ss, Qs, fs.notAfter) : function(ss, Qs, fs) {
+        const Ts = new RegExp(Qs.source, `${Qs.flags.replace(/[gy]/g,"")}g`),
+          ws = [];
+        for (let Ds = Ts.exec(ss); Ds; Ds = Ts.exec(ss))
+          if (!fs || fs(Ds)) {
+            if (ws.push(Ds), !Qs.global) break;
+            "" === Ds[0] && (Ts.lastIndex = as(ss, Qs, Ts.lastIndex))
+          } else Ts.lastIndex = as(ss, Qs, Ds.index);
+        return ws
+      }(ss, Qs, fs)
     }
 
-    function bC(CC, DC, lC, oC) {
-      let aC = "",
-        PC = 0;
-      for (const AC of vC(CC, DC, lC)) aC += CC.slice(PC, AC.index) + oC(AC), PC = AC.index + AC[0].length;
-      return aC + CC.slice(PC)
+    function Us(ss, Qs, fs, Ts) {
+      let ws = "",
+        Ds = 0;
+      for (const Ks of vs(ss, Qs, fs)) ws += ss.slice(Ds, Ks.index) + Ts(Ks), Ds = Ks.index + Ks[0].length;
+      return ws + ss.slice(Ds)
     }
 
-    function cC(CC, DC, lC) {
-      const oC = [];
-      let aC = 0;
-      for (const PC of vC(CC, DC, lC)) oC.push(CC.slice(aC, PC.index)), aC = PC.index + PC[0].length;
-      return [...oC, CC.slice(aC)]
+    function Hs(ss, Qs, fs) {
+      const Ts = [];
+      let ws = 0;
+      for (const Ds of vs(ss, Qs, fs)) Ts.push(ss.slice(ws, Ds.index)), ws = Ds.index + Ds[0].length;
+      return [...Ts, ss.slice(ws)]
     }
 
-    function hC(CC, DC, lC) {
-      var oC;
-      return lC + (DC.unicode && (null !== (oC = CC.codePointAt(lC)) && void 0 !== oC ? oC : 0) > 65535 ? 2 : 1)
+    function as(ss, Qs, fs) {
+      var Ts;
+      return fs + (Qs.unicode && (null !== (Ts = ss.codePointAt(fs)) && void 0 !== Ts ? Ts : 0) > 65535 ? 2 : 1)
     }
   },
-  7684: () => {}
+  7637: () => {}
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

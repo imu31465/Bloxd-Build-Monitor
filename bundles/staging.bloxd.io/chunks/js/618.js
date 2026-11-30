@@ -1,181 +1,181 @@
 export const id = 618;
 export const ids = [618];
 export const modules = {
-  54195: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => XD,
-      e: () => TC,
-      ChangeSet: () => dC,
-      i: () => ZD,
-      j: () => OC,
-      k: () => MD,
-      n: () => WC,
-      r: () => UC,
-      u: () => aD,
-      z: () => OD,
-      w: () => VD,
-      A: () => eD,
-      D: () => xD,
-      G: () => NC,
-      J: () => rC,
-      M: () => nD,
-      N: () => SC,
-      Q: () => sC,
-      T: () => ID,
-      U: () => Cl,
-      V: () => jC,
-      Z: () => Dl,
-      ab: () => BC
+  54147: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => NQ,
+      g: () => us,
+      ChangeSet: () => Is,
+      j: () => JQ,
+      l: () => zs,
+      n: () => pQ,
+      p: () => bs,
+      r: () => rs,
+      v: () => KQ,
+      A: () => zQ,
+      y: () => YQ,
+      C: () => qQ,
+      F: () => jQ,
+      G: () => sQ,
+      I: () => As,
+      L: () => CQ,
+      O: () => Zs,
+      S: () => ds,
+      W: () => xQ,
+      Z: () => ff,
+      _: () => hs,
+      $: () => Tf,
+      db: () => Ls
     });
-    let oC = [],
-      aC = [];
+    let Ts = [],
+      ws = [];
 
-    function PC(CC) {
-      if (CC < 768) return !1;
-      for (let DC = 0, lC = oC.length;;) {
-        let PC = DC + lC >> 1;
-        if (CC < oC[PC]) lC = PC;
+    function Ds(ss) {
+      if (ss < 768) return !1;
+      for (let Qs = 0, fs = Ts.length;;) {
+        let Ds = Qs + fs >> 1;
+        if (ss < Ts[Ds]) fs = Ds;
         else {
-          if (!(CC >= aC[PC])) return !0;
-          DC = PC + 1
+          if (!(ss >= ws[Ds])) return !0;
+          Qs = Ds + 1
         }
-        if (DC == lC) return !1
+        if (Qs == fs) return !1
       }
     }
 
-    function AC(CC) {
-      return CC >= 127462 && CC <= 127487
+    function Ks(ss) {
+      return ss >= 127462 && ss <= 127487
     }(() => {
-      let CC = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((CC => CC ? parseInt(CC, 36) : 1));
-      for (let DC = 0, lC = 0; DC < CC.length; DC++)(DC % 2 ? aC : oC).push(lC += CC[DC])
+      let ss = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((ss => ss ? parseInt(ss, 36) : 1));
+      for (let Qs = 0, fs = 0; Qs < ss.length; Qs++)(Qs % 2 ? ws : Ts).push(fs += ss[Qs])
     })();
-    const KC = 8205;
+    const ls = 8205;
 
-    function LC(CC, DC) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? vC : bC)(CC, DC, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function Fs(ss, Qs) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? vs : Us)(ss, Qs, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function vC(CC, DC, lC) {
-      if (DC == CC.length) return DC;
-      DC && hC(CC.charCodeAt(DC)) && kC(CC.charCodeAt(DC - 1)) && DC--;
-      let oC = cC(CC, DC);
-      for (DC += QC(oC); DC < CC.length;) {
-        let aC = cC(CC, DC);
-        if (oC == KC || aC == KC || lC && PC(aC)) DC += QC(aC), oC = aC;
+    function vs(ss, Qs, fs) {
+      if (Qs == ss.length) return Qs;
+      Qs && as(ss.charCodeAt(Qs)) && Bs(ss.charCodeAt(Qs - 1)) && Qs--;
+      let Ts = Hs(ss, Qs);
+      for (Qs += Os(Ts); Qs < ss.length;) {
+        let ws = Hs(ss, Qs);
+        if (Ts == ls || ws == ls || fs && Ds(ws)) Qs += Os(ws), Ts = ws;
         else {
-          if (!AC(aC)) break;
+          if (!Ks(ws)) break;
           {
-            let lC = 0,
-              oC = DC - 2;
-            for (; oC >= 0 && AC(cC(CC, oC));) lC++, oC -= 2;
-            if (lC % 2 == 0) break;
-            DC += 2
+            let fs = 0,
+              Ts = Qs - 2;
+            for (; Ts >= 0 && Ks(Hs(ss, Ts));) fs++, Ts -= 2;
+            if (fs % 2 == 0) break;
+            Qs += 2
           }
         }
       }
-      return DC
+      return Qs
     }
 
-    function bC(CC, DC, lC) {
-      for (; DC > 0;) {
-        let oC = vC(CC, DC - 2, lC);
-        if (oC < DC) return oC;
-        DC--
+    function Us(ss, Qs, fs) {
+      for (; Qs > 0;) {
+        let Ts = vs(ss, Qs - 2, fs);
+        if (Ts < Qs) return Ts;
+        Qs--
       }
       return 0
     }
 
-    function cC(CC, DC) {
-      let lC = CC.charCodeAt(DC);
-      if (!kC(lC) || DC + 1 == CC.length) return lC;
-      let oC = CC.charCodeAt(DC + 1);
-      return hC(oC) ? oC - 56320 + (lC - 55296 << 10) + 65536 : lC
+    function Hs(ss, Qs) {
+      let fs = ss.charCodeAt(Qs);
+      if (!Bs(fs) || Qs + 1 == ss.length) return fs;
+      let Ts = ss.charCodeAt(Qs + 1);
+      return as(Ts) ? Ts - 56320 + (fs - 55296 << 10) + 65536 : fs
     }
 
-    function hC(CC) {
-      return CC >= 56320 && CC < 57344
+    function as(ss) {
+      return ss >= 56320 && ss < 57344
     }
 
-    function kC(CC) {
-      return CC >= 55296 && CC < 56320
+    function Bs(ss) {
+      return ss >= 55296 && ss < 56320
     }
 
-    function QC(CC) {
-      return CC < 65536 ? 1 : 2
+    function Os(ss) {
+      return ss < 65536 ? 1 : 2
     }
-    class rC {
-      lineAt(CC) {
-        if (CC < 0 || CC > this.length) throw new RangeError(`Invalid position ${CC} in document of length ${this.length}`);
-        return this.lineInner(CC, !1, 1, 0)
+    class As {
+      lineAt(ss) {
+        if (ss < 0 || ss > this.length) throw new RangeError(`Invalid position ${ss} in document of length ${this.length}`);
+        return this.lineInner(ss, !1, 1, 0)
       }
-      line(CC) {
-        if (CC < 1 || CC > this.lines) throw new RangeError(`Invalid line number ${CC} in ${this.lines}-line document`);
-        return this.lineInner(CC, !0, 1, 0)
+      line(ss) {
+        if (ss < 1 || ss > this.lines) throw new RangeError(`Invalid line number ${ss} in ${this.lines}-line document`);
+        return this.lineInner(ss, !0, 1, 0)
       }
-      replace(CC, DC, lC) {
-        [CC, DC] = uC(this, CC, DC);
-        let oC = [];
-        return this.decompose(0, CC, oC, 2), lC.length && lC.decompose(0, lC.length, oC, 3), this.decompose(DC, this.length, oC, 1), iC.from(oC, this.length - (DC - CC) + lC.length)
+      replace(ss, Qs, fs) {
+        [ss, Qs] = ks(this, ss, Qs);
+        let Ts = [];
+        return this.decompose(0, ss, Ts, 2), fs.length && fs.decompose(0, fs.length, Ts, 3), this.decompose(Qs, this.length, Ts, 1), ys.from(Ts, this.length - (Qs - ss) + fs.length)
       }
-      append(CC) {
-        return this.replace(this.length, this.length, CC)
+      append(ss) {
+        return this.replace(this.length, this.length, ss)
       }
-      slice(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [CC, DC] = uC(this, CC, DC);
-        let lC = [];
-        return this.decompose(CC, DC, lC, 0), iC.from(lC, DC - CC)
+      slice(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [ss, Qs] = ks(this, ss, Qs);
+        let fs = [];
+        return this.decompose(ss, Qs, fs, 0), ys.from(fs, Qs - ss)
       }
-      eq(CC) {
-        if (CC == this) return !0;
-        if (CC.length != this.length || CC.lines != this.lines) return !1;
-        let DC = this.scanIdentical(CC, 1),
-          lC = this.length - this.scanIdentical(CC, -1),
-          oC = new EC(this),
-          aC = new EC(CC);
-        for (let PC = DC, AC = DC;;) {
-          if (oC.next(PC), aC.next(PC), PC = 0, oC.lineBreak != aC.lineBreak || oC.done != aC.done || oC.value != aC.value) return !1;
-          if (AC += oC.value.length, oC.done || AC >= lC) return !0
+      eq(ss) {
+        if (ss == this) return !0;
+        if (ss.length != this.length || ss.lines != this.lines) return !1;
+        let Qs = this.scanIdentical(ss, 1),
+          fs = this.length - this.scanIdentical(ss, -1),
+          Ts = new Ns(this),
+          ws = new Ns(ss);
+        for (let Ds = Qs, Ks = Qs;;) {
+          if (Ts.next(Ds), ws.next(Ds), Ds = 0, Ts.lineBreak != ws.lineBreak || Ts.done != ws.done || Ts.value != ws.value) return !1;
+          if (Ks += Ts.value.length, Ts.done || Ks >= fs) return !0
         }
       }
       iter() {
-        return new EC(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new Ns(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new xC(this, CC, DC)
+      iterRange(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new cs(this, ss, Qs)
       }
-      iterLines(CC, DC) {
-        let lC;
-        if (null == CC) lC = this.iter();
+      iterLines(ss, Qs) {
+        let fs;
+        if (null == ss) fs = this.iter();
         else {
-          null == DC && (DC = this.lines + 1);
-          let oC = this.line(CC).from;
-          lC = this.iterRange(oC, Math.max(oC, DC == this.lines + 1 ? this.length : DC <= 1 ? 0 : this.line(DC - 1).to))
+          null == Qs && (Qs = this.lines + 1);
+          let Ts = this.line(ss).from;
+          fs = this.iterRange(Ts, Math.max(Ts, Qs == this.lines + 1 ? this.length : Qs <= 1 ? 0 : this.line(Qs - 1).to))
         }
-        return new nC(lC)
+        return new Gs(fs)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let CC = [];
-        return this.flatten(CC), CC
+        let ss = [];
+        return this.flatten(ss), ss
       }
       constructor() {}
-      static of (CC) {
-        if (0 == CC.length) throw new RangeError("A document must have at least one line");
-        return 1 != CC.length || CC[0] ? CC.length <= 32 ? new yC(CC) : iC.from(yC.split(CC, [])) : rC.empty
+      static of (ss) {
+        if (0 == ss.length) throw new RangeError("A document must have at least one line");
+        return 1 != ss.length || ss[0] ? ss.length <= 32 ? new Ms(ss) : ys.from(Ms.split(ss, [])) : As.empty
       }
     }
-    class yC extends rC {
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(CC) {
-          let DC = -1;
-          for (let lC of CC) DC += lC.length + 1;
-          return DC
-        }(CC);
-        super(), this.text = CC, this.length = DC
+    class Ms extends As {
+      constructor(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(ss) {
+          let Qs = -1;
+          for (let fs of ss) Qs += fs.length + 1;
+          return Qs
+        }(ss);
+        super(), this.text = ss, this.length = Qs
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(CC, DC, lC, oC) {
-        for (let aC = 0;; aC++) {
-          let PC = this.text[aC],
-            AC = oC + PC.length;
-          if ((DC ? lC : AC) >= CC) return new wC(oC, AC, lC, PC);
-          oC = AC + 1, lC++
+      lineInner(ss, Qs, fs, Ts) {
+        for (let ws = 0;; ws++) {
+          let Ds = this.text[ws],
+            Ks = Ts + Ds.length;
+          if ((Qs ? fs : Ks) >= ss) return new Cs(Ts, Ks, fs, Ds);
+          Ts = Ks + 1, fs++
         }
       }
-      decompose(CC, DC, lC, oC) {
-        let aC = CC <= 0 && DC >= this.length ? this : new yC(RC(this.text, CC, DC), Math.min(DC, this.length) - Math.max(0, CC));
-        if (1 & oC) {
-          let CC = lC.pop(),
-            DC = XC(aC.text, CC.text.slice(), 0, aC.length);
-          if (DC.length <= 32) lC.push(new yC(DC, CC.length + aC.length));
+      decompose(ss, Qs, fs, Ts) {
+        let ws = ss <= 0 && Qs >= this.length ? this : new Ms(ns(this.text, ss, Qs), Math.min(Qs, this.length) - Math.max(0, ss));
+        if (1 & Ts) {
+          let ss = fs.pop(),
+            Qs = es(ws.text, ss.text.slice(), 0, ws.length);
+          if (Qs.length <= 32) fs.push(new Ms(Qs, ss.length + ws.length));
           else {
-            let CC = DC.length >> 1;
-            lC.push(new yC(DC.slice(0, CC)), new yC(DC.slice(CC)))
+            let ss = Qs.length >> 1;
+            fs.push(new Ms(Qs.slice(0, ss)), new Ms(Qs.slice(ss)))
           }
-        } else lC.push(aC)
+        } else fs.push(ws)
       }
-      replace(CC, DC, lC) {
-        if (!(lC instanceof yC)) return super.replace(CC, DC, lC);
-        [CC, DC] = uC(this, CC, DC);
-        let oC = XC(this.text, XC(lC.text, RC(this.text, 0, CC)), DC),
-          aC = this.length + lC.length - (DC - CC);
-        return oC.length <= 32 ? new yC(oC, aC) : iC.from(yC.split(oC, []), aC)
+      replace(ss, Qs, fs) {
+        if (!(fs instanceof Ms)) return super.replace(ss, Qs, fs);
+        [ss, Qs] = ks(this, ss, Qs);
+        let Ts = es(this.text, es(fs.text, ns(this.text, 0, ss)), Qs),
+          ws = this.length + fs.length - (Qs - ss);
+        return Ts.length <= 32 ? new Ms(Ts, ws) : ys.from(Ms.split(Ts, []), ws)
       }
-      sliceString(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [CC, DC] = uC(this, CC, DC);
-        let oC = "";
-        for (let aC = 0, PC = 0; aC <= DC && PC < this.text.length; PC++) {
-          let AC = this.text[PC],
-            KC = aC + AC.length;
-          aC > CC && PC && (oC += lC), CC < KC && DC > aC && (oC += AC.slice(Math.max(0, CC - aC), DC - aC)), aC = KC + 1
+      sliceString(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ss, Qs] = ks(this, ss, Qs);
+        let Ts = "";
+        for (let ws = 0, Ds = 0; ws <= Qs && Ds < this.text.length; Ds++) {
+          let Ks = this.text[Ds],
+            ls = ws + Ks.length;
+          ws > ss && Ds && (Ts += fs), ss < ls && Qs > ws && (Ts += Ks.slice(Math.max(0, ss - ws), Qs - ws)), ws = ls + 1
         }
-        return oC
+        return Ts
       }
-      flatten(CC) {
-        for (let DC of this.text) CC.push(DC)
+      flatten(ss) {
+        for (let Qs of this.text) ss.push(Qs)
       }
       scanIdentical() {
         return 0
       }
-      static split(CC, DC) {
-        let lC = [],
-          oC = -1;
-        for (let aC of CC) lC.push(aC), oC += aC.length + 1, 32 == lC.length && (DC.push(new yC(lC, oC)), lC = [], oC = -1);
-        return oC > -1 && DC.push(new yC(lC, oC)), DC
+      static split(ss, Qs) {
+        let fs = [],
+          Ts = -1;
+        for (let ws of ss) fs.push(ws), Ts += ws.length + 1, 32 == fs.length && (Qs.push(new Ms(fs, Ts)), fs = [], Ts = -1);
+        return Ts > -1 && Qs.push(new Ms(fs, Ts)), Qs
       }
     }
-    class iC extends rC {
-      constructor(CC, DC) {
-        super(), this.children = CC, this.length = DC, this.lines = 0;
-        for (let lC of CC) this.lines += lC.lines
+    class ys extends As {
+      constructor(ss, Qs) {
+        super(), this.children = ss, this.length = Qs, this.lines = 0;
+        for (let fs of ss) this.lines += fs.lines
       }
-      lineInner(CC, DC, lC, oC) {
-        for (let aC = 0;; aC++) {
-          let PC = this.children[aC],
-            AC = oC + PC.length,
-            KC = lC + PC.lines - 1;
-          if ((DC ? KC : AC) >= CC) return PC.lineInner(CC, DC, lC, oC);
-          oC = AC + 1, lC = KC + 1
+      lineInner(ss, Qs, fs, Ts) {
+        for (let ws = 0;; ws++) {
+          let Ds = this.children[ws],
+            Ks = Ts + Ds.length,
+            ls = fs + Ds.lines - 1;
+          if ((Qs ? ls : Ks) >= ss) return Ds.lineInner(ss, Qs, fs, Ts);
+          Ts = Ks + 1, fs = ls + 1
         }
       }
-      decompose(CC, DC, lC, oC) {
-        for (let aC = 0, PC = 0; PC <= DC && aC < this.children.length; aC++) {
-          let AC = this.children[aC],
-            KC = PC + AC.length;
-          if (CC <= KC && DC >= PC) {
-            let aC = oC & ((PC <= CC ? 1 : 0) | (KC >= DC ? 2 : 0));
-            PC >= CC && KC <= DC && !aC ? lC.push(AC) : AC.decompose(CC - PC, DC - PC, lC, aC)
+      decompose(ss, Qs, fs, Ts) {
+        for (let ws = 0, Ds = 0; Ds <= Qs && ws < this.children.length; ws++) {
+          let Ks = this.children[ws],
+            ls = Ds + Ks.length;
+          if (ss <= ls && Qs >= Ds) {
+            let ws = Ts & ((Ds <= ss ? 1 : 0) | (ls >= Qs ? 2 : 0));
+            Ds >= ss && ls <= Qs && !ws ? fs.push(Ks) : Ks.decompose(ss - Ds, Qs - Ds, fs, ws)
           }
-          PC = KC + 1
+          Ds = ls + 1
         }
       }
-      replace(CC, DC, lC) {
-        if ([CC, DC] = uC(this, CC, DC), lC.lines < this.lines)
-          for (let oC = 0, aC = 0; oC < this.children.length; oC++) {
-            let PC = this.children[oC],
-              AC = aC + PC.length;
-            if (CC >= aC && DC <= AC) {
-              let KC = PC.replace(CC - aC, DC - aC, lC),
-                LC = this.lines - PC.lines + KC.lines;
-              if (KC.lines < LC >> 4 && KC.lines > LC >> 6) {
-                let aC = this.children.slice();
-                return aC[oC] = KC, new iC(aC, this.length - (DC - CC) + lC.length)
+      replace(ss, Qs, fs) {
+        if ([ss, Qs] = ks(this, ss, Qs), fs.lines < this.lines)
+          for (let Ts = 0, ws = 0; Ts < this.children.length; Ts++) {
+            let Ds = this.children[Ts],
+              Ks = ws + Ds.length;
+            if (ss >= ws && Qs <= Ks) {
+              let ls = Ds.replace(ss - ws, Qs - ws, fs),
+                Fs = this.lines - Ds.lines + ls.lines;
+              if (ls.lines < Fs >> 4 && ls.lines > Fs >> 6) {
+                let ws = this.children.slice();
+                return ws[Ts] = ls, new ys(ws, this.length - (Qs - ss) + fs.length)
               }
-              return super.replace(aC, AC, KC)
+              return super.replace(ws, Ks, ls)
             }
-            aC = AC + 1
+            ws = Ks + 1
           }
-        return super.replace(CC, DC, lC)
+        return super.replace(ss, Qs, fs)
       }
-      sliceString(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [CC, DC] = uC(this, CC, DC);
-        let oC = "";
-        for (let aC = 0, PC = 0; aC < this.children.length && PC <= DC; aC++) {
-          let AC = this.children[aC],
-            KC = PC + AC.length;
-          PC > CC && aC && (oC += lC), CC < KC && DC > PC && (oC += AC.sliceString(CC - PC, DC - PC, lC)), PC = KC + 1
+      sliceString(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ss, Qs] = ks(this, ss, Qs);
+        let Ts = "";
+        for (let ws = 0, Ds = 0; ws < this.children.length && Ds <= Qs; ws++) {
+          let Ks = this.children[ws],
+            ls = Ds + Ks.length;
+          Ds > ss && ws && (Ts += fs), ss < ls && Qs > Ds && (Ts += Ks.sliceString(ss - Ds, Qs - Ds, fs)), Ds = ls + 1
         }
-        return oC
+        return Ts
       }
-      flatten(CC) {
-        for (let DC of this.children) DC.flatten(CC)
+      flatten(ss) {
+        for (let Qs of this.children) Qs.flatten(ss)
       }
-      scanIdentical(CC, DC) {
-        if (!(CC instanceof iC)) return 0;
-        let lC = 0,
-          [oC, aC, PC, AC] = DC > 0 ? [0, 0, this.children.length, CC.children.length] : [this.children.length - 1, CC.children.length - 1, -1, -1];
-        for (;; oC += DC, aC += DC) {
-          if (oC == PC || aC == AC) return lC;
-          let KC = this.children[oC],
-            LC = CC.children[aC];
-          if (KC != LC) return lC + KC.scanIdentical(LC, DC);
-          lC += KC.length + 1
+      scanIdentical(ss, Qs) {
+        if (!(ss instanceof ys)) return 0;
+        let fs = 0,
+          [Ts, ws, Ds, Ks] = Qs > 0 ? [0, 0, this.children.length, ss.children.length] : [this.children.length - 1, ss.children.length - 1, -1, -1];
+        for (;; Ts += Qs, ws += Qs) {
+          if (Ts == Ds || ws == Ks) return fs;
+          let ls = this.children[Ts],
+            Fs = ss.children[ws];
+          if (ls != Fs) return fs + ls.scanIdentical(Fs, Qs);
+          fs += ls.length + 1
         }
       }
-      static from(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC.reduce(((CC, DC) => CC + DC.length + 1), -1),
-          lC = 0;
-        for (let hC of CC) lC += hC.lines;
-        if (lC < 32) {
-          let lC = [];
-          for (let DC of CC) DC.flatten(lC);
-          return new yC(lC, DC)
+      static from(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss.reduce(((ss, Qs) => ss + Qs.length + 1), -1),
+          fs = 0;
+        for (let as of ss) fs += as.lines;
+        if (fs < 32) {
+          let fs = [];
+          for (let Qs of ss) Qs.flatten(fs);
+          return new Ms(fs, Qs)
         }
-        let oC = Math.max(32, lC >> 5),
-          aC = oC << 1,
-          PC = oC >> 1,
-          AC = [],
-          KC = 0,
-          LC = -1,
-          vC = [];
+        let Ts = Math.max(32, fs >> 5),
+          ws = Ts << 1,
+          Ds = Ts >> 1,
+          Ks = [],
+          ls = 0,
+          Fs = -1,
+          vs = [];
 
-        function bC(CC) {
-          let DC;
-          if (CC.lines > aC && CC instanceof iC)
-            for (let lC of CC.children) bC(lC);
-          else CC.lines > PC && (KC > PC || !KC) ? (cC(), AC.push(CC)) : CC instanceof yC && KC && (DC = vC[vC.length - 1]) instanceof yC && CC.lines + DC.lines <= 32 ? (KC += CC.lines, LC += CC.length + 1, vC[vC.length - 1] = new yC(DC.text.concat(CC.text), DC.length + 1 + CC.length)) : (KC + CC.lines > oC && cC(), KC += CC.lines, LC += CC.length + 1, vC.push(CC))
+        function Us(ss) {
+          let Qs;
+          if (ss.lines > ws && ss instanceof ys)
+            for (let fs of ss.children) Us(fs);
+          else ss.lines > Ds && (ls > Ds || !ls) ? (Hs(), Ks.push(ss)) : ss instanceof Ms && ls && (Qs = vs[vs.length - 1]) instanceof Ms && ss.lines + Qs.lines <= 32 ? (ls += ss.lines, Fs += ss.length + 1, vs[vs.length - 1] = new Ms(Qs.text.concat(ss.text), Qs.length + 1 + ss.length)) : (ls + ss.lines > Ts && Hs(), ls += ss.lines, Fs += ss.length + 1, vs.push(ss))
         }
 
-        function cC() {
-          0 != KC && (AC.push(1 == vC.length ? vC[0] : iC.from(vC, LC)), LC = -1, KC = vC.length = 0)
+        function Hs() {
+          0 != ls && (Ks.push(1 == vs.length ? vs[0] : ys.from(vs, Fs)), Fs = -1, ls = vs.length = 0)
         }
-        for (let hC of CC) bC(hC);
-        return cC(), 1 == AC.length ? AC[0] : new iC(AC, DC)
+        for (let as of ss) Us(as);
+        return Hs(), 1 == Ks.length ? Ks[0] : new ys(Ks, Qs)
       }
     }
 
-    function XC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let aC = 0, PC = 0, AC = !0; PC < CC.length && aC <= oC; PC++) {
-        let KC = CC[PC],
-          LC = aC + KC.length;
-        LC >= lC && (LC > oC && (KC = KC.slice(0, oC - aC)), aC < lC && (KC = KC.slice(lC - aC)), AC ? (DC[DC.length - 1] += KC, AC = !1) : DC.push(KC)), aC = LC + 1
+    function es(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let ws = 0, Ds = 0, Ks = !0; Ds < ss.length && ws <= Ts; Ds++) {
+        let ls = ss[Ds],
+          Fs = ws + ls.length;
+        Fs >= fs && (Fs > Ts && (ls = ls.slice(0, Ts - ws)), ws < fs && (ls = ls.slice(fs - ws)), Ks ? (Qs[Qs.length - 1] += ls, Ks = !1) : Qs.push(ls)), ws = Fs + 1
       }
-      return DC
+      return Qs
     }
 
-    function RC(CC, DC, lC) {
-      return XC(CC, [""], DC, lC)
+    function ns(ss, Qs, fs) {
+      return es(ss, [""], Qs, fs)
     }
-    rC.empty = new yC([""], 0);
-    class EC {
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = DC, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [CC], this.offsets = [DC > 0 ? 1 : (CC instanceof yC ? CC.text.length : CC.children.length) << 1]
+    As.empty = new Ms([""], 0);
+    class Ns {
+      constructor(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = Qs, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [ss], this.offsets = [Qs > 0 ? 1 : (ss instanceof Ms ? ss.text.length : ss.children.length) << 1]
       }
-      nextInner(CC, DC) {
+      nextInner(ss, Qs) {
         for (this.done = this.lineBreak = !1;;) {
-          let lC = this.nodes.length - 1,
-            oC = this.nodes[lC],
-            aC = this.offsets[lC],
-            PC = aC >> 1,
-            AC = oC instanceof yC ? oC.text.length : oC.children.length;
-          if (PC == (DC > 0 ? AC : 0)) {
-            if (0 == lC) return this.done = !0, this.value = "", this;
-            DC > 0 && this.offsets[lC - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & aC) == (DC > 0 ? 0 : 1)) {
-            if (this.offsets[lC] += DC, 0 == CC) return this.lineBreak = !0, this.value = "\n", this;
-            CC--
-          } else if (oC instanceof yC) {
-            let aC = oC.text[PC + (DC < 0 ? -1 : 0)];
-            if (this.offsets[lC] += DC, aC.length > Math.max(0, CC)) return this.value = 0 == CC ? aC : DC > 0 ? aC.slice(CC) : aC.slice(0, aC.length - CC), this;
-            CC -= aC.length
+          let fs = this.nodes.length - 1,
+            Ts = this.nodes[fs],
+            ws = this.offsets[fs],
+            Ds = ws >> 1,
+            Ks = Ts instanceof Ms ? Ts.text.length : Ts.children.length;
+          if (Ds == (Qs > 0 ? Ks : 0)) {
+            if (0 == fs) return this.done = !0, this.value = "", this;
+            Qs > 0 && this.offsets[fs - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & ws) == (Qs > 0 ? 0 : 1)) {
+            if (this.offsets[fs] += Qs, 0 == ss) return this.lineBreak = !0, this.value = "\n", this;
+            ss--
+          } else if (Ts instanceof Ms) {
+            let ws = Ts.text[Ds + (Qs < 0 ? -1 : 0)];
+            if (this.offsets[fs] += Qs, ws.length > Math.max(0, ss)) return this.value = 0 == ss ? ws : Qs > 0 ? ws.slice(ss) : ws.slice(0, ws.length - ss), this;
+            ss -= ws.length
           } else {
-            let aC = oC.children[PC + (DC < 0 ? -1 : 0)];
-            CC > aC.length ? (CC -= aC.length, this.offsets[lC] += DC) : (DC < 0 && this.offsets[lC]--, this.nodes.push(aC), this.offsets.push(DC > 0 ? 1 : (aC instanceof yC ? aC.text.length : aC.children.length) << 1))
+            let ws = Ts.children[Ds + (Qs < 0 ? -1 : 0)];
+            ss > ws.length ? (ss -= ws.length, this.offsets[fs] += Qs) : (Qs < 0 && this.offsets[fs]--, this.nodes.push(ws), this.offsets.push(Qs > 0 ? 1 : (ws instanceof Ms ? ws.text.length : ws.children.length) << 1))
           }
         }
       }
       next() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return CC < 0 && (this.nextInner(-CC, -this.dir), CC = this.value.length), this.nextInner(CC, this.dir)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ss < 0 && (this.nextInner(-ss, -this.dir), ss = this.value.length), this.nextInner(ss, this.dir)
       }
     }
-    class xC {
-      constructor(CC, DC, lC) {
-        this.value = "", this.done = !1, this.cursor = new EC(CC, DC > lC ? -1 : 1), this.pos = DC > lC ? CC.length : 0, this.from = Math.min(DC, lC), this.to = Math.max(DC, lC)
+    class cs {
+      constructor(ss, Qs, fs) {
+        this.value = "", this.done = !1, this.cursor = new Ns(ss, Qs > fs ? -1 : 1), this.pos = Qs > fs ? ss.length : 0, this.from = Math.min(Qs, fs), this.to = Math.max(Qs, fs)
       }
-      nextInner(CC, DC) {
-        if (DC < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        CC += Math.max(0, DC < 0 ? this.pos - this.to : this.from - this.pos);
-        let lC = DC < 0 ? this.pos - this.from : this.to - this.pos;
-        CC > lC && (CC = lC), lC -= CC;
+      nextInner(ss, Qs) {
+        if (Qs < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        ss += Math.max(0, Qs < 0 ? this.pos - this.to : this.from - this.pos);
+        let fs = Qs < 0 ? this.pos - this.from : this.to - this.pos;
+        ss > fs && (ss = fs), fs -= ss;
         let {
-          value: oC
-        } = this.cursor.next(CC);
-        return this.pos += (oC.length + CC) * DC, this.value = oC.length <= lC ? oC : DC < 0 ? oC.slice(oC.length - lC) : oC.slice(0, lC), this.done = !this.value, this
+          value: Ts
+        } = this.cursor.next(ss);
+        return this.pos += (Ts.length + ss) * Qs, this.value = Ts.length <= fs ? Ts : Qs < 0 ? Ts.slice(Ts.length - fs) : Ts.slice(0, fs), this.done = !this.value, this
       }
       next() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return CC < 0 ? CC = Math.max(CC, this.from - this.pos) : CC > 0 && (CC = Math.min(CC, this.to - this.pos)), this.nextInner(CC, this.cursor.dir)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ss < 0 ? ss = Math.max(ss, this.from - this.pos) : ss > 0 && (ss = Math.min(ss, this.to - this.pos)), this.nextInner(ss, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class nC {
-      constructor(CC) {
-        this.inner = CC, this.afterBreak = !0, this.value = "", this.done = !1
+    class Gs {
+      constructor(ss) {
+        this.inner = ss, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: DC,
-            lineBreak: lC,
-            value: oC
-          } = this.inner.next(CC);
-        return DC && this.afterBreak ? (this.value = "", this.afterBreak = !1) : DC ? (this.done = !0, this.value = "") : lC ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = oC, this.afterBreak = !1), this
+            done: Qs,
+            lineBreak: fs,
+            value: Ts
+          } = this.inner.next(ss);
+        return Qs && this.afterBreak ? (this.value = "", this.afterBreak = !1) : Qs ? (this.done = !0, this.value = "") : fs ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = Ts, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (rC.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (As.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, EC.prototype[Symbol.iterator] = xC.prototype[Symbol.iterator] = nC.prototype[Symbol.iterator] = function() {
+    }, Ns.prototype[Symbol.iterator] = cs.prototype[Symbol.iterator] = Gs.prototype[Symbol.iterator] = function() {
       return this
     });
-    class wC {
-      constructor(CC, DC, lC, oC) {
-        this.from = CC, this.to = DC, this.number = lC, this.text = oC
+    class Cs {
+      constructor(ss, Qs, fs, Ts) {
+        this.from = ss, this.to = Qs, this.number = fs, this.text = Ts
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function uC(CC, DC, lC) {
-      return [DC = Math.max(0, Math.min(CC.length, DC)), Math.max(DC, Math.min(CC.length, lC))]
+    function ks(ss, Qs, fs) {
+      return [Qs = Math.max(0, Math.min(ss.length, Qs)), Math.max(Qs, Math.min(ss.length, fs))]
     }
 
-    function jC(CC, DC) {
-      return LC(CC, DC, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function hs(ss, Qs) {
+      return Fs(ss, Qs, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function SC(CC, DC) {
-      let lC = CC.charCodeAt(DC);
-      if (!((oC = lC) >= 55296 && oC < 56320) || DC + 1 == CC.length) return lC;
-      var oC;
-      let aC = CC.charCodeAt(DC + 1);
-      return function(CC) {
-        return CC >= 56320 && CC < 57344
-      }(aC) ? aC - 56320 + (lC - 55296 << 10) + 65536 : lC
+    function Zs(ss, Qs) {
+      let fs = ss.charCodeAt(Qs);
+      if (!((Ts = fs) >= 55296 && Ts < 56320) || Qs + 1 == ss.length) return fs;
+      var Ts;
+      let ws = ss.charCodeAt(Qs + 1);
+      return function(ss) {
+        return ss >= 56320 && ss < 57344
+      }(ws) ? ws - 56320 + (fs - 55296 << 10) + 65536 : fs
     }
 
-    function BC(CC) {
-      return CC <= 65535 ? String.fromCharCode(CC) : (CC -= 65536, String.fromCharCode(55296 + (CC >> 10), 56320 + (1023 & CC)))
+    function Ls(ss) {
+      return ss <= 65535 ? String.fromCharCode(ss) : (ss -= 65536, String.fromCharCode(55296 + (ss >> 10), 56320 + (1023 & ss)))
     }
 
-    function sC(CC) {
-      return CC < 65536 ? 1 : 2
+    function ds(ss) {
+      return ss < 65536 ? 1 : 2
     }
-    const ZC = /\r\n?|\n/;
-    var UC = function(CC) {
-      return CC[CC.Simple = 0] = "Simple", CC[CC.TrackDel = 1] = "TrackDel", CC[CC.TrackBefore = 2] = "TrackBefore", CC[CC.TrackAfter = 3] = "TrackAfter", CC
-    }(UC || (UC = {}));
-    class TC {
-      constructor(CC) {
-        this.sections = CC
+    const ts = /\r\n?|\n/;
+    var rs = function(ss) {
+      return ss[ss.Simple = 0] = "Simple", ss[ss.TrackDel = 1] = "TrackDel", ss[ss.TrackBefore = 2] = "TrackBefore", ss[ss.TrackAfter = 3] = "TrackAfter", ss
+    }(rs || (rs = {}));
+    class us {
+      constructor(ss) {
+        this.sections = ss
       }
       get length() {
-        let CC = 0;
-        for (let DC = 0; DC < this.sections.length; DC += 2) CC += this.sections[DC];
-        return CC
+        let ss = 0;
+        for (let Qs = 0; Qs < this.sections.length; Qs += 2) ss += this.sections[Qs];
+        return ss
       }
       get newLength() {
-        let CC = 0;
-        for (let DC = 0; DC < this.sections.length; DC += 2) {
-          let lC = this.sections[DC + 1];
-          CC += lC < 0 ? this.sections[DC] : lC
+        let ss = 0;
+        for (let Qs = 0; Qs < this.sections.length; Qs += 2) {
+          let fs = this.sections[Qs + 1];
+          ss += fs < 0 ? this.sections[Qs] : fs
         }
-        return CC
+        return ss
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(CC) {
-        for (let DC = 0, lC = 0, oC = 0; DC < this.sections.length;) {
-          let aC = this.sections[DC++],
-            PC = this.sections[DC++];
-          PC < 0 ? (CC(lC, oC, aC), oC += aC) : oC += PC, lC += aC
+      iterGaps(ss) {
+        for (let Qs = 0, fs = 0, Ts = 0; Qs < this.sections.length;) {
+          let ws = this.sections[Qs++],
+            Ds = this.sections[Qs++];
+          Ds < 0 ? (ss(fs, Ts, ws), Ts += ws) : Ts += Ds, fs += ws
         }
       }
-      iterChangedRanges(CC) {
-        eC(this, CC, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(ss) {
+        qs(this, ss, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let CC = [];
-        for (let DC = 0; DC < this.sections.length;) {
-          let lC = this.sections[DC++],
-            oC = this.sections[DC++];
-          oC < 0 ? CC.push(lC, oC) : CC.push(oC, lC)
+        let ss = [];
+        for (let Qs = 0; Qs < this.sections.length;) {
+          let fs = this.sections[Qs++],
+            Ts = this.sections[Qs++];
+          Ts < 0 ? ss.push(fs, Ts) : ss.push(Ts, fs)
         }
-        return new TC(CC)
+        return new us(ss)
       }
-      composeDesc(CC) {
-        return this.empty ? CC : CC.empty ? this : tC(this, CC)
+      composeDesc(ss) {
+        return this.empty ? ss : ss.empty ? this : is(this, ss)
       }
-      mapDesc(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return CC.empty ? this : qC(this, CC, DC)
+      mapDesc(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ss.empty ? this : ms(this, ss, Qs)
       }
-      mapPos(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : UC.Simple,
-          oC = 0,
-          aC = 0;
-        for (let PC = 0; PC < this.sections.length;) {
-          let AC = this.sections[PC++],
-            KC = this.sections[PC++],
-            LC = oC + AC;
-          if (KC < 0) {
-            if (LC > CC) return aC + (CC - oC);
-            aC += AC
+      mapPos(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : rs.Simple,
+          Ts = 0,
+          ws = 0;
+        for (let Ds = 0; Ds < this.sections.length;) {
+          let Ks = this.sections[Ds++],
+            ls = this.sections[Ds++],
+            Fs = Ts + Ks;
+          if (ls < 0) {
+            if (Fs > ss) return ws + (ss - Ts);
+            ws += Ks
           } else {
-            if (lC != UC.Simple && LC >= CC && (lC == UC.TrackDel && oC < CC && LC > CC || lC == UC.TrackBefore && oC < CC || lC == UC.TrackAfter && LC > CC)) return null;
-            if (LC > CC || LC == CC && DC < 0 && !AC) return CC == oC || DC < 0 ? aC : aC + KC;
-            aC += KC
+            if (fs != rs.Simple && Fs >= ss && (fs == rs.TrackDel && Ts < ss && Fs > ss || fs == rs.TrackBefore && Ts < ss || fs == rs.TrackAfter && Fs > ss)) return null;
+            if (Fs > ss || Fs == ss && Qs < 0 && !Ks) return ss == Ts || Qs < 0 ? ws : ws + ls;
+            ws += ls
           }
-          oC = LC
+          Ts = Fs
         }
-        if (CC > oC) throw new RangeError(`Position ${CC} is out of range for changeset of length ${oC}`);
-        return aC
+        if (ss > Ts) throw new RangeError(`Position ${ss} is out of range for changeset of length ${Ts}`);
+        return ws
       }
-      touchesRange(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC;
-        for (let lC = 0, oC = 0; lC < this.sections.length && oC <= DC;) {
-          let aC = oC + this.sections[lC++];
-          if (this.sections[lC++] >= 0 && oC <= DC && aC >= CC) return !(oC < CC && aC > DC) || "cover";
-          oC = aC
+      touchesRange(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
+        for (let fs = 0, Ts = 0; fs < this.sections.length && Ts <= Qs;) {
+          let ws = Ts + this.sections[fs++];
+          if (this.sections[fs++] >= 0 && Ts <= Qs && ws >= ss) return !(Ts < ss && ws > Qs) || "cover";
+          Ts = ws
         }
         return !1
       }
       toString() {
-        let CC = "";
-        for (let DC = 0; DC < this.sections.length;) {
-          let lC = this.sections[DC++],
-            oC = this.sections[DC++];
-          CC += (CC ? " " : "") + lC + (oC >= 0 ? ":" + oC : "")
+        let ss = "";
+        for (let Qs = 0; Qs < this.sections.length;) {
+          let fs = this.sections[Qs++],
+            Ts = this.sections[Qs++];
+          ss += (ss ? " " : "") + fs + (Ts >= 0 ? ":" + Ts : "")
         }
-        return CC
+        return ss
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(CC) {
-        if (!Array.isArray(CC) || CC.length % 2 || CC.some((CC => "number" != typeof CC))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new TC(CC)
+      static fromJSON(ss) {
+        if (!Array.isArray(ss) || ss.length % 2 || ss.some((ss => "number" != typeof ss))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new us(ss)
       }
-      static create(CC) {
-        return new TC(CC)
+      static create(ss) {
+        return new us(ss)
       }
     }
-    class dC extends TC {
-      constructor(CC, DC) {
-        super(CC), this.inserted = DC
+    class Is extends us {
+      constructor(ss, Qs) {
+        super(ss), this.inserted = Qs
       }
-      apply(CC) {
-        if (this.length != CC.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return eC(this, ((DC, lC, oC, aC, PC) => CC = CC.replace(oC, oC + (lC - DC), PC)), !1), CC
+      apply(ss) {
+        if (this.length != ss.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return qs(this, ((Qs, fs, Ts, ws, Ds) => ss = ss.replace(Ts, Ts + (fs - Qs), Ds)), !1), ss
       }
-      mapDesc(CC) {
-        return qC(this, CC, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(ss) {
+        return ms(this, ss, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(CC) {
-        let DC = this.sections.slice(),
-          lC = [];
-        for (let oC = 0, aC = 0; oC < DC.length; oC += 2) {
-          let PC = DC[oC],
-            AC = DC[oC + 1];
-          if (AC >= 0) {
-            DC[oC] = AC, DC[oC + 1] = PC;
-            let KC = oC >> 1;
-            for (; lC.length < KC;) lC.push(rC.empty);
-            lC.push(PC ? CC.slice(aC, aC + PC) : rC.empty)
+      invert(ss) {
+        let Qs = this.sections.slice(),
+          fs = [];
+        for (let Ts = 0, ws = 0; Ts < Qs.length; Ts += 2) {
+          let Ds = Qs[Ts],
+            Ks = Qs[Ts + 1];
+          if (Ks >= 0) {
+            Qs[Ts] = Ks, Qs[Ts + 1] = Ds;
+            let ls = Ts >> 1;
+            for (; fs.length < ls;) fs.push(As.empty);
+            fs.push(Ds ? ss.slice(ws, ws + Ds) : As.empty)
           }
-          aC += PC
+          ws += Ds
         }
-        return new dC(DC, lC)
+        return new Is(Qs, fs)
       }
-      compose(CC) {
-        return this.empty ? CC : CC.empty ? this : tC(this, CC, !0)
+      compose(ss) {
+        return this.empty ? ss : ss.empty ? this : is(this, ss, !0)
       }
-      map(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return CC.empty ? this : qC(this, CC, DC, !0)
+      map(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ss.empty ? this : ms(this, ss, Qs, !0)
       }
-      iterChanges(CC) {
-        eC(this, CC, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(ss) {
+        qs(this, ss, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return TC.create(this.sections)
+        return us.create(this.sections)
       }
-      filter(CC) {
-        let DC = [],
-          lC = [],
-          oC = [],
-          aC = new FC(this);
-        CC: for (let PC = 0, AC = 0;;) {
-          let KC = PC == CC.length ? 1e9 : CC[PC++];
-          for (; AC < KC || AC == KC && 0 == aC.len;) {
-            if (aC.done) break CC;
-            let CC = Math.min(aC.len, KC - AC);
-            MC(oC, CC, -1);
-            let PC = -1 == aC.ins ? -1 : 0 == aC.off ? aC.ins : 0;
-            MC(DC, CC, PC), PC > 0 && IC(lC, DC, aC.text), aC.forward(CC), AC += CC
+      filter(ss) {
+        let Qs = [],
+          fs = [],
+          Ts = [],
+          ws = new Vs(this);
+        ss: for (let Ds = 0, Ks = 0;;) {
+          let ls = Ds == ss.length ? 1e9 : ss[Ds++];
+          for (; Ks < ls || Ks == ls && 0 == ws.len;) {
+            if (ws.done) break ss;
+            let ss = Math.min(ws.len, ls - Ks);
+            ps(Ts, ss, -1);
+            let Ds = -1 == ws.ins ? -1 : 0 == ws.off ? ws.ins : 0;
+            ps(Qs, ss, Ds), Ds > 0 && xs(fs, Qs, ws.text), ws.forward(ss), Ks += ss
           }
-          let LC = CC[PC++];
-          for (; AC < LC;) {
-            if (aC.done) break CC;
-            let CC = Math.min(aC.len, LC - AC);
-            MC(DC, CC, -1), MC(oC, CC, -1 == aC.ins ? -1 : 0 == aC.off ? aC.ins : 0), aC.forward(CC), AC += CC
+          let Fs = ss[Ds++];
+          for (; Ks < Fs;) {
+            if (ws.done) break ss;
+            let ss = Math.min(ws.len, Fs - Ks);
+            ps(Qs, ss, -1), ps(Ts, ss, -1 == ws.ins ? -1 : 0 == ws.off ? ws.ins : 0), ws.forward(ss), Ks += ss
           }
         }
         return {
-          changes: new dC(DC, lC),
-          filtered: TC.create(oC)
+          changes: new Is(Qs, fs),
+          filtered: us.create(Ts)
         }
       }
       toJSON() {
-        let CC = [];
-        for (let DC = 0; DC < this.sections.length; DC += 2) {
-          let lC = this.sections[DC],
-            oC = this.sections[DC + 1];
-          oC < 0 ? CC.push(lC) : 0 == oC ? CC.push([lC]) : CC.push([lC].concat(this.inserted[DC >> 1].toJSON()))
+        let ss = [];
+        for (let Qs = 0; Qs < this.sections.length; Qs += 2) {
+          let fs = this.sections[Qs],
+            Ts = this.sections[Qs + 1];
+          Ts < 0 ? ss.push(fs) : 0 == Ts ? ss.push([fs]) : ss.push([fs].concat(this.inserted[Qs >> 1].toJSON()))
         }
-        return CC
+        return ss
       }
-      static of (CC, DC, lC) {
-        let oC = [],
-          aC = [],
-          PC = 0,
-          AC = null;
+      static of (ss, Qs, fs) {
+        let Ts = [],
+          ws = [],
+          Ds = 0,
+          Ks = null;
 
-        function KC() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !oC.length) return;
-          PC < DC && MC(oC, DC - PC, -1);
-          let CC = new dC(oC, aC);
-          AC = AC ? AC.compose(CC.map(AC)) : CC, oC = [], aC = [], PC = 0
+        function ls() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !Ts.length) return;
+          Ds < Qs && ps(Ts, Qs - Ds, -1);
+          let ss = new Is(Ts, ws);
+          Ks = Ks ? Ks.compose(ss.map(Ks)) : ss, Ts = [], ws = [], Ds = 0
         }
-        return function CC(LC) {
-          if (Array.isArray(LC))
-            for (let DC of LC) CC(DC);
-          else if (LC instanceof dC) {
-            if (LC.length != DC) throw new RangeError(`Mismatched change set length (got ${LC.length}, expected ${DC})`);
-            KC(), AC = AC ? AC.compose(LC.map(AC)) : LC
+        return function ss(Fs) {
+          if (Array.isArray(Fs))
+            for (let Qs of Fs) ss(Qs);
+          else if (Fs instanceof Is) {
+            if (Fs.length != Qs) throw new RangeError(`Mismatched change set length (got ${Fs.length}, expected ${Qs})`);
+            ls(), Ks = Ks ? Ks.compose(Fs.map(Ks)) : Fs
           } else {
             let {
-              from: CC,
-              to: AC = CC,
-              insert: vC
-            } = LC;
-            if (CC > AC || CC < 0 || AC > DC) throw new RangeError(`Invalid change range ${CC} to ${AC} (in doc of length ${DC})`);
-            let bC = vC ? "string" == typeof vC ? rC.of(vC.split(lC || ZC)) : vC : rC.empty,
-              cC = bC.length;
-            if (CC == AC && 0 == cC) return;
-            CC < PC && KC(), CC > PC && MC(oC, CC - PC, -1), MC(oC, AC - CC, cC), IC(aC, oC, bC), PC = AC
+              from: ss,
+              to: Ks = ss,
+              insert: vs
+            } = Fs;
+            if (ss > Ks || ss < 0 || Ks > Qs) throw new RangeError(`Invalid change range ${ss} to ${Ks} (in doc of length ${Qs})`);
+            let Us = vs ? "string" == typeof vs ? As.of(vs.split(fs || ts)) : vs : As.empty,
+              Hs = Us.length;
+            if (ss == Ks && 0 == Hs) return;
+            ss < Ds && ls(), ss > Ds && ps(Ts, ss - Ds, -1), ps(Ts, Ks - ss, Hs), xs(ws, Ts, Us), Ds = Ks
           }
-        }(CC), KC(!AC), AC
+        }(ss), ls(!Ks), Ks
       }
-      static empty(CC) {
-        return new dC(CC ? [CC, -1] : [], [])
+      static empty(ss) {
+        return new Is(ss ? [ss, -1] : [], [])
       }
-      static fromJSON(CC) {
-        if (!Array.isArray(CC)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let DC = [],
-          lC = [];
-        for (let oC = 0; oC < CC.length; oC++) {
-          let aC = CC[oC];
-          if ("number" == typeof aC) DC.push(aC, -1);
+      static fromJSON(ss) {
+        if (!Array.isArray(ss)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let Qs = [],
+          fs = [];
+        for (let Ts = 0; Ts < ss.length; Ts++) {
+          let ws = ss[Ts];
+          if ("number" == typeof ws) Qs.push(ws, -1);
           else {
-            if (!Array.isArray(aC) || "number" != typeof aC[0] || aC.some(((CC, DC) => DC && "string" != typeof CC))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == aC.length) DC.push(aC[0], 0);
+            if (!Array.isArray(ws) || "number" != typeof ws[0] || ws.some(((ss, Qs) => Qs && "string" != typeof ss))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == ws.length) Qs.push(ws[0], 0);
             else {
-              for (; lC.length < oC;) lC.push(rC.empty);
-              lC[oC] = rC.of(aC.slice(1)), DC.push(aC[0], lC[oC].length)
+              for (; fs.length < Ts;) fs.push(As.empty);
+              fs[Ts] = As.of(ws.slice(1)), Qs.push(ws[0], fs[Ts].length)
             }
           }
         }
-        return new dC(DC, lC)
+        return new Is(Qs, fs)
       }
-      static createSet(CC, DC) {
-        return new dC(CC, DC)
+      static createSet(ss, Qs) {
+        return new Is(ss, Qs)
       }
     }
 
-    function MC(CC, DC, lC) {
-      let oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == DC && lC <= 0) return;
-      let aC = CC.length - 2;
-      aC >= 0 && lC <= 0 && lC == CC[aC + 1] ? CC[aC] += DC : aC >= 0 && 0 == DC && 0 == CC[aC] ? CC[aC + 1] += lC : oC ? (CC[aC] += DC, CC[aC + 1] += lC) : CC.push(DC, lC)
+    function ps(ss, Qs, fs) {
+      let Ts = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == Qs && fs <= 0) return;
+      let ws = ss.length - 2;
+      ws >= 0 && fs <= 0 && fs == ss[ws + 1] ? ss[ws] += Qs : ws >= 0 && 0 == Qs && 0 == ss[ws] ? ss[ws + 1] += fs : Ts ? (ss[ws] += Qs, ss[ws + 1] += fs) : ss.push(Qs, fs)
     }
 
-    function IC(CC, DC, lC) {
-      if (0 == lC.length) return;
-      let oC = DC.length - 2 >> 1;
-      if (oC < CC.length) CC[CC.length - 1] = CC[CC.length - 1].append(lC);
+    function xs(ss, Qs, fs) {
+      if (0 == fs.length) return;
+      let Ts = Qs.length - 2 >> 1;
+      if (Ts < ss.length) ss[ss.length - 1] = ss[ss.length - 1].append(fs);
       else {
-        for (; CC.length < oC;) CC.push(rC.empty);
-        CC.push(lC)
+        for (; ss.length < Ts;) ss.push(As.empty);
+        ss.push(fs)
       }
     }
 
-    function eC(CC, DC, lC) {
-      let oC = CC.inserted;
-      for (let aC = 0, PC = 0, AC = 0; AC < CC.sections.length;) {
-        let KC = CC.sections[AC++],
-          LC = CC.sections[AC++];
-        if (LC < 0) aC += KC, PC += KC;
+    function qs(ss, Qs, fs) {
+      let Ts = ss.inserted;
+      for (let ws = 0, Ds = 0, Ks = 0; Ks < ss.sections.length;) {
+        let ls = ss.sections[Ks++],
+          Fs = ss.sections[Ks++];
+        if (Fs < 0) ws += ls, Ds += ls;
         else {
-          let vC = aC,
-            bC = PC,
-            cC = rC.empty;
-          for (; vC += KC, bC += LC, LC && oC && (cC = cC.append(oC[AC - 2 >> 1])), !(lC || AC == CC.sections.length || CC.sections[AC + 1] < 0);) KC = CC.sections[AC++], LC = CC.sections[AC++];
-          DC(aC, vC, PC, bC, cC), aC = vC, PC = bC
+          let vs = ws,
+            Us = Ds,
+            Hs = As.empty;
+          for (; vs += ls, Us += Fs, Fs && Ts && (Hs = Hs.append(Ts[Ks - 2 >> 1])), !(fs || Ks == ss.sections.length || ss.sections[Ks + 1] < 0);) ls = ss.sections[Ks++], Fs = ss.sections[Ks++];
+          Qs(ws, vs, Ds, Us, Hs), ws = vs, Ds = Us
         }
       }
     }
 
-    function qC(CC, DC, lC) {
-      let oC = [],
-        aC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        PC = new FC(CC),
-        AC = new FC(DC),
-        KC = 0;
-      for (let LC = -1;;) {
-        if (++KC > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (PC.done && AC.len || AC.done && PC.len) throw new Error("Mismatched change set lengths");
-        if (-1 == PC.ins && -1 == AC.ins) {
-          let CC = Math.min(PC.len, AC.len);
-          MC(oC, CC, -1), PC.forward(CC), AC.forward(CC)
-        } else if (AC.ins >= 0 && (PC.ins < 0 || LC == PC.i || 0 == PC.off && (AC.len < PC.len || AC.len == PC.len && !lC))) {
-          let CC = AC.len;
-          for (MC(oC, AC.ins, -1); CC;) {
-            if (++KC > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let DC = Math.min(PC.len, CC);
-            PC.ins >= 0 && LC < PC.i && PC.len <= DC && (MC(oC, 0, PC.ins), aC && IC(aC, oC, PC.text), LC = PC.i), PC.forward(DC), CC -= DC
+    function ms(ss, Qs, fs) {
+      let Ts = [],
+        ws = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        Ds = new Vs(ss),
+        Ks = new Vs(Qs),
+        ls = 0;
+      for (let Fs = -1;;) {
+        if (++ls > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (Ds.done && Ks.len || Ks.done && Ds.len) throw new Error("Mismatched change set lengths");
+        if (-1 == Ds.ins && -1 == Ks.ins) {
+          let ss = Math.min(Ds.len, Ks.len);
+          ps(Ts, ss, -1), Ds.forward(ss), Ks.forward(ss)
+        } else if (Ks.ins >= 0 && (Ds.ins < 0 || Fs == Ds.i || 0 == Ds.off && (Ks.len < Ds.len || Ks.len == Ds.len && !fs))) {
+          let ss = Ks.len;
+          for (ps(Ts, Ks.ins, -1); ss;) {
+            if (++ls > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let Qs = Math.min(Ds.len, ss);
+            Ds.ins >= 0 && Fs < Ds.i && Ds.len <= Qs && (ps(Ts, 0, Ds.ins), ws && xs(ws, Ts, Ds.text), Fs = Ds.i), Ds.forward(Qs), ss -= Qs
           }
-          AC.next()
+          Ks.next()
         } else {
-          if (!(PC.ins >= 0)) {
-            if (PC.done && AC.done) return aC ? dC.createSet(oC, aC) : TC.create(oC);
+          if (!(Ds.ins >= 0)) {
+            if (Ds.done && Ks.done) return ws ? Is.createSet(Ts, ws) : us.create(Ts);
             throw new Error("Mismatched change set lengths")
           } {
-            let CC = 0,
-              DC = PC.len;
-            for (; DC;) {
-              if (++KC > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == AC.ins) {
-                let lC = Math.min(DC, AC.len);
-                CC += lC, DC -= lC, AC.forward(lC)
+            let ss = 0,
+              Qs = Ds.len;
+            for (; Qs;) {
+              if (++ls > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == Ks.ins) {
+                let fs = Math.min(Qs, Ks.len);
+                ss += fs, Qs -= fs, Ks.forward(fs)
               } else {
-                if (!(0 == AC.ins && AC.len < DC)) break;
-                DC -= AC.len, AC.next()
+                if (!(0 == Ks.ins && Ks.len < Qs)) break;
+                Qs -= Ks.len, Ks.next()
               }
             }
-            MC(oC, CC, LC < PC.i ? PC.ins : 0), aC && LC < PC.i && IC(aC, oC, PC.text), LC = PC.i, PC.forward(PC.len - DC)
+            ps(Ts, ss, Fs < Ds.i ? Ds.ins : 0), ws && Fs < Ds.i && xs(ws, Ts, Ds.text), Fs = Ds.i, Ds.forward(Ds.len - Qs)
           }
         }
       }
     }
 
-    function tC(CC, DC) {
-      let lC = [],
-        oC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        aC = new FC(CC),
-        PC = new FC(DC),
-        AC = 0;
-      for (let KC = !1;;) {
-        if (++AC > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (aC.done && PC.done) return oC ? dC.createSet(lC, oC) : TC.create(lC);
-        if (0 == aC.ins) MC(lC, aC.len, 0, KC), aC.next();
-        else if (0 != PC.len || PC.done) {
-          if (aC.done || PC.done) throw new Error("Mismatched change set lengths");
+    function is(ss, Qs) {
+      let fs = [],
+        Ts = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        ws = new Vs(ss),
+        Ds = new Vs(Qs),
+        Ks = 0;
+      for (let ls = !1;;) {
+        if (++Ks > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (ws.done && Ds.done) return Ts ? Is.createSet(fs, Ts) : us.create(fs);
+        if (0 == ws.ins) ps(fs, ws.len, 0, ls), ws.next();
+        else if (0 != Ds.len || Ds.done) {
+          if (ws.done || Ds.done) throw new Error("Mismatched change set lengths");
           {
-            let CC = Math.min(aC.len2, PC.len),
-              DC = lC.length;
-            if (-1 == aC.ins) {
-              let DC = -1 == PC.ins ? -1 : PC.off ? 0 : PC.ins;
-              MC(lC, CC, DC, KC), oC && DC && IC(oC, lC, PC.text)
-            } else - 1 == PC.ins ? (MC(lC, aC.off ? 0 : aC.len, CC, KC), oC && IC(oC, lC, aC.textBit(CC))) : (MC(lC, aC.off ? 0 : aC.len, PC.off ? 0 : PC.ins, KC), oC && !PC.off && IC(oC, lC, PC.text));
-            KC = (aC.ins > CC || PC.ins >= 0 && PC.len > CC) && (KC || lC.length > DC), aC.forward2(CC), PC.forward(CC)
+            let ss = Math.min(ws.len2, Ds.len),
+              Qs = fs.length;
+            if (-1 == ws.ins) {
+              let Qs = -1 == Ds.ins ? -1 : Ds.off ? 0 : Ds.ins;
+              ps(fs, ss, Qs, ls), Ts && Qs && xs(Ts, fs, Ds.text)
+            } else - 1 == Ds.ins ? (ps(fs, ws.off ? 0 : ws.len, ss, ls), Ts && xs(Ts, fs, ws.textBit(ss))) : (ps(fs, ws.off ? 0 : ws.len, Ds.off ? 0 : Ds.ins, ls), Ts && !Ds.off && xs(Ts, fs, Ds.text));
+            ls = (ws.ins > ss || Ds.ins >= 0 && Ds.len > ss) && (ls || fs.length > Qs), ws.forward2(ss), Ds.forward(ss)
           }
-        } else MC(lC, 0, PC.ins, KC), oC && IC(oC, lC, PC.text), PC.next()
+        } else ps(fs, 0, Ds.ins, ls), Ts && xs(Ts, fs, Ds.text), Ds.next()
       }
     }
-    class FC {
-      constructor(CC) {
-        this.set = CC, this.i = 0, this.next()
+    class Vs {
+      constructor(ss) {
+        this.set = ss, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: CC
+          sections: ss
         } = this.set;
-        this.i < CC.length ? (this.len = CC[this.i++], this.ins = CC[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < ss.length ? (this.len = ss[this.i++], this.ins = ss[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: CC
-        } = this.set, DC = this.i - 2 >> 1;
-        return DC >= CC.length ? rC.empty : CC[DC]
+          inserted: ss
+        } = this.set, Qs = this.i - 2 >> 1;
+        return Qs >= ss.length ? As.empty : ss[Qs]
       }
-      textBit(CC) {
+      textBit(ss) {
         let {
-          inserted: DC
-        } = this.set, lC = this.i - 2 >> 1;
-        return lC >= DC.length && !CC ? rC.empty : DC[lC].slice(this.off, null == CC ? void 0 : this.off + CC)
+          inserted: Qs
+        } = this.set, fs = this.i - 2 >> 1;
+        return fs >= Qs.length && !ss ? As.empty : Qs[fs].slice(this.off, null == ss ? void 0 : this.off + ss)
       }
-      forward(CC) {
-        CC == this.len ? this.next() : (this.len -= CC, this.off += CC)
+      forward(ss) {
+        ss == this.len ? this.next() : (this.len -= ss, this.off += ss)
       }
-      forward2(CC) {
-        -1 == this.ins ? this.forward(CC) : CC == this.ins ? this.next() : (this.ins -= CC, this.off += CC)
+      forward2(ss) {
+        -1 == this.ins ? this.forward(ss) : ss == this.ins ? this.next() : (this.ins -= ss, this.off += ss)
       }
     }
-    class JC {
-      constructor(CC, DC, lC) {
-        this.from = CC, this.to = DC, this.flags = lC
+    class Es {
+      constructor(ss, Qs, fs) {
+        this.from = ss, this.to = Qs, this.flags = fs
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let CC = 7 & this.flags;
-        return 7 == CC ? null : CC
+        let ss = 7 & this.flags;
+        return 7 == ss ? null : ss
       }
       get goalColumn() {
-        let CC = this.flags >> 6;
-        return 16777215 == CC ? void 0 : CC
+        let ss = this.flags >> 6;
+        return 16777215 == ss ? void 0 : ss
       }
-      map(CC) {
-        let DC, lC, oC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? DC = lC = CC.mapPos(this.from, oC) : (DC = CC.mapPos(this.from, 1), lC = CC.mapPos(this.to, -1)), DC == this.from && lC == this.to ? this : new JC(DC, lC, this.flags)
+      map(ss) {
+        let Qs, fs, Ts = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? Qs = fs = ss.mapPos(this.from, Ts) : (Qs = ss.mapPos(this.from, 1), fs = ss.mapPos(this.to, -1)), Qs == this.from && fs == this.to ? this : new Es(Qs, fs, this.flags)
       }
-      extend(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC,
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (CC <= this.anchor && DC >= this.anchor) return OC.range(CC, DC, void 0, void 0, lC);
-        let oC = Math.abs(CC - this.anchor) > Math.abs(DC - this.anchor) ? CC : DC;
-        return OC.range(this.anchor, oC, void 0, void 0, lC)
+      extend(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss,
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (ss <= this.anchor && Qs >= this.anchor) return zs.range(ss, Qs, void 0, void 0, fs);
+        let Ts = Math.abs(ss - this.anchor) > Math.abs(Qs - this.anchor) ? ss : Qs;
+        return zs.range(this.anchor, Ts, void 0, void 0, fs)
       }
-      eq(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == CC.anchor && this.head == CC.head && this.goalColumn == CC.goalColumn && (!DC || !this.empty || this.assoc == CC.assoc)
+      eq(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == ss.anchor && this.head == ss.head && this.goalColumn == ss.goalColumn && (!Qs || !this.empty || this.assoc == ss.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(CC) {
-        if (!CC || "number" != typeof CC.anchor || "number" != typeof CC.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return OC.range(CC.anchor, CC.head)
+      static fromJSON(ss) {
+        if (!ss || "number" != typeof ss.anchor || "number" != typeof ss.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return zs.range(ss.anchor, ss.head)
       }
-      static create(CC, DC, lC) {
-        return new JC(CC, DC, lC)
+      static create(ss, Qs, fs) {
+        return new Es(ss, Qs, fs)
       }
     }
-    class OC {
-      constructor(CC, DC) {
-        this.Ey = CC, this.mainIndex = DC
+    class zs {
+      constructor(ss, Qs) {
+        this.DM = ss, this.mainIndex = Qs
       }
-      map(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return CC.empty ? this : OC.create(this.Ey.map((lC => lC.map(CC, DC))), this.mainIndex)
+      map(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return ss.empty ? this : zs.create(this.DM.map((fs => fs.map(ss, Qs))), this.mainIndex)
       }
-      eq(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.Ey.length != CC.Ey.length || this.mainIndex != CC.mainIndex) return !1;
-        for (let lC = 0; lC < this.Ey.length; lC++)
-          if (!this.Ey[lC].eq(CC.Ey[lC], DC)) return !1;
+      eq(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.DM.length != ss.DM.length || this.mainIndex != ss.mainIndex) return !1;
+        for (let fs = 0; fs < this.DM.length; fs++)
+          if (!this.DM[fs].eq(ss.DM[fs], Qs)) return !1;
         return !0
       }
       get main() {
-        return this.Ey[this.mainIndex]
+        return this.DM[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.Ey.length ? this : new OC([this.main], 0)
+        return 1 == this.DM.length ? this : new zs([this.main], 0)
       }
-      addRange(CC) {
-        let DC = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return OC.create([CC].concat(this.Ey), DC ? 0 : this.mainIndex + 1)
+      addRange(ss) {
+        let Qs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return zs.create([ss].concat(this.DM), Qs ? 0 : this.mainIndex + 1)
       }
-      replaceRange(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          lC = this.Ey.slice();
-        return lC[DC] = CC, OC.create(lC, this.mainIndex)
+      replaceRange(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          fs = this.DM.slice();
+        return fs[Qs] = ss, zs.create(fs, this.mainIndex)
       }
       toJSON() {
         return {
-          Ey: this.Ey.map((CC => CC.toJSON())),
+          DM: this.DM.map((ss => ss.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(CC) {
-        if (!CC || !Array.isArray(CC.Ey) || "number" != typeof CC.main || CC.main >= CC.Ey.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new OC(CC.Ey.map((CC => JC.fromJSON(CC))), CC.main)
+      static fromJSON(ss) {
+        if (!ss || !Array.isArray(ss.DM) || "number" != typeof ss.main || ss.main >= ss.DM.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new zs(ss.DM.map((ss => Es.fromJSON(ss))), ss.main)
       }
-      static single(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC;
-        return new OC([OC.range(CC, DC)], 0)
+      static single(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
+        return new zs([zs.range(ss, Qs)], 0)
       }
-      static create(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == CC.length) throw new RangeError("A selection needs at least one range");
-        for (let lC = 0, oC = 0; oC < CC.length; oC++) {
-          let aC = CC[oC];
-          if (aC.empty ? aC.from <= lC : aC.from < lC) return OC.normalized(CC.slice(), DC);
-          lC = aC.to
+      static create(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == ss.length) throw new RangeError("A selection needs at least one range");
+        for (let fs = 0, Ts = 0; Ts < ss.length; Ts++) {
+          let ws = ss[Ts];
+          if (ws.empty ? ws.from <= fs : ws.from < fs) return zs.normalized(ss.slice(), Qs);
+          fs = ws.to
         }
-        return new OC(CC, DC)
+        return new zs(ss, Qs)
       }
-      static cursor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          lC = arguments.length > 2 ? arguments[2] : void 0,
-          oC = arguments.length > 3 ? arguments[3] : void 0;
-        return JC.create(CC, CC, (0 == DC ? 0 : DC < 0 ? 8 : 16) | (null == lC ? 7 : Math.min(6, lC)) | (null !== oC && void 0 !== oC ? oC : 16777215) << 6)
+      static cursor(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          fs = arguments.length > 2 ? arguments[2] : void 0,
+          Ts = arguments.length > 3 ? arguments[3] : void 0;
+        return Es.create(ss, ss, (0 == Qs ? 0 : Qs < 0 ? 8 : 16) | (null == fs ? 7 : Math.min(6, fs)) | (null !== Ts && void 0 !== Ts ? Ts : 16777215) << 6)
       }
-      static range(CC, DC, lC, oC, aC) {
-        let PC = (null !== lC && void 0 !== lC ? lC : 16777215) << 6 | (null == oC ? 7 : Math.min(6, oC));
-        return aC || CC == DC || (aC = DC < CC ? 1 : -1), DC < CC ? JC.create(DC, CC, 48 | PC) : JC.create(CC, DC, (aC ? aC < 0 ? 8 : 16 : 0) | PC)
+      static range(ss, Qs, fs, Ts, ws) {
+        let Ds = (null !== fs && void 0 !== fs ? fs : 16777215) << 6 | (null == Ts ? 7 : Math.min(6, Ts));
+        return ws || ss == Qs || (ws = Qs < ss ? 1 : -1), Qs < ss ? Es.create(Qs, ss, 48 | Ds) : Es.create(ss, Qs, (ws ? ws < 0 ? 8 : 16 : 0) | Ds)
       }
-      static normalized(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          lC = CC[DC];
-        CC.sort(((CC, DC) => CC.from - DC.from)), DC = CC.indexOf(lC);
-        for (let oC = 1; oC < CC.length; oC++) {
-          let lC = CC[oC],
-            aC = CC[oC - 1];
-          if (lC.empty ? lC.from <= aC.to : lC.from < aC.to) {
-            let PC = aC.from,
-              AC = Math.max(lC.to, aC.to);
-            oC <= DC && DC--, CC.splice(--oC, 2, lC.anchor > lC.head ? OC.range(AC, PC) : OC.range(PC, AC))
+      static normalized(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          fs = ss[Qs];
+        ss.sort(((ss, Qs) => ss.from - Qs.from)), Qs = ss.indexOf(fs);
+        for (let Ts = 1; Ts < ss.length; Ts++) {
+          let fs = ss[Ts],
+            ws = ss[Ts - 1];
+          if (fs.empty ? fs.from <= ws.to : fs.from < ws.to) {
+            let Ds = ws.from,
+              Ks = Math.max(fs.to, ws.to);
+            Ts <= Qs && Qs--, ss.splice(--Ts, 2, fs.anchor > fs.head ? zs.range(Ks, Ds) : zs.range(Ds, Ks))
           }
         }
-        return new OC(CC, DC)
+        return new zs(ss, Qs)
       }
     }
 
-    function VC(CC, DC) {
-      for (let lC of CC.Ey)
-        if (lC.to > DC) throw new RangeError("Selection points outside of document")
+    function Ys(ss, Qs) {
+      for (let fs of ss.DM)
+        if (fs.to > Qs) throw new RangeError("Selection points outside of document")
     }
-    let HC = 0;
-    class WC {
-      constructor(CC, DC, lC, oC, aC) {
-        this.combine = CC, this.compareInput = DC, this.compare = lC, this.isStatic = oC, this.id = HC++, this.default = CC([]), this.extensions = "function" == typeof aC ? aC(this) : aC
+    let gs = 0;
+    class bs {
+      constructor(ss, Qs, fs, Ts, ws) {
+        this.combine = ss, this.compareInput = Qs, this.compare = fs, this.isStatic = Ts, this.id = gs++, this.default = ss([]), this.extensions = "function" == typeof ws ? ws(this) : ws
       }
       get reader() {
         return this
       }
       static define() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new WC(CC.combine || (CC => CC), CC.compareInput || ((CC, DC) => CC === DC), CC.compare || (CC.combine ? (CC, DC) => CC === DC : mC), !!CC.static, CC.enables)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new bs(ss.combine || (ss => ss), ss.compareInput || ((ss, Qs) => ss === Qs), ss.compare || (ss.combine ? (ss, Qs) => ss === Qs : Ws), !!ss.static, ss.enables)
       }
-      of(CC) {
-        return new fC([], this, 0, CC)
+      of(ss) {
+        return new Xs([], this, 0, ss)
       }
-      compute(CC, DC) {
+      compute(ss, Qs) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new fC(CC, this, 1, DC)
+        return new Xs(ss, this, 1, Qs)
       }
-      computeN(CC, DC) {
+      computeN(ss, Qs) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new fC(CC, this, 2, DC)
+        return new Xs(ss, this, 2, Qs)
       }
-      from(CC, DC) {
-        return DC || (DC = CC => CC), this.compute([CC], (lC => DC(lC.field(CC))))
+      from(ss, Qs) {
+        return Qs || (Qs = ss => ss), this.compute([ss], (fs => Qs(fs.field(ss))))
       }
     }
 
-    function mC(CC, DC) {
-      return CC == DC || CC.length == DC.length && CC.every(((CC, lC) => CC === DC[lC]))
+    function Ws(ss, Qs) {
+      return ss == Qs || ss.length == Qs.length && ss.every(((ss, fs) => ss === Qs[fs]))
     }
-    class fC {
-      constructor(CC, DC, lC, oC) {
-        this.dependencies = CC, this.facet = DC, this.type = lC, this.value = oC, this.id = HC++
+    class Xs {
+      constructor(ss, Qs, fs, Ts) {
+        this.dependencies = ss, this.facet = Qs, this.type = fs, this.value = Ts, this.id = gs++
       }
-      dynamicSlot(CC) {
-        var DC;
-        let lC = this.value,
-          oC = this.facet.compareInput,
-          aC = this.id,
-          PC = CC[aC] >> 1,
-          AC = 2 == this.type,
-          KC = !1,
-          LC = !1,
-          vC = [];
-        for (let bC of this.dependencies) "doc" == bC ? KC = !0 : "selection" == bC ? LC = !0 : 0 == (1 & (null !== (DC = CC[bC.id]) && void 0 !== DC ? DC : 1)) && vC.push(CC[bC.id]);
+      dynamicSlot(ss) {
+        var Qs;
+        let fs = this.value,
+          Ts = this.facet.compareInput,
+          ws = this.id,
+          Ds = ss[ws] >> 1,
+          Ks = 2 == this.type,
+          ls = !1,
+          Fs = !1,
+          vs = [];
+        for (let Us of this.dependencies) "doc" == Us ? ls = !0 : "selection" == Us ? Fs = !0 : 0 == (1 & (null !== (Qs = ss[Us.id]) && void 0 !== Qs ? Qs : 1)) && vs.push(ss[Us.id]);
         return {
-          create: CC => (CC.values[PC] = lC(CC), 1),
-          update(CC, DC) {
-            if (KC && DC.docChanged || LC && (DC.docChanged || DC.selection) || gC(CC, vC)) {
-              let DC = lC(CC);
-              if (AC ? !GC(DC, CC.values[PC], oC) : !oC(DC, CC.values[PC])) return CC.values[PC] = DC, 1
+          create: ss => (ss.values[Ds] = fs(ss), 1),
+          update(ss, Qs) {
+            if (ls && Qs.docChanged || Fs && (Qs.docChanged || Qs.selection) || Ps(ss, vs)) {
+              let Qs = fs(ss);
+              if (Ks ? !Rs(Qs, ss.values[Ds], Ts) : !Ts(Qs, ss.values[Ds])) return ss.values[Ds] = Qs, 1
             }
             return 0
           },
-          reconfigure: (CC, DC) => {
-            let KC, LC = DC.config.address[aC];
-            if (null != LC) {
-              let aC = bD(DC, LC);
-              if (this.dependencies.every((lC => lC instanceof WC ? DC.facet(lC) === CC.facet(lC) : !(lC instanceof NC) || DC.field(lC, !1) == CC.field(lC, !1))) || (AC ? GC(KC = lC(CC), aC, oC) : oC(KC = lC(CC), aC))) return CC.values[PC] = aC, 0
-            } else KC = lC(CC);
-            return CC.values[PC] = KC, 1
+          reconfigure: (ss, Qs) => {
+            let ls, Fs = Qs.config.address[ws];
+            if (null != Fs) {
+              let ws = aQ(Qs, Fs);
+              if (this.dependencies.every((fs => fs instanceof bs ? Qs.facet(fs) === ss.facet(fs) : !(fs instanceof sQ) || Qs.field(fs, !1) == ss.field(fs, !1))) || (Ks ? Rs(ls = fs(ss), ws, Ts) : Ts(ls = fs(ss), ws))) return ss.values[Ds] = ws, 0
+            } else ls = fs(ss);
+            return ss.values[Ds] = ls, 1
           }
         }
       }
     }
 
-    function GC(CC, DC, lC) {
-      if (CC.length != DC.length) return !1;
-      for (let oC = 0; oC < CC.length; oC++)
-        if (!lC(CC[oC], DC[oC])) return !1;
+    function Rs(ss, Qs, fs) {
+      if (ss.length != Qs.length) return !1;
+      for (let Ts = 0; Ts < ss.length; Ts++)
+        if (!fs(ss[Ts], Qs[Ts])) return !1;
       return !0
     }
 
-    function gC(CC, DC) {
-      let lC = !1;
-      for (let oC of DC) 1 & vD(CC, oC) && (lC = !0);
-      return lC
+    function Ps(ss, Qs) {
+      let fs = !1;
+      for (let Ts of Qs) 1 & HQ(ss, Ts) && (fs = !0);
+      return fs
     }
 
-    function zC(CC, DC, lC) {
-      let oC = lC.map((DC => CC[DC.id])),
-        aC = lC.map((CC => CC.type)),
-        PC = oC.filter((CC => !(1 & CC))),
-        AC = CC[DC.id] >> 1;
+    function os(ss, Qs, fs) {
+      let Ts = fs.map((Qs => ss[Qs.id])),
+        ws = fs.map((ss => ss.type)),
+        Ds = Ts.filter((ss => !(1 & ss))),
+        Ks = ss[Qs.id] >> 1;
 
-      function KC(CC) {
-        let lC = [];
-        for (let DC = 0; DC < oC.length; DC++) {
-          let PC = bD(CC, oC[DC]);
-          if (2 == aC[DC])
-            for (let CC of PC) lC.push(CC);
-          else lC.push(PC)
+      function ls(ss) {
+        let fs = [];
+        for (let Qs = 0; Qs < Ts.length; Qs++) {
+          let Ds = aQ(ss, Ts[Qs]);
+          if (2 == ws[Qs])
+            for (let ss of Ds) fs.push(ss);
+          else fs.push(Ds)
         }
-        return DC.combine(lC)
+        return Qs.combine(fs)
       }
       return {
-        create(CC) {
-          for (let DC of oC) vD(CC, DC);
-          return CC.values[AC] = KC(CC), 1
+        create(ss) {
+          for (let Qs of Ts) HQ(ss, Qs);
+          return ss.values[Ks] = ls(ss), 1
         },
-        update(CC, lC) {
-          if (!gC(CC, PC)) return 0;
-          let oC = KC(CC);
-          return DC.compare(oC, CC.values[AC]) ? 0 : (CC.values[AC] = oC, 1)
+        update(ss, fs) {
+          if (!Ps(ss, Ds)) return 0;
+          let Ts = ls(ss);
+          return Qs.compare(Ts, ss.values[Ks]) ? 0 : (ss.values[Ks] = Ts, 1)
         },
-        reconfigure(CC, aC) {
-          let PC = gC(CC, oC),
-            LC = aC.config.facets[DC.id],
-            vC = aC.facet(DC);
-          if (LC && !PC && mC(lC, LC)) return CC.values[AC] = vC, 0;
-          let bC = KC(CC);
-          return DC.compare(bC, vC) ? (CC.values[AC] = vC, 0) : (CC.values[AC] = bC, 1)
+        reconfigure(ss, ws) {
+          let Ds = Ps(ss, Ts),
+            Fs = ws.config.facets[Qs.id],
+            vs = ws.facet(Qs);
+          if (Fs && !Ds && Ws(fs, Fs)) return ss.values[Ks] = vs, 0;
+          let Us = ls(ss);
+          return Qs.compare(Us, vs) ? (ss.values[Ks] = vs, 0) : (ss.values[Ks] = Us, 1)
         }
       }
     }
-    const YC = WC.define({
+    const Ss = bs.define({
       static: !0
     });
-    class NC {
-      constructor(CC, DC, lC, oC, aC) {
-        this.id = CC, this.createF = DC, this.updateF = lC, this.compareF = oC, this.spec = aC, this.provides = void 0
+    class sQ {
+      constructor(ss, Qs, fs, Ts, ws) {
+        this.id = ss, this.createF = Qs, this.updateF = fs, this.compareF = Ts, this.spec = ws, this.provides = void 0
       }
-      static define(CC) {
-        let DC = new NC(HC++, CC.create, CC.update, CC.compare || ((CC, DC) => CC === DC), CC);
-        return CC.provide && (DC.provides = CC.provide(DC)), DC
+      static define(ss) {
+        let Qs = new sQ(gs++, ss.create, ss.update, ss.compare || ((ss, Qs) => ss === Qs), ss);
+        return ss.provide && (Qs.provides = ss.provide(Qs)), Qs
       }
-      create(CC) {
-        let DC = CC.facet(YC).find((CC => CC.field == this));
-        return ((null === DC || void 0 === DC ? void 0 : DC.create) || this.createF)(CC)
+      create(ss) {
+        let Qs = ss.facet(Ss).find((ss => ss.field == this));
+        return ((null === Qs || void 0 === Qs ? void 0 : Qs.create) || this.createF)(ss)
       }
-      slot(CC) {
-        let DC = CC[this.id] >> 1;
+      slot(ss) {
+        let Qs = ss[this.id] >> 1;
         return {
-          create: CC => (CC.values[DC] = this.create(CC), 1),
-          update: (CC, lC) => {
-            let oC = CC.values[DC],
-              aC = this.updateF(oC, lC);
-            return this.compareF(oC, aC) ? 0 : (CC.values[DC] = aC, 1)
+          create: ss => (ss.values[Qs] = this.create(ss), 1),
+          update: (ss, fs) => {
+            let Ts = ss.values[Qs],
+              ws = this.updateF(Ts, fs);
+            return this.compareF(Ts, ws) ? 0 : (ss.values[Qs] = ws, 1)
           },
-          reconfigure: (CC, lC) => {
-            let oC, aC = CC.facet(YC),
-              PC = lC.facet(YC);
-            return (oC = aC.find((CC => CC.field == this))) && oC != PC.find((CC => CC.field == this)) ? (CC.values[DC] = oC.create(CC), 1) : null != lC.config.address[this.id] ? (CC.values[DC] = lC.field(this), 0) : (CC.values[DC] = this.create(CC), 1)
+          reconfigure: (ss, fs) => {
+            let Ts, ws = ss.facet(Ss),
+              Ds = fs.facet(Ss);
+            return (Ts = ws.find((ss => ss.field == this))) && Ts != Ds.find((ss => ss.field == this)) ? (ss.values[Qs] = Ts.create(ss), 1) : null != fs.config.address[this.id] ? (ss.values[Qs] = fs.field(this), 0) : (ss.values[Qs] = this.create(ss), 1)
           }
         }
       }
-      init(CC) {
-        return [this, YC.of({
+      init(ss) {
+        return [this, Ss.of({
           field: this,
-          create: CC
+          create: ss
         })]
       }
       get extension() {
         return this
       }
     }
-    const pC = 4,
-      CD = 3,
-      DD = 2,
-      lD = 1;
+    const QQ = 4,
+      fQ = 3,
+      TQ = 2,
+      wQ = 1;
 
-    function oD(CC) {
-      return DC => new PD(DC, CC)
+    function DQ(ss) {
+      return Qs => new lQ(Qs, ss)
     }
-    const aD = {
-      highest: oD(0),
-      high: oD(lD),
-      default: oD(DD),
-      low: oD(CD),
-      lowest: oD(pC)
+    const KQ = {
+      highest: DQ(0),
+      high: DQ(wQ),
+      default: DQ(TQ),
+      low: DQ(fQ),
+      lowest: DQ(QQ)
     };
-    class PD {
-      constructor(CC, DC) {
-        this.inner = CC, this.prec = DC
+    class lQ {
+      constructor(ss, Qs) {
+        this.inner = ss, this.prec = Qs
       }
     }
-    class AD {
-      of(CC) {
-        return new KD(this, CC)
+    class FQ {
+      of(ss) {
+        return new vQ(this, ss)
       }
-      reconfigure(CC) {
-        return AD.reconfigure.of({
+      reconfigure(ss) {
+        return FQ.reconfigure.of({
           compartment: this,
-          extension: CC
+          extension: ss
         })
       }
-      get(CC) {
-        return CC.config.compartments.get(this)
+      get(ss) {
+        return ss.config.compartments.get(this)
       }
     }
-    class KD {
-      constructor(CC, DC) {
-        this.compartment = CC, this.inner = DC
+    class vQ {
+      constructor(ss, Qs) {
+        this.compartment = ss, this.inner = Qs
       }
     }
-    class LD {
-      constructor(CC, DC, lC, oC, aC, PC) {
-        for (this.base = CC, this.compartments = DC, this.dynamicSlots = lC, this.address = oC, this.staticValues = aC, this.facets = PC, this.statusTemplate = []; this.statusTemplate.length < lC.length;) this.statusTemplate.push(0)
+    class UQ {
+      constructor(ss, Qs, fs, Ts, ws, Ds) {
+        for (this.base = ss, this.compartments = Qs, this.dynamicSlots = fs, this.address = Ts, this.staticValues = ws, this.facets = Ds, this.statusTemplate = []; this.statusTemplate.length < fs.length;) this.statusTemplate.push(0)
       }
-      staticFacet(CC) {
-        let DC = this.address[CC.id];
-        return null == DC ? CC.default : this.staticValues[DC >> 1]
+      staticFacet(ss) {
+        let Qs = this.address[ss.id];
+        return null == Qs ? ss.default : this.staticValues[Qs >> 1]
       }
-      static resolve(CC, DC, lC) {
-        let oC = [],
-          aC = Object.create(null),
-          PC = new Map;
-        for (let cC of function(CC, DC, lC) {
-            let oC = [
+      static resolve(ss, Qs, fs) {
+        let Ts = [],
+          ws = Object.create(null),
+          Ds = new Map;
+        for (let Hs of function(ss, Qs, fs) {
+            let Ts = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              aC = new Map;
+              ws = new Map;
 
-            function PC(CC, AC) {
-              let KC = aC.get(CC);
-              if (null != KC) {
-                if (KC <= AC) return;
-                let DC = oC[KC].indexOf(CC);
-                DC > -1 && oC[KC].splice(DC, 1), CC instanceof KD && lC.delete(CC.compartment)
+            function Ds(ss, Ks) {
+              let ls = ws.get(ss);
+              if (null != ls) {
+                if (ls <= Ks) return;
+                let Qs = Ts[ls].indexOf(ss);
+                Qs > -1 && Ts[ls].splice(Qs, 1), ss instanceof vQ && fs.delete(ss.compartment)
               }
-              if (aC.set(CC, AC), Array.isArray(CC))
-                for (let DC of CC) PC(DC, AC);
-              else if (CC instanceof KD) {
-                if (lC.has(CC.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let oC = DC.get(CC.compartment) || CC.inner;
-                lC.set(CC.compartment, oC), PC(oC, AC)
-              } else if (CC instanceof PD) PC(CC.inner, CC.prec);
-              else if (CC instanceof NC) oC[AC].push(CC), CC.provides && PC(CC.provides, AC);
-              else if (CC instanceof fC) oC[AC].push(CC), CC.facet.extensions && PC(CC.facet.extensions, DD);
+              if (ws.set(ss, Ks), Array.isArray(ss))
+                for (let Qs of ss) Ds(Qs, Ks);
+              else if (ss instanceof vQ) {
+                if (fs.has(ss.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let Ts = Qs.get(ss.compartment) || ss.inner;
+                fs.set(ss.compartment, Ts), Ds(Ts, Ks)
+              } else if (ss instanceof lQ) Ds(ss.inner, ss.prec);
+              else if (ss instanceof sQ) Ts[Ks].push(ss), ss.provides && Ds(ss.provides, Ks);
+              else if (ss instanceof Xs) Ts[Ks].push(ss), ss.facet.extensions && Ds(ss.facet.extensions, TQ);
               else {
-                let DC = CC.extension;
-                if (!DC) throw new Error(`Unrecognized extension value in extension set (${CC}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                PC(DC, AC)
+                let Qs = ss.extension;
+                if (!Qs) throw new Error(`Unrecognized extension value in extension set (${ss}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                Ds(Qs, Ks)
               }
             }
-            return PC(CC, DD), oC.reduce(((CC, DC) => CC.concat(DC)))
-          }(CC, DC, PC)) cC instanceof NC ? oC.push(cC) : (aC[cC.facet.id] || (aC[cC.facet.id] = [])).push(cC);
-        let AC = Object.create(null),
-          KC = [],
-          LC = [];
-        for (let cC of oC) AC[cC.id] = LC.length << 1, LC.push((CC => cC.slot(CC)));
-        let vC = null === lC || void 0 === lC ? void 0 : lC.config.facets;
-        for (let cC in aC) {
-          let CC = aC[cC],
-            DC = CC[0].facet,
-            oC = vC && vC[cC] || [];
-          if (CC.every((CC => 0 == CC.type)))
-            if (AC[DC.id] = KC.length << 1 | 1, mC(oC, CC)) KC.push(lC.facet(DC));
+            return Ds(ss, TQ), Ts.reduce(((ss, Qs) => ss.concat(Qs)))
+          }(ss, Qs, Ds)) Hs instanceof sQ ? Ts.push(Hs) : (ws[Hs.facet.id] || (ws[Hs.facet.id] = [])).push(Hs);
+        let Ks = Object.create(null),
+          ls = [],
+          Fs = [];
+        for (let Hs of Ts) Ks[Hs.id] = Fs.length << 1, Fs.push((ss => Hs.slot(ss)));
+        let vs = null === fs || void 0 === fs ? void 0 : fs.config.facets;
+        for (let Hs in ws) {
+          let ss = ws[Hs],
+            Qs = ss[0].facet,
+            Ts = vs && vs[Hs] || [];
+          if (ss.every((ss => 0 == ss.type)))
+            if (Ks[Qs.id] = ls.length << 1 | 1, Ws(Ts, ss)) ls.push(fs.facet(Qs));
             else {
-              let oC = DC.combine(CC.map((CC => CC.value)));
-              KC.push(lC && DC.compare(oC, lC.facet(DC)) ? lC.facet(DC) : oC)
+              let Ts = Qs.combine(ss.map((ss => ss.value)));
+              ls.push(fs && Qs.compare(Ts, fs.facet(Qs)) ? fs.facet(Qs) : Ts)
             }
           else {
-            for (let DC of CC) 0 == DC.type ? (AC[DC.id] = KC.length << 1 | 1, KC.push(DC.value)) : (AC[DC.id] = LC.length << 1, LC.push((CC => DC.dynamicSlot(CC))));
-            AC[DC.id] = LC.length << 1, LC.push((lC => zC(lC, DC, CC)))
+            for (let Qs of ss) 0 == Qs.type ? (Ks[Qs.id] = ls.length << 1 | 1, ls.push(Qs.value)) : (Ks[Qs.id] = Fs.length << 1, Fs.push((ss => Qs.dynamicSlot(ss))));
+            Ks[Qs.id] = Fs.length << 1, Fs.push((fs => os(fs, Qs, ss)))
           }
         }
-        let bC = LC.map((CC => CC(AC)));
-        return new LD(CC, PC, bC, AC, KC, aC)
+        let Us = Fs.map((ss => ss(Ks)));
+        return new UQ(ss, Ds, Us, Ks, ls, ws)
       }
     }
 
-    function vD(CC, DC) {
-      if (1 & DC) return 2;
-      let lC = DC >> 1,
-        oC = CC.status[lC];
-      if (4 == oC) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & oC) return oC;
-      CC.status[lC] = 4;
-      let aC = CC.computeSlot(CC, CC.config.dynamicSlots[lC]);
-      return CC.status[lC] = 2 | aC
+    function HQ(ss, Qs) {
+      if (1 & Qs) return 2;
+      let fs = Qs >> 1,
+        Ts = ss.status[fs];
+      if (4 == Ts) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & Ts) return Ts;
+      ss.status[fs] = 4;
+      let ws = ss.computeSlot(ss, ss.config.dynamicSlots[fs]);
+      return ss.status[fs] = 2 | ws
     }
 
-    function bD(CC, DC) {
-      return 1 & DC ? CC.config.staticValues[DC >> 1] : CC.values[DC >> 1]
+    function aQ(ss, Qs) {
+      return 1 & Qs ? ss.config.staticValues[Qs >> 1] : ss.values[Qs >> 1]
     }
-    const cD = WC.define(),
-      hD = WC.define({
-        combine: CC => CC.some((CC => CC)),
+    const BQ = bs.define(),
+      OQ = bs.define({
+        combine: ss => ss.some((ss => ss)),
         static: !0
       }),
-      kD = WC.define({
-        combine: CC => CC.length ? CC[0] : void 0,
+      AQ = bs.define({
+        combine: ss => ss.length ? ss[0] : void 0,
         static: !0
       }),
-      QD = WC.define(),
-      rD = WC.define(),
-      yD = WC.define(),
-      iD = WC.define({
-        combine: CC => !!CC.length && CC[0]
+      MQ = bs.define(),
+      yQ = bs.define(),
+      eQ = bs.define(),
+      nQ = bs.define({
+        combine: ss => !!ss.length && ss[0]
       });
-    class XD {
-      constructor(CC, DC) {
-        this.type = CC, this.value = DC
+    class NQ {
+      constructor(ss, Qs) {
+        this.type = ss, this.value = Qs
       }
       static define() {
-        return new RD
+        return new cQ
       }
     }
-    class RD {
-      of(CC) {
-        return new XD(this, CC)
+    class cQ {
+      of(ss) {
+        return new NQ(this, ss)
       }
     }
-    class ED {
-      constructor(CC) {
-        this.map = CC
+    class GQ {
+      constructor(ss) {
+        this.map = ss
       }
-      of(CC) {
-        return new xD(this, CC)
+      of(ss) {
+        return new jQ(this, ss)
       }
     }
-    class xD {
-      constructor(CC, DC) {
-        this.type = CC, this.value = DC
+    class jQ {
+      constructor(ss, Qs) {
+        this.type = ss, this.value = Qs
       }
-      map(CC) {
-        let DC = this.type.map(this.value, CC);
-        return void 0 === DC ? void 0 : DC == this.value ? this : new xD(this.type, DC)
+      map(ss) {
+        let Qs = this.type.map(this.value, ss);
+        return void 0 === Qs ? void 0 : Qs == this.value ? this : new jQ(this.type, Qs)
       }
-      is(CC) {
-        return this.type == CC
+      is(ss) {
+        return this.type == ss
       }
       static define() {
-        return new ED((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (CC => CC))
+        return new GQ((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (ss => ss))
       }
-      static mapEffects(CC, DC) {
-        if (!CC.length) return CC;
-        let lC = [];
-        for (let oC of CC) {
-          let CC = oC.map(DC);
-          CC && lC.push(CC)
+      static mapEffects(ss, Qs) {
+        if (!ss.length) return ss;
+        let fs = [];
+        for (let Ts of ss) {
+          let ss = Ts.map(Qs);
+          ss && fs.push(ss)
         }
-        return lC
+        return fs
       }
     }
-    xD.reconfigure = xD.define(), xD.appendConfig = xD.define();
-    class nD {
-      constructor(CC, DC, lC, oC, aC, PC) {
-        this.startState = CC, this.changes = DC, this.selection = lC, this.effects = oC, this.annotations = aC, this.scrollIntoView = PC, this._doc = null, this._state = null, lC && VC(lC, DC.newLength), aC.some((CC => CC.type == nD.time)) || (this.annotations = aC.concat(nD.time.of(Date.now())))
+    jQ.reconfigure = jQ.define(), jQ.appendConfig = jQ.define();
+    class CQ {
+      constructor(ss, Qs, fs, Ts, ws, Ds) {
+        this.startState = ss, this.changes = Qs, this.selection = fs, this.effects = Ts, this.annotations = ws, this.scrollIntoView = Ds, this._doc = null, this._state = null, fs && Ys(fs, Qs.newLength), ws.some((ss => ss.type == CQ.time)) || (this.annotations = ws.concat(CQ.time.of(Date.now())))
       }
-      static create(CC, DC, lC, oC, aC, PC) {
-        return new nD(CC, DC, lC, oC, aC, PC)
+      static create(ss, Qs, fs, Ts, ws, Ds) {
+        return new CQ(ss, Qs, fs, Ts, ws, Ds)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(CC) {
-        for (let DC of this.annotations)
-          if (DC.type == CC) return DC.value
+      annotation(ss) {
+        for (let Qs of this.annotations)
+          if (Qs.type == ss) return Qs.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(CC) {
-        let DC = this.annotation(nD.userEvent);
-        return !(!DC || !(DC == CC || DC.length > CC.length && DC.slice(0, CC.length) == CC && "." == DC[CC.length]))
+      isUserEvent(ss) {
+        let Qs = this.annotation(CQ.userEvent);
+        return !(!Qs || !(Qs == ss || Qs.length > ss.length && Qs.slice(0, ss.length) == ss && "." == Qs[ss.length]))
       }
     }
 
-    function wD(CC, DC) {
-      let lC = [];
-      for (let oC = 0, aC = 0;;) {
-        let PC, AC;
-        if (oC < CC.length && (aC == DC.length || DC[aC] >= CC[oC])) PC = CC[oC++], AC = CC[oC++];
+    function kQ(ss, Qs) {
+      let fs = [];
+      for (let Ts = 0, ws = 0;;) {
+        let Ds, Ks;
+        if (Ts < ss.length && (ws == Qs.length || Qs[ws] >= ss[Ts])) Ds = ss[Ts++], Ks = ss[Ts++];
         else {
-          if (!(aC < DC.length)) return lC;
-          PC = DC[aC++], AC = DC[aC++]
-        }!lC.length || lC[lC.length - 1] < PC ? lC.push(PC, AC) : lC[lC.length - 1] < AC && (lC[lC.length - 1] = AC)
+          if (!(ws < Qs.length)) return fs;
+          Ds = Qs[ws++], Ks = Qs[ws++]
+        }!fs.length || fs[fs.length - 1] < Ds ? fs.push(Ds, Ks) : fs[fs.length - 1] < Ks && (fs[fs.length - 1] = Ks)
       }
     }
 
-    function uD(CC, DC, lC) {
-      var oC;
-      let aC, PC, AC;
-      return lC ? (aC = DC.changes, PC = dC.empty(DC.changes.length), AC = CC.changes.compose(DC.changes)) : (aC = DC.changes.map(CC.changes), PC = CC.changes.mapDesc(DC.changes, !0), AC = CC.changes.compose(aC)), {
-        changes: AC,
-        selection: DC.selection ? DC.selection.map(PC) : null === (oC = CC.selection) || void 0 === oC ? void 0 : oC.map(aC),
-        effects: xD.mapEffects(CC.effects, aC).concat(xD.mapEffects(DC.effects, PC)),
-        annotations: CC.annotations.length ? CC.annotations.concat(DC.annotations) : DC.annotations,
-        scrollIntoView: CC.scrollIntoView || DC.scrollIntoView
+    function hQ(ss, Qs, fs) {
+      var Ts;
+      let ws, Ds, Ks;
+      return fs ? (ws = Qs.changes, Ds = Is.empty(Qs.changes.length), Ks = ss.changes.compose(Qs.changes)) : (ws = Qs.changes.map(ss.changes), Ds = ss.changes.mapDesc(Qs.changes, !0), Ks = ss.changes.compose(ws)), {
+        changes: Ks,
+        selection: Qs.selection ? Qs.selection.map(Ds) : null === (Ts = ss.selection) || void 0 === Ts ? void 0 : Ts.map(ws),
+        effects: jQ.mapEffects(ss.effects, ws).concat(jQ.mapEffects(Qs.effects, Ds)),
+        annotations: ss.annotations.length ? ss.annotations.concat(Qs.annotations) : Qs.annotations,
+        scrollIntoView: ss.scrollIntoView || Qs.scrollIntoView
       }
     }
 
-    function jD(CC, DC, lC) {
-      let oC = DC.selection,
-        aC = sD(DC.annotations);
-      return DC.userEvent && (aC = aC.concat(nD.userEvent.of(DC.userEvent))), {
-        changes: DC.changes instanceof dC ? DC.changes : dC.of(DC.changes || [], lC, CC.facet(kD)),
-        selection: oC && (oC instanceof OC ? oC : OC.single(oC.anchor, oC.head)),
-        effects: sD(DC.effects),
-        annotations: aC,
-        scrollIntoView: !!DC.scrollIntoView
+    function ZQ(ss, Qs, fs) {
+      let Ts = Qs.selection,
+        ws = tQ(Qs.annotations);
+      return Qs.userEvent && (ws = ws.concat(CQ.userEvent.of(Qs.userEvent))), {
+        changes: Qs.changes instanceof Is ? Qs.changes : Is.of(Qs.changes || [], fs, ss.facet(AQ)),
+        selection: Ts && (Ts instanceof zs ? Ts : zs.single(Ts.anchor, Ts.head)),
+        effects: tQ(Qs.effects),
+        annotations: ws,
+        scrollIntoView: !!Qs.scrollIntoView
       }
     }
 
-    function SD(CC, DC, lC) {
-      let oC = jD(CC, DC.length ? DC[0] : {}, CC.doc.length);
-      DC.length && !1 === DC[0].filter && (lC = !1);
-      for (let PC = 1; PC < DC.length; PC++) {
-        !1 === DC[PC].filter && (lC = !1);
-        let aC = !!DC[PC].sequential;
-        oC = uD(oC, jD(CC, DC[PC], aC ? oC.changes.newLength : CC.doc.length), aC)
+    function LQ(ss, Qs, fs) {
+      let Ts = ZQ(ss, Qs.length ? Qs[0] : {}, ss.doc.length);
+      Qs.length && !1 === Qs[0].filter && (fs = !1);
+      for (let Ds = 1; Ds < Qs.length; Ds++) {
+        !1 === Qs[Ds].filter && (fs = !1);
+        let ws = !!Qs[Ds].sequential;
+        Ts = hQ(Ts, ZQ(ss, Qs[Ds], ws ? Ts.changes.newLength : ss.doc.length), ws)
       }
-      let aC = nD.create(CC, oC.changes, oC.selection, oC.effects, oC.annotations, oC.scrollIntoView);
-      return function(CC) {
-        let DC = CC.startState,
-          lC = DC.facet(yD),
-          oC = CC;
-        for (let aC = lC.length - 1; aC >= 0; aC--) {
-          let PC = lC[aC](CC);
-          PC && Object.keys(PC).length && (oC = uD(oC, jD(DC, PC, CC.changes.newLength), !0))
+      let ws = CQ.create(ss, Ts.changes, Ts.selection, Ts.effects, Ts.annotations, Ts.scrollIntoView);
+      return function(ss) {
+        let Qs = ss.startState,
+          fs = Qs.facet(eQ),
+          Ts = ss;
+        for (let ws = fs.length - 1; ws >= 0; ws--) {
+          let Ds = fs[ws](ss);
+          Ds && Object.keys(Ds).length && (Ts = hQ(Ts, ZQ(Qs, Ds, ss.changes.newLength), !0))
         }
-        return oC == CC ? CC : nD.create(DC, CC.changes, CC.selection, oC.effects, oC.annotations, oC.scrollIntoView)
-      }(lC ? function(CC) {
-        let DC = CC.startState,
-          lC = !0;
-        for (let aC of DC.facet(QD)) {
-          let DC = aC(CC);
-          if (!1 === DC) {
-            lC = !1;
+        return Ts == ss ? ss : CQ.create(Qs, ss.changes, ss.selection, Ts.effects, Ts.annotations, Ts.scrollIntoView)
+      }(fs ? function(ss) {
+        let Qs = ss.startState,
+          fs = !0;
+        for (let ws of Qs.facet(MQ)) {
+          let Qs = ws(ss);
+          if (!1 === Qs) {
+            fs = !1;
             break
           }
-          Array.isArray(DC) && (lC = !0 === lC ? DC : wD(lC, DC))
+          Array.isArray(Qs) && (fs = !0 === fs ? Qs : kQ(fs, Qs))
         }
-        if (!0 !== lC) {
-          let oC, aC;
-          if (!1 === lC) aC = CC.changes.invertedDesc, oC = dC.empty(DC.doc.length);
+        if (!0 !== fs) {
+          let Ts, ws;
+          if (!1 === fs) ws = ss.changes.invertedDesc, Ts = Is.empty(Qs.doc.length);
           else {
-            let DC = CC.changes.filter(lC);
-            oC = DC.changes, aC = DC.filtered.mapDesc(DC.changes).invertedDesc
+            let Qs = ss.changes.filter(fs);
+            Ts = Qs.changes, ws = Qs.filtered.mapDesc(Qs.changes).invertedDesc
           }
-          CC = nD.create(DC, oC, CC.selection && CC.selection.map(aC), xD.mapEffects(CC.effects, aC), CC.annotations, CC.scrollIntoView)
+          ss = CQ.create(Qs, Ts, ss.selection && ss.selection.map(ws), jQ.mapEffects(ss.effects, ws), ss.annotations, ss.scrollIntoView)
         }
-        let oC = DC.facet(rD);
-        for (let aC = oC.length - 1; aC >= 0; aC--) {
-          let lC = oC[aC](CC);
-          CC = lC instanceof nD ? lC : Array.isArray(lC) && 1 == lC.length && lC[0] instanceof nD ? lC[0] : SD(DC, sD(lC), !1)
+        let Ts = Qs.facet(yQ);
+        for (let ws = Ts.length - 1; ws >= 0; ws--) {
+          let fs = Ts[ws](ss);
+          ss = fs instanceof CQ ? fs : Array.isArray(fs) && 1 == fs.length && fs[0] instanceof CQ ? fs[0] : LQ(Qs, tQ(fs), !1)
         }
-        return CC
-      }(aC) : aC)
+        return ss
+      }(ws) : ws)
     }
-    nD.time = XD.define(), nD.userEvent = XD.define(), nD.addToHistory = XD.define(), nD.remote = XD.define();
-    const BD = [];
+    CQ.time = NQ.define(), CQ.userEvent = NQ.define(), CQ.addToHistory = NQ.define(), CQ.remote = NQ.define();
+    const dQ = [];
 
-    function sD(CC) {
-      return null == CC ? BD : Array.isArray(CC) ? CC : [CC]
+    function tQ(ss) {
+      return null == ss ? dQ : Array.isArray(ss) ? ss : [ss]
     }
-    var ZD = function(CC) {
-      return CC[CC.Word = 0] = "Word", CC[CC.Space = 1] = "Space", CC[CC.Other = 2] = "Other", CC
-    }(ZD || (ZD = {}));
-    const UD = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let TD;
+    var JQ = function(ss) {
+      return ss[ss.Word = 0] = "Word", ss[ss.Space = 1] = "Space", ss[ss.Other = 2] = "Other", ss
+    }(JQ || (JQ = {}));
+    const rQ = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let uQ;
     try {
-      TD = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (ll) {}
+      uQ = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (wf) {}
 
-    function dD(CC) {
-      return DC => {
-        if (!/\S/.test(DC)) return ZD.Space;
-        if (function(CC) {
-            if (TD) return TD.test(CC);
-            for (let DC = 0; DC < CC.length; DC++) {
-              let lC = CC[DC];
-              if (/\w/.test(lC) || lC > "\x80" && (lC.toUpperCase() != lC.toLowerCase() || UD.test(lC))) return !0
+    function IQ(ss) {
+      return Qs => {
+        if (!/\S/.test(Qs)) return JQ.Space;
+        if (function(ss) {
+            if (uQ) return uQ.test(ss);
+            for (let Qs = 0; Qs < ss.length; Qs++) {
+              let fs = ss[Qs];
+              if (/\w/.test(fs) || fs > "\x80" && (fs.toUpperCase() != fs.toLowerCase() || rQ.test(fs))) return !0
             }
             return !1
-          }(DC)) return ZD.Word;
-        for (let lC = 0; lC < CC.length; lC++)
-          if (DC.indexOf(CC[lC]) > -1) return ZD.Word;
-        return ZD.Other
+          }(Qs)) return JQ.Word;
+        for (let fs = 0; fs < ss.length; fs++)
+          if (Qs.indexOf(ss[fs]) > -1) return JQ.Word;
+        return JQ.Other
       }
     }
-    class MD {
-      constructor(CC, DC, lC, oC, aC, PC) {
-        this.config = CC, this.doc = DC, this.selection = lC, this.values = oC, this.status = CC.statusTemplate.slice(), this.computeSlot = aC, PC && (PC._state = this);
-        for (let AC = 0; AC < this.config.dynamicSlots.length; AC++) vD(this, AC << 1);
+    class pQ {
+      constructor(ss, Qs, fs, Ts, ws, Ds) {
+        this.config = ss, this.doc = Qs, this.selection = fs, this.values = Ts, this.status = ss.statusTemplate.slice(), this.computeSlot = ws, Ds && (Ds._state = this);
+        for (let Ks = 0; Ks < this.config.dynamicSlots.length; Ks++) HQ(this, Ks << 1);
         this.computeSlot = null
       }
-      field(CC) {
-        let DC = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          lC = this.config.address[CC.id];
-        if (null != lC) return vD(this, lC), bD(this, lC);
-        if (DC) throw new RangeError("Field is not present in this state")
+      field(ss) {
+        let Qs = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          fs = this.config.address[ss.id];
+        if (null != fs) return HQ(this, fs), aQ(this, fs);
+        if (Qs) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var CC = arguments.length, DC = new Array(CC), lC = 0; lC < CC; lC++) DC[lC] = arguments[lC];
-        return SD(this, DC, !0)
+        for (var ss = arguments.length, Qs = new Array(ss), fs = 0; fs < ss; fs++) Qs[fs] = arguments[fs];
+        return LQ(this, Qs, !0)
       }
-      applyTransaction(CC) {
-        let DC, lC = this.config,
+      applyTransaction(ss) {
+        let Qs, fs = this.config,
           {
-            base: oC,
-            compartments: aC
-          } = lC;
-        for (let AC of CC.effects) AC.is(AD.reconfigure) ? (lC && (aC = new Map, lC.compartments.forEach(((CC, DC) => aC.set(DC, CC))), lC = null), aC.set(AC.value.compartment, AC.value.extension)) : AC.is(xD.reconfigure) ? (lC = null, oC = AC.value) : AC.is(xD.appendConfig) && (lC = null, oC = sD(oC).concat(AC.value));
-        if (lC) DC = CC.startState.values.slice();
+            base: Ts,
+            compartments: ws
+          } = fs;
+        for (let Ks of ss.effects) Ks.is(FQ.reconfigure) ? (fs && (ws = new Map, fs.compartments.forEach(((ss, Qs) => ws.set(Qs, ss))), fs = null), ws.set(Ks.value.compartment, Ks.value.extension)) : Ks.is(jQ.reconfigure) ? (fs = null, Ts = Ks.value) : Ks.is(jQ.appendConfig) && (fs = null, Ts = tQ(Ts).concat(Ks.value));
+        if (fs) Qs = ss.startState.values.slice();
         else {
-          lC = LD.resolve(oC, aC, this), DC = new MD(lC, this.doc, this.selection, lC.dynamicSlots.map((() => null)), ((CC, DC) => DC.reconfigure(CC, this)), null).values
+          fs = UQ.resolve(Ts, ws, this), Qs = new pQ(fs, this.doc, this.selection, fs.dynamicSlots.map((() => null)), ((ss, Qs) => Qs.reconfigure(ss, this)), null).values
         }
-        let PC = CC.startState.facet(hD) ? CC.newSelection : CC.newSelection.asSingle();
-        new MD(lC, CC.newDoc, PC, DC, ((DC, lC) => lC.update(DC, CC)), CC)
+        let Ds = ss.startState.facet(OQ) ? ss.newSelection : ss.newSelection.asSingle();
+        new pQ(fs, ss.newDoc, Ds, Qs, ((Qs, fs) => fs.update(Qs, ss)), ss)
       }
-      replaceSelection(CC) {
-        return "string" == typeof CC && (CC = this.toText(CC)), this.changeByRange((DC => ({
+      replaceSelection(ss) {
+        return "string" == typeof ss && (ss = this.toText(ss)), this.changeByRange((Qs => ({
           changes: {
-            from: DC.from,
-            to: DC.to,
-            insert: CC
+            from: Qs.from,
+            to: Qs.to,
+            insert: ss
           },
-          range: OC.cursor(DC.from + CC.length)
+          range: zs.cursor(Qs.from + ss.length)
         })))
       }
-      changeByRange(CC) {
-        let DC = this.selection,
-          lC = CC(DC.Ey[0]),
-          oC = this.changes(lC.changes),
-          aC = [lC.range],
-          PC = sD(lC.effects);
-        for (let AC = 1; AC < DC.Ey.length; AC++) {
-          let lC = CC(DC.Ey[AC]),
-            KC = this.changes(lC.changes),
-            LC = KC.map(oC);
-          for (let CC = 0; CC < AC; CC++) aC[CC] = aC[CC].map(LC);
-          let vC = oC.mapDesc(KC, !0);
-          aC.push(lC.range.map(vC)), oC = oC.compose(LC), PC = xD.mapEffects(PC, LC).concat(xD.mapEffects(sD(lC.effects), vC))
+      changeByRange(ss) {
+        let Qs = this.selection,
+          fs = ss(Qs.DM[0]),
+          Ts = this.changes(fs.changes),
+          ws = [fs.range],
+          Ds = tQ(fs.effects);
+        for (let Ks = 1; Ks < Qs.DM.length; Ks++) {
+          let fs = ss(Qs.DM[Ks]),
+            ls = this.changes(fs.changes),
+            Fs = ls.map(Ts);
+          for (let ss = 0; ss < Ks; ss++) ws[ss] = ws[ss].map(Fs);
+          let vs = Ts.mapDesc(ls, !0);
+          ws.push(fs.range.map(vs)), Ts = Ts.compose(Fs), Ds = jQ.mapEffects(Ds, Fs).concat(jQ.mapEffects(tQ(fs.effects), vs))
         }
         return {
-          changes: oC,
-          selection: OC.create(aC, DC.mainIndex),
-          effects: PC
+          changes: Ts,
+          selection: zs.create(ws, Qs.mainIndex),
+          effects: Ds
         }
       }
       changes() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return CC instanceof dC ? CC : dC.of(CC, this.doc.length, this.facet(MD.lineSeparator))
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return ss instanceof Is ? ss : Is.of(ss, this.doc.length, this.facet(pQ.lineSeparator))
       }
-      toText(CC) {
-        return rC.of(CC.split(this.facet(MD.lineSeparator) || ZC))
+      toText(ss) {
+        return As.of(ss.split(this.facet(pQ.lineSeparator) || ts))
       }
       sliceDoc() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(CC, DC, this.lineBreak)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(ss, Qs, this.lineBreak)
       }
-      facet(CC) {
-        let DC = this.config.address[CC.id];
-        return null == DC ? CC.default : (vD(this, DC), bD(this, DC))
+      facet(ss) {
+        let Qs = this.config.address[ss.id];
+        return null == Qs ? ss.default : (HQ(this, Qs), aQ(this, Qs))
       }
-      toJSON(CC) {
-        let DC = {
+      toJSON(ss) {
+        let Qs = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (CC)
-          for (let lC in CC) {
-            let oC = CC[lC];
-            oC instanceof NC && null != this.config.address[oC.id] && (DC[lC] = oC.spec.toJSON(this.field(CC[lC]), this))
+        if (ss)
+          for (let fs in ss) {
+            let Ts = ss[fs];
+            Ts instanceof sQ && null != this.config.address[Ts.id] && (Qs[fs] = Ts.spec.toJSON(this.field(ss[fs]), this))
           }
-        return DC
+        return Qs
       }
-      static fromJSON(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          lC = arguments.length > 2 ? arguments[2] : void 0;
-        if (!CC || "string" != typeof CC.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let oC = [];
-        if (lC)
-          for (let aC in lC)
-            if (Object.prototype.hasOwnProperty.call(CC, aC)) {
-              let DC = lC[aC],
-                PC = CC[aC];
-              oC.push(DC.init((CC => DC.spec.fromJSON(PC, CC))))
-            } return MD.create({
-          doc: CC.doc,
-          selection: OC.fromJSON(CC.selection),
-          extensions: DC.extensions ? oC.concat([DC.extensions]) : oC
+      static fromJSON(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          fs = arguments.length > 2 ? arguments[2] : void 0;
+        if (!ss || "string" != typeof ss.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let Ts = [];
+        if (fs)
+          for (let ws in fs)
+            if (Object.prototype.hasOwnProperty.call(ss, ws)) {
+              let Qs = fs[ws],
+                Ds = ss[ws];
+              Ts.push(Qs.init((ss => Qs.spec.fromJSON(Ds, ss))))
+            } return pQ.create({
+          doc: ss.doc,
+          selection: zs.fromJSON(ss.selection),
+          extensions: Qs.extensions ? Ts.concat([Qs.extensions]) : Ts
         })
       }
       static create() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          DC = LD.resolve(CC.extensions || [], new Map),
-          lC = CC.doc instanceof rC ? CC.doc : rC.of((CC.doc || "").split(DC.staticFacet(MD.lineSeparator) || ZC)),
-          oC = CC.selection ? CC.selection instanceof OC ? CC.selection : OC.single(CC.selection.anchor, CC.selection.head) : OC.single(0);
-        return VC(oC, lC.length), DC.staticFacet(hD) || (oC = oC.asSingle()), new MD(DC, lC, oC, DC.dynamicSlots.map((() => null)), ((CC, DC) => DC.create(CC)), null)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          Qs = UQ.resolve(ss.extensions || [], new Map),
+          fs = ss.doc instanceof As ? ss.doc : As.of((ss.doc || "").split(Qs.staticFacet(pQ.lineSeparator) || ts)),
+          Ts = ss.selection ? ss.selection instanceof zs ? ss.selection : zs.single(ss.selection.anchor, ss.selection.head) : zs.single(0);
+        return Ys(Ts, fs.length), Qs.staticFacet(OQ) || (Ts = Ts.asSingle()), new pQ(Qs, fs, Ts, Qs.dynamicSlots.map((() => null)), ((ss, Qs) => Qs.create(ss)), null)
       }
       get tabSize() {
-        return this.facet(MD.tabSize)
+        return this.facet(pQ.tabSize)
       }
       get lineBreak() {
-        return this.facet(MD.lineSeparator) || "\n"
+        return this.facet(pQ.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(iD)
+        return this.facet(nQ)
       }
-      phrase(CC) {
-        for (var DC = arguments.length, lC = new Array(DC > 1 ? DC - 1 : 0), oC = 1; oC < DC; oC++) lC[oC - 1] = arguments[oC];
-        for (let aC of this.facet(MD.phrases))
-          if (Object.prototype.hasOwnProperty.call(aC, CC)) {
-            CC = aC[CC];
+      phrase(ss) {
+        for (var Qs = arguments.length, fs = new Array(Qs > 1 ? Qs - 1 : 0), Ts = 1; Ts < Qs; Ts++) fs[Ts - 1] = arguments[Ts];
+        for (let ws of this.facet(pQ.phrases))
+          if (Object.prototype.hasOwnProperty.call(ws, ss)) {
+            ss = ws[ss];
             break
-          } return lC.length && (CC = CC.replace(/\$(\$|\d*)/g, ((CC, DC) => {
-          if ("$" == DC) return "$";
-          let oC = +(DC || 1);
-          return !oC || oC > lC.length ? CC : lC[oC - 1]
-        }))), CC
+          } return fs.length && (ss = ss.replace(/\$(\$|\d*)/g, ((ss, Qs) => {
+          if ("$" == Qs) return "$";
+          let Ts = +(Qs || 1);
+          return !Ts || Ts > fs.length ? ss : fs[Ts - 1]
+        }))), ss
       }
-      languageDataAt(CC, DC) {
-        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          oC = [];
-        for (let aC of this.facet(cD))
-          for (let PC of aC(this, DC, lC)) Object.prototype.hasOwnProperty.call(PC, CC) && oC.push(PC[CC]);
-        return oC
+      languageDataAt(ss, Qs) {
+        let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          Ts = [];
+        for (let ws of this.facet(BQ))
+          for (let Ds of ws(this, Qs, fs)) Object.prototype.hasOwnProperty.call(Ds, ss) && Ts.push(Ds[ss]);
+        return Ts
       }
-      charCategorizer(CC) {
-        let DC = this.languageDataAt("wordChars", CC);
-        return dD(DC.length ? DC[0] : "")
+      charCategorizer(ss) {
+        let Qs = this.languageDataAt("wordChars", ss);
+        return IQ(Qs.length ? Qs[0] : "")
       }
-      wordAt(CC) {
+      wordAt(ss) {
         let {
-          text: DC,
-          from: lC,
-          length: oC
-        } = this.doc.lineAt(CC), aC = this.charCategorizer(CC), PC = CC - lC, AC = CC - lC;
-        for (; PC > 0;) {
-          let CC = jC(DC, PC, !1);
-          if (aC(DC.slice(CC, PC)) != ZD.Word) break;
-          PC = CC
+          text: Qs,
+          from: fs,
+          length: Ts
+        } = this.doc.lineAt(ss), ws = this.charCategorizer(ss), Ds = ss - fs, Ks = ss - fs;
+        for (; Ds > 0;) {
+          let ss = hs(Qs, Ds, !1);
+          if (ws(Qs.slice(ss, Ds)) != JQ.Word) break;
+          Ds = ss
         }
-        for (; AC < oC;) {
-          let CC = jC(DC, AC);
-          if (aC(DC.slice(AC, CC)) != ZD.Word) break;
-          AC = CC
+        for (; Ks < Ts;) {
+          let ss = hs(Qs, Ks);
+          if (ws(Qs.slice(Ks, ss)) != JQ.Word) break;
+          Ks = ss
         }
-        return PC == AC ? null : OC.range(PC + lC, AC + lC)
+        return Ds == Ks ? null : zs.range(Ds + fs, Ks + fs)
       }
     }
 
-    function ID(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        oC = {};
-      for (let aC of CC)
-        for (let CC of Object.keys(aC)) {
-          let DC = aC[CC],
-            PC = oC[CC];
-          if (void 0 === PC) oC[CC] = DC;
-          else if (PC === DC || void 0 === DC);
+    function xQ(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        Ts = {};
+      for (let ws of ss)
+        for (let ss of Object.keys(ws)) {
+          let Qs = ws[ss],
+            Ds = Ts[ss];
+          if (void 0 === Ds) Ts[ss] = Qs;
+          else if (Ds === Qs || void 0 === Qs);
           else {
-            if (!Object.hasOwnProperty.call(lC, CC)) throw new Error("Config merge conflict for field " + CC);
-            oC[CC] = lC[CC](PC, DC)
+            if (!Object.hasOwnProperty.call(fs, ss)) throw new Error("Config merge conflict for field " + ss);
+            Ts[ss] = fs[ss](Ds, Qs)
           }
         }
-      for (let aC in DC) void 0 === oC[aC] && (oC[aC] = DC[aC]);
-      return oC
+      for (let ws in Qs) void 0 === Ts[ws] && (Ts[ws] = Qs[ws]);
+      return Ts
     }
-    MD.allowMultipleSelections = hD, MD.tabSize = WC.define({
-      combine: CC => CC.length ? CC[0] : 4
-    }), MD.lineSeparator = kD, MD.readOnly = iD, MD.phrases = WC.define({
-      compare(CC, DC) {
-        let lC = Object.keys(CC),
-          oC = Object.keys(DC);
-        return lC.length == oC.length && lC.every((lC => CC[lC] == DC[lC]))
+    pQ.allowMultipleSelections = OQ, pQ.tabSize = bs.define({
+      combine: ss => ss.length ? ss[0] : 4
+    }), pQ.lineSeparator = AQ, pQ.readOnly = nQ, pQ.phrases = bs.define({
+      compare(ss, Qs) {
+        let fs = Object.keys(ss),
+          Ts = Object.keys(Qs);
+        return fs.length == Ts.length && fs.every((fs => ss[fs] == Qs[fs]))
       }
-    }), MD.languageData = cD, MD.changeFilter = QD, MD.transactionFilter = rD, MD.transactionExtender = yD, AD.reconfigure = xD.define();
-    class eD {
-      eq(CC) {
-        return this == CC
+    }), pQ.languageData = BQ, pQ.changeFilter = MQ, pQ.transactionFilter = yQ, pQ.transactionExtender = eQ, FQ.reconfigure = jQ.define();
+    class qQ {
+      eq(ss) {
+        return this == ss
       }
-      range(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC;
-        return tD.create(CC, DC, this)
-      }
-    }
-
-    function qD(CC, DC) {
-      return CC == DC || CC.constructor == DC.constructor && CC.eq(DC)
-    }
-    eD.prototype.startSide = eD.prototype.endSide = 0, eD.prototype.point = !1, eD.prototype.mapMode = UC.TrackDel;
-    class tD {
-      constructor(CC, DC, lC) {
-        this.from = CC, this.to = DC, this.value = lC
-      }
-      static create(CC, DC, lC) {
-        return new tD(CC, DC, lC)
+      range(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ss;
+        return iQ.create(ss, Qs, this)
       }
     }
 
-    function FD(CC, DC) {
-      return CC.from - DC.from || CC.value.startSide - DC.value.startSide
+    function mQ(ss, Qs) {
+      return ss == Qs || ss.constructor == Qs.constructor && ss.eq(Qs)
     }
-    class JD {
-      constructor(CC, DC, lC, oC) {
-        this.from = CC, this.to = DC, this.value = lC, this.dKC = oC
+    qQ.prototype.startSide = qQ.prototype.endSide = 0, qQ.prototype.point = !1, qQ.prototype.mapMode = rs.TrackDel;
+    class iQ {
+      constructor(ss, Qs, fs) {
+        this.from = ss, this.to = Qs, this.value = fs
+      }
+      static create(ss, Qs, fs) {
+        return new iQ(ss, Qs, fs)
+      }
+    }
+
+    function VQ(ss, Qs) {
+      return ss.from - Qs.from || ss.value.startSide - Qs.value.startSide
+    }
+    class EQ {
+      constructor(ss, Qs, fs, Ts) {
+        this.from = ss, this.to = Qs, this.value = fs, this.TFs = Ts
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          aC = lC ? this.to : this.from;
-        for (let PC = oC, AC = aC.length;;) {
-          if (PC == AC) return PC;
-          let oC = PC + AC >> 1,
-            KC = aC[oC] - CC || (lC ? this.value[oC].endSide : this.value[oC].startSide) - DC;
-          if (oC == PC) return KC >= 0 ? PC : AC;
-          KC >= 0 ? AC = oC : PC = oC + 1
+      findIndex(ss, Qs, fs) {
+        let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          ws = fs ? this.to : this.from;
+        for (let Ds = Ts, Ks = ws.length;;) {
+          if (Ds == Ks) return Ds;
+          let Ts = Ds + Ks >> 1,
+            ls = ws[Ts] - ss || (fs ? this.value[Ts].endSide : this.value[Ts].startSide) - Qs;
+          if (Ts == Ds) return ls >= 0 ? Ds : Ks;
+          ls >= 0 ? Ks = Ts : Ds = Ts + 1
         }
       }
-      between(CC, DC, lC, oC) {
-        for (let aC = this.findIndex(DC, -1e9, !0), PC = this.findIndex(lC, 1e9, !1, aC); aC < PC; aC++)
-          if (!1 === oC(this.from[aC] + CC, this.to[aC] + CC, this.value[aC])) return !1
+      between(ss, Qs, fs, Ts) {
+        for (let ws = this.findIndex(Qs, -1e9, !0), Ds = this.findIndex(fs, 1e9, !1, ws); ws < Ds; ws++)
+          if (!1 === Ts(this.from[ws] + ss, this.to[ws] + ss, this.value[ws])) return !1
       }
-      map(CC, DC) {
-        let lC = [],
-          oC = [],
-          aC = [],
-          PC = -1,
-          AC = -1;
-        for (let KC = 0; KC < this.value.length; KC++) {
-          let LC, vC, bC = this.value[KC],
-            cC = this.from[KC] + CC,
-            hC = this.to[KC] + CC;
-          if (cC == hC) {
-            let CC = DC.mapPos(cC, bC.startSide, bC.mapMode);
-            if (null == CC) continue;
-            if (LC = vC = CC, bC.startSide != bC.endSide && (vC = DC.mapPos(cC, bC.endSide), vC < LC)) continue
-          } else if (LC = DC.mapPos(cC, bC.startSide), vC = DC.mapPos(hC, bC.endSide), LC > vC || LC == vC && bC.startSide > 0 && bC.endSide <= 0) continue;
-          (vC - LC || bC.endSide - bC.startSide) < 0 || (PC < 0 && (PC = LC), bC.point && (AC = Math.max(AC, vC - LC)), lC.push(bC), oC.push(LC - PC), aC.push(vC - PC))
+      map(ss, Qs) {
+        let fs = [],
+          Ts = [],
+          ws = [],
+          Ds = -1,
+          Ks = -1;
+        for (let ls = 0; ls < this.value.length; ls++) {
+          let Fs, vs, Us = this.value[ls],
+            Hs = this.from[ls] + ss,
+            as = this.to[ls] + ss;
+          if (Hs == as) {
+            let ss = Qs.mapPos(Hs, Us.startSide, Us.mapMode);
+            if (null == ss) continue;
+            if (Fs = vs = ss, Us.startSide != Us.endSide && (vs = Qs.mapPos(Hs, Us.endSide), vs < Fs)) continue
+          } else if (Fs = Qs.mapPos(Hs, Us.startSide), vs = Qs.mapPos(as, Us.endSide), Fs > vs || Fs == vs && Us.startSide > 0 && Us.endSide <= 0) continue;
+          (vs - Fs || Us.endSide - Us.startSide) < 0 || (Ds < 0 && (Ds = Fs), Us.point && (Ks = Math.max(Ks, vs - Fs)), fs.push(Us), Ts.push(Fs - Ds), ws.push(vs - Ds))
         }
         return {
-          mapped: lC.length ? new JD(oC, aC, lC, AC) : null,
-          pos: PC
+          mapped: fs.length ? new EQ(Ts, ws, fs, Ks) : null,
+          pos: Ds
         }
       }
     }
-    class OD {
-      constructor(CC, DC, lC, oC) {
-        this.chunkPos = CC, this.chunk = DC, this.nextLayer = lC, this.dKC = oC
+    class zQ {
+      constructor(ss, Qs, fs, Ts) {
+        this.chunkPos = ss, this.chunk = Qs, this.nextLayer = fs, this.TFs = Ts
       }
-      static create(CC, DC, lC, oC) {
-        return new OD(CC, DC, lC, oC)
+      static create(ss, Qs, fs, Ts) {
+        return new zQ(ss, Qs, fs, Ts)
       }
       get length() {
-        let CC = this.chunk.length - 1;
-        return CC < 0 ? 0 : Math.max(this.chunkEnd(CC), this.nextLayer.length)
+        let ss = this.chunk.length - 1;
+        return ss < 0 ? 0 : Math.max(this.chunkEnd(ss), this.nextLayer.length)
       }
       get size() {
-        if (this.yc) return 0;
-        let CC = this.nextLayer.size;
-        for (let DC of this.chunk) CC += DC.value.length;
-        return CC
+        if (this.yH) return 0;
+        let ss = this.nextLayer.size;
+        for (let Qs of this.chunk) ss += Qs.value.length;
+        return ss
       }
-      chunkEnd(CC) {
-        return this.chunkPos[CC] + this.chunk[CC].length
+      chunkEnd(ss) {
+        return this.chunkPos[ss] + this.chunk[ss].length
       }
-      update(CC) {
+      update(ss) {
         let {
-          add: DC = [],
-          sort: lC = !1,
-          filterFrom: oC = 0,
-          filterTo: aC = this.length
-        } = CC, PC = CC.filter;
-        if (0 == DC.length && !PC) return this;
-        if (lC && (DC = DC.slice().sort(FD)), this.yc) return DC.length ? OD.of(DC) : this;
-        let AC = new WD(this, null, -1).goto(0),
-          KC = 0,
-          LC = [],
-          vC = new VD;
-        for (; AC.value || KC < DC.length;)
-          if (KC < DC.length && (AC.from - DC[KC].from || AC.startSide - DC[KC].value.startSide) >= 0) {
-            let CC = DC[KC++];
-            vC.addInner(CC.from, CC.to, CC.value) || LC.push(CC)
-          } else 1 == AC.rangeIndex && AC.chunkIndex < this.chunk.length && (KC == DC.length || this.chunkEnd(AC.chunkIndex) < DC[KC].from) && (!PC || oC > this.chunkEnd(AC.chunkIndex) || aC < this.chunkPos[AC.chunkIndex]) && vC.addChunk(this.chunkPos[AC.chunkIndex], this.chunk[AC.chunkIndex]) ? AC.nextChunk() : ((!PC || oC > AC.to || aC < AC.from || PC(AC.from, AC.to, AC.value)) && (vC.addInner(AC.from, AC.to, AC.value) || LC.push(tD.create(AC.from, AC.to, AC.value))), AC.next());
-        return vC.finishInner(this.nextLayer.yc && !LC.length ? OD.empty : this.nextLayer.update({
-          add: LC,
-          filter: PC,
-          filterFrom: oC,
-          filterTo: aC
+          add: Qs = [],
+          sort: fs = !1,
+          filterFrom: Ts = 0,
+          filterTo: ws = this.length
+        } = ss, Ds = ss.filter;
+        if (0 == Qs.length && !Ds) return this;
+        if (fs && (Qs = Qs.slice().sort(VQ)), this.yH) return Qs.length ? zQ.of(Qs) : this;
+        let Ks = new bQ(this, null, -1).goto(0),
+          ls = 0,
+          Fs = [],
+          vs = new YQ;
+        for (; Ks.value || ls < Qs.length;)
+          if (ls < Qs.length && (Ks.from - Qs[ls].from || Ks.startSide - Qs[ls].value.startSide) >= 0) {
+            let ss = Qs[ls++];
+            vs.addInner(ss.from, ss.to, ss.value) || Fs.push(ss)
+          } else 1 == Ks.rangeIndex && Ks.chunkIndex < this.chunk.length && (ls == Qs.length || this.chunkEnd(Ks.chunkIndex) < Qs[ls].from) && (!Ds || Ts > this.chunkEnd(Ks.chunkIndex) || ws < this.chunkPos[Ks.chunkIndex]) && vs.addChunk(this.chunkPos[Ks.chunkIndex], this.chunk[Ks.chunkIndex]) ? Ks.nextChunk() : ((!Ds || Ts > Ks.to || ws < Ks.from || Ds(Ks.from, Ks.to, Ks.value)) && (vs.addInner(Ks.from, Ks.to, Ks.value) || Fs.push(iQ.create(Ks.from, Ks.to, Ks.value))), Ks.next());
+        return vs.finishInner(this.nextLayer.yH && !Fs.length ? zQ.empty : this.nextLayer.update({
+          add: Fs,
+          filter: Ds,
+          filterFrom: Ts,
+          filterTo: ws
         }))
       }
-      map(CC) {
-        if (CC.empty || this.yc) return this;
-        let DC = [],
-          lC = [],
-          oC = -1;
-        for (let PC = 0; PC < this.chunk.length; PC++) {
-          let aC = this.chunkPos[PC],
-            AC = this.chunk[PC],
-            KC = CC.touchesRange(aC, aC + AC.length);
-          if (!1 === KC) oC = Math.max(oC, AC.dKC), DC.push(AC), lC.push(CC.mapPos(aC));
-          else if (!0 === KC) {
+      map(ss) {
+        if (ss.empty || this.yH) return this;
+        let Qs = [],
+          fs = [],
+          Ts = -1;
+        for (let Ds = 0; Ds < this.chunk.length; Ds++) {
+          let ws = this.chunkPos[Ds],
+            Ks = this.chunk[Ds],
+            ls = ss.touchesRange(ws, ws + Ks.length);
+          if (!1 === ls) Ts = Math.max(Ts, Ks.TFs), Qs.push(Ks), fs.push(ss.mapPos(ws));
+          else if (!0 === ls) {
             let {
-              mapped: PC,
-              pos: KC
-            } = AC.map(aC, CC);
-            PC && (oC = Math.max(oC, PC.dKC), DC.push(PC), lC.push(KC))
+              mapped: Ds,
+              pos: ls
+            } = Ks.map(ws, ss);
+            Ds && (Ts = Math.max(Ts, Ds.TFs), Qs.push(Ds), fs.push(ls))
           }
         }
-        let aC = this.nextLayer.map(CC);
-        return 0 == DC.length ? aC : new OD(lC, DC, aC || OD.empty, oC)
+        let ws = this.nextLayer.map(ss);
+        return 0 == Qs.length ? ws : new zQ(fs, Qs, ws || zQ.empty, Ts)
       }
-      between(CC, DC, lC) {
-        if (!this.yc) {
-          for (let oC = 0; oC < this.chunk.length; oC++) {
-            let aC = this.chunkPos[oC],
-              PC = this.chunk[oC];
-            if (DC >= aC && CC <= aC + PC.length && !1 === PC.between(aC, CC - aC, DC - aC, lC)) return
+      between(ss, Qs, fs) {
+        if (!this.yH) {
+          for (let Ts = 0; Ts < this.chunk.length; Ts++) {
+            let ws = this.chunkPos[Ts],
+              Ds = this.chunk[Ts];
+            if (Qs >= ws && ss <= ws + Ds.length && !1 === Ds.between(ws, ss - ws, Qs - ws, fs)) return
           }
-          this.nextLayer.between(CC, DC, lC)
+          this.nextLayer.between(ss, Qs, fs)
         }
       }
       iter() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return mD.from([this]).goto(CC)
+        let ss = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return WQ.from([this]).goto(ss)
       }
-      get yc() {
+      get yH() {
         return this.nextLayer == this
       }
-      static iter(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return mD.from(CC).goto(DC)
+      static iter(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return WQ.from(ss).goto(Qs)
       }
-      static compare(CC, DC, lC, oC) {
-        let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          PC = CC.filter((CC => CC.dKC > 0 || !CC.yc && CC.dKC >= aC)),
-          AC = DC.filter((CC => CC.dKC > 0 || !CC.yc && CC.dKC >= aC)),
-          KC = HD(PC, AC, lC),
-          LC = new GD(PC, KC, aC),
-          vC = new GD(AC, KC, aC);
-        lC.iterGaps(((CC, DC, lC) => gD(LC, CC, vC, DC, lC, oC))), lC.empty && 0 == lC.length && gD(LC, 0, vC, 0, 0, oC)
+      static compare(ss, Qs, fs, Ts) {
+        let ws = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          Ds = ss.filter((ss => ss.TFs > 0 || !ss.yH && ss.TFs >= ws)),
+          Ks = Qs.filter((ss => ss.TFs > 0 || !ss.yH && ss.TFs >= ws)),
+          ls = gQ(Ds, Ks, fs),
+          Fs = new RQ(Ds, ls, ws),
+          vs = new RQ(Ks, ls, ws);
+        fs.iterGaps(((ss, Qs, fs) => PQ(Fs, ss, vs, Qs, fs, Ts))), fs.empty && 0 == fs.length && PQ(Fs, 0, vs, 0, 0, Ts)
       }
-      static eq(CC, DC) {
-        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          oC = arguments.length > 3 ? arguments[3] : void 0;
-        null == oC && (oC = 999999999);
-        let aC = CC.filter((CC => !CC.yc && DC.indexOf(CC) < 0)),
-          PC = DC.filter((DC => !DC.yc && CC.indexOf(DC) < 0));
-        if (aC.length != PC.length) return !1;
-        if (!aC.length) return !0;
-        let AC = HD(aC, PC),
-          KC = new GD(aC, AC, 0).goto(lC),
-          LC = new GD(PC, AC, 0).goto(lC);
+      static eq(ss, Qs) {
+        let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          Ts = arguments.length > 3 ? arguments[3] : void 0;
+        null == Ts && (Ts = 999999999);
+        let ws = ss.filter((ss => !ss.yH && Qs.indexOf(ss) < 0)),
+          Ds = Qs.filter((Qs => !Qs.yH && ss.indexOf(Qs) < 0));
+        if (ws.length != Ds.length) return !1;
+        if (!ws.length) return !0;
+        let Ks = gQ(ws, Ds),
+          ls = new RQ(ws, Ks, 0).goto(fs),
+          Fs = new RQ(Ds, Ks, 0).goto(fs);
         for (;;) {
-          if (KC.to != LC.to || !zD(KC.active, LC.active) || KC.point && (!LC.point || !qD(KC.point, LC.point))) return !1;
-          if (KC.to > oC) return !0;
-          KC.next(), LC.next()
+          if (ls.to != Fs.to || !oQ(ls.active, Fs.active) || ls.point && (!Fs.point || !mQ(ls.point, Fs.point))) return !1;
+          if (ls.to > Ts) return !0;
+          ls.next(), Fs.next()
         }
       }
-      static spans(CC, DC, lC, oC) {
-        let aC = new GD(CC, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(DC),
-          PC = DC,
-          AC = aC.openStart;
+      static spans(ss, Qs, fs, Ts) {
+        let ws = new RQ(ss, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(Qs),
+          Ds = Qs,
+          Ks = ws.openStart;
         for (;;) {
-          let CC = Math.min(aC.to, lC);
-          if (aC.point) {
-            let lC = aC.activeForPoint(aC.to),
-              KC = aC.pointFrom < DC ? lC.length + 1 : aC.point.startSide < 0 ? lC.length : Math.min(lC.length, AC);
-            oC.point(PC, CC, aC.point, lC, KC, aC.pointRank), AC = Math.min(aC.openEnd(CC), lC.length)
-          } else CC > PC && (oC.span(PC, CC, aC.active, AC), AC = aC.openEnd(CC));
-          if (aC.to > lC) return AC + (aC.point && aC.to > lC ? 1 : 0);
-          PC = aC.to, aC.next()
+          let ss = Math.min(ws.to, fs);
+          if (ws.point) {
+            let fs = ws.activeForPoint(ws.to),
+              ls = ws.pointFrom < Qs ? fs.length + 1 : ws.point.startSide < 0 ? fs.length : Math.min(fs.length, Ks);
+            Ts.point(Ds, ss, ws.point, fs, ls, ws.pointRank), Ks = Math.min(ws.openEnd(ss), fs.length)
+          } else ss > Ds && (Ts.span(Ds, ss, ws.active, Ks), Ks = ws.openEnd(ss));
+          if (ws.to > fs) return Ks + (ws.point && ws.to > fs ? 1 : 0);
+          Ds = ws.to, ws.next()
         }
       }
-      static of (CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          lC = new VD;
-        for (let oC of CC instanceof tD ? [CC] : DC ? function(CC) {
-            if (CC.length > 1)
-              for (let DC = CC[0], lC = 1; lC < CC.length; lC++) {
-                let oC = CC[lC];
-                if (FD(DC, oC) > 0) return CC.slice().sort(FD);
-                DC = oC
+      static of (ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          fs = new YQ;
+        for (let Ts of ss instanceof iQ ? [ss] : Qs ? function(ss) {
+            if (ss.length > 1)
+              for (let Qs = ss[0], fs = 1; fs < ss.length; fs++) {
+                let Ts = ss[fs];
+                if (VQ(Qs, Ts) > 0) return ss.slice().sort(VQ);
+                Qs = Ts
               }
-            return CC
-          }(CC) : CC) lC.add(oC.from, oC.to, oC.value);
-        return lC.finish()
+            return ss
+          }(ss) : ss) fs.add(Ts.from, Ts.to, Ts.value);
+        return fs.finish()
       }
-      static join(CC) {
-        if (!CC.length) return OD.empty;
-        let DC = CC[CC.length - 1];
-        for (let lC = CC.length - 2; lC >= 0; lC--)
-          for (let oC = CC[lC]; oC != OD.empty; oC = oC.nextLayer) DC = new OD(oC.chunkPos, oC.chunk, DC, Math.max(oC.dKC, DC.dKC));
-        return DC
+      static join(ss) {
+        if (!ss.length) return zQ.empty;
+        let Qs = ss[ss.length - 1];
+        for (let fs = ss.length - 2; fs >= 0; fs--)
+          for (let Ts = ss[fs]; Ts != zQ.empty; Ts = Ts.nextLayer) Qs = new zQ(Ts.chunkPos, Ts.chunk, Qs, Math.max(Ts.TFs, Qs.TFs));
+        return Qs
       }
     }
-    OD.empty = new OD([], [], null, -1), OD.empty.nextLayer = OD.empty;
-    class VD {
-      finishChunk(CC) {
-        this.chunks.push(new JD(this.from, this.to, this.value, this.dKC)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.dKC), this.dKC = -1, CC && (this.from = [], this.to = [], this.value = [])
+    zQ.empty = new zQ([], [], null, -1), zQ.empty.nextLayer = zQ.empty;
+    class YQ {
+      finishChunk(ss) {
+        this.chunks.push(new EQ(this.from, this.to, this.value, this.TFs)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.TFs), this.TFs = -1, ss && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
-        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.dKC = -1, this.setMaxPoint = -1, this.nextLayer = null
+        this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.TFs = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(CC, DC, lC) {
-        this.addInner(CC, DC, lC) || (this.nextLayer || (this.nextLayer = new VD)).add(CC, DC, lC)
+      add(ss, Qs, fs) {
+        this.addInner(ss, Qs, fs) || (this.nextLayer || (this.nextLayer = new YQ)).add(ss, Qs, fs)
       }
-      addInner(CC, DC, lC) {
-        let oC = CC - this.lastTo || lC.startSide - this.last.endSide;
-        if (oC <= 0 && (CC - this.lastFrom || lC.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(oC < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = CC), this.from.push(CC - this.chunkStart), this.to.push(DC - this.chunkStart), this.last = lC, this.lastFrom = CC, this.lastTo = DC, this.value.push(lC), lC.point && (this.dKC = Math.max(this.dKC, DC - CC)), !0)
+      addInner(ss, Qs, fs) {
+        let Ts = ss - this.lastTo || fs.startSide - this.last.endSide;
+        if (Ts <= 0 && (ss - this.lastFrom || fs.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(Ts < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = ss), this.from.push(ss - this.chunkStart), this.to.push(Qs - this.chunkStart), this.last = fs, this.lastFrom = ss, this.lastTo = Qs, this.value.push(fs), fs.point && (this.TFs = Math.max(this.TFs, Qs - ss)), !0)
       }
-      addChunk(CC, DC) {
-        if ((CC - this.lastTo || DC.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, DC.dKC), this.chunks.push(DC), this.chunkPos.push(CC);
-        let lC = DC.value.length - 1;
-        return this.last = DC.value[lC], this.lastFrom = DC.from[lC] + CC, this.lastTo = DC.to[lC] + CC, !0
+      addChunk(ss, Qs) {
+        if ((ss - this.lastTo || Qs.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, Qs.TFs), this.chunks.push(Qs), this.chunkPos.push(ss);
+        let fs = Qs.value.length - 1;
+        return this.last = Qs.value[fs], this.lastFrom = Qs.from[fs] + ss, this.lastTo = Qs.to[fs] + ss, !0
       }
       finish() {
-        return this.finishInner(OD.empty)
+        return this.finishInner(zQ.empty)
       }
-      finishInner(CC) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return CC;
-        let DC = OD.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(CC) : CC, this.setMaxPoint);
-        return this.from = null, DC
+      finishInner(ss) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return ss;
+        let Qs = zQ.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(ss) : ss, this.setMaxPoint);
+        return this.from = null, Qs
       }
     }
 
-    function HD(CC, DC, lC) {
-      let oC = new Map;
-      for (let PC of CC)
-        for (let CC = 0; CC < PC.chunk.length; CC++) PC.chunk[CC].dKC <= 0 && oC.set(PC.chunk[CC], PC.chunkPos[CC]);
-      let aC = new Set;
-      for (let PC of DC)
-        for (let CC = 0; CC < PC.chunk.length; CC++) {
-          let DC = oC.get(PC.chunk[CC]);
-          null == DC || (lC ? lC.mapPos(DC) : DC) != PC.chunkPos[CC] || (null === lC || void 0 === lC ? void 0 : lC.touchesRange(DC, DC + PC.chunk[CC].length)) || aC.add(PC.chunk[CC])
+    function gQ(ss, Qs, fs) {
+      let Ts = new Map;
+      for (let Ds of ss)
+        for (let ss = 0; ss < Ds.chunk.length; ss++) Ds.chunk[ss].TFs <= 0 && Ts.set(Ds.chunk[ss], Ds.chunkPos[ss]);
+      let ws = new Set;
+      for (let Ds of Qs)
+        for (let ss = 0; ss < Ds.chunk.length; ss++) {
+          let Qs = Ts.get(Ds.chunk[ss]);
+          null == Qs || (fs ? fs.mapPos(Qs) : Qs) != Ds.chunkPos[ss] || (null === fs || void 0 === fs ? void 0 : fs.touchesRange(Qs, Qs + Ds.chunk[ss].length)) || ws.add(Ds.chunk[ss])
         }
-      return aC
+      return ws
     }
-    class WD {
-      constructor(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = CC, this.skip = DC, this.MKC = lC, this.rank = oC
+    class bQ {
+      constructor(ss, Qs, fs) {
+        let Ts = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = ss, this.skip = Qs, this.wFs = fs, this.rank = Ts
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(CC, DC, !1), this
+      goto(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(ss, Qs, !1), this
       }
-      gotoInner(CC, DC, lC) {
+      gotoInner(ss, Qs, fs) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let DC = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(DC) || this.layer.chunkEnd(this.chunkIndex) < CC || DC.dKC < this.MKC)) break;
-          this.chunkIndex++, lC = !1
+          let Qs = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(Qs) || this.layer.chunkEnd(this.chunkIndex) < ss || Qs.TFs < this.wFs)) break;
+          this.chunkIndex++, fs = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let oC = this.layer.chunk[this.chunkIndex].findIndex(CC - this.layer.chunkPos[this.chunkIndex], DC, !0);
-          (!lC || this.rangeIndex < oC) && this.setRangeIndex(oC)
+          let Ts = this.layer.chunk[this.chunkIndex].findIndex(ss - this.layer.chunkPos[this.chunkIndex], Qs, !0);
+          (!fs || this.rangeIndex < Ts) && this.setRangeIndex(Ts)
         }
         this.next()
       }
-      forward(CC, DC) {
-        (this.to - CC || this.endSide - DC) < 0 && this.gotoInner(CC, DC, !0)
+      forward(ss, Qs) {
+        (this.to - ss || this.endSide - Qs) < 0 && this.gotoInner(ss, Qs, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let CC = this.layer.chunkPos[this.chunkIndex],
-              DC = this.layer.chunk[this.chunkIndex],
-              lC = CC + DC.from[this.rangeIndex];
-            if (this.from = lC, this.to = CC + DC.to[this.rangeIndex], this.value = DC.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.MKC < 0 || this.value.point && this.to - this.from >= this.MKC) break
+            let ss = this.layer.chunkPos[this.chunkIndex],
+              Qs = this.layer.chunk[this.chunkIndex],
+              fs = ss + Qs.from[this.rangeIndex];
+            if (this.from = fs, this.to = ss + Qs.to[this.rangeIndex], this.value = Qs.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.wFs < 0 || this.value.point && this.to - this.from >= this.wFs) break
           }
         }
       }
-      setRangeIndex(CC) {
-        if (CC == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(ss) {
+        if (ss == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = CC
+        } else this.rangeIndex = ss
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(CC) {
-        return this.from - CC.from || this.startSide - CC.startSide || this.rank - CC.rank || this.to - CC.to || this.endSide - CC.endSide
+      compare(ss) {
+        return this.from - ss.from || this.startSide - ss.startSide || this.rank - ss.rank || this.to - ss.to || this.endSide - ss.endSide
       }
     }
-    class mD {
-      constructor(CC) {
-        this.heap = CC
+    class WQ {
+      constructor(ss) {
+        this.heap = ss
       }
-      static from(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          oC = [];
-        for (let aC = 0; aC < CC.length; aC++)
-          for (let PC = CC[aC]; !PC.yc; PC = PC.nextLayer) PC.dKC >= lC && oC.push(new WD(PC, DC, lC, aC));
-        return 1 == oC.length ? oC[0] : new mD(oC)
+      static from(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          Ts = [];
+        for (let ws = 0; ws < ss.length; ws++)
+          for (let Ds = ss[ws]; !Ds.yH; Ds = Ds.nextLayer) Ds.TFs >= fs && Ts.push(new bQ(Ds, Qs, fs, ws));
+        return 1 == Ts.length ? Ts[0] : new WQ(Ts)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let lC of this.heap) lC.goto(CC, DC);
-        for (let lC = this.heap.length >> 1; lC >= 0; lC--) fD(this.heap, lC);
+      goto(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let fs of this.heap) fs.goto(ss, Qs);
+        for (let fs = this.heap.length >> 1; fs >= 0; fs--) XQ(this.heap, fs);
         return this.next(), this
       }
-      forward(CC, DC) {
-        for (let lC of this.heap) lC.forward(CC, DC);
-        for (let lC = this.heap.length >> 1; lC >= 0; lC--) fD(this.heap, lC);
-        (this.to - CC || this.value.endSide - DC) < 0 && this.next()
+      forward(ss, Qs) {
+        for (let fs of this.heap) fs.forward(ss, Qs);
+        for (let fs = this.heap.length >> 1; fs >= 0; fs--) XQ(this.heap, fs);
+        (this.to - ss || this.value.endSide - Qs) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let CC = this.heap[0];
-          this.from = CC.from, this.to = CC.to, this.value = CC.value, this.rank = CC.rank, CC.value && CC.next(), fD(this.heap, 0)
+          let ss = this.heap[0];
+          this.from = ss.from, this.to = ss.to, this.value = ss.value, this.rank = ss.rank, ss.value && ss.next(), XQ(this.heap, 0)
         }
       }
     }
 
-    function fD(CC, DC) {
-      for (let lC = CC[DC];;) {
-        let oC = 1 + (DC << 1);
-        if (oC >= CC.length) break;
-        let aC = CC[oC];
-        if (oC + 1 < CC.length && aC.compare(CC[oC + 1]) >= 0 && (aC = CC[oC + 1], oC++), lC.compare(aC) < 0) break;
-        CC[oC] = lC, CC[DC] = aC, DC = oC
+    function XQ(ss, Qs) {
+      for (let fs = ss[Qs];;) {
+        let Ts = 1 + (Qs << 1);
+        if (Ts >= ss.length) break;
+        let ws = ss[Ts];
+        if (Ts + 1 < ss.length && ws.compare(ss[Ts + 1]) >= 0 && (ws = ss[Ts + 1], Ts++), fs.compare(ws) < 0) break;
+        ss[Ts] = fs, ss[Qs] = ws, Qs = Ts
       }
     }
-    class GD {
-      constructor(CC, DC, lC) {
-        this.MKC = lC, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = mD.from(CC, DC, lC)
+    class RQ {
+      constructor(ss, Qs, fs) {
+        this.wFs = fs, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = WQ.from(ss, Qs, fs)
       }
-      goto(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(CC, DC), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = CC, this.endSide = DC, this.openStart = -1, this.next(), this
+      goto(ss) {
+        let Qs = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(ss, Qs), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = ss, this.endSide = Qs, this.openStart = -1, this.next(), this
       }
-      forward(CC, DC) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - CC || this.active[this.minActive].endSide - DC) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(CC, DC)
+      forward(ss, Qs) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - ss || this.active[this.minActive].endSide - Qs) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(ss, Qs)
       }
-      removeActive(CC) {
-        YD(this.active, CC), YD(this.activeTo, CC), YD(this.activeRank, CC), this.minActive = pD(this.active, this.activeTo)
+      removeActive(ss) {
+        SQ(this.active, ss), SQ(this.activeTo, ss), SQ(this.activeRank, ss), this.minActive = Qf(this.active, this.activeTo)
       }
-      addActive(CC) {
-        let DC = 0,
+      addActive(ss) {
+        let Qs = 0,
           {
-            value: lC,
-            to: oC,
-            rank: aC
+            value: fs,
+            to: Ts,
+            rank: ws
           } = this.cursor;
-        for (; DC < this.activeRank.length && (aC - this.activeRank[DC] || oC - this.activeTo[DC]) > 0;) DC++;
-        ND(this.active, DC, lC), ND(this.activeTo, DC, oC), ND(this.activeRank, DC, aC), CC && ND(CC, DC, this.cursor.from), this.minActive = pD(this.active, this.activeTo)
+        for (; Qs < this.activeRank.length && (ws - this.activeRank[Qs] || Ts - this.activeTo[Qs]) > 0;) Qs++;
+        sf(this.active, Qs, fs), sf(this.activeTo, Qs, Ts), sf(this.activeRank, Qs, ws), ss && sf(ss, Qs, this.cursor.from), this.minActive = Qf(this.active, this.activeTo)
       }
       next() {
-        let CC = this.to,
-          DC = this.point;
+        let ss = this.to,
+          Qs = this.point;
         this.point = null;
-        let lC = this.openStart < 0 ? [] : null;
+        let fs = this.openStart < 0 ? [] : null;
         for (;;) {
-          let oC = this.minActive;
-          if (oC > -1 && (this.activeTo[oC] - this.cursor.from || this.active[oC].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[oC] > CC) {
-              this.to = this.activeTo[oC], this.endSide = this.active[oC].endSide;
+          let Ts = this.minActive;
+          if (Ts > -1 && (this.activeTo[Ts] - this.cursor.from || this.active[Ts].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[Ts] > ss) {
+              this.to = this.activeTo[Ts], this.endSide = this.active[Ts].endSide;
               break
             }
-            this.removeActive(oC), lC && YD(lC, oC)
+            this.removeActive(Ts), fs && SQ(fs, Ts)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > CC) {
+            if (this.cursor.from > ss) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let CC = this.cursor.value;
-              if (CC.point) {
-                if (!(DC && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = CC, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = CC.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let ss = this.cursor.value;
+              if (ss.point) {
+                if (!(Qs && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = ss, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = ss.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(lC), this.cursor.next()
+              } else this.addActive(fs), this.cursor.next()
             }
           }
         }
-        if (lC) {
+        if (fs) {
           this.openStart = 0;
-          for (let DC = lC.length - 1; DC >= 0 && lC[DC] < CC; DC--) this.openStart++
+          for (let Qs = fs.length - 1; Qs >= 0 && fs[Qs] < ss; Qs--) this.openStart++
         }
       }
-      activeForPoint(CC) {
+      activeForPoint(ss) {
         if (!this.active.length) return this.active;
-        let DC = [];
-        for (let lC = this.active.length - 1; lC >= 0 && !(this.activeRank[lC] < this.pointRank); lC--)(this.activeTo[lC] > CC || this.activeTo[lC] == CC && this.active[lC].endSide >= this.point.endSide) && DC.push(this.active[lC]);
-        return DC.reverse()
+        let Qs = [];
+        for (let fs = this.active.length - 1; fs >= 0 && !(this.activeRank[fs] < this.pointRank); fs--)(this.activeTo[fs] > ss || this.activeTo[fs] == ss && this.active[fs].endSide >= this.point.endSide) && Qs.push(this.active[fs]);
+        return Qs.reverse()
       }
-      openEnd(CC) {
-        let DC = 0;
-        for (let lC = this.activeTo.length - 1; lC >= 0 && this.activeTo[lC] > CC; lC--) DC++;
-        return DC
-      }
-    }
-
-    function gD(CC, DC, lC, oC, aC, PC) {
-      CC.goto(DC), lC.goto(oC);
-      let AC = oC + aC,
-        KC = oC,
-        LC = oC - DC,
-        vC = !!PC.boundChange;
-      for (let bC = !1;;) {
-        let DC = CC.to + LC - lC.to,
-          oC = DC || CC.endSide - lC.endSide,
-          aC = oC < 0 ? CC.to + LC : lC.to,
-          cC = Math.min(aC, AC);
-        if (CC.point || lC.point ? (CC.point && lC.point && qD(CC.point, lC.point) && zD(CC.activeForPoint(CC.to), lC.activeForPoint(lC.to)) || PC.comparePoint(KC, cC, CC.point, lC.point), bC = !1) : (bC && PC.boundChange(KC), cC > KC && !zD(CC.active, lC.active) && PC.compareRange(KC, cC, CC.active, lC.active), vC && cC < AC && (DC || CC.openEnd(aC) != lC.openEnd(aC)) && (bC = !0)), aC > AC) break;
-        KC = aC, oC <= 0 && CC.next(), oC >= 0 && lC.next()
+      openEnd(ss) {
+        let Qs = 0;
+        for (let fs = this.activeTo.length - 1; fs >= 0 && this.activeTo[fs] > ss; fs--) Qs++;
+        return Qs
       }
     }
 
-    function zD(CC, DC) {
-      if (CC.length != DC.length) return !1;
-      for (let lC = 0; lC < CC.length; lC++)
-        if (CC[lC] != DC[lC] && !qD(CC[lC], DC[lC])) return !1;
+    function PQ(ss, Qs, fs, Ts, ws, Ds) {
+      ss.goto(Qs), fs.goto(Ts);
+      let Ks = Ts + ws,
+        ls = Ts,
+        Fs = Ts - Qs,
+        vs = !!Ds.boundChange;
+      for (let Us = !1;;) {
+        let Qs = ss.to + Fs - fs.to,
+          Ts = Qs || ss.endSide - fs.endSide,
+          ws = Ts < 0 ? ss.to + Fs : fs.to,
+          Hs = Math.min(ws, Ks);
+        if (ss.point || fs.point ? (ss.point && fs.point && mQ(ss.point, fs.point) && oQ(ss.activeForPoint(ss.to), fs.activeForPoint(fs.to)) || Ds.comparePoint(ls, Hs, ss.point, fs.point), Us = !1) : (Us && Ds.boundChange(ls), Hs > ls && !oQ(ss.active, fs.active) && Ds.compareRange(ls, Hs, ss.active, fs.active), vs && Hs < Ks && (Qs || ss.openEnd(ws) != fs.openEnd(ws)) && (Us = !0)), ws > Ks) break;
+        ls = ws, Ts <= 0 && ss.next(), Ts >= 0 && fs.next()
+      }
+    }
+
+    function oQ(ss, Qs) {
+      if (ss.length != Qs.length) return !1;
+      for (let fs = 0; fs < ss.length; fs++)
+        if (ss[fs] != Qs[fs] && !mQ(ss[fs], Qs[fs])) return !1;
       return !0
     }
 
-    function YD(CC, DC) {
-      for (let lC = DC, oC = CC.length - 1; lC < oC; lC++) CC[lC] = CC[lC + 1];
-      CC.pop()
+    function SQ(ss, Qs) {
+      for (let fs = Qs, Ts = ss.length - 1; fs < Ts; fs++) ss[fs] = ss[fs + 1];
+      ss.pop()
     }
 
-    function ND(CC, DC, lC) {
-      for (let oC = CC.length - 1; oC >= DC; oC--) CC[oC + 1] = CC[oC];
-      CC[DC] = lC
+    function sf(ss, Qs, fs) {
+      for (let Ts = ss.length - 1; Ts >= Qs; Ts--) ss[Ts + 1] = ss[Ts];
+      ss[Qs] = fs
     }
 
-    function pD(CC, DC) {
-      let lC = -1,
-        oC = 1e9;
-      for (let aC = 0; aC < DC.length; aC++)(DC[aC] - oC || CC[aC].endSide - CC[lC].endSide) < 0 && (lC = aC, oC = DC[aC]);
-      return lC
+    function Qf(ss, Qs) {
+      let fs = -1,
+        Ts = 1e9;
+      for (let ws = 0; ws < Qs.length; ws++)(Qs[ws] - Ts || ss[ws].endSide - ss[fs].endSide) < 0 && (fs = ws, Ts = Qs[ws]);
+      return fs
     }
 
-    function Cl(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : CC.length,
-        oC = 0;
-      for (let aC = 0; aC < lC && aC < CC.length;) 9 == CC.charCodeAt(aC) ? (oC += DC - oC % DC, aC++) : (oC++, aC = jC(CC, aC));
-      return oC
+    function ff(ss, Qs) {
+      let fs = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ss.length,
+        Ts = 0;
+      for (let ws = 0; ws < fs && ws < ss.length;) 9 == ss.charCodeAt(ws) ? (Ts += Qs - Ts % Qs, ws++) : (Ts++, ws = hs(ss, ws));
+      return Ts
     }
 
-    function Dl(CC, DC, lC, oC) {
-      for (let aC = 0, PC = 0;;) {
-        if (PC >= DC) return aC;
-        if (aC == CC.length) break;
-        PC += 9 == CC.charCodeAt(aC) ? lC - PC % lC : 1, aC = jC(CC, aC)
+    function Tf(ss, Qs, fs, Ts) {
+      for (let ws = 0, Ds = 0;;) {
+        if (Ds >= Qs) return ws;
+        if (ws == ss.length) break;
+        Ds += 9 == ss.charCodeAt(ws) ? fs - Ds % fs : 1, ws = hs(ss, ws)
       }
-      return !0 === oC ? -1 : CC.length
+      return !0 === Ts ? -1 : ss.length
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

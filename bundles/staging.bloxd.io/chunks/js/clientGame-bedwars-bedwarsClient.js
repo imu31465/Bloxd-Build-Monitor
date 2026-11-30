@@ -1,76 +1,76 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  41394: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      default: () => aC
+  41333: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      default: () => ws
     });
-    var oC = lC(40117);
-    const aC = function(CC, DC, lC) {
-      let aC;
+    var Ts = fs(40048);
+    const ws = function(ss, Qs, fs) {
+      let ws;
       return {
         plugins: {
-          placeAgainstBeds: (0, oC.d)()
+          placeAgainstBeds: (0, Ts.c)()
         },
-        onCreate: CC => {
-          aC = CC
+        onCreate: ss => {
+          ws = ss
         },
-        onPlayerAltAction: (CC, DC, lC, oC, PC, AC) => {
-          ((CC, DC) => {
-            if (!DC || "Mesh" !== aC.getEntityType(DC)) return;
-            const lC = aC.getEntityName(DC);
-            "Upgrades" === lC ? aC.openShop(CC, !1, "Upgrades") : "Items" === lC && aC.openShop(CC, !1, "Recommended")
-          })(CC, AC)
+        onPlayerAltAction: (ss, Qs, fs, Ts, Ds, Ks) => {
+          ((ss, Qs) => {
+            if (!Qs || "Mesh" !== ws.getEntityType(Qs)) return;
+            const fs = ws.getEntityName(Qs);
+            "Upgrades" === fs ? ws.openShop(ss, !1, "Upgrades") : "Items" === fs && ws.openShop(ss, !1, "Recommended")
+          })(ss, Ks)
         }
       }
     }
   },
-  40117: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => KC
+  40048: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => ls
     });
-    var oC = lC(382),
-      aC = lC(38996),
-      PC = lC(5525);
-    const AC = ["Leaf Bed", "_Leaf Bed Head", ...oC.Tc.flatMap((CC => [`${CC} Bed`, `_${CC} Bed Head`, `${CC} Strongbed`, `_${CC} Strongbed Head`]))];
+    var Ts = fs(351),
+      ws = fs(38911),
+      Ds = fs(5520);
+    const Ks = ["Leaf Bed", "_Leaf Bed Head", ...Ts.Zc.flatMap((ss => [`${ss} Bed`, `_${ss} Bed Head`, `${ss} Strongbed`, `_${ss} Strongbed Head`]))];
 
-    function KC() {
-      let CC;
+    function ls() {
+      let ss;
       return {
-        onCreate(DC) {
-          CC = DC
+        onCreate(Qs) {
+          ss = Qs
         },
-        altVetoBlocks: AC,
-        onPlayerAttemptAltAction(DC, lC, oC, AC, KC, LC) {
-          var vC;
-          if ((0, aC.c)(CC.getMetaInfo(KC).rootName) && !CC.isEntityInteractable(LC) && (0, PC.e)(null === (vC = CC.joC(DC)) || void 0 === vC ? void 0 : vC.typeObj.type)) return "preventAction"
+        altVetoBlocks: Ks,
+        onPlayerAttemptAltAction(Qs, fs, Ts, Ks, ls, Fs) {
+          var vs;
+          if ((0, ws.e)(ss.getMetaInfo(ls).rootName) && !ss.isEntityInteractable(Fs) && (0, Ds.d)(null === (vs = ss.WTs(Qs)) || void 0 === vs ? void 0 : vs.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  38996: (CC, DC, lC) => {
-    function oC(CC) {
-      return CC.includes("Leaf Bed")
+  38911: (ss, Qs, fs) => {
+    function Ts(ss) {
+      return ss.includes("Leaf Bed")
     }
 
-    function aC(CC) {
-      return / Bed(?: Head)?(?:\||$)/.test(CC) && !oC(CC)
+    function ws(ss) {
+      return / Bed(?: Head)?(?:\||$)/.test(ss) && !Ts(ss)
     }
 
-    function PC(CC) {
-      return CC.includes(" Strongbed")
+    function Ds(ss) {
+      return ss.includes(" Strongbed")
     }
 
-    function AC(CC) {
-      return oC(CC) || aC(CC) || PC(CC)
+    function Ks(ss) {
+      return Ts(ss) || ws(ss) || Ds(ss)
     }
-    lC.d(DC, {
-      c: () => AC,
-      f: () => oC,
-      g: () => PC,
-      k: () => aC
+    fs.d(Qs, {
+      e: () => Ks,
+      h: () => Ts,
+      l: () => Ds,
+      m: () => ws
     })
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

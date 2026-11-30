@@ -1,301 +1,301 @@
 export const id = 5;
 export const ids = [5];
 export const modules = {
-  44251: (CC, DC, lC) => {
-    CC.exports = lC.p + "static/media/bloxd_wasm_anim_bg.a22bd10c15fc5e11f1d8.wasm"
+  44082: (ss, Qs, fs) => {
+    ss.exports = fs.p + "static/media/bloxd_wasm_anim_bg.bc99cfcbb084ec8b4d6f.wasm"
   },
-  44247: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      BloxdAnimWasmError: () => IC,
-      compileAnimationPackInWasm: () => FC
+  44076: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      BloxdAnimWasmError: () => xs,
+      compileAnimationPackInWasm: () => Vs
     });
-    var oC = {};
+    var Ts = {};
 
-    function aC(CC, DC, lC, oC, aC, PC) {
-      const AC = XC(CC, BC.gYqe),
-        KC = sC,
-        LC = XC(DC, BC.gYqe),
-        vC = sC,
-        bC = XC(lC, BC.gYqe),
-        cC = sC,
-        hC = XC(oC, BC.gYqe),
-        QC = sC,
-        rC = XC(aC, BC.gYqe),
-        yC = sC;
-      var RC = iC(PC) ? 0 : function(CC, DC) {
-          const lC = DC(1 * CC.length, 1) >>> 0;
-          return kC().set(CC, lC / 1), sC = CC.length, lC
-        }(PC, BC.gYqe),
-        xC = sC;
-      const nC = BC.MOoO(AC, KC, LC, vC, bC, cC, hC, QC, rC, yC, RC, xC);
-      if (nC[3]) throw EC(nC[2]);
-      var wC, uC, jC = (wC = nC[0], uC = nC[1], wC >>>= 0, kC().subarray(wC / 1, wC / 1 + uC)).slice();
-      return BC.nPHD(nC[0], 1 * nC[1], 1), jC
+    function ws(ss, Qs, fs, Ts, ws, Ds) {
+      const Ks = es(ss, Ls.n0ac),
+        ls = ds,
+        Fs = es(Qs, Ls.n0ac),
+        vs = ds,
+        Us = es(fs, Ls.n0ac),
+        Hs = ds,
+        as = es(Ts, Ls.n0ac),
+        Os = ds,
+        As = es(ws, Ls.n0ac),
+        Ms = ds;
+      var ns = ys(Ds) ? 0 : function(ss, Qs) {
+          const fs = Qs(1 * ss.length, 1) >>> 0;
+          return Bs().set(ss, fs / 1), ds = ss.length, fs
+        }(Ds, Ls.n0ac),
+        cs = ds;
+      const Gs = Ls.W8nZ(Ks, ls, Fs, vs, Us, Hs, as, Os, As, Ms, ns, cs);
+      if (Gs[3]) throw Ns(Gs[2]);
+      var Cs, ks, hs = (Cs = Gs[0], ks = Gs[1], Cs >>>= 0, Bs().subarray(Cs / 1, Cs / 1 + ks)).slice();
+      return Ls.YQnX(Gs[0], 1 * Gs[1], 1), hs
     }
 
-    function PC(CC, DC) {
-      const lC = RC(CC, BC.gYqe, BC.N8T9),
-        oC = sC,
-        aC = BC.c1LO(lC, oC, DC);
-      if (aC[1]) throw EC(aC[0])
+    function Ds(ss, Qs) {
+      const fs = ns(ss, Ls.n0ac, Ls.S3G2),
+        Ts = ds,
+        ws = Ls.qIGH(fs, Ts, Qs);
+      if (ws[1]) throw Ns(ws[0])
     }
 
-    function AC() {
-      BC.FAaV()
+    function Ks() {
+      Ls.gBRt()
     }
 
-    function KC() {
+    function ls() {
       return {
         __proto__: null,
-        kNdt: {
+        QefG: {
           __proto__: null,
-          q0H8: function(CC, DC) {
-            return LC(Error(cC(CC, DC)))
+          nAfS: function(ss, Qs) {
+            return Fs(Error(Hs(ss, Qs)))
           },
-          GY4y: function(CC, DC) {
-            const lC = QC(DC),
-              oC = "string" === typeof lC ? lC : void 0;
-            var aC = iC(oC) ? 0 : RC(oC, BC.gYqe, BC.N8T9),
-              PC = sC;
-            bC().setInt32(CC + 4, PC, !0), bC().setInt32(CC + 0, aC, !0)
+          qMjd: function(ss, Qs) {
+            const fs = Os(Qs),
+              Ts = "string" === typeof fs ? fs : void 0;
+            var ws = ys(Ts) ? 0 : ns(Ts, Ls.n0ac, Ls.S3G2),
+              Ds = ds;
+            Us().setInt32(ss + 4, Ds, !0), Us().setInt32(ss + 0, ws, !0)
           },
-          R6ge: function(CC, DC) {
-            throw new Error(cC(CC, DC))
+          TiPf: function(ss, Qs) {
+            throw new Error(Hs(ss, Qs))
           },
-          pMDc: function(CC, DC) {
-            console.error(cC(CC, DC))
+          zWjU: function(ss, Qs) {
+            console.error(Hs(ss, Qs))
           },
-          JW0v: function(CC) {
-            EC(CC)
+          lhoA: function(ss) {
+            Ns(ss)
           }
         }
       }
     }
 
-    function LC(CC) {
-      yC === rC.length && rC.push(rC.length + 1);
-      const DC = yC;
-      return yC = rC[DC], rC[DC] = CC, DC
+    function Fs(ss) {
+      Ms === As.length && As.push(As.length + 1);
+      const Qs = Ms;
+      return Ms = As[Qs], As[Qs] = ss, Qs
     }
-    lC.r(oC), lC.d(oC, {
-      lKC: () => aC,
-      SL: () => PC,
-      default: () => TC,
-      initSync: () => UC,
-      ac: () => AC
+    fs.r(Ts), fs.d(Ts, {
+      nls: () => ws,
+      ll: () => Ds,
+      default: () => us,
+      initSync: () => rs,
+      OF: () => Ks
     });
-    let vC = null;
+    let vs = null;
 
-    function bC() {
-      return null !== vC && vC.buffer === BC.memory.buffer || (vC = new DataView(BC.memory.buffer)), vC
+    function Us() {
+      return null !== vs && vs.buffer === Ls.memory.buffer || (vs = new DataView(Ls.memory.buffer)), vs
     }
 
-    function cC(CC, DC) {
-      return function(CC, DC) {
-        wC += DC, wC >= nC && (xC = new TextDecoder("utf-8", {
+    function Hs(ss, Qs) {
+      return function(ss, Qs) {
+        Cs += Qs, Cs >= Gs && (cs = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), xC.decode(), wC = DC);
-        return xC.decode(kC().subarray(CC, CC + DC))
-      }(CC >>> 0, DC)
+        }), cs.decode(), Cs = Qs);
+        return cs.decode(Bs().subarray(ss, ss + Qs))
+      }(ss >>> 0, Qs)
     }
-    let hC = null;
+    let as = null;
 
-    function kC() {
-      return null !== hC && 0 !== hC.byteLength || (hC = new Uint8Array(BC.memory.buffer)), hC
-    }
-
-    function QC(CC) {
-      return rC[CC]
-    }
-    let rC = new Array(1024).fill(void 0);
-    rC.push(void 0, null, !0, !1);
-    let yC = rC.length;
-
-    function iC(CC) {
-      return void 0 === CC || null === CC
+    function Bs() {
+      return null !== as && 0 !== as.byteLength || (as = new Uint8Array(Ls.memory.buffer)), as
     }
 
-    function XC(CC, DC) {
-      const lC = DC(4 * CC.length, 4) >>> 0,
-        oC = bC();
-      for (let aC = 0; aC < CC.length; aC++) oC.setUint32(lC + 4 * aC, LC(CC[aC]), !0);
-      return sC = CC.length, lC
+    function Os(ss) {
+      return As[ss]
+    }
+    let As = new Array(1024).fill(void 0);
+    As.push(void 0, null, !0, !1);
+    let Ms = As.length;
+
+    function ys(ss) {
+      return void 0 === ss || null === ss
     }
 
-    function RC(CC, DC, lC) {
-      if (void 0 === lC) {
-        const lC = uC.encode(CC),
-          oC = DC(lC.length, 1) >>> 0;
-        return kC().subarray(oC, oC + lC.length).set(lC), sC = lC.length, oC
+    function es(ss, Qs) {
+      const fs = Qs(4 * ss.length, 4) >>> 0,
+        Ts = Us();
+      for (let ws = 0; ws < ss.length; ws++) Ts.setUint32(fs + 4 * ws, Fs(ss[ws]), !0);
+      return ds = ss.length, fs
+    }
+
+    function ns(ss, Qs, fs) {
+      if (void 0 === fs) {
+        const fs = ks.encode(ss),
+          Ts = Qs(fs.length, 1) >>> 0;
+        return Bs().subarray(Ts, Ts + fs.length).set(fs), ds = fs.length, Ts
       }
-      let oC = CC.length,
-        aC = DC(oC, 1) >>> 0;
-      const PC = kC();
-      let AC = 0;
-      for (; AC < oC; AC++) {
-        const DC = CC.charCodeAt(AC);
-        if (DC > 127) break;
-        PC[aC + AC] = DC
+      let Ts = ss.length,
+        ws = Qs(Ts, 1) >>> 0;
+      const Ds = Bs();
+      let Ks = 0;
+      for (; Ks < Ts; Ks++) {
+        const Qs = ss.charCodeAt(Ks);
+        if (Qs > 127) break;
+        Ds[ws + Ks] = Qs
       }
-      if (AC !== oC) {
-        0 !== AC && (CC = CC.slice(AC)), aC = lC(aC, oC, oC = AC + 3 * CC.length, 1) >>> 0;
-        const DC = kC().subarray(aC + AC, aC + oC);
-        AC += uC.encodeInto(CC, DC).written, aC = lC(aC, oC, AC, 1) >>> 0
+      if (Ks !== Ts) {
+        0 !== Ks && (ss = ss.slice(Ks)), ws = fs(ws, Ts, Ts = Ks + 3 * ss.length, 1) >>> 0;
+        const Qs = Bs().subarray(ws + Ks, ws + Ts);
+        Ks += ks.encodeInto(ss, Qs).written, ws = fs(ws, Ts, Ks, 1) >>> 0
       }
-      return sC = AC, aC
+      return ds = Ks, ws
     }
 
-    function EC(CC) {
-      const DC = QC(CC);
-      return function(CC) {
-        CC < 1028 || (rC[CC] = yC, yC = CC)
-      }(CC), DC
+    function Ns(ss) {
+      const Qs = Os(ss);
+      return function(ss) {
+        ss < 1028 || (As[ss] = Ms, Ms = ss)
+      }(ss), Qs
     }
-    let xC = new TextDecoder("utf-8", {
+    let cs = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    xC.decode();
-    const nC = 2146435072;
-    let wC = 0;
-    const uC = new TextEncoder;
-    "encodeInto" in uC || (uC.encodeInto = function(CC, DC) {
-      const lC = uC.encode(CC);
-      return DC.set(lC), {
-        read: CC.length,
-        written: lC.length
+    cs.decode();
+    const Gs = 2146435072;
+    let Cs = 0;
+    const ks = new TextEncoder;
+    "encodeInto" in ks || (ks.encodeInto = function(ss, Qs) {
+      const fs = ks.encode(ss);
+      return Qs.set(fs), {
+        read: ss.length,
+        written: fs.length
       }
     });
-    let jC, SC, BC, sC = 0;
+    let hs, Zs, Ls, ds = 0;
 
-    function ZC(CC, DC) {
-      return SC = CC, BC = CC.exports, jC = DC, vC = null, hC = null, BC.xglN(), BC
+    function ts(ss, Qs) {
+      return Zs = ss, Ls = ss.exports, hs = Qs, vs = null, as = null, Ls.f5aQ(), Ls
     }
 
-    function UC(CC) {
-      if (void 0 !== BC) return BC;
-      void 0 !== CC && (Object.getPrototypeOf(CC) === Object.prototype ? ({
-        module: CC
-      } = CC) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const DC = KC();
-      CC instanceof WebAssembly.Module || (CC = new WebAssembly.Module(CC));
-      return ZC(new WebAssembly.Instance(CC, DC), CC)
+    function rs(ss) {
+      if (void 0 !== Ls) return Ls;
+      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
+        module: ss
+      } = ss) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const Qs = ls();
+      ss instanceof WebAssembly.Module || (ss = new WebAssembly.Module(ss));
+      return ts(new WebAssembly.Instance(ss, Qs), ss)
     }
-    async function TC(CC) {
-      if (void 0 !== BC) return BC;
-      void 0 !== CC && (Object.getPrototypeOf(CC) === Object.prototype ? ({
-        module_or_path: CC
-      } = CC) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const DC = KC();
-      ("string" === typeof CC || "function" === typeof Request && CC instanceof Request || "function" === typeof URL && CC instanceof URL) && (CC = fetch(CC));
+    async function us(ss) {
+      if (void 0 !== Ls) return Ls;
+      void 0 !== ss && (Object.getPrototypeOf(ss) === Object.prototype ? ({
+        module_or_path: ss
+      } = ss) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const Qs = ls();
+      ("string" === typeof ss || "function" === typeof Request && ss instanceof Request || "function" === typeof URL && ss instanceof URL) && (ss = fetch(ss));
       const {
-        instance: lC,
-        module: oC
-      } = await async function(CC, DC) {
-        if ("function" === typeof Response && CC instanceof Response) {
-          if (!CC.ok) throw new Error(`failed to fetch Wasm: ${CC.status} ${CC.statusText} fetching '${CC.url}'`);
+        instance: fs,
+        module: Ts
+      } = await async function(ss, Qs) {
+        if ("function" === typeof Response && ss instanceof Response) {
+          if (!ss.ok) throw new Error(`failed to fetch Wasm: ${ss.status} ${ss.statusText} fetching '${ss.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(CC, DC)
-          } catch (lC) {
-            if (! function(CC) {
-                switch (CC) {
+            return await WebAssembly.instantiateStreaming(ss, Qs)
+          } catch (fs) {
+            if (! function(ss) {
+                switch (ss) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(CC.type) || "application/wasm" === CC.headers.get("Content-Type")) throw lC;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", lC)
+              }(ss.type) || "application/wasm" === ss.headers.get("Content-Type")) throw fs;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", fs)
           }
-          const oC = await CC.arrayBuffer();
-          return await WebAssembly.instantiate(oC, DC)
+          const Ts = await ss.arrayBuffer();
+          return await WebAssembly.instantiate(Ts, Qs)
         } {
-          const lC = await WebAssembly.instantiate(CC, DC);
-          return lC instanceof WebAssembly.Instance ? {
-            instance: lC,
-            module: CC
-          } : lC
+          const fs = await WebAssembly.instantiate(ss, Qs);
+          return fs instanceof WebAssembly.Instance ? {
+            instance: fs,
+            module: ss
+          } : fs
         }
-      }(await CC, DC);
-      return ZC(lC, oC)
+      }(await ss, Qs);
+      return ts(fs, Ts)
     }
-    var dC = lC(2571),
-      MC = lC(7854);
-    class IC extends Error {
+    var Is = fs(2457),
+      ps = fs(7785);
+    class xs extends Error {
       stage;
-      constructor(CC, DC) {
-        super((0, dC.K)(CC, DC), {
-          cause: DC
-        }), this.name = "BloxdAnimWasmError", this.stage = CC
+      constructor(ss, Qs) {
+        super((0, Is.D)(ss, Qs), {
+          cause: Qs
+        }), this.name = "BloxdAnimWasmError", this.stage = ss
       }
     }
-    let eC = null,
-      qC = null;
+    let qs = null,
+      ms = null;
 
-    function tC() {
-      if (qC) throw qC
+    function is() {
+      if (ms) throw ms
     }
-    async function FC(CC, DC, aC) {
-      tC();
-      const PC = await (eC ??= (async () => {
-        let CC;
+    async function Vs(ss, Qs, ws) {
+      is();
+      const Ds = await (qs ??= (async () => {
+        let ss;
         try {
-          CC = await (0, dC.O)(new lC.U(lC(44251)), (0, MC.c)("bloxd_wasm_anim"))
-        } catch (DC) {
-          throw new IC((0, dC.U)(DC), DC)
+          ss = await (0, Is.F)(new fs.U(fs(44082)), (0, ps.c)("bloxd_wasm_anim"))
+        } catch (Qs) {
+          throw new xs((0, Is.N)(Qs), Qs)
         }
         try {
-          await TC({
-            module_or_path: CC
+          await us({
+            module_or_path: ss
           })
-        } catch (DC) {
-          throw new IC("instantiate", DC)
+        } catch (Qs) {
+          throw new xs("instantiate", Qs)
         }
-        return oC
-      })(), eC.catch((() => {
-        eC = null
-      })), eC);
-      tC();
+        return Ts
+      })(), qs.catch((() => {
+        qs = null
+      })), qs);
+      is();
       try {
-        return PC.lKC(Object.entries(CC).flat(), [...DC.mobTypes], [...DC.vehicleTypes], [...DC.mobAiStates], [...DC.playerPoses], "builtIns" in aC ? aC.builtIns : void 0)
-      } catch (AC) {
-        const CC = new IC("call", AC);
-        throw AC instanceof WebAssembly.RuntimeError && (qC = CC), CC
+        return Ds.nls(Object.entries(ss).flat(), [...Qs.mobTypes], [...Qs.vehicleTypes], [...Qs.mobAiStates], [...Qs.playerPoses], "builtIns" in ws ? ws.builtIns : void 0)
+      } catch (Ks) {
+        const ss = new xs("call", Ks);
+        throw Ks instanceof WebAssembly.RuntimeError && (ms = ss), ss
       }
     }
   },
-  7854: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
+  7785: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      c: () => Ks
     });
-    var oC = lC(2571);
-    const aC = {
-      bloxd_wasm: () => "57affc645eb6053e64287e9ca4266565d4c6cab41eda46e2c12704568e4f925f",
-      bloxd_wasm_client: () => "63e687a46fcfbebea5ec1a240956dc4beff5b2fa2856b469e8e5f379fd59b927",
-      bloxd_wasm_workers: () => "2c28f77a3735be9879fc0b8828b642440da2cfb598522a965aae7537d6592810",
-      bloxd_wasm_models: () => "7c5724e7c948fa73d91ccfe6cf1dbbe2febe5c9a9e2975221303ac6ced98f0d2",
-      bloxd_wasm_webgpu: () => "9434e63f3e1e1f4481f43f8b131d78a077f9112aa318e0bb8ca2f3fc3559af61",
-      bloxd_wasm_webgl: () => "654a653724856e91e1772969e53cf3b9a127767659ed83aaac450586d1e51c8d",
-      bloxd_wasm_webgl1: () => "8c67b3cbf53c57cccde40b3879d6ef8661126fb21ad96204ecd6da977263e398",
-      bloxd_wasm_replay: () => "fb259fcfcf4d82a96a1f9ae5ed875131c0db07a21a2658895890b1dc84daab3c",
-      bloxd_wasm_recorder: () => "3d7629f83c1aee3287684263fcabea5cfff9ee892d97e0fce8d13617935f2b8b",
-      bloxd_wasm_anim: () => "18e11094c7065d580b3ba6ef75f50eedad610a419fb1120745625381f2b611c7",
-      bloxd_wasm_textures: () => "3aaefb0d8067bbd6895e0bf4a615f554ec8f1484641edc1e013ec6c29b274c75",
-      bloxd_wasm_shader_pack: () => "973e5c3dc18716af02b1836f182449240b2dc944b40fa73549b69662760c196e"
+    var Ts = fs(2457);
+    const ws = {
+      bloxd_wasm: () => "8927a0f16150c65f747a96f466b449a982dacb9f4a98392336020af2723fdbac",
+      bloxd_wasm_client: () => "709374483399e47b3811a4721f728dce1852b3a335da52bdfaaf4e96d9cd9144",
+      bloxd_wasm_workers: () => "c9626ac5baded6e9506c3f58a9aa89ee959b55285292dc214b154762a0b0b946",
+      bloxd_wasm_models: () => "340731d848029e512f0653bc716db991f8244735cccbfda6a491a1e29e05c456",
+      bloxd_wasm_webgpu: () => "3db81f0d8fcd8737364376021ae144312ef87e88a9770dc0429f3749cbd13337",
+      bloxd_wasm_webgl: () => "cf4060d31bcf3cb20497230438f4475d7ee2cefb01d2d71292bd27f280af6420",
+      bloxd_wasm_webgl1: () => "38771817c517e2137d07e41c0a783b7d8130972203e1ccc0ced933ef4470ff67",
+      bloxd_wasm_replay: () => "d2b96004cd5ded153a37d093b00bd813c10b62302484cd051e449df1c00e64a1",
+      bloxd_wasm_recorder: () => "b1076587c7cfe693a00c4b57de5524566c3c010833eacc56ec654c768c5fa3cd",
+      bloxd_wasm_anim: () => "efb39f1827bd956b52557ff357e3a08cbb2ef08dcd10c8292ca17f6f096dd5b0",
+      bloxd_wasm_textures: () => "fb24f6f558c969d5dfc29dde4b76dca32669f968a8ceb9f543708b0f9bd130f0",
+      bloxd_wasm_shader_pack: () => "12bc5f8c967f0781ede41d850b898845bac7d3a01c0c261c8b9bee04a53a15bb"
     };
-    var PC = lC(5801);
+    var Ds = fs(5802);
 
-    function AC(CC) {
-      const DC = Object.prototype.hasOwnProperty.call(aC, CC) ? aC[CC]() : void 0;
-      if (void 0 !== DC) return {
-        sha256: DC,
-        onMismatch: PC.z
+    function Ks(ss) {
+      const Qs = Object.prototype.hasOwnProperty.call(ws, ss) ? ws[ss]() : void 0;
+      if (void 0 !== Qs) return {
+        sha256: Qs,
+        onMismatch: Ds.y
       };
-      throw new oC.j(`${CC} has no release digest, so this build refuses it`)
+      throw new Ts.h(`${ss} has no release digest, so this build refuses it`)
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

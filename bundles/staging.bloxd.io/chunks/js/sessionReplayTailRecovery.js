@@ -1,560 +1,560 @@
 export const id = 66;
 export const ids = [66];
 export const modules = {
-  42062: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      recoverReplayTails: () => IC
+  41940: (ss, Qs, fs) => {
+    fs.r(Qs), fs.d(Qs, {
+      recoverReplayTails: () => xs
     });
-    var oC = lC(41980),
-      aC = lC(46),
-      PC = lC(41974),
-      AC = lC(41957),
-      KC = lC(41976),
-      LC = lC(1331);
-    const vC = 35e3;
-    async function bC(CC, DC, lC) {
-      const oC = {
-          token: CC.token,
-          sequence: DC
+    var Ts = fs(41845),
+      ws = fs(34),
+      Ds = fs(41835),
+      Ks = fs(41813),
+      ls = fs(41838),
+      Fs = fs(1284);
+    const vs = 35e3;
+    async function Us(ss, Qs, fs) {
+      const Ts = {
+          token: ss.token,
+          sequence: Qs
         },
-        aC = (0, LC.u)(vC),
-        PC = void 0 === lC ? aC : (0, LC.m)([lC, aC]);
-      let AC = !1;
+        ws = (0, Fs.r)(vs),
+        Ds = void 0 === fs ? ws : (0, Fs.j)([fs, ws]);
+      let Ks = !1;
       try {
-        const DC = await fetch(CC.releaseUrl, {
+        const Qs = await fetch(ss.releaseUrl, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: JSON.stringify(oC),
-          signal: PC
+          body: JSON.stringify(Ts),
+          signal: Ds
         });
-        if (503 === DC.status) {
+        if (503 === Qs.status) {
           const {
-            reason: CC
-          } = await DC.json();
-          AC = "release_retrying" === CC || "shutting_down" === CC
+            reason: ss
+          } = await Qs.json();
+          Ks = "release_retrying" === ss || "shutting_down" === ss
         }
-        if (!DC.ok) throw new Error(`HTTP ${DC.status}`);
-        const lC = await DC.json();
-        return "stored" === lC.outcome ? lC.stored : null
-      } catch (KC) {
-        if (PC.aborted || AC) throw KC;
-        return console.warn(`Session replay couldn't ask the part joiner about video segment ${DC}; uploading it from the journal.`, KC), null
+        if (!Qs.ok) throw new Error(`HTTP ${Qs.status}`);
+        const fs = await Qs.json();
+        return "stored" === fs.outcome ? fs.stored : null
+      } catch (ls) {
+        if (Ds.aborted || Ks) throw ls;
+        return console.warn(`Session replay couldn't ask the part joiner about video segment ${Qs}; uploading it from the journal.`, ls), null
       }
     }
-    var cC = lC(42003),
-      hC = lC(42025),
-      kC = lC(5759),
-      QC = lC(42007);
-    async function rC(CC, DC, lC) {
-      if (!CC.mayStartUpload()) return "retryLater";
+    var Hs = fs(41876),
+      as = fs(41905),
+      Bs = fs(5763),
+      Os = fs(41881);
+    async function As(ss, Qs, fs) {
+      if (!ss.mayStartUpload()) return "retryLater";
       const {
-        kind: oC,
-        sequence: aC,
-        contentType: PC
-      } = lC;
-      let AC;
+        kind: Ts,
+        sequence: ws,
+        contentType: Ds
+      } = fs;
+      let Ks;
       try {
-        AC = await lC.bytes()
-      } catch (KC) {
-        return console.warn(`Session replay couldn't mux late ${oC} segment ${aC}; skipping it.`, KC), "refused"
+        Ks = await fs.bytes()
+      } catch (ls) {
+        return console.warn(`Session replay couldn't mux late ${Ts} segment ${ws}; skipping it.`, ls), "refused"
       }
       try {
-        const lC = CC.transportFor(DC),
-          KC = await lC.requestPutUrl({
-            uploadToken: DC.uploadToken,
-            kind: oC,
-            sequence: aC,
-            contentType: PC,
-            byteLength: AC.byteLength,
+        const fs = ss.transportFor(Qs),
+          ls = await fs.requestPutUrl({
+            uploadToken: Qs.uploadToken,
+            kind: Ts,
+            sequence: ws,
+            contentType: Ds,
+            byteLength: Ks.byteLength,
             late: !0
           });
-        return "rejected" in KC ? (console.warn(`Session replay late ${oC} segment ${aC} refused: ${KC.reason}`), KC.retryable ? "retryLater" : "refused") : (await lC.put(KC.uploadUrl, AC, PC, KC.ifNoneMatch), "uploaded")
-      } catch (KC) {
-        return console.warn(`Session replay late ${oC} segment ${aC} upload failed; trying again later.`, KC), "retryLater"
+        return "rejected" in ls ? (console.warn(`Session replay late ${Ts} segment ${ws} refused: ${ls.reason}`), ls.retryable ? "retryLater" : "refused") : (await fs.put(ls.uploadUrl, Ks, Ds, ls.ifNoneMatch), "uploaded")
+      } catch (ls) {
+        return console.warn(`Session replay late ${Ts} segment ${ws} upload failed; trying again later.`, ls), "retryLater"
       }
     }
-    async function yC(CC, DC, lC) {
-      var oC;
-      const aC = CC.nowMs(),
-        PC = (null !== (oC = lC.domSegments) && void 0 !== oC ? oC : []).filter((CC => CC.endMs <= aC));
-      for (const AC of [...lC.videoSegments, ...lC.telemetrySegments, ...PC]) lC.endedAtMs = Math.max(lC.endedAtMs, AC.endMs);
-      for (const AC of (0, QC.f)({
-          uploadToken: DC.uploadToken,
-          manifest: lC,
+    async function Ms(ss, Qs, fs) {
+      var Ts;
+      const ws = ss.nowMs(),
+        Ds = (null !== (Ts = fs.domSegments) && void 0 !== Ts ? Ts : []).filter((ss => ss.endMs <= ws));
+      for (const Ks of [...fs.videoSegments, ...fs.telemetrySegments, ...Ds]) fs.endedAtMs = Math.max(fs.endedAtMs, Ks.endMs);
+      for (const Ks of (0, Os.g)({
+          uploadToken: Qs.uploadToken,
+          manifest: fs,
           creatorGrants: [],
           late: !0
         })) {
-        const lC = await CC.postManifest(DC, AC);
-        if ("uploaded" !== lC) return lC
+        const fs = await ss.postManifest(Qs, Ks);
+        if ("uploaded" !== fs) return fs
       }
       return "uploaded"
     }
-    var iC = lC(42071),
-      XC = lC(42087),
-      RC = lC(42140),
-      EC = lC(42178),
-      xC = lC(42151);
-    class nC {
-      constructor(CC, DC, lC, oC, aC) {
-        this.frameDurationS = lC, this.onFragment = aC, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = DC, this.lastTimestampUs = DC;
-        const PC = CC => {
-          this.boxes.push(CC)
+    var ys = fs(41945),
+      es = fs(41959),
+      ns = fs(42013),
+      Ns = fs(42051),
+      cs = fs(42029);
+    class Gs {
+      constructor(ss, Qs, fs, Ts, ws) {
+        this.frameDurationS = fs, this.onFragment = ws, this.firstTimestampUs = void 0, this.lastTimestampUs = void 0, this.output = void 0, this.source = void 0, this.pending = void 0, this.chunkCount = 0, this.boxes = [], this.addingTimestampUs = null, this.firstTimestampUs = Qs, this.lastTimestampUs = Qs;
+        const Ds = ss => {
+          this.boxes.push(ss)
         };
-        this.output = new iC.c({
-          format: new XC.i({
+        this.output = new ys.c({
+          format: new es.f({
             fastStart: "fragmented",
-            minimumFragmentDuration: oC,
-            onFtyp: PC,
-            onMoov: PC,
-            onMoof: PC,
-            onMdat: CC => {
-              PC(CC), this.fragmentDone()
+            minimumFragmentDuration: Ts,
+            onFtyp: Ds,
+            onMoov: Ds,
+            onMoof: Ds,
+            onMdat: ss => {
+              Ds(ss), this.fragmentDone()
             }
           }),
-          target: new RC.g
-        }), this.source = new EC.i(CC), this.output.addVideoTrack(this.source), this.pending = this.output.start()
+          target: new ns.d
+        }), this.source = new Ns.g(ss), this.output.addVideoTrack(this.source), this.pending = this.output.start()
       }
       get durationUs() {
         return this.lastTimestampUs - this.firstTimestampUs
       }
-      add(CC, DC) {
-        const lC = new Uint8Array(CC.byteLength);
-        CC.copyTo(lC), this.addData(lC, CC.type, CC.timestamp, DC)
+      add(ss, Qs) {
+        const fs = new Uint8Array(ss.byteLength);
+        ss.copyTo(fs), this.addData(fs, ss.type, ss.timestamp, Qs)
       }
-      addData(CC, DC, lC, oC) {
-        const aC = new xC.d(CC, DC, (lC - this.firstTimestampUs) / 1e6, this.frameDurationS),
-          PC = 0 === this.chunkCount++;
-        this.lastTimestampUs = Math.max(this.lastTimestampUs, lC), this.pending = this.pending.then((() => (this.addingTimestampUs = lC, this.source.add(aC, PC ? {
-          decoderConfig: oC
+      addData(ss, Qs, fs, Ts) {
+        const ws = new cs.c(ss, Qs, (fs - this.firstTimestampUs) / 1e6, this.frameDurationS),
+          Ds = 0 === this.chunkCount++;
+        this.lastTimestampUs = Math.max(this.lastTimestampUs, fs), this.pending = this.pending.then((() => (this.addingTimestampUs = fs, this.source.add(ws, Ds ? {
+          decoderConfig: Ts
         } : void 0))))
       }
       async finish() {
         await this.pending, this.addingTimestampUs = null, await this.output.finalize()
       }
       fragmentDone() {
-        var CC;
-        const DC = wC(this.boxes);
+        var ss;
+        const Qs = Cs(this.boxes);
         this.boxes = [], this.onFragment({
-          bytes: DC,
-          endUs: null !== (CC = this.addingTimestampUs) && void 0 !== CC ? CC : this.lastTimestampUs + 1e6 * this.frameDurationS
+          bytes: Qs,
+          endUs: null !== (ss = this.addingTimestampUs) && void 0 !== ss ? ss : this.lastTimestampUs + 1e6 * this.frameDurationS
         })
       }
     }
 
-    function wC(CC) {
-      const DC = new Uint8Array(CC.reduce(((CC, DC) => CC + DC.byteLength), 0));
-      let lC = 0;
-      for (const oC of CC) DC.set(oC, lC), lC += oC.byteLength;
-      return DC
+    function Cs(ss) {
+      const Qs = new Uint8Array(ss.reduce(((ss, Qs) => ss + Qs.byteLength), 0));
+      let fs = 0;
+      for (const Ts of ss) Qs.set(Ts, fs), fs += Ts.byteLength;
+      return Qs
     }
-    lC(41995);
+    fs(41867);
 
-    function uC(CC, DC, lC, oC) {
-      const aC = CC / 1e3 + lC;
+    function ks(ss, Qs, fs, Ts) {
+      const ws = ss / 1e3 + fs;
       return {
-        startMs: aC,
-        endMs: aC + DC / 1e3 + 1e3 / oC
+        startMs: ws,
+        endMs: ws + Qs / 1e3 + 1e3 / Ts
       }
     }
-    const jC = 2,
-      SC = 18e5;
+    const hs = 2,
+      Zs = 18e5;
 
-    function BC(CC, DC) {
-      const lC = DC[DC.length - 1].timestampUs - CC.firstTimestampUs,
+    function Ls(ss, Qs) {
+      const fs = Qs[Qs.length - 1].timestampUs - ss.firstTimestampUs,
         {
-          startMs: oC,
-          endMs: aC
-        } = uC(CC.firstTimestampUs, lC, CC.epochOffsetMs, CC.fps);
+          startMs: Ts,
+          endMs: ws
+        } = ks(ss.firstTimestampUs, fs, ss.epochOffsetMs, ss.fps);
       return {
-        startMs: Math.round(oC),
-        endMs: Math.round(aC),
-        width: CC.width,
-        height: CC.height,
-        codec: CC.codec
+        startMs: Math.round(Ts),
+        endMs: Math.round(ws),
+        width: ss.width,
+        height: ss.height,
+        codec: ss.codec
       }
     }
-    async function sC(CC, DC) {
-      const lC = [],
-        oC = new nC(CC.containerCodec, CC.firstTimestampUs, 1 / CC.fps, jC, (CC => {
+    async function ds(ss, Qs) {
+      const fs = [],
+        Ts = new Gs(ss.containerCodec, ss.firstTimestampUs, 1 / ss.fps, hs, (ss => {
           let {
-            bytes: DC
-          } = CC;
-          lC.push(DC)
+            bytes: Qs
+          } = ss;
+          fs.push(Qs)
         }));
-      for (const aC of DC) oC.addData(aC.data, aC.key ? "key" : "delta", aC.timestampUs, CC.decoderConfig);
-      return await oC.finish(), wC(lC).buffer
+      for (const ws of Qs) Ts.addData(ws.data, ws.key ? "key" : "delta", ws.timestampUs, ss.decoderConfig);
+      return await Ts.finish(), Cs(fs).buffer
     }
 
-    function ZC(CC, DC, lC) {
-      var oC;
-      const aC = null === (oC = CC.videoProgress) || void 0 === oC ? void 0 : oC.find((CC => CC.segmentId === DC));
-      return void 0 !== aC && (null === lC || aC.partsLanded > lC.partsLanded) ? aC : lC
+    function ts(ss, Qs, fs) {
+      var Ts;
+      const ws = null === (Ts = ss.videoProgress) || void 0 === Ts ? void 0 : Ts.find((ss => ss.segmentId === Qs));
+      return void 0 !== ws && (null === fs || ws.partsLanded > fs.partsLanded) ? ws : fs
     }
-    const UC = 6e5;
-    async function TC(CC, DC) {
-      const lC = {
-        recordingId: DC.recordingId,
+    const rs = 6e5;
+    async function us(ss, Qs) {
+      const fs = {
+        recordingId: Qs.recordingId,
         outcome: "nothing",
         videoSegments: 0,
         telemetrySegments: 0,
         domSegments: 0
       };
-      if (CC.nowMs() > CC.lateUploadUntilMs(DC) - UC) return {
-        ...lC,
+      if (ss.nowMs() > ss.lateUploadUntilMs(Qs) - rs) return {
+        ...fs,
         outcome: "expired"
       };
-      const oC = new Set;
-      let aC;
+      const Ts = new Set;
+      let ws;
       try {
-        aC = await async function(CC, DC, lC, oC) {
+        ws = await async function(ss, Qs, fs, Ts) {
           const {
-            partJoiner: aC
-          } = DC;
-          if (void 0 === aC) return lC;
-          const PC = CC.nowMs() > DC.manifest.endedAtMs + SC,
-            AC = new Map;
+            partJoiner: ws
+          } = Qs;
+          if (void 0 === ws) return fs;
+          const Ds = ss.nowMs() > Qs.manifest.endedAtMs + Zs,
+            Ks = new Map;
           for (const {
-              header: LC,
-              sequence: vC,
-              progress: bC
+              header: Fs,
+              sequence: vs,
+              progress: Us
             }
-            of lC.video)
-            if (null !== vC && null === ZC(DC, LC.segmentId, bC)) {
-              let DC;
+            of fs.video)
+            if (null !== vs && null === ts(Qs, Fs.segmentId, Us)) {
+              let Qs;
               try {
-                DC = await CC.releaseJoined(aC, vC)
-              } catch (KC) {
-                if (!PC) {
-                  oC.add(LC.segmentId);
+                Qs = await ss.releaseJoined(ws, vs)
+              } catch (ls) {
+                if (!Ds) {
+                  Ts.add(Fs.segmentId);
                   continue
                 }
-                console.warn(`Session replay's part joiner didn't answer about video segment ${vC} in time; uploading it from the journal.`, KC), DC = null
+                console.warn(`Session replay's part joiner didn't answer about video segment ${vs} in time; uploading it from the journal.`, ls), Qs = null
               }
-              null !== DC && AC.set(LC.segmentId, DC)
+              null !== Qs && Ks.set(Fs.segmentId, Qs)
             } return {
-            ...lC,
-            joined: AC
+            ...fs,
+            joined: Ks
           }
-        }(CC, DC, await CC.store.read(DC), oC)
-      } catch (iC) {
-        return console.warn(`Session replay couldn't read what an earlier page load left of ${DC.recordingId}; trying again later.`, iC), {
-          ...lC,
+        }(ss, Qs, await ss.store.read(Qs), Ts)
+      } catch (ys) {
+        return console.warn(`Session replay couldn't read what an earlier page load left of ${Qs.recordingId}; trying again later.`, ys), {
+          ...fs,
           outcome: "retryLater"
         }
       }
-      const PC = [],
-        AC = {
-          ...DC.manifest,
+      const Ds = [],
+        Ks = {
+          ...Qs.manifest,
           videoSegments: [],
           telemetrySegments: [],
-          ...aC.dom.length + aC.domTails.length > 0 ? {
-            domSegments: PC
+          ...ws.dom.length + ws.domTails.length > 0 ? {
+            domSegments: Ds
           } : {}
         },
-        KC = () => AC.videoSegments.length + AC.telemetrySegments.length + PC.length > 0,
-        LC = function(CC, DC) {
-          let lC = CC.video.reduce(((CC, DC) => {
+        ls = () => Ks.videoSegments.length + Ks.telemetrySegments.length + Ds.length > 0,
+        Fs = function(ss, Qs) {
+          let fs = ss.video.reduce(((ss, Qs) => {
             let {
-              sequence: lC
-            } = DC;
-            return null === lC ? CC : Math.max(CC, lC + 1)
-          }), DC.nextVideoSequence);
+              sequence: fs
+            } = Qs;
+            return null === fs ? ss : Math.max(ss, fs + 1)
+          }), Qs.nextVideoSequence);
           return {
-            segments: [...CC.video].sort(((CC, DC) => CC.header.segmentId - DC.header.segmentId)).map((oC => {
-              var aC, PC, AC;
+            segments: [...ss.video].sort(((ss, Qs) => ss.header.segmentId - Qs.header.segmentId)).map((Ts => {
+              var ws, Ds, Ks;
               let {
-                header: KC,
-                sequence: LC,
-                progress: vC,
-                chunks: bC
-              } = oC;
-              const cC = ZC(DC, KC.segmentId, vC),
-                hC = null === (aC = CC.joined) || void 0 === aC ? void 0 : aC.get(KC.segmentId),
-                kC = null !== LC && void 0 !== hC ? {
-                  sequence: LC,
-                  ...hC.meta
-                } : null !== LC && null !== cC ? {
-                  sequence: LC,
-                  ...cC.meta,
-                  startMs: Math.round(cC.meta.startMs),
-                  endMs: Math.round(cC.meta.endMs),
-                  parts: cC.partsLanded
+                header: ls,
+                sequence: Fs,
+                progress: vs,
+                chunks: Us
+              } = Ts;
+              const Hs = ts(Qs, ls.segmentId, vs),
+                as = null === (ws = ss.joined) || void 0 === ws ? void 0 : ws.get(ls.segmentId),
+                Bs = null !== Fs && void 0 !== as ? {
+                  sequence: Fs,
+                  ...as.meta
+                } : null !== Fs && null !== Hs ? {
+                  sequence: Fs,
+                  ...Hs.meta,
+                  startMs: Math.round(Hs.meta.startMs),
+                  endMs: Math.round(Hs.meta.endMs),
+                  parts: Hs.partsLanded
                 } : null,
-                QC = null !== (PC = null !== (AC = null === hC || void 0 === hC ? void 0 : hC.completeUntilUs) && void 0 !== AC ? AC : null === cC || void 0 === cC ? void 0 : cC.completeUntilUs) && void 0 !== PC ? PC : null,
-                rC = function(CC) {
-                  const DC = [...CC].sort(((CC, DC) => CC.index - DC.index)),
-                    lC = [];
-                  for (const oC of DC) {
-                    if (0 === lC.length ? !oC.key : oC.index !== lC[0].index + lC.length) break;
-                    lC.push(oC)
+                Os = null !== (Ds = null !== (Ks = null === as || void 0 === as ? void 0 : as.completeUntilUs) && void 0 !== Ks ? Ks : null === Hs || void 0 === Hs ? void 0 : Hs.completeUntilUs) && void 0 !== Ds ? Ds : null,
+                As = function(ss) {
+                  const Qs = [...ss].sort(((ss, Qs) => ss.index - Qs.index)),
+                    fs = [];
+                  for (const Ts of Qs) {
+                    if (0 === fs.length ? !Ts.key : Ts.index !== fs[0].index + fs.length) break;
+                    fs.push(Ts)
                   }
-                  return lC
-                }(null === QC ? bC : bC.filter((CC => CC.timestampUs >= QC))),
-                yC = 0 === rC.length ? null : {
-                  sequence: lC++,
+                  return fs
+                }(null === Os ? Us : Us.filter((ss => ss.timestampUs >= Os))),
+                Ms = 0 === As.length ? null : {
+                  sequence: fs++,
                   header: {
-                    ...KC,
-                    firstTimestampUs: rC[0].timestampUs
+                    ...ls,
+                    firstTimestampUs: As[0].timestampUs
                   },
-                  chunks: rC
+                  chunks: As
                 };
               return {
-                segmentId: KC.segmentId,
-                landed: kC,
-                tail: yC
+                segmentId: ls.segmentId,
+                landed: Bs,
+                tail: Ms
               }
             })),
-            nextSequence: lC
+            nextSequence: fs
           }
-        }(aC, DC),
-        vC = function(CC, DC) {
-          var lC;
-          let oC = CC.dom.reduce(((CC, DC) => {
+        }(ws, Qs),
+        vs = function(ss, Qs) {
+          var fs;
+          let Ts = ss.dom.reduce(((ss, Qs) => {
             let {
-              sequence: lC
-            } = DC;
-            return Math.max(CC, lC + 1)
-          }), null !== (lC = DC.nextDomSequence) && void 0 !== lC ? lC : 0);
-          const aC = [...CC.domTails].sort(((CC, DC) => CC.chunkIndex - DC.chunkIndex || CC.fromChar - DC.fromChar)),
-            PC = [];
-          for (const AC of aC) {
-            const CC = PC[PC.length - 1],
-              DC = (null === CC || void 0 === CC ? void 0 : CC.chunkIndex) === AC.chunkIndex;
-            AC.fromChar === (DC ? CC.text.length : 0) && (DC ? (CC.text += AC.text, CC.last = AC) : PC.push({
-              chunkIndex: AC.chunkIndex,
-              sequence: oC++,
-              text: AC.text,
-              last: AC
+              sequence: fs
+            } = Qs;
+            return Math.max(ss, fs + 1)
+          }), null !== (fs = Qs.nextDomSequence) && void 0 !== fs ? fs : 0);
+          const ws = [...ss.domTails].sort(((ss, Qs) => ss.chunkIndex - Qs.chunkIndex || ss.fromChar - Qs.fromChar)),
+            Ds = [];
+          for (const Ks of ws) {
+            const ss = Ds[Ds.length - 1],
+              Qs = (null === ss || void 0 === ss ? void 0 : ss.chunkIndex) === Ks.chunkIndex;
+            Ks.fromChar === (Qs ? ss.text.length : 0) && (Qs ? (ss.text += Ks.text, ss.last = Ks) : Ds.push({
+              chunkIndex: Ks.chunkIndex,
+              sequence: Ts++,
+              text: Ks.text,
+              last: Ks
             }))
           }
           return {
-            tails: PC,
-            nextSequence: oC
+            tails: Ds,
+            nextSequence: Ts
           }
-        }(aC, DC),
-        bC = {
+        }(ws, Qs),
+        Us = {
           videoSegmentIds: [],
           telemetrySequences: [],
           domSequences: [],
           domTailChunks: []
         };
-      let cC = !1;
-      const hC = async aC => {
-        if (KC()) {
-          const KC = await yC(CC, DC, AC);
-          if ("retryLater" === aC && "uploaded" === KC) try {
-            var PC;
-            const lC = vC.tails.find((CC => {
+      let Hs = !1;
+      const as = async ws => {
+        if (ls()) {
+          const ls = await Ms(ss, Qs, Ks);
+          if ("retryLater" === ws && "uploaded" === ls) try {
+            var Ds;
+            const fs = vs.tails.find((ss => {
                 let {
-                  chunkIndex: DC
-                } = CC;
-                return !bC.domTailChunks.includes(DC)
+                  chunkIndex: Qs
+                } = ss;
+                return !Us.domTailChunks.includes(Qs)
               })),
-              oC = null !== (PC = null === lC || void 0 === lC ? void 0 : lC.sequence) && void 0 !== PC ? PC : vC.nextSequence;
-            await CC.store.forgetSent({
-              ...DC,
-              nextVideoSequence: LC.nextSequence,
-              nextDomSequence: oC
-            }, bC)
-          } catch (iC) {
-            console.warn(`Session replay couldn't drop what it sent of ${DC.recordingId} from its journal.`, iC)
+              Ts = null !== (Ds = null === fs || void 0 === fs ? void 0 : fs.sequence) && void 0 !== Ds ? Ds : vs.nextSequence;
+            await ss.store.forgetSent({
+              ...Qs,
+              nextVideoSequence: Fs.nextSequence,
+              nextDomSequence: Ts
+            }, Us)
+          } catch (ys) {
+            console.warn(`Session replay couldn't drop what it sent of ${Qs.recordingId} from its journal.`, ys)
           }
-          if ("refused" === KC && oC.size > 0) return {
-            ...lC,
+          if ("refused" === ls && Ts.size > 0) return {
+            ...fs,
             outcome: "refused"
           }
         }
         return {
-          ...lC,
-          outcome: aC
+          ...fs,
+          outcome: ws
         }
       };
       for (const {
-          segmentId: yC,
-          landed: XC,
-          tail: RC
+          segmentId: Ms,
+          landed: es,
+          tail: ns
         }
-        of LC.segments)
-        if (!oC.has(yC)) {
-          if (null !== XC && AC.videoSegments.push(XC), null !== RC) {
-            const oC = await rC(CC, DC, {
+        of Fs.segments)
+        if (!Ts.has(Ms)) {
+          if (null !== es && Ks.videoSegments.push(es), null !== ns) {
+            const Ts = await As(ss, Qs, {
               kind: "video",
-              sequence: RC.sequence,
+              sequence: ns.sequence,
               contentType: "video/mp4",
-              bytes: () => CC.mux(RC.header, RC.chunks)
+              bytes: () => ss.mux(ns.header, ns.chunks)
             });
-            if ("retryLater" === oC) return await hC(oC);
-            "refused" === oC ? cC = !0 : (AC.videoSegments.push({
-              sequence: RC.sequence,
-              ...BC(RC.header, RC.chunks)
-            }), lC.videoSegments++)
+            if ("retryLater" === Ts) return await as(Ts);
+            "refused" === Ts ? Hs = !0 : (Ks.videoSegments.push({
+              sequence: ns.sequence,
+              ...Ls(ns.header, ns.chunks)
+            }), fs.videoSegments++)
           }
-          bC.videoSegmentIds.push(yC)
-        } const kC = [...aC.telemetry].sort(((CC, DC) => CC.sequence - DC.sequence));
-      for (const yC of kC) {
-        const oC = yC.landed ? "uploaded" : await rC(CC, DC, {
+          Us.videoSegmentIds.push(Ms)
+        } const Bs = [...ws.telemetry].sort(((ss, Qs) => ss.sequence - Qs.sequence));
+      for (const Ms of Bs) {
+        const Ts = Ms.landed ? "uploaded" : await As(ss, Qs, {
           kind: "telemetry",
-          sequence: yC.sequence,
+          sequence: Ms.sequence,
           contentType: "application/octet-stream",
-          bytes: async () => yC.bytes
+          bytes: async () => Ms.bytes
         });
-        if ("retryLater" === oC) return await hC(oC);
-        bC.telemetrySequences.push(yC.sequence), "refused" !== oC ? (AC.telemetrySegments.push({
-          sequence: yC.sequence,
-          startMs: Math.round(yC.startMs),
-          endMs: Math.round(yC.endMs)
-        }), lC.telemetrySegments++) : cC = !0
+        if ("retryLater" === Ts) return await as(Ts);
+        Us.telemetrySequences.push(Ms.sequence), "refused" !== Ts ? (Ks.telemetrySegments.push({
+          sequence: Ms.sequence,
+          startMs: Math.round(Ms.startMs),
+          endMs: Math.round(Ms.endMs)
+        }), fs.telemetrySegments++) : Hs = !0
       }
-      const QC = [...aC.dom].sort(((CC, DC) => CC.sequence - DC.sequence));
+      const Os = [...ws.dom].sort(((ss, Qs) => ss.sequence - Qs.sequence));
       for (const {
-          sequence: yC,
-          chunk: XC,
-          bytes: RC
+          sequence: Ms,
+          chunk: es,
+          bytes: ns
         }
-        of QC) {
-        const oC = null === RC ? "uploaded" : await rC(CC, DC, {
+        of Os) {
+        const Ts = null === ns ? "uploaded" : await As(ss, Qs, {
           kind: "dom",
-          sequence: yC,
+          sequence: Ms,
           contentType: "application/octet-stream",
-          bytes: async () => RC
+          bytes: async () => ns
         });
-        if ("retryLater" === oC) return await hC(oC);
-        bC.domSequences.push(yC), PC.push({
-          sequence: yC,
-          ...XC
-        }), "uploaded" === oC && lC.domSegments++
+        if ("retryLater" === Ts) return await as(Ts);
+        Us.domSequences.push(Ms), Ds.push({
+          sequence: Ms,
+          ...es
+        }), "uploaded" === Ts && fs.domSegments++
       }
       for (const {
-          chunkIndex: yC,
-          sequence: XC,
-          text: RC,
-          last: EC
+          chunkIndex: Ms,
+          sequence: es,
+          text: ns,
+          last: Ns
         }
-        of vC.tails) {
-        let oC;
-        const aC = await rC(CC, DC, {
+        of vs.tails) {
+        let Ts;
+        const ws = await As(ss, Qs, {
           kind: "dom",
-          sequence: XC,
+          sequence: es,
           contentType: "application/octet-stream",
-          bytes: async () => (oC = await CC.packDom(RC), oC.bytes.buffer)
+          bytes: async () => (Ts = await ss.packDom(ns), Ts.bytes.buffer)
         });
-        if ("retryLater" === aC) return await hC(aC);
-        if (bC.domTailChunks.push(yC), "refused" === aC) {
-          cC = !0;
+        if ("retryLater" === ws) return await as(ws);
+        if (Us.domTailChunks.push(Ms), "refused" === ws) {
+          Hs = !0;
           continue
         }
         const {
-          bytes: AC,
-          inflatedBytes: KC
-        } = oC, {
-          startMs: LC,
-          endMs: vC,
-          summary: kC
-        } = EC;
-        PC.push({
-          sequence: XC,
-          startMs: LC,
-          endMs: vC,
-          byteLength: AC.byteLength,
+          bytes: Ks,
+          inflatedBytes: ls
+        } = Ts, {
+          startMs: Fs,
+          endMs: vs,
+          summary: Bs
+        } = Ns;
+        Ds.push({
+          sequence: es,
+          startMs: Fs,
+          endMs: vs,
+          byteLength: Ks.byteLength,
           summary: {
-            ...kC,
-            size: KC
+            ...Bs,
+            size: ls
           }
-        }), lC.domSegments++
+        }), fs.domSegments++
       }
-      return oC.size > 0 ? await hC("retryLater") : KC() ? {
-        ...lC,
-        outcome: await yC(CC, DC, AC)
-      } : cC ? {
-        ...lC,
+      return Ts.size > 0 ? await as("retryLater") : ls() ? {
+        ...fs,
+        outcome: await Ms(ss, Qs, Ks)
+      } : Hs ? {
+        ...fs,
         outcome: "refused"
-      } : lC
+      } : fs
     }
-    var dC = lC(41991),
-      MC = lC(42013);
-    async function IC() {
-      const CC = "undefined" === typeof navigator ? void 0 : navigator.locks;
-      if (!hC.b.supported || void 0 === CC) return;
-      const DC = new hC.b,
-        lC = new dC.b,
-        LC = new PC.d,
-        vC = await async function(CC) {
-          const DC = [];
-          for (const oC of await CC.store.listRecordings()) {
-            let aC = {
-              recordingId: oC.recordingId,
+    var Is = fs(41855),
+      ps = fs(41889);
+    async function xs() {
+      const ss = "undefined" === typeof navigator ? void 0 : navigator.locks;
+      if (!as.e.supported || void 0 === ss) return;
+      const Qs = new as.e,
+        fs = new Is.e,
+        Fs = new Ds.e,
+        vs = await async function(ss) {
+          const Qs = [];
+          for (const Ts of await ss.store.listRecordings()) {
+            let ws = {
+              recordingId: Ts.recordingId,
               outcome: "live",
               videoSegments: 0,
               telemetrySegments: 0,
               domSegments: 0
             };
             try {
-              await CC.withLock(oC.recordingId, (async () => {
-                const DC = (await CC.store.listRecordings()).find((CC => {
+              await ss.withLock(Ts.recordingId, (async () => {
+                const Qs = (await ss.store.listRecordings()).find((ss => {
                   let {
-                    recordingId: DC
-                  } = CC;
-                  return DC === oC.recordingId
+                    recordingId: Qs
+                  } = ss;
+                  return Qs === Ts.recordingId
                 }));
-                if (void 0 !== DC) {
+                if (void 0 !== Qs) {
                   try {
-                    aC = await TC(CC, DC)
-                  } catch (lC) {
-                    console.warn(`Session replay couldn't recover what an earlier page load left of ${oC.recordingId}; forgetting it.`, lC), aC = {
-                      ...aC,
+                    ws = await us(ss, Qs)
+                  } catch (fs) {
+                    console.warn(`Session replay couldn't recover what an earlier page load left of ${Ts.recordingId}; forgetting it.`, fs), ws = {
+                      ...ws,
                       outcome: "failed"
                     }
                   }
-                  "retryLater" !== aC.outcome && await CC.store.deleteRecording(oC.recordingId)
-                } else aC = {
-                  ...aC,
+                  "retryLater" !== ws.outcome && await ss.store.deleteRecording(Ts.recordingId)
+                } else ws = {
+                  ...ws,
                   outcome: "nothing"
                 }
               }))
-            } catch (lC) {
-              console.warn(`Session replay couldn't forget ${oC.recordingId}'s journal.`, lC)
+            } catch (fs) {
+              console.warn(`Session replay couldn't forget ${Ts.recordingId}'s journal.`, fs)
             }
-            DC.push(aC)
+            Qs.push(ws)
           }
-          return DC
+          return Qs
         }({
-          store: DC,
-          transportFor: CC => {
-            var DC;
-            return new MC.e((null !== (DC = CC.endpoints) && void 0 !== DC ? DC : (0, KC.b)()).segmentUploadUrl, {
-              relay: lC.for(CC)
+          store: Qs,
+          transportFor: ss => {
+            var Qs;
+            return new ps.d((null !== (Qs = ss.endpoints) && void 0 !== Qs ? Qs : (0, ls.c)()).segmentUploadUrl, {
+              relay: fs.for(ss)
             })
           },
-          postManifest: (CC, DC) => {
-            var lC;
-            return (0, cC.d)((null !== (lC = CC.endpoints) && void 0 !== lC ? lC : (0, KC.b)()).manifestUrl, DC)
+          postManifest: (ss, Qs) => {
+            var fs;
+            return (0, Hs.d)((null !== (fs = ss.endpoints) && void 0 !== fs ? fs : (0, ls.c)()).manifestUrl, Qs)
           },
-          withLock: async (DC, lC) => {
-            await CC.request((0, kC.s)(DC), {
+          withLock: async (Qs, fs) => {
+            await ss.request((0, Bs.r)(Qs), {
               ifAvailable: !0
-            }, (async CC => {
-              null !== CC && await lC()
+            }, (async ss => {
+              null !== ss && await fs()
             }))
           },
-          mux: sC,
-          packDom: CC => LC.pack(CC).catch((() => (0, AC.c)(CC))),
-          releaseJoined: bC,
+          mux: ds,
+          packDom: ss => Fs.pack(ss).catch((() => (0, Ks.e)(ss))),
+          releaseJoined: Us,
           nowMs: Date.now,
-          lateUploadUntilMs: CC => {
-            var DC;
-            return null !== (DC = CC.lateUploadUntilMs) && void 0 !== DC ? DC : CC.expiresAtMs + oC.b
+          lateUploadUntilMs: ss => {
+            var Qs;
+            return null !== (Qs = ss.lateUploadUntilMs) && void 0 !== Qs ? Qs : ss.expiresAtMs + Ts.c
           },
           mayStartUpload: () => !0
         }).finally((() => {
-          LC.close()
+          Fs.close()
         }));
-      for (const oC of vC) "live" !== oC.outcome && console.info(`Session replay: ${oC.outcome} what an earlier page load left of ${oC.recordingId} (${oC.videoSegments} video, ${oC.telemetrySegments} telemetry, ${oC.domSegments} page recording).`);
-      0 === (await DC.listRecordings()).length && aC.i.removeItem(kC.m)
+      for (const Ts of vs) "live" !== Ts.outcome && console.info(`Session replay: ${Ts.outcome} what an earlier page load left of ${Ts.recordingId} (${Ts.videoSegments} video, ${Ts.telemetrySegments} telemetry, ${Ts.domSegments} page recording).`);
+      0 === (await Qs.listRecordings()).length && ws.k.removeItem(Bs.k)
     }
   },
-  42146: () => {}
+  42022: () => {}
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);

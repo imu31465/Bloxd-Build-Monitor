@@ -1,14 +1,14 @@
 export const id = 238;
 export const ids = [238];
 export const modules = {
-  35997: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => TC,
-      f: () => UC,
-      i: () => ZC
+  35886: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      e: () => us,
+      h: () => rs,
+      l: () => ts
     });
-    var oC = lC(36004);
-    const aC = {
+    var Ts = fs(35892);
+    const ws = {
         fileBytes: 4194304,
         vertices: 65535,
         indices: 196608,
@@ -20,7 +20,7 @@ export const modules = {
         images: 8,
         imageSide: 1024
       },
-      PC = {
+      Ds = {
         items: 1024,
         perFile: 1024,
         surfaces: 256,
@@ -28,471 +28,471 @@ export const modules = {
         bounds: 16,
         attributeMembers: 32
       },
-      AC = 1048576,
-      KC = "is not a binary glTF 2.0 file",
-      LC = "loads data from outside the file",
-      vC = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
-      bC = {
+      Ks = 1048576,
+      ls = "is not a binary glTF 2.0 file",
+      Fs = "loads data from outside the file",
+      vs = new Set(["KHR_draco_mesh_compression", "KHR_materials_unlit", "KHR_texture_transform", "KHR_materials_specular", "KHR_materials_ior", "KHR_materials_anisotropy"]),
+      Us = {
         POSITION: "VEC3",
         NORMAL: "VEC3",
         TEXCOORD_0: "VEC2",
         COLOR_0: "VEC4"
       },
-      cC = {
+      Hs = {
         type: "VEC2",
         componentTypes: [5126, 5121, 5123]
       },
-      hC = {
+      as = {
         TANGENT: {
           type: "VEC4",
           componentTypes: [5126]
         },
-        TEXCOORD_1: cC,
-        TEXCOORD_2: cC,
-        TEXCOORD_3: cC,
-        TEXCOORD_4: cC,
-        TEXCOORD_5: cC
+        TEXCOORD_1: Hs,
+        TEXCOORD_2: Hs,
+        TEXCOORD_3: Hs,
+        TEXCOORD_4: Hs,
+        TEXCOORD_5: Hs
       },
-      kC = new Set(oC.h.map((CC => {
-        let [DC] = CC;
-        return DC
+      Bs = new Set(Ts.g.map((ss => {
+        let [Qs] = ss;
+        return Qs
       }))),
-      QC = {
+      Os = {
         1: "line",
         2: "line loop",
         3: "line strip",
         5: "triangle strip",
         6: "triangle fan"
       },
-      rC = 5126;
+      As = 5126;
 
-    function yC(CC) {
-      return CC.toLocaleString("en-US")
+    function Ms(ss) {
+      return ss.toLocaleString("en-US")
     }
 
-    function iC(CC, DC, lC) {
-      return CC > DC ? `has ${yC(CC)} ${lC} (the limit is ${yC(DC)})` : null
+    function ys(ss, Qs, fs) {
+      return ss > Qs ? `has ${Ms(ss)} ${fs} (the limit is ${Ms(Qs)})` : null
     }
 
-    function XC(CC, DC) {
-      return Number.isInteger(CC) && CC >= 0 && CC < (null !== DC && void 0 !== DC ? DC : 0)
+    function es(ss, Qs) {
+      return Number.isInteger(ss) && ss >= 0 && ss < (null !== Qs && void 0 !== Qs ? Qs : 0)
     }
 
-    function RC(CC) {
-      return Number.isInteger(CC) && CC >= 0
+    function ns(ss) {
+      return Number.isInteger(ss) && ss >= 0
     }
 
-    function EC(CC, DC) {
-      return void 0 !== CC && (!Array.isArray(CC) || CC.length > DC)
+    function Ns(ss, Qs) {
+      return void 0 !== ss && (!Array.isArray(ss) || ss.length > Qs)
     }
 
-    function xC(CC, DC) {
-      return "object" === typeof CC && null !== CC && Object.keys(CC).length > DC
+    function cs(ss, Qs) {
+      return "object" === typeof ss && null !== ss && Object.keys(ss).length > Qs
     }
 
-    function nC(CC) {
-      var DC;
-      return `${CC.normalized?"normalized ":""}${null!==(DC=oC.d[CC.componentType])&&void 0!==DC?DC:CC.componentType} ${CC.type}`
+    function Gs(ss) {
+      var Qs;
+      return `${ss.normalized?"normalized ":""}${null!==(Qs=Ts.f[ss.componentType])&&void 0!==Qs?Qs:ss.componentType} ${ss.type}`
     }
 
-    function wC(CC) {
-      const DC = DC => {
-        var lC;
-        return null !== (lC = CC[DC]) && void 0 !== lC ? lC : -1
+    function Cs(ss) {
+      const Qs = Qs => {
+        var fs;
+        return null !== (fs = ss[Qs]) && void 0 !== fs ? fs : -1
       };
-      return 255 === DC(0) && 216 === DC(1) ? "JPEG" : 82 === DC(0) && 73 === DC(1) && 87 === DC(8) && 69 === DC(9) ? "WebP" : 171 === DC(0) && 75 === DC(1) && 84 === DC(2) && 88 === DC(3) ? "KTX2" : "non-PNG"
+      return 255 === Qs(0) && 216 === Qs(1) ? "JPEG" : 82 === Qs(0) && 73 === Qs(1) && 87 === Qs(8) && 69 === Qs(9) ? "WebP" : 171 === Qs(0) && 75 === Qs(1) && 84 === Qs(2) && 88 === Qs(3) ? "KTX2" : "non-PNG"
     }
 
-    function uC(CC) {
-      return CC.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((DC, lC) => CC[lC] === DC)) && 73 === CC[12] && 72 === CC[13] && 68 === CC[14] && 82 === CC[15]
+    function ks(ss) {
+      return ss.length >= 24 && [137, 80, 78, 71, 13, 10, 26, 10].every(((Qs, fs) => ss[fs] === Qs)) && 73 === ss[12] && 72 === ss[13] && 68 === ss[14] && 82 === ss[15]
     }
 
-    function jC(CC) {
-      return /^[aeiou]/i.test(CC) ? `an ${CC}` : `a ${CC}`
+    function hs(ss) {
+      return /^[aeiou]/i.test(ss) ? `an ${ss}` : `a ${ss}`
     }
 
-    function SC(CC) {
-      const DC = CC.byteStride;
-      return void 0 === DC || Number.isInteger(DC) && DC >= 4 && DC <= 252 && DC % 4 === 0
+    function Zs(ss) {
+      const Qs = ss.byteStride;
+      return void 0 === Qs || Number.isInteger(Qs) && Qs >= 4 && Qs <= 252 && Qs % 4 === 0
     }
 
-    function BC(CC, DC, lC) {
-      var oC, aC;
-      const PC = null === (oC = CC.bufferViews) || void 0 === oC ? void 0 : oC[lC];
-      if (!PC || !DC || 0 !== PC.buffer) return null;
-      const AC = null !== (aC = PC.byteOffset) && void 0 !== aC ? aC : 0;
-      return !RC(AC) || !RC(PC.byteLength) || AC + PC.byteLength > DC.byteLength ? null : DC.subarray(AC, AC + PC.byteLength)
+    function Ls(ss, Qs, fs) {
+      var Ts, ws;
+      const Ds = null === (Ts = ss.bufferViews) || void 0 === Ts ? void 0 : Ts[fs];
+      if (!Ds || !Qs || 0 !== Ds.buffer) return null;
+      const Ks = null !== (ws = Ds.byteOffset) && void 0 !== ws ? ws : 0;
+      return !ns(Ks) || !ns(Ds.byteLength) || Ks + Ds.byteLength > Qs.byteLength ? null : Qs.subarray(Ks, Ks + Ds.byteLength)
     }
 
-    function sC(CC, DC) {
-      var lC, aC, PC;
-      const AC = oC.p[DC.type],
-        KC = oC.c[DC.componentType];
-      if (!AC || !KC || !Number.isInteger(DC.count) || DC.count < 0) return !1;
-      if (void 0 === DC.bufferView) return !0;
-      const LC = null === (lC = CC.bufferViews) || void 0 === lC ? void 0 : lC[DC.bufferView],
-        vC = null !== (aC = DC.byteOffset) && void 0 !== aC ? aC : 0;
-      if (!LC || !RC(vC) || vC % KC !== 0) return !1;
-      const bC = AC * KC,
-        cC = null !== (PC = LC.byteStride) && void 0 !== PC ? PC : bC;
-      if (cC < bC) return !1;
-      return (0 === DC.count ? 0 : vC + cC * (DC.count - 1) + bC) <= LC.byteLength
+    function ds(ss, Qs) {
+      var fs, ws, Ds;
+      const Ks = Ts.n[Qs.type],
+        ls = Ts.b[Qs.componentType];
+      if (!Ks || !ls || !Number.isInteger(Qs.count) || Qs.count < 0) return !1;
+      if (void 0 === Qs.bufferView) return !0;
+      const Fs = null === (fs = ss.bufferViews) || void 0 === fs ? void 0 : fs[Qs.bufferView],
+        vs = null !== (ws = Qs.byteOffset) && void 0 !== ws ? ws : 0;
+      if (!Fs || !ns(vs) || vs % ls !== 0) return !1;
+      const Us = Ks * ls,
+        Hs = null !== (Ds = Fs.byteStride) && void 0 !== Ds ? Ds : Us;
+      if (Hs < Us) return !1;
+      return (0 === Qs.count ? 0 : vs + Hs * (Qs.count - 1) + Us) <= Fs.byteLength
     }
 
-    function ZC(CC) {
-      return CC > aC.fileBytes ? `is ${(CC/AC).toFixed(1)} MiB (the limit is ${aC.fileBytes/AC} MiB)` : null
+    function ts(ss) {
+      return ss > ws.fileBytes ? `is ${(ss/Ks).toFixed(1)} MiB (the limit is ${ws.fileBytes/Ks} MiB)` : null
     }
 
-    function UC(CC, DC) {
+    function rs(ss, Qs) {
       try {
-        return function(CC, DC) {
-          var lC, AC, cC, yC, RC, ZC, UC, TC, dC, MC, IC, eC, qC, tC, FC, JC, OC;
-          const VC = Array.isArray(CC.extensionsUsed) && CC.extensionsUsed.includes("KHR_draco_mesh_compression");
-          if (function(CC, DC) {
-              var lC, oC;
+        return function(ss, Qs) {
+          var fs, Ks, Hs, Ms, ns, ts, rs, us, Is, ps, xs, qs, ms, is, Vs, Es, zs;
+          const Ys = Array.isArray(ss.extensionsUsed) && ss.extensionsUsed.includes("KHR_draco_mesh_compression");
+          if (function(ss, Qs) {
+              var fs, Ts;
               const {
-                items: aC,
-                perFile: AC,
-                surfaces: KC,
-                few: LC,
-                bounds: vC,
-                attributeMembers: bC
-              } = PC;
-              if (EC(CC.extensionsRequired, LC) || EC(CC.animations, 1 / 0) || EC(CC.skins, 1 / 0)) return !0;
-              if (null !== (lC = CC.animations) && void 0 !== lC && lC.length || null !== (oC = CC.skins) && void 0 !== oC && oC.length) return !1;
+                items: ws,
+                perFile: Ks,
+                surfaces: ls,
+                few: Fs,
+                bounds: vs,
+                attributeMembers: Us
+              } = Ds;
+              if (Ns(ss.extensionsRequired, Fs) || Ns(ss.animations, 1 / 0) || Ns(ss.skins, 1 / 0)) return !0;
+              if (null !== (fs = ss.animations) && void 0 !== fs && fs.length || null !== (Ts = ss.skins) && void 0 !== Ts && Ts.length) return !1;
               if ([
-                  [CC.buffers, LC],
-                  [CC.scenes, LC],
-                  [CC.bufferViews, aC],
-                  [CC.accessors, aC],
-                  [CC.nodes, aC],
-                  [CC.meshes, aC],
-                  [CC.materials, KC],
-                  [CC.textures, KC],
-                  [CC.samplers, KC],
-                  [CC.images, KC]
-                ].some((CC => {
-                  let [DC, lC] = CC;
-                  return EC(DC, lC)
+                  [ss.buffers, Fs],
+                  [ss.scenes, Fs],
+                  [ss.bufferViews, ws],
+                  [ss.accessors, ws],
+                  [ss.nodes, ws],
+                  [ss.meshes, ws],
+                  [ss.materials, ls],
+                  [ss.textures, ls],
+                  [ss.samplers, ls],
+                  [ss.images, ls]
+                ].some((ss => {
+                  let [Qs, fs] = ss;
+                  return Ns(Qs, fs)
                 }))) return !0;
-              for (const PC of null !== (cC = CC.accessors) && void 0 !== cC ? cC : []) {
-                var cC, hC, kC;
-                if (Number.isInteger(PC.count) && (!Number.isSafeInteger(PC.count) || Object.is(PC.count, -0)) || EC(null !== (hC = PC.min) && void 0 !== hC ? hC : void 0, vC) || EC(null !== (kC = PC.max) && void 0 !== kC ? kC : void 0, vC)) return !0
+              for (const Ds of null !== (Hs = ss.accessors) && void 0 !== Hs ? Hs : []) {
+                var Hs, as, Bs;
+                if (Number.isInteger(Ds.count) && (!Number.isSafeInteger(Ds.count) || Object.is(Ds.count, -0)) || Ns(null !== (as = Ds.min) && void 0 !== as ? as : void 0, vs) || Ns(null !== (Bs = Ds.max) && void 0 !== Bs ? Bs : void 0, vs)) return !0
               }
-              for (const PC of null !== (QC = CC.scenes) && void 0 !== QC ? QC : []) {
-                var QC;
-                if (EC(PC.nodes, aC)) return !0
+              for (const Ds of null !== (Os = ss.scenes) && void 0 !== Os ? Os : []) {
+                var Os;
+                if (Ns(Ds.nodes, ws)) return !0
               }
-              let rC = 0;
-              for (const PC of null !== (yC = CC.nodes) && void 0 !== yC ? yC : []) {
-                var yC, iC, XC;
-                if (EC(PC.children, AC)) return !0;
-                rC += null !== (iC = null === (XC = PC.children) || void 0 === XC ? void 0 : XC.length) && void 0 !== iC ? iC : 0
+              let As = 0;
+              for (const Ds of null !== (Ms = ss.nodes) && void 0 !== Ms ? Ms : []) {
+                var Ms, ys, es;
+                if (Ns(Ds.children, Ks)) return !0;
+                As += null !== (ys = null === (es = Ds.children) || void 0 === es ? void 0 : es.length) && void 0 !== ys ? ys : 0
               }
-              if (rC > AC) return !0;
-              let RC = 0;
-              for (const PC of null !== (nC = CC.meshes) && void 0 !== nC ? nC : []) {
-                var nC;
-                if (!Array.isArray(PC.primitives)) return !0;
-                if (RC += PC.primitives.length, RC > AC) return !0;
-                for (const CC of PC.primitives) {
-                  var wC;
-                  const lC = DC ? null === (wC = CC.extensions) || void 0 === wC ? void 0 : wC.KHR_draco_mesh_compression : void 0;
-                  if (xC(CC.attributes, bC) || xC(null === lC || void 0 === lC ? void 0 : lC.attributes, bC)) return !0
+              if (As > Ks) return !0;
+              let ns = 0;
+              for (const Ds of null !== (Gs = ss.meshes) && void 0 !== Gs ? Gs : []) {
+                var Gs;
+                if (!Array.isArray(Ds.primitives)) return !0;
+                if (ns += Ds.primitives.length, ns > Ks) return !0;
+                for (const ss of Ds.primitives) {
+                  var Cs;
+                  const fs = Qs ? null === (Cs = ss.extensions) || void 0 === Cs ? void 0 : Cs.KHR_draco_mesh_compression : void 0;
+                  if (cs(ss.attributes, Us) || cs(null === fs || void 0 === fs ? void 0 : fs.attributes, Us)) return !0
                 }
               }
               return !1
-            }(CC, VC)) return KC;
-          const HC = null === (lC = CC.asset) || void 0 === lC ? void 0 : lC.version;
-          if ("string" !== typeof HC || !/^2\.\d+/.test(HC)) return `uses glTF version ${null!==HC&&void 0!==HC?HC:"(none)"}`;
-          const WC = null === (AC = CC.asset) || void 0 === AC ? void 0 : AC.minVersion;
-          if (void 0 !== WC && "2.0" !== WC) return `uses glTF version ${WC}`;
-          for (const oC of null !== (mC = CC.extensionsRequired) && void 0 !== mC ? mC : []) {
-            var mC;
-            if (!vC.has(oC)) return `requires the glTF extension ${oC}`
+            }(ss, Ys)) return ls;
+          const gs = null === (fs = ss.asset) || void 0 === fs ? void 0 : fs.version;
+          if ("string" !== typeof gs || !/^2\.\d+/.test(gs)) return `uses glTF version ${null!==gs&&void 0!==gs?gs:"(none)"}`;
+          const bs = null === (Ks = ss.asset) || void 0 === Ks ? void 0 : Ks.minVersion;
+          if (void 0 !== bs && "2.0" !== bs) return `uses glTF version ${bs}`;
+          for (const Ts of null !== (Ws = ss.extensionsRequired) && void 0 !== Ws ? Ws : []) {
+            var Ws;
+            if (!vs.has(Ts)) return `requires the glTF extension ${Ts}`
           }
-          if (null !== (cC = CC.animations) && void 0 !== cC && cC.length) return "has animations";
-          if (null !== (yC = CC.skins) && void 0 !== yC && yC.length) return "uses skins";
-          const fC = null !== (RC = CC.buffers) && void 0 !== RC ? RC : [];
-          for (const [oC, aC] of fC.entries()) {
-            if (void 0 !== aC.uri) return LC;
-            if (oC > 0 || !DC) return KC
+          if (null !== (Hs = ss.animations) && void 0 !== Hs && Hs.length) return "has animations";
+          if (null !== (Ms = ss.skins) && void 0 !== Ms && Ms.length) return "uses skins";
+          const Xs = null !== (ns = ss.buffers) && void 0 !== ns ? ns : [];
+          for (const [Ts, ws] of Xs.entries()) {
+            if (void 0 !== ws.uri) return Fs;
+            if (Ts > 0 || !Qs) return ls
           }
-          for (const [oC, aC] of(null !== (GC = CC.bufferViews) && void 0 !== GC ? GC : []).entries()) {
-            var GC;
-            if (!BC(CC, DC, oC) || !SC(aC)) return KC
+          for (const [Ts, ws] of(null !== (Rs = ss.bufferViews) && void 0 !== Rs ? Rs : []).entries()) {
+            var Rs;
+            if (!Ls(ss, Qs, Ts) || !Zs(ws)) return ls
           }
-          const gC = null !== (ZC = CC.accessors) && void 0 !== ZC ? ZC : [];
-          for (const oC of gC) {
-            if (void 0 !== oC.sparse) return "uses sparse accessors";
-            const DC = Number.isInteger(oC.count) ? iC(oC.count, aC.accessorElements, "elements in an accessor") : null;
-            if (DC) return DC;
-            if (!sC(CC, oC)) return KC
+          const Ps = null !== (ts = ss.accessors) && void 0 !== ts ? ts : [];
+          for (const Ts of Ps) {
+            if (void 0 !== Ts.sparse) return "uses sparse accessors";
+            const Qs = Number.isInteger(Ts.count) ? ys(Ts.count, ws.accessorElements, "elements in an accessor") : null;
+            if (Qs) return Qs;
+            if (!ds(ss, Ts)) return ls
           }
-          const zC = null !== (UC = CC.scenes) && void 0 !== UC ? UC : [];
-          if (1 !== zC.length) return `has ${zC.length} scenes`;
-          const YC = (0, oC.u)(CC);
-          if (void 0 !== YC && 0 !== YC) return KC;
-          const NC = null !== (TC = CC.nodes) && void 0 !== TC ? TC : [],
-            pC = null !== (dC = CC.meshes) && void 0 !== dC ? dC : [],
-            CD = null !== (MC = CC.materials) && void 0 !== MC ? MC : [],
-            DD = null !== (IC = CC.textures) && void 0 !== IC ? IC : [],
-            lD = null !== (eC = CC.images) && void 0 !== eC ? eC : [],
-            oD = null !== (qC = null !== (tC = null !== (FC = iC(NC.length, aC.nodes, "nodes")) && void 0 !== FC ? FC : iC(pC.length, aC.meshes, "meshes")) && void 0 !== tC ? tC : iC(CD.length, aC.materials, "materials")) && void 0 !== qC ? qC : iC(lD.length, aC.images, "images");
-          if (oD) return oD;
-          const aD = new Set;
-          for (const oC of NC)
-            for (const CC of null !== (PD = oC.children) && void 0 !== PD ? PD : []) {
-              var PD;
-              if (!XC(CC, NC.length) || aD.has(CC)) return KC;
-              aD.add(CC)
+          const os = null !== (rs = ss.scenes) && void 0 !== rs ? rs : [];
+          if (1 !== os.length) return `has ${os.length} scenes`;
+          const Ss = (0, Ts.t)(ss);
+          if (void 0 !== Ss && 0 !== Ss) return ls;
+          const sQ = null !== (us = ss.nodes) && void 0 !== us ? us : [],
+            QQ = null !== (Is = ss.meshes) && void 0 !== Is ? Is : [],
+            fQ = null !== (ps = ss.materials) && void 0 !== ps ? ps : [],
+            TQ = null !== (xs = ss.textures) && void 0 !== xs ? xs : [],
+            wQ = null !== (qs = ss.images) && void 0 !== qs ? qs : [],
+            DQ = null !== (ms = null !== (is = null !== (Vs = ys(sQ.length, ws.nodes, "nodes")) && void 0 !== Vs ? Vs : ys(QQ.length, ws.meshes, "meshes")) && void 0 !== is ? is : ys(fQ.length, ws.materials, "materials")) && void 0 !== ms ? ms : ys(wQ.length, ws.images, "images");
+          if (DQ) return DQ;
+          const KQ = new Set;
+          for (const Ts of sQ)
+            for (const ss of null !== (lQ = Ts.children) && void 0 !== lQ ? lQ : []) {
+              var lQ;
+              if (!es(ss, sQ.length) || KQ.has(ss)) return ls;
+              KQ.add(ss)
             }
-          const AD = new Set,
-            KD = CC => {
-              var DC;
-              return !AD.has(CC) && (AD.add(CC), (null !== (DC = NC[CC].children) && void 0 !== DC ? DC : []).every(KD))
+          const FQ = new Set,
+            vQ = ss => {
+              var Qs;
+              return !FQ.has(ss) && (FQ.add(ss), (null !== (Qs = sQ[ss].children) && void 0 !== Qs ? Qs : []).every(vQ))
             };
-          for (const oC of null !== (LD = zC[0].nodes) && void 0 !== LD ? LD : []) {
-            var LD;
-            if (!XC(oC, NC.length) || aD.has(oC) || !KD(oC)) return KC
+          for (const Ts of null !== (UQ = os[0].nodes) && void 0 !== UQ ? UQ : []) {
+            var UQ;
+            if (!es(Ts, sQ.length) || KQ.has(Ts) || !vQ(Ts)) return ls
           }
-          for (const oC of NC) {
-            if (void 0 !== oC.matrix) return "uses node matrices";
-            if (void 0 !== oC.skin) return "uses skins";
-            if (void 0 !== oC.weights) return "uses morph targets";
-            if (void 0 !== oC.mesh && !XC(oC.mesh, pC.length)) return KC;
-            const CC = [
-              [oC.translation, 3],
-              [oC.rotation, 4],
-              [oC.scale, 3]
+          for (const Ts of sQ) {
+            if (void 0 !== Ts.matrix) return "uses node matrices";
+            if (void 0 !== Ts.skin) return "uses skins";
+            if (void 0 !== Ts.weights) return "uses morph targets";
+            if (void 0 !== Ts.mesh && !es(Ts.mesh, QQ.length)) return ls;
+            const ss = [
+              [Ts.translation, 3],
+              [Ts.rotation, 4],
+              [Ts.scale, 3]
             ];
-            for (const [DC, lC] of CC)
-              if (void 0 !== DC && (!Array.isArray(DC) || DC.length !== lC || !DC.every((CC => Number.isFinite(CC))))) return KC
+            for (const [Qs, fs] of ss)
+              if (void 0 !== Qs && (!Array.isArray(Qs) || Qs.length !== fs || !Qs.every((ss => Number.isFinite(ss))))) return ls
           }
-          let vD = -1,
-            bD = 0,
-            cD = 0,
-            hD = null;
-          for (const aC of pC) {
-            if (void 0 !== aC.weights) return "uses morph targets";
-            if (0 === aC.primitives.length) return KC;
-            for (const lC of aC.primitives) {
-              var kD, QD;
-              const aC = null !== (kD = lC.mode) && void 0 !== kD ? kD : 4;
-              var rD;
-              if (4 !== aC && 0 !== aC) return `uses ${null!==(rD=QC[aC])&&void 0!==rD?rD:`mode ${aC}`} primitives`;
-              if (void 0 !== lC.targets) return "uses morph targets";
-              if (void 0 !== lC.material && !XC(lC.material, CD.length)) return KC;
-              const PC = VC ? null === (QD = lC.extensions) || void 0 === QD ? void 0 : QD.KHR_draco_mesh_compression : void 0;
-              if (PC) {
-                if (4 !== aC) return "uses Draco-compressed points";
-                if (!BC(CC, DC, PC.bufferView) || "object" !== typeof PC.attributes) return KC
+          let HQ = -1,
+            aQ = 0,
+            BQ = 0,
+            OQ = null;
+          for (const ws of QQ) {
+            if (void 0 !== ws.weights) return "uses morph targets";
+            if (0 === ws.primitives.length) return ls;
+            for (const fs of ws.primitives) {
+              var AQ, MQ;
+              const ws = null !== (AQ = fs.mode) && void 0 !== AQ ? AQ : 4;
+              var yQ;
+              if (4 !== ws && 0 !== ws) return `uses ${null!==(yQ=Os[ws])&&void 0!==yQ?yQ:`mode ${ws}`} primitives`;
+              if (void 0 !== fs.targets) return "uses morph targets";
+              if (void 0 !== fs.material && !es(fs.material, fQ.length)) return ls;
+              const Ds = Ys ? null === (MQ = fs.extensions) || void 0 === MQ ? void 0 : MQ.KHR_draco_mesh_compression : void 0;
+              if (Ds) {
+                if (4 !== ws) return "uses Draco-compressed points";
+                if (!Ls(ss, Qs, Ds.bufferView) || "object" !== typeof Ds.attributes) return ls
               }
-              const AC = lC.attributes;
-              if ("object" !== typeof AC || null === AC) return KC;
-              if (void 0 === AC.POSITION) return "has a primitive with no positions";
-              if (!XC(AC.POSITION, gC.length)) return KC;
-              const LC = gC[AC.POSITION].count;
-              for (const [CC, DC] of Object.entries(AC)) {
-                if (!XC(DC, gC.length)) return KC;
-                if (/^(JOINTS|WEIGHTS)_\d+$/.test(CC)) return "uses skins";
-                const lC = gC[DC],
-                  oC = bC[CC];
-                if (oC && (lC.componentType !== rC || lC.normalized || lC.type !== oC)) return `stores ${CC} as ${nC(lC)}`;
-                const aC = hC[CC];
-                if (aC && (lC.type !== aC.type || !aC.componentTypes.includes(lC.componentType) || lC.componentType === rC === !!lC.normalized)) return `stores ${CC} as ${nC(lC)}`;
-                if (kC.has(CC) && lC.count !== LC) return "has vertex attributes of different lengths"
+              const Ks = fs.attributes;
+              if ("object" !== typeof Ks || null === Ks) return ls;
+              if (void 0 === Ks.POSITION) return "has a primitive with no positions";
+              if (!es(Ks.POSITION, Ps.length)) return ls;
+              const Fs = Ps[Ks.POSITION].count;
+              for (const [ss, Qs] of Object.entries(Ks)) {
+                if (!es(Qs, Ps.length)) return ls;
+                if (/^(JOINTS|WEIGHTS)_\d+$/.test(ss)) return "uses skins";
+                const fs = Ps[Qs],
+                  Ts = Us[ss];
+                if (Ts && (fs.componentType !== As || fs.normalized || fs.type !== Ts)) return `stores ${ss} as ${Gs(fs)}`;
+                const ws = as[ss];
+                if (ws && (fs.type !== ws.type || !ws.componentTypes.includes(fs.componentType) || fs.componentType === As === !!fs.normalized)) return `stores ${ss} as ${Gs(fs)}`;
+                if (Bs.has(ss) && fs.count !== Fs) return "has vertex attributes of different lengths"
               }
-              if (PC) {
-                if (void 0 === lC.indices) return KC;
-                for (const DC in PC.attributes)
-                  if (kC.has(DC) && void 0 === AC[DC]) return KC;
-                if (void 0 === PC.attributes.POSITION) return KC;
-                const CC = XC(lC.indices, gC.length) ? gC[lC.indices].count : -1;
-                if (0 === CC) return KC;
-                if (-1 === vD) vD = PC.bufferView, bD = LC, cD = CC;
+              if (Ds) {
+                if (void 0 === fs.indices) return ls;
+                for (const Qs in Ds.attributes)
+                  if (Bs.has(Qs) && void 0 === Ks[Qs]) return ls;
+                if (void 0 === Ds.attributes.POSITION) return ls;
+                const ss = es(fs.indices, Ps.length) ? Ps[fs.indices].count : -1;
+                if (0 === ss) return ls;
+                if (-1 === HQ) HQ = Ds.bufferView, aQ = Fs, BQ = ss;
                 else {
-                  hD ??= new Map([
-                    [vD, [bD, cD]]
+                  OQ ??= new Map([
+                    [HQ, [aQ, BQ]]
                   ]);
-                  const DC = hD.get(PC.bufferView);
-                  if (DC && (DC[0] !== LC || DC[1] !== CC)) return KC;
-                  hD.set(PC.bufferView, null !== DC && void 0 !== DC ? DC : [LC, CC])
+                  const Qs = OQ.get(Ds.bufferView);
+                  if (Qs && (Qs[0] !== Fs || Qs[1] !== ss)) return ls;
+                  OQ.set(Ds.bufferView, null !== Qs && void 0 !== Qs ? Qs : [Fs, ss])
                 }
               }
-              let vC = LC;
-              if (void 0 !== lC.indices) {
-                if (!XC(lC.indices, gC.length)) return KC;
-                const CC = gC[lC.indices];
-                if ("SCALAR" !== CC.type) return KC;
-                if (5121 === CC.componentType) return "uses 8-bit indices";
-                var yD;
-                if (5123 !== CC.componentType && 5125 !== CC.componentType) return `stores indices as ${null!==(yD=oC.d[CC.componentType])&&void 0!==yD?yD:CC.componentType}`;
-                if (!PC && void 0 === CC.bufferView) return KC;
-                vC = CC.count
+              let vs = Fs;
+              if (void 0 !== fs.indices) {
+                if (!es(fs.indices, Ps.length)) return ls;
+                const ss = Ps[fs.indices];
+                if ("SCALAR" !== ss.type) return ls;
+                if (5121 === ss.componentType) return "uses 8-bit indices";
+                var eQ;
+                if (5123 !== ss.componentType && 5125 !== ss.componentType) return `stores indices as ${null!==(eQ=Ts.f[ss.componentType])&&void 0!==eQ?eQ:ss.componentType}`;
+                if (!Ds && void 0 === ss.bufferView) return ls;
+                vs = ss.count
               }
-              if (4 === aC && vC % 3 !== 0) return KC
+              if (4 === ws && vs % 3 !== 0) return ls
             }
           }
-          let iD = 0,
-            XD = 0,
-            RD = 0;
-          for (let oC = 0; oC < NC.length; oC++) {
-            const CC = NC[oC].mesh;
-            if (void 0 !== CC && AD.has(oC))
-              for (const DC of pC[CC].primitives) RD++, iD += gC[DC.attributes.POSITION].count, void 0 !== DC.indices && (XD += gC[DC.indices].count)
+          let nQ = 0,
+            NQ = 0,
+            cQ = 0;
+          for (let Ts = 0; Ts < sQ.length; Ts++) {
+            const ss = sQ[Ts].mesh;
+            if (void 0 !== ss && FQ.has(Ts))
+              for (const Qs of QQ[ss].primitives) cQ++, nQ += Ps[Qs.attributes.POSITION].count, void 0 !== Qs.indices && (NQ += Ps[Qs.indices].count)
           }
-          const ED = null !== (JC = null !== (OC = iC(iD, aC.vertices, "vertices")) && void 0 !== OC ? OC : iC(XD, aC.indices, "indices")) && void 0 !== JC ? JC : iC(RD, aC.primitives, "primitives");
-          if (ED) return ED;
-          for (const oC of CD) {
-            var xD, nD;
-            if (void 0 !== oC.emissiveTexture) return "uses an emissive texture";
-            const DC = null !== (xD = oC.alphaMode) && void 0 !== xD ? xD : "OPAQUE";
-            if ("OPAQUE" !== DC && "MASK" !== DC && "BLEND" !== DC) return KC;
-            const lC = null === (nD = oC.pbrMetallicRoughness) || void 0 === nD ? void 0 : nD.baseColorTexture;
-            if (lC) {
-              var wD, uD, jD, SD, BD;
-              const DC = null !== (wD = CC.extensionsUsed) && void 0 !== wD && wD.includes("KHR_texture_transform") ? null === (uD = lC.extensions) || void 0 === uD ? void 0 : uD.KHR_texture_transform : void 0;
-              if (0 !== (null !== (jD = lC.texCoord) && void 0 !== jD ? jD : 0) || 0 !== (null !== (SD = null === DC || void 0 === DC ? void 0 : DC.texCoord) && void 0 !== SD ? SD : 0)) return "uses a second UV set";
-              const oC = DD[lC.index];
-              if (!oC || !XC(oC.source, lD.length) || void 0 !== oC.sampler && !XC(oC.sampler, null === (BD = CC.samplers) || void 0 === BD ? void 0 : BD.length)) return KC
+          const GQ = null !== (Es = null !== (zs = ys(nQ, ws.vertices, "vertices")) && void 0 !== zs ? zs : ys(NQ, ws.indices, "indices")) && void 0 !== Es ? Es : ys(cQ, ws.primitives, "primitives");
+          if (GQ) return GQ;
+          for (const Ts of fQ) {
+            var jQ, CQ;
+            if (void 0 !== Ts.emissiveTexture) return "uses an emissive texture";
+            const Qs = null !== (jQ = Ts.alphaMode) && void 0 !== jQ ? jQ : "OPAQUE";
+            if ("OPAQUE" !== Qs && "MASK" !== Qs && "BLEND" !== Qs) return ls;
+            const fs = null === (CQ = Ts.pbrMetallicRoughness) || void 0 === CQ ? void 0 : CQ.baseColorTexture;
+            if (fs) {
+              var kQ, hQ, ZQ, LQ, dQ;
+              const Qs = null !== (kQ = ss.extensionsUsed) && void 0 !== kQ && kQ.includes("KHR_texture_transform") ? null === (hQ = fs.extensions) || void 0 === hQ ? void 0 : hQ.KHR_texture_transform : void 0;
+              if (0 !== (null !== (ZQ = fs.texCoord) && void 0 !== ZQ ? ZQ : 0) || 0 !== (null !== (LQ = null === Qs || void 0 === Qs ? void 0 : Qs.texCoord) && void 0 !== LQ ? LQ : 0)) return "uses a second UV set";
+              const Ts = TQ[fs.index];
+              if (!Ts || !es(Ts.source, wQ.length) || void 0 !== Ts.sampler && !es(Ts.sampler, null === (dQ = ss.samplers) || void 0 === dQ ? void 0 : dQ.length)) return ls
             }
           }
-          for (const oC of lD) {
-            if (void 0 !== oC.uri) return LC;
-            if (void 0 === oC.bufferView) return KC;
-            const lC = BC(CC, DC, oC.bufferView);
-            if (!lC) return KC;
-            if ("image/png" !== oC.mimeType) {
-              var sD, ZD, UD;
-              return `has ${jC(null!==(sD=null!==(ZD={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(UD=oC.mimeType)&&void 0!==UD?UD:""])&&void 0!==ZD?ZD:oC.mimeType)&&void 0!==sD?sD:"untyped")} image`
+          for (const Ts of wQ) {
+            if (void 0 !== Ts.uri) return Fs;
+            if (void 0 === Ts.bufferView) return ls;
+            const fs = Ls(ss, Qs, Ts.bufferView);
+            if (!fs) return ls;
+            if ("image/png" !== Ts.mimeType) {
+              var tQ, JQ, rQ;
+              return `has ${hs(null!==(tQ=null!==(JQ={"image/jpeg":"JPEG","image/webp":"WebP","image/ktx2":"KTX2"}[null!==(rQ=Ts.mimeType)&&void 0!==rQ?rQ:""])&&void 0!==JQ?JQ:Ts.mimeType)&&void 0!==tQ?tQ:"untyped")} image`
             }
-            if (!uC(lC)) return `has ${jC(wC(lC))} image`;
-            const PC = new DataView(lC.buffer, lC.byteOffset, lC.byteLength),
-              AC = PC.getUint32(16),
-              vC = PC.getUint32(20);
-            if (AC > aC.imageSide || vC > aC.imageSide) return `has a ${AC} \xd7 ${vC} image (the limit is ${aC.imageSide})`
+            if (!ks(fs)) return `has ${hs(Cs(fs))} image`;
+            const Ds = new DataView(fs.buffer, fs.byteOffset, fs.byteLength),
+              Ks = Ds.getUint32(16),
+              vs = Ds.getUint32(20);
+            if (Ks > ws.imageSide || vs > ws.imageSide) return `has a ${Ks} \xd7 ${vs} image (the limit is ${ws.imageSide})`
           }
           return null
-        }(CC, DC)
+        }(ss, Qs)
       } catch {
-        return KC
+        return ls
       }
     }
 
-    function TC(CC) {
-      const DC = ZC(CC.byteLength);
-      if (DC) return DC;
+    function us(ss) {
+      const Qs = ts(ss.byteLength);
+      if (Qs) return Qs;
       try {
         const {
-          json: DC,
-          bin: lC
-        } = (0, oC.w)(CC);
-        return UC(DC, lC)
-      } catch (lC) {
-        if (lC instanceof oC.n) return lC.reason;
-        throw lC
+          json: Qs,
+          bin: fs
+        } = (0, Ts.w)(ss);
+        return rs(Qs, fs)
+      } catch (fs) {
+        if (fs instanceof Ts.l) return fs.reason;
+        throw fs
       }
     }
   },
-  36004: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => QC,
-      d: () => kC,
-      h: () => yC,
-      j: () => AC,
-      n: () => PC,
-      p: () => rC,
-      q: () => cC,
-      t: () => hC,
-      u: () => KC,
-      w: () => bC
+  35892: (ss, Qs, fs) => {
+    fs.d(Qs, {
+      b: () => Os,
+      f: () => Bs,
+      g: () => Ms,
+      i: () => Ks,
+      l: () => Ds,
+      n: () => As,
+      p: () => Hs,
+      r: () => as,
+      t: () => ls,
+      w: () => Us
     });
-    const oC = 1179937895,
-      aC = 1313821514;
-    class PC extends Error {
-      constructor(CC) {
-        super(`GLB refused: it ${CC}`), this.reason = CC, this.name = "GlbRefused"
+    const Ts = 1179937895,
+      ws = 1313821514;
+    class Ds extends Error {
+      constructor(ss) {
+        super(`GLB refused: it ${ss}`), this.reason = ss, this.name = "GlbRefused"
       }
     }
-    class AC extends Error {
-      constructor(CC) {
-        super(CC), this.name = "GlbError"
+    class Ks extends Error {
+      constructor(ss) {
+        super(ss), this.name = "GlbError"
       }
     }
 
-    function KC(CC) {
-      return Reflect.get(CC, "scene")
+    function ls(ss) {
+      return Reflect.get(ss, "scene")
     }
-    const LC = 5130562,
-      vC = "is not a binary glTF 2.0 file";
+    const Fs = 5130562,
+      vs = "is not a binary glTF 2.0 file";
 
-    function bC(CC) {
-      var DC;
-      const lC = CC instanceof Uint8Array ? CC : new Uint8Array(CC),
-        AC = function(CC) {
-          const DC = new DataView(CC.buffer, CC.byteOffset, CC.byteLength);
-          if (CC.byteLength < 20 || DC.getUint32(0, !0) !== oC || 2 !== DC.getUint32(4, !0)) return null;
-          const lC = Math.min(DC.getUint32(8, !0), CC.byteLength),
-            PC = DC.getUint32(12, !0);
-          if (DC.getUint32(16, !0) !== aC || 20 + PC > lC) return null;
-          let AC;
+    function Us(ss) {
+      var Qs;
+      const fs = ss instanceof Uint8Array ? ss : new Uint8Array(ss),
+        Ks = function(ss) {
+          const Qs = new DataView(ss.buffer, ss.byteOffset, ss.byteLength);
+          if (ss.byteLength < 20 || Qs.getUint32(0, !0) !== Ts || 2 !== Qs.getUint32(4, !0)) return null;
+          const fs = Math.min(Qs.getUint32(8, !0), ss.byteLength),
+            Ds = Qs.getUint32(12, !0);
+          if (Qs.getUint32(16, !0) !== ws || 20 + Ds > fs) return null;
+          let Ks;
           try {
-            AC = JSON.parse((new TextDecoder).decode(CC.subarray(20, 20 + PC)))
+            Ks = JSON.parse((new TextDecoder).decode(ss.subarray(20, 20 + Ds)))
           } catch {
             return null
           }
-          return "object" === typeof AC && null !== AC ? {
-            json: AC,
-            jsonEnd: 20 + PC,
-            length: lC
+          return "object" === typeof Ks && null !== Ks ? {
+            json: Ks,
+            jsonEnd: 20 + Ds,
+            length: fs
           } : null
-        }(lC);
-      if (null === AC) throw new PC(vC);
-      const KC = AC.json,
+        }(fs);
+      if (null === Ks) throw new Ds(vs);
+      const ls = Ks.json,
         {
-          jsonEnd: bC,
-          length: cC
-        } = AC,
-        hC = new DataView(lC.buffer, lC.byteOffset, lC.byteLength);
-      let kC = -1,
-        QC = 0;
-      for (let oC = bC; oC < cC;) {
-        if (oC + 8 > cC) throw new PC(vC);
-        const CC = hC.getUint32(oC, !0),
-          DC = hC.getUint32(oC + 4, !0);
-        if (oC + 8 + CC > cC || DC === aC || DC === LC && -1 !== kC) throw new PC(vC);
-        DC === LC && (kC = oC + 8, QC = CC), oC += 8 + CC
+          jsonEnd: Us,
+          length: Hs
+        } = Ks,
+        as = new DataView(fs.buffer, fs.byteOffset, fs.byteLength);
+      let Bs = -1,
+        Os = 0;
+      for (let Ts = Us; Ts < Hs;) {
+        if (Ts + 8 > Hs) throw new Ds(vs);
+        const ss = as.getUint32(Ts, !0),
+          Qs = as.getUint32(Ts + 4, !0);
+        if (Ts + 8 + ss > Hs || Qs === ws || Qs === Fs && -1 !== Bs) throw new Ds(vs);
+        Qs === Fs && (Bs = Ts + 8, Os = ss), Ts += 8 + ss
       }
-      let rC = null;
-      const yC = null === (DC = KC.buffers) || void 0 === DC ? void 0 : DC[0];
-      if (-1 !== kC && yC && void 0 === yC.uri) {
-        if (!(yC.byteLength >= 0) || yC.byteLength > QC) throw new PC(vC);
-        rC = new Uint8Array(lC.buffer, lC.byteOffset + kC, yC.byteLength)
+      let As = null;
+      const Ms = null === (Qs = ls.buffers) || void 0 === Qs ? void 0 : Qs[0];
+      if (-1 !== Bs && Ms && void 0 === Ms.uri) {
+        if (!(Ms.byteLength >= 0) || Ms.byteLength > Os) throw new Ds(vs);
+        As = new Uint8Array(fs.buffer, fs.byteOffset + Bs, Ms.byteLength)
       }
       return {
-        json: KC,
-        bin: rC,
-        fileBytes: lC.byteLength
+        json: ls,
+        bin: As,
+        fileBytes: fs.byteLength
       }
     }
 
-    function cC(CC) {
-      const DC = CC.slice(CC.indexOf(",") + 1),
-        lC = Uint8Array.fromBase64;
-      if (lC) return lC(DC).buffer;
-      const oC = atob(DC),
-        aC = new Uint8Array(oC.length);
-      for (let PC = 0; PC < oC.length; PC++) aC[PC] = oC.charCodeAt(PC);
-      return aC.buffer
+    function Hs(ss) {
+      const Qs = ss.slice(ss.indexOf(",") + 1),
+        fs = Uint8Array.fromBase64;
+      if (fs) return fs(Qs).buffer;
+      const Ts = atob(Qs),
+        ws = new Uint8Array(Ts.length);
+      for (let Ds = 0; Ds < Ts.length; Ds++) ws[Ds] = Ts.charCodeAt(Ds);
+      return ws.buffer
     }
-    async function hC(CC) {
-      if (CC.startsWith("data:")) return cC(CC);
-      const DC = await fetch(CC);
-      if (!DC.ok) throw new AC(`fetching ${CC} failed: ${DC.status} ${DC.statusText}`);
-      return await DC.arrayBuffer()
+    async function as(ss) {
+      if (ss.startsWith("data:")) return Hs(ss);
+      const Qs = await fetch(ss);
+      if (!Qs.ok) throw new Ks(`fetching ${ss} failed: ${Qs.status} ${Qs.statusText}`);
+      return await Qs.arrayBuffer()
     }
-    const kC = {
+    const Bs = {
         5120: "i8",
         5121: "u8",
         5122: "i16",
@@ -500,7 +500,7 @@ export const modules = {
         5125: "u32",
         5126: "f32"
       },
-      QC = {
+      Os = {
         5120: 1,
         5121: 1,
         5122: 2,
@@ -508,7 +508,7 @@ export const modules = {
         5125: 4,
         5126: 4
       },
-      rC = {
+      As = {
         SCALAR: 1,
         VEC2: 2,
         VEC3: 3,
@@ -517,7 +517,7 @@ export const modules = {
         MAT3: 9,
         MAT4: 16
       },
-      yC = [
+      Ms = [
         ["POSITION", "position"],
         ["NORMAL", "normal"],
         ["TANGENT", "tangent"],
@@ -532,4 +532,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const ss in modules) Object.freeze(modules[ss]);
