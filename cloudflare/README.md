@@ -16,7 +16,7 @@ The Worker uses exactly two Discord webhook secrets:
 - `DISCORD_ENTRIES_WEBHOOK`: Entries-specific notifications: changes to the `bloxd.io` Entries bundle URL and data-diff summaries from `Bloxd-Entries-Data/update-state.json`, when a complete, non-baseline diff is available.
 - `DISCORD_BUNDLE_WEBHOOK`: other build and monitoring notifications, including production/preprod Update Log notices and scheduled-release reminders, Build Monitor bundle-change batches, GitHub Actions failures, frontend/social incidents and recovery, and monitoring errors.
 
-The Entries-Data GitHub Actions workflow performs extraction and commits the resulting `update-state.json`; it does not send Discord messages. The Worker reads that file and decides whether the diff is eligible for a notification. Build Monitor repository dispatches and Discord delivery are separate operations.
+The Entries-Data GitHub Actions workflow performs extraction and commits the resulting `update-state.json`; it does not send Discord messages. The Worker reads that file once per Cron run and shares the same parsed snapshot between the Entries bundle and data-diff monitors. Build Monitor repository dispatches and Discord delivery are separate operations.
 
 The Worker stores a notification fingerprint in KV only after Discord accepts the message. A repeated key/signature pair is suppressed; a failed delivery is not marked as sent and can be retried. Discord delivery retries transient errors and honors `retry_after` for HTTP 429. All webhook payloads disable mention parsing, so no role or user is pinged.
 
@@ -93,7 +93,8 @@ The existing `NOTIFICATION_STATE` Workers KV namespace stores monitoring state, 
 - `GET /health`: basic Worker health.
 - `GET /stats`: read-only current monitor state, update-delay samples, social incidents, and last internal error.
 - Internal error notifications identify the failed monitoring task, HTTP status, sanitized endpoint, and error detail. Identical task/status/endpoint failures are rate-limited to one notification per 30 minutes.
-- The shared `getText()` GET helper retries once after network errors/timeouts or HTTP 408/425/429/5xx responses; permanent 4xx responses fail immediately.
+- The shared `getText()` GET helper retries up to four total attempts after network errors/timeouts or HTTP 408/425/429/5xx responses, using 500 ms, 1 s, and 2 s exponential backoff. A valid `Retry-After` value (seconds or HTTP date) takes precedence, capped at 15 seconds; permanent 4xx responses fail immediately.
+- Repository state JSON is fetched from `raw.githubusercontent.com` first. If Raw still fails or returns invalid JSON after retries, the Worker falls back to the authenticated GitHub Contents API with `application/vnd.github.raw+json`, avoiding base64 expansion for the large `.monitor-state.json` file. The fallback uses the existing `GITHUB_TOKEN` and does not change the normal Raw request path.
 - GitHub Actions failure cursors are written to KV only when their baseline or pending-run set changes; the once-per-minute poll does not cause a KV write by itself.
 - Worker Logs, invocation logs, and Issues detection are enabled with full sampling. Query strings are redacted; Discord webhook URLs and credentials are never written to logs.
 - A gap longer than 45 minutes in the recorded monitoring-cycle timestamp is reported when monitoring resumes. The timestamp is advanced by the social-monitor state cycle, not on every one-minute Cron invocation.
