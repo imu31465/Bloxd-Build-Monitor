@@ -191,9 +191,26 @@ async function putState(env, key, value) {
   });
 }
 
-export async function getText(url, headers = {}, timeoutMs = CONFIG.requestTimeoutMs) {
+function retryDelayMs(response, attempt) {
+  const exponentialDelay = Math.min(4000, 500 * (2 ** (attempt - 1)));
+  const retryAfter = response.headers.get("retry-after");
+  if (!retryAfter) return exponentialDelay;
+
+  const numericSeconds = Number(retryAfter);
+  const serverDelay = Number.isFinite(numericSeconds)
+    ? numericSeconds * 1000
+    : Date.parse(retryAfter) - Date.now();
+  if (!Number.isFinite(serverDelay) || serverDelay <= 0) return exponentialDelay;
+  return Math.min(15000, Math.max(exponentialDelay, serverDelay));
+}
+
+export async function getText(
+  url,
+  headers = {},
+  timeoutMs = CONFIG.requestTimeoutMs,
+  maxAttempts = 4,
+) {
   const target = safeEndpoint(url);
-  const maxAttempts = 2;
 
   for (let attempt = 1; attempt <= maxAttempts; attempt++) {
     let response;
@@ -210,8 +227,12 @@ export async function getText(url, headers = {}, timeoutMs = CONFIG.requestTimeo
       });
     } catch (error) {
       if (attempt < maxAttempts) {
-        console.warn("GET retry after network error: " + target + " (attempt " + attempt + ")");
-        await sleep(500);
+        const delayMs = Math.min(4000, 500 * (2 ** (attempt - 1)));
+        console.warn(
+          "GET retry after network error: " + target +
+          " (attempt " + attempt + ", wait " + delayMs + "ms)",
+        );
+        await sleep(delayMs);
         continue;
       }
       throw new Error("GET " + target + " network error: " +
@@ -222,17 +243,13 @@ export async function getText(url, headers = {}, timeoutMs = CONFIG.requestTimeo
       const retryable = response.status === 408 || response.status === 425 ||
         response.status === 429 || response.status >= 500;
       if (retryable && attempt < maxAttempts) {
-        let delayMs = 500;
-        const retryAfter = Number(response.headers.get("retry-after"));
-        if (Number.isFinite(retryAfter) && retryAfter > 0) {
-          delayMs = Math.min(3000, Math.max(delayMs, retryAfter * 1000));
-        }
+        const delayMs = retryDelayMs(response, attempt);
         try {
           await response.body?.cancel();
         } catch {}
         console.warn(
           "GET retry after HTTP " + response.status + ": " + target +
-          " (attempt " + attempt + ")",
+          " (attempt " + attempt + ", wait " + delayMs + "ms)",
         );
         await sleep(delayMs);
         continue;
@@ -240,7 +257,7 @@ export async function getText(url, headers = {}, timeoutMs = CONFIG.requestTimeo
 
       let detail = "";
       try {
-        detail = truncate((await response.text()).replace(/\\s+/g, " "), 160);
+        detail = truncate((await response.text()).replace(/\s+/g, " "), 160);
       } catch {}
       throw new Error("HTTP " + response.status + " GET " + target +
         (detail ? ": " + detail : ""));
@@ -250,8 +267,12 @@ export async function getText(url, headers = {}, timeoutMs = CONFIG.requestTimeo
       return await response.text();
     } catch (error) {
       if (attempt < maxAttempts) {
-        console.warn("GET retry after response-body error: " + target + " (attempt " + attempt + ")");
-        await sleep(500);
+        const delayMs = Math.min(4000, 500 * (2 ** (attempt - 1)));
+        console.warn(
+          "GET retry after response-body error: " + target +
+          " (attempt " + attempt + ", wait " + delayMs + "ms)",
+        );
+        await sleep(delayMs);
         continue;
       }
       throw new Error("GET " + target + " response body error: " +
@@ -259,7 +280,7 @@ export async function getText(url, headers = {}, timeoutMs = CONFIG.requestTimeo
     }
   }
 
-  throw new Error("GET " + target + " failed after retry");
+  throw new Error("GET " + target + " failed after " + maxAttempts + " attempts");
 }
 
 async function getOptionalText(url, timeoutMs = 7000) {
@@ -291,8 +312,46 @@ async function getJson(url, headers = {}) {
   }
 }
 
-async function readRepoJson(repo, path) {
-  return getJson(RAW + "/" + OWNER + "/" + repo + "/main/" + path);
+function parseRepoJson(text, url) {
+  try {
+    return JSON.parse(text);
+  } catch (error) {
+    throw new Error("Invalid JSON from GET " + safeEndpoint(url) + ": " +
+      truncate(error?.message || error, 120));
+  }
+}
+
+export async function readRepoJson(repo, path, token) {
+  const rawUrl = RAW + "/" + OWNER + "/" + repo + "/main/" +
+    path.split("/").map(encodeURIComponent).join("/");
+  try {
+    return parseRepoJson(await getText(rawUrl), rawUrl);
+  } catch (rawError) {
+    if (!token) throw rawError;
+
+    // Only use the authenticated API after Raw has exhausted its transient retries.
+    // The raw media type avoids base64 expansion for the ~1 MB Build Monitor state file.
+    const encodedPath = path.split("/").map(encodeURIComponent).join("/");
+    const apiUrl = API + "/repos/" + OWNER + "/" + repo +
+      "/contents/" + encodedPath + "?ref=main";
+    try {
+      const apiText = await getText(apiUrl, {
+        ...githubHeadersForDispatch(token),
+        Accept: "application/vnd.github.raw+json",
+      });
+      const state = parseRepoJson(apiText, apiUrl);
+      console.warn(
+        "Repository state read via GitHub API fallback after Raw failure: " +
+        repo + "/" + path,
+      );
+      return state;
+    } catch (apiError) {
+      throw new Error(
+        "Raw GitHub state read failed: " + truncate(rawError?.message || rawError, 220) +
+        "; GitHub API fallback failed: " + truncate(apiError?.message || apiError, 220),
+      );
+    }
+  }
 }
 
 function githubHeaders(token) {
@@ -752,8 +811,7 @@ async function checkEntriesBundle(env, updateState, home, token) {
   if (dispatchError) throw dispatchError;
 }
 
-async function checkEntriesDataChanges(env) {
-  const updateState = await readRepoJson(ENTRIES_REPO, "update-state.json");
+async function checkEntriesDataChanges(env, updateState) {
   const runAt = String(updateState?.lastRunAt || "");
   if (!runAt) return;
 
@@ -1697,19 +1755,33 @@ async function runChecks(env) {
     }
   };
 
-  await runTask("Entries bundle monitor", async () => {
-    const entriesState = await readRepoJson(ENTRIES_REPO, "update-state.json");
-    await checkEntriesBundle(
-      env,
-      entriesState,
-      homes["bloxd.io"],
+  let entriesState;
+  let entriesStateLoaded = false;
+  await runTask("Entries state fetch", async () => {
+    entriesState = await readRepoJson(
+      ENTRIES_REPO,
+      "update-state.json",
       env.GITHUB_TOKEN,
     );
+    entriesStateLoaded = true;
   });
 
-  await runTask("Entries data diff monitor", async () => {
-    await checkEntriesDataChanges(env);
-  });
+  // Both Entries monitors consume the same immutable snapshot. A Raw/API
+  // failure is reported once, and the state file is fetched only once per run.
+  if (entriesStateLoaded) {
+    await runTask("Entries bundle monitor", async () => {
+      await checkEntriesBundle(
+        env,
+        entriesState,
+        homes["bloxd.io"],
+        env.GITHUB_TOKEN,
+      );
+    });
+
+    await runTask("Entries data diff monitor", async () => {
+      await checkEntriesDataChanges(env, entriesState);
+    });
+  }
 
   await runTask("GitHub Actions failure monitor", async () => {
     await checkWorkflowFailures(env, ENTRIES_REPO, KV.entriesWorkflowRuns, env.GITHUB_TOKEN);
@@ -1717,7 +1789,11 @@ async function runChecks(env) {
   });
 
   await runTask("Build Monitor bundle and Preprod monitor", async () => {
-    const monitorState = await readRepoJson(MONITOR_REPO, ".monitor-state.json");
+    const monitorState = await readRepoJson(
+      MONITOR_REPO,
+      ".monitor-state.json",
+      env.GITHUB_TOKEN,
+    );
     await checkBuildMonitor(
       env,
       monitorState,

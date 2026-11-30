@@ -7,6 +7,7 @@ import {
   buildVarDateTable,
   safeEndpoint,
   getText,
+  readRepoJson,
   describeFailure,
   entriesDiffNotification,
   productionNoUpdateLogNotification,
@@ -104,20 +105,88 @@ test("safeEndpoint removes query strings and redacts Discord webhook paths", () 
   );
 });
 
-test("getText retries transient upstream HTTP errors once", async () => {
+test("getText uses bounded exponential retries for transient upstream errors", async () => {
   const originalFetch = globalThis.fetch;
+  const originalSetTimeout = globalThis.setTimeout;
+  const delays = [];
   let attempts = 0;
+  globalThis.setTimeout = (callback, delay, ...args) => {
+    delays.push(delay);
+    queueMicrotask(() => callback(...args));
+    return 0;
+  };
   globalThis.fetch = async () => {
     attempts++;
-    return attempts === 1
+    return attempts < 4
       ? new Response("temporary upstream failure", { status: 503 })
       : new Response("ok", { status: 200 });
   };
   try {
     assert.equal(await getText("https://raw.githubusercontent.com/owner/repo/main/state.json", {}, 1000), "ok");
-    assert.equal(attempts, 2);
+    assert.equal(attempts, 4);
+    assert.deepEqual(delays, [500, 1000, 2000]);
   } finally {
     globalThis.fetch = originalFetch;
+    globalThis.setTimeout = originalSetTimeout;
+  }
+});
+
+test("getText honors numeric Retry-After values", async () => {
+  const originalFetch = globalThis.fetch;
+  const originalSetTimeout = globalThis.setTimeout;
+  const delays = [];
+  let attempts = 0;
+  globalThis.setTimeout = (callback, delay, ...args) => {
+    delays.push(delay);
+    queueMicrotask(() => callback(...args));
+    return 0;
+  };
+  globalThis.fetch = async () => {
+    attempts++;
+    return attempts === 1
+      ? new Response("rate limited", { status: 503, headers: { "Retry-After": "2" } })
+      : new Response("ok", { status: 200 });
+  };
+  try {
+    assert.equal(await getText("https://raw.githubusercontent.com/owner/repo/main/state.json", {}, 1000), "ok");
+    assert.deepEqual(delays, [2000]);
+  } finally {
+    globalThis.fetch = originalFetch;
+    globalThis.setTimeout = originalSetTimeout;
+  }
+});
+
+test("readRepoJson falls back to the authenticated GitHub raw contents API", async () => {
+  const originalFetch = globalThis.fetch;
+  const originalSetTimeout = globalThis.setTimeout;
+  let rawAttempts = 0;
+  let apiAttempts = 0;
+  globalThis.setTimeout = (callback, _delay, ...args) => {
+    queueMicrotask(() => callback(...args));
+    return 0;
+  };
+  globalThis.fetch = async (input, options = {}) => {
+    const url = String(input);
+    if (url.startsWith("https://raw.githubusercontent.com/imu31465/Bloxd-Entries-Data/")) {
+      rawAttempts++;
+      return new Response("temporary upstream failure", { status: 503 });
+    }
+    if (url.startsWith("https://api.github.com/repos/imu31465/Bloxd-Entries-Data/contents/update-state.json?ref=main")) {
+      apiAttempts++;
+      assert.equal(options.headers.Authorization, "Bearer test-token");
+      assert.equal(options.headers.Accept, "application/vnd.github.raw+json");
+      return new Response(JSON.stringify({ lastRunAt: "2026-11-30T11:00:00Z" }), { status: 200 });
+    }
+    throw new Error("Unexpected URL: " + url);
+  };
+  try {
+    const state = await readRepoJson("Bloxd-Entries-Data", "update-state.json", "test-token");
+    assert.equal(state.lastRunAt, "2026-11-30T11:00:00Z");
+    assert.equal(rawAttempts, 4);
+    assert.equal(apiAttempts, 1);
+  } finally {
+    globalThis.fetch = originalFetch;
+    globalThis.setTimeout = originalSetTimeout;
   }
 });
 
