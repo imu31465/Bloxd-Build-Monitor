@@ -1,573 +1,624 @@
 export const id = 299;
 export const ids = [299];
 export const modules = {
-  41985: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => YW,
-      d: () => KW,
-      h: () => sW,
-      i: () => MW,
-      k: () => kW,
-      o: () => UW
+  42781: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => AC,
+      d: () => KC
     });
-    var mW = OW(41538),
-      EW = OW(41612),
-      NW = OW(38241),
-      PW = OW(41660),
-      LW = OW(41992),
-      cW = OW(41867),
-      wW = OW(41564),
-      tW = OW(41861),
-      ZW = OW(38270),
-      xW = OW(41853),
-      lW = OW(41845),
-      AW = OW(41886),
-      bW = OW(38299);
-    const jW = {
-      effect: null,
-      subMesh: null
-    };
-    class UW extends tW.e {
-      constructor(WW, iW, OW) {
-        let mW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        super(WW, iW, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new NW.d, this._cachedWorldViewProjectionMatrix = new NW.d, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = OW, this._options = {
-          needAlphaBlending: !1,
-          needAlphaTesting: !1,
-          attributes: ["position", "normal", "uv"],
-          uniforms: ["worldViewProjection"],
-          uniformBuffers: [],
-          samplers: [],
-          externalTextures: [],
-          samplerObjects: [],
-          storageBuffers: [],
-          defines: [],
-          useClipPlane: !1,
-          ...mW
+    var oC = lC(40814),
+      aC = lC(42557),
+      PC = lC(42756),
+      AC = {};
+    class KC {
+      constructor(CC) {
+        this.attachedToElement = !1, this.attached = {}, this.camera = CC, this.checkInputs = () => {}
+      }
+      add(CC) {
+        const DC = CC.getSimpleName();
+        this.attached[DC] ? oC.c.Warn("camera input of type " + DC + " already exists on camera") : (this.attached[DC] = CC, CC.camera = this.camera, CC.checkInputs && (this.checkInputs = this._addCheckInputs(CC.checkInputs.bind(CC))), this.attachedToElement && CC.attachControl(this.noPreventDefault))
+      }
+      remove(CC) {
+        for (const DC in this.attached) {
+          const lC = this.attached[DC];
+          if (lC === CC) return lC.detachControl(), lC.camera = null, delete this.attached[DC], void this.rebuildInputCheck()
         }
       }
-      get shaderPath() {
-        return this._shaderPath
-      }
-      set shaderPath(WW) {
-        this._shaderPath = WW
-      }
-      get options() {
-        return this._options
-      }
-      get isMultiview() {
-        return this._multiview
-      }
-      getClassName() {
-        return "ShaderMaterial"
-      }
-      needAlphaBlending() {
-        return this.alpha < 1 || this._options.needAlphaBlending
-      }
-      needAlphaTesting() {
-        return this._options.needAlphaTesting
-      }
-      _checkUniform(WW) {
-        -1 === this._options.uniforms.indexOf(WW) && this._options.uniforms.push(WW)
-      }
-      setTexture(WW, iW) {
-        return -1 === this._options.samplers.indexOf(WW) && this._options.samplers.push(WW), this._textures[WW] = iW, this
-      }
-      setInternalTexture(WW, iW) {
-        return -1 === this._options.samplers.indexOf(WW) && this._options.samplers.push(WW), this._internalTextures[WW] = iW, this
-      }
-      removeTexture(WW) {
-        delete this._textures[WW]
-      }
-      setTextureArray(WW, iW) {
-        return -1 === this._options.samplers.indexOf(WW) && this._options.samplers.push(WW), this._checkUniform(WW), this._textureArrays[WW] = iW, this
-      }
-      setExternalTexture(WW, iW) {
-        return -1 === this._options.externalTextures.indexOf(WW) && this._options.externalTextures.push(WW), this._externalTextures[WW] = iW, this
-      }
-      setFloat(WW, iW) {
-        return this._checkUniform(WW), this._floats[WW] = iW, this
-      }
-      setInt(WW, iW) {
-        return this._checkUniform(WW), this._ints[WW] = iW, this
-      }
-      setUInt(WW, iW) {
-        return this._checkUniform(WW), this._uints[WW] = iW, this
-      }
-      setFloats(WW, iW) {
-        return this._checkUniform(WW), this._floatsArrays[WW] = iW, this
-      }
-      setColor3(WW, iW) {
-        return this._checkUniform(WW), this._colors3[WW] = iW, this
-      }
-      setColor3Array(WW, iW) {
-        return this._checkUniform(WW), this._colors3Arrays[WW] = iW.reduce(((WW, iW) => (WW.push(iW.r, iW.g, iW.b), WW)), []), this
-      }
-      setColor4(WW, iW) {
-        return this._checkUniform(WW), this._colors4[WW] = iW, this
-      }
-      setColor4Array(WW, iW) {
-        return this._checkUniform(WW), this._colors4Arrays[WW] = iW.reduce(((WW, iW) => (WW.push(iW.r, iW.g, iW.b, iW.a), WW)), []), this
-      }
-      setVector2(WW, iW) {
-        return this._checkUniform(WW), this._vectors2[WW] = iW, this
-      }
-      setVector3(WW, iW) {
-        return this._checkUniform(WW), this._vectors3[WW] = iW, this
-      }
-      setVector4(WW, iW) {
-        return this._checkUniform(WW), this._vectors4[WW] = iW, this
-      }
-      setQuaternion(WW, iW) {
-        return this._checkUniform(WW), this._quaternions[WW] = iW, this
-      }
-      setQuaternionArray(WW, iW) {
-        return this._checkUniform(WW), this._quaternionsArrays[WW] = iW.reduce(((WW, iW) => (iW.toArray(WW, WW.length), WW)), []), this
-      }
-      setMatrix(WW, iW) {
-        return this._checkUniform(WW), this._matrices[WW] = iW, this
-      }
-      setMatrices(WW, iW) {
-        this._checkUniform(WW);
-        const OW = new Float32Array(16 * iW.length);
-        for (let mW = 0; mW < iW.length; mW++) {
-          iW[mW].copyToArray(OW, 16 * mW)
+      removeByType(CC) {
+        for (const DC in this.attached) {
+          const lC = this.attached[DC];
+          lC.getClassName() === CC && (lC.detachControl(), lC.camera = null, delete this.attached[DC], this.rebuildInputCheck())
         }
-        return this._matrixArrays[WW] = OW, this
       }
-      setMatrix3x3(WW, iW) {
-        return this._checkUniform(WW), this._matrices3x3[WW] = iW, this
-      }
-      setMatrix2x2(WW, iW) {
-        return this._checkUniform(WW), this._matrices2x2[WW] = iW, this
-      }
-      setArray2(WW, iW) {
-        return this._checkUniform(WW), this._vectors2Arrays[WW] = iW, this
-      }
-      setArray3(WW, iW) {
-        return this._checkUniform(WW), this._vectors3Arrays[WW] = iW, this
-      }
-      setArray4(WW, iW) {
-        return this._checkUniform(WW), this._vectors4Arrays[WW] = iW, this
-      }
-      setUniformBuffer(WW, iW) {
-        return -1 === this._options.uniformBuffers.indexOf(WW) && this._options.uniformBuffers.push(WW), this._uniformBuffers[WW] = iW, this
-      }
-      setTextureSampler(WW, iW) {
-        return -1 === this._options.samplerObjects.indexOf(WW) && this._options.samplerObjects.push(WW), this._textureSamplers[WW] = iW, this
-      }
-      setStorageBuffer(WW, iW) {
-        return -1 === this._options.storageBuffers.indexOf(WW) && this._options.storageBuffers.push(WW), this._storageBuffers[WW] = iW, this
-      }
-      setDefine(WW, iW) {
-        const OW = WW.trimEnd() + " ",
-          mW = this.options.defines.findIndex((iW => iW === WW || iW.startsWith(OW)));
-        return mW >= 0 && this.options.defines.splice(mW, 1), ("boolean" !== typeof iW || iW) && this.options.defines.push(OW + iW), this
-      }
-      isReadyForSubMesh(WW, iW, OW) {
-        return this.isReady(WW, OW, iW)
-      }
-      isReady(WW, iW, OW) {
-        const mW = OW && this._storeEffectOnSubMeshes;
-        if (this.isFrozen) {
-          const WW = mW ? OW._drawWrapper : this._drawWrapper;
-          if (WW.effect && WW._wasPreviouslyReady && WW._wasPreviouslyUsingInstances === iW) return !0
+      _addCheckInputs(CC) {
+        const DC = this.checkInputs;
+        return () => {
+          DC(), CC()
         }
-        const NW = this.bD(),
-          LW = NW.VA(),
-          wW = [],
-          tW = [];
-        let ZW = null,
-          bW = this._shaderPath,
-          UW = this._options.uniforms,
-          kW = this._options.uniformBuffers,
-          sW = this._options.samplers;
-        LW.getCaps().multiview && NW.activeCamera && NW.activeCamera.outputRenderTarget && NW.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, wW.push("#define MULTIVIEW"), -1 !== UW.indexOf("viewProjection") && -1 === UW.indexOf("viewProjectionR") && UW.push("viewProjectionR"));
-        for (let EW = 0; EW < this._options.defines.length; EW++) {
-          const WW = 0 === this._options.defines[EW].indexOf("#define") ? this._options.defines[EW] : `#define ${this._options.defines[EW]}`;
-          wW.push(WW)
-        }
-        for (let EW = 0; EW < this._options.attributes.length; EW++) tW.push(this._options.attributes[EW]);
-        if (WW && WW.isVerticesDataPresent(PW.k.ColorKind) && (-1 === tW.indexOf(PW.k.ColorKind) && tW.push(PW.k.ColorKind), wW.push("#define VERTEXCOLOR")), iW && (wW.push("#define INSTANCES"), (0, lW.qb)(tW, this._materialHelperNeedsPreviousMatrices), WW?.hasThinInstances && (wW.push("#define THIN_INSTANCES"), WW && WW.isVerticesDataPresent(PW.k.ColorInstanceKind) && (tW.push(PW.k.ColorInstanceKind), wW.push("#define INSTANCESCOLOR")))), WW && WW.useBones && WW.computeBonesUsingShaders && WW.skeleton) {
-          tW.push(PW.k.MatricesIndicesKind), tW.push(PW.k.MatricesWeightsKind), WW.numBoneInfluencers > 4 && (tW.push(PW.k.MatricesIndicesExtraKind), tW.push(PW.k.MatricesWeightsExtraKind));
-          const iW = WW.skeleton;
-          wW.push("#define NUM_BONE_INFLUENCERS " + WW.numBoneInfluencers), ZW = new cW.e, ZW.addCPUSkinningFallback(0, WW), iW.isUsingTextureForMatrices ? (wW.push("#define BONETEXTURE"), -1 === UW.indexOf("boneTextureInfo") && UW.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (wW.push("#define BonesPerMesh " + (iW.bones.length + 1)), -1 === UW.indexOf("mBones") && UW.push("mBones"))
-        } else wW.push("#define NUM_BONE_INFLUENCERS 0");
-        let MW = 0;
-        const KW = WW ? WW.morphTargetManager : null;
-        if (KW) {
-          const iW = -1 !== wW.indexOf("#define UV1"),
-            OW = -1 !== wW.indexOf("#define UV2"),
-            mW = -1 !== wW.indexOf("#define TANGENT"),
-            EW = -1 !== wW.indexOf("#define NORMAL"),
-            NW = -1 !== wW.indexOf("#define VERTEXCOLOR");
-          MW = (0, lW.K)(KW, wW, tW, WW, !0, EW, mW, iW, OW, NW), KW.isUsingTextureForTargets && (-1 === UW.indexOf("morphTargetTextureIndices") && UW.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), MW > 0 && (UW = UW.slice(), UW.push("morphTargetInfluences"), UW.push("morphTargetCount"), UW.push("morphTargetTextureInfo"), UW.push("morphTargetTextureIndices"))
-        } else wW.push("#define NUM_MORPH_INFLUENCERS 0");
-        if (WW) {
-          const OW = WW.bakedVertexAnimationManager;
-          OW && OW.isEnabled && (wW.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === UW.indexOf("bakedVertexAnimationSettings") && UW.push("bakedVertexAnimationSettings"), -1 === UW.indexOf("bakedVertexAnimationTextureSizeInverted") && UW.push("bakedVertexAnimationTextureSizeInverted"), -1 === UW.indexOf("bakedVertexAnimationTime") && UW.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), iW && tW.push("bakedVertexAnimationSettingsInstanced"))
-        }
-        for (const EW in this._textures)
-          if (!this._textures[EW].isReady()) return !1;
-        for (const EW in this._internalTextures)
-          if (!this._internalTextures[EW].isReady) return !1;
-        WW && this.needAlphaTestingForMesh(WW) && wW.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, xW.d)(UW), (0, xW.k)(this, NW, wW)), NW.fogEnabled && WW?.applyFog && NW.fogMode !== EW.i.FOGMODE_NONE && (wW.push("#define FOG"), -1 === UW.indexOf("view") && UW.push("view"), -1 === UW.indexOf("vFogInfos") && UW.push("vFogInfos"), -1 === UW.indexOf("vFogColor") && UW.push("vFogColor")), this._useLogarithmicDepth && (wW.push("#define LOGARITHMICDEPTH"), -1 === UW.indexOf("logarithmicDepthConstant") && UW.push("logarithmicDepthConstant"));
-        const SW = OW ? OW.getRenderingMesh() : WW;
-        if (SW && this.useVertexPulling) {
-          const WW = SW.geometry;
-          WW && (this._vertexPullingMetadata = (0, AW.c)(WW), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((WW, iW) => {
-            UW.push(`vp_${iW}_info`)
-          }))), wW.push("#define USE_VERTEX_PULLING");
-          const iW = SW.geometry?.getIndexBuffer();
-          iW && !SW.isUnIndexed && (wW.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), iW.is32Bits && wW.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
-        }
-        this.customShaderNameResolve && (UW = UW.slice(), kW = kW.slice(), sW = sW.slice(), bW = this.customShaderNameResolve(this.name, UW, kW, sW, wW, tW));
-        const YW = mW ? OW._getDrawWrapper(void 0, !0) : this._drawWrapper,
-          yW = YW?.effect ?? null,
-          TW = YW?.defines ?? null,
-          JW = wW.join("\n");
-        let hW = yW;
-        return TW !== JW && (hW = LW.createEffect(bW, {
-          attributes: tW,
-          uniformsNames: UW,
-          uniformBuffersNames: kW,
-          samplers: sW,
-          defines: JW,
-          fallbacks: ZW,
-          onCompiled: this.onCompiled,
-          onError: this.onError,
-          indexParameters: {
-            maxSimultaneousMorphTargets: MW
-          },
-          shaderLanguage: this._options.shaderLanguage,
-          extraInitializationsAsync: this._options.extraInitializationsAsync
-        }, LW), mW ? OW.setEffect(hW, JW, this._materialContext) : YW && YW.setEffect(hW, JW), this._onEffectCreatedObservable && (jW.effect = hW, jW.subMesh = OW ?? WW?.hY[0] ?? null, this._onEffectCreatedObservable.notifyObservers(jW))), YW._wasPreviouslyUsingInstances = !!iW, !!hW?.isReady() && (yW !== hW && NW.resetCachedMaterial(), YW._wasPreviouslyReady = !0, !0)
       }
-      bindOnlyWorldMatrix(WW, iW) {
-        const OW = iW ?? this.getEffect();
-        if (!OW) return;
-        const mW = this._options.uniforms; - 1 !== mW.indexOf("world") && OW.setMatrix("world", WW);
-        const EW = this.bD(); - 1 !== mW.indexOf("worldView") && (WW.multiplyToRef(EW.getViewMatrix(), this._cachedWorldViewMatrix), OW.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== mW.indexOf("worldViewProjection") && (WW.multiplyToRef(EW.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), OW.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== mW.indexOf("view") && OW.setMatrix("view", EW.getViewMatrix())
+      attachInput(CC) {
+        this.attachedToElement && CC.attachControl(this.noPreventDefault)
       }
-      bindForSubMesh(WW, iW, OW) {
-        this.bind(WW, iW, OW._drawWrapperOverride?.effect, OW)
+      attachElement() {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (!this.attachedToElement) {
+          CC = !PC.d.ForceAttachControlToAlwaysPreventDefault && CC, this.attachedToElement = !0, this.noPreventDefault = CC;
+          for (const DC in this.attached) this.attached[DC].attachControl(CC)
+        }
       }
-      bind(WW, iW, OW, mW) {
-        const EW = mW && this._storeEffectOnSubMeshes,
-          NW = OW ?? (EW ? mW.effect : this.getEffect());
-        if (!NW) return;
-        const PW = this.bD();
-        this._activeEffect = NW, this.bindOnlyWorldMatrix(WW, OW);
-        const LW = this._options.uniformBuffers;
-        let cW = !1;
-        if (NW && LW && LW.length > 0 && PW.VA().supportsUniformBuffers)
-          for (let tW = 0; tW < LW.length; ++tW) {
-            switch (LW[tW]) {
-              case "Mesh":
-                iW && (iW.getMeshUniformBuffer().bindToEffect(NW, "Mesh"), iW.transferToEffect(WW));
-                break;
-              case "Scene":
-                (0, lW.s)(NW, PW.getSceneUniformBuffer()), PW.finalizeSceneUbo(), cW = !0
+      detachElement() {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        for (const DC in this.attached) this.attached[DC].detachControl(), CC && (this.attached[DC].camera = null);
+        this.attachedToElement = !1
+      }
+      rebuildInputCheck() {
+        this.checkInputs = () => {};
+        for (const CC in this.attached) {
+          const DC = this.attached[CC];
+          DC.checkInputs && (this.checkInputs = this._addCheckInputs(DC.checkInputs.bind(DC)))
+        }
+      }
+      clear() {
+        this.attachedToElement && this.detachElement(!0), this.attached = {}, this.attachedToElement = !1, this.checkInputs = () => {}
+      }
+      serialize(CC) {
+        const DC = {};
+        for (const lC in this.attached) {
+          const CC = this.attached[lC],
+            oC = aC.e.Serialize(CC);
+          DC[CC.getClassName()] = oC
+        }
+        CC.inputsmgr = DC
+      }
+      parse(CC) {
+        const DC = CC.inputsmgr;
+        if (DC) {
+          this.clear();
+          for (const CC in DC) {
+            const lC = AC[CC];
+            if (lC) {
+              const oC = DC[CC],
+                PC = aC.e.Parse((() => new lC), oC, null);
+              this.add(PC)
             }
           }
-        const wW = iW && EW ? this._mustRebind(PW, NW, mW, iW.visibility) : PW.getCachedMaterial() !== this;
-        if (NW && wW) {
-          let WW;
-          for (WW in cW || -1 === this._options.uniforms.indexOf("view") || NW.setMatrix("view", PW.getViewMatrix()), cW || -1 === this._options.uniforms.indexOf("projection") || NW.setMatrix("projection", PW.getProjectionMatrix()), cW || -1 === this._options.uniforms.indexOf("viewProjection") || (NW.setMatrix("viewProjection", PW.getTransformMatrix()), this._multiview && NW.setMatrix("viewProjectionR", PW._transformMatrixR)), PW.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && NW.setVector3("cameraPosition", PW.activeCamera.globalPosition), (0, lW.f)(iW, NW), (0, xW.g)(NW, this, PW), this._vertexPullingMetadata && (0, AW.b)(NW, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, lW.p)(EW ? mW.materialDefines : NW.defines, NW, PW), iW && (0, lW.g)(PW, iW, NW), this._textures) NW.setTexture(WW, this._textures[WW]);
-          for (WW in this._internalTextures) NW._bindTexture(WW, this._internalTextures[WW]);
-          for (WW in this._textureArrays) NW.setTextureArray(WW, this._textureArrays[WW]);
-          for (WW in this._ints) NW.setInt(WW, this._ints[WW]);
-          for (WW in this._uints) NW.setUInt(WW, this._uints[WW]);
-          for (WW in this._floats) NW.setFloat(WW, this._floats[WW]);
-          for (WW in this._floatsArrays) NW.setArray(WW, this._floatsArrays[WW]);
-          for (WW in this._colors3) NW.setColor3(WW, this._colors3[WW]);
-          for (WW in this._colors3Arrays) NW.setArray3(WW, this._colors3Arrays[WW]);
-          for (WW in this._colors4) {
-            const iW = this._colors4[WW];
-            NW.setFloat4(WW, iW.r, iW.g, iW.b, iW.a)
+        } else
+          for (const lC in this.attached) {
+            const DC = AC[this.attached[lC].getClassName()];
+            if (DC) {
+              const oC = aC.e.Parse((() => new DC), CC, null);
+              this.remove(this.attached[lC]), this.add(oC)
+            }
           }
-          for (WW in this._colors4Arrays) NW.setArray4(WW, this._colors4Arrays[WW]);
-          for (WW in this._vectors2) NW.setVector2(WW, this._vectors2[WW]);
-          for (WW in this._vectors3) NW.setVector3(WW, this._vectors3[WW]);
-          for (WW in this._vectors4) NW.setVector4(WW, this._vectors4[WW]);
-          for (WW in this._quaternions) NW.setQuaternion(WW, this._quaternions[WW]);
-          for (WW in this._matrices) NW.setMatrix(WW, this._matrices[WW]);
-          for (WW in this._matrixArrays) NW.setMatrices(WW, this._matrixArrays[WW]);
-          for (WW in this._matrices3x3) NW.setMatrix3x3(WW, this._matrices3x3[WW]);
-          for (WW in this._matrices2x2) NW.setMatrix2x2(WW, this._matrices2x2[WW]);
-          for (WW in this._vectors2Arrays) NW.setArray2(WW, this._vectors2Arrays[WW]);
-          for (WW in this._vectors3Arrays) NW.setArray3(WW, this._vectors3Arrays[WW]);
-          for (WW in this._vectors4Arrays) NW.setArray4(WW, this._vectors4Arrays[WW]);
-          for (WW in this._quaternionsArrays) NW.setArray4(WW, this._quaternionsArrays[WW]);
-          for (WW in this._uniformBuffers) {
-            const iW = this._uniformBuffers[WW].getBuffer();
-            iW && NW.bindUniformBuffer(iW, WW)
+      }
+    }
+  },
+  43464: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => RC
+    });
+    var oC = lC(42530),
+      aC = lC(42534),
+      PC = lC(42417),
+      AC = lC(39144),
+      KC = lC(42521),
+      LC = lC(43006),
+      vC = lC(39182),
+      bC = lC(39174),
+      cC = lC(42557),
+      hC = lC(42360),
+      kC = lC(40814),
+      QC = lC(42585),
+      rC = lC(40003),
+      yC = lC(42633);
+    var iC = lC(42421);
+    let XC = !1;
+    let RC = (() => {
+        var CC;
+        let DC, lC, vC, RC, EC, xC, nC, wC, uC, jC = KC.b,
+          SC = [],
+          BC = [],
+          sC = [],
+          ZC = [],
+          UC = [],
+          TC = [],
+          dC = [],
+          MC = [],
+          IC = [],
+          eC = [],
+          qC = [],
+          tC = [],
+          FC = [],
+          JC = [],
+          OC = [];
+        return CC = class extends jC {
+          set boundingBoxSize(CC) {
+            if (this._boundingBoxSize && this._boundingBoxSize.equals(CC)) return;
+            this._boundingBoxSize = CC;
+            const DC = this.YV();
+            DC && DC.markAllMaterialsAsDirty(1)
           }
-          const OW = PW.VA(),
-            LW = OW.setExternalTexture;
-          if (LW)
-            for (WW in this._externalTextures) LW.call(OW, WW, this._externalTextures[WW]);
-          const wW = OW.setTextureSampler;
-          if (wW)
-            for (WW in this._textureSamplers) wW.call(OW, WW, this._textureSamplers[WW]);
-          const tW = OW.setStorageBuffer;
-          if (tW)
-            for (WW in this._storageBuffers) tW.call(OW, WW, this._storageBuffers[WW])
-        }
-        if (NW && iW && (wW || !this.isFrozen)) {
-          (0, lW.r)(iW, NW), iW.morphTargetManager && iW.morphTargetManager.isUsingTextureForTargets && iW.morphTargetManager._bind(NW);
-          const WW = iW.bakedVertexAnimationManager;
-          if (WW && WW.isEnabled) {
-            const WW = EW ? mW._drawWrapper : this._drawWrapper;
-            iW.bakedVertexAnimationManager?.bind(NW, !!WW._wasPreviouslyUsingInstances)
+          get boundingBoxSize() {
+            return this._boundingBoxSize
           }
-        }
-        this._afterBind(iW, NW, mW)
-      }
-      getActiveTextures() {
-        const WW = super.getActiveTextures();
-        for (const iW in this._textures) WW.push(this._textures[iW]);
-        for (const iW in this._textureArrays) {
-          const OW = this._textureArrays[iW];
-          for (let iW = 0; iW < OW.length; iW++) WW.push(OW[iW])
-        }
-        return WW
-      }
-      hasTexture(WW) {
-        if (super.hasTexture(WW)) return !0;
-        for (const OW in this._textures)
-          if (this._textures[OW] === WW) return !0;
-        const iW = WW.getInternalTexture();
-        for (const OW in this._internalTextures)
-          if (this._internalTextures[OW] === iW) return !0;
-        for (const OW in this._textureArrays) {
-          const iW = this._textureArrays[OW];
-          for (let OW = 0; OW < iW.length; OW++)
-            if (iW[OW] === WW) return !0
-        }
-        return !1
-      }
-      clone(WW) {
-        const iW = mW.d.Clone((() => new UW(WW, this.bD(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
-        iW.name = WW, iW.id = WW, "object" === typeof iW._shaderPath && (iW._shaderPath = {
-          ...iW._shaderPath
-        }), this._options = {
-          ...this._options
-        };
-        const OW = Object.keys(this._options);
-        for (const mW of OW) {
-          const WW = this._options[mW];
-          Array.isArray(WW) && (this._options[mW] = WW.slice(0))
-        }
-        this.stencil.copyTo(iW.stencil);
-        for (const mW in this._textures) iW.setTexture(mW, this._textures[mW]);
-        for (const mW in this._internalTextures) iW.setInternalTexture(mW, this._internalTextures[mW]);
-        for (const mW in this._textureArrays) iW.setTextureArray(mW, this._textureArrays[mW]);
-        for (const mW in this._externalTextures) iW.setExternalTexture(mW, this._externalTextures[mW]);
-        for (const mW in this._ints) iW.setInt(mW, this._ints[mW]);
-        for (const mW in this._uints) iW.setUInt(mW, this._uints[mW]);
-        for (const mW in this._floats) iW.setFloat(mW, this._floats[mW]);
-        for (const mW in this._floatsArrays) iW.setFloats(mW, this._floatsArrays[mW]);
-        for (const mW in this._colors3) iW.setColor3(mW, this._colors3[mW]);
-        for (const mW in this._colors3Arrays) iW._colors3Arrays[mW] = this._colors3Arrays[mW];
-        for (const mW in this._colors4) iW.setColor4(mW, this._colors4[mW]);
-        for (const mW in this._colors4Arrays) iW._colors4Arrays[mW] = this._colors4Arrays[mW];
-        for (const mW in this._vectors2) iW.setVector2(mW, this._vectors2[mW]);
-        for (const mW in this._vectors3) iW.setVector3(mW, this._vectors3[mW]);
-        for (const mW in this._vectors4) iW.setVector4(mW, this._vectors4[mW]);
-        for (const mW in this._quaternions) iW.setQuaternion(mW, this._quaternions[mW]);
-        for (const mW in this._quaternionsArrays) iW._quaternionsArrays[mW] = this._quaternionsArrays[mW];
-        for (const mW in this._matrices) iW.setMatrix(mW, this._matrices[mW]);
-        for (const mW in this._matrixArrays) iW._matrixArrays[mW] = this._matrixArrays[mW].slice();
-        for (const mW in this._matrices3x3) iW.setMatrix3x3(mW, this._matrices3x3[mW]);
-        for (const mW in this._matrices2x2) iW.setMatrix2x2(mW, this._matrices2x2[mW]);
-        for (const mW in this._vectors2Arrays) iW.setArray2(mW, this._vectors2Arrays[mW]);
-        for (const mW in this._vectors3Arrays) iW.setArray3(mW, this._vectors3Arrays[mW]);
-        for (const mW in this._vectors4Arrays) iW.setArray4(mW, this._vectors4Arrays[mW]);
-        for (const mW in this._uniformBuffers) iW.setUniformBuffer(mW, this._uniformBuffers[mW]);
-        for (const mW in this._textureSamplers) iW.setTextureSampler(mW, this._textureSamplers[mW]);
-        for (const mW in this._storageBuffers) iW.setStorageBuffer(mW, this._storageBuffers[mW]);
-        return iW
-      }
-      dispose(WW, iW, OW) {
-        if (iW) {
-          let WW;
-          for (WW in this._textures) this._textures[WW].dispose();
-          for (WW in this._internalTextures) this._internalTextures[WW].dispose();
-          for (WW in this._textureArrays) {
-            const iW = this._textureArrays[WW];
-            for (let WW = 0; WW < iW.length; WW++) iW[WW].dispose()
+          set rotationY(CC) {
+            this._rotationY = CC, this.setReflectionTextureMatrix(AC.d.RotationY(this._rotationY))
           }
+          get rotationY() {
+            return this._rotationY
+          }
+          get noMipmap() {
+            return this._noMipmap
+          }
+          get forcedExtension() {
+            return this._forcedExtension
+          }
+          constructor(CC, DC) {
+            let lC, aC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              PC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              KC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              vC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              cC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              RC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 5,
+              EC = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              xC = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : null,
+              nC = arguments.length > 10 && void 0 !== arguments[10] && arguments[10],
+              wC = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : .8,
+              uC = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : 0,
+              jC = arguments.length > 13 ? arguments[13] : void 0,
+              VC = arguments.length > 14 ? arguments[14] : void 0;
+            super(DC), this._delayedOnLoad = (0, oC.k)(this, SC), this.onLoadObservable = new bC.c, this.url = (0, oC.k)(this, BC, void 0), this.boundingBoxPosition = ((0, oC.k)(this, sC), (0, oC.k)(this, ZC, AC.k.Zero())), this._boundingBoxSize = (0, oC.k)(this, UC), this._rotationY = 0, this._files = (0, oC.k)(this, TC, null), this._forcedExtension = ((0, oC.k)(this, dC), (0, oC.k)(this, MC, null)), this._extensions = ((0, oC.k)(this, IC), (0, oC.k)(this, eC, null)), this._textureMatrix = ((0, oC.k)(this, qC), (0, oC.k)(this, tC, void 0)), this._textureMatrixRefraction = ((0, oC.k)(this, FC), (0, oC.k)(this, JC, new AC.d)), this._format = (0, oC.k)(this, OC), this._buffer = null, XC || (XC = !0, iC.c.prototype._partialLoadFile = function(CC, DC, lC, oC) {
+              let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+              this._loadFile(CC, (CC => {
+                lC[DC] = CC, lC._internalCount++, 6 === lC._internalCount && oC(lC)
+              }), void 0, void 0, !0, ((CC, DC) => {
+                aC && CC && aC(CC.status + " " + CC.statusText, DC)
+              }))
+            }, iC.c.prototype._cascadeLoadFiles = function(CC, DC, lC) {
+              let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+              const aC = [];
+              aC._internalCount = 0;
+              for (let PC = 0; PC < 6; PC++) this._partialLoadFile(lC[PC], PC, aC, DC, oC)
+            }, iC.c.prototype._cascadeLoadImgs = function(CC, DC, lC, oC) {
+              let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                PC = arguments.length > 5 ? arguments[5] : void 0;
+              const AC = [];
+              AC._internalCount = 0;
+              for (let KC = 0; KC < 6; KC++) this._partialLoadImg(oC[KC], KC, AC, CC, DC, lC, aC, PC)
+            }, iC.c.prototype._partialLoadImg = function(CC, DC, lC, oC, aC, PC) {
+              let AC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+                KC = arguments.length > 7 ? arguments[7] : void 0;
+              const LC = (0, rC.e)();
+              (0, QC.n)(CC, (CC => {
+                lC[DC] = CC, lC._internalCount++, oC && oC.removePendingData(LC), 6 === lC._internalCount && PC && PC(aC, lC)
+              }), ((CC, DC) => {
+                oC && oC.removePendingData(LC), AC && AC(CC, DC)
+              }), oC ? oC.offlineProvider : null, KC), oC && oC.addPendingData(LC)
+            }, iC.c.prototype.createCubeTextureBase = function(CC, DC, lC, oC) {
+              let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+                PC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+                AC = arguments.length > 6 ? arguments[6] : void 0,
+                KC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+                LC = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+                vC = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+                bC = arguments.length > 10 && void 0 !== arguments[10] ? arguments[10] : 0,
+                cC = arguments.length > 11 && void 0 !== arguments[11] ? arguments[11] : null,
+                QC = arguments.length > 12 && void 0 !== arguments[12] ? arguments[12] : null,
+                rC = arguments.length > 13 && void 0 !== arguments[13] ? arguments[13] : null,
+                iC = arguments.length > 14 && void 0 !== arguments[14] && arguments[14],
+                XC = arguments.length > 15 && void 0 !== arguments[15] ? arguments[15] : null;
+              const RC = cC || new hC.c(this, 7);
+              RC.isCube = !0, RC.url = CC, RC.generateMipMaps = !oC, RC._lodGenerationScale = vC, RC._lodGenerationOffset = bC, RC._useSRGBBuffer = !!iC && this._caps.supportSRGBBuffers && (this.version > 1 || this.isWebGPU || !!oC), RC !== cC && (RC.label = CC.substring(0, 60)), this._doNotHandleContextLost || (RC._extension = KC, RC._files = lC, RC._buffer = XC);
+              const EC = CC;
+              this._transformTextureUrl && !cC && (CC = this._transformTextureUrl(CC));
+              const xC = KC ?? function(CC) {
+                  const DC = CC.split("?")[0],
+                    lC = DC.lastIndexOf(".");
+                  return lC > -1 ? DC.substring(lC).toLowerCase() : ""
+                }(CC),
+                nC = (0, yC.e)(xC),
+                wC = (CC, DC) => {
+                  RC.dispose(), PC ? PC(CC, DC) : CC && kC.c.Warn(CC)
+                },
+                uC = (PC, cC) => {
+                  CC === EC ? PC && wC(PC.status + " " + PC.statusText, cC) : (kC.c.Warn(`Failed to load ${CC}, falling back to the ${EC}`), this.createCubeTextureBase(EC, DC, lC, !!oC, aC, wC, AC, KC, LC, vC, bC, RC, QC, rC, iC, XC))
+                };
+              if (nC) nC.then((oC => {
+                const PC = CC => {
+                  QC && QC(RC, CC), oC.loadCubeData(CC, RC, LC, aC, ((CC, DC) => {
+                    wC(CC, DC)
+                  }))
+                };
+                XC ? PC(XC) : lC && 6 === lC.length ? oC.supportCascades ? this._cascadeLoadFiles(DC, (CC => PC(CC.map((CC => new Uint8Array(CC))))), lC, wC) : wC("Textures type does not support cascades.") : this._loadFile(CC, (CC => PC(new Uint8Array(CC))), void 0, DC ? DC.offlineProvider || null : void 0, !0, uC)
+              }));
+              else {
+                if (!lC || 0 === lC.length) throw new Error("Cannot load cubemap because files were not defined, or the correct loader was not found.");
+                this._cascadeLoadImgs(DC, RC, ((CC, DC) => {
+                  rC && rC(CC, DC)
+                }), lC, wC)
+              }
+              return this._internalTexturesCache.push(RC), RC
+            }), this.name = CC, this.url = CC, this._noMipmap = PC, this.hasAlpha = !1, this.isCube = !0, this._textureMatrix = AC.d.Identity(), this.coordinatesMode = LC.c.CUBIC_MODE;
+            let HC = null;
+            null === aC || Array.isArray(aC) ? (this._noMipmap = PC, this._format = RC, this._createPolynomials = nC, lC = aC, this._loaderOptions = jC, this._useSRGBBuffer = VC, this._lodScale = wC, this._lodOffset = uC) : (lC = aC.extensions ?? null, this._noMipmap = aC.noMipmap ?? !1, KC = aC.files ?? null, HC = aC.buffer ?? null, this._format = aC.format ?? 5, EC = aC.prefiltered ?? !1, xC = aC.forcedExtension ?? null, this._createPolynomials = aC.createPolynomials ?? !1, this._lodScale = aC.lodScale ?? .8, this._lodOffset = aC.lodOffset ?? 0, this._loaderOptions = aC.loaderOptions, this._useSRGBBuffer = aC.useSRGBBuffer, this._sphericalPolynomialTargetSize = aC.sphericalPolynomialTargetSize ?? 0, vC = aC.onLoad ?? null, cC = aC.onError ?? null), (CC || KC) && this.updateURL(CC, xC, vC, EC, cC, lC, this.YV()?.useDelayedTextureLoading, KC, HC)
+          }
+          getClassName() {
+            return "CubeTexture"
+          }
+          updateURL(CC) {
+            let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+              oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+              PC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              AC = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
+              KC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              LC = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null;
+            this.name && !this.name.startsWith("data:") || (this.name = CC), this.url = CC, DC && (this._forcedExtension = DC);
+            const vC = CC.lastIndexOf("."),
+              bC = DC || (vC > -1 ? CC.substring(vC).toLowerCase() : ""),
+              cC = 0 === bC.indexOf(".dds"),
+              hC = 0 === bC.indexOf(".env"),
+              kC = 0 === bC.indexOf(".basis");
+            if (hC ? (this.gammaSpace = !1, this._prefiltered = !1, this.anisotropicFilteringLevel = 1) : (this._prefiltered = oC, oC && (this.gammaSpace = !1, this.anisotropicFilteringLevel = 1)), KC) this._files = KC;
+            else if (kC || hC || cC || PC || (PC = ["_px.jpg", "_py.jpg", "_pz.jpg", "_nx.jpg", "_ny.jpg", "_nz.jpg"]), this._files = this._files || [], this._files.length = 0, PC) {
+              for (let DC = 0; DC < PC.length; DC++) this._files.push(CC + PC[DC]);
+              this._extensions = PC
+            }
+            this._buffer = LC, AC ? (this.delayLoadState = 4, this._delayedOnLoad = lC, this._delayedOnError = aC) : this._loadTexture(lC, aC)
+          }
+          delayLoad(CC) {
+            4 === this.delayLoadState && (CC && (this._forcedExtension = CC), this.delayLoadState = 1, this._loadTexture(this._delayedOnLoad, this._delayedOnError))
+          }
+          getReflectionTextureMatrix() {
+            return this._textureMatrix
+          }
+          setReflectionTextureMatrix(CC) {
+            if (CC.updateFlag === this._textureMatrix.updateFlag) return;
+            if (CC.isIdentity() !== this._textureMatrix.isIdentity() && this.YV()?.markAllMaterialsAsDirty(1, (CC => -1 !== CC.getActiveTextures().indexOf(this))), this._textureMatrix = CC, !this.YV()?.useRightHandedSystem) return;
+            const DC = AC.g.tQ[0],
+              lC = AC.g.Quaternion[0],
+              oC = AC.g.tQ[1];
+            this._textureMatrix.decompose(DC, lC, oC), lC.z *= -1, lC.w *= -1, AC.d.ComposeToRef(DC, lC, oC, this._textureMatrixRefraction)
+          }
+          getRefractionTextureMatrix() {
+            return this.YV()?.useRightHandedSystem ? this._textureMatrixRefraction : this._textureMatrix
+          }
+          _loadTexture() {
+            let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
+              DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+            const lC = this.YV(),
+              oC = this._texture;
+            this._texture = this._getFromCache(this.url, this._noMipmap, void 0, void 0, this._useSRGBBuffer, this.isCube);
+            const aC = () => {
+                this.onLoadObservable.notifyObservers(this), oC && (oC.dispose(), this.YV()?.markAllMaterialsAsDirty(1)), CC && CC()
+              },
+              AC = (CC, lC) => {
+                this._loadingError = !0, this._errorObject = {
+                  message: CC,
+                  exception: lC
+                }, DC && DC(CC, lC), LC.c.OnTextureLoadErrorObservable.notifyObservers(this)
+              };
+            this._texture ? this._texture.isReady ? PC.d.SetImmediate((() => aC())) : this._texture.onLoadedObservable.add((() => aC())) : (this._prefiltered ? this._texture = this._getEngine().createPrefilteredCubeTexture(this.url, lC, this._lodScale, this._lodOffset, CC, AC, this._format, this._forcedExtension, this._createPolynomials, this._buffer) : this._texture = this._getEngine().createCubeTexture(this.url, lC, this._files, this._noMipmap, CC, AC, this._format, this._forcedExtension, !1, this._lodScale, this._lodOffset, null, this._loaderOptions, !!this._useSRGBBuffer, this._buffer), this._texture?.onLoadedObservable.add((() => this.onLoadObservable.notifyObservers(this))))
+          }
+          clone() {
+            let DC = 0;
+            const lC = this.irradianceTexture,
+              oC = cC.e.Clone((() => {
+                const lC = new CC(this.url, this.YV() || this._getEngine(), this._extensions, this._noMipmap, this._files);
+                return DC = lC.uniqueId, lC
+              }), this);
+            return oC.uniqueId = DC, lC && !this.irradianceTexture && (this.irradianceTexture = lC), oC
+          }
+        }, (() => {
+          const PC = "function" === typeof Symbol && Symbol.metadata ? Object.create(jC[Symbol.metadata] ?? null) : void 0;
+          DC = [(0, aC.J)()], lC = [(0, aC.F)()], vC = [(0, aC.F)()], RC = [(0, aC.J)("rotationY")], EC = [(0, aC.J)("files")], xC = [(0, aC.J)("forcedExtension")], nC = [(0, aC.J)("extensions")], wC = [(0, aC.w)("textureMatrix")], uC = [(0, aC.w)("textureMatrixRefraction")], (0, oC.g)(CC, null, vC, {
+            kind: "getter",
+            name: "boundingBoxSize",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "boundingBoxSize" in CC,
+              get: CC => CC.boundingBoxSize
+            },
+            metadata: PC
+          }, null, SC), (0, oC.g)(CC, null, RC, {
+            kind: "setter",
+            name: "rotationY",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "rotationY" in CC,
+              set: (CC, DC) => {
+                CC.rotationY = DC
+              }
+            },
+            metadata: PC
+          }, null, SC), (0, oC.g)(null, null, DC, {
+            kind: "field",
+            name: "url",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "url" in CC,
+              get: CC => CC.url,
+              set: (CC, DC) => {
+                CC.url = DC
+              }
+            },
+            metadata: PC
+          }, BC, sC), (0, oC.g)(null, null, lC, {
+            kind: "field",
+            name: "boundingBoxPosition",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "boundingBoxPosition" in CC,
+              get: CC => CC.boundingBoxPosition,
+              set: (CC, DC) => {
+                CC.boundingBoxPosition = DC
+              }
+            },
+            metadata: PC
+          }, ZC, UC), (0, oC.g)(null, null, EC, {
+            kind: "field",
+            name: "_files",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "_files" in CC,
+              get: CC => CC._files,
+              set: (CC, DC) => {
+                CC._files = DC
+              }
+            },
+            metadata: PC
+          }, TC, dC), (0, oC.g)(null, null, xC, {
+            kind: "field",
+            name: "_forcedExtension",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "_forcedExtension" in CC,
+              get: CC => CC._forcedExtension,
+              set: (CC, DC) => {
+                CC._forcedExtension = DC
+              }
+            },
+            metadata: PC
+          }, MC, IC), (0, oC.g)(null, null, nC, {
+            kind: "field",
+            name: "_extensions",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "_extensions" in CC,
+              get: CC => CC._extensions,
+              set: (CC, DC) => {
+                CC._extensions = DC
+              }
+            },
+            metadata: PC
+          }, eC, qC), (0, oC.g)(null, null, wC, {
+            kind: "field",
+            name: "_textureMatrix",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "_textureMatrix" in CC,
+              get: CC => CC._textureMatrix,
+              set: (CC, DC) => {
+                CC._textureMatrix = DC
+              }
+            },
+            metadata: PC
+          }, tC, FC), (0, oC.g)(null, null, uC, {
+            kind: "field",
+            name: "_textureMatrixRefraction",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "_textureMatrixRefraction" in CC,
+              get: CC => CC._textureMatrixRefraction,
+              set: (CC, DC) => {
+                CC._textureMatrixRefraction = DC
+              }
+            },
+            metadata: PC
+          }, JC, OC), PC && Object.defineProperty(CC, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: PC
+          })
+        })(), CC
+      })(),
+      EC = !1;
+
+    function xC(CC, DC, lC) {
+      let oC = "";
+      for (const aC of CC) oC += aC;
+      return new RC(oC, DC, null, lC, CC)
+    }
+
+    function nC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+        oC = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      const aC = DC.useDelayedTextureLoading;
+      DC.useDelayedTextureLoading = !1;
+      const PC = new RC(CC, DC, null, !1, null, null, null, void 0, !0, lC, oC);
+      return DC.useDelayedTextureLoading = aC, PC
+    }
+
+    function wC(CC, DC, lC) {
+      const oC = cC.e.Parse((() => {
+        let oC = !1;
+        return CC.prefiltered && (oC = CC.prefiltered), new RC(lC + (CC.url ?? CC.name), DC, CC.extensions, !1, CC.files || null, null, null, void 0, oC, CC.forcedExtension)
+      }), CC, DC);
+      if (CC.boundingBoxPosition && (oC.boundingBoxPosition = AC.k.FromArray(CC.boundingBoxPosition)), CC.boundingBoxSize && (oC.boundingBoxSize = AC.k.FromArray(CC.boundingBoxSize)), CC.animations)
+        for (let aC = 0; aC < CC.animations.length; aC++) {
+          const DC = CC.animations[aC],
+            lC = (0, vC.e)("BABYLON.Animation");
+          lC && oC.animations.push(lC.Parse(DC))
         }
-        this._textures = {}, this._internalTextures = {}, super.dispose(WW, iW, OW)
+      return oC
+    }
+    EC || (EC = !0, RC.CreateFromImages = xC, RC.CreateFromPrefilteredData = nC, RC.Parse = wC, LC.c._CubeTextureParser = wC, (0, vC.f)("BABYLON.CubeTexture", RC))
+  },
+  43512: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => vC
+    });
+    var oC = lC(40814),
+      aC = lC(43006),
+      PC = lC(42459),
+      AC = lC(42366),
+      KC = lC(42360);
+    let LC = !1;
+    class vC extends aC.c {
+      constructor(CC, DC, lC) {
+        let oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          vC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3,
+          bC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 5,
+          cC = arguments.length > 6 ? arguments[6] : void 0;
+        const hC = !lC || lC._isScene;
+        super(null, hC ? lC : lC?.mr, hC ? !oC : lC, cC, vC, void 0, void 0, void 0, void 0, bC), LC || (LC = !0, AC.ThinEngine.prototype.createDynamicTexture = function(CC, DC, lC, oC) {
+          const aC = new KC.c(this, 4);
+          return aC.baseWidth = CC, aC.baseHeight = DC, lC && (CC = this.needPOTTextures ? (0, PC.i)(CC, this._caps.maxTextureSize) : CC, DC = this.needPOTTextures ? (0, PC.i)(DC, this._caps.maxTextureSize) : DC), aC.width = CC, aC.height = DC, aC.isReady = !1, aC.generateMipMaps = lC, aC.samplingMode = oC, this.updateTextureSamplingMode(oC, aC), this._internalTexturesCache.push(aC), aC
+        }, AC.ThinEngine.prototype.updateDynamicTexture = function(CC, DC, lC) {
+          let oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+            aC = arguments.length > 4 ? arguments[4] : void 0,
+            PC = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+          if (!CC) return;
+          const AC = this._gl,
+            KC = AC.TEXTURE_2D,
+            LC = this._bindTextureDirectly(KC, CC, !0, PC);
+          this._unpackFlipY(void 0 === lC ? CC.invertY : lC), oC && AC.pixelStorei(AC.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 1);
+          const vC = this._getWebGLTextureType(CC.type),
+            bC = this._getInternalFormat(aC || CC.format),
+            cC = this._getRGBABufferInternalSizedFormat(CC.type, bC);
+          AC.texImage2D(KC, 0, cC, bC, vC, DC), CC.generateMipMaps && AC.generateMipmap(KC), LC || this._bindTextureDirectly(KC, null), oC && AC.pixelStorei(AC.UNPACK_PREMULTIPLY_ALPHA_WEBGL, 0), aC && (CC.format = aC), CC._dynamicTextureSource = DC, CC._premulAlpha = oC, CC.invertY = lC || !1, CC.isReady = !0
+        }), this.name = CC, this.wrapU = aC.c.CLAMP_ADDRESSMODE, this.wrapV = aC.c.CLAMP_ADDRESSMODE, this._generateMipMaps = oC;
+        const kC = this._getEngine();
+        if (!kC) return;
+        if (DC.getContext) this._canvas = DC, this._ownCanvas = !1, this._texture = kC.createDynamicTexture(this._canvas.width, this._canvas.height, oC, vC);
+        else {
+          this._canvas = kC.createCanvas(1, 1), this._ownCanvas = !0;
+          const CC = DC;
+          CC.width || 0 === CC.width ? this._texture = kC.createDynamicTexture(CC.width, CC.height, oC, vC) : this._texture = kC.createDynamicTexture(DC, DC, oC, vC)
+        }
+        const QC = this.getSize();
+        this._canvas.width !== QC.width && (this._canvas.width = QC.width), this._canvas.height !== QC.height && (this._canvas.height = QC.height), this._context = this._canvas.getContext("2d")
+      }
+      getClassName() {
+        return "DynamicTexture"
+      }
+      get canRescale() {
+        return !0
+      }
+      _recreate(CC) {
+        this._canvas.width = CC.width, this._canvas.height = CC.height, this.releaseInternalTexture(), this._texture = this._getEngine().createDynamicTexture(CC.width, CC.height, this._generateMipMaps, this.samplingMode)
+      }
+      scale(CC) {
+        const DC = this.getSize();
+        DC.width *= CC, DC.height *= CC, this._recreate(DC)
+      }
+      scaleTo(CC, DC) {
+        const lC = this.getSize();
+        lC.width = CC, lC.height = DC, this._recreate(lC)
+      }
+      getContext() {
+        return this._context
+      }
+      clear(CC) {
+        const DC = this.getSize();
+        CC && (this._context.fillStyle = CC), this._context.clearRect(0, 0, DC.width, DC.height)
+      }
+      update(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        this._texture && this._getEngine().updateDynamicTexture(this._texture, this._canvas, void 0 === CC || CC, DC, this._format || void 0, void 0, lC)
+      }
+      drawText(CC, DC, lC, oC, aC, PC, AC) {
+        let KC = !(arguments.length > 7 && void 0 !== arguments[7]) || arguments[7];
+        const LC = this.getSize();
+        if (PC && (this._context.fillStyle = PC, this._context.fillRect(0, 0, LC.width, LC.height)), this._context.font = oC, null === DC || void 0 === DC) {
+          const lC = this._context.measureText(CC);
+          DC = (LC.width - lC.width) / 2
+        }
+        if (null === lC || void 0 === lC) {
+          const CC = parseInt(oC.replace(/\D/g, ""));
+          lC = LC.height / 2 + CC / 3.65
+        }
+        this._context.fillStyle = aC || "", this._context.fillText(CC, DC, lC), KC && this.update(AC)
+      }
+      dispose() {
+        super.dispose(), this._ownCanvas && this._canvas?.remove?.(), this._canvas = null, this._context = null
+      }
+      clone() {
+        const CC = this.YV();
+        if (!CC) return this;
+        const DC = this.getSize(),
+          lC = new vC(this.name, DC, CC, this._generateMipMaps);
+        return lC.hasAlpha = this.hasAlpha, lC.level = this.level, lC.wrapU = this.wrapU, lC.wrapV = this.wrapV, lC
       }
       serialize() {
-        const WW = mW.d.Serialize(this);
-        let iW;
-        for (iW in WW.customType = "BABYLON.ShaderMaterial", WW.uniqueId = this.uniqueId, WW.options = this._options, WW.shaderPath = this._shaderPath, WW.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, WW.stencil = this.stencil.serialize(), WW.textures = {}, this._textures) WW.textures[iW] = this._textures[iW].serialize();
-        for (iW in WW.textureArrays = {}, this._textureArrays) {
-          WW.textureArrays[iW] = [];
-          const OW = this._textureArrays[iW];
-          for (let mW = 0; mW < OW.length; mW++) WW.textureArrays[iW].push(OW[mW].serialize())
-        }
-        for (iW in WW.ints = {}, this._ints) WW.ints[iW] = this._ints[iW];
-        for (iW in WW.uints = {}, this._uints) WW.uints[iW] = this._uints[iW];
-        for (iW in WW.floats = {}, this._floats) WW.floats[iW] = this._floats[iW];
-        for (iW in WW.floatsArrays = {}, this._floatsArrays) WW.floatsArrays[iW] = this._floatsArrays[iW];
-        for (iW in WW.colors3 = {}, this._colors3) {
-          const OW = this._colors3[iW];
-          WW.colors3[iW] = [OW.r, OW.g, OW.b]
-        }
-        for (iW in WW.colors3Arrays = {}, this._colors3Arrays) WW.colors3Arrays[iW] = this._colors3Arrays[iW];
-        for (iW in WW.colors4 = {}, this._colors4) {
-          const OW = this._colors4[iW];
-          WW.colors4[iW] = [OW.r, OW.g, OW.b, OW.a]
-        }
-        for (iW in WW.colors4Arrays = {}, this._colors4Arrays) WW.colors4Arrays[iW] = this._colors4Arrays[iW];
-        for (iW in WW.vectors2 = {}, this._vectors2) {
-          const OW = this._vectors2[iW];
-          WW.vectors2[iW] = [OW.x, OW.y]
-        }
-        for (iW in WW.vectors3 = {}, this._vectors3) {
-          const OW = this._vectors3[iW];
-          WW.vectors3[iW] = [OW.x, OW.y, OW.z]
-        }
-        for (iW in WW.vectors4 = {}, this._vectors4) {
-          const OW = this._vectors4[iW];
-          WW.vectors4[iW] = [OW.x, OW.y, OW.z, OW.w]
-        }
-        for (iW in WW.quaternions = {}, this._quaternions) WW.quaternions[iW] = this._quaternions[iW].wEW();
-        for (iW in WW.matrices = {}, this._matrices) WW.matrices[iW] = this._matrices[iW].wEW();
-        for (iW in WW.matrixArray = {}, this._matrixArrays) WW.matrixArray[iW] = this._matrixArrays[iW];
-        for (iW in WW.matrices3x3 = {}, this._matrices3x3) WW.matrices3x3[iW] = this._matrices3x3[iW];
-        for (iW in WW.matrices2x2 = {}, this._matrices2x2) WW.matrices2x2[iW] = this._matrices2x2[iW];
-        for (iW in WW.vectors2Arrays = {}, this._vectors2Arrays) WW.vectors2Arrays[iW] = this._vectors2Arrays[iW];
-        for (iW in WW.vectors3Arrays = {}, this._vectors3Arrays) WW.vectors3Arrays[iW] = this._vectors3Arrays[iW];
-        for (iW in WW.vectors4Arrays = {}, this._vectors4Arrays) WW.vectors4Arrays[iW] = this._vectors4Arrays[iW];
-        for (iW in WW.quaternionsArrays = {}, this._quaternionsArrays) WW.quaternionsArrays[iW] = this._quaternionsArrays[iW];
-        return WW
+        const CC = this.YV();
+        CC && !CC.isReady() && oC.c.Warn("The scene must be ready before serializing the dynamic texture");
+        const DC = super.serialize();
+        return vC._IsCanvasElement(this._canvas) && (DC.base64String = this._canvas.toDataURL()), DC.invertY = this._invertY, DC.samplingMode = this.samplingMode, DC
+      }
+      static _IsCanvasElement(CC) {
+        return void 0 !== CC.toDataURL
+      }
+      _rebuild() {
+        this.update()
       }
     }
-
-    function kW(WW, iW, OW) {
-      const EW = mW.d.Parse((() => new UW(WW.name, iW, WW.shaderPath, WW.options, WW.storeEffectOnSubMeshes)), WW, iW, OW);
-      let PW;
-      for (PW in WW.stencil && EW.stencil.parse(WW.stencil, iW, OW), WW.textures) EW.setTexture(PW, LW.h.Parse(WW.textures[PW], iW, OW));
-      for (PW in WW.textureArrays) {
-        const mW = WW.textureArrays[PW],
-          NW = [];
-        for (let WW = 0; WW < mW.length; WW++) NW.push(LW.h.Parse(mW[WW], iW, OW));
-        EW.setTextureArray(PW, NW)
+  },
+  43485: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => aC
+    });
+    var oC = lC(43006);
+    class aC extends oC.c {
+      get depth() {
+        return this._depth
       }
-      for (PW in WW.ints) EW.setInt(PW, WW.ints[PW]);
-      for (PW in WW.uints) EW.setUInt(PW, WW.uints[PW]);
-      for (PW in WW.floats) EW.setFloat(PW, WW.floats[PW]);
-      for (PW in WW.floatsArrays) EW.setFloats(PW, WW.floatsArrays[PW]);
-      for (PW in WW.colors3) {
-        const iW = WW.colors3[PW];
-        EW.setColor3(PW, {
-          r: iW[0],
-          g: iW[1],
-          b: iW[2]
-        })
+      constructor(CC, DC, lC, aC, PC, AC) {
+        let KC = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          LC = arguments.length > 7 && void 0 !== arguments[7] && arguments[7],
+          vC = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : oC.c.TRILINEAR_SAMPLINGMODE,
+          bC = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 0,
+          cC = arguments.length > 10 ? arguments[10] : void 0,
+          hC = arguments.length > 11 ? arguments[11] : void 0;
+        super(null, AC, !KC, LC), this.format = PC, this._texture = AC.eQ().createRawTexture2DArray(CC, DC, lC, aC, PC, KC, LC, vC, null, bC, cC ?? 0, hC), this._depth = aC, this.is2DArray = !0
       }
-      for (PW in WW.colors3Arrays) {
-        const iW = WW.colors3Arrays[PW].reduce(((WW, iW, OW) => (OW % 3 === 0 ? WW.push([iW]) : WW[WW.length - 1].push(iW), WW)), []).map((WW => ({
-          r: WW[0],
-          g: WW[1],
-          b: WW[2]
-        })));
-        EW.setColor3Array(PW, iW)
+      update(CC) {
+        this.updateMipLevel(CC, 0)
       }
-      for (PW in WW.colors4) {
-        const iW = WW.colors4[PW];
-        EW.setColor4(PW, {
-          r: iW[0],
-          g: iW[1],
-          b: iW[2],
-          a: iW[3]
-        })
+      updateMipLevel(CC, DC) {
+        this._texture && this._getEngine().updateRawTexture2DArray(this._texture, CC, this._texture.format, this._texture.invertY, null, this._texture.type, DC)
       }
-      for (PW in WW.colors4Arrays) {
-        const iW = WW.colors4Arrays[PW].reduce(((WW, iW, OW) => (OW % 4 === 0 ? WW.push([iW]) : WW[WW.length - 1].push(iW), WW)), []).map((WW => ({
-          r: WW[0],
-          g: WW[1],
-          b: WW[2],
-          a: WW[3]
-        })));
-        EW.setColor4Array(PW, iW)
+      static CreateRGBATexture(CC, DC, lC, oC, PC) {
+        return new aC(CC, DC, lC, oC, 5, PC, !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5], arguments.length > 6 && void 0 !== arguments[6] && arguments[6], arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0)
       }
-      for (PW in WW.vectors2) {
-        const iW = WW.vectors2[PW];
-        EW.setVector2(PW, {
-          x: iW[0],
-          y: iW[1]
-        })
-      }
-      for (PW in WW.vectors3) {
-        const iW = WW.vectors3[PW];
-        EW.setVector3(PW, {
-          x: iW[0],
-          y: iW[1],
-          z: iW[2]
-        })
-      }
-      for (PW in WW.vectors4) {
-        const iW = WW.vectors4[PW];
-        EW.setVector4(PW, {
-          x: iW[0],
-          y: iW[1],
-          z: iW[2],
-          w: iW[3]
-        })
-      }
-      for (PW in WW.quaternions) EW.setQuaternion(PW, NW.g.FromArray(WW.quaternions[PW]));
-      for (PW in WW.matrices) EW.setMatrix(PW, NW.d.FromArray(WW.matrices[PW]));
-      const cW = EW;
-      for (PW in WW.matrixArray) cW._matrixArrays[PW] = new Float32Array(WW.matrixArray[PW]);
-      for (PW in WW.matrices3x3) EW.setMatrix3x3(PW, WW.matrices3x3[PW]);
-      for (PW in WW.matrices2x2) EW.setMatrix2x2(PW, WW.matrices2x2[PW]);
-      for (PW in WW.vectors2Arrays) EW.setArray2(PW, WW.vectors2Arrays[PW]);
-      for (PW in WW.vectors3Arrays) EW.setArray3(PW, WW.vectors3Arrays[PW]);
-      for (PW in WW.vectors4Arrays) EW.setArray4(PW, WW.vectors4Arrays[PW]);
-      for (PW in WW.quaternionsArrays) EW.setArray4(PW, WW.quaternionsArrays[PW]);
-      return EW
     }
-    async function sW(WW, iW, OW) {
-      let mW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
-      return await new Promise(((EW, NW) => {
-        const PW = new wW.c;
-        PW.addEventListener("readystatechange", (() => {
-          if (4 == PW.readyState)
-            if (200 == PW.status) {
-              const iW = kW(JSON.parse(PW.responseText), OW || ZW.d.LastCreatedScene, mW);
-              WW && (iW.name = WW), EW(iW)
-            } else NW("Unable to load the ShaderMaterial")
-        })), PW.open("GET", iW), PW.send()
-      }))
-    }
-    async function MW(WW, iW) {
-      let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-      const mW = this?.SnippetUrl ?? UW.SnippetUrl;
-      return await new Promise(((EW, NW) => {
-        const PW = new wW.c;
-        PW.addEventListener("readystatechange", (() => {
-          if (4 == PW.readyState)
-            if (200 == PW.status) {
-              const mW = JSON.parse(JSON.parse(PW.responseText).jsonPayload),
-                NW = kW(JSON.parse(mW.shaderMaterial), iW || ZW.d.LastCreatedScene, OW);
-              NW.snippetId = WW, EW(NW)
-            } else NW("Unable to load the snippet " + WW)
-        })), PW.open("GET", mW + "/" + WW.replace(/#/g, "/")), PW.send()
-      }))
-    }
-    UW.SnippetUrl = "https://snippet.babylonjs.com";
-    const KW = MW;
-    let SW = !1;
-
-    function YW() {
-      SW || (SW = !0, UW.Parse = kW, UW.ParseFromFileAsync = sW, UW.ParseFromSnippetAsync = MW, UW.CreateFromSnippetAsync = KW, (0, bW.h)("BABYLON.ShaderMaterial", UW))
-    }
+  },
+  43476: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => oC.e
+    });
+    var oC = lC(42899);
+    (0, oC.g)()
+  },
+  42639: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => oC.e
+    });
+    var oC = lC(42644);
+    (0, oC.b)()
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

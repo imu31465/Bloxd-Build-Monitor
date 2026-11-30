@@ -1,60 +1,84 @@
 export const id = 220;
-export const ids = [220];
+export const ids = [220, 221];
 export const modules = {
-  35114: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      ALL_DEV_TOOLS: () => PW,
-      coreDevTools: () => wW,
-      devTools: () => cW
+  35638: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      reportJsMainStall: () => KC,
+      resetJsMainStallReport: () => LC
     });
-    var mW = OW(671),
-      EW = OW(1301),
-      NW = OW(35116);
-    const PW = new Set(["sceneDownload", "ambientLight", "weaponRaycasts", "chunkBorders"]);
-    async function LW() {
-      const {
-        noaDevTools: WW
-      } = await OW.e(269).then((() => OW(42543)));
-      return WW
+    var oC = lC(35644),
+      aC = lC(2033),
+      PC = lC(35648);
+    let AC = !1;
+
+    function KC(CC, DC, lC, KC) {
+      AC || (AC = !0, (0, aC.reportClientError)("wasm_load", (0, PC.e)(CC, DC, lC, KC, (0, PC.g)()), "JS-mainStall", !0, oC.CAPPED_COUNTS_VISIT_CAP))
     }
-    const cW = new class {
-        constructor() {
-          this.loadHost = LW, this.tools = PW
-        }
-        setHost(WW) {
-          this.tools = null === WW ? PW : WW.tools, this.loadHost = null === WW ? LW : async () => WW
-        }
-        supports(WW) {
-          return this.tools.has(WW)
-        }
-        async downloadScene(WW, iW) {
-          const OW = await this.loadHost();
-          await OW.downloadScene(WW, iW)
-        }
-        async setAmbientLightIntensity(WW) {
-          const iW = await this.loadHost();
-          await iW.setAmbientLightIntensity(WW)
-        }
-        async capturePhoto(WW, iW, OW) {
-          return (await this.loadHost()).capturePhoto(WW, iW, OW)
-        }
-      },
-      wW = {
-        tools: NW.e,
-        downloadScene: async () => {
-          throw new Error("This client can't download the scene")
-        },
-        setAmbientLightIntensity: async () => {
-          throw new Error("This client can't set the ambient light")
-        },
-        capturePhoto: async () => {
-          throw new Error("No game is drawing yet")
-        }
-      };
-    mW.K && cW.setHost(wW), (0, EW.s)((() => {
-      cW.setHost(wW)
-    }))
+
+    function LC() {
+      AC = !1
+    }
+  },
+  35648: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => KC,
+      g: () => AC
+    });
+    var oC = lC(299),
+      aC = lC(152),
+      PC = lC(35654);
+
+    function AC() {
+      var CC, DC, lC;
+      return null !== (CC = (0, oC.l)(null !== (DC = null === (lC = (0, aC.p)()) || void 0 === lC ? void 0 : lC.renderer) && void 0 !== DC ? DC : null, (0, aC.m)())) && void 0 !== CC ? CC : "unknown"
+    }
+
+    function KC(CC, DC, lC, oC, aC) {
+      const AC = null === DC ? "untimed" : `${Math.round(DC)} ms`;
+      return `frames stalled, ${lC}, gpu ${(0,PC.d)(aC)}, blocking ${AC}, drawn ${Math.round(CC)} ms apart, timers ${oC.timers}, timer gap ${Math.round(oC.longestGapMs)} ms`
+    }
+  },
+  35644: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      CAPPED_COUNTS_VISIT_CAP: () => PC,
+      reportCappedWasmFailure: () => LC,
+      reportUncappedWasmFailure: () => KC,
+      reportWasmCrash: () => aC,
+      reportWasmFailure: () => AC
+    });
+    var oC = lC(2033);
+
+    function aC(CC) {
+      (0, oC.reportClientError)("wasm_load", CC.message, CC.code)
+    }
+    const PC = oC.MAX_ERRORS_PER_VISIT - 4;
+
+    function AC(CC, DC, lC, aC) {
+      (0, oC.reportClientError)(CC, DC, lC, !1, oC.MAX_ERRORS_PER_VISIT, {
+        context: aC
+      })
+    }
+
+    function KC(CC, DC, lC, aC) {
+      (0, oC.reportClientError)(CC, DC, lC, !1, 1 / 0, {
+        context: aC
+      })
+    }
+
+    function LC(CC, DC, lC, aC) {
+      (0, oC.reportClientError)(CC, DC, lC, !1, PC, {
+        context: aC
+      })
+    }
+  },
+  35654: (CC, DC, lC) => {
+    function oC(CC) {
+      return String(CC).replace(/\d/g, (CC => String.fromCharCode(97 + Number(CC))))
+    }
+    lC.d(DC, {
+      d: () => oC
+    })
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

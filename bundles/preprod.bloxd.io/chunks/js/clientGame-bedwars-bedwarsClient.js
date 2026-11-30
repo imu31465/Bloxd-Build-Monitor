@@ -1,76 +1,76 @@
 export const id = 9;
 export const ids = [9];
 export const modules = {
-  40505: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      default: () => EW
+  41394: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => aC
     });
-    var mW = OW(39220);
-    const EW = function(WW, iW, OW) {
-      let EW;
+    var oC = lC(40117);
+    const aC = function(CC, DC, lC) {
+      let aC;
       return {
         plugins: {
-          placeAgainstBeds: (0, mW.d)()
+          placeAgainstBeds: (0, oC.d)()
         },
-        onCreate: WW => {
-          EW = WW
+        onCreate: CC => {
+          aC = CC
         },
-        onPlayerAltAction: (WW, iW, OW, mW, NW, PW) => {
-          ((WW, iW) => {
-            if (!iW || "Mesh" !== EW.getEntityType(iW)) return;
-            const OW = EW.getEntityName(iW);
-            "Upgrades" === OW ? EW.openShop(WW, !1, "Upgrades") : "Items" === OW && EW.openShop(WW, !1, "Recommended")
-          })(WW, PW)
+        onPlayerAltAction: (CC, DC, lC, oC, PC, AC) => {
+          ((CC, DC) => {
+            if (!DC || "Mesh" !== aC.getEntityType(DC)) return;
+            const lC = aC.getEntityName(DC);
+            "Upgrades" === lC ? aC.openShop(CC, !1, "Upgrades") : "Items" === lC && aC.openShop(CC, !1, "Recommended")
+          })(CC, AC)
         }
       }
     }
   },
-  39220: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => LW
+  40117: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => KC
     });
-    var mW = OW(344),
-      EW = OW(38097),
-      NW = OW(5187);
-    const PW = ["Leaf Bed", "_Leaf Bed Head", ...mW.yc.flatMap((WW => [`${WW} Bed`, `_${WW} Bed Head`, `${WW} Strongbed`, `_${WW} Strongbed Head`]))];
+    var oC = lC(382),
+      aC = lC(38996),
+      PC = lC(5525);
+    const AC = ["Leaf Bed", "_Leaf Bed Head", ...oC.Tc.flatMap((CC => [`${CC} Bed`, `_${CC} Bed Head`, `${CC} Strongbed`, `_${CC} Strongbed Head`]))];
 
-    function LW() {
-      let WW;
+    function KC() {
+      let CC;
       return {
-        onCreate(iW) {
-          WW = iW
+        onCreate(DC) {
+          CC = DC
         },
-        altVetoBlocks: PW,
-        onPlayerAttemptAltAction(iW, OW, mW, PW, LW, cW) {
-          var wW;
-          if ((0, EW.d)(WW.getMetaInfo(LW).rootName) && !WW.isEntityInteractable(cW) && (0, NW.f)(null === (wW = WW.kOW(iW)) || void 0 === wW ? void 0 : wW.typeObj.type)) return "preventAction"
+        altVetoBlocks: AC,
+        onPlayerAttemptAltAction(DC, lC, oC, AC, KC, LC) {
+          var vC;
+          if ((0, aC.c)(CC.getMetaInfo(KC).rootName) && !CC.isEntityInteractable(LC) && (0, PC.e)(null === (vC = CC.joC(DC)) || void 0 === vC ? void 0 : vC.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  38097: (WW, iW, OW) => {
-    function mW(WW) {
-      return WW.includes("Leaf Bed")
+  38996: (CC, DC, lC) => {
+    function oC(CC) {
+      return CC.includes("Leaf Bed")
     }
 
-    function EW(WW) {
-      return / Bed(?: Head)?(?:\||$)/.test(WW) && !mW(WW)
+    function aC(CC) {
+      return / Bed(?: Head)?(?:\||$)/.test(CC) && !oC(CC)
     }
 
-    function NW(WW) {
-      return WW.includes(" Strongbed")
+    function PC(CC) {
+      return CC.includes(" Strongbed")
     }
 
-    function PW(WW) {
-      return mW(WW) || EW(WW) || NW(WW)
+    function AC(CC) {
+      return oC(CC) || aC(CC) || PC(CC)
     }
-    OW.d(iW, {
-      d: () => PW,
-      f: () => mW,
-      j: () => NW,
-      l: () => EW
+    lC.d(DC, {
+      c: () => AC,
+      f: () => oC,
+      g: () => PC,
+      k: () => aC
     })
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

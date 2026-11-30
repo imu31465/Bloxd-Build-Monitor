@@ -1,2921 +1,2336 @@
 export const id = 263;
 export const ids = [263];
 export const modules = {
-  38270: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => EW
+  43414: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      LobbyManageView: () => RD
     });
-    var mW = OW(38276);
-    class EW {
-      static get LastCreatedEngine() {
-        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
-      }
-      static get LastCreatedScene() {
-        return this._LastCreatedScene
+    var oC = lC(81),
+      aC = lC(1727),
+      PC = lC(39073),
+      AC = lC(3582),
+      KC = lC(3589),
+      LC = lC(3564),
+      vC = lC(38714);
+
+    function bC() {
+      const [CC, DC] = (0, oC.useState)(new Map);
+      return {
+        get: DC => CC.get(DC),
+        hold: (0, oC.useCallback)(((CC, lC, oC) => {
+          DC((DC => new Map(DC).set(CC, lC))), oC.then((() => {
+            DC((DC => {
+              const lC = new Map(DC);
+              return lC.delete(CC), lC
+            }))
+          }))
+        }), [])
       }
     }
-    EW.Instances = [], EW.OnEnginesDisposedObservable = new mW.e, EW._LastCreatedScene = null, EW.UseFallbackTexture = !0, EW.FallbackTexture = ""
-  },
-  38262: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => mW
-    });
-    class mW {
-      static SetMatrixPrecision(WW) {
-        if (mW.MatrixTrackPrecisionChange = !1, WW && !mW.MatrixUse64Bits && mW.MatrixTrackedMatrices)
-          for (let iW = 0; iW < mW.MatrixTrackedMatrices.length; ++iW) {
-            const WW = mW.MatrixTrackedMatrices[iW],
-              OW = WW._m;
-            WW._m = new Array(16);
-            for (let iW = 0; iW < 16; ++iW) WW._m[iW] = OW[iW]
+    var cC = lC(1214),
+      hC = lC.n(cC),
+      kC = lC(1312),
+      QC = lC(1581),
+      rC = lC(1572),
+      yC = lC(3939),
+      iC = lC(4426),
+      XC = lC(4928);
+    var RC = lC(2256),
+      EC = lC(1700),
+      xC = lC(38723),
+      nC = lC(3930),
+      wC = lC(4027),
+      uC = lC(38842),
+      jC = lC(4563),
+      SC = lC(382);
+
+    function BC(CC, DC, lC) {
+      return DC.map((DC => {
+        if ("string" === typeof DC) return DC;
+        const oC = "str" in DC ? DC.str : DC;
+        return "string" === typeof oC ? oC : "entityName" in oC ? oC.entityName : "translationKey" in oC ? CC(oC.translationKey, (0, kC.s)(oC.params, lC)) : ""
+      })).join("")
+    }
+
+    function sC(CC, DC, lC, oC, aC) {
+      return aC - oC < 6e4 ? CC(`${lC}JustNow`) : CC(lC, {
+        time: (0, SC._)((0, kC.o)(DC, lC), oC, aC)
+      })
+    }
+    var ZC = lC(2186),
+      UC = lC(1929),
+      TC = lC(1431);
+
+    function dC(CC) {
+      let {
+        status: DC
+      } = CC;
+      return (0, TC.jsx)("span", {
+        className: hC()("LobbyManageStatus", {
+          LobbyManageStatusRefused: !DC.ok
+        }),
+        children: (0, TC.jsx)(ZC.b, {
+          text: DC.text
+        })
+      })
+    }
+
+    function MC(CC) {
+      let {
+        names: DC,
+        cap: lC,
+        filterFrom: aC,
+        moreLabel: PC,
+        reveal: AC = null,
+        renderRow: KC
+      } = CC;
+      const {
+        t: LC
+      } = (0, kC.E)(), [vC, bC] = (0, oC.useState)(!1), [cC, hC] = (0, oC.useState)(""), rC = vC || null !== AC && DC.indexOf(AC) >= lC, iC = (rC || DC.length <= lC) && null !== aC && DC.length > aC, XC = cC.trim().toLowerCase();
+      let RC = rC ? DC : DC.slice(0, lC);
+      return iC && "" !== XC && (RC = RC.filter((CC => CC.toLowerCase().includes(XC)))), (0, TC.jsxs)(TC.Fragment, {
+        children: [iC && (0, TC.jsx)(UC.c, {
+          className: "LobbyManageFilter",
+          placeholderText: LC("lobbyManage:findName"),
+          ariaLabel: LC("lobbyManage:findName"),
+          onValueChange: CC => {
+            hC(CC)
           }
-        mW.MatrixUse64Bits = WW, mW.MatrixCurrentType = mW.MatrixUse64Bits ? Array : Float32Array, mW.MatrixTrackedMatrices = null
-      }
-    }
-    mW.MatrixUse64Bits = !1, mW.MatrixTrackPrecisionChange = !0, mW.MatrixCurrentType = Float32Array, mW.MatrixTrackedMatrices = []
-  },
-  38291: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => LW,
-      f: () => wW,
-      i: () => cW,
-      k: () => mW,
-      m: () => NW,
-      o: () => PW
-    });
-    class mW {}
-
-    function EW(WW) {
-      WW.updateFlag = mW._UpdateFlagSeed++
-    }
-
-    function NW(WW, iW, OW) {
-      let mW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      const EW = WW.wEW(),
-        NW = iW.wEW(),
-        PW = EW[0],
-        LW = EW[1],
-        cW = EW[2],
-        wW = EW[3],
-        tW = EW[4],
-        ZW = EW[5],
-        xW = EW[6],
-        lW = EW[7],
-        AW = EW[8],
-        bW = EW[9],
-        jW = EW[10],
-        UW = EW[11],
-        kW = EW[12],
-        sW = EW[13],
-        MW = EW[14],
-        KW = EW[15],
-        SW = NW[0],
-        YW = NW[1],
-        yW = NW[2],
-        TW = NW[3],
-        JW = NW[4],
-        hW = NW[5],
-        HW = NW[6],
-        nW = NW[7],
-        uW = NW[8],
-        oW = NW[9],
-        dW = NW[10],
-        eW = NW[11],
-        vW = NW[12],
-        gW = NW[13],
-        DW = NW[14],
-        VW = NW[15];
-      OW[mW] = PW * SW + LW * JW + cW * uW + wW * vW, OW[mW + 1] = PW * YW + LW * hW + cW * oW + wW * gW, OW[mW + 2] = PW * yW + LW * HW + cW * dW + wW * DW, OW[mW + 3] = PW * TW + LW * nW + cW * eW + wW * VW, OW[mW + 4] = tW * SW + ZW * JW + xW * uW + lW * vW, OW[mW + 5] = tW * YW + ZW * hW + xW * oW + lW * gW, OW[mW + 6] = tW * yW + ZW * HW + xW * dW + lW * DW, OW[mW + 7] = tW * TW + ZW * nW + xW * eW + lW * VW, OW[mW + 8] = AW * SW + bW * JW + jW * uW + UW * vW, OW[mW + 9] = AW * YW + bW * hW + jW * oW + UW * gW, OW[mW + 10] = AW * yW + bW * HW + jW * dW + UW * DW, OW[mW + 11] = AW * TW + bW * nW + jW * eW + UW * VW, OW[mW + 12] = kW * SW + sW * JW + MW * uW + KW * vW, OW[mW + 13] = kW * YW + sW * hW + MW * oW + KW * gW, OW[mW + 14] = kW * yW + sW * HW + MW * dW + KW * DW, OW[mW + 15] = kW * TW + sW * nW + MW * eW + KW * VW
+        }), RC.length > 0 && (0, TC.jsx)("div", {
+          className: "PlayerRows",
+          children: RC.map(((CC, DC) => KC(CC, RC.length - DC)))
+        }), !rC && DC.length > lC && (0, TC.jsx)("div", {
+          className: "LobbyManageMore",
+          children: (0, TC.jsx)(yC.c, {
+            label: (0, TC.jsxs)(TC.Fragment, {
+              children: [PC, " ", (0, TC.jsx)(QC.b, {
+                name: "angle-down"
+              })]
+            }),
+            onClick: () => {
+              bC(!0)
+            }
+          })
+        })]
+      })
     }
 
-    function PW(WW, iW, OW) {
-      let mW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-      NW(WW, iW, OW.wEW(), mW), EW(OW)
+    function IC(CC) {
+      let {
+        value: DC,
+        placeholder: lC,
+        ariaLabel: aC,
+        maxLength: PC,
+        wide: AC = !1,
+        onSave: KC
+      } = CC;
+      const LC = (0, oC.useRef)(null),
+        [vC, bC] = (0, oC.useState)(0),
+        cC = (0, oC.useRef)(!0),
+        kC = (0, oC.useRef)(null),
+        QC = (0, oC.useRef)({
+          value: DC,
+          onSave: KC
+        });
+      QC.current = {
+        value: DC,
+        onSave: KC
+      };
+      const rC = () => {
+        const CC = kC.current;
+        kC.current = null, null !== CC && CC !== QC.current.value && QC.current.onSave(CC).then((() => {
+          cC.current && bC((CC => CC + 1))
+        }))
+      };
+      return (0, oC.useEffect)((() => {
+        null === kC.current && LC.current && (LC.current.value = DC)
+      }), [DC, vC]), (0, oC.useEffect)((() => () => {
+        cC.current = !1, rC()
+      }), []), (0, TC.jsx)("div", {
+        className: hC()("LobbyManageRuleInput", {
+          LobbyManageRuleInputWide: AC
+        }),
+        onBlur: rC,
+        children: (0, TC.jsx)(UC.c, {
+          domRef: LC,
+          defaultValue: DC,
+          placeholderText: lC,
+          ariaLabel: aC,
+          maxLength: PC,
+          onValueChange: CC => {
+            kC.current = CC
+          },
+          onEnter: rC
+        })
+      })
     }
+    const eC = ["mod", "coOwner"],
+      qC = {
+        coOwner: "lobbyManage:roleCanCoOwner",
+        mod: "lobbyManage:roleCanMod",
+        coder: "lobbyManage:roleCanCoder",
+        builder: "lobbyManage:roleCanBuilder"
+      };
 
-    function LW(WW, iW) {
-      let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      const mW = WW.wEW();
-      iW[OW] = mW[0], iW[OW + 1] = mW[1], iW[OW + 2] = mW[2], iW[OW + 3] = mW[3], iW[OW + 4] = mW[4], iW[OW + 5] = mW[5], iW[OW + 6] = mW[6], iW[OW + 7] = mW[7], iW[OW + 8] = mW[8], iW[OW + 9] = mW[9], iW[OW + 10] = mW[10], iW[OW + 11] = mW[11], iW[OW + 12] = mW[12], iW[OW + 13] = mW[13], iW[OW + 14] = mW[14], iW[OW + 15] = mW[15]
-    }
-
-    function cW(WW, iW) {
-      const OW = wW(WW, iW.wEW());
-      return OW && EW(iW), OW
-    }
-
-    function wW(WW, iW) {
-      const OW = WW.wEW(),
-        mW = OW[0],
-        EW = OW[1],
-        NW = OW[2],
-        PW = OW[3],
-        LW = OW[4],
-        cW = OW[5],
-        wW = OW[6],
-        tW = OW[7],
-        ZW = OW[8],
-        xW = OW[9],
-        lW = OW[10],
-        AW = OW[11],
-        bW = OW[12],
-        jW = OW[13],
-        UW = OW[14],
-        kW = OW[15],
-        sW = lW * kW - UW * AW,
-        MW = xW * kW - jW * AW,
-        KW = xW * UW - jW * lW,
-        SW = ZW * kW - bW * AW,
-        YW = ZW * UW - lW * bW,
-        yW = ZW * jW - bW * xW,
-        TW = +(cW * sW - wW * MW + tW * KW),
-        JW = -(LW * sW - wW * SW + tW * YW),
-        hW = +(LW * MW - cW * SW + tW * yW),
-        HW = -(LW * KW - cW * YW + wW * yW),
-        nW = mW * TW + EW * JW + NW * hW + PW * HW;
-      if (0 === nW) return !1;
-      const uW = 1 / nW,
-        oW = wW * kW - UW * tW,
-        dW = cW * kW - jW * tW,
-        eW = cW * UW - jW * wW,
-        vW = LW * kW - bW * tW,
-        gW = LW * UW - bW * wW,
-        DW = LW * jW - bW * cW,
-        VW = wW * AW - lW * tW,
-        pW = cW * AW - xW * tW,
-        fW = cW * lW - xW * wW,
-        CW = LW * AW - ZW * tW,
-        XW = LW * lW - ZW * wW,
-        BW = LW * xW - ZW * cW,
-        qW = -(EW * sW - NW * MW + PW * KW),
-        RW = +(mW * sW - NW * SW + PW * YW),
-        GW = -(mW * MW - EW * SW + PW * yW),
-        IW = +(mW * KW - EW * YW + NW * yW),
-        aW = +(EW * oW - NW * dW + PW * eW),
-        rW = -(mW * oW - NW * vW + PW * gW),
-        zW = +(mW * dW - EW * vW + PW * DW),
-        FW = -(mW * eW - EW * gW + NW * DW),
-        QW = -(EW * VW - NW * pW + PW * fW),
-        Wi = +(mW * VW - NW * CW + PW * XW),
-        ii = -(mW * pW - EW * CW + PW * BW),
-        Oi = +(mW * fW - EW * XW + NW * BW);
-      return iW[0] = TW * uW, iW[1] = qW * uW, iW[2] = aW * uW, iW[3] = QW * uW, iW[4] = JW * uW, iW[5] = RW * uW, iW[6] = rW * uW, iW[7] = Wi * uW, iW[8] = hW * uW, iW[9] = GW * uW, iW[10] = zW * uW, iW[11] = ii * uW, iW[12] = HW * uW, iW[13] = IW * uW, iW[14] = FW * uW, iW[15] = Oi * uW, !0
-    }
-    mW._UpdateFlagSeed = 0
-  },
-  38241: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => bW,
-      g: () => AW,
-      j: () => MW,
-      l: () => UW,
-      m: () => ZW,
-      q: () => xW,
-      r: () => lW
-    });
-    var mW = OW(38249),
-      EW = OW(38253),
-      NW = OW(38262),
-      PW = OW(38270),
-      LW = OW(38285),
-      cW = OW(38291),
-      wW = OW(38299);
-    const tW = WW => parseInt(WW.toString().replace(/\W/g, ""));
-    class ZW {
-      constructor() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.x = WW, this.y = iW
-      }
-      toString() {
-        return `{X: ${this.x} Y: ${this.y}}`
-      }
-      getClassName() {
-        return "Vector2"
-      }
-      getHashCode() {
-        let WW = tW(this.x);
-        return WW = 397 * WW ^ tW(this.y), WW
-      }
-      toArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return WW[iW] = this.x, WW[iW + 1] = this.y, this
-      }
-      mZ(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return ZW.FromArrayToRef(WW, iW, this), this
-      }
-      wEW() {
-        return [this.x, this.y]
-      }
-      HJ(WW) {
-        return this.x = WW.x, this.y = WW.y, this
-      }
-      yWW(WW, iW) {
-        return this.x = WW, this.y = iW, this
-      }
-      set(WW, iW) {
-        return this.yWW(WW, iW)
-      }
-      Z5(WW) {
-        return this.yWW(WW, WW)
-      }
-      add(WW) {
-        return new ZW(this.x + WW.x, this.y + WW.y)
-      }
-      addToRef(WW, iW) {
-        return iW.x = this.x + WW.x, iW.y = this.y + WW.y, iW
-      }
-      addInPlace(WW) {
-        return this.x += WW.x, this.y += WW.y, this
-      }
-      addInPlaceFromFloats(WW, iW) {
-        return this.x += WW, this.y += iW, this
-      }
-      addVector3(WW) {
-        return new ZW(this.x + WW.x, this.y + WW.y)
-      }
-      subtract(WW) {
-        return new ZW(this.x - WW.x, this.y - WW.y)
-      }
-      subtractToRef(WW, iW) {
-        return iW.x = this.x - WW.x, iW.y = this.y - WW.y, iW
-      }
-      yEW(WW) {
-        return this.x -= WW.x, this.y -= WW.y, this
-      }
-      multiplyInPlace(WW) {
-        return this.x *= WW.x, this.y *= WW.y, this
-      }
-      multiply(WW) {
-        return new ZW(this.x * WW.x, this.y * WW.y)
-      }
-      multiplyToRef(WW, iW) {
-        return iW.x = this.x * WW.x, iW.y = this.y * WW.y, iW
-      }
-      multiplyByFloats(WW, iW) {
-        return new ZW(this.x * WW, this.y * iW)
-      }
-      divide(WW) {
-        return new ZW(this.x / WW.x, this.y / WW.y)
-      }
-      divideToRef(WW, iW) {
-        return iW.x = this.x / WW.x, iW.y = this.y / WW.y, iW
-      }
-      divideInPlace(WW) {
-        return this.x = this.x / WW.x, this.y = this.y / WW.y, this
-      }
-      minimizeInPlace(WW) {
-        return this.minimizeInPlaceFromFloats(WW.x, WW.y)
-      }
-      maximizeInPlace(WW) {
-        return this.maximizeInPlaceFromFloats(WW.x, WW.y)
-      }
-      minimizeInPlaceFromFloats(WW, iW) {
-        return this.x = Math.min(WW, this.x), this.y = Math.min(iW, this.y), this
-      }
-      maximizeInPlaceFromFloats(WW, iW) {
-        return this.x = Math.max(WW, this.x), this.y = Math.max(iW, this.y), this
-      }
-      subtractFromFloats(WW, iW) {
-        return new ZW(this.x - WW, this.y - iW)
-      }
-      subtractFromFloatsToRef(WW, iW, OW) {
-        return OW.x = this.x - WW, OW.y = this.y - iW, OW
-      }
-      Lj() {
-        return new ZW(-this.x, -this.y)
-      }
-      negateInPlace() {
-        return this.x *= -1, this.y *= -1, this
-      }
-      negateToRef(WW) {
-        return WW.x = -this.x, WW.y = -this.y, WW
-      }
-      scaleInPlace(WW) {
-        return this.x *= WW, this.y *= WW, this
-      }
-      scale(WW) {
-        return new ZW(this.x * WW, this.y * WW)
-      }
-      scaleToRef(WW, iW) {
-        return iW.x = this.x * WW, iW.y = this.y * WW, iW
-      }
-      scaleAndAddToRef(WW, iW) {
-        return iW.x += this.x * WW, iW.y += this.y * WW, iW
-      }
-      equals(WW) {
-        return WW && this.x === WW.x && this.y === WW.y
-      }
-      equalsWithEpsilon(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mW.e;
-        return WW && (0, LW.WithinEpsilon)(this.x, WW.x, iW) && (0, LW.WithinEpsilon)(this.y, WW.y, iW)
-      }
-      jLW(WW, iW) {
-        return this.x === WW && this.y === iW
-      }
-      floor() {
-        return new ZW(Math.floor(this.x), Math.floor(this.y))
-      }
-      floorToRef(WW) {
-        return WW.x = Math.floor(this.x), WW.y = Math.floor(this.y), WW
-      }
-      fract() {
-        return new ZW(this.x - Math.floor(this.x), this.y - Math.floor(this.y))
-      }
-      fractToRef(WW) {
-        return WW.x = this.x - Math.floor(this.x), WW.y = this.y - Math.floor(this.y), WW
-      }
-      rotate(WW) {
-        return this.rotateToRef(WW, new ZW)
-      }
-      rotateToRef(WW, iW) {
-        const OW = Math.cos(WW),
-          mW = Math.sin(WW);
-        return iW.x = OW * this.x - mW * this.y, iW.y = mW * this.x + OW * this.y, iW
-      }
-      length() {
-        return Math.sqrt(this.x * this.x + this.y * this.y)
-      }
-      lengthSquared() {
-        return this.x * this.x + this.y * this.y
-      }
-      normalize() {
-        return this.normalizeFromLength(this.length())
-      }
-      normalizeFromLength(WW) {
-        return 0 === WW || 1 === WW ? this : this.scaleInPlace(1 / WW)
-      }
-      normalizeToNew() {
-        const WW = new ZW;
-        return this.normalizeToRef(WW), WW
-      }
-      normalizeToRef(WW) {
-        const iW = this.length();
-        return 0 === iW || 1 === iW ? (WW.x = this.x, WW.y = this.y, WW) : this.scaleToRef(1 / iW, WW)
-      }
-      clone() {
-        return new ZW(this.x, this.y)
-      }
-      dot(WW) {
-        return this.x * WW.x + this.y * WW.y
-      }
-      static Zero() {
-        return new ZW(0, 0)
-      }
-      static One() {
-        return new ZW(1, 1)
-      }
-      static Random() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new ZW((0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW))
-      }
-      static RandomToRef() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).yWW((0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW))
-      }
-      static get ZeroReadOnly() {
-        return ZW._ZeroReadOnly
-      }
-      static FromArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new ZW(WW[iW], WW[iW + 1])
-      }
-      static FromArrayToRef(WW, iW, OW) {
-        return OW.x = WW[iW], OW.y = WW[iW + 1], OW
-      }
-      static FromFloatsToRef(WW, iW, OW) {
-        return OW.yWW(WW, iW), OW
-      }
-      static CatmullRom(WW, iW, OW, mW, EW) {
-        const NW = EW * EW,
-          PW = EW * NW,
-          LW = .5 * (2 * iW.x + (-WW.x + OW.x) * EW + (2 * WW.x - 5 * iW.x + 4 * OW.x - mW.x) * NW + (-WW.x + 3 * iW.x - 3 * OW.x + mW.x) * PW),
-          cW = .5 * (2 * iW.y + (-WW.y + OW.y) * EW + (2 * WW.y - 5 * iW.y + 4 * OW.y - mW.y) * NW + (-WW.y + 3 * iW.y - 3 * OW.y + mW.y) * PW);
-        return new ZW(LW, cW)
-      }
-      static ClampToRef(WW, iW, OW, mW) {
-        return mW.x = (0, LW.Clamp)(WW.x, iW.x, OW.x), mW.y = (0, LW.Clamp)(WW.y, iW.y, OW.y), mW
-      }
-      static Clamp(WW, iW, OW) {
-        const mW = (0, LW.Clamp)(WW.x, iW.x, OW.x),
-          EW = (0, LW.Clamp)(WW.y, iW.y, OW.y);
-        return new ZW(mW, EW)
-      }
-      static Hermite(WW, iW, OW, mW, EW) {
-        const NW = EW * EW,
-          PW = EW * NW,
-          LW = 2 * PW - 3 * NW + 1,
-          cW = -2 * PW + 3 * NW,
-          wW = PW - 2 * NW + EW,
-          tW = PW - NW,
-          xW = WW.x * LW + OW.x * cW + iW.x * wW + mW.x * tW,
-          lW = WW.y * LW + OW.y * cW + iW.y * wW + mW.y * tW;
-        return new ZW(xW, lW)
-      }
-      static Hermite1stDerivative(WW, iW, OW, mW, EW) {
-        return this.Hermite1stDerivativeToRef(WW, iW, OW, mW, EW, new ZW)
-      }
-      static Hermite1stDerivativeToRef(WW, iW, OW, mW, EW, NW) {
-        const PW = EW * EW;
-        return NW.x = 6 * (PW - EW) * WW.x + (3 * PW - 4 * EW + 1) * iW.x + 6 * (-PW + EW) * OW.x + (3 * PW - 2 * EW) * mW.x, NW.y = 6 * (PW - EW) * WW.y + (3 * PW - 4 * EW + 1) * iW.y + 6 * (-PW + EW) * OW.y + (3 * PW - 2 * EW) * mW.y, NW
-      }
-      static Lerp(WW, iW, OW) {
-        return ZW.LerpToRef(WW, iW, OW, new ZW)
-      }
-      static LerpToRef(WW, iW, OW, mW) {
-        return mW.x = WW.x + (iW.x - WW.x) * OW, mW.y = WW.y + (iW.y - WW.y) * OW, mW
-      }
-      static Dot(WW, iW) {
-        return WW.x * iW.x + WW.y * iW.y
-      }
-      static Normalize(WW) {
-        return ZW.NormalizeToRef(WW, new ZW)
-      }
-      static NormalizeToRef(WW, iW) {
-        return WW.normalizeToRef(iW), iW
-      }
-      static Minimize(WW, iW) {
-        const OW = WW.x < iW.x ? WW.x : iW.x,
-          mW = WW.y < iW.y ? WW.y : iW.y;
-        return new ZW(OW, mW)
-      }
-      static Maximize(WW, iW) {
-        const OW = WW.x > iW.x ? WW.x : iW.x,
-          mW = WW.y > iW.y ? WW.y : iW.y;
-        return new ZW(OW, mW)
-      }
-      static Transform(WW, iW) {
-        return ZW.TransformToRef(WW, iW, new ZW)
-      }
-      static TransformToRef(WW, iW, OW) {
-        const mW = iW.m,
-          EW = WW.x * mW[0] + WW.y * mW[4] + mW[12],
-          NW = WW.x * mW[1] + WW.y * mW[5] + mW[13];
-        return OW.x = EW, OW.y = NW, OW
-      }
-      static PointInTriangle(WW, iW, OW, mW) {
-        const EW = .5 * (-OW.y * mW.x + iW.y * (-OW.x + mW.x) + iW.x * (OW.y - mW.y) + OW.x * mW.y),
-          NW = EW < 0 ? -1 : 1,
-          PW = (iW.y * mW.x - iW.x * mW.y + (mW.y - iW.y) * WW.x + (iW.x - mW.x) * WW.y) * NW,
-          LW = (iW.x * OW.y - iW.y * OW.x + (iW.y - OW.y) * WW.x + (OW.x - iW.x) * WW.y) * NW;
-        return PW > 0 && LW > 0 && PW + LW < 2 * EW * NW
-      }
-      static Distance(WW, iW) {
-        return Math.sqrt(ZW.DistanceSquared(WW, iW))
-      }
-      static DistanceSquared(WW, iW) {
-        const OW = WW.x - iW.x,
-          mW = WW.y - iW.y;
-        return OW * OW + mW * mW
-      }
-      static Center(WW, iW) {
-        return ZW.CenterToRef(WW, iW, new ZW)
-      }
-      static CenterToRef(WW, iW, OW) {
-        return OW.yWW((WW.x + iW.x) / 2, (WW.y + iW.y) / 2)
-      }
-      static DistanceOfPointFromSegment(WW, iW, OW) {
-        const mW = ZW.DistanceSquared(iW, OW);
-        if (0 === mW) return ZW.Distance(WW, iW);
-        const EW = OW.subtract(iW),
-          NW = Math.max(0, Math.min(1, ZW.Dot(WW.subtract(iW), EW) / mW)),
-          PW = iW.add(EW.multiplyByFloats(NW, NW));
-        return ZW.Distance(WW, PW)
-      }
-    }
-    ZW._V8PerformanceHack = new ZW(.5, .5), ZW._ZeroReadOnly = ZW.Zero();
-    class xW {
-      get x() {
-        return this._x
-      }
-      set x(WW) {
-        this._x = WW, this._isDirty = !0
-      }
-      get y() {
-        return this._y
-      }
-      set y(WW) {
-        this._y = WW, this._isDirty = !0
-      }
-      get z() {
-        return this._z
-      }
-      set z(WW) {
-        this._z = WW, this._isDirty = !0
-      }
-      constructor() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this._isDirty = !0, this._x = WW, this._y = iW, this._z = OW
-      }
-      toString() {
-        return `{X: ${this._x} Y: ${this._y} Z: ${this._z}}`
-      }
-      getClassName() {
-        return "fA"
-      }
-      getHashCode() {
-        let WW = tW(this._x);
-        return WW = 397 * WW ^ tW(this._y), WW = 397 * WW ^ tW(this._z), WW
-      }
-      wEW() {
-        return [this._x, this._y, this._z]
-      }
-      toArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return WW[iW] = this._x, WW[iW + 1] = this._y, WW[iW + 2] = this._z, this
-      }
-      mZ(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return xW.FromArrayToRef(WW, iW, this), this
-      }
-      toQuaternion() {
-        return AW.RotationYawPitchRoll(this._y, this._x, this._z)
-      }
-      addInPlace(WW) {
-        return this._x += WW._x, this._y += WW._y, this._z += WW._z, this._isDirty = !0, this
-      }
-      addInPlaceFromFloats(WW, iW, OW) {
-        return this._x += WW, this._y += iW, this._z += OW, this._isDirty = !0, this
-      }
-      add(WW) {
-        return new xW(this._x + WW._x, this._y + WW._y, this._z + WW._z)
-      }
-      addToRef(WW, iW) {
-        return iW._x = this._x + WW._x, iW._y = this._y + WW._y, iW._z = this._z + WW._z, iW._isDirty = !0, iW
-      }
-      yEW(WW) {
-        return this._x -= WW._x, this._y -= WW._y, this._z -= WW._z, this._isDirty = !0, this
-      }
-      subtract(WW) {
-        return new xW(this._x - WW._x, this._y - WW._y, this._z - WW._z)
-      }
-      subtractToRef(WW, iW) {
-        return this.subtractFromFloatsToRef(WW._x, WW._y, WW._z, iW)
-      }
-      subtractFromFloats(WW, iW, OW) {
-        return new xW(this._x - WW, this._y - iW, this._z - OW)
-      }
-      subtractFromFloatsToRef(WW, iW, OW, mW) {
-        return mW._x = this._x - WW, mW._y = this._y - iW, mW._z = this._z - OW, mW._isDirty = !0, mW
-      }
-      Lj() {
-        return new xW(-this._x, -this._y, -this._z)
-      }
-      negateInPlace() {
-        return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
-      }
-      negateToRef(WW) {
-        return WW._x = -1 * this._x, WW._y = -1 * this._y, WW._z = -1 * this._z, WW._isDirty = !0, WW
-      }
-      scaleInPlace(WW) {
-        return this._x *= WW, this._y *= WW, this._z *= WW, this._isDirty = !0, this
-      }
-      scale(WW) {
-        return new xW(this._x * WW, this._y * WW, this._z * WW)
-      }
-      scaleToRef(WW, iW) {
-        return iW._x = this._x * WW, iW._y = this._y * WW, iW._z = this._z * WW, iW._isDirty = !0, iW
-      }
-      getNormalToRef(WW) {
-        const iW = this.length();
-        let OW = Math.acos(this._y / iW);
-        const mW = Math.atan2(this._z, this._x);
-        OW > Math.PI / 2 ? OW -= Math.PI / 2 : OW += Math.PI / 2;
-        const EW = iW * Math.sin(OW) * Math.cos(mW),
-          NW = iW * Math.cos(OW),
-          PW = iW * Math.sin(OW) * Math.sin(mW);
-        return WW.set(EW, NW, PW), WW
-      }
-      applyRotationQuaternionToRef(WW, iW) {
-        const OW = this._x,
-          mW = this._y,
-          EW = this._z,
-          NW = WW._x,
-          PW = WW._y,
-          LW = WW._z,
-          cW = WW._w,
-          wW = 2 * (PW * EW - LW * mW),
-          tW = 2 * (LW * OW - NW * EW),
-          ZW = 2 * (NW * mW - PW * OW);
-        return iW._x = OW + cW * wW + PW * ZW - LW * tW, iW._y = mW + cW * tW + LW * wW - NW * ZW, iW._z = EW + cW * ZW + NW * tW - PW * wW, iW._isDirty = !0, iW
-      }
-      applyRotationQuaternionInPlace(WW) {
-        return this.applyRotationQuaternionToRef(WW, this)
-      }
-      applyRotationQuaternion(WW) {
-        return this.applyRotationQuaternionToRef(WW, new xW)
-      }
-      scaleAndAddToRef(WW, iW) {
-        return iW._x += this._x * WW, iW._y += this._y * WW, iW._z += this._z * WW, iW._isDirty = !0, iW
-      }
-      projectOnPlane(WW, iW) {
-        return this.projectOnPlaneToRef(WW, iW, new xW)
-      }
-      projectOnPlaneToRef(WW, iW, OW) {
-        const mW = WW.normal,
-          EW = WW.d,
-          NW = jW.fA[0];
-        this.subtractToRef(iW, NW), NW.normalize();
-        const PW = xW.Dot(NW, mW);
-        if (Math.abs(PW) < 1e-10) OW.Z5(1 / 0);
-        else {
-          const WW = -(xW.Dot(iW, mW) + EW) / PW,
-            LW = NW.scaleInPlace(WW);
-          iW.addToRef(LW, OW)
+    function tC(CC) {
+      var DC, lC, PC;
+      let {
+        name: AC,
+        place: KC,
+        openedIn: LC,
+        isYou: vC,
+        manage: cC,
+        hiddenNames: hC,
+        zIndex: rC
+      } = CC;
+      const {
+        t: yC,
+        selectedLanguage: iC
+      } = (0, kC.E)(), [XC, RC] = (0, oC.useState)(null), {
+        state: SC
+      } = cC, ZC = `player:${AC}`, UC = (0, xC.h)(KC, null !== SC.gamemodes), MC = cC.statusOf(ZC), IC = cC.isPending(ZC), tC = bC(), FC = Date.now(), JC = CC => {
+        var DC, lC;
+        return null !== (DC = null === (lC = (CC => SC.roles.find((DC => DC.role === CC)))(CC)) || void 0 === lC ? void 0 : lC.label) && void 0 !== DC ? DC : CC
+      }, OC = CC => {
+        const DC = qC[CC];
+        return void 0 === DC ? void 0 : yC(DC)
+      }, VC = "here" === KC.section || "away" === KC.section ? KC.player : null, HC = null !== (DC = tC.get("role")) && void 0 !== DC ? DC : null === VC || void 0 === VC ? void 0 : VC.role, WC = "here" === KC.section ? KC.player.id : null, {
+        playerSocialPreview: mC,
+        isFriend: fC
+      } = null === WC ? {
+        playerSocialPreview: (0, uC.l)(AC, null),
+        isFriend: !1
+      } : (0, wC.e)(WC, AC), GC = function() {
+        cC.send(...arguments)
+      }, gC = (CC, DC) => {
+        tC.hold("role", CC, cC.send({
+          type: "setRole",
+          name: AC,
+          role: CC
+        }, ZC, DC))
+      };
+      let zC = null;
+      if ("ban" === (null === XC || void 0 === XC ? void 0 : XC.kind)) zC = yC("lobbyManageEntry:banConfirm", {
+        playerName: AC
+      });
+      else if ("role" === (null === XC || void 0 === XC ? void 0 : XC.kind)) {
+        var YC;
+        zC = `${yC("lobbyManage:roleConfirm",{playerName:AC,role:JC(XC.role)})} ${null!==(YC=OC(XC.role))&&void 0!==YC?YC:""}`
+      } else if (MC) zC = (0, TC.jsx)(dC, {
+        status: MC
+      });
+      else if (vC) zC = yC("lobbyManage:you");
+      else if ("here" === KC.section) "none" === KC.player.role && FC - KC.player.at < 6e5 && (zC = sC(yC, iC.code, "lobbyManage:joinedAgo", KC.player.at, FC));
+      else if ("away" === KC.section) {
+        if (KC.player.at > 0) {
+          const CC = "kicked" === KC.player.why ? "lobbyManage:kickedAgo" : "lobbyManage:leftAgo";
+          zC = sC(yC, iC.code, CC, KC.player.at, FC)
         }
-        return OW
-      }
-      equals(WW) {
-        return WW && this._x === WW._x && this._y === WW._y && this._z === WW._z
-      }
-      equalsWithEpsilon(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mW.e;
-        return WW && (0, LW.WithinEpsilon)(this._x, WW._x, iW) && (0, LW.WithinEpsilon)(this._y, WW._y, iW) && (0, LW.WithinEpsilon)(this._z, WW._z, iW)
-      }
-      jLW(WW, iW, OW) {
-        return this._x === WW && this._y === iW && this._z === OW
-      }
-      multiplyInPlace(WW) {
-        return this._x *= WW._x, this._y *= WW._y, this._z *= WW._z, this._isDirty = !0, this
-      }
-      multiply(WW) {
-        return this.multiplyByFloats(WW._x, WW._y, WW._z)
-      }
-      multiplyToRef(WW, iW) {
-        return iW._x = this._x * WW._x, iW._y = this._y * WW._y, iW._z = this._z * WW._z, iW._isDirty = !0, iW
-      }
-      multiplyByFloats(WW, iW, OW) {
-        return new xW(this._x * WW, this._y * iW, this._z * OW)
-      }
-      divide(WW) {
-        return new xW(this._x / WW._x, this._y / WW._y, this._z / WW._z)
-      }
-      divideToRef(WW, iW) {
-        return iW._x = this._x / WW._x, iW._y = this._y / WW._y, iW._z = this._z / WW._z, iW._isDirty = !0, iW
-      }
-      divideInPlace(WW) {
-        return this._x = this._x / WW._x, this._y = this._y / WW._y, this._z = this._z / WW._z, this._isDirty = !0, this
-      }
-      minimizeInPlace(WW) {
-        return this.minimizeInPlaceFromFloats(WW._x, WW._y, WW._z)
-      }
-      maximizeInPlace(WW) {
-        return this.maximizeInPlaceFromFloats(WW._x, WW._y, WW._z)
-      }
-      minimizeInPlaceFromFloats(WW, iW, OW) {
-        return WW < this._x && (this.x = WW), iW < this._y && (this.y = iW), OW < this._z && (this.z = OW), this
-      }
-      maximizeInPlaceFromFloats(WW, iW, OW) {
-        return WW > this._x && (this.x = WW), iW > this._y && (this.y = iW), OW > this._z && (this.z = OW), this
-      }
-      isNonUniformWithinEpsilon(WW) {
-        const iW = Math.abs(this._x),
-          OW = Math.abs(this._y);
-        if (!(0, LW.WithinEpsilon)(iW, OW, WW)) return !0;
-        const mW = Math.abs(this._z);
-        return !(0, LW.WithinEpsilon)(iW, mW, WW) || !(0, LW.WithinEpsilon)(OW, mW, WW)
-      }
-      get isNonUniform() {
-        const WW = Math.abs(this._x);
-        if (WW !== Math.abs(this._y)) return !0;
-        return WW !== Math.abs(this._z)
-      }
-      floorToRef(WW) {
-        return WW._x = Math.floor(this._x), WW._y = Math.floor(this._y), WW._z = Math.floor(this._z), WW._isDirty = !0, WW
-      }
-      floor() {
-        return new xW(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z))
-      }
-      fractToRef(WW) {
-        return WW._x = this._x - Math.floor(this._x), WW._y = this._y - Math.floor(this._y), WW._z = this._z - Math.floor(this._z), WW._isDirty = !0, WW
-      }
-      fract() {
-        return new xW(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z))
-      }
-      length() {
-        return Math.sqrt(this.lengthSquared())
-      }
-      lengthSquared() {
-        return this._x * this._x + this._y * this._y + this._z * this._z
-      }
-      get hasAZeroComponent() {
-        return this._x * this._y * this._z === 0
-      }
-      normalize() {
-        return this.normalizeFromLength(this.length())
-      }
-      reorderInPlace(WW) {
-        if ("xyz" === (WW = WW.toLowerCase())) return this;
-        const iW = jW.fA[0].HJ(this);
-        return this.x = iW[WW[0]], this.y = iW[WW[1]], this.z = iW[WW[2]], this
-      }
-      rotateByQuaternionToRef(WW, iW) {
-        return WW.toRotationMatrix(jW.Matrix[0]), xW.TransformCoordinatesToRef(this, jW.Matrix[0], iW), iW
-      }
-      rotateByQuaternionAroundPointToRef(WW, iW, OW) {
-        return this.subtractToRef(iW, jW.fA[0]), jW.fA[0].rotateByQuaternionToRef(WW, jW.fA[0]), iW.addToRef(jW.fA[0], OW), OW
-      }
-      cross(WW) {
-        return xW.CrossToRef(this, WW, new xW)
-      }
-      normalizeFromLength(WW) {
-        return 0 === WW || 1 === WW ? this : this.scaleInPlace(1 / WW)
-      }
-      normalizeToNew() {
-        return this.normalizeToRef(new xW)
-      }
-      normalizeToRef(WW) {
-        const iW = this.length();
-        return 0 === iW || 1 === iW ? (WW._x = this._x, WW._y = this._y, WW._z = this._z, WW._isDirty = !0, WW) : this.scaleToRef(1 / iW, WW)
-      }
-      clone() {
-        return new xW(this._x, this._y, this._z)
-      }
-      HJ(WW) {
-        return this.yWW(WW._x, WW._y, WW._z)
-      }
-      yWW(WW, iW, OW) {
-        return this._x = WW, this._y = iW, this._z = OW, this._isDirty = !0, this
-      }
-      set(WW, iW, OW) {
-        return this.yWW(WW, iW, OW)
-      }
-      Z5(WW) {
-        return this._x = this._y = this._z = WW, this._isDirty = !0, this
-      }
-      static GetClipFactor(WW, iW, OW, mW) {
-        const EW = xW.Dot(WW, OW);
-        return (EW - mW) / (EW - xW.Dot(iW, OW))
-      }
-      static GetAngleBetweenVectors(WW, iW, OW) {
-        const mW = WW.normalizeToRef(jW.fA[1]),
-          EW = iW.normalizeToRef(jW.fA[2]);
-        let NW = xW.Dot(mW, EW);
-        NW = (0, LW.Clamp)(NW, -1, 1);
-        const PW = Math.acos(NW),
-          cW = jW.fA[3];
-        return xW.CrossToRef(mW, EW, cW), xW.Dot(cW, OW) > 0 ? isNaN(PW) ? 0 : PW : isNaN(PW) ? -Math.PI : -Math.acos(NW)
-      }
-      static GetAngleBetweenVectorsOnPlane(WW, iW, OW) {
-        jW.fA[0].HJ(WW);
-        const mW = jW.fA[0];
-        jW.fA[1].HJ(iW);
-        const EW = jW.fA[1];
-        jW.fA[2].HJ(OW);
-        const NW = jW.fA[2],
-          PW = jW.fA[3],
-          cW = jW.fA[4];
-        mW.normalize(), EW.normalize(), NW.normalize(), xW.CrossToRef(NW, mW, PW), xW.CrossToRef(PW, NW, cW);
-        const wW = Math.atan2(xW.Dot(EW, PW), xW.Dot(EW, cW));
-        return (0, LW.NormalizeRadians)(wW)
-      }
-      static PitchYawRollToMoveBetweenPointsToRef(WW, iW, OW) {
-        const mW = UW.fA[0];
-        return iW.subtractToRef(WW, mW), OW._y = Math.atan2(mW.x, mW.z) || 0, OW._x = Math.atan2(Math.sqrt(mW.x ** 2 + mW.z ** 2), mW.y) || 0, OW._z = 0, OW._isDirty = !0, OW
-      }
-      static PitchYawRollToMoveBetweenPoints(WW, iW) {
-        const OW = xW.Zero();
-        return xW.PitchYawRollToMoveBetweenPointsToRef(WW, iW, OW)
-      }
-      static SlerpToRef(WW, iW, OW, EW) {
-        OW = (0, LW.Clamp)(OW, 0, 1);
-        const NW = jW.fA[0],
-          PW = jW.fA[1];
-        NW.HJ(WW);
-        const cW = NW.length();
-        NW.normalizeFromLength(cW), PW.HJ(iW);
-        const wW = PW.length();
-        PW.normalizeFromLength(wW);
-        const tW = xW.Dot(NW, PW);
-        let ZW, lW;
-        if (tW < 1 - mW.e) {
-          const WW = Math.acos(tW),
-            iW = 1 / Math.sin(WW);
-          ZW = Math.sin((1 - OW) * WW) * iW, lW = Math.sin(OW * WW) * iW
-        } else ZW = 1 - OW, lW = OW;
-        return NW.scaleInPlace(ZW), PW.scaleInPlace(lW), EW.HJ(NW).addInPlace(PW), EW.scaleInPlace((0, LW.Lerp)(cW, wW, OW)), EW
-      }
-      static SmoothToRef(WW, iW, OW, mW, EW) {
-        return xW.SlerpToRef(WW, iW, 0 === mW ? 1 : OW / mW, EW), EW
-      }
-      static FromArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new xW(WW[iW], WW[iW + 1], WW[iW + 2])
-      }
-      static FromFloatArray(WW, iW) {
-        return xW.FromArray(WW, iW)
-      }
-      static FromArrayToRef(WW, iW, OW) {
-        return OW._x = WW[iW], OW._y = WW[iW + 1], OW._z = WW[iW + 2], OW._isDirty = !0, OW
-      }
-      static FromFloatArrayToRef(WW, iW, OW) {
-        return xW.FromArrayToRef(WW, iW, OW)
-      }
-      static FromFloatsToRef(WW, iW, OW, mW) {
-        return mW.yWW(WW, iW, OW), mW
-      }
-      static Zero() {
-        return new xW(0, 0, 0)
-      }
-      static One() {
-        return new xW(1, 1, 1)
-      }
-      static Up() {
-        return new xW(0, 1, 0)
-      }
-      static get UpReadOnly() {
-        return xW._UpReadOnly
-      }
-      static get DownReadOnly() {
-        return xW._DownReadOnly
-      }
-      static get RightReadOnly() {
-        return xW._RightReadOnly
-      }
-      static get LeftReadOnly() {
-        return xW._LeftReadOnly
-      }
-      static get LeftHandedForwardReadOnly() {
-        return xW._LeftHandedForwardReadOnly
-      }
-      static get RightHandedForwardReadOnly() {
-        return xW._RightHandedForwardReadOnly
-      }
-      static get LeftHandedBackwardReadOnly() {
-        return xW._LeftHandedBackwardReadOnly
-      }
-      static get RightHandedBackwardReadOnly() {
-        return xW._RightHandedBackwardReadOnly
-      }
-      static get ZeroReadOnly() {
-        return xW._ZeroReadOnly
-      }
-      static get OneReadOnly() {
-        return xW._OneReadOnly
-      }
-      static Down() {
-        return new xW(0, -1, 0)
-      }
-      static Forward() {
-        return new xW(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? -1 : 1)
-      }
-      static Backward() {
-        return new xW(0, 0, arguments.length > 0 && void 0 !== arguments[0] && arguments[0] ? 1 : -1)
-      }
-      static Right() {
-        return new xW(1, 0, 0)
-      }
-      static Left() {
-        return new xW(-1, 0, 0)
-      }
-      static Random() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new xW((0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW))
-      }
-      static RandomToRef() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).yWW((0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW))
-      }
-      static TransformCoordinates(WW, iW) {
-        const OW = xW.Zero();
-        return xW.TransformCoordinatesToRef(WW, iW, OW), OW
-      }
-      static TransformCoordinatesToRef(WW, iW, OW) {
-        return xW.TransformCoordinatesFromFloatsToRef(WW._x, WW._y, WW._z, iW, OW), OW
-      }
-      static TransformCoordinatesFromFloatsToRef(WW, iW, OW, mW, EW) {
-        const NW = mW.m,
-          PW = WW * NW[0] + iW * NW[4] + OW * NW[8] + NW[12],
-          LW = WW * NW[1] + iW * NW[5] + OW * NW[9] + NW[13],
-          cW = WW * NW[2] + iW * NW[6] + OW * NW[10] + NW[14],
-          wW = 1 / (WW * NW[3] + iW * NW[7] + OW * NW[11] + NW[15]);
-        return EW._x = PW * wW, EW._y = LW * wW, EW._z = cW * wW, EW._isDirty = !0, EW
-      }
-      static TransformNormal(WW, iW) {
-        const OW = xW.Zero();
-        return xW.TransformNormalToRef(WW, iW, OW), OW
-      }
-      static TransformNormalToRef(WW, iW, OW) {
-        return this.TransformNormalFromFloatsToRef(WW._x, WW._y, WW._z, iW, OW), OW
-      }
-      static TransformNormalFromFloatsToRef(WW, iW, OW, mW, EW) {
-        const NW = mW.m;
-        return EW._x = WW * NW[0] + iW * NW[4] + OW * NW[8], EW._y = WW * NW[1] + iW * NW[5] + OW * NW[9], EW._z = WW * NW[2] + iW * NW[6] + OW * NW[10], EW._isDirty = !0, EW
-      }
-      static CatmullRom(WW, iW, OW, mW, EW) {
-        const NW = EW * EW,
-          PW = EW * NW,
-          LW = .5 * (2 * iW._x + (-WW._x + OW._x) * EW + (2 * WW._x - 5 * iW._x + 4 * OW._x - mW._x) * NW + (-WW._x + 3 * iW._x - 3 * OW._x + mW._x) * PW),
-          cW = .5 * (2 * iW._y + (-WW._y + OW._y) * EW + (2 * WW._y - 5 * iW._y + 4 * OW._y - mW._y) * NW + (-WW._y + 3 * iW._y - 3 * OW._y + mW._y) * PW),
-          wW = .5 * (2 * iW._z + (-WW._z + OW._z) * EW + (2 * WW._z - 5 * iW._z + 4 * OW._z - mW._z) * NW + (-WW._z + 3 * iW._z - 3 * OW._z + mW._z) * PW);
-        return new xW(LW, cW, wW)
-      }
-      static Clamp(WW, iW, OW) {
-        const mW = new xW;
-        return xW.ClampToRef(WW, iW, OW, mW), mW
-      }
-      static ClampToRef(WW, iW, OW, mW) {
-        let EW = WW._x;
-        EW = EW > OW._x ? OW._x : EW, EW = EW < iW._x ? iW._x : EW;
-        let NW = WW._y;
-        NW = NW > OW._y ? OW._y : NW, NW = NW < iW._y ? iW._y : NW;
-        let PW = WW._z;
-        return PW = PW > OW._z ? OW._z : PW, PW = PW < iW._z ? iW._z : PW, mW.yWW(EW, NW, PW), mW
-      }
-      static CheckExtends(WW, iW, OW) {
-        iW.minimizeInPlace(WW), OW.maximizeInPlace(WW)
-      }
-      static Hermite(WW, iW, OW, mW, EW) {
-        const NW = EW * EW,
-          PW = EW * NW,
-          LW = 2 * PW - 3 * NW + 1,
-          cW = -2 * PW + 3 * NW,
-          wW = PW - 2 * NW + EW,
-          tW = PW - NW,
-          ZW = WW._x * LW + OW._x * cW + iW._x * wW + mW._x * tW,
-          lW = WW._y * LW + OW._y * cW + iW._y * wW + mW._y * tW,
-          AW = WW._z * LW + OW._z * cW + iW._z * wW + mW._z * tW;
-        return new xW(ZW, lW, AW)
-      }
-      static Hermite1stDerivative(WW, iW, OW, mW, EW) {
-        const NW = new xW;
-        return this.Hermite1stDerivativeToRef(WW, iW, OW, mW, EW, NW), NW
-      }
-      static Hermite1stDerivativeToRef(WW, iW, OW, mW, EW, NW) {
-        const PW = EW * EW;
-        return NW._x = 6 * (PW - EW) * WW._x + (3 * PW - 4 * EW + 1) * iW._x + 6 * (-PW + EW) * OW._x + (3 * PW - 2 * EW) * mW._x, NW._y = 6 * (PW - EW) * WW._y + (3 * PW - 4 * EW + 1) * iW._y + 6 * (-PW + EW) * OW._y + (3 * PW - 2 * EW) * mW._y, NW._z = 6 * (PW - EW) * WW._z + (3 * PW - 4 * EW + 1) * iW._z + 6 * (-PW + EW) * OW._z + (3 * PW - 2 * EW) * mW._z, NW._isDirty = !0, NW
-      }
-      static Lerp(WW, iW, OW) {
-        const mW = new xW(0, 0, 0);
-        return xW.LerpToRef(WW, iW, OW, mW), mW
-      }
-      static LerpToRef(WW, iW, OW, mW) {
-        return mW._x = WW._x + (iW._x - WW._x) * OW, mW._y = WW._y + (iW._y - WW._y) * OW, mW._z = WW._z + (iW._z - WW._z) * OW, mW._isDirty = !0, mW
-      }
-      static Dot(WW, iW) {
-        return WW._x * iW._x + WW._y * iW._y + WW._z * iW._z
-      }
-      dot(WW) {
-        return this._x * WW._x + this._y * WW._y + this._z * WW._z
-      }
-      static Cross(WW, iW) {
-        const OW = new xW;
-        return xW.CrossToRef(WW, iW, OW), OW
-      }
-      static CrossToRef(WW, iW, OW) {
-        const mW = WW._y * iW._z - WW._z * iW._y,
-          EW = WW._z * iW._x - WW._x * iW._z,
-          NW = WW._x * iW._y - WW._y * iW._x;
-        return OW.yWW(mW, EW, NW), OW
-      }
-      static Normalize(WW) {
-        const iW = xW.Zero();
-        return xW.NormalizeToRef(WW, iW), iW
-      }
-      static NormalizeToRef(WW, iW) {
-        return WW.normalizeToRef(iW), iW
-      }
-      static Project(WW, iW, OW, mW) {
-        const EW = new xW;
-        return xW.ProjectToRef(WW, iW, OW, mW, EW), EW
-      }
-      static ProjectToRef(WW, iW, OW, mW, EW) {
-        const NW = mW.width,
-          LW = mW.height,
-          cW = mW.x,
-          wW = mW.y,
-          tW = jW.Matrix[1],
-          ZW = PW.d.LastCreatedEngine?.isNDCHalfZRange,
-          lW = ZW ? 1 : .5,
-          AW = ZW ? 0 : .5;
-        bW.FromValuesToRef(NW / 2, 0, 0, 0, 0, -LW / 2, 0, 0, 0, 0, lW, 0, cW + NW / 2, LW / 2 + wW, AW, 1, tW);
-        const UW = jW.Matrix[0];
-        return iW.multiplyToRef(OW, UW), UW.multiplyToRef(tW, UW), xW.TransformCoordinatesToRef(WW, UW, EW), EW
-      }
-      static Reflect(WW, iW) {
-        return this.ReflectToRef(WW, iW, new xW)
-      }
-      static ReflectToRef(WW, iW, OW) {
-        const mW = UW.fA[0];
-        return mW.HJ(iW).scaleInPlace(2 * xW.Dot(WW, iW)), OW.HJ(WW).yEW(mW)
-      }
-      static UnprojectFromTransform(WW, iW, OW, mW, EW) {
-        return this.Unproject(WW, iW, OW, mW, EW, bW.IdentityReadOnly)
-      }
-      static Unproject(WW, iW, OW, mW, EW, NW) {
-        const PW = new xW;
-        return xW.UnprojectToRef(WW, iW, OW, mW, EW, NW, PW), PW
-      }
-      static UnprojectToRef(WW, iW, OW, mW, EW, NW, PW) {
-        return xW.UnprojectFloatsToRef(WW._x, WW._y, WW._z, iW, OW, mW, EW, NW, PW), PW
-      }
-      static UnprojectFloatsToRef(WW, iW, OW, mW, EW, NW, LW, cW, wW) {
-        const tW = jW.Matrix[0];
-        NW.multiplyToRef(LW, tW), tW.multiplyToRef(cW, tW), tW.invert();
-        const ZW = jW.fA[0];
-        return ZW.x = WW / mW * 2 - 1, ZW.y = -(iW / EW * 2 - 1), PW.d.LastCreatedEngine?.isNDCHalfZRange ? ZW.z = OW : ZW.z = 2 * OW - 1, xW.TransformCoordinatesToRef(ZW, tW, wW), wW
-      }
-      static Minimize(WW, iW) {
-        const OW = new xW;
-        return OW.HJ(WW), OW.minimizeInPlace(iW), OW
-      }
-      static Maximize(WW, iW) {
-        const OW = new xW;
-        return OW.HJ(WW), OW.maximizeInPlace(iW), OW
-      }
-      static Distance(WW, iW) {
-        return Math.sqrt(xW.DistanceSquared(WW, iW))
-      }
-      static DistanceSquared(WW, iW) {
-        const OW = WW._x - iW._x,
-          mW = WW._y - iW._y,
-          EW = WW._z - iW._z;
-        return OW * OW + mW * mW + EW * EW
-      }
-      static ProjectOnTriangleToRef(WW, iW, OW, EW, NW) {
-        const PW = jW.fA[0],
-          cW = jW.fA[1],
-          wW = jW.fA[2],
-          tW = jW.fA[3],
-          ZW = jW.fA[4];
-        OW.subtractToRef(iW, PW), EW.subtractToRef(iW, cW), EW.subtractToRef(OW, wW);
-        const lW = PW.length(),
-          AW = cW.length(),
-          bW = wW.length();
-        if (lW < mW.e || AW < mW.e || bW < mW.e) return NW.HJ(iW), xW.Distance(WW, iW);
-        WW.subtractToRef(iW, ZW), xW.CrossToRef(PW, cW, tW);
-        const UW = tW.length();
-        if (UW < mW.e) return NW.HJ(iW), xW.Distance(WW, iW);
-        tW.normalizeFromLength(UW);
-        let kW = ZW.length();
-        if (kW < mW.e) return NW.HJ(iW), 0;
-        ZW.normalizeFromLength(kW);
-        const sW = xW.Dot(tW, ZW),
-          MW = jW.fA[5],
-          KW = jW.fA[6];
-        MW.HJ(tW).scaleInPlace(-kW * sW), KW.HJ(WW).addInPlace(MW);
-        const SW = jW.fA[4],
-          YW = jW.fA[5],
-          yW = jW.fA[7],
-          TW = jW.fA[8];
-        SW.HJ(PW).scaleInPlace(1 / lW), TW.HJ(cW).scaleInPlace(1 / AW), SW.addInPlace(TW).scaleInPlace(-1), YW.HJ(PW).scaleInPlace(-1 / lW), TW.HJ(wW).scaleInPlace(1 / bW), YW.addInPlace(TW).scaleInPlace(-1), yW.HJ(wW).scaleInPlace(-1 / bW), TW.HJ(cW).scaleInPlace(-1 / AW), yW.addInPlace(TW).scaleInPlace(-1);
-        const JW = jW.fA[9];
-        let hW;
-        JW.HJ(KW).yEW(iW), xW.CrossToRef(SW, JW, TW), hW = xW.Dot(TW, tW);
-        const HW = hW;
-        JW.HJ(KW).yEW(OW), xW.CrossToRef(YW, JW, TW), hW = xW.Dot(TW, tW);
-        const nW = hW;
-        JW.HJ(KW).yEW(EW), xW.CrossToRef(yW, JW, TW), hW = xW.Dot(TW, tW);
-        const uW = hW,
-          oW = jW.fA[10];
-        let dW, eW;
-        HW > 0 && nW < 0 ? (oW.HJ(PW), dW = iW, eW = OW) : nW > 0 && uW < 0 ? (oW.HJ(wW), dW = OW, eW = EW) : (oW.HJ(cW).scaleInPlace(-1), dW = EW, eW = iW);
-        const vW = jW.fA[9],
-          gW = jW.fA[4];
-        dW.subtractToRef(KW, TW), eW.subtractToRef(KW, vW), xW.CrossToRef(TW, vW, gW);
-        if (!(xW.Dot(gW, tW) < 0)) return NW.HJ(KW), Math.abs(kW * sW);
-        const DW = jW.fA[5];
-        xW.CrossToRef(oW, gW, DW), DW.normalize();
-        const VW = jW.fA[9];
-        VW.HJ(dW).yEW(KW);
-        const pW = VW.length();
-        if (pW < mW.e) return NW.HJ(dW), xW.Distance(WW, dW);
-        VW.normalizeFromLength(pW);
-        const fW = xW.Dot(DW, VW),
-          CW = jW.fA[7];
-        CW.HJ(KW).addInPlace(DW.scaleInPlace(pW * fW)), TW.HJ(CW).yEW(dW), kW = oW.length(), oW.normalizeFromLength(kW);
-        let XW = xW.Dot(TW, oW) / Math.max(kW, mW.e);
-        return XW = (0, LW.Clamp)(XW, 0, 1), CW.HJ(dW).addInPlace(oW.scaleInPlace(XW * kW)), NW.HJ(CW), xW.Distance(WW, CW)
-      }
-      static Center(WW, iW) {
-        return xW.CenterToRef(WW, iW, xW.Zero())
-      }
-      static CenterToRef(WW, iW, OW) {
-        return OW.yWW((WW._x + iW._x) / 2, (WW._y + iW._y) / 2, (WW._z + iW._z) / 2)
-      }
-      static RotationFromAxis(WW, iW, OW) {
-        const mW = new xW;
-        return xW.RotationFromAxisToRef(WW, iW, OW, mW), mW
-      }
-      static RotationFromAxisToRef(WW, iW, OW, mW) {
-        const EW = jW.Quaternion[0];
-        return AW.RotationQuaternionFromAxisToRef(WW, iW, OW, EW), EW.toEulerAnglesToRef(mW), mW
-      }
+      } else "banned" === KC.section ? null !== KC.bannedAt && (zC = sC(yC, iC.code, "lobbyManage:bannedAgo", KC.bannedAt, FC)) : "banned" === LC && (zC = yC("lobbyManageEntry:unbanned"));
+      return (0, TC.jsx)("div", {
+        className: "LobbyManagePlayerRow",
+        "data-lobby-manage-row": AC,
+        children: (0, TC.jsxs)(nC.d, {
+          playerSocialPreview: mC,
+          isFriend: fC,
+          status: zC,
+          opensProfileCard: !vC && (0, wC.g)(!0, AC, hC),
+          zIndex: rC,
+          children: [null !== XC && (0, TC.jsxs)("div", {
+            className: "LobbyManageButtons",
+            children: ["ban" === XC.kind && (0, TC.jsxs)(EC.J, {
+              className: "LobbyManageIconButton SmallTextLight",
+              analyticsClick: {
+                id: "lobby_manage.ban",
+                value: "row"
+              },
+              onClick: () => {
+                RC(null), GC({
+                  type: "ban",
+                  name: AC
+                }, ZC)
+              },
+              children: [(0, TC.jsx)(QC.b, {
+                name: "gavel"
+              }), (0, TC.jsx)("span", {
+                className: "LobbyManageButtonLabel",
+                children: yC("lobbyManageEntry:ban")
+              })]
+            }), "role" === XC.kind && (0, TC.jsx)(EC.f, {
+              className: "LobbyManageIconButton SmallTextLight",
+              analyticsClick: {
+                id: "lobby_manage.set_role",
+                value: XC.role
+              },
+              onClick: () => {
+                RC(null), gC(XC.role)
+              },
+              children: yC("lobbyManage:makeRole", {
+                role: JC(XC.role)
+              })
+            }), (0, TC.jsx)(EC.h, {
+              className: "LobbyManageIconButton SmallTextLight",
+              onClick: () => {
+                RC(null)
+              },
+              children: yC("general:cancel")
+            })]
+          }), null === XC && (0, TC.jsxs)(TC.Fragment, {
+            children: [(0, TC.jsxs)("div", {
+              className: "LobbyManageChoices",
+              children: [UC.gamemode && null !== VC && (0, TC.jsx)(jC.b, {
+                options: (null !== (lC = SC.gamemodes) && void 0 !== lC ? lC : []).map((CC => ({
+                  value: CC.value,
+                  label: BC(yC, CC.label, hC)
+                }))),
+                value: null !== (PC = tC.get("gamemode")) && void 0 !== PC ? PC : VC.gamemode,
+                disabled: IC,
+                revealOnOpen: !0,
+                onChange: CC => {
+                  (0, aC.reportAnalyticsClick)({
+                    id: "lobby_manage.set_gamemode",
+                    value: CC.value
+                  }), tC.hold("gamemode", CC.value, cC.send({
+                    type: "setGamemode",
+                    name: AC,
+                    gamemode: CC.value
+                  }, ZC))
+                }
+              }), UC.roles.length > 0 && null !== VC && (0, TC.jsx)(jC.b, {
+                options: [...SC.roles].reverse().filter((CC => UC.roles.includes(CC.role))).map((CC => ({
+                  value: CC.role,
+                  label: CC.label
+                }))),
+                value: "none" === HC ? void 0 : HC,
+                placeholder: yC("lobbyManageEntry:giveRole"),
+                disabled: IC,
+                revealOnOpen: !0,
+                onChange: CC => {
+                  var DC;
+                  (DC = CC.value) !== (null === VC || void 0 === VC ? void 0 : VC.role) && (eC.includes(DC) ? RC({
+                    kind: "role",
+                    role: DC
+                  }) : ((0, aC.reportAnalyticsClick)({
+                    id: "lobby_manage.set_role",
+                    value: DC
+                  }), gC(DC, OC(DC))))
+                }
+              }), null !== UC.fixedRole && (0, TC.jsx)("div", {
+                className: "LobbyManageChoiceFixed",
+                children: JC(UC.fixedRole)
+              })]
+            }), (0, TC.jsxs)("div", {
+              className: "LobbyManageButtons",
+              children: [UC.kick && (0, TC.jsxs)(EC.h, {
+                className: "LobbyManageIconButton SmallTextLight",
+                ariaLabel: `${yC("lobbyManageEntry:kick")} ${AC}`,
+                disabled: IC,
+                analyticsClick: {
+                  id: "lobby_manage.kick",
+                  value: "row"
+                },
+                onClick: () => {
+                  GC({
+                    type: "kick",
+                    name: AC
+                  }, ZC)
+                },
+                children: [(0, TC.jsx)(QC.b, {
+                  name: "person-falling-burst"
+                }), (0, TC.jsx)("span", {
+                  className: "LobbyManageButtonLabel",
+                  children: yC("lobbyManageEntry:kick")
+                })]
+              }), UC.ban && (0, TC.jsxs)(EC.M, {
+                className: "LobbyManageOutlineButton SmallTextLight",
+                ariaLabel: `${yC("lobbyManageEntry:ban")} ${AC}`,
+                disabled: IC,
+                padDestructive: !0,
+                onClick: () => {
+                  RC({
+                    kind: "ban"
+                  })
+                },
+                children: [(0, TC.jsx)(QC.b, {
+                  name: "gavel"
+                }), (0, TC.jsx)("span", {
+                  className: "LobbyManageButtonLabel",
+                  children: yC("lobbyManageEntry:ban")
+                })]
+              }), UC.unban && (0, TC.jsxs)(EC.h, {
+                className: "LobbyManageIconButton SmallTextLight",
+                ariaLabel: `${yC("lobbyManageEntry:unban")} ${AC}`,
+                disabled: IC,
+                analyticsClick: {
+                  id: "lobby_manage.unban"
+                },
+                onClick: () => {
+                  GC({
+                    type: "unban",
+                    name: AC
+                  }, ZC)
+                },
+                children: [(0, TC.jsx)(QC.b, {
+                  name: "user-unlock"
+                }), (0, TC.jsx)("span", {
+                  className: "LobbyManageButtonLabel",
+                  children: yC("lobbyManageEntry:unban")
+                })]
+              })]
+            })]
+          })]
+        })
+      })
     }
-    xW._V8PerformanceHack = new xW(.5, .5, .5), xW._UpReadOnly = xW.Up(), xW._DownReadOnly = xW.Down(), xW._LeftHandedForwardReadOnly = xW.Forward(!1), xW._RightHandedForwardReadOnly = xW.Forward(!0), xW._LeftHandedBackwardReadOnly = xW.Backward(!1), xW._RightHandedBackwardReadOnly = xW.Backward(!0), xW._RightReadOnly = xW.Right(), xW._LeftReadOnly = xW.Left(), xW._ZeroReadOnly = xW.Zero(), xW._OneReadOnly = xW.One();
-    class lW {
-      get x() {
-        return this._x
-      }
-      set x(WW) {
-        this._x = WW, this._isDirty = !0
-      }
-      get y() {
-        return this._y
-      }
-      set y(WW) {
-        this._y = WW, this._isDirty = !0
-      }
-      get z() {
-        return this._z
-      }
-      set z(WW) {
-        this._z = WW, this._isDirty = !0
-      }
-      get w() {
-        return this._w
-      }
-      set w(WW) {
-        this._w = WW, this._isDirty = !0
-      }
-      constructor() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          mW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this._isDirty = !0, this._x = WW, this._y = iW, this._z = OW, this._w = mW
-      }
-      toString() {
-        return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
-      }
-      getClassName() {
-        return "Vector4"
-      }
-      getHashCode() {
-        let WW = tW(this._x);
-        return WW = 397 * WW ^ tW(this._y), WW = 397 * WW ^ tW(this._z), WW = 397 * WW ^ tW(this._w), WW
-      }
-      wEW() {
-        return [this._x, this._y, this._z, this._w]
-      }
-      toArray(WW, iW) {
-        return void 0 === iW && (iW = 0), WW[iW] = this._x, WW[iW + 1] = this._y, WW[iW + 2] = this._z, WW[iW + 3] = this._w, this
-      }
-      mZ(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return lW.FromArrayToRef(WW, iW, this), this
-      }
-      addInPlace(WW) {
-        return this.x += WW._x, this.y += WW._y, this.z += WW._z, this.w += WW._w, this
-      }
-      addInPlaceFromFloats(WW, iW, OW, mW) {
-        return this.x += WW, this.y += iW, this.z += OW, this.w += mW, this
-      }
-      add(WW) {
-        return new lW(this._x + WW.x, this._y + WW.y, this._z + WW.z, this._w + WW.w)
-      }
-      addToRef(WW, iW) {
-        return iW.x = this._x + WW.x, iW.y = this._y + WW.y, iW.z = this._z + WW.z, iW.w = this._w + WW.w, iW
-      }
-      yEW(WW) {
-        return this.x -= WW.x, this.y -= WW.y, this.z -= WW.z, this.w -= WW.w, this
-      }
-      subtract(WW) {
-        return new lW(this._x - WW.x, this._y - WW.y, this._z - WW.z, this._w - WW.w)
-      }
-      subtractToRef(WW, iW) {
-        return iW.x = this._x - WW.x, iW.y = this._y - WW.y, iW.z = this._z - WW.z, iW.w = this._w - WW.w, iW
-      }
-      subtractFromFloats(WW, iW, OW, mW) {
-        return new lW(this._x - WW, this._y - iW, this._z - OW, this._w - mW)
-      }
-      subtractFromFloatsToRef(WW, iW, OW, mW, EW) {
-        return EW.x = this._x - WW, EW.y = this._y - iW, EW.z = this._z - OW, EW.w = this._w - mW, EW
-      }
-      Lj() {
-        return new lW(-this._x, -this._y, -this._z, -this._w)
-      }
-      negateInPlace() {
-        return this.x *= -1, this.y *= -1, this.z *= -1, this.w *= -1, this
-      }
-      negateToRef(WW) {
-        return WW.x = -this._x, WW.y = -this._y, WW.z = -this._z, WW.w = -this._w, WW
-      }
-      scaleInPlace(WW) {
-        return this.x *= WW, this.y *= WW, this.z *= WW, this.w *= WW, this
-      }
-      scale(WW) {
-        return new lW(this._x * WW, this._y * WW, this._z * WW, this._w * WW)
-      }
-      scaleToRef(WW, iW) {
-        return iW.x = this._x * WW, iW.y = this._y * WW, iW.z = this._z * WW, iW.w = this._w * WW, iW
-      }
-      scaleAndAddToRef(WW, iW) {
-        return iW.x += this._x * WW, iW.y += this._y * WW, iW.z += this._z * WW, iW.w += this._w * WW, iW
-      }
-      equals(WW) {
-        return WW && this._x === WW.x && this._y === WW.y && this._z === WW.z && this._w === WW.w
-      }
-      equalsWithEpsilon(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mW.e;
-        return WW && (0, LW.WithinEpsilon)(this._x, WW.x, iW) && (0, LW.WithinEpsilon)(this._y, WW.y, iW) && (0, LW.WithinEpsilon)(this._z, WW.z, iW) && (0, LW.WithinEpsilon)(this._w, WW.w, iW)
-      }
-      jLW(WW, iW, OW, mW) {
-        return this._x === WW && this._y === iW && this._z === OW && this._w === mW
-      }
-      multiplyInPlace(WW) {
-        return this.x *= WW.x, this.y *= WW.y, this.z *= WW.z, this.w *= WW.w, this
-      }
-      multiply(WW) {
-        return new lW(this._x * WW.x, this._y * WW.y, this._z * WW.z, this._w * WW.w)
-      }
-      multiplyToRef(WW, iW) {
-        return iW.x = this._x * WW.x, iW.y = this._y * WW.y, iW.z = this._z * WW.z, iW.w = this._w * WW.w, iW
-      }
-      multiplyByFloats(WW, iW, OW, mW) {
-        return new lW(this._x * WW, this._y * iW, this._z * OW, this._w * mW)
-      }
-      divide(WW) {
-        return new lW(this._x / WW.x, this._y / WW.y, this._z / WW.z, this._w / WW.w)
-      }
-      divideToRef(WW, iW) {
-        return iW.x = this._x / WW.x, iW.y = this._y / WW.y, iW.z = this._z / WW.z, iW.w = this._w / WW.w, iW
-      }
-      divideInPlace(WW) {
-        return this.divideToRef(WW, this)
-      }
-      minimizeInPlace(WW) {
-        return WW.x < this._x && (this.x = WW.x), WW.y < this._y && (this.y = WW.y), WW.z < this._z && (this.z = WW.z), WW.w < this._w && (this.w = WW.w), this
-      }
-      maximizeInPlace(WW) {
-        return WW.x > this._x && (this.x = WW.x), WW.y > this._y && (this.y = WW.y), WW.z > this._z && (this.z = WW.z), WW.w > this._w && (this.w = WW.w), this
-      }
-      minimizeInPlaceFromFloats(WW, iW, OW, mW) {
-        return this.x = Math.min(WW, this._x), this.y = Math.min(iW, this._y), this.z = Math.min(OW, this._z), this.w = Math.min(mW, this._w), this
-      }
-      maximizeInPlaceFromFloats(WW, iW, OW, mW) {
-        return this.x = Math.max(WW, this._x), this.y = Math.max(iW, this._y), this.z = Math.max(OW, this._z), this.w = Math.max(mW, this._w), this
-      }
-      floorToRef(WW) {
-        return WW.x = Math.floor(this._x), WW.y = Math.floor(this._y), WW.z = Math.floor(this._z), WW.w = Math.floor(this._w), WW
-      }
-      floor() {
-        return new lW(Math.floor(this._x), Math.floor(this._y), Math.floor(this._z), Math.floor(this._w))
-      }
-      fractToRef(WW) {
-        return WW.x = this._x - Math.floor(this._x), WW.y = this._y - Math.floor(this._y), WW.z = this._z - Math.floor(this._z), WW.w = this._w - Math.floor(this._w), WW
-      }
-      fract() {
-        return new lW(this._x - Math.floor(this._x), this._y - Math.floor(this._y), this._z - Math.floor(this._z), this._w - Math.floor(this._w))
-      }
-      length() {
-        return Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w)
-      }
-      lengthSquared() {
-        return this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w
-      }
-      normalize() {
-        return this.normalizeFromLength(this.length())
-      }
-      normalizeFromLength(WW) {
-        return 0 === WW || 1 === WW ? this : this.scaleInPlace(1 / WW)
-      }
-      normalizeToNew() {
-        return this.normalizeToRef(new lW)
-      }
-      normalizeToRef(WW) {
-        const iW = this.length();
-        return 0 === iW || 1 === iW ? (WW.x = this._x, WW.y = this._y, WW.z = this._z, WW.w = this._w, WW) : this.scaleToRef(1 / iW, WW)
-      }
-      toVector3() {
-        return new xW(this._x, this._y, this._z)
-      }
-      clone() {
-        return new lW(this._x, this._y, this._z, this._w)
-      }
-      HJ(WW) {
-        return this.x = WW.x, this.y = WW.y, this.z = WW.z, this.w = WW.w, this
-      }
-      yWW(WW, iW, OW, mW) {
-        return this.x = WW, this.y = iW, this.z = OW, this.w = mW, this
-      }
-      set(WW, iW, OW, mW) {
-        return this.yWW(WW, iW, OW, mW)
-      }
-      Z5(WW) {
-        return this.x = this.y = this.z = this.w = WW, this
-      }
-      dot(WW) {
-        return this._x * WW.x + this._y * WW.y + this._z * WW.z + this._w * WW.w
-      }
-      static FromArray(WW, iW) {
-        return iW || (iW = 0), new lW(WW[iW], WW[iW + 1], WW[iW + 2], WW[iW + 3])
-      }
-      static FromArrayToRef(WW, iW, OW) {
-        return OW.x = WW[iW], OW.y = WW[iW + 1], OW.z = WW[iW + 2], OW.w = WW[iW + 3], OW
-      }
-      static FromFloatArrayToRef(WW, iW, OW) {
-        return lW.FromArrayToRef(WW, iW, OW), OW
-      }
-      static FromFloatsToRef(WW, iW, OW, mW, EW) {
-        return EW.x = WW, EW.y = iW, EW.z = OW, EW.w = mW, EW
-      }
-      static Zero() {
-        return new lW(0, 0, 0, 0)
-      }
-      static One() {
-        return new lW(1, 1, 1, 1)
-      }
-      static Random() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new lW((0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW))
-      }
-      static RandomToRef() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          OW = arguments.length > 2 ? arguments[2] : void 0;
-        return OW.x = (0, LW.RandomRange)(WW, iW), OW.y = (0, LW.RandomRange)(WW, iW), OW.z = (0, LW.RandomRange)(WW, iW), OW.w = (0, LW.RandomRange)(WW, iW), OW
-      }
-      static Clamp(WW, iW, OW) {
-        return lW.ClampToRef(WW, iW, OW, new lW)
-      }
-      static ClampToRef(WW, iW, OW, mW) {
-        return mW.x = (0, LW.Clamp)(WW.x, iW.x, OW.x), mW.y = (0, LW.Clamp)(WW.y, iW.y, OW.y), mW.z = (0, LW.Clamp)(WW.z, iW.z, OW.z), mW.w = (0, LW.Clamp)(WW.w, iW.w, OW.w), mW
-      }
-      static CheckExtends(WW, iW, OW) {
-        iW.minimizeInPlace(WW), OW.maximizeInPlace(WW)
-      }
-      static get ZeroReadOnly() {
-        return lW._ZeroReadOnly
-      }
-      static Normalize(WW) {
-        return lW.NormalizeToRef(WW, new lW)
-      }
-      static NormalizeToRef(WW, iW) {
-        return WW.normalizeToRef(iW), iW
-      }
-      static Minimize(WW, iW) {
-        const OW = new lW;
-        return OW.HJ(WW), OW.minimizeInPlace(iW), OW
-      }
-      static Maximize(WW, iW) {
-        const OW = new lW;
-        return OW.HJ(WW), OW.maximizeInPlace(iW), OW
-      }
-      static Distance(WW, iW) {
-        return Math.sqrt(lW.DistanceSquared(WW, iW))
-      }
-      static DistanceSquared(WW, iW) {
-        const OW = WW.x - iW.x,
-          mW = WW.y - iW.y,
-          EW = WW.z - iW.z,
-          NW = WW.w - iW.w;
-        return OW * OW + mW * mW + EW * EW + NW * NW
-      }
-      static Center(WW, iW) {
-        return lW.CenterToRef(WW, iW, new lW)
-      }
-      static CenterToRef(WW, iW, OW) {
-        return OW.x = (WW.x + iW.x) / 2, OW.y = (WW.y + iW.y) / 2, OW.z = (WW.z + iW.z) / 2, OW.w = (WW.w + iW.w) / 2, OW
-      }
-      static TransformCoordinates(WW, iW) {
-        return lW.TransformCoordinatesToRef(WW, iW, new lW)
-      }
-      static TransformCoordinatesToRef(WW, iW, OW) {
-        return lW.TransformCoordinatesFromFloatsToRef(WW._x, WW._y, WW._z, iW, OW), OW
-      }
-      static TransformCoordinatesFromFloatsToRef(WW, iW, OW, mW, EW) {
-        const NW = mW.m,
-          PW = WW * NW[0] + iW * NW[4] + OW * NW[8] + NW[12],
-          LW = WW * NW[1] + iW * NW[5] + OW * NW[9] + NW[13],
-          cW = WW * NW[2] + iW * NW[6] + OW * NW[10] + NW[14],
-          wW = WW * NW[3] + iW * NW[7] + OW * NW[11] + NW[15];
-        return EW.x = PW, EW.y = LW, EW.z = cW, EW.w = wW, EW
-      }
-      static TransformNormal(WW, iW) {
-        return lW.TransformNormalToRef(WW, iW, new lW)
-      }
-      static TransformNormalToRef(WW, iW, OW) {
-        const mW = iW.m,
-          EW = WW.x * mW[0] + WW.y * mW[4] + WW.z * mW[8],
-          NW = WW.x * mW[1] + WW.y * mW[5] + WW.z * mW[9],
-          PW = WW.x * mW[2] + WW.y * mW[6] + WW.z * mW[10];
-        return OW.x = EW, OW.y = NW, OW.z = PW, OW.w = WW.w, OW
-      }
-      static TransformNormalFromFloatsToRef(WW, iW, OW, mW, EW, NW) {
-        const PW = EW.m;
-        return NW.x = WW * PW[0] + iW * PW[4] + OW * PW[8], NW.y = WW * PW[1] + iW * PW[5] + OW * PW[9], NW.z = WW * PW[2] + iW * PW[6] + OW * PW[10], NW.w = mW, NW
-      }
-      static FromVector3(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new lW(WW._x, WW._y, WW._z, iW)
-      }
-      static Dot(WW, iW) {
-        return WW.x * iW.x + WW.y * iW.y + WW.z * iW.z + WW.w * iW.w
-      }
+
+    function FC(CC) {
+      var DC, lC, aC, PC;
+      let {
+        manage: AC,
+        focusRequest: KC,
+        onFocused: LC
+      } = CC;
+      const {
+        t: vC
+      } = (0, kC.E)(), bC = (0, RC.g)("players"), cC = (0, RC.g)("hiddenPlayerNames"), hC = (0, oC.useRef)(null), {
+        state: rC
+      } = AC, iC = null === bC.localId ? null : null !== (DC = null === (lC = bC.byId[bC.localId]) || void 0 === lC ? void 0 : lC.name) && void 0 !== DC ? DC : null, [XC] = (0, oC.useState)((() => (0, xC.o)(rC, iC))), nC = (0, xC.m)(XC, rC, iC), [wC, uC] = (0, oC.useState)(!1), jC = (0, xC.g)(rC, iC), SC = AC.statusOf("kickAll");
+      (0, oC.useEffect)((() => {
+        var CC, DC;
+        if (null === KC) return;
+        const lC = null === (CC = hC.current) || void 0 === CC ? void 0 : CC.querySelector(`[data-lobby-manage-row="${CSS.escape(KC.name)}"]`);
+        null === lC || void 0 === lC || lC.scrollIntoView({
+          block: "center"
+        }), null === lC || void 0 === lC || null === (DC = lC.querySelector(".ProfilePreview")) || void 0 === DC || DC.focus({
+          preventScroll: !0
+        }), LC(KC.seq)
+      }), [null === KC || void 0 === KC ? void 0 : KC.seq]);
+      const BC = CC => (DC, lC) => (0, TC.jsx)(tC, {
+        name: DC,
+        place: (0, xC.d)(rC, DC),
+        openedIn: CC,
+        isYou: DC === iC,
+        manage: AC,
+        hiddenNames: cC,
+        zIndex: lC
+      }, DC);
+      return (0, TC.jsxs)("div", {
+        ref: hC,
+        className: "LobbyManagePage LobbyManagePlayers",
+        children: [nC.here.length > 0 && (0, TC.jsxs)("div", {
+          className: "LobbyManageBox",
+          children: [(0, TC.jsxs)("div", {
+            className: "LobbyManageBoxHeading",
+            children: [(0, TC.jsx)(yC.c, {
+              label: vC("lobbyManage:here"),
+              meta: rC.here.length
+            }), jC >= xC.n && !wC && (0, TC.jsxs)(EC.M, {
+              className: "LobbyManageTitleAction SmallTextLight",
+              padDestructive: !0,
+              disabled: AC.isPending("kickAll"),
+              onClick: () => {
+                uC(!0)
+              },
+              children: [(0, TC.jsx)(QC.b, {
+                name: "person-falling-burst"
+              }), " ", vC("lobbyManage:kickAll")]
+            })]
+          }), wC && jC >= xC.n && (0, TC.jsxs)("div", {
+            className: "LobbyManageConfirm",
+            children: [(0, TC.jsx)("span", {
+              className: "LobbyManageConfirmText",
+              children: vC("lobbyManage:kickAllConfirm", {
+                count: jC
+              })
+            }), (0, TC.jsxs)("div", {
+              className: "LobbyManageButtons",
+              children: [(0, TC.jsx)(EC.J, {
+                className: "LobbyManageIconButton SmallTextLight",
+                analyticsClick: {
+                  id: "lobby_manage.kick_all"
+                },
+                onClick: () => {
+                  uC(!1), AC.send({
+                    type: "kickAll"
+                  }, "kickAll")
+                },
+                children: vC("lobbyManage:kickAll")
+              }), (0, TC.jsx)(EC.h, {
+                className: "LobbyManageIconButton SmallTextLight",
+                onClick: () => {
+                  uC(!1)
+                },
+                children: vC("general:cancel")
+              })]
+            })]
+          }), SC && (0, TC.jsx)("div", {
+            className: "LobbyManageBoxStatus",
+            children: (0, TC.jsx)(dC, {
+              status: SC
+            })
+          }), (0, TC.jsx)(MC, {
+            names: nC.here,
+            cap: nC.here.length,
+            filterFrom: 20,
+            moreLabel: "",
+            renderRow: BC("here")
+          })]
+        }), nC.away.length > 0 && (0, TC.jsxs)("div", {
+          className: "LobbyManageBox",
+          children: [(0, TC.jsx)(yC.c, {
+            label: vC("lobbyManage:notHere"),
+            meta: nC.away.length
+          }), (0, TC.jsx)(MC, {
+            names: nC.away,
+            cap: 5,
+            filterFrom: null,
+            moreLabel: vC("lobbyManage:allCount", {
+              count: nC.away.length
+            }),
+            reveal: null !== (aC = null === KC || void 0 === KC ? void 0 : KC.name) && void 0 !== aC ? aC : null,
+            renderRow: BC("away")
+          })]
+        }), nC.banned.length > 0 && (0, TC.jsxs)("div", {
+          className: "LobbyManageBox",
+          children: [(0, TC.jsx)(yC.c, {
+            label: vC("lobbyManage:banned"),
+            meta: nC.banned.length
+          }), (0, TC.jsx)(MC, {
+            names: nC.banned,
+            cap: 5,
+            filterFrom: 20,
+            moreLabel: vC("lobbyManage:allCount", {
+              count: nC.banned.length
+            }),
+            reveal: null !== (PC = null === KC || void 0 === KC ? void 0 : KC.name) && void 0 !== PC ? PC : null,
+            renderRow: BC("banned")
+          })]
+        })]
+      })
     }
-    lW._V8PerformanceHack = new lW(.5, .5, .5, .5), lW._ZeroReadOnly = lW.Zero();
-    class AW {
-      get x() {
-        return this._x
-      }
-      set x(WW) {
-        this._x = WW, this._isDirty = !0
-      }
-      get y() {
-        return this._y
-      }
-      set y(WW) {
-        this._y = WW, this._isDirty = !0
-      }
-      get z() {
-        return this._z
-      }
-      set z(WW) {
-        this._z = WW, this._isDirty = !0
-      }
-      get w() {
-        return this._w
-      }
-      set w(WW) {
-        this._w = WW, this._isDirty = !0
-      }
-      constructor() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          mW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this._isDirty = !0, this._x = WW, this._y = iW, this._z = OW, this._w = mW
-      }
-      toString() {
-        return `{X: ${this._x} Y: ${this._y} Z: ${this._z} W: ${this._w}}`
-      }
-      getClassName() {
-        return "Quaternion"
-      }
-      getHashCode() {
-        let WW = tW(this._x);
-        return WW = 397 * WW ^ tW(this._y), WW = 397 * WW ^ tW(this._z), WW = 397 * WW ^ tW(this._w), WW
-      }
-      wEW() {
-        return [this._x, this._y, this._z, this._w]
-      }
-      toArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return WW[iW] = this._x, WW[iW + 1] = this._y, WW[iW + 2] = this._z, WW[iW + 3] = this._w, this
-      }
-      mZ(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return AW.FromArrayToRef(WW, iW, this)
-      }
-      equals(WW) {
-        return WW && this._x === WW._x && this._y === WW._y && this._z === WW._z && this._w === WW._w
-      }
-      equalsWithEpsilon(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mW.e;
-        return WW && (0, LW.WithinEpsilon)(this._x, WW._x, iW) && (0, LW.WithinEpsilon)(this._y, WW._y, iW) && (0, LW.WithinEpsilon)(this._z, WW._z, iW) && (0, LW.WithinEpsilon)(this._w, WW._w, iW)
-      }
-      isApprox(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mW.e;
-        return WW && ((0, LW.WithinEpsilon)(this._x, WW._x, iW) && (0, LW.WithinEpsilon)(this._y, WW._y, iW) && (0, LW.WithinEpsilon)(this._z, WW._z, iW) && (0, LW.WithinEpsilon)(this._w, WW._w, iW) || (0, LW.WithinEpsilon)(this._x, -WW._x, iW) && (0, LW.WithinEpsilon)(this._y, -WW._y, iW) && (0, LW.WithinEpsilon)(this._z, -WW._z, iW) && (0, LW.WithinEpsilon)(this._w, -WW._w, iW))
-      }
-      clone() {
-        return new AW(this._x, this._y, this._z, this._w)
-      }
-      HJ(WW) {
-        return this._x = WW._x, this._y = WW._y, this._z = WW._z, this._w = WW._w, this._isDirty = !0, this
-      }
-      yWW(WW, iW, OW, mW) {
-        return this._x = WW, this._y = iW, this._z = OW, this._w = mW, this._isDirty = !0, this
-      }
-      set(WW, iW, OW, mW) {
-        return this.yWW(WW, iW, OW, mW)
-      }
-      Z5(WW) {
-        return this.yWW(WW, WW, WW, WW)
-      }
-      add(WW) {
-        return new AW(this._x + WW._x, this._y + WW._y, this._z + WW._z, this._w + WW._w)
-      }
-      addInPlace(WW) {
-        return this._x += WW._x, this._y += WW._y, this._z += WW._z, this._w += WW._w, this._isDirty = !0, this
-      }
-      addToRef(WW, iW) {
-        return iW._x = this._x + WW._x, iW._y = this._y + WW._y, iW._z = this._z + WW._z, iW._w = this._w + WW._w, iW._isDirty = !0, iW
-      }
-      addInPlaceFromFloats(WW, iW, OW, mW) {
-        return this._x += WW, this._y += iW, this._z += OW, this._w += mW, this._isDirty = !0, this
-      }
-      subtractToRef(WW, iW) {
-        return iW._x = this._x - WW._x, iW._y = this._y - WW._y, iW._z = this._z - WW._z, iW._w = this._w - WW._w, iW._isDirty = !0, iW
-      }
-      subtractFromFloats(WW, iW, OW, mW) {
-        return this.subtractFromFloatsToRef(WW, iW, OW, mW, new AW)
-      }
-      subtractFromFloatsToRef(WW, iW, OW, mW, EW) {
-        return EW._x = this._x - WW, EW._y = this._y - iW, EW._z = this._z - OW, EW._w = this._w - mW, EW._isDirty = !0, EW
-      }
-      subtract(WW) {
-        return new AW(this._x - WW._x, this._y - WW._y, this._z - WW._z, this._w - WW._w)
-      }
-      yEW(WW) {
-        return this._x -= WW._x, this._y -= WW._y, this._z -= WW._z, this._w -= WW._w, this._isDirty = !0, this
-      }
-      scale(WW) {
-        return new AW(this._x * WW, this._y * WW, this._z * WW, this._w * WW)
-      }
-      scaleToRef(WW, iW) {
-        return iW._x = this._x * WW, iW._y = this._y * WW, iW._z = this._z * WW, iW._w = this._w * WW, iW._isDirty = !0, iW
-      }
-      scaleInPlace(WW) {
-        return this._x *= WW, this._y *= WW, this._z *= WW, this._w *= WW, this._isDirty = !0, this
-      }
-      scaleAndAddToRef(WW, iW) {
-        return iW._x += this._x * WW, iW._y += this._y * WW, iW._z += this._z * WW, iW._w += this._w * WW, iW._isDirty = !0, iW
-      }
-      multiply(WW) {
-        const iW = new AW(0, 0, 0, 1);
-        return this.multiplyToRef(WW, iW), iW
-      }
-      multiplyToRef(WW, iW) {
-        const OW = this._x * WW._w + this._y * WW._z - this._z * WW._y + this._w * WW._x,
-          mW = -this._x * WW._z + this._y * WW._w + this._z * WW._x + this._w * WW._y,
-          EW = this._x * WW._y - this._y * WW._x + this._z * WW._w + this._w * WW._z,
-          NW = -this._x * WW._x - this._y * WW._y - this._z * WW._z + this._w * WW._w;
-        return iW.yWW(OW, mW, EW, NW), iW
-      }
-      multiplyInPlace(WW) {
-        return this.multiplyToRef(WW, this)
-      }
-      multiplyByFloats(WW, iW, OW, mW) {
-        return this._x *= WW, this._y *= iW, this._z *= OW, this._w *= mW, this._isDirty = !0, this
-      }
-      divide(WW) {
-        throw new ReferenceError("Can not divide a quaternion")
-      }
-      divideToRef(WW, iW) {
-        throw new ReferenceError("Can not divide a quaternion")
-      }
-      divideInPlace(WW) {
-        throw new ReferenceError("Can not divide a quaternion")
-      }
-      minimizeInPlace() {
-        throw new ReferenceError("Can not minimize a quaternion")
-      }
-      minimizeInPlaceFromFloats() {
-        throw new ReferenceError("Can not minimize a quaternion")
-      }
-      maximizeInPlace() {
-        throw new ReferenceError("Can not maximize a quaternion")
-      }
-      maximizeInPlaceFromFloats() {
-        throw new ReferenceError("Can not maximize a quaternion")
-      }
-      Lj() {
-        return this.negateToRef(new AW)
-      }
-      negateInPlace() {
-        return this._x = -this._x, this._y = -this._y, this._z = -this._z, this._w = -this._w, this._isDirty = !0, this
-      }
-      negateToRef(WW) {
-        return WW._x = -this._x, WW._y = -this._y, WW._z = -this._z, WW._w = -this._w, WW._isDirty = !0, WW
-      }
-      jLW(WW, iW, OW, mW) {
-        return this._x === WW && this._y === iW && this._z === OW && this._w === mW
-      }
-      floorToRef(WW) {
-        throw new ReferenceError("Can not floor a quaternion")
-      }
-      floor() {
-        throw new ReferenceError("Can not floor a quaternion")
-      }
-      fractToRef(WW) {
-        throw new ReferenceError("Can not fract a quaternion")
-      }
-      fract() {
-        throw new ReferenceError("Can not fract a quaternion")
-      }
-      conjugateToRef(WW) {
-        return WW.yWW(-this._x, -this._y, -this._z, this._w), WW
-      }
-      conjugateInPlace() {
-        return this._x *= -1, this._y *= -1, this._z *= -1, this._isDirty = !0, this
-      }
-      conjugate() {
-        return new AW(-this._x, -this._y, -this._z, this._w)
-      }
-      invert() {
-        const WW = this.conjugate(),
-          iW = this.lengthSquared();
-        return 0 == iW || 1 == iW || WW.scaleInPlace(1 / iW), WW
-      }
-      invertInPlace() {
-        this.conjugateInPlace();
-        const WW = this.lengthSquared();
-        return 0 == WW || 1 == WW || this.scaleInPlace(1 / WW), this
-      }
-      lengthSquared() {
-        return this._x * this._x + this._y * this._y + this._z * this._z + this._w * this._w
-      }
-      length() {
-        return Math.sqrt(this.lengthSquared())
-      }
-      normalize() {
-        return this.normalizeFromLength(this.length())
-      }
-      normalizeFromLength(WW) {
-        return 0 === WW || 1 === WW ? this : this.scaleInPlace(1 / WW)
-      }
-      normalizeToNew() {
-        const WW = new AW(0, 0, 0, 1);
-        return this.normalizeToRef(WW), WW
-      }
-      normalizeToRef(WW) {
-        const iW = this.length();
-        return 0 === iW || 1 === iW ? WW.yWW(this._x, this._y, this._z, this._w) : this.scaleToRef(1 / iW, WW)
-      }
-      toEulerAngles() {
-        const WW = xW.Zero();
-        return this.toEulerAnglesToRef(WW), WW
-      }
-      toEulerAnglesToRef(WW) {
-        const iW = this._z,
-          OW = this._x,
-          mW = this._y,
-          EW = this._w,
-          NW = mW * iW - OW * EW,
-          PW = .4999999;
-        if (NW < -PW) WW._y = 2 * Math.atan2(mW, EW), WW._x = Math.PI / 2, WW._z = 0, WW._isDirty = !0;
-        else if (NW > PW) WW._y = 2 * Math.atan2(mW, EW), WW._x = -Math.PI / 2, WW._z = 0, WW._isDirty = !0;
-        else {
-          const PW = EW * EW,
-            LW = iW * iW,
-            cW = OW * OW,
-            wW = mW * mW;
-          WW._z = Math.atan2(2 * (OW * mW + iW * EW), -LW - cW + wW + PW), WW._x = Math.asin(-2 * NW), WW._y = Math.atan2(2 * (iW * OW + mW * EW), LW - cW - wW + PW), WW._isDirty = !0
-        }
-        return WW
-      }
-      toAlphaBetaGammaToRef(WW) {
-        const iW = this._z,
-          OW = this._x,
-          mW = this._y,
-          EW = this._w,
-          NW = Math.sqrt(OW * OW + mW * mW),
-          PW = Math.sqrt(iW * iW + EW * EW),
-          LW = 2 * Math.atan2(NW, PW),
-          cW = 2 * Math.atan2(iW, EW),
-          wW = 2 * Math.atan2(mW, OW),
-          tW = (cW + wW) / 2,
-          ZW = (cW - wW) / 2;
-        return WW.set(ZW, LW, tW), WW
-      }
-      toRotationMatrix(WW) {
-        return bW.FromQuaternionToRef(this, WW), WW
-      }
-      fromRotationMatrix(WW) {
-        return AW.FromRotationMatrixToRef(WW, this), this
-      }
-      dot(WW) {
-        return this._x * WW._x + this._y * WW._y + this._z * WW._z + this._w * WW._w
-      }
-      toAxisAngle() {
-        const WW = xW.Zero();
+    var JC = lC(5671),
+      OC = lC(1887),
+      VC = lC(38824),
+      HC = lC(38839),
+      WC = lC(38836),
+      mC = lC(38829),
+      fC = lC(38855),
+      GC = lC(38847),
+      gC = lC(38849);
+
+    function zC(CC) {
+      const DC = new Set;
+      for (const lC of CC) DC.add(lC.toLowerCase());
+      return DC
+    }
+
+    function YC(CC) {
+      var DC, lC;
+      let {
+        state: aC,
+        lobbyName: PC,
+        listed: AC,
+        isListed: KC,
+        uE: LC,
+        bZ: vC,
+        statusOf: bC
+      } = CC;
+      const {
+        t: cC,
+        selectedLanguage: hC
+      } = (0, kC.E)(), QC = (0, OC.i)(), rC = (0, RC.g)("players"), iC = null === rC.localId ? null : null !== (DC = null === (lC = rC.byId[rC.localId]) || void 0 === lC ? void 0 : lC.name) && void 0 !== DC ? DC : null, XC = (0, oC.useMemo)((() => (0, mC.l)(QC.friends, PC, aC.here.map((CC => CC.name)))), [QC.friends, PC, aC.here]), EC = new Map(XC.map((CC => [CC.friend.name.toLowerCase(), CC]))), xC = function(CC) {
+        let {
+          refused: DC,
+          listed: lC,
+          here: oC,
+          friends: aC,
+          excluded: PC
+        } = CC;
+        const AC = zC(PC),
+          KC = CC => CC.filter((CC => {
+            const DC = CC.toLowerCase();
+            return !AC.has(DC) && (AC.add(DC), !0)
+          }));
         return {
-          axis: WW,
-          angle: this.toAxisAngleToRef(WW)
+          added: [],
+          refused: KC(DC),
+          listed: KC(lC),
+          suggested: KC([...oC, ...aC])
         }
-      }
-      toAxisAngleToRef(WW) {
-        let iW;
-        const OW = Math.sqrt(this._x * this._x + this._y * this._y + this._z * this._z),
-          mW = this._w;
-        return OW > 0 ? (iW = 2 * Math.atan2(OW, mW), WW.set(this._x / OW, this._y / OW, this._z / OW)) : (iW = 0, WW.set(1, 0, 0)), iW
-      }
-      static FromRotationMatrix(WW) {
-        const iW = new AW;
-        return AW.FromRotationMatrixToRef(WW, iW), iW
-      }
-      static FromRotationMatrixToRef(WW, iW) {
-        const OW = WW.m,
-          mW = OW[0],
-          EW = OW[4],
-          NW = OW[8],
-          PW = OW[1],
-          LW = OW[5],
-          cW = OW[9],
-          wW = OW[2],
-          tW = OW[6],
-          ZW = OW[10],
-          xW = mW + LW + ZW;
-        let lW;
-        return xW > 0 ? (lW = .5 / Math.sqrt(xW + 1), iW._w = .25 / lW, iW._x = (tW - cW) * lW, iW._y = (NW - wW) * lW, iW._z = (PW - EW) * lW, iW._isDirty = !0) : mW > LW && mW > ZW ? (lW = 2 * Math.sqrt(1 + mW - LW - ZW), iW._w = (tW - cW) / lW, iW._x = .25 * lW, iW._y = (EW + PW) / lW, iW._z = (NW + wW) / lW, iW._isDirty = !0) : LW > ZW ? (lW = 2 * Math.sqrt(1 + LW - mW - ZW), iW._w = (NW - wW) / lW, iW._x = (EW + PW) / lW, iW._y = .25 * lW, iW._z = (cW + tW) / lW, iW._isDirty = !0) : (lW = 2 * Math.sqrt(1 + ZW - mW - LW), iW._w = (PW - EW) / lW, iW._x = (NW + wW) / lW, iW._y = (cW + tW) / lW, iW._z = .25 * lW, iW._isDirty = !0), iW
-      }
-      static Dot(WW, iW) {
-        return WW._x * iW._x + WW._y * iW._y + WW._z * iW._z + WW._w * iW._w
-      }
-      static AreClose(WW, iW) {
-        let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : .1;
-        const mW = AW.Dot(WW, iW);
-        return 1 - mW * mW <= OW
-      }
-      static SmoothToRef(WW, iW, OW, mW, EW) {
-        let NW = 0 === mW ? 1 : OW / mW;
-        return NW = (0, LW.Clamp)(NW, 0, 1), AW.SlerpToRef(WW, iW, NW, EW), EW
-      }
-      static Zero() {
-        return new AW(0, 0, 0, 0)
-      }
-      static Inverse(WW) {
-        return new AW(-WW._x, -WW._y, -WW._z, WW._w)
-      }
-      static InverseToRef(WW, iW) {
-        return iW.set(-WW._x, -WW._y, -WW._z, WW._w), iW
-      }
-      static Identity() {
-        return new AW(0, 0, 0, 1)
-      }
-      static IsIdentity(WW) {
-        return WW && 0 === WW._x && 0 === WW._y && 0 === WW._z && 1 === WW._w
-      }
-      static RotationAxis(WW, iW) {
-        return AW.RotationAxisToRef(WW, iW, new AW)
-      }
-      static RotationAxisToRef(WW, iW, OW) {
-        OW._w = Math.cos(iW / 2);
-        const mW = Math.sin(iW / 2) / WW.length();
-        return OW._x = WW._x * mW, OW._y = WW._y * mW, OW._z = WW._z * mW, OW._isDirty = !0, OW
-      }
-      static FromArray(WW, iW) {
-        return iW || (iW = 0), new AW(WW[iW], WW[iW + 1], WW[iW + 2], WW[iW + 3])
-      }
-      static FromArrayToRef(WW, iW, OW) {
-        return OW._x = WW[iW], OW._y = WW[iW + 1], OW._z = WW[iW + 2], OW._w = WW[iW + 3], OW._isDirty = !0, OW
-      }
-      static FromFloatsToRef(WW, iW, OW, mW, EW) {
-        return EW.yWW(WW, iW, OW, mW), EW
-      }
-      static FromEulerAngles(WW, iW, OW) {
-        const mW = new AW;
-        return AW.RotationYawPitchRollToRef(iW, WW, OW, mW), mW
-      }
-      static FromEulerAnglesToRef(WW, iW, OW, mW) {
-        return AW.RotationYawPitchRollToRef(iW, WW, OW, mW), mW
-      }
-      static FromEulerVector(WW) {
-        const iW = new AW;
-        return AW.RotationYawPitchRollToRef(WW._y, WW._x, WW._z, iW), iW
-      }
-      static FromEulerVectorToRef(WW, iW) {
-        return AW.RotationYawPitchRollToRef(WW._y, WW._x, WW._z, iW), iW
-      }
-      static FromUnitVectorsToRef(WW, iW, OW) {
-        let EW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : mW.e;
-        const NW = xW.Dot(WW, iW) + 1;
-        return NW < EW ? Math.abs(WW.x) > Math.abs(WW.z) ? OW.set(-WW.y, WW.x, 0, 0) : OW.set(0, -WW.z, WW.y, 0) : (xW.CrossToRef(WW, iW, UW.fA[0]), OW.set(UW.fA[0].x, UW.fA[0].y, UW.fA[0].z, NW)), OW.normalize()
-      }
-      static RotationYawPitchRoll(WW, iW, OW) {
-        const mW = new AW;
-        return AW.RotationYawPitchRollToRef(WW, iW, OW, mW), mW
-      }
-      static RotationYawPitchRollToRef(WW, iW, OW, mW) {
-        const EW = .5 * OW,
-          NW = .5 * iW,
-          PW = .5 * WW,
-          LW = Math.sin(EW),
-          cW = Math.cos(EW),
-          wW = Math.sin(NW),
-          tW = Math.cos(NW),
-          ZW = Math.sin(PW),
-          xW = Math.cos(PW);
-        return mW._x = xW * wW * cW + ZW * tW * LW, mW._y = ZW * tW * cW - xW * wW * LW, mW._z = xW * tW * LW - ZW * wW * cW, mW._w = xW * tW * cW + ZW * wW * LW, mW._isDirty = !0, mW
-      }
-      static RotationAlphaBetaGamma(WW, iW, OW) {
-        const mW = new AW;
-        return AW.RotationAlphaBetaGammaToRef(WW, iW, OW, mW), mW
-      }
-      static RotationAlphaBetaGammaToRef(WW, iW, OW, mW) {
-        const EW = .5 * (OW + WW),
-          NW = .5 * (OW - WW),
-          PW = .5 * iW;
-        return mW._x = Math.cos(NW) * Math.sin(PW), mW._y = Math.sin(NW) * Math.sin(PW), mW._z = Math.sin(EW) * Math.cos(PW), mW._w = Math.cos(EW) * Math.cos(PW), mW._isDirty = !0, mW
-      }
-      static RotationQuaternionFromAxis(WW, iW, OW) {
-        const mW = new AW(0, 0, 0, 0);
-        return AW.RotationQuaternionFromAxisToRef(WW, iW, OW, mW), mW
-      }
-      static RotationQuaternionFromAxisToRef(WW, iW, OW, mW) {
-        const EW = jW.Matrix[0];
-        return WW = WW.normalizeToRef(jW.fA[0]), iW = iW.normalizeToRef(jW.fA[1]), OW = OW.normalizeToRef(jW.fA[2]), bW.FromXYZAxesToRef(WW, iW, OW, EW), AW.FromRotationMatrixToRef(EW, mW), mW
-      }
-      static FromLookDirectionLH(WW, iW) {
-        const OW = new AW;
-        return AW.FromLookDirectionLHToRef(WW, iW, OW), OW
-      }
-      static FromLookDirectionLHToRef(WW, iW, OW) {
-        const mW = jW.Matrix[0];
-        return bW.LookDirectionLHToRef(WW, iW, mW), AW.FromRotationMatrixToRef(mW, OW), OW
-      }
-      static FromLookDirectionRH(WW, iW) {
-        const OW = new AW;
-        return AW.FromLookDirectionRHToRef(WW, iW, OW), OW
-      }
-      static FromLookDirectionRHToRef(WW, iW, OW) {
-        const mW = jW.Matrix[0];
-        return bW.LookDirectionRHToRef(WW, iW, mW), AW.FromRotationMatrixToRef(mW, OW)
-      }
-      static Slerp(WW, iW, OW) {
-        const mW = AW.Identity();
-        return AW.SlerpToRef(WW, iW, OW, mW), mW
-      }
-      static SlerpToRef(WW, iW, OW, mW) {
-        let EW, NW, PW = WW._x * iW._x + WW._y * iW._y + WW._z * iW._z + WW._w * iW._w,
-          LW = !1;
-        if (PW < 0 && (LW = !0, PW = -PW), PW > .999999) NW = 1 - OW, EW = LW ? -OW : OW;
-        else {
-          const WW = Math.acos(PW),
-            iW = 1 / Math.sin(WW);
-          NW = Math.sin((1 - OW) * WW) * iW, EW = LW ? -Math.sin(OW * WW) * iW : Math.sin(OW * WW) * iW
+      }({
+        refused: aC.refused.map((CC => CC.name)),
+        listed: AC,
+        here: aC.here.map((CC => CC.name)),
+        friends: XC.flatMap((CC => "here" === CC.place ? [] : [CC.friend.name])),
+        excluded: [...null === iC ? [] : [iC], ...[...aC.here, ...aC.away].flatMap((CC => "none" === CC.role || (0, mC.o)(AC, CC.name) ? [] : [CC.name]))]
+      }), [nC] = (0, oC.useState)(xC), [jC, SC] = (0, oC.useState)([]), BC = function(CC, DC, lC) {
+        const oC = zC(lC),
+          aC = zC([...lC, ...CC.refused, ...CC.listed, ...CC.suggested]),
+          PC = lC => [...CC[lC].filter((CC => !oC.has(CC.toLowerCase()))), ...DC[lC].filter((CC => {
+            const DC = CC.toLowerCase();
+            return !aC.has(DC) && (aC.add(DC), !0)
+          }))];
+        return {
+          added: [...lC],
+          refused: PC("refused"),
+          listed: PC("listed"),
+          suggested: PC("suggested")
         }
-        return mW._x = NW * WW._x + EW * iW._x, mW._y = NW * WW._y + EW * iW._y, mW._z = NW * WW._z + EW * iW._z, mW._w = NW * WW._w + EW * iW._w, mW._isDirty = !0, mW
-      }
-      static Hermite(WW, iW, OW, mW, EW) {
-        const NW = EW * EW,
-          PW = EW * NW,
-          LW = 2 * PW - 3 * NW + 1,
-          cW = -2 * PW + 3 * NW,
-          wW = PW - 2 * NW + EW,
-          tW = PW - NW,
-          ZW = WW._x * LW + OW._x * cW + iW._x * wW + mW._x * tW,
-          xW = WW._y * LW + OW._y * cW + iW._y * wW + mW._y * tW,
-          lW = WW._z * LW + OW._z * cW + iW._z * wW + mW._z * tW,
-          bW = WW._w * LW + OW._w * cW + iW._w * wW + mW._w * tW;
-        return new AW(ZW, xW, lW, bW)
-      }
-      static Hermite1stDerivative(WW, iW, OW, mW, EW) {
-        const NW = new AW;
-        return this.Hermite1stDerivativeToRef(WW, iW, OW, mW, EW, NW), NW
-      }
-      static Hermite1stDerivativeToRef(WW, iW, OW, mW, EW, NW) {
-        const PW = EW * EW;
-        return NW._x = 6 * (PW - EW) * WW._x + (3 * PW - 4 * EW + 1) * iW._x + 6 * (-PW + EW) * OW._x + (3 * PW - 2 * EW) * mW._x, NW._y = 6 * (PW - EW) * WW._y + (3 * PW - 4 * EW + 1) * iW._y + 6 * (-PW + EW) * OW._y + (3 * PW - 2 * EW) * mW._y, NW._z = 6 * (PW - EW) * WW._z + (3 * PW - 4 * EW + 1) * iW._z + 6 * (-PW + EW) * OW._z + (3 * PW - 2 * EW) * mW._z, NW._w = 6 * (PW - EW) * WW._w + (3 * PW - 4 * EW + 1) * iW._w + 6 * (-PW + EW) * OW._w + (3 * PW - 2 * EW) * mW._w, NW._isDirty = !0, NW
-      }
-      static Normalize(WW) {
-        const iW = AW.Zero();
-        return AW.NormalizeToRef(WW, iW), iW
-      }
-      static NormalizeToRef(WW, iW) {
-        return WW.normalizeToRef(iW), iW
-      }
-      static Clamp(WW, iW, OW) {
-        const mW = new AW;
-        return AW.ClampToRef(WW, iW, OW, mW), mW
-      }
-      static ClampToRef(WW, iW, OW, mW) {
-        return mW.yWW((0, LW.Clamp)(WW.x, iW.x, OW.x), (0, LW.Clamp)(WW.y, iW.y, OW.y), (0, LW.Clamp)(WW.z, iW.z, OW.z), (0, LW.Clamp)(WW.w, iW.w, OW.w))
-      }
-      static Random() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new AW((0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW))
-      }
-      static RandomToRef() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return (arguments.length > 2 ? arguments[2] : void 0).yWW((0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW), (0, LW.RandomRange)(WW, iW))
-      }
-      static Minimize() {
-        throw new ReferenceError("Quaternion.Minimize does not make sense")
-      }
-      static Maximize() {
-        throw new ReferenceError("Quaternion.Maximize does not make sense")
-      }
-      static Distance(WW, iW) {
-        return Math.sqrt(AW.DistanceSquared(WW, iW))
-      }
-      static DistanceSquared(WW, iW) {
-        const OW = WW.x - iW.x,
-          mW = WW.y - iW.y,
-          EW = WW.z - iW.z,
-          NW = WW.w - iW.w;
-        return OW * OW + mW * mW + EW * EW + NW * NW
-      }
-      static Center(WW, iW) {
-        return AW.CenterToRef(WW, iW, AW.Zero())
-      }
-      static CenterToRef(WW, iW, OW) {
-        return OW.yWW((WW.x + iW.x) / 2, (WW.y + iW.y) / 2, (WW.z + iW.z) / 2, (WW.w + iW.w) / 2)
-      }
+      }(nC, xC, jC), ZC = (CC, DC) => {
+        var lC, oC;
+        const PC = CC.toLowerCase(),
+          AC = EC.get(PC),
+          vC = aC.here.find((CC => CC.name.toLowerCase() === PC)),
+          kC = aC.refused.find((CC => CC.name.toLowerCase() === PC)),
+          QC = null !== (lC = null === bC || void 0 === bC ? void 0 : bC(CC)) && void 0 !== lC ? lC : null;
+        let rC = null;
+        QC ? rC = (0, TC.jsx)(dC, {
+          status: QC
+        }) : kC ? rC = sC(cC, hC.code, "lobbyManage:triedToJoinAgo", kC.at, Date.now()) : AC && vC ? rC = cC("lobbyManage:friendHere") : AC ? rC = "online" === AC.place ? cC("lobbyManage:friendOnline") : cC("lobbyManage:friend") : vC && (rC = cC("lobbyManage:hereStatus"));
+        let yC = null !== (oC = null === AC || void 0 === AC ? void 0 : AC.friend) && void 0 !== oC ? oC : (0, uC.l)(CC, null);
+        return !AC && null !== vC && void 0 !== vC && vC.id && (yC = (0, wC.e)(vC.id, vC.name).playerSocialPreview), (0, TC.jsx)(GC.d, {
+          playerSocialPreview: yC,
+          isFriend: void 0 !== AC,
+          hideFriendBadge: !0,
+          status: rC,
+          zIndex: DC,
+          jc: {
+            on: KC(CC),
+            onChange: DC => {
+              LC(CC, DC)
+            }
+          }
+        }, PC)
+      }, UC = [...BC.added, ...BC.refused];
+      return (0, TC.jsxs)("div", {
+        className: "LobbyManageBox",
+        children: [(0, TC.jsx)(yC.c, {
+          label: cC("worldSocial:whitelist"),
+          meta: AC.length
+        }), (0, TC.jsx)(gC.b, {
+          label: cC("lobbyManage:add"),
+          icon: "user-check",
+          placeholder: cC("socialBar:enterPlayerName"),
+          onSubmit: async CC => {
+            const DC = await vC(CC);
+            return DC.ok && SC((DC => [CC, ...DC])), DC
+          }
+        }), UC.length > 0 && (0, TC.jsx)("div", {
+          className: "PlayerRows",
+          children: UC.map(((CC, DC) => ZC(CC, UC.length - DC)))
+        }), (0, TC.jsx)(MC, {
+          names: BC.listed,
+          cap: 8,
+          filterFrom: 8,
+          moreLabel: cC("lobbyManage:allOnWhitelist", {
+            count: BC.listed.length
+          }),
+          renderRow: ZC
+        }), (0, TC.jsx)(MC, {
+          names: BC.suggested,
+          cap: 8,
+          filterFrom: null,
+          moreLabel: cC("lobbyManage:allCount", {
+            count: BC.suggested.length
+          }),
+          renderRow: ZC
+        })]
+      })
     }
-    AW._V8PerformanceHack = new AW(.5, .5, .5, .5);
-    class bW {
-      static get Use64Bits() {
-        return NW.c.MatrixUse64Bits
-      }
-      get m() {
-        return this._m
-      }
-      markAsUpdated() {
-        this.updateFlag = cW.k._UpdateFlagSeed++, this._isIdentity = !1, this._isIdentity3x2 = !1, this._isIdentityDirty = !0, this._isIdentity3x2Dirty = !0
-      }
-      _updateIdentityStatus(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          OW = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          mW = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this._isIdentity = WW, this._isIdentity3x2 = WW || OW, this._isIdentityDirty = !this._isIdentity && iW, this._isIdentity3x2Dirty = !this._isIdentity3x2 && mW
-      }
-      constructor() {
-        this._isIdentity = !1, this._isIdentityDirty = !0, this._isIdentity3x2 = !0, this._isIdentity3x2Dirty = !0, this.updateFlag = -1, NW.c.MatrixTrackPrecisionChange && NW.c.MatrixTrackedMatrices.push(this), this._m = new NW.c.MatrixCurrentType(16), this.markAsUpdated()
-      }
-      isIdentity() {
-        if (this._isIdentityDirty) {
-          this._isIdentityDirty = !1;
-          const WW = this._m;
-          this._isIdentity = 1 === WW[0] && 0 === WW[1] && 0 === WW[2] && 0 === WW[3] && 0 === WW[4] && 1 === WW[5] && 0 === WW[6] && 0 === WW[7] && 0 === WW[8] && 0 === WW[9] && 1 === WW[10] && 0 === WW[11] && 0 === WW[12] && 0 === WW[13] && 0 === WW[14] && 1 === WW[15]
-        }
-        return this._isIdentity
-      }
-      isIdentityAs3x2() {
-        return this._isIdentity3x2Dirty && (this._isIdentity3x2Dirty = !1, 1 !== this._m[0] || 1 !== this._m[5] || 1 !== this._m[15] || 0 !== this._m[1] || 0 !== this._m[2] || 0 !== this._m[3] || 0 !== this._m[4] || 0 !== this._m[6] || 0 !== this._m[7] || 0 !== this._m[8] || 0 !== this._m[9] || 0 !== this._m[10] || 0 !== this._m[11] || 0 !== this._m[12] || 0 !== this._m[13] || 0 !== this._m[14] ? this._isIdentity3x2 = !1 : this._isIdentity3x2 = !0), this._isIdentity3x2
-      }
-      determinant() {
-        if (!0 === this._isIdentity) return 1;
-        const WW = this._m,
-          iW = WW[0],
-          OW = WW[1],
-          mW = WW[2],
-          EW = WW[3],
-          NW = WW[4],
-          PW = WW[5],
-          LW = WW[6],
-          cW = WW[7],
-          wW = WW[8],
-          tW = WW[9],
-          ZW = WW[10],
-          xW = WW[11],
-          lW = WW[12],
-          AW = WW[13],
-          bW = WW[14],
-          jW = WW[15],
-          UW = ZW * jW - bW * xW,
-          kW = tW * jW - AW * xW,
-          sW = tW * bW - AW * ZW,
-          MW = wW * jW - lW * xW,
-          KW = wW * bW - ZW * lW,
-          SW = wW * AW - lW * tW;
-        return iW * +(PW * UW - LW * kW + cW * sW) + OW * -(NW * UW - LW * MW + cW * KW) + mW * +(NW * kW - PW * MW + cW * SW) + EW * -(NW * sW - PW * KW + LW * SW)
-      }
-      toString() {
-        return `{${this.m[0]}, ${this.m[1]}, ${this.m[2]}, ${this.m[3]}\n${this.m[4]}, ${this.m[5]}, ${this.m[6]}, ${this.m[7]}\n${this.m[8]}, ${this.m[9]}, ${this.m[10]}, ${this.m[11]}\n${this.m[12]}, ${this.m[13]}, ${this.m[14]}, ${this.m[15]}}`
-      }
-      toArray() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (!WW) return this._m;
-        const OW = this._m;
-        for (let mW = 0; mW < 16; mW++) WW[iW + mW] = OW[mW];
-        return this
-      }
-      wEW() {
-        return this._m
-      }
-      mZ(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return bW.FromArrayToRef(WW, iW, this)
-      }
-      yWW() {
-        for (var WW = arguments.length, iW = new Array(WW), OW = 0; OW < WW; OW++) iW[OW] = arguments[OW];
-        return bW.FromArrayToRef(iW, 0, this)
-      }
-      set() {
-        const WW = this._m;
-        for (let iW = 0; iW < 16; iW++) WW[iW] = iW < 0 || arguments.length <= iW ? void 0 : arguments[iW];
-        return this.markAsUpdated(), this
-      }
-      Z5(WW) {
-        const iW = this._m;
-        for (let OW = 0; OW < 16; OW++) iW[OW] = WW;
-        return this.markAsUpdated(), this
-      }
-      invert() {
-        return this.invertToRef(this), this
-      }
-      reset() {
-        return bW.FromValuesToRef(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, this), this._updateIdentityStatus(!1), this
-      }
-      add(WW) {
-        const iW = new bW;
-        return this.addToRef(WW, iW), iW
-      }
-      addToRef(WW, iW) {
-        const OW = this._m,
-          mW = iW._m,
-          EW = WW.m;
-        for (let NW = 0; NW < 16; NW++) mW[NW] = OW[NW] + EW[NW];
-        return iW.markAsUpdated(), iW
-      }
-      addToSelf(WW) {
-        const iW = this._m,
-          OW = WW.m;
-        return iW[0] += OW[0], iW[1] += OW[1], iW[2] += OW[2], iW[3] += OW[3], iW[4] += OW[4], iW[5] += OW[5], iW[6] += OW[6], iW[7] += OW[7], iW[8] += OW[8], iW[9] += OW[9], iW[10] += OW[10], iW[11] += OW[11], iW[12] += OW[12], iW[13] += OW[13], iW[14] += OW[14], iW[15] += OW[15], this.markAsUpdated(), this
-      }
-      addInPlace(WW) {
-        const iW = this._m,
-          OW = WW.m;
-        for (let mW = 0; mW < 16; mW++) iW[mW] += OW[mW];
-        return this.markAsUpdated(), this
-      }
-      addInPlaceFromFloats() {
-        const WW = this._m;
-        for (let iW = 0; iW < 16; iW++) WW[iW] += iW < 0 || arguments.length <= iW ? void 0 : arguments[iW];
-        return this.markAsUpdated(), this
-      }
-      subtract(WW) {
-        const iW = this._m,
-          OW = WW.m;
-        for (let mW = 0; mW < 16; mW++) iW[mW] -= OW[mW];
-        return this.markAsUpdated(), this
-      }
-      subtractToRef(WW, iW) {
-        const OW = this._m,
-          mW = WW.m,
-          EW = iW._m;
-        for (let NW = 0; NW < 16; NW++) EW[NW] = OW[NW] - mW[NW];
-        return iW.markAsUpdated(), iW
-      }
-      yEW(WW) {
-        const iW = this._m,
-          OW = WW.m;
-        for (let mW = 0; mW < 16; mW++) iW[mW] -= OW[mW];
-        return this.markAsUpdated(), this
-      }
-      subtractFromFloats() {
-        for (var WW = arguments.length, iW = new Array(WW), OW = 0; OW < WW; OW++) iW[OW] = arguments[OW];
-        return this.subtractFromFloatsToRef(...iW, new bW)
-      }
-      subtractFromFloatsToRef() {
-        for (var WW = arguments.length, iW = new Array(WW), OW = 0; OW < WW; OW++) iW[OW] = arguments[OW];
-        const mW = iW.pop(),
-          EW = this._m,
-          NW = mW._m,
-          PW = iW;
-        for (let LW = 0; LW < 16; LW++) NW[LW] = EW[LW] - PW[LW];
-        return mW.markAsUpdated(), mW
-      }
-      invertToRef(WW) {
-        return !0 === this._isIdentity ? (bW.IdentityToRef(WW), WW) : ((0, cW.f)(this, WW.wEW()) ? WW.markAsUpdated() : WW.HJ(this), WW)
-      }
-      addAtIndex(WW, iW) {
-        return this._m[WW] += iW, this.markAsUpdated(), this
-      }
-      multiplyAtIndex(WW, iW) {
-        return this._m[WW] *= iW, this.markAsUpdated(), this
-      }
-      setTranslationFromFloats(WW, iW, OW) {
-        return this._m[12] = WW, this._m[13] = iW, this._m[14] = OW, this.markAsUpdated(), this
-      }
-      addTranslationFromFloats(WW, iW, OW) {
-        return this._m[12] += WW, this._m[13] += iW, this._m[14] += OW, this.markAsUpdated(), this
-      }
-      setTranslation(WW) {
-        return this.setTranslationFromFloats(WW._x, WW._y, WW._z)
-      }
-      getTranslation() {
-        return new xW(this._m[12], this._m[13], this._m[14])
-      }
-      getTranslationToRef(WW) {
-        return WW.x = this._m[12], WW.y = this._m[13], WW.z = this._m[14], WW
-      }
-      removeRotationAndScaling() {
-        const WW = this.m;
-        return bW.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, WW[12], WW[13], WW[14], WW[15], this), this._updateIdentityStatus(0 === WW[12] && 0 === WW[13] && 0 === WW[14] && 1 === WW[15]), this
-      }
-      HJ(WW) {
-        WW.copyToArray(this._m);
-        const iW = WW;
-        return this.updateFlag = iW.updateFlag, this._updateIdentityStatus(iW._isIdentity, iW._isIdentityDirty, iW._isIdentity3x2, iW._isIdentity3x2Dirty), this
-      }
-      copyToArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return (0, cW.d)(this, WW, iW), this
-      }
-      multiply(WW) {
-        const iW = new bW;
-        return this.multiplyToRef(WW, iW), iW
-      }
-      multiplyInPlace(WW) {
-        const iW = this._m,
-          OW = WW.m;
-        for (let mW = 0; mW < 16; mW++) iW[mW] *= OW[mW];
-        return this.markAsUpdated(), this
-      }
-      multiplyByFloats() {
-        const WW = this._m;
-        for (let iW = 0; iW < 16; iW++) WW[iW] *= iW < 0 || arguments.length <= iW ? void 0 : arguments[iW];
-        return this.markAsUpdated(), this
-      }
-      multiplyByFloatsToRef() {
-        for (var WW = arguments.length, iW = new Array(WW), OW = 0; OW < WW; OW++) iW[OW] = arguments[OW];
-        const mW = iW.pop(),
-          EW = this._m,
-          NW = mW._m,
-          PW = iW;
-        for (let LW = 0; LW < 16; LW++) NW[LW] = EW[LW] * PW[LW];
-        return mW.markAsUpdated(), mW
-      }
-      multiplyToRef(WW, iW) {
-        return this._isIdentity ? (iW.HJ(WW), iW) : WW._isIdentity ? (iW.HJ(this), iW) : (this.multiplyToArray(WW, iW._m, 0), iW.markAsUpdated(), iW)
-      }
-      multiplyToArray(WW, iW, OW) {
-        return (0, cW.m)(this, WW, iW, OW), this
-      }
-      divide(WW) {
-        return this.divideToRef(WW, new bW)
-      }
-      divideToRef(WW, iW) {
-        const OW = this._m,
-          mW = WW.m,
-          EW = iW._m;
-        for (let NW = 0; NW < 16; NW++) EW[NW] = OW[NW] / mW[NW];
-        return iW.markAsUpdated(), iW
-      }
-      divideInPlace(WW) {
-        const iW = this._m,
-          OW = WW.m;
-        for (let mW = 0; mW < 16; mW++) iW[mW] /= OW[mW];
-        return this.markAsUpdated(), this
-      }
-      minimizeInPlace(WW) {
-        const iW = this._m,
-          OW = WW.m;
-        for (let mW = 0; mW < 16; mW++) iW[mW] = Math.min(iW[mW], OW[mW]);
-        return this.markAsUpdated(), this
-      }
-      minimizeInPlaceFromFloats() {
-        const WW = this._m;
-        for (let iW = 0; iW < 16; iW++) WW[iW] = Math.min(WW[iW], iW < 0 || arguments.length <= iW ? void 0 : arguments[iW]);
-        return this.markAsUpdated(), this
-      }
-      maximizeInPlace(WW) {
-        const iW = this._m,
-          OW = WW.m;
-        for (let mW = 0; mW < 16; mW++) iW[mW] = Math.max(iW[mW], OW[mW]);
-        return this.markAsUpdated(), this
-      }
-      maximizeInPlaceFromFloats() {
-        const WW = this._m;
-        for (let iW = 0; iW < 16; iW++) WW[iW] = Math.max(WW[iW], iW < 0 || arguments.length <= iW ? void 0 : arguments[iW]);
-        return this.markAsUpdated(), this
-      }
-      Lj() {
-        return this.negateToRef(new bW)
-      }
-      negateInPlace() {
-        const WW = this._m;
-        for (let iW = 0; iW < 16; iW++) WW[iW] = -WW[iW];
-        return this.markAsUpdated(), this
-      }
-      negateToRef(WW) {
-        const iW = this._m,
-          OW = WW._m;
-        for (let mW = 0; mW < 16; mW++) OW[mW] = -iW[mW];
-        return WW.markAsUpdated(), WW
-      }
-      equals(WW) {
-        const iW = WW;
-        if (!iW) return !1;
-        if ((this._isIdentity || iW._isIdentity) && !this._isIdentityDirty && !iW._isIdentityDirty) return this._isIdentity && iW._isIdentity;
-        const OW = this.m,
-          mW = iW.m;
-        return OW[0] === mW[0] && OW[1] === mW[1] && OW[2] === mW[2] && OW[3] === mW[3] && OW[4] === mW[4] && OW[5] === mW[5] && OW[6] === mW[6] && OW[7] === mW[7] && OW[8] === mW[8] && OW[9] === mW[9] && OW[10] === mW[10] && OW[11] === mW[11] && OW[12] === mW[12] && OW[13] === mW[13] && OW[14] === mW[14] && OW[15] === mW[15]
-      }
-      equalsWithEpsilon(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const OW = this._m,
-          mW = WW.m;
-        for (let EW = 0; EW < 16; EW++)
-          if (!(0, LW.WithinEpsilon)(OW[EW], mW[EW], iW)) return !1;
-        return !0
-      }
-      jLW() {
-        const WW = this._m;
-        for (let iW = 0; iW < 16; iW++)
-          if (WW[iW] != (iW < 0 || arguments.length <= iW ? void 0 : arguments[iW])) return !1;
-        return !0
-      }
-      floor() {
-        return this.floorToRef(new bW)
-      }
-      floorToRef(WW) {
-        const iW = this._m,
-          OW = WW._m;
-        for (let mW = 0; mW < 16; mW++) OW[mW] = Math.floor(iW[mW]);
-        return WW.markAsUpdated(), WW
-      }
-      fract() {
-        return this.fractToRef(new bW)
-      }
-      fractToRef(WW) {
-        const iW = this._m,
-          OW = WW._m;
-        for (let mW = 0; mW < 16; mW++) OW[mW] = iW[mW] - Math.floor(iW[mW]);
-        return WW.markAsUpdated(), WW
-      }
-      clone() {
-        const WW = new bW;
-        return WW.HJ(this), WW
-      }
-      getClassName() {
-        return "Matrix"
-      }
-      getHashCode() {
-        let WW = tW(this._m[0]);
-        for (let iW = 1; iW < 16; iW++) WW = 397 * WW ^ tW(this._m[iW]);
-        return WW
-      }
-      decomposeToTransformNode(WW) {
-        return WW.rotationQuaternion = WW.rotationQuaternion || new AW, this.decompose(WW.YZ, WW.rotationQuaternion, WW.position)
-      }
-      decompose(WW, iW, OW, mW) {
-        let EW = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        if (this._isIdentity) return OW && OW.Z5(0), WW && WW.Z5(1), iW && iW.yWW(0, 0, 0, 1), !0;
-        const NW = this._m;
-        if (OW && OW.yWW(NW[12], NW[13], NW[14]), (WW = WW || jW.fA[0]).x = Math.sqrt(NW[0] * NW[0] + NW[1] * NW[1] + NW[2] * NW[2]), WW.y = Math.sqrt(NW[4] * NW[4] + NW[5] * NW[5] + NW[6] * NW[6]), WW.z = Math.sqrt(NW[8] * NW[8] + NW[9] * NW[9] + NW[10] * NW[10]), mW) {
-          const iW = (EW ? mW.absoluteScaling.x : mW.YZ.x) < 0 ? -1 : 1,
-            OW = (EW ? mW.absoluteScaling.y : mW.YZ.y) < 0 ? -1 : 1,
-            NW = (EW ? mW.absoluteScaling.z : mW.YZ.z) < 0 ? -1 : 1;
-          WW.x *= iW, WW.y *= OW, WW.z *= NW
-        } else this.determinant() <= 0 && (WW.y *= -1);
-        if (0 === WW._x || 0 === WW._y || 0 === WW._z) return iW && iW.yWW(0, 0, 0, 1), !1;
-        if (iW) {
-          const OW = 1 / WW._x,
-            mW = 1 / WW._y,
-            EW = 1 / WW._z;
-          bW.FromValuesToRef(NW[0] * OW, NW[1] * OW, NW[2] * OW, 0, NW[4] * mW, NW[5] * mW, NW[6] * mW, 0, NW[8] * EW, NW[9] * EW, NW[10] * EW, 0, 0, 0, 0, 1, jW.Matrix[0]), AW.FromRotationMatrixToRef(jW.Matrix[0], iW)
-        }
-        return !0
-      }
-      getRow(WW) {
-        if (WW < 0 || WW > 3) return null;
-        const iW = 4 * WW;
-        return new lW(this._m[iW + 0], this._m[iW + 1], this._m[iW + 2], this._m[iW + 3])
-      }
-      getRowToRef(WW, iW) {
-        if (WW >= 0 && WW <= 3) {
-          const OW = 4 * WW;
-          iW.x = this._m[OW + 0], iW.y = this._m[OW + 1], iW.z = this._m[OW + 2], iW.w = this._m[OW + 3]
-        }
-        return iW
-      }
-      setRow(WW, iW) {
-        return this.setRowFromFloats(WW, iW.x, iW.y, iW.z, iW.w)
-      }
-      transpose() {
-        const WW = new bW;
-        return bW.TransposeToRef(this, WW), WW
-      }
-      transposeToRef(WW) {
-        return bW.TransposeToRef(this, WW), WW
-      }
-      setRowFromFloats(WW, iW, OW, mW, EW) {
-        if (WW < 0 || WW > 3) return this;
-        const NW = 4 * WW;
-        return this._m[NW + 0] = iW, this._m[NW + 1] = OW, this._m[NW + 2] = mW, this._m[NW + 3] = EW, this.markAsUpdated(), this
-      }
-      scale(WW) {
-        const iW = new bW;
-        return this.scaleToRef(WW, iW), iW
-      }
-      scaleToRef(WW, iW) {
-        for (let OW = 0; OW < 16; OW++) iW._m[OW] = this._m[OW] * WW;
-        return iW.markAsUpdated(), iW
-      }
-      scaleAndAddToRef(WW, iW) {
-        for (let OW = 0; OW < 16; OW++) iW._m[OW] += this._m[OW] * WW;
-        return iW.markAsUpdated(), iW
-      }
-      scaleInPlace(WW) {
-        const iW = this._m;
-        for (let OW = 0; OW < 16; OW++) iW[OW] *= WW;
-        return this.markAsUpdated(), this
-      }
-      toNormalMatrix(WW) {
-        const iW = jW.Matrix[0];
-        this.invertToRef(iW), iW.transposeToRef(WW);
-        const OW = WW._m;
-        return bW.FromValuesToRef(OW[0], OW[1], OW[2], 0, OW[4], OW[5], OW[6], 0, OW[8], OW[9], OW[10], 0, 0, 0, 0, 1, WW), WW
-      }
-      getRotationMatrix() {
-        const WW = new bW;
-        return this.getRotationMatrixToRef(WW), WW
-      }
-      getRotationMatrixToRef(WW) {
-        const iW = jW.fA[0];
-        if (!this.decompose(iW)) return bW.IdentityToRef(WW), WW;
-        const OW = this._m,
-          mW = 1 / iW._x,
-          EW = 1 / iW._y,
-          NW = 1 / iW._z;
-        return bW.FromValuesToRef(OW[0] * mW, OW[1] * mW, OW[2] * mW, 0, OW[4] * EW, OW[5] * EW, OW[6] * EW, 0, OW[8] * NW, OW[9] * NW, OW[10] * NW, 0, 0, 0, 0, 1, WW), WW
-      }
-      toggleModelMatrixHandInPlace() {
-        const WW = this._m;
-        return WW[2] *= -1, WW[6] *= -1, WW[8] *= -1, WW[9] *= -1, WW[14] *= -1, this.markAsUpdated(), this
-      }
-      toggleProjectionMatrixHandInPlace() {
-        const WW = this._m;
-        return WW[8] *= -1, WW[9] *= -1, WW[10] *= -1, WW[11] *= -1, this.markAsUpdated(), this
-      }
-      _convertProjectionToHalfZRangeInPlace() {
-        return this.multiplyToRef(kW, this), this
-      }
-      static FromArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const OW = new bW;
-        return bW.FromArrayToRef(WW, iW, OW), OW
-      }
-      static FromArrayToRef(WW, iW, OW) {
-        for (let mW = 0; mW < 16; mW++) OW._m[mW] = WW[mW + iW];
-        return OW.markAsUpdated(), OW
-      }
-      static FromFloat32ArrayToRefScaled(WW, iW, OW, mW) {
-        return mW._m[0] = WW[0 + iW] * OW, mW._m[1] = WW[1 + iW] * OW, mW._m[2] = WW[2 + iW] * OW, mW._m[3] = WW[3 + iW] * OW, mW._m[4] = WW[4 + iW] * OW, mW._m[5] = WW[5 + iW] * OW, mW._m[6] = WW[6 + iW] * OW, mW._m[7] = WW[7 + iW] * OW, mW._m[8] = WW[8 + iW] * OW, mW._m[9] = WW[9 + iW] * OW, mW._m[10] = WW[10 + iW] * OW, mW._m[11] = WW[11 + iW] * OW, mW._m[12] = WW[12 + iW] * OW, mW._m[13] = WW[13 + iW] * OW, mW._m[14] = WW[14 + iW] * OW, mW._m[15] = WW[15 + iW] * OW, mW.markAsUpdated(), mW
-      }
-      static get IdentityReadOnly() {
-        return bW._IdentityReadOnly
-      }
-      static FromValuesToRef(WW, iW, OW, mW, EW, NW, PW, LW, cW, wW, tW, ZW, xW, lW, AW, bW, jW) {
-        const UW = jW._m;
-        UW[0] = WW, UW[1] = iW, UW[2] = OW, UW[3] = mW, UW[4] = EW, UW[5] = NW, UW[6] = PW, UW[7] = LW, UW[8] = cW, UW[9] = wW, UW[10] = tW, UW[11] = ZW, UW[12] = xW, UW[13] = lW, UW[14] = AW, UW[15] = bW, jW.markAsUpdated()
-      }
-      static FromValues(WW, iW, OW, mW, EW, NW, PW, LW, cW, wW, tW, ZW, xW, lW, AW, jW) {
-        const UW = new bW,
-          kW = UW._m;
-        return kW[0] = WW, kW[1] = iW, kW[2] = OW, kW[3] = mW, kW[4] = EW, kW[5] = NW, kW[6] = PW, kW[7] = LW, kW[8] = cW, kW[9] = wW, kW[10] = tW, kW[11] = ZW, kW[12] = xW, kW[13] = lW, kW[14] = AW, kW[15] = jW, UW.markAsUpdated(), UW
-      }
-      static Compose(WW, iW, OW) {
-        const mW = new bW;
-        return bW.ComposeToRef(WW, iW, OW, mW), mW
-      }
-      static ComposeToRef(WW, iW, OW, mW) {
-        const EW = mW._m,
-          NW = iW._x,
-          PW = iW._y,
-          LW = iW._z,
-          cW = iW._w,
-          wW = NW + NW,
-          tW = PW + PW,
-          ZW = LW + LW,
-          xW = NW * wW,
-          lW = NW * tW,
-          AW = NW * ZW,
-          bW = PW * tW,
-          jW = PW * ZW,
-          UW = LW * ZW,
-          kW = cW * wW,
-          sW = cW * tW,
-          MW = cW * ZW,
-          KW = WW._x,
-          SW = WW._y,
-          YW = WW._z;
-        return EW[0] = (1 - (bW + UW)) * KW, EW[1] = (lW + MW) * KW, EW[2] = (AW - sW) * KW, EW[3] = 0, EW[4] = (lW - MW) * SW, EW[5] = (1 - (xW + UW)) * SW, EW[6] = (jW + kW) * SW, EW[7] = 0, EW[8] = (AW + sW) * YW, EW[9] = (jW - kW) * YW, EW[10] = (1 - (xW + bW)) * YW, EW[11] = 0, EW[12] = OW._x, EW[13] = OW._y, EW[14] = OW._z, EW[15] = 1, mW.markAsUpdated(), mW
-      }
-      static Identity() {
-        const WW = bW.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1);
-        return WW._updateIdentityStatus(!0), WW
-      }
-      static IdentityToRef(WW) {
-        return bW.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, WW), WW._updateIdentityStatus(!0), WW
-      }
-      static Zero() {
-        const WW = bW.FromValues(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
-        return WW._updateIdentityStatus(!1), WW
-      }
-      static RotationX(WW) {
-        const iW = new bW;
-        return bW.RotationXToRef(WW, iW), iW
-      }
-      static Invert(WW) {
-        const iW = new bW;
-        return WW.invertToRef(iW), iW
-      }
-      static RotationXToRef(WW, iW) {
-        const OW = Math.sin(WW),
-          mW = Math.cos(WW);
-        return bW.FromValuesToRef(1, 0, 0, 0, 0, mW, OW, 0, 0, -OW, mW, 0, 0, 0, 0, 1, iW), iW._updateIdentityStatus(1 === mW && 0 === OW), iW
-      }
-      static RotationY(WW) {
-        const iW = new bW;
-        return bW.RotationYToRef(WW, iW), iW
-      }
-      static RotationYToRef(WW, iW) {
-        const OW = Math.sin(WW),
-          mW = Math.cos(WW);
-        return bW.FromValuesToRef(mW, 0, -OW, 0, 0, 1, 0, 0, OW, 0, mW, 0, 0, 0, 0, 1, iW), iW._updateIdentityStatus(1 === mW && 0 === OW), iW
-      }
-      static RotationZ(WW) {
-        const iW = new bW;
-        return bW.RotationZToRef(WW, iW), iW
-      }
-      static RotationZToRef(WW, iW) {
-        const OW = Math.sin(WW),
-          mW = Math.cos(WW);
-        return bW.FromValuesToRef(mW, OW, 0, 0, -OW, mW, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, iW), iW._updateIdentityStatus(1 === mW && 0 === OW), iW
-      }
-      static RotationAxis(WW, iW) {
-        const OW = new bW;
-        return bW.RotationAxisToRef(WW, iW, OW), OW
-      }
-      static RotationAxisToRef(WW, iW, OW) {
-        const mW = Math.sin(-iW),
-          EW = Math.cos(-iW),
-          NW = 1 - EW;
-        WW = WW.normalizeToRef(jW.fA[0]);
-        const PW = OW._m;
-        return PW[0] = WW._x * WW._x * NW + EW, PW[1] = WW._x * WW._y * NW - WW._z * mW, PW[2] = WW._x * WW._z * NW + WW._y * mW, PW[3] = 0, PW[4] = WW._y * WW._x * NW + WW._z * mW, PW[5] = WW._y * WW._y * NW + EW, PW[6] = WW._y * WW._z * NW - WW._x * mW, PW[7] = 0, PW[8] = WW._z * WW._x * NW - WW._y * mW, PW[9] = WW._z * WW._y * NW + WW._x * mW, PW[10] = WW._z * WW._z * NW + EW, PW[11] = 0, PW[12] = 0, PW[13] = 0, PW[14] = 0, PW[15] = 1, OW.markAsUpdated(), OW
-      }
-      static RotationAlignToRef(WW, iW, OW) {
-        let EW = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const NW = xW.Dot(iW, WW),
-          PW = OW._m;
-        if (NW < -1 + mW.e) PW[0] = -1, PW[1] = 0, PW[2] = 0, PW[3] = 0, PW[4] = 0, PW[5] = EW ? 1 : -1, PW[6] = 0, PW[7] = 0, PW[8] = 0, PW[9] = 0, PW[10] = EW ? -1 : 1, PW[11] = 0;
-        else {
-          const OW = xW.Cross(iW, WW),
-            mW = 1 / (1 + NW);
-          PW[0] = OW._x * OW._x * mW + NW, PW[1] = OW._y * OW._x * mW - OW._z, PW[2] = OW._z * OW._x * mW + OW._y, PW[3] = 0, PW[4] = OW._x * OW._y * mW + OW._z, PW[5] = OW._y * OW._y * mW + NW, PW[6] = OW._z * OW._y * mW - OW._x, PW[7] = 0, PW[8] = OW._x * OW._z * mW - OW._y, PW[9] = OW._y * OW._z * mW + OW._x, PW[10] = OW._z * OW._z * mW + NW, PW[11] = 0
-        }
-        return PW[12] = 0, PW[13] = 0, PW[14] = 0, PW[15] = 1, OW.markAsUpdated(), OW
-      }
-      static RotationYawPitchRoll(WW, iW, OW) {
-        const mW = new bW;
-        return bW.RotationYawPitchRollToRef(WW, iW, OW, mW), mW
-      }
-      static RotationYawPitchRollToRef(WW, iW, OW, mW) {
-        return AW.RotationYawPitchRollToRef(WW, iW, OW, jW.Quaternion[0]), jW.Quaternion[0].toRotationMatrix(mW), mW
-      }
-      static Scaling(WW, iW, OW) {
-        const mW = new bW;
-        return bW.ScalingToRef(WW, iW, OW, mW), mW
-      }
-      static ScalingToRef(WW, iW, OW, mW) {
-        return bW.FromValuesToRef(WW, 0, 0, 0, 0, iW, 0, 0, 0, 0, OW, 0, 0, 0, 0, 1, mW), mW._updateIdentityStatus(1 === WW && 1 === iW && 1 === OW), mW
-      }
-      static Translation(WW, iW, OW) {
-        const mW = new bW;
-        return bW.TranslationToRef(WW, iW, OW, mW), mW
-      }
-      static TranslationToRef(WW, iW, OW, mW) {
-        return bW.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, 0, WW, iW, OW, 1, mW), mW._updateIdentityStatus(0 === WW && 0 === iW && 0 === OW), mW
-      }
-      static Lerp(WW, iW, OW) {
-        const mW = new bW;
-        return bW.LerpToRef(WW, iW, OW, mW), mW
-      }
-      static LerpToRef(WW, iW, OW, mW) {
-        const EW = mW._m,
-          NW = WW.m,
-          PW = iW.m;
-        for (let LW = 0; LW < 16; LW++) EW[LW] = NW[LW] * (1 - OW) + PW[LW] * OW;
-        return mW.markAsUpdated(), mW
-      }
-      static DecomposeLerp(WW, iW, OW) {
-        const mW = new bW;
-        return bW.DecomposeLerpToRef(WW, iW, OW, mW), mW
-      }
-      static DecomposeLerpToRef(WW, iW, OW, mW) {
-        const EW = jW.fA[0],
-          NW = jW.Quaternion[0],
-          PW = jW.fA[1];
-        WW.decompose(EW, NW, PW);
-        const LW = jW.fA[2],
-          cW = jW.Quaternion[1],
-          wW = jW.fA[3];
-        iW.decompose(LW, cW, wW);
-        const tW = jW.fA[4];
-        xW.LerpToRef(EW, LW, OW, tW);
-        const ZW = jW.Quaternion[2];
-        AW.SlerpToRef(NW, cW, OW, ZW);
-        const lW = jW.fA[5];
-        return xW.LerpToRef(PW, wW, OW, lW), bW.ComposeToRef(tW, ZW, lW, mW), mW
-      }
-      static LookAtLH(WW, iW, OW) {
-        const mW = new bW;
-        return bW.LookAtLHToRef(WW, iW, OW, mW), mW
-      }
-      static LookAtLHToRef(WW, iW, OW, mW) {
-        const EW = jW.fA[0],
-          NW = jW.fA[1],
-          PW = jW.fA[2];
-        iW.subtractToRef(WW, PW), PW.normalize(), xW.CrossToRef(OW, PW, EW);
-        const LW = EW.lengthSquared();
-        0 === LW ? EW.x = 1 : EW.normalizeFromLength(Math.sqrt(LW)), xW.CrossToRef(PW, EW, NW), NW.normalize();
-        const cW = -xW.Dot(EW, WW),
-          wW = -xW.Dot(NW, WW),
-          tW = -xW.Dot(PW, WW);
-        return bW.FromValuesToRef(EW._x, NW._x, PW._x, 0, EW._y, NW._y, PW._y, 0, EW._z, NW._z, PW._z, 0, cW, wW, tW, 1, mW), mW
-      }
-      static LookAtRH(WW, iW, OW) {
-        const mW = new bW;
-        return bW.LookAtRHToRef(WW, iW, OW, mW), mW
-      }
-      static LookAtRHToRef(WW, iW, OW, mW) {
-        const EW = jW.fA[0],
-          NW = jW.fA[1],
-          PW = jW.fA[2];
-        WW.subtractToRef(iW, PW), PW.normalize(), xW.CrossToRef(OW, PW, EW);
-        const LW = EW.lengthSquared();
-        0 === LW ? EW.x = 1 : EW.normalizeFromLength(Math.sqrt(LW)), xW.CrossToRef(PW, EW, NW), NW.normalize();
-        const cW = -xW.Dot(EW, WW),
-          wW = -xW.Dot(NW, WW),
-          tW = -xW.Dot(PW, WW);
-        return bW.FromValuesToRef(EW._x, NW._x, PW._x, 0, EW._y, NW._y, PW._y, 0, EW._z, NW._z, PW._z, 0, cW, wW, tW, 1, mW), mW
-      }
-      static LookDirectionLH(WW, iW) {
-        const OW = new bW;
-        return bW.LookDirectionLHToRef(WW, iW, OW), OW
-      }
-      static LookDirectionLHToRef(WW, iW, OW) {
-        const mW = jW.fA[0];
-        mW.HJ(WW), mW.scaleInPlace(-1);
-        const EW = jW.fA[1];
-        return xW.CrossToRef(iW, mW, EW), bW.FromValuesToRef(EW._x, EW._y, EW._z, 0, iW._x, iW._y, iW._z, 0, mW._x, mW._y, mW._z, 0, 0, 0, 0, 1, OW), OW
-      }
-      static LookDirectionRH(WW, iW) {
-        const OW = new bW;
-        return bW.LookDirectionRHToRef(WW, iW, OW), OW
-      }
-      static LookDirectionRHToRef(WW, iW, OW) {
-        const mW = jW.fA[2];
-        return xW.CrossToRef(iW, WW, mW), bW.FromValuesToRef(mW._x, mW._y, mW._z, 0, iW._x, iW._y, iW._z, 0, WW._x, WW._y, WW._z, 0, 0, 0, 0, 1, OW), OW
-      }
-      static OrthoLH(WW, iW, OW, mW, EW) {
-        const NW = new bW;
-        return bW.OrthoLHToRef(WW, iW, OW, mW, NW, EW), NW
-      }
-      static OrthoLHToRef(WW, iW, OW, mW, EW, NW) {
-        const PW = 2 / WW,
-          LW = 2 / iW,
-          cW = 2 / (mW - OW),
-          wW = -(mW + OW) / (mW - OW);
-        return bW.FromValuesToRef(PW, 0, 0, 0, 0, LW, 0, 0, 0, 0, cW, 0, 0, 0, wW, 1, EW), NW && EW.multiplyToRef(kW, EW), EW._updateIdentityStatus(1 === PW && 1 === LW && 1 === cW && 0 === wW), EW
-      }
-      static OrthoOffCenterLH(WW, iW, OW, mW, EW, NW, PW) {
-        const LW = new bW;
-        return bW.OrthoOffCenterLHToRef(WW, iW, OW, mW, EW, NW, LW, PW), LW
-      }
-      static OrthoOffCenterLHToRef(WW, iW, OW, mW, EW, NW, PW, LW) {
-        const cW = 2 / (iW - WW),
-          wW = 2 / (mW - OW),
-          tW = 2 / (NW - EW),
-          ZW = -(NW + EW) / (NW - EW),
-          xW = (WW + iW) / (WW - iW),
-          lW = (mW + OW) / (OW - mW);
-        return bW.FromValuesToRef(cW, 0, 0, 0, 0, wW, 0, 0, 0, 0, tW, 0, xW, lW, ZW, 1, PW), LW && PW.multiplyToRef(kW, PW), PW.markAsUpdated(), PW
-      }
-      static ObliqueOffCenterLHToRef(WW, iW, OW, mW, EW, NW, PW, LW, cW, wW, tW) {
-        const ZW = -PW * Math.cos(LW),
-          xW = -PW * Math.sin(LW);
-        return bW.TranslationToRef(0, 0, -cW, jW.Matrix[1]), bW.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, ZW, xW, 1, 0, 0, 0, 0, 1, jW.Matrix[0]), jW.Matrix[1].multiplyToRef(jW.Matrix[0], jW.Matrix[0]), bW.TranslationToRef(0, 0, cW, jW.Matrix[1]), jW.Matrix[0].multiplyToRef(jW.Matrix[1], jW.Matrix[0]), bW.OrthoOffCenterLHToRef(WW, iW, OW, mW, EW, NW, wW, tW), jW.Matrix[0].multiplyToRef(wW, wW), wW
-      }
-      static OrthoOffCenterRH(WW, iW, OW, mW, EW, NW, PW) {
-        const LW = new bW;
-        return bW.OrthoOffCenterRHToRef(WW, iW, OW, mW, EW, NW, LW, PW), LW
-      }
-      static OrthoOffCenterRHToRef(WW, iW, OW, mW, EW, NW, PW, LW) {
-        return bW.OrthoOffCenterLHToRef(WW, iW, OW, mW, EW, NW, PW, LW), PW._m[10] *= -1, PW
-      }
-      static ObliqueOffCenterRHToRef(WW, iW, OW, mW, EW, NW, PW, LW, cW, wW, tW) {
-        const ZW = PW * Math.cos(LW),
-          xW = PW * Math.sin(LW);
-        return bW.TranslationToRef(0, 0, cW, jW.Matrix[1]), bW.FromValuesToRef(1, 0, 0, 0, 0, 1, 0, 0, ZW, xW, 1, 0, 0, 0, 0, 1, jW.Matrix[0]), jW.Matrix[1].multiplyToRef(jW.Matrix[0], jW.Matrix[0]), bW.TranslationToRef(0, 0, -cW, jW.Matrix[1]), jW.Matrix[0].multiplyToRef(jW.Matrix[1], jW.Matrix[0]), bW.OrthoOffCenterRHToRef(WW, iW, OW, mW, EW, NW, wW, tW), jW.Matrix[0].multiplyToRef(wW, wW), wW
-      }
-      static PerspectiveLH(WW, iW, OW, mW, EW) {
-        let NW = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
-        const PW = new bW,
-          LW = 2 * OW / WW,
-          cW = 2 * OW / iW,
-          wW = (mW + OW) / (mW - OW),
-          tW = -2 * mW * OW / (mW - OW),
-          ZW = Math.tan(NW);
-        return bW.FromValuesToRef(LW, 0, 0, 0, 0, cW, 0, ZW, 0, 0, wW, 1, 0, 0, tW, 0, PW), EW && PW.multiplyToRef(kW, PW), PW._updateIdentityStatus(!1), PW
-      }
-      static PerspectiveFovLH(WW, iW, OW, mW, EW) {
-        let NW = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          PW = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const LW = new bW;
-        return bW.PerspectiveFovLHToRef(WW, iW, OW, mW, LW, !0, EW, NW, PW), LW
-      }
-      static PerspectiveFovLHToRef(WW, iW, OW, mW, EW) {
-        let NW = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          PW = arguments.length > 6 ? arguments[6] : void 0,
-          LW = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          cW = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const wW = OW,
-          tW = mW,
-          ZW = 1 / Math.tan(.5 * WW),
-          xW = NW ? ZW / iW : ZW,
-          lW = NW ? ZW : ZW * iW,
-          AW = cW && 0 === wW ? -1 : 0 !== tW ? (tW + wW) / (tW - wW) : 1,
-          jW = cW && 0 === wW ? 2 * tW : 0 !== tW ? -2 * tW * wW / (tW - wW) : -2 * wW,
-          UW = Math.tan(LW);
-        return bW.FromValuesToRef(xW, 0, 0, 0, 0, lW, 0, UW, 0, 0, AW, 1, 0, 0, jW, 0, EW), PW && EW.multiplyToRef(kW, EW), EW._updateIdentityStatus(!1), EW
-      }
-      static PerspectiveFovReverseLHToRef(WW, iW, OW, mW, EW) {
-        let NW = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          PW = arguments.length > 6 ? arguments[6] : void 0,
-          LW = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const cW = 1 / Math.tan(.5 * WW),
-          wW = NW ? cW / iW : cW,
-          tW = NW ? cW : cW * iW,
-          ZW = Math.tan(LW);
-        return bW.FromValuesToRef(wW, 0, 0, 0, 0, tW, 0, ZW, 0, 0, -OW, 1, 0, 0, 1, 0, EW), PW && EW.multiplyToRef(kW, EW), EW._updateIdentityStatus(!1), EW
-      }
-      static PerspectiveFovRH(WW, iW, OW, mW, EW) {
-        let NW = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
-          PW = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        const LW = new bW;
-        return bW.PerspectiveFovRHToRef(WW, iW, OW, mW, LW, !0, EW, NW, PW), LW
-      }
-      static PerspectiveFovRHToRef(WW, iW, OW, mW, EW) {
-        let NW = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          PW = arguments.length > 6 ? arguments[6] : void 0,
-          LW = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0,
-          cW = arguments.length > 8 && void 0 !== arguments[8] && arguments[8];
-        const wW = OW,
-          tW = mW,
-          ZW = 1 / Math.tan(.5 * WW),
-          xW = NW ? ZW / iW : ZW,
-          lW = NW ? ZW : ZW * iW,
-          AW = cW && 0 === wW ? 1 : 0 !== tW ? -(tW + wW) / (tW - wW) : -1,
-          jW = cW && 0 === wW ? 2 * tW : 0 !== tW ? -2 * tW * wW / (tW - wW) : -2 * wW,
-          UW = Math.tan(LW);
-        return bW.FromValuesToRef(xW, 0, 0, 0, 0, lW, 0, UW, 0, 0, AW, -1, 0, 0, jW, 0, EW), PW && EW.multiplyToRef(kW, EW), EW._updateIdentityStatus(!1), EW
-      }
-      static PerspectiveFovReverseRHToRef(WW, iW, OW, mW, EW) {
-        let NW = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          PW = arguments.length > 6 ? arguments[6] : void 0,
-          LW = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0;
-        const cW = 1 / Math.tan(.5 * WW),
-          wW = NW ? cW / iW : cW,
-          tW = NW ? cW : cW * iW,
-          ZW = Math.tan(LW);
-        return bW.FromValuesToRef(wW, 0, 0, 0, 0, tW, 0, ZW, 0, 0, -OW, -1, 0, 0, -1, 0, EW), PW && EW.multiplyToRef(kW, EW), EW._updateIdentityStatus(!1), EW
-      }
-      static GetFinalMatrix(WW, iW, OW, mW, EW, NW) {
-        const PW = WW.width,
-          LW = WW.height,
-          cW = WW.x,
-          wW = WW.y,
-          tW = bW.FromValues(PW / 2, 0, 0, 0, 0, -LW / 2, 0, 0, 0, 0, NW - EW, 0, cW + PW / 2, LW / 2 + wW, EW, 1),
-          ZW = new bW;
-        return iW.multiplyToRef(OW, ZW), ZW.multiplyToRef(mW, ZW), ZW.multiplyToRef(tW, ZW)
-      }
-      static GetAsMatrix2x2(WW) {
-        const iW = WW.m,
-          OW = [iW[0], iW[1], iW[4], iW[5]];
-        return NW.c.MatrixUse64Bits ? OW : new Float32Array(OW)
-      }
-      static GetAsMatrix3x3(WW) {
-        const iW = WW.m,
-          OW = [iW[0], iW[1], iW[2], iW[4], iW[5], iW[6], iW[8], iW[9], iW[10]];
-        return NW.c.MatrixUse64Bits ? OW : new Float32Array(OW)
-      }
-      static Transpose(WW) {
-        const iW = new bW;
-        return bW.TransposeToRef(WW, iW), iW
-      }
-      static TransposeToRef(WW, iW) {
-        const OW = WW.m,
-          mW = OW[0],
-          EW = OW[4],
-          NW = OW[8],
-          PW = OW[12],
-          LW = OW[1],
-          cW = OW[5],
-          wW = OW[9],
-          tW = OW[13],
-          ZW = OW[2],
-          xW = OW[6],
-          lW = OW[10],
-          AW = OW[14],
-          bW = OW[3],
-          jW = OW[7],
-          UW = OW[11],
-          kW = OW[15],
-          sW = iW._m;
-        return sW[0] = mW, sW[1] = EW, sW[2] = NW, sW[3] = PW, sW[4] = LW, sW[5] = cW, sW[6] = wW, sW[7] = tW, sW[8] = ZW, sW[9] = xW, sW[10] = lW, sW[11] = AW, sW[12] = bW, sW[13] = jW, sW[14] = UW, sW[15] = kW, iW.markAsUpdated(), iW._updateIdentityStatus(WW._isIdentity, WW._isIdentityDirty), iW
-      }
-      static Reflection(WW) {
-        const iW = new bW;
-        return bW.ReflectionToRef(WW, iW), iW
-      }
-      static ReflectionToRef(WW, iW) {
-        WW.normalize();
-        const OW = WW.normal.x,
-          mW = WW.normal.y,
-          EW = WW.normal.z,
-          NW = -2 * OW,
-          PW = -2 * mW,
-          LW = -2 * EW;
-        return bW.FromValuesToRef(NW * OW + 1, PW * OW, LW * OW, 0, NW * mW, PW * mW + 1, LW * mW, 0, NW * EW, PW * EW, LW * EW + 1, 0, NW * WW.d, PW * WW.d, LW * WW.d, 1, iW), iW
-      }
-      static FromXYZAxesToRef(WW, iW, OW, mW) {
-        return bW.FromValuesToRef(WW._x, WW._y, WW._z, 0, iW._x, iW._y, iW._z, 0, OW._x, OW._y, OW._z, 0, 0, 0, 0, 1, mW), mW
-      }
-      static FromQuaternionToRef(WW, iW) {
-        const OW = WW._x * WW._x,
-          mW = WW._y * WW._y,
-          EW = WW._z * WW._z,
-          NW = WW._x * WW._y,
-          PW = WW._z * WW._w,
-          LW = WW._z * WW._x,
-          cW = WW._y * WW._w,
-          wW = WW._y * WW._z,
-          tW = WW._x * WW._w;
-        return iW._m[0] = 1 - 2 * (mW + EW), iW._m[1] = 2 * (NW + PW), iW._m[2] = 2 * (LW - cW), iW._m[3] = 0, iW._m[4] = 2 * (NW - PW), iW._m[5] = 1 - 2 * (EW + OW), iW._m[6] = 2 * (wW + tW), iW._m[7] = 0, iW._m[8] = 2 * (LW + cW), iW._m[9] = 2 * (wW - tW), iW._m[10] = 1 - 2 * (mW + OW), iW._m[11] = 0, iW._m[12] = 0, iW._m[13] = 0, iW._m[14] = 0, iW._m[15] = 1, iW.markAsUpdated(), iW
-      }
-    }
-    bW._IdentityReadOnly = bW.Identity();
-    class jW {}
-    jW.fA = (0, EW.f)(11, xW.Zero), jW.Matrix = (0, EW.f)(2, bW.Identity), jW.Quaternion = (0, EW.f)(3, AW.Zero);
-    class UW {}
-    UW.Vector2 = (0, EW.f)(3, ZW.Zero), UW.fA = (0, EW.f)(13, xW.Zero), UW.Vector4 = (0, EW.f)(3, lW.Zero), UW.Quaternion = (0, EW.f)(3, AW.Zero), UW.Matrix = (0, EW.f)(8, bW.Identity);
-    const kW = bW.FromValues(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, .5, 0, 0, 0, .5, 1);
-    let sW = !1;
 
-    function MW() {
-      sW || (sW = !0, Object.defineProperties(ZW.prototype, {
-        dimension: {
-          value: [2]
-        },
-        rank: {
-          value: 1
+    function NC(CC) {
+      let {
+        manage: DC,
+        listing: lC
+      } = CC;
+      const {
+        t: oC
+      } = (0, kC.E)(), PC = (CC, lC) => ((0, aC.reportAnalyticsClick)({
+        id: "lobby_manage.set_listing",
+        value: CC
+      }), DC.send({
+        type: "setListing",
+        field: CC,
+        value: lC
+      }, `listing:${CC}`)), AC = CC => {
+        const lC = DC.statusOf(`listing:${CC}`);
+        return lC && !lC.ok && (0, TC.jsx)("div", {
+          className: "LobbyManageFieldError",
+          children: (0, TC.jsx)(dC, {
+            status: lC
+          })
+        })
+      };
+      return (0, TC.jsxs)("div", {
+        className: "LobbyManageBox LobbyManageListing",
+        children: [(0, TC.jsx)(yC.c, {
+          label: oC("lobbyManage:inWorldsList")
+        }), (0, TC.jsxs)("div", {
+          className: "LobbyManageRuleRow",
+          children: [(0, TC.jsx)("div", {
+            className: "SliderText",
+            children: oC("lobbyManage:description")
+          }), (0, TC.jsx)(IC, {
+            value: lC.description,
+            ariaLabel: oC("lobbyManage:description"),
+            wide: !0,
+            onSave: CC => PC("description", CC)
+          })]
+        }), AC("description"), (0, TC.jsxs)("div", {
+          className: "LobbyManageRuleRow",
+          children: [(0, TC.jsx)("div", {
+            className: "SliderText",
+            children: oC("lobbyManage:emojis")
+          }), (0, TC.jsx)(IC, {
+            value: lC.emojis,
+            ariaLabel: oC("lobbyManage:emojis"),
+            onSave: CC => PC("emojis", CC)
+          })]
+        }), AC("emojis"), (0, TC.jsxs)("div", {
+          className: "LobbyManageRuleRow",
+          children: [(0, TC.jsx)("div", {
+            className: "SliderText",
+            children: oC("lobbyManage:colour")
+          }), (0, TC.jsx)(pC, {
+            value: lC.colour,
+            ariaLabel: oC("lobbyManage:colour"),
+            onSave: CC => {
+              PC("colour", CC)
+            }
+          })]
+        }), AC("colour")]
+      })
+    }
+
+    function pC(CC) {
+      let {
+        value: DC,
+        ariaLabel: lC,
+        onSave: aC
+      } = CC;
+      const PC = (0, oC.useRef)(null),
+        AC = (0, oC.useRef)({
+          value: DC,
+          onSave: aC
+        });
+      AC.current = {
+        value: DC,
+        onSave: aC
+      };
+      const KC = (0, oC.useRef)(null),
+        LC = (0, oC.useRef)(!1),
+        vC = CC => {
+          LC.current && CC.value !== AC.current.value && CC.value !== KC.current && (KC.current = CC.value, AC.current.onSave(CC.value))
+        };
+      return (0, oC.useEffect)((() => {
+        PC.current && document.activeElement !== PC.current && (PC.current.value = DC)
+      }), [DC]), (0, oC.useEffect)((() => {
+        const CC = PC.current,
+          DC = () => {
+            vC(CC)
+          };
+        return CC.addEventListener("change", DC), () => {
+          CC.removeEventListener("change", DC), vC(CC)
         }
-      }), Object.defineProperties(xW.prototype, {
-        dimension: {
-          value: [3]
+      }), []), (0, TC.jsx)("input", {
+        ref: PC,
+        type: "color",
+        className: "LobbyManageColour",
+        defaultValue: DC,
+        "aria-label": lC,
+        onInput: () => {
+          LC.current = !0
         },
-        rank: {
-          value: 1
+        onBlur: CC => {
+          vC(CC.currentTarget)
         }
-      }), Object.defineProperties(lW.prototype, {
-        dimension: {
-          value: [4]
+      })
+    }
+
+    function CD(CC) {
+      let {
+        manage: DC
+      } = CC;
+      const {
+        lobbyName: lC,
+        shownLobbyName: oC
+      } = (0, RC.g)("connectedGame");
+      return DC.state.you.canSetVisibility && null !== lC ? (0, TC.jsx)(lD, {
+        manage: DC,
+        lobbyName: lC,
+        worldCode: null !== oC && void 0 !== oC ? oC : lC
+      }, lC) : (0, TC.jsx)(oD, {
+        manage: DC,
+        lobbyName: null !== lC && void 0 !== lC ? lC : ""
+      })
+    }
+
+    function DD(CC) {
+      return CC.map((CC => CC.toLowerCase())).sort().join(",")
+    }
+
+    function lD(CC) {
+      var DC;
+      let {
+        manage: lC,
+        lobbyName: PC,
+        worldCode: AC
+      } = CC;
+      const {
+        t: KC
+      } = (0, kC.E)(), {
+        settings: LC,
+        loading: vC,
+        change: bC,
+        retry: cC,
+        refresh: hC
+      } = (0, VC.m)(PC), QC = (0, OC.i)(), {
+        state: iC
+      } = lC, XC = (0, oC.useRef)(LC);
+      XC.current = LC;
+      const RC = DD(null !== (DC = iC.whitelist) && void 0 !== DC ? DC : []),
+        xC = null !== iC.whitelist;
+      (0, oC.useEffect)((() => {
+        const CC = XC.current;
+        null !== CC && (CC.visibility !== iC.visibility || xC && DD(CC.whitelist) !== RC) && hC()
+      }), [iC.visibility, RC, xC, hC]);
+      const nC = async (CC, DC) => {
+        let lC = null;
+        return await bC(CC, DC, {
+          quiet: !0,
+          onAnswer: CC => {
+            lC = CC
+          }
+        }), lC
+      }, wC = (CC, DC) => {
+        null !== DC && "error" in DC && lC.showStatus(CC, {
+          ok: !1,
+          text: [KC(DC.error)]
+        })
+      }, uC = async CC => {
+        if (null === LC || CC === LC.visibility) return;
+        (0, aC.reportAnalyticsClick)({
+          id: "lobby_manage.set_mode",
+          value: CC
+        });
+        const DC = "whitelist" === CC ? (0, mC.i)((0, mC.l)(QC.friends, PC, iC.here.map((CC => CC.name))), (0, fC.d)(PC), LC.whitelist) : [],
+          lC = await nC({
+            setVisibility: CC
+          }, (DC => ({
+            ...DC,
+            visibility: CC
+          })));
+        wC("mode", lC), null === lC || "error" in lC || await (async CC => {
+          for (const DC of (0, mC.r)(CC, JC.G))
+            if (!await bC({
+                whitelistAdd: DC
+              }, (CC => (0, mC.u)(CC, DC, !0)))) return !1;
+          return !0
+        })(DC)
+      }, jC = (0, oC.useMemo)((() => {
+        var CC;
+        if (null === LC) return [];
+        const DC = null !== (CC = iC.whitelist) && void 0 !== CC ? CC : [];
+        return [...DC.filter((CC => (0, mC.o)(LC.whitelist, CC))), ...LC.whitelist.filter((CC => !(0, mC.o)(DC, CC)))]
+      }), [LC, iC.whitelist]), SC = lC.statusOf("mode");
+      return (0, TC.jsxs)("div", {
+        className: "LobbyManagePage",
+        children: [(0, TC.jsxs)("div", {
+          className: "LobbyManageBox",
+          children: [(0, TC.jsx)(yC.c, {
+            label: KC("worldSocial:whoCanJoin")
+          }), null === LC && vC && (0, TC.jsx)("div", {
+            className: "LobbyManageLoading",
+            children: (0, TC.jsx)(rC.e, {})
+          }), null === LC && !vC && (0, TC.jsx)(EC.h, {
+            className: "SmallTextLight",
+            onClick: cC,
+            children: KC("worldSocial:loadFailed")
+          }), null !== LC && (0, TC.jsx)(HC.d, {
+            visibility: LC.visibility,
+            onPick: CC => {
+              uC(CC)
+            }
+          }), SC && (0, TC.jsx)("div", {
+            className: "LobbyManageFieldError",
+            children: (0, TC.jsx)(dC, {
+              status: SC
+            })
+          }), null !== LC && "private" !== LC.visibility && (0, TC.jsx)(WC.e, {
+            worldCode: AC,
+            message: null
+          })]
+        }), "whitelist" === (null === LC || void 0 === LC ? void 0 : LC.visibility) && (0, TC.jsx)(YC, {
+          state: iC,
+          lobbyName: PC,
+          listed: jC,
+          isListed: CC => (0, mC.o)(LC.whitelist, CC),
+          uE: (CC, DC) => {
+            (0, aC.reportAnalyticsClick)(DC ? {
+              id: "lobby_manage.whitelist_add",
+              value: "jc"
+            } : {
+              id: "lobby_manage.whitelist_remove"
+            }), nC(DC ? {
+              whitelistAdd: [CC]
+            } : {
+              whitelistRemove: CC
+            }, (lC => (0, mC.u)(lC, [CC], DC))).then((DC => {
+              wC(`whitelist:${CC.toLowerCase()}`, DC)
+            }))
+          },
+          bZ: async CC => {
+            (0, aC.reportAnalyticsClick)({
+              id: "lobby_manage.whitelist_add",
+              value: "field"
+            });
+            const DC = await nC({
+              whitelistAdd: [CC]
+            }, (DC => (0, mC.u)(DC, [CC], !0)));
+            return null === DC ? {
+              ok: !1,
+              error: KC("worldSocial:changeFailed")
+            } : "error" in DC ? {
+              ok: !1,
+              error: KC(DC.error)
+            } : (0, mC.o)(DC.notFound, CC) ? {
+              ok: !1,
+              error: KC("lobbyManage:noPlayerCalled", {
+                playerName: CC
+              })
+            } : {
+              ok: !0
+            }
+          },
+          statusOf: CC => lC.statusOf(`whitelist:${CC.toLowerCase()}`)
+        }), "public" === (null === LC || void 0 === LC ? void 0 : LC.visibility) && null !== iC.listing && (0, TC.jsx)(NC, {
+          manage: lC,
+          listing: iC.listing
+        })]
+      })
+    }
+
+    function oD(CC) {
+      var DC;
+      let {
+        manage: lC,
+        lobbyName: oC
+      } = CC;
+      const {
+        t: PC
+      } = (0, kC.E)(), {
+        state: AC
+      } = lC, KC = bC(), LC = null !== (DC = AC.whitelist) && void 0 !== DC ? DC : [];
+      return (0, TC.jsxs)("div", {
+        className: "LobbyManagePage",
+        children: [(0, TC.jsxs)("div", {
+          className: "LobbyManageBox",
+          children: [(0, TC.jsx)(yC.c, {
+            label: PC("worldSocial:whoCanJoin")
+          }), (0, TC.jsx)("div", {
+            className: "LobbyManageModeText",
+            children: PC(`worldSocial:${AC.visibility}`)
+          })]
+        }), "whitelist" === AC.visibility && AC.you.canEditWhitelist && (0, TC.jsx)(YC, {
+          state: AC,
+          lobbyName: oC,
+          listed: LC,
+          isListed: CC => {
+            var DC;
+            return null !== (DC = KC.get(CC.toLowerCase())) && void 0 !== DC ? DC : (0, mC.o)(LC, CC)
+          },
+          uE: (CC, DC) => {
+            (0, aC.reportAnalyticsClick)(DC ? {
+              id: "lobby_manage.whitelist_add",
+              value: "jc"
+            } : {
+              id: "lobby_manage.whitelist_remove"
+            });
+            const oC = CC.toLowerCase();
+            KC.hold(oC, DC, lC.send(DC ? {
+              type: "whitelistAdd",
+              names: [CC]
+            } : {
+              type: "whitelistRemove",
+              name: CC
+            }, `whitelist:${oC}`))
+          },
+          bZ: async CC => {
+            (0, aC.reportAnalyticsClick)({
+              id: "lobby_manage.whitelist_add",
+              value: "field"
+            });
+            const DC = await lC.send({
+              type: "whitelistAdd",
+              names: [CC]
+            }, "whitelist-field");
+            return DC.ok ? {
+              ok: !0
+            } : {
+              ok: !1,
+              error: (0, TC.jsx)(ZC.b, {
+                text: DC.message
+              })
+            }
+          },
+          statusOf: CC => lC.statusOf(`whitelist:${CC.toLowerCase()}`)
+        }), "public" === AC.visibility && null !== AC.listing && (0, TC.jsx)(NC, {
+          manage: lC,
+          listing: AC.listing
+        })]
+      })
+    }
+    var aD = lC(6157),
+      PD = lC(1621);
+    const AD = /[\p{Script_Extensions=Han}\p{Script_Extensions=Hiragana}\p{Script_Extensions=Katakana}\p{Script_Extensions=Hangul}\u{3000}-\u{303F}\u{FF01}-\u{FF60}\u{FFE0}-\u{FFE6}]/u;
+    const KD = (0, oC.memo)((function(CC) {
+      var DC;
+      let {
+        rule: lC,
+        value: oC,
+        status: aC,
+        pending: PC,
+        hiddenNames: AC,
+        Aq: KC,
+        onAction: LC
+      } = CC;
+      const {
+        t: vC
+      } = (0, kC.E)(), bC = CC => KC(lC, CC), cC = (CC, DC) => {
+        LC(lC, CC, DC)
+      }, hC = BC(vC, lC.label, AC), QC = lC.info ? BC(vC, lC.info, AC) : void 0, rC = lC.placeholder ? BC(vC, lC.placeholder, AC) : void 0, yC = (null !== (DC = lC.options) && void 0 !== DC ? DC : []).map((CC => ({
+        value: CC.value,
+        label: BC(vC, CC.label, AC)
+      }))), iC = Math.max(0, ...yC.map((CC => function(CC) {
+        let DC = 0;
+        for (const lC of CC) DC += AD.test(lC) ? 2 : 1;
+        return DC
+      }(CC.label)))), XC = aC && (0, TC.jsx)("div", {
+        className: "LobbyManageRuleStatus",
+        children: (0, TC.jsx)(dC, {
+          status: aC
+        })
+      }), RC = (0, TC.jsxs)("div", {
+        className: "SliderText",
+        children: [hC, void 0 !== QC && (0, TC.jsx)(PD.d, {
+          className: "SettingsTextInputCircleInfo",
+          hoverInfo: QC
+        })]
+      });
+      return "toggle" === lC.kind ? (0, TC.jsxs)(TC.Fragment, {
+        children: [(0, TC.jsx)(aD.c, {
+          label: hC,
+          checked: !0 === oC,
+          circleInfoText: QC,
+          disabled: PC,
+          onClick: bC
+        }), XC]
+      }) : "choice" === lC.kind && yC.length <= 3 ? (0, TC.jsxs)(TC.Fragment, {
+        children: [(0, TC.jsx)(aD.d, {
+          label: hC,
+          options: yC,
+          value: String(oC),
+          circleInfoText: QC,
+          onChange: bC
+        }), XC]
+      }) : (0, TC.jsxs)("div", {
+        className: "SettingBox LobbyManageRuleRow",
+        children: [RC, "choice" === lC.kind && (0, TC.jsx)("span", {
+          className: "LobbyManageRuleChoice",
+          style: {
+            "--lobby-choice-chars": iC
+          },
+          children: (0, TC.jsx)(jC.b, {
+            options: yC,
+            value: String(oC),
+            disabled: PC,
+            revealOnOpen: !0,
+            onChange: CC => {
+              bC(CC.value)
+            }
+          })
+        }), ("number" === lC.kind || "text" === lC.kind) && (0, TC.jsx)(IC, {
+          value: null === oC ? "" : String(oC),
+          placeholder: rC,
+          ariaLabel: hC,
+          onSave: CC => {
+            const DC = CC.trim(),
+              oC = Number(DC);
+            return bC("number" === lC.kind && "" !== DC && Number.isFinite(oC) ? oC : DC)
+          }
+        }), "action" === lC.kind && (0, TC.jsxs)("div", {
+          className: "LobbyManageRuleInput",
+          children: [yC.length > 3 && (0, TC.jsx)(jC.b, {
+            options: yC,
+            value: {
+              value: "",
+              label: null !== rC && void 0 !== rC ? rC : hC
+            },
+            disabled: PC,
+            revealOnOpen: !0,
+            onChange: CC => {
+              cC(CC.value)
+            }
+          }), yC.length > 0 && yC.length <= 3 && yC.map((CC => (0, TC.jsx)(EC.h, {
+            className: "SmallTextLight",
+            disabled: PC,
+            onClick: () => {
+              cC(CC.value)
+            },
+            children: CC.label
+          }, CC.value))), 0 === yC.length && (0, TC.jsx)(EC.h, {
+            className: "SmallTextLight",
+            disabled: PC,
+            onClick: () => {
+              cC()
+            },
+            children: null !== rC && void 0 !== rC ? rC : hC
+          })]
+        }), "names" === lC.kind && (0, TC.jsx)(LD, {
+          names: Array.isArray(oC) ? oC : [],
+          pending: PC,
+          onAction: cC
+        }), XC]
+      })
+    }));
+
+    function LD(CC) {
+      let {
+        names: DC,
+        pending: lC,
+        onAction: aC
+      } = CC;
+      const {
+        t: PC
+      } = (0, kC.E)(), AC = (0, oC.useRef)(null), [KC, LC] = (0, oC.useState)(""), vC = () => {
+        const CC = KC.trim();
+        "" !== CC && (aC(CC, "add"), AC.current && (AC.current.value = ""), LC(""))
+      };
+      return (0, TC.jsxs)("div", {
+        className: "LobbyManageNames",
+        children: [DC.map((CC => (0, TC.jsxs)("div", {
+          className: "LobbyManageName",
+          children: [(0, TC.jsx)("span", {
+            className: "LobbyManageNameText",
+            children: CC
+          }), (0, TC.jsx)(EC.h, {
+            className: "LobbyManageIconButton SmallTextLight",
+            ariaLabel: PC("lobbyManage:removeName", {
+              name: CC
+            }),
+            disabled: lC,
+            onClick: () => {
+              aC(CC, "remove")
+            },
+            children: (0, TC.jsx)(QC.b, {
+              name: "xmark"
+            })
+          })]
+        }, CC))), (0, TC.jsxs)("div", {
+          className: "LobbyManageRuleInput",
+          children: [(0, TC.jsx)(UC.c, {
+            domRef: AC,
+            placeholderText: PC("lobbyManage:namePlaceholder"),
+            ariaLabel: PC("lobbyManage:namePlaceholder"),
+            maxLength: 32,
+            onValueChange: CC => {
+              LC(CC)
+            },
+            onEnter: vC
+          }), (0, TC.jsx)(EC.h, {
+            className: "SmallTextLight",
+            disabled: lC || "" === KC.trim(),
+            onClick: vC,
+            children: PC("lobbyManage:addHere")
+          })]
+        })]
+      })
+    }
+    const vD = [{
+      group: "gameplay",
+      title: "lobbyManage:gameplay"
+    }, {
+      group: "world",
+      title: "lobbyManage:world"
+    }];
+
+    function bD(CC, DC) {
+      return vD.map((lC => {
+        let {
+          group: oC,
+          title: aC
+        } = lC;
+        const PC = CC.filter((CC => CC.group === oC && void 0 === CC.parent)).map((lC => {
+          const oC = !0 === DC(lC) ? CC.filter((CC => CC.parent === lC.key)) : [];
+          return {
+            rule: lC,
+            children: oC
+          }
+        }));
+        return {
+          group: oC,
+          title: aC,
+          items: PC
+        }
+      }))
+    }
+
+    function cD(CC) {
+      return CC.flatMap((CC => {
+        let {
+          items: DC
+        } = CC;
+        return DC.flatMap((CC => {
+          let {
+            rule: DC,
+            children: lC
+          } = CC;
+          return [DC, ...lC]
+        }))
+      }))
+    }
+
+    function hD(CC) {
+      let {
+        manage: DC,
+        rowsShown: lC
+      } = CC;
+      const {
+        t: PC
+      } = (0, kC.E)(), AC = (0, RC.g)("hiddenPlayerNames"), {
+        rules: KC
+      } = DC.state, LC = bC(), vC = CC => {
+        const DC = LC.get(CC.key);
+        return void 0 === DC ? CC.value : DC
+      }, cC = bD(KC, vC), [hC] = (0, oC.useState)((() => cD(cC).map((CC => CC.key)))), QC = lC === 1 / 0 ? null : new Set(hC.slice(0, lC)), rC = CC => null === QC || QC.has(CC.key), {
+        hold: iC
+      } = LC, XC = (0, oC.useCallback)(((CC, lC) => {
+        (0, aC.reportAnalyticsClick)({
+          id: "lobby_manage.set_rule",
+          value: CC.key
+        });
+        const oC = DC.send({
+          type: "setRule",
+          key: CC.key,
+          value: lC
+        }, `rule:${CC.key}`);
+        return iC(CC.key, lC, oC), oC
+      }), [DC, iC]), EC = (0, oC.useCallback)(((CC, lC, oC) => {
+        (0, aC.reportAnalyticsClick)({
+          id: "lobby_manage.set_rule",
+          value: CC.key
+        }), DC.send({
+          type: "ruleAction",
+          key: CC.key,
+          ...void 0 === lC ? {} : {
+            arg: lC
+          },
+          ...void 0 === oC ? {} : {
+            op: oC
+          }
+        }, `rule:${CC.key}`, void 0 === oC ? PC("lobbyManage:setJustNow") : void 0)
+      }), [DC, PC]), xC = CC => {
+        const lC = `rule:${CC.key}`;
+        return (0, TC.jsx)(KD, {
+          rule: CC,
+          value: vC(CC),
+          status: DC.statusOf(lC),
+          pending: DC.isPending(lC),
+          hiddenNames: AC,
+          Aq: XC,
+          onAction: EC
+        }, CC.key)
+      };
+      return (0, TC.jsx)("div", {
+        className: "LobbyManagePage LobbyManageRules",
+        children: cC.map((CC => {
+          let {
+            group: DC,
+            title: lC,
+            items: aC
+          } = CC;
+          const AC = aC.filter((CC => {
+            let {
+              rule: DC
+            } = CC;
+            return rC(DC)
+          }));
+          return 0 === AC.length ? null : (0, TC.jsxs)(oC.Fragment, {
+            children: [(0, TC.jsx)(yC.c, {
+              label: PC(lC)
+            }), AC.map((CC => {
+              let {
+                rule: DC,
+                children: lC
+              } = CC;
+              return 0 === lC.length ? xC(DC) : (0, TC.jsxs)("div", {
+                className: "SettingBoxGroup",
+                children: [xC(DC), lC.filter(rC).map(xC)]
+              }, DC.key)
+            }))]
+          }, DC)
+        }))
+      })
+    }
+    const kD = {
+        players: {
+          icon: "user-group",
+          title: "lobbyManage:players"
         },
-        rank: {
-          value: 1
-        }
-      }), Object.defineProperties(AW.prototype, {
-        dimension: {
-          value: [4]
+        joining: {
+          icon: "door-open",
+          title: "lobbyManage:joining"
         },
-        rank: {
-          value: 1
-        }
-      }), Object.defineProperties(bW.prototype, {
-        dimension: {
-          value: [4, 4]
+        rules: {
+          icon: "list",
+          title: "lobbyManage:rules"
         },
-        rank: {
-          value: 2
+        leaderboard: {
+          icon: "trophy",
+          title: "lobbyManage:leaderboard"
         }
-      }), (0, wW.h)("BABYLON.Vector2", ZW), (0, wW.h)("BABYLON.Vector3", xW), (0, wW.h)("BABYLON.Vector4", lW), (0, wW.h)("BABYLON.Matrix", bW))
+      },
+      QD = 5,
+      rD = (0, oC.memo)((function(CC) {
+        let {
+          page: DC,
+          manage: lC,
+          leaderboard: aC,
+          focusRequest: PC,
+          onFocused: AC,
+          ruleRowsShown: KC
+        } = CC;
+        return "leaderboard" === DC ? (0, TC.jsx)(oC.Suspense, {
+          fallback: (0, TC.jsx)("div", {
+            className: "LobbyManageLoading",
+            children: (0, TC.jsx)(rC.e, {})
+          }),
+          children: aC
+        }) : "joining" === DC ? (0, TC.jsx)(CD, {
+          manage: lC
+        }) : "rules" === DC ? (0, TC.jsx)(hD, {
+          manage: lC,
+          rowsShown: KC
+        }) : (0, TC.jsx)(FC, {
+          manage: lC,
+          focusRequest: PC,
+          onFocused: AC
+        })
+      }));
+
+    function yD(CC) {
+      let {
+        page: DC
+      } = CC;
+      const {
+        t: lC
+      } = (0, kC.E)(), oC = kD[DC];
+      return (0, TC.jsxs)(TC.Fragment, {
+        children: [(0, TC.jsx)(QC.b, {
+          name: oC.icon
+        }), " ", (0, TC.jsx)("span", {
+          className: "LobbyManagePageTitle",
+          children: lC(oC.title)
+        })]
+      })
+    }
+
+    function iD(CC) {
+      var DC;
+      const {
+        t: lC
+      } = (0, kC.E)(), {
+        pages: PC,
+        landing: AC
+      } = CC, LC = (0, oC.useRef)(null), vC = (0, oC.useRef)(null), bC = (0, oC.useRef)(null), cC = (0, oC.useRef)(new Map), [QC, rC] = (0, oC.useState)(null), RC = (0, oC.useRef)(QC), EC = (0, oC.useRef)(0), [xC, nC] = (0, oC.useState)(PC[0]), wC = null !== QC && void 0 !== QC ? QC : PC.includes(xC) ? xC : PC[0], [uC] = (0, oC.useState)(null !== (DC = null === AC || void 0 === AC ? void 0 : AC.page) && void 0 !== DC ? DC : null), jC = null !== uC && PC.includes(uC) ? [uC, ...PC.filter((CC => CC !== uC))] : PC, [SC] = (0, oC.useState)((() => {
+        const DC = cD(bD(CC.manage.state.rules, (CC => CC.value)));
+        return Math.max(1, Math.ceil(DC.length / QD))
+      })), BC = jC.flatMap((CC => "rules" === CC ? Array(SC).fill(CC) : [CC])), sC = function(CC, DC) {
+        const [lC, aC] = (0, oC.useState)(CC), PC = lC >= DC;
+        return PC && lC !== 1 / 0 && aC(1 / 0), (0, oC.useLayoutEffect)((() => {
+          if (PC) return;
+          let CC = !0;
+          return (0, XC.f)().then((() => {
+            CC && aC((CC => CC + 1))
+          })), () => {
+            CC = !1
+          }
+        }), [lC, PC]), PC ? 1 / 0 : lC
+      }(1, BC.length), ZC = BC.slice(0, sC), UC = new Set(ZC), dC = sC < BC.length, MC = dC ? ZC.filter((CC => "rules" === CC)).length * QD : 1 / 0, IC = (0, oC.useRef)(CC.focusRequest);
+      IC.current = CC.focusRequest;
+      const eC = CC => {
+          RC.current = CC, rC(CC)
+        },
+        qC = () => {
+          var CC, DC;
+          LC.current.style.scrollPaddingTop = `${null!==(CC=null===(DC=bC.current)||void 0===DC?void 0:DC.offsetHeight)&&void 0!==CC?CC:0}px`
+        },
+        tC = CC => {
+          const DC = LC.current,
+            lC = cC.current.get(CC);
+          if (void 0 === lC) return;
+          const oC = document.activeElement,
+            aC = IC.current,
+            PC = null === aC ? null : lC.querySelector(`[data-lobby-manage-row="${CSS.escape(aC.name)}"]`);
+          qC(), oC instanceof HTMLElement && null !== PC && void 0 !== PC && PC.contains(oC) ? oC.scrollIntoView({
+            block: "center"
+          }) : null === lC.previousElementSibling ? DC.scrollTop = 0 : lC.scrollIntoView({
+            block: "start"
+          }), EC.current = DC.scrollTop
+        },
+        FC = CC => {
+          (0, aC.reportAnalyticsClick)({
+            id: "lobby_manage.page",
+            value: CC
+          }), eC(CC), tC(CC)
+        },
+        JC = () => {
+          var CC, DC;
+          const lC = LC.current,
+            oC = lC.getBoundingClientRect().top + (null !== (CC = null === (DC = bC.current) || void 0 === DC ? void 0 : DC.offsetHeight) && void 0 !== CC ? CC : 0),
+            aC = PC.map((CC => {
+              var DC, lC;
+              return (null !== (DC = null === (lC = cC.current.get(CC)) || void 0 === lC ? void 0 : lC.getBoundingClientRect().top) && void 0 !== DC ? DC : 1 / 0) - oC
+            })),
+            AC = !dC && lC.scrollTop + lC.clientHeight >= lC.scrollHeight - 1;
+          nC(PC[(0, KC.d)(aC, AC)])
+        },
+        OC = () => {
+          null !== RC.current && (eC(null), JC())
+        };
+      (0, oC.useLayoutEffect)((() => {
+        null !== AC && PC.includes(AC.page) && FC(AC.page)
+      }), [null === AC || void 0 === AC ? void 0 : AC.seq]), (0, oC.useLayoutEffect)((() => {
+        null === RC.current || PC.includes(RC.current) || OC()
+      }));
+      const {
+        onFocused: VC
+      } = CC, HC = (0, oC.useCallback)((CC => {
+        null !== RC.current && tC(RC.current), VC(CC)
+      }), [VC]);
+      (0, oC.useLayoutEffect)((() => {
+        const CC = RC.current;
+        null !== CC && (!dC || PC.indexOf(BC[sC - 1]) < PC.indexOf(CC)) && tC(CC)
+      }), [sC]), (0, oC.useEffect)((() => {
+        const CC = new ResizeObserver((() => {
+          null !== RC.current ? tC(RC.current) : qC()
+        }));
+        return CC.observe(LC.current), CC.observe(vC.current), () => {
+          CC.disconnect()
+        }
+      }), []), (0, oC.useLayoutEffect)((() => {
+        const CC = bC.current,
+          DC = null === CC || void 0 === CC ? void 0 : CC.querySelector(".SegmentedToggleOptionSelected");
+        DC && (CC.scrollLeft = Math.min(DC.offsetLeft, Math.max(CC.scrollLeft, DC.offsetLeft + DC.offsetWidth - CC.clientWidth)))
+      }), [wC]);
+      return (0, TC.jsxs)("div", {
+        ref: LC,
+        className: "MenuBody LobbyManageBody",
+        onScroll: () => {
+          null === RC.current ? JC() : Math.abs(LC.current.scrollTop - EC.current) > 1 && OC()
+        },
+        onClick: CC => {
+          var DC;
+          null !== (DC = bC.current) && void 0 !== DC && DC.contains(CC.target) || OC()
+        },
+        onFocus: CC => {
+          var DC;
+          const lC = null === RC.current ? null : cC.current.get(RC.current);
+          !lC || lC.contains(CC.target) || null !== (DC = bC.current) && void 0 !== DC && DC.contains(CC.target) || OC()
+        },
+        children: [PC.length > 1 && (0, TC.jsx)("div", {
+          ref: bC,
+          className: "LobbyManageChips",
+          children: (0, TC.jsx)(iC.b, {
+            options: PC.map((CC => ({
+              value: CC,
+              label: (0, TC.jsx)(yD, {
+                page: CC
+              }),
+              ariaLabel: lC(kD[CC].title)
+            }))),
+            value: wC,
+            padTabs: "2",
+            ariaLabel: lC("lobbyManageEntry:manageLobby"),
+            reselectable: !0,
+            onChange: FC
+          })
+        }), (0, TC.jsx)("div", {
+          ref: vC,
+          className: hC()("LobbyManageInner", {
+            Staging: dC
+          }),
+          children: PC.filter((CC => UC.has(CC))).map((DC => {
+            const lC = DC === QC;
+            return (0, TC.jsxs)("section", {
+              ref: CC => {
+                CC ? cC.current.set(DC, CC) : cC.current.delete(DC)
+              },
+              className: "LobbyManageSection",
+              "data-pad-initial-area": lC || void 0,
+              children: [PC.length > 1 && (0, TC.jsx)("div", {
+                className: "LobbyManageSectionHeading",
+                "data-pad-focusable": lC || void 0,
+                "data-pad-unavailable": lC || void 0,
+                children: (0, TC.jsx)(yC.c, {
+                  label: (0, TC.jsx)(yD, {
+                    page: DC
+                  })
+                })
+              }), (0, TC.jsx)(rD, {
+                page: DC,
+                manage: CC.manage,
+                leaderboard: CC.leaderboard,
+                focusRequest: CC.focusRequest,
+                onFocused: HC,
+                ruleRowsShown: "rules" === DC ? MC : 1 / 0
+              })]
+            }, DC)
+          }))
+        })]
+      })
+    }
+
+    function XD(CC) {
+      return void 0 === (null === CC || void 0 === CC ? void 0 : CC.page) ? null : {
+        page: CC.page,
+        seq: CC.seq
+      }
+    }
+
+    function RD(CC) {
+      let {
+        leaderboard: DC
+      } = CC;
+      const lC = function() {
+          const CC = (0, LC.h)("lobbyManage"),
+            [DC, lC] = (0, oC.useReducer)((CC => CC + 1), 0),
+            [aC] = (0, oC.useState)((() => new vC.b(lC)));
+          return (0, oC.useEffect)((() => {
+            const CC = aC.nextDeadline();
+            if (null === CC) return;
+            const DC = setTimeout((() => {
+              aC.expire(Date.now()), lC()
+            }), Math.max(0, CC - Date.now()));
+            return () => {
+              clearTimeout(DC)
+            }
+          })), (0, oC.useMemo)((() => null === CC ? null : {
+            state: CC,
+            send: (CC, DC, oC) => {
+              const PC = aC.send(CC, DC, null !== oC && void 0 !== oC ? oC : null);
+              return lC(), PC
+            },
+            statusOf: CC => aC.statusOf(CC, Date.now()),
+            showStatus: (CC, DC) => {
+              aC.show(CC, DC)
+            },
+            isPending: CC => aC.isPending(CC)
+          }), [CC, DC, aC])
+        }(),
+        bC = (0, KC.f)((0, PC.b)()),
+        cC = (0, AC.h)(),
+        [hC, kC] = (0, oC.useState)((() => XD(cC))),
+        [QC, rC] = (0, oC.useState)(null);
+      return (0, oC.useEffect)((() => {
+        null === cC && (0, aC.reportAnalyticsClick)({
+          id: "lobby_manage.open",
+          value: "menu_tab"
+        })
+      }), []), (0, oC.useEffect)((() => {
+        null !== cC && (kC((CC => (null === CC || void 0 === CC ? void 0 : CC.seq) === cC.seq ? CC : XD(cC))), void 0 !== cC.focusName && "players" === cC.page ? rC({
+          name: cC.focusName,
+          seq: cC.seq
+        }) : (0, AC.e)(cC.seq))
+      }), [null === cC || void 0 === cC ? void 0 : cC.seq]), null === lC ? null : (0, TC.jsx)("div", {
+        className: "LobbyManage Menu",
+        children: (0, TC.jsx)(iD, {
+          pages: (0, KC.c)(lC.state, bC),
+          manage: lC,
+          leaderboard: DC,
+          focusRequest: QC,
+          onFocused: AC.e,
+          landing: hC
+        })
+      })
     }
   },
-  38276: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => PW
+  38714: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => bC,
+      c: () => LC
     });
-    const mW = "undefined" !== typeof WeakRef;
-    class EW {
-      constructor(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          OW = arguments.length > 2 ? arguments[2] : void 0,
-          mW = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(WW, iW, OW, mW)
+    var oC = lC(1727),
+      aC = lC(2238),
+      PC = lC(2215);
+    const AC = 1e4;
+    let KC = 0;
+
+    function LC(CC) {
+      const DC = ++KC;
+      return new Promise((lC => {
+        const KC = DC => {
+            LC(), clearTimeout(vC), !1 === (null === DC || void 0 === DC ? void 0 : DC.ok) && (0, oC.reportAnalyticsClick)({
+              id: "lobby_manage.refused",
+              value: CC.type
+            }), lC(DC)
+          },
+          LC = aC.d.subscribe("lobbyManage", (CC => {
+            const lC = function(CC, DC) {
+              var lC;
+              return null !== (lC = null === CC || void 0 === CC ? void 0 : CC.results.find((CC => CC.requestId === DC))) && void 0 !== lC ? lC : null
+            }(CC, DC);
+            null !== lC && KC(lC)
+          })),
+          vC = setTimeout((() => {
+            KC(null)
+          }), AC);
+        PC.gameBridge.send("lobbyManage", {
+          ...CC,
+          requestId: DC
+        })
+      }))
+    }
+    const vC = [{
+      translationKey: "lobbyManageEntry:noAnswer"
+    }];
+    class bC {
+      constructor(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : LC;
+        this.onChange = CC, this.sendAction = DC, this.pending = new Map, this.statuses = new Map
       }
-      initialize(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          OW = arguments.length > 2 ? arguments[2] : void 0,
-          mW = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = WW, this.skipNextObservers = iW, this.target = OW, this.currentTarget = mW, this
+      send(CC, DC, lC) {
+        var oC;
+        return this.statuses.delete(DC), this.pending.set(DC, (null !== (oC = this.pending.get(DC)) && void 0 !== oC ? oC : 0) + 1), this.sendAction(CC).then((CC => {
+          var oC;
+          const aC = null !== CC && void 0 !== CC ? CC : {
+              requestId: -1,
+              ok: !1,
+              message: vC
+            },
+            PC = (null !== (oC = this.pending.get(DC)) && void 0 !== oC ? oC : 1) - 1;
+          PC > 0 ? this.pending.set(DC, PC) : this.pending.delete(DC);
+          const AC = !aC.ok || aC.message.length > 0 ? aC.message : null === lC ? null : [lC];
+          return null !== AC && this.statuses.set(DC, {
+            ok: aC.ok,
+            text: AC,
+            until: Date.now() + 4e3
+          }), this.onChange(), aC
+        }))
+      }
+      show(CC, DC) {
+        this.statuses.set(CC, {
+          ...DC,
+          until: Date.now() + 4e3
+        }), this.onChange()
+      }
+      expire(CC) {
+        for (const [DC, lC] of this.statuses) lC.until <= CC && this.statuses.delete(DC)
+      }
+      nextDeadline() {
+        let CC = null;
+        for (const lC of this.statuses.values()) {
+          var DC;
+          CC = Math.min(null !== (DC = CC) && void 0 !== DC ? DC : 1 / 0, lC.until)
+        }
+        return CC
+      }
+      statusOf(CC, DC) {
+        const lC = this.statuses.get(CC);
+        return !lC || lC.until <= DC ? null : {
+          ok: lC.ok,
+          text: lC.text
+        }
+      }
+      isPending(CC) {
+        return this.pending.has(CC)
       }
     }
-    class NW {
-      constructor(WW, iW) {
-        let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = WW, this.mask = iW, this.scope = OW, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
-      }
-      remove() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(WW)
+  },
+  38723: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => KC,
+      g: () => cC,
+      h: () => bC,
+      i: () => vC,
+      m: () => AC,
+      n: () => oC,
+      o: () => PC
+    });
+    const oC = 2;
+
+    function aC(CC, DC, lC) {
+      const oC = CC.filter((CC => CC.name !== DC)),
+        aC = oC.filter((CC => "none" === CC.role)).sort(((CC, DC) => DC.at - CC.at)),
+        PC = oC.filter((CC => "none" !== CC.role)).sort(((CC, DC) => lC.indexOf(CC.role) - lC.indexOf(DC.role) || DC.at - CC.at));
+      return [...CC.some((CC => CC.name === DC)) && null !== DC ? [DC] : [], ...[...aC, ...PC].map((CC => CC.name))]
+    }
+
+    function PC(CC, DC) {
+      const lC = CC.banned.map((CC => CC.name)),
+        oC = new Set(lC);
+      return {
+        here: aC(CC.here, DC, CC.roles.map((CC => CC.role))),
+        away: CC.away.filter((CC => !oC.has(CC.name))).map((CC => CC.name)),
+        banned: lC
       }
     }
-    class PW {
-      static FromPromise(WW, iW) {
-        const OW = new PW;
-        return WW.then((WW => {
-          OW.notifyObservers(WW)
-        })).catch((WW => {
-          if (!iW) throw WW;
-          iW.notifyObservers(WW)
-        })), OW
-      }
-      get observers() {
-        return this._observers
-      }
-      constructor(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = iW, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new EW(0), WW && (this._onObserverAdded = WW)
-      }
-      add(WW) {
-        let iW = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          OW = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!WW) return null;
-        const EW = new NW(WW, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        EW.unregisterOnNextCall = OW, iW ? this._observers.unshift(EW) : this._observers.push(EW), this._onObserverAdded && this._onObserverAdded(EW), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(EW, this._lastNotifiedValue);
-        const PW = mW ? new WeakRef(this) : {
-          deref: () => this
+
+    function AC(CC, DC, lC) {
+      const oC = new Set([...CC.here, ...CC.away, ...CC.banned]),
+        aC = PC(DC, lC),
+        AC = DC => {
+          const lC = aC[DC].filter((CC => !oC.has(CC)));
+          for (const CC of lC) oC.add(CC);
+          return [...CC[DC], ...lC]
         };
-        return EW._remove = function() {
-          let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const iW = PW.deref();
-          iW && (WW ? iW.remove(EW) : iW._remove(EW))
-        }, EW
+      return {
+        here: AC("here"),
+        away: AC("away"),
+        banned: AC("banned")
       }
-      addOnce(WW) {
-        return this.add(WW, void 0, void 0, void 0, !0)
+    }
+
+    function KC(CC, DC) {
+      const lC = CC.here.find((CC => CC.name === DC));
+      if (lC) return {
+        section: "here",
+        player: lC
+      };
+      const oC = CC.banned.find((CC => CC.name === DC));
+      if (oC) return {
+        section: "banned",
+        bannedAt: oC.at
+      };
+      const aC = CC.away.find((CC => CC.name === DC));
+      return aC ? {
+        section: "away",
+        player: aC
+      } : {
+        section: "gone"
       }
-      remove(WW) {
-        if (!WW) return !1;
-        WW._remove = null;
-        return -1 !== this._observers.indexOf(WW) && (this._deferUnregister(WW), !0)
+    }
+    const LC = {
+      gamemode: !1,
+      roles: [],
+      fixedRole: null,
+      kick: !1,
+      ban: !1,
+      unban: !1
+    };
+
+    function vC(CC) {
+      const DC = CC.can.roles.filter((DC => "none" !== DC || "none" !== CC.role));
+      return DC.some((DC => DC !== CC.role)) ? DC : []
+    }
+
+    function bC(CC, DC) {
+      if ("banned" === CC.section) return {
+        ...LC,
+        unban: !0
+      };
+      if ("gone" === CC.section) return LC;
+      const {
+        player: lC
+      } = CC, oC = "here" === CC.section, aC = vC(lC), PC = oC && DC && null !== lC.gamemode && lC.can.gamemode;
+      return {
+        gamemode: PC,
+        roles: aC,
+        fixedRole: 0 !== aC.length || "none" === lC.role && !PC ? null : lC.role,
+        kick: oC && lC.can.kick,
+        ban: lC.can.ban,
+        unban: !1
       }
-      removeCallback(WW, iW) {
-        for (let OW = 0; OW < this._observers.length; OW++) {
-          const mW = this._observers[OW];
-          if (!mW._willBeUnregistered && (mW.callback === WW && (!iW || iW === mW.scope))) return this._deferUnregister(mW), !0
+    }
+
+    function cC(CC, DC) {
+      return CC.here.filter((CC => CC.name !== DC && "none" === CC.role && CC.can.kick)).length
+    }
+  },
+  38849: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => cC
+    });
+    var oC = lC(81),
+      aC = lC(1214),
+      PC = lC.n(aC),
+      AC = lC(1929),
+      KC = lC(1700),
+      LC = lC(1572),
+      vC = lC(1581),
+      bC = lC(1431);
+
+    function cC(CC) {
+      let {
+        label: DC,
+        icon: lC,
+        placeholder: aC,
+        onSubmit: cC
+      } = CC;
+      const hC = (0, oC.useRef)(null),
+        [kC, QC] = (0, oC.useState)(""),
+        [rC, yC] = (0, oC.useState)("Enter"),
+        [iC, XC] = (0, oC.useState)(null);
+      (0, oC.useEffect)((() => {
+        if ("Success" !== rC && "Error" !== rC) return;
+        const CC = setTimeout((() => {
+          "Success" === rC && hC.current && (hC.current.value = "", QC("")), yC("Enter")
+        }), "Success" === rC ? 1e3 : 4e3);
+        return () => {
+          clearTimeout(CC)
         }
-        return !1
-      }
-      _deferUnregister(WW) {
-        WW._willBeUnregistered || (this._numObserversMarkedAsDeleted++, WW.unregisterOnNextCall = !1, WW._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(WW)
-        }), 0))
-      }
-      _remove(WW) {
-        let iW = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!WW) return !1;
-        const OW = this._observers.indexOf(WW);
-        return -1 !== OW && (iW && this._numObserversMarkedAsDeleted--, this._observers.splice(OW, 1), !0)
-      }
-      makeObserverTopPriority(WW) {
-        this._remove(WW, !1), this._observers.unshift(WW)
-      }
-      makeObserverBottomPriority(WW) {
-        this._remove(WW, !1), this._observers.push(WW)
-      }
-      notifyObservers(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          OW = arguments.length > 2 ? arguments[2] : void 0,
-          mW = arguments.length > 3 ? arguments[3] : void 0,
-          EW = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = WW), !this._observers.length) return !0;
-        const NW = this._eventState;
-        NW.mask = iW, NW.target = OW, NW.currentTarget = mW, NW.skipNextObservers = !1, NW.lastReturnValue = WW, NW.userInfo = EW;
-        for (const PW of this._observers)
-          if (!PW._willBeUnregistered && (PW.mask & iW && (PW.unregisterOnNextCall && this._deferUnregister(PW), PW.scope ? NW.lastReturnValue = PW.callback.apply(PW.scope, [WW, NW]) : NW.lastReturnValue = PW.callback(WW, NW)), NW.skipNextObservers)) return !1;
-        return !0
-      }
-      notifyObserver(WW, iW) {
-        let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = iW), WW._willBeUnregistered) return;
-        const mW = this._eventState;
-        mW.mask = OW, mW.skipNextObservers = !1, WW.unregisterOnNextCall && this._deferUnregister(WW), WW.callback(iW, mW)
-      }
-      hasObservers() {
-        return this._observers.length - this._numObserversMarkedAsDeleted > 0
-      }
-      clear() {
-        for (; this._observers.length;) {
-          const WW = this._observers.pop();
-          WW && (WW._remove = null)
+      }), [rC]);
+      const RC = () => {
+        const CC = kC.trim();
+        "" !== CC && "Enter" === rC && (yC("Loading"), cC(CC).then((CC => {
+          hC.current && ("error" in CC ? null === CC.error ? yC("Enter") : (XC(CC.error), yC("Error")) : yC("Success"))
+        })))
+      };
+      return (0, bC.jsxs)("div", {
+        className: "PlayerNameField",
+        onKeyDown: CC => {
+          CC.target === hC.current && "Escape" !== CC.key && CC.stopPropagation()
+        },
+        children: [(0, bC.jsxs)("div", {
+          className: PC()("AddFriendBodyOverlay", `AddFriendBodyOverlay${rC}`),
+          children: ["Loading" === rC && (0, bC.jsx)(LC.e, {}), "Success" === rC && (0, bC.jsx)(vC.b, {
+            name: "check"
+          }), "Error" === rC && iC]
+        }), (0, bC.jsxs)("div", {
+          className: "PlayerSearch",
+          children: [(0, bC.jsx)(AC.c, {
+            className: "PlayerSearchInput",
+            domRef: hC,
+            maxLength: 32,
+            placeholderText: aC,
+            ariaLabel: aC,
+            stopPropagation: !1,
+            onValueChange: CC => {
+              QC(CC)
+            },
+            onEnter: RC
+          }), (0, bC.jsxs)(KC.f, {
+            className: "PlayerSearchInputButton SmallTextLight",
+            disabled: "Enter" !== rC || "" === kC.trim(),
+            onClick: RC,
+            children: [(0, bC.jsx)(vC.b, {
+              name: lC
+            }), " ", DC]
+          })]
+        })]
+      })
+    }
+  },
+  38839: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => cC
+    });
+    var oC = lC(81),
+      aC = lC(1214),
+      PC = lC.n(aC),
+      AC = lC(1312),
+      KC = lC(1581),
+      LC = lC(1431);
+    const vC = {
+        unlisted: "link",
+        public: "globe",
+        whitelist: "user-check",
+        private: "lock"
+      },
+      bC = ["unlisted", "public", "whitelist", "private"];
+
+    function cC(CC) {
+      let {
+        visibility: DC,
+        onPick: lC
+      } = CC;
+      const {
+        t: aC
+      } = (0, AC.E)(), cC = (0, oC.useRef)([]);
+      return (0, LC.jsx)("div", {
+        className: "WorldSocialTiles",
+        role: "group",
+        "aria-label": aC("worldSocial:whoCanJoin"),
+        children: bC.map(((CC, oC) => {
+          const AC = CC === DC;
+          return (0, LC.jsxs)("button", {
+            ref: CC => {
+              cC.current[oC] = CC
+            },
+            type: "button",
+            className: PC()("WorldSocialTile", {
+              WorldSocialTileSelected: AC
+            }),
+            "aria-pressed": AC,
+            tabIndex: AC ? 0 : -1,
+            onKeyDown: CC => {
+              ((CC, DC) => {
+                const lC = "ArrowRight" === CC.key || "ArrowDown" === CC.key ? 1 : "ArrowLeft" === CC.key || "ArrowUp" === CC.key ? -1 : 0;
+                var oC;
+                0 !== lC && (CC.preventDefault(), null === (oC = cC.current[(DC + lC + bC.length) % bC.length]) || void 0 === oC || oC.focus())
+              })(CC, oC)
+            },
+            onClick: () => {
+              lC(CC)
+            },
+            children: [(0, LC.jsx)("span", {
+              className: "WorldSocialTileIcon",
+              children: (0, LC.jsx)(KC.b, {
+                name: vC[CC]
+              })
+            }), (0, LC.jsxs)("span", {
+              className: "WorldSocialTileText",
+              children: [(0, LC.jsx)("span", {
+                className: "WorldSocialTileTitle",
+                children: aC(`worldSocial:${CC}`)
+              }), (0, LC.jsx)("span", {
+                className: "WorldSocialTileDescription",
+                children: aC(`worldSocial:${CC}Description`)
+              })]
+            })]
+          }, CC)
+        }))
+      })
+    }
+  },
+  38847: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => KC
+    });
+    var oC = lC(1312),
+      aC = lC(3930),
+      PC = lC(5380),
+      AC = lC(1431);
+
+    function KC(CC) {
+      let {
+        jc: DC,
+        children: lC,
+        ...KC
+      } = CC;
+      const {
+        t: LC
+      } = (0, oC.E)();
+      return (0, AC.jsx)("div", {
+        className: "WhitelistTickRow",
+        onClick: () => {
+          DC.onChange(!DC.on)
+        },
+        children: (0, AC.jsx)(aC.d, {
+          ...KC,
+          opensProfileCard: !1,
+          children: (0, AC.jsxs)("div", {
+            className: "WhitelistTickRowActions",
+            onClick: CC => {
+              CC.stopPropagation()
+            },
+            children: [lC, (0, AC.jsx)("label", {
+              className: "WhitelistTickRowTick",
+              children: (0, AC.jsx)(PC.c, {
+                checked: DC.on,
+                disabled: !1,
+                ariaLabel: LC("worldSocial:letJoin", {
+                  playerName: KC.playerSocialPreview.name
+                }),
+                onChange: CC => {
+                  DC.onChange(CC.target.checked)
+                }
+              })
+            })]
+          })
+        })
+      })
+    }
+  },
+  38836: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => QC
+    });
+    var oC = lC(81),
+      aC = lC(1312),
+      PC = lC(2139),
+      AC = lC(125),
+      KC = lC(22),
+      LC = lC(1727),
+      vC = lC(3963),
+      bC = lC(35711),
+      cC = lC(1700),
+      hC = lC(1581),
+      kC = lC(1431);
+
+    function QC(CC) {
+      let {
+        worldCode: DC,
+        message: lC
+      } = CC;
+      const {
+        t: QC
+      } = (0, aC.E)(), {
+        isTouchScreen: rC
+      } = (0, KC.n)(["isTouchScreen"]), yC = AC.featureFlags.canUseInviteLinks, iC = (0, bC.h)(yC && null === lC), [XC, RC] = (0, vC.g)(), EC = (0, oC.useRef)(null);
+      if (null !== lC) return (0, kC.jsxs)("div", {
+        className: "WorldSocialLinkRow WorldSocialLinkRowMessage",
+        children: [(0, kC.jsx)(hC.b, {
+          name: "lock"
+        }), (0, kC.jsx)("span", {
+          children: lC
+        })]
+      });
+      const xC = yC ? iC : DC,
+        nC = rC && yC && (0, vC.c)();
+      return (0, kC.jsxs)("div", {
+        className: "WorldSocialLinkRow",
+        children: [!yC && (0, kC.jsx)("span", {
+          className: "WorldSocialCodeLabel",
+          children: QC("worldSocial:worldCode")
+        }), (0, kC.jsx)("input", {
+          ref: EC,
+          className: "WorldSocialLink",
+          readOnly: !0,
+          value: null !== xC && void 0 !== xC ? xC : "",
+          "aria-label": QC(yC ? "worldSocial:worldLink" : "worldSocial:worldCode"),
+          onFocus: CC => {
+            CC.currentTarget.select()
+          }
+        }), (0, kC.jsxs)(cC.f, {
+          className: "WorldSocialCopy",
+          disabled: null === xC,
+          onClick: () => {
+            null !== xC && (0, vC.d)(xC, {
+              useShareSheet: nC,
+              onOutcome: CC => {
+                if ((0, LC.reportAnalyticsClick)({
+                    id: "world_social.copy_link",
+                    value: "copied" !== CC || yC ? CC : "code"
+                  }), "copied" === CC) RC();
+                else if ("failed" === CC) {
+                  var DC;
+                  null === (DC = EC.current) || void 0 === DC || DC.focus(), PC.k.showMessage({
+                    translationKey: "partyBar:copyFailed"
+                  })
+                }
+              }
+            })
+          },
+          children: [(0, kC.jsx)(hC.b, {
+            name: XC ? "check" : nC ? "up-from-bracket" : "copy"
+          }), " ", QC(XC ? "general:copied" : nC ? "worldSocial:share" : "general:copy")]
+        })]
+      })
+    }
+  },
+  38842: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => kC,
+      i: () => hC,
+      l: () => cC
+    });
+    var oC = lC(682),
+      aC = lC(1312),
+      PC = lC(1887),
+      AC = lC(3930),
+      KC = lC(3877),
+      LC = lC(1700),
+      vC = lC(38847),
+      bC = lC(1431);
+
+    function cC(CC, DC) {
+      var lC;
+      return {
+        isError: !1,
+        name: CC,
+        ranks: [...arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : []],
+        cosmetics: null !== DC && void 0 !== DC ? DC : {},
+        nameColour: null !== (lC = null === DC || void 0 === DC ? void 0 : DC.nameColour) && void 0 !== lC ? lC : oC.b,
+        location: {
+          status: "offline"
         }
-        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
       }
-      cleanLastNotifiedState() {
-        this._hasNotified = !1, this._lastNotifiedValue = void 0
+    }
+
+    function hC(CC) {
+      let {
+        player: DC,
+        isFriend: lC = !1,
+        status: oC,
+        showLocation: LC = void 0 === oC,
+        jc: cC,
+        onSendFriendRequest: hC,
+        actions: kC,
+        zIndex: QC
+      } = CC;
+      const {
+        t: rC
+      } = (0, aC.E)();
+      let yC = oC;
+      null !== cC && void 0 !== cC && cC.on && (yC = (0, bC.jsxs)(bC.Fragment, {
+        children: [null !== oC && void 0 !== oC ? oC : (0, bC.jsx)(KC.c, {
+          socialPreview: DC
+        }), (0, bC.jsxs)("span", {
+          className: "WorldSocialCanJoin",
+          children: [" \xb7 ", rC("worldSocial:canJoin")]
+        })]
+      }));
+      const iC = {
+        playerSocialPreview: DC,
+        isFriend: lC,
+        hideFriendBadge: !0,
+        onFriendRemoved: lC ? CC => {
+          PC.d.removeFriendFromState(CC)
+        } : void 0,
+        status: yC,
+        showLocation: LC,
+        onSendFriendRequest: hC,
+        zIndex: QC
+      };
+      return cC ? (0, bC.jsx)(vC.d, {
+        ...iC,
+        jc: cC,
+        children: kC
+      }) : (0, bC.jsx)(AC.d, {
+        ...iC,
+        opensProfileCard: !1,
+        children: kC || void 0
+      })
+    }
+
+    function kC(CC) {
+      let {
+        row: DC,
+        jc: lC,
+        canInvite: oC,
+        invited: PC,
+        onInvite: AC,
+        zIndex: KC
+      } = CC;
+      const {
+        t: vC
+      } = (0, aC.E)(), cC = "online" === DC.place ? LC.f : LC.h;
+      return (0, bC.jsx)(hC, {
+        player: DC.friend,
+        isFriend: !0,
+        status: "here" === DC.place ? vC("worldSocial:inThisWorld") : void 0,
+        showLocation: !0,
+        jc: lC,
+        zIndex: KC,
+        actions: oC && (0, bC.jsx)(cC, {
+          className: "WorldSocialInvite SmallTextLight",
+          disabled: PC,
+          onClick: AC,
+          ariaLabel: `${vC("worldSocial:invite")} ${DC.friend.name}`,
+          children: vC(PC ? "worldSocial:invited" : "worldSocial:invite")
+        })
+      })
+    }
+  },
+  38824: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => LC,
+      i: () => AC,
+      m: () => vC
+    });
+    var oC = lC(81),
+      aC = lC(5641),
+      PC = lC(2139);
+
+    function AC(CC) {
+      const DC = {
+        lobbyName: CC,
+        answer: null,
+        response: aC.b.getSocialSettings(CC)
+      };
+      return DC.response.then((CC => {
+        DC.answer = CC
+      })), DC
+    }
+    const KC = new Map;
+
+    function LC(CC) {
+      KC.set(CC.lobbyName, CC)
+    }
+
+    function vC(CC) {
+      const [DC] = (0, oC.useState)((() => function(CC) {
+        var DC;
+        const lC = null !== (DC = KC.get(CC)) && void 0 !== DC ? DC : null;
+        return null !== lC && void 0 !== lC && lC.answer && "error" in lC.answer ? null : lC
+      }(CC))), [lC, AC] = (0, oC.useState)((() => null !== DC && void 0 !== DC && DC.answer && "settings" in DC.answer ? DC.answer.settings : null)), [LC, vC] = (0, oC.useState)(!0), [bC, cC] = (0, oC.useState)(null !== lC), hC = (0, oC.useRef)(lC);
+      hC.current = lC;
+      const kC = (0, oC.useRef)(0),
+        QC = (0, oC.useRef)(0),
+        rC = (0, oC.useRef)(!1),
+        yC = (0, oC.useRef)(!0),
+        iC = (0, oC.useCallback)((async DC => {
+          const lC = ++kC.current,
+            oC = await (null !== DC && void 0 !== DC ? DC : aC.b.getSocialSettings(CC));
+          yC.current && lC === kC.current && (cC(!0), vC(!1), "error" in oC || AC(oC.settings))
+        }), [CC]),
+        XC = (0, oC.useCallback)((() => {
+          vC(!0), iC()
+        }), [iC]),
+        RC = (0, oC.useCallback)((() => {
+          QC.current > 0 ? rC.current = !0 : iC()
+        }), [iC]);
+      (0, oC.useEffect)((() => (yC.current = !0, KC.delete(CC), vC(!0), iC(null === DC || void 0 === DC ? void 0 : DC.response), () => {
+        yC.current = !1
+      })), [iC, CC, DC]);
+      const EC = CC => {
+        kC.current++, vC(!1), hC.current = CC, AC(CC)
+      };
+      return {
+        settings: lC,
+        loading: LC,
+        answered: bC,
+        retry: XC,
+        refresh: RC,
+        change: async function(DC, lC) {
+          let {
+            quiet: oC = !1,
+            onAnswer: AC
+          } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+          const KC = hC.current;
+          if (null === KC) return !1;
+          EC(lC(KC)), QC.current > 0 && (rC.current = !0), QC.current++;
+          const LC = await aC.b.setSocialSettings(CC, DC);
+          QC.current--;
+          const vC = !("error" in LC);
+          if (!yC.current) return vC;
+          if (null === AC || void 0 === AC || AC(LC), oC);
+          else if ("error" in LC) PC.k.showMessage({
+            translationKey: LC.error
+          });
+          else
+            for (const CC of LC.notFound) PC.k.showMessage({
+              translationKey: "worldSocial:notFound",
+              params: {
+                playerName: CC
+              }
+            });
+          if (QC.current > 0) return vC;
+          const bC = rC.current;
+          return rC.current = !1, !bC && "settings" in LC ? EC(LC.settings) : (bC || EC(KC), iC()), vC
+        }
       }
-      clone() {
-        const WW = new PW;
-        return WW._observers = this._observers.slice(0), WW
+    }
+  },
+  38855: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => AC,
+      h: () => PC
+    });
+    var oC = lC(191);
+    const aC = new Map;
+
+    function PC(CC, DC) {
+      var lC;
+      const oC = null !== (lC = aC.get(CC)) && void 0 !== lC ? lC : new Map;
+      oC.set(DC, Date.now()), aC.set(CC, oC)
+    }
+
+    function AC(CC) {
+      const DC = aC.get(CC);
+      if (!DC) return [];
+      const lC = Date.now();
+      for (const [aC, PC] of DC) lC - PC >= oC.n && DC.delete(aC);
+      return [...DC.keys()]
+    }
+  },
+  38829: (CC, DC, lC) => {
+    function oC(CC, DC) {
+      const lC = DC.toLowerCase();
+      for (const oC of CC)
+        if (oC.toLowerCase() === lC) return !0;
+      return !1
+    }
+
+    function aC(CC, DC, lC) {
+      const aC = [],
+        PC = [],
+        AC = [];
+      for (const KC of CC) !KC.isError && KC.name && ("inGame" === KC.location.status && KC.location.inLobbyName === DC || oC(lC, KC.name) ? PC.push({
+        friend: KC,
+        place: "here"
+      }) : "offline" === KC.location.status ? AC.push({
+        friend: KC,
+        place: "offline"
+      }) : aC.push({
+        friend: KC,
+        place: "online"
+      }));
+      return [...aC, ...PC, ...AC]
+    }
+
+    function PC(CC, DC, lC) {
+      const aC = [],
+        PC = CC.flatMap((CC => "here" === CC.place ? [CC.friend.name] : []));
+      for (const AC of [...PC, ...DC]) oC(aC, AC) || oC(lC, AC) || aC.push(AC);
+      return aC
+    }
+
+    function AC(CC, DC) {
+      return null === CC || void 0 === CC || !CC.canManage || oC(CC.whitelist, DC) ? "none" : "whitelist" === CC.visibility ? "required" : "quiet"
+    }
+
+    function KC(CC) {
+      if (null === CC) return !0;
+      const {
+        visibility: DC
+      } = CC;
+      return "public" === DC || "unlisted" === DC || "whitelist" === DC && CC.canManage
+    }
+
+    function LC(CC, DC, lC) {
+      if (lC) {
+        const lC = DC.filter((DC => !oC(CC.whitelist, DC)));
+        return {
+          ...CC,
+          whitelist: [...CC.whitelist, ...lC]
+        }
       }
-      hasSpecificMask() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const iW of this._observers)
-          if (iW.mask & WW || iW.mask === WW) return !0;
-        return !1
+      return {
+        ...CC,
+        whitelist: CC.whitelist.filter((CC => !oC(DC, CC)))
       }
+    }
+
+    function vC(CC, DC) {
+      const lC = [];
+      for (let oC = 0; oC < CC.length; oC += DC) lC.push(CC.slice(oC, oC + DC));
+      return lC
+    }
+    lC.d(DC, {
+      e: () => KC,
+      i: () => PC,
+      l: () => aC,
+      o: () => oC,
+      r: () => vC,
+      t: () => AC,
+      u: () => LC
+    })
+  },
+  39073: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => PC
+    });
+    var oC = lC(81),
+      aC = lC(3564);
+
+    function PC() {
+      const CC = (0, aC.h)("lobbyLeaderboardInfo");
+      return (0, oC.useMemo)((() => function(CC) {
+        if (null === CC) return null;
+        const DC = Object.entries(CC),
+          lC = DC.filter((CC => {
+            let [, DC] = CC;
+            return void 0 !== DC
+          }));
+        if (lC.length === DC.length) return CC;
+        const oC = Object.fromEntries(lC),
+          aC = Object.keys(CC).filter((CC => !Object.hasOwn(oC, CC)));
+        return console.warn(`lobbyLeaderboardInfo left out its undefined columns: ${aC.join(", ")}`), oC
+      }(CC)), [CC])
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

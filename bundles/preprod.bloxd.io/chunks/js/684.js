@@ -1,19 +1,29 @@
 export const id = 684;
 export const ids = [684];
 export const modules = {
-  64565: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      lodPixelShader: () => PW
-    });
-    var mW = OW(41392);
-    const EW = "lodPixelShader",
-      NW = "precision highp float;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler2D textureSampler;uniform float lod;uniform vec2 texSize;uniform int gamma;void main(void)\n{ivec2 textureDimensions=textureSize(textureSampler,0);gl_FragColor=texelFetch(textureSampler,ivec2(vUV*vec2(textureDimensions)),int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
-    mW.c.ShadersStore[EW] || (mW.c.ShadersStore[EW] = NW);
-    const PW = {
-      name: EW,
-      shader: NW
+  65160: (CC, DC, lC) => {
+    function oC(CC, DC) {
+      for (const lC of CC._frameGraph._tasks)
+        if (lC?._config && lC._colorAttachment && (lC._config.rt === DC.scRT || lC._config.rst === DC.scRT)) return lC
     }
+
+    function aC(CC, DC) {
+      const lC = CC._renderingContexts[CC._renderingContexts.length - 1];
+      if (!lC?._frameGraph) return;
+      const aC = oC(DC, CC);
+      if (!aC) return;
+      if (1 === CC.msaaSamples) return void(aC._config.clr = !1);
+      const PC = aC.enabled;
+      aC._config.clr = !0, aC.enabled = !1, DC._beforeRender.unshift((() => {
+        const DC = oC(lC, CC),
+          AC = DC?._config.rst === CC.scRT && DC._config.rt._colorView;
+        aC.enabled = !!AC && PC, aC._config.clr = !AC, AC && (aC._colorAttachment.view = AC)
+      }))
+    }
+    lC.r(DC), lC.d(DC, {
+      configureSwapchainOverlayScene: () => aC
+    })
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

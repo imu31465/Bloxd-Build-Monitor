@@ -1,1655 +1,230 @@
 export const id = 227;
 export const ids = [227];
 export const modules = {
-  37547: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      GiftOpening: () => Ni
+  35846: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      MAX_BLOCK_ID: () => oC,
+      armourReductionOf: () => OC,
+      clipSizeOf: () => JC,
+      creativeAltNames: () => AD,
+      creativeCategoryOf: () => NC,
+      creativeItemCategories: () => KC,
+      creativeItemCategoryIcons: () => LC,
+      creativeItemIds: () => YC,
+      descriptionOf: () => qC,
+      displayNameOf: () => eC,
+      dropsNothing: () => WC,
+      enchantmentPerksOf: () => gC,
+      gunTypeOf: () => HC,
+      harvestsNullLevelOf: () => mC,
+      isDevOnlyItem: () => lD,
+      itemIsDisabled: () => aD,
+      itemTypeNameOf: () => FC,
+      itemTypeOf: () => tC,
+      rootMetaDescOf: () => GC,
+      scopeTypeOf: () => VC,
+      showInCreativeInvenOf: () => oD,
+      showOnlyInCreativeCategory: () => DD,
+      showOnlyInCreativeSearch: () => CD,
+      showsAimingUi: () => fC
     });
-    var mW = OW(62),
-      EW = OW(1089),
-      NW = OW.n(EW),
-      PW = OW(1172),
-      LW = OW(25),
-      cW = OW(1556),
-      wW = OW(35264),
-      tW = OW(5238),
-      ZW = OW(1532),
-      xW = OW(1391),
-      lW = OW(3291),
-      AW = OW(3627),
-      bW = OW(3247),
-      jW = OW(1107),
-      UW = OW(4311),
-      kW = OW(1283);
-    const sW = {
-      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
-      sweater: "\u2744"
-    };
-
-    function MW(WW) {
-      let {
-        wrap: iW,
-        className: OW,
-        rootRef: mW,
-        bodyRef: EW,
-        lidRef: PW,
-        seamRef: LW
-      } = WW;
-      const cW = sW[iW];
-      return (0, kW.jsxs)("div", {
-        className: NW()("GiftBox", `GiftBoxWrap_${iW}`, OW),
-        ref: mW,
-        children: [(0, kW.jsx)("div", {
-          className: "GiftBoxPlinth"
-        }), (0, kW.jsxs)("div", {
-          className: "GiftBoxBody",
-          ref: EW,
-          children: [(0, kW.jsxs)("div", {
-            className: "GiftBoxCube",
-            children: [(0, kW.jsxs)("div", {
-              className: "GiftBoxFace GiftBoxFront",
-              children: [cW && (0, kW.jsx)("span", {
-                className: "GiftBoxPrint",
-                children: cW
-              }), "blocks" === iW && (0, kW.jsxs)("svg", {
-                className: "GiftBoxCracks",
-                viewBox: "0 0 100 80",
-                "aria-hidden": !0,
-                children: [(0, kW.jsx)("polyline", {
-                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, kW.jsx)("polyline", {
-                  points: "44,18 24,26 14,44"
-                }), (0, kW.jsx)("polyline", {
-                  points: "56,30 78,36 90,58"
-                })]
-              })]
-            }), (0, kW.jsx)("div", {
-              className: "GiftBoxFace GiftBoxSide"
-            }), (0, kW.jsxs)("div", {
-              className: "GiftBoxLid",
-              ref: PW,
-              children: [(0, kW.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, kW.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, kW.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, kW.jsxs)("div", {
-                className: "GiftBoxBow",
-                children: [(0, kW.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, kW.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, kW.jsx)("div", {
-                  className: "GiftBoxBowKnot"
-                })]
-              })]
-            })]
-          }), (0, kW.jsx)("div", {
-            className: "GiftBoxSeam",
-            ref: LW
-          })]
-        })]
-      })
-    }
-    var KW = OW(5014),
-      SW = OW(4194),
-      YW = OW(2985);
-
-    function yW(WW, iW) {
-      const [OW] = iW.cosmeticPacks;
-      return void 0 !== OW ? (0, YW.g)(OW) : iW.superDays > 0 ? WW("paymentHistory:superRankDays", {
-        count: iW.superDays
-      }) : iW.hyperDays > 0 ? WW("paymentHistory:hyperRankDays", {
-        count: iW.hyperDays
-      }) : WW("paymentHistory:premiumCurrency", {
-        count: iW.premiumCurrency
-      })
-    }
-
-    function TW(WW) {
-      var iW, OW;
-      const {
-        t: mW
-      } = (0, PW.B)(), EW = SW.g.find((iW => iW.id === WW.message));
-      return {
-        message: void 0 === EW ? null : mW(EW.key, {
-          name: WW.recipientName,
-          level: null !== (iW = WW.senderLevel) && void 0 !== iW ? iW : 1,
-          tier: null !== (OW = WW.tierLabel) && void 0 !== OW ? OW : ""
-        }),
-        level: null === WW.senderLevel || "levelFlex" === (null === EW || void 0 === EW ? void 0 : EW.kind) ? null : mW("giftOpening:gifterLevel", {
-          level: WW.senderLevel
-        })
-      }
-    }
-
-    function JW(WW) {
-      let {
-        gift: iW,
-        shown: OW
-      } = WW;
-      const {
-        t: mW
-      } = (0, PW.B)(), {
-        message: EW,
-        level: LW
-      } = TW(iW);
-      return (0, kW.jsxs)("div", {
-        className: NW()("GiftOpeningCard", {
-          GiftOpeningCardShown: OW
-        }),
-        children: [(0, kW.jsx)("div", {
-          className: "GiftOpeningItem SmallTextBold",
-          children: yW(mW, iW.items)
-        }), null !== EW && (0, kW.jsx)("div", {
-          className: "GiftOpeningCardMessage SmallTextLight",
-          children: EW
-        }), (0, kW.jsxs)("div", {
-          className: "GiftOpeningFrom SmallTextLight",
-          children: [iW.senderName, null !== LW && ` \xb7 ${LW}`]
-        })]
-      })
-    }
-
-    function hW(WW) {
-      let {
-        gift: iW
-      } = WW;
-      const {
-        message: OW,
-        level: mW
-      } = TW(iW);
-      return (0, kW.jsxs)(kW.Fragment, {
-        children: [null !== OW && (0, kW.jsx)("div", {
-          className: "GiftOpeningIntroMessage SmallTextLight",
-          children: `"${OW}"`
-        }), null !== mW && (0, kW.jsx)("div", {
-          className: "GiftOpeningIntroLevel SmallTextBold",
-          children: mW
-        })]
-      })
-    }
-
-    function HW(WW) {
-      let {
-        gift: iW,
-        preview: OW,
-        analyticsValue: mW,
-        onReplay: EW,
-        onClose: NW
-      } = WW;
-      const {
-        t: wW
-      } = (0, PW.B)(), {
-        gameState: tW
-      } = (0, LW.p)(["gameState"]), lW = !OW && iW.items.cosmeticPacks.length > 0 && !(0, LW.e)(tW);
-      return (0, kW.jsxs)("div", {
-        className: "GiftOpeningButtons",
-        children: [OW && (0, kW.jsxs)(ZW.f, {
-          className: "GiftOpeningButton",
-          touchPressOn: "pointerup",
-          onClick: EW,
-          children: [(0, kW.jsx)(xW.c, {
-            name: "rotate-right"
-          }), " ", wW("giftOpening:replay")]
-        }), lW && (0, kW.jsx)(ZW.f, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !0,
-          touchPressOn: "pointerup",
-          onClick: () => {
-            (0, cW.reportAnalyticsClick)({
-              id: "gift.open_customise",
-              value: mW
-            }), (0, YW.k)(), NW()
-          },
-          children: wW("general:customize")
-        }), (0, kW.jsx)(ZW.f, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !lW,
-          touchPressOn: "pointerup",
-          onClick: NW,
-          children: wW(OW ? "giftOpening:back" : "giftOpening:done")
-        })]
-      })
-    }
-    var nW = OW(37555);
-    const uW = {
-        1: "harp_pling",
-        2: "exp_levelup",
-        3: "trumpetFlare"
-      },
-      oW = {
-        wobble: "chestClose",
-        pop: "chestOpen",
-        sparkle: "exp_collect"
-      },
-      dW = {
-        wobble: .55,
-        pop: .8,
-        sparkle: .4,
-        sting: .7
+    const oC = 8574,
+      aC = "''WL&M3GT%cM)MK$YE1aM2'I+F+O_*c^*=%'%%%%%%%K>F>%%)K=H=%%[*W5_5['[R$ZW$S%[X&NH&L5C$W$5,KS&%]]&I%^Z&NM&b7TK$Y6G,Y>%M%M7P6$WD%Vc$LZ$OY$%+Q[&;S$/G$N&W%F$W%F$S$N&G'.F$c%`'1+%)41(1(+49$(2=b$/`N,RN,K/c_&Q0EC$O(''P`&O$%-%%^R2-*)&%;NV/ZT%IT%3XM$%%%%%_U$%b73.%%`-T-%%%%%%L9$M8X7/$`a3/Fb3T+%%%%SAQ<U6W<^7V]&&)*'OAO<Y6W<^7X]&+&)*'CG%%`)W<^7VW&C[&Tc%Wc%Tc%P;'O;Uc%PH%SH%]T$`T$J;^7S&ZX%S]%VX$ZF$U5W^/TF$aU/C$C$C$C$C$O7E7K<^7RX%33333`4E7K<^7_`$++++++O1K<^7_B$aR%%D'%b_$CH$%%%G3'Y*R?SH&]I&I>RO&KM&DC%L$/Q+C.Q0QH$''_b$TS$J-%%%%%%%%%)I%)$','G6b=E7K<^7NQ&%%%%%%%%%%%%%%%CW&S$S$S$S$S$S$S$S$S$S$S$S$S$S$S$G:+++++++++++++++S+%%%%Va$*$(50)2+,7:%)5>Q?^1S$]T$XG&333333333333333U[$333333333333333CN%)@G$))))X$`$))))P%W%]H(<3$3('<)%+.3$2+YJ2HH2*$&52)6%+/2%7&6MD%S$/G$N&W%F$W%F$S$N&G'.F$c%`'O['C%3S$R'S&R$S&R$C%R'S(2R$c&S)Xc&'+%)41(1(+49$(2=Q$S$/G$N&W%F$W%F$S$N&G'.F$c%`'C]&C%3S$R'S&R$S&R$C%R'S(2R$c&S)TI'+%)41(1(+49$(2=Q)S$/G$N&W%F$W%F$S$N&G'.F$c%`'C_&C%3S$R'S&R$S&R$C%R'S(2R$c&S)JW*34$*'9(-0,+.9('CZ$34$*'9(-0,+.9('M%%%%%%%%%%%%%%%%MM'cJ)%%%%%%%%%%%%%%%G-+++++++++++++++UZ(X-%%M.DE(//////G2E7K<^7_S%/Wa$M3MT%_b'//////QY$DY$///////////////////////`Y'3333333333MD*C&C&C&C&C&C&C&C&C&C&M.C$C$C$C$C$C$C$C$C$C$FW+333333333333333333333333333333Ma,'cG2%CH2%%%%%%%%%'E8N7%IC%FC%IC%FC%''''''-+%)41(1(+49$(2=E$)$'%%/_%E+'%)%%)&)&)%'%%%%%%cJ2)%Ga12^,T,%%%[-%%%%%%%%%%%VE1+WE1(%%)$b<T%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%aE2%%E>WO%b`+%%%ab.EC&HC&U6UA%%%%LU$'5[5H<%%'%%3`;%QH$M&%UD$W$/%%%^L*cR-OL1%RO2+S$^M2%M$@%.%5%+%O$)%H$%5%.%M$%+%+%+%+)))%+N%L$%5%.%3+%)%T%%.%5%-$S%%.%5%+%)))+%)c&D$-7S%,R%Q$,=F$O$4F$W%-)))-)]0'%'%+['$W.+%)41(1(+49$(2=M<%'+%)41(1(+49$(2=%%'+%)41(1(+49$(2=V_$%%%%%%%%%%%%'%%%%%%%%%%%%%%%HM1%%%%%[Z1+++++++++5UU$%%%%'%%%%3%%%%'%%%%'%%%%N$%%%%RV$EY$3JJ%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%Y6)&[$&3Z$&[$>.'/'>3?.Z1'%*W2%'F3%%M0W%RK/--L+W+-D,%K*^3-VT(C[$G<G'+J'%%%%%%%%%%%%%%%U&%%%%%%%5%%6+1%%%%%%E'++++MJ2%%%%%%aH2IU$C$C$C$SO$RN$C$C$K[0%%%H$'-.c)55&Y$*V%%%'%%%%%%%'%%%%%''%%%%%%%%%%%%%%%%%%%'%%'%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%M$%%%%%%%%%%%%%Y(Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$F(Y$Y$Y$V'Y$Y$Y$]'Y$Y$Y$Z'Y$Y$Y$c'Y$Y$Y$a'Y$Y$Y$c'Y$Y$Y$c'Y$Y$Y$J(Y$Y$Y$D)Y$Y$Y$c'Y$Y$Y$_'Y$Y$Y$H(Y$Y$Y$c'Y$Y$Y$E$%%%%%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%+-%%%%%%%%%%%%%%%DK6QX(%%%%%%%%%%%%%%%%",
+      PC = "S-$SW$$R&$SH2$)$'$)$4$)$X*$I6$-$%$%$cD1$WE1$%%%$]5$b7$RI4$%$%$%$%$%$%$%$%$%$)$N+$EG&$ZT%$IT%$3$XM$$%$%$%$%$%$Z1$Y[$$Oa0$'$'$'$-&+&%&)&4&1&(&1*(*+&4&9&$&(&2&=&E$&'&%&%&%&1%_%$TW3$%$D.$$$Uc&$S$$S$$S$$S$$S$$S$$S$&S$&S$$S$$S$$S$$S$$S$$S$$S$$^1$S$$]I($%$M/$+$N-$%$Z$$%$I6$3$Uc$$3$WR%$X$$T`%$F$$CC($R$$P_&$($I$$($W'$F$$WC'$R$$cZ&$F$$WE'$R$$CC-$($[<$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$%$%$'$+$%$)$4$1$($1&(&+$4$9$$$($2$=$ZX$$%$%$%$%$%$%$%$%$%$cc0$ML2'T%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$aE2$%$%$E>$WO%$b`+$%$%$%$ab.$EC&$HC&$U6$UA$%$%$%$%$LU$$'$5$[5$H<$%$%$'$%$%$3$`;$%$QH$$M&$%$UD$$W$$/$%$%$%$^L*$FP0$QX($%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$%$L]%$OQ1%%%S@&%'%'%'%'%%ZV0$C$$C$$C$$SO$$RN$$C$$C$$O[0%/%",
+      AC = "Crafting Table|Cauldron|Sign|Iron Nugget|Gold Nugget|Diamond Nugget|Moonstone Nugget|Iron Ingot|Gold Ingot|Draugr Knight Sword|Cooked Potato|Cooked Beef|Raw Lamb|Cooked Lamb|Gold Watermelon Stag Antlers|Bear Fur|Cave Golem Eye|Frost Golem Eye|Draugr Knight Heart|Fur Boots|Milk Bottle|Yellow Flower|Red Flower|Red Flower|Pink Flower|White Flower|Orange Flower|White Yellow Flower|Blue Flower|Blue Flower|Purple Flower|Black Flower|Cobblestone|Carved Cobblestone|Mossy Cobblestone|Snowy Cobblestone|Compressed Snow|Compressed Cobblestone|Extra Compressed Cobblestone|Super Compressed Cobblestone|Hyper Compressed Cobblestone|Ultra Compressed Cobblestone|Mega Compressed Cobblestone|Cobblestone Slab|Snowy Cobblestone Slab|Wood Hand Glider|Iron Hand Glider|Gold Hand Glider|Diamond Hand Glider|White Go Kart|White Cart|White Go Cart|Orange Go Kart|Orange Cart|Orange Go Cart|Magenta Go Kart|Magenta Cart|Magenta Go Cart|Light Blue Go Kart|Light Blue Cart|Light Blue Go Cart|Yellow Go Kart|Yellow Cart|Yellow Go Cart|Lime Go Kart|Lime Cart|Lime Go Cart|Pink Go Kart|Pink Cart|Pink Go Cart|Gray Go Kart|Gray Cart|Gray Go Cart|Grey Kart|Grey Go Kart|Grey Cart|Grey Go Cart|Light Gray Go Kart|Light Gray Cart|Light Gray Go Cart|Light Grey Kart|Light Grey Go Kart|Light Grey Cart|Light Grey Go Cart|Cyan Go Kart|Cyan Cart|Cyan Go Cart|Purple Go Kart|Purple Cart|Purple Go Cart|Blue Go Kart|Blue Cart|Blue Go Cart|Brown Go Kart|Brown Cart|Brown Go Cart|Green Go Kart|Green Cart|Green Go Cart|Red Go Kart|Red Cart|Red Go Cart|Black Go Kart|Black Cart|Black Go Cart|Off Road Jeep|Off Road Truck|Off Road Car|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Drill|Mining Drill|Digger|Light Blue Car|Light Blue Sedan|Hoverboat|Grey Planks|Light Grey Planks|Light Grey Wool|Grey Wool|White Flag|Orange Flag|Magenta Flag|Light Blue Flag|Yellow Flag|Lime Flag|Pink Flag|Gray Flag|Grey Banner|Grey Flag|Light Gray Flag|Light Grey Banner|Light Grey Flag|Cyan Flag|Purple Flag|Blue Flag|Brown Flag|Green Flag|Red Flag|Black Flag|Draugr Flag|Skull Flag|Rainbow Flag|Grey Baked Clay|Light Grey Baked Clay|Grey Ceramic|Light Grey Ceramic|Grey Glass|Light Grey Glass|Grey Concrete|Light Grey Concrete|Grey Bed|Light Grey Bed|Grey Strongbed|Light Grey Strongbed|Small Grey Pod|Small Light Grey Pod|Grey Concrete Slab|Light Grey Concrete Slab|Grey Concrete Stairs|Light Grey Concrete Stairs|Grey Chalk|Light Grey Chalk|Grey Chalk Bricks|Light Grey Chalk Bricks|Grey Chalk Slab|Light Grey Chalk Slab|Grey Chalk Stairs|Light Grey Chalk Stairs|Grey Chalk Bricks Slab|Light Grey Chalk Bricks Slab|Grey Chalk Bricks Stairs|Light Grey Chalk Bricks Stairs|Grey Balloon|Light Grey Balloon|Firework|Rainbow Firework|White Firework|Orange Firework|Magenta Firework|Light Blue Firework|Yellow Firework|Lime Firework|Pink Firework|Gray Firework|Grey Firework|Grey Firecracker|Light Gray Firework|Light Grey Firework|Light Grey Firecracker|Cyan Firework|Purple Firework|Blue Firework|Brown Firework|Green Firework|Red Firework|Black Firework|Firework Pebble|Rainbow Firework Pebble|White Firework Pebble|Orange Firework Pebble|Magenta Firework Pebble|Light Blue Firework Pebble|Yellow Firework Pebble|Lime Firework Pebble|Pink Firework Pebble|Gray Firework Pebble|Grey Firework Pebble|Grey Firecracker Pebble|Light Gray Firework Pebble|Light Grey Firework Pebble|Light Grey Firecracker Pebble|Cyan Firework Pebble|Purple Firework Pebble|Blue Firework Pebble|Brown Firework Pebble|Green Firework Pebble|Red Firework Pebble|Black Firework Pebble|Grey Wood Helmet|Grey Wood Chestplate|Grey Wood Leggings|Grey Wood Boots|Grey Wood Gauntlets|Light Grey Wood Helmet|Light Grey Wood Chestplate|Light Grey Wood Leggings|Light Grey Wood Boots|Light Grey Wood Gauntlets|Command Block|Mob Net|Catcher Net|Pet Net|Pet Catcher|Mob Pig Spawn Egg|Mob Cow Spawn Egg|Mob Sheep Spawn Egg|Mob Horse Spawn Egg|Mob Camel Spawn Egg|Mob Iron Goofy Golem Spawn Egg|Mob Gold Goofy Golem Spawn Egg|Mob Diamond Goofy Golem Spawn Egg|Mob Moonstone Goofy Golem Spawn Egg|Mob Deer Spawn Egg|Mob Slime Spawn Egg|Mob Wolf Spawn Egg|Mob Wildcat Spawn Egg|Mob Spirit Golem Spawn Egg|Mob Spirit Wolf Spawn Egg|Mob Spirit Bear Spawn Egg|Mob Spirit Stag Spawn Egg|Mob Spirit Gorilla Spawn Egg|Mob Bear Spawn Egg|Mob Stag Spawn Egg|Mob Gold Watermelon Stag Spawn Egg|Mob Gorilla Spawn Egg|Mob Cave Golem Spawn Egg|Mob Draugr Zombie Spawn Egg|Mob Draugr Skeleton Spawn Egg|Mob Frost Golem Spawn Egg|Mob Frost Zombie Spawn Egg|Mob Frost Skeleton Spawn Egg|Mob Draugr Knight Spawn Egg|Mob Draugr Huntress Spawn Egg|Mob Magma Golem Spawn Egg|Mob Draugr Warper Spawn Egg|Mob Frost Wraith Spawn Egg|Mob Draugr Reaver Spawn Egg|Mob Stalker Spawn Egg|Mob Crone Spawn Egg|Mob Iron Guardian Spawn Egg|Mob Gold Guardian Spawn Egg|Mob Diamond Guardian Spawn Egg|Mob Moonstone Guardian Spawn Egg|Mob Tiki Terror Spawn Egg|Pig Mob Spawner Block|Cow Mob Spawner Block|Sheep Mob Spawner Block|Horse Mob Spawner Block|Camel Mob Spawner Block|Iron Goofy Golem Mob Spawner Block|Gold Goofy Golem Mob Spawner Block|Diamond Goofy Golem Mob Spawner Block|Moonstone Goofy Golem Mob Spawner Block|Deer Mob Spawner Block|Slime Mob Spawner Block|Wolf Mob Spawner Block|Wildcat Mob Spawner Block|Spirit Golem Mob Spawner Block|Spirit Wolf Mob Spawner Block|Spirit Bear Mob Spawner Block|Spirit Stag Mob Spawner Block|Spirit Gorilla Mob Spawner Block|Bear Mob Spawner Block|Stag Mob Spawner Block|Gold Watermelon Stag Mob Spawner Block|Gorilla Mob Spawner Block|Cave Golem Mob Spawner Block|Draugr Zombie Mob Spawner Block|Draugr Skeleton Mob Spawner Block|Frost Golem Mob Spawner Block|Frost Zombie Mob Spawner Block|Frost Skeleton Mob Spawner Block|Draugr Knight Mob Spawner Block|Draugr Huntress Mob Spawner Block|Magma Golem Mob Spawner Block|Draugr Warper Mob Spawner Block|Frost Wraith Mob Spawner Block|Draugr Reaver Mob Spawner Block|Stalker Mob Spawner Block|Crone Mob Spawner Block|Iron Guardian Mob Spawner Block|Gold Guardian Mob Spawner Block|Diamond Guardian Mob Spawner Block|Moonstone Guardian Mob Spawner Block|Tiki Terror Mob Spawner Block|Barrier|Yellow Light Block|White Light Block|Red Light Block|Purple Light Block|Pink Light Block|Orange Light Block|Magenta Light Block|Lime Light Block|Light Gray Light Block|Light Blue Light Block|Green Light Block|Gray Light Block|Cyan Light Block|Brown Light Block|Blue Light Block|Black Light Block|Sky Light Block|Empty Mob Spawner Block|XRay Vision Potion|X Ray Vision Potion|Splash XRay Vision Potion|Splash X Ray Vision Potion|Experience Orb|EXP Orb|Enchanting Orb|Experience Potion|Enchanting Potion|Bottle of Enchanting|EXP Potion|Experience Potion II|Enchanting Potion II|Bottle of Enchanting II|EXP Potion II|Splash Experience Potion|Splash Enchanting Potion|Splash Bottle of Enchanting|Splash EXP Potion|Splash Experience Potion II|Splash Enchanting Potion II|Splash Bottle of Enchanting II|Splash EXP Potion II|Enchanting Arrow|EXP Arrow|Sheep Painting|Cow Painting|Pig Painting|Horse Painting|Camel Painting|Wolf Painting|Deer Painting|Wildcat Painting|Cow Milk|Cows Milk|Sheep Milk|Sheeps Milk",
+      KC = ["building", "colours", "nature", "decoration", "utility", "tools", "combat", "food", "mobs", "materials", "worldTools"],
+      LC = {
+        building: "Stone Bricks",
+        colours: "Magenta Wool",
+        nature: "Grass Block",
+        decoration: "Lantern",
+        utility: "Workbench",
+        tools: "Iron Pickaxe",
+        combat: "Iron Sword",
+        food: "Apple",
+        mobs: "Pig Spawn Orb",
+        materials: "Iron Bar",
+        worldTools: "Code Block"
       };
+    var vC = lC(4738),
+      bC = lC(4747);
+    const cC = Object.freeze([]);
 
-    function eW(WW, iW) {
-      return "sting" === WW ? uW[iW] : oW[WW]
-    }
-
-    function vW(WW, iW) {
-      let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      try {
-        nW.c.play(eW(WW, iW), dW[WW]).rate(Math.pow(2, 2 * OW / 12))
-      } catch (mW) {
-        console.warn("[gift-opening] a sound failed to play", mW)
-      }
-    }
-    const gW = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class DW {
-      constructor(WW, iW) {
-        this.parts = WW, this.options = iW, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
-      }
-      setPhase(WW) {
-        this.phase = WW, this.options.onPhase(WW)
-      }
-      at(WW, iW) {
-        this.timers.push(setTimeout(iW, WW))
-      }
-      animate(WW, iW, OW) {
-        this.animations.push(WW.animate(iW, {
-          fill: "forwards",
-          ...OW
-        }))
-      }
-      markOpened() {
-        this.opened || (this.opened = !0, this.options.onOpened())
-      }
-      arrive() {
-        const {
-          timeline: WW,
-          reducedMotion: iW
-        } = this.options, OW = iW ? [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }] : [{
-          transform: "translateY(-140%) scale(0.9)",
-          opacity: 0,
-          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
-        }, {
-          transform: "translateY(0) scale(1.14, 0.86)",
-          opacity: 1,
-          offset: .68
-        }, {
-          transform: "scale(0.95, 1.07)",
-          offset: .84
-        }, {
-          transform: "none"
-        }];
-        this.animate(this.parts.body, OW, {
-          duration: iW ? 200 : WW.arriveMs,
-          fill: "none"
-        }), this.at(iW ? 200 : WW.arriveMs, (() => {
-          this.setPhase("wait")
-        }))
-      }
-      tap() {
-        switch (this.phase) {
-          case "wait":
-            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
-          case "charge":
-            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
-          case "reveal":
-          case "card":
-            return void this.skip()
-        }
-      }
-      openQuietly() {
-        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
-          opacity: 1
-        }, {
-          opacity: 0
-        }], {
-          duration: 300
-        }), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "scale(0.95)"
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 300
-        }), vW("sting", this.options.tier), this.at(300, (() => {
-          this.setPhase("done")
-        }))
-      }
-      charge() {
-        const {
-          timeline: WW,
-          tier: iW,
-          fx: OW
-        } = this.options;
-        this.setPhase("charge");
-        const mW = WW.wobbles,
-          EW = WW.burstAt,
-          NW = (WW.chargeMs - 80) / mW.length,
-          PW = [{
-            transform: "none",
-            offset: 0
-          }, {
-            transform: "scale(1.06, 0.92)",
-            offset: 80 / EW
-          }];
-        mW.forEach(((WW, OW) => {
-          const mW = 80 + OW * NW;
-          PW.push({
-            transform: `rotate(${WW}deg) translateX(${.3*WW}px)`,
-            offset: (mW + .3 * NW) / EW
-          }), PW.push({
-            transform: `rotate(${-WW}deg) translateX(${.3*-WW}px)`,
-            offset: (mW + .75 * NW) / EW
-          }), this.at(mW, (() => {
-            vW("wobble", iW, OW)
-          }))
-        })), PW.push({
-          transform: "rotate(0deg)",
-          offset: WW.chargeMs / EW
-        }), PW.push({
-          transform: "scale(1.12, 0.84)",
-          offset: (WW.chargeMs + 40) / EW
-        }), PW.push({
-          transform: "scale(1.12, 0.84)",
-          offset: 1
-        }), this.animate(this.parts.body, PW, {
-          duration: EW
-        });
-        const LW = [{
-          opacity: 0,
-          transform: "translate(-50%, -50%) scale(0.6)"
-        }];
-        mW.forEach(((WW, iW) => {
-          const OW = (iW + 1) / (mW.length + .5);
-          LW.push({
-            opacity: OW,
-            transform: `translate(-50%, -50%) scale(${.7+.5*OW})`,
-            offset: (80 + (iW + 1) * NW) / EW
-          })
-        })), LW.push({
-          opacity: 1,
-          transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, LW, {
-          duration: EW,
-          easing: "linear"
-        });
-        const cW = this.parts.box.querySelector(".GiftBoxCracks");
-        cW && this.animate(cW, [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }], {
-          duration: EW,
-          easing: "steps(3, end)"
-        });
-        const {
-          x: wW,
-          y: tW
-        } = this.boxCentre();
-        null === OW || void 0 === OW || OW.charge(wW, tW, WW.chargeMs), this.at(EW, (() => {
-          this.burst(EW)
-        }))
-      }
-      boxCentre() {
-        const WW = this.parts.box.getBoundingClientRect();
-        return {
-          x: WW.left + WW.width / 2,
-          y: WW.top + .45 * WW.height,
-          floorY: WW.bottom
-        }
-      }
-      burst(WW) {
-        const {
-          timeline: iW,
-          tier: OW,
-          fx: mW
-        } = this.options;
-        if (this.popped) return;
-        this.popped = !0, this.markOpened();
-        const EW = iW => Math.max(0, iW - WW),
-          NW = {
-            duration: 620,
-            easing: gW
-          };
-        this.animate(this.parts.lid, [{
-          transform: "translateY(-0.36em)"
-        }, {
-          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
-          offset: .55
-        }, {
-          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], NW);
-        for (const wW of this.parts.lid.querySelectorAll(":scope > *")) this.animate(wW, [{
-          opacity: 1
-        }, {
-          opacity: 1,
-          offset: .55
-        }, {
-          opacity: 0
-        }], NW);
-        if (this.animate(this.parts.body, [{
-            transform: "scale(1.12, 0.84)"
-          }, {
-            transform: "scale(0.94, 1.1)",
-            offset: .35
-          }, {
-            transform: "none"
-          }], {
-            duration: 260,
-            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
-          }), this.animate(this.parts.seam, [{
-            opacity: 1,
-            transform: "translate(-50%, -50%) scale(1.3)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3)"
-          }], {
-            duration: 380,
-            easing: gW
-          }), iW.flashAlpha > 0 && this.animate(this.parts.flash, [{
-            opacity: 0
-          }, {
-            opacity: iW.flashAlpha,
-            offset: .2
-          }, {
-            opacity: 0
-          }], {
-            duration: 320,
-            easing: "ease-out"
-          }), this.animate(this.parts.ring, [{
-            opacity: .9,
-            transform: "translate(-50%, -50%) scale(0.2)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3.6)"
-          }], {
-            duration: 520,
-            easing: gW
-          }), this.animate(this.parts.beam, [{
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(0)"
-          }, {
-            opacity: 1,
-            transform: "translateX(-50%) scaleY(1)",
-            offset: .25
-          }, {
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
-          }], {
-            duration: 900,
-            easing: gW
-          }), iW.kickPx > 0) {
-          const WW = iW.kickPx;
-          this.animate(this.parts.shake, [{
-            transform: "none"
-          }, {
-            transform: `translate(${WW}px, ${-WW}px)`
-          }, {
-            transform: `translate(${.7*-WW}px, ${.5*WW}px)`
-          }, {
-            transform: `translate(${.4*WW}px, ${.3*WW}px)`
-          }, {
-            transform: "none"
-          }], {
-            duration: 300,
-            easing: "linear",
-            fill: "none"
-          })
-        }
-        vW("pop", OW), vW("sparkle", OW, 2);
-        const {
-          x: PW,
-          y: LW,
-          floorY: cW
-        } = this.boxCentre();
-        null === mW || void 0 === mW || mW.burst(PW, LW, iW.burstParticles, cW), this.at(EW(iW.revealAt), (() => {
-          this.reveal()
-        })), this.at(EW(iW.cardAt), (() => {
-          this.setPhase("card")
-        })), this.at(EW(iW.buttonsAt), (() => {
-          this.setPhase("done")
-        }))
-      }
-      reveal() {
-        const {
-          timeline: WW,
-          tier: iW,
-          fx: OW
-        } = this.options;
-        this.setPhase("reveal"), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "translateY(30%) scale(0.5)"
-        }, {
-          opacity: 1,
-          transform: "translateY(-4%) scale(1.08)",
-          offset: .6
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 520,
-          easing: gW
-        }), this.animate(this.parts.body, [{
-          opacity: 1,
-          transform: "none"
-        }, {
-          opacity: 0,
-          transform: "translateY(25%) scale(0.85)"
-        }], {
-          duration: 420,
-          delay: 120,
-          easing: "ease-in"
-        }), vW("sting", iW), null === OW || void 0 === OW || OW.linger(this.boxCentre().x, WW.buttonsAt - WW.revealAt + 1500, WW.rain)
-      }
-      skip() {
-        var WW;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (WW = this.options.fx) || void 0 === WW || WW.clear());
-        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
-      }
-      cancelAnimations() {
-        for (const WW of this.animations) WW.cancel();
-        this.animations = []
-      }
-      clearTimers() {
-        for (const WW of this.timers) clearTimeout(WW);
-        this.timers = []
-      }
-      dispose() {
-        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
-      }
-    }
-    const VW = {
-      2: 500,
-      3: 1200
-    };
-    const pW = {
-      1: {
-        arriveMs: 450,
-        wobbles: [5, 9],
-        chargeMs: 500,
-        hitStopMs: 80,
-        revealAt: 700,
-        cardAt: 1050,
-        buttonsAt: 2400,
-        burstParticles: 50,
-        flashAlpha: .25,
-        kickPx: 0,
-        rain: !1
-      },
-      2: {
-        arriveMs: 450,
-        wobbles: [4, 7, 11],
-        chargeMs: 720,
-        hitStopMs: 100,
-        revealAt: 950,
-        cardAt: 1300,
-        buttonsAt: 3e3,
-        burstParticles: 90,
-        flashAlpha: .35,
-        kickPx: 0,
-        rain: !1
-      },
-      3: {
-        arriveMs: 450,
-        wobbles: [4, 8, 13],
-        chargeMs: 780,
-        hitStopMs: 140,
-        revealAt: 1050,
-        cardAt: 1450,
-        buttonsAt: 3400,
-        burstParticles: 140,
-        flashAlpha: .4,
-        kickPx: 4,
-        rain: !0
-      }
-    };
-
-    function fW(WW) {
-      const iW = pW[WW];
-      return {
-        ...iW,
-        burstAt: iW.chargeMs + iW.hitStopMs
-      }
-    }
-    const CW = {
-      1: "#5ab8ff",
-      2: "#b673ff",
-      3: "#ffc83d"
-    };
-
-    function XW(WW, iW, OW) {
-      const mW = document.createElement("canvas"),
-        EW = Math.ceil(WW * iW);
-      mW.width = EW, mW.height = EW;
-      const NW = mW.getContext("2d");
-      return NW && OW(NW, EW), {
-        image: mW
+    function hC(CC) {
+      let DC = null;
+      return lC => {
+        var oC;
+        return DC ??= (0, bC.z)(CC, 10114), null !== (oC = DC[lC]) && void 0 !== oC ? oC : 0
       }
     }
 
-    function BW(WW, iW) {
-      return XW(16, iW, ((iW, OW) => {
-        iW.fillStyle = WW, iW.fillRect(.3 * OW, 0, .4 * OW, OW)
+    function kC(CC, DC, lC) {
+      const oC = hC(CC);
+      let aC = null,
+        PC = [];
+      return CC => {
+        const AC = oC(CC);
+        if (0 !== AC) return null === aC && (aC = DC.split(bC.r), PC = new Array(aC.length)), PC[AC - 1] ??= lC(aC[AC - 1])
+      }
+    }
+
+    function QC(CC) {
+      return CC
+    }
+
+    function rC(CC) {
+      return CC === bC.h ? null : (0, bC.B)(CC)
+    }
+    const yC = kC("T$$#&#$T'#$F$#$$%$B#$>#$##=$$1$.)$*#$(&$)#)$N$#$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$+##$&#$$%$*/$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$T$&$($$$*$(#$$1$$1$$1$$1$$1$$1$$)$$)$$)$$)$$)$*)$N2#$.($$1$$)$T$$$,#$4#$)##$V'#$)#[$$+#$#$($$'#%$&$$N)*$4#$$1$$)$:$$##1$##.$#*####*C%$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$*&$,($$($&)$################################2R$$################1$##########-$####################/$##+$(#$$1$$)$T%$$########1$##+$################################################################-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#-#)$2&$(#$(#$$1$$)$<$$.#$####/$####/$####3$##)#'#'#'#)#'#'#'#'#'#'#'##$B#$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#9$9#1$###########$$R&$##)$**$**$0*$%##$%##$%#$#####$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%##$%#)$9#9$9#1$$.$*)$*#$*#$*#$*#$*3#)#)#)#)#)#)#)#)#)#)#)#)#)#)#)#,F'$$5$$&$(2$##U$$&2$*5$X$#$H%.$##-$(2$####$&#######'$@#$##$2#######################################b?$1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#1#IW&$b$I*b$J*b$K*b$L*b$M*b$N*b$O*b$P*b$Q*b$R*b$S*b$T*b$U*b$V*b$W*b$X*b$Y*b$Z*b$[*b$]*b$^*b$_*b$`*b$a*b$b*b$c*b$C+b$D+b$E+b$F+b$G+b$H+Z'&$##b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b$$A#b&$b&#;$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#1$1#########)$J&6$)#;$%#b$$)E,U&$##U&$$#$c&($I$#Y$$1#O%$####-$)I,Q'$b&#)$b&#G($&,$<0$##[+$'#5$$#$$#$$#$$#$$#$$#$$#$B#$$2$,#$$'$$#$##%$##3$##'$########`%$7###S%$##################+$###$##%$###$##%$###$##%$###$##+$###$##%$###$##%$###$##+$###$##'$##%$###$##%$###$##%$###$##%$###$##/$#######$###$##/$$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##$##S$$c&2$################################################################################################################################U)$2P'$###$##K%$##5$##O&$##C'$##+$##^&$##########A$############################%$########################)#)#######################################)#)#######################################)#)#######################################)#)###############Y)$##G$$############W'$##W$$", '*|forget-Me-Not|ladder|wheat|jackO\'Lantern|bookshelf|rice|cotton|rocket|cornSeeds|corn|chest|ice|yellowSpawnBlock|whiteSpawnBlock|redSpawnBlock|purpleSpawnBlock|pinkSpawnBlock|orangeSpawnBlock|magentaSpawnBlock|limeSpawnBlock|lightGraySpawnBlock|lightBlueSpawnBlock|greenSpawnBlock|graySpawnBlock|cyanSpawnBlock|brownSpawnBlock|blueSpawnBlock|blackSpawnBlock|redGeneratorSpawnBlock|blueGeneratorSpawnBlock|limeGeneratorSpawnBlock|yellowGeneratorSpawnBlock|cyanGeneratorSpawnBlock|whiteGeneratorSpawnBlock|pinkGeneratorSpawnBlock|grayGeneratorSpawnBlock|diamondGeneratorSpawnBlock|moonstoneGeneratorSpawnBlock|oreGeneratorSpawnBlock|redGoalBlock|blueGoalBlock|pigMobSpawnerBlock|cowMobSpawnerBlock|sheepMobSpawnerBlock|caveGolemMobSpawnerBlock|draugrZombieMobSpawnerBlock|draugrSkeletonMobSpawnerBlock|emptyMobSpawnerBlock|frostGolemMobSpawnerBlock|frostZombieMobSpawnerBlock|frostSkeletonMobSpawnerBlock|draugrKnightMobSpawnerBlock|wolfMobSpawnerBlock|bearMobSpawnerBlock|deerMobSpawnerBlock|stagMobSpawnerBlock|goldWatermelonStagMobSpawnerBlock|colouredChalk^colour=$t(colour:yellow)|colouredChalk^colour=$t(colour:white)|colouredChalk^colour=$t(colour:red)|colouredChalk^colour=$t(colour:purple)|colouredChalk^colour=$t(colour:pink)|colouredChalk^colour=$t(colour:orange)|colouredChalk^colour=$t(colour:magenta)|colouredChalk^colour=$t(colour:lime)|colouredChalk^colour=$t(colour:light_gray)|colouredChalk^colour=$t(colour:light_blue)|colouredChalk^colour=$t(colour:green)|colouredChalk^colour=$t(colour:gray)|colouredChalk^colour=$t(colour:cyan)|colouredChalk^colour=$t(colour:brown)|colouredChalk^colour=$t(colour:blue)|colouredChalk^colour=$t(colour:black)|colouredChalkBricks^colour=$t(colour:yellow)|colouredChalkBricks^colour=$t(colour:white)|colouredChalkBricks^colour=$t(colour:red)|colouredChalkBricks^colour=$t(colour:purple)|colouredChalkBricks^colour=$t(colour:pink)|colouredChalkBricks^colour=$t(colour:orange)|colouredChalkBricks^colour=$t(colour:magenta)|colouredChalkBricks^colour=$t(colour:lime)|colouredChalkBricks^colour=$t(colour:light_gray)|colouredChalkBricks^colour=$t(colour:light_blue)|colouredChalkBricks^colour=$t(colour:green)|colouredChalkBricks^colour=$t(colour:gray)|colouredChalkBricks^colour=$t(colour:cyan)|colouredChalkBricks^colour=$t(colour:brown)|colouredChalkBricks^colour=$t(colour:blue)|colouredChalkBricks^colour=$t(colour:black)|colouredChalkSlab^colour=$t(colour:yellow)|colouredChalkSlab^colour=$t(colour:white)|colouredChalkSlab^colour=$t(colour:red)|colouredChalkSlab^colour=$t(colour:purple)|colouredChalkSlab^colour=$t(colour:pink)|colouredChalkSlab^colour=$t(colour:orange)|colouredChalkSlab^colour=$t(colour:magenta)|colouredChalkSlab^colour=$t(colour:lime)|colouredChalkSlab^colour=$t(colour:light_gray)|colouredChalkSlab^colour=$t(colour:light_blue)|colouredChalkSlab^colour=$t(colour:green)|colouredChalkSlab^colour=$t(colour:gray)|colouredChalkSlab^colour=$t(colour:cyan)|colouredChalkSlab^colour=$t(colour:brown)|colouredChalkSlab^colour=$t(colour:blue)|colouredChalkSlab^colour=$t(colour:black)|colouredChalkBricksSlab^colour=$t(colour:yellow)|colouredChalkBricksSlab^colour=$t(colour:white)|colouredChalkBricksSlab^colour=$t(colour:red)|colouredChalkBricksSlab^colour=$t(colour:purple)|colouredChalkBricksSlab^colour=$t(colour:pink)|colouredChalkBricksSlab^colour=$t(colour:orange)|colouredChalkBricksSlab^colour=$t(colour:magenta)|colouredChalkBricksSlab^colour=$t(colour:lime)|colouredChalkBricksSlab^colour=$t(colour:light_gray)|colouredChalkBricksSlab^colour=$t(colour:light_blue)|colouredChalkBricksSlab^colour=$t(colour:green)|colouredChalkBricksSlab^colour=$t(colour:gray)|colouredChalkBricksSlab^colour=$t(colour:cyan)|colouredChalkBricksSlab^colour=$t(colour:brown)|colouredChalkBricksSlab^colour=$t(colour:blue)|colouredChalkBricksSlab^colour=$t(colour:black)|gorillaMobSpawnerBlock|wildcatMobSpawnerBlock|draugrHuntressMobSpawnerBlock|magmaGolemMobSpawnerBlock|lightbluePortal|lightgrayPortal|horseMobSpawnerBlock|tomato|carrotSeeds|potatoSeeds|strawberries|sugarCane|lettuce|coffeeBean|cauliflower|parsnip|blueberries|redCabbage|beetrootSeeds|whiteBanner|orangeBanner|magentaBanner|lightBlueBanner|yellowBanner|limeBanner|pinkBanner|grayBanner|lightGrayBanner|cyanBanner|purpleBanner|blueBanner|brownBanner|greenBanner|redBanner|blackBanner|draugrBanner|spiritGolemMobSpawnerBlock|spiritWolfMobSpawnerBlock|spiritBearMobSpawnerBlock|spiritStagMobSpawnerBlock|spiritGorillaMobSpawnerBlock|draugrWarperMobSpawnerBlock|smallMagentaPod|smallLightGrayPod|smallRedPod|frostWraithMobSpawnerBlock|draugrReaverMobSpawnerBlock|smallWhitePod|smallOrangePod|smallLightBluePod|smallYellowPod|smallLimePod|smallPinkPod|smallGrayPod|smallCyanPod|smallPurplePod|smallBluePod|smallBrownPod|smallGreenPod|smallBlackPod|skullBanner|rainbowBanner|directionalArrow^colour=$t(colour:white)|directionalArrow^colour=$t(colour:orange)|directionalArrow^colour=$t(colour:magenta)|directionalArrow^colour=$t(colour:light_blue)|directionalArrow^colour=$t(colour:yellow)|directionalArrow^colour=$t(colour:lime)|directionalArrow^colour=$t(colour:pink)|directionalArrow^colour=$t(colour:gray)|directionalArrow^colour=$t(colour:light_gray)|directionalArrow^colour=$t(colour:cyan)|directionalArrow^colour=$t(colour:purple)|directionalArrow^colour=$t(colour:blue)|directionalArrow^colour=$t(colour:brown)|directionalArrow^colour=$t(colour:green)|directionalArrow^colour=$t(colour:red)|directionalArrow^colour=$t(colour:black)|=Smoke Block|stalkerMobSpawnerBlock|croneMobSpawnerBlock|slimeMobSpawnerBlock|ironGuardianMobSpawnerBlock|goldGuardianMobSpawnerBlock|diamondGuardianMobSpawnerBlock|moonstoneGuardianMobSpawnerBlock|camelMobSpawnerBlock|=Rare Lucky Block|=Super Lucky Block|=Rare Weapon Lucky Block|=Super Weapon Lucky Block|=Building Lucky Block|=Rare Building Lucky Block|=Super Building Lucky Block|=Armour Lucky Block|=Rare Armour Lucky Block|=Super Armour Lucky Block|=Tools Lucky Block|=Rare Tools Lucky Block|=Super Tools Lucky Block|=Food Lucky Block|=Rare Food Lucky Block|=Super Food Lucky Block|=Potion Lucky Block|=Rare Potion Lucky Block|=Super Potion Lucky Block|=Block Destroyer TNT|colouredChalkStairs^colour=$t(colour:yellow)|colouredChalkStairs^colour=$t(colour:white)|colouredChalkStairs^colour=$t(colour:red)|colouredChalkStairs^colour=$t(colour:purple)|colouredChalkStairs^colour=$t(colour:pink)|colouredChalkStairs^colour=$t(colour:orange)|colouredChalkStairs^colour=$t(colour:magenta)|colouredChalkStairs^colour=$t(colour:lime)|colouredChalkStairs^colour=$t(colour:light_gray)|colouredChalkStairs^colour=$t(colour:light_blue)|colouredChalkStairs^colour=$t(colour:green)|colouredChalkStairs^colour=$t(colour:gray)|colouredChalkStairs^colour=$t(colour:cyan)|colouredChalkStairs^colour=$t(colour:brown)|colouredChalkStairs^colour=$t(colour:blue)|colouredChalkStairs^colour=$t(colour:black)|colouredChalkBricksStairs^colour=$t(colour:yellow)|colouredChalkBricksStairs^colour=$t(colour:white)|colouredChalkBricksStairs^colour=$t(colour:red)|colouredChalkBricksStairs^colour=$t(colour:purple)|colouredChalkBricksStairs^colour=$t(colour:pink)|colouredChalkBricksStairs^colour=$t(colour:orange)|colouredChalkBricksStairs^colour=$t(colour:magenta)|colouredChalkBricksStairs^colour=$t(colour:lime)|colouredChalkBricksStairs^colour=$t(colour:light_gray)|colouredChalkBricksStairs^colour=$t(colour:light_blue)|colouredChalkBricksStairs^colour=$t(colour:green)|colouredChalkBricksStairs^colour=$t(colour:gray)|colouredChalkBricksStairs^colour=$t(colour:cyan)|colouredChalkBricksStairs^colour=$t(colour:brown)|colouredChalkBricksStairs^colour=$t(colour:blue)|colouredChalkBricksStairs^colour=$t(colour:black)|tikiTerrorMobSpawnerBlock|mapleFence|pineFence|plumFence|cedarFence|aspenFence|jungleFence|palmFence|pearFence|cherryFence|spectralFence|mangoFence|noticeboard|mapleFenceGate|pineFenceGate|plumFenceGate|cedarFenceGate|aspenFenceGate|jungleFenceGate|palmFenceGate|pearFenceGate|cherryFenceGate|spectralFenceGate|mangoFenceGate|ironGoofyGolemMobSpawnerBlock|goldGoofyGolemMobSpawnerBlock|diamondGoofyGolemMobSpawnerBlock|moonstoneGoofyGolemMobSpawnerBlock|autoBench|homesteadCore|starframe|reactorFrame|collider|jetChestplate|atomicSpire|fluidPipe|waterPipe|=Artisan Axe|bowlOfCranberries|=Snowball Launcher|=Bullet|rpg|=67 Base Projectile|=67 Boosted Projectile|=Capitano Grenade|=Scatter Pellet|=Compass|=Chunk Map|=Teleport Heart|=Frost Shard|=Molten Cog|=Choir Bell|=Siege Core|=Flywheel|=Radiant Spark|=Brood Sac|=Bandolier|slownessPotionII|splashSlownessPotionII|poisonPotionII|splashPoisonPotionII|weaknessPotionII|splashWeaknessPotionII|instantDamagePotionII|splashInstantDamagePotionII|speedPotionII|splashSpeedPotionII|defensePotionII|splashDefensePotionII|strengthPotionII|splashStrengthPotionII|jumpPotionII|splashJumpPotionII|splashKnockbackPotionII|regenerationPotionII|splashRegenerationPotionII|instantHealingPotionII|splashInstantHealingPotionII|hastePotionII|splashHastePotionII|shieldPotionII|splashShieldPotionII|xRayVisionPotion|splashXRayVisionPotion|arrowOfXRayVision|miningYieldPotionII|splashMiningYieldPotionII|=AK-47|=M16|=MP40|=TAR-21|=M1911|=One Shot Pistol|=Double Barrel|=AWP|=Deagle|=Striker-12|=VSR|=DMR|=Minigun|=FMR|=SKAR|=Block-19|=Mini Izu|=GPMG|yellowPaintballExplosive|whitePaintballExplosive|redPaintballExplosive|purplePaintballExplosive|pinkPaintballExplosive|orangePaintballExplosive|magentaPaintballExplosive|limePaintballExplosive|lightGrayPaintballExplosive|lightBluePaintballExplosive|greenPaintballExplosive|grayPaintballExplosive|cyanPaintballExplosive|brownPaintballExplosive|bluePaintballExplosive|blackPaintballExplosive|yellowStickyPaintballExplosive|whiteStickyPaintballExplosive|redStickyPaintballExplosive|purpleStickyPaintballExplosive|pinkStickyPaintballExplosive|orangeStickyPaintballExplosive|magentaStickyPaintballExplosive|limeStickyPaintballExplosive|lightGrayStickyPaintballExplosive|lightBlueStickyPaintballExplosive|greenStickyPaintballExplosive|grayStickyPaintballExplosive|cyanStickyPaintballExplosive|brownStickyPaintballExplosive|blueStickyPaintballExplosive|blackStickyPaintballExplosive|yellowSeekingPaintballExplosive|whiteSeekingPaintballExplosive|redSeekingPaintballExplosive|purpleSeekingPaintballExplosive|pinkSeekingPaintballExplosive|orangeSeekingPaintballExplosive|magentaSeekingPaintballExplosive|limeSeekingPaintballExplosive|lightGraySeekingPaintballExplosive|lightBlueSeekingPaintballExplosive|greenSeekingPaintballExplosive|graySeekingPaintballExplosive|cyanSeekingPaintballExplosive|brownSeekingPaintballExplosive|blueSeekingPaintballExplosive|blackSeekingPaintballExplosive|yellowQuickPaintballExplosive|whiteQuickPaintballExplosive|redQuickPaintballExplosive|purpleQuickPaintballExplosive|pinkQuickPaintballExplosive|orangeQuickPaintballExplosive|magentaQuickPaintballExplosive|limeQuickPaintballExplosive|lightGrayQuickPaintballExplosive|lightBlueQuickPaintballExplosive|greenQuickPaintballExplosive|grayQuickPaintballExplosive|cyanQuickPaintballExplosive|brownQuickPaintballExplosive|blueQuickPaintballExplosive|blackQuickPaintballExplosive|auraXpPotionII|splashAuraXpPotionII|worldBuilderWand|barnacleJaw|triPointedNeedlefish|cowsMilk|sheepsMilk|[{"str":"Common Lottery Ticket","style":{"color":"#4d4d4d"}}]|[{"str":"Uncommon Lottery Ticket","style":{"color":"#A9FF21"}}]|[{"str":"Rare Lottery Ticket","style":{"color":"#84E0FF"}}]|[{"str":"Epic Lottery Ticket","style":{"color":"#800080"}}]|[{"str":"Legendary Lottery Ticket","style":{"color":"#ffa500"}}]|=Sword Upgrade|=Armour Upgrade|=Tools Upgrade|=Clovers|=Void Wings|=Lucky Bomb|=Unlucky Bomb|=Swap Orb|=Golden Clover|=Sticky Bomb Launcher|=Impact Grenade Launcher|=Sticky Charge Launcher|=Cluster Bomb Launcher|=Rocket Launcher|=Amethite|=Amethite Fragment|=Amethite Pickaxe|=Amethite Axe|=Amethite Spade|=Amethite Sword|=Amethite Hoe|=Amethite Helmet|=Amethite Chestplate|=Amethite Leggings|=Amethite Boots|=Amethite Gauntlets|=Amethite Bow|=Amethite Crossbow|=Amethite Crossbow Charged|=Amethite Spear|=Amethite Dagger|=Amethite Boomerang|=Amethite Club|=Amethite Mace|=Amethite Whip|=Magmasteel|=Magmasteel Fragment|=Magmasteel Pickaxe|=Magmasteel Axe|=Magmasteel Spade|=Magmasteel Sword|=Magmasteel Hoe|=Magmasteel Helmet|=Magmasteel Chestplate|=Magmasteel Leggings|=Magmasteel Boots|=Magmasteel Gauntlets|=Magmasteel Bow|=Magmasteel Crossbow|=Magmasteel Crossbow Charged|=Magmasteel Spear|=Magmasteel Dagger|=Magmasteel Boomerang|=Magmasteel Club|=Magmasteel Mace|=Magmasteel Whip|=Rubellite|=Rubellite Fragment|=Rubellite Pickaxe|=Rubellite Axe|=Rubellite Spade|=Rubellite Sword|=Rubellite Hoe|=Rubellite Helmet|=Rubellite Chestplate|=Rubellite Leggings|=Rubellite Boots|=Rubellite Gauntlets|=Rubellite Bow|=Rubellite Crossbow|=Rubellite Crossbow Charged|=Rubellite Spear|=Rubellite Dagger|=Rubellite Boomerang|=Rubellite Club|=Rubellite Mace|=Rubellite Whip|=Serpentite|=Serpentite Fragment|=Serpentite Pickaxe|=Serpentite Axe|=Serpentite Spade|=Serpentite Sword|=Serpentite Hoe|=Serpentite Helmet|=Serpentite Chestplate|=Serpentite Leggings|=Serpentite Boots|=Serpentite Gauntlets|=Serpentite Bow|=Serpentite Crossbow|=Serpentite Crossbow Charged|=Serpentite Spear|=Serpentite Dagger|=Serpentite Boomerang|=Serpentite Club|=Serpentite Mace|=Serpentite Whip|=Cracked Rubellite Pickaxe|depositSeedCopper|depositSeedGold|depositSeedVoltite|depositSeedCoal|depositSeedIron|depositSeedStone|depositSeedUranium', rC),
+      iC = kC("$J$#$&$$F&$23$$J$$$A$$c$$,^'$&H2$$'$$'$$0$*9$$R$#49$$($$&$$%$$$#,C(##$$#$&U)#$#$$($B+#2R$$1#7$%#+$6#$$)$J$O$#*-$1#M1$$a$$&'#%$&)$$4$.&$(;$*%$$$$$#$$#$,Z/$$T&$&V$$$Z-$###$%/V$O$$&2$*5#X$#$V%.$&2$&#$*&$$5$$E$#c2R1$&$$cc$c]$$$R%$*G=$]/=$2:$J5-$b*#G$$,<#%$+##$#4+#+##$+#%$$*$$*$$^%$$#$&#$$#$$#$&#$*#$&#$$#$$'$$^$###%8<#$########[%#$#$7###'#/$###$##/$##%$#D$#A#D$#A#D$#A#D$#A%$$#$*$$##################+$###$##$#$###$##$#$###$##$#$###$##$#$##$#$###$##$#$###$##$#$###$##&#$$#$###$##&#$##$#$###$##$#$###$##$#$###$##$#$###$##&#$&#$&#$$#$###$##&#$&#$2H$$A#B2#A#A#AL%A#A#A#A#b&####################################################################################$2P'$###$##$#$C$##$C$##$$%$$*$$($$#$$6$$%$(E%$$&$F$*$.##-#-#-#-#-#A$+#A#############################%$$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$###3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$#V'#3#4#5#6#74'>#a&#b&#c&#C'#D'#E'$1W'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'V'#63>#a&#b&#C'#D'#E'#C'$'W'#63>#a&#b&#C'#D'#E'#C'$,#W&$#######Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#Y'#Z'#['#6b$$+#)$", "*|emptyBookshelfDescription|=Prevents other factions from changing blocks and\nopening chests in the placed chunk|spikesDescription|fatMushroomDescription|spawnBlockDescription|teamGeneratorSpawnBlockDescription|goalBlockDescription|enchantingTableDescription|antlersDescription|ceilingClimbableDescription|jumpPadDescription|rocketShipDescription|=Place it to start a 30 second fuse. When it goes off, every placed block on the map is removed. Lucky blocks survive.|fluidPipeDescription|pickaxeDescription|axeDescription|spadeDescription|swordDescription|hoeDescription|throwableItemDescription|=Rapidly fires snowballs!|=The base projectile for the 67 character in Heroes v Brainrots|=The boosted projectile for the 67 character in Heroes v Brainrots|=A small explosive grenade thrown by Capitano Explovissimo in Heroes v Brainrots|=Primary spread shot from Scatter in Heroes v Brainrots|bowDescription|compassDescription|=Drop into any locked chunk to instantly unlock it.|foodDescription|watermelonSliceDescription|melonSliceDescription|rawFoodDescription|=The still-beating core of a Blink. Salvaged from a Warp Stalker.|=A splinter of cryogenic shell that never melts. Salvaged from a Frost Revenant.|=A gear from an overload mechanism, seized mid-cycle. Salvaged from a Magma Warden.|=The toll that calls the dead. Salvaged from a Hollow Choir.|=The firing heart of a barrage. Salvaged from a Siege Engine.|=The wheel a room-mill spins around. Salvaged from a Carousel.|=A mote of the failure state itself. Salvaged from Breach Zero.|=A sac filled with an acidic bile. Still full. Salvaged from a Broodfather.|=Her charge belt. Three still on it, and nobody has volunteered to count again. Salvaged from a Deadlock.|slownessPotionDescription|splashSlownessPotionDescription|poisonPotionDescription|splashPoisonPotionDescription|weaknessPotionDescription|splashWeaknessPotionDescription|instantDamagePotionDescription|splashInstantDamagePotionDescription|milkPotionDescription|speedPotionDescription|splashSpeedPotionDescription|defensePotionDescription|splashDefensePotionDescription|strengthPotionDescription|splashStrengthPotionDescription|jumpPotionDescription|splashJumpPotionDescription|splashKnockbackPotionDescription|regenerationPotionDescription|splashRegenerationPotionDescription|instantHealingPotionDescription|splashInstantHealingPotionDescription|hastePotionDescription|splashHastePotionDescription|shieldPotionDescription|splashShieldPotionDescription|miningYieldPotionDescription|splashMiningYieldPotionDescription|balloonDescription|popupTowerDescription|paintballGunDescription|paintballDescription|paintballExplosiveDescription|stickyPaintballExplosiveDescription|seekingPaintballExplosiveDescription|quickPaintballExplosiveDescription|paintBowDescription|pigSpawnOrbDescription^mob=Pig|cowSpawnOrbDescription^mob=Cow|sheepSpawnOrbDescription^mob=Sheep|horseSpawnOrbDescription^mob=Horse|camelSpawnOrbDescription^mob=Camel|ironGoofyGolemSpawnOrbDescription^mob=Iron Goofy Golem|goldGoofyGolemSpawnOrbDescription^mob=Gold Goofy Golem|diamondGoofyGolemSpawnOrbDescription^mob=Diamond Goofy Golem|moonstoneGoofyGolemSpawnOrbDescription^mob=Moonstone Goofy Golem|deerSpawnOrbDescription^mob=Deer|slimeSpawnOrbDescription^mob=Slime|wolfSpawnOrbDescription^mob=Wolf|wildcatSpawnOrbDescription^mob=Wildcat|spiritGolemSpawnOrbDescription^mob=Spirit Golem|spiritWolfSpawnOrbDescription^mob=Spirit Wolf|spiritBearSpawnOrbDescription^mob=Spirit Bear|spiritStagSpawnOrbDescription^mob=Spirit Stag|spiritGorillaSpawnOrbDescription^mob=Spirit Gorilla|bearSpawnOrbDescription^mob=Bear|stagSpawnOrbDescription^mob=Stag|goldWatermelonStagSpawnOrbDescription^mob=Gold Watermelon Stag|gorillaSpawnOrbDescription^mob=Gorilla|caveGolemSpawnOrbDescription^mob=Cave Golem|draugrZombieSpawnOrbDescription^mob=Draugr Zombie|draugrSkeletonSpawnOrbDescription^mob=Draugr Skeleton|frostGolemSpawnOrbDescription^mob=Frost Golem|frostZombieSpawnOrbDescription^mob=Frost Zombie|frostSkeletonSpawnOrbDescription^mob=Frost Skeleton|draugrKnightSpawnOrbDescription^mob=Draugr Knight|draugrHuntressSpawnOrbDescription^mob=Draugr Huntress|magmaGolemSpawnOrbDescription^mob=Magma Golem|draugrWarperSpawnOrbDescription^mob=Draugr Warper|frostWraithSpawnOrbDescription^mob=Frost Wraith|draugrReaverSpawnOrbDescription^mob=Draugr Reaver|stalkerSpawnOrbDescription^mob=Stalker|croneSpawnOrbDescription^mob=Crone|ironGuardianSpawnOrbDescription^mob=Iron Guardian|goldGuardianSpawnOrbDescription^mob=Gold Guardian|diamondGuardianSpawnOrbDescription^mob=Diamond Guardian|moonstoneGuardianSpawnOrbDescription^mob=Moonstone Guardian|tikiTerrorSpawnOrbDescription^mob=Tiki Terror|auraXpPotionDescription|splashAuraXpPotionDescription|firecrackerDescription|firecrackerPebbleDescription|spearDescription|daggerDescription|boomerangDescription|clubDescription|maceDescription|whipDescription|=Take it to the Lottery stall in the spawn hub to redeem it for a reward.|clockDescription|=Use to permanently advance your Sword tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Armour tier for this match. Share spare upgrades with your team.|=Use to permanently advance your Pickaxe and Axe tier for this match. Share spare upgrades with your team.|=Earned from lucky blocks, kills and beds. Spend them at your base's Lucky Trader and Lucky Upgrades.|=Keep one in your inventory. Falling into the void uses it up and puts you back on solid ground.|=A random lucky effect for everyone it splashes, you included. Usually good!|=A random unlucky effect for everyone it splashes, you included. Usually bad!|=Throw near an enemy or mob to swap places with them.|=A shiny golden four-leaf clover.|=Sticks where it lands and goes off by itself.|=Bursts on the first thing it hits.|=Sticks where it lands. Set them all off with Attack.|=Splits into five bomblets.|=Flies straight and bursts on impact.|elementalShardDescription|forgeFragmentDescription|=Ruby calls it cracked, not beaten. A sturdy pickaxe ready for the stubborn stone in her mine.|swordBladeDescription|swordGuardDescription|swordHandleDescription|cagedMobDescription", rC),
+      XC = new Map,
+      RC = new Map;
+    let EC = -1;
+
+    function xC(CC, DC, lC) {
+      EC !== (0, vC.i)() && (EC = (0, vC.i)(), XC.clear(), RC.clear());
+      let oC = CC.get(DC);
+      return void 0 === oC && (oC = lC(), void 0 !== oC && CC.set(DC, oC)), oC
+    }
+    const nC = kC("_$bN+###Y$#b'#%$=%/#I'%##7%))+%[%(#%9##%)(#%9(#%?(I$%'('%%('%%('%%('%#(%%%('%%('%%('%#(%%%('%#('%%('%%('%%('%%('%#(%%#(%%#(%%%('%#(%%%(#%I%##%%)M&%A)A%A)b&%b&(Q.%)(#%)(W%%#(1%#(-%#(#%#(Q$%#(G(%/(#%1('%I%$O&%+$+&3(-$%%+$+&3(-$%%+$+&3(-$%%+$+&3(-$?&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&#%#$3(-$+&+%#$;%#$I$%#$1%#$5%+&W$%#$O$%/&#$-%#$'%", "Tool|Item|Armour|GrayscaleArmour|Chargeable|FullAuto|Directional|Gun", QC),
+      wC = kC("J,##O$##$#%/$#%/$#%/$-%9$1%#$)%A$#%b&$1%-$[+%S%$%%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%/$#%9$M2#+%-$#%/$#%/$#%/$#%%$-&/$-%+$9%3$-%E$$b%%I%$A%#$%%=$b(&-$-&#%/$#%/$#%/$#%%$-&)%'$-%#$7%M'$E+%#$%%#$?%K)$5%#$-&#%%$#%+$#%/$#%/$#%/$#%%$-&Q$%#$-&'%#$C$%C%$b.&1%#$-&'%+$#%/$#%/$#%/$#%%$-&)%%$5%/$%%E$$O%%%$#%-$#%#$#%#$^<%#$b)%#$+%)$1%)$1%)$)%%$G*%#$I1%A$+%O$$#%#$A%)$U%%#$b%%A$E%%#$#%%$I$%'$5%%$#%#$-&U$%I$$bO$#)$bV('CQ$%+$Y/%G%$1&;$1&I($)&=$A&U%$#%#$-%1$7%^)$Y$&=$b&%1$b&%)$b*%5$)%+$5%A$^$###Y$#b'#%(=)/#I')##7))-+)[%,#)9##)),#)9,#)?,I$)',')%,')%,')%,')#,%)%,')%,')%,')#,%)%,')#,')%,')%,')%,')%,')#,%)#,%)#,%)%,')#,%)%,#)I%##)%-M&)A-A)A-b&)b&,Q.)),#)),W%)#,1)#,-)#,#)#,Q$)#,G()/,#)1,')I%(O&)+(+*3,-(%)+(+*3,-(%)+(+*3,-(%)+(+*3,-(?*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*#)#(3,-(+*+)#(;)#(I$)#(1)#(5)+*W$)#(O$)/*#(-)#(')", "CubeBlock|TwoDBlock|SlabBlock|StairsBlock|TwoDTool|TwoDItem|TwoDArmour|GrayscaleTwoDArmour|Chargeable|FullAuto|Directional|Gun", QC),
+      uC = kC(".G^+#%#%#%#%#%#%#%#%%%#%#%#%%%#%#%#", "30|20|16|1|2|5|7|12|8|100|21|24|22|75", Number),
+      jC = kC("&aO+#####%####################$#%#,#%#####,%&#)#,#.#%#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1#$#'#,#0#1$HD$'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$8'#*#/#,#&$1'#*#&#/#,#'#*#&#/#,#'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$3'#*#&#/#,$_$-#######&$U$######7#'#)#4", "0.07|0.09|0.11|0.13|0.18|0.21|0.24|0.22|0.1|0.14|0.16|0.19|0.05|0.06|0.08|0.25|0.12|0.2|0|0.27|0.15", Number),
+      SC = kC(">G^+#%#)$)%9$", "none|sniper", QC),
+      BC = kC("*G^+#%#%#%#%$%#)&%(%%%$%%)$)'%&", "semi_automatic|submachine|rifle|pistol|shotgun", QC),
+      sC = hC("]%]V+#c&M.$4E2$44$44$44$49$4/$4/$4/$"),
+      ZC = hC("$a&#$9$Z$K?$&;$$[($(c($6Y&$$)$$$$&G%$*$$$*$(V*$Z$V$$$#$$#$&+$$#$$%$$$$$$$$$$&$$$#$$($,E0$$T&$&V$$D$`-$(%$6*$$%$T$M$$$L%$6;$$$$$2$$W:$*D^%$$N%$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$BB$2O'$2*$2*$2*$2*$2*$2*$2*$2*$2*$:*$0=$&^$$$N$$(Q$$$]$$.#$&6$$K%$:.$*I$$*&$*S+$V$,$"),
+      UC = kC("$TO+#######%#$ZD$$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%(#$#%#&#'%($]$(.1($'(.1($'(.1($'(.1($2(.+($((.+($((.+($((.+($C&($@$", "1|2|3|4|5", (CC => "" === CC ? null : Number(CC))),
+      TC = kC("$F(#$%$$&#$)%$)%$0$$,$$%$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$@$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$I$%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$.#$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$2%$)%$)%$,&$.$$.$$'$$&$$%$$'$$7$$%$$%$$%$$%$$%$$%$$%$$5#$%#$9#$J$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$-&$'%$)%$)%$,&$'$$:$$G%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$B<$$R$$$%$$-$$%$$;&$0%$)%$)%$,&$'$$%$$%$$%$$%$$%$$&&$/$$%$$&$$F$&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'$$%$$&&$/%$)%$)%$,&$'$$)$$N%$$,&$%#$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$5&$%*$;$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$'$$%$$%$$%$$%$$%$$%$$%$$%$$'$$X$&$%*$5&$%*$I$$$&$$&$$&$$&$$6$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$&$$%$$*&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$U$&$'&$'$$)#$7$$%$$%$$%$$%$$?+$8$$%$$%$$%$$%+$7#$'#$+$$%$$%$$%$$%$$6&$'&$&$$&$$%$$%$$%$$9&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$Q^%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$%$$V3$$b$$$F%%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$-$$%$$%$$%$$%$$%$$0$$%$$%$$%$$%$$%$$%$$%$$&$$%$$%$$%$$%$$P$$$*$$)$$)$$)$$)$$&$$>$$+$$)$$A$$8$$)$$)$$)$$)$$*$$B$$,$$%$$%$$%$$%$$&$$-$$?+$b$$$)+$O)$0`(#$[%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$+#*..:#.@#.,6.*#.&#.&%.$%.($.&$.&%.$%.&$.$%.&%.&%.&%.&%.$%.$$.$$.&$.$%.&$.$P).$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$%.$^(.*&.$M$.$*.$(.$#.$:.0U%.2#.$J&.$%.$8.$%.$8.$%.$8.$%.$=.$%.$3.$%.$3.$%.$3.$%.", "meta,rot1|meta,rot1,closed|meta,rot1,bot|meta,rot1,books6|meta,rot1,books0|meta,rot1,empty|meta,rot1,top|meta,conn,none|meta,input,none|meta,output,none|meta,charging1|meta,dir1", (CC => CC.split(bC.n).join(bC.r))),
+      dC = kC(",bN+####$/#+#+###+#4####1+##S(+$$#2A#$H%#$%0$%0$%0$%0$%0$%0$%0$%0$%0$U.0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0$%0:C/(:.($Y$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$($$$#&#'#(#*++#0$%0&&(&$(?+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$#(#0$%0&&(&#(,#+$'$,X$+$=(09+", "Break Speed,Momentum,Mining Yield,Mining Aura|Break Speed,Momentum|Break Speed,Momentum,Lumber Aura|Break Speed,Momentum,Digging Aura|Damage,Attack Speed,Critical Damage|Damage,Attack Speed,Critical Damage,Horizontal Knockback|Break Speed,Momentum,Farming Yield,Farming Aura|Protection,Health,Health Regen|Protection,Health,Health Regen,Knockback Resist|Protection,Health,Health Regen,Stomp Damage|Horizontal Knockback,Vertical Knockback,Damage|Firecracker Cooldown,Firecracker Boost,Gliding Speed|Arrow Speed,Arrow Damage,Quick Charge", (CC => Object.freeze(CC.split(",")))),
+      MC = kC(",$#0#$-#-$&#%2#%(#$$$$'%B$##%b$&)$$#$#%A&$&#)%,$%#$#%$&%###%:#$$$$##$%)$%%#)$1).)$$#)$))%$#)$%$$&)B%&#)#&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%&$%$$'$&#$$%%$/)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))&)$#)$%%#$,#%2%%($$$*$$#%#$#)$1)$1)$1)$1)$1)$1)$))$))$))$))$))$)$#%%$$#$$'%$'%$'%$'%$'%$'%$'%$'$$'$$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%(-$#%#$#)$1)$)$$$%$'$-%##*%$$%$$'$$'$#%$%%$%$$'$B#&#)$%)$%)$%)$%)$%)$%)$%)B%*#)$%)$9)$)$$($($$$%)#$&$$$-&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&&($$#%%$$')$1)$)$$$%$')$%$.$)%$$R%)$))$))$))$))$))$))$))$))$))$))$))$))$))$))$))*,$$0'B#'$R$)$%'4%'$%'6%'#%5#%%$'+#$#%'$$#%#$#)$1)$)$$$%$')$%)$%)$%)$%)$%)&%$*'$)+#*$%*$%+#)$%%C%&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$'&$')&)$$'$(#$$#%#$#)$1)$)$$$%$')(%$$'*#$%+/$%+-)6#)#%#+$H$$$#$#).&$#*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*$9*,9+$+*$1*$1*$1*$1*$1*$1*$*+&F$)#*$%*$$*$$*&%+#*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$$*$9*$E$)$)*$&*$&*$&*$&*$6*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$%*$3*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*$'*B'&+)C$'$$)$&)#$$'$$'*(%$$Q'+$:%%+*&+'$$#$$'*$&$$%+$**$=%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$)&$+$$K_%*$I$+#*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$Q$*$F'*$1*$1*$1*$1*$1*$1*$1*$1*$1*$1**1+&:%#$.Q)%$+%<L2#,#,-(-,Y)(#,8##&#-*%##-*#,$#,$#,$#,$#,$#,$#,$#,B#,$2,,#,$',$#(&#(4#((#($&($%($%($%($%($%($%($%($%($%($*(#,@..D$#.'-%+'-$++%-+.#().#().#().#(%.#().#().#().#(%.#().#('.#().#().#().#().#(%.#(%.#(%.#().#(%.#(#.&#($#($#($#($#($%($#($#($#($#($#($#($#($#($#($#($#($#-%(#,#(B&,V%R)+.U'.K%((#-#.1-#.--#.#-#.Q$-#.G'-',$&,0*.#(1.#(#-,#(,#(,#(,#(,#(,#($8,$),&7,%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(.&(%-',#(#,-($%(L$&(#-%($%(8&(#-%($%(8&(#-%($%(8&(#-%($%(8&(+-", "nature|building|colours|worldTools|combat|utility|decoration|mobs|tools|materials|food", QC),
+      IC = kC("$b&#$R)#$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$_7%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$a$#$T%%$)%$)%$)%$)%$1%$)%$)%$)%$)%$)%$)%$)%$)%$)%$>#B#'$V$&4%'$%'6%'$)#$b%#$%)$G$%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$'%$-%$'%$'%$'%$'%$'%$'%$'%$`'%$9%$9%$9%$9%$Q$%$9%$9%$9%$9%$9%$9%$9%$9%$9%$9%&U(&$&%$$%$$%$'%$$%$$%$$%$'%$$%$$%$$%$$%$$%$$%$$%$$%$9%$E$&D$[*$$$&$&&$P5%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%$)%*CZ&)c'b;%&N$%<#%(G$&$%&&#&&Q)&$#&$#&$#&$#&$%&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&$#&&,%<#%*W))$-)BS(%B$%&O*#", "6|2|8|10|17|9|32", Number);
+
+    function eC(CC) {
+      const DC = yC(CC);
+      return null !== DC ? DC : xC(XC, CC, (() => {
+        const DC = (0, vC.g)(CC);
+        return void 0 === DC ? void 0 : (0, bC.J)(DC)
       }))
     }
 
-    function qW(WW, iW, OW) {
-      return XW(14, OW, ((OW, mW) => {
-        OW.fillStyle = iW, OW.fillRect(0, 0, mW, mW), OW.fillStyle = WW, OW.fillRect(0, 0, mW, .35 * mW)
+    function qC(CC) {
+      const DC = iC(CC);
+      return null !== DC ? DC : xC(RC, CC, (() => {
+        var DC;
+        return null !== (DC = (0, bC.F)(eC(CC))) && void 0 !== DC ? DC : void 0
       }))
     }
 
-    function RW(WW, iW) {
-      return XW(18, iW, ((iW, OW) => {
-        iW.fillStyle = WW, iW.beginPath(), iW.moveTo(OW / 2, 0), iW.lineTo(.85 * OW, .55 * OW), iW.lineTo(OW / 2, OW), iW.lineTo(.2 * OW, .45 * OW), iW.closePath(), iW.fill(), iW.fillStyle = "rgba(255,255,255,0.55)", iW.beginPath(), iW.moveTo(OW / 2, 0), iW.lineTo(.6 * OW, .5 * OW), iW.lineTo(.2 * OW, .45 * OW), iW.closePath(), iW.fill()
-      }))
+    function tC(CC) {
+      return nC(CC)
     }
 
-    function GW(WW, iW) {
-      return XW(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, iW, ((iW, OW) => {
-        const mW = OW / 2;
-        iW.fillStyle = WW, iW.beginPath();
-        for (let WW = 0; WW < 10; WW++) {
-          const OW = WW % 2 === 0 ? mW : .45 * mW,
-            EW = -Math.PI / 2 + WW * Math.PI / 5;
-          iW.lineTo(mW + Math.cos(EW) * OW, mW + Math.sin(EW) * OW)
-        }
-        iW.closePath(), iW.fill()
-      }))
+    function FC(CC) {
+      return wC(CC)
     }
 
-    function IW(WW, iW) {
-      return XW(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, iW, ((iW, OW) => {
-        const mW = iW.createRadialGradient(OW / 2, OW / 2, 0, OW / 2, OW / 2, OW / 2);
-        mW.addColorStop(0, "rgba(255,255,255,1)"), mW.addColorStop(.25, WW), mW.addColorStop(1, "rgba(0,0,0,0)"), iW.fillStyle = mW, iW.fillRect(0, 0, OW, OW)
-      }))
-    }
-    const aW = {
-      classic: WW => [BW("#e63946", WW), BW("#ffffff", WW), BW("#ffd166", WW), BW("#2a9d8f", WW), GW("#ffd166", WW, 14)],
-      blocks: WW => [qW("#6abe30", "#8a5a33", WW), qW("#8a5a33", "#6d4426", WW), qW("#9da3a6", "#7b8083", WW), qW("#7ff3f0", "#3fb7c0", WW)],
-      gems: WW => [RW("#b673ff", WW), RW("#ff7ad9", WW), RW("#6fe0ff", WW), RW("#ffffff", WW)],
-      stars: WW => [GW("#fff6b0", WW), GW("#ffffff", WW, 14), GW("#9fd0ff", WW, 12), IW("#9fd0ff", WW, 16)],
-      legend: WW => [BW("#ffc83d", WW), BW("#ff5d8f", WW), BW("#5ab8ff", WW), BW("#7cf29a", WW), GW("#ffc83d", WW), GW("#fff4c2", WW, 14)],
-      sweater: WW => [IW("#ffffff", WW, 18), IW("#dff3ff", WW, 12), GW("#ffffff", WW, 12)],
-      festive: WW => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((iW => function(WW, iW) {
-        return XW(26, iW, ((iW, OW) => {
-          iW.font = `${Math.round(.8*OW)}px sans-serif`, iW.textAlign = "center", iW.textBaseline = "middle", iW.fillText(WW, OW / 2, OW / 2 + .05 * OW)
-        }))
-      }(iW, WW)))
-    };
-    const rW = {
-      classic: {
-        gravity: 1e3,
-        speed: [380, 760],
-        lifeMs: [1e3, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !0
-      },
-      blocks: {
-        gravity: 1500,
-        speed: [320, 700],
-        lifeMs: [1100, 1500],
-        drag: .6,
-        bounce: !0,
-        flutter: !1
-      },
-      gems: {
-        gravity: 900,
-        speed: [420, 820],
-        lifeMs: [800, 1200],
-        drag: .3,
-        bounce: !1,
-        flutter: !1
-      },
-      stars: {
-        gravity: 350,
-        speed: [260, 560],
-        lifeMs: [1100, 1600],
-        drag: .25,
-        bounce: !1,
-        flutter: !1
-      },
-      legend: {
-        gravity: 800,
-        speed: [420, 860],
-        lifeMs: [1100, 1600],
-        drag: .3,
-        bounce: !1,
-        flutter: !0
-      },
-      sweater: {
-        gravity: 260,
-        speed: [200, 480],
-        lifeMs: [1600, 2200],
-        drag: .2,
-        bounce: !1,
-        flutter: !1
-      },
-      festive: {
-        gravity: 900,
-        speed: [360, 700],
-        lifeMs: [1100, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !1
-      }
-    };
-
-    function zW(WW) {
-      let [iW, OW] = WW;
-      return iW + Math.random() * (OW - iW)
+    function JC(CC) {
+      return uC(CC)
     }
 
-    function FW(WW) {
-      return WW[Math.floor(Math.random() * WW.length)]
-    }
-    class QW {
-      constructor(WW, iW) {
-        var OW, mW, EW;
-        this.canvas = WW, this.options = iW, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.hZ = WW => {
-          const iW = Math.min(WW - this.lastAt, 50);
-          this.lastAt = WW, this.spawnLingering(iW), this.step(iW), this.draw();
-          const OW = WW < this.embersUntil || WW < this.rainUntil;
-          this.frame = this.particles.length > 0 || OW ? requestAnimationFrame(this.hZ) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = WW.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, iW.phone ? 1.5 : 2), this.sprites = (OW = iW.wrap, mW = CW[iW.tier], EW = this.scale, {
-          burst: aW[OW](EW),
-          spark: IW(mW, EW),
-          rain: [GW("#ffc83d", EW, 16), BW("#ffc83d", EW), BW("#fff1b8", EW)]
-        }), this.resize()
-      }
-      resize() {
-        const {
-          clientWidth: WW,
-          clientHeight: iW
-        } = this.canvas;
-        this.canvas.width = Math.round(WW * this.scale), this.canvas.height = Math.round(iW * this.scale)
-      }
-      count(WW) {
-        return Math.round(this.options.phone ? WW / 2 : WW)
-      }
-      add(WW) {
-        this.particles.push({
-          motion: "fall",
-          vx: 0,
-          WH: 0,
-          gravity: 0,
-          drag: 0,
-          rotation: Math.random() * Math.PI * 2,
-          spin: 0,
-          flutterSpeed: 0,
-          fromX: WW.x,
-          fromY: WW.y,
-          toX: WW.x,
-          toY: WW.y,
-          floorY: 1 / 0,
-          additive: !1,
-          ...WW,
-          flutter: Math.random() * Math.PI * 2,
-          ageMs: 0
-        }), this.wake()
-      }
-      charge(WW, iW, OW) {
-        for (let mW = 0; mW < this.count(18 + 8 * this.options.tier); mW++) {
-          const mW = Math.random() * Math.PI * 2,
-            EW = zW([120, 240]);
-          this.add({
-            sprite: this.sprites.spark,
-            motion: "converge",
-            x: WW,
-            y: iW,
-            fromX: WW + Math.cos(mW) * EW,
-            fromY: iW + Math.sin(mW) * EW,
-            size: zW([.5, 1]),
-            lifeMs: OW * zW([.55, 1]),
-            additive: !0
-          })
-        }
-      }
-      burst(WW, iW, OW, mW) {
-        const EW = rW[this.options.wrap];
-        for (let NW = 0; NW < this.count(OW); NW++) {
-          const OW = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            NW = zW(EW.speed);
-          this.add({
-            sprite: FW(this.sprites.burst),
-            x: WW + 30 * (Math.random() - .5),
-            y: iW,
-            vx: Math.cos(OW) * NW,
-            WH: Math.sin(OW) * NW,
-            gravity: EW.gravity,
-            drag: EW.drag,
-            spin: 14 * (Math.random() - .5),
-            flutterSpeed: EW.flutter ? zW([8, 16]) : 0,
-            size: zW([.7, 1.15]),
-            lifeMs: zW(EW.lifeMs),
-            floorY: EW.bounce ? mW : 1 / 0
-          })
-        }
-        for (let NW = 0; NW < this.count(16 + 8 * this.options.tier); NW++) {
-          const OW = Math.random() * Math.PI * 2,
-            mW = zW([300, 900]);
-          this.add({
-            sprite: this.sprites.spark,
-            x: WW,
-            y: iW,
-            vx: Math.cos(OW) * mW,
-            WH: Math.sin(OW) * mW,
-            gravity: 200,
-            drag: .05,
-            size: zW([.4, .9]),
-            lifeMs: zW([350, 700]),
-            additive: !0
-          })
-        }
-      }
-      linger(WW, iW, OW) {
-        const mW = performance.now();
-        this.embersX = WW, this.embersUntil = mW + iW, this.rainUntil = OW ? mW + Math.min(iW, 1800) : 0, this.wake()
-      }
-      spawnLingering(WW) {
-        const {
-          clientWidth: iW,
-          clientHeight: OW
-        } = this.canvas, mW = performance.now(), EW = (mW < this.embersUntil ? this.count(14) : 0) + (mW < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += EW * WW / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, mW < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: FW(this.sprites.rain),
-          x: Math.random() * iW,
-          y: -20,
-          vx: 60 * (Math.random() - .5),
-          WH: zW([160, 320]),
-          gravity: 500,
-          drag: .2,
-          spin: 8 * (Math.random() - .5),
-          flutterSpeed: zW([6, 12]),
-          size: zW([.6, 1]),
-          lifeMs: 2200
-        }) : this.add({
-          sprite: this.sprites.spark,
-          motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(iW, 420),
-          y: OW * zW([.55, .8]),
-          vx: 20 * (Math.random() - .5),
-          WH: -zW([30, 70]),
-          drag: .6,
-          size: zW([.3, .6]),
-          lifeMs: zW([1200, 2e3]),
-          additive: !0
-        })
-      }
-      clear() {
-        var WW;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (WW = this.context) || void 0 === WW || WW.clearRect(0, 0, this.canvas.width, this.canvas.height)
-      }
-      stop() {
-        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
-      }
-      wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.hZ), this.canvas.style.visibility = "visible")
-      }
-      step(WW) {
-        const iW = WW / 1e3;
-        let OW = 0;
-        for (const mW of this.particles)
-          if (mW.ageMs += WW, !(mW.ageMs >= mW.lifeMs)) {
-            if ("converge" === mW.motion) {
-              const WW = mW.ageMs / mW.lifeMs,
-                iW = WW * WW * WW;
-              mW.x = mW.fromX + (mW.toX - mW.fromX) * iW, mW.y = mW.fromY + (mW.toY - mW.fromY) * iW
-            } else {
-              const WW = Math.pow(1 - mW.drag, iW);
-              mW.vx *= WW, mW.WH = mW.WH * WW + mW.gravity * iW, mW.x += mW.vx * iW, mW.y += mW.WH * iW, mW.y > mW.floorY && mW.WH > 0 && (mW.y = mW.floorY, mW.WH *= -.35, mW.vx *= .6, mW.floorY = 1 / 0)
-            }
-            mW.rotation += mW.spin * iW, mW.flutter += mW.flutterSpeed * iW, this.particles[OW++] = mW
-          } this.particles.length = OW
-      }
-      draw() {
-        const WW = this.context;
-        if (WW) {
-          WW.setTransform(1, 0, 0, 1, 0, 0), WW.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const iW of this.particles) {
-            const OW = iW.ageMs / iW.lifeMs,
-              mW = "converge" === iW.motion ? .35 + .65 * OW : Math.min(1, 4 * (1 - OW)),
-              EW = iW.size,
-              NW = Math.cos(iW.rotation) * EW,
-              PW = Math.sin(iW.rotation) * EW,
-              LW = 0 === iW.flutterSpeed ? 1 : Math.cos(iW.flutter);
-            WW.globalAlpha = mW, WW.globalCompositeOperation = iW.additive ? "lighter" : "source-over", WW.setTransform(NW * LW, PW * LW, -PW, NW, iW.x * this.scale, iW.y * this.scale);
-            const {
-              image: cW
-            } = iW.sprite;
-            WW.drawImage(cW, -cW.width / 2, -cW.height / 2)
-          }
-          WW.globalAlpha = 1, WW.globalCompositeOperation = "source-over"
-        }
-      }
-    }
-    var Wi = OW(3224),
-      ii = OW(1653),
-      Oi = OW(1659),
-      mi = OW(3184);
-    const Ei = 5e3;
-
-    function Ni(WW) {
-      let {
-        request: iW
-      } = WW;
-      const {
-        t: OW
-      } = (0, PW.B)(), {
-        userContext: EW
-      } = (0, jW.e)(), {
-        gift: sW,
-        preview: YW
-      } = iW, {
-        isTouchScreen: yW
-      } = (0, LW.p)(["isTouchScreen"]), TW = function(WW) {
-        var iW;
-        const OW = SW.i.find((iW => iW.id === WW));
-        return null !== (iW = null === OW || void 0 === OW ? void 0 : OW.id) && void 0 !== iW ? iW : "classic"
-      }(sW.wrap), uW = (oW = sW.gems) >= VW[3] ? 3 : oW >= VW[2] ? 2 : 1;
-      var oW;
-      const dW = `${TW}:t${uW}`,
-        [vW] = (0, mW.useState)((() => function(WW, iW) {
-          const [OW] = WW.cosmeticPacks;
-          let mW = null;
-          if ((0, Wi.f)(WW) ? mW = "rank" : void 0 === OW && WW.premiumCurrency > 0 && (mW = "gems"), void 0 === OW) return {
-            cosmetics: iW,
-            badge: mW
-          };
-          const EW = (0, ii.g)(OW),
-            NW = void 0 === EW ? void 0 : Oi.e[EW];
-          if (void 0 !== NW) return {
-            cosmetics: NW.cosmetics,
-            badge: mW
-          };
-          const PW = {
-              ...iW
-            },
-            LW = new Set;
-          for (const cW of (0, mi.k)(OW)) {
-            const [WW, iW] = cW.split("|");
-            LW.has(WW) || (LW.add(WW), PW[WW] = iW)
-          }
-          return {
-            cosmetics: PW,
-            badge: mW
-          }
-        }(sW.items, {
-          ...EW.getPlayerCosmetics()
-        }))),
-        [gW, pW] = (0, mW.useState)("arrive"),
-        [XW, BW] = (0, mW.useState)(0),
-        [qW, RW] = (0, mW.useState)(!1),
-        [GW, IW] = (0, mW.useState)(!1),
-        [aW, rW] = (0, mW.useState)(!1),
-        zW = (0, mW.useRef)(null),
-        FW = (0, mW.useRef)(null),
-        Ni = {
-          box: (0, mW.useRef)(null),
-          body: (0, mW.useRef)(null),
-          lid: (0, mW.useRef)(null),
-          seam: (0, mW.useRef)(null),
-          character: (0, mW.useRef)(null),
-          ring: (0, mW.useRef)(null),
-          beam: (0, mW.useRef)(null),
-          flash: (0, mW.useRef)(null),
-          shake: (0, mW.useRef)(null),
-          canvas: (0, mW.useRef)(null)
-        };
-      (0, UW.h)("paused"), (0, mW.useEffect)((() => {
-        const WW = setTimeout((() => {
-          rW(!0)
-        }), Ei);
-        return () => {
-          clearTimeout(WW)
-        }
-      }), []), (0, mW.useEffect)((() => {
-        const WW = window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-          OW = Ni.canvas.current,
-          mW = OW && !WW ? new QW(OW, {
-            wrap: TW,
-            tier: uW,
-            phone: yW
-          }) : null,
-          EW = () => {
-            null === mW || void 0 === mW || mW.resize()
-          };
-        window.addEventListener("resize", EW),
-          function(WW) {
-            for (const iW of ["wobble", "pop", "sparkle", "sting"]) nW.c.preload(eW(iW, WW))
-          }(uW), pW("arrive");
-        const NW = new DW({
-          box: Ni.box.current,
-          body: Ni.body.current,
-          lid: Ni.lid.current,
-          seam: Ni.seam.current,
-          character: Ni.character.current,
-          ring: Ni.ring.current,
-          beam: Ni.beam.current,
-          flash: Ni.flash.current,
-          shake: Ni.shake.current
-        }, {
-          tier: uW,
-          timeline: fW(uW),
-          reducedMotion: WW,
-          fx: mW,
-          onPhase: pW,
-          onOpened: () => {
-            var WW;
-            YW || ((0, cW.reportAnalyticsClick)({
-              id: "gift.open_anim",
-              value: dW
-            }), null === (WW = iW.onOpened) || void 0 === WW || WW.call(iW))
-          }
-        });
-        return FW.current = NW, NW.arrive(), () => {
-          window.removeEventListener("resize", EW), NW.dispose(), mW && (! function(WW) {
-            if (WW.frameMs.length < 10) return;
-            const iW = [...WW.frameMs].sort(((WW, iW) => WW - iW)),
-              OW = {
-                frames: iW.length,
-                medianFps: Math.round(1e3 / Math.max(iW[Math.floor(iW.length / 2)], 1)),
-                p95FrameMs: Math.round(iW[Math.floor(.95 * iW.length)])
-              };
-            window.giftOpeningFrames = OW, console.info("[gift-opening] frames", OW)
-          }(mW), mW.stop())
-        }
-      }), [XW]);
-      const Pi = () => {
-          (0, KW.d)(iW)
-        },
-        Li = () => {
-          var WW;
-          YW || (0, cW.reportAnalyticsClick)({
-            id: "gift.open_skip",
-            value: `${dW}:${gW}`
-          }), null === (WW = FW.current) || void 0 === WW || WW.skip()
-        },
-        ci = qW || GW || aW,
-        wi = "arrive" === gW || "wait" === gW || "charge" === gW,
-        ti = "charge" === gW || "reveal" === gW || "card" === gW || "wait" === gW && ci,
-        Zi = {
-          "--gift-tier": CW[uW]
-        };
-      return (0, kW.jsx)(tW.b, {
-        className: "GiftOpeningScreen",
-        close: "done" === gW ? Pi : ti ? Li : () => {},
-        togglePointerLock: !0,
-        forcePointerUnlock: !0,
-        globallyUniqueKey: "giftOpening",
-        closeOnPressBackground: !1,
-        children: (0, kW.jsxs)("div", {
-          className: NW()("GiftOpening", `GiftOpeningTier${uW}`, `GiftOpeningPhase_${gW}`, {
-            GiftOpeningDrawn: qW
-          }),
-          style: Zi,
-          ref: Ni.shake,
-          children: [(0, kW.jsx)("div", {
-            className: "GiftOpeningBackdrop"
-          }), (0, kW.jsx)("div", {
-            className: "GiftOpeningRays"
-          }), (0, kW.jsxs)("div", {
-            className: "GiftOpeningStage",
-            children: [(0, kW.jsx)("div", {
-              className: "GiftOpeningBeam",
-              ref: Ni.beam
-            }), (0, kW.jsxs)("div", {
-              className: "GiftOpeningCharacter",
-              ref: Ni.character,
-              children: [(0, kW.jsx)(mW.Suspense, {
-                fallback: null,
-                children: (0, kW.jsx)(AW.e, {
-                  ref: zW,
-                  framing: "store",
-                  owner: "other",
-                  turntableFromYaw: wi ? null : wW.d.store.yaw,
-                  onNoWebGl: () => {
-                    IW(!0)
-                  },
-                  onReady: () => {
-                    var WW, iW;
-                    null === (WW = zW.current) || void 0 === WW || WW.resetCamera(), null === (iW = zW.current) || void 0 === iW || iW.setAllCosmetics(vW.cosmetics)
-                  },
-                  onDrawn: () => {
-                    RW(!0)
-                  }
-                })
-              }), (GW || !wi && !qW) && (0, kW.jsx)("div", {
-                className: "GiftOpeningHead",
-                children: (0, kW.jsx)(bW.e, {
-                  cosmetics: vW.cosmetics
-                })
-              }), vW.badge && (0, kW.jsx)("div", {
-                className: "GiftOpeningBadge",
-                children: "gems" === vW.badge ? (0, kW.jsx)(lW.g, {}) : (0, kW.jsx)(xW.c, {
-                  name: "bolt"
-                })
-              })]
-            }), (0, kW.jsx)(MW, {
-              wrap: TW,
-              className: NW()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === gW
-              }),
-              rootRef: Ni.box,
-              bodyRef: Ni.body,
-              lidRef: Ni.lid,
-              seamRef: Ni.seam
-            }), (0, kW.jsx)("div", {
-              className: "GiftOpeningRing",
-              ref: Ni.ring
-            })]
-          }), (0, kW.jsx)("canvas", {
-            className: "GiftOpeningFx",
-            ref: Ni.canvas
-          }), (0, kW.jsx)("div", {
-            className: "GiftOpeningFlash",
-            ref: Ni.flash
-          }), wi && (0, kW.jsxs)("div", {
-            className: "GiftOpeningTitle",
-            children: [(0, kW.jsx)("div", {
-              className: "SmallTextBold",
-              children: OW("giftOpening:sentYou", {
-                name: sW.senderName
-              })
-            }), (0, kW.jsx)(hW, {
-              gift: sW
-            })]
-          }), "wait" === gW && ci && (0, kW.jsx)("div", {
-            className: "GiftOpeningHint SmallTextBold",
-            children: OW("giftOpening:tapToOpen")
-          }), (0, kW.jsx)(JW, {
-            gift: sW,
-            shown: "card" === gW || "done" === gW
-          }), "done" !== gW && (0, kW.jsx)("button", {
-            type: "button",
-            className: "GiftOpeningTap",
-            "data-pad-default-focus": !0,
-            "aria-label": OW("giftOpening:tapToOpen"),
-            onClick: () => {
-              var WW;
-              ("wait" !== gW || ci) && (null === (WW = FW.current) || void 0 === WW || WW.tap())
-            }
-          }), ti && (0, kW.jsxs)(ZW.h, {
-            className: "GiftOpeningSkip",
-            onClick: Li,
-            children: [OW("giftOpening:skip"), " ", (0, kW.jsx)(xW.c, {
-              name: "arrow-right"
-            })]
-          }), "done" === gW && (0, kW.jsx)(HW, {
-            gift: sW,
-            preview: YW,
-            analyticsValue: dW,
-            onReplay: () => {
-              BW(XW + 1)
-            },
-            onClose: Pi
-          })]
-        })
-      })
-    }
-  },
-  35270: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => LW,
-      e: () => EW,
-      f: () => ZW
-    });
-    var mW = OW(1659);
-
-    function EW(WW) {
-      var iW;
-      return {
-        ...LW.store,
-        yaw: LW.store.yaw + (null !== (iW = mW.e[WW].previewYaw) && void 0 !== iW ? iW : 0)
-      }
-    }
-    const NW = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      PW = {
-        ...NW,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      LW = {
-        player: NW,
-        store: PW,
-        showcase: {
-          ...PW,
-          target: [0, 1.9, 0]
-        }
-      };
-
-    function cW(WW, iW) {
-      WW instanceof Promise ? WW.then(iW).catch((WW => {
-        console.error("Couldn't open the preview", WW)
-      })) : iW(WW)
-    }
-    class wW {
-      constructor(WW) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, cW(WW, (WW => {
-          this.closed ? WW.close() : (this.opened = WW, null !== this.size && WW.resize(this.size.width, this.size.height), null !== this.view && WW.show(this.view))
-        }))
-      }
-      show(WW) {
-        var iW;
-        this.view = WW, null === (iW = this.opened) || void 0 === iW || iW.show(WW)
-      }
-      resize(WW, iW) {
-        var OW;
-        this.size = {
-          width: WW,
-          height: iW
-        }, null === (OW = this.opened) || void 0 === OW || OW.resize(WW, iW)
-      }
-      close() {
-        var WW;
-        this.closed = !0, null === (WW = this.opened) || void 0 === WW || WW.close(), this.opened = null
-      }
-    }
-    class tW {
-      constructor(WW) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(WW).then((WW => WW.ready)), cW(WW, (WW => {
-          this.closed ? WW.close() : (this.opened = WW, null !== this.size && WW.resize(this.size.width, this.size.height))
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var WW, iW;
-        return null !== (WW = null === (iW = this.opened) || void 0 === iW ? void 0 : iW.isReady()) && void 0 !== WW && WW
-      }
-      setCosmetic(WW, iW) {
-        var OW;
-        null === (OW = this.opened) || void 0 === OW || OW.setCosmetic(WW, iW)
-      }
-      setNametag(WW) {
-        var iW;
-        null === (iW = this.opened) || void 0 === iW || iW.setNametag(WW)
-      }
-      playEmote(WW) {
-        var iW;
-        null === (iW = this.opened) || void 0 === iW || iW.playEmote(WW)
-      }
-      setOrbit(WW) {
-        var iW;
-        null === (iW = this.opened) || void 0 === iW || iW.setOrbit(WW)
-      }
-      resetCamera() {
-        var WW;
-        null === (WW = this.opened) || void 0 === WW || WW.resetCamera()
-      }
-      async untilDrawn(WW) {
-        var iW;
-        await this.ready, await (null === (iW = this.opened) || void 0 === iW ? void 0 : iW.untilDrawn(WW))
-      }
-      resize(WW, iW) {
-        var OW;
-        this.size = {
-          width: WW,
-          height: iW
-        }, null === (OW = this.opened) || void 0 === OW || OW.resize(WW, iW)
-      }
-      close() {
-        var WW;
-        this.closed = !0, null === (WW = this.opened) || void 0 === WW || WW.close(), this.opened = null
-      }
-    }
-    const ZW = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(WW) {
-        this.host = WW
-      }
-      setDefaultHost(WW) {
-        this.makeDefault = WW
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
-        }
-        return this.host
-      }
-      openMob(WW) {
-        return new wW(this.current().openMob(WW))
-      }
-      openPet(WW) {
-        return new wW(this.current().openPet(WW))
-      }
-      openMobLineup(WW) {
-        return new wW(this.current().openMobLineup(WW))
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(WW, iW) {
-        return new tW(this.current().openCharacter(WW, iW))
-      }
-    }
-  },
-  35264: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => mW.d,
-      e: () => mW.e,
-      f: () => mW.f
-    });
-    var mW = OW(35270);
-    class EW {
-      constructor(WW) {
-        this.load = WW, this.loaded = null, this.loading = null
-      }
-      run(WW) {
-        return null !== this.loaded ? WW(this.loaded) : (this.loading ??= this.load().then((WW => (this.loaded = WW, WW)), (WW => {
-          throw this.loading = null, WW
-        })), this.loading.then(WW))
-      }
-    }
-    class NW {
-      constructor() {
-        this.sharesCharacter = !0, this.mobScene = new EW((() => Promise.all([OW.e(85), OW.e(264), OW.e(263), OW.e(289), OW.e(113), OW.e(290), OW.e(89), OW.e(86), OW.e(287), OW.e(87), OW.e(88), OW.e(297), OW.e(291), OW.e(296), OW.e(294), OW.e(286), OW.e(311), OW.e(260), OW.e(278), OW.e(292), OW.e(295), OW.e(91), OW.e(252), OW.e(266), OW.e(112), OW.e(124), OW.e(257), OW.e(142), OW.e(90), OW.e(122), OW.e(310)]).then((() => OW(42563))))), this.characterScene = new EW((() => Promise.all([OW.e(85), OW.e(264), OW.e(263), OW.e(289), OW.e(113), OW.e(290), OW.e(89), OW.e(86), OW.e(287), OW.e(87), OW.e(88), OW.e(297), OW.e(291), OW.e(296), OW.e(294), OW.e(286), OW.e(311), OW.e(177), OW.e(260), OW.e(278), OW.e(292), OW.e(295), OW.e(91), OW.e(224), OW.e(252), OW.e(266), OW.e(112), OW.e(124), OW.e(257), OW.e(142), OW.e(90), OW.e(122), OW.e(279), OW.e(184)]).then((() => OW(42656)))))
-      }
-      openMob(WW) {
-        return this.mobScene.run((iW => iW.openMobPreview(WW)))
-      }
-      openPet(WW) {
-        return this.mobScene.run((iW => iW.openPetPreview(WW)))
-      }
-      openMobLineup(WW) {
-        return this.mobScene.run((iW => iW.openMobLineupPreview(WW)))
-      }
-      openCharacter(WW, iW) {
-        return this.characterScene.run((OW => OW.openCharacterPreview(WW, iW)))
-      }
-    }
-    mW.f.setDefaultHost((() => new NW))
-  },
-  37575: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => NW,
-      d: () => cW,
-      g: () => PW
-    });
-    var mW = OW(643),
-      EW = OW(2365);
-
-    function NW(WW) {
-      return WW === (0, EW.h)().Av ? (0, EW.h)().Dv : WW
+    function OC(CC) {
+      return jC(CC)
     }
 
-    function PW(WW) {
-      return !(0, mW.K)(WW) && NW(WW) === (0, EW.h)().Dv
+    function VC(CC) {
+      return SC(CC)
     }
-    const LW = "gravity";
 
-    function cW() {
-      return (0, EW.h)().physics[LW][1]
+    function HC(CC) {
+      return BC(CC)
     }
-  },
-  37555: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => yW
-    });
-    var mW = OW(37559),
-      EW = OW(182),
-      NW = OW(5615),
-      PW = OW(37563),
-      LW = OW(37569),
-      cW = OW(37626),
-      wW = OW(37575),
-      tW = OW(352),
-      ZW = OW.n(tW),
-      xW = OW(2365),
-      lW = OW(37618),
-      AW = OW(27),
-      bW = OW(25),
-      jW = OW(37583),
-      UW = OW(37588),
-      kW = OW(37590),
-      sW = OW(37597),
-      MW = OW(37609);
-    const KW = new Set(["note"]);
-    const SW = {
-      stop: () => SW,
-      fade: () => SW,
-      rate: () => SW,
-      stopsAtOnce: () => !1,
-      isAlive: () => !1,
-      getDurationMs: () => 0,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => SW,
-      setPannerAttr: () => SW,
-      setPosition: () => SW
-    };
-    class YW {
-      constructor(WW) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new cW.j, this._howl = (0, LW.countDecodesAs)(new NW.Howl({
-          src: [...(0, mW.u)(WW).src],
-          pool: 15
-        }), "sound"), this._howl.once("loaderror", (() => {
-          this._loadFailed = !0
-        }))
-      }
-      play() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const iW = this._howl.play(PW.d);
-        WW && this._howl.loop(!0, iW);
-        let OW = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), iW);
-        const mW = {
-          stop: () => {
-            var WW;
-            return null === (WW = this.liveHowl()) || void 0 === WW || WW.stop(iW), mW
-          },
-          fade: (WW, OW, EW) => {
-            var NW;
-            return null === (NW = this.liveHowl()) || void 0 === NW || NW.fade(WW, OW, EW, iW), mW
-          },
-          rate: WW => {
-            var OW;
-            return null === (OW = this.liveHowl()) || void 0 === OW || OW.rate(WW, iW), mW
-          },
-          stopsAtOnce: () => this._howl.playing(iW) && !this._howl._playLock,
-          isAlive: () => {
-            const WW = this._howl._soundById(iW);
-            return !this._loadFailed && !!WW && !WW._ended
-          },
-          getDurationMs: () => this._howl._soundById(iW) ? 1e3 * this._howl.duration(iW) / this._howl.rate(iW) : 0,
-          getVolume: () => OW * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => OW,
-          setRelativeVolume: WW => {
-            var EW;
-            if (WW > 1) throw new Error("Volume should be <= 1");
-            return OW = bW.d.get("soundOnFromAd") ? WW : 0, null === (EW = this.liveHowl()) || void 0 === EW || EW.volume(Math.min(1, OW * this._volumeMultiplier.getTotalMultipliedVal()), iW), mW
-          },
-          setPannerAttr: WW => {
-            let {
-              coneInnerAngle: OW,
-              coneOuterAngle: EW = 360,
-              coneOuterGain: NW,
-              distanceModel: PW,
-              maxDistance: LW,
-              panningModel: cW,
-              refDistance: wW,
-              rolloffFactor: tW
-            } = WW;
-            return this._setPannerAttr({
-              id: iW,
-              coneInnerAngle: OW,
-              coneOuterAngle: EW,
-              coneOuterGain: NW,
-              distanceModel: PW,
-              maxDistance: LW,
-              panningModel: cW,
-              refDistance: wW,
-              rolloffFactor: tW
-            }), mW
-          },
-          setPosition: WW => {
-            var OW;
-            return null === (OW = this.liveHowl()) || void 0 === OW || OW.pos(WW[2], WW[1], WW[0], iW), mW
-          }
-        };
-        return mW
-      }
-      liveHowl() {
-        return this._unloaded ? null : this._howl
-      }
-      loaded() {
-        return "loaded" === this._howl.state()
-      }
-      unloadOnceIdle() {
-        (0, PW.f)(this._howl, (() => {
-          this._unloaded = !0
-        }))
-      }
-      setGlobalVolume(WW) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", WW), this._howl.volume(WW)
-      }
-      _setPannerAttr(WW) {
-        let {
-          id: iW,
-          coneInnerAngle: OW = 360,
-          coneOuterAngle: mW = 360,
-          coneOuterGain: EW = 0,
-          distanceModel: NW = "inverse",
-          maxDistance: PW = 1e3,
-          panningModel: LW = "HRTF",
-          refDistance: cW = lW.g,
-          rolloffFactor: wW = 1
-        } = WW;
-        const tW = this.liveHowl();
-        if (null === tW) return;
-        tW.pannerAttr({
-          coneOuterAngle: mW
-        }, iW);
-        const ZW = {
-          coneInnerAngle: OW,
-          coneOuterAngle: mW,
-          coneOuterGain: EW,
-          distanceModel: NW,
-          maxDistance: PW,
-          panningModel: LW,
-          refDistance: cW,
-          rolloffFactor: wW
-        };
-        tW.pannerAttr(ZW, iW)
-      }
+
+    function WC(CC) {
+      return 0 !== ZC(CC)
     }
-    const yW = new class {
-      constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new jW.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, AW.l.subscribe("appManagerUpdated|soundVolume", (WW => {
-          const iW = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const OW of iW) OW.setGlobalVolume(WW)
-        }))
+
+    function mC(CC) {
+      return UC(CC)
+    }
+
+    function fC(CC) {
+      return 0 !== sC(CC)
+    }
+
+    function GC(CC) {
+      const DC = TC(CC);
+      if (void 0 === DC || DC.startsWith(bC.p)) return null === DC || void 0 === DC ? void 0 : DC.slice(bC.p.length);
+      const lC = (0, vC.g)(CC);
+      return void 0 === lC ? void 0 : `${lC}${bC.r}${DC}`
+    }
+
+    function gC(CC) {
+      var DC;
+      return null !== (DC = dC(CC)) && void 0 !== DC ? DC : cC
+    }
+    let zC = null;
+
+    function YC() {
+      if (null === zC) {
+        const CC = [],
+          DC = new bC.u(aC);
+        let lC = 0;
+        for (; !DC.done;) lC += (0, bC.N)(DC.next()), CC.push(lC);
+        zC = Object.freeze(CC)
       }
-      play(WW, iW) {
-        var OW;
-        let NW, PW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (OW = (0, xW.h)()) || void 0 === OW ? void 0 : OW.Dv,
-          LW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lW.f,
-          cW = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : lW.g,
-          tW = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var AW;
-        (0, xW.h)() ? NW = !!Array.isArray(PW) || (0, wW.b)(PW) !== (null === (AW = (0, xW.h)()) || void 0 === AW ? void 0 : AW.Dv): NW = !1;
-        const bW = (0, mW.n)(WW),
-          UW = this.loadSound(NW ? this.spatialSounds : this.stereoSounds, WW);
-        if (!NW) {
-          const WW = UW.play(tW);
-          return WW.setRelativeVolume(iW), WW
+      return zC
+    }
+
+    function NC(CC) {
+      return MC(CC)
+    }
+
+    function pC(CC, DC) {
+      var lC;
+      return 0 !== ((null !== (lC = IC(CC)) && void 0 !== lC ? lC : 0) & DC)
+    }
+
+    function CD(CC) {
+      return pC(CC, bC.d.OnlyInSearch)
+    }
+
+    function DD(CC) {
+      return pC(CC, bC.d.OnlyInCategory)
+    }
+
+    function lD(CC) {
+      return pC(CC, bC.d.DevOnly)
+    }
+
+    function oD(CC) {
+      return !pC(CC, bC.d.HiddenByDefault) && void 0
+    }
+
+    function aD(CC, DC, lC, oC) {
+      var aC;
+      const PC = null !== (aC = IC(CC)) && void 0 !== aC ? aC : 0;
+      return 0 !== (PC & bC.d.DisabledInPublicLobbies) && DC || 0 !== (PC & bC.d.DisabledInProduction) && !0 || !lC || !oC && 0 !== (PC & bC.d.DevOnly)
+    }
+    let PD = null;
+
+    function AD() {
+      if (null === PD) {
+        const CC = AC.split(bC.r),
+          DC = new Map,
+          lC = new bC.u(PC);
+        let oC = 0,
+          aC = 0;
+        for (; !lC.done;) {
+          oC += (0, bC.N)(lC.next());
+          const PC = lC.next();
+          DC.set(oC, Object.freeze(CC.slice(aC, aC + PC))), aC += PC
         }
-        const kW = (0, xW.h)(),
-          sW = Array.isArray(PW) ? PW : kW.EY.Vk(PW),
-          YW = kW.EY.Vk(kW.Dv);
-        if (!sW || ZW().sqrDist(sW, YW) > LW * LW) return SW;
-        let yW;
-        if (!tW) {
-          if (!this.spatialVoices.admit({
-              group: KW.has(bW) ? null : (0, jW.f)(WW),
-              loudness: (0, jW.d)(iW, ZW().TP(sW, YW), cW),
-              startMs: performance.now(),
-              getDurationMs: () => {
-                var WW, iW;
-                return null !== (WW = null === (iW = yW) || void 0 === iW ? void 0 : iW.getDurationMs()) && void 0 !== WW ? WW : 0
-              },
-              isAlive: () => {
-                var WW, iW;
-                return null !== (WW = null === (iW = yW) || void 0 === iW ? void 0 : iW.isAlive()) && void 0 !== WW && WW
-              },
-              canStop: () => {
-                var WW, iW;
-                return null !== (WW = null === (iW = yW) || void 0 === iW ? void 0 : iW.stopsAtOnce()) && void 0 !== WW && WW
-              },
-              stop: () => {
-                var WW;
-                null === (WW = yW) || void 0 === WW || WW.stop()
-              }
-            })) return SW
-        }
-        return yW = UW.play(tW), yW.setRelativeVolume(iW), yW.setPannerAttr({
-          refDistance: cW
-        }), yW.setPosition([sW[0], sW[1] + EW.f.ZU * EW.f.playerEyeToHeightRatio, sW[2]]), !tW && (0, MW.h)() && (0, MW.e)(bW, WW, sW[0] - YW[0], sW[2] - YW[2]), yW
+        PD = DC
       }
-      preload(WW) {
-        const iW = (0, mW.s)(WW) ? [WW] : (0, mW.x)(WW);
-        if (0 === iW.length) throw new Error(`Invalid sound name ${WW} (no sound has it or starts with it)`);
-        for (const OW of iW) this.loadSound(this.stereoSounds, OW)
-      }
-      preloadAtIdle(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sW.c;
-        const OW = WW.filter((WW => !this.idlePreloads.has(WW)));
-        for (const EW of OW) this.idlePreloads.add(EW);
-        const mW = this.idlePreloadGeneration;
-        (0, kW.c)(OW, {
-          ...iW,
-          uW: () => mW !== this.idlePreloadGeneration,
-          fetchFile: WW => {
-            this.idlePreloads.delete(WW);
-            try {
-              return this.preload(WW), Promise.resolve()
-            } catch (iW) {
-              return Promise.reject(iW)
-            }
-          }
-        })
-      }
-      loadSound(WW, iW) {
-        const OW = WW[iW];
-        if (OW) return OW;
-        const EW = this.makeSound(WW, iW);
-        for (const PW of null !== (NW = (0, mW.t)(iW)) && void 0 !== NW ? NW : []) {
-          var NW;
-          WW[PW] || this.makeSound(WW, PW)
-        }
-        return EW
-      }
-      makeSound(WW, iW) {
-        (0, sW.e)(iW);
-        const OW = new YW(iW);
-        return OW.setGlobalVolume(bW.d.get("soundVolume")), WW[iW] = OW, OW
-      }
-      freeSoundsAfterGame() {
-        this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
-      }
-      freeSounds() {
-        for (const WW of [this.stereoSounds, this.spatialSounds])
-          for (const [iW, OW] of Object.entries(WW)) !UW.e.has((0, mW.n)(iW)) && OW.loaded() && (OW.unloadOnceIdle(), delete WW[iW])
-      }
+      return PD
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

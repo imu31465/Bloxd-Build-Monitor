@@ -1,35 +1,35 @@
 export const id = 12;
 export const ids = [12, 13];
 export const modules = {
-  39689: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => PW
+  40582: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => AC
     });
-    var mW = OW(39696);
-    const EW = [0, 0, 0];
-    class NW {
-      constructor(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EW;
-        this.pool = WW, this.origin = iW, this.count = 0, this.free = []
+    var oC = lC(40585);
+    const aC = [0, 0, 0];
+    class PC {
+      constructor(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aC;
+        this.pool = CC, this.origin = DC, this.count = 0, this.free = []
       }
       take() {
-        var WW;
-        const iW = null !== (WW = this.free.pop()) && void 0 !== WW ? WW : this.count++;
-        return iW >= this.pool.aZ && this.pool.grow(Math.max(2 * this.pool.aZ, iW + 1)), this.hide(iW), iW
+        var CC;
+        const DC = null !== (CC = this.free.pop()) && void 0 !== CC ? CC : this.count++;
+        return DC >= this.pool.mc && this.pool.grow(Math.max(2 * this.pool.mc, DC + 1)), this.hide(DC), DC
       }
-      release(WW) {
-        this.hide(WW), this.free.push(WW)
+      release(CC) {
+        this.hide(CC), this.free.push(CC)
       }
-      write(WW, iW, OW, EW) {
+      write(CC, DC, lC, aC) {
         const {
-          records: NW
+          records: PC
         } = this.pool, {
-          origin: PW
-        } = this, LW = WW * mW.b;
-        NW[LW] = iW - PW[0], NW[LW + 1] = OW - PW[1], NW[LW + 2] = EW - PW[2], NW[LW + mW.d] = 0, this.pool.markDirty(WW)
+          origin: AC
+        } = this, KC = CC * oC.b;
+        PC[KC] = DC - AC[0], PC[KC + 1] = lC - AC[1], PC[KC + 2] = aC - AC[2], PC[KC + oC.e] = 0, this.pool.markDirty(CC)
       }
-      hide(WW) {
-        this.pool.records[WW * mW.b + mW.d] = 1, this.pool.markDirty(WW)
+      hide(CC) {
+        this.pool.records[CC * oC.b + oC.e] = 1, this.pool.markDirty(CC)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,172 +38,172 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class PW {
-      constructor(WW, iW, OW) {
-        this.api = WW, this.model = iW, this.initialCapacity = OW, this.kinds = new Map, this.origin = [0, 0, 0]
+    class AC {
+      constructor(CC, DC, lC) {
+        this.api = CC, this.model = DC, this.initialCapacity = lC, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(WW) {
-        let iW = this.kinds.get(WW);
-        if (void 0 === iW) {
-          const OW = this.api.createInstancePool({
+      kindOf(CC) {
+        let DC = this.kinds.get(CC);
+        if (void 0 === DC) {
+          const lC = this.api.createInstancePool({
             ...this.model,
-            item: WW
+            item: CC
           }, this.initialCapacity);
-          null === OW || void 0 === OW || OW.setOrigin(this.origin[0], this.origin[1], this.origin[2]), iW = OW && new NW(OW, this.origin), this.kinds.set(WW, iW)
+          null === lC || void 0 === lC || lC.setOrigin(this.origin[0], this.origin[1], this.origin[2]), DC = lC && new PC(lC, this.origin), this.kinds.set(CC, DC)
         }
-        return iW
+        return DC
       }
-      follow(WW) {
+      follow(CC) {
         const {
-          origin: iW
+          origin: DC
         } = this;
-        if (Math.abs(WW[0] - iW[0]) <= 512 && Math.abs(WW[1] - iW[1]) <= 512 && Math.abs(WW[2] - iW[2]) <= 512) return !1;
-        iW[0] = Math.floor(WW[0]), iW[1] = Math.floor(WW[1]), iW[2] = Math.floor(WW[2]);
-        for (const OW of this.kinds.values()) null === OW || void 0 === OW || OW.pool.setOrigin(iW[0], iW[1], iW[2]);
+        if (Math.abs(CC[0] - DC[0]) <= 512 && Math.abs(CC[1] - DC[1]) <= 512 && Math.abs(CC[2] - DC[2]) <= 512) return !1;
+        DC[0] = Math.floor(CC[0]), DC[1] = Math.floor(CC[1]), DC[2] = Math.floor(CC[2]);
+        for (const lC of this.kinds.values()) null === lC || void 0 === lC || lC.pool.setOrigin(DC[0], DC[1], DC[2]);
         return !0
       }
       commit() {
-        for (const WW of this.kinds.values()) null === WW || void 0 === WW || WW.commit()
+        for (const CC of this.kinds.values()) null === CC || void 0 === CC || CC.commit()
       }
       dispose() {
-        for (const WW of this.kinds.values()) null === WW || void 0 === WW || WW.dispose();
+        for (const CC of this.kinds.values()) null === CC || void 0 === CC || CC.dispose();
         this.kinds.clear()
       }
     }
   },
-  40522: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      default: () => xW
+  41408: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => hC
     });
-    const mW = "Pipe",
-      EW = "Extractor Pipe",
-      NW = (new Set([mW, EW]), new Set([mW, EW, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var PW = OW(39689);
-    class LW {
-      constructor(WW) {
-        this.api = WW, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new PW.e(WW, {
+    const oC = "Pipe",
+      aC = "Extractor Pipe",
+      PC = (new Set([oC, aC]), new Set([oC, aC, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var AC = lC(40582);
+    class KC {
+      constructor(CC) {
+        this.api = CC, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new AC.c(CC, {
           scale: .3,
           yaw: 0
         }, 16)
       }
-      onSpawn(WW) {
-        if (WW.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${WW.id} with < 2 waypoints`);
-        const iW = this.kinds.kindOf(WW.itemName);
-        if (!iW) return void(this.unshown.has(WW.itemName) || (this.unshown.add(WW.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${WW.itemName}"`)));
-        this.remove(WW.id);
-        const OW = function(WW) {
-          return (WW.waypoints.length - 1) / 2 * 1e3
-        }(WW);
-        if (Date.now() - WW.startTimeMs > OW + 2e3) return;
-        const mW = iW.take();
-        this.items.set(WW.id, {
-          kind: iW,
-          slot: mW,
-          waypoints: WW.waypoints,
-          startTimeMs: WW.startTimeMs,
-          durationMs: OW
+      onSpawn(CC) {
+        if (CC.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${CC.id} with < 2 waypoints`);
+        const DC = this.kinds.kindOf(CC.itemName);
+        if (!DC) return void(this.unshown.has(CC.itemName) || (this.unshown.add(CC.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${CC.itemName}"`)));
+        this.remove(CC.id);
+        const lC = function(CC) {
+          return (CC.waypoints.length - 1) / 2 * 1e3
+        }(CC);
+        if (Date.now() - CC.startTimeMs > lC + 2e3) return;
+        const oC = DC.take();
+        this.items.set(CC.id, {
+          kind: DC,
+          slot: oC,
+          waypoints: CC.waypoints,
+          startTimeMs: CC.startTimeMs,
+          durationMs: lC
         })
       }
-      onEnd(WW) {
-        this.remove(WW.id)
+      onEnd(CC) {
+        this.remove(CC.id)
       }
-      Hk() {
+      uE() {
         if (0 === this.items.size) return void this.kinds.commit();
-        const WW = Date.now();
+        const CC = Date.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [iW, OW] of this.items) WW - OW.startTimeMs > OW.durationMs + 2e3 ? this.remove(iW) : this.write(OW, WW);
+        for (const [DC, lC] of this.items) CC - lC.startTimeMs > lC.durationMs + 2e3 ? this.remove(DC) : this.write(lC, CC);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
-      remove(WW) {
-        const iW = this.items.get(WW);
-        iW && (iW.kind.release(iW.slot), this.items.delete(WW))
+      remove(CC) {
+        const DC = this.items.get(CC);
+        DC && (DC.kind.release(DC.slot), this.items.delete(CC))
       }
-      write(WW, iW) {
-        const OW = WW.waypoints.length - 1;
-        let mW = (iW - WW.startTimeMs) / WW.durationMs;
-        mW < 0 ? mW = 0 : mW > 1 && (mW = 1);
-        const EW = mW * OW;
-        let NW = Math.floor(EW);
-        NW >= OW && (NW = OW - 1);
-        const PW = EW - NW,
-          [LW, cW, wW] = WW.waypoints[NW],
-          [tW, ZW, xW] = WW.waypoints[NW + 1];
-        WW.kind.write(WW.slot, LW + (tW - LW) * PW + .5, cW + (ZW - cW) * PW + .5, wW + (xW - wW) * PW + .5)
+      write(CC, DC) {
+        const lC = CC.waypoints.length - 1;
+        let oC = (DC - CC.startTimeMs) / CC.durationMs;
+        oC < 0 ? oC = 0 : oC > 1 && (oC = 1);
+        const aC = oC * lC;
+        let PC = Math.floor(aC);
+        PC >= lC && (PC = lC - 1);
+        const AC = aC - PC,
+          [KC, LC, vC] = CC.waypoints[PC],
+          [bC, cC, hC] = CC.waypoints[PC + 1];
+        CC.kind.write(CC.slot, KC + (bC - KC) * AC + .5, LC + (cC - LC) * AC + .5, vC + (hC - vC) * AC + .5)
       }
     }
-    const cW = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      wW = new Set(cW);
-    class tW {
+    const LC = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      vC = new Set(LC);
+    class bC {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
-      onCreate(WW) {
-        this.api = WW, this.pipeVisualizer = new LW(WW)
+      onCreate(CC) {
+        this.api = CC, this.pipeVisualizer = new KC(CC)
       }
       onClose() {
-        var WW;
-        null === (WW = this.pipeVisualizer) || void 0 === WW || WW.dispose(), this.pipeVisualizer = null
+        var CC;
+        null === (CC = this.pipeVisualizer) || void 0 === CC || CC.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(WW, iW) {
+      onReceivedMessageFromServer(CC, DC) {
         const {
-          pipeVisualizer: OW
+          pipeVisualizer: lC
         } = this;
-        if (OW)
-          if ("pipeItemSpawnBatch" === WW)
-            for (const mW of iW.items) OW.onSpawn(mW);
-          else if ("pipeItemEndBatch" === WW)
-          for (const mW of iW.items) OW.onEnd(mW)
+        if (lC)
+          if ("pipeItemSpawnBatch" === CC)
+            for (const oC of DC.items) lC.onSpawn(oC);
+          else if ("pipeItemEndBatch" === CC)
+          for (const oC of DC.items) lC.onEnd(oC)
       }
-      Hk() {
-        var WW;
-        null === (WW = this.pipeVisualizer) || void 0 === WW || WW.Hk()
+      uE() {
+        var CC;
+        null === (CC = this.pipeVisualizer) || void 0 === CC || CC.uE()
       }
-      onPlayerAttemptAltAction(WW, iW, OW, mW, EW, PW) {
-        var LW;
-        if (!wW.has(this.api.getMetaInfo(EW).rootName)) return;
-        const cW = null === (LW = this.api.kOW(WW)) || void 0 === LW ? void 0 : LW.name;
-        return void 0 !== cW && NW.has(cW) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(CC, DC, lC, oC, aC, AC) {
+        var KC;
+        if (!vC.has(this.api.getMetaInfo(aC).rootName)) return;
+        const LC = null === (KC = this.api.joC(CC)) || void 0 === KC ? void 0 : KC.name;
+        return void 0 !== LC && PC.has(LC) ? "preventAction" : void 0
       }
     }
-    var ZW = OW(40525);
-    const xW = function(WW, iW, OW) {
-      if ("smp2" === OW) return (0, ZW.makeSmp2ClientGame)();
-      if ("survivalFactory" !== OW && "survivalFactoryPersistent" !== OW) {
+    var cC = lC(41415);
+    const hC = function(CC, DC, lC) {
+      if ("smp2" === lC) return (0, cC.makeSmp2ClientGame)();
+      if ("survivalFactory" !== lC && "survivalFactoryPersistent" !== lC) {
         return {}
       }
-      const mW = new tW;
+      const oC = new bC;
       return {
-        onCreate: WW => {
-          mW.onCreate(WW)
+        onCreate: CC => {
+          oC.onCreate(CC)
         },
         onClose: () => {
-          mW.onClose()
+          oC.onClose()
         },
-        onReceivedMessageFromServer: (WW, iW) => {
-          mW.onReceivedMessageFromServer(WW, iW)
+        onReceivedMessageFromServer: (CC, DC) => {
+          oC.onReceivedMessageFromServer(CC, DC)
         },
-        hZ: () => {
-          mW.Hk()
+        jc: () => {
+          oC.uE()
         },
-        altVetoBlocks: cW,
-        onPlayerAttemptAltAction: (WW, iW, OW, EW, NW, PW) => mW.onPlayerAttemptAltAction(WW, iW, OW, EW, NW, PW)
+        altVetoBlocks: LC,
+        onPlayerAttemptAltAction: (CC, DC, lC, aC, PC, AC) => oC.onPlayerAttemptAltAction(CC, DC, lC, aC, PC, AC)
       }
     }
   },
-  40534: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW,
-      e: () => PW,
-      g: () => LW
+  41423: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => PC,
+      e: () => AC,
+      f: () => KC
     });
-    var mW = OW(40542),
-      EW = OW(27);
-    const NW = "smp2OnboardingView",
-      PW = 5e3;
-    class LW {
+    var oC = lC(41432),
+      aC = lC(29);
+    const PC = "smp2OnboardingView",
+      AC = 5e3;
+    class KC {
       constructor() {
         this.view = {
           path: null,
@@ -213,121 +213,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(WW) {
-        let [iW, OW, EW] = WW;
-        const NW = mW.g[iW];
-        if (void 0 === NW) return;
+      receivePath(CC) {
+        let [DC, lC, aC] = CC;
+        const PC = oC.h[DC];
+        if (void 0 === PC) return;
         const {
-          title: PW,
-          steps: LW
-        } = mW.e[NW];
-        this.iZ({
+          title: AC,
+          steps: KC
+        } = oC.d[PC];
+        this.zb({
           ...this.view,
-          path: OW < LW.length ? {
-            title: PW,
-            steps: LW,
-            step: OW,
-            progress: EW
+          path: lC < KC.length ? {
+            title: AC,
+            steps: KC,
+            step: lC,
+            progress: aC
           } : null
         })
       }
-      receiveReward(WW) {
-        let [iW, OW] = WW;
-        const EW = mW.k[iW];
-        if (void 0 !== EW && !this.seenRewardIds.has(OW)) {
-          var NW;
-          if (this.seenRewardIds.add(OW), this.queued.push({
-              ...EW,
-              id: OW
-            }), null === this.view.reward) this.iZ({
+      receiveReward(CC) {
+        let [DC, lC] = CC;
+        const aC = oC.l[DC];
+        if (void 0 !== aC && !this.seenRewardIds.has(lC)) {
+          var PC;
+          if (this.seenRewardIds.add(lC), this.queued.push({
+              ...aC,
+              id: lC
+            }), null === this.view.reward) this.zb({
             ...this.view,
-            reward: null !== (NW = this.queued.shift()) && void 0 !== NW ? NW : null
+            reward: null !== (PC = this.queued.shift()) && void 0 !== PC ? PC : null
           });
           this.runTimers()
         }
       }
-      setShowing(WW) {
-        this.showing = WW, this.runTimers()
+      setShowing(CC) {
+        this.showing = CC, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var WW;
-          this.rewardTimer = null, this.iZ({
+          var CC;
+          this.rewardTimer = null, this.zb({
             ...this.view,
-            reward: null !== (WW = this.queued.shift()) && void 0 !== WW ? WW : null
+            reward: null !== (CC = this.queued.shift()) && void 0 !== CC ? CC : null
           }), this.runTimers()
-        }), PW)) : this.clearTimers()
+        }), AC)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      iZ(WW) {
-        this.view = WW, EW.l.iZ(NW, WW)
+      zb(CC) {
+        this.view = CC, aC.h.zb(PC, CC)
       }
     }
   },
-  40525: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      makeSmp2ClientGame: () => ZW
+  41415: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      makeSmp2ClientGame: () => cC
     });
-    var mW = OW(62);
-    const EW = "smp2FirstSpawn",
-      NW = "smp2Path",
-      PW = "smp2Reward";
-    var LW = OW(1770),
-      cW = OW(3637),
-      wW = OW(3361),
-      tW = OW(40534);
+    var oC = lC(81);
+    const aC = "smp2FirstSpawn",
+      PC = "smp2Path",
+      AC = "smp2Reward";
+    var KC = lC(1917),
+      LC = lC(3907),
+      vC = lC(3597),
+      bC = lC(41423);
 
-    function ZW() {
-      let WW = !1,
-        iW = !1,
-        ZW = "loading",
-        xW = !1;
-      const lW = () => {
-          !WW || iW || xW || "loading" === ZW || (iW = !0, (0, LW.e)({
+    function cC() {
+      let CC = !1,
+        DC = !1,
+        cC = "loading",
+        hC = !1;
+      const kC = () => {
+          !CC || DC || hC || "loading" === cC || (DC = !0, (0, KC.f)({
             id: "smp2.first_spawn",
-            value: ZW
+            value: cC
           }))
         },
-        AW = new tW.g;
-      let bW = null;
+        QC = new bC.f;
+      let rC = null;
       return {
         onCreate: () => {
-          OW.e(182).then((() => OW(53936))).then((WW => {
+          lC.e(178).then((() => lC(54628))).then((CC => {
             let {
-              Smp2OnboardingUi: iW
-            } = WW;
-            xW || (bW = (0, wW.O)((0, mW.createElement)(iW, {
-              store: AW
-            })), ZW = "cards")
-          })).catch((WW => {
-            xW || (ZW = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, cW.e)(WW) ? " (chunk load failed)" : ""), WW))
-          })).finally(lW)
+              Smp2OnboardingUi: DC
+            } = CC;
+            hC || (rC = (0, vC.I)((0, oC.createElement)(DC, {
+              store: QC
+            })), cC = "cards")
+          })).catch((CC => {
+            hC || (cC = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, LC.h)(CC) ? " (chunk load failed)" : ""), CC))
+          })).finally(kC)
         },
         onClose: () => {
-          var WW;
-          "loading" === ZW && (ZW = "no_cards"), lW(), xW = !0, null === (WW = bW) || void 0 === WW || WW(), AW.dispose()
+          var CC;
+          "loading" === cC && (cC = "no_cards"), kC(), hC = !0, null === (CC = rC) || void 0 === CC || CC(), QC.dispose()
         },
-        onReceivedMessageFromServer: (iW, OW) => {
-          iW === EW ? (WW = !0, lW()) : iW === NW ? AW.receivePath(OW) : iW === PW && AW.receiveReward(OW)
+        onReceivedMessageFromServer: (DC, lC) => {
+          DC === aC ? (CC = !0, kC()) : DC === PC ? QC.receivePath(lC) : DC === AC && QC.receiveReward(lC)
         }
       }
     }
   },
-  40542: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => NW,
-      g: () => mW,
-      k: () => LW,
-      m: () => PW
+  41432: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => PC,
+      h: () => oC,
+      l: () => KC,
+      p: () => AC
     });
-    const mW = ["starter_path", "portal_first"],
-      EW = "Iron Pickaxe",
-      NW = {
+    const oC = ["starter_path", "portal_first"],
+      aC = "Iron Pickaxe",
+      PC = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -377,10 +377,10 @@ export const modules = {
         }
       };
 
-    function PW(WW) {
-      return "logs" === WW.goal ? WW.amount : 1
+    function AC(CC) {
+      return "logs" === CC.goal ? CC.amount : 1
     }
-    const LW = [{
+    const KC = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -390,19 +390,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${EW} is waiting for you`,
-      icon: EW
+      text: `A free ${aC} is waiting for you`,
+      icon: aC
     }, {
       title: "Welcome back!",
-      text: `Here's your ${EW}`,
-      icon: EW
+      text: `Here's your ${aC}`,
+      icon: aC
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    mW.flatMap((WW => [...NW[WW].steps.map((iW => `${WW}:${iW.key}`)), `${WW}:done`]))
+    oC.flatMap((CC => [...PC[CC].steps.map((DC => `${CC}:${DC.key}`)), `${CC}:done`]))
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

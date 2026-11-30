@@ -1,109 +1,289 @@
 export const id = 634;
 export const ids = [634];
 export const modules = {
-  54217: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => PW
+  54663: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      _BasisTextureLoader: () => XC
     });
-    var mW = OW(41392);
-    const EW = "bumpVertex",
-      NW = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL)\nvec3 tbnNormal=normalize(normalUpdated);vec3 tbnTangent=normalize(tangentUpdated.xyz);vec3 tbnBitangent=cross(tbnNormal,tbnTangent)*tangentUpdated.w;vTBN=mat3(finalWorld)*mat3(tbnTangent,tbnBitangent,tbnNormal);\n#endif\n#endif\n";
-    mW.c.IncludesShadersStore[EW] || (mW.c.IncludesShadersStore[EW] = NW);
-    const PW = {
-      name: EW,
-      shader: NW
-    }
-  },
-  54126: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => PW
-    });
-    var mW = OW(41392);
-    const EW = "bumpVertexDeclaration",
-      NW = "#if defined(BUMP) || defined(PARALLAX) || defined(CLEARCOAT_BUMP) || defined(ANISOTROPIC)\n#if defined(TANGENT) && defined(NORMAL) \nvarying mat3 vTBN;\n#endif\n#endif\n";
-    mW.c.IncludesShadersStore[EW] || (mW.c.IncludesShadersStore[EW] = NW);
-    const PW = {
-      name: EW,
-      shader: NW
-    }
-  },
-  54077: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => PW
-    });
-    var mW = OW(41392);
-    OW(54061), OW(54070);
-    const EW = "defaultUboDeclaration",
-      NW = "layout(std140,column_major) uniform;uniform Material\n{vec4 diffuseLeftColor;vec4 diffuseRightColor;vec4 opacityParts;vec4 reflectionLeftColor;vec4 reflectionRightColor;vec4 refractionLeftColor;vec4 refractionRightColor;vec4 emissiveLeftColor;vec4 emissiveRightColor;vec2 vDiffuseInfos;vec2 vAmbientInfos;vec2 vOpacityInfos;vec2 vEmissiveInfos;vec2 vLightmapInfos;vec2 vSpecularInfos;vec3 vBumpInfos;mat4 diffuseMatrix;mat4 ambientMatrix;mat4 opacityMatrix;mat4 emissiveMatrix;mat4 lightmapMatrix;mat4 specularMatrix;mat4 bumpMatrix;vec2 vTangentSpaceParams;float pointSize;float alphaCutOff;mat4 refractionMatrix;vec4 vRefractionInfos;vec3 vRefractionPosition;vec3 vRefractionSize;vec4 vSpecularColor;vec3 vEmissiveColor;vec4 vDiffuseColor;vec3 vAmbientColor;vec4 cameraInfo;vec4 vTextureRepetitionHexTilingParams;vec2 vReflectionInfos;mat4 reflectionMatrix;vec3 vReflectionPosition;vec3 vReflectionSize;\n#define ADDITIONAL_UBO_DECLARATION\n};\n#include<sceneUboDeclaration>\n#include<meshUboDeclaration>\n";
-    mW.c.IncludesShadersStore[EW] || (mW.c.IncludesShadersStore[EW] = NW);
-    const PW = {
-      name: EW,
-      shader: NW
-    }
-  },
-  54047: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      defaultVertexShader: () => aW
-    });
-    var mW = OW(41392),
-      EW = OW(54054);
-    const NW = "defaultVertexDeclaration",
-      PW = "uniform mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nuniform mat4 view;\n#ifdef DIFFUSE\nuniform mat4 diffuseMatrix;uniform vec2 vDiffuseInfos;\n#endif\n#ifdef AMBIENT\nuniform mat4 ambientMatrix;uniform vec2 vAmbientInfos;\n#endif\n#ifdef OPACITY\nuniform mat4 opacityMatrix;uniform vec2 vOpacityInfos;\n#endif\n#ifdef EMISSIVE\nuniform vec2 vEmissiveInfos;uniform mat4 emissiveMatrix;\n#endif\n#ifdef LIGHTMAP\nuniform vec2 vLightmapInfos;uniform mat4 lightmapMatrix;\n#endif\n#if defined(SPECULAR) && defined(SPECULARTERM)\nuniform vec2 vSpecularInfos;uniform mat4 specularMatrix;\n#endif\n#ifdef BUMP\nuniform vec3 vBumpInfos;uniform mat4 bumpMatrix;\n#endif\n#ifdef REFLECTION\nuniform mat4 reflectionMatrix;\n#endif\n#ifdef POINTSIZE\nuniform float pointSize;\n#endif\n#ifdef DETAIL\nuniform vec4 vDetailInfos;uniform mat4 detailMatrix;\n#endif\nuniform vec4 cameraInfo;uniform vec4 vTextureRepetitionHexTilingParams;\n#include<decalVertexDeclaration>\n#define ADDITIONAL_VERTEX_DECLARATION\n";
-    mW.c.IncludesShadersStore[NW] || (mW.c.IncludesShadersStore[NW] = PW);
-    const LW = {
-      name: NW,
-      shader: PW
+    var oC, aC = lC(42651),
+      PC = lC(40814),
+      AC = lC(43006),
+      KC = lC(42360);
+
+    function LC() {
+      const CC = 0,
+        DC = 1,
+        lC = 2,
+        oC = 3,
+        aC = 6,
+        PC = 8,
+        AC = 9,
+        KC = 10,
+        LC = 14;
+      let vC = null;
+
+      function bC(CC, DC, lC, oC, aC) {
+        const PC = CC.getImageTranscodedSizeInBytes(DC, lC, oC);
+        let AC = new Uint8Array(PC);
+        if (!CC.transcodeImage(AC, DC, lC, oC, 1, 0)) return null;
+        if (aC) {
+          AC = function(CC, DC, lC, oC) {
+            const aC = new Uint16Array(4),
+              PC = new Uint16Array(lC * oC),
+              AC = lC / 4,
+              KC = oC / 4;
+            for (let LC = 0; LC < KC; LC++)
+              for (let oC = 0; oC < AC; oC++) {
+                const KC = DC + 8 * (LC * AC + oC);
+                aC[0] = CC[KC] | CC[KC + 1] << 8, aC[1] = CC[KC + 2] | CC[KC + 3] << 8, aC[2] = (2 * (31 & aC[0]) + 1 * (31 & aC[1])) / 3 | (2 * (2016 & aC[0]) + 1 * (2016 & aC[1])) / 3 & 2016 | (2 * (63488 & aC[0]) + 1 * (63488 & aC[1])) / 3 & 63488, aC[3] = (2 * (31 & aC[1]) + 1 * (31 & aC[0])) / 3 | (2 * (2016 & aC[1]) + 1 * (2016 & aC[0])) / 3 & 2016 | (2 * (63488 & aC[1]) + 1 * (63488 & aC[0])) / 3 & 63488;
+                for (let DC = 0; DC < 4; DC++) {
+                  const AC = CC[KC + 4 + DC];
+                  let vC = (4 * LC + DC) * lC + 4 * oC;
+                  PC[vC++] = aC[3 & AC], PC[vC++] = aC[AC >> 2 & 3], PC[vC++] = aC[AC >> 4 & 3], PC[vC] = aC[AC >> 6 & 3]
+                }
+              }
+            return PC
+          }(AC, 0, CC.getImageWidth(DC, lC) + 3 & -4, CC.getImageHeight(DC, lC) + 3 & -4)
+        }
+        return AC
+      }
+      onmessage = cC => {
+        if ("init" === cC.data.action) {
+          if (cC.data.url) try {
+            importScripts(cC.data.url)
+          } catch (hC) {
+            postMessage({
+              action: "error",
+              error: hC
+            })
+          }
+          vC || (vC = BASIS({
+            wasmBinary: cC.data.wasmBinary
+          })), null !== vC && vC.then((CC => {
+            BASIS = CC, CC.initializeBasis(), postMessage({
+              action: "init"
+            })
+          }))
+        } else if ("transcode" === cC.data.action) {
+          const vC = cC.data.config,
+            hC = cC.data.imageData,
+            kC = new BASIS.BasisFile(hC),
+            QC = function(CC) {
+              const DC = CC.getHasAlpha(),
+                lC = CC.getNumImages(),
+                oC = [];
+              for (let aC = 0; aC < lC; aC++) {
+                const DC = {
+                    levels: []
+                  },
+                  lC = CC.getNumLevels(aC);
+                for (let oC = 0; oC < lC; oC++) {
+                  const lC = {
+                    width: CC.getImageWidth(aC, oC),
+                    height: CC.getImageHeight(aC, oC)
+                  };
+                  DC.levels.push(lC)
+                }
+                oC.push(DC)
+              }
+              return {
+                hasAlpha: DC,
+                images: oC
+              }
+            }(kC);
+          let rC = cC.data.ignoreSupportedFormats ? null : function(vC, bC) {
+              let cC = null;
+              vC.supportedCompressionFormats && (cC = vC.supportedCompressionFormats.astc ? KC : vC.supportedCompressionFormats.bc7 ? aC : vC.supportedCompressionFormats.s3tc ? bC.hasAlpha ? oC : lC : vC.supportedCompressionFormats.pvrtc ? bC.hasAlpha ? AC : PC : vC.supportedCompressionFormats.etc2 ? DC : vC.supportedCompressionFormats.etc1 ? CC : LC);
+              return cC
+            }(cC.data.config, QC),
+            yC = !1;
+          null === rC && (yC = !0, rC = QC.hasAlpha ? oC : lC);
+          let iC = !0;
+          kC.startTranscoding() || (iC = !1);
+          const XC = [];
+          for (let CC = 0; CC < QC.images.length && iC; CC++) {
+            const DC = QC.images[CC];
+            if (void 0 === vC.loadSingleImage || vC.loadSingleImage === CC) {
+              let lC = DC.levels.length;
+              !1 === vC.loadMipmapLevels && (lC = 1);
+              for (let oC = 0; oC < lC; oC++) {
+                const lC = DC.levels[oC],
+                  aC = bC(kC, CC, oC, rC, yC);
+                if (!aC) {
+                  iC = !1;
+                  break
+                }
+                lC.transcodedPixels = aC, XC.push(lC.transcodedPixels.buffer)
+              }
+            }
+          }
+          kC.close(), kC.delete(), yC && (rC = -1), iC ? postMessage({
+            action: "transcode",
+            success: iC,
+            id: cC.data.id,
+            fileInfo: QC,
+            format: rC
+          }, XC) : postMessage({
+            action: "transcode",
+            success: iC,
+            id: cC.data.id
+          })
+        }
+      }
+    }! function(CC) {
+      CC[CC.cTFETC1 = 0] = "cTFETC1", CC[CC.cTFETC2 = 1] = "cTFETC2", CC[CC.cTFBC1 = 2] = "cTFBC1", CC[CC.cTFBC3 = 3] = "cTFBC3", CC[CC.cTFBC4 = 4] = "cTFBC4", CC[CC.cTFBC5 = 5] = "cTFBC5", CC[CC.cTFBC7 = 6] = "cTFBC7", CC[CC.cTFPVRTC1_4_RGB = 8] = "cTFPVRTC1_4_RGB", CC[CC.cTFPVRTC1_4_RGBA = 9] = "cTFPVRTC1_4_RGBA", CC[CC.cTFASTC_4x4 = 10] = "cTFASTC_4x4", CC[CC.cTFATC_RGB = 11] = "cTFATC_RGB", CC[CC.cTFATC_RGBA_INTERPOLATED_ALPHA = 12] = "cTFATC_RGBA_INTERPOLATED_ALPHA", CC[CC.cTFRGBA32 = 13] = "cTFRGBA32", CC[CC.cTFRGB565 = 14] = "cTFRGB565", CC[CC.cTFBGR565 = 15] = "cTFBGR565", CC[CC.cTFRGBA4444 = 16] = "cTFRGBA4444", CC[CC.cTFFXT1_RGB = 17] = "cTFFXT1_RGB", CC[CC.cTFPVRTC2_4_RGB = 18] = "cTFPVRTC2_4_RGB", CC[CC.cTFPVRTC2_4_RGBA = 19] = "cTFPVRTC2_4_RGBA", CC[CC.cTFETC2_EAC_R11 = 20] = "cTFETC2_EAC_R11", CC[CC.cTFETC2_EAC_RG11 = 21] = "cTFETC2_EAC_RG11"
+    }(oC || (oC = {}));
+    const vC = {
+      JSModuleURL: `${aC.j._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.js`,
+      WasmModuleURL: `${aC.j._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.wasm`
     };
-    var cW = OW(54061),
-      wW = OW(54070),
-      tW = OW(54077),
-      ZW = OW(54084),
-      xW = OW(54093),
-      lW = OW(54096),
-      AW = OW(54099),
-      bW = OW(54102),
-      jW = OW(54110),
-      UW = OW(54116),
-      kW = OW(54123),
-      sW = OW(54126),
-      MW = OW(54132),
-      KW = OW(54138),
-      SW = OW(54143),
-      YW = OW(54147),
-      yW = OW(54156),
-      TW = OW(54164),
-      JW = OW(54166),
-      hW = OW(54168),
-      HW = OW(54175),
-      nW = OW(54181),
-      uW = OW(54190),
-      oW = OW(54199),
-      dW = OW(54207),
-      eW = OW(54213),
-      vW = OW(54215),
-      gW = OW(54217),
-      DW = OW(54222),
-      VW = OW(54229),
-      pW = OW(54234),
-      fW = OW(54238);
-    const CW = "pointCloudVertex",
-      XW = "#if defined(POINTSIZE) && !defined(WEBGPU)\ngl_PointSize=pointSize;\n#endif\n";
-    mW.c.IncludesShadersStore[CW] || (mW.c.IncludesShadersStore[CW] = XW);
-    const BW = {
-      name: CW,
-      shader: XW
+    let bC = null,
+      cC = null,
+      hC = 0;
+    const kC = async () => (bC || (bC = new Promise(((CC, DC) => {
+      cC ? CC(cC) : aC.j.LoadFileAsync(aC.j.GetBabylonScriptURL(vC.WasmModuleURL)).then((lC => {
+        if ("function" !== typeof URL) return DC("Basis transcoder requires an environment with a URL constructor");
+        const oC = URL.createObjectURL(new Blob([`(${LC})()`], {
+          type: "application/javascript"
+        }));
+        cC = new Worker(oC), async function(CC, DC, lC) {
+          return await new Promise(((oC, PC) => {
+            const AC = DC => {
+              "init" === DC.data.action ? (CC.removeEventListener("message", AC), oC(CC)) : "error" === DC.data.action && PC(DC.data.error || "error initializing worker")
+            };
+            CC.addEventListener("message", AC), CC.postMessage({
+              action: "init",
+              url: lC ? aC.j.GetBabylonScriptURL(lC) : void 0,
+              wasmBinary: DC
+            }, [DC])
+          }))
+        }(cC, lC, vC.JSModuleURL).then(CC, DC)
+      })).catch(DC)
+    }))), await bC), QC = async (CC, DC) => {
+      const lC = CC instanceof ArrayBuffer ? new Uint8Array(CC) : CC;
+      return await new Promise(((CC, oC) => {
+        kC().then((() => {
+          const aC = hC++,
+            PC = DC => {
+              "transcode" === DC.data.action && DC.data.id === aC && (cC.removeEventListener("message", PC), DC.data.success ? CC(DC.data) : oC("Transcode is not supported on this device"))
+            };
+          cC.addEventListener("message", PC);
+          const AC = new Uint8Array(lC.byteLength);
+          AC.set(new Uint8Array(lC.buffer, lC.byteOffset, lC.byteLength)), cC.postMessage({
+            action: "transcode",
+            id: aC,
+            imageData: AC,
+            config: DC,
+            ignoreSupportedFormats: false
+          }, [AC.buffer])
+        }), (CC => {
+          oC(CC)
+        }))
+      }))
+    }, rC = (CC, DC) => {
+      let lC = DC._gl?.TEXTURE_2D;
+      CC.isCube && (lC = DC._gl?.TEXTURE_CUBE_MAP), DC._bindTextureDirectly(lC, CC, !0)
+    }, yC = (CC, DC) => {
+      const lC = CC.eQ();
+      for (let aC = 0; aC < DC.fileInfo.images.length; aC++) {
+        const LC = DC.fileInfo.images[aC].levels[0];
+        if (CC._invertVScale = CC.invertY, -1 === DC.format || DC.format === oC.cTFRGB565)
+          if (CC.type = 10, CC.format = 4, !lC._features.basisNeedsPOT || Math.log2(LC.width) % 1 === 0 && Math.log2(LC.height) % 1 === 0) CC._invertVScale = !CC.invertY, CC.width = LC.width + 3 & -4, CC.height = LC.height + 3 & -4, CC.samplingMode = 2, rC(CC, lC), lC._uploadDataToTextureDirectly(CC, new Uint16Array(LC.transcodedPixels.buffer), aC, 0, 4, !0);
+          else {
+            const DC = new KC.c(lC, 2);
+            CC._invertVScale = CC.invertY, DC.type = 10, DC.format = 4, DC.width = LC.width + 3 & -4, DC.height = LC.height + 3 & -4, rC(DC, lC), lC._uploadDataToTextureDirectly(DC, new Uint16Array(LC.transcodedPixels.buffer), aC, 0, 4, !0), lC._rescaleTexture(DC, CC, lC.scenes[0], lC._getInternalFormat(4), (() => {
+              lC._releaseTexture(DC), rC(CC, lC)
+            }))
+          }
+        else {
+          CC.width = LC.width, CC.height = LC.height, CC.generateMipMaps = DC.fileInfo.images[aC].levels.length > 1;
+          const oC = iC.GetInternalFormatFromBasisFormat(DC.format, lC);
+          CC.format = oC, rC(CC, lC);
+          const KC = DC.fileInfo.images[aC].levels;
+          for (let DC = 0; DC < KC.length; DC++) {
+            const PC = KC[DC];
+            lC._uploadCompressedDataToTextureDirectly(CC, oC, PC.width, PC.height, PC.transcodedPixels, aC, DC)
+          }!lC._features.basisNeedsPOT || Math.log2(CC.width) % 1 === 0 && Math.log2(CC.height) % 1 === 0 || (PC.c.Warn("Loaded .basis texture width and height are not a power of two. Texture wrapping will be set to Texture.CLAMP_ADDRESSMODE as other modes are not supported with non power of two dimensions in webGL 1."), CC._cachedWrapU = AC.c.CLAMP_ADDRESSMODE, CC._cachedWrapV = AC.c.CLAMP_ADDRESSMODE)
+        }
+      }
+    }, iC = {
+      JSModuleURL: vC.JSModuleURL,
+      WasmModuleURL: vC.WasmModuleURL,
+      GetInternalFormatFromBasisFormat: (CC, DC) => {
+        let lC;
+        switch (CC) {
+          case oC.cTFETC1:
+            lC = 36196;
+            break;
+          case oC.cTFBC1:
+            lC = 33776;
+            break;
+          case oC.cTFBC4:
+            lC = 33779;
+            break;
+          case oC.cTFASTC_4x4:
+            lC = 37808;
+            break;
+          case oC.cTFETC2:
+            lC = 37496;
+            break;
+          case oC.cTFBC7:
+            lC = 36492
+        }
+        if (void 0 === lC) throw "The chosen Basis transcoder format is not currently supported";
+        return lC
+      },
+      TranscodeAsync: QC,
+      LoadTextureFromTranscodeResult: yC
     };
-    var qW = OW(54246);
-    const RW = "defaultVertexShader",
-      GW = "#define CUSTOM_VERTEX_EXTENSION\n#include<__decl__defaultVertex>\n#define CUSTOM_VERTEX_BEGIN\nattribute vec3 position;\n#ifdef NORMAL\nattribute vec3 normal;\n#endif\n#ifdef TANGENT\nattribute vec4 tangent;\n#endif\n#ifdef UV1\nattribute vec2 uv;\n#endif\n#include<uvAttributeDeclaration>[2..7]\n#ifdef VERTEXCOLOR\nattribute vec4 color;\n#endif\n#include<helperFunctions>\n#include<bonesDeclaration>\n#include<bakedVertexAnimationDeclaration>\n#include<instancesDeclaration>\n#include<prePassVertexDeclaration>\n#include<mainUVVaryingDeclaration>[1..7]\n#include<samplerVertexDeclaration>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail)\n#include<samplerVertexDeclaration>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient)\n#include<samplerVertexDeclaration>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity)\n#include<samplerVertexDeclaration>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive)\n#include<samplerVertexDeclaration>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap)\n#if defined(SPECULARTERM)\n#include<samplerVertexDeclaration>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular)\n#endif\n#include<samplerVertexDeclaration>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump)\n#include<samplerVertexDeclaration>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal)\nvarying vec3 vPositionW;\n#ifdef NORMAL\nvarying vec3 vNormalW;\n#endif\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvarying vec4 vColor;\n#endif\n#include<bumpVertexDeclaration>\n#include<clipPlaneVertexDeclaration>\n#include<fogVertexDeclaration>\n#include<__decl__lightVxFragment>[0..maxSimultaneousLights]\n#include<morphTargetsVertexGlobalDeclaration>\n#include<morphTargetsVertexDeclaration>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvarying vec3 vPositionUVW;\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvarying vec3 vDirectionW;\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\nvarying float vViewDepth;\n#endif\n#include<logDepthDeclaration>\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvec3 positionUpdated=position;\n#ifdef NORMAL\nvec3 normalUpdated=normal;\n#endif\n#ifdef TANGENT\nvec4 tangentUpdated=tangent;\n#endif\n#ifdef UV1\nvec2 uvUpdated=uv;\n#endif\n#ifdef UV2\nvec2 uv2Updated=uv2;\n#endif\n#ifdef VERTEXCOLOR\nvec4 colorUpdated=color;\n#endif\n#include<morphTargetsVertexGlobal>\n#include<morphTargetsVertex>[0..maxSimultaneousMorphTargets]\n#ifdef REFLECTIONMAP_SKYBOX\nvPositionUVW=positionUpdated;\n#endif\n#define CUSTOM_VERTEX_UPDATE_POSITION\n#define CUSTOM_VERTEX_UPDATE_NORMAL\n#include<instancesVertex>\n#if defined(PREPASS) && ((defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && !defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*finalWorld*vec4(positionUpdated,1.0);vPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#include<bonesVertex>\n#include<bakedVertexAnimation>\nvec4 worldPos=finalWorld*vec4(positionUpdated,1.0);\n#ifdef NORMAL\nmat3 normalWorld=mat3(finalWorld);\n#if defined(INSTANCES) && defined(THIN_INSTANCES)\nvNormalW=normalUpdated/vec3(dot(normalWorld[0],normalWorld[0]),dot(normalWorld[1],normalWorld[1]),dot(normalWorld[2],normalWorld[2]));vNormalW=normalize(normalWorld*vNormalW);\n#else\n#ifdef NONUNIFORMSCALING\nnormalWorld=transposeMat3(inverseMat3(normalWorld));\n#endif\nvNormalW=normalize(normalWorld*normalUpdated);\n#endif\n#endif\n#define CUSTOM_VERTEX_UPDATE_WORLDPOS\n#ifdef MULTIVIEW\nif (gl_ViewID_OVR==0u) {gl_Position=viewProjection*worldPos;} else {gl_Position=viewProjectionR*worldPos;}\n#else\ngl_Position=viewProjection*worldPos;\n#endif\nvPositionW=vec3(worldPos);\n#ifdef PREPASS\n#include<prePassVertex>\n#endif\n#if defined(REFLECTIONMAP_EQUIRECTANGULAR_FIXED) || defined(REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED)\nvDirectionW=normalize(vec3(finalWorld*vec4(positionUpdated,0.0)));\n#endif\n#if defined(CLUSTLIGHT_BATCH) && CLUSTLIGHT_BATCH>0\n#ifdef RIGHT_HANDED\nvViewDepth=-(view*worldPos).z;\n#else\nvViewDepth=(view*worldPos).z;\n#endif\n#endif\n#ifndef UV1\nvec2 uvUpdated=vec2(0.,0.);\n#endif\n#ifndef UV2\nvec2 uv2Updated=vec2(0.,0.);\n#endif\n#ifdef MAINUV1\nvMainUV1=uvUpdated;\n#endif\n#ifdef MAINUV2\nvMainUV2=uv2Updated;\n#endif\n#include<uvVariableDeclaration>[3..7]\n#include<samplerVertexImplementation>(_DEFINENAME_,DIFFUSE,_VARYINGNAME_,Diffuse,_MATRIXNAME_,diffuse,_INFONAME_,DiffuseInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DETAIL,_VARYINGNAME_,Detail,_MATRIXNAME_,detail,_INFONAME_,DetailInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,AMBIENT,_VARYINGNAME_,Ambient,_MATRIXNAME_,ambient,_INFONAME_,AmbientInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,OPACITY,_VARYINGNAME_,Opacity,_MATRIXNAME_,opacity,_INFONAME_,OpacityInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,EMISSIVE,_VARYINGNAME_,Emissive,_MATRIXNAME_,emissive,_INFONAME_,EmissiveInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,LIGHTMAP,_VARYINGNAME_,Lightmap,_MATRIXNAME_,lightmap,_INFONAME_,LightmapInfos.x)\n#if defined(SPECULARTERM)\n#include<samplerVertexImplementation>(_DEFINENAME_,SPECULAR,_VARYINGNAME_,Specular,_MATRIXNAME_,specular,_INFONAME_,SpecularInfos.x)\n#endif\n#include<samplerVertexImplementation>(_DEFINENAME_,BUMP,_VARYINGNAME_,Bump,_MATRIXNAME_,bump,_INFONAME_,BumpInfos.x)\n#include<samplerVertexImplementation>(_DEFINENAME_,DECAL,_VARYINGNAME_,Decal,_MATRIXNAME_,decal,_INFONAME_,DecalInfos.x)\n#include<bumpVertex>\n#include<clipPlaneVertex>\n#include<fogVertex>\n#include<shadowsVertex>[0..maxSimultaneousLights]\n#include<vertexColorMixing>\n#include<pointCloudVertex>\n#include<logDepthVertex>\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
-    mW.c.ShadersStore[RW] || (mW.c.ShadersStore[RW] = GW);
-    const IW = [EW.b, LW, cW.c, wW.d, tW.c, ZW.e, xW.b, lW.c, AW.e, bW.d, jW.c, UW.d, kW.b, sW.e, MW.e, KW.c, SW.e, YW.e, yW.d, TW.d, JW.b, hW.e, HW.d, nW.b, uW.e, oW.c, dW.b, eW.e, vW.c, gW.c, DW.e, VW.d, pW.d, fW.e, BW, qW.b];
-    for (const rW of IW) mW.c.IncludesShadersStore[rW.name] || (mW.c.IncludesShadersStore[rW.name] = rW.shader);
-    const aW = {
-      name: RW,
-      shader: GW
+    class XC {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(CC, DC, lC, oC, PC) {
+        if (Array.isArray(CC)) return;
+        const AC = DC.eQ().getCaps(),
+          KC = {
+            supportedCompressionFormats: {
+              etc1: !!AC.etc1,
+              s3tc: !!AC.s3tc,
+              pvrtc: !!AC.pvrtc,
+              etc2: !!AC.etc2,
+              astc: !!AC.astc,
+              bc7: !!AC.bptc
+            }
+          };
+        QC(CC, KC).then((CC => {
+          const lC = CC.fileInfo.images[0].levels.length > 1 && DC.generateMipMaps;
+          yC(DC, CC), DC.eQ()._setCubeMapTextureParams(DC, lC), DC.isReady = !0, DC.onLoadedObservable.notifyObservers(DC), DC.onLoadedObservable.clear(), oC && oC()
+        })).catch((CC => {
+          aC.j.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), DC.isReady = !0, PC && PC(CC)
+        }))
+      }
+      loadData(CC, DC, lC) {
+        const oC = DC.eQ().getCaps(),
+          PC = {
+            supportedCompressionFormats: {
+              etc1: !!oC.etc1,
+              s3tc: !!oC.s3tc,
+              pvrtc: !!oC.pvrtc,
+              etc2: !!oC.etc2,
+              astc: !!oC.astc,
+              bc7: !!oC.bptc
+            }
+          };
+        QC(CC, PC).then((CC => {
+          const oC = CC.fileInfo.images[0].levels[0],
+            aC = CC.fileInfo.images[0].levels.length > 1 && DC.generateMipMaps;
+          lC(oC.width, oC.height, aC, -1 !== CC.format, (() => {
+            yC(DC, CC)
+          }))
+        })).catch((CC => {
+          aC.j.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), aC.j.Warn(`Failed to transcode Basis file: ${CC}`), lC(0, 0, !1, !1, (() => {}), !0)
+        }))
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

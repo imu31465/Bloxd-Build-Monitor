@@ -1,89 +1,46 @@
 export const id = 186;
 export const ids = [186];
 export const modules = {
-  10198: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW,
-      f: () => PW
+  10392: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      pageBody: () => oC
     });
-    var mW = OW(172);
-    class EW {
-      constructor() {
-        this.marks = new Map, this.fromTap = !1
-      }
-      mark(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(WW) || this.marks.set(WW, iW)
-      }
-      marked() {
-        return mW.U.flatMap((WW => {
-          var iW;
-          const OW = null !== (iW = this.marks.get(WW)) && void 0 !== iW ? iW : NW.marks.get(WW);
-          return void 0 === OW ? [] : [
-            [WW, OW]
-          ]
-        }))
-      }
-    }
-    const NW = new EW;
-
-    function PW(WW) {
-      NW.mark(WW)
-    }
-  },
-  10189: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      importClientLoad: () => ZW,
-      loadWasmPlay: () => AW,
-      loadWasmPlayAhead: () => bW,
-      loadWasmPreviews: () => jW
-    });
-    var mW = OW(4337),
-      EW = OW(3153),
-      NW = OW(2283),
-      PW = OW(5348),
-      LW = OW(4746),
-      cW = OW(5368),
-      wW = OW(10198);
-    let tW = null;
-
-    function ZW() {
-      return Promise.all([OW.e(91), OW.e(105), OW.e(240), OW.e(158), OW.e(244), OW.e(161), OW.e(255), OW.e(71)]).then((() => OW(42198)))
-    }
-
-    function xW() {
-      return Promise.all([OW.e(88), OW.e(91), OW.e(105), OW.e(240), OW.e(158), OW.e(244), OW.e(222), OW.e(161), OW.e(250), OW.e(242), OW.e(103), OW.e(246), OW.e(255), OW.e(76)]).then((() => OW(42371)))
-    }
-
-    function lW() {
-      Promise.all([OW.e(85), OW.e(89), OW.e(86), OW.e(87), OW.e(88), OW.e(105), OW.e(102), OW.e(306), OW.e(127), OW.e(280), OW.e(254), OW.e(246), OW.e(55)]).then((() => OW(42495))).catch((() => {}))
-    }
-
-    function AW() {
-      return PW.b.cancelDownloadForJoin(), (0, LW.c)(), (0, EW.c)(), (0, cW.g)(), (0, NW.h)(), lW(), ZW().then((WW => {
-        let {
-          startJoinLoad: iW
-        } = WW;
-        iW()
-      }), (() => {})), tW ??= xW().then((WW => ((0, wW.f)("phase_chunk"), WW.startWasmPlay(), (0, wW.f)("phase_start"), WW.followPageUiPack((WW => {
-        mW.d.showGamePack(WW)
-      })), WW)), (WW => {
-        throw tW = null, WW
-      })), tW
-    }
-
-    function bW() {
-      return lW(), OW.e(132).then((() => OW(42537))).catch((() => {})), xW().then((() => {
-        (0, wW.f)("phase_chunk")
-      }))
-    }
-
-    function jW() {
-      return xW().then((WW => {
-        WW.startWasmPreviews(), WW.prefetchWasmPreviews()
-      }))
+    const oC = {
+      whatIs: ["Protect your bed, destroy theirs. That's the whole idea of Bedwars, the team PvP strategy mode that's free to play online. Every team starts on its own floating island with a bed to protect. Collect resources, buy gear and team upgrades, then bridge across to the other islands and destroy their beds. Once a team's bed is gone they can't respawn. The last team standing wins. Want every item to come from a Lucky Block instead of the shop? Try Lucky Bedwars."],
+      howToPlay: ["Play Bedwars Solos, Duos, Trios, 4v4, 4v4v4v4 or 1v1. Generators on your island drop Coal, Iron Bars and Diamond. Spend them at the Item Shop on blocks, weapons, armour and tools, or at the Upgrades shopkeeper on team upgrades like Protection, Damage, Feather Falling, Health Regeneration and an Alarm. The generators in the centre of the map drop Diamond and Moonstone for the most powerful items.", "As the match goes on, bed defences are unfortified, the Diamond and Moonstone generators level up, and eventually every bed is destroyed. Then the arena shrinks until only one team is left."],
+      features: ["Solos, Duos, Trios, 4v4v4v4 and 4v4", "Ranked Bedwars Lobby", "Team Upgrades: Protection, Damage, Feather Falling, Health Regeneration and Alarm", "Match Modifiers like Lucky Chaos, Weapon Roulette, Treasure Guardians and Specialists", "Dozens of Maps", "Leaderboards"],
+      tips: ["Rush other teams' beds before they can upgrade their defences", "Split up attack and defence with your team", "Upgrade your gear in the shop before leaving your island", "Bridging backwards is faster than ez bridging", "Fight for the centre generators, because Diamond and Moonstone buy the best gear", "Buy an Alarm so you know when enemies reach your base"],
+      similarGames: ["luckyBedwars", "skywars", "luckyTowers"],
+      faq: [{
+        question: "What is Bedwars?",
+        answer: "Bedwars is a team PvP strategy game where you protect your bed and destroy everyone else's. Bloxd's version adds team upgrades, match modifiers and a Ranked lobby."
+      }, {
+        question: "How do you win Bedwars?",
+        answer: "Be the last team standing. Destroy the other teams' beds so they can't respawn, then eliminate them before the arena shrinks."
+      }, {
+        question: "What happens after your bed is destroyed?",
+        answer: "You can't respawn. If you die after your bed is gone, you become a spectator."
+      }, {
+        question: "What do the Bedwars generators do?",
+        answer: "Your island's generators drop Coal, Iron Bars and Diamond for items and upgrades. The generators in the centre drop Diamond and Moonstone for the most powerful items."
+      }, {
+        question: "What modes can I play in Bloxd Bedwars?",
+        answer: "Solos, Duos, Trios, 4v4, 4v4v4v4 and 1v1. There's also a Ranked Bedwars lobby if you want to climb the leaderboards."
+      }, {
+        question: "What are match modifiers?",
+        answer: "Some matches add a twist. In Supercharged, every generator starts at Level 2. In Boom, explosives are half price. Weapon Roulette gives you a new random weapon every respawn, and in Specialists you pick a role with special perks."
+      }, {
+        question: "Can I attack my teammates?",
+        answer: "No, you can't attack players on your own team."
+      }, {
+        question: "How many Bedwars maps are there?",
+        answer: "Dozens, including Scary Hollow, Wood Factory, Ahoy!, Colosseum and Rooftops."
+      }, {
+        question: "What's the difference between Bedwars and Lucky Bedwars?",
+        answer: "In Bedwars you collect Coal, Iron Bars, Diamond and Moonstone from generators and choose what to buy. Lucky Bedwars hands out gear through Lucky Blocks instead, so no two matches play out the same."
+      }]
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

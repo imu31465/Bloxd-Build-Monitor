@@ -1,41 +1,10926 @@
 export const id = 239;
 export const ids = [239];
 export const modules = {
-  53708: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      default: () => NW
+  36008: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      animatedBlockTextures: () => LC,
+      armourAtlasUrl: () => AC,
+      averageColors: () => vC,
+      blockAtlasUrls: () => PC,
+      blockAtlasWidth: () => oC,
+      buildHash: () => cC,
+      builtTextureIndexFingerprint: () => bC,
+      imagesPerAtlas: () => aC,
+      outputHash: () => hC,
+      rotatedBlockTextures: () => KC
     });
-    var mW = OW(37245),
-      EW = OW.n(mW);
-
-    function NW() {
-      return EW()('(()=>{var WW={22:(WW,iW,OW)=>{WW.exports=OW.p+"static/media/bloxd_wasm_bg.c887ae513bec2c674549.wasm"},28:(WW,iW,OW)=>{WW.exports=OW.p+"static/media/bloxd_wasm_textures_bg.5f6ebeba7b776ee2ab3c.wasm"},15:(WW,iW,OW)=>{WW.exports=OW.p+"static/media/zstdDecodeWorker.0d72990081bd62b3fc2f.js"}},iW={};function OW(mW){var EW=iW[mW];if(void 0!==EW)return EW.exports;var NW=iW[mW]={exports:{}};return WW[mW](NW,NW.exports,OW),NW.exports}OW.d=(WW,iW)=>{for(var mW in iW)OW.o(iW,mW)&&!OW.o(WW,mW)&&Object.defineProperty(WW,mW,{enumerable:!0,get:iW[mW]})},OW.o=(WW,iW)=>Object.prototype.hasOwnProperty.call(WW,iW),OW.r=WW=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(WW,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(WW,"__esModule",{value:!0})},OW.U=function(WW){var iW=new URL(WW,"x:/"),OW={};for(var mW in iW)OW[mW]=iW[mW];for(var mW in OW.href=WW,OW.pathname=WW.replace(/[?#].*/,""),OW.origin=OW.protocol="",OW.toString=OW.toJSON=()=>WW,OW)Object.defineProperty(this,mW,{enumerable:!0,configurable:!0,value:OW[mW]})},OW.U.prototype=URL.prototype,OW.p="/";var mW={};OW.r(mW),OW.d(mW,{NO:()=>NW,EnvelopeKind:()=>PW,TO:()=>LW,PhysicsEngine:()=>cW,HE:()=>wW,BE:()=>tW,AN:()=>ZW,IN:()=>xW,VP:()=>lW,SL:()=>AW,cc:()=>bW,ec:()=>jW,ac:()=>UW,sw:()=>kW,default:()=>Ti,initSync:()=>yi,qt:()=>sW,dZ:()=>MW,eZ:()=>KW,vZ:()=>SW,gZ:()=>YW,DZ:()=>yW,VZ:()=>TW,pZ:()=>JW,fZ:()=>hW,CZ:()=>HW,XZ:()=>nW,BZ:()=>uW,qZ:()=>oW,RZ:()=>dW,GZ:()=>eW});var EW={};OW.r(EW),OW.d(EW,{BloxdWasmFetchError:()=>Ii,BloxdWasmHttpError:()=>ai,BloxdWasmIntegrityError:()=>Qi,BloxdWasmTimeoutError:()=>zi,MAX_RETRY_AFTER_MS:()=>mO,PROMISE_HOOK_CODES:()=>qi,RETRY_DELAYS_MS:()=>OO,STALL_TIMEOUT_MS:()=>iO,WASM_HOOKS_ENFORCED:()=>tN,WasmBufferView:()=>BP,bloxdTextureWasmUrl:()=>pP,bloxdWasmCore:()=>dP,compileBloxdTextureWasm:()=>CP,compileBloxdWasmAhead:()=>JP,compileBloxdWasmBrowser:()=>uP,describeBloxdWasmFailure:()=>Lm,fetchBytes:()=>HO,getBloxdWasm:()=>cm,getBloxdWasmAheadState:()=>YP,getBloxdWasmBuild:()=>wm,getBloxdWasmFailureReason:()=>Pm,getBloxdWasmFailureStage:()=>mm,getBloxdWasmFailureStatus:()=>Nm,getBloxdWasmLoadCompile:()=>HP,getBloxdWasmMemory:()=>lm,getBloxdWasmModule:()=>tm,getBloxdWasmStatus:()=>Om,getBloxdWasmTamper:()=>vN,getLastBloxdWasmPanic:()=>Zm,initBloxdWasmBrowser:()=>eP,initBloxdWasmFromModule:()=>vP,isBloxdWasmCompileFailureRetryable:()=>jm,isBloxdWasmDownloadFailureRetryable:()=>bm,isBloxdWasmLoadUnstreamed:()=>yO,isBloxdWasmReady:()=>im,isEnforceableWasmReport:()=>sN,isPromiseHookReport:()=>jN,isPunishedWasmReport:()=>MN,isRendererWasmReport:()=>PN,isRetryableDownloadFailure:()=>Fi,isWeightedWasmReport:()=>lN,loadBloxdWasmBrowser:()=>yP,markBloxdWasmFailed:()=>Am,noteBloxdRenderDebugHook:()=>FE,onBloxdWasmFailed:()=>Sm,onBloxdWasmMemoryGrown:()=>Ym,retryBloxdWasmBrowserLoad:()=>TP,takeBloxdWasmRefusedAllocation:()=>xm,textureLoadFailure:()=>VP,unprintedWasmReport:()=>AN,wasmMemoryControl:()=>DP,wasmView:()=>XP,watchBloxdRenderer:()=>NN});class NW{__destroy_into_raw(){const WW=this.__wbg_ptr;return this.__wbg_ptr=0,gW.unregister(this),WW}free(){const WW=this.__destroy_into_raw();Ki.hZNs(WW,0)}IZ(){const WW=Ki.QvcQ(this.__wbg_ptr);if(WW[2])throw Ai(WW[1]);return WW[0]>>>0}aZ(){return Ki.qwgF(this.__wbg_ptr)>>>0}constructor(){const WW=Ki.pt1D();return this.__wbg_ptr=WW,gW.register(this,this.__wbg_ptr,this),this}rZ(){return Ki.jY9D(this.__wbg_ptr)>>>0}zZ(WW){const iW=Ki.t9fM(this.__wbg_ptr,WW);if(iW[2])throw Ai(iW[1]);return iW[0]>>>0}FZ(WW){const iW=Ki.jcIu(this.__wbg_ptr,WW);if(iW[2])throw Ai(iW[1]);return iW[0]>>>0}}Symbol.dispose&&(NW.prototype[Symbol.dispose]=NW.prototype.free);const PW=Object.freeze({Js:0,0:"Js",Error:1,1:"Error",LeaveRoom:2,2:"LeaveRoom",RoomState:3,3:"RoomState",RoomStatePatch:4,4:"RoomStatePatch",RoomDataNone:5,5:"RoomDataNone",RoomDataBin:6,6:"RoomDataBin",RoomDataBytes:7,7:"RoomDataBytes",Ignored:8,8:"Ignored",StringType:16,16:"StringType"});class LW{__destroy_into_raw(){const WW=this.__wbg_ptr;return this.__wbg_ptr=0,DW.unregister(this),WW}free(){const WW=this.__destroy_into_raw();Ki.UAWg(WW,0)}ix(WW,iW){const OW=Ki.JuoC(this.__wbg_ptr,WW,iW);if(OW[2])throw Ai(OW[1]);return OW[0]>>>0}Ox(WW){const iW=Ki.xrS5(this.__wbg_ptr,WW);if(iW[2])throw Ai(iW[1]);return iW[0]>>>0}mx(){Ki.JBxm(this.__wbg_ptr)}static Ex(){return Ki.gsbE()>>>0}Nx(){return Ki.VDVM(this.__wbg_ptr)>>>0}Px(){const WW=Ki.yNEw(this.__wbg_ptr);return 0===WW[0]?void 0:WW[1]}Lx(){return Ki.kgof(this.__wbg_ptr)>>>0}wx(){return Ki.kkpA(this.__wbg_ptr)>>>0}static Wx(){return Ki.YrbY()>>>0}constructor(){const WW=Ki.MaLa();return this.__wbg_ptr=WW,DW.register(this,this.__wbg_ptr,this),this}tx(){return Ki.g6A9(this.__wbg_ptr)>>>0}Zx(){return Ki.aqpx(this.__wbg_ptr)>>>0}lx(){return Ki.RVbi(this.__wbg_ptr)>>>0}QZ(WW){return Ki.lL0s(this.__wbg_ptr,WW)>>>0}reserve(WW,iW){const OW=Ki.mk5h(this.__wbg_ptr,WW,iW);if(OW[1])throw Ai(OW[0])}jx(WW,iW){const OW=ti(WW,Ki.qZbx),mW=Si;Ki.Ci2h(this.__wbg_ptr,OW,mW,iW)}text(){let WW,iW;try{const OW=Ki.Paiz(this.__wbg_ptr);return WW=OW[0],iW=OW[1],QW(OW[0],OW[1])}finally{Ki.NQBs(WW,iW,1)}}}Symbol.dispose&&(LW.prototype[Symbol.dispose]=LW.prototype.free);class cW{__destroy_into_raw(){const WW=this.__wbg_ptr;return this.__wbg_ptr=0,VW.unregister(this),WW}free(){const WW=this.__destroy_into_raw();Ki.Joyz(WW,0)}kx(WW,iW){RW(iW,NW);const OW=Ki.Uc1K(this.__wbg_ptr,WW,iW.__wbg_ptr);if(OW[2])throw Ai(OW[1]);return OW[0]>>>0}sx(){const WW=Ki.rs5P(this.__wbg_ptr);if(WW[1])throw Ai(WW[0])}Yx(WW,iW,OW,mW,EW,NW,PW,LW,cW,tW,ZW){RW(WW,wW);const xW=Ki.fqRV(this.__wbg_ptr,WW.__wbg_ptr,iW,OW,mW,EW,NW,PW,LW,cW,tW,ZW);if(xW[2])throw Ai(xW[1]);return xW[0]}yx(){const WW=Ki.P264(this.__wbg_ptr);var iW=GW(WW[0],WW[1]).slice();return Ki.NQBs(WW[0],8*WW[1],8),iW}Tx(){return Ki.ygKB(this.__wbg_ptr)>>>0}Jx(){return Ki.FV6x(this.__wbg_ptr)>>>0}hx(){return Ki.JkTG(this.__wbg_ptr)>>>0}constructor(WW,iW,OW,mW,EW,NW,PW,LW){const cW=Ki.Fv4r(WW,iW,OW,mW,EW,NW,PW,LW);if(cW[2])throw Ai(cW[1]);return this.__wbg_ptr=cW[0],VW.register(this,this.__wbg_ptr,this),this}vx(WW){RW(WW,NW);const iW=Ki.kibH(this.__wbg_ptr,WW.__wbg_ptr);if(iW[2])throw Ai(iW[1]);return iW[0]>>>0}gx(WW){const iW=Ki.CRSh(this.__wbg_ptr,WW);if(iW[1])throw Ai(iW[0])}Dx(){return Ki.g3Zk(this.__wbg_ptr)>>>0}resume(WW,iW){RW(WW,wW),RW(iW,NW);const OW=Ki.WTcv(this.__wbg_ptr,WW.__wbg_ptr,iW.__wbg_ptr);if(OW[2])throw Ai(OW[1]);return OW[0]>>>0}qx(WW){const iW=Ki.uEig(this.__wbg_ptr,WW);if(iW[1])throw Ai(iW[0])}Ix(WW,iW){RW(iW,NW);const OW=Ki.spWb(this.__wbg_ptr,WW,iW.__wbg_ptr);if(OW[1])throw Ai(OW[0])}Qx(WW){const iW=xi(WW,Ki.qZbx),OW=Si,mW=Ki.DDZq(this.__wbg_ptr,iW,OW);if(mW[1])throw Ai(mW[0])}Kx(WW,iW,OW,mW,EW,NW){const PW=Ki.Vrdp(this.__wbg_ptr,WW,iW,OW,mW,EW,NW);if(PW[1])throw Ai(PW[0])}Sx(WW,iW,OW,mW){const EW=ti(WW,Ki.qZbx),NW=Si,PW=xi(iW,Ki.qZbx),LW=Si,cW=xi(OW,Ki.qZbx),wW=Si,tW=xi(mW,Ki.qZbx),ZW=Si,xW=Ki.dXJO(this.__wbg_ptr,EW,NW,PW,LW,cW,wW,tW,ZW);if(xW[1])throw Ai(xW[0])}il(WW,iW){RW(iW,NW);const OW=Ki.grTy(this.__wbg_ptr,WW,iW.__wbg_ptr);if(OW[1])throw Ai(OW[0])}nx(WW,iW,OW){const mW=Ki.dhgp(this.__wbg_ptr,WW,iW,OW);if(mW[1])throw Ai(mW[0])}ml(WW,iW,OW,mW,EW,NW,PW,LW,cW,tW){RW(WW,wW);return Ki.fwQk(this.__wbg_ptr,WW.__wbg_ptr,iW,OW,mW,EW,NW,PW,LW,cW,tW)}}Symbol.dispose&&(cW.prototype[Symbol.dispose]=cW.prototype.free);class wW{static __wrap(WW){const iW=Object.create(wW.prototype);return iW.__wbg_ptr=WW,pW.register(iW,iW.__wbg_ptr,iW),iW}__destroy_into_raw(){const WW=this.__wbg_ptr;return this.__wbg_ptr=0,pW.unregister(this),WW}free(){const WW=this.__destroy_into_raw();Ki.cghE(WW,0)}Nl(WW){const iW=Ki.fH5X(this.__wbg_ptr,WW);if(iW[2])throw Ai(iW[1]);return iW[0]>>>0}Pl(WW,iW,OW){return Ki.ss4E(this.__wbg_ptr,WW,iW,OW)}Ll(WW,iW,OW){return Ki.H4ae(this.__wbg_ptr,WW,iW,OW)>>>0}cl(WW,iW,OW,mW){return 0!==Ki.hNrn(this.__wbg_ptr,WW,iW,OW,mW)}wl(){Ki.Iif8(this.__wbg_ptr)}tl(WW){const iW=Ki.yQ2G(this.__wbg_ptr,WW);if(iW[3])throw Ai(iW[2]);var OW=aW(iW[0],iW[1]).slice();return Ki.NQBs(iW[0],1*iW[1],1),OW}evict(WW,iW){return Ki.QDB5(this.__wbg_ptr,WW,iW)>>>0}Zl(){Ki.OWUS(this.__wbg_ptr)}xl(WW,iW,OW){Ki.d9jo(this.__wbg_ptr,WW,iW,OW)}ll(WW){const iW=Ki.PRuS(this.__wbg_ptr,WW);if(iW[1])throw Ai(iW[0])}Al(){return Ki.X7cP(this.__wbg_ptr)>>>0}bl(){return Ki.R8XC(this.__wbg_ptr)>>>0}jl(WW,iW,OW){Ki.wzEc(this.__wbg_ptr,WW,iW,OW)}Ul(WW,iW,OW){Ki.KaiG(this.__wbg_ptr,WW,iW,OW)}kl(){return Ki.qGEt(this.__wbg_ptr)>>>0}sl(){return Ki.tl6N(this.__wbg_ptr)>>>0}constructor(){const WW=Ki.JsGL();return this.__wbg_ptr=WW,pW.register(this,this.__wbg_ptr,this),this}static Ml(){const WW=Ki.fQZO();return wW.__wrap(WW)}Kl(){return Ki.xw45(this.__wbg_ptr)>>>0}Sl(){return Ki.kGj6(this.__wbg_ptr)>>>0}Yl(WW,iW,OW,mW){const EW=Ki.Y2zd(this.__wbg_ptr,WW,iW,OW,mW);if(EW[1])throw Ai(EW[0])}yl(){return Ki.n6HT(this.__wbg_ptr)>>>0}Tl(){return Ki.GkgU(this.__wbg_ptr)>>>0}Jl(WW,iW,OW,mW){Ki.dYab(this.__wbg_ptr,WW,iW,OW,mW)}hl(WW){Ki.Zkh1(this.__wbg_ptr,WW)}nl(WW,iW,OW,mW,EW){const NW=Zi(iW,Ki.qZbx),PW=Si,LW=ti(OW,Ki.qZbx),cW=Si,wW=xi(mW,Ki.qZbx),tW=Si,ZW=Ki.Defp(this.__wbg_ptr,WW,NW,PW,LW,cW,wW,tW,EW);if(ZW[1])throw Ai(ZW[0])}Hl(WW,iW,OW,mW){const EW=Zi(WW,Ki.qZbx),NW=Si,PW=ti(iW,Ki.qZbx),LW=Si,cW=xi(OW,Ki.qZbx),wW=Si,tW=Zi(mW,Ki.qZbx),ZW=Si,xW=Ki.NHEf(this.__wbg_ptr,EW,NW,PW,LW,cW,wW,tW,ZW);if(xW[1])throw Ai(xW[0])}vl(WW){const iW=Zi(WW,Ki.qZbx),OW=Si,mW=Ki.ChHL(this.__wbg_ptr,iW,OW);if(mW[1])throw Ai(mW[0])}gl(){return Ki.zbsQ(this.__wbg_ptr)>>>0}Dl(WW){const iW=Ki.ZQ5D(this.__wbg_ptr,WW);if(iW[2])throw Ai(iW[1]);return iW[0]>>>0}steer(){return Ki.MhTv(this.__wbg_ptr)>>>0}Vl(){const WW=Ki.O4ju(this.__wbg_ptr);var iW=GW(WW[0],WW[1]).slice();return Ki.NQBs(WW[0],8*WW[1],8),iW}pl(){return Ki.npnV(this.__wbg_ptr)>>>0}Cx(){const WW=Ki.N0uq(this.__wbg_ptr);var iW,OW,mW=(iW=WW[0],OW=WW[1],iW>>>=0,(null!==FW&&0!==FW.byteLength||(FW=new Int32Array(Ki.memory.buffer)),FW).subarray(iW/4,iW/4+OW)).slice();return Ki.NQBs(WW[0],4*WW[1],4),mW}}Symbol.dispose&&(wW.prototype[Symbol.dispose]=wW.prototype.free);class tW{__destroy_into_raw(){const WW=this.__wbg_ptr;return this.__wbg_ptr=0,fW.unregister(this),WW}free(){const WW=this.__destroy_into_raw();Ki.G2BH(WW,0)}kZ(WW){const iW=ti(WW,Ki.qZbx),OW=Si,mW=Ki.wAZb(this.__wbg_ptr,iW,OW);if(mW[1])throw Ai(mW[0])}fl(){return Ki.NFw0(this.__wbg_ptr)>>>0}Cl(){return Ki.UpRJ(this.__wbg_ptr)>>>0}constructor(){const WW=Ki.F1Z9();return this.__wbg_ptr=WW,fW.register(this,this.__wbg_ptr,this),this}run(WW,iW){RW(WW,wW);const OW=Ki.wVde(this.__wbg_ptr,WW.__wbg_ptr,iW);if(OW[2])throw Ai(OW[1]);return OW[0]>>>0}Xl(WW){const iW=ti(WW,Ki.qZbx),OW=Si;Ki.WdzA(this.__wbg_ptr,iW,OW)}Bl(WW){const iW=ti(WW,Ki.qZbx),OW=Si;Ki.BXjk(this.__wbg_ptr,iW,OW)}}Symbol.dispose&&(tW.prototype[Symbol.dispose]=tW.prototype.free);class ZW{__destroy_into_raw(){const WW=this.__wbg_ptr;return this.__wbg_ptr=0,CW.unregister(this),WW}free(){const WW=this.__destroy_into_raw();Ki.rT3f(WW,0)}Rl(WW,iW){const OW=Zi(WW,Ki.qZbx),mW=Si;return Ki.TxCb(this.__wbg_ptr,OW,mW,iW)>>>0}Gl(WW,iW,OW){RW(WW,wW);const mW=Zi(OW,Ki.qZbx),EW=Si,NW=Ki.JZq3(this.__wbg_ptr,WW.__wbg_ptr,iW,mW,EW);if(NW[2])throw Ai(NW[1]);return NW[0]>>>0}ql(WW){return Ki.rbs6(this.__wbg_ptr,WW)>>>0}constructor(){const WW=Ki.RADm();return this.__wbg_ptr=WW,CW.register(this,this.__wbg_ptr,this),this}scan(WW,iW){RW(WW,wW);const OW=Ki.vimU(this.__wbg_ptr,WW.__wbg_ptr,iW);if(OW[2])throw Ai(OW[1]);return OW[0]>>>0}rl(WW){const iW=Zi(WW,Ki.qZbx),OW=Si;Ki.afwX(this.__wbg_ptr,iW,OW)}al(){return Ki.Y9t2(this.__wbg_ptr)>>>0}Il(){return Ki.RMUj(this.__wbg_ptr)>>>0}}Symbol.dispose&&(ZW.prototype[Symbol.dispose]=ZW.prototype.free);class xW{__destroy_into_raw(){const WW=this.__wbg_ptr;return this.__wbg_ptr=0,XW.unregister(this),WW}free(){const WW=this.__destroy_into_raw();Ki.O3Qz(WW,0)}Fl(WW){const iW=Ki.CbPc(this.__wbg_ptr,WW);if(iW[2])throw Ai(iW[1]);return iW[0]>>>0}compute(WW,iW,OW,mW){var EW=ci(mW)?0:li(mW,Ki.qZbx,Ki.Ds7I),NW=Si;const PW=Ki.kUq2(this.__wbg_ptr,WW,ci(iW)?Number.MAX_SAFE_INTEGER:iW|0,OW,EW,NW);if(PW[2])throw Ai(PW[1]);return PW[0]>>>0}WA(WW){const iW=li(WW,Ki.qZbx,Ki.Ds7I),OW=Si;Ki.jYP4(this.__wbg_ptr,iW,OW)}iA(){return Ki.d4ZJ(this.__wbg_ptr)}OA(WW){return Ki.k3e5(this.__wbg_ptr,WW)>>>0}mA(){return Ki.SewK(this.__wbg_ptr)>>>0}EA(){return Ki.dsR4(this.__wbg_ptr)>>>0}NA(WW,iW){const OW=Ki.K1g5(this.__wbg_ptr,WW,iW);if(OW[1])throw Ai(OW[0])}PA(){return Ki.iluo(this.__wbg_ptr)>>>0}LA(){return Ki.lC1h(this.__wbg_ptr)>>>0}cA(){return Ki.f8aJ(this.__wbg_ptr)>>>0}Ql(WW,iW,OW){const mW=ti(WW,Ki.qZbx),EW=Si,NW=ti(iW,Ki.qZbx),PW=Si,LW=Ki.QGpP(this.__wbg_ptr,mW,EW,NW,PW,OW);if(LW[1])throw Ai(LW[0])}tA(){return Ki.WFyO(this.__wbg_ptr)>>>0}mesh(WW,iW,OW,mW,EW){const NW=Ki.oUxY(this.__wbg_ptr,WW,iW,OW,mW,EW);if(NW[2])throw Ai(NW[1]);return NW[0]>>>0}constructor(WW,iW,OW,mW,EW,NW,PW,LW,cW,wW,tW,ZW,xW,lW,AW,bW,jW,UW,kW,sW,MW){const KW=wi(WW,Ki.qZbx),SW=Si,YW=xi(iW,Ki.qZbx),yW=Si,TW=ti(OW,Ki.qZbx),JW=Si,hW=Zi(mW,Ki.qZbx),HW=Si,nW=Zi(EW,Ki.qZbx),uW=Si,oW=ti(NW,Ki.qZbx),dW=Si,eW=ti(PW,Ki.qZbx),vW=Si,gW=xi(LW,Ki.qZbx),DW=Si,VW=xi(cW,Ki.qZbx),pW=Si,fW=Zi(wW,Ki.qZbx),CW=Si;var BW=ci(tW)?0:wi(tW,Ki.qZbx),qW=Si;const RW=ti(ZW,Ki.qZbx),GW=Si,IW=Zi(xW,Ki.qZbx),aW=Si;var rW=ci(lW)?0:Zi(lW,Ki.qZbx),zW=Si,FW=ci(AW)?0:Zi(AW,Ki.qZbx),QW=Si;const Wi=xi(bW,Ki.qZbx),ii=Si,Oi=Ki.Ab1d(KW,SW,YW,yW,TW,JW,hW,HW,nW,uW,oW,dW,eW,vW,gW,DW,VW,pW,fW,CW,BW,qW,RW,GW,IW,aW,rW,zW,FW,QW,Wi,ii,jW,UW,kW,sW,MW);if(Oi[2])throw Ai(Oi[1]);return this.__wbg_ptr=Oi[0],XW.register(this,this.__wbg_ptr,this),this}wA(WW,iW){const OW=ti(WW,Ki.qZbx),mW=Si,EW=Ki.QMKW(this.__wbg_ptr,OW,mW,iW);if(EW[3])throw Ai(EW[2]);var NW=aW(EW[0],EW[1]).slice();return Ki.NQBs(EW[0],1*EW[1],1),NW}ZA(WW){Ki.u5Sr(this.__wbg_ptr,ci(WW)?16777215:WW)}xA(WW){return Ki.anWd(this.__wbg_ptr,WW)>>>0}AA(){return Ki.Fnv2(this.__wbg_ptr)>>>0}lA(){const WW=Ki.V0gd(this.__wbg_ptr);if(WW[2])throw Ai(WW[1]);return 0!==WW[0]}bA(){return Ki.NCqH(this.__wbg_ptr)>>>0}jA(){return Ki.xPoe(this.__wbg_ptr)>>>0}}Symbol.dispose&&(xW.prototype[Symbol.dispose]=xW.prototype.free);class lW{__destroy_into_raw(){const WW=this.__wbg_ptr;return this.__wbg_ptr=0,BW.unregister(this),WW}free(){const WW=this.__destroy_into_raw();Ki.fy4U(WW,0)}compute(WW,iW,OW,mW){var EW=ci(mW)?0:li(mW,Ki.qZbx,Ki.Ds7I),NW=Si;const PW=Ki.JJOf(this.__wbg_ptr,WW,ci(iW)?Number.MAX_SAFE_INTEGER:iW|0,OW,EW,NW);if(PW[2])throw Ai(PW[1]);return PW[0]>>>0}WA(WW){const iW=li(WW,Ki.qZbx,Ki.Ds7I),OW=Si;Ki.LSzm(this.__wbg_ptr,iW,OW)}LA(){return Ki.N9vO(this.__wbg_ptr)>>>0}cA(){return Ki.FXK4(this.__wbg_ptr)>>>0}UA(WW){const iW=Ki.nZUu(this.__wbg_ptr,WW);if(iW[2])throw Ai(iW[1]);return iW[0]>>>0}constructor(WW,iW,OW,mW,EW,NW){const PW=wi(WW,Ki.qZbx),LW=Si,cW=xi(iW,Ki.qZbx),wW=Si,tW=ti(OW,Ki.qZbx),ZW=Si,xW=Zi(mW,Ki.qZbx),lW=Si,AW=Ki.qMwJ(PW,LW,cW,wW,tW,ZW,xW,lW,EW,NW);if(AW[2])throw Ai(AW[1]);return this.__wbg_ptr=AW[0],BW.register(this,this.__wbg_ptr,this),this}AA(){return Ki.cMIe(this.__wbg_ptr)>>>0}lA(){const WW=Ki.a8GJ(this.__wbg_ptr);if(WW[2])throw Ai(WW[1]);return 0!==WW[0]}bA(){return Ki.e8wG(this.__wbg_ptr)>>>0}}function AW(){const WW=Ki.E0hc();var iW=IW(WW[0],WW[1]).slice();return Ki.NQBs(WW[0],4*WW[1],4),iW}function bW(WW,iW){let OW,mW;try{const EW=wi(WW,Ki.qZbx),NW=Si,PW=li(iW,Ki.qZbx,Ki.Ds7I),LW=Si,cW=Ki.f7qI(EW,NW,PW,LW);return OW=cW[0],mW=cW[1],QW(cW[0],cW[1])}finally{Ki.NQBs(OW,mW,1)}}function jW(){const WW=Ki.nQNx();var iW=IW(WW[0],WW[1]).slice();return Ki.NQBs(WW[0],4*WW[1],4),iW}function UW(WW){return 0!==Ki.xE2f(WW)}function kW(WW,iW){const OW=li(WW,Ki.qZbx,Ki.Ds7I),mW=Si,EW=Ki.A35a(OW,mW,iW);if(EW[1])throw Ai(EW[0])}function sW(){Ki.V18R()}function MW(){return Ki.coZd()>>>0}function KW(WW){return 0!==Ki.DJIf(WW)}function SW(WW){return 0!==Ki.N8h8(WW)}function YW(WW){Ki.akbt(WW)}function yW(){return Ki.YhCq()>>>0}function TW(){return Ki.FJi0()>>>0}function JW(){return 0!==Ki.YQn6()}function hW(){const WW=Ki.MYOh();var iW=IW(WW[0],WW[1]).slice();return Ki.NQBs(WW[0],4*WW[1],4),iW}function HW(){const WW=Ki.x0CV();var iW=IW(WW[0],WW[1]).slice();return Ki.NQBs(WW[0],4*WW[1],4),iW}function nW(){const WW=Ki.ID1h();var iW=IW(WW[0],WW[1]).slice();return Ki.NQBs(WW[0],4*WW[1],4),iW}function uW(){return Ki.Pfxp()>>>0}function oW(){Ki.hlbk()}function dW(){let WW,iW;try{const OW=Ki.waU3();return WW=OW[0],iW=OW[1],QW(OW[0],OW[1])}finally{Ki.NQBs(WW,iW,1)}}function eW(WW){Ki.WKG9(qW(WW))}function vW(){return{__proto__:null,YXom:{__proto__:null,SKwr:function(WW,iW){return qW(Error(QW(WW,iW)))},xftO:function(WW,iW){throw new Error(QW(WW,iW))},WKIv:function(WW){Ni(WW).call()},xsi2:function(WW,iW){console.error(QW(WW,iW))},yxoH:function(){return performance.now()},lkn2:function(WW){Ai(WW)}}}}Symbol.dispose&&(lW.prototype[Symbol.dispose]=lW.prototype.free);const gW="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((WW=>Ki.hZNs(WW,1))),DW="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((WW=>Ki.UAWg(WW,1))),VW="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((WW=>Ki.Joyz(WW,1))),pW="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((WW=>Ki.cghE(WW,1))),fW="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((WW=>Ki.G2BH(WW,1))),CW="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((WW=>Ki.rT3f(WW,1))),XW="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((WW=>Ki.O3Qz(WW,1))),BW="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((WW=>Ki.fy4U(WW,1)));function qW(WW){Li===Pi.length&&Pi.push(Pi.length+1);const iW=Li;return Li=Pi[iW],Pi[iW]=WW,iW}function RW(WW,iW){if(!(WW instanceof iW))throw new Error(`expected instance of ${iW.name}`)}function GW(WW,iW){return WW>>>=0,zW().subarray(WW/8,WW/8+iW)}function IW(WW,iW){return WW>>>=0,Oi().subarray(WW/4,WW/4+iW)}function aW(WW,iW){return WW>>>=0,Ei().subarray(WW/1,WW/1+iW)}let rW=null;function zW(){return null!==rW&&0!==rW.byteLength||(rW=new Float64Array(Ki.memory.buffer)),rW}let FW=null;function QW(WW,iW){return function(WW,iW){Ui+=iW,Ui>=ji&&(bi=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),bi.decode(),Ui=iW);return bi.decode(Ei().subarray(WW,WW+iW))}(WW>>>0,iW)}let Wi=null;let ii=null;function Oi(){return null!==ii&&0!==ii.byteLength||(ii=new Uint32Array(Ki.memory.buffer)),ii}let mi=null;function Ei(){return null!==mi&&0!==mi.byteLength||(mi=new Uint8Array(Ki.memory.buffer)),mi}function Ni(WW){return Pi[WW]}let Pi=new Array(1024).fill(void 0);Pi.push(void 0,null,!0,!1);let Li=Pi.length;function ci(WW){return void 0===WW||null===WW}function wi(WW,iW){const OW=iW(2*WW.length,2)>>>0;return(null!==Wi&&0!==Wi.byteLength||(Wi=new Uint16Array(Ki.memory.buffer)),Wi).set(WW,OW/2),Si=WW.length,OW}function ti(WW,iW){const OW=iW(4*WW.length,4)>>>0;return Oi().set(WW,OW/4),Si=WW.length,OW}function Zi(WW,iW){const OW=iW(1*WW.length,1)>>>0;return Ei().set(WW,OW/1),Si=WW.length,OW}function xi(WW,iW){const OW=iW(8*WW.length,8)>>>0;return zW().set(WW,OW/8),Si=WW.length,OW}function li(WW,iW,OW){if(void 0===OW){const OW=ki.encode(WW),mW=iW(OW.length,1)>>>0;return Ei().subarray(mW,mW+OW.length).set(OW),Si=OW.length,mW}let mW=WW.length,EW=iW(mW,1)>>>0;const NW=Ei();let PW=0;for(;PW<mW;PW++){const iW=WW.charCodeAt(PW);if(iW>127)break;NW[EW+PW]=iW}if(PW!==mW){0!==PW&&(WW=WW.slice(PW)),EW=OW(EW,mW,mW=PW+3*WW.length,1)>>>0;const iW=Ei().subarray(EW+PW,EW+mW);PW+=ki.encodeInto(WW,iW).written,EW=OW(EW,mW,PW,1)>>>0}return Si=PW,EW}function Ai(WW){const iW=Ni(WW);return function(WW){WW<1028||(Pi[WW]=Li,Li=WW)}(WW),iW}let bi=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});bi.decode();const ji=2146435072;let Ui=0;const ki=new TextEncoder;"encodeInto"in ki||(ki.encodeInto=function(WW,iW){const OW=ki.encode(WW);return iW.set(OW),{read:WW.length,written:OW.length}});let si,Mi,Ki,Si=0;function Yi(WW,iW){return Mi=WW,Ki=WW.exports,si=iW,rW=null,FW=null,Wi=null,ii=null,mi=null,Ki.ctR0(),Ki}function yi(WW){if(void 0!==Ki)return Ki;void 0!==WW&&(Object.getPrototypeOf(WW)===Object.prototype?({module:WW}=WW):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const iW=vW();WW instanceof WebAssembly.Module||(WW=new WebAssembly.Module(WW));return Yi(new WebAssembly.Instance(WW,iW),WW)}async function Ti(WW){if(void 0!==Ki)return Ki;void 0!==WW&&(Object.getPrototypeOf(WW)===Object.prototype?({module_or_path:WW}=WW):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const iW=vW();("string"===typeof WW||"function"===typeof Request&&WW instanceof Request||"function"===typeof URL&&WW instanceof URL)&&(WW=fetch(WW));const{instance:OW,module:mW}=await async function(WW,iW){if("function"===typeof Response&&WW instanceof Response){if(!WW.ok)throw new Error(`failed to fetch Wasm: ${WW.status} ${WW.statusText} fetching \'${WW.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(WW,iW)}catch(OW){if(!function(WW){switch(WW){case"basic":case"cors":case"default":return!0}return!1}(WW.type)||"application/wasm"===WW.headers.get("Content-Type"))throw OW;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",OW)}const mW=await WW.arrayBuffer();return await WebAssembly.instantiate(mW,iW)}{const OW=await WebAssembly.instantiate(WW,iW);return OW instanceof WebAssembly.Instance?{instance:OW,module:WW}:OW}}(await WW,iW);return Yi(OW,mW)}function Ji(WW){return WW instanceof Error?WW.message:String(WW)}const Hi=Reflect.apply,ni=Object.getOwnPropertyDescriptor,ui=Object.getPrototypeOf,oi=Promise,di=Object.getPrototypeOf((async()=>{})()).then;function ei(WW){return new oi(WW)}function vi(WW,iW,OW){let mW;try{Hi(di,WW,[iW,OW]),mW=!0}catch{mW=!1}mW||WW.then(iW,OW)}function gi(WW){return ei(((iW,OW)=>{for(let mW=0;mW<WW.length;mW++)vi(WW[mW],iW,OW)}))}function Di(WW){return ei(((iW,OW)=>{let mW=WW.length;if(0===mW)return void iW();const EW=()=>{mW--,0===mW&&iW()};for(let NW=0;NW<WW.length;NW++)vi(WW[NW],EW,OW)}))}function Vi(WW,iW){const OW=ni(WW,iW);return OW?.get?Hi(OW.get,WW,[]):OW?.value}const fi="undefined"===typeof WebAssembly?void 0:WebAssembly.Module.prototype,Ci="undefined"===typeof WebAssembly?void 0:WebAssembly.Instance.prototype,Xi=[["to",Object.prototype,"then",!0],["ta",ArrayBuffer.prototype,"then",!0],["tm",fi,"then",!0],["ti",Ci,"then",!0],["pt",Promise.prototype,"then",!1],["pk",Promise.prototype,"constructor",!1],["pg",globalThis,"Promise",!1],["pr",Promise,"race",!1],["pa",Promise,"all",!1]],Bi=Xi.map((WW=>{let[,iW,OW,mW]=WW;if(void 0!==iW)return mW?ui(iW):Vi(iW,OW)})),qi=Xi.map((WW=>{let[iW]=WW;return`wh:${iW}`}));function Ri(){for(let WW=0;WW<Xi.length;WW++){const[iW,OW,mW,EW]=Xi[WW];let NW;try{NW=void 0===OW||(EW?void 0===ni(OW,mW)&&ui(OW)===Bi[WW]:Vi(OW,mW)===Bi[WW])}catch{NW=!1}if(!NW)return`wh:${iW}`}return null}let Gi=null;class Ii extends Error{retryable;constructor(WW,iW,OW){super(WW,OW),this.retryable=iW}}class ai extends Ii{status;retryAfterMs;constructor(WW,iW,OW){super(WW,iW>=500||408===iW||429===iW),this.status=iW,this.retryAfterMs=OW}}function ri(WW,iW,OW){return new ai(`Fetching ${WW} failed: HTTP ${iW}`,iW,function(WW){if(null===WW)return;const iW=WW.trim();if(/^\\d+$/.test(iW))return 1e3*Number(iW);const OW=Date.parse(iW);return Number.isNaN(OW)?void 0:Math.max(0,OW-Date.now())}(OW))}class zi extends Ii{}function Fi(WW){return WW instanceof Ii&&WW.retryable}class Qi extends Error{}function WO(WW){return WW instanceof Qi?"integrity":WW instanceof zi?"timeout":WW instanceof Ii?"fetch":"compile"}const iO=15e3,OO=[1e3,3e3],mO=1e4,EO=globalThis.crypto?.subtle,NO=EO?.digest,PO=!0===globalThis.isSecureContext,LO=Reflect.apply,cO=Object.defineProperty,wO="undefined"===typeof Response?void 0:Response.prototype.arrayBuffer,tO=Object.getOwnPropertyDescriptor(ArrayBuffer.prototype,"byteLength").get,ZO="undefined"===typeof Response?void 0:Response.prototype.clone,xO="undefined"===typeof Response?void 0:Object.getOwnPropertyDescriptor(Response.prototype,"body")?.get,lO="undefined"===typeof Response?void 0:Object.getOwnPropertyDescriptor(Response.prototype,"type")?.get,AO="undefined"===typeof ReadableStream?void 0:ReadableStream.prototype.getReader,bO="undefined"===typeof ReadableStreamDefaultReader?void 0:ReadableStreamDefaultReader.prototype.read,jO=Uint8Array.prototype.set,UO=Uint8Array,kO="undefined"===typeof fetch?void 0:fetch,sO="undefined"===typeof WebAssembly?void 0:WebAssembly,MO=sO?.compile,KO=sO?.compileStreaming,SO=Array.from({length:256},((WW,iW)=>iW.toString(16).padStart(2,"0"))),YO=new Set;function yO(WW){return YO.has(WW.href)}async function TO(WW,iW,OW){if(Gi??=Ri(),!EO&&!PO)return;let mW="";try{const WW=await LO(NO,EO,["SHA-256",iW]),OW=LO(tO,WW,[]),EW=new UO(WW);for(let iW=0;iW<OW;iW++)mW+=SO[EW[iW]]}catch{}if(mW!==OW.sha256)throw mW&&OW.onMismatch(),new Qi(mW?`${WW} is not the module this build ships`:`${WW} could not be hashed`)}function JO(WW,iW){let{hideThen:OW=!1,priority:mW,uW:EW,retries:NW,onDownloaded:PW}=arguments.length>2&&void 0!==arguments[2]?arguments[2]:{};const LW={useLoadedFetch:!1};return nO((()=>uO(WW.href,((EW,NW,cW)=>async function(WW,iW,OW,mW,EW,NW,PW,LW){let cW,wW,tW,ZW;try{const OW=void 0===LW?{signal:iW}:{signal:iW,priority:LW};cW=await(NW.useLoadedFetch&&kO?LO(kO,globalThis,[WW,OW]):fetch(WW,OW))}catch(SW){throw gO(`Fetching ${WW} failed`,SW,iW)}let xW=null;try{wW=cW.ok,tW=cW.status,ZW=cW.headers.get("Content-Type"),wW||(xW=cW.headers.get("Retry-After"))}catch(SW){throw NW.useLoadedFetch=!0,gO(`Reading ${WW}\'s response failed`,SW,iW)}if(!wW)throw ri(WW,tW,xW);OW();const lW=vO(cW),AW=null!==lW,bW=AW&&void 0!==EW&&function(WW){return void 0!==lO&&"default"===LO(lO,WW,[])}(cW),jW="application/wasm"===ZW?.trim().toLowerCase(),UW=AW&&!bW&&jW,kW=UW&&(!PW||function(WW){try{return hO(WW),!0}catch{return!1}}(cW)),sW=lW??function(WW){try{const iW=WW.clone();return LO(xO,iW,[]),iW}catch{return null}}(cW),MW=kW&&void 0!==EW?dO(oO(vO(cW),!0)):null;sW?function(WW,iW,OW){const mW=xO?LO(xO,WW,[]):WW.body;if(!mW)return void OW(!0);const EW=AO?LO(AO,mW,[]):mW.getReader(),NW=()=>{vi(bO?LO(bO,EW,[]):EW.read(),(WW=>{WW.done?OW(!0):(iW(),NW())}),(()=>{OW(!1)}))};NW()}(sW,OW,mW):mW(!1);if(!kW){const OW=bW&&jW;let PW;OW?console.warn(`${WW} came in a constructed Response, not a fetched one, so it compiles without streaming`):UW?console.warn(`${WW} came in a Response that takes no own properties, so it compiles without streaming`):AW&&console.warn(`${WW} was served as ${ZW}, not application/wasm, so it compiles without streaming`);try{PW=function(WW){const iW=new UO(LO(tO,WW,[]));return LO(jO,iW,[new UO(WW)]),iW}(await oO(cW,AW)),sW||mW(!0)}catch(SW){throw AW||(NW.useLoadedFetch=!0),gO(`Downloading ${WW} failed`,SW,iW)}const LW=await function(WW){return LO(MO,sO,[WW])}(PW);return void 0!==EW&&await TO(WW,PW,EW),OW&&YO.add(WW),LW}let KW;try{KW=await eO(cW)}catch(SW){if(iW.aborted||SW instanceof TypeError)throw gO(`Downloading ${WW} failed`,SW,iW);throw SW}if(MW&&void 0!==EW){let OW;try{OW=new UO(await MW)}catch(SW){throw gO(`Downloading ${WW} failed: its copy for checking broke off`,SW,iW)}await TO(WW,OW,EW)}return KW}(WW.href,EW,NW,(WW=>{cW(),WW&&PW?.()}),iW,LW,OW,mW)),EW)),NW)}function hO(WW){return cO(WW,"then",{__proto__:null,value:void 0}),WW}function HO(WW){let{spare:iW=0,priority:OW="auto"}=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};const mW="string"===typeof WW?WW:WW.href;return nO((()=>uO(mW,((WW,EW,NW)=>async function(WW,iW,OW,mW,EW,NW){let PW;try{PW=await fetch(WW,{signal:iW,priority:NW})}catch(wW){throw gO(`Fetching ${WW} failed`,wW,iW)}if(!PW.ok)throw ri(WW,PW.status,PW.headers.get("Retry-After"));if(OW(),null===PW.body){let OW;mW();try{OW=await PW.arrayBuffer()}catch(wW){throw gO(`Downloading ${WW} failed`,wW,iW)}const NW=new Uint8Array(EW+OW.byteLength);return NW.set(new Uint8Array(OW),EW),NW}const LW=PW.body.getReader(),cW=[];for(;;){let NW;try{NW=await LW.read()}catch(wW){throw gO(`Downloading ${WW} failed`,wW,iW)}if(NW.done)return mW(),DO(cW,EW);cW.push(NW.value),OW()}}(mW,WW,EW,NW,iW,OW)))))}async function nO(WW){let{delays:iW=OO,onRetry:OW}=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};for(let EW=0;;EW++)try{return await WW()}catch(mW){const WW=iW[EW];if(!Fi(mW)||void 0===WW)throw mW;const NW=mW instanceof ai?mW.retryAfterMs:void 0,PW=void 0===NW?WW:Math.max(WW,Math.min(NW,mO));console.warn(`${mW.message}, retrying in ${PW/1e3} s`),OW?.(mW,PW),await ei((WW=>{setTimeout(WW,PW)}))}}async function uO(WW,iW,OW){const mW=new AbortController;let EW,NW=()=>{};const PW=ei(((WW,iW)=>{NW=iW})),LW=WW=>{NW(WW),mW.abort()},cW=()=>{clearTimeout(EW),EW=setTimeout((()=>{LW(new zi(`Downloading ${WW} stalled: nothing arrived for ${iO/1e3} s`,!0))}),iO)},wW=()=>{LW(new Ii(`Downloading ${WW} was cancelled`,!1))};OW?.aborted&&wW(),OW?.addEventListener("abort",wW,{once:!0});const tW=()=>{clearTimeout(EW)};cW();try{return await gi([iW(mW.signal,cW,tW),PW])}finally{clearTimeout(EW),OW?.removeEventListener("abort",wW)}}function oO(WW,iW){return iW&&wO?LO(wO,WW,[]):WW.arrayBuffer()}function dO(WW){return vi(WW,(()=>{}),(()=>{})),WW}function eO(WW){return LO(KO,sO,[WW])}function vO(WW){if(!ZO)return WW.clone();try{return LO(ZO,WW,[])}catch{return null}}function gO(WW,iW,OW){return OW.aborted?iW:new Ii(`${WW}: ${Ji(iW)}`,!0,{cause:iW})}function DO(WW){let iW=arguments.length>1&&void 0!==arguments[1]?arguments[1]:0,OW=iW;for(const NW of WW)OW+=NW.length;const mW=new Uint8Array(OW);let EW=iW;for(const NW of WW)mW.set(NW,EW),EW+=NW.length;return mW}const VO=65536,pO=128;let fO="unloaded",CO=null,XO=null,BO=!1,qO=null,RO=null;const GO=new Set,IO=new Set;let aO=!1,rO=null,zO=null,FO=null,QO=!1,Wm=0;function im(){return"ready"===fO}function Om(){return fO}function mm(){return CO}const Em={fetch:"fetch_failed",timeout:"fetch_failed",integrity:"fetch_failed",compile:"compile_failed",instantiate:"instantiate_failed",call:"call_failed"};function Nm(){return null===CO?null:Em[CO]}function Pm(){return XO}function Lm(){return null===CO?"not failed":`${CO}: ${(WW=XO)instanceof Error?`${WW.name}: ${WW.message}`:String(WW)}`;var WW}function cm(){if(!im())throw new Error(`Bloxd wasm is not ready (${Om()}): check isBloxdWasmReady() first`);return rO}function wm(){return im()?zO:null}function tm(){return im()?qO:null}function Zm(){return FO}function xm(){if(!RO||0===Wm)return 0;const WW=new Uint32Array(RO.buffer,Wm,1),iW=WW[0]??0;return WW[0]=0,iW}function lm(){if(!RO)throw new Error("Bloxd wasm has not been instantiated");return RO}function Am(WW){"failed"!==fO&&Mm(WW,"call")}function bm(){return Fi(XO)}function jm(){return"failed"===fO&&("compile"===CO||"instantiate"===CO&&BO)}function Um(){fO="unloaded",CO=null,XO=null,BO=!1}function km(){return"unloaded"===fO&&(fO="loading",!0)}function sm(WW,iW,OW,mW){zO=WW,rO=iW,qO=OW,RO=mW.memory;const{BZ:EW}=iW;Wm="function"===typeof EW?EW():0,fO="ready",function(){if(QO)return;QO=!0;const WW=console.error;console.error=function(){for(var iW=arguments.length,OW=new Array(iW),mW=0;mW<iW;mW++)OW[mW]=arguments[mW];const[EW]=OW;"string"===typeof EW&&EW.startsWith("panicked at")&&(FO=EW,xm()),WW.apply(console,OW)}}()}function Mm(WW,iW){fO="failed",CO=iW,XO=WW,BO=!1,console.error(`Bloxd wasm failed (${iW}):`,WW);const OW=[...GO];GO.clear();for(const mW of OW)Km(mW)}function Km(WW){try{WW()}catch(iW){console.error("A Bloxd wasm failure listener threw:",iW)}}function Sm(WW){return"failed"===fO?(Km(WW),()=>{}):(GO.add(WW),()=>{GO.delete(WW)})}function Ym(WW){return aO||(cm(),rO.GZ(ym),aO=!0),IO.add(WW),()=>{IO.delete(WW)}}function ym(){const WW=lm().buffer;for(const OW of IO)try{OW(WW)}catch(iW){console.error("A Bloxd wasm memory growth listener threw:",iW)}}const Tm={bloxd_wasm:()=>"102e63c69ba1846a7ef3e4f3119d9407d849792a77d386b77d132cbd19000baf",bloxd_wasm_client:()=>"828553d657b63b8b78489e1c312c1521bbff4059679c6442f668bd5b77b44d26",bloxd_wasm_workers:()=>"c3e0f9c9d3450b1b58eeeabddc49241fbc8ffeffe05a0e2cd8e7c4d8847442a4",bloxd_wasm_models:()=>"77704cdcef014d8f1aa72c519a652297b25e80d6cafc34478014bd291b97f37e",bloxd_wasm_webgpu:()=>"603e3bc645f5c3d0c95d7f24327b193ab3d090814bbdb68c6ad2438495025f9d",bloxd_wasm_webgl:()=>"8157beb90345cb7dcaa6d28e4816f7951234731f38d297579b1de22172034862",bloxd_wasm_webgl1:()=>"ac00e7c2f783046413779c397bcab25db7aaf3ceb5743e39ab05f2fc699b197b",bloxd_wasm_replay:()=>"a585d75239773f442a258771a295653a54d6e99e4b872f0a2a4512a7fceaca4a",bloxd_wasm_recorder:()=>"1c3da6ac9b656d482455def4919768325136d09e94b6b18afdb7ecc55287a265",bloxd_wasm_anim:()=>"95aba8d7de72cdcce081f679def0f8248e845944fba77b065315103503401e53",bloxd_wasm_textures:()=>"378f24688349d1dc6f860f72e8fafaf79ead5d9fccc14eb96ca959801b415d82",bloxd_wasm_shader_pack:()=>"fa64ff9ddba4399ee91af4ff8bb1c0cc63df7e9ee2ebb4a275be7918ce6cdefd"},Jm=Function.prototype.toString,hm=RegExp.prototype.exec,Hm=Reflect.apply,nm=Function.prototype.call,um=Function.prototype.apply,om=Function.prototype.bind,dm=Object.defineProperty,em=Uint8Array;let gm,Dm;try{gm=globalThis.crypto,Dm=void 0===gm||null===gm?void 0:gm.getRandomValues}catch{}const Vm="bloxdBindApply";let pm;try{const WW=nm;dm(WW,Vm,{__proto__:null,value:om,configurable:!0});try{pm=WW[Vm](um)}finally{delete WW[Vm]}}catch{}const fm=16,Cm=256,Xm=0,Bm=1,qm=2,Rm=3;let Gm,Im=Xm,am=Hm,rm=0;function zm(WW,iW){return WW===`function ${iW}() { [native code] }`||WW===`function ${iW}() {\\n    [native code]\\n}`}const Fm=0,Qm=1,WE=2;let iE=Fm;function OE(WW,iW,OW){if(iE===WE&&Im===Bm&&!function(){const WW=Gm;return rm>=Cm&&(am(Dm,gm,[WW]),rm=0),WW[rm++]<256/fm}())return function(WW,iW,OW){return am(WW,iW,OW??0)}(...arguments);if(iE===Fm||Im===qm)return Hm(WW,iW,OW);let mW;iE=Fm;try{Im===Xm&&(Im=Rm,Im=function(){const WW=Hm(Jm,Hm,[]);if(zm(WW,"apply"))return qm;if(null===Hm(hm,/\\(\\.\\.\\.arguments\\)/,[WW])&&null===Hm(hm,/^function\\s*\\(\\.\\.\\.[\\w$]+\\)/,[WW]))return qm;if("function"!==typeof pm||"function"!==typeof nm||"function"!==typeof um||"function"!==typeof om||"function"!==typeof dm||"function"!==typeof Dm||"function"!==typeof em||!zm(Hm(Jm,nm,[]),"call")||!zm(Hm(Jm,um,[]),"apply")||!zm(Hm(Jm,om,[]),"bind")||!zm(Hm(Jm,dm,[]),"defineProperty")||!zm(Hm(Jm,Dm,[]),"getRandomValues")||!zm(Hm(Jm,em,[]),"Uint8Array"))return qm;const iW=pm,OW={},mW=function(WW){return this===OW&&WW===OW};try{if(!0!==iW(mW,OW,[OW]))return qm;const WW=new em(Cm);iW(Dm,gm,[WW]),Gm=WW}catch{return qm}return am=iW,Bm}()),mW=Hm(WW,iW,OW)}catch(EW){throw Im=qm,EW}return iE=WE,mW}let mE=Hm;function EE(){return(mE===Hm?0:3)+iE}function NE(){const WW=EE();return mE=Hm,WW}function PE(WW){mE=WW>=3?OE:Hm,iE=WW%3}const LE=Function.prototype.toString,cE=Object.getOwnPropertyDescriptor,wE=Object.prototype.hasOwnProperty,tE=RegExp.prototype.exec,ZE=TextEncoder.prototype.encodeInto,xE=String.prototype.startsWith,lE=Number.prototype.toString,AE=WeakMap.prototype.get,bE=WeakMap.prototype.set,jE=/^function ([\\w$ ]*)\\(\\) \\{\\s*\\[native code\\]\\s*\\}$/,UE=new TextEncoder,kE=new Uint8Array(1024),sE=9999999,ME=/^(wh:[^#]+)#[abnps]\\d{1,7}\\.[0-9a-z]{1,7}$/,KE=new WeakMap;function SE(WW){if("function"!==typeof WW)return"#a0.0";const iW=mE(AE,KE,[WW]);if(void 0!==iW)return iW;const OW=mE(LE,WW,[]),mW=OW.length>sE?sE:OW.length,EW=`#${function(WW,iW){const OW=mE(tE,jE,[iW]);if(null===OW)return"s";const mW=OW[1];if("ProxyObject"===mW)return"p";if(""!==mW)return mE(xE,mW,["bound "])?"b":"n";try{const iW=cE(WW,"name"),OW=void 0!==iW&&mE(wE,iW,["value"])?iW.value:void 0;return"string"===typeof OW&&mE(xE,OW,["bound "])?"b":"p"}catch{return"p"}}(WW,OW)}${mW}.${function(WW){const{written:iW}=mE(ZE,UE,[WW,kE]);let OW=2166136261;for(let mW=0;mW<iW;mW++)OW=(OW^kE[mW])>>>0,OW=OW+(OW<<1)+(OW<<4)+(OW<<7)+(OW<<8)+(OW<<24)>>>0;return mE(lE,OW,[36])}(OW)}`;return mE(bE,KE,[WW,EW]),EW}function YE(WW){const iW=mE(tE,ME,[WW]);return null===iW?WW:iW[1]}const yE=Function.prototype.toString,TE=Object.getOwnPropertyDescriptor,JE=RegExp.prototype.exec,hE=Object.prototype.hasOwnProperty,HE=Set.prototype.has,nE=WeakMap.prototype.get,uE=WeakMap.prototype.set,oE=Reflect.get,dE=Object.getPrototypeOf,eE="undefined"===typeof WebAssembly?void 0:WebAssembly;function vE(WW,iW,OW){return{code:WW,holder:iW,key:OW,...arguments.length>3&&void 0!==arguments[3]?arguments[3]:{},native:new RegExp(`^function (get )?${OW}\\\\(\\\\) \\\\{\\\\s*\\\\[native code\\\\]\\\\s*\\\\}$`)}}function gE(){return eE}const DE=eE?.Instance.prototype,VE=eE?.Memory.prototype;function pE(){return VE}let fE,CE;try{const WW=globalThis.crypto,iW=WW?.subtle;fE=WW?dE(WW):void 0,CE=iW?dE(iW):void 0}catch{}function XE(WW,iW){for(let OW=WW;void 0!==OW&&null!==OW;OW=dE(OW)){const WW=TE(OW,iW);if(WW)return WW}}const BE=[vE("in",gE,"instantiate",{tier:"weighted",onNamespace:!0}),vE("is",gE,"instantiateStreaming",{tier:"weighted",onNamespace:!0}),vE("co",gE,"compile",{tier:"weighted",onNamespace:!0}),vE("cs",gE,"compileStreaming",{tier:"weighted",onNamespace:!0}),vE("mo",gE,"Module",{isConstructor:!0,tier:"punished",onNamespace:!0}),vE("it",gE,"Instance",{isConstructor:!0,tier:"punished",onNamespace:!0}),vE("me",gE,"Memory",{isConstructor:!0,tier:"punished",onNamespace:!0}),vE("ex",(function(){return DE}),"exports",{isGetter:!0,tier:"punished"}),vE("bu",pE,"buffer",{isGetter:!0,tier:"punished"}),vE("gr",pE,"grow",{tier:"punished"}),vE("rc",(function(){return"undefined"===typeof Response?void 0:Response.prototype}),"clone"),vE("cr",(function(){return globalThis}),"crypto",{isGetter:!0,tier:"punished",inSecureContext:!0}),vE("su",(function(){return fE}),"subtle",{isGetter:!0,tier:"punished",inSecureContext:!0}),vE("dg",(function(){return CE}),"digest",{tier:"punished",inSecureContext:!0})];function qE(WW){let iW;try{const OW=oE(globalThis,WW);iW="function"===typeof OW?OW.prototype:void 0}catch{}return()=>iW}function RE(WW,iW,OW){return OW.map((OW=>vE(WW,iW,OW)))}const GE=vE("rx",qE("HTMLCanvasElement"),"getContext"),IE=["createShader","shaderSource","compileShader","createProgram","linkProgram","useProgram","drawArrays","drawElements","depthFunc","depthMask","enable","disable","blendFuncSeparate","colorMask"],aE={webgpu:[...RE("gd",qE("GPUDevice"),["createShaderModule","createRenderPipeline","createCommandEncoder"]),...RE("gq",qE("GPUQueue"),["submit","writeBuffer"]),...RE("ge",qE("GPUCommandEncoder"),["beginRenderPass","finish"]),...RE("gp",qE("GPURenderPassEncoder"),["setPipeline","setBindGroup","draw","drawIndexed","drawIndirect","drawIndexedIndirect","executeBundles"]),GE],webgl:[...RE("g2",qE("WebGL2RenderingContext"),[...IE,"drawArraysInstanced","drawElementsInstanced"]),GE],webgl1:[...RE("g1",qE("WebGLRenderingContext"),IE),GE]};let rE=[];const zE=new WeakMap;function FE(WW,iW){const OW=NE();try{mE(uE,zE,[WW,iW])}finally{PE(OW)}}function QE(WW){try{const iW=nN(WW),OW=mE(nE,zE,[iW]);return SN(OW,WW)?WN(WW,!0):`${WN(WW,!1)}${SE(OW??iW)}`}catch{return`${WN(WW,!1)}${SE(void 0)}`}}function WN(WW,iW){let{code:OW,key:mW}=WW;return`wh:${OW}${iW?"-dbg":""}:${mW}`}function iN(WW){return Object.values(aE).flatMap((iW=>iW.map((iW=>WN(iW,WW)))))}const ON=new Set(iN(!0)),mN=new Set([...iN(!1),...ON]),EN=WN(GE,!1);function NN(WW){rE=aE[WW]}function PN(WW){const iW=NE();try{return LN(WW)||LN(YE(WW))}finally{PE(iW)}}function LN(WW){return mE(HE,mN,[WW])}function cN(WW){return new Set(BE.filter((iW=>iW.tier===WW)).map((WW=>`wh:${WW.code}`)))}const wN=cN("punished"),tN=!1,ZN=new Set(qi),xN=cN("weighted");function lN(WW){const iW=NE();try{return bN(YE(WW))}finally{PE(iW)}}function AN(WW){const iW=NE();try{return YE(WW)}finally{PE(iW)}}function bN(WW){return mE(HE,xN,[WW])}function jN(WW){const iW=NE();try{return UN(WW)}finally{PE(iW)}}function UN(WW){return mE(HE,ZN,[WW])}function kN(WW){return"wb"===WW||mE(HE,wN,[WW])}function sN(WW){const iW=NE();try{return kN(WW)||UN(WW)}finally{PE(iW)}}function MN(WW){const iW=NE();try{return"wb"===WW||tN&&kN(WW)}finally{PE(iW)}}function KN(WW,iW){let{isGetter:OW}=iW;const mW=TE(WW,OW?"get":"value");return void 0===mW?void 0:mW.value}function SN(WW,iW){let{isConstructor:OW,native:mW}=iW;return"function"===typeof WW&&(!(!OW&&mE(hE,WW,["prototype"]))&&null!==mE(JE,mW,[mE(yE,WW,[])]))}function YN(WW,iW){return SN(WW,vE("",(()=>{}),iW,arguments.length>2&&void 0!==arguments[2]&&arguments[2]?{isConstructor:!0}:{}))}let yN=null,TN=!1;function JN(){try{return globalThis.WebAssembly===eE}catch{return!1}}function hN(WW){try{return function(WW){const{holder:iW,key:OW,onNamespace:mW,inSecureContext:EW}=WW,NW=iW(),PW=XE(NW,OW);if(!PW)return!(EW&&!0===globalThis.isSecureContext);const LW=KN(PW,WW);if(!SN(LW,WW))return!1;if(mW){const iW=globalThis.WebAssembly;if(iW!==NW&&null!==iW&&("object"===typeof iW||"function"===typeof iW)){const mW=oE(iW,OW);return mW===LW||void 0===mW||SN(mW,WW)}}return!0}(WW)}catch{return!1}}function HN(WW){const iW=`wh:${WW.code}`;if("punished"===WW.tier)return iW;try{return`${iW}${SE(nN(WW))}`}catch{return`${iW}${SE(void 0)}`}}function nN(WW){const iW=XE(WW.holder(),WW.key),OW=void 0===iW?void 0:KN(iW,WW);return WW.onNamespace&&!JN()&&SN(OW,WW)?oE(globalThis.WebAssembly,WW.key):OW}function uN(){if(void 0===eE)return null;let WW=JN()?null:"wh:wa";const iW=iW=>{null!==iW&&(null===WW||oN(iW)>oN(WW))&&(WW=iW)};for(let OW=0;OW<BE.length;OW++){const WW=BE[OW];void 0===WW||hN(WW)||iW(HN(WW))}iW(Gi??Ri());for(let OW=0;OW<rE.length;OW++){const WW=rE[OW];void 0===WW||hN(WW)||iW(QE(WW))}return WW}function oN(WW){if(kN(WW))return 5;const iW=YE(WW);return bN(iW)?4:UN(WW)?3:LN(iW)?function(WW){return mE(HE,ON,[WW])}(iW)?-1:iW===EN?0:1:2}function dN(){const WW=function(){const WW=EE();return Im===Xm||Im===Bm?(mE=OE,iE=Qm):mE=Hm,WW}();try{if(null===yN||!kN(yN)){const WW=uN();(null===yN||null!==WW&&oN(WW)>oN(yN))&&(yN=WW)}}finally{PE(WW)}}function eN(){TN=!0}function vN(){if(TN)return"wb";if((!(arguments.length>0&&void 0!==arguments[0])||arguments[0])&&dN(),null!==yN)return yN;if(void 0===eE)return"wn:unsupported";const WW=mm();return null===WW?null:`wn:${WW}`}function gN(WW){const iW=Object.prototype.hasOwnProperty.call(Tm,WW)?Tm[WW]():void 0;if(void 0!==iW)return{sha256:iW,onMismatch:eN};throw new Qi(`${WW} has no release digest, so this build refuses it`)}const DN="bloxd-wasmDownloaded",VN=12;function pN(WW){return WW.pathname.slice(WW.pathname.lastIndexOf("/")+1)}function fN(){try{if("undefined"===typeof localStorage)return null;const WW=JSON.parse(localStorage.getItem(DN)??"[]");return Array.isArray(WW)?WW.filter((WW=>"string"===typeof WW)):[]}catch(WW){return console.warn("Bloxd wasm: the record of downloaded modules could not be read: asking the HTTP cache for none",WW),null}}const CN=Reflect.apply,XN="undefined"===typeof Worker?void 0:Worker,BN=XN?.prototype.postMessage,qN=XN?.prototype.terminate,RN="undefined"===typeof EventTarget?void 0:EventTarget.prototype.addEventListener,GN="undefined"===typeof MessageEvent?void 0:Object.getOwnPropertyDescriptor(MessageEvent.prototype,"data")?.get,IN=Object.getOwnPropertyDescriptor(Object.getPrototypeOf(Uint8Array.prototype),"buffer").get,aN=function(){try{return YN(XN,"Worker",!0)&&YN(BN,"postMessage")&&YN(qN,"terminate")&&YN(IN,"buffer")&&void 0!==RN&&void 0!==GN}catch{return!1}}();let rN=!1;function zN(){return aN&&!rN}class FN{worker=null;failed=!1;constructor(){if(zN())try{this.worker=WP(),CN(RN,this.worker,["error",()=>{this.failed=!0}])}catch{this.stop()}}take(){const WW=this.worker;if(this.worker=null,null!==WW&&this.failed)throw CN(qN,WW,[]),new Error("it did not run");return WW}stop(){const WW=this.worker;this.worker=null,null!==WW&&CN(qN,WW,[])}}class QN{decoded;worker;reject;constructor(WW,iW,OW,mW,EW){try{this.worker=EW?.take()??WP()}catch(PW){throw rN=!0,new Error(`The zstd decoder\'s worker did not start: ${Ji(PW)}`)}const NW=this.worker;this.decoded=ei(((iW,EW)=>{this.reject=EW;const LW=(WW,iW)=>{CN(RN,NW,[WW,iW])};LW("message",(WW=>{mW();try{const mW=CN(GN,WW,[]);if(!0===mW)iW();else{if("string"===typeof mW)throw mW.startsWith("out of memory decoding ")&&(rN=!0),new Error(mW);OW(mW,CN(tO,mW,[]))}}catch(PW){EW(PW)}})),LW("error",(()=>{rN=!0,EW(new Error("The zstd decoder\'s worker did not run"))})),LW("messageerror",(()=>{EW(new Error(`${WW}\'s decoder sent a piece that could not be read`))}))})),dO(this.decoded),CN(BN,NW,[[WW,iW]])}push(WW){CN(BN,this.worker,[WW,[CN(IN,WW,[])]])}end(){CN(BN,this.worker,[null])}markWorkerFailed(){rN=!0}fail(WW){this.reject(WW),this.terminate()}terminate(){CN(qN,this.worker,[])}}function WP(){if(globalThis.Worker!==XN)throw new Error("Worker is not the one the page loaded with");return new Worker(new OW.U(OW(15)),{name:"wasmZstdDecoder"})}const iP=Reflect.apply,OP=ArrayBuffer,mP="undefined"===typeof Response?void 0:Response,EP="undefined"===typeof ReadableStream?void 0:ReadableStream,NP=function(){let WW;void 0!==EP&&new EP({__proto__:null,start(iW){const{enqueue:OW,close:mW,error:EW}=Object.getPrototypeOf(iW);WW={enqueue:OW,close:mW,error:EW}}},{__proto__:null});return WW}(),PP=function(){try{return"undefined"!==typeof WebAssembly&&"function"===typeof WebAssembly.compileStreaming&&void 0!==NP&&YN(mP,"Response",!0)&&YN(EP,"ReadableStream",!0)&&YN(NP.enqueue,"enqueue")&&YN(NP.close,"close")&&YN(NP.error,"error")&&YN(xO,"body")&&YN(AO,"getReader")&&YN(bO,"read")}catch{return!1}}();async function LP(WW,iW,OW,mW,EW,NW,PW){const LW=new OP(iW),{controller:cW,compiled:wW}=function(WW){try{let WW;const iW=new EP({__proto__:null,start(iW){WW=iW}},{__proto__:null}),OW=new mP(iW,{__proto__:null,headers:{__proto__:null,"Content-Type":"application/wasm"}});return{controller:WW,compiled:dO(eO(hO(OW)))}}catch(iW){throw new Error(`${WW} could not be streamed into a compile: ${Ji(iW)}`)}}(WW),{enqueue:tW,close:ZW,error:xW}=NP,lW=WW=>{try{iP(xW,cW,[WW])}catch{}};let AW=0;const bW=(OW,mW)=>{if(AW+mW>iW)throw new Error(`${WW} decoded past its module\'s ${iW} bytes`);iP(jO,new UO(LW),[new UO(OW),AW]);try{iP(tW,cW,[new UO(LW,AW,mW)])}catch{}AW+=mW};let jW,UW;try{jW=new QN(WW,iW,bW,mW,PW)}catch(KW){throw lW(KW),KW}const kW=WW=>{jW.fail(WW),void 0!==UW&&cP(UW)};let sW=!1;OW.addEventListener("abort",(()=>{sW&&jW.markWorkerFailed(),kW(new Error(`${WW} stalled`))}),{once:!0}),vi(wW,(()=>{}),kW);try{let NW;try{NW=await fetch(WW,{signal:OW})}catch(KW){throw new Error(`Fetching ${WW} failed: ${Ji(KW)}`)}const{ok:PW,status:LW,body:cW}=function(WW,iW){try{const{ok:WW,status:OW}=iW;return{ok:WW,status:OW,body:iP(xO,iW,[])}}catch{throw new Error(`${WW} came in a response a page script made`)}}(WW,NW);if(!PW)throw new Error(`Fetching ${WW} failed: HTTP ${LW}`);mW();const wW=iP(AO,cW,[]);UW=wW;const tW=()=>{cP(wW)};for(vi(jW.decoded,tW,tW);;){let iW;try{iW=await iP(bO,wW,[])}catch(KW){throw new Error(`Downloading ${WW} failed: ${Ji(KW)}`)}if(iW.done)break;mW(),jW.push(iW.value)}if(sW=!0,jW.end(),await jW.decoded,EW(),AW!==iW)throw new Error(`${WW} ended before its module did`)}catch(KW){throw lW(KW),kW(KW),KW}jW.terminate();try{iP(ZW,cW,[])}catch{}const MW=await wW;return void 0!==NW&&await TO(WW,new UO(LW),{sha256:NW.sha256,onMismatch:()=>{}}),MW}function cP(WW){try{dO(WW.cancel())}catch{}}const wP=".zst.bin",tP=1e3;let ZP=null;function xP(WW){return ZP??=function(){const WW=new Map,iW="bloxd_wasm_webgpu:5238928,bloxd_wasm_webgl:5662882,bloxd_wasm_webgl1:4934167,bloxd_wasm_workers:203635,bloxd_wasm_models:478484,bloxd_wasm_client:3741670";for(const OW of iW?.split(",")??[]){const[iW="",mW]=OW.split(":"),EW=Number(mW);Number.isInteger(EW)&&EW>0&&WW.set(iW,EW)}return WW}(),ZP.get(WW)}async function lP(WW,iW){let OW=arguments.length>2&&void 0!==arguments[2]?arguments[2]:{};const mW=xP(WW.name);if(void 0===mW)return AP(await bP(WW,iW,OW),"cold-wasm");const EW=PP?new FN:null;let NW;try{if(PW=WW.url(),fN()?.includes(pN(PW))&&await async function(WW){const iW=new AbortController;let OW;const mW=ei((WW=>{OW=setTimeout((()=>{iW.abort(),WW(null)}),tP)}));try{const OW=fetch(WW.href,{cache:"only-if-cached",mode:"same-origin",signal:iW.signal}),EW=await gi([OW,mW]);return!!EW?.ok&&(dO(EW.body.cancel()),!0)}catch{return!1}finally{clearTimeout(OW)}}(WW.url()))return EW?.stop(),await async function(WW,iW,OW,mW){let EW=!1;const NW=OW&&{sha256:OW.sha256,onMismatch:()=>{EW=!0}};try{return AP(await bP(WW,NW,mW),"warm")}catch(PW){const mW=await jP(WW,iW,OW,null);if(null===mW)throw EW&&OW.onMismatch(),PW;return console.warn(`${WW.url().href} from the HTTP cache failed: ${Ji(PW)}: loaded its copy instead`),AP(mW,EW?"warm-refused":"warm-broken")}}(WW,mW,iW,OW);NW=await jP(WW,mW,iW,EW)}finally{EW?.stop()}var PW;return null!==NW?AP(NW,"cold-worker"):AP(await bP(WW,iW,OW),"cold-wasm")}function AP(WW,iW){return{__proto__:null,module:WW,path:iW}}function bP(WW,iW,OW){return void 0===xP(WW.name)?JO(WW.url(),iW,OW):JO(WW.url(),iW,{...OW,hideThen:!0,onDownloaded:()=>{!function(WW){const iW=fN();if(null===iW)return;const OW=pN(WW),mW=iW.filter((WW=>WW!==OW));mW.push(OW);try{localStorage.setItem(DN,JSON.stringify(mW.slice(-VN)))}catch(EW){console.warn(`Bloxd wasm: ${OW} could not be recorded as downloaded: a later join asks the HTTP cache nothing for it`,EW)}}(WW.url()),OW.onDownloaded?.()}})}async function jP(WW,iW,OW,mW){if(!PP||!zN())return null;const EW=WW.url(),NW=`${EW.href}${wP}`;try{return await uO(NW,((WW,EW,PW)=>LP(NW,iW,WW,EW,PW,OW,mW)))}catch(PW){return console.warn(`${Ji(PW)}: loading ${EW.href} instead`),null}}let UP=null,kP=!1;const sP=new Map,MP=new Map;let KP=null;function SP(WW){const iW=iW=>WW.filter((WW=>sP.get(WW)?.state===iW)).length,OW=iW("compiled");return OW>0&&OW===WW.length?"compiled":OW+iW("compiling")>0?"compiling":"none"}function YP(){return KP??SP([...sP.keys()])}function yP(WW,iW,OW){return null===UP?UP=hP(WW,iW,OW?.memoryMaximumBytes):WW!==UP.build?console.warn(`Bloxd wasm: ${WW.name} was asked for after ${UP.build.name} started loading, which this thread keeps`):iW.name!==UP.workers.name&&console.warn(`Bloxd wasm: ${iW.name} was asked for workers after ${UP.workers.name}, which this thread keeps`),OW?.reloadFailedDownload&&!kP&&bm()&&(Um(),1)&&(kP=!0,UP=hP(UP.build,UP.workers,UP.memoryMaximumBytes)),UP.loaded}function TP(WW){return null===UP?ei((WW=>{WW(!1)})):(jm()&&(Um(),1)&&(UP=hP(UP.build,UP.workers,WW??UP.memoryMaximumBytes)),UP.loaded)}function JP(WW,iW){if(null!==UP)return Di([]);const OW=WW.filter((WW=>!sP.has(WW.name))).map((WW=>{const OW=new AbortController,mW={compiled:bP(WW,gN(WW.name),{priority:iW,uW:OW.signal,onDownloaded:()=>{mW.downloaded=!0},retries:{onRetry:()=>{mW.downloaded=!1,null!==UP&&OW.abort()}}}),cancel:OW,downloaded:!1,state:"compiling"};return sP.set(WW.name,mW),ei((iW=>{vi(mW.compiled,(()=>{mW.downloaded=!0,mW.state="compiled",iW()}),(EW=>{mW.state="failed",OW.signal.aborted||console.warn(`Bloxd wasm: ${WW.name}\'s compile ahead of the load failed: the load compiles it afresh`,EW),iW()}))}))}));return Di(OW)}function hP(WW,iW,OW){KP??=SP(iW.name===WW.name?[WW.name]:[WW.name,iW.name]);const mW=async function(WW,iW,OW){if(km()){let EW,NW;try{EW=await WW()}catch(mW){return Mm(mW,WO(mW)),!1}try{NW=void 0===OW?{module_or_path:EW.module}:{module_or_path:EW.module,memory:new WebAssembly.Memory({initial:pO,maximum:OW/VO})}}catch(mW){return Mm(mW,"instantiate"),BO=!0,!1}try{sm(iW,iW.bindings,EW.workerModule,await iW.init(NW))}catch(mW){Mm(mW,"instantiate")}}return im()}((async()=>{dN(),MP.clear();const OW=nP(WW),mW=iW.name===WW.name?OW:nP(iW);for(const{cancel:WW}of sP.values())WW.abort();sP.clear(),await Di([OW,mW]);const EW=await OW,NW=await mW;return dN(),{module:EW,workerModule:NW}}),WW,OW);return{build:WW,workers:iW,memoryMaximumBytes:OW,loaded:mW}}function HP(WW){return MP.get(WW)}function nP(WW){const iW=performance.now(),OW=sP.get(WW.name);sP.delete(WW.name);const mW=!0===OW?.downloaded?OW:void 0;return void 0!==OW&&void 0===mW&&OW.cancel.abort(),ei(((OW,EW)=>{const NW=(mW,EW)=>{MP.set(WW.name,{path:EW,ms:performance.now()-iW}),OW(mW)},PW=()=>{vi(oP(WW),(WW=>{let{module:iW,path:OW}=WW;NW(iW,OW)}),EW)};void 0===mW?PW():vi(mW.compiled,(WW=>{NW(WW,"ahead")}),PW)}))}async function uP(WW,iW){const{module:OW}=await oP(WW,{retries:iW});return OW}async function oP(WW){let iW=arguments.length>1&&void 0!==arguments[1]?arguments[1]:{};return await lP(WW,gN(WW.name),iW)}const dP={name:"bloxd_wasm",url:()=>new OW.U(OW(22)),init:Ti,bindings:mW};function eP(){return yP(arguments.length>0&&void 0!==arguments[0]?arguments[0]:dP,arguments.length>1&&void 0!==arguments[1]?arguments[1]:dP,arguments.length>2?arguments[2]:void 0)}function vP(WW){return function(WW,iW){let OW=arguments.length>2&&void 0!==arguments[2]?arguments[2]:null;if(km()){let EW;try{EW=WW()}catch(mW){return Mm(mW,WO(mW)),!1}try{sm(OW,iW,EW,iW.initSync({module:EW}))}catch(mW){Mm(mW,"instantiate")}}return im()}((()=>WW),mW,dP)}const gP=["none","idle","now"];function DP(){const WW=()=>cm();return{memoryBytes:()=>lm().buffer.byteLength,reserveUpFront:iW=>WW().vZ(iW),reserveAhead:iW=>WW().eZ(iW),setCeiling:iW=>{WW().gZ(iW)},lowWater:()=>gP[WW().dZ()]??"none",stats:()=>function(WW){const iW=new Uint32Array(lm().buffer,WW,17),OW=WW=>iW[WW]??0,mW=WW=>({upFront:OW(WW),ahead:OW(WW+1),onDemandInFrame:OW(WW+2),onDemand:OW(WW+3)});return{memoryBytes:OW(0),initialBytes:OW(1),liveBytes:OW(2),peakLiveBytes:OW(3),headroomBytes:OW(4),unusedBytes:OW(5),ceilingBytes:OW(6),reservesRefused:OW(7),grows:mW(8),grownBytes:mW(12),allocationsRefused:OW(16)}}(WW().DZ()),takeBallast:()=>WW().VZ(),takePressure:()=>WW().pZ()}}function VP(WW,iW){return new Error(`${WW}: ${iW instanceof Error?`${iW.name}: ${iW.message}`:String(iW)}`,{cause:iW})}function pP(){return new URL(new OW.U(OW(28)).href,globalThis.location?.href).href}let fP=null;function CP(){return fP??=(async()=>JO(new URL(pP()),gN("bloxd_wasm_textures")))().catch((WW=>{throw VP(WO(WW),WW)})),fP}function XP(WW,iW,OW){return new WW(lm().buffer,iW,OW)}class BP{type;ptr;length;currentView;constructor(WW,iW,OW){this.type=WW,this.ptr=iW,this.length=OW,this.currentView=XP(WW,iW,OW)}view(){return this.currentView.length!==this.length&&(this.currentView=XP(this.type,this.ptr,this.length)),this.currentView}}const qP=15;function RP(WW,iW,OW){return!!(WW&&null!==OW&&iW>=OW)}const GP=27;let IP=0;class aP{constructor(WW){this.runs=WW,this.layers=null,this.serial=IP,IP=(IP+1)%4294967295}from(WW,iW){return 0===WW?[0,0]:(this.layers??=function(WW,iW){const OW=iW*iW,mW=new Uint32Array(2*iW);let EW=1,NW=0,PW=0;for(;PW<WW.length&&EW<iW;){const LW=PW;let cW=0,wW=0;for(;PW<WW.length&&WW[PW]>=128;)cW+=(127&WW[PW++])<<wW,wW+=7;for(cW+=WW[PW++]<<wW;WW[PW]>=128;)PW++;if(PW++,!(cW<=0))for(NW+=cW;EW<iW&&EW*OW<NW;)mW[2*EW]=LW,mW[2*EW+1]=NW-cW,EW++}for(;EW<iW;EW++)mW[2*EW]=WW.length,mW[2*EW+1]=NW;return mW}(this.runs,iW),[this.layers[2*WW],this.layers[2*WW+1]])}to(WW,iW){const{runs:OW}=this;if(WW>=iW)return OW.length;const[mW,EW]=this.from(WW,iW);if(EW===WW*iW*iW)return mW;let NW=mW;for(let PW=0;PW<2&&NW<OW.length;NW++)OW[NW]<128&&PW++;return NW}}function rP(WW,iW,OW,mW){const EW=mW*mW,NW=mW-1;let PW;PW=iW?new Uint16Array(EW):new Uint8Array(EW);const LW=PW,cW=WW;if(0===OW)LW.set(cW.subarray(0,EW));else if(1===OW)LW.set(cW.subarray(NW*EW,mW*EW));else if(2===OW||3===OW){const WW=2===OW?0:NW;for(let iW=0;iW<mW;iW++){const OW=iW*EW+WW*mW;LW.set(cW.subarray(OW,OW+mW),iW*mW)}}else{const iW=4===OW?0:NW;for(let OW=0;OW<mW;OW++){const NW=OW*EW+iW,LW=OW*mW;for(let iW=0;iW<mW;iW++)PW[LW+iW]=WW[NW+iW*mW]}}return PW}let zP=function(WW){return WW[WW.Corner=0]="Corner",WW[WW.EdgeX=1]="EdgeX",WW[WW.EdgeY=2]="EdgeY",WW[WW.EdgeZ=3]="EdgeZ",WW[WW.FaceX=4]="FaceX",WW[WW.FaceY=5]="FaceY",WW[WW.FaceZ=6]="FaceZ",WW[WW.Center=7]="Center",WW}({});zP.Corner,zP.EdgeZ,zP.Corner,zP.EdgeY,zP.FaceX,zP.EdgeY,zP.Corner,zP.EdgeZ,zP.Corner,zP.EdgeX,zP.FaceY,zP.EdgeX,zP.FaceZ,zP.Center,zP.FaceZ,zP.EdgeX,zP.FaceY,zP.EdgeX,zP.Corner,zP.EdgeZ,zP.Corner,zP.EdgeY,zP.FaceX,zP.EdgeY,zP.Corner,zP.EdgeZ,zP.Corner;const FP=[22,4,16,10,14,12],QP=Array.from({length:27},((WW,iW)=>[Math.floor(iW/9)-1,Math.floor(iW/3)%3-1,iW%3-1]));function WL(WW){return QP[WW]}function iL(WW,iW,OW){return WW<0?[OW-iW,OW]:WW>0?[0,iW]:[0,OW]}const OL=/^alloc_failed (\\d+) bytes$/;class mL{constructor(WW){this.chunkSizeCubed=WW,this.uint8=[],this.uint16=[]}put(WW){const iW=this.chunkSizeCubed,OW=2*this.chunkSizeCubed;for(const mW of WW)mW.byteLength===iW&&this.uint8.length<mL.MAX_SIZE?this.uint8.push(new Uint8Array(mW)):mW.byteLength===OW&&this.uint16.length<mL.MAX_SIZE&&this.uint16.push(new Uint16Array(mW))}drain(){const WW=[...this.uint8,...this.uint16].map((WW=>WW.buffer));return this.uint8.length=0,this.uint16.length=0,WW}takeUint8(){var WW;return null!==(WW=this.uint8.pop())&&void 0!==WW?WW:new Uint8Array(this.chunkSizeCubed)}takeUint16(){var WW;return null!==(WW=this.uint16.pop())&&void 0!==WW?WW:new Uint16Array(this.chunkSizeCubed)}takeZeroedUint8(){const WW=this.takeUint8();return WW.fill(0),WW}}mL.MAX_SIZE=16;function EL(WW,iW,OW,mW){return{emission:WW,skyEmission:Float64Array.from({length:iW.length},((WW,OW)=>{var mW;return null!==(mW=iW[OW])&&void 0!==mW?mW:0})),filters:Int32Array.from({length:OW.length},((WW,iW)=>{var mW;const EW=null!==(mW=OW[iW])&&void 0!==mW?mW:1;return EW<0?-1:Math.min(EW,15)})),opacity:Uint8Array.from({length:mW.length},((WW,iW)=>mW[iW]?1:0))}}new Map;function NL(WW){return WW instanceof Error&&Object.getPrototypeOf(WW)===Error.prototype}class PL extends RangeError{}class LL extends PL{constructor(WW){super(`alloc_failed ${WW} bytes`),this.bytes=WW}}function cL(WW){const iW=OL.exec(WW);return iW?new LL(Number(iW[1])):new PL(WW)}function wL(WW){return NL(WW)&&OL.test(WW.message)?cL(WW.message):WW}class tL extends Error{constructor(WW){super(WW instanceof Error?WW.message:String(WW)),this.trap=WW}}const ZL=["full","relit","relit-sky","unchanged"];function xL(WW){return Number.isInteger(WW)&&WW>=-2147483648&&WW<=2147483647}class lL extends PL{constructor(WW,iW){super(iW),this.reason=WW}}class AL{constructor(WW,iW,OW){this.engine=iW,this.lastLightPass="full",this.view=void 0,this.chunkSizeCubed=void 0,this.seedSize=void 0,this.lightU8=void 0,this.lightU16=void 0,this.seedRead=void 0,this.pool=void 0,this.view=WW.view,this.chunkSizeCubed=OW*OW*OW;const mW=OW+30;this.seedSize=mW*mW,this.pool=new mL(this.chunkSizeCubed),this.lightU8=new WW.BufferView(Uint8Array,iW.cA(),this.chunkSizeCubed),this.lightU16=new WW.BufferView(Uint16Array,iW.LA(),this.chunkSizeCubed),this.seedRead=new WW.BufferView(Uint8Array,iW.AA(),this.seedSize)}returnBuffers(WW){this.pool.put(WW)}takeBuffers(){return this.pool.drain()}getZeroedFullChunkLightData(){return this.pool.takeZeroedUint8()}checkComputeInput(WW,iW,OW){if(WW.length<this.seedSize)throw new lL("seed_size",`WasmLightEngine sky seed grid holds ${WW.length} columns, not ${this.seedSize}`);if(!xL(OW)||null!==iW&&!xL(iW))throw new lL("chunk_j",`WasmLightEngine chunkJ ${OW} or highestChunkJ ${iW} is not a 32-bit integer`)}computeWritten(WW,iW,OW,mW,EW){this.checkComputeInput(iW,OW,mW);const{engine:NW,view:PW}=this;let LW;PW(Uint8Array,NW.bA(),this.seedSize).set(iW.subarray(0,this.seedSize));try{LW=NW.compute(WW,OW,mW,EW)}catch(wW){throw wL(wW)}if(this.lastLightPass=ZL[LW>>1],1&LW){const WW=this.pool.takeUint16();return WW.set(this.lightU16.view()),{KA:WW,isUint16:!0}}const cW=this.pool.takeUint8();return cW.set(this.lightU8.view()),{KA:cW,isUint16:!1}}skySeedColumnsRead(WW){return!!this.engine.lA()&&(WW.set(this.seedRead.view()),!0)}forgetKeptStates(WW){this.engine.WA(WW)}free(){this.engine.free()}}const bL=/^(0|[1-9]\\d*)$/;function jL(WW){return"number"===typeof WW&&Number.isInteger(WW)&&WW>=0&&WW<=2147483647}new WeakMap,new WeakMap;const UL=new Uint32Array(0);const kL=new ArrayBuffer(0);const sL=[0,1,2,0,2,3];let ML=new Uint32Array(0);function KL(WW){if(ML.length<6*WW){const iW=Math.max(WW,2*ML.length/6);ML=function(WW,iW){for(let OW=0;OW<iW;OW++){const iW=4*OW,mW=6*OW;for(let OW=0;OW<6;OW++)WW[mW+OW]=iW+sL[OW]}return WW}(new Uint32Array(6*iW),iW)}return ML.slice(0,6*WW)}function SL(WW,iW,OW,mW){const EW=WW(Uint16Array,iW,4*OW);return mW?EW.slice():new Float32Array(EW)}const YL={computed:1,provided:2,zeroedFull:3},yL=4294967295,TL=[1,2,4,3,0,YL.computed,YL.provided,YL.zeroedFull,4,8,16,32,64,128,256,8,0,1,2,3,4,1,2,0,1,2,3,2,0,1,16,0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,1,2,4,8,16,15,8,yL,1,2],JL=[],hL=[];function HL(WW){return Number.isInteger(WW)&&WW>=0&&WW<2**32}function nL(WW){try{return WW()}catch(iW){throw NL(iW)?cL(iW.message):new tL(iW)}}class uL extends AL{static create(WW,iW){!function(WW){const iW="function"===typeof WW.fZ?nL((()=>WW.fZ())):[];if(iW.length!==TL.length||!TL.every(((WW,OW)=>iW[OW]===WW)))throw new PL(`@bloxd/wasm\'s mesher constants [${Array.from(iW).join()}] are not wasmChunkMesher.ts\'s [${TL.join()}]`)}(WW.bindings);const OW=function(WW){var iW,OW,mW,EW;const NW=EL(WW.lightEmissionLookup,WW.skyLightEmissionLookup,WW.lightFilterLookup,WW.opacityLookup),PW=Int32Array.from({length:WW.blockFaceToMatId.length},((iW,OW)=>{const mW=WW.blockFaceToMatId[OW];if(void 0===mW)return-1;if(!jL(mW))throw new PL(`blockFaceToMatId[${OW}] is ${String(mW)}`);return mW}));let LW=0;const cW=[];for(const[bW,jW]of Object.entries(WW.matIdToTerrainId)){const WW=Number(bW);if(bL.test(bW)&&!(WW>32768)){if(void 0!==jW&&!jL(jW))throw new PL(`matIdToTerrainId[${bW}] is ${String(jW)}`);cW.push([WW,null!==jW&&void 0!==jW?jW:-1]),LW=Math.max(LW,WW+1)}}const wW=new Int32Array(LW).fill(-1);for(const[bW,jW]of cW)wW[bW]=jW;const tW=WW.matColorLookup,ZW=new Float64Array(3*tW.length),xW=new Uint8Array(tW.length);for(let bW=0;bW<tW.length;bW++){const WW=tW[bW];if(WW){if(!Array.isArray(WW))throw new PL(`matColorLookup[${bW}] is not an array`);xW[bW]=1;for(let iW=0;iW<3;iW++)ZW[3*bW+iW]=Number(WW[iW])}}const lW=Int32Array.from(WW.faceGroupTerrainIds,(WW=>{if(!jL(WW))throw new PL(`faceGroupTerrainIds holds ${WW}`);return WW})),AW=Uint8Array.from(WW.faceGroupLayout,(WW=>{if(!Number.isInteger(WW)||WW<0||WW>5)throw new PL(`faceGroupLayout holds ${WW}`);return WW}));return{oA:NW.emission,skyEmission:NW.skyEmission,dA:NW.filters,opacity:NW.opacity,solid:Uint8Array.from({length:WW.solidLookupArr.length},((iW,OW)=>WW.solidLookupArr[OW]?1:0)),blockFaceMat:PW,matTerrain:wW,matAtlasIndex:Float64Array.from({length:WW.atlasIndexLookup.length},((iW,OW)=>Number(WW.atlasIndexLookup[OW]))),matColour:ZW,matColourSet:xW,materialBlockFlags:WW.materialBlockFlags,faceGroupTerrainIds:lW,faceGroupLayout:AW,visOccluders:null!==(iW=WW.visOccluders)&&void 0!==iW?iW:null,dl:null!==(OW=WW.fluidLookup)&&void 0!==OW?OW:null,eA:Float64Array.from(WW.eA,Number),vA:Number(WW.vA),flags:(WW.doAO?1:0)|(WW.skipRevAo?2:0)|(WW.compactParts?4:0),jZ:WW.jZ,keptLightStates:null!==(mW=WW.keptLightStates)&&void 0!==mW?mW:4,decodedChunks:null!==(EW=WW.decodedChunks)&&void 0!==EW?EW:64}}(iW),mW=nL((()=>new WW.bindings.IN(OW.oA,OW.skyEmission,OW.dA,OW.opacity,OW.solid,OW.blockFaceMat,OW.matTerrain,OW.matAtlasIndex,OW.matColour,OW.matColourSet,OW.materialBlockFlags,OW.faceGroupTerrainIds,OW.faceGroupLayout,OW.visOccluders,OW.dl,OW.eA,OW.vA,OW.flags,OW.jZ,OW.keptLightStates,OW.decodedChunks)));try{return new uL(WW,function(WW){return new Proxy(WW,{get(WW,iW){const OW=Reflect.get(WW,iW);return"function"!==typeof OW?OW:function(){for(var iW=arguments.length,mW=new Array(iW),EW=0;EW<iW;EW++)mW[EW]=arguments[EW];return nL((()=>OW.apply(WW,mW)))}}})}(mW),iW.jZ,iW.compactParts)}catch(EW){throw EW instanceof tL?hL.push(mW):mW.free(),EW}}constructor(WW,iW,OW,mW){super(WW,iW,OW),this.mesher=iW,this.compactParts=mW,this.lastComputeKind="wasm",this.lastComputeMs=0,this.jZ=void 0,this.hoodStarts=new Uint32Array(GP),this.hoodSerials=new Uint32Array(GP),this.hoodEnds=new Uint32Array(GP),this.hoodFrom=new Uint32Array(GP),this.jZ=OW}loadHood(WW,iW){const{mesher:OW,view:mW,jZ:EW,hoodSerials:NW,hoodStarts:PW,hoodEnds:LW,hoodFrom:cW}=this;for(let bW=0;bW<GP;bW++){var wW,tW;NW[bW]=null!==(wW=null===(tW=WW[bW])||void 0===tW?void 0:tW.serial)&&void 0!==wW?wW:yL}const ZW=OW.wA(NW,iW);cW.fill(yL);let xW=0;for(let bW=0;bW<GP;bW++){const OW=WW[bW];if(OW&&(1===ZW[bW]||2===ZW[bW])){const[WW,mW]=1===ZW[bW]?iL(WL(bW)[0],iW,EW):[0,EW],[NW,LW]=OW.from(WW,EW);PW[bW]=NW,cW[bW]=LW,xW+=OW.to(mW,EW)-NW}LW[bW]=xW}const lW=mW(Uint8Array,OW.OA(xW),xW);let AW=0;for(let bW=0;bW<GP;bW++)cW[bW]!==yL&&lW.set(WW[bW].runs.subarray(PW[bW],PW[bW]+LW[bW]-AW),AW),AW=LW[bW];OW.Ql(LW,cW,iW)}computeFromNeighbours(WW,iW,OW,mW,EW,NW){if(WW!==JL)throw new Error("WasmChunkMesher lights the chunks loadHood loaded: pass LOADED_HOOD");const PW=performance.now(),LW=this.computeWritten(iW,OW,mW,EW,NW);return this.lastComputeMs=performance.now()-PW,LW}mesh(WW){const iW=this.checkJob(WW),{mesher:OW,view:mW}=this,EW=this.writeAndMesh(WW,iW),NW=OW.iA();return function(WW,iW,OW,mW,EW){const NW=iW[1];if(1&iW[0]){const OW=[];for(let EW=0;EW<NW;EW++){const NW=iW.subarray(8+2*EW);OW.push(SL(WW,NW[0],NW[1],mW))}return{lightOnly:!0,lightDataArrays:OW}}const PW=[],LW=0!==(2&iW[0])?[]:null;for(let tW=0;tW<NW;tW++){const EW=iW.subarray(8+16*tW),NW=-1===(0|EW[0])?void 0:0|EW[0],cW=EW[1],wW=EW[2],ZW=0!==(8&cW),xW={vertices:ZW?kL:WW(Uint8Array,EW[3],EW[4]).slice().buffer,usesAtlas:0!==(1&cW),indices:mW?UL:KL(wW),KA:2&cW?SL(WW,EW[5],wW,mW):null,CA:OW,terrainID:NW,faceGroups:16&cW?WW(Int32Array,EW[7],15).slice():null};4&cW&&(xW.packedVertices=ZW?WW(Uint32Array,EW[6],3*wW).slice():void 0),ZW&&(xW.vertexCount=4*wW),PW.push(xW),LW&&LW.push({terrainID:NW,numFaces:wW,is:WW(Int16Array,EW[8],wW).slice(),js:WW(Int16Array,EW[9],wW).slice(),ks:WW(Int16Array,EW[10],wW).slice(),wids:WW(Int16Array,EW[11],wW).slice(),hts:WW(Int16Array,EW[12],wW).slice(),iW:WW(Uint8Array,EW[13],wW).slice(),diagonals:WW(Uint8Array,EW[14],wW).slice()})}const cW={lightOnly:!1,vertexDataInfo:PW,faceLayout:LW,buildMs:performance.now()-EW},wW=iW[2];return 0!==wW&&(cW.visNegNeighbours=iW[3]),wW>1&&(cW.visGraphs=3===wW?WW(Uint16Array,iW[4],8).slice():null),cW}(mW,mW(Uint32Array,OW.tA(),EW),WW.chunk.CA,this.compactParts,NW)}writeAndMesh(WW,iW){const{mesher:OW,view:mW,jZ:EW}=this;mW(Uint16Array,OW.jA(),EW).set(WW.chunk.zl);const{light:NW}=WW;if(NW&&"provided"===NW.kind){const WW=OW.xA(NW.isUint16);NW.isUint16?mW(Uint16Array,WW,this.chunkSizeCubed).set(NW.data):mW(Uint8Array,WW,this.chunkSizeCubed).set(NW.data)}let PW=0,LW=0;for(let tW=0;tW<6;tW++){var cW,wW;const iW=null===(cW=WW.neighbourLightBorders)||void 0===cW?void 0:cW[tW];iW&&(mW(Uint16Array,OW.Fl(tW),EW*EW).set(iW),PW|=1<<tW),null!==(wW=WW.neighbourLightIsUint16)&&void 0!==wW&&wW[tW]&&(LW|=1<<tW)}return 32&iW&&this.writeLayout(WW.lightOnlyLayout),OW.mesh(iW,WW.neighboursBitmask,WW.neighbourOpenSkyFaces,PW,LW)}checkJob(WW){const{chunk:iW,light:OW}=WW,mW=this.jZ;if(iW.zl.length!==mW)throw new PL(`WasmChunkMesher needs a _wholeLayerVoxel of ${mW}`);if(!HL(WW.neighboursBitmask)||!HL(WW.neighbourOpenSkyFaces))throw new PL(`WasmChunkMesher neighbours bitmask ${WW.neighboursBitmask} or open sky faces ${WW.neighbourOpenSkyFaces}`);let EW=0;if(OW){const WW="provided"===OW.kind;if(WW&&(OW.data.length!==this.chunkSizeCubed||OW.data instanceof Uint16Array!==OW.isUint16))throw new PL(`WasmChunkMesher light is not ${this.chunkSizeCubed} ${OW.isUint16?"u16":"u8"} values`);EW|=YL[OW.kind]|(WW&&OW.isUint16?4:0)}const NW=WW.neighbourLightBorders;if(NW){EW|=8;for(let WW=0;WW<6;WW++){const iW=NW[WW];if(iW&&iW.length!==mW*mW)throw new PL(`WasmChunkMesher light border ${WW} is not ${mW*mW} light values`)}}WW.neighbourLightIsUint16&&(EW|=16);const PW=OW?WW.lightOnlyLayout:null;if(PW){for(const WW of PW){const iW=WW.numFaces,OW=[WW.is,WW.js,WW.ks,WW.wids,WW.hts,WW.iW,WW.diagonals];if(!HL(iW)||OW.some((WW=>WW.length!==iW)))throw new PL("WasmChunkMesher face layout arrays disagree with numFaces")}EW|=32}return EW|(WW.visGraphs?64:0)|(iW.YA?128:0)|(iW.sA?256:0)}writeLayout(WW){const{mesher:iW,view:OW}=this;let mW=0;for(const ZW of WW)mW+=ZW.numFaces;iW.NA(WW.length,mW);const EW=iW.EA(),NW=iW.mA(),PW=iW.PA(),LW=OW(Uint32Array,EW,WW.length),cW=OW(Int16Array,NW,5*mW),wW=OW(Uint8Array,PW,2*mW);let tW=0;WW.forEach(((WW,iW)=>{LW[iW]=WW.numFaces,cW.set(WW.is,tW),cW.set(WW.js,mW+tW),cW.set(WW.ks,2*mW+tW),cW.set(WW.wids,3*mW+tW),cW.set(WW.hts,4*mW+tW),wW.set(WW.iW,tW),wW.set(WW.diagonals,mW+tW),tW+=WW.numFaces}))}}function oL(WW){return/out of (executable )?memory|could not allocate memory|array buffer allocation failed/i.test(String(WW))}new Set(["start_refused","light_state_refused","abort_refused","trap_out_of_memory"]),new Set;function dL(WW,iW){for(const OW of iW)WW.push(OW.is.buffer),WW.push(OW.js.buffer),WW.push(OW.ks.buffer),WW.push(OW.wids.buffer),WW.push(OW.hts.buffer),WW.push(OW.iW.buffer),WW.push(OW.diagonals.buffer)}class eL extends Error{}let vL,gL=null,DL=null;const VL=[];let pL=0,fL=!1,CL=0;let XL=0,BL=null,qL=!1;const RL=new class{constructor(){this.runs=new Map}take(WW){WW.forgetAll&&this.runs.clear();for(const iW of WW.forgotten)this.runs.delete(iW);return WW.sentIds.forEach(((iW,OW)=>{this.runs.set(iW,new aP(WW.sentRuns[OW]))})),Array.from(WW.ids,(WW=>{if(WW<0)return null;const iW=this.runs.get(WW);if(!iW)throw new Error(`The meshing worker holds no chunk ${WW}`);return iW}))}clear(){this.runs.clear()}get size(){return this.runs.size}get bytes(){let WW=0;for(const{runs:iW}of this.runs.values())WW+=iW.byteLength;return WW}},GL=new class{constructor(){this.entries=new Map}take(WW){var iW;const{lightHood:OW,hood:mW}=WW;OW.forgetAll&&this.entries.clear();for(const EW of OW.forgotten)this.entries.delete(EW);OW.providedTag&&(WW.providedLightData=this.BL(mW.ids[13],OW.providedTag).slice()),null===(iW=OW.borderTags)||void 0===iW||iW.forEach(((iW,OW)=>{if(iW){const EW=this.BL(mW.ids[FP[OW]],iW);WW.neighbourLightBorders[OW]=rP(EW,WW.neighbourLightIsUint16[OW],OW,WW.chunk.size)}}))}keep(WW,iW){if(!WW.lightHood.keep)return;const OW=WW.hood.ids[13];iW?this.entries.set(OW,{tag:WW.meshJobId,data:iW.slice()}):this.entries.delete(OW)}BL(WW,iW){const OW=this.entries.get(WW);if((null===OW||void 0===OW?void 0:OW.tag)!==iW)throw new Error(`The meshing worker holds no light ${iW} for chunk ${WW}${OW?`, but light ${OW.tag}`:""}`);return OW.data}clear(){this.entries.clear()}get size(){return this.entries.size}};function IL(WW,iW){const OW={type:"lightEngineReport",message:WW,failureKind:iW};self.postMessage(OW)}function aL(){if(fL)return;fL=!0;const WW={type:"lightEngineReport",message:`No wasm mesher on this worker (${Wc()})`,lost:!0};self.postMessage(WW)}function rL(WW){return WW instanceof Error?WW.message:String(WW)}function zL(WW){try{return DL=uL.create(WW,vL),!1}catch(iW){const OW=WW.takeRefusedAllocation();iW instanceof tL&&WW.markFailed(iW.trap);const mW=OW>0&&!(iW instanceof LL)?` (alloc_failed ${OW} bytes)`:"",EW=QL(iW),NW=OW>0||iW instanceof LL;return IL(`Wasm mesher failed${mW} to start: ${rL(iW)}`,EW?void 0:NW?"start_refused":"start_failed"),NW||EW}}function FL(){var WW;null!==(WW=gL)&&void 0!==WW&&WW.isReady()?DL.free():VL.push(DL),DL=null}function QL(WW){return!(WW instanceof tL)&&!(WW instanceof eL)&&oL(WW)}function Wc(){if(null!==BL)return BL;const WW=Om();return"ready"===WW?"its start failed":"failed"===WW?Lm():`wasm ${WW}`}self.onmessage=WW=>{let{data:{type:iW,data:OW}}=WW;switch(iW){case"wasmInit":vP(OW)||IL(`Wasm did not start (${Lm()}), so this worker meshes nothing`);break;case"meshingInit":!function(WW){vL=WW,RL.clear(),GL.clear(),pL=0,fL=!1,XL=0,BL=null,DL&&FL();gL=function(WW){const iW=function(WW){var iW;return WW.isBloxdWasmReady()?{bindings:WW.getBloxdWasm(),view:WW.wasmView,BufferView:WW.WasmBufferView,isReady:WW.isBloxdWasmReady,markFailed:WW.markBloxdWasmFailed,takeRefusedAllocation:null!==(iW=WW.takeBloxdWasmRefusedAllocation)&&void 0!==iW?iW:()=>0}:null}(WW);return iW?{...iW,trapContext:()=>{const iW=Math.round(WW.getBloxdWasmMemory().buffer.byteLength/2**20),OW=WW.getLastBloxdWasmPanic();return`wasm memory ${iW} MB, ${null===OW?"no panic message":`panic: ${function(WW){return WW.replace(/\\s*\\n\\s*/g," / ").slice(0,300)}(OW)}`}`},takeRefusedAllocation:WW.takeBloxdWasmRefusedAllocation}:null}(EW),gL&&zL(gL);DL||aL()}(OW);break;case"zA":!function(WW){const iW=performance.now(),{i:OW,j:mW,k:EW}=WW.chunk,NW={data:null,isUint16:!1,kind:"computed",source:"none",seedColumnsRead:null,ms:0,engine:null};let PW=!1;const LW=null!==DL;qL=!1;try{const OW=RL.take(WW.hood);GL.take(WW),PW=!0;const mW=function(WW,iW,OW){DL&&!gL.isReady()&&FL();const mW=DL;if(!mW)throw new eL(`No wasm mesher on this worker (${Wc()})`);let EW=!1;try{mW.loadHood(iW,function(WW){const{chunk:iW}=WW;return!WW.computeLighting||WW.providedLightData||iW.sA||RP(iW.YA,WW.chunkJ,WW.highestChunkJ)?1:qP}(WW)),EW=!0;const NW=function(WW,iW,OW){!function(WW,iW,OW,mW){const{chunk:EW,skySeedGrid:NW,highestChunkJ:PW,chunkJ:LW}=iW;if(!iW.computeLighting)return;if(WW.returnBuffers(iW.reusableLightBuffers),iW.providedLightData)return mW.data=iW.providedLightData,mW.isUint16=iW.providedLightIsUint16,mW.kind="provided",void(mW.source=iW.providedLightReused?"reused":"server");if(RP(EW.YA,LW,PW))return;if(EW.sA)return mW.data=WW.getZeroedFullChunkLightData(),mW.isUint16=!1,void(mW.kind="zeroedFull");const{i:cW,j:wW,k:tW}=EW,ZW=WW.computeFromNeighbours(OW,iW.neighboursBitmask,NW,PW,LW,`${cW},${wW},${tW}`);if(mW.ms=WW.lastComputeMs,mW.engine=WW.lastComputeKind,mW.data=ZW.KA,mW.isUint16=ZW.isUint16,mW.kind="computed",mW.source="clientBfs",function(WW,iW){return null!==iW&&WW<iW}(LW,PW)){const iW=new Uint8Array(NW.length);WW.skySeedColumnsRead(iW)&&(mW.seedColumnsRead=iW)}}(WW,iW,JL,OW);const mW=performance.now(),EW=WW.mesh({chunk:iW.chunk,neighboursBitmask:iW.neighboursBitmask,light:OW.data&&{data:OW.data,isUint16:OW.isUint16,kind:OW.kind},neighbourLightBorders:iW.neighbourLightBorders,neighbourLightIsUint16:iW.neighbourLightIsUint16,neighbourOpenSkyFaces:iW.neighbourOpenSkyFaces,lightOnlyLayout:iW.lightOnly?iW.cachedFaceLayout:null,visGraphs:!1!==iW.visGraphs});return{...EW,meshMs:performance.now()-mW}}(mW,WW,OW);return XL=0,NW}catch(NW){const{i:iW,j:PW,k:LW}=WW.chunk;if(NW instanceof PL){const cW=OW.data;Object.assign(OW,{data:null,isUint16:!1,kind:"computed",source:"none",seedColumnsRead:null,ms:0,engine:null});let wW=WW.reusableLightBuffers;if(EW&&(wW=cW&&cW!==WW.providedLightData?[cW.buffer]:[]),mW.returnBuffers(wW),NW instanceof LL){const WW=++CL;IL(0===(WW&WW-1)?`Wasm mesher could not keep a light state: ${NW.message} (${WW} on this thread), failing chunk ${iW},${PW},${LW}`:null,"light_state_refused"),++XL>=3&&(BL=`its memory can\'t grow: ${XL} light states refused in a row`,FL())}else{const WW=pL<3;WW&&pL++,IL(WW?`Wasm mesher could not take chunk ${iW},${PW},${LW}: ${rL(NW)}`:null,"refused_input")}throw NW}if(QL(NW))throw NW;const cW=gL.takeRefusedAllocation();NW instanceof tL&&gL.markFailed(NW.trap),FL();throw IL(`Wasm mesher failed${cW>0?` (alloc_failed ${cW} bytes)`:""} on chunk ${iW},${PW},${LW}: ${rL(NW)}`,function(WW,iW){if(!(WW instanceof tL))return"threw";if(iW>0)return"abort_refused";return oL(WW.trap)?"trap_out_of_memory":"trap"}(NW,cW)),qL=cW>0,gL.isReady()&&zL(gL)&&(qL=!0),NW}}(WW,OW,NW);GL.keep(WW,"clientBfs"===NW.source?NW.data:null),"lightDataArrays"in mW?function(WW,iW,OW,mW,EW){const{i:NW,j:PW,k:LW}=WW.chunk,{skySeedGrid:cW}=WW,wW=WW.cachedFaceLayout,tW=OW.data,ZW=[];OW.seedColumnsRead&&ZW.push(OW.seedColumnsRead.buffer);for(const lW of iW)ZW.push(lW.buffer);ZW.push(tW.buffer),cW&&ZW.push(cW.buffer),dL(ZW,wW);const xW={type:"meshed",i:NW,j:PW,k:LW,meshJobId:WW.meshJobId,lightOnlyUpdate:!0,lightDataArrays:iW,faceLayout:wW,computedLightData:tW,iN:OW.isUint16,lightSource:OW.source,serverLightCovered:WW.serverLightCovered,reusableSkySeedGrid:cW,lightSeedColumnsRead:OW.seedColumnsRead,lightMs:OW.ms,meshMs:mW,jobMs:performance.now()-EW,lightEngineKind:OW.engine};self.postMessage(xW,ZW)}(WW,mW.lightDataArrays,NW,mW.meshMs,iW):function(WW,iW,OW,mW){const{i:EW,j:NW,k:PW}=WW.chunk,{skySeedGrid:LW}=WW,{vertexDataInfo:cW,faceLayout:wW,visGraphs:tW,visNegNeighbours:ZW}=iW,xW=[];OW.seedColumnsRead&&xW.push(OW.seedColumnsRead.buffer);for(const AW of cW)AW.vertices.byteLength>0&&xW.push(AW.vertices),AW.indices.buffer.byteLength>0&&xW.push(AW.indices.buffer),AW.KA&&xW.push(AW.KA.buffer),AW.packedVertices&&xW.push(AW.packedVertices.buffer),AW.faceGroups&&xW.push(AW.faceGroups.buffer);OW.data&&xW.push(OW.data.buffer),LW&&xW.push(LW.buffer),wW&&dL(xW,wW),tW&&xW.push(tW.buffer);const lW={type:"meshed",i:EW,j:NW,k:PW,meshJobId:WW.meshJobId,lightOnlyUpdate:!1,vertexDataInfo:cW,faceLayout:wW,computedLightData:OW.data,iN:OW.isUint16,lightSource:OW.source,serverLightCovered:WW.serverLightCovered,reusableSkySeedGrid:LW,lightSeedColumnsRead:OW.seedColumnsRead,lightMs:OW.ms,meshMs:iW.meshMs,jobMs:performance.now()-mW,buildMs:iW.buildMs,mesherEngineKind:"wasm",lightEngineKind:OW.engine,...void 0===ZW?{}:{visNegNeighbours:ZW},...void 0===tW?{}:{visGraphs:tW}};self.postMessage(lW,xW)}(WW,mW,NW,iW)}catch(cW){console.error(`Worker meshChunk failed for chunk (${OW}, ${mW}, ${EW})`,cW),GL.keep(WW,null);const iW=cW instanceof LL||qL||QL(cW),wW=LW&&!DL&&!(cW instanceof PL)&&!(cW instanceof eL);!function(WW,iW,OW,mW,EW,NW,PW,LW,cW,wW){const tW=[];PW&&tW.push(PW.buffer),LW&&tW.push(LW.buffer);const ZW={type:"meshError",i:WW,j:iW,k:OW,meshJobId:mW,errorMessage:EW instanceof Error?EW.message:String(EW),cachesTaken:NW,reusableLightBuffer:PW,reusableSkySeedGrid:LW,lostMesher:cW,refusedState:wW};self.postMessage(ZW,tW)}(OW,mW,EW,WW.meshJobId,cW,PW,NW.data,WW.skySeedGrid,wW,iW),DL||aL()}}(OW);break;default:console.error("Unrecognised meshing worker message type:",iW)}}})();', "Worker", void 0, OW.p + "meshing.worker.c7e7d828.worker.js")
-    }
+    const oC = 8,
+      aC = [256, 256, 256, 256, 256, 256, 130],
+      PC = [lC(36017), lC(36022), lC(36024), lC(36032), lC(36040), lC(36047), lC(36050)],
+      AC = lC(36052),
+      KC = {
+        "alloy_kiln_top[rot[1": lC(36055),
+        "alloy_kiln_top[rot[2": lC(36059),
+        "alloy_kiln_top[rot[3": lC(36068),
+        "alloy_kiln_top[rot[4": lC(36076),
+        "auto_bench_top[rot[1": lC(36080),
+        "auto_bench_top[rot[2": lC(36084),
+        "auto_bench_top[rot[3": lC(36086),
+        "auto_bench_top[rot[4": lC(36092),
+        "belt_tunnel_exit_top[rot[1": lC(36098),
+        "belt_tunnel_exit_top[rot[2": lC(36100),
+        "belt_tunnel_exit_top[rot[3": lC(36104),
+        "belt_tunnel_exit_top[rot[4": lC(36109),
+        "belt_tunnel_top[rot[1": lC(36118),
+        "belt_tunnel_top[rot[2": lC(36125),
+        "belt_tunnel_top[rot[3": lC(36128),
+        "belt_tunnel_top[rot[4": lC(36134),
+        "black_glazed_terracotta[rot[1": lC(36140),
+        "black_glazed_terracotta[rot[2": lC(36147),
+        "black_glazed_terracotta[rot[3": lC(36155),
+        "black_glazed_terracotta[rot[4": lC(36160),
+        "black_spawn_block_top[rot[1": lC(36167),
+        "black_spawn_block_top[rot[2": lC(36170),
+        "black_spawn_block_top[rot[3": lC(36177),
+        "black_spawn_block_top[rot[4": lC(36180),
+        "blue_glazed_terracotta[rot[1": lC(36183),
+        "blue_glazed_terracotta[rot[2": lC(36192),
+        "blue_glazed_terracotta[rot[3": lC(36196),
+        "blue_glazed_terracotta[rot[4": lC(36198),
+        "blue_spawn_block_top[rot[1": lC(36202),
+        "blue_spawn_block_top[rot[2": lC(36210),
+        "blue_spawn_block_top[rot[3": lC(36215),
+        "blue_spawn_block_top[rot[4": lC(36217),
+        "brown_glazed_terracotta[rot[1": lC(36223),
+        "brown_glazed_terracotta[rot[2": lC(36226),
+        "brown_glazed_terracotta[rot[3": lC(36231),
+        "brown_glazed_terracotta[rot[4": lC(36235),
+        "brown_spawn_block_top[rot[1": lC(36237),
+        "brown_spawn_block_top[rot[2": lC(36239),
+        "brown_spawn_block_top[rot[3": lC(36245),
+        "brown_spawn_block_top[rot[4": lC(36254),
+        "burner_drill_top[rot[1": lC(36259),
+        "burner_drill_top[rot[2": lC(36267),
+        "burner_drill_top[rot[3": lC(36272),
+        "burner_drill_top[rot[4": lC(36278),
+        "centrifuge_top[rot[1": lC(36286),
+        "centrifuge_top[rot[2": lC(36289),
+        "centrifuge_top[rot[3": lC(36291),
+        "centrifuge_top[rot[4": lC(36297),
+        "checkpoint_block[rot[1": lC(36301),
+        "checkpoint_block[rot[2": lC(36303),
+        "checkpoint_block[rot[3": lC(36311),
+        "checkpoint_block[rot[4": lC(36314),
+        "chest_top[rot[1": lC(36318),
+        "chest_top[rot[2": lC(36323),
+        "chest_top[rot[3": lC(36318),
+        "chest_top[rot[4": lC(36323),
+        "collider_top[rot[1": lC(36330),
+        "collider_top[rot[2": lC(36332),
+        "collider_top[rot[3": lC(36338),
+        "collider_top[rot[4": lC(36341),
+        "condenser_top[rot[1": lC(36350),
+        "condenser_top[rot[2": lC(36353),
+        "condenser_top[rot[3": lC(36361),
+        "condenser_top[rot[4": lC(36368),
+        "coolant_mixer_top[rot[1": lC(36374),
+        "coolant_mixer_top[rot[2": lC(36377),
+        "coolant_mixer_top[rot[3": lC(36382),
+        "coolant_mixer_top[rot[4": lC(36391),
+        "crop_harvester_top[rot[1": lC(36400),
+        "crop_harvester_top[rot[2": lC(36403),
+        "crop_harvester_top[rot[3": lC(36408),
+        "crop_harvester_top[rot[4": lC(36410),
+        "crusher_top[rot[1": lC(36412),
+        "crusher_top[rot[2": lC(36417),
+        "crusher_top[rot[3": lC(36425),
+        "crusher_top[rot[4": lC(36429),
+        "crystal_vat_top[rot[1": lC(36437),
+        "crystal_vat_top[rot[2": lC(36444),
+        "crystal_vat_top[rot[3": lC(36446),
+        "crystal_vat_top[rot[4": lC(36454),
+        "custom_lobby_block_top[rot[1": lC(36461),
+        "custom_lobby_block_top[rot[2": lC(36463),
+        "custom_lobby_block_top[rot[3": lC(36472),
+        "custom_lobby_block_top[rot[4": lC(36480),
+        "cyan_glazed_terracotta[rot[1": lC(36489),
+        "cyan_glazed_terracotta[rot[2": lC(36498),
+        "cyan_glazed_terracotta[rot[3": lC(36501),
+        "cyan_glazed_terracotta[rot[4": lC(36506),
+        "cyan_spawn_block_top[rot[1": lC(36510),
+        "cyan_spawn_block_top[rot[2": lC(36516),
+        "cyan_spawn_block_top[rot[3": lC(36520),
+        "cyan_spawn_block_top[rot[4": lC(36522),
+        "deep_drill_top[rot[1": lC(36524),
+        "deep_drill_top[rot[2": lC(36528),
+        "deep_drill_top[rot[3": lC(36537),
+        "deep_drill_top[rot[4": lC(36546),
+        "electric_drill_top[rot[1": lC(36548),
+        "electric_drill_top[rot[2": lC(36553),
+        "electric_drill_top[rot[3": lC(36557),
+        "electric_drill_top[rot[4": lC(36560),
+        "gray_glazed_terracotta[rot[1": lC(36565),
+        "gray_glazed_terracotta[rot[2": lC(36570),
+        "gray_glazed_terracotta[rot[3": lC(36576),
+        "gray_glazed_terracotta[rot[4": lC(36578),
+        "gray_spawn_block_top[rot[1": lC(36585),
+        "gray_spawn_block_top[rot[2": lC(36594),
+        "gray_spawn_block_top[rot[3": lC(36600),
+        "gray_spawn_block_top[rot[4": lC(36606),
+        "green_glazed_terracotta[rot[1": lC(36612),
+        "green_glazed_terracotta[rot[2": lC(36615),
+        "green_glazed_terracotta[rot[3": lC(36621),
+        "green_glazed_terracotta[rot[4": lC(36627),
+        "green_spawn_block_top[rot[1": lC(36634),
+        "green_spawn_block_top[rot[2": lC(36639),
+        "green_spawn_block_top[rot[3": lC(36646),
+        "green_spawn_block_top[rot[4": lC(36654),
+        "iron_chest_top[rot[1": lC(36658),
+        "iron_chest_top[rot[2": lC(36667),
+        "iron_chest_top[rot[3": lC(36658),
+        "iron_chest_top[rot[4": lC(36667),
+        "light_blue_glazed_terracotta[rot[1": lC(36675),
+        "light_blue_glazed_terracotta[rot[2": lC(36680),
+        "light_blue_glazed_terracotta[rot[3": lC(36688),
+        "light_blue_glazed_terracotta[rot[4": lC(36697),
+        "light_blue_spawn_block_top[rot[1": lC(36703),
+        "light_blue_spawn_block_top[rot[2": lC(36707),
+        "light_blue_spawn_block_top[rot[3": lC(36714),
+        "light_blue_spawn_block_top[rot[4": lC(36720),
+        "light_gray_glazed_terracotta[rot[1": lC(36729),
+        "light_gray_glazed_terracotta[rot[2": lC(36732),
+        "light_gray_glazed_terracotta[rot[3": lC(36737),
+        "light_gray_glazed_terracotta[rot[4": lC(36746),
+        "light_gray_spawn_block_top[rot[1": lC(36753),
+        "light_gray_spawn_block_top[rot[2": lC(36756),
+        "light_gray_spawn_block_top[rot[3": lC(36763),
+        "light_gray_spawn_block_top[rot[4": lC(36766),
+        "lime_glazed_terracotta[rot[1": lC(36773),
+        "lime_glazed_terracotta[rot[2": lC(36778),
+        "lime_glazed_terracotta[rot[3": lC(36787),
+        "lime_glazed_terracotta[rot[4": lC(36796),
+        "lime_spawn_block_top[rot[1": lC(36801),
+        "lime_spawn_block_top[rot[2": lC(36809),
+        "lime_spawn_block_top[rot[3": lC(36811),
+        "lime_spawn_block_top[rot[4": lC(36819),
+        "magenta_glazed_terracotta[rot[1": lC(36825),
+        "magenta_glazed_terracotta[rot[2": lC(36834),
+        "magenta_glazed_terracotta[rot[3": lC(36839),
+        "magenta_glazed_terracotta[rot[4": lC(36845),
+        "magenta_spawn_block_top[rot[1": lC(36847),
+        "magenta_spawn_block_top[rot[2": lC(36852),
+        "magenta_spawn_block_top[rot[3": lC(36860),
+        "magenta_spawn_block_top[rot[4": lC(36865),
+        "mob_farm_top[rot[1": lC(36874),
+        "mob_farm_top[rot[2": lC(36876),
+        "mob_farm_top[rot[3": lC(36885),
+        "mob_farm_top[rot[4": lC(36894),
+        "moonstone_chest_top[rot[1": lC(36902),
+        "moonstone_chest_top[rot[2": lC(36904),
+        "moonstone_chest_top[rot[3": lC(36902),
+        "moonstone_chest_top[rot[4": lC(36904),
+        "orange_glazed_terracotta[rot[1": lC(36908),
+        "orange_glazed_terracotta[rot[2": lC(36916),
+        "orange_glazed_terracotta[rot[3": lC(36918),
+        "orange_glazed_terracotta[rot[4": lC(36921),
+        "orange_spawn_block_top[rot[1": lC(36928),
+        "orange_spawn_block_top[rot[2": lC(36932),
+        "orange_spawn_block_top[rot[3": lC(36940),
+        "orange_spawn_block_top[rot[4": lC(36949),
+        "pink_glazed_terracotta[rot[1": lC(36955),
+        "pink_glazed_terracotta[rot[2": lC(36957),
+        "pink_glazed_terracotta[rot[3": lC(36959),
+        "pink_glazed_terracotta[rot[4": lC(36965),
+        "pink_spawn_block_top[rot[1": lC(36974),
+        "pink_spawn_block_top[rot[2": lC(36983),
+        "pink_spawn_block_top[rot[3": lC(36991),
+        "pink_spawn_block_top[rot[4": lC(36996),
+        "press_top[rot[1": lC(37002),
+        "press_top[rot[2": lC(37007),
+        "press_top[rot[3": lC(37014),
+        "press_top[rot[4": lC(37017),
+        "purple_glazed_terracotta[rot[1": lC(37021),
+        "purple_glazed_terracotta[rot[2": lC(37029),
+        "purple_glazed_terracotta[rot[3": lC(37035),
+        "purple_glazed_terracotta[rot[4": lC(37037),
+        "purple_spawn_block_top[rot[1": lC(37044),
+        "purple_spawn_block_top[rot[2": lC(37048),
+        "purple_spawn_block_top[rot[3": lC(37052),
+        "purple_spawn_block_top[rot[4": lC(37054),
+        "radar_screen0[rot[1": lC(37060),
+        "radar_screen0[rot[2": lC(37062),
+        "radar_screen0[rot[3": lC(37070),
+        "radar_screen0[rot[4": lC(37073),
+        "radar_screen0~radar_screen1~50[rot[1": lC(37079),
+        "radar_screen0~radar_screen1~50[rot[2": lC(37083),
+        "radar_screen0~radar_screen1~50[rot[3": lC(37088),
+        "radar_screen0~radar_screen1~50[rot[4": lC(37097),
+        "radar_screen1[rot[1": lC(37105),
+        "radar_screen1[rot[2": lC(37110),
+        "radar_screen1[rot[3": lC(37114),
+        "radar_screen1[rot[4": lC(37117),
+        "radar_screen1~radar_screen2~50[rot[1": lC(37125),
+        "radar_screen1~radar_screen2~50[rot[2": lC(37133),
+        "radar_screen1~radar_screen2~50[rot[3": lC(37136),
+        "radar_screen1~radar_screen2~50[rot[4": lC(37145),
+        "radar_screen2[rot[1": lC(37148),
+        "radar_screen2[rot[2": lC(37150),
+        "radar_screen2[rot[3": lC(37157),
+        "radar_screen2[rot[4": lC(37166),
+        "radar_screen2~radar_screen3~50[rot[1": lC(37173),
+        "radar_screen2~radar_screen3~50[rot[2": lC(37176),
+        "radar_screen2~radar_screen3~50[rot[3": lC(37178),
+        "radar_screen2~radar_screen3~50[rot[4": lC(37181),
+        "radar_screen3[rot[1": lC(37187),
+        "radar_screen3[rot[2": lC(37196),
+        "radar_screen3[rot[3": lC(37203),
+        "radar_screen3[rot[4": lC(37207),
+        "radar_screen3~radar_screen0~50[rot[1": lC(37214),
+        "radar_screen3~radar_screen0~50[rot[2": lC(37222),
+        "radar_screen3~radar_screen0~50[rot[3": lC(37227),
+        "radar_screen3~radar_screen0~50[rot[4": lC(37235),
+        "recycler_top[rot[1": lC(37238),
+        "recycler_top[rot[2": lC(37246),
+        "recycler_top[rot[3": lC(37249),
+        "recycler_top[rot[4": lC(37256),
+        "red_glazed_terracotta[rot[1": lC(37263),
+        "red_glazed_terracotta[rot[2": lC(37272),
+        "red_glazed_terracotta[rot[3": lC(37274),
+        "red_glazed_terracotta[rot[4": lC(37277),
+        "red_spawn_block_top[rot[1": lC(37279),
+        "red_spawn_block_top[rot[2": lC(37285),
+        "red_spawn_block_top[rot[3": lC(37288),
+        "red_spawn_block_top[rot[4": lC(37290),
+        "shatter_mill_top[rot[1": lC(37298),
+        "shatter_mill_top[rot[2": lC(37302),
+        "shatter_mill_top[rot[3": lC(37307),
+        "shatter_mill_top[rot[4": lC(37310),
+        "shop_trader_spawn_top[rot[1": lC(37316),
+        "shop_trader_spawn_top[rot[2": lC(37321),
+        "shop_trader_spawn_top[rot[3": lC(37325),
+        "shop_trader_spawn_top[rot[4": lC(37327),
+        "shop_wizard_spawn_top[rot[1": lC(37331),
+        "shop_wizard_spawn_top[rot[2": lC(37337),
+        "shop_wizard_spawn_top[rot[3": lC(37343),
+        "shop_wizard_spawn_top[rot[4": lC(37347),
+        "sky_tap_top[rot[1": lC(37350),
+        "sky_tap_top[rot[2": lC(37353),
+        "sky_tap_top[rot[3": lC(37362),
+        "sky_tap_top[rot[4": lC(37370),
+        "smelter_top[rot[1": lC(37377),
+        "smelter_top[rot[2": lC(37383),
+        "smelter_top[rot[3": lC(37391),
+        "smelter_top[rot[4": lC(37398),
+        "synthesizer_top[rot[1": lC(37407),
+        "synthesizer_top[rot[2": lC(37413),
+        "synthesizer_top[rot[3": lC(37418),
+        "synthesizer_top[rot[4": lC(37425),
+        "tree_cutter_top[rot[1": lC(37432),
+        "tree_cutter_top[rot[2": lC(37434),
+        "tree_cutter_top[rot[3": lC(37442),
+        "tree_cutter_top[rot[4": lC(37446),
+        "white_glazed_terracotta[rot[1": lC(37448),
+        "white_glazed_terracotta[rot[2": lC(37454),
+        "white_glazed_terracotta[rot[3": lC(37456),
+        "white_glazed_terracotta[rot[4": lC(37458),
+        "white_spawn_block_top[rot[1": lC(37462),
+        "white_spawn_block_top[rot[2": lC(37468),
+        "white_spawn_block_top[rot[3": lC(37476),
+        "white_spawn_block_top[rot[4": lC(37481),
+        "wire_mill_top[rot[1": lC(37483),
+        "wire_mill_top[rot[2": lC(37488),
+        "wire_mill_top[rot[3": lC(37497),
+        "wire_mill_top[rot[4": lC(37499),
+        "wireless_terminal_top[rot[1": lC(37503),
+        "wireless_terminal_top[rot[2": lC(37503),
+        "wireless_terminal_top[rot[3": lC(37503),
+        "wireless_terminal_top[rot[4": lC(37503),
+        "yellow_glazed_terracotta[rot[1": lC(37509),
+        "yellow_glazed_terracotta[rot[2": lC(37517),
+        "yellow_glazed_terracotta[rot[3": lC(37519),
+        "yellow_glazed_terracotta[rot[4": lC(37527),
+        "yellow_spawn_block_top[rot[1": lC(37532),
+        "yellow_spawn_block_top[rot[2": lC(37537),
+        "yellow_spawn_block_top[rot[3": lC(37543),
+        "yellow_spawn_block_top[rot[4": lC(37546)
+      },
+      LC = {
+        "Active Radar2": lC(37554),
+        "Active Radar3": lC(37559),
+        "Active Radar4": lC(37568),
+        "Active Radar5": lC(37575),
+        "Active Radar|meta|rot22": lC(37554),
+        "Active Radar|meta|rot23": lC(37559),
+        "Active Radar|meta|rot24": lC(37568),
+        "Active Radar|meta|rot25": lC(37575),
+        "Active Radar|meta|rot32": lC(37554),
+        "Active Radar|meta|rot33": lC(37559),
+        "Active Radar|meta|rot34": lC(37568),
+        "Active Radar|meta|rot35": lC(37575),
+        "Active Radar|meta|rot42": lC(37554),
+        "Active Radar|meta|rot43": lC(37559),
+        "Active Radar|meta|rot44": lC(37568),
+        "Active Radar|meta|rot45": lC(37575),
+        "Alloy Kiln|meta|rot1|Running1": lC(37579),
+        "Alloy Kiln|meta|rot2|Running1": lC(37579),
+        "Alloy Kiln|meta|rot3|Running1": lC(37579),
+        "Alloy Kiln|meta|rot4|Running1": lC(37579),
+        "Assembler|meta|rot1|Running1": lC(37588),
+        "Assembler|meta|rot2|Running1": lC(37588),
+        "Assembler|meta|rot3|Running1": lC(37588),
+        "Assembler|meta|rot4|Running1": lC(37588),
+        "Battery Cell|meta|rot1|Running1": lC(37595),
+        "Battery Controller|meta|rot1|Running0": lC(37599),
+        "Battery Controller|meta|rot2|Running0": lC(37599),
+        "Battery Controller|meta|rot3|Running0": lC(37599),
+        "Battery Controller|meta|rot4|Running0": lC(37599),
+        "Black Portal": lC(37602),
+        "Blue Portal": lC(37604),
+        "Brown Portal": lC(37609),
+        "Burner Drill|meta|rot1|Running1": lC(37618),
+        "Burner Drill|meta|rot2|Running1": lC(37618),
+        "Burner Drill|meta|rot3|Running1": lC(37618),
+        "Burner Drill|meta|rot4|Running1": lC(37618),
+        "Centrifuge|meta|rot1|Running1": lC(37622),
+        "Centrifuge|meta|rot1|Running7": lC(37629),
+        "Centrifuge|meta|rot1|Running8": lC(37635),
+        "Centrifuge|meta|rot2|Running1": lC(37622),
+        "Centrifuge|meta|rot2|Running7": lC(37629),
+        "Centrifuge|meta|rot2|Running8": lC(37635),
+        "Centrifuge|meta|rot3|Running1": lC(37622),
+        "Centrifuge|meta|rot3|Running7": lC(37629),
+        "Centrifuge|meta|rot3|Running8": lC(37635),
+        "Centrifuge|meta|rot4|Running1": lC(37622),
+        "Centrifuge|meta|rot4|Running7": lC(37629),
+        "Centrifuge|meta|rot4|Running8": lC(37635),
+        "Collider|meta|rot1|Running1": lC(37639),
+        "Collider|meta|rot1|Running7": lC(37639),
+        "Collider|meta|rot2|Running1": lC(37639),
+        "Collider|meta|rot2|Running7": lC(37639),
+        "Collider|meta|rot3|Running1": lC(37639),
+        "Collider|meta|rot3|Running7": lC(37639),
+        "Collider|meta|rot4|Running1": lC(37639),
+        "Collider|meta|rot4|Running7": lC(37639),
+        "Condenser|meta|rot1|Running1": lC(37643),
+        "Condenser|meta|rot1|Running7": lC(37652),
+        "Condenser|meta|rot1|Running8": lC(37656),
+        "Condenser|meta|rot2|Running1": lC(37643),
+        "Condenser|meta|rot2|Running7": lC(37652),
+        "Condenser|meta|rot2|Running8": lC(37656),
+        "Condenser|meta|rot3|Running1": lC(37643),
+        "Condenser|meta|rot3|Running7": lC(37652),
+        "Condenser|meta|rot3|Running8": lC(37656),
+        "Condenser|meta|rot4|Running1": lC(37643),
+        "Condenser|meta|rot4|Running7": lC(37652),
+        "Condenser|meta|rot4|Running8": lC(37656),
+        "Coolant Channel|meta|rot1|Running1": lC(37659),
+        "Coolant Mixer|meta|rot1|Running1": lC(37661),
+        "Coolant Mixer|meta|rot1|Running7": lC(37668),
+        "Coolant Mixer|meta|rot1|Running8": lC(37677),
+        "Coolant Mixer|meta|rot2|Running1": lC(37661),
+        "Coolant Mixer|meta|rot2|Running7": lC(37668),
+        "Coolant Mixer|meta|rot2|Running8": lC(37677),
+        "Coolant Mixer|meta|rot3|Running1": lC(37661),
+        "Coolant Mixer|meta|rot3|Running7": lC(37668),
+        "Coolant Mixer|meta|rot3|Running8": lC(37677),
+        "Coolant Mixer|meta|rot4|Running1": lC(37661),
+        "Coolant Mixer|meta|rot4|Running7": lC(37668),
+        "Coolant Mixer|meta|rot4|Running8": lC(37677),
+        "Crop Harvester|meta|rot1|Running1": lC(37685),
+        "Crop Harvester|meta|rot1|Running7": lC(37691),
+        "Crop Harvester|meta|rot2|Running1": lC(37685),
+        "Crop Harvester|meta|rot2|Running7": lC(37691),
+        "Crop Harvester|meta|rot3|Running1": lC(37685),
+        "Crop Harvester|meta|rot3|Running7": lC(37691),
+        "Crop Harvester|meta|rot4|Running1": lC(37685),
+        "Crop Harvester|meta|rot4|Running7": lC(37691),
+        "Crusher|meta|rot1|Running1": lC(37700),
+        "Crusher|meta|rot2|Running1": lC(37700),
+        "Crusher|meta|rot3|Running1": lC(37700),
+        "Crusher|meta|rot4|Running1": lC(37700),
+        "Crystal Vat|meta|rot1|Running1": lC(37704),
+        "Crystal Vat|meta|rot2|Running1": lC(37704),
+        "Crystal Vat|meta|rot3|Running1": lC(37704),
+        "Crystal Vat|meta|rot4|Running1": lC(37704),
+        "Cyan Portal": lC(37709),
+        "Deep Drill|meta|rot1|Running1": lC(37714),
+        "Deep Drill|meta|rot2|Running1": lC(37714),
+        "Deep Drill|meta|rot3|Running1": lC(37714),
+        "Deep Drill|meta|rot4|Running1": lC(37714),
+        "Electric Drill|meta|rot1|Running1": lC(37718),
+        "Electric Drill|meta|rot2|Running1": lC(37718),
+        "Electric Drill|meta|rot3|Running1": lC(37718),
+        "Electric Drill|meta|rot4|Running1": lC(37718),
+        "Fluid Tank|meta|rot1|Fill11": lC(37727),
+        "Fluid Tank|meta|rot1|Fill21": lC(37736),
+        "Fluid Tank|meta|rot1|Fill31": lC(37741),
+        "Fluid Tank|meta|rot1|Fill41": lC(37743),
+        "Fuel Rod|meta|rot1|Running1": lC(37751),
+        "Generator|meta|rot1|Running0": lC(37753),
+        "Generator|meta|rot2|Running0": lC(37753),
+        "Generator|meta|rot3|Running0": lC(37753),
+        "Generator|meta|rot4|Running0": lC(37753),
+        "Gray Portal": lC(37755),
+        "Green Portal": lC(37759),
+        "Grey Portal": lC(37755),
+        Lava: lC(37765),
+        "Light Blue Portal": lC(37771),
+        "Light Gray Portal": lC(37780),
+        "Lime Portal": lC(37783),
+        "Magenta Portal": lC(37790),
+        "Mob Farm|meta|rot1|Running1": lC(37792),
+        "Mob Farm|meta|rot2|Running1": lC(37792),
+        "Mob Farm|meta|rot3|Running1": lC(37792),
+        "Mob Farm|meta|rot4|Running1": lC(37792),
+        "Orange Portal": lC(37794),
+        "Pink Portal": lC(37801),
+        "Placed Lava": lC(37765),
+        "Placed Lava|Falling": lC(37765),
+        "Placed Lava|Flow1": lC(37765),
+        "Placed Lava|Flow2": lC(37765),
+        "Placed Lava|Flow3": lC(37765),
+        "Placed Lava|Flow4": lC(37765),
+        "Placed Water": lC(37807),
+        "Placed Water|Falling": lC(37807),
+        "Placed Water|Flow1": lC(37807),
+        "Placed Water|Flow2": lC(37807),
+        "Placed Water|Flow3": lC(37807),
+        "Placed Water|Flow4": lC(37807),
+        "Placed Water|Flow5": lC(37807),
+        "Placed Water|Flow6": lC(37807),
+        "Placed Water|Flow7": lC(37807),
+        "Placed Water|Flow8": lC(37807),
+        "Press|meta|rot1|Running1": lC(37809),
+        "Press|meta|rot2|Running1": lC(37809),
+        "Press|meta|rot3|Running1": lC(37809),
+        "Press|meta|rot4|Running1": lC(37809),
+        "Pump|meta|rot1|Running0": lC(37811),
+        "Pump|meta|rot2|Running0": lC(37811),
+        "Pump|meta|rot3|Running0": lC(37811),
+        "Pump|meta|rot4|Running0": lC(37811),
+        "Purple Portal": lC(37816),
+        "Reactor Controller|meta|rot1|Alarm0": lC(37818),
+        "Reactor Controller|meta|rot1|Calm0": lC(37825),
+        "Reactor Controller|meta|rot1|Hot0": lC(37832),
+        "Reactor Controller|meta|rot1|Warm0": lC(37834),
+        "Reactor Controller|meta|rot2|Alarm0": lC(37818),
+        "Reactor Controller|meta|rot2|Calm0": lC(37825),
+        "Reactor Controller|meta|rot2|Hot0": lC(37832),
+        "Reactor Controller|meta|rot2|Warm0": lC(37834),
+        "Reactor Controller|meta|rot3|Alarm0": lC(37818),
+        "Reactor Controller|meta|rot3|Calm0": lC(37825),
+        "Reactor Controller|meta|rot3|Hot0": lC(37832),
+        "Reactor Controller|meta|rot3|Warm0": lC(37834),
+        "Reactor Controller|meta|rot4|Alarm0": lC(37818),
+        "Reactor Controller|meta|rot4|Calm0": lC(37825),
+        "Reactor Controller|meta|rot4|Hot0": lC(37832),
+        "Reactor Controller|meta|rot4|Warm0": lC(37834),
+        "Recycler|meta|rot1|Running1": lC(37842),
+        "Recycler|meta|rot2|Running1": lC(37842),
+        "Recycler|meta|rot3|Running1": lC(37842),
+        "Recycler|meta|rot4|Running1": lC(37842),
+        "Red Portal": lC(37847),
+        "Shatter Mill|meta|rot1|Running1": lC(37854),
+        "Shatter Mill|meta|rot2|Running1": lC(37854),
+        "Shatter Mill|meta|rot3|Running1": lC(37854),
+        "Shatter Mill|meta|rot4|Running1": lC(37854),
+        "Sky Spring0": lC(37858),
+        "Sky Tap|meta|rot1|Running1": lC(37866),
+        "Sky Tap|meta|rot2|Running1": lC(37866),
+        "Sky Tap|meta|rot3|Running1": lC(37866),
+        "Sky Tap|meta|rot4|Running1": lC(37866),
+        "Smelter|meta|rot1|Running1": lC(37868),
+        "Smelter|meta|rot2|Running1": lC(37868),
+        "Smelter|meta|rot3|Running1": lC(37868),
+        "Smelter|meta|rot4|Running1": lC(37868),
+        "Smoke Block": lC(37876),
+        "Synthesizer|meta|rot1|Running1": lC(37883),
+        "Synthesizer|meta|rot1|Running7": lC(37891),
+        "Synthesizer|meta|rot1|Running8": lC(37897),
+        "Synthesizer|meta|rot2|Running1": lC(37883),
+        "Synthesizer|meta|rot2|Running7": lC(37891),
+        "Synthesizer|meta|rot2|Running8": lC(37897),
+        "Synthesizer|meta|rot3|Running1": lC(37883),
+        "Synthesizer|meta|rot3|Running7": lC(37891),
+        "Synthesizer|meta|rot3|Running8": lC(37897),
+        "Synthesizer|meta|rot4|Running1": lC(37883),
+        "Synthesizer|meta|rot4|Running7": lC(37891),
+        "Synthesizer|meta|rot4|Running8": lC(37897),
+        "Toxic Waste": lC(37904),
+        "Toxic Waste Barrel2": lC(37911),
+        "Trading Terminal0": lC(37919),
+        "Trading Terminal|meta|rot20": lC(37919),
+        "Trading Terminal|meta|rot30": lC(37919),
+        "Trading Terminal|meta|rot40": lC(37919),
+        "Tree Cutter|meta|rot1|Running1": lC(37924),
+        "Tree Cutter|meta|rot1|Running7": lC(37926),
+        "Tree Cutter|meta|rot2|Running1": lC(37924),
+        "Tree Cutter|meta|rot2|Running7": lC(37926),
+        "Tree Cutter|meta|rot3|Running1": lC(37924),
+        "Tree Cutter|meta|rot3|Running7": lC(37926),
+        "Tree Cutter|meta|rot4|Running1": lC(37924),
+        "Tree Cutter|meta|rot4|Running7": lC(37926),
+        "Volt Engine|meta|rot1|Running0": lC(37933),
+        "Volt Engine|meta|rot2|Running0": lC(37933),
+        "Volt Engine|meta|rot3|Running0": lC(37933),
+        "Volt Engine|meta|rot4|Running0": lC(37933),
+        "White Portal": lC(37940),
+        "Wire Mill|meta|rot1|Running1": lC(37948),
+        "Wire Mill|meta|rot2|Running1": lC(37948),
+        "Wire Mill|meta|rot3|Running1": lC(37948),
+        "Wire Mill|meta|rot4|Running1": lC(37948),
+        "Yellow Portal": lC(37952),
+        "_Collider Focus|meta|rot1|Running1": lC(37639),
+        "_Collider Focus|meta|rot2|Running1": lC(37639),
+        "_Collider Focus|meta|rot3|Running1": lC(37639),
+        "_Collider Focus|meta|rot4|Running1": lC(37639),
+        "_Homestead Core Mid0": lC(37958)
+      },
+      vC = {
+        Unloaded: [
+          [244, 0, 255],
+          [0, 0, 0]
+        ],
+        Dirt: [
+          [133, 98, 77],
+          [139, 102, 80],
+          [127, 92, 74]
+        ],
+        "Messy Dirt": [
+          [123, 87, 59],
+          [129, 90, 62],
+          [118, 81, 57]
+        ],
+        "Grass Block": [
+          [93, 141, 53],
+          [89, 136, 47],
+          [88, 132, 46],
+          [127, 92, 74],
+          [133, 98, 77],
+          [139, 102, 80]
+        ],
+        Sand: [
+          [251, 234, 163],
+          [252, 237, 175],
+          [247, 228, 156],
+          [243, 222, 150],
+          [245, 225, 153]
+        ],
+        Clay: [
+          [173, 183, 190],
+          [161, 171, 181],
+          [148, 159, 172]
+        ],
+        Gravel: [
+          [129, 131, 133],
+          [116, 121, 125],
+          [141, 142, 143]
+        ],
+        Snow: [
+          [230, 238, 249],
+          [238, 243, 250],
+          [245, 247, 250]
+        ],
+        "Maple Log": [
+          [107, 82, 52],
+          [124, 99, 65],
+          [115, 91, 57]
+        ],
+        "Pine Log": [
+          [83, 55, 41],
+          [73, 49, 40],
+          [65, 43, 30]
+        ],
+        "Plum Log": [
+          [109, 78, 76],
+          [113, 82, 81],
+          [117, 89, 87]
+        ],
+        "Cedar Log": [
+          [51, 36, 15],
+          [59, 42, 18],
+          [44, 31, 12]
+        ],
+        "Aspen Log": [
+          [233, 230, 200],
+          [99, 95, 82],
+          [54, 50, 42],
+          [227, 223, 189],
+          [98, 94, 79]
+        ],
+        "Jungle Log": [
+          [95, 73, 36],
+          [101, 78, 38],
+          [107, 84, 41]
+        ],
+        "Maple Wood Planks": [
+          [174, 143, 90],
+          [170, 139, 88],
+          [159, 128, 84]
+        ],
+        "Aspen Wood Planks": [
+          [199, 180, 128],
+          [194, 175, 123],
+          [187, 168, 115]
+        ],
+        "Plum Wood Planks": [
+          [149, 102, 93],
+          [146, 99, 91],
+          [138, 92, 84]
+        ],
+        "Jungle Wood Planks": [
+          [165, 124, 86],
+          [160, 120, 82],
+          [154, 114, 76]
+        ],
+        "Pine Wood Planks": [
+          [121, 87, 67],
+          [118, 85, 65],
+          [109, 77, 58]
+        ],
+        "Cedar Wood Planks": [
+          [81, 52, 25],
+          [78, 50, 23],
+          [73, 46, 21]
+        ],
+        "Barkless Maple Log": [
+          [169, 138, 88],
+          [178, 147, 95],
+          [174, 143, 90]
+        ],
+        "Barkless Aspen Log": [
+          [195, 176, 124],
+          [202, 183, 132],
+          [199, 180, 128]
+        ],
+        "Barkless Plum Log": [
+          [146, 100, 91],
+          [151, 104, 95],
+          [149, 102, 93]
+        ],
+        "Barkless Jungle Log": [
+          [162, 121, 83],
+          [169, 127, 89],
+          [165, 124, 86]
+        ],
+        "Barkless Pine Log": [
+          [118, 84, 64],
+          [125, 90, 70],
+          [121, 87, 67]
+        ],
+        "Barkless Cedar Log": [
+          [78, 50, 24],
+          [84, 54, 27],
+          [81, 52, 25]
+        ],
+        free_placeholder2: [
+          [142, 148, 155],
+          [131, 137, 144],
+          [121, 127, 135]
+        ],
+        Stone: [
+          [133, 139, 146],
+          [139, 145, 152],
+          [127, 133, 140]
+        ],
+        "Messy Stone": [
+          [142, 148, 155],
+          [131, 137, 144],
+          [121, 127, 135]
+        ],
+        free_placeholder: [
+          [142, 148, 155],
+          [131, 137, 144],
+          [121, 127, 135]
+        ],
+        "Smooth Stone": [
+          [160, 166, 173],
+          [151, 157, 164],
+          [133, 139, 146],
+          [138, 144, 151],
+          [117, 122, 128],
+          [129, 135, 142],
+          [108, 113, 119]
+        ],
+        Diorite: [
+          [246, 245, 240],
+          [233, 232, 226],
+          [206, 205, 197],
+          [219, 218, 212]
+        ],
+        "Smooth Diorite": [
+          [255, 255, 255],
+          [249, 249, 246],
+          [233, 232, 226],
+          [240, 239, 233],
+          [226, 225, 219],
+          [215, 213, 208],
+          [206, 203, 199]
+        ],
+        Andesite: [
+          [111, 120, 128],
+          [104, 114, 122],
+          [116, 126, 134],
+          [125, 134, 140]
+        ],
+        "Smooth Andesite": [
+          [138, 148, 154],
+          [127, 138, 145],
+          [114, 124, 132],
+          [116, 126, 134],
+          [111, 120, 128],
+          [104, 114, 122],
+          [100, 108, 116],
+          [125, 134, 140],
+          [93, 100, 108]
+        ],
+        Granite: [
+          [159, 107, 88],
+          [159, 117, 102],
+          [152, 101, 83],
+          [144, 94, 77]
+        ],
+        "Smooth Granite": [
+          [189, 135, 108],
+          [174, 121, 98],
+          [159, 107, 88],
+          [159, 112, 95],
+          [154, 103, 85],
+          [136, 87, 71],
+          [148, 98, 80],
+          [128, 80, 65]
+        ],
+        Sandstone: [
+          [247, 227, 155],
+          [252, 237, 175],
+          [251, 234, 163],
+          [245, 223, 151]
+        ],
+        Yellowstone: [
+          [237, 239, 173],
+          [221, 215, 149],
+          [242, 246, 180],
+          [227, 223, 157],
+          [232, 231, 165]
+        ],
+        "Coal Ore": [
+          [133, 139, 146],
+          [141, 147, 153],
+          [43, 44, 45],
+          [34, 35, 35],
+          [122, 128, 136],
+          [127, 133, 140]
+        ],
+        "Iron Ore": [
+          [133, 139, 146],
+          [139, 145, 152],
+          [210, 206, 199],
+          [195, 189, 183],
+          [122, 128, 136],
+          [127, 133, 140]
+        ],
+        "Gold Ore": [
+          [133, 139, 146],
+          [139, 145, 152],
+          [255, 226, 35],
+          [250, 193, 32],
+          [122, 128, 136],
+          [127, 133, 140]
+        ],
+        "Lapis Lazuli Ore": [
+          [133, 139, 146],
+          [139, 145, 152],
+          [63, 87, 154],
+          [50, 73, 137],
+          [122, 128, 136],
+          [127, 133, 140]
+        ],
+        "Emerald Ore": [
+          [133, 139, 146],
+          [139, 145, 152],
+          [88, 254, 140],
+          [60, 236, 115],
+          [122, 128, 136],
+          [127, 133, 140]
+        ],
+        "Diamond Ore": [
+          [133, 139, 146],
+          [139, 145, 152],
+          [93, 249, 246],
+          [63, 239, 236],
+          [122, 128, 136],
+          [127, 133, 140]
+        ],
+        "Block of Coal": [
+          [34, 35, 35],
+          [27, 28, 28],
+          [39, 40, 40]
+        ],
+        "Block of Iron": [
+          [238, 238, 234],
+          [227, 224, 217],
+          [210, 206, 199],
+          [215, 211, 204],
+          [195, 189, 183],
+          [183, 176, 170]
+        ],
+        "Block of Gold": [
+          [255, 255, 255],
+          [255, 245, 71],
+          [255, 219, 23],
+          [255, 226, 35],
+          [250, 193, 32],
+          [239, 163, 12]
+        ],
+        "Block of Lapis Lazuli": [
+          [97, 134, 188],
+          [75, 108, 167],
+          [63, 87, 154],
+          [66, 93, 158],
+          [53, 72, 141],
+          [41, 57, 123]
+        ],
+        "Block of Emerald": [
+          [187, 255, 169],
+          [141, 239, 116],
+          [65, 226, 75],
+          [94, 232, 91],
+          [55, 215, 72],
+          [44, 203, 68]
+        ],
+        "White Wool": [
+          [250, 250, 250],
+          [239, 240, 241]
+        ],
+        "Orange Wool": [
+          [252, 133, 33],
+          [246, 123, 25]
+        ],
+        "Magenta Wool": [
+          [203, 74, 189],
+          [195, 70, 182]
+        ],
+        "Light Blue Wool": [
+          [59, 194, 230],
+          [57, 184, 223]
+        ],
+        "Yellow Wool": [
+          [255, 211, 64],
+          [252, 203, 50]
+        ],
+        "Lime Wool": [
+          [134, 202, 29],
+          [122, 192, 27]
+        ],
+        "Pink Wool": [
+          [254, 155, 188],
+          [248, 146, 178]
+        ],
+        "Gray Wool": [
+          [73, 79, 83],
+          [67, 73, 77]
+        ],
+        "Light Gray Wool": [
+          [154, 154, 149],
+          [147, 147, 141]
+        ],
+        "Cyan Wool": [
+          [25, 153, 154],
+          [23, 144, 149]
+        ],
+        "Purple Wool": [
+          [136, 45, 183],
+          [127, 42, 176]
+        ],
+        "Blue Wool": [
+          [58, 68, 166],
+          [55, 61, 160]
+        ],
+        "Brown Wool": [
+          [125, 81, 44],
+          [118, 75, 42]
+        ],
+        "Green Wool": [
+          [95, 119, 32],
+          [89, 113, 30]
+        ],
+        "Red Wool": [
+          [176, 44, 37],
+          [166, 40, 35]
+        ],
+        "Black Wool": [
+          [29, 31, 36],
+          [24, 25, 30]
+        ],
+        "Baked Clay": [
+          [150, 93, 67],
+          [152, 95, 69],
+          [148, 92, 66]
+        ],
+        "White Baked Clay": [
+          [195, 167, 154],
+          [198, 169, 156],
+          [192, 165, 152]
+        ],
+        "Orange Baked Clay": [
+          [198, 108, 46],
+          [201, 109, 47],
+          [195, 107, 45]
+        ],
+        "Magenta Baked Clay": [
+          [173, 82, 125],
+          [176, 83, 127],
+          [170, 81, 123]
+        ],
+        "Light Blue Baked Clay": [
+          [104, 139, 145],
+          [106, 141, 148],
+          [102, 137, 142]
+        ],
+        "Yellow Baked Clay": [
+          [201, 148, 59],
+          [204, 150, 60],
+          [198, 146, 58]
+        ],
+        "Lime Baked Clay": [
+          [136, 143, 47],
+          [138, 146, 48],
+          [134, 140, 46]
+        ],
+        "Pink Baked Clay": [
+          [199, 120, 123],
+          [202, 122, 125],
+          [196, 118, 121]
+        ],
+        "Gray Baked Clay": [
+          [109, 83, 72],
+          [112, 85, 74],
+          [106, 81, 70]
+        ],
+        "Light Gray Baked Clay": [
+          [149, 120, 104],
+          [152, 122, 106],
+          [146, 118, 102]
+        ],
+        "Cyan Baked Clay": [
+          [87, 119, 108],
+          [89, 122, 110],
+          [85, 116, 106]
+        ],
+        "Purple Baked Clay": [
+          [139, 68, 122],
+          [142, 69, 124],
+          [136, 67, 120]
+        ],
+        "Blue Baked Clay": [
+          [103, 77, 114],
+          [105, 79, 117],
+          [101, 75, 111]
+        ],
+        "Brown Baked Clay": [
+          [134, 84, 55],
+          [137, 86, 56],
+          [131, 82, 54]
+        ],
+        "Green Baked Clay": [
+          [120, 103, 49],
+          [123, 105, 50],
+          [117, 101, 48]
+        ],
+        "Red Baked Clay": [
+          [158, 67, 51],
+          [161, 68, 52],
+          [155, 66, 50]
+        ],
+        "Black Baked Clay": [
+          [87, 59, 49],
+          [90, 61, 50],
+          [84, 57, 48]
+        ],
+        "Gray Concrete": [
+          [64, 69, 73]
+        ],
+        "Light Gray Concrete": [
+          [139, 139, 134]
+        ],
+        "Black Concrete": [
+          [22, 23, 28]
+        ],
+        "Blue Concrete": [
+          [53, 58, 143]
+        ],
+        "Brown Concrete": [
+          [109, 72, 43]
+        ],
+        "Cyan Concrete": [
+          [30, 134, 138]
+        ],
+        "Light Blue Concrete": [
+          [64, 172, 205]
+        ],
+        "Lime Concrete": [
+          [119, 179, 38]
+        ],
+        "Magenta Concrete": [
+          [176, 69, 165]
+        ],
+        "Orange Concrete": [
+          [223, 118, 34]
+        ],
+        "Pink Concrete": [
+          [228, 140, 168]
+        ],
+        "Purple Concrete": [
+          [115, 42, 157]
+        ],
+        "Red Concrete": [
+          [148, 40, 36]
+        ],
+        "White Concrete": [
+          [227, 228, 228]
+        ],
+        "Green Concrete": [
+          [85, 106, 35]
+        ],
+        "Yellow Concrete": [
+          [234, 192, 61]
+        ],
+        "Pine Leaves": [
+          [56, 76, 64],
+          [47, 63, 56],
+          [36, 54, 48]
+        ],
+        "Aspen Leaves": [
+          [91, 164, 57],
+          [79, 149, 47],
+          [102, 178, 68]
+        ],
+        "Maple Leaves": [
+          [37, 101, 20],
+          [44, 113, 23],
+          [33, 91, 18]
+        ],
+        "Jungle Leaves": [
+          [0, 122, 0],
+          [0, 111, 0],
+          [1, 136, 1]
+        ],
+        Pumpkin_placeholder: [
+          [237, 147, 44],
+          [233, 134, 39],
+          [239, 170, 65],
+          [255, 221, 97],
+          [255, 234, 159],
+          [223, 119, 32]
+        ],
+        Watermelon: [
+          [161, 172, 29],
+          [110, 149, 32],
+          [93, 141, 32],
+          [144, 167, 26],
+          [82, 135, 30],
+          [98, 143, 29]
+        ],
+        Glass: [
+          [255, 255, 255],
+          [179, 230, 225],
+          [163, 217, 212],
+          [147, 204, 199],
+          [107, 179, 173]
+        ],
+        "Black Glass": [
+          [75, 76, 81],
+          [35, 37, 43],
+          [24, 25, 30],
+          [13, 14, 17],
+          [3, 4, 4]
+        ],
+        "Blue Glass": [
+          [98, 104, 211],
+          [65, 71, 173],
+          [55, 61, 160],
+          [46, 52, 147],
+          [31, 36, 122]
+        ],
+        "Brown Glass": [
+          [169, 119, 80],
+          [131, 85, 50],
+          [118, 75, 42],
+          [105, 65, 34],
+          [80, 47, 21]
+        ],
+        "Cyan Glass": [
+          [55, 194, 200],
+          [30, 157, 162],
+          [23, 144, 149],
+          [17, 132, 136],
+          [7, 107, 111]
+        ],
+        "Gray Glass": [
+          [127, 127, 128],
+          [81, 86, 90],
+          [67, 73, 77],
+          [54, 60, 64],
+          [42, 48, 51]
+        ],
+        "Light Gray Glass": [
+          [198, 198, 198],
+          [160, 160, 158],
+          [147, 147, 141],
+          [134, 134, 125],
+          [121, 121, 109]
+        ],
+        "Green Glass": [
+          [135, 164, 63],
+          [100, 126, 37],
+          [89, 113, 30],
+          [78, 100, 24],
+          [67, 87, 18]
+        ],
+        "Light Blue Glass": [
+          [99, 218, 255],
+          [67, 196, 236],
+          [57, 184, 223],
+          [47, 172, 210],
+          [38, 160, 197]
+        ],
+        "Lime Glass": [
+          [167, 243, 63],
+          [133, 205, 35],
+          [122, 192, 27],
+          [112, 179, 20],
+          [102, 166, 15]
+        ],
+        "Magenta Glass": [
+          [249, 122, 235],
+          [208, 83, 195],
+          [195, 70, 182],
+          [182, 58, 169],
+          [169, 49, 157]
+        ],
+        "Orange Glass": [
+          [255, 169, 100],
+          [255, 132, 33],
+          [246, 123, 25],
+          [233, 113, 17],
+          [220, 103, 9]
+        ],
+        "Pink Glass": [
+          [255, 188, 209],
+          [255, 158, 188],
+          [248, 146, 178],
+          [235, 131, 164],
+          [222, 117, 151]
+        ],
+        "Purple Glass": [
+          [175, 84, 227],
+          [138, 51, 189],
+          [127, 42, 176],
+          [116, 34, 163],
+          [105, 27, 150]
+        ],
+        "Red Glass": [
+          [217, 79, 74],
+          [179, 50, 45],
+          [166, 40, 35],
+          [153, 33, 28],
+          [140, 26, 21]
+        ],
+        "White Glass": [
+          [255, 255, 255],
+          [252, 253, 254],
+          [239, 240, 241],
+          [220, 224, 228],
+          [201, 208, 215]
+        ],
+        "Yellow Glass": [
+          [255, 231, 155],
+          [255, 209, 67],
+          [252, 203, 50],
+          [239, 191, 40],
+          [226, 179, 31]
+        ],
+        "UNUSED BLOCK TYPE": [
+          [153, 153, 153],
+          [197, 197, 197]
+        ],
+        "Dim Lamp On": [
+          [26, 27, 27],
+          [255, 188, 78],
+          [255, 233, 73]
+        ],
+        "Dim Lamp Off": [
+          [34, 35, 35],
+          [67, 69, 73]
+        ],
+        "Invisible Solid": [],
+        Bricks: [
+          [165, 150, 134],
+          [149, 84, 61],
+          [156, 88, 67],
+          [144, 80, 57],
+          [151, 140, 122]
+        ],
+        "Stone Bricks": [
+          [108, 113, 119],
+          [133, 139, 146],
+          [138, 144, 151],
+          [117, 122, 128],
+          [129, 135, 142]
+        ],
+        "Dark Red Brick": [
+          [66, 25, 25],
+          [94, 42, 39],
+          [100, 46, 42],
+          [78, 31, 31],
+          [90, 40, 37]
+        ],
+        "Dark Red Stone": [
+          [94, 42, 39],
+          [103, 48, 44],
+          [86, 37, 35]
+        ],
+        "Block of Quartz": [
+          [253, 252, 247],
+          [251, 248, 239],
+          [248, 244, 234]
+        ],
+        "Chiseled Block of Quartz": [
+          [253, 252, 247],
+          [251, 248, 239],
+          [237, 229, 217],
+          [232, 223, 209],
+          [241, 234, 223]
+        ],
+        "Engraved Stone": [
+          [160, 166, 173],
+          [151, 157, 164],
+          [133, 139, 146],
+          [138, 144, 151],
+          [117, 122, 128],
+          [108, 113, 119],
+          [129, 135, 142]
+        ],
+        "Mossy Stone Bricks": [
+          [95, 128, 67],
+          [125, 131, 138],
+          [138, 144, 151],
+          [133, 139, 146],
+          [88, 121, 61],
+          [106, 125, 98],
+          [105, 136, 72]
+        ],
+        "Cracked Stone Bricks": [
+          [108, 113, 119],
+          [133, 139, 146],
+          [138, 144, 151],
+          [125, 131, 138],
+          [117, 122, 128]
+        ],
+        "Smooth Sandstone": [
+          [251, 234, 163],
+          [252, 237, 175],
+          [249, 231, 159]
+        ],
+        "Engraved Sandstone": [
+          [251, 234, 163],
+          [252, 237, 175],
+          [242, 219, 147],
+          [239, 213, 141]
+        ],
+        Ice: [
+          [137, 231, 255],
+          [106, 218, 247],
+          [122, 225, 251]
+        ],
+        Obsidian: [
+          [33, 21, 48],
+          [28, 15, 40],
+          [40, 26, 56]
+        ],
+        "Hay Bale": [
+          [181, 144, 79],
+          [166, 127, 71],
+          [160, 99, 69],
+          [165, 108, 74],
+          [159, 121, 66]
+        ],
+        Sponge: [
+          [206, 200, 66],
+          [166, 150, 46]
+        ],
+        Beacon: [
+          [255, 255, 255],
+          [154, 222, 245],
+          [194, 245, 250],
+          [220, 254, 252]
+        ],
+        "Golden Decoration": [
+          [150, 101, 53],
+          [235, 194, 129],
+          [254, 236, 199]
+        ],
+        "Moonstone Explosive": [
+          [205, 205, 255],
+          [175, 167, 255],
+          [190, 186, 255],
+          [162, 148, 255],
+          [242, 242, 255],
+          [224, 225, 255],
+          [79, 72, 111]
+        ],
+        Bedrock: [
+          [25, 25, 26],
+          [21, 21, 22],
+          [18, 18, 19]
+        ],
+        "Smooth Double Stone Slab": [
+          [160, 166, 173],
+          [151, 157, 164],
+          [133, 139, 146],
+          [138, 144, 151],
+          [117, 122, 128],
+          [129, 135, 142],
+          [108, 113, 119]
+        ],
+        Cactus: [
+          [115, 177, 42],
+          [131, 185, 47],
+          [103, 170, 38]
+        ],
+        Grass: [
+          [92, 143, 37],
+          [81, 136, 34],
+          [73, 129, 29]
+        ],
+        Dandelion: [
+          [255, 236, 79],
+          [220, 146, 34],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        Poppy: [
+          [237, 48, 44],
+          [167, 20, 20],
+          [74, 143, 40],
+          [51, 130, 31]
+        ],
+        "Red Tulip": [
+          [242, 55, 76],
+          [237, 48, 44],
+          [78, 145, 48],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Pink Tulip": [
+          [255, 157, 192],
+          [255, 143, 181],
+          [78, 145, 48],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "White Tulip": [
+          [255, 255, 255],
+          [247, 247, 247],
+          [78, 145, 48],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Orange Tulip": [
+          [247, 167, 51],
+          [241, 157, 37],
+          [78, 145, 48],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        Daisy: [
+          [247, 247, 247],
+          [254, 214, 57],
+          [67, 137, 41],
+          [67, 122, 64]
+        ],
+        Bluebell: [
+          [42, 191, 253],
+          [34, 160, 231],
+          [67, 137, 41],
+          [67, 122, 64]
+        ],
+        "Forget-me-not": [
+          [75, 118, 240],
+          [229, 238, 72],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        Allium: [
+          [160, 107, 215],
+          [184, 120, 237],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Azure Bluet": [
+          [252, 252, 252],
+          [218, 218, 218],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Lily of the Valley": [
+          [255, 255, 255],
+          [67, 137, 41],
+          [67, 122, 64],
+          [234, 234, 234]
+        ],
+        "Shadow Rose": [
+          [54, 43, 38],
+          [66, 53, 46],
+          [65, 154, 142],
+          [60, 143, 139]
+        ],
+        Furnace: [
+          [15, 15, 15],
+          [151, 157, 164],
+          [142, 148, 155],
+          [42, 24, 19],
+          [128, 133, 139],
+          [106, 110, 115],
+          [121, 126, 132],
+          [99, 104, 108],
+          [160, 166, 173],
+          [133, 139, 146],
+          [117, 122, 128],
+          [97, 101, 106],
+          [138, 144, 151],
+          [113, 118, 124],
+          [93, 97, 102],
+          [136, 141, 147],
+          [112, 116, 121],
+          [103, 108, 115],
+          [36, 20, 16],
+          [90, 94, 99],
+          [106, 111, 116],
+          [88, 92, 96],
+          [49, 36, 31]
+        ],
+        Workbench: [
+          [15, 15, 15],
+          [175, 121, 45],
+          [210, 206, 199],
+          [165, 112, 39],
+          [153, 104, 37],
+          [149, 103, 38],
+          [122, 85, 31],
+          [140, 95, 33],
+          [115, 78, 27],
+          [107, 73, 26],
+          [110, 75, 28],
+          [187, 175, 164],
+          [185, 129, 50],
+          [174, 161, 137],
+          [131, 122, 115],
+          [157, 110, 42],
+          [130, 90, 35],
+          [122, 113, 96],
+          [90, 62, 23],
+          [159, 149, 139],
+          [148, 137, 116],
+          [120, 82, 30],
+          [99, 67, 24],
+          [130, 88, 31]
+        ],
+        "Block of Diamond": [
+          [230, 255, 244],
+          [75, 241, 205],
+          [50, 205, 197],
+          [57, 214, 199],
+          [44, 175, 195],
+          [34, 149, 183]
+        ],
+        "Maple Door": [
+          [175, 143, 85],
+          [132, 97, 61]
+        ],
+        "_Maple Door Top": [
+          [175, 143, 85],
+          [132, 97, 61]
+        ],
+        "Maple Trapdoor": [
+          [132, 97, 61],
+          [175, 143, 85]
+        ],
+        "Aspen Sapling": [
+          [124, 165, 61],
+          [99, 139, 48],
+          [218, 214, 174]
+        ],
+        "Maple Sapling": [
+          [113, 80, 47],
+          [48, 119, 35],
+          [63, 140, 44]
+        ],
+        "Jungle Sapling": [
+          [57, 58, 14],
+          [49, 113, 25],
+          [36, 94, 20]
+        ],
+        "Plum Sapling": [
+          [126, 152, 33],
+          [104, 133, 26],
+          [132, 96, 21]
+        ],
+        "Pine Sapling": [
+          [61, 94, 61],
+          [84, 58, 32],
+          [47, 75, 49]
+        ],
+        "Cedar Sapling": [
+          [55, 143, 47],
+          [32, 115, 37],
+          [78, 60, 35]
+        ],
+        "Maple Log|TreeBase|Maple": [
+          [107, 82, 52],
+          [124, 99, 65],
+          [115, 91, 57]
+        ],
+        Chest: [
+          [252, 250, 246],
+          [183, 125, 45],
+          [233, 230, 224],
+          [165, 112, 39],
+          [214, 209, 202],
+          [201, 194, 183],
+          [153, 101, 29]
+        ],
+        "Pine Leaves|TreeCanopy": [
+          [56, 76, 64],
+          [47, 63, 56],
+          [36, 54, 48]
+        ],
+        "Aspen Leaves|TreeCanopy": [
+          [91, 164, 57],
+          [79, 149, 47],
+          [102, 178, 68]
+        ],
+        "Maple Leaves|TreeCanopy": [
+          [37, 101, 20],
+          [44, 113, 23],
+          [33, 91, 18]
+        ],
+        "Jungle Leaves|TreeCanopy": [
+          [0, 122, 0],
+          [0, 111, 0],
+          [1, 136, 1]
+        ],
+        Protector: [
+          [130, 139, 152],
+          [122, 131, 143],
+          [29, 201, 216],
+          [93, 249, 246],
+          [63, 239, 236]
+        ],
+        "Fat Cactus": [
+          [103, 170, 38],
+          [115, 177, 42],
+          [202, 215, 121]
+        ],
+        "Dry Fat Cactus": [
+          [136, 89, 36],
+          [148, 100, 40],
+          [202, 215, 121]
+        ],
+        "Maple Ladder": [
+          [156, 120, 74],
+          [132, 97, 61]
+        ],
+        Vines: [
+          [78, 114, 46],
+          [60, 90, 36],
+          [51, 73, 33]
+        ],
+        "Dirt|GrassRoots": [
+          [133, 98, 77],
+          [139, 102, 80],
+          [127, 92, 74]
+        ],
+        "Iron Ladder": [
+          [173, 180, 182],
+          [135, 141, 144]
+        ],
+        "White Planks": [
+          [255, 255, 255],
+          [250, 250, 250],
+          [242, 242, 242]
+        ],
+        "Orange Planks": [
+          [242, 140, 59],
+          [237, 136, 55],
+          [229, 129, 49]
+        ],
+        "Magenta Planks": [
+          [189, 86, 179],
+          [185, 83, 175],
+          [176, 75, 166]
+        ],
+        "Light Blue Planks": [
+          [91, 195, 227],
+          [86, 190, 222],
+          [79, 183, 214]
+        ],
+        "Yellow Planks": [
+          [255, 223, 96],
+          [251, 219, 92],
+          [242, 210, 84]
+        ],
+        "Lime Planks": [
+          [146, 203, 68],
+          [141, 198, 64],
+          [134, 190, 58]
+        ],
+        "Pink Planks": [
+          [251, 167, 193],
+          [248, 162, 188],
+          [242, 154, 181]
+        ],
+        "Gray Planks": [
+          [74, 80, 83],
+          [71, 77, 80],
+          [61, 67, 70]
+        ],
+        "Light Gray Planks": [
+          [161, 161, 156],
+          [156, 156, 150],
+          [148, 148, 139]
+        ],
+        "Cyan Planks": [
+          [51, 151, 155],
+          [49, 147, 151],
+          [43, 138, 142]
+        ],
+        "Purple Planks": [
+          [124, 53, 163],
+          [121, 51, 159],
+          [113, 44, 150]
+        ],
+        "Blue Planks": [
+          [63, 68, 150],
+          [61, 65, 145],
+          [54, 58, 137]
+        ],
+        "Brown Planks": [
+          [119, 84, 57],
+          [115, 81, 55],
+          [106, 73, 48]
+        ],
+        "Green Planks": [
+          [101, 121, 52],
+          [97, 117, 50],
+          [89, 108, 43]
+        ],
+        "Red Planks": [
+          [155, 51, 47],
+          [151, 49, 45],
+          [142, 43, 39]
+        ],
+        "Black Planks": [
+          [26, 27, 31],
+          [24, 25, 29],
+          [20, 21, 25]
+        ],
+        "Artisan Bench": [
+          [15, 15, 15],
+          [151, 157, 164],
+          [142, 148, 155],
+          [153, 104, 37],
+          [165, 112, 39],
+          [87, 92, 143],
+          [100, 101, 157],
+          [234, 219, 201],
+          [187, 175, 164],
+          [175, 121, 45],
+          [128, 133, 139],
+          [219, 207, 189],
+          [106, 110, 115],
+          [70, 71, 110],
+          [164, 153, 141],
+          [131, 122, 115],
+          [122, 85, 31],
+          [113, 118, 124],
+          [121, 126, 132],
+          [99, 104, 108],
+          [93, 97, 102],
+          [130, 88, 31],
+          [107, 73, 26],
+          [140, 95, 33],
+          [110, 75, 28],
+          [90, 62, 23],
+          [115, 78, 27],
+          [120, 82, 30],
+          [99, 67, 24],
+          [105, 110, 116],
+          [86, 90, 95]
+        ],
+        "White Ceramic": [
+          [254, 220, 86],
+          [249, 255, 254],
+          [58, 179, 218],
+          [35, 137, 199]
+        ],
+        "Orange Ceramic": [
+          [249, 128, 29],
+          [22, 163, 163],
+          [249, 165, 55],
+          [249, 255, 254],
+          [28, 198, 198],
+          [225, 97, 0],
+          [22, 156, 156]
+        ],
+        "Magenta Ceramic": [
+          [221, 104, 218],
+          [199, 78, 189],
+          [244, 181, 203],
+          [169, 48, 159],
+          [201, 82, 192]
+        ],
+        "Light Blue Ceramic": [
+          [35, 137, 199],
+          [41, 44, 133],
+          [77, 185, 221],
+          [87, 189, 223],
+          [249, 255, 254],
+          [44, 46, 143]
+        ],
+        "Yellow Ceramic": [
+          [254, 216, 61],
+          [255, 236, 157],
+          [238, 170, 13],
+          [164, 118, 76],
+          [242, 176, 21]
+        ],
+        "Lime Ceramic": [
+          [242, 176, 21],
+          [94, 169, 24],
+          [89, 160, 23],
+          [255, 236, 157],
+          [170, 233, 101],
+          [133, 207, 33],
+          [127, 204, 25]
+        ],
+        "Pink Ceramic": [
+          [184, 183, 173],
+          [244, 181, 203],
+          [243, 139, 170],
+          [217, 113, 152]
+        ],
+        "Gray Ceramic": [
+          [54, 57, 61],
+          [157, 157, 157],
+          [71, 79, 82],
+          [91, 108, 113],
+          [153, 153, 153]
+        ],
+        "Light Gray Ceramic": [
+          [204, 208, 210],
+          [96, 114, 119],
+          [153, 153, 153],
+          [22, 156, 156]
+        ],
+        "Cyan Ceramic": [
+          [54, 57, 61],
+          [21, 119, 136],
+          [71, 79, 82],
+          [204, 208, 210],
+          [22, 156, 156]
+        ],
+        "Purple Ceramic": [
+          [137, 50, 184],
+          [162, 84, 224],
+          [44, 44, 50],
+          [98, 31, 152]
+        ],
+        "Blue Ceramic": [
+          [35, 30, 67],
+          [44, 46, 143],
+          [31, 125, 189]
+        ],
+        "Brown Ceramic": [
+          [205, 145, 124],
+          [131, 84, 50],
+          [164, 118, 76],
+          [21, 119, 136],
+          [23, 132, 151],
+          [71, 79, 82],
+          [22, 125, 143]
+        ],
+        "Green Ceramic": [
+          [141, 167, 89],
+          [208, 214, 215],
+          [73, 91, 36],
+          [94, 124, 22],
+          [114, 155, 36],
+          [204, 208, 210]
+        ],
+        "Red Ceramic": [
+          [176, 46, 38],
+          [142, 32, 32],
+          [206, 75, 68],
+          [205, 145, 124]
+        ],
+        "Black Ceramic": [
+          [49, 49, 56],
+          [153, 34, 34],
+          [43, 43, 49],
+          [0, 0, 0]
+        ],
+        "Wheat Seeds": [
+          [62, 160, 41],
+          [44, 148, 32],
+          [32, 148, 38]
+        ],
+        Wheat_stage1: [
+          [62, 160, 41],
+          [44, 148, 32],
+          [25, 135, 31]
+        ],
+        Wheat_stage2: [
+          [62, 160, 41],
+          [44, 148, 32],
+          [25, 135, 31]
+        ],
+        Wheat_stage3: [
+          [62, 160, 41],
+          [44, 148, 32],
+          [25, 135, 31]
+        ],
+        Wheat_stage4: [
+          [62, 160, 41],
+          [44, 148, 32],
+          [25, 135, 31]
+        ],
+        Wheat_stage5: [
+          [62, 160, 41],
+          [44, 148, 32],
+          [25, 135, 31]
+        ],
+        Wheat: [
+          [181, 144, 79],
+          [188, 160, 87],
+          [166, 127, 71]
+        ],
+        "Wheat|FreshlyGrown": [
+          [181, 144, 79],
+          [188, 160, 87],
+          [166, 127, 71]
+        ],
+        "Tilled Soil": [
+          [129, 90, 62],
+          [123, 87, 59],
+          [119, 82, 58]
+        ],
+        "Bread Block": [
+          [198, 144, 41],
+          [188, 133, 37],
+          [193, 139, 39],
+          [178, 122, 33],
+          [183, 128, 35]
+        ],
+        "ReservedBread BlockRotation1": [
+          [198, 144, 41],
+          [188, 133, 37],
+          [193, 139, 39],
+          [178, 122, 33],
+          [183, 128, 35]
+        ],
+        "ReservedBread BlockRotation2": [
+          [198, 144, 41],
+          [188, 133, 37],
+          [193, 139, 39],
+          [178, 122, 33],
+          [183, 128, 35]
+        ],
+        "ReservedBread BlockRotation3": [
+          [198, 144, 41],
+          [188, 133, 37],
+          [193, 139, 39],
+          [178, 122, 33],
+          [183, 128, 35]
+        ],
+        "Mossy Messy Stone": [
+          [121, 127, 135],
+          [131, 137, 144],
+          [142, 148, 155],
+          [98, 129, 84],
+          [73, 129, 29],
+          [92, 143, 37],
+          [81, 136, 34]
+        ],
+        "Dandelion|Roots": [
+          [255, 236, 79],
+          [220, 146, 34],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Poppy|Roots": [
+          [237, 48, 44],
+          [167, 20, 20],
+          [74, 143, 40],
+          [51, 130, 31]
+        ],
+        "Red Tulip|Roots": [
+          [242, 55, 76],
+          [237, 48, 44],
+          [78, 145, 48],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Pink Tulip|Roots": [
+          [255, 157, 192],
+          [255, 143, 181],
+          [78, 145, 48],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "White Tulip|Roots": [
+          [255, 255, 255],
+          [247, 247, 247],
+          [78, 145, 48],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Orange Tulip|Roots": [
+          [247, 167, 51],
+          [241, 157, 37],
+          [78, 145, 48],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Daisy|Roots": [
+          [247, 247, 247],
+          [254, 214, 57],
+          [67, 137, 41],
+          [67, 122, 64]
+        ],
+        "Bluebell|Roots": [
+          [42, 191, 253],
+          [34, 160, 231],
+          [67, 137, 41],
+          [67, 122, 64]
+        ],
+        "Forget-me-not|Roots": [
+          [75, 118, 240],
+          [229, 238, 72],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Allium|Roots": [
+          [160, 107, 215],
+          [184, 120, 237],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Azure Bluet|Roots": [
+          [252, 252, 252],
+          [218, 218, 218],
+          [67, 122, 64],
+          [67, 137, 41]
+        ],
+        "Lily of the Valley|Roots": [
+          [255, 255, 255],
+          [67, 137, 41],
+          [67, 122, 64],
+          [234, 234, 234]
+        ],
+        "Shadow Rose|Roots": [
+          [54, 43, 38],
+          [66, 53, 46],
+          [65, 154, 142],
+          [60, 143, 139]
+        ],
+        "White Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [236, 236, 236],
+          [205, 198, 198],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_White Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [236, 236, 236],
+          [205, 198, 198],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Orange Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [255, 129, 24],
+          [241, 105, 18],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Orange Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [255, 129, 24],
+          [241, 105, 18],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Magenta Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [189, 60, 180],
+          [158, 47, 156],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Magenta Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [189, 60, 180],
+          [158, 47, 156],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Light Blue Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [41, 161, 213],
+          [34, 132, 193],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Light Blue Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [41, 161, 213],
+          [34, 132, 193],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Yellow Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [255, 206, 41],
+          [230, 175, 33],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Yellow Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [255, 206, 41],
+          [230, 175, 33],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Lime Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [123, 198, 24],
+          [97, 174, 17],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Lime Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [123, 198, 24],
+          [97, 174, 17],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Pink Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [246, 137, 172],
+          [217, 116, 143],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Pink Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [246, 137, 172],
+          [217, 116, 143],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Gray Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [98, 113, 115],
+          [77, 90, 93],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Gray Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [98, 113, 115],
+          [77, 90, 93],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Light Gray Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [147, 149, 140],
+          [125, 128, 118],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Light Gray Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [147, 149, 140],
+          [125, 128, 118],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Cyan Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [18, 158, 157],
+          [12, 128, 136],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Cyan Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [18, 158, 157],
+          [12, 128, 136],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Purple Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [131, 44, 180],
+          [102, 32, 147],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Purple Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [131, 44, 180],
+          [102, 32, 147],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Blue Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [69, 90, 190],
+          [58, 66, 168],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Blue Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [69, 90, 190],
+          [58, 66, 168],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Brown Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [143, 91, 53],
+          [124, 73, 45],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Brown Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [143, 91, 53],
+          [124, 73, 45],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Green Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [96, 129, 22],
+          [72, 106, 14],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Green Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [96, 129, 22],
+          [72, 106, 14],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Red Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [180, 49, 41],
+          [151, 30, 30],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Red Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [180, 49, 41],
+          [151, 30, 30],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Black Bed": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [35, 35, 40],
+          [10, 10, 12],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "_Black Bed Head": [
+          [205, 199, 199],
+          [235, 235, 235],
+          [35, 35, 40],
+          [10, 10, 12],
+          [175, 143, 85],
+          [156, 120, 74]
+        ],
+        "Apple Block": [
+          [213, 34, 34],
+          [230, 43, 47]
+        ],
+        "Moonstone Ore": [
+          [133, 139, 146],
+          [139, 145, 152],
+          [242, 242, 255],
+          [224, 225, 255],
+          [122, 128, 136],
+          [125, 131, 139]
+        ],
+        "Moonstone Chest": [
+          [255, 255, 255],
+          [201, 210, 241],
+          [248, 248, 255],
+          [188, 199, 236],
+          [240, 240, 255],
+          [224, 225, 255],
+          [170, 186, 227]
+        ],
+        "Block of Moonstone": [
+          [255, 255, 255],
+          [240, 240, 255],
+          [224, 225, 255],
+          [230, 231, 255],
+          [211, 209, 249],
+          [199, 192, 243]
+        ],
+        Magma: [
+          [230, 100, 16],
+          [247, 136, 24],
+          [101, 40, 40]
+        ],
+        "Useless Soil": [
+          [133, 98, 77],
+          [139, 102, 80],
+          [127, 92, 74],
+          [125, 130, 67],
+          [121, 125, 62],
+          [118, 121, 61]
+        ],
+        "Marked Sandstone": [
+          [252, 237, 175],
+          [251, 234, 163],
+          [249, 231, 159],
+          [239, 213, 141],
+          [242, 219, 147]
+        ],
+        "Red Sandstone": [
+          [200, 104, 34],
+          [203, 110, 36],
+          [205, 112, 38],
+          [197, 99, 33]
+        ],
+        "Smooth Red Sandstone": [
+          [203, 110, 36],
+          [206, 113, 39],
+          [201, 106, 35]
+        ],
+        "Engraved Red Sandstone": [
+          [203, 110, 36],
+          [206, 113, 39],
+          [191, 95, 31],
+          [187, 91, 29]
+        ],
+        "Marked Red Sandstone": [
+          [206, 113, 39],
+          [203, 110, 36],
+          [201, 106, 35],
+          [187, 91, 29],
+          [191, 95, 31]
+        ],
+        "Green Stone": [
+          [104, 181, 170],
+          [113, 189, 176],
+          [97, 175, 164]
+        ],
+        "Green Bricks": [
+          [78, 144, 127],
+          [104, 181, 170],
+          [113, 189, 176],
+          [86, 154, 138],
+          [97, 175, 164]
+        ],
+        "Dark Green Bricks": [
+          [59, 130, 104],
+          [68, 142, 115],
+          [50, 112, 92],
+          [46, 105, 88]
+        ],
+        "Sandstone Bricks": [
+          [235, 207, 135],
+          [251, 234, 163],
+          [252, 237, 175],
+          [247, 227, 155],
+          [242, 219, 147]
+        ],
+        "Engraved Diorite": [
+          [255, 255, 255],
+          [249, 249, 246],
+          [233, 232, 226],
+          [240, 239, 233],
+          [215, 213, 208],
+          [206, 203, 199]
+        ],
+        "Diorite Bricks": [
+          [206, 203, 199],
+          [240, 239, 233],
+          [233, 232, 226],
+          [215, 213, 208],
+          [226, 225, 219]
+        ],
+        "Engraved Andesite": [
+          [138, 148, 154],
+          [127, 138, 145],
+          [111, 120, 128],
+          [116, 126, 134],
+          [104, 114, 122],
+          [100, 108, 116],
+          [93, 100, 108],
+          [125, 134, 140]
+        ],
+        "Andesite Bricks": [
+          [93, 100, 108],
+          [114, 124, 132],
+          [111, 120, 128],
+          [107, 116, 124],
+          [100, 108, 116]
+        ],
+        "Engraved Granite": [
+          [189, 135, 108],
+          [174, 121, 98],
+          [154, 103, 85],
+          [159, 107, 88],
+          [159, 112, 95],
+          [136, 87, 71],
+          [128, 80, 65]
+        ],
+        "Granite Bricks": [
+          [128, 80, 65],
+          [159, 107, 88],
+          [154, 103, 85],
+          [159, 112, 95],
+          [136, 87, 71],
+          [148, 98, 80]
+        ],
+        "Ice Bricks": [
+          [238, 243, 250],
+          [106, 218, 247],
+          [122, 225, 251],
+          [137, 231, 255],
+          [245, 247, 250],
+          [230, 238, 249]
+        ],
+        "Placeholder Packed Ice": [
+          [238, 243, 250],
+          [106, 218, 247],
+          [122, 225, 251],
+          [137, 231, 255],
+          [245, 247, 250],
+          [230, 238, 249]
+        ],
+        "Placeholder Blue Ice": [
+          [238, 243, 250],
+          [106, 218, 247],
+          [122, 225, 251],
+          [137, 231, 255],
+          [245, 247, 250],
+          [230, 238, 249]
+        ],
+        "Plum Leaves": [
+          [128, 144, 47],
+          [116, 130, 41],
+          [143, 160, 60]
+        ],
+        "Cedar Leaves": [
+          [36, 69, 18],
+          [30, 60, 13],
+          [46, 82, 26]
+        ],
+        "Palm Leaves": [
+          [125, 158, 29],
+          [135, 168, 35],
+          [153, 181, 45],
+          [144, 175, 40]
+        ],
+        "Plum Leaves|TreeCanopy": [
+          [128, 144, 47],
+          [116, 130, 41],
+          [143, 160, 60]
+        ],
+        "Cedar Leaves|TreeCanopy": [
+          [36, 69, 18],
+          [30, 60, 13],
+          [46, 82, 26]
+        ],
+        "Palm Leaves|TreeCanopy": [
+          [125, 158, 29],
+          [135, 168, 35],
+          [153, 181, 45],
+          [144, 175, 40]
+        ],
+        "Pine Log|TreeBase|Pine": [
+          [83, 55, 41],
+          [73, 49, 40],
+          [65, 43, 30]
+        ],
+        "Plum Log|TreeBase|Plum": [
+          [109, 78, 76],
+          [113, 82, 81],
+          [117, 89, 87]
+        ],
+        "Cedar Log|TreeBase|Cedar": [
+          [51, 36, 15],
+          [59, 42, 18],
+          [44, 31, 12]
+        ],
+        "Aspen Log|TreeBase|Aspen": [
+          [233, 230, 200],
+          [99, 95, 82],
+          [54, 50, 42],
+          [227, 223, 189],
+          [98, 94, 79]
+        ],
+        "Jungle Log|TreeBase|Jungle": [
+          [95, 73, 36],
+          [101, 78, 38],
+          [107, 84, 41]
+        ],
+        "Palm Log": [
+          [155, 121, 75],
+          [149, 113, 67],
+          [140, 105, 60],
+          [134, 98, 55]
+        ],
+        "Palm Log|TreeBase|Palm": [
+          [155, 121, 75],
+          [149, 113, 67],
+          [140, 105, 60],
+          [134, 98, 55]
+        ],
+        "Palm Wood Planks": [
+          [214, 153, 73],
+          [209, 149, 70],
+          [199, 141, 64]
+        ],
+        "Palm Sapling": [
+          [38, 128, 11],
+          [45, 151, 13],
+          [91, 85, 44]
+        ],
+        "Pine Door": [
+          [122, 91, 52],
+          [63, 63, 63],
+          [159, 155, 155]
+        ],
+        "_Pine Door Top": [
+          [122, 91, 52],
+          [63, 63, 63],
+          [159, 155, 155]
+        ],
+        "Plum Door": [
+          [174, 97, 49]
+        ],
+        "_Plum Door Top": [
+          [174, 97, 49]
+        ],
+        "Cedar Door": [
+          [81, 52, 25],
+          [41, 21, 12]
+        ],
+        "_Cedar Door Top": [
+          [81, 52, 25],
+          [41, 21, 12]
+        ],
+        "Aspen Door": [
+          [199, 180, 128],
+          [249, 245, 223]
+        ],
+        "_Aspen Door Top": [
+          [199, 180, 128],
+          [249, 245, 223]
+        ],
+        "Jungle Door": [
+          [165, 124, 86],
+          [143, 99, 71]
+        ],
+        "_Jungle Door Top": [
+          [165, 124, 86],
+          [143, 99, 71]
+        ],
+        "Palm Door": [
+          [214, 153, 73],
+          [182, 129, 62]
+        ],
+        "_Palm Door Top": [
+          [214, 153, 73],
+          [182, 129, 62]
+        ],
+        "Pine Trapdoor": [
+          [122, 91, 52],
+          [97, 67, 39],
+          [63, 63, 63]
+        ],
+        "Plum Trapdoor": [
+          [174, 97, 49],
+          [126, 54, 30]
+        ],
+        "Cedar Trapdoor": [
+          [61, 37, 18],
+          [41, 21, 12],
+          [81, 52, 25]
+        ],
+        "Aspen Trapdoor": [
+          [199, 180, 128],
+          [249, 245, 223],
+          [154, 126, 92]
+        ],
+        "Jungle Trapdoor": [
+          [124, 78, 58],
+          [165, 124, 86],
+          [63, 63, 63]
+        ],
+        "Palm Trapdoor": [
+          [182, 129, 62],
+          [214, 153, 73]
+        ],
+        "Red Sand": [
+          [203, 110, 36],
+          [199, 102, 34],
+          [201, 106, 36],
+          [197, 99, 33],
+          [206, 113, 39]
+        ],
+        "Red Sandstone Bricks": [
+          [182, 87, 27],
+          [203, 110, 36],
+          [206, 113, 39],
+          [199, 105, 35],
+          [191, 95, 31]
+        ],
+        "Rocky Dirt": [
+          [133, 98, 77],
+          [139, 102, 80],
+          [139, 145, 152],
+          [136, 122, 115],
+          [133, 139, 146],
+          [127, 92, 74],
+          [133, 119, 112]
+        ],
+        "Autumn Maple Leaves": [
+          [168, 76, 50],
+          [193, 99, 55],
+          [149, 64, 45],
+          [190, 90, 58],
+          [188, 84, 59],
+          [191, 94, 57]
+        ],
+        "Autumn Maple Leaves|TreeCanopy": [
+          [168, 76, 50],
+          [193, 99, 55],
+          [149, 64, 45],
+          [190, 90, 58],
+          [188, 84, 59],
+          [191, 94, 57]
+        ],
+        "Fallen Maple Leaves": [
+          [188, 84, 59],
+          [149, 64, 45],
+          [168, 76, 50],
+          [191, 94, 57],
+          [190, 90, 58]
+        ],
+        "Maple Slab": [
+          [156, 120, 74],
+          [175, 143, 85]
+        ],
+        "Pine Slab": [
+          [121, 87, 67],
+          [118, 84, 64],
+          [109, 77, 58]
+        ],
+        "Plum Slab": [
+          [149, 102, 93],
+          [146, 100, 91],
+          [138, 92, 84]
+        ],
+        "Cedar Slab": [
+          [61, 37, 18],
+          [81, 52, 25],
+          [78, 50, 24],
+          [73, 46, 21]
+        ],
+        "Aspen Slab": [
+          [199, 180, 128],
+          [195, 176, 124],
+          [187, 168, 115]
+        ],
+        "Jungle Slab": [
+          [165, 124, 86],
+          [162, 121, 83],
+          [154, 114, 76]
+        ],
+        "Palm Slab": [
+          [214, 153, 73],
+          [210, 150, 72],
+          [199, 141, 64]
+        ],
+        "Dirt Slab": [
+          [127, 92, 74],
+          [133, 98, 77],
+          [139, 102, 80]
+        ],
+        "Grass Slab": [
+          [89, 136, 47],
+          [93, 141, 53],
+          [88, 132, 46]
+        ],
+        "Messy Stone Slab": [
+          [142, 148, 155],
+          [121, 127, 135],
+          [131, 137, 144]
+        ],
+        "Stone Slab": [
+          [139, 145, 152],
+          [133, 139, 146],
+          [127, 133, 140]
+        ],
+        "Smooth Stone Slab": [
+          [151, 157, 164],
+          [133, 139, 146],
+          [138, 144, 151],
+          [117, 122, 128],
+          [129, 135, 142],
+          [108, 113, 119]
+        ],
+        "Engraved Stone Slab": [
+          [151, 157, 164],
+          [133, 139, 146],
+          [138, 144, 151],
+          [117, 122, 128],
+          [129, 135, 142],
+          [108, 113, 119]
+        ],
+        "Stone Bricks Slab": [
+          [138, 144, 151],
+          [133, 139, 146],
+          [108, 113, 119],
+          [117, 122, 128],
+          [129, 135, 142]
+        ],
+        "Mossy Stone Slab": [
+          [133, 139, 146],
+          [92, 143, 37],
+          [81, 136, 34],
+          [142, 148, 155],
+          [73, 129, 29],
+          [106, 125, 98]
+        ],
+        "Mossy Stone Bricks Slab": [
+          [138, 144, 151],
+          [133, 139, 146],
+          [95, 128, 67],
+          [88, 121, 61],
+          [125, 131, 138],
+          [105, 136, 72],
+          [106, 125, 98]
+        ],
+        "Andesite Slab": [
+          [111, 120, 128],
+          [116, 126, 134],
+          [104, 114, 122],
+          [125, 134, 140]
+        ],
+        "Smooth Andesite Slab": [
+          [127, 138, 145],
+          [116, 126, 134],
+          [104, 114, 122],
+          [111, 120, 128],
+          [125, 134, 140],
+          [100, 108, 116],
+          [114, 124, 132],
+          [93, 100, 108]
+        ],
+        "Engraved Andesite Slab": [
+          [127, 138, 145],
+          [116, 126, 134],
+          [100, 108, 116],
+          [104, 114, 122],
+          [111, 120, 128],
+          [125, 134, 140],
+          [93, 100, 108]
+        ],
+        "Andesite Bricks Slab": [
+          [111, 120, 128],
+          [116, 126, 134],
+          [104, 114, 122],
+          [93, 100, 108],
+          [125, 134, 140],
+          [100, 108, 116]
+        ],
+        "Diorite Slab": [
+          [246, 245, 240],
+          [233, 232, 226],
+          [206, 205, 197],
+          [219, 218, 212]
+        ],
+        "Smooth Diorite Slab": [
+          [249, 249, 246],
+          [240, 239, 233],
+          [226, 225, 219],
+          [233, 232, 226],
+          [215, 213, 208],
+          [206, 203, 199]
+        ],
+        "Engraved Diorite Slab": [
+          [249, 249, 246],
+          [240, 239, 233],
+          [226, 225, 219],
+          [233, 232, 226],
+          [215, 213, 208],
+          [206, 203, 199]
+        ],
+        "Diorite Bricks Slab": [
+          [240, 239, 233],
+          [206, 203, 199],
+          [233, 232, 226],
+          [226, 225, 219],
+          [215, 213, 208]
+        ],
+        "Granite Slab": [
+          [159, 107, 88],
+          [152, 101, 83],
+          [144, 94, 77],
+          [159, 117, 102]
+        ],
+        "Smooth Granite Slab": [
+          [174, 121, 98],
+          [154, 103, 85],
+          [148, 98, 80],
+          [159, 107, 88],
+          [159, 112, 95],
+          [136, 87, 71],
+          [128, 80, 65]
+        ],
+        "Engraved Granite Slab": [
+          [174, 121, 98],
+          [154, 103, 85],
+          [148, 98, 80],
+          [159, 107, 88],
+          [159, 112, 95],
+          [136, 87, 71],
+          [128, 80, 65]
+        ],
+        "Granite Bricks Slab": [
+          [154, 103, 85],
+          [159, 112, 95],
+          [159, 107, 88],
+          [128, 80, 65],
+          [148, 98, 80],
+          [136, 87, 71]
+        ],
+        "Sandstone Slab": [
+          [251, 234, 163],
+          [247, 227, 155],
+          [252, 237, 175],
+          [245, 223, 151]
+        ],
+        "Smooth Sandstone Slab": [
+          [251, 234, 163],
+          [252, 237, 175],
+          [249, 231, 159]
+        ],
+        "Engraved Sandstone Slab": [
+          [251, 234, 163],
+          [252, 237, 175],
+          [249, 231, 159],
+          [242, 219, 147],
+          [239, 213, 141]
+        ],
+        "Marked Sandstone Slab": [
+          [251, 234, 163],
+          [252, 237, 175],
+          [249, 231, 159],
+          [242, 219, 147],
+          [239, 213, 141]
+        ],
+        "Sandstone Bricks Slab": [
+          [251, 234, 163],
+          [252, 237, 175],
+          [235, 207, 135],
+          [247, 227, 155],
+          [242, 219, 147]
+        ],
+        "Red Sandstone Slab": [
+          [203, 110, 36],
+          [205, 112, 38],
+          [200, 104, 34],
+          [197, 99, 33]
+        ],
+        "Smooth Red Sandstone Slab": [
+          [203, 110, 36],
+          [206, 113, 39],
+          [201, 106, 35]
+        ],
+        "Engraved Red Sandstone Slab": [
+          [203, 110, 36],
+          [206, 113, 39],
+          [201, 106, 35],
+          [191, 95, 31],
+          [187, 91, 29]
+        ],
+        "Marked Red Sandstone Slab": [
+          [203, 110, 36],
+          [206, 113, 39],
+          [201, 106, 35],
+          [191, 95, 31],
+          [187, 91, 29]
+        ],
+        "Red Sandstone Bricks Slab": [
+          [203, 110, 36],
+          [206, 113, 39],
+          [182, 87, 27],
+          [199, 105, 35],
+          [191, 95, 31]
+        ],
+        "Bricks Slab": [
+          [156, 88, 67],
+          [149, 84, 61],
+          [165, 150, 134],
+          [144, 80, 57],
+          [151, 140, 122]
+        ],
+        "Ice Bricks Slab": [
+          [137, 231, 255],
+          [122, 225, 251],
+          [106, 218, 247],
+          [238, 243, 250],
+          [245, 247, 250],
+          [230, 238, 249]
+        ],
+        "Cactus|Growing": [
+          [115, 177, 42],
+          [131, 185, 47],
+          [103, 170, 38]
+        ],
+        "Fat Cactus|Growing": [
+          [103, 170, 38],
+          [115, 177, 42],
+          [202, 215, 121]
+        ],
+        "Plum Block": [
+          [170, 31, 170],
+          [179, 36, 179]
+        ],
+        "Coconut Block": [
+          [133, 99, 45],
+          [148, 109, 50]
+        ],
+        "Pear Log": [
+          [107, 108, 70],
+          [99, 100, 63],
+          [91, 92, 56]
+        ],
+        "Pear Wood Planks": [
+          [153, 144, 93],
+          [149, 140, 90],
+          [143, 134, 84]
+        ],
+        "Pear Leaves": [
+          [202, 224, 171],
+          [188, 212, 153],
+          [215, 234, 190]
+        ],
+        "Pear Door": [
+          [141, 110, 99],
+          [109, 76, 65]
+        ],
+        "_Pear Door Top": [
+          [141, 110, 99],
+          [109, 76, 65]
+        ],
+        "Pear Trapdoor": [
+          [141, 110, 99],
+          [109, 76, 65]
+        ],
+        "Pear Sapling": [
+          [242, 248, 234],
+          [97, 97, 97]
+        ],
+        "Pear Log|TreeBase|Pear": [
+          [107, 108, 70],
+          [99, 100, 63],
+          [91, 92, 56]
+        ],
+        "Pear Leaves|TreeCanopy": [
+          [202, 224, 171],
+          [188, 212, 153],
+          [215, 234, 190]
+        ],
+        "Pear Slab": [
+          [153, 144, 93],
+          [150, 141, 89],
+          [143, 134, 84]
+        ],
+        "Pear Block": [
+          [121, 170, 47],
+          [128, 177, 54]
+        ],
+        "Compressed Messy Stone": [
+          [117, 117, 117],
+          [97, 97, 97],
+          [66, 66, 66]
+        ],
+        "Extra Compressed Messy Stone": [
+          [107, 107, 107],
+          [87, 87, 87],
+          [66, 66, 66],
+          [97, 97, 97]
+        ],
+        "Super Compressed Messy Stone": [
+          [87, 87, 87],
+          [66, 66, 66],
+          [51, 51, 51]
+        ],
+        "Hyper Compressed Messy Stone": [
+          [77, 77, 77],
+          [51, 51, 51],
+          [66, 66, 66]
+        ],
+        "Ultra Compressed Messy Stone": [
+          [68, 68, 68],
+          [44, 44, 44],
+          [58, 58, 58]
+        ],
+        "Mega Compressed Messy Stone": [
+          [62, 62, 62],
+          [53, 53, 53],
+          [41, 41, 41],
+          [55, 55, 55]
+        ],
+        Board: [
+          [175, 143, 85],
+          [132, 97, 61]
+        ],
+        Net: [
+          [237, 182, 124],
+          [206, 151, 112]
+        ],
+        Cobweb: [
+          [234, 219, 201],
+          [255, 243, 214]
+        ],
+        "Brown Mushroom Block": [
+          [191, 149, 113],
+          [188, 143, 109],
+          [179, 138, 101]
+        ],
+        "Red Mushroom Block": [
+          [226, 61, 48],
+          [230, 73, 52],
+          [242, 238, 230],
+          [231, 224, 212],
+          [202, 49, 49]
+        ],
+        "Mushroom Stem": [
+          [212, 208, 199],
+          [226, 224, 219],
+          [219, 216, 209],
+          [235, 234, 232]
+        ],
+        "Fireball Block": [
+          [236, 63, 49],
+          [255, 129, 0],
+          [239, 92, 52]
+        ],
+        "Iceball Block": [
+          [49, 123, 235],
+          [0, 191, 255],
+          [52, 151, 237]
+        ],
+        "Watermelon Seeds": [
+          [91, 121, 12],
+          [83, 113, 8],
+          [70, 104, 6]
+        ],
+        "Watermelon Seeds|Growing": [
+          [91, 121, 12],
+          [83, 113, 8],
+          [70, 104, 6]
+        ],
+        "Attached Watermelon Stem": [
+          [91, 121, 12],
+          [83, 113, 8],
+          [70, 104, 6]
+        ],
+        "Pumpkin Seeds": [
+          [91, 121, 12],
+          [83, 113, 8],
+          [70, 104, 6]
+        ],
+        "Pumpkin Seeds|Growing": [
+          [91, 121, 12],
+          [83, 113, 8],
+          [70, 104, 6]
+        ],
+        "Attached Pumpkin Stem": [
+          [91, 121, 12],
+          [83, 113, 8],
+          [70, 104, 6]
+        ],
+        Pumpkin: [
+          [237, 147, 44],
+          [233, 134, 39],
+          [223, 119, 32],
+          [217, 107, 30]
+        ],
+        "Carved Pumpkin": [
+          [237, 147, 44],
+          [233, 134, 39],
+          [223, 119, 32],
+          [99, 44, 19],
+          [217, 107, 30]
+        ],
+        "Jack o'Lantern": [
+          [237, 147, 44],
+          [233, 134, 39],
+          [239, 170, 65],
+          [255, 221, 97],
+          [255, 234, 159],
+          [223, 119, 32]
+        ],
+        "Melon Seeds": [
+          [91, 121, 12],
+          [83, 113, 8],
+          [70, 104, 6]
+        ],
+        "Melon Seeds|Growing": [
+          [91, 121, 12],
+          [83, 113, 8],
+          [70, 104, 6]
+        ],
+        "Attached Melon Stem": [
+          [91, 121, 12],
+          [83, 113, 8],
+          [70, 104, 6]
+        ],
+        Melon: [
+          [242, 247, 171],
+          [244, 234, 86],
+          [245, 220, 0],
+          [243, 241, 129],
+          [243, 208, 0],
+          [243, 225, 65]
+        ],
+        "Iron Watermelon": [
+          [234, 224, 197],
+          [228, 215, 189],
+          [221, 205, 180],
+          [210, 187, 162],
+          [222, 206, 180]
+        ],
+        "Patterned Black Glass": [
+          [0, 0, 0],
+          [42, 56, 66],
+          [73, 96, 114]
+        ],
+        "Patterned Blue Glass": [
+          [71, 115, 214],
+          [32, 59, 118],
+          [115, 157, 249]
+        ],
+        "Patterned Brown Glass": [
+          [124, 82, 51],
+          [138, 101, 73],
+          [113, 71, 39]
+        ],
+        "Patterned Cyan Glass": [
+          [21, 119, 135],
+          [98, 179, 193]
+        ],
+        "Patterned Gray Glass": [
+          [86, 90, 93],
+          [72, 77, 82]
+        ],
+        "Patterned Light Gray Glass": [
+          [154, 160, 167],
+          [190, 194, 198],
+          [165, 171, 178]
+        ],
+        "Patterned Green Glass": [
+          [105, 125, 62],
+          [223, 210, 33],
+          [197, 70, 41],
+          [219, 159, 11],
+          [86, 106, 44]
+        ],
+        "Patterned Light Blue Glass": [
+          [172, 212, 255],
+          [135, 187, 242]
+        ],
+        "Patterned Lime Glass": [
+          [125, 199, 55],
+          [188, 226, 152],
+          [150, 217, 87]
+        ],
+        "Patterned Magenta Glass": [
+          [136, 55, 129],
+          [193, 73, 183],
+          [225, 134, 222]
+        ],
+        "Patterned Orange Glass": [
+          [172, 79, 7],
+          [242, 151, 82],
+          [224, 111, 23],
+          [246, 130, 42]
+        ],
+        "Patterned Pink Glass": [
+          [250, 205, 222],
+          [238, 116, 161],
+          [242, 157, 188]
+        ],
+        "Patterned Purple Glass": [
+          [126, 63, 177],
+          [154, 97, 201],
+          [82, 22, 131]
+        ],
+        "Patterned Red Glass": [
+          [143, 33, 33],
+          [209, 84, 84],
+          [182, 56, 56]
+        ],
+        "Patterned White Glass": [
+          [255, 255, 255],
+          [232, 234, 236]
+        ],
+        "Patterned Yellow Glass": [
+          [248, 214, 135],
+          [250, 202, 91]
+        ],
+        "Potion Table": [
+          [15, 15, 15],
+          [175, 121, 45],
+          [149, 103, 38],
+          [122, 85, 31],
+          [140, 95, 33],
+          [71, 74, 78],
+          [115, 78, 27],
+          [76, 80, 85],
+          [129, 192, 0],
+          [136, 115, 26],
+          [145, 203, 0],
+          [112, 94, 21],
+          [60, 63, 66],
+          [50, 52, 55],
+          [57, 59, 62],
+          [65, 68, 72],
+          [53, 56, 59],
+          [47, 48, 51],
+          [54, 55, 59],
+          [44, 46, 48]
+        ],
+        "Pine Ladder": [
+          [97, 67, 39],
+          [111, 79, 39],
+          [122, 91, 52]
+        ],
+        "Plum Ladder": [
+          [149, 75, 38],
+          [174, 97, 49]
+        ],
+        "Cedar Ladder": [
+          [81, 52, 25],
+          [61, 37, 18]
+        ],
+        "Aspen Ladder": [
+          [174, 150, 107],
+          [199, 180, 128]
+        ],
+        "Jungle Ladder": [
+          [143, 99, 71],
+          [165, 124, 86]
+        ],
+        "Palm Ladder": [
+          [196, 139, 66],
+          [214, 153, 73]
+        ],
+        "Pear Ladder": [
+          [141, 110, 99],
+          [109, 76, 65]
+        ],
+        "Black Carpet": [
+          [29, 31, 36],
+          [18, 19, 23]
+        ],
+        "Blue Carpet": [
+          [58, 68, 166],
+          [52, 54, 154],
+          [46, 54, 133]
+        ],
+        "Brown Carpet": [
+          [125, 81, 44],
+          [111, 69, 39],
+          [100, 65, 35]
+        ],
+        "Cyan Carpet": [
+          [25, 153, 154],
+          [21, 135, 143],
+          [20, 122, 123]
+        ],
+        "Gray Carpet": [
+          [73, 79, 83],
+          [61, 66, 70],
+          [55, 59, 62]
+        ],
+        "Light Gray Carpet": [
+          [154, 154, 149],
+          [139, 140, 132],
+          [123, 123, 119]
+        ],
+        "Green Carpet": [
+          [95, 119, 32],
+          [82, 106, 28],
+          [76, 95, 26]
+        ],
+        "Light Blue Carpet": [
+          [59, 194, 230],
+          [55, 174, 215],
+          [47, 155, 184]
+        ],
+        "Lime Carpet": [
+          [134, 202, 29],
+          [109, 182, 24],
+          [107, 162, 23]
+        ],
+        "Magenta Carpet": [
+          [203, 74, 189],
+          [186, 65, 175],
+          [162, 59, 151]
+        ],
+        "Orange Carpet": [
+          [252, 133, 33],
+          [240, 113, 16],
+          [202, 106, 26]
+        ],
+        "Pink Carpet": [
+          [254, 155, 188],
+          [242, 136, 168],
+          [203, 124, 150]
+        ],
+        "Purple Carpet": [
+          [136, 45, 183],
+          [118, 39, 168],
+          [109, 36, 146]
+        ],
+        "Red Carpet": [
+          [176, 44, 37],
+          [155, 36, 33],
+          [133, 33, 28]
+        ],
+        "White Carpet": [
+          [250, 250, 250],
+          [227, 230, 231],
+          [200, 200, 200]
+        ],
+        "Yellow Carpet": [
+          [255, 211, 64],
+          [248, 195, 35],
+          [204, 169, 51]
+        ],
+        Bookshelf: [
+          [174, 143, 90],
+          [71, 47, 31],
+          [125, 164, 45],
+          [182, 60, 53],
+          [79, 160, 111],
+          [49, 142, 184],
+          [249, 155, 78],
+          [0, 130, 121],
+          [159, 128, 84]
+        ],
+        "Empty Bookshelf": [
+          [174, 143, 90],
+          [71, 47, 31],
+          [80, 52, 33],
+          [159, 128, 84]
+        ],
+        Mailbox: [
+          [183, 125, 45],
+          [165, 112, 39],
+          [214, 209, 202],
+          [233, 230, 224],
+          [153, 101, 29]
+        ],
+        Rice: [
+          [46, 134, 62],
+          [52, 147, 59]
+        ],
+        Rice_stage1: [
+          [52, 147, 59],
+          [46, 134, 62]
+        ],
+        Rice_stage2: [
+          [52, 147, 59],
+          [46, 134, 62]
+        ],
+        Rice_stage3: [
+          [121, 172, 97],
+          [52, 147, 59],
+          [46, 134, 62],
+          [34, 117, 56]
+        ],
+        Rice_stage4: [
+          [121, 172, 97],
+          [52, 147, 59],
+          [34, 117, 56],
+          [46, 134, 62]
+        ],
+        Rice_stage5: [
+          [166, 200, 140],
+          [88, 168, 90],
+          [46, 134, 62],
+          [34, 117, 56],
+          [52, 147, 59]
+        ],
+        "Rice|FreshlyGrown": [
+          [229, 246, 210],
+          [216, 234, 194],
+          [134, 191, 127],
+          [52, 147, 59],
+          [46, 134, 62],
+          [34, 117, 56]
+        ],
+        Cranberries: [
+          [45, 104, 65],
+          [40, 98, 64],
+          [33, 89, 65]
+        ],
+        Cranberries_stage1: [
+          [45, 104, 65],
+          [40, 98, 64],
+          [33, 89, 65]
+        ],
+        Cranberries_stage2: [
+          [45, 104, 65],
+          [165, 7, 0],
+          [40, 98, 64],
+          [33, 89, 65]
+        ],
+        "Red Mushroom": [
+          [230, 73, 52],
+          [242, 238, 230],
+          [226, 61, 48],
+          [212, 208, 199],
+          [226, 224, 219]
+        ],
+        "Brown Mushroom": [
+          [191, 149, 113],
+          [188, 143, 109],
+          [212, 208, 199],
+          [226, 224, 219]
+        ],
+        "Cotton Seeds": [
+          [42, 110, 30],
+          [71, 86, 47],
+          [32, 98, 28],
+          [59, 74, 39]
+        ],
+        Cotton_stage1: [
+          [42, 110, 30],
+          [32, 98, 28],
+          [86, 74, 56],
+          [72, 62, 45]
+        ],
+        Cotton_stage2: [
+          [42, 110, 30],
+          [32, 98, 28],
+          [100, 61, 64],
+          [85, 49, 50]
+        ],
+        Cotton_stage3: [
+          [236, 237, 240],
+          [199, 203, 208],
+          [100, 61, 64],
+          [85, 49, 50],
+          [75, 43, 44]
+        ],
+        "Tribe Protector": [
+          [130, 139, 152],
+          [122, 131, 143],
+          [187, 185, 232],
+          [242, 242, 255],
+          [224, 225, 255]
+        ],
+        "Tall Grass": [
+          [81, 136, 34],
+          [73, 129, 29]
+        ],
+        "Tall Grass|Top": [
+          [92, 143, 37],
+          [81, 136, 34]
+        ],
+        "Faction Protector": [
+          [217, 87, 99],
+          [172, 50, 50],
+          [252, 236, 50]
+        ],
+        "Barkless Palm Log": [
+          [210, 150, 72],
+          [217, 156, 76],
+          [214, 153, 73]
+        ],
+        "Barkless Pear Log": [
+          [150, 141, 89],
+          [157, 147, 96],
+          [153, 144, 93]
+        ],
+        "Barkless Maple Log|TreeBase|Maple": [
+          [169, 138, 88],
+          [178, 147, 95],
+          [174, 143, 90]
+        ],
+        "Barkless Plum Log|TreeBase|Plum": [
+          [146, 100, 91],
+          [151, 104, 95],
+          [149, 102, 93]
+        ],
+        "Barkless Cedar Log|TreeBase|Cedar": [
+          [78, 50, 24],
+          [84, 54, 27],
+          [81, 52, 25]
+        ],
+        "Barkless Aspen Log|TreeBase|Aspen": [
+          [195, 176, 124],
+          [202, 183, 132],
+          [199, 180, 128]
+        ],
+        "Barkless Jungle Log|TreeBase|Jungle": [
+          [162, 121, 83],
+          [169, 127, 89],
+          [165, 124, 86]
+        ],
+        "Barkless Pine Log|TreeBase|Pine": [
+          [118, 84, 64],
+          [125, 90, 70],
+          [121, 87, 67]
+        ],
+        "Barkless Palm Log|TreeBase|Palm": [
+          [210, 150, 72],
+          [217, 156, 76],
+          [214, 153, 73]
+        ],
+        "Barkless Pear Log|TreeBase|Pear": [
+          [150, 141, 89],
+          [157, 147, 96],
+          [153, 144, 93]
+        ],
+        "Mystery Block": [
+          [243, 170, 36],
+          [238, 202, 78],
+          [235, 235, 235],
+          [225, 150, 13]
+        ],
+        Rocket: [
+          [52, 81, 51],
+          [89, 130, 64],
+          [67, 102, 58]
+        ],
+        "Super Rocket": [
+          [80, 58, 32],
+          [133, 67, 56],
+          [105, 64, 43]
+        ],
+        "Yellow Concrete Slab": [
+          [234, 192, 61]
+        ],
+        "White Concrete Slab": [
+          [227, 228, 228]
+        ],
+        "Red Concrete Slab": [
+          [148, 40, 36]
+        ],
+        "Purple Concrete Slab": [
+          [115, 42, 157]
+        ],
+        "Pink Concrete Slab": [
+          [228, 140, 168]
+        ],
+        "Orange Concrete Slab": [
+          [223, 118, 34]
+        ],
+        "Magenta Concrete Slab": [
+          [176, 69, 165]
+        ],
+        "Lime Concrete Slab": [
+          [119, 179, 38]
+        ],
+        "Light Gray Concrete Slab": [
+          [139, 139, 134]
+        ],
+        "Light Blue Concrete Slab": [
+          [64, 172, 205]
+        ],
+        "Green Concrete Slab": [
+          [85, 106, 35]
+        ],
+        "Gray Concrete Slab": [
+          [64, 69, 73]
+        ],
+        "Cyan Concrete Slab": [
+          [30, 134, 138]
+        ],
+        "Brown Concrete Slab": [
+          [109, 72, 43]
+        ],
+        "Blue Concrete Slab": [
+          [53, 58, 143]
+        ],
+        "Black Concrete Slab": [
+          [22, 23, 28]
+        ],
+        Grenade: [
+          [61, 49, 97],
+          [65, 77, 142],
+          [62, 60, 123]
+        ],
+        "Cherry Log": [
+          [54, 34, 46],
+          [48, 30, 41],
+          [63, 41, 54]
+        ],
+        "Barkless Cherry Log": [
+          [242, 180, 203],
+          [246, 187, 209],
+          [244, 183, 206]
+        ],
+        "Barkless Cherry Log|TreeBase|Cherry": [
+          [242, 180, 203],
+          [246, 187, 209],
+          [244, 183, 206]
+        ],
+        "Cherry Wood Planks": [
+          [244, 183, 206],
+          [240, 177, 201],
+          [234, 169, 194]
+        ],
+        "Cherry Leaves": [
+          [252, 184, 223],
+          [241, 168, 212],
+          [255, 200, 229]
+        ],
+        "Fallen Cherry Leaves": [
+          [255, 200, 229],
+          [241, 168, 212],
+          [252, 184, 223]
+        ],
+        "Cherry Door": [
+          [233, 192, 187],
+          [208, 157, 157]
+        ],
+        "_Cherry Door Top": [
+          [233, 192, 187],
+          [208, 157, 157]
+        ],
+        "Cherry Trapdoor": [
+          [218, 170, 170],
+          [233, 192, 187],
+          [231, 209, 209]
+        ],
+        "Cherry Sapling": [
+          [249, 194, 225],
+          [237, 162, 204],
+          [71, 44, 57]
+        ],
+        "Cherry Log|TreeBase|Cherry": [
+          [54, 34, 46],
+          [48, 30, 41],
+          [63, 41, 54]
+        ],
+        "Cherry Leaves|TreeCanopy": [
+          [252, 184, 223],
+          [241, 168, 212],
+          [255, 200, 229]
+        ],
+        "Cherry Slab": [
+          [244, 183, 206],
+          [242, 180, 203],
+          [234, 169, 194]
+        ],
+        "Cherry Ladder": [
+          [211, 159, 159],
+          [233, 192, 187]
+        ],
+        "Cherry Block": [
+          [241, 62, 149],
+          [253, 69, 159]
+        ],
+        "Bouncy Bomb Block": [
+          [183, 45, 183],
+          [205, 68, 205],
+          [193, 56, 193]
+        ],
+        "Obby Rocket": [
+          [52, 81, 51],
+          [89, 130, 64],
+          [67, 102, 58]
+        ],
+        "Wood Spikes": [
+          [0, 0, 0],
+          [149, 114, 70],
+          [114, 79, 42],
+          [124, 90, 55]
+        ],
+        "Stone Spikes": [
+          [0, 0, 0],
+          [146, 142, 142],
+          [97, 94, 94],
+          [109, 105, 105]
+        ],
+        "Iron Spikes": [
+          [0, 0, 0],
+          [214, 221, 222],
+          [147, 158, 161],
+          [173, 180, 182]
+        ],
+        "Gold Spikes": [
+          [0, 0, 0],
+          [251, 235, 49],
+          [224, 152, 21],
+          [243, 170, 36]
+        ],
+        "Diamond Spikes": [
+          [0, 0, 0],
+          [63, 239, 201],
+          [37, 154, 173],
+          [37, 171, 193]
+        ],
+        "Kill Spikes": [
+          [0, 0, 0],
+          [236, 95, 95],
+          [172, 13, 13],
+          [200, 12, 12]
+        ],
+        "Corn Block": [
+          [255, 228, 0],
+          [254, 203, 25],
+          [255, 216, 13],
+          [63, 108, 0],
+          [59, 101, 0],
+          [36, 84, 0],
+          [48, 93, 0]
+        ],
+        "Corn Seeds": [
+          [92, 126, 23],
+          [81, 118, 20],
+          [71, 109, 16]
+        ],
+        "Corn Seeds_stage1": [
+          [92, 126, 23],
+          [81, 118, 20],
+          [71, 109, 16]
+        ],
+        "Corn Seeds|FreshlyGrown": [
+          [92, 126, 23],
+          [81, 118, 20],
+          [71, 109, 16]
+        ],
+        "Corn Seeds|Growing": [
+          [92, 126, 23],
+          [81, 118, 20],
+          [71, 109, 16]
+        ],
+        "Corn Plant_stage1": [
+          [92, 126, 23],
+          [81, 118, 20],
+          [71, 109, 16]
+        ],
+        "Corn Plant_stage2": [
+          [92, 126, 23],
+          [81, 118, 20],
+          [71, 109, 16]
+        ],
+        "Corn Plant_stage3": [
+          [92, 126, 23],
+          [81, 118, 20],
+          [71, 109, 16]
+        ],
+        "Corn Plant_stage4": [
+          [92, 126, 23],
+          [81, 118, 20],
+          [71, 109, 16]
+        ],
+        "Corn Plant_stage5": [
+          [134, 163, 27],
+          [81, 118, 20],
+          [92, 126, 23],
+          [71, 109, 16]
+        ],
+        "Corn Plant": [
+          [217, 192, 14],
+          [81, 118, 20],
+          [92, 126, 23],
+          [71, 109, 16]
+        ],
+        "Corn Plant|FreshlyGrown": [
+          [217, 192, 14],
+          [81, 118, 20],
+          [92, 126, 23],
+          [71, 109, 16]
+        ],
+        "Loot Chest": [
+          [252, 250, 246],
+          [183, 125, 45],
+          [233, 230, 224],
+          [165, 112, 39],
+          [214, 209, 202],
+          [201, 194, 183],
+          [153, 101, 29]
+        ],
+        "Melting Ice": [
+          [137, 231, 255],
+          [106, 218, 247],
+          [122, 225, 251]
+        ],
+        "Melting Ice|Breaking": [
+          [99, 179, 255],
+          [95, 152, 255],
+          [96, 166, 255]
+        ],
+        "Yellow Paintball Explosive": [
+          [240, 204, 67],
+          [234, 192, 61],
+          [226, 173, 56],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "White Paintball Explosive": [
+          [236, 238, 239],
+          [227, 228, 228],
+          [207, 212, 212],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Red Paintball Explosive": [
+          [159, 54, 43],
+          [148, 40, 36],
+          [139, 32, 32],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Purple Paintball Explosive": [
+          [122, 57, 172],
+          [115, 42, 157],
+          [109, 34, 145],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Pink Paintball Explosive": [
+          [224, 114, 159],
+          [214, 101, 143],
+          [199, 89, 125],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Orange Paintball Explosive": [
+          [240, 130, 49],
+          [223, 118, 34],
+          [203, 113, 25],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Magenta Paintball Explosive": [
+          [191, 82, 186],
+          [176, 69, 165],
+          [156, 57, 151],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Lime Paintball Explosive": [
+          [136, 193, 48],
+          [119, 179, 38],
+          [100, 164, 32],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Light Gray Paintball Explosive": [
+          [153, 153, 150],
+          [139, 139, 134],
+          [128, 128, 122],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Light Blue Paintball Explosive": [
+          [76, 192, 217],
+          [64, 172, 205],
+          [58, 152, 190],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Green Paintball Explosive": [
+          [100, 121, 44],
+          [85, 106, 35],
+          [71, 94, 28],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Gray Paintball Explosive": [
+          [76, 81, 84],
+          [64, 69, 73],
+          [56, 60, 65],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Cyan Paintball Explosive": [
+          [37, 150, 149],
+          [30, 134, 138],
+          [25, 119, 127],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Brown Paintball Explosive": [
+          [123, 81, 53],
+          [109, 72, 43],
+          [95, 63, 34],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Blue Paintball Explosive": [
+          [61, 73, 153],
+          [53, 58, 143],
+          [48, 47, 132],
+          [245, 247, 250],
+          [225, 229, 234],
+          [34, 35, 35]
+        ],
+        "Black Paintball Explosive": [
+          [34, 35, 35],
+          [22, 23, 28],
+          [9, 10, 12],
+          [245, 247, 250],
+          [225, 229, 234]
+        ],
+        "Yellow Quick Paintball Explosive": [
+          [240, 204, 67],
+          [234, 192, 61],
+          [226, 173, 56],
+          [245, 247, 250]
+        ],
+        "White Quick Paintball Explosive": [
+          [236, 238, 239],
+          [227, 228, 228],
+          [207, 212, 212],
+          [245, 247, 250]
+        ],
+        "Red Quick Paintball Explosive": [
+          [159, 54, 43],
+          [148, 40, 36],
+          [139, 32, 32],
+          [245, 247, 250]
+        ],
+        "Purple Quick Paintball Explosive": [
+          [122, 57, 172],
+          [115, 42, 157],
+          [109, 34, 145],
+          [245, 247, 250]
+        ],
+        "Pink Quick Paintball Explosive": [
+          [224, 114, 159],
+          [214, 101, 143],
+          [199, 89, 125],
+          [245, 247, 250],
+          [235, 238, 242]
+        ],
+        "Orange Quick Paintball Explosive": [
+          [240, 130, 49],
+          [223, 118, 34],
+          [203, 113, 25],
+          [245, 247, 250]
+        ],
+        "Magenta Quick Paintball Explosive": [
+          [191, 82, 186],
+          [176, 69, 165],
+          [156, 57, 151],
+          [245, 247, 250]
+        ],
+        "Lime Quick Paintball Explosive": [
+          [136, 193, 48],
+          [119, 179, 38],
+          [100, 164, 32],
+          [245, 247, 250],
+          [235, 238, 242]
+        ],
+        "Light Gray Quick Paintball Explosive": [
+          [153, 153, 150],
+          [139, 139, 134],
+          [128, 128, 122],
+          [245, 247, 250]
+        ],
+        "Light Blue Quick Paintball Explosive": [
+          [76, 192, 217],
+          [64, 172, 205],
+          [58, 152, 190],
+          [245, 247, 250]
+        ],
+        "Green Quick Paintball Explosive": [
+          [100, 121, 44],
+          [85, 106, 35],
+          [71, 94, 28],
+          [245, 247, 250]
+        ],
+        "Gray Quick Paintball Explosive": [
+          [76, 81, 84],
+          [64, 69, 73],
+          [56, 60, 65],
+          [245, 247, 250]
+        ],
+        "Cyan Quick Paintball Explosive": [
+          [37, 150, 149],
+          [30, 134, 138],
+          [25, 119, 127],
+          [245, 247, 250]
+        ],
+        "Brown Quick Paintball Explosive": [
+          [123, 81, 53],
+          [109, 72, 43],
+          [95, 63, 34],
+          [245, 247, 250]
+        ],
+        "Blue Quick Paintball Explosive": [
+          [61, 73, 153],
+          [53, 58, 143],
+          [48, 47, 132],
+          [245, 247, 250]
+        ],
+        "Black Quick Paintball Explosive": [
+          [34, 35, 35],
+          [22, 23, 28],
+          [9, 10, 12],
+          [245, 247, 250]
+        ],
+        "Yellow Seeking Paintball Explosive": [
+          [240, 204, 67],
+          [234, 192, 61],
+          [245, 247, 250],
+          [226, 173, 56]
+        ],
+        "White Seeking Paintball Explosive": [
+          [236, 238, 239],
+          [227, 228, 228],
+          [245, 247, 250],
+          [207, 212, 212]
+        ],
+        "Red Seeking Paintball Explosive": [
+          [159, 54, 43],
+          [148, 40, 36],
+          [245, 247, 250],
+          [139, 32, 32]
+        ],
+        "Purple Seeking Paintball Explosive": [
+          [122, 57, 172],
+          [115, 42, 157],
+          [245, 247, 250],
+          [109, 34, 145]
+        ],
+        "Pink Seeking Paintball Explosive": [
+          [224, 114, 159],
+          [214, 101, 143],
+          [245, 247, 250],
+          [199, 89, 125]
+        ],
+        "Orange Seeking Paintball Explosive": [
+          [240, 130, 49],
+          [223, 118, 34],
+          [245, 247, 250],
+          [203, 113, 25]
+        ],
+        "Magenta Seeking Paintball Explosive": [
+          [191, 82, 186],
+          [176, 69, 165],
+          [245, 247, 250],
+          [156, 57, 151]
+        ],
+        "Lime Seeking Paintball Explosive": [
+          [136, 193, 48],
+          [119, 179, 38],
+          [245, 247, 250],
+          [100, 164, 32]
+        ],
+        "Light Gray Seeking Paintball Explosive": [
+          [153, 153, 150],
+          [139, 139, 134],
+          [245, 247, 250],
+          [128, 128, 122]
+        ],
+        "Light Blue Seeking Paintball Explosive": [
+          [76, 192, 217],
+          [64, 172, 205],
+          [245, 247, 250],
+          [58, 152, 190]
+        ],
+        "Green Seeking Paintball Explosive": [
+          [100, 121, 44],
+          [85, 106, 35],
+          [245, 247, 250],
+          [71, 94, 28]
+        ],
+        "Gray Seeking Paintball Explosive": [
+          [76, 81, 84],
+          [64, 69, 73],
+          [245, 247, 250],
+          [56, 60, 65]
+        ],
+        "Cyan Seeking Paintball Explosive": [
+          [37, 150, 149],
+          [30, 134, 138],
+          [245, 247, 250],
+          [25, 119, 127]
+        ],
+        "Brown Seeking Paintball Explosive": [
+          [123, 81, 53],
+          [109, 72, 43],
+          [245, 247, 250],
+          [95, 63, 34]
+        ],
+        "Blue Seeking Paintball Explosive": [
+          [61, 73, 153],
+          [53, 58, 143],
+          [245, 247, 250],
+          [48, 47, 132]
+        ],
+        "Black Seeking Paintball Explosive": [
+          [34, 35, 35],
+          [22, 23, 28],
+          [245, 247, 250],
+          [9, 10, 12]
+        ],
+        "Yellow Sticky Paintball Explosive": [
+          [240, 204, 67],
+          [234, 192, 61],
+          [226, 173, 56],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "White Sticky Paintball Explosive": [
+          [236, 238, 239],
+          [227, 228, 228],
+          [207, 212, 212],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Red Sticky Paintball Explosive": [
+          [159, 54, 43],
+          [148, 40, 36],
+          [139, 32, 32],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Purple Sticky Paintball Explosive": [
+          [122, 57, 172],
+          [115, 42, 157],
+          [109, 34, 145],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Pink Sticky Paintball Explosive": [
+          [224, 114, 159],
+          [214, 101, 143],
+          [199, 89, 125],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Orange Sticky Paintball Explosive": [
+          [240, 130, 49],
+          [223, 118, 34],
+          [203, 113, 25],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Magenta Sticky Paintball Explosive": [
+          [191, 82, 186],
+          [176, 69, 165],
+          [156, 57, 151],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Lime Sticky Paintball Explosive": [
+          [136, 193, 48],
+          [119, 179, 38],
+          [100, 164, 32],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Light Gray Sticky Paintball Explosive": [
+          [153, 153, 150],
+          [139, 139, 134],
+          [128, 128, 122],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Light Blue Sticky Paintball Explosive": [
+          [76, 192, 217],
+          [64, 172, 205],
+          [58, 152, 190],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Green Sticky Paintball Explosive": [
+          [100, 121, 44],
+          [85, 106, 35],
+          [71, 94, 28],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Gray Sticky Paintball Explosive": [
+          [76, 81, 84],
+          [64, 69, 73],
+          [56, 60, 65],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Cyan Sticky Paintball Explosive": [
+          [37, 150, 149],
+          [30, 134, 138],
+          [25, 119, 127],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Brown Sticky Paintball Explosive": [
+          [123, 81, 53],
+          [109, 72, 43],
+          [95, 63, 34],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Blue Sticky Paintball Explosive": [
+          [61, 73, 153],
+          [53, 58, 143],
+          [48, 47, 132],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "Black Sticky Paintball Explosive": [
+          [34, 35, 35],
+          [22, 23, 28],
+          [9, 10, 12],
+          [204, 195, 177],
+          [187, 175, 164]
+        ],
+        "White Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [236, 236, 236],
+          [205, 198, 198],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_White Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [236, 236, 236],
+          [205, 198, 198],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Orange Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [255, 129, 24],
+          [241, 105, 18],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Orange Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [255, 129, 24],
+          [241, 105, 18],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Magenta Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [189, 60, 180],
+          [158, 47, 156],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Magenta Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [189, 60, 180],
+          [158, 47, 156],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Light Blue Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [41, 161, 213],
+          [34, 132, 193],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Light Blue Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [41, 161, 213],
+          [34, 132, 193],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Yellow Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [255, 206, 41],
+          [230, 175, 33],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Yellow Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [255, 206, 41],
+          [230, 175, 33],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Lime Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [123, 198, 24],
+          [97, 174, 17],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Lime Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [123, 198, 24],
+          [97, 174, 17],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Pink Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [246, 137, 172],
+          [217, 116, 143],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Pink Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [246, 137, 172],
+          [217, 116, 143],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Gray Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [98, 113, 115],
+          [77, 90, 93],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Gray Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [98, 113, 115],
+          [77, 90, 93],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Light Gray Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [147, 149, 140],
+          [125, 128, 118],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Light Gray Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [147, 149, 140],
+          [125, 128, 118],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Cyan Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [18, 158, 157],
+          [12, 128, 136],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Cyan Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [18, 158, 157],
+          [12, 128, 136],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Purple Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [131, 44, 180],
+          [102, 32, 147],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Purple Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [131, 44, 180],
+          [102, 32, 147],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Blue Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [69, 90, 190],
+          [58, 66, 168],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Blue Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [69, 90, 190],
+          [58, 66, 168],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Brown Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [143, 91, 53],
+          [124, 73, 45],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Brown Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [143, 91, 53],
+          [124, 73, 45],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Green Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [96, 129, 22],
+          [72, 106, 14],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Green Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [96, 129, 22],
+          [72, 106, 14],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Red Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [180, 49, 41],
+          [151, 30, 30],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Red Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [180, 49, 41],
+          [151, 30, 30],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Black Strongbed": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [35, 35, 40],
+          [10, 10, 12],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "_Black Strongbed Head": [
+          [173, 180, 182],
+          [235, 235, 235],
+          [35, 35, 40],
+          [10, 10, 12],
+          [205, 199, 199],
+          [147, 158, 161]
+        ],
+        "Timed Spike Bomb Block": [
+          [0, 0, 0],
+          [215, 219, 223],
+          [23, 50, 85],
+          [167, 23, 23],
+          [255, 18, 18]
+        ],
+        "Timed Spike Bomb Block|Flashing": [
+          [0, 0, 0],
+          [215, 219, 223],
+          [23, 50, 85],
+          [167, 23, 23],
+          [255, 18, 18]
+        ],
+        "Fat Brown Mushroom": [
+          [167, 124, 97],
+          [193, 151, 119],
+          [197, 188, 176],
+          [211, 206, 196]
+        ],
+        "Fat Red Mushroom": [
+          [237, 232, 202],
+          [226, 61, 48],
+          [213, 202, 173],
+          [201, 32, 32],
+          [197, 188, 176],
+          [211, 206, 196]
+        ],
+        "Chili Pepper Block": [
+          [198, 2, 9],
+          [216, 0, 7],
+          [207, 1, 8]
+        ],
+        "Chili Pepper Seeds": [
+          [0, 0, 0],
+          [222, 41, 44],
+          [163, 27, 29]
+        ],
+        "Chili Pepper Seeds|Lava": [
+          [0, 0, 0],
+          [222, 41, 44],
+          [163, 27, 29]
+        ],
+        "Code Block": [
+          [227, 158, 100],
+          [199, 126, 79],
+          [72, 31, 24],
+          [219, 222, 230],
+          [200, 84, 82],
+          [243, 96, 92],
+          [194, 135, 62],
+          [134, 67, 65]
+        ],
+        "Toxin Ball Block": [
+          [8, 94, 53],
+          [17, 200, 113],
+          [11, 130, 73]
+        ],
+        "Spawn Block (Yellow)": [
+          [234, 192, 61],
+          [255, 209, 66]
+        ],
+        "Spawn Block (White)": [
+          [227, 228, 228],
+          [251, 252, 252]
+        ],
+        "Spawn Block (Red)": [
+          [148, 40, 36],
+          [173, 47, 42]
+        ],
+        "Spawn Block (Purple)": [
+          [115, 42, 157],
+          [134, 49, 184]
+        ],
+        "Spawn Block (Pink)": [
+          [228, 140, 168],
+          [252, 155, 186]
+        ],
+        "Spawn Block (Orange)": [
+          [223, 118, 34],
+          [247, 131, 38]
+        ],
+        "Spawn Block (Magenta)": [
+          [176, 69, 165],
+          [201, 79, 189]
+        ],
+        "Spawn Block (Lime)": [
+          [119, 179, 38],
+          [136, 204, 43]
+        ],
+        "Spawn Block (Light Gray)": [
+          [139, 139, 134],
+          [166, 166, 160]
+        ],
+        "Spawn Block (Light Blue)": [
+          [64, 172, 205],
+          [72, 193, 230]
+        ],
+        "Spawn Block (Green)": [
+          [85, 106, 35],
+          [106, 133, 44]
+        ],
+        "Spawn Block (Gray)": [
+          [64, 69, 73],
+          [87, 94, 99]
+        ],
+        "Spawn Block (Cyan)": [
+          [30, 134, 138],
+          [35, 158, 163]
+        ],
+        "Spawn Block (Brown)": [
+          [109, 72, 43],
+          [135, 89, 53]
+        ],
+        "Spawn Block (Blue)": [
+          [53, 58, 143],
+          [62, 68, 168]
+        ],
+        "Spawn Block (Black)": [
+          [22, 23, 28],
+          [42, 44, 54]
+        ],
+        "Checkpoint Block": [
+          [62, 230, 27],
+          [255, 255, 255]
+        ],
+        "Custom Lobby Block": [
+          [0, 0, 0],
+          [0, 255, 255]
+        ],
+        "Generator Spawn Block (Red)": [
+          [148, 40, 36],
+          [199, 54, 48],
+          [173, 47, 42]
+        ],
+        "Generator Spawn Block (Blue)": [
+          [53, 58, 143],
+          [72, 79, 194],
+          [62, 68, 168]
+        ],
+        "Generator Spawn Block (Lime)": [
+          [119, 179, 38],
+          [153, 230, 49],
+          [136, 204, 43]
+        ],
+        "Generator Spawn Block (Yellow)": [
+          [234, 192, 61],
+          [255, 215, 89],
+          [255, 209, 66]
+        ],
+        "Generator Spawn Block (Cyan)": [
+          [30, 134, 138],
+          [41, 183, 189],
+          [35, 158, 163]
+        ],
+        "Generator Spawn Block (White)": [
+          [227, 228, 228],
+          [255, 255, 255],
+          [251, 252, 252]
+        ],
+        "Generator Spawn Block (Pink)": [
+          [228, 140, 168],
+          [255, 171, 198],
+          [252, 155, 186]
+        ],
+        "Generator Spawn Block (Gray)": [
+          [64, 69, 73],
+          [110, 118, 125],
+          [87, 94, 99]
+        ],
+        "Trader Shop Spawn Block": [
+          [43, 44, 45],
+          [255, 177, 8]
+        ],
+        "Wizard Shop Spawn Block": [
+          [54, 107, 138],
+          [255, 177, 8]
+        ],
+        "Generator Spawn Block (Diamond)": [
+          [44, 175, 195],
+          [57, 214, 199],
+          [48, 194, 197]
+        ],
+        "Generator Spawn Block (Moonstone)": [
+          [199, 192, 243],
+          [230, 231, 255],
+          [215, 213, 251]
+        ],
+        "Generator Spawn Block (Ore)": [
+          [133, 139, 146],
+          [139, 145, 152],
+          [224, 205, 175],
+          [43, 44, 45],
+          [209, 188, 154],
+          [34, 35, 35],
+          [122, 128, 136],
+          [127, 133, 140],
+          [93, 249, 246],
+          [63, 239, 236]
+        ],
+        "Goal Block (Red)": [
+          [159, 54, 43],
+          [148, 40, 36],
+          [245, 247, 250],
+          [34, 35, 35]
+        ],
+        "Goal Block (Blue)": [
+          [61, 73, 153],
+          [53, 58, 143],
+          [245, 247, 250],
+          [34, 35, 35]
+        ],
+        "Finish Block": [
+          [255, 255, 255],
+          [0, 0, 0]
+        ],
+        "Drop Location Block": [
+          [45, 61, 114],
+          [61, 80, 131]
+        ],
+        "Obby Death Block": [
+          [182, 60, 53],
+          [153, 45, 40]
+        ],
+        "Obby Absorb Block": [
+          [47, 48, 50],
+          [34, 35, 35]
+        ],
+        "Obby Absorb Death Block": [
+          [88, 74, 127],
+          [60, 49, 81],
+          [73, 61, 102]
+        ],
+        "Bone Block": [
+          [229, 228, 212],
+          [226, 225, 209],
+          [232, 231, 217]
+        ],
+        "Pig Spawner Block": [
+          [81, 136, 34],
+          [73, 129, 29],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Cow Spawner Block": [
+          [81, 136, 34],
+          [73, 129, 29],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Sheep Spawner Block": [
+          [81, 136, 34],
+          [73, 129, 29],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Cave Golem Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Draugr Zombie Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Draugr Skeleton Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Empty Spawner Block": [
+          [132, 135, 149],
+          [124, 125, 138],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Frost Golem Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Frost Zombie Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Frost Skeleton Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Snowy Messy Stone": [
+          [133, 139, 146],
+          [142, 148, 155],
+          [205, 212, 221],
+          [238, 243, 250]
+        ],
+        "Snowy Stone Slab": [
+          [133, 139, 146],
+          [238, 243, 250],
+          [205, 212, 221],
+          [142, 148, 155]
+        ],
+        "Draugr Knight Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Packed Snow": [
+          [229, 245, 255],
+          [220, 240, 255],
+          [208, 234, 255]
+        ],
+        "Carved Messy Stone": [
+          [131, 137, 144],
+          [142, 148, 155],
+          [121, 127, 135],
+          [107, 113, 120]
+        ],
+        "Spectral Grass": [
+          [65, 154, 142],
+          [60, 143, 139]
+        ],
+        "Spectral Log": [
+          [60, 87, 121],
+          [50, 70, 100],
+          [55, 78, 111]
+        ],
+        "Barkless Spectral Log": [
+          [31, 175, 167],
+          [34, 182, 174],
+          [32, 178, 170]
+        ],
+        "Barkless Spectral Log|TreeBase|Spectral": [
+          [31, 175, 167],
+          [34, 182, 174],
+          [32, 178, 170]
+        ],
+        "Spectral Wood Planks": [
+          [32, 178, 170],
+          [30, 172, 164],
+          [26, 164, 157]
+        ],
+        "Spectral Leaves": [
+          [49, 120, 121],
+          [65, 154, 142],
+          [55, 132, 133],
+          [60, 143, 139]
+        ],
+        "Spectral Door": [
+          [54, 157, 145],
+          [43, 132, 128],
+          [31, 105, 107]
+        ],
+        "_Spectral Door Top": [
+          [54, 157, 145],
+          [43, 132, 128],
+          [31, 105, 107]
+        ],
+        "Spectral Trapdoor": [
+          [31, 105, 107],
+          [54, 157, 145]
+        ],
+        "Spectral Sapling": [
+          [22, 136, 139],
+          [18, 120, 122],
+          [62, 41, 83]
+        ],
+        "Spectral Log|TreeBase|Spectral": [
+          [60, 87, 121],
+          [50, 70, 100],
+          [55, 78, 111]
+        ],
+        "Spectral Leaves|TreeCanopy": [
+          [49, 120, 121],
+          [65, 154, 142],
+          [55, 132, 133],
+          [60, 143, 139]
+        ],
+        "Spectral Slab": [
+          [32, 178, 170],
+          [31, 175, 167],
+          [26, 164, 157]
+        ],
+        "Spectral Ladder": [
+          [31, 105, 107],
+          [54, 157, 145]
+        ],
+        "Wood Enchanting Table": [
+          [1, 1, 1],
+          [226, 212, 191],
+          [238, 230, 218],
+          [174, 142, 86],
+          [156, 120, 74],
+          [128, 124, 124],
+          [100, 65, 49]
+        ],
+        "Stone Enchanting Table": [
+          [1, 1, 1],
+          [226, 212, 191],
+          [238, 230, 218],
+          [163, 161, 161],
+          [128, 124, 124],
+          [100, 65, 49]
+        ],
+        "Iron Enchanting Table": [
+          [1, 1, 1],
+          [226, 212, 191],
+          [238, 230, 218],
+          [252, 250, 246],
+          [214, 209, 202],
+          [184, 11, 11],
+          [100, 65, 49]
+        ],
+        "Gold Enchanting Table": [
+          [1, 1, 1],
+          [226, 212, 191],
+          [238, 230, 218],
+          [252, 236, 50],
+          [243, 170, 36],
+          [184, 11, 11],
+          [100, 65, 49]
+        ],
+        "Diamond Enchanting Table": [
+          [1, 1, 1],
+          [226, 212, 191],
+          [238, 230, 218],
+          [63, 239, 201],
+          [37, 171, 193],
+          [184, 11, 11],
+          [100, 65, 49]
+        ],
+        "Pine Grass Block": [
+          [53, 97, 69],
+          [50, 92, 64],
+          [53, 87, 64],
+          [127, 92, 74],
+          [133, 98, 77],
+          [139, 102, 80]
+        ],
+        "Pine Grass Slab": [
+          [50, 92, 64],
+          [53, 97, 69],
+          [53, 87, 64]
+        ],
+        "Pine Grass": [
+          [57, 103, 72],
+          [53, 97, 69],
+          [50, 92, 64]
+        ],
+        "Pine Fern": [
+          [57, 103, 72],
+          [53, 97, 69],
+          [50, 92, 64]
+        ],
+        "Fallen Pine Cone": [
+          [84, 58, 32],
+          [91, 62, 33],
+          [75, 51, 27]
+        ],
+        "Pine Cone Block": [
+          [91, 62, 33],
+          [75, 51, 27],
+          [84, 58, 32]
+        ],
+        "Wolf Spawner Block": [
+          [209, 170, 57],
+          [204, 162, 55],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Bear Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Deer Spawner Block": [
+          [81, 136, 34],
+          [73, 129, 29],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Stag Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Bone Antlers": [
+          [247, 239, 225],
+          [228, 214, 189],
+          [216, 195, 157]
+        ],
+        "Gold Antlers": [
+          [236, 224, 87],
+          [210, 196, 32],
+          [243, 170, 36],
+          [212, 145, 22]
+        ],
+        "Gold Watermelon Stag Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Salvaging Table": [
+          [15, 15, 15],
+          [187, 175, 164],
+          [174, 161, 137],
+          [159, 149, 139],
+          [76, 80, 85],
+          [148, 137, 116],
+          [175, 121, 45],
+          [165, 112, 39],
+          [149, 103, 38],
+          [140, 95, 33],
+          [71, 74, 78],
+          [67, 69, 73],
+          [63, 65, 69],
+          [65, 68, 72],
+          [53, 56, 59],
+          [57, 59, 62],
+          [60, 63, 66],
+          [50, 52, 55],
+          [47, 48, 51],
+          [122, 85, 31],
+          [115, 78, 27],
+          [122, 113, 96],
+          [110, 75, 28],
+          [90, 62, 23],
+          [131, 122, 115],
+          [173, 166, 150],
+          [99, 67, 24],
+          [130, 88, 31],
+          [107, 73, 26]
+        ],
+        Chalk: [
+          [221, 218, 203],
+          [218, 215, 198],
+          [214, 210, 192]
+        ],
+        "Yellow Chalk": [
+          [237, 210, 124],
+          [235, 208, 124],
+          [233, 207, 123]
+        ],
+        "White Chalk": [
+          [231, 230, 221],
+          [228, 228, 220],
+          [226, 225, 218]
+        ],
+        "Red Chalk": [
+          [194, 129, 118],
+          [192, 128, 116],
+          [189, 126, 115]
+        ],
+        "Purple Chalk": [
+          [174, 130, 189],
+          [172, 128, 187],
+          [171, 127, 185]
+        ],
+        "Pink Chalk": [
+          [235, 182, 189],
+          [232, 180, 188],
+          [230, 179, 186]
+        ],
+        "Orange Chalk": [
+          [234, 170, 112],
+          [232, 168, 112],
+          [229, 167, 111]
+        ],
+        "Magenta Chalk": [
+          [209, 144, 192],
+          [207, 143, 190],
+          [205, 141, 189]
+        ],
+        "Lime Chalk": [
+          [172, 206, 113],
+          [170, 204, 112],
+          [169, 201, 112]
+        ],
+        "Light Gray Chalk": [
+          [185, 183, 172],
+          [183, 180, 170],
+          [181, 178, 169]
+        ],
+        "Light Blue Chalk": [
+          [140, 201, 213],
+          [138, 200, 211],
+          [137, 198, 209]
+        ],
+        "Green Chalk": [
+          [156, 166, 116],
+          [154, 164, 114],
+          [153, 161, 113]
+        ],
+        "Gray Chalk": [
+          [145, 146, 140],
+          [143, 144, 138],
+          [141, 142, 137]
+        ],
+        "Cyan Chalk": [
+          [123, 182, 176],
+          [121, 180, 174],
+          [120, 178, 173]
+        ],
+        "Brown Chalk": [
+          [170, 147, 122],
+          [168, 145, 120],
+          [166, 144, 119]
+        ],
+        "Blue Chalk": [
+          [139, 140, 181],
+          [137, 138, 179],
+          [136, 137, 177]
+        ],
+        "Black Chalk": [
+          [123, 122, 116],
+          [120, 120, 114],
+          [118, 117, 113]
+        ],
+        "Yellow Chalk Bricks": [
+          [214, 188, 104],
+          [237, 210, 124],
+          [235, 208, 124],
+          [233, 207, 123],
+          [222, 195, 113]
+        ],
+        "White Chalk Bricks": [
+          [207, 207, 191],
+          [231, 230, 221],
+          [228, 228, 220],
+          [226, 225, 218],
+          [214, 214, 203]
+        ],
+        "Red Chalk Bricks": [
+          [171, 108, 96],
+          [194, 129, 118],
+          [192, 128, 116],
+          [189, 126, 115],
+          [179, 116, 104]
+        ],
+        "Purple Chalk Bricks": [
+          [150, 106, 166],
+          [174, 130, 189],
+          [172, 128, 187],
+          [171, 127, 185],
+          [158, 116, 173]
+        ],
+        "Pink Chalk Bricks": [
+          [212, 156, 165],
+          [235, 182, 189],
+          [232, 180, 188],
+          [230, 179, 186],
+          [219, 166, 174]
+        ],
+        "Orange Chalk Bricks": [
+          [212, 148, 94],
+          [234, 170, 112],
+          [232, 168, 112],
+          [229, 167, 111],
+          [219, 157, 102]
+        ],
+        "Magenta Chalk Bricks": [
+          [186, 122, 169],
+          [209, 144, 192],
+          [207, 143, 190],
+          [205, 141, 189],
+          [194, 130, 177]
+        ],
+        "Lime Chalk Bricks": [
+          [150, 184, 94],
+          [172, 206, 113],
+          [170, 204, 112],
+          [169, 201, 112],
+          [158, 191, 101]
+        ],
+        "Light Gray Chalk Bricks": [
+          [163, 160, 145],
+          [185, 183, 172],
+          [183, 180, 170],
+          [181, 178, 169],
+          [171, 167, 156]
+        ],
+        "Light Blue Chalk Bricks": [
+          [113, 179, 191],
+          [140, 201, 213],
+          [138, 200, 211],
+          [137, 198, 209],
+          [126, 188, 199]
+        ],
+        "Green Chalk Bricks": [
+          [133, 143, 93],
+          [156, 166, 116],
+          [154, 164, 114],
+          [153, 161, 113],
+          [140, 150, 102]
+        ],
+        "Gray Chalk Bricks": [
+          [122, 122, 112],
+          [145, 146, 140],
+          [143, 144, 138],
+          [141, 142, 137],
+          [128, 130, 122]
+        ],
+        "Cyan Chalk Bricks": [
+          [102, 161, 154],
+          [123, 182, 176],
+          [121, 180, 174],
+          [120, 178, 173],
+          [110, 168, 163]
+        ],
+        "Brown Chalk Bricks": [
+          [148, 125, 100],
+          [170, 147, 122],
+          [168, 145, 120],
+          [166, 144, 119],
+          [156, 132, 108]
+        ],
+        "Blue Chalk Bricks": [
+          [115, 116, 158],
+          [139, 140, 181],
+          [137, 138, 179],
+          [136, 137, 177],
+          [124, 125, 166],
+          [134, 135, 174]
+        ],
+        "Black Chalk Bricks": [
+          [99, 99, 90],
+          [123, 122, 116],
+          [120, 120, 114],
+          [118, 117, 113],
+          [107, 107, 100]
+        ],
+        "Yellow Chalk Slab": [
+          [237, 210, 124],
+          [235, 208, 124],
+          [233, 207, 123]
+        ],
+        "White Chalk Slab": [
+          [231, 230, 221],
+          [228, 228, 220],
+          [226, 225, 218]
+        ],
+        "Red Chalk Slab": [
+          [194, 129, 118],
+          [192, 128, 116],
+          [189, 126, 115]
+        ],
+        "Purple Chalk Slab": [
+          [174, 130, 189],
+          [172, 128, 187],
+          [171, 127, 185]
+        ],
+        "Pink Chalk Slab": [
+          [235, 182, 189],
+          [232, 180, 188],
+          [230, 179, 186]
+        ],
+        "Orange Chalk Slab": [
+          [234, 170, 112],
+          [232, 168, 112],
+          [229, 167, 111]
+        ],
+        "Magenta Chalk Slab": [
+          [209, 144, 192],
+          [207, 143, 190],
+          [205, 141, 189]
+        ],
+        "Lime Chalk Slab": [
+          [172, 206, 113],
+          [170, 204, 112],
+          [169, 201, 112]
+        ],
+        "Light Gray Chalk Slab": [
+          [185, 183, 172],
+          [183, 180, 170],
+          [181, 178, 169]
+        ],
+        "Light Blue Chalk Slab": [
+          [140, 201, 213],
+          [138, 200, 211],
+          [137, 198, 209]
+        ],
+        "Green Chalk Slab": [
+          [156, 166, 116],
+          [154, 164, 114],
+          [153, 161, 113]
+        ],
+        "Gray Chalk Slab": [
+          [145, 146, 140],
+          [143, 144, 138],
+          [141, 142, 137]
+        ],
+        "Cyan Chalk Slab": [
+          [123, 182, 176],
+          [121, 180, 174],
+          [120, 178, 173]
+        ],
+        "Brown Chalk Slab": [
+          [170, 147, 122],
+          [168, 145, 120],
+          [166, 144, 119]
+        ],
+        "Blue Chalk Slab": [
+          [139, 140, 181],
+          [137, 138, 179],
+          [136, 137, 177]
+        ],
+        "Black Chalk Slab": [
+          [123, 122, 116],
+          [120, 120, 114],
+          [118, 117, 113]
+        ],
+        "Yellow Chalk Bricks Slab": [
+          [233, 207, 123],
+          [235, 208, 124],
+          [214, 188, 104],
+          [237, 210, 124],
+          [222, 195, 113]
+        ],
+        "White Chalk Bricks Slab": [
+          [226, 225, 218],
+          [228, 228, 220],
+          [207, 207, 191],
+          [231, 230, 221],
+          [214, 214, 203]
+        ],
+        "Red Chalk Bricks Slab": [
+          [189, 126, 115],
+          [192, 128, 116],
+          [171, 108, 96],
+          [194, 129, 118],
+          [179, 116, 104]
+        ],
+        "Purple Chalk Bricks Slab": [
+          [171, 127, 185],
+          [172, 128, 187],
+          [150, 106, 166],
+          [174, 130, 189],
+          [158, 116, 173]
+        ],
+        "Pink Chalk Bricks Slab": [
+          [230, 179, 186],
+          [232, 180, 188],
+          [212, 156, 165],
+          [235, 182, 189],
+          [219, 166, 174]
+        ],
+        "Orange Chalk Bricks Slab": [
+          [229, 167, 111],
+          [232, 168, 112],
+          [212, 148, 94],
+          [234, 170, 112],
+          [219, 157, 102]
+        ],
+        "Magenta Chalk Bricks Slab": [
+          [205, 141, 189],
+          [207, 143, 190],
+          [186, 122, 169],
+          [209, 144, 192],
+          [194, 130, 177]
+        ],
+        "Lime Chalk Bricks Slab": [
+          [169, 201, 112],
+          [170, 204, 112],
+          [150, 184, 94],
+          [172, 206, 113],
+          [158, 191, 101]
+        ],
+        "Light Gray Chalk Bricks Slab": [
+          [181, 178, 169],
+          [183, 180, 170],
+          [163, 160, 145],
+          [185, 183, 172],
+          [171, 167, 156]
+        ],
+        "Light Blue Chalk Bricks Slab": [
+          [137, 198, 209],
+          [138, 200, 211],
+          [113, 179, 191],
+          [140, 201, 213],
+          [126, 188, 199]
+        ],
+        "Green Chalk Bricks Slab": [
+          [153, 161, 113],
+          [154, 164, 114],
+          [133, 143, 93],
+          [156, 166, 116],
+          [140, 150, 102]
+        ],
+        "Gray Chalk Bricks Slab": [
+          [141, 142, 137],
+          [143, 144, 138],
+          [122, 122, 112],
+          [145, 146, 140],
+          [128, 130, 122]
+        ],
+        "Cyan Chalk Bricks Slab": [
+          [120, 178, 173],
+          [121, 180, 174],
+          [102, 161, 154],
+          [123, 182, 176],
+          [110, 168, 163]
+        ],
+        "Brown Chalk Bricks Slab": [
+          [166, 144, 119],
+          [168, 145, 120],
+          [148, 125, 100],
+          [170, 147, 122],
+          [156, 132, 108]
+        ],
+        "Blue Chalk Bricks Slab": [
+          [136, 137, 177],
+          [137, 138, 179],
+          [134, 135, 174],
+          [115, 116, 158],
+          [139, 140, 181],
+          [124, 125, 166]
+        ],
+        "Black Chalk Bricks Slab": [
+          [118, 117, 113],
+          [120, 120, 114],
+          [99, 99, 90],
+          [123, 122, 116],
+          [107, 107, 100]
+        ],
+        "Leaf Bed": [
+          [56, 105, 31],
+          [30, 54, 27],
+          [156, 120, 74]
+        ],
+        "_Leaf Bed Head": [
+          [56, 105, 31],
+          [30, 54, 27],
+          [156, 120, 74]
+        ],
+        "Jungle Grass Block": [
+          [42, 158, 25],
+          [38, 151, 23],
+          [36, 145, 23],
+          [127, 92, 74],
+          [133, 98, 77],
+          [139, 102, 80]
+        ],
+        "Jungle Grass Slab": [
+          [38, 151, 23],
+          [42, 158, 25],
+          [36, 145, 23]
+        ],
+        "Jungle Tall Grass": [
+          [38, 151, 23],
+          [42, 158, 25],
+          [36, 145, 23],
+          [26, 136, 20]
+        ],
+        "Jungle Tall Grass|Top": [
+          [42, 158, 25],
+          [36, 145, 23],
+          [38, 151, 23]
+        ],
+        Catnip: [
+          [42, 158, 25],
+          [36, 145, 23],
+          [38, 151, 23],
+          [23, 137, 20]
+        ],
+        "Mango Log": [
+          [132, 138, 77],
+          [123, 129, 68],
+          [141, 147, 88]
+        ],
+        "Barkless Mango Log": [
+          [207, 193, 110],
+          [214, 200, 117],
+          [210, 196, 113]
+        ],
+        "Barkless Mango Log|TreeBase|Mango": [
+          [207, 193, 110],
+          [214, 200, 117],
+          [210, 196, 113]
+        ],
+        "Mango Wood Planks": [
+          [210, 196, 113],
+          [206, 192, 109],
+          [201, 186, 103]
+        ],
+        "Mango Leaves": [
+          [91, 177, 16],
+          [104, 188, 23],
+          [73, 169, 15]
+        ],
+        "Mango Door": [
+          [197, 183, 95],
+          [163, 147, 53],
+          [210, 196, 113]
+        ],
+        "_Mango Door Top": [
+          [197, 183, 95],
+          [163, 147, 53],
+          [210, 196, 113]
+        ],
+        "Mango Trapdoor": [
+          [197, 183, 95],
+          [163, 147, 53],
+          [210, 196, 113]
+        ],
+        "Mango Sapling": [
+          [69, 134, 78],
+          [40, 123, 61],
+          [79, 67, 64]
+        ],
+        "Mango Log|TreeBase|Mango": [
+          [132, 138, 77],
+          [123, 129, 68],
+          [141, 147, 88]
+        ],
+        "Mango Leaves|TreeCanopy": [
+          [91, 177, 16],
+          [104, 188, 23],
+          [73, 169, 15]
+        ],
+        "Mango Slab": [
+          [210, 196, 113],
+          [207, 193, 110],
+          [201, 186, 103]
+        ],
+        "Mango Ladder": [
+          [197, 183, 95],
+          [163, 147, 53],
+          [210, 196, 113]
+        ],
+        "Mango Block": [
+          [210, 47, 24],
+          [221, 63, 30],
+          [234, 100, 32],
+          [225, 85, 27],
+          [247, 136, 33],
+          [239, 123, 30]
+        ],
+        "Banana Block": [
+          [242, 212, 30],
+          [251, 222, 50]
+        ],
+        "Banana Seeds": [
+          [153, 181, 45],
+          [135, 168, 35],
+          [145, 145, 55],
+          [149, 113, 67]
+        ],
+        "Banana Seeds|Growing": [
+          [153, 181, 45],
+          [135, 168, 35],
+          [145, 145, 55],
+          [149, 113, 67]
+        ],
+        "Attached Banana Stem": [
+          [153, 181, 45],
+          [135, 168, 35],
+          [145, 145, 55],
+          [149, 113, 67]
+        ],
+        "Dangling Rope": [
+          [197, 162, 115],
+          [181, 147, 101]
+        ],
+        "Dangling Vine": [
+          [82, 106, 28],
+          [95, 119, 32],
+          [64, 85, 7]
+        ],
+        "Gorilla Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Wildcat Spawner Block": [
+          [209, 170, 57],
+          [204, 162, 55],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Fruity Maple Leaves": [
+          [37, 101, 20],
+          [44, 113, 23],
+          [230, 43, 47],
+          [33, 91, 18],
+          [195, 25, 21],
+          [36, 98, 20]
+        ],
+        "Pine Cone Leaves": [
+          [56, 76, 64],
+          [47, 63, 56],
+          [75, 51, 27],
+          [36, 54, 48],
+          [98, 66, 34],
+          [84, 58, 32],
+          [50, 68, 58]
+        ],
+        "Fruity Plum Leaves": [
+          [128, 144, 47],
+          [116, 130, 41],
+          [143, 160, 60],
+          [127, 51, 111],
+          [119, 47, 104]
+        ],
+        "Fruity Palm Leaves": [
+          [125, 158, 29],
+          [135, 168, 35],
+          [133, 99, 45],
+          [81, 61, 28],
+          [153, 181, 45],
+          [144, 175, 40],
+          [117, 88, 39]
+        ],
+        "Fruity Pear Leaves": [
+          [202, 224, 171],
+          [188, 212, 153],
+          [215, 234, 190],
+          [244, 182, 63],
+          [246, 199, 68]
+        ],
+        "Fruity Cherry Leaves": [
+          [252, 184, 223],
+          [241, 168, 212],
+          [255, 200, 229],
+          [253, 69, 159],
+          [228, 54, 139]
+        ],
+        "Fruity Mango Leaves": [
+          [91, 177, 16],
+          [104, 188, 23],
+          [234, 100, 32],
+          [73, 169, 15],
+          [247, 136, 33],
+          [241, 118, 33]
+        ],
+        "Draugr Huntress Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Magma Golem Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Leather Block": [
+          [127, 91, 67],
+          [129, 95, 72],
+          [118, 79, 51],
+          [124, 87, 62],
+          [174, 158, 137],
+          [167, 151, 130],
+          [162, 145, 123]
+        ],
+        "Horse Spawner Block": [
+          [81, 136, 34],
+          [73, 129, 29],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Tomato Plant": [
+          [88, 113, 44],
+          [76, 95, 51]
+        ],
+        "Tomato Plant_stage1": [
+          [88, 112, 44],
+          [88, 113, 44],
+          [169, 134, 61],
+          [76, 95, 51]
+        ],
+        "Tomato Plant|FreshlyGrown": [
+          [88, 113, 44],
+          [88, 112, 44],
+          [76, 95, 51]
+        ],
+        "Tomato Plant|Top|FreshlyGrown": [
+          [107, 132, 45],
+          [76, 95, 51],
+          [88, 113, 44],
+          [182, 60, 53],
+          [88, 112, 44]
+        ],
+        "Carrot Plant": [
+          [107, 132, 45],
+          [88, 113, 44],
+          [88, 112, 44]
+        ],
+        "Carrot Plant_stage1": [
+          [107, 132, 45],
+          [88, 113, 44],
+          [147, 104, 57]
+        ],
+        "Carrot Plant|FreshlyGrown": [
+          [107, 132, 45],
+          [88, 113, 44],
+          [227, 120, 64],
+          [205, 94, 70]
+        ],
+        "Potato Plant": [
+          [88, 113, 44],
+          [76, 95, 51],
+          [88, 112, 44]
+        ],
+        "Potato Plant_stage1": [
+          [88, 112, 44],
+          [88, 113, 44],
+          [76, 95, 51],
+          [127, 120, 75],
+          [126, 119, 75]
+        ],
+        "Potato Plant|FreshlyGrown": [
+          [88, 113, 44],
+          [76, 95, 51],
+          [178, 144, 98],
+          [153, 121, 81],
+          [153, 120, 81]
+        ],
+        "Strawberry Bush": [
+          [120, 158, 36],
+          [107, 132, 45],
+          [88, 113, 44],
+          [88, 112, 44]
+        ],
+        "Strawberry Bush_stage1": [
+          [120, 158, 36],
+          [107, 132, 45],
+          [88, 113, 44],
+          [88, 112, 44]
+        ],
+        "Strawberry Bush_stage2": [
+          [120, 158, 36],
+          [107, 132, 45],
+          [88, 113, 44],
+          [182, 60, 53],
+          [88, 112, 44]
+        ],
+        "Sugar Cane Plant": [
+          [180, 170, 51],
+          [150, 154, 38],
+          [124, 131, 30],
+          [123, 131, 30]
+        ],
+        "Sugar Cane Plant_stage1": [
+          [180, 170, 51],
+          [150, 154, 38],
+          [124, 131, 30],
+          [123, 131, 30]
+        ],
+        "Sugar Cane Plant|FreshlyGrown": [
+          [150, 154, 38],
+          [180, 170, 51],
+          [124, 131, 30],
+          [123, 131, 30]
+        ],
+        "Sugar Cane Plant|Top|FreshlyGrown": [
+          [180, 170, 51],
+          [150, 154, 38]
+        ],
+        "Lettuce Plant": [
+          [120, 158, 36],
+          [124, 174, 47],
+          [123, 174, 47]
+        ],
+        "Lettuce Plant_stage1": [
+          [120, 158, 36],
+          [124, 174, 47],
+          [119, 158, 36],
+          [123, 174, 47]
+        ],
+        "Lettuce Plant|FreshlyGrown": [
+          [120, 158, 36],
+          [124, 174, 47],
+          [107, 132, 45],
+          [119, 158, 36]
+        ],
+        "Coffee Plant": [
+          [124, 131, 30],
+          [97, 115, 8],
+          [73, 93, 0]
+        ],
+        "Coffee Plant_stage1": [
+          [124, 131, 30],
+          [97, 115, 8],
+          [73, 93, 0]
+        ],
+        "Coffee Plant|FreshlyGrown": [
+          [97, 115, 8],
+          [124, 131, 30],
+          [83, 57, 58],
+          [73, 93, 0]
+        ],
+        "Cauliflower Plant": [
+          [154, 180, 81],
+          [149, 174, 78]
+        ],
+        "Cauliflower Plant_stage1": [
+          [188, 201, 125],
+          [120, 158, 36],
+          [177, 189, 119],
+          [119, 158, 36],
+          [177, 189, 118],
+          [188, 201, 124]
+        ],
+        "Cauliflower Plant|FreshlyGrown": [
+          [255, 243, 214],
+          [120, 158, 36],
+          [234, 219, 201],
+          [171, 176, 123],
+          [119, 158, 36],
+          [171, 176, 122]
+        ],
+        "Parsnip Plant": [
+          [88, 113, 44],
+          [76, 95, 51],
+          [88, 112, 44]
+        ],
+        "Parsnip Plant_stage1": [
+          [88, 113, 44],
+          [76, 95, 51],
+          [140, 132, 81]
+        ],
+        "Parsnip Plant|FreshlyGrown": [
+          [88, 113, 44],
+          [76, 95, 51],
+          [88, 112, 44],
+          [232, 203, 130],
+          [204, 169, 110]
+        ],
+        "Blueberry Bush": [
+          [107, 132, 45],
+          [88, 113, 44],
+          [76, 95, 51]
+        ],
+        "Blueberry Bush_stage1": [
+          [107, 132, 45],
+          [88, 113, 44],
+          [76, 95, 51]
+        ],
+        "Blueberry Bush_stage2": [
+          [107, 132, 45],
+          [76, 95, 51],
+          [58, 69, 104],
+          [88, 113, 44]
+        ],
+        "Red Cabbage Plant": [
+          [133, 144, 74],
+          [125, 141, 67],
+          [124, 141, 67]
+        ],
+        "Red Cabbage Plant_stage1": [
+          [145, 129, 111],
+          [120, 158, 36],
+          [130, 123, 97],
+          [119, 158, 36],
+          [129, 123, 96],
+          [144, 130, 110]
+        ],
+        "Red Cabbage Plant|FreshlyGrown": [
+          [169, 100, 186],
+          [120, 158, 36],
+          [140, 87, 157],
+          [124, 110, 101],
+          [119, 158, 36],
+          [123, 110, 101]
+        ],
+        "Beetroot Plant": [
+          [107, 132, 45],
+          [88, 113, 44],
+          [88, 112, 44]
+        ],
+        "Beetroot Plant_stage1": [
+          [107, 132, 45],
+          [88, 113, 44],
+          [99, 75, 48]
+        ],
+        "Beetroot Plant|FreshlyGrown": [
+          [107, 132, 45],
+          [107, 132, 44],
+          [88, 113, 44],
+          [106, 131, 45],
+          [99, 75, 48],
+          [110, 36, 52],
+          [95, 9, 38]
+        ],
+        "Autumn Aspen Leaves": [
+          [211, 154, 39],
+          [208, 137, 35],
+          [215, 175, 54],
+          [215, 171, 53],
+          [217, 179, 47],
+          [214, 170, 51]
+        ],
+        "Autumn Aspen Leaves|TreeCanopy": [
+          [211, 154, 39],
+          [208, 137, 35],
+          [215, 175, 54],
+          [215, 171, 53],
+          [217, 179, 47],
+          [214, 170, 51]
+        ],
+        "Autumn Fern": [
+          [195, 131, 31],
+          [186, 120, 24],
+          [177, 108, 19]
+        ],
+        "Iron Chest": [
+          [255, 255, 255],
+          [228, 224, 218],
+          [214, 209, 202],
+          [248, 245, 241],
+          [241, 238, 233],
+          [201, 196, 189]
+        ],
+        Crate: [
+          [183, 151, 93],
+          [175, 143, 85],
+          [156, 120, 74],
+          [166, 132, 80]
+        ],
+        "Carrot Block": [
+          [219, 111, 67],
+          [227, 120, 64]
+        ],
+        "Carrot Seeds": [
+          [107, 132, 45],
+          [88, 113, 44],
+          [88, 112, 44]
+        ],
+        "Potato Block": [
+          [169, 136, 92],
+          [178, 144, 98],
+          [184, 150, 103]
+        ],
+        "Potato Seeds": [
+          [88, 113, 44],
+          [76, 95, 51],
+          [88, 112, 44]
+        ],
+        "Beetroot Block": [
+          [105, 27, 47],
+          [110, 36, 52]
+        ],
+        "Beetroot Seeds": [
+          [107, 132, 45],
+          [88, 113, 44],
+          [88, 112, 44]
+        ],
+        "White Banner": [
+          [124, 75, 71],
+          [239, 240, 241],
+          [227, 230, 231]
+        ],
+        "_White Banner Flag": [
+          [124, 75, 71],
+          [239, 240, 241],
+          [227, 230, 231]
+        ],
+        "Orange Banner": [
+          [124, 75, 71],
+          [246, 123, 25],
+          [240, 113, 16]
+        ],
+        "_Orange Banner Flag": [
+          [124, 75, 71],
+          [246, 123, 25],
+          [240, 113, 16]
+        ],
+        "Magenta Banner": [
+          [124, 75, 71],
+          [195, 70, 182],
+          [186, 65, 175]
+        ],
+        "_Magenta Banner Flag": [
+          [124, 75, 71],
+          [195, 70, 182],
+          [186, 65, 175]
+        ],
+        "Light Blue Banner": [
+          [124, 75, 71],
+          [57, 184, 223],
+          [55, 174, 215]
+        ],
+        "_Light Blue Banner Flag": [
+          [124, 75, 71],
+          [57, 184, 223],
+          [55, 174, 215]
+        ],
+        "Yellow Banner": [
+          [124, 75, 71],
+          [252, 203, 50],
+          [248, 195, 35]
+        ],
+        "_Yellow Banner Flag": [
+          [124, 75, 71],
+          [252, 203, 50],
+          [248, 195, 35]
+        ],
+        "Lime Banner": [
+          [124, 75, 71],
+          [122, 192, 27],
+          [109, 182, 24]
+        ],
+        "_Lime Banner Flag": [
+          [124, 75, 71],
+          [122, 192, 27],
+          [109, 182, 24]
+        ],
+        "Pink Banner": [
+          [124, 75, 71],
+          [248, 146, 178],
+          [242, 136, 168]
+        ],
+        "_Pink Banner Flag": [
+          [124, 75, 71],
+          [248, 146, 178],
+          [242, 136, 168]
+        ],
+        "Gray Banner": [
+          [124, 75, 71],
+          [67, 73, 77],
+          [61, 66, 70]
+        ],
+        "_Gray Banner Flag": [
+          [124, 75, 71],
+          [67, 73, 77],
+          [61, 66, 70]
+        ],
+        "Light Gray Banner": [
+          [124, 75, 71],
+          [147, 147, 141],
+          [139, 140, 132]
+        ],
+        "_Light Gray Banner Flag": [
+          [124, 75, 71],
+          [147, 147, 141],
+          [139, 140, 132]
+        ],
+        "Cyan Banner": [
+          [124, 75, 71],
+          [23, 144, 149],
+          [21, 135, 143]
+        ],
+        "_Cyan Banner Flag": [
+          [124, 75, 71],
+          [23, 144, 149],
+          [21, 135, 143]
+        ],
+        "Purple Banner": [
+          [124, 75, 71],
+          [127, 42, 176],
+          [118, 39, 168]
+        ],
+        "_Purple Banner Flag": [
+          [124, 75, 71],
+          [127, 42, 176],
+          [118, 39, 168]
+        ],
+        "Blue Banner": [
+          [124, 75, 71],
+          [55, 61, 160],
+          [52, 54, 154]
+        ],
+        "_Blue Banner Flag": [
+          [124, 75, 71],
+          [55, 61, 160],
+          [52, 54, 154]
+        ],
+        "Brown Banner": [
+          [124, 75, 71],
+          [118, 75, 42],
+          [111, 69, 39]
+        ],
+        "_Brown Banner Flag": [
+          [124, 75, 71],
+          [118, 75, 42],
+          [111, 69, 39]
+        ],
+        "Green Banner": [
+          [124, 75, 71],
+          [89, 113, 30],
+          [82, 106, 28]
+        ],
+        "_Green Banner Flag": [
+          [124, 75, 71],
+          [89, 113, 30],
+          [82, 106, 28]
+        ],
+        "Red Banner": [
+          [124, 75, 71],
+          [166, 40, 35],
+          [155, 36, 33]
+        ],
+        "_Red Banner Flag": [
+          [124, 75, 71],
+          [166, 40, 35],
+          [155, 36, 33]
+        ],
+        "Black Banner": [
+          [124, 75, 71],
+          [24, 25, 30],
+          [18, 19, 23]
+        ],
+        "_Black Banner Flag": [
+          [124, 75, 71],
+          [24, 25, 30],
+          [18, 19, 23]
+        ],
+        "Draugr Banner": [
+          [124, 75, 71],
+          [109, 96, 82],
+          [98, 169, 177],
+          [88, 76, 64],
+          [84, 148, 155]
+        ],
+        "_Draugr Banner Flag": [
+          [124, 75, 71],
+          [109, 96, 82],
+          [98, 169, 177],
+          [88, 76, 64],
+          [84, 148, 155]
+        ],
+        "Spirit Golem Spawner Block": [
+          [209, 170, 57],
+          [204, 162, 55],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Spirit Wolf Spawner Block": [
+          [209, 170, 57],
+          [204, 162, 55],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Spirit Bear Spawner Block": [
+          [209, 170, 57],
+          [204, 162, 55],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Spirit Stag Spawner Block": [
+          [209, 170, 57],
+          [204, 162, 55],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Spirit Gorilla Spawner Block": [
+          [209, 170, 57],
+          [204, 162, 55],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Fertilised Soil": [
+          [148, 96, 63],
+          [124, 69, 25],
+          [175, 123, 82]
+        ],
+        "_Grant Wool Top Left": [
+          [195, 157, 78],
+          [250, 250, 250],
+          [175, 156, 126],
+          [243, 235, 223],
+          [70, 59, 43]
+        ],
+        "_Grant Wool Top Right": [
+          [195, 157, 78],
+          [250, 250, 250],
+          [175, 156, 126],
+          [243, 235, 223],
+          [70, 59, 43]
+        ],
+        "Grant Wool": [
+          [195, 157, 78],
+          [250, 250, 250],
+          [175, 156, 126],
+          [243, 235, 223],
+          [70, 59, 43]
+        ],
+        "_Grant Wool Bottom Right": [
+          [195, 157, 78],
+          [250, 250, 250],
+          [175, 156, 126],
+          [243, 235, 223],
+          [70, 59, 43]
+        ],
+        "_Stampede Top Left": [
+          [195, 157, 78],
+          [215, 198, 186],
+          [137, 102, 79],
+          [255, 255, 255],
+          [0, 0, 1]
+        ],
+        "_Stampede Top Right": [
+          [195, 157, 78],
+          [215, 198, 186],
+          [137, 102, 79],
+          [255, 255, 255],
+          [0, 0, 1]
+        ],
+        Stampede: [
+          [195, 157, 78],
+          [215, 198, 186],
+          [137, 102, 79],
+          [255, 255, 255],
+          [0, 0, 1]
+        ],
+        "_Stampede Bottom Right": [
+          [195, 157, 78],
+          [215, 198, 186],
+          [137, 102, 79],
+          [255, 255, 255],
+          [0, 0, 1]
+        ],
+        "_Unforgotten Pig Top Left": [
+          [195, 157, 78],
+          [237, 189, 196],
+          [208, 133, 146],
+          [247, 240, 240],
+          [71, 42, 53]
+        ],
+        "_Unforgotten Pig Top Right": [
+          [195, 157, 78],
+          [237, 189, 196],
+          [208, 133, 146],
+          [247, 240, 240],
+          [71, 42, 53]
+        ],
+        "Unforgotten Pig": [
+          [195, 157, 78],
+          [237, 189, 196],
+          [208, 133, 146],
+          [247, 240, 240],
+          [71, 42, 53]
+        ],
+        "_Unforgotten Pig Bottom Right": [
+          [195, 157, 78],
+          [237, 189, 196],
+          [208, 133, 146],
+          [247, 240, 240],
+          [71, 42, 53]
+        ],
+        "_Sunbathed Gallope Top Left": [
+          [195, 157, 78],
+          [159, 169, 182],
+          [222, 229, 238],
+          [93, 96, 116],
+          [127, 167, 186]
+        ],
+        "_Sunbathed Gallope Top Right": [
+          [195, 157, 78],
+          [159, 169, 182],
+          [222, 229, 238],
+          [93, 96, 116],
+          [127, 167, 186]
+        ],
+        "Sunbathed Gallope": [
+          [195, 157, 78],
+          [159, 169, 182],
+          [222, 229, 238],
+          [93, 96, 116],
+          [127, 167, 186]
+        ],
+        "_Sunbathed Gallope Bottom Right": [
+          [195, 157, 78],
+          [159, 169, 182],
+          [222, 229, 238],
+          [93, 96, 116],
+          [127, 167, 186]
+        ],
+        "_Dreaming Canine Top Left": [
+          [195, 157, 78],
+          [139, 130, 113],
+          [188, 183, 173],
+          [211, 238, 198],
+          [29, 36, 23]
+        ],
+        "_Dreaming Canine Top Right": [
+          [195, 157, 78],
+          [139, 130, 113],
+          [188, 183, 173],
+          [211, 238, 198],
+          [29, 36, 23]
+        ],
+        "Dreaming Canine": [
+          [195, 157, 78],
+          [139, 130, 113],
+          [188, 183, 173],
+          [211, 238, 198],
+          [29, 36, 23]
+        ],
+        "_Dreaming Canine Bottom Right": [
+          [195, 157, 78],
+          [139, 130, 113],
+          [188, 183, 173],
+          [211, 238, 198],
+          [29, 36, 23]
+        ],
+        "_A Doe Through The Green Top Left": [
+          [195, 157, 78],
+          [174, 123, 81],
+          [212, 160, 116],
+          [236, 222, 199],
+          [55, 33, 14]
+        ],
+        "_A Doe Through The Green Top Right": [
+          [195, 157, 78],
+          [174, 123, 81],
+          [212, 160, 116],
+          [236, 222, 199],
+          [55, 33, 14]
+        ],
+        "A Doe Through The Green": [
+          [195, 157, 78],
+          [174, 123, 81],
+          [212, 160, 116],
+          [236, 222, 199],
+          [55, 33, 14]
+        ],
+        "_A Doe Through The Green Bottom Right": [
+          [195, 157, 78],
+          [174, 123, 81],
+          [212, 160, 116],
+          [236, 222, 199],
+          [55, 33, 14]
+        ],
+        "_Whiskers Top Left": [
+          [195, 157, 78],
+          [247, 178, 12],
+          [255, 157, 0],
+          [229, 246, 203],
+          [137, 225, 0]
+        ],
+        "_Whiskers Top Right": [
+          [195, 157, 78],
+          [247, 178, 12],
+          [255, 157, 0],
+          [229, 246, 203],
+          [137, 225, 0]
+        ],
+        Whiskers: [
+          [195, 157, 78],
+          [247, 178, 12],
+          [255, 157, 0],
+          [229, 246, 203],
+          [137, 225, 0]
+        ],
+        "_Whiskers Bottom Right": [
+          [195, 157, 78],
+          [247, 178, 12],
+          [255, 157, 0],
+          [229, 246, 203],
+          [137, 225, 0]
+        ],
+        "Hollow Crate": [
+          [183, 151, 93],
+          [175, 143, 85],
+          [156, 120, 74],
+          [166, 132, 80]
+        ],
+        "Draugr Warper Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        Radar: [
+          [114, 122, 133],
+          [106, 113, 123],
+          [91, 96, 103],
+          [83, 87, 93],
+          [98, 104, 113],
+          [146, 184, 49],
+          [125, 164, 45]
+        ],
+        "_Radar Back": [
+          [114, 122, 133],
+          [106, 113, 123],
+          [91, 96, 103],
+          [83, 87, 93],
+          [98, 104, 113],
+          [146, 184, 49],
+          [125, 164, 45]
+        ],
+        "Inactive Radar": [
+          [114, 122, 133],
+          [106, 113, 123],
+          [91, 96, 103],
+          [83, 87, 93],
+          [98, 104, 113],
+          [172, 172, 172],
+          [163, 163, 163]
+        ],
+        "_Inactive Radar Back": [
+          [114, 122, 133],
+          [106, 113, 123],
+          [91, 96, 103],
+          [83, 87, 93],
+          [98, 104, 113],
+          [172, 172, 172],
+          [163, 163, 163]
+        ],
+        "Active Radar": [
+          [114, 122, 133],
+          [106, 113, 123],
+          [91, 96, 103],
+          [83, 87, 93],
+          [98, 104, 113],
+          [146, 184, 49],
+          [125, 164, 45]
+        ],
+        "_Active Radar Back": [
+          [114, 122, 133],
+          [106, 113, 123],
+          [91, 96, 103],
+          [83, 87, 93],
+          [98, 104, 113],
+          [146, 184, 49],
+          [125, 164, 45]
+        ],
+        "Lucky Block": [
+          [255, 233, 73],
+          [255, 211, 76],
+          [255, 188, 78],
+          [245, 247, 250],
+          [252, 172, 78],
+          [249, 155, 78]
+        ],
+        "Ultra Lucky Block": [
+          [192, 252, 235],
+          [75, 241, 205],
+          [50, 205, 197],
+          [57, 214, 199],
+          [245, 247, 250],
+          [44, 175, 195],
+          [34, 149, 183]
+        ],
+        "Gold Trophy": [
+          [0, 0, 0],
+          [255, 255, 255],
+          [255, 245, 71],
+          [250, 193, 32],
+          [255, 219, 23],
+          [239, 163, 12],
+          [58, 61, 65]
+        ],
+        "Small Magenta Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [179, 65, 166],
+          [203, 74, 189]
+        ],
+        "_Small Magenta Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [179, 65, 166],
+          [203, 74, 189]
+        ],
+        "_Small Magenta Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [179, 65, 166],
+          [203, 74, 189]
+        ],
+        "Small Light Gray Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [128, 128, 123],
+          [154, 154, 149]
+        ],
+        "_Small Light Gray Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [128, 128, 123],
+          [154, 154, 149]
+        ],
+        "_Small Light Gray Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [128, 128, 123],
+          [154, 154, 149]
+        ],
+        "Small Red Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [150, 38, 32],
+          [176, 44, 37]
+        ],
+        "_Small Red Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [150, 38, 32],
+          [176, 44, 37]
+        ],
+        "_Small Red Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [150, 38, 32],
+          [176, 44, 37]
+        ],
+        "Frost Wraith Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Draugr Reaver Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Small White Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [221, 226, 231],
+          [239, 240, 241]
+        ],
+        "_Small White Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [221, 226, 231],
+          [239, 240, 241]
+        ],
+        "_Small White Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [221, 226, 231],
+          [239, 240, 241]
+        ],
+        "Small Orange Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [233, 120, 24],
+          [252, 133, 33]
+        ],
+        "_Small Orange Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [233, 120, 24],
+          [252, 133, 33]
+        ],
+        "_Small Orange Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [233, 120, 24],
+          [252, 133, 33]
+        ],
+        "Small Light Blue Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [47, 180, 215],
+          [59, 194, 230]
+        ],
+        "_Small Light Blue Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [47, 180, 215],
+          [59, 194, 230]
+        ],
+        "_Small Light Blue Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [47, 180, 215],
+          [59, 194, 230]
+        ],
+        "Small Yellow Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [244, 190, 59],
+          [255, 211, 64]
+        ],
+        "_Small Yellow Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [244, 190, 59],
+          [255, 211, 64]
+        ],
+        "_Small Yellow Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [244, 190, 59],
+          [255, 211, 64]
+        ],
+        "Small Lime Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [118, 182, 19],
+          [134, 202, 29]
+        ],
+        "_Small Lime Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [118, 182, 19],
+          [134, 202, 29]
+        ],
+        "_Small Lime Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [118, 182, 19],
+          [134, 202, 29]
+        ],
+        "Small Pink Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [234, 128, 161],
+          [248, 146, 178]
+        ],
+        "_Small Pink Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [234, 128, 161],
+          [248, 146, 178]
+        ],
+        "_Small Pink Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [234, 128, 161],
+          [248, 146, 178]
+        ],
+        "Small Gray Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [57, 63, 67],
+          [73, 79, 83]
+        ],
+        "_Small Gray Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [57, 63, 67],
+          [73, 79, 83]
+        ],
+        "_Small Gray Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [57, 63, 67],
+          [73, 79, 83]
+        ],
+        "Small Cyan Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [17, 136, 137],
+          [25, 153, 154]
+        ],
+        "_Small Cyan Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [17, 136, 137],
+          [25, 153, 154]
+        ],
+        "_Small Cyan Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [17, 136, 137],
+          [25, 153, 154]
+        ],
+        "Small Purple Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [121, 35, 166],
+          [136, 45, 183]
+        ],
+        "_Small Purple Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [121, 35, 166],
+          [136, 45, 183]
+        ],
+        "_Small Purple Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [121, 35, 166],
+          [136, 45, 183]
+        ],
+        "Small Blue Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [49, 58, 154],
+          [58, 68, 166]
+        ],
+        "_Small Blue Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [49, 58, 154],
+          [58, 68, 166]
+        ],
+        "_Small Blue Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [49, 58, 154],
+          [58, 68, 166]
+        ],
+        "Small Brown Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [109, 68, 34],
+          [125, 81, 44]
+        ],
+        "_Small Brown Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [109, 68, 34],
+          [125, 81, 44]
+        ],
+        "_Small Brown Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [109, 68, 34],
+          [125, 81, 44]
+        ],
+        "Small Green Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [85, 107, 27],
+          [95, 119, 32]
+        ],
+        "_Small Green Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [85, 107, 27],
+          [95, 119, 32]
+        ],
+        "_Small Green Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [85, 107, 27],
+          [95, 119, 32]
+        ],
+        "Small Black Pod": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [19, 21, 25],
+          [29, 31, 36]
+        ],
+        "_Small Black Pod Mid": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [19, 21, 25],
+          [29, 31, 36]
+        ],
+        "_Small Black Pod Top": [
+          [148, 157, 169],
+          [135, 144, 157],
+          [19, 21, 25],
+          [29, 31, 36]
+        ],
+        "Skull Banner": [
+          [124, 75, 71],
+          [24, 25, 30],
+          [18, 19, 23],
+          [227, 230, 231]
+        ],
+        "_Skull Banner Flag": [
+          [124, 75, 71],
+          [24, 25, 30],
+          [18, 19, 23],
+          [227, 230, 231]
+        ],
+        "Rainbow Banner": [
+          [124, 75, 71],
+          [59, 194, 230],
+          [254, 155, 188],
+          [155, 36, 33],
+          [240, 113, 16],
+          [248, 195, 35],
+          [109, 182, 24],
+          [52, 54, 154]
+        ],
+        "_Rainbow Banner Flag": [
+          [124, 75, 71],
+          [59, 194, 230],
+          [254, 155, 188],
+          [155, 36, 33],
+          [240, 113, 16],
+          [248, 195, 35],
+          [109, 182, 24],
+          [52, 54, 154]
+        ],
+        "Duo Blocchino Statue": [
+          [215, 22, 22]
+        ],
+        "Bebek Bebek Bebek Statue": [
+          [215, 22, 22]
+        ],
+        "Bobino Musculino Statue": [
+          [215, 22, 22]
+        ],
+        "Bobzilla Statue": [
+          [215, 22, 22]
+        ],
+        "Brra Brra Pachim Statue": [
+          [215, 22, 22]
+        ],
+        "Capitano Explovissimo Statue": [
+          [215, 22, 22]
+        ],
+        "Cappuccino Ninjino Statue": [
+          [215, 22, 22]
+        ],
+        "Chimpanzano Bananano Statue": [
+          [215, 22, 22]
+        ],
+        "Il Wizardini Del Porko Statue": [
+          [215, 22, 22]
+        ],
+        "Lucchia Blocchi Statue": [
+          [215, 22, 22]
+        ],
+        "Monsieur Bedwar Statue": [
+          [215, 22, 22]
+        ],
+        "Twirlina Cappucina Statue": [
+          [215, 22, 22]
+        ],
+        "Weapon Lucky Block": [
+          [252, 78, 78],
+          [235, 64, 64],
+          [219, 48, 48],
+          [245, 247, 250],
+          [194, 33, 33],
+          [170, 19, 19]
+        ],
+        "Boiling Pot": [
+          [215, 22, 22]
+        ],
+        "Chopping Board": [
+          [215, 22, 22]
+        ],
+        "Frying Pan": [
+          [215, 22, 22]
+        ],
+        "Hob Boiling": [
+          [215, 22, 22]
+        ],
+        "Hob Frying": [
+          [215, 22, 22]
+        ],
+        "Kitchen Worktop": [
+          [215, 22, 22]
+        ],
+        "Slicing Board": [
+          [215, 22, 22]
+        ],
+        "Wood Trophy": [
+          [0, 0, 0],
+          [196, 181, 120],
+          [186, 165, 108],
+          [159, 128, 84],
+          [174, 143, 90],
+          [148, 115, 75],
+          [58, 61, 65]
+        ],
+        "Stone Trophy": [
+          [0, 0, 0],
+          [160, 166, 173],
+          [151, 157, 164],
+          [117, 122, 128],
+          [133, 139, 146],
+          [108, 113, 119],
+          [58, 61, 65]
+        ],
+        "Iron Trophy": [
+          [0, 0, 0],
+          [238, 238, 234],
+          [227, 224, 217],
+          [195, 189, 183],
+          [210, 206, 199],
+          [183, 176, 170],
+          [58, 61, 65]
+        ],
+        "Diamond Trophy": [
+          [0, 0, 0],
+          [230, 255, 244],
+          [75, 241, 205],
+          [44, 175, 195],
+          [50, 205, 197],
+          [34, 149, 183],
+          [58, 61, 65]
+        ],
+        "Moonstone Trophy": [
+          [0, 0, 0],
+          [255, 255, 255],
+          [240, 240, 255],
+          [211, 209, 249],
+          [224, 225, 255],
+          [199, 192, 243],
+          [58, 61, 65]
+        ],
+        "White Directional Arrow": [
+          [0, 0, 0],
+          [250, 250, 250]
+        ],
+        "Orange Directional Arrow": [
+          [0, 0, 0],
+          [252, 133, 33]
+        ],
+        "Magenta Directional Arrow": [
+          [0, 0, 0],
+          [203, 74, 189]
+        ],
+        "Light Blue Directional Arrow": [
+          [0, 0, 0],
+          [59, 194, 230]
+        ],
+        "Yellow Directional Arrow": [
+          [0, 0, 0],
+          [255, 211, 64]
+        ],
+        "Lime Directional Arrow": [
+          [0, 0, 0],
+          [134, 202, 29]
+        ],
+        "Pink Directional Arrow": [
+          [0, 0, 0],
+          [254, 155, 188]
+        ],
+        "Grey Directional Arrow": [
+          [0, 0, 0],
+          [73, 79, 83]
+        ],
+        "Light Grey Directional Arrow": [
+          [0, 0, 0],
+          [154, 154, 149]
+        ],
+        "Cyan Directional Arrow": [
+          [0, 0, 0],
+          [25, 153, 154]
+        ],
+        "Purple Directional Arrow": [
+          [0, 0, 0],
+          [136, 45, 183]
+        ],
+        "Blue Directional Arrow": [
+          [0, 0, 0],
+          [58, 68, 166]
+        ],
+        "Brown Directional Arrow": [
+          [0, 0, 0],
+          [125, 81, 44]
+        ],
+        "Green Directional Arrow": [
+          [0, 0, 0],
+          [95, 119, 32]
+        ],
+        "Red Directional Arrow": [
+          [0, 0, 0],
+          [176, 44, 37]
+        ],
+        "Black Directional Arrow": [
+          [0, 0, 0],
+          [29, 31, 36]
+        ],
+        Bin: [
+          [0, 0, 0],
+          [134, 144, 178],
+          [142, 161, 198],
+          [146, 170, 208],
+          [128, 132, 166]
+        ],
+        "Vending Machine": [
+          [0, 0, 0],
+          [175, 196, 236],
+          [150, 178, 217],
+          [49, 142, 184],
+          [182, 60, 53],
+          [255, 207, 5],
+          [120, 158, 36],
+          [81, 136, 34],
+          [64, 151, 234],
+          [142, 161, 198]
+        ],
+        "Job Application Statue": [
+          [245, 247, 250],
+          [34, 35, 35],
+          [39, 40, 40],
+          [186, 199, 219],
+          [51, 52, 54],
+          [231, 235, 243],
+          [246, 248, 250]
+        ],
+        "John Beef Statue": [
+          [255, 243, 214],
+          [245, 231, 208],
+          [137, 102, 78],
+          [34, 35, 35],
+          [147, 111, 87],
+          [0, 56, 80],
+          [245, 247, 250],
+          [201, 183, 170],
+          [0, 0, 0],
+          [130, 95, 72],
+          [152, 117, 93],
+          [39, 40, 40],
+          [63, 54, 51],
+          [255, 207, 5],
+          [122, 87, 63]
+        ],
+        "67 Statue": [
+          [49, 142, 184],
+          [65, 178, 227],
+          [54, 107, 138],
+          [225, 229, 234],
+          [166, 174, 186],
+          [205, 210, 218],
+          [215, 220, 226],
+          [245, 247, 250],
+          [0, 0, 0]
+        ],
+        "Coloured Wheel": [
+          [120, 200, 234],
+          [241, 107, 107],
+          [255, 255, 255],
+          [163, 207, 113],
+          [65, 178, 227],
+          [235, 48, 48],
+          [255, 239, 125],
+          [255, 233, 73],
+          [127, 189, 57],
+          [34, 35, 35],
+          [51, 52, 54]
+        ],
+        Torch: [
+          [0, 0, 0],
+          [245, 247, 250],
+          [248, 244, 206],
+          [188, 143, 48],
+          [165, 112, 39]
+        ],
+        "Yellow Torch": [
+          [0, 0, 0],
+          [255, 211, 64],
+          [252, 203, 50],
+          [187, 135, 42],
+          [165, 112, 39]
+        ],
+        "White Torch": [
+          [0, 0, 0],
+          [250, 250, 250],
+          [239, 240, 241],
+          [184, 144, 90],
+          [165, 112, 39]
+        ],
+        "Red Torch": [
+          [0, 0, 0],
+          [176, 44, 37],
+          [166, 40, 35],
+          [166, 94, 38],
+          [165, 112, 39]
+        ],
+        "Purple Torch": [
+          [0, 0, 0],
+          [136, 45, 183],
+          [127, 42, 176],
+          [156, 95, 74],
+          [165, 112, 39]
+        ],
+        "Pink Torch": [
+          [0, 0, 0],
+          [254, 155, 188],
+          [248, 146, 178],
+          [186, 121, 74],
+          [165, 112, 39]
+        ],
+        "Orange Torch": [
+          [0, 0, 0],
+          [252, 133, 33],
+          [246, 123, 25],
+          [186, 115, 36],
+          [165, 112, 39]
+        ],
+        "Magenta Torch": [
+          [0, 0, 0],
+          [203, 74, 189],
+          [195, 70, 182],
+          [173, 102, 75],
+          [165, 112, 39]
+        ],
+        "Lime Torch": [
+          [0, 0, 0],
+          [134, 202, 29],
+          [122, 192, 27],
+          [155, 132, 36],
+          [165, 112, 39]
+        ],
+        "Light Gray Torch": [
+          [0, 0, 0],
+          [154, 154, 149],
+          [147, 147, 141],
+          [161, 121, 65],
+          [165, 112, 39]
+        ],
+        "Light Blue Torch": [
+          [0, 0, 0],
+          [59, 194, 230],
+          [57, 184, 223],
+          [138, 130, 85],
+          [165, 112, 39]
+        ],
+        "Green Torch": [
+          [0, 0, 0],
+          [95, 119, 32],
+          [89, 113, 30],
+          [146, 113, 37],
+          [165, 112, 39]
+        ],
+        "Gray Torch": [
+          [0, 0, 0],
+          [73, 79, 83],
+          [67, 73, 77],
+          [141, 103, 49],
+          [165, 112, 39]
+        ],
+        "Cyan Torch": [
+          [0, 0, 0],
+          [25, 153, 154],
+          [23, 144, 149],
+          [130, 120, 67],
+          [165, 112, 39]
+        ],
+        "Brown Torch": [
+          [0, 0, 0],
+          [125, 81, 44],
+          [118, 75, 42],
+          [154, 103, 40],
+          [165, 112, 39]
+        ],
+        "Blue Torch": [
+          [0, 0, 0],
+          [58, 68, 166],
+          [55, 61, 160],
+          [138, 100, 70],
+          [165, 112, 39]
+        ],
+        "Black Torch": [
+          [0, 0, 0],
+          [29, 31, 36],
+          [24, 25, 30],
+          [130, 91, 37],
+          [165, 112, 39]
+        ],
+        "Yellow Neon": [
+          [255, 218, 95],
+          [254, 211, 73],
+          [252, 203, 50]
+        ],
+        "White Neon": [
+          [255, 255, 255],
+          [247, 248, 248],
+          [239, 240, 241]
+        ],
+        "Red Neon": [
+          [191, 48, 40],
+          [179, 44, 38],
+          [166, 40, 35]
+        ],
+        "Purple Neon": [
+          [145, 48, 196],
+          [136, 45, 186],
+          [127, 42, 176]
+        ],
+        "Pink Neon": [
+          [255, 173, 200],
+          [252, 160, 189],
+          [248, 146, 178]
+        ],
+        "Orange Neon": [
+          [255, 146, 55],
+          [251, 135, 40],
+          [246, 123, 25]
+        ],
+        "Magenta Neon": [
+          [216, 79, 201],
+          [206, 75, 192],
+          [195, 70, 182]
+        ],
+        "Lime Neon": [
+          [142, 215, 31],
+          [132, 204, 29],
+          [122, 192, 27]
+        ],
+        "Light Gray Neon": [
+          [167, 167, 161],
+          [157, 157, 151],
+          [147, 147, 141]
+        ],
+        "Light Blue Neon": [
+          [65, 208, 246],
+          [61, 196, 235],
+          [57, 184, 223]
+        ],
+        "Green Neon": [
+          [105, 132, 35],
+          [97, 123, 33],
+          [89, 113, 30]
+        ],
+        "Gray Neon": [
+          [84, 91, 96],
+          [76, 82, 87],
+          [67, 73, 77]
+        ],
+        "Cyan Neon": [
+          [27, 166, 167],
+          [25, 155, 158],
+          [23, 144, 149]
+        ],
+        "Brown Neon": [
+          [138, 89, 48],
+          [128, 82, 45],
+          [118, 75, 42]
+        ],
+        "Blue Neon": [
+          [66, 77, 185],
+          [61, 69, 173],
+          [55, 61, 160]
+        ],
+        "Black Neon": [
+          [39, 42, 49],
+          [32, 34, 40],
+          [24, 25, 30]
+        ],
+        "Landing Pad": [
+          [186, 192, 202],
+          [166, 174, 186],
+          [140, 140, 140],
+          [128, 128, 128]
+        ],
+        "Weak Jump Pad": [
+          [186, 192, 202],
+          [166, 174, 186],
+          [255, 255, 255],
+          [230, 230, 230]
+        ],
+        "Jump Pad": [
+          [186, 192, 202],
+          [166, 174, 186],
+          [85, 243, 26],
+          [59, 223, 26]
+        ],
+        "Strong Jump Pad": [
+          [186, 192, 202],
+          [166, 174, 186],
+          [255, 240, 43],
+          [255, 215, 20]
+        ],
+        "Super Jump Pad": [
+          [186, 192, 202],
+          [166, 174, 186],
+          [255, 70, 59],
+          [231, 60, 50]
+        ],
+        "Invisible Yellow Light": [],
+        "Invisible White Light": [],
+        "Invisible Red Light": [],
+        "Invisible Purple Light": [],
+        "Invisible Pink Light": [],
+        "Invisible Orange Light": [],
+        "Invisible Magenta Light": [],
+        "Invisible Lime Light": [],
+        "Invisible Light Gray Light": [],
+        "Invisible Light Blue Light": [],
+        "Invisible Green Light": [],
+        "Invisible Gray Light": [],
+        "Invisible Cyan Light": [],
+        "Invisible Brown Light": [],
+        "Invisible Blue Light": [],
+        "Invisible Black Light": [],
+        "Invisible Sky Light": [],
+        "Dirt|PineGrassRoots": [
+          [133, 98, 77],
+          [139, 102, 80],
+          [127, 92, 74]
+        ],
+        "Dirt|JungleGrassRoots": [
+          [133, 98, 77],
+          [139, 102, 80],
+          [127, 92, 74]
+        ],
+        "Gun Lucky Block": [
+          [252, 78, 78],
+          [235, 64, 64],
+          [219, 48, 48],
+          [245, 247, 250],
+          [194, 33, 33],
+          [170, 19, 19]
+        ],
+        "Ghost Chest": [
+          [188, 188, 188],
+          [100, 100, 100],
+          [173, 173, 173],
+          [90, 90, 90],
+          [158, 158, 158],
+          [146, 146, 146],
+          [81, 81, 81]
+        ],
+        "Ghost Lucky Block": [
+          [166, 166, 166],
+          [157, 157, 157],
+          [146, 146, 146],
+          [185, 185, 185],
+          [139, 139, 139],
+          [131, 131, 131]
+        ],
+        "Ghost Mystery Block": [
+          [133, 133, 133],
+          [149, 149, 149],
+          [176, 176, 176],
+          [118, 118, 118]
+        ],
+        Football: [
+          [34, 35, 35],
+          [245, 247, 250]
+        ],
+        "Pet Lucky Block": [
+          [251, 159, 198],
+          [249, 132, 183],
+          [247, 103, 167],
+          [245, 247, 250],
+          [246, 83, 158],
+          [245, 52, 144]
+        ],
+        "Glowing Mushroom": [
+          [0, 0, 0],
+          [82, 210, 255],
+          [99, 228, 254],
+          [116, 245, 253],
+          [65, 178, 227]
+        ],
+        Crystal: [
+          [0, 0, 0],
+          [173, 253, 177],
+          [122, 252, 130],
+          [92, 242, 85],
+          [78, 224, 55]
+        ],
+        "Slime Trail": [
+          [0, 0, 0],
+          [255, 166, 197],
+          [255, 146, 186],
+          [254, 128, 169]
+        ],
+        "Overgrown Grass Block": [
+          [93, 141, 53],
+          [89, 136, 47],
+          [88, 132, 46]
+        ],
+        "Overgrown Pine Grass Block": [
+          [53, 97, 69],
+          [50, 92, 64],
+          [53, 87, 64]
+        ],
+        "Overgrown Jungle Grass Block": [
+          [42, 158, 25],
+          [38, 151, 23],
+          [36, 145, 23]
+        ],
+        Pipe: [
+          [91, 92, 105],
+          [72, 71, 77]
+        ],
+        "Auto Miner": [
+          [82, 82, 91],
+          [148, 157, 169],
+          [72, 71, 77],
+          [130, 139, 152],
+          [175, 196, 236],
+          [199, 214, 255],
+          [255, 255, 255],
+          [255, 0, 0]
+        ],
+        "Auto Crafter": [
+          [100, 63, 45],
+          [91, 92, 105],
+          [34, 35, 35],
+          [84, 51, 36],
+          [45, 49, 54],
+          [72, 71, 77],
+          [82, 82, 91]
+        ],
+        "Rocket Ship": [
+          [58, 57, 62],
+          [118, 126, 135],
+          [66, 168, 204],
+          [36, 39, 43],
+          [66, 66, 73]
+        ],
+        "Rocket Ship S2": [
+          [58, 57, 62],
+          [118, 126, 135],
+          [66, 168, 204],
+          [36, 39, 43],
+          [66, 66, 73]
+        ],
+        "Rocket Ship S3": [
+          [58, 57, 62],
+          [118, 126, 135],
+          [66, 168, 204],
+          [36, 39, 43],
+          [66, 66, 73]
+        ],
+        "Rocket Ship S4": [
+          [58, 57, 62],
+          [118, 126, 135],
+          [66, 168, 204],
+          [36, 39, 43],
+          [66, 66, 73]
+        ],
+        "Rocket Ship S5": [
+          [58, 57, 62],
+          [118, 126, 135],
+          [66, 168, 204],
+          [36, 39, 43],
+          [66, 66, 73]
+        ],
+        "Extractor Pipe": [
+          [56, 92, 58],
+          [45, 71, 42]
+        ],
+        "Splitter Pipe": [
+          [71, 46, 105],
+          [56, 36, 77]
+        ],
+        "Solar Panel": [
+          [64, 151, 234],
+          [20, 118, 192],
+          [186, 192, 202],
+          [91, 92, 105],
+          [166, 174, 186],
+          [82, 82, 91],
+          [45, 49, 54],
+          [148, 157, 169]
+        ],
+        "_Solar Panel SE": [
+          [64, 151, 234],
+          [20, 118, 192],
+          [186, 192, 202],
+          [91, 92, 105],
+          [166, 174, 186],
+          [82, 82, 91],
+          [45, 49, 54],
+          [148, 157, 169]
+        ],
+        "_Solar Panel NW": [
+          [64, 151, 234],
+          [20, 118, 192],
+          [186, 192, 202],
+          [91, 92, 105],
+          [166, 174, 186],
+          [82, 82, 91],
+          [45, 49, 54],
+          [148, 157, 169]
+        ],
+        "_Solar Panel NE": [
+          [64, 151, 234],
+          [20, 118, 192],
+          [186, 192, 202],
+          [91, 92, 105],
+          [166, 174, 186],
+          [82, 82, 91],
+          [45, 49, 54],
+          [148, 157, 169]
+        ],
+        Wire: [
+          [44, 46, 49],
+          [200, 114, 54],
+          [58, 60, 64]
+        ],
+        "Filter Pipe": [
+          [218, 212, 231],
+          [173, 163, 169]
+        ],
+        "Merger Pipe": [
+          [64, 216, 247],
+          [51, 167, 181]
+        ],
+        "Auto Harvester": [
+          [227, 120, 64],
+          [91, 92, 105],
+          [67, 69, 73],
+          [98, 104, 113],
+          [166, 174, 186],
+          [130, 139, 152],
+          [205, 94, 70],
+          [72, 71, 77],
+          [82, 82, 91]
+        ],
+        "Stalker Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Lunite Ore": [
+          [242, 246, 180],
+          [243, 20, 129],
+          [205, 15, 112],
+          [221, 215, 149]
+        ],
+        "Block of Lunite": [
+          [166, 9, 94],
+          [247, 103, 167],
+          [243, 20, 129]
+        ],
+        "Lunite Auto Miner": [
+          [243, 20, 129],
+          [82, 82, 91],
+          [205, 15, 112],
+          [72, 71, 77],
+          [175, 196, 236],
+          [199, 214, 255],
+          [255, 255, 255],
+          [255, 0, 0]
+        ],
+        "Lunite Auto Crafter": [
+          [100, 63, 45],
+          [243, 20, 129],
+          [34, 35, 35],
+          [84, 51, 36],
+          [45, 49, 54],
+          [186, 12, 103],
+          [205, 15, 112]
+        ],
+        "Lunite Auto Harvester": [
+          [227, 120, 64],
+          [91, 92, 105],
+          [130, 139, 152],
+          [166, 174, 186],
+          [98, 104, 113],
+          [67, 69, 73],
+          [205, 94, 70],
+          [72, 71, 77],
+          [205, 15, 112]
+        ],
+        "Bowling Alley Floor": [
+          [37, 38, 38],
+          [34, 35, 35],
+          [49, 142, 184],
+          [97, 115, 8],
+          [28, 29, 29],
+          [121, 100, 186],
+          [217, 74, 105]
+        ],
+        "Crone Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Slime Spawner Block": [
+          [209, 170, 57],
+          [204, 162, 55],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Iron Guardian Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Gold Guardian Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Diamond Guardian Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Moonstone Guardian Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Dry Grass Block": [
+          [178, 151, 76],
+          [174, 145, 73],
+          [170, 140, 71],
+          [127, 92, 74],
+          [133, 98, 77],
+          [139, 102, 80]
+        ],
+        "Overgrown Dry Grass Block": [
+          [178, 151, 76],
+          [174, 145, 73],
+          [170, 140, 71]
+        ],
+        "Dead Bush": [
+          [170, 140, 71],
+          [164, 137, 68],
+          [158, 132, 65]
+        ],
+        "Dirt|DryGrassRoots": [
+          [133, 98, 77],
+          [139, 102, 80],
+          [127, 92, 74]
+        ],
+        "Dry Grass Slab": [
+          [174, 145, 73],
+          [178, 151, 76],
+          [170, 140, 71]
+        ],
+        Lantern: [
+          [0, 0, 0],
+          [115, 115, 127],
+          [91, 92, 105],
+          [255, 188, 78],
+          [255, 233, 73]
+        ],
+        "Lily Pad": [
+          [23, 132, 0],
+          [35, 167, 7],
+          [14, 81, 0]
+        ],
+        "Camel Spawner Block": [
+          [81, 136, 34],
+          [73, 129, 29],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "_Hump Day Top Left": [
+          [195, 157, 78],
+          [181, 168, 136],
+          [241, 223, 196],
+          [98, 87, 70],
+          [199, 187, 167]
+        ],
+        "_Hump Day Top Right": [
+          [195, 157, 78],
+          [181, 168, 136],
+          [241, 223, 196],
+          [98, 87, 70],
+          [199, 187, 167]
+        ],
+        "Hump Day": [
+          [195, 157, 78],
+          [181, 168, 136],
+          [241, 223, 196],
+          [98, 87, 70],
+          [199, 187, 167]
+        ],
+        "_Hump Day Bottom Right": [
+          [195, 157, 78],
+          [181, 168, 136],
+          [241, 223, 196],
+          [98, 87, 70],
+          [199, 187, 167]
+        ],
+        "Rare Lucky Block": [
+          [251, 235, 49],
+          [243, 170, 36],
+          [255, 211, 76],
+          [255, 188, 78],
+          [245, 247, 250],
+          [252, 172, 78]
+        ],
+        "Super Lucky Block": [
+          [229, 253, 243],
+          [63, 239, 201],
+          [255, 211, 76],
+          [255, 188, 78],
+          [245, 247, 250],
+          [252, 172, 78]
+        ],
+        "Rare Weapon Lucky Block": [
+          [251, 235, 49],
+          [243, 170, 36],
+          [235, 64, 64],
+          [219, 48, 48],
+          [245, 247, 250],
+          [194, 33, 33]
+        ],
+        "Super Weapon Lucky Block": [
+          [229, 253, 243],
+          [63, 239, 201],
+          [235, 64, 64],
+          [219, 48, 48],
+          [245, 247, 250],
+          [194, 33, 33]
+        ],
+        "Building Lucky Block": [
+          [207, 140, 255],
+          [183, 114, 247],
+          [161, 90, 232],
+          [245, 247, 250],
+          [135, 67, 207],
+          [108, 48, 179]
+        ],
+        "Rare Building Lucky Block": [
+          [251, 235, 49],
+          [243, 170, 36],
+          [183, 114, 247],
+          [161, 90, 232],
+          [245, 247, 250],
+          [135, 67, 207]
+        ],
+        "Super Building Lucky Block": [
+          [229, 253, 243],
+          [63, 239, 201],
+          [183, 114, 247],
+          [161, 90, 232],
+          [245, 247, 250],
+          [135, 67, 207]
+        ],
+        "Armour Lucky Block": [
+          [125, 155, 255],
+          [95, 126, 245],
+          [74, 102, 232],
+          [245, 247, 250],
+          [53, 73, 207],
+          [38, 54, 179]
+        ],
+        "Rare Armour Lucky Block": [
+          [251, 235, 49],
+          [243, 170, 36],
+          [95, 126, 245],
+          [74, 102, 232],
+          [245, 247, 250],
+          [53, 73, 207]
+        ],
+        "Super Armour Lucky Block": [
+          [229, 253, 243],
+          [63, 239, 201],
+          [95, 126, 245],
+          [74, 102, 232],
+          [245, 247, 250],
+          [53, 73, 207]
+        ],
+        "Tools Lucky Block": [
+          [255, 162, 90],
+          [249, 138, 69],
+          [236, 116, 51],
+          [245, 247, 250],
+          [214, 92, 38],
+          [187, 70, 28]
+        ],
+        "Rare Tools Lucky Block": [
+          [251, 235, 49],
+          [243, 170, 36],
+          [249, 138, 69],
+          [236, 116, 51],
+          [245, 247, 250],
+          [214, 92, 38]
+        ],
+        "Super Tools Lucky Block": [
+          [229, 253, 243],
+          [63, 239, 201],
+          [249, 138, 69],
+          [236, 116, 51],
+          [245, 247, 250],
+          [214, 92, 38]
+        ],
+        "Food Lucky Block": [
+          [122, 234, 124],
+          [85, 214, 95],
+          [61, 191, 77],
+          [245, 247, 250],
+          [47, 163, 67],
+          [34, 138, 58]
+        ],
+        "Rare Food Lucky Block": [
+          [251, 235, 49],
+          [243, 170, 36],
+          [85, 214, 95],
+          [61, 191, 77],
+          [245, 247, 250],
+          [47, 163, 67]
+        ],
+        "Super Food Lucky Block": [
+          [229, 253, 243],
+          [63, 239, 201],
+          [85, 214, 95],
+          [61, 191, 77],
+          [245, 247, 250],
+          [47, 163, 67]
+        ],
+        "Potion Lucky Block": [
+          [251, 159, 198],
+          [249, 132, 183],
+          [247, 103, 167],
+          [245, 247, 250],
+          [246, 83, 158],
+          [245, 52, 144]
+        ],
+        "Rare Potion Lucky Block": [
+          [251, 235, 49],
+          [243, 170, 36],
+          [249, 132, 183],
+          [247, 103, 167],
+          [245, 247, 250],
+          [246, 83, 158]
+        ],
+        "Super Potion Lucky Block": [
+          [229, 253, 243],
+          [63, 239, 201],
+          [249, 132, 183],
+          [247, 103, 167],
+          [245, 247, 250],
+          [246, 83, 158]
+        ],
+        "Block Destroyer TNT": [
+          [46, 47, 51],
+          [34, 35, 35],
+          [9, 10, 12],
+          [240, 204, 67],
+          [22, 23, 28],
+          [226, 173, 56]
+        ],
+        "Maple Stairs": [
+          [174, 143, 90],
+          [170, 139, 88],
+          [159, 128, 84]
+        ],
+        "Pine Stairs": [
+          [121, 87, 67],
+          [118, 85, 65],
+          [109, 77, 58]
+        ],
+        "Plum Stairs": [
+          [149, 102, 93],
+          [146, 99, 91],
+          [138, 92, 84]
+        ],
+        "Cedar Stairs": [
+          [81, 52, 25],
+          [78, 50, 23],
+          [73, 46, 21]
+        ],
+        "Aspen Stairs": [
+          [199, 180, 128],
+          [194, 175, 123],
+          [187, 168, 115]
+        ],
+        "Jungle Stairs": [
+          [165, 124, 86],
+          [160, 120, 82],
+          [154, 114, 76]
+        ],
+        "Palm Stairs": [
+          [214, 153, 73],
+          [209, 149, 70],
+          [199, 141, 64]
+        ],
+        "Pear Stairs": [
+          [153, 144, 93],
+          [149, 140, 90],
+          [143, 134, 84]
+        ],
+        "Cherry Stairs": [
+          [244, 183, 206],
+          [240, 177, 201],
+          [234, 169, 194]
+        ],
+        "Spectral Stairs": [
+          [32, 178, 170],
+          [30, 172, 164],
+          [26, 164, 157]
+        ],
+        "Mango Stairs": [
+          [210, 196, 113],
+          [206, 192, 109],
+          [201, 186, 103]
+        ],
+        "Messy Stone Stairs": [
+          [142, 148, 155],
+          [131, 137, 144],
+          [121, 127, 135]
+        ],
+        "Stone Stairs": [
+          [133, 139, 146],
+          [139, 145, 152],
+          [127, 133, 140]
+        ],
+        "Smooth Stone Stairs": [
+          [160, 166, 173],
+          [151, 157, 164],
+          [133, 139, 146],
+          [138, 144, 151],
+          [117, 122, 128],
+          [129, 135, 142],
+          [108, 113, 119]
+        ],
+        "Engraved Stone Stairs": [
+          [160, 166, 173],
+          [151, 157, 164],
+          [133, 139, 146],
+          [138, 144, 151],
+          [117, 122, 128],
+          [108, 113, 119],
+          [129, 135, 142]
+        ],
+        "Stone Bricks Stairs": [
+          [108, 113, 119],
+          [133, 139, 146],
+          [138, 144, 151],
+          [117, 122, 128],
+          [129, 135, 142]
+        ],
+        "Mossy Stone Stairs": [
+          [121, 127, 135],
+          [131, 137, 144],
+          [142, 148, 155],
+          [98, 129, 84],
+          [73, 129, 29],
+          [92, 143, 37],
+          [81, 136, 34]
+        ],
+        "Mossy Stone Bricks Stairs": [
+          [95, 128, 67],
+          [125, 131, 138],
+          [138, 144, 151],
+          [133, 139, 146],
+          [88, 121, 61],
+          [106, 125, 98],
+          [105, 136, 72]
+        ],
+        "Andesite Stairs": [
+          [111, 120, 128],
+          [104, 114, 122],
+          [116, 126, 134],
+          [125, 134, 140]
+        ],
+        "Smooth Andesite Stairs": [
+          [138, 148, 154],
+          [127, 138, 145],
+          [114, 124, 132],
+          [116, 126, 134],
+          [111, 120, 128],
+          [104, 114, 122],
+          [100, 108, 116],
+          [125, 134, 140],
+          [93, 100, 108]
+        ],
+        "Engraved Andesite Stairs": [
+          [138, 148, 154],
+          [127, 138, 145],
+          [111, 120, 128],
+          [116, 126, 134],
+          [104, 114, 122],
+          [100, 108, 116],
+          [93, 100, 108],
+          [125, 134, 140]
+        ],
+        "Andesite Bricks Stairs": [
+          [93, 100, 108],
+          [114, 124, 132],
+          [111, 120, 128],
+          [107, 116, 124],
+          [100, 108, 116]
+        ],
+        "Diorite Stairs": [
+          [246, 245, 240],
+          [233, 232, 226],
+          [206, 205, 197],
+          [219, 218, 212]
+        ],
+        "Smooth Diorite Stairs": [
+          [255, 255, 255],
+          [249, 249, 246],
+          [233, 232, 226],
+          [240, 239, 233],
+          [226, 225, 219],
+          [215, 213, 208],
+          [206, 203, 199]
+        ],
+        "Engraved Diorite Stairs": [
+          [255, 255, 255],
+          [249, 249, 246],
+          [233, 232, 226],
+          [240, 239, 233],
+          [215, 213, 208],
+          [206, 203, 199]
+        ],
+        "Diorite Bricks Stairs": [
+          [206, 203, 199],
+          [240, 239, 233],
+          [233, 232, 226],
+          [215, 213, 208],
+          [226, 225, 219]
+        ],
+        "Granite Stairs": [
+          [159, 107, 88],
+          [159, 117, 102],
+          [152, 101, 83],
+          [144, 94, 77]
+        ],
+        "Smooth Granite Stairs": [
+          [189, 135, 108],
+          [174, 121, 98],
+          [159, 107, 88],
+          [159, 112, 95],
+          [154, 103, 85],
+          [136, 87, 71],
+          [148, 98, 80],
+          [128, 80, 65]
+        ],
+        "Engraved Granite Stairs": [
+          [189, 135, 108],
+          [174, 121, 98],
+          [154, 103, 85],
+          [159, 107, 88],
+          [159, 112, 95],
+          [136, 87, 71],
+          [128, 80, 65]
+        ],
+        "Granite Bricks Stairs": [
+          [128, 80, 65],
+          [159, 107, 88],
+          [154, 103, 85],
+          [159, 112, 95],
+          [136, 87, 71],
+          [148, 98, 80]
+        ],
+        "Sandstone Stairs": [
+          [247, 227, 155],
+          [252, 237, 175],
+          [251, 234, 163],
+          [245, 223, 151]
+        ],
+        "Smooth Sandstone Stairs": [
+          [251, 234, 163],
+          [252, 237, 175],
+          [249, 231, 159]
+        ],
+        "Engraved Sandstone Stairs": [
+          [251, 234, 163],
+          [252, 237, 175],
+          [242, 219, 147],
+          [239, 213, 141]
+        ],
+        "Marked Sandstone Stairs": [
+          [252, 237, 175],
+          [251, 234, 163],
+          [249, 231, 159],
+          [239, 213, 141],
+          [242, 219, 147]
+        ],
+        "Sandstone Bricks Stairs": [
+          [235, 207, 135],
+          [251, 234, 163],
+          [252, 237, 175],
+          [247, 227, 155],
+          [242, 219, 147]
+        ],
+        "Red Sandstone Stairs": [
+          [200, 104, 34],
+          [203, 110, 36],
+          [205, 112, 38],
+          [197, 99, 33]
+        ],
+        "Smooth Red Sandstone Stairs": [
+          [203, 110, 36],
+          [206, 113, 39],
+          [201, 106, 35]
+        ],
+        "Engraved Red Sandstone Stairs": [
+          [203, 110, 36],
+          [206, 113, 39],
+          [191, 95, 31],
+          [187, 91, 29]
+        ],
+        "Marked Red Sandstone Stairs": [
+          [206, 113, 39],
+          [203, 110, 36],
+          [201, 106, 35],
+          [187, 91, 29],
+          [191, 95, 31]
+        ],
+        "Red Sandstone Bricks Stairs": [
+          [182, 87, 27],
+          [203, 110, 36],
+          [206, 113, 39],
+          [199, 105, 35],
+          [191, 95, 31]
+        ],
+        "Bricks Stairs": [
+          [165, 150, 134],
+          [149, 84, 61],
+          [156, 88, 67],
+          [144, 80, 57],
+          [151, 140, 122]
+        ],
+        "Ice Bricks Stairs": [
+          [238, 243, 250],
+          [106, 218, 247],
+          [122, 225, 251],
+          [137, 231, 255],
+          [245, 247, 250],
+          [230, 238, 249]
+        ],
+        "Yellow Concrete Stairs": [
+          [234, 192, 61]
+        ],
+        "White Concrete Stairs": [
+          [227, 228, 228]
+        ],
+        "Red Concrete Stairs": [
+          [148, 40, 36]
+        ],
+        "Purple Concrete Stairs": [
+          [115, 42, 157]
+        ],
+        "Pink Concrete Stairs": [
+          [228, 140, 168]
+        ],
+        "Orange Concrete Stairs": [
+          [223, 118, 34]
+        ],
+        "Magenta Concrete Stairs": [
+          [176, 69, 165]
+        ],
+        "Lime Concrete Stairs": [
+          [119, 179, 38]
+        ],
+        "Light Gray Concrete Stairs": [
+          [139, 139, 134]
+        ],
+        "Light Blue Concrete Stairs": [
+          [64, 172, 205]
+        ],
+        "Green Concrete Stairs": [
+          [85, 106, 35]
+        ],
+        "Gray Concrete Stairs": [
+          [64, 69, 73]
+        ],
+        "Cyan Concrete Stairs": [
+          [30, 134, 138]
+        ],
+        "Brown Concrete Stairs": [
+          [109, 72, 43]
+        ],
+        "Blue Concrete Stairs": [
+          [53, 58, 143]
+        ],
+        "Black Concrete Stairs": [
+          [22, 23, 28]
+        ],
+        "Yellow Chalk Stairs": [
+          [237, 210, 124],
+          [235, 208, 124],
+          [233, 207, 123]
+        ],
+        "White Chalk Stairs": [
+          [231, 230, 221],
+          [228, 228, 220],
+          [226, 225, 218]
+        ],
+        "Red Chalk Stairs": [
+          [194, 129, 118],
+          [192, 128, 116],
+          [189, 126, 115]
+        ],
+        "Purple Chalk Stairs": [
+          [174, 130, 189],
+          [172, 128, 187],
+          [171, 127, 185]
+        ],
+        "Pink Chalk Stairs": [
+          [235, 182, 189],
+          [232, 180, 188],
+          [230, 179, 186]
+        ],
+        "Orange Chalk Stairs": [
+          [234, 170, 112],
+          [232, 168, 112],
+          [229, 167, 111]
+        ],
+        "Magenta Chalk Stairs": [
+          [209, 144, 192],
+          [207, 143, 190],
+          [205, 141, 189]
+        ],
+        "Lime Chalk Stairs": [
+          [172, 206, 113],
+          [170, 204, 112],
+          [169, 201, 112]
+        ],
+        "Light Gray Chalk Stairs": [
+          [185, 183, 172],
+          [183, 180, 170],
+          [181, 178, 169]
+        ],
+        "Light Blue Chalk Stairs": [
+          [140, 201, 213],
+          [138, 200, 211],
+          [137, 198, 209]
+        ],
+        "Green Chalk Stairs": [
+          [156, 166, 116],
+          [154, 164, 114],
+          [153, 161, 113]
+        ],
+        "Gray Chalk Stairs": [
+          [145, 146, 140],
+          [143, 144, 138],
+          [141, 142, 137]
+        ],
+        "Cyan Chalk Stairs": [
+          [123, 182, 176],
+          [121, 180, 174],
+          [120, 178, 173]
+        ],
+        "Brown Chalk Stairs": [
+          [170, 147, 122],
+          [168, 145, 120],
+          [166, 144, 119]
+        ],
+        "Blue Chalk Stairs": [
+          [139, 140, 181],
+          [137, 138, 179],
+          [136, 137, 177]
+        ],
+        "Black Chalk Stairs": [
+          [123, 122, 116],
+          [120, 120, 114],
+          [118, 117, 113]
+        ],
+        "Yellow Chalk Bricks Stairs": [
+          [214, 188, 104],
+          [237, 210, 124],
+          [235, 208, 124],
+          [233, 207, 123],
+          [222, 195, 113]
+        ],
+        "White Chalk Bricks Stairs": [
+          [207, 207, 191],
+          [231, 230, 221],
+          [228, 228, 220],
+          [226, 225, 218],
+          [214, 214, 203]
+        ],
+        "Red Chalk Bricks Stairs": [
+          [171, 108, 96],
+          [194, 129, 118],
+          [192, 128, 116],
+          [189, 126, 115],
+          [179, 116, 104]
+        ],
+        "Purple Chalk Bricks Stairs": [
+          [150, 106, 166],
+          [174, 130, 189],
+          [172, 128, 187],
+          [171, 127, 185],
+          [158, 116, 173]
+        ],
+        "Pink Chalk Bricks Stairs": [
+          [212, 156, 165],
+          [235, 182, 189],
+          [232, 180, 188],
+          [230, 179, 186],
+          [219, 166, 174]
+        ],
+        "Orange Chalk Bricks Stairs": [
+          [212, 148, 94],
+          [234, 170, 112],
+          [232, 168, 112],
+          [229, 167, 111],
+          [219, 157, 102]
+        ],
+        "Magenta Chalk Bricks Stairs": [
+          [186, 122, 169],
+          [209, 144, 192],
+          [207, 143, 190],
+          [205, 141, 189],
+          [194, 130, 177]
+        ],
+        "Lime Chalk Bricks Stairs": [
+          [150, 184, 94],
+          [172, 206, 113],
+          [170, 204, 112],
+          [169, 201, 112],
+          [158, 191, 101]
+        ],
+        "Light Gray Chalk Bricks Stairs": [
+          [163, 160, 145],
+          [185, 183, 172],
+          [183, 180, 170],
+          [181, 178, 169],
+          [171, 167, 156]
+        ],
+        "Light Blue Chalk Bricks Stairs": [
+          [113, 179, 191],
+          [140, 201, 213],
+          [138, 200, 211],
+          [137, 198, 209],
+          [126, 188, 199]
+        ],
+        "Green Chalk Bricks Stairs": [
+          [133, 143, 93],
+          [156, 166, 116],
+          [154, 164, 114],
+          [153, 161, 113],
+          [140, 150, 102]
+        ],
+        "Gray Chalk Bricks Stairs": [
+          [122, 122, 112],
+          [145, 146, 140],
+          [143, 144, 138],
+          [141, 142, 137],
+          [128, 130, 122]
+        ],
+        "Cyan Chalk Bricks Stairs": [
+          [102, 161, 154],
+          [123, 182, 176],
+          [121, 180, 174],
+          [120, 178, 173],
+          [110, 168, 163]
+        ],
+        "Brown Chalk Bricks Stairs": [
+          [148, 125, 100],
+          [170, 147, 122],
+          [168, 145, 120],
+          [166, 144, 119],
+          [156, 132, 108]
+        ],
+        "Blue Chalk Bricks Stairs": [
+          [115, 116, 158],
+          [139, 140, 181],
+          [137, 138, 179],
+          [136, 137, 177],
+          [124, 125, 166],
+          [134, 135, 174]
+        ],
+        "Black Chalk Bricks Stairs": [
+          [99, 99, 90],
+          [123, 122, 116],
+          [120, 120, 114],
+          [118, 117, 113],
+          [107, 107, 100]
+        ],
+        "Toxic Waste Barrel": [
+          [255, 246, 79],
+          [91, 236, 77],
+          [244, 228, 77],
+          [232, 210, 75],
+          [60, 215, 49]
+        ],
+        "Ancient Maple Log": [
+          [122, 74, 81],
+          [140, 90, 96],
+          [131, 82, 87],
+          [155, 104, 125],
+          [148, 98, 121],
+          [162, 110, 132]
+        ],
+        "Evil Lucky Block": [
+          [146, 33, 206],
+          [115, 16, 167],
+          [46, 47, 51],
+          [68, 0, 108],
+          [76, 5, 114],
+          [245, 247, 250],
+          [52, 0, 93],
+          [34, 35, 35],
+          [10, 8, 5],
+          [37, 0, 76]
+        ],
+        "Noticeboard Standing": [
+          [192, 165, 136]
+        ],
+        "Noticeboard Standing Top": [
+          [183, 125, 45],
+          [165, 112, 39],
+          [175, 152, 123],
+          [192, 165, 136]
+        ],
+        "Noticeboard Standing Bottom": [
+          [192, 165, 136],
+          [183, 125, 45],
+          [165, 112, 39]
+        ],
+        "Noticeboard Standing Left": [
+          [165, 112, 39],
+          [192, 165, 136]
+        ],
+        "Noticeboard Standing Right": [
+          [165, 112, 39],
+          [192, 165, 136]
+        ],
+        "Noticeboard Standing Top Left": [
+          [183, 125, 45],
+          [165, 112, 39],
+          [153, 101, 29],
+          [175, 152, 123],
+          [192, 165, 136]
+        ],
+        "Noticeboard Standing Top Right": [
+          [183, 125, 45],
+          [165, 112, 39],
+          [153, 101, 29],
+          [175, 152, 123],
+          [192, 165, 136]
+        ],
+        "Noticeboard Standing Bottom Left": [
+          [165, 112, 39],
+          [192, 165, 136],
+          [153, 101, 29],
+          [183, 125, 45]
+        ],
+        "Noticeboard Standing Bottom Right": [
+          [165, 112, 39],
+          [192, 165, 136],
+          [153, 101, 29],
+          [183, 125, 45]
+        ],
+        "Noticeboard Standing Leg": [
+          [153, 101, 29],
+          [165, 112, 39]
+        ],
+        "Noticeboard Wall": [
+          [192, 165, 136]
+        ],
+        "Noticeboard Wall Top": [
+          [183, 125, 45],
+          [165, 112, 39],
+          [175, 152, 123],
+          [192, 165, 136]
+        ],
+        "Noticeboard Wall Bottom": [
+          [192, 165, 136],
+          [183, 125, 45],
+          [165, 112, 39]
+        ],
+        "Noticeboard Wall Left": [
+          [165, 112, 39],
+          [192, 165, 136]
+        ],
+        "Noticeboard Wall Right": [
+          [165, 112, 39],
+          [192, 165, 136]
+        ],
+        "Noticeboard Wall Top Left": [
+          [183, 125, 45],
+          [165, 112, 39],
+          [153, 101, 29],
+          [175, 152, 123],
+          [192, 165, 136]
+        ],
+        "Noticeboard Wall Top Right": [
+          [183, 125, 45],
+          [165, 112, 39],
+          [153, 101, 29],
+          [175, 152, 123],
+          [192, 165, 136]
+        ],
+        "Noticeboard Wall Bottom Left": [
+          [165, 112, 39],
+          [192, 165, 136],
+          [153, 101, 29],
+          [183, 125, 45]
+        ],
+        "Noticeboard Wall Bottom Right": [
+          [165, 112, 39],
+          [192, 165, 136],
+          [153, 101, 29],
+          [183, 125, 45]
+        ],
+        "Tiki Terror Spawner Block": [
+          [200, 72, 69],
+          [182, 60, 53],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Maple Fence": [
+          [174, 143, 90],
+          [170, 139, 88],
+          [159, 128, 84]
+        ],
+        "_Maple Fence Top": [
+          [174, 143, 90],
+          [170, 139, 88],
+          [159, 128, 84]
+        ],
+        "Pine Fence": [
+          [121, 87, 67],
+          [118, 85, 65],
+          [109, 77, 58]
+        ],
+        "_Pine Fence Top": [
+          [121, 87, 67],
+          [118, 85, 65],
+          [109, 77, 58]
+        ],
+        "Plum Fence": [
+          [149, 102, 93],
+          [146, 99, 91],
+          [138, 92, 84]
+        ],
+        "_Plum Fence Top": [
+          [149, 102, 93],
+          [146, 99, 91],
+          [138, 92, 84]
+        ],
+        "Cedar Fence": [
+          [81, 52, 25],
+          [78, 50, 23],
+          [73, 46, 21]
+        ],
+        "_Cedar Fence Top": [
+          [81, 52, 25],
+          [78, 50, 23],
+          [73, 46, 21]
+        ],
+        "Aspen Fence": [
+          [199, 180, 128],
+          [194, 175, 123],
+          [187, 168, 115]
+        ],
+        "_Aspen Fence Top": [
+          [199, 180, 128],
+          [194, 175, 123],
+          [187, 168, 115]
+        ],
+        "Jungle Fence": [
+          [165, 124, 86],
+          [160, 120, 82],
+          [154, 114, 76]
+        ],
+        "_Jungle Fence Top": [
+          [165, 124, 86],
+          [160, 120, 82],
+          [154, 114, 76]
+        ],
+        "Palm Fence": [
+          [214, 153, 73],
+          [209, 149, 70],
+          [199, 141, 64]
+        ],
+        "_Palm Fence Top": [
+          [214, 153, 73],
+          [209, 149, 70],
+          [199, 141, 64]
+        ],
+        "Pear Fence": [
+          [153, 144, 93],
+          [149, 140, 90],
+          [143, 134, 84]
+        ],
+        "_Pear Fence Top": [
+          [153, 144, 93],
+          [149, 140, 90],
+          [143, 134, 84]
+        ],
+        "Cherry Fence": [
+          [244, 183, 206],
+          [240, 177, 201],
+          [234, 169, 194]
+        ],
+        "_Cherry Fence Top": [
+          [244, 183, 206],
+          [240, 177, 201],
+          [234, 169, 194]
+        ],
+        "Spectral Fence": [
+          [32, 178, 170],
+          [30, 172, 164],
+          [26, 164, 157]
+        ],
+        "_Spectral Fence Top": [
+          [32, 178, 170],
+          [30, 172, 164],
+          [26, 164, 157]
+        ],
+        "Mango Fence": [
+          [210, 196, 113],
+          [206, 192, 109],
+          [201, 186, 103]
+        ],
+        "_Mango Fence Top": [
+          [210, 196, 113],
+          [206, 192, 109],
+          [201, 186, 103]
+        ],
+        Noticeboard: [
+          [183, 125, 45],
+          [165, 112, 39],
+          [153, 101, 29],
+          [175, 152, 123],
+          [192, 165, 136]
+        ],
+        "Standing Noticeboard": [
+          [183, 125, 45],
+          [165, 112, 39],
+          [153, 101, 29],
+          [175, 152, 123],
+          [192, 165, 136]
+        ],
+        "Pure Coal Ore": [
+          [34, 35, 35],
+          [27, 28, 28],
+          [39, 40, 40]
+        ],
+        "Pure Iron Ore": [
+          [215, 211, 204],
+          [205, 200, 194],
+          [227, 224, 217],
+          [193, 187, 181]
+        ],
+        "Pure Gold Ore": [
+          [255, 226, 35],
+          [250, 193, 32],
+          [253, 210, 34],
+          [255, 238, 56]
+        ],
+        "Pure Diamond Ore": [
+          [162, 255, 235],
+          [75, 241, 205],
+          [57, 214, 199],
+          [51, 193, 197]
+        ],
+        "Pure Moonstone Ore": [
+          [206, 201, 246],
+          [224, 225, 255],
+          [242, 242, 255],
+          [255, 255, 255]
+        ],
+        "Maple Fence Gate": [
+          [174, 143, 90],
+          [170, 139, 88],
+          [159, 128, 84]
+        ],
+        "_Maple Fence Gate Top": [
+          [174, 143, 90],
+          [170, 139, 88],
+          [159, 128, 84]
+        ],
+        "Pine Fence Gate": [
+          [121, 87, 67],
+          [118, 85, 65],
+          [109, 77, 58]
+        ],
+        "_Pine Fence Gate Top": [
+          [121, 87, 67],
+          [118, 85, 65],
+          [109, 77, 58]
+        ],
+        "Plum Fence Gate": [
+          [149, 102, 93],
+          [146, 99, 91],
+          [138, 92, 84]
+        ],
+        "_Plum Fence Gate Top": [
+          [149, 102, 93],
+          [146, 99, 91],
+          [138, 92, 84]
+        ],
+        "Cedar Fence Gate": [
+          [81, 52, 25],
+          [78, 50, 23],
+          [73, 46, 21]
+        ],
+        "_Cedar Fence Gate Top": [
+          [81, 52, 25],
+          [78, 50, 23],
+          [73, 46, 21]
+        ],
+        "Aspen Fence Gate": [
+          [199, 180, 128],
+          [194, 175, 123],
+          [187, 168, 115]
+        ],
+        "_Aspen Fence Gate Top": [
+          [199, 180, 128],
+          [194, 175, 123],
+          [187, 168, 115]
+        ],
+        "Jungle Fence Gate": [
+          [165, 124, 86],
+          [160, 120, 82],
+          [154, 114, 76]
+        ],
+        "_Jungle Fence Gate Top": [
+          [165, 124, 86],
+          [160, 120, 82],
+          [154, 114, 76]
+        ],
+        "Palm Fence Gate": [
+          [214, 153, 73],
+          [209, 149, 70],
+          [199, 141, 64]
+        ],
+        "_Palm Fence Gate Top": [
+          [214, 153, 73],
+          [209, 149, 70],
+          [199, 141, 64]
+        ],
+        "Pear Fence Gate": [
+          [153, 144, 93],
+          [149, 140, 90],
+          [143, 134, 84]
+        ],
+        "_Pear Fence Gate Top": [
+          [153, 144, 93],
+          [149, 140, 90],
+          [143, 134, 84]
+        ],
+        "Cherry Fence Gate": [
+          [244, 183, 206],
+          [240, 177, 201],
+          [234, 169, 194]
+        ],
+        "_Cherry Fence Gate Top": [
+          [244, 183, 206],
+          [240, 177, 201],
+          [234, 169, 194]
+        ],
+        "Spectral Fence Gate": [
+          [32, 178, 170],
+          [30, 172, 164],
+          [26, 164, 157]
+        ],
+        "_Spectral Fence Gate Top": [
+          [32, 178, 170],
+          [30, 172, 164],
+          [26, 164, 157]
+        ],
+        "Mango Fence Gate": [
+          [210, 196, 113],
+          [206, 192, 109],
+          [201, 186, 103]
+        ],
+        "_Mango Fence Gate Top": [
+          [210, 196, 113],
+          [206, 192, 109],
+          [201, 186, 103]
+        ],
+        "Iron Goofy Golem Spawner Block": [
+          [81, 136, 34],
+          [73, 129, 29],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Gold Goofy Golem Spawner Block": [
+          [81, 136, 34],
+          [73, 129, 29],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Diamond Goofy Golem Spawner Block": [
+          [81, 136, 34],
+          [73, 129, 29],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Moonstone Goofy Golem Spawner Block": [
+          [81, 136, 34],
+          [73, 129, 29],
+          [78, 82, 118],
+          [58, 69, 104]
+        ],
+        "Crystal Block": [
+          [92, 242, 85],
+          [173, 253, 177],
+          [122, 252, 130],
+          [82, 229, 63]
+        ],
+        "Rope Block": [
+          [189, 155, 108],
+          [197, 162, 115],
+          [181, 147, 101]
+        ],
+        Ash: [
+          [45, 44, 44],
+          [47, 46, 46],
+          [44, 43, 43],
+          [42, 41, 41],
+          [43, 42, 42]
+        ],
+        "Coal Deposit": [
+          [186, 192, 202],
+          [205, 210, 218],
+          [157, 166, 178],
+          [166, 174, 186],
+          [27, 28, 28],
+          [39, 40, 40],
+          [34, 35, 35]
+        ],
+        "Iron Deposit": [
+          [186, 192, 202],
+          [205, 210, 218],
+          [157, 166, 178],
+          [166, 174, 186],
+          [193, 187, 181],
+          [205, 200, 194],
+          [215, 211, 204],
+          [227, 224, 217]
+        ],
+        "Stone Deposit": [
+          [186, 192, 202],
+          [205, 210, 218],
+          [157, 166, 178],
+          [166, 174, 186],
+          [117, 122, 128],
+          [139, 145, 152],
+          [133, 139, 146],
+          [127, 133, 140]
+        ],
+        "Copper Deposit": [
+          [186, 192, 202],
+          [205, 210, 218],
+          [157, 166, 178],
+          [166, 174, 186],
+          [181, 84, 41],
+          [117, 123, 73],
+          [200, 102, 46],
+          [174, 132, 71],
+          [79, 199, 136],
+          [147, 161, 96],
+          [215, 123, 55]
+        ],
+        "Gold Deposit": [
+          [186, 192, 202],
+          [205, 210, 218],
+          [157, 166, 178],
+          [166, 174, 186],
+          [250, 193, 32],
+          [253, 210, 34],
+          [255, 226, 35],
+          [255, 238, 56]
+        ],
+        "Homestead Core": [
+          [210, 214, 219],
+          [154, 161, 169],
+          [58, 63, 72],
+          [107, 114, 123],
+          [220, 254, 252],
+          [93, 249, 246],
+          [41, 183, 189],
+          [30, 134, 138]
+        ],
+        "Drop Pad": [
+          [241, 199, 40],
+          [43, 44, 45],
+          [154, 161, 169],
+          [238, 238, 234],
+          [133, 139, 146],
+          [94, 100, 108],
+          [122, 128, 136]
+        ],
+        "Copper Ore": [
+          [133, 139, 146],
+          [141, 147, 153],
+          [215, 123, 55],
+          [200, 102, 46],
+          [79, 199, 136],
+          [122, 128, 136],
+          [127, 133, 140]
+        ],
+        "Burner Drill": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [140, 88, 26],
+          [255, 160, 48],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        Crusher: [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [125, 127, 128],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        Smelter: [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [140, 123, 76],
+          [255, 224, 138],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        Generator: [
+          [47, 51, 58],
+          [163, 170, 180],
+          [28, 30, 36],
+          [242, 201, 76],
+          [255, 224, 138],
+          [115, 122, 133],
+          [68, 73, 82],
+          [217, 83, 30],
+          [255, 160, 48]
+        ],
+        Press: [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [132, 79, 41],
+          [240, 144, 74],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Wire Mill": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [140, 108, 85],
+          [255, 196, 154],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Conveyor Belt": [
+          [115, 122, 133],
+          [47, 51, 58],
+          [163, 170, 180],
+          [242, 201, 76],
+          [28, 30, 36]
+        ],
+        Splitter: [
+          [115, 122, 133],
+          [28, 30, 36],
+          [255, 160, 48],
+          [163, 170, 180],
+          [47, 51, 58],
+          [242, 201, 76]
+        ],
+        "Voltite Ore": [
+          [133, 139, 146],
+          [139, 145, 152],
+          [128, 153, 159],
+          [113, 194, 196],
+          [93, 249, 246],
+          [93, 192, 249],
+          [229, 253, 243],
+          [127, 133, 140],
+          [123, 167, 171]
+        ],
+        "Alloy Kiln": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [140, 88, 26],
+          [255, 160, 48],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Electric Drill": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [50, 110, 140],
+          [90, 200, 255],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        Assembler: [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [61, 115, 67],
+          [111, 209, 122],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Sorting Gate": [
+          [115, 122, 133],
+          [47, 51, 58],
+          [242, 201, 76],
+          [163, 170, 180],
+          [28, 30, 36]
+        ],
+        "Belt Loader": [
+          [47, 51, 58],
+          [163, 170, 180],
+          [68, 73, 82],
+          [242, 201, 76],
+          [115, 122, 133]
+        ],
+        "Storage Silo": [
+          [47, 51, 58],
+          [163, 170, 180],
+          [115, 122, 133],
+          [68, 73, 82],
+          [86, 92, 102],
+          [28, 30, 36]
+        ],
+        "Charge Vault": [
+          [47, 51, 58],
+          [163, 170, 180],
+          [115, 122, 133],
+          [255, 196, 154],
+          [240, 144, 74],
+          [164, 80, 42],
+          [68, 73, 82],
+          [93, 249, 246]
+        ],
+        "Machine Bench": [
+          [47, 58, 69],
+          [142, 162, 180],
+          [86, 104, 122],
+          [184, 144, 42],
+          [242, 201, 76]
+        ],
+        "Parts Bench": [
+          [94, 42, 18],
+          [221, 138, 69],
+          [164, 80, 31],
+          [216, 221, 226],
+          [143, 151, 158]
+        ],
+        "Tool Bench": [
+          [53, 35, 79],
+          [154, 123, 198],
+          [101, 68, 143],
+          [125, 243, 240],
+          [47, 180, 192]
+        ],
+        "_Homestead Core Top": [
+          [255, 214, 92],
+          [58, 63, 72],
+          [210, 214, 219],
+          [154, 161, 169],
+          [220, 254, 252],
+          [107, 114, 123],
+          [93, 249, 246],
+          [41, 183, 189]
+        ],
+        "Tree Cutter": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [61, 105, 38],
+          [111, 190, 70],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Voltite Deposit": [
+          [186, 192, 202],
+          [205, 210, 218],
+          [157, 166, 178],
+          [166, 174, 186],
+          [93, 207, 249],
+          [93, 192, 249],
+          [93, 228, 248],
+          [229, 253, 243],
+          [93, 249, 246],
+          [93, 221, 248]
+        ],
+        "Volt Engine": [
+          [47, 51, 58],
+          [163, 170, 180],
+          [115, 122, 133],
+          [28, 30, 36],
+          [255, 196, 154],
+          [229, 253, 243],
+          [93, 249, 246],
+          [164, 80, 42],
+          [154, 92, 255],
+          [240, 144, 74],
+          [77, 0, 211],
+          [68, 73, 82]
+        ],
+        "Deep Drill": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [85, 51, 140],
+          [154, 92, 255],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Shatter Mill": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [85, 51, 140],
+          [154, 92, 255],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Sky Tap": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [51, 137, 135],
+          [93, 249, 246],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Fast Belt": [
+          [115, 122, 133],
+          [59, 143, 214],
+          [28, 30, 36],
+          [163, 170, 180],
+          [93, 249, 246],
+          [47, 51, 58]
+        ],
+        "Charging Pad": [
+          [47, 51, 58],
+          [163, 170, 180],
+          [93, 249, 246],
+          [123, 170, 250],
+          [28, 30, 36],
+          [242, 201, 76],
+          [255, 160, 48],
+          [154, 92, 255]
+        ],
+        "Crystal Vat": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [35, 131, 111],
+          [63, 239, 201],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        Starframe: [
+          [242, 201, 76],
+          [253, 252, 255],
+          [230, 234, 246],
+          [138, 134, 180],
+          [30, 26, 46],
+          [43, 38, 64],
+          [201, 212, 226],
+          [154, 92, 255]
+        ],
+        "Forge Hopper": [
+          [47, 51, 58],
+          [163, 170, 180],
+          [115, 122, 133],
+          [28, 30, 36],
+          [77, 0, 211],
+          [68, 73, 82],
+          [216, 196, 255],
+          [154, 92, 255],
+          [86, 92, 102]
+        ],
+        "Comet Ore": [
+          [41, 32, 33],
+          [42, 55, 27],
+          [33, 27, 27],
+          [29, 24, 24],
+          [60, 129, 15],
+          [84, 227, 0],
+          [48, 80, 23],
+          [36, 30, 30],
+          [224, 255, 205]
+        ],
+        "Comet Heart": [
+          [41, 32, 33],
+          [33, 27, 27],
+          [29, 24, 24],
+          [42, 55, 27],
+          [36, 30, 30],
+          [60, 129, 15],
+          [84, 227, 0],
+          [48, 80, 23],
+          [224, 255, 205]
+        ],
+        "_Starframe Spire": [
+          [242, 201, 76],
+          [253, 252, 255],
+          [230, 234, 246],
+          [138, 134, 180],
+          [30, 26, 46],
+          [43, 38, 64],
+          [201, 212, 226],
+          [154, 92, 255]
+        ],
+        Recycler: [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [79, 125, 59],
+          [143, 227, 107],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Belt Lift": [
+          [47, 51, 58],
+          [115, 122, 133],
+          [28, 30, 36],
+          [255, 160, 48]
+        ],
+        "Belt Drop": [
+          [47, 51, 58],
+          [115, 122, 133],
+          [28, 30, 36],
+          [242, 201, 76]
+        ],
+        "Crop Harvester": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [132, 114, 54],
+          [240, 207, 99],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Belt Tunnel": [
+          [47, 51, 58],
+          [115, 122, 133],
+          [255, 160, 48],
+          [28, 30, 36],
+          [163, 170, 180],
+          [242, 201, 76]
+        ],
+        "Pure Copper Ore": [
+          [200, 102, 46],
+          [215, 123, 55],
+          [181, 84, 41],
+          [174, 132, 71],
+          [79, 199, 136],
+          [147, 161, 96]
+        ],
+        "Pure Voltite Ore": [
+          [229, 253, 243],
+          [93, 249, 246],
+          [93, 207, 249],
+          [93, 228, 248],
+          [93, 221, 248],
+          [93, 192, 249]
+        ],
+        Darkstone: [
+          [41, 32, 33],
+          [33, 27, 27],
+          [29, 24, 24],
+          [36, 30, 30]
+        ],
+        "Darkstone Bricks": [
+          [24, 20, 20],
+          [39, 31, 32],
+          [34, 28, 28],
+          [29, 24, 24],
+          [36, 30, 30]
+        ],
+        "Cracked Darkstone Bricks": [
+          [24, 20, 20],
+          [39, 31, 32],
+          [34, 28, 28],
+          [29, 24, 24],
+          [33, 27, 27],
+          [36, 30, 30]
+        ],
+        "Molten Darkstone Bricks": [
+          [255, 171, 33],
+          [81, 54, 34],
+          [34, 28, 28],
+          [39, 31, 32],
+          [77, 51, 30],
+          [255, 147, 40],
+          [36, 30, 30],
+          [79, 53, 32]
+        ],
+        "Engraved Darkstone": [
+          [47, 37, 38],
+          [42, 33, 34],
+          [34, 28, 28],
+          [39, 31, 32],
+          [36, 30, 30],
+          [29, 24, 24],
+          [24, 20, 20]
+        ],
+        "Smooth Darkstone": [
+          [47, 37, 38],
+          [42, 33, 34],
+          [34, 28, 28],
+          [39, 31, 32],
+          [36, 30, 30],
+          [29, 24, 24],
+          [24, 20, 20]
+        ],
+        "Scorpion Eggs Block": [
+          [204, 195, 177],
+          [219, 207, 189],
+          [196, 185, 171],
+          [234, 219, 201],
+          [245, 231, 208]
+        ],
+        "Stone Generator": [
+          [142, 148, 155],
+          [131, 137, 144],
+          [121, 127, 135],
+          [108, 113, 119],
+          [69, 73, 79],
+          [230, 100, 16]
+        ],
+        "Wheat Helper": [
+          [183, 151, 93],
+          [175, 143, 85],
+          [156, 120, 74],
+          [166, 132, 80]
+        ],
+        "Carrot Helper": [
+          [183, 151, 93],
+          [175, 143, 85],
+          [156, 120, 74],
+          [166, 132, 80]
+        ],
+        "Melon Helper": [
+          [183, 151, 93],
+          [175, 143, 85],
+          [156, 120, 74],
+          [166, 132, 80]
+        ],
+        Showcase: [
+          [15, 15, 15],
+          [159, 128, 84],
+          [174, 143, 90],
+          [135, 109, 71],
+          [111, 90, 59],
+          [122, 98, 65],
+          [100, 80, 53],
+          [148, 122, 76],
+          [122, 100, 63]
+        ],
+        "Pine Item Pedestal": [
+          [15, 15, 15],
+          [109, 77, 58],
+          [121, 87, 67],
+          [93, 65, 49],
+          [76, 54, 41],
+          [75, 54, 40],
+          [62, 44, 33],
+          [103, 74, 57],
+          [85, 61, 47]
+        ],
+        "Plum Item Pedestal": [
+          [15, 15, 15],
+          [138, 92, 84],
+          [149, 102, 93],
+          [117, 78, 71],
+          [97, 64, 59],
+          [104, 68, 62],
+          [85, 56, 51],
+          [127, 87, 79],
+          [104, 71, 65]
+        ],
+        "Cedar Item Pedestal": [
+          [15, 15, 15],
+          [69, 43, 20],
+          [81, 52, 25],
+          [59, 37, 17],
+          [48, 30, 14],
+          [50, 31, 14],
+          [41, 26, 12],
+          [69, 44, 21],
+          [57, 36, 18]
+        ],
+        "Aspen Item Pedestal": [
+          [15, 15, 15],
+          [187, 168, 115],
+          [199, 180, 128],
+          [159, 143, 98],
+          [131, 118, 80],
+          [144, 129, 90],
+          [118, 106, 74],
+          [169, 153, 109],
+          [139, 126, 90]
+        ],
+        "Jungle Item Pedestal": [
+          [15, 15, 15],
+          [154, 114, 76],
+          [165, 124, 86],
+          [131, 97, 65],
+          [108, 80, 53],
+          [123, 90, 59],
+          [102, 74, 48],
+          [140, 105, 73],
+          [115, 87, 60]
+        ],
+        "Palm Item Pedestal": [
+          [15, 15, 15],
+          [199, 141, 64],
+          [214, 153, 73],
+          [169, 120, 54],
+          [139, 99, 45],
+          [154, 108, 48],
+          [127, 89, 39],
+          [182, 130, 62],
+          [150, 107, 51]
+        ],
+        "Pear Item Pedestal": [
+          [15, 15, 15],
+          [143, 134, 84],
+          [153, 144, 93],
+          [122, 114, 71],
+          [100, 94, 59],
+          [107, 100, 62],
+          [88, 83, 51],
+          [130, 122, 79],
+          [107, 101, 65]
+        ],
+        "Cherry Item Pedestal": [
+          [15, 15, 15],
+          [234, 169, 194],
+          [244, 183, 206],
+          [199, 144, 165],
+          [164, 118, 136],
+          [184, 122, 145],
+          [152, 100, 120],
+          [207, 156, 175],
+          [171, 128, 144]
+        ],
+        "Spectral Item Pedestal": [
+          [15, 15, 15],
+          [26, 164, 157],
+          [32, 178, 170],
+          [22, 139, 133],
+          [18, 115, 110],
+          [17, 123, 118],
+          [14, 102, 97],
+          [27, 151, 144],
+          [22, 125, 119]
+        ],
+        "Mango Item Pedestal": [
+          [15, 15, 15],
+          [201, 186, 103],
+          [210, 196, 113],
+          [171, 158, 88],
+          [141, 130, 72],
+          [154, 142, 76],
+          [127, 117, 62],
+          [178, 167, 96],
+          [147, 137, 79]
+        ],
+        "Uranium Ore": [
+          [133, 139, 146],
+          [139, 145, 152],
+          [121, 161, 110],
+          [112, 186, 103],
+          [67, 252, 20],
+          [84, 227, 0],
+          [159, 255, 93],
+          [127, 133, 140]
+        ],
+        "Uranium Deposit": [
+          [186, 192, 202],
+          [205, 210, 218],
+          [157, 166, 178],
+          [166, 174, 186],
+          [84, 227, 0],
+          [88, 216, 1],
+          [113, 254, 57],
+          [67, 252, 20],
+          [159, 255, 93],
+          [76, 240, 10]
+        ],
+        "Atomic Bench": [
+          [43, 51, 48],
+          [147, 162, 154],
+          [89, 102, 95],
+          [182, 255, 59],
+          [111, 207, 31]
+        ],
+        Pump: [
+          [47, 51, 58],
+          [163, 170, 180],
+          [115, 122, 133],
+          [192, 195, 199],
+          [86, 92, 102],
+          [28, 30, 36],
+          [29, 76, 134],
+          [47, 134, 208],
+          [68, 73, 82],
+          [212, 241, 255],
+          [108, 198, 245]
+        ],
+        Condenser: [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [132, 135, 149],
+          [91, 92, 105],
+          [82, 82, 91],
+          [34, 35, 35]
+        ],
+        Centrifuge: [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [132, 135, 149],
+          [91, 92, 105],
+          [82, 82, 91],
+          [34, 35, 35]
+        ],
+        Synthesizer: [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [132, 135, 149],
+          [91, 92, 105],
+          [82, 82, 91],
+          [34, 35, 35]
+        ],
+        "Mob Farm": [
+          [47, 51, 58],
+          [242, 201, 76],
+          [28, 30, 36],
+          [228, 230, 233],
+          [192, 195, 199],
+          [68, 73, 82]
+        ],
+        "Fluid Tank": [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [115, 115, 127],
+          [97, 98, 111],
+          [34, 35, 35],
+          [43, 44, 45]
+        ],
+        "Reactor Controller": [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [132, 135, 149],
+          [103, 104, 116],
+          [115, 115, 127]
+        ],
+        "Reactor Frame": [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [132, 135, 149],
+          [103, 104, 116],
+          [115, 115, 127]
+        ],
+        "Reactor Casing": [
+          [47, 51, 58],
+          [163, 170, 180],
+          [115, 122, 133],
+          [86, 92, 102],
+          [92, 95, 101],
+          [68, 73, 82],
+          [28, 30, 36]
+        ],
+        "Reactor Glass": [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190]
+        ],
+        "Reactor Port": [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [132, 135, 149],
+          [91, 92, 105],
+          [82, 82, 91],
+          [92, 199, 32],
+          [84, 227, 0]
+        ],
+        "Fuel Rod": [
+          [132, 135, 149],
+          [115, 115, 127],
+          [84, 227, 0],
+          [98, 181, 2],
+          [67, 252, 20],
+          [92, 199, 32]
+        ],
+        "Graphite Block": [
+          [37, 40, 40],
+          [34, 36, 36],
+          [42, 47, 47],
+          [39, 43, 43],
+          [36, 38, 38]
+        ],
+        "Coolant Channel": [
+          [132, 135, 149],
+          [152, 155, 170],
+          [85, 85, 94],
+          [57, 160, 206],
+          [61, 169, 217],
+          [74, 194, 241],
+          [65, 178, 227],
+          [97, 98, 111]
+        ],
+        "Reactor Slag": [
+          [115, 115, 127],
+          [98, 181, 2],
+          [103, 165, 34],
+          [107, 148, 65],
+          [128, 130, 144]
+        ],
+        "Atomic Bomb": [
+          [179, 187, 205],
+          [171, 174, 190],
+          [132, 135, 149],
+          [152, 155, 170],
+          [151, 189, 157],
+          [67, 252, 20],
+          [84, 227, 0]
+        ],
+        "Battery Controller": [
+          [47, 51, 58],
+          [163, 170, 180],
+          [28, 30, 36],
+          [192, 195, 199],
+          [41, 183, 189],
+          [93, 249, 246],
+          [68, 73, 82]
+        ],
+        "Battery Casing": [
+          [47, 51, 58],
+          [163, 170, 180],
+          [115, 122, 133],
+          [86, 92, 102],
+          [92, 95, 101],
+          [68, 73, 82],
+          [28, 30, 36],
+          [93, 249, 246]
+        ],
+        "Battery Cell": [
+          [179, 187, 205],
+          [122, 150, 170],
+          [138, 166, 187],
+          [171, 174, 190],
+          [154, 181, 203],
+          [82, 210, 255],
+          [116, 245, 253],
+          [75, 75, 84],
+          [68, 93, 110],
+          [76, 101, 118],
+          [85, 85, 94],
+          [84, 110, 126],
+          [152, 155, 170],
+          [119, 122, 137],
+          [132, 135, 149]
+        ],
+        Collider: [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [132, 135, 149],
+          [91, 92, 105],
+          [82, 82, 91],
+          [34, 35, 35]
+        ],
+        "_Collider Focus": [
+          [171, 174, 190],
+          [136, 51, 71],
+          [159, 59, 82],
+          [152, 155, 170],
+          [91, 92, 105],
+          [82, 82, 91],
+          [248, 93, 128],
+          [166, 160, 64],
+          [84, 227, 0],
+          [179, 187, 205],
+          [113, 43, 59]
+        ],
+        "_Collider Output": [
+          [171, 174, 190],
+          [136, 51, 71],
+          [159, 59, 82],
+          [152, 155, 170],
+          [91, 92, 105],
+          [82, 82, 91],
+          [248, 93, 128],
+          [166, 160, 64],
+          [84, 227, 0],
+          [179, 187, 205],
+          [113, 43, 59]
+        ],
+        Laser: [
+          [179, 187, 205],
+          [113, 43, 59],
+          [136, 51, 71],
+          [171, 174, 190],
+          [248, 93, 128],
+          [255, 125, 175]
+        ],
+        "Wireless Terminal": [
+          [186, 199, 219],
+          [179, 187, 205],
+          [171, 174, 190],
+          [30, 31, 31],
+          [34, 35, 35],
+          [26, 27, 27],
+          [178, 144, 98],
+          [217, 74, 105],
+          [98, 137, 5],
+          [36, 174, 214],
+          [249, 155, 78],
+          [122, 119, 153],
+          [232, 210, 75],
+          [185, 109, 145],
+          [152, 155, 170],
+          [116, 245, 253],
+          [72, 71, 77]
+        ],
+        "Dense Silo": [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [132, 135, 149],
+          [142, 145, 160]
+        ],
+        "Express Belt": [
+          [115, 122, 133],
+          [58, 110, 24],
+          [28, 30, 36],
+          [163, 170, 180],
+          [182, 255, 59],
+          [47, 51, 58]
+        ],
+        "Fast Loader": [
+          [47, 51, 58],
+          [93, 249, 246],
+          [68, 73, 82],
+          [242, 201, 76],
+          [163, 170, 180]
+        ],
+        "Uranium Glass": [
+          [159, 255, 93],
+          [67, 252, 20],
+          [76, 240, 10],
+          [84, 227, 0],
+          [88, 216, 1]
+        ],
+        "Glow Lamp": [
+          [115, 115, 127],
+          [97, 98, 111],
+          [152, 155, 170],
+          [179, 187, 205],
+          [220, 255, 195],
+          [239, 255, 228],
+          [255, 255, 255]
+        ],
+        "_Jetpack Back": [
+          [228, 230, 233],
+          [192, 195, 199],
+          [136, 139, 144],
+          [95, 102, 114],
+          [93, 249, 246],
+          [68, 73, 82],
+          [28, 30, 36]
+        ],
+        "_Atomic Spire": [
+          [232, 255, 176],
+          [253, 252, 255],
+          [230, 234, 246],
+          [111, 138, 82],
+          [28, 38, 20],
+          [42, 58, 28],
+          [201, 216, 192],
+          [182, 255, 59]
+        ],
+        "Isotope Comet Ore": [
+          [41, 32, 33],
+          [42, 55, 27],
+          [33, 27, 27],
+          [29, 24, 24],
+          [79, 138, 26],
+          [182, 255, 59],
+          [47, 90, 18],
+          [36, 30, 30],
+          [244, 255, 208]
+        ],
+        "Isotope Comet Heart": [
+          [41, 32, 33],
+          [33, 27, 27],
+          [29, 24, 24],
+          [42, 55, 27],
+          [36, 30, 30],
+          [79, 138, 26],
+          [182, 255, 59],
+          [47, 90, 18],
+          [244, 255, 208]
+        ],
+        "Fluid Pipe": [
+          [82, 82, 91],
+          [91, 92, 105],
+          [34, 35, 35],
+          [43, 44, 45]
+        ],
+        "Coolant Mixer": [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [132, 135, 149],
+          [91, 92, 105],
+          [82, 82, 91],
+          [34, 35, 35]
+        ],
+        "Coolant Pipe": [
+          [82, 82, 91],
+          [91, 92, 105],
+          [34, 35, 35],
+          [43, 44, 45]
+        ],
+        Scaffolding: [
+          [179, 187, 205],
+          [152, 155, 170],
+          [171, 174, 190],
+          [132, 135, 149]
+        ],
+        "Nova Trophy": [
+          [0, 0, 0],
+          [242, 255, 240],
+          [205, 255, 212],
+          [110, 245, 140],
+          [160, 255, 175],
+          [46, 232, 96],
+          [58, 61, 65]
+        ],
+        "Uranium Block": [
+          [180, 255, 151],
+          [129, 255, 79],
+          [67, 252, 20],
+          [113, 254, 57],
+          [84, 227, 0],
+          [76, 240, 10],
+          [159, 255, 93],
+          [88, 216, 1]
+        ],
+        "Pure Uranium Ore": [
+          [67, 252, 20],
+          [76, 240, 10],
+          [84, 227, 0],
+          [159, 255, 93],
+          [113, 254, 57],
+          [88, 216, 1]
+        ],
+        "Copper Block": [
+          [245, 179, 81],
+          [233, 152, 69],
+          [215, 123, 55],
+          [212, 118, 53],
+          [208, 113, 51],
+          [200, 102, 46],
+          [204, 108, 49],
+          [181, 84, 41]
+        ],
+        "Voltite Block": [
+          [229, 253, 243],
+          [93, 249, 246],
+          [93, 228, 248],
+          [93, 238, 248],
+          [93, 221, 248],
+          [93, 207, 249],
+          [93, 211, 249],
+          [93, 192, 249]
+        ],
+        "Nova Bomb": [
+          [179, 187, 205],
+          [171, 174, 190],
+          [132, 135, 149],
+          [152, 155, 170],
+          [154, 92, 255],
+          [255, 95, 210],
+          [255, 240, 251]
+        ]
+      },
+      bC = "fe6dab3",
+      cC = "6a5bc7a3b99345d49caa772fa80f4b91fd67dc0108b88991f5e840a90ee48009",
+      hC = "60815737ab74e3442430ffd0ba31c5c7a35f65ddb4a5dcb4a6e1f7b6bc050174"
   },
-  37245: WW => {
-    WW.exports = function(WW, iW, OW, mW) {
-      var EW = self || window;
-      try {
-        try {
-          var NW;
-          try {
-            NW = new EW.Blob([WW])
-          } catch (wW) {
-            (NW = new(EW.BlobBuilder || EW.WebKitBlobBuilder || EW.MozBlobBuilder || EW.MSBlobBuilder)).append(WW), NW = NW.getBlob()
-          }
-          var PW = EW.URL || EW.webkitURL,
-            LW = PW.createObjectURL(NW),
-            cW = new EW[iW](LW, OW);
-          return PW.revokeObjectURL(LW), cW
-        } catch (wW) {
-          return new EW[iW]("data:application/javascript,".concat(encodeURIComponent(WW)), OW)
-        }
-      } catch (wW) {
-        if (!mW) throw Error("Inline worker is not supported");
-        return new EW[iW](mW, OW)
-      }
-    }
+  37554: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABFElEQVR42tWVsQrCQAyG+ziCqBR9J8FNF0FxFJ0ddHEsjoKbm+DsO1W+QsIlUlu5Q3RISf/+10v+JHfZbLEuscl0aUzwjMfpMSo3l3453ncqwwerCLABVkXPGBjfKgKrPAEsEYFAwsDCgDWLxjQbCfxyXnRVB3ww1QHABwn2WZq7a27MENhvex7oanyVmkDYTwKTgLGEOkj+3lSHNOWWSooZAgDiyGp8MNUhbNiwcX9KBwrjy20ahoiP96F+xDeTRc6+H/5Ph3BwwwFuV24h+C2+rUM4duH4mXOydnh5HG75Sz+AGYL/gyG8PYolSK9D4vOhrpqqQ1w142+cxqZNowOFwaQX5F11iKtm/I0jOvj7orUOT2nRs8/MNCOvAAAAAElFTkSuQmCC"
+  },
+  37559: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABDElEQVR42q1VvQrCMBDu4wiiUvSdBDddBMVRdHbQxbE4Cm5ugrPvFPkqF+7Say7EDNeQy0e/n6NptdrsHWqx3IqifoXH/DwQdXiM3e0z+wGARmPXjEShh7MWAHQIwJvSAVEKU2SSTROwbobta4mC9j4HNI73iTs9ay8SvY4LDlBt9gKiFKbIMjlQtGHkPgdsIJBPVbjABs3/AL0UpsiyOWBFzGoOGNb1PfUDU23iMB/QS2GKLJsD0ag5kAsamGqTjzwPoFKYIsveD5dX3RZF3smBPmCs4p7kNmmaeQCVwhRZJofwCqbIOzlwJwCpNvnY8wGCwhRZNocwcvG/4CIxLADS/npJgCiFKdKy+QWVcbPPcoaKSAAAAABJRU5ErkJggg=="
+  },
+  37568: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABFElEQVR42tVVMQrCQBDMcwRRCfonwU4bQbEUrS20sQyWgp2dYO2fInMwy+4aL4YcosUcd5shmZ1MNtlssS6ByXRpwHqGZbzvlJtLvzw9RgHYoxYIYOOwKnoGqOFaIgKe6QmoBQKEaGFasHRR22YtYV50A3BrgGfxAcXteSACsReRbHN3zQ2a+YDneQJq4gOF0QcKTuiDtlnbLT7Ad7RGgdijZtpkmoiEgWFoq/BtH3wejA9gH+9DyQL2JjB4ez4w8rr/ygcv0vhQGxg9fvQY+ikf9GenPz8zH94OMSyHW/4SGNQMwefBEKIjiCI5wPQgS+hD1Or20759ohjaqkQl9sH/L5r5EJ327RMFITgAFMnzR20+Ae75s88+sr5zAAAAAElFTkSuQmCC"
+  },
+  37575: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABDUlEQVR42q1VuwrCQBDM5wiiEvSfBDttBMVStLbQxjJYCnZ2grX/dDIHc9x7w+WKTcjusDszS+6aze6oEKv13gnmGzwev4U6vaZqeR05oQFAo3joJk4gh5oGAO0D0LU/IDtCJNlLpghA+203Nq35bXzAB8ld3q06P2c6F5UJQNaoKCA7QiRZxwffYlpvfLBVoAiiyEVlAoD3MIAzQiRZ1wfYi9ZJH0Du/p3rZUVVAMB1lwOCESLJuj6wfdIHLiqpgqseBghGiCTr+ECLb59WR3A+IIEF8ccNVPCUo4IyQHKESLLeOWlbHNwX9pKiKuw1lwOSI0SSdXzwLQ58QJFLYjj3hXixioDsCJGkJPMPw1mzz/RE+UUAAAAASUVORK5CYII="
+  },
+  37579: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABC0lEQVR42mPQN7b6jw8zgIjFq7b8L65qRcEgMbiCsJi0/zJyKv+f5Nn/f9UNYbt4BqEqAEn+vzT3///PF//fDJbDVACT/P+g6///nemYCkD2gowGYRAbRQHIQSABZIziSILepE44NLgZ/f+0IO//1/1z/ldbKmL6AqbgzeIK7Ar+H2v6///VOggGsodmOBCMbliCAUliTTCgNABOC6A0ATRpaKcHnNENVtBuAVbQHOqKJRzW+kDSwpcrQzg9EIxucIJZYACOblAhghkOUMn/X64N9fIBX3TDFIAKENzpAZQWQBjIHsLlA77oJlihgMsHUFoApQmgSUM7PeCMboIVCri+AKUFUBlB3/QAAIlWGPFuvw5CAAAAAElFTkSuQmCC"
+  },
+  37588: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAyElEQVR42mPQN7b6jw8zgIjFq7b8d/EMguNr/2+DxeAKiqta/9uGJvw/cPg4mN5z+zFYIYoCkCQMgxRhVYBsCoaCfUtK/7ck2oLpjS1hqArQHQnCKI4k6E2Sw+HK/5v4w2HZ+Vu0CIeFzZFgvGNKGhgPdDhc+n8dfzj0H75Ii3BATgsgeqDDoWl9+4ClB1haALEHOhyM4swHrHyApQVQ2hj04XD+2WtahANyWhgS6eHRh8+0CAfktDAYyoeW9Z0Dlh6Q6wzqhQMADvgp4IA+5Y0AAAAASUVORK5CYII="
+  },
+  37595: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABIUlEQVR42mPYvPvsfxCeMXvV/9Xr9oExiA0TZ4AJmmV3/Tfs2wHGIDZMnMHbO+Q/CDs6ev7HxmYIDY37D8LoJsDE4QpcYvP++6SWgTGIDVcAMgYkGHTp//+Sr3/BGMQGiYGtgLm2a9nu/7O2ngZjEBvuC5CXQLi8qvN/S/tUMAaxYeIM1AsHZ/+Y/z4RqWAMYqOGQ1Lef5f5R/8HH7oNxiA2SIyEcAAai24CSAwlHCYu3Px/8aajYAxiD0Q4oPsCJRxC8uowYhMkRnw4gDC6G+BWEPQF0eHQOXPV/9mr9oIxiI0SDqDgRY8LkBjx4UBUekBPUQMRDlXTVoFzFAiD2CjhAMpu6LEJEiMhHIgpH9BLmNH0MHDpYbR8GK0vZq/6DwB0RRnQ+ThTMgAAAABJRU5ErkJggg=="
+  },
+  37599: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA90lEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbiCA4eP/9fcvve/9bkr/2Ov3wHTIEVwBei6YRjFhCt///6f8fvn/9if38A0hgJkSZBiFAUgB7l4BqFgFEcS9CZ1wsHo8Mn/PpdvgDGITXo4bPvz+3/1rx9gDGJjKECWxFAwWMIBOS2A0gbp4YA3ukEKkCUxEsxgCYeOZy//V798/d/nydP/iTdvkxEOeKMbpgAmCWIPynDAm7uJCge80Q1LMMjWDMpwwJu7iU4POKMbZgWyNYMyHPDmbqLLB5zRTTDJDZZwAJUJoLIBVEaAygry6guc0U0wyVEUDgCt4Cl9gFu9RAAAAABJRU5ErkJggg=="
+  },
+  37602: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAoElEQVR42pWSwQ6AIAxD+QY9qAf1ZEw8+v//pilJCbAO9NAQmgesY2EYp+e8biP46348YV62aGBDEcBaAPlK/z9ASYCClwAvBRUBiKcgepAEcrD/hCoyb5gb0wXMDayBoIxJQEVtpojfnTdF3tDqQQJ4qk4AL6gELqCG5hvAqLIGbFqjH+pPMoA3MEUfahmgLs6k8IalANS4JaCbwht5AC91o2ckw5oiNQAAAABJRU5ErkJggg=="
+  },
+  37604: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApElEQVR42pWSsQ6AIBBD+SjjYmLi4ujox7k5+QF+oKYkJcD1QIeG0DzgelwYxuPZ9tsI/rJeT5jmMxrYUASwFkC+0v8PUBKg4CXAS0FFAOIpiB4kgRzsP6GKzBvmxnQBcwNrIChjElBRmynid+dNkTe0epAAnqoTwAsqgQuoofkGMKqsAZvW6If6kwzgDUzRh1oGqIszKbxhKQA1bgnopvBGHsAL5Ao2Xz94CG4AAAAASUVORK5CYII="
+  },
+  37609: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR42pWSwQ2AIBAE6cbExJc1+PNnBVbg16ctWLFmSZYAtwf62BA2A9weF45leO59NoJ/bdMTznWMBjYUAawFkK/0/wOUBCh4CfBSUBGAeAqiB0kgB/tPqCLzhrkxXcDcwBoIypgEVNRmivjdeVPkDa0eJICn6gTwgkrgAmpovgGMKmvApjX6of4kA3gDU/ShlgHq4kwKb1gKQI1bAropvJEH8AIN9webxwaFmwAAAABJRU5ErkJggg=="
+  },
+  37618: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAuklEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbiC4qrW/zeD5f7/35n+/1V3Gph28QxCVRAWk4aCMRSgW4GhAGQsTgUgB4EEkDGKIwl6kzrh8KbN+f/XRelgDGLTIBz6ctz+N7gZDe5wQE4LoLRBg3AACT7Jsx/c4YCcFmiUHkCCoPQASheDNhyQ0wKNygeYBKycGLTpAZYWQGwahgOsnBi05QNynUHDcICVE4O2vkCuM2hUX8AkqZseAIE8ugrc78dyAAAAAElFTkSuQmCC"
+  },
+  37622: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA1klEQVR42mPYvPvsfxBOms/yP2krEwZmmDF71f/i4nqsGKSJYfW6ff8Tk/L/Kykr/w95zACmQRgkhqJAW0f3/67jt/+D+CCFGApAgiAFIAxSjNUEEAYpRFEAciSIg+5AuAK4NztZMTGKAqqEg3WzEBhjDQeHDnGwF0HWgdikKwD5HSQBwoM6HJDTBHnRjTfBIKeFoZ8eQBhneoC5Z2inB6LKBxDGWT6A2EO7fFDX0ABHFN70ALKKYHrAqWBIpAfkyMJZPhCMbrwJZkiUD0SnB4L1xQCkBwDAz5dl0mhhiAAAAABJRU5ErkJggg=="
+  },
+  37629: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAd0lEQVR42mNI2sr0Hx9mSJrP8n/1un3/QfTm3WdRMEgMrCCpk/U/TGHQpf9gDNMEUQDFIMHkJ//AGKcCmPFYFYCtQsYwBTDV6KZhOBLDNLACqodD9O3/YIzTmwQVDI9wIBjdBBPMaHoYTuEwWj6MpofR8mGYpAcArqq1xeAQtUAAAAAASUVORK5CYII="
+  },
+  37635: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA0ElEQVR42mNI2sr0HwPPZ/m/efdZMGYAcYqL67HiGbNXQRQkJuX/V1JWBuOQxwxgGiS2et0+hAKQBEhg1/Hb/7V1dDEVgARBkiAMUoxVAUgCRGM1Ad2BIDG4I5M6WTEwwptUDQfrZiEwxhoODh3iYCNB3gSxSVcA8jtIAoQHdTjA0gLWcCAY3UQlGOQ0MXTTAywc8KYHEB7a6YFg+QALB7zlA0hw6JcPoMhS19DAnR5wRjdBBUOqfMAZWQSjm6gEM2TKB7zpAW/2J1iA0C49AAD6CJdl39dN0AAAAABJRU5ErkJggg=="
+  },
+  37639: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAEACAYAAACOKzdSAAAACXBIWXMAAAsTAAALEwEAmpwYAAABJElEQVR42u2ZPQrCQBCF9yj2lpZp7OyDXRRsLT2AaOkRBAutLBRsLAULe/EQXsJu5Q0MqOxPVkESfcWDzcwjs/st7E9itrujhWatjl1muQhtjZv5YmOL3tAp5AxceV7YW3/6JMTkDY+G9aotet/gLIGO4OG1g4hJJ/eHs4VGzUyGB6GtcUMO5EAO5PAdDpfJQOQcBRLjU0OEdrrBW6JqHIKziUT3akRopxu8JciBHMiBHOrAIbraa1KVbvCWqBKH6GxqQo3pBm8JciAHciCHOnAotV/o7cC7XwQNtdgvSp0f9KboPT8EDb9zjiIHciCHv+SgK73KudrrMN83OEtU7fwQnc3oB8ygwVuCHMiBHMiBHMihbhyiu3/0h1epP2LOEh9zuAOg5hAlX80IcQAAAABJRU5ErkJggg=="
+  },
+  37643: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA7ElEQVR42mPYvPvsfxA2y+76b1K7EAMzzJi96n9xcT1WDNLEsHrdvv+JSfn/z1669X/FsetgDGKDxFAUaOvo/rdccA6MQWysChw3PQZjrApgkl6HPoIxXAHIkSAOugPhCmDe1IusxsAoCqgTDrvP3ARjnOFglFYHxli9aegXDfcqiI01HNx2vQKHAYgetOGAjLGGAzLGUGCW3wEPBxAbazjA0gKIPXTTA8FwQMYYCpDTwqAOB4LlA8FwgEliDQfktDC0w4Fg+QALB6zlA3JaGNTlA+X1Bd4Eg5wWBnV9QXk4wMoGrAqQ0wJ1wwEAA8zhPb9HSHsAAAAASUVORK5CYII="
+  },
+  37652: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAd0lEQVR42mMwqV34Hx9mMMvu+r963b7/IHrz7rMoGCQGVqAXWf0fpjDo0n8whmkCK4BhkGDyk39gjFMBzHisCkBWIWO4AphqdNMwHIluGlgB9cMh+vZ/MMbpTYIKhkc4EIxugglmND0Mp3AYLR9G08No+TBM0gMAFfvrlbAQQj0AAAAASUVORK5CYII="
+  },
+  37656: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA40lEQVR42mMwqV34Hx2bZXf937z7LBgzgDjFxfVY8YzZqyAKEpPy/5+9dOv/imPXwRjEBomtXrcPoUBbR/e/5YJzYAxiY1XguOkxGGNV4HXoIxjDFGEoQHcgSAzuSL3IagwM9yZ1w2H3mZtgjDMcjNLqwBirNw39ouFeBLExFLjtegUOBxA9qMMBGWMNB2SMocAsvwMeDiA2hgKQBHKaGLrpgWA4IGOs4YCcJgZtOBAsHwiGA0wSZzggp4mhGw4EywdYOOAsH5DTxNANB4L1Bd4Eg1xXDPNwgJUNOMMBOU1QLxwAkVThPTeQe1AAAAAASUVORK5CYII="
+  },
+  37659: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABLUlEQVR42q1VIQ4CMRDstwhBYBD4syTwAT5BwgtISDAYBEgkkgegMGgcjheUbMk03em1e6KiyW5vLzc7szvnNtud3x8u4UjMueu6hR8dH35yfnmJkcuROBTM799wUCDx9Pr+FyxX63ghMXI5EocCeWgW4IJfsDGYbQ7mYXx6xk9IrHiY3T4ZBrlTPMgFusALsU254ALkkQcuUDxUMbTjAX3LkdlQPECsFANyx/KyusWC2GZpYBQPVQxteEj1Bw+Yj4gB3LM2jvVndXt5yOYh1Z8nzMbQhodUf+Twi4gBu8ja2Nvdx0PmD1WHMTG044H9QfEAsVIMyh+q2z2Yh6LDmBja8cD/C8VD6s2sjb3dg3koOoyJoZ0/MA/KH1JvZm3s7e77X2Q8VB3GxGC1+QPWXhzw1oHRVwAAAABJRU5ErkJggg=="
+  },
+  37661: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA6ElEQVR42mPYvPvsfxD2WXDgf8zqUxiYYcbsVf+Li+uxYpAmhtXr9v1PTMr/v2WV8f9ps9T+O7t6/i/5+hcshqIAJBEcHgvGQZf+YyoACcIUgBRjKAAZC5IAWQOyDq4A5EgQB92BcAUwbzpP2YKBURRQHg5TLsz4n1tgAcYgNoYvvHuWwL0JYpOuAKcVgykccEYW0dFNMMHgTHKj6WHwhcNo+QBxZPO+meCIqqmw+996YhKmL2LmLiY+PYAUYygAGQsyHmQNyLpBGQ6g2ARFFixdYI1NossHrCkKlg5AClFS1Gh6oFI4AABU+RkYgNIlhwAAAABJRU5ErkJggg=="
+  },
+  37668: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAeElEQVR42mOIWX3qPz7M4LPgwP/V6/b9B9Gbd59FwSAxsALnKVv+wxQGXfoPxjBNYAUwDBJMfvIPjHEqgBmPVQHIKmQMVwBTjW4ahiPRTQMroH44RN/+D8Y4vUlQwfAIB4LRTTDBjKaH4RQOo+XDaHoYLR+GSXoAACeYokzuMh9bAAAAAElFTkSuQmCC"
+  },
+  37677: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA5UlEQVR42mOIWX3qPzr2WXDg/+bdZ8GYAcQpLq7HimfMXgVRkJiU/7/k69//zq6e/6fNUvu/ZZUxWGz1un0IBUGX/v8PDo8FY5BCDAUgQZgCkGIMBSBjQcaDFIKsw1CA7kCQGNyRzlO2YGC4N6kXDlMuzPifW2ABxiA2hiO9e5bAvQlik66AoBWDIRwIRhbB6CaYYAgmudH0MHjCYbR8gLih9cSk/zUVduDIat43E390x8xdjKkAJIg3PYCMBRkPsgZk3aAMB1g6AEUW1thEjm6ssQkSxJtgQMaCJGDpYjQ9UDs9AAAMTBkYv+EL+gAAAABJRU5ErkJggg=="
+  },
+  37685: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAyUlEQVR42mPQN7b6jw8zgIjFq7b8L65qRcEgMbgCkMC6/qj/MnIq/5c12oNpF88gVAUgQZiiqng9TAW/P176f2pL1f8P55PBNIaCXVPiwJIgGqQYRQHIQSDJrw9mgyVBNIojCXqTOuFA0JuwAIIpwlAAcvmeBeFg+saJeVhMqHcHSx5fUQOmMcIBOQxAYTIQ4UDQm7AAginCUABLB7B0gTU9gCRh6QIjHJDDYCDTA15vEsw4sHQASxcYCmDpAJYusKYH5LxBdDgAAPA9JwuWaUAMAAAAAElFTkSuQmCC"
+  },
+  37691: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAfUlEQVR42mPQN7b6jw8zgIhljfb/1/VHoeAJBWYIBU+evfwvI6eCQcMVHDh8HCyAThOv4PfHS2CBD+eTwTSMD1cA4mDDcAUEvUlQAcjP6OFQFa+H6gZsYYGiAJtXSVOAHgYgPj3DAeTngU4P2MJgMKQHUF6hd3rAljeoEw4Ae4L1dkg6/AQAAAAASUVORK5CYII="
+  },
+  37700: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAY0lEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbiCmPjU/wcOH0fBIDG4ApAASBc6DVcA4nR0T8CgUawACSBjFCtADnLxDELBKI4k6E3KwwFdEoZJCyiQ19Dp0XAYiuEw5PMFAA+R/+xFE4cJAAAAAElFTkSuQmCC"
+  },
+  37704: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABKUlEQVR42mPQN7b6jw8zgIjFq7b8L65qRcEgMbiCsJi0//2HL/5X9Yj+rxWc+d/80M3/Lp5BqApAkjf/vPtf+Pn6f3lbX0wFMBAExKnP/mAqkJFTgdsPYqMoADkIJICMURxJ0JvUCYdl52/91/BLAmO97WcxfQGSePPv+/+kn6//KzmHYCoAScIUJNx8N0TDYc/tx+C0AIp21dUHMX0BkoRFN0gRhgJQYoElmKgz94doOJx8+xEc5aCodj15H396ALFxhkPX13v/PY/fGaLhcO0fJJpBWR9r7kYuH0BpA2c4LP7+FHsJM2TSAygtgDDW3A2SAKWHecSkB6wlzJApH0BpARTtWHM3SBIEThNTPmAtYYZMfQGKclBUY83dyOmBYH2BtYShXTgAAL6JIkOr0S6LAAAAAElFTkSuQmCC"
+  },
+  37709: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAoklEQVR42pWSUQqAIBBEvUQUdOA+g376CTpCdMJihBF1Z7U+BnF46s66YVjWZ74vI/jTcT5h3PZoYEMRwFoA+Ur/P0BJgIKXAC8FFQGIpyB6kARysP+EKjJvmBvTBcwNrIGgjElARW2miN+dN0Xe0OpBAniqTgAvqAQuoIbmG8CosgZsWqMf6k8ygDcwRR9qGaAuzqTwhqUA1LgloJvCG3kALy7/W2OcSfXIAAAAAElFTkSuQmCC"
+  },
+  37714: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABgUlEQVR42sWVv0oDQRCH9xF8BJ9ACztrG4s0YqdpU2gV7LxO8A+IYGnSiYIgYiViqVj4AAYfIeALiGcujHwLc945s54gnMWEY+d3l9nffjsT5hcW5acI/Jxd3sjDUKSbv8nJJJfxi8S1UrC1vSvDdZH7xyc5ODyO4qXllbpAkyR4dgWaVGFNsBbymEDQn/32FxTEQjVqRTZu81c+XGci2ce73BYTGd05PmRzRSzw/OIqis0uSPQ2+jGSPuzsHcVwfVgN49KHQfd/fOC4YWE0ncbjNj5wWBRIIDa70K3pTlwfNOH60AnP5dsGuRZ5gAWCZ+NDb+aLB9hwfeCoG3lAwFeMYL/zWvpgkGvJB/yHBZjguI0PXFi92bDh+lBtAcn+kASGGjRpkGvJB3oCLNAjXB64sOoDbCR5IJI+aANxeaAGEggNci35wIyABWaG2x9YVB9MM6/2h2obSA4Utz9Qg75tkGuRB1gg3HkBJLoT08yr86KRh+S8ON0sSh4Mcn/y4RPBwmW9+9welQAAAABJRU5ErkJggg=="
+  },
+  37718: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA4klEQVR42mPQN7b6jw8zgIjFq7b8l5FTgeNr//6DxeAKiqta//8/Muv/oTij//+fXwPTLp5BqArCYtJQMIYCkNEHDh//39E9AczGqgAkCVKEoQDkIJAAMkZxJEFvkhwOR/5iC4drO/6fzLAFh8PmcD0yw2HJ8jVgjDMccCoYgHDY9AdbOAD9f6HIA0wvCdAiMxxwRjfBBDMA4ZC7eif2cACnB2C6GCHpQSOqGHs4gMsHaDkxAsoHnaQ67OEASgewcmIEpAf9rA7s4QAqF2DlxAgoH5q3HMFeX4DTA7ScGFLpAQBy/fHaVH9VkAAAAABJRU5ErkJggg=="
+  },
+  37727: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAfElEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQIzi4nqsGCTHAFKdmJT/X0lZGQWDxEBycAXaOroomHQFjpse//c69BFMgzBcAcghIA66A0FiYEcS9OaQCwe3Xa/AeKSHA3KaGKnhAEsLIz09gNLBaPkwGg6j4YBZPtAmHABVRAIzmbagKQAAAABJRU5ErkJggg=="
+  },
+  37736: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAnUlEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQIzi4nqsGCTHAFKdmJT/X0lZGQWDxEBycAXaOrooGEOB46bHcOx16CN2BSAJmCK4ApBDQBx0B4LEwI4k6M3BFA5uu16BMciLIBprOCArGqbhAIpqrNGNnmBgikZAOGBND7C0MILSA9byAWeCGWHlwwgJB+T6Amv5MALDAWf5QJtwAABfnC5LgZ1vfQAAAABJRU5ErkJggg=="
+  },
+  37741: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAq0lEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQIzi4nqsGCTHAFKdmJT/X0lZGQWDxEBycAVehz6CseOmx2AaQwFIAoZxKoCZAMJwBSCHgDjoDgSJgR1J0JuDKRzcdr0CY5ACEI01HJAVDdNwQFaA4k30BANTNDTDgWB0I4cDVgUwE4Z2ekDO/lijm/wEM2TDAW90E5Vghkc4EKwvCCaY4VE+EAwHnAmGNuEAAHBUWrC7qgOdAAAAAElFTkSuQmCC"
+  },
+  37743: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAvUlEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQIzi4nqsGCTHAFKdmJT/3+vQRzB23PQYjEFiIDmsCkA0hgKYTrwKsFoBcgiIg+5AkBjYkQS9Sb1wcNv1CoxBDgTRpIcDQRNgEjBFgzIcCMYmwXAgmKKQjR/04QCKLPKiGzkcsCqAmTAk0gPMN3izP3kFCM4EM9jCAZYWcOZu5ERDWYIZ1OGA7FDyqgOiE8ygri9gaQGrL5Cjm2A44EwwtAkHANwsipZM361vAAAAAElFTkSuQmCC"
+  },
+  37751: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAiElEQVR42mNoaZ/6H4SLi+v/Y2MzhDxm+A/CSVuZ/mNjMzj/EfkPwjHHFeCCyGy4AhAHG5uwAmRjCSrA6gaC3qQ8HHw+cP0HYZC9yGwqhgM2KyKuCgyucMAWWVQOB1xJbtCGA7aIo2I4gNIAVisGWzhgjSzqhQOyIIo3R9PD4EwPI7l8GBb1BQB1+KltjjlsmgAAAABJRU5ErkJggg=="
+  },
+  37753: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABT0lEQVR42mPQN7b6jw8zgIjFq7b8l5FTAeNvNxv///9yDSwGV1Bc1QqX/PVyO5jt4hmEqgAmCaI/nfTBVACzAiSJ1QRkSQwFIAfdDJb7/39n+v//l+b+f5Jnj+pIgt4kKRx+PJwDDIcr2MMBJAnCWH0Bk/xyMR2McYYDSBJnOMAksYbD/UT9/18XAcPhWNP/T+0WtAwHUIz+/3wRezjAohurL5DTAojGGQ44TUCWxBoOoDTwqjsNkiYWGNA8Pbxahzs94IxN5LQAYuMMB5wpClkSazh8WpD3/3lt8P83bc7//6/1oWU4gMuHB124ywecuRs5LYDSBs5wwFnCIEtiDQdYuQArJ2gYDqDYxJkeYNGN1RfIaYFG6QFWLsDKCRqGAyhGcZYPsOjG6gvktECj8gFWLsDKCVqnB1z1BSy6caYH5DqDBvUFrFyAlRNEhwMA9j8lgkHbEBMAAAAASUVORK5CYII="
+  },
+  37755: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAoUlEQVR42pWSsQ6AIBBD+TEXTYwOxoHRxf//CUxJSoDroQ4NoXnA9bgwzWuK120EfztjCst+ZAMbigDWBqhX+v8BSgIUvAJ4KagMQDwF0YMkUIPvT6gi64a5MV3A3MAaCMqYBFTUYYr83XVT5A2jHhSAp/oE8IJK4AJqaL4BjCprwGY0+qH/JAN4A9P0oZcB+uJMCm9YGkCNWwFeU3gjD+ABssjxSIVC2SIAAAAASUVORK5CYII="
+  },
+  37759: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApElEQVR42pWSsQ6AIBBD+RAT4+IHObk4mzi7+g1+sqYkJcD1QIeG0DzgelxYjuHZ79kI/nZNT1jPMRrYUASwFkC+0v8PUBKg4CXAS0FFAOIpiB4kgRzsP6GKzBvmxnQBcwNrIChjElBRmynid+dNkTe0epAAnqoTwAsqgQuoofkGMKqsAZvW6If6kwzgDUzRh1oGqIszKbxhKQA1bgnopvBGHsALLmgBa5jKaxAAAAAASUVORK5CYII="
+  },
+  37765: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAACACAYAAAA27Cg+AAAACXBIWXMAAAsTAAALEwEAmpwYAAACeUlEQVR42q1XO07FQAzcc1AgEEJwXyoqKioqKnouFuJlZzO2x5sgUazyXuL4Mx5/0raX5217e9z6VZy2fdxv/eDm983vGS95AbsJATtdQKmWAnaDTU0fhNp+hummHOtXJ6DOjML+vD7Jh4cPps6uJghz7w9CoMQhmrCHX7dDwB6aBo7C4fB5d6gEUHiphwm7JghTTqDCYQhrAcpJY9xdmEOoFnA4xPCcBn5LclJxwaW7QvEUBxcmJ8w0WaIcUAiT+TCzGQXgU8KBOQHQrvGBVSJJxkf7vV89HyJQ+7WtuOBxgP3gjw+Ty9CFWTURh0PRhi70B2GXKdiizehTW/WGNR9GpR3lP/pBzI3vD+zDFIB6aJBhIqODZgzcGofupN2wNxkHM5faIHNS8iFW1eBEc6Uf072fPFCCUFNtJ+MQqilns8IhaSjTveQkHjJQyHCHmks/4rCTpkn1FNWRC0sYY+FYjWwikpIP0JD4AK+Zfks+yPWgBEqlm0b1ej2YOKiR4ApHjQTZH2L5Sx9omNS0T3xA+XOPmFCjL6u66HxQqmngH7ng8k98YBxMuOQDyCtxgJNSw+ncjJxw/SFAq9Ot8pEELo8DmU2uCxZwOCxb0J9xQK12PjD2gFniwKVnJBrpb2pnyD7wyohMSsJguSEiNzfpLq+LpziU6wFsSxyWc/PUB4aXeblsIE4gzov0+XDJBy472szyusiNffpgb/N6ACFH2rJXh6+BKejCBGFih5kCsMm1MUaEXvaW+0P6nPyffXLxWVsny4UJwsTJezpxyoUzLRhx8aec5HWRZoX+IJXfF5UZJxAbyODpb4865UNwbDaR2UAUH0aYP1s7DS+kjwVRAAAAAElFTkSuQmCC"
+  },
+  37771: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApElEQVR42pWSQQ6AIBAD+ZVXj37BT3rx4tlPGGPiVzQlKQG2C3poCM0A22XDsBzPvN9G8KftesK4ntHAhiKAtQDylf5/gJIABS8BXgoqAhBPQfQgCeRg/wlVZN4wN6YLmBtYA0EZk4CK2kwRvztviryh1YME8FSdAF5QCVxADc03gFFlDdi0Rj/Un2QAb2CKPtQyQF2cSeENSwGocUtAN4U38gBemmrgx7lTTjcAAAAASUVORK5CYII="
+  },
+  37780: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAnklEQVR42pWSwQ6AIAxD+XhPaqIeNPGin6opSQmwDvTQEJoHrGNhmofnuk8j+PuxPGHdxmhgQxHAWgD5Sv8/QEmAgpcALwUVAYinIHqQBHKw/4QqMm+YG9MFzA2sgaCMSUBFbaaI3503Rd7Q6kECeKpOAC+oBC6ghuYbwKiyBmxaox/qTzKANzBFH2oZoC7OpPCGpQDUuCWgm8IbeQAvG4++15SMJnYAAAAASUVORK5CYII="
+  },
+  37783: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR42pWSMQ6AIBAEeYadlR/wXxYWln7LzsoH+CTNkiwBbg+02BA2A9weF5ZjePZ7NoK/XdMT1nOMBjYUAawFkK/0/wOUBCh4CfBSUBGAeAqiB0kgB/tPqCLzhrkxXcDcwBoIypgEVNRmivjdeVPkDa0eJICn6gTwgkrgAmpovgGMKmvApjX6of4kA3gDU/ShlgHq4kwKb1gKQI1bAropvJEH8ALncGOPwN7ovQAAAABJRU5ErkJggg=="
+  },
+  37790: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAo0lEQVR42pWSwQqAIBBE/bWOHfuD/jCIDhEEnfqtYoQRdWe1DoM4PHVn3XAMy3PPuxH8a9qecI5rNLChCGAtgHyl/x+gJEDBS4CXgooAxFMQPUgCOdh/QhWZN8yN6QLmBtZAUMYkoKI2U8Tvzpsib2j1IAE8VSeAF1QCF1BD8w1gVFkDNq3RD/UnGcAbmKIPtQxQF2dSeMNSAGrcEtBN4Y08gBfx/sln/hITjwAAAABJRU5ErkJggg=="
+  },
+  37792: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAi0lEQVR42mPQN7b6jw8zgIjFq7b8L65qRcEgMbiCA4eP/7cyUvvfNXE2GIPYIDEqK9jQ64WCURSAHOTiGYSCURxJ0JvUCQcnCw24L0BsDF9QrmBIhIOXrRbcFyA2hi8oVzAkwiHIRRfuCxAbwxeUKxgS4RDlZQD3BYiN4QvKFYymh9HyYbS+oGc4AACpTUfplqUPsAAAAABJRU5ErkJggg=="
+  },
+  37794: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApElEQVR42pWSyw2AIBBEKcGzZ4uwLa8eLcFK/RSgGZIhwM6CHiaEyQN2lg3HMjz3PhvBv7bpCec6RgMbigDWAshX+v8BSgIUvAR4KagIQDwF0YMkkIP9J1SRecPcmC5gbmANBGVMAipqM0X87rwp8oZWDxLAU3UCeEElcAE1NN8ARpU1YNMa/VB/kgG8gSn6UMsAdXEmhTcsBaDGLQHdFN7IA3gBYCyfH50PSeQAAAAASUVORK5CYII="
+  },
+  37801: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAoUlEQVR42pWSvQ6AIBCDeXxHN9/AuLi4+lb+zJqSlADXAx0aQvMB1+PCMSzPPe9G8K9pe8I5rtHAhiKAtQDylf5/gJIABS8BXgoqAhBPQfQgCeRg/wlVZN4wN6YLmBtYA0EZk4CK2kwRvztviryh1YME8FSdAF5QCVxADc03gFFlDdi0Rj/Un2QAb2CKPtQyQF2cSeENSwGocUtAN4U38gBe8B5Bdu0nAAAAAAAASUVORK5CYII="
+  },
+  37807: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAACACAYAAAA27Cg+AAAACXBIWXMAAAsTAAALEwEAmpwYAAACUklEQVR42pVXIVIEQQzMQ5E4PJLCUMjTGAwCzQd4Ag6FwoBB8YGlZqie6iSd7J6YuqvZzCTbnU6ydnX62G6fvuYa/3ld3LxthocwGJs4NH4tnsJaBnyCb0o3KDfToAoOh0wFx8tUcHzIrh8+t9PLz1zR+PL+/d8Aa2ywq7FnY3OsEgc8HBvDDR6M09MAf+AGweGgVcEtHPgUvyZuTDhEVxPJx9ffuRSrFjmIrow3JQ68MdxEdku6catVwS0cVJLwrWXSlvkAmB2S2GTqFw68eff8vTG7Lga4QmY5umHNdI81Y6iCW0FygBGHmdU4NQKUaV/p0imrojtJT9KtkiTRrXLikPxdCSrlz/lYpn0US4kDG0ocWP6Lbj7FbloccMjJn/MB8nc4VJXmGA5VGU44xGqfcFCZZaod7eLQVnvOrNSSpPwP4cDVPsk/bkKrshSrzDJOkij/acBVJfp38lc4THWjklSVJtUH9r/e4rD8FaLWleFd+cuWFDPLunaU6FaurGtHiW4ABvlJHLh2uwGjxEEVDT5kXT46A9WOHN2qHUkcYueTdJfajPJ3A2eJQ9eOWrrTBLJLt2pHu/NDi4OTf1WGFw7dwGddO0rVPraj83BQ7Wi+heo43HlKHJyLbuCzrgyfJ3/Vjs7DoZR/9XUk014pzLoyvAyqMrzU3Q18S/6Ya3lUdK+pGov7QqkG32QQ3VhXhh3dVcVvP0AW3d3A5+jenUhjZrkvlKrSpBtk2quBD5+WFr8SE91dGV44oMHzSjhwPki6FQ6TzYhDdJNwiG/0BwPzgWPUMgHzAAAAAElFTkSuQmCC"
+  },
+  37809: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAdUlEQVR42mPQN7b6jw8zgIjFq7b8l5FT+X/g8PH/Hd0TwGyQGFxBcVUrWBIZu3gGoSqIiU9FwRgKQMZ+2VD3/8MELzAbQwHIbmSMogDkIJAAMkZxJEFvUiccQILIGMMXlAfUaDgMoXCgTr74eWETOG/QOV8AAH2KBtTFvnlHAAAAAElFTkSuQmCC"
+  },
+  37811: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAuUlEQVR42mPQN7b6jw8zgIjFq7b8L65q/X/g8HEwBrFBYnAFYTFp/2XkVP4rRc37X7XpIZjt4hmEqQAkee3Tf9wKlt/9+V+/7QJuBSBJkDUYCkAOAgkgYxRHEvQm9cLBr+3A/xWXPuD2xcQTb/8373mBW0H2pqf/NQu241YAkgRZM6jDgYbRTTDJDaZwoGF0E0xygykcaBjdBJPcYAoHGkY3wSQ3mMKBhtFNMMkNpnCgYXQTTHIUhQMAwz7pwt1fOBwAAAAASUVORK5CYII="
+  },
+  37816: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApklEQVR42pWSsQ2AIBRE2cbOygVcytbSEVzBzsoBnExzJEeAfx+0uBAuD/j3+WEZjmefbyP423Q9YR3PaGBDEcBaAPlK/z9ASYCClwAvBRUBiKcgepAEcrD/hCoyb5gb0wXMDayBoIxJQEVtpojfnTdF3tDqQQJ4qk4AL6gELqCG5hvAqLIGbFqjH+pPMoA3MEUfahmgLs6k8IalANS4JaCbwht5AC8bL3g7sYle4gAAAABJRU5ErkJggg=="
+  },
+  37818: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAfklEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQIzi4nqsGCTHAFKdmJT/f6aZzv8z5upgDGKDxEBycAUgif8WimAMYpOuAKcVIIeAOOgOBImBHUnQm9QNh83mWmCMNRxAEs8sVMAYxCZdAU4rBls4IGPiY5MkBVitGE0PVAoHADgFkfePDq3bAAAAAElFTkSuQmCC"
+  },
+  37825: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAe0lEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQIzi4nqsGCTHAFKdmJT/33SWwX+zs7pgDGKDxEBycAVgyf+aEAxkk64ApxUgh4A46A4EiYEdSdCbVA6HLfpgjD0cQJLPtCEYyCZdAU4rBls4IGPiY5MkBVitGE0PVAoHAK6zky+iRNfZAAAAAElFTkSuQmCC"
+  },
+  37832: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAfklEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQIzi4nqsGCTHAFKdmJT/f2aqwf8ztbpgDGKDxEBycAUgif9TNcEYxCZdAU4rQA4BcdAdCBIDO5KgN6kbDpsL9cEYaziAJJ51aoMxiE26ApxWDLZwQMbExyZJCrBaMZoeqBQOAL5gopN0Ccb1AAAAAElFTkSuQmCC"
+  },
+  37834: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAf0lEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQIzi4nqsGCTHAFKdmJT/f+Ykw/9nDuqBMYgNEgPJwRWAJP5/0AZjEJt0BTitADkExEF3IEgM7EiC3qRuOGxeZQDGWMMBJPHspi4Yg9ikK8BpxWALB2RMfGySpACrFaPpgUrhAAAzG7HD7iHKVgAAAABJRU5ErkJggg=="
+  },
+  37842: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAA50lEQVR42mPQN7b6jw8zgIjFq7b8L65qRcEgMbiCsJi0//2Ps//LyKmA8da388BiKApAEgcOH/9/KM4IzMaqACTZ0T0BuwKQsTAr7ny7gKoA5CAXzyAUjOJIgt6kTjgsetEKdySIjdWbS5av+b85XA93OIAkQYqwKkC24uSn7YMzHJAjC5Q2sHoTFNVLArRwhwNIEpRosCrAm+QGSziAIoiO6QHDisESDqAMS8fyASPJDcb0gJF5kdPDyQxb3OEAksSZHvAmucFYPmAU5sjlw4UiD9zhAJLEWT7gTXKDsb6gQ3qgbn0BAMgJ6w7NMKZFAAAAAElFTkSuQmCC"
+  },
+  37847: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAo0lEQVR42pWSsQ6AIBBD+SxXRydXHf0Gv9UYE/9FU5IS4HqgQ0NoHnA9Lhzz8Nz7agT/2qYnnMsYDWwoAlgLIF/p/wcoCVDwEuCloCIA8RRED5JADvafUEXmDXNjuoC5gTUQlDEJqKjNFPG786bIG1o9SABP1QngBZXABdTQfAMYVdaATWv0Q/1JBvAGpuhDLQPUxZkU3rAUgBq3BHRTeCMP4AXGmIofTDelPAAAAABJRU5ErkJggg=="
+  },
+  37854: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAp0lEQVR42mPQN7b6jw8zgIjFq7b8P3D4OAoGicEVdHRPwIrhCmbF/AcLXPn79/+M3z/B7IOz/iMUgDggyZt/3oExSNGza/9RrUB3A4oVIAe5eAahYBRHEvQmUeEgI6eCgjHCAa8jQd5EDyQUb4I4IL/DwgEUJigBNTzCAeRN9HDASA+xP7+hpAdQIhp04UBZvoClB5D3QFENYqN4E8RBTg+gMKFjegAABPZTO2RWT1sAAAAASUVORK5CYII="
+  },
+  37858: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABU0lEQVR42s2VMQoCMRBF9yK2tp7CTryH4AVsLRY8hGi1jWBhuYgIgoUgiFiJnY2thY1N5Af+MDoxaxHFIpjNn8yM7w8kK5cbt90f3bCYuWJa+oU9zqBl2DTynau1cv+r99AyRIdELGgZUvLgcHWuu75JIDQJwAFEBDGLD6gswSZDjfomK/9mWg7t4uyag0WYA8T+/OLGp7vfGw64CRFBzGI4BEv8Gwe4SbsNBwqcCcOBs6CDDYdgiR9ygAfwQvshHLSol3DgAazGYhbhEArAEg7REmySaSl+gQN90H4Ih1eT+C0c9CzoIOGgb+uZEA7REu+aTMwh5AOWcOABeql3JuF5gNgbrbzdNO9pHnCT88AswiFa4l2TmI2EHLQP2g/hoIXoewFRz4R5Lyia9yJaorLJdPMAD5iefggHLUY5YB7wJDCL4cD3wnCIlmCTTEvx43l4AI/hvpgNLV97AAAAAElFTkSuQmCC"
+  },
+  37866: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABOUlEQVR42s2VoU7DUBSG7yPsAQiZwCNwaMzEDCGYdbae4DaNxi5F4hCoiU0t2IGj2bIXaIJBENKkactPzkn+wk17wExccZq705O2+74/97rjk1P8VU4u9w9zXE9uvJJeM3AZxRi6VzwlQLYBRq7QXjNwcHikN9O6xqwskETQnjcgtavetfi7GTgbnOsjx0WuT5C19LyPlMbv8j7y37+5Hw4XLsPzyxdWb5WuWxzSBbCtcyyrTzxODQ535YcOmBxu16W+IlgOkgHqlmy0OEhQqFuy0cmBuk0OjFywHOJe1eg280Ddsu7kQN0mB0YuWA5X/R/d5v5A3WK0kwN1mxwYuaDzQN2ybnGQPYG6zTxQt8mBkQt6f6BuyUaLg5wR1G3uD9RtcmDkgj4vqNvMA3Wb5wV1mxwYuf1y+Ab1bDUJO84NWQAAAABJRU5ErkJggg=="
+  },
+  37868: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABRElEQVR42mPQN7b6jw8zgIiDTXn/t2YF/c8zUwPTMD5cAYhzM1ju//+d6f//X5r7/0me/f85Ec4IBSAOWPLLtf//P1/8/3+BAaoJTQ66WK2BKyiuav0vI6eCgl08kUxYvGoLWAAZg8TgCgh6k6CC3WUJ/1cmev+vsNYCs2F8uAIQ500b0KvX5////3j7/0/tFpgKvi5Khyg41QhWADIFrqDH1RCrNYMqHECRA4pR5EgjLbpBnFfdaRBFQElQgkGJ7mmeJlitGVThAIokEEaONNKiG8QBKzhbCVGwIA8zPWCzZlCFAyiSQJGDHGmkRTeIA5Z80AVJMMBCBKN8wGbNoEsPoAhCjjTSohvEARcgIAWgAgSoACW6QWUCNmsGXfkAilHkSCMtuglWKMh1BLI1g66+AGHkSCMtuglWKMh1BLI1dAoHAH/iFeyovl9HAAAAAElFTkSuQmCC"
+  },
+  37876: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABXUlEQVR42n1VQQ4CMQjkt3rRi8YYo/GiMfHue9dAMmQ6hR6a3dJZYGeA2uvz27BOp+e225/jCZsxACDemxp47+/mLrHcwGECUMWFLUNoGA5lVWKwRQjfdCESwAeX63u7P74zD270xZ58b4fjbfgCe4AD4G7h2pfHx7tVcWGLHDQEYicPjtTEYIsc3OBefMOHCGsrqQce4LKUm40sdcqtbiF1WVGaizFa80lAJ3XmwKste4ijlBsYgweAUk0WS2kPQOXWQZlDB4DdGM2lBlDyUEk98IDk2rLvNDGVd+pNNSrQVkq2ABasDZHdXY2e4S+6w2U9MKvGXQ3+uR2Nvyp5qFp/APAhvLDCxuXF9YApk/MByU1Fi+w1lwRUPdkOUhgHsSqhpu6uFC3nQ3uhVPWYF8qqohOwmjLlfdEOUj2c6gFCsS14YC24s6f7gksv219nk06ZJQ/5F6ge9eA8/AEYM/1QppPp2AAAAABJRU5ErkJggg=="
+  },
+  37883: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAk0lEQVR42mPYvPvsfxCOKNT5n96gi4EZZsxe9b+4uB4rBmliWL1u3//EpPz/P2Ib/ispK8MxSAxFgbaOLgrGUAAyAa8CZMmKeSoIBSBHgjjoDoQrgHnTP8UIA6MooDwckMOAvHCAScDCA6cCUBigKBiS4YDXmyBJDG8iK4BJDtpwADkQOW+QnuxhJuBVgNUEisMBALMtL+mbt0BRAAAAAElFTkSuQmCC"
+  },
+  37891: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAd0lEQVR42mNIb9D9jw8zRBTq/F+9bt9/EL1591kUDBIDK/BPMfoPUxh06T8YwzSBFcAwSDD5yT8wxqkAZjxWBSCrkDFcAUw1umkYjkQ3DayA+uEQffs/GOP0JkEFwyMcCEY3wQQzmh6GUziMlg+j6WG0fBgm6QEAKrWjHczrc20AAAAASUVORK5CYII="
+  },
+  37897: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAgklEQVR42mNIb9D9j44jCnX+b959FowZQJzi4nqseMbsVRAFiUn5/5WUleH4R2wDWGz1un0IBdo6uigYrwKsJlTMU8FvAroDQWJwR/qnGGFguDdpEw4gTF44gPyPVwFyWAzdcCDKmzBFOEMSFhaDOhxAvgA5lPRkjyxJ0ASsCsgOBwDVgi/pFLMyqAAAAABJRU5ErkJggg=="
+  },
+  37904: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAACACAYAAAA27Cg+AAAACXBIWXMAAAsTAAALEwEAmpwYAAAAv0lEQVR42mOIfuP7Hxn7PLL/b3PdEIxBbAYYBxdmwKUTJs6AbgU6ZkDXgW4iYTfgspt4N6ALhDx3A5sEwiA2A4wDwy53LeBWgtgMuCRg4gy4jIa7AV0AXQMDupHoVjLgshvuBlx2kx9QwzTBkBxQwzTBUD9nDc0EQ/2cNTQTzAAUxYM2wdC5KB60CWaw1d0DkWAGY909EAlmSDb2aJhghlRjj4YJZnj1DkhPMMOzd0B6ghmh3UmMBDNCu5PoCQYAwBPCCJOz/aMAAAAASUVORK5CYII="
+  },
+  37911: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAhUlEQVR42mP4/83/PwhHv/FFwTBxBmySyIoYYByfR/ZYFTHg0o1TAcgkZNMIKyDoSKK8SXQ4hDx3A2Os4QCTRFZAXjigm0JYAbojaRwO6PGAEg7YFJAXDqQrQHfkQKcHkBtwpgdsiYX8cBjI9ECwfMBWRhCvgKRwGNTlwwhJD6Plw3CvLwASIWJGTA8xBQAAAABJRU5ErkJggg=="
+  },
+  37919: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAtklEQVR42mMwMbf5jw8z6Bqa/ZeTl/+vpKyMgkFiIDmwAilpabAACFfMUwHTIDEMBTDJbTamCAVaukZgDkgSRCNjkBwDUY4EGQmiPdx9wRjEBpkIdwM+zDAaDmSEA8hYnOGA7EWMcIBJwjDWcMCGB1U4wPwPsopgesAaDsgKhm44wFxOMF/AwgCWwokLqCEVDnjLB5jXkMsIjHBADiSc4QBLKEO/nCSYHrCGA8z/6GXlaDjQNRwAox8traCgEvgAAAAASUVORK5CYII="
+  },
+  37924: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAy0lEQVR42mPQN7b6jw8zgIjFq7b8L65qRcEgMbgCkMC6/qj/q7ojwDQIu3gGoSqY3xCCgjEUwHTiNAGvApCD8ve5/e86lfl/6bVuMI3iSILepF44rOmNxO2L5R3h/5e2hYFpEMaqABmTHg61RyL+z7hQBcYg9kCFA8HYpGGCATkIOS2A0sagDQcaJhiQg5DTwqBODzRMMCAHIaeFgSofKMvdlCcYWHqApQUQeyDCgcbVAcEEAysfkOuMgUoPNKwOCCYYWH2BXGcQHQ4AZGI9sSU28HUAAAAASUVORK5CYII="
+  },
+  37926: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAXElEQVR42mPQN7b6jw8zgAgZORUwfvLsJQobRQFI4MDh4yhsuAKYAAgjs+lpBUFvElSA7jgYG64A3XEYvkB3HIYvsIUBihXYwgDDDdisoWI40MGRdAjq0fRA2JsAe5REb3EOCCsAAAAASUVORK5CYII="
+  },
+  37933: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABj0lEQVR42s1Vv0vDUBjMHyJOTg4VdBPcHFQoiAgOVicHwU03RZ3EUccYF0Un6SAqUl38gYvWoWCJuDlVsoiU0hiS+Jn70iR9qUkcOrwh5ePueLzcd70oA0PDlPYo+Dk6uaCV1S3q6e3jBzOwUEAfOhNvzidVXZdnetAiwfFkP4Mg7zTi+X5+MBI0TjcYBJlXXni2KmeRoLI8RqPjU+EdMAsn4EIA2x/hkpmv2QUf9BIT74ZJ6qbt++BhoeB8Jsfgq9uknSdf8Lg4EgnMW5VBkNt5g2dgoQDquA84VS4fvN2DqOlEs4rl++BlJBRgc0Fg5qwmz9hwKMDuAYIMAoOMCCfEfUDKpMzDjeHQWs7p9AHbBHhdNKmw/p2ch327TuXnH57rBwtiouTPQ6sfVNsirUCdPmD3AEEGgfmzH9ob5mt3QmwY+fuh5cOV06C9YkoeQB4u+QJhm9h9vGEy8yAkSiYfsE1kIrEfQKJEMAv/buw+3jCZ/SA0jGw+XDop3wuQ1RIl5wHktFL73/eie3n4BU3VC/cylRpuAAAAAElFTkSuQmCC"
+  },
+  37940: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAoElEQVR42pWSwQqAIBBE/f9f61IdKohOQX1GMcKIurNah0EcnrqzbhjG+Tmv2wj+tGxPWPcjGthQBLAWQL7S/w9QEqDgJcBLQUUA4imIHiSBHOw/oYrMG+bGdAFzA2sgKGMSUFGbKeJ3502RN7R6kACeqhPACyqBC6ih+QYwqqwBm9boh/qTDOANTNGHWgaoizMpvGEpADVuCeim8EYewAv1cJXeo+jG+QAAAABJRU5ErkJggg=="
+  },
+  37948: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAABSElEQVR42mPQN7b6jw8zgIjFq7b8P3D4+P//R2b9/7KhDswGicEVFFe1/u/ongCWvFDkAWa7eAahKgiLSfsvI6cCVgSisSoAGf1hgheYxqoAZg2GFSAHgQSQMYojCXqT6HA4smLq/+8HZuAOh19nVv0/mWGLOxw60gP/f1qQgjsc8grLwApwhsOS5WvAbhjIcADZ/fPCJtzh8P/5tf+H4oxwhwMoJkHRjTMcYAkGZziAJEBuGMhwgMUFznA4snPz/83herjD4deuHvzpAZRgYFbgTDADnR5AGG/5AMJLArRwhwOshMEZDiBJWJLDm2AGMhyQMy/WcAAlGLzpAVbC4AwHUAmDNz3ASpiBDAeQ62GFOdZwAEngLR9gJQzOcACVMHjLB1gJM5Dh0FcYjz893Nq1GH99ERQahT89PLh6Hn99sW9eOw3SAwAdmD8CLhJYaQAAAABJRU5ErkJggg=="
+  },
+  37952: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAgCAYAAAAv8DnQAAAACXBIWXMAAAsTAAALEwEAmpwYAAAApElEQVR42p2SMRKAIAwE+Yu1rW/w3zY2tr5FKyToIYQLOBY3DDcL5ELcsQz+3OdK0d8m7851vM2wSQIQ1hLI18f/AUAUgMQDYKWAIhAhnAqCJ6JADvafoEVmDbNjmoC+IdUAkMVMAInaTiHfnTeF3tDqwQvgpEognqMJTIAMzTcgRaU1hE1r9F31SRowB6bog1YF6OKqmMawlAAZtxfopbBGXoAL27cAxtXN9OEAAAAASUVORK5CYII="
+  },
+  37958: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAABACAYAAAAnBDaKAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAfElEQVR42mO4dO32/1kLV/7X3L73/51/f8AYxAaJZRdV/2eAKZBr6/of+/MbGIPYWBWAdIIwTgV4TRgMblCZv+T/3D8/wRjExmqC841bYIzTCrwKCFoxGNwwQqKbKDeMgOgmyg0jJLoJumGERDdBN4yQ6MbrhhEU3dgUAADN4q2sZL9o2wAAAABJRU5ErkJggg=="
+  },
+  36052: CC => {
+    CC.exports = "data:image/png;base64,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"
+  },
+  36017: CC => {
+    CC.exports = "data:image/png;base64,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"
+  },
+  36022: CC => {
+    CC.exports = "data:image/png;base64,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"
+  },
+  36024: CC => {
+    CC.exports = "data:image/png;base64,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"
+  },
+  36032: CC => {
+    CC.exports = "data:image/png;base64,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"
+  },
+  36040: CC => {
+    CC.exports = "data:image/png;base64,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"
+  },
+  36047: CC => {
+    CC.exports = "data:image/png;base64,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"
+  },
+  36050: CC => {
+    CC.exports = "data:image/png;base64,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"
+  },
+  36055: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8d/EM+v9/gQEYg9ggMbgCZElkRSgKsGEUBWExaSiYNAUwRyJjFEfi8yYA3TR8HXnxtosAAAAASUVORK5CYII="
+  },
+  36059: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkEBYTBoYg9j/FxiAabwKQJgyBShWEHQkPm8CAKF9fB3W+yGAAAAAAElFTkSuQmCC"
+  },
+  36068: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkEBYTBoKBomRpgAbRlHwf4EBCkZRAHMksiSKI/F5EwCqBnwdxPqfUQAAAABJRU5ErkJggg=="
+  },
+  36076: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkMD/BQZgOiwmDYxBbLgCkCRlCghaQdCR+LwJAOW9fB0E5WJyAAAAAElFTkSuQmCC"
+  },
+  36080: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8T7HX/Z9/sQqMQWyQGFwBsiSyIhQF2DCKgpZEWxRMmgKYI5ExiiPxeRMAGdJ64aLdHgIAAAAASUVORK5CYII="
+  },
+  36084: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOElEQVR42mPQN7b6jw8zgIjFq7b8T7HXRcEgMbgCkEBLoi0Yg9j5F6vANF4FIEyZAhQrCDoSnzcBBI164XoDGi0AAAAASUVORK5CYII="
+  },
+  36086: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8T7HXRcEgMbgCkEBLoi0KBomRpgAbRlGQf7EKBaMogDkSWRLFkfi8CQArOHrhTR2ckAAAAABJRU5ErkJggg=="
+  },
+  36092: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8T7HXRcEgMbgCkED+xSow3ZJoC8YgNlwBSJIyBQStIOhIfN4EAEB9euEqwrzFAAAAAElFTkSuQmCC"
+  },
+  36098: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAQUlEQVR42mPQN7b6jw8zgIjiqtb//xcYoGCQGFwBSEBGTgUFg8SIN2Hxqi3/P530gesGsUFiKApgEjCFGArINgEATUSJr7M602UAAAAASUVORK5CYII="
+  },
+  36100: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAQElEQVR42mPQN7b6jw8zLF615T8yLq5q/f9/gQGYBiuQkVP5/+mkz38YDZIEsUE0WAGyJEyCNAUErSDoSELeBAAhsImvv4GwvQAAAABJRU5ErkJggg=="
+  },
+  36104: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARElEQVR42mPQN7b6v3jVlv8ycir/P530AWMQGyQGkmOAKYBJwBRiKKDMhOKq1v//FxigYJAYXAFIAKYbhkFixJuADwMAWXWJr6ByNeoAAAAASUVORK5CYII="
+  },
+  36109: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjiqtb//xcYgOnFq7agYLACkKSMnAqY/nTSB8yG0RgKkCVBNOkKsFpB0JH4vAkAhQmJr019p9UAAAAASUVORK5CYII="
+  },
+  36118: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARElEQVR42mPQN7b6v3jVlv+fTvr8l5FTAWMQGyQGkmOAKYBJwBRiKKDMhOKq1v//FxigYJAYXAFIAGY8DIPEiDcBHwYAWXWJrzna0CwAAAAASUVORK5CYII="
+  },
+  36125: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPElEQVR42mPQN7b6jw8zgIjiqtb//xcYgOnFq7agYLACkKSMnAqc/nTSB05jKECWBNGkK8BqBUFH4vMmAIUJia9XIajCAAAAAElFTkSuQmCC"
+  },
+  36128: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAQUlEQVR42mPQN7b6jw8zgIjiqtb//xcYoGCQGFwBSEBGTgUFg8SIN2Hxqi1gXZ9O+oAxiA0SQ1EAk4ApxFBAtgkATUSJrw5DbKsAAAAASUVORK5CYII="
+  },
+  36134: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zLF615T8yLq5q/f9/gQGYBiv4dNLnv4ycyn8YDZKE0WAFyJIgmnQFBK0g6EhC3gQAIbCJr2AsyWQAAAAASUVORK5CYII="
+  },
+  36140: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAATUlEQVR42nWOMQ4AIAgD+xZXJza/6ms1RWuqiQMBubaIiDZ6KVmca40BIItvCKgTyJBCd2t5CQg84YAthN+U01PxRjr8CgyuP/gJh+wTFINiFQcXz+QAAAAASUVORK5CYII="
+  },
+  36147: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAS0lEQVR42mWPOwoAMAhDcxbXTm69ak9rUZoSdBA1efiB+w4AFWt5ZH/MKp6HL2RNgHkAapZGo5uZa4XSOok3gWRfIyBCoQHwzQ5Ru+q0YhUDyLizAAAAAElFTkSuQmCC"
+  },
+  36155: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAATklEQVR42mMwNLT4z8DA8B9Eg/BMJSUwHybGgE0SRMMVIkviVAATQJEAYm1tw/8MyAIgNkwDzGQGdCORFUHFUBUgmwAWg3kTZieybpAcAJI1YhU+nXU+AAAAAElFTkSuQmCC"
+  },
+  36160: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAS0lEQVR42m2OOwoAMAhDcxZXJ7detae1aBvQ4hDE5PmB2XIAqS3i0dN79QahCRqBBqlaO1GVAEka3MQBVPo/k2AN+VgDGBKoP8XAAbv1YhUa3MW8AAAAAElFTkSuQmCC"
+  },
+  36167: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mMQE5f5jw8zIHO0dMzAGKsCmCS6IgZsksiKiLeCOgqweRMAjpJWt7WGFcEAAAAASUVORK5CYII="
+  },
+  36170: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJ0lEQVR42mMQE5f5jw8zoAto6ZgRVoCsiAFZEB0Tr4CgFSQ5Et2bAF4nVrc+0JYMAAAAAElFTkSuQmCC"
+  },
+  36177: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJUlEQVR42mMQE5f5jw8zIHO0dMzAmAYKYBLoGMUEbJKkuwGbNwE4NFa3kkj15gAAAABJRU5ErkJggg=="
+  },
+  36180: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mMQE5f5jw8zIHO0dMxwKwBJ4lQAk0THxCsgaAVRjsTlTQBon1a3i6C2MwAAAABJRU5ErkJggg=="
+  },
+  36183: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAR0lEQVR42mNQlnP+D8I6ev3/0dnytXv/M4AIdAXIfLgCEI2MYYoYYAIgDjKGKUJRgI3NALMT2RRkNgOy45Dth2EGdG+hOxQAX657bm9rKEwAAAAASUVORK5CYII="
+  },
+  36192: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARklEQVR42mNQlnP+r6PX/x9Ey9fuRcEgMQaYJLICGB+sAFkSpBiEkdkMMF3IEsimEKcAmxUwxzMgc5AdCXM83JHoOmGmAgCD/3tuKdLpEwAAAABJRU5ErkJggg=="
+  },
+  36196: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAATElEQVR42mNQlnP+L1+7FwWDxHT0+sE0A4iAYWQFMEUMIAKEQRLIbJgiBpgumAQ6mwFmNEw3silgBTDHYHMo3ASYImTHwRWgewudDQA+E3tuOn2tgAAAAABJRU5ErkJggg=="
+  },
+  36198: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAR0lEQVR42mOQr937X1nO+b+OXj+YBvFhbBBmQJdEVgBiM6DrBGGYqWAFMKNgCpBp4hQgG4tuBdyRyKYgS4IUMyBLICuAOR4AGcJ7blfrrasAAAAASUVORK5CYII="
+  },
+  36202: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mMwter/jw8zIHPsXFaAMVYFMEl0RQzYJJEVEW8FdRRg8yYAAL2CWRNTb3UAAAAASUVORK5CYII="
+  },
+  36210: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJ0lEQVR42mMwter/jw8zoAvYuawgrABZEQOyIDomXgFBK0hyJLo3AeDiglnmTHO4AAAAAElFTkSuQmCC"
+  },
+  36215: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mMwter/jw8zIHPsXFaAMQ0UwCTQMYoJ2CRJdwM2bwIAx/aCWfWopK0AAAAASUVORK5CYII="
+  },
+  36217: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mMwter/jw8zIHPsXFbgVgCSxKkAJomOiVdA0AqiHInLmwDnwoJZMzqJiAAAAABJRU5ErkJggg=="
+  },
+  36223: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAY0lEQVR42mM4O7Hmf3OI0f8lZT5gGsQXLe+A0wwgQXQFILZ4y3QwmwHEQcYwRe7+Qf/FavtRTUBWABNjAHFgAuhWgWgGkENAgugKQWyQOxhgDJCdMAmYD+AmwARgxsMkQd4EAFxIlUV2KRxIAAAAAElFTkSuQmCC"
+  },
+  36226: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAYklEQVR42mMQLe/4f3ZizX8Y3Rxi9H9JmQ+YBvEZQIR4y3SwILoCEGYA6XT3D0KRRMYMyMYhK4CbgC4JkwCJgd2A7DhkCZBikBzYBJgimEKQm0AOh5sAEgQJwKwRq+2Hex0AL0aVRfNOGcgAAAAASUVORK5CYII="
+  },
+  36231: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAYUlEQVR42mMQLe/43xxi9B9GLynzAbPPTqwB0wwwSZAACIP47v5B/8VbpoP5DDAGSAKEYQphJjHABGHGoytkgAkiK0JWyCBW2w+2E10BDDOAJEDuAHGwWcWA7CV0BSA3AABIL5VFJWWaggAAAABJRU5ErkJggg=="
+  },
+  36235: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAaElEQVR42mMQLe/4f3ZizX+x2v7/S8p8/jeHGP0Xb5kOpkFyDCBJkIC7fxBYEMQHYZAkiM8AYoB0wiRAgjCFcBOQJWDWwMQYkCXQJUF8BpgEugKQm8BWYDMaxAY5HMRmQDYO2XEwRwIAdTGVRUqJLt4AAAAASUVORK5CYII="
+  },
+  36237: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mPI9dD+jw8zIHPaI03BGKsCmCS6IgZsksiKiLeCOgqweRMAoad7e9uCMRkAAAAASUVORK5CYII="
+  },
+  36239: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJ0lEQVR42mPI9dD+jw8zoAu0R5oSVoCsiAFZEB0Tr4CgFSQ5Et2bAHtae3tw6b/9AAAAAElFTkSuQmCC"
+  },
+  36245: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJUlEQVR42mPI9dD+jw8zIHPaI03BmAYKYBLoGMUEbJKkuwGbNwFdVXt77o7IGgAAAABJRU5ErkJggg=="
+  },
+  36254: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mPI9dD+jw8zIHPaI01xKwBJ4lQAk0THxCsgaAVRjsTlTQCDont7r0hy+AAAAABJRU5ErkJggg=="
+  },
+  36259: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8l5FT+f9/gQEYg9ggMbgCZElkRSgKsGEUBdkmEiiYNAUwRyJjFEfi8yYAMuNwA/Vk9VUAAAAASUVORK5CYII="
+  },
+  36267: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkEC2iQQYg9j/FxiAabwKQJgyBShWEHQkPm8CAE8GcANYADUoAAAAAElFTkSuQmCC"
+  },
+  36272: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkEC2iQQKBomRpgAbRlHwf4EBCkZRAHMksiSKI/F5EwDTwXADrgh04AAAAABJRU5ErkJggg=="
+  },
+  36278: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkMD/BQZgOttEAoxBbLgCkCRlCghaQdCR+LwJALeecAM9Ei38AAAAAElFTkSuQmCC"
+  },
+  36286: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASUlEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQERSJ+v/pPksqBgoBlYA4yRtZULFUE0MYA5IEYxGZgNpEhUgYxQFOByJUIAHAwAC/42DApJpxQAAAABJRU5ErkJggg=="
+  },
+  36289: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mNI2sr0HwPPZ/m/efdZMGYAC3SyggXhGMQH4hmzV0EVgASxmLJ63T40BTATyFeA0wqCjsTjTQBVQ42DiBaEOAAAAABJRU5ErkJggg=="
+  },
+  36291: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASElEQVR42mNI2sr0Hx9mADM6Wf8nzWdBxSAxuAKQALpuqBiqAphu0hQg2YeCoe5i2Lz7LE5HguTACmbMXvV/9bp9KBgkBlIAAKp+jYM5jOdZAAAAAElFTkSuQmCC"
+  },
+  36297: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPYvPvsfxBOms/yP2krEwZmmDF71f+kTlYIBimCYRAfpGD1un3YdUPFUBXAdJOvAJsVBB1JyJsAWDqNg94oHwAAAAAASUVORK5CYII="
+  },
+  36301: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJUlEQVR42mOweyb9Hx9mgDFggKACdEVYFSArQlFA0A2UKcDlTQBvtKRp3V1XoQAAAABJRU5ErkJggg=="
+  },
+  36303: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIklEQVR42mOweyb9Hx9mIEoBLoDVBKIV4HQDsiTxjsSnAABAqqRp/uWV2wAAAABJRU5ErkJggg=="
+  },
+  36311: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAI0lEQVR42mOweyb9Hx9mwCYIAjRQgA6wmkBQAbIivG5A9iYA2xSkac9ntKwAAAAASUVORK5CYII="
+  },
+  36314: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAI0lEQVR42mOweyb9Hx9mIEkBCOBUAANYFSADggrQFTNQ7AsACi2kadtiCk4AAAAASUVORK5CYII="
+  },
+  36318: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIUlEQVR42mP48+vb/+21ulgxSI6BKAVLC9SxYuJNGGArAC3IrvVAmQUdAAAAAElFTkSuQmCC"
+  },
+  36323: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIUlEQVR42mP48+vbf3yYYXut7n8QXlqg/h8be2goIORNAC3IrvW7yg3rAAAAAElFTkSuQmCC"
+  },
+  36330: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARUlEQVR42mNYvW7ffxDuMHb/P986CIxBbJg4A4xRqG0NlgBhEBuuYMbsVWABmG4YhmlgQDYeZgKMDaIJKyDKCryOJORNAO+blw3rR4ckAAAAAElFTkSuQmCC"
+  },
+  36332: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARklEQVR42mNYvW7ffxCeMXvVf2xsBhijUNv6f4exOxiD2HAFMIH51kEoGKaBAcQBMWA0MhtEE1ZA0AqCjoQxYEbCjIcpAABXu5cNdHU60gAAAABJRU5ErkJggg=="
+  },
+  36338: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARklEQVR42mNYvW7ffxDuMHb/P986CIxBbJg4A4xRqG0NlgBhEBuuACYA0w3DILEZs1f9Z4AZCaOR2WATCCogaAVBRxLyJgCMS5cNQ1dFjwAAAABJRU5ErkJggg=="
+  },
+  36341: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAR0lEQVR42mNYvW7ffxDuMHb/P986CIxBbJg4A4xRqG0NlgBhEBuuACYA0w3DMA0MMCNhNDIbRBNWQNAKgo6EMWbMXvUfGxsAJDqXDY/iEGUAAAAASUVORK5CYII="
+  },
+  36350: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASElEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQIReZPV/s+wuFAwSAyuAcUxqF6JgmCYGEAfEgNHIbBBNmgJkjKIAlyPhCvBhANSelyOIXUSlAAAAAElFTkSuQmCC"
+  },
+  36353: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAP0lEQVR42mMwqV34Hx2bZXf937z7LBgzgAT0IqvBgjAM4oPwjNmrIApAgthMWb1uH6oCmAnkK8BpBUFH4vMmAEfGlyNbf64ZAAAAAElFTkSuQmCC"
+  },
+  36361: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASUlEQVR42mMwqV34Hx9mABF6kdX/zbK7UDBIDK4AJICuEyaGogCmmzQFyPYhY5i7GDbvPovTkSA5sIIZs1f9X71uHwoGiYEUAAB/Zpcj9lcZ9AAAAABJRU5ErkJggg=="
+  },
+  36368: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPYvPvsfxA2y+76b1K7EAMzzJi96r9eZDUYgxTBMIgPVrB63T6sumFiKApguslXgNUKgo4k5E0ADE2XI/G2BwEAAAAASUVORK5CYII="
+  },
+  36374: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASUlEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQITzlC3/fRYcQMEgMbACGCdm9SkUDNPEAOKAGDAamQ2iSVOAjFEU4HIkXAE+DADKzLJRbi16KwAAAABJRU5ErkJggg=="
+  },
+  36377: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAQElEQVR42mOIWX3qPzr2WXDg/+bdZ8GYASTgPGULWBCGQXwQnjF7FUQBSBCbKavX7UNVADOBfAU4rSDoSHzeBACXd7JRvr2GngAAAABJRU5ErkJggg=="
+  },
+  36382: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASUlEQVR42mOIWX3qPz7MACKcp2z577PgAAoGicEVgATQdcLEUBTAdJOmANk+ZAxzF8Pm3WdxOhIkB1YwY/aq/6vX7UPBIDGQAgCmkrJRd5QE8AAAAABJRU5ErkJggg=="
+  },
+  36391: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAP0lEQVR42mPYvPvsfxD2WXDgf8zqUxiYYcbsVf+dp2wBY5AiGAbxwQpWr9uHVTdMDEUBTDf5CrBaQdCRhLwJANnnslF82lt0AAAAAElFTkSuQmCC"
+  },
+  36400: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8l5FT+f/hfDIYg9ggMbgCZElkRSgKsGEUBVXxeiiYNAUwRyJjFEfi8yYAoW90dWz3D9QAAAAASUVORK5CYII="
+  },
+  36403: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkEBVvB4Yg9gfzieDabwKQJgyBShWEHQkPm8CAJYddHW0fYezAAAAAElFTkSuQmCC"
+  },
+  36408: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkEBVvB4KBomRpgAbRlHw4XwyCkZRAHMksiSKI/F5EwD763R10VufMgAAAABJRU5ErkJggg=="
+  },
+  36410: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkMCH88lguipeD4xBbLgCkCRlCghaQdCR+LwJAAdMdHXA4vOyAAAAAElFTkSuQmCC"
+  },
+  36412: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8l5FT+f/k2UswBrFBYnAFyJLIilAUYMMoClw8g1AwaQpgjkTGKI7E500Artd2mxjij78AAAAASUVORK5CYII="
+  },
+  36417: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkICLZxAYg9hPnr0E03gVgDBlClCsIOhIfN4EAI6vdpuC0p/nAAAAAElFTkSuQmCC"
+  },
+  36425: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkICLZxAKBomRpgAbRlHw5NlLFIyiAOZIZEkUR+LzJgAbjnab9hXOowAAAABJRU5ErkJggg=="
+  },
+  36429: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkMCTZy/BtItnEBiD2HAFIEnKFBC0gqAj8XkTADu2dpuFMdcfAAAAAElFTkSuQmCC"
+  },
+  36437: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8d/EM+m///iQYg9ggMbgCZElkRSgKsGEUBWExaSiYNAUwRyJjFEfi8yYAih19DcddOzYAAAAASUVORK5CYII="
+  },
+  36444: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkEBYTBoYg9j270+CabwKQJgyBShWEHQkPm8CAA7OfQ28u6Q/AAAAAElFTkSuQmCC"
+  },
+  36446: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkEBYTBoKBomRpgAbRlFg//4kCkZRAHMksiSKI/F5EwDlcH0NLKekZwAAAABJRU5ErkJggg=="
+  },
+  36454: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkID9+5NgOiwmDYxBbLgCkCRlCghaQdCR+LwJAGDOfQ3JJbywAAAAAElFTkSuQmCC"
+  },
+  36461: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJUlEQVR42mNgYGD4TwAjcf7/h2CsCmCSmIqwSKIqItYK6ijAggFJmmOdVkGTWAAAAABJRU5ErkJggg=="
+  },
+  36463: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJElEQVR42mNgYGD4TwCjCfz/T4QCVEVIguiYeAUErSDJkWgYANjuY52a1VA5AAAAAElFTkSuQmCC"
+  },
+  36472: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAI0lEQVR42mNgYGD4TwAjcf7/h2AaKIBJoGMUE7BLkuoGLBgAuAFjnRbXpA0AAAAASUVORK5CYII="
+  },
+  36480: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mNgYGD4TwAjcf7/x6MAJIlTAUwSHROvgKAVRDkSBwYAKK1jnVFl/EoAAAAASUVORK5CYII="
+  },
+  36489: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAYElEQVR42mMws7T9L1re8d/dP+j/mQuXwDSMLzZnzn8GEAESgAnC2CAM0gxWANIJMwkmARIDsRlADFwKQCYyoBuLbB1IEQO6nTCT4CYgG42MYY4HOxLZayCdIDEQBvkCAGHOjLlnK7NQAAAAAElFTkSuQmCC"
+  },
+  36498: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAXUlEQVR42mMQmzPnv5ml7X/R8o7/7v5B/89cuPQfJAYTZwAJgiRhGKQAhGF8BmRJEAbpQjYRbgJMEIZh1jHAjENXADcB5BhcVoDdAHMxyCSYsTBTwSagexHZTSCNAPCJjLlNFO5/AAAAAElFTkSuQmCC"
+  },
+  36501: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAW0lEQVR42mMws7T9LzZnDhifuXDpv7t/0H/R8g4wDRJjAHFADBCNjkGaGUAqQTphAiCMrIgB2Vh0DBKHm4CsE8QGiYEw2A24FIAdiW4nsnVgBSAC2WvIbgL5AgAx2oy5FVwc2gAAAABJRU5ErkJggg=="
+  },
+  36506: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAYElEQVR42mMQmzPnv5ml7X/R8o7/7v5B/89cuASmQXyQOAOMA5KASYJokEYQZgBJwlTDTIJhsAKYCcgYphBkEgOynegKQOIMyA5CtwKE4W6AORJZEmwCSBfMxeheBDkSAKMQjLmLv7hzAAAAAElFTkSuQmCC"
+  },
+  36510: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mOQa+v6jw8zIHOU5y0GY6wKYJLoihiwSSIrIt4K6ijA5k0AleuPDR072tAAAAAASUVORK5CYII="
+  },
+  36516: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mOQa+v6jw8zoAsoz1tMWAGyIgZkQXRMvAKCVpDkSHRvAgBu5Y8N2jSgpAAAAABJRU5ErkJggg=="
+  },
+  36520: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mOQa+v6jw8zIHOU5y0GYxoogEmgYxQTsEmS7gZs3gQAUE+PDfVU3agAAAAASUVORK5CYII="
+  },
+  36522: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mOQa+v6jw8zIHOU5y3GrQAkiVMBTBIdE6+AoBVEORKXNwF3VY8NGkYA8AAAAABJRU5ErkJggg=="
+  },
+  36524: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8d/EM+j8r5j8Yg9ggMbgCZElkRSgKsGEUBWExaSiYNAUwRyJjFEfi8yYAge99AcHFpy8AAAAASUVORK5CYII="
+  },
+  36528: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkEBYTBoYg9izYv6DabwKQJgyBShWEHQkPm8CAAnOfQGQUJVyAAAAAElFTkSuQmCC"
+  },
+  36537: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkEBYTBoKBomRpgAbRlEwK+Y/CkZRAHMksiSKI/F5EwDi7n0BdxU3PQAAAABJRU5ErkJggg=="
+  },
+  36546: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkMCsmP9gOiwmDYxBbLgCkCRlCghaQdCR+LwJAFsefQFkhBoGAAAAAElFTkSuQmCC"
+  },
+  36548: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8l5FT+R914j8Yg9ggMbgCZElkRSgKsGEUBVVWciiYNAUwRyJjFEfi8yYA8WJyx+e4XBkAAAAASUVORK5CYII="
+  },
+  36553: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkECVlRwYg9hRJ/6DabwKQJgyBShWEHQkPm8CAKpfcsduG3zmAAAAAElFTkSuQmCC"
+  },
+  36557: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkECVlRwKBomRpgAbRlEQdeI/CkZRAHMksiSKI/F5EwDhZHLH3vn68wAAAABJRU5ErkJggg=="
+  },
+  36560: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkEDUif9guspKDoxBbLgCkCRlCghaQdCR+LwJACh2cscd54wAAAAAAElFTkSuQmCC"
+  },
+  36565: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAX0lEQVR42lWOOw6AMAxDcyokBmZGJNZegYXjZMhZg1zpVWaIms+z69j2o1VV1fTndfd43tmHhsycS44AquAI4C7LAVrfYL0AFACeRX2gBlJJraPeYOGQO/0yaKHQnuEDoc+DuojFLxUAAAAASUVORK5CYII="
+  },
+  36570: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAX0lEQVR42k2OMQ6AMAwD8yokBmZGJNZ+gYXnZOhbiy7SoQxuFduxE+d1r/G8hW0/FnNm1s8cCJognDH9hi5qAHPOFQiKEECuEohyE7HfUgYeBAlhTdhltIKp0Td6v1UfQ4yDuieAE/oAAAAASUVORK5CYII="
+  },
+  36576: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAXklEQVR42m2OMQqAQBAD8yrBwtpSsL0v2PicLfatJ7MQWcEi5C4ZlmhZt7kf58Qjonxcd4lcBJlZIjRAiYsHpYMOFUBJ8HcJqW+gMPDZYMDijxitTht0+V4w0Ld4wwO+XoO6lnwRbAAAAABJRU5ErkJggg=="
+  },
+  36578: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAYElEQVR42k2PsQ2AMAwEMxUSBTUlEm1WoGEcF5nV6ILOSvGK7D+/nbbtR/bnTV40xsjzuqtumIimBpBgWw1FDTATbLgKw9SI+IF1v0Dd4C7kpGloJhAloGldNwit0/ziAxywg7oMtAoiAAAAAElFTkSuQmCC"
+  },
+  36585: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mNwcPX8jw8zIHPC45LBGKsCmCS6IgZsksiKiLeCOgqweRMACnB4dU6iHQMAAAAASUVORK5CYII="
+  },
+  36594: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJ0lEQVR42mNwcPX8jw8zoAuExyUTVoCsiAFZEB0Tr4CgFSQ5Et2bANTneHXYXbM4AAAAAElFTkSuQmCC"
+  },
+  36600: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJUlEQVR42mNwcPX8jw8zIHPC45LBmAYKYBLoGMUEbJKkuwGbNwGq/Xh13RT13QAAAABJRU5ErkJggg=="
+  },
+  36606: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mNwcPX8jw8zIHPC45JxKwBJ4lQAk0THxCsgaAVRjsTlTQDgd3h13DeLLwAAAABJRU5ErkJggg=="
+  },
+  36612: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAY0lEQVR42mPoXR75/8K16/89o1XgNEgMJs4AIpAVxNWI/S+arQKmQYoYQBIgfObCJTANUwATRzEBhGGSIBqEGWC6kI1GVsgAsgemGtkUmGKwAmRdyIrBCkD2gxQhGwuzEuQLAPsVkMtcFW39AAAAAElFTkSuQmCC"
+  },
+  36615: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAY0lEQVR42mO4cO36/97lkWDsGa3yH8SH0SAxBhARVyP2v2i2CphGVgDCDCAOCMMUgNhnLlz6DxNnAEmAMEwRTALFBJgEslUw0xhggsi6YXywI2EqYYLIpqH4AlkhiAaJg9wAADr1kMtagriuAAAAAElFTkSuQmCC"
+  },
+  36621: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAYUlEQVR42mPoXR75P65GDIw9o1X+F81WAdMg8QvXrv9nQJaAYRAfJA5SBFaALIGsGKwA2ViYYmQrGZB1I5sCsh/sBmRjYbrOXLgEV8gA8wVMAUgXigkgAqQIhGESMBrkSAAJk5DLRq7nEgAAAABJRU5ErkJggg=="
+  },
+  36627: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAXUlEQVR42mO4cO36/97lkf89o1X+F81WAdNxNWJgDBJnABEgDkwBDMMUghUgCyIrBCtANhImiGwdA8gNIIysG9kUBpjEmQuX4PYiW4diAohGtgruC2QFIBokBhMHAMmzkMsH9gklAAAAAElFTkSuQmCC"
+  },
+  36634: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mMIzVL+jw8zIHOyWnXAGKsCmCS6IgZsksiKiLeCOgqweRMAB4Z8Q5JhnLkAAAAASUVORK5CYII="
+  },
+  36639: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJ0lEQVR42mMIzVL+jw8zoAtkteoQVoCsiAFZEB0Tr4CgFSQ5Et2bAN5GfEPHmcmRAAAAAElFTkSuQmCC"
+  },
+  36646: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJUlEQVR42mMIzVL+jw8zIHOyWnXAmAYKYBLoGMUEbJKkuwGbNwG9/XxDIEA2rgAAAABJRU5ErkJggg=="
+  },
+  36654: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mMIzVL+jw8zIHOyWnVwKwBJ4lQAk0THxCsgaAVRjsTlTQDnLnxD0YSSXQAAAABJRU5ErkJggg=="
+  },
+  36658: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAHElEQVR42mP4DwRPHtz6f+3iKTCNzAYBhpGhAADZQOphSUpuhQAAAABJRU5ErkJggg=="
+  },
+  36667: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIklEQVR42mP4TwAwPHlw6z8+zHDt4qn/+DBhE+hgBSFvAgDZQOph2bOpVgAAAABJRU5ErkJggg=="
+  },
+  36675: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAWUlEQVR42mNQ7jz+X1On9b/vzrtgDGKH773//+f/f2A+A0gBsiIYDVIAwigKdPT64RIgMbAJIALEwSYJohnQjYSZCHMTWAEIY5MEK4DpRDcJ7guYIMwkdEUA9RO588J965gAAAAASUVORK5CYII="
+  },
+  36680: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAWElEQVR42mPw3Xn3/8////5r6rSCMYiv3HkcjhlAkjAF6JIgMQaYTphCHb1+FNMYkHUiKwKJgRXA3AAzFtlKsBUwAWT7YfzwvfdRFcAwskkM2CRh1oLcAACGiLnzq3jOwAAAAABJRU5ErkJggg=="
+  },
+  36688: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAVklEQVR42mP4+f/ffxj23Xn3v6ZOKxjD+AwgApsiGB+sAIaVO4+DMUgCZhIDNklkkxhAgjAFMEkdvf7/MHEGbJIgnTATGdCNhNFwBTBfhO+9D1eArAgAZHe584Mw/DUAAAAASUVORK5CYII="
+  },
+  36697: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAXUlEQVR42mPw3Xn3/8////6DaOXO42AahkHiDCAChLFJghWE770PFwApgimEK9DUaf0PwsgmgTDMWgaYkTp6/f/RrQNpZIAxQBhZEUwMbAXMWGSdcDdgk4QpALkBANMCufN9py89AAAAAElFTkSuQmCC"
+  },
+  36703: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mNwWHP2Pz7MgMzxOPgMjLEqgEmiK2LAJomsiHgrqKMAmzcBi0+xzVbtDEEAAAAASUVORK5CYII="
+  },
+  36707: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mNwWHP2Pz7MgC7gcfAZYQXIihiQBdEx8QoIWkGSI9G9CQBkSbHNM9q0HQAAAABJRU5ErkJggg=="
+  },
+  36714: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mNwWHP2Pz7MgMzxOPgMjGmgACaBjlFMwCZJuhuweRMARbOxzeneMm4AAAAASUVORK5CYII="
+  },
+  36720: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mNwWHP2Pz7MgMzxOPgMtwKQJE4FMEl0TLwCglYQ5Uhc3gQAbLmxzaiTpKMAAAAASUVORK5CYII="
+  },
+  36729: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAWUlEQVR42mM4c+HS/4Si8v8zZ84E08hskBwDTBDEAWGxOXPAGCbOAJMA6QJhGBukCETDTYCZAlMEM4UBZiRMAFkRWAGyDpgiZKsYsBkL0w23AtlhyApA3gQAZdWulklbi70AAAAASUVORK5CYII="
+  },
+  36732: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAV0lEQVR42mMQmzPn/5kLl/7PnDnzP4idUFQO5sNoBpgkiEZXAMIMyJIwBTAxEM0Ak0DWDVMANgFmFLokTAPYDTAJZKNBCsBWIOtGdwvcBJjDYIIwNsibAG8NrpZJsY1NAAAAAElFTkSuQmCC"
+  },
+  36737: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAV0lEQVR42l2OwQnAMAwDPUXn6wz9dBZDRsqjZCEXGS6IPIJkc5Ec81t1P2+h1xiVmT3Lh5YnIA8UGCmAQ8FvQId2xRlLrV5X+GFSfN8A6d2eEgwc6V4JP07prpaRNDg3AAAAAElFTkSuQmCC"
+  },
+  36746: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAWklEQVR42l2OwQnAMAwDNUXn6wz9dBZDRsqjdKGUMyiIPoyNzpKt+bzrvO5VVd1zhsniMUYXok2U2AbQAXTPO8FOA7s7wbcS+hyljP7/grafTHcmyiAXDDnxAUWxrpYOZK0YAAAAAElFTkSuQmCC"
+  },
+  36753: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mPo7m77jw8zIHOWLVsAxlgVwCTRFTFgk0RWRLwV1FGAzZsA80KsYSNbGucAAAAASUVORK5CYII="
+  },
+  36756: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mPo7m77jw8zoAssW7aAsAJkRQzIguiYeAUErSDJkejeBAC5cqxh1e/b9wAAAABJRU5ErkJggg=="
+  },
+  36763: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mPo7m77jw8zIHOWLVsAxjRQAJNAxygmYJMk3Q3YvAkAjCKsYT8S3zMAAAAASUVORK5CYII="
+  },
+  36766: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mPo7m77jw8zIHOWLVuAWwFIEqcCmCQ6Jl4BQSuIciQubwIAxfKsYdyyL6oAAAAASUVORK5CYII="
+  },
+  36773: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAYUlEQVR42mP4tEH0f9xKCQwcuUD8//83c/8zwARWvUzFwHAFIA6Ibj2vCMcoJoAUgARB1oEEYZIgPooCkGD9GUm4JEgMRQFMJ4gG8UHiDCAOiIFsLEwSbAJIEIbRJUFuAABBI6t+XYXa6wAAAABJRU5ErkJggg=="
+  },
+  36778: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAYElEQVR42mP4/2bu/8gF4v/jVkpg4E8bRP8zgBSsepmKgWGKGGAmtJ5XhGOQBEwRA8gYmCIQDeKDFMEVgDgwRfVnJME0igIQAyQAMwFmHYoJMEXI1oHEQDQDsp3IimAYALa/q36dI6ObAAAAAElFTkSuQmCC"
+  },
+  36787: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAWklEQVR42mP4tEH0f+t5xf+rXqaCaRD//5u5cMyATTJygThYDEQzwCRBHJgkTFPcSgmICTCd9WckwTSKAmRjQTSym8AKkI2FYZAEigIQBx2DJFFMgAkgY5B1AIFCq35UrsTiAAAAAElFTkSuQmCC"
+  },
+  36796: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAXUlEQVR42mP4/2bufxj+tEH0f+t5xf+rXqaCaRCfIXKBOFgARGNTxBC3UgLOgSkC0TBFKApAkvVnJFFMQlEAEoSZAFMEVwCiQYpgGKYIrACmCB2DFYCMgSlCxjATAAumq36DYemDAAAAAElFTkSuQmCC"
+  },
+  36801: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mMo36z2Hx9mQOZ0nNEGY6wKYJLoihiwSSIrIt4K6ijA5k0A6C2XDzkfYOoAAAAASUVORK5CYII="
+  },
+  36809: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mMo36z2Hx9mQBfoOKNNWAGyIgZkQXRMvAKCVpDkSHRvAgDGNpcPZqKpUAAAAABJRU5ErkJggg=="
+  },
+  36811: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mMo36z2Hx9mQOZ0nNEGYxoogEmgYxQTsEmS7gZs3gQAq5eXD1g/rBEAAAAASUVORK5CYII="
+  },
+  36819: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mMo36z2Hx9mQOZ0nNHGrQAkiVMBTBIdE6+AoBVEORKXNwHNjpcPx7wCxgAAAABJRU5ErkJggg=="
+  },
+  36825: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAT0lEQVR42mO4m3Hr/3G/vf9B9Jetp8EYxgfRDDAGSGKlwXwwBrFRFMAkTwYdAGOYIrACZJ3ICmCKGGD2gjBMAbIYihuQFWB1JEEFyBimAACOMcNTZrOi5gAAAABJRU5ErkJggg=="
+  },
+  36834: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAS0lEQVR42mO4m3HrPwx/2XoajJHFGI777f0PwyDJlQbzwTRMjAGmC4ZBCmCKwCaAGCeDDmBgmCLiFOCyAuwGdF8g24/VF8g+AJkAACqWw1P3ThDNAAAAAElFTkSuQmCC"
+  },
+  36839: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASklEQVR42mM47rf3/92MW/+/bD2NgmHiDMgKTgYdAGPSFCAbi6wAhsEKVhrMB2OYAhgfrABkFEwRsgKQGIYbkHViOBJmEkwnTAEAuhHDU4NiXBkAAAAASUVORK5CYII="
+  },
+  36845: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASUlEQVR42mM47rf3Pwx/2XoajJHFGO5m3PoPwiCJlQbzwTRMDIQZYDpBkjAFyJgBJnky6AAGJk4Bsv1YrUD2AUwBVl/ATEL3BQAdu8NTDj8cyAAAAABJRU5ErkJggg=="
+  },
+  36847: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mPY4Lr0Pz7MgMw56b8XjLEqgEmiK2LAJomsiHgrqKMAmzcB4UWqZ/cI++gAAAAASUVORK5CYII="
+  },
+  36852: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mPY4Lr0Pz7MgC5w0n8vYQXIihiQBdEx8QoIWkGSI9G9CQC2oqpnYydYrwAAAABJRU5ErkJggg=="
+  },
+  36860: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mPY4Lr0Pz7MgMw56b8XjGmgACaBjlFMwCZJuhuweRMAlTeqZxW9ZAUAAAAASUVORK5CYII="
+  },
+  36865: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mPY4Lr0Pz7MgMw56b8XtwKQJE4FMEl0TLwCglYQ5Uhc3gQAv9qqZy4KorUAAAAASUVORK5CYII="
+  },
+  36874: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8l5FT+V9c1QrGIDZIDK4AWRJZEYoCbBhFQUx8KgomTQHMkcgYxZH4vAkAzHxxHb95owsAAAAASUVORK5CYII="
+  },
+  36876: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOElEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkEBMfCoYg9jFVa1gGq8CEKZMAYoVBB2Jz5sA9fFxHWjttcwAAAAASUVORK5CYII="
+  },
+  36885: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkEBMfCoKBomRpgAbRlFQXNWKglEUwByJLIniSHzeBABN1XEdcXQ9UQAAAABJRU5ErkJggg=="
+  },
+  36894: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkEBxVSuYjolPBWMQG64AJEmZAoJWEHQkPm8CACRgcR0wWvh3AAAAAElFTkSuQmCC"
+  },
+  36902: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAFklEQVR42mP4DwQnL33EikGAYWQoAACFOOnRasFQLQAAAABJRU5ErkJggg=="
+  },
+  36904: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAGElEQVR42mP4TwAwnLz08T8+PDQUEPImAIU46dFLpExsAAAAAElFTkSuQmCC"
+  },
+  36908: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAaUlEQVR42mP42SD7X2zx4v8/l5qDMZj9/99/mWPHwJgBJICu4GEiAxwzwCRAHJBpyDTYBJgCkCDIaGTdINPgVsAEQYpgGiAmQHXBjYe5Zc4ciAIQgWws2FdQSRANVwAWAFoF8x5IEmQSABdtpb0kNJbpAAAAAElFTkSuQmCC"
+  },
+  36916: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAaklEQVR42l2OwQ2AMAwDPUVfMAfzsAmD9FexSvdgjH4IcZRELQ+rVXyOg613oYa8UlqTcR8m+1+74DkhoT9AgWmapJfXQZCat7CKUALWHwM157qsKLVmYqnRAGgm5EaIc9jFDhmoa+NwAh/vRqW9d3n0lQAAAABJRU5ErkJggg=="
+  },
+  36918: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAaklEQVR42l2PwQ3AIAwDMwWvdo7O0006CD/UVdijY+RTiF05Qn0YS/jigPl9jFLr2HqnSmv05zS6KYT7tTOQCGQYTRACgT7eD8AFgbjQNFZBhmOtBZQDIdODslYuYJ1Gm4Jcoe+h+g+gbQKkcaW9lnhLYgAAAABJRU5ErkJggg=="
+  },
+  36921: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAaUlEQVR42l2PwQ2AMAwDMwUvmIN52IRB+qtYpXswRj6ktYUjysNy1Zzj1tbW4j4s4EutdJ5LCb/2MAGSnxuHgszjyQF9pCBBhrVQbhgBQiNAQAlcaJuEYAJTzetTRXZ/6iDjq38AqvTdDsyJpb2LqQzUAAAAAElFTkSuQmCC"
+  },
+  36928: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mO4X6b0Hx9mQOZ8b1YDY6wKYJLoihiwSSIrIt4K6ijA5k0A1CSgY5U2a5YAAAAASUVORK5CYII="
+  },
+  36932: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mO4X6b0Hx9mQBf43qxGWAGyIgZkQXRMvAKCVpDkSHRvAgC2g6BjzIJ+RgAAAABJRU5ErkJggg=="
+  },
+  36940: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mO4X6b0Hx9mQOZ8b1YDYxoogEmgYxQTsEmS7gZs3gQAn0qgY53vMy0AAAAASUVORK5CYII="
+  },
+  36949: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mO4X6b0Hx9mQOZ8b1bDrQAkiVMBTBIdE6+AoBVEORKXNwG866BjX9x/RgAAAABJRU5ErkJggg=="
+  },
+  36955: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAU0lEQVR42mPYsX3tfxD+svX0/8/dq8A0CN8snAHGDDBJEAcmCVMIVoAsCZMA0TA2A7KxyGwYZsCmE5nPgEsnzFoGZPuRHQeiQR5ggHkH3R0w7wMAY/PQPdS7P3QAAAAASUVORK5CYII="
+  },
+  36957: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUUlEQVR42mO4WTjjPwh/2XoajD93rwLTO7avBWMGmCRIAiYJEwMrQNaFjGGKUBTATEHmMyDrxmYSA7Jx6CaBFYAcgqwIWSFIjAHmHXQrYN4HAFBb0D1zfRKUAAAAAElFTkSuQmCC"
+  },
+  36959: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAU0lEQVR42mPYsX3tfxD+svX0/8/dq8A0CN8snAHGDDBJEAemCKYQrABZEhnDFDHAGDCdyHywAlw6YWwGdHuR7QebgOw4ZB+AaJAHGGDeQbcC5n0AUrvQPU2UFeYAAAAASUVORK5CYII="
+  },
+  36965: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUklEQVR42mO4WTjjPwh/2XoajD93rwLTO7avBWMGmCRMAoRhYmAFMEmYAhgNU8QA04VuBYzNgKwTm0kMyMZhM4kB5BBkRcimgMQYYN7B5hOQAgBmU9A9AGG/YAAAAABJRU5ErkJggg=="
+  },
+  36974: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKklEQVR42mN40rPiPz7MgMz5M3sXGGNVAJNEV8SATRJZEfFWUEcBNm8CACiyycMTCh9qAAAAAElFTkSuQmCC"
+  },
+  36983: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mN40rPiPz7MgC7wZ/YuwgqQFTEgC6Jj4hUQtIIkR6J7EwD/csnDC09jYQAAAABJRU5ErkJggg=="
+  },
+  36991: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mN40rPiPz7MgMz5M3sXGNNAAUwCHaOYgE2SdDdg8yYA3ynJw8omp1oAAAAASUVORK5CYII="
+  },
+  36996: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mN40rPiPz7MgMz5M3sXbgUgSZwKYJLomHgFBK0gypG4vAkACGnJw/ggdsQAAAAASUVORK5CYII="
+  },
+  37002: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8j4lP/f9hghcYg9ggMbgCZElkRSgKsGEUBS6eQSiYNAUwRyJjFEfi8yYAWVp+yW0qAYUAAAAASUVORK5CYII="
+  },
+  37007: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8j4lPRcEgMbgCkICLZxAYg9gfJniBabwKQJgyBShWEHQkPm8CAP/OfsmcugG3AAAAAElFTkSuQmCC"
+  },
+  37014: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8j4lPRcEgMbgCkICLZxAKBomRpgAbRlHwYYIXCkZRAHMksiSKI/F5EwDxAX7JftBBnAAAAABJRU5ErkJggg=="
+  },
+  37017: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8j4lPRcEgMbgCkMCHCV5g2sUzCIxBbLgCkCRlCghaQdCR+LwJAEqNfsmVPJ1MAAAAAElFTkSuQmCC"
+  },
+  37021: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAVUlEQVR42mPoNNrxf1HIg/86OkZwDBID0UnyM/4zgCRhimAKYQpANAOIAVME0wVigzDYBJgCZBokAVPIALMXJIDMhiuAGQczEtkKFBPQFcBNQBdAxwBQ94p38cEmIQAAAABJRU5ErkJggg=="
+  },
+  37029: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUUlEQVR42mNIkp/xX0fH6H+n0Q4wDcOLQh6AxRhgEjAaJAGTBNEMIBNAHBBGNg0kCWIzwCRgkjAJnApAGJnNADMeWSGyGNwEdAVYTUA2CUYDAH7/infsS1ioAAAAAElFTkSuQmCC"
+  },
+  37035: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAATUlEQVR42mPoNNrxHx0nyc+A0wzoAjC2jo4RGDOg64QpgGEGZAmYLmQ2hoJFIQ9QaAZkI2GKQGy4ApiDYDRIAoRhihiQdcHshSkEORIA+tCKdyallj8AAAAASUVORK5CYII="
+  },
+  37037: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAATklEQVR42mNIkp/xv9Nox38YjY4ZdHSM/oMwTBG6BgZk1cgKMEwASSCz4SaABBaFPPiPTGNVAOLAJJGtZIBJgmiYCTDFcEfCJJB9BDMNAMzIinexe84uAAAAAElFTkSuQmCC"
+  },
+  37044: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mMo1pr7Hx9mQOa0Ge4AY6wKYJLoihiwSSIrIt4K6ijA5k0AKuuR+/fNQZMAAAAASUVORK5CYII="
+  },
+  37048: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mMo1pr7Hx9mQBdoM9xBWAGyIgZkQXRMvAKCVpDkSHRvAgAEnpH7IQ8teQAAAABJRU5ErkJggg=="
+  },
+  37052: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mMo1pr7Hx9mQOa0Ge4AYxoogEmgYxQTsEmS7gZs3gQA5oqR+5zypGkAAAAASUVORK5CYII="
+  },
+  37054: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mMo1pr7Hx9mQOa0Ge7ArQAkiVMBTBIdE6+AoBVEORKXNwEM5pH79i7x7gAAAABJRU5ErkJggg=="
+  },
+  37079: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAZElEQVR42mMoqmr9D8JZhdUoGCbOACLaN+r9L1+i/T99mgYYg9ggMbACkGqQQO0SXRQMEgPJgRWAdKErAImhKJi0wxAFoygA2dexTh+uG8QGiYEVgBwCsg/mMJiDQRjuC3zeBADKepWhpng1owAAAABJRU5ErkJggg=="
+  },
+  37083: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUUlEQVR42mMoqmr9D8JZhdUoGCbOACLKl2j/b9+o9z99mgYYw/hgBSDVIIGOdfr/J+0w/F+7RBeMQWIgObACkGqQILICkEnEK8BrBUFHEvImAAc9laGnvV5/AAAAAElFTkSuQmCC"
+  },
+  37088: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAY0lEQVR42mMoqmr9D8JZhdUoGCbOACLKl2iDcftGPTCG8cEKQKpBgh3r9P/XLtEFYxAbJAaSAytIn6bxf9IOQxQMEkNRANMNwygKQPahKwCJgRWAHAJzGEgXCMMcDPcFPm8CADbRlaFsnLEDAAAAAElFTkSuQmCC"
+  },
+  37097: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUElEQVR42mMoqmr9D8JZhdUoGCbOACLaN+r9L1+i/T99mgYYw/hgBSDVIE7tEl0wnrTD8H/HOn2wGEgOrACkC1kBiAaZQrwCvFYQdCQhbwIA+g6VoQGF140AAAAASUVORK5CYII="
+  },
+  37060: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAATUlEQVR42mMoqmr9D8JZhdUoGCbOACKWnTH5375R73/6NA0wBrFBYmAFINUggdoluigYJAaSAysA6UJXABKjkgKQQ5AdhuxguC/weRMAJ1OVu16MXPwAAAAASUVORK5CYII="
+  },
+  37062: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARElEQVR42mMoqmr9D8JZhdUoGCbOACLSp2mg4PaNev+XnTGBKACpBgnULtFFwSAxkBxYAUg1ugKQScQrwGsFQUcS8iYACySVu8WCtLgAAAAASUVORK5CYII="
+  },
+  37070: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAATUlEQVR42mMoqmr9D8JZhdUoGCbOACLSp2n8b9+o93/ZGRMwBrFBYmAFINUgTu0SXRQMEgPJUUkByE50BSAxsAKQQ5AdhuxguC/weRMA9P6Vux7GvpcAAAAASUVORK5CYII="
+  },
+  37073: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARUlEQVR42mMoqmr9D8JZhdUoGCbOACKWnTH5375R73/6NA0UDFYAUg2SrF2ii4JBYiA5sAKQanQFIFOJV4DXCoKOJORNABE8lbtYytMaAAAAAElFTkSuQmCC"
+  },
+  37125: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAZUlEQVR42mMoqmr9D8JZhdUoGCbOACLSp2lgxWAFINUgTu0SXRQMEgPJgRWUL9H+P2mHIQoGicEVtG/U+z/nkDFcEsQGicEVLDtj8r9jnT7ceBAbJAZWAHIISDW6A0FicF/g8yYA5OiWO6ZUUZAAAAAASUVORK5CYII="
+  },
+  37133: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAU0lEQVR42mMoqmr9D8JZhdUoGCbOACLaN+r9X3bGBEyXL9H+nz5NA4zBCkCqQZyOdfr/5xwy/j9ph+H/2iW6YDGQHFwBSBAkSb4CnFYQdCQhbwIAXaaWO1vDyUYAAAAASUVORK5CYII="
+  },
+  37136: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAa0lEQVR42mMoqmr9D8JZhdUoGCbOACLaN+r9T5+mgYJBYmAFINXLzpj871in/792iS4Yg9ggMZAcWAFI9ZxDxv8n7TAEYxAbJAZXUL5EGy4JwyAxuAKQnTDjYRgkBlYAcgi6A2EY7gt83gQAvD2WOzYbFKQAAAAASUVORK5CYII="
+  },
+  37145: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUklEQVR42mMoqmr9D8JZhdUoGCbOACLSp2mAcfkS7f/tG/X+LztjAqbBCkCqQZK1S3T/T9ph+H/OIeP/Hev0wWIgOQwFIAxik68AwwqCjiTkTQBDjpY7M058mwAAAABJRU5ErkJggg=="
+  },
+  37105: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAT0lEQVR42mMoqmr9D8JZhdUoGCbOACLSp2lgxWAFINUgTu0SXRQMEgPJEa9g2RkTFIyiACQwaYchXDeIDRIDKwA5pH2jHoYDQWJwX+DzJgBiyJVvZ1x9IgAAAABJRU5ErkJggg=="
+  },
+  37110: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARklEQVR42mMoqmr9D8JZhdUoGCbOACLaN+r9X3bG5H/6NA0UDFYAUg3iTNphCFZUu0QXjEFiIDm4ApAgZQpwWkHQkYS8CQD2o5VvIlvPQgAAAABJRU5ErkJggg=="
+  },
+  37114: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAVUlEQVR42mMoqmr9D8JZhdUoGCbOACLaN+r9T5+mgYJBYmAFINXLzpj8n7TD8H/tEl0wBrFBYiA5sAKQDpAAMgaJoSiA6YZh4hWAHILuQBiG+wKfNwFqlZVvBTPxPQAAAABJRU5ErkJggg=="
+  },
+  37117: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARUlEQVR42mMoqmr9D8JZhdUoGCbOACLSp2mg4GVnTP63b9SDKACpBgnWLtEFY5DkpB2GYDGQHFYFIJoyBShWEHQkIW8CANarlW/cPbFXAAAAAElFTkSuQmCC"
+  },
+  37173: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAXUlEQVR42mMoqmr9D8JZhdUoGCbOACLKl2j/b9+oh4JBYmAFINUggY51+v9rl+iCMYgNEgPJgRVM32/4f9IOVAwSQ1GAbgKKApBxMEkYhlsBc2T6NA0UDHckIW8CAEhml1Vk2Kw7AAAAAElFTkSuQmCC"
+  },
+  37176: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAU0lEQVR42mMoqmr9D8JZhdUoGCbOACLKl2j/b9+o93/6fkMwBrFBYmAFINXp0zT+1y7R/d+xTv//pB2GYBqkCCSHogCEQQpANHkKsFpB0JGEvAkA1r2XVWVUj1oAAAAASUVORK5CYII="
+  },
+  37178: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAW0lEQVR42mMoqmr9D8JZhdUoGCbOACLKl2j/T5+mgYJBYmAFINXtG/X+1y7RRcEgMZAcWMH0/Yb/O9bpwyVBbJAYioJJO1AxigKQcegmwK2AORIkgIzhjiTkTQB9s5dVsV2QmwAAAABJRU5ErkJggg=="
+  },
+  37181: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUklEQVR42mMoqmr9D8JZhdUoGCbOACLKl2j/b9+o93/6fkMwBrFBYmAFINUggY51+v8n7TAE07VLdP+nT9MAmwRXABIEKQDR5CnAaQVBRxLyJgDvTZdVXU8H9wAAAABJRU5ErkJggg=="
+  },
+  37148: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAWElEQVR42mMoqmr9D8JZhdUoGCbOACLSp2lgxWAFINUgTu0SXRQMEgPJgRW0b9T7v+yMCQoGicEVgAQm7TCE6waxQWIoCtCtgCsAOQRkHLoDQWJwX+DzJgBc/ZbzBi3AbgAAAABJRU5ErkJggg=="
+  },
+  37150: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASUlEQVR42mMoqmr9D8JZhdUoGCbOACLaN+r9X3bGBIxB7PRpGmAMVgBSDeLULtH9P2mHIVgRiA0SA8mhKABhyhRgtYKgIwl5EwC6NpbzwDKhewAAAABJRU5ErkJggg=="
+  },
+  37157: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAW0lEQVR42mMoqmr9D8JZhdUoGCbOACLaN+r9T5+mgYJBYmAFINXLzpj8r12ii4JBYiA5uIJJOwzhkiA2igKQcSABZAwSgysA2YluBUgMrADkEHQHwjDcF/i8CQADVpbzcHzQxwAAAABJRU5ErkJggg=="
+  },
+  37166: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASElEQVR42mMoqmr9D8JZhdUoGCbOACLSp2mAcftGvf/LzpiAMYgNVgBSDZKsXaILlpi0wxDMBomB5DAUgGjKFGBYQdCRhLwJAKYOlvOSJ/rjAAAAAElFTkSuQmCC"
+  },
+  37214: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAZUlEQVR42mMoqmr9D8JZhdUoGCbOACKm7zcE4/aNemAM44MVgFSDOB3r9P/XLtEFYxAbJAaSAysA6YJJwjBIDK6gfIk2hgKQGFxB+jQNDAUgMbACkENAHJAOmCNBbJAY3Bf4vAkALAKWtd5xyaoAAAAASUVORK5CYII="
+  },
+  37222: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAATklEQVR42mMoqmr9D8JZhdUoGCbOACLSp2mAcfkS7f/tG/X+T99vCMZgBSDVIInaJbpw3LFOH6wAJAdWANKFrACEQWLEK8BrBUFHEvImAH0RlrUmhl1ZAAAAAElFTkSuQmCC"
+  },
+  37227: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAZklEQVR42mMoqmr9D8JZhdUoGCbOACLSp2n8L1+i/b99ox4Yg9ggMbACkGoQp3aJLgoGiYHkwApAOtAVgMTgCkDGoisAicEVTN9v+L9jnT5cEsQGiYEVgBwC4oAwzJEwPtwX+LwJAPPwlrXW4VD6AAAAAElFTkSuQmCC"
+  },
+  37235: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAT0lEQVR42mMoqmr9D8JZhdUoGCbOACKm7zcE4/aNev/Ll2j/T5+mAcZgBSDVIMmOdfr/a5fowjFIIUgOrACkE1kShEFixCvAawVBRxLyJgCi4Za1yshbcQAAAABJRU5ErkJggg=="
+  },
+  37187: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAWklEQVR42mMoqmr9D8JZhdUoGCbOACLaN+r9X3bGBAWDxMAKQKpBApN2GP6vXaILxiA2SAwkB1cAk4RhFAUg49AVgMTgCtKnaWAoAImBFYAcAuJgw3Bf4PMmACEfl5dAUbsPAAAAAElFTkSuQmCC"
+  },
+  37196: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAARklEQVR42mMoqmr9D8JZhdUoGCbOACLSp2mAcftGvf/LzpiAMYgNVgBSDZKsXaILx5N2GIIVgeSwKgBhyhSgWEHQkYS8CQDi5JeXxQI7nAAAAABJRU5ErkJggg=="
+  },
+  37203: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAVklEQVR42mMoqmr9D8JZhdUoGCbOACLSp2lgxWAFINUgTu0SXRQMEgPJgRW0b9TDUAASgytYdsYEQwFIDEXBpB2GcEkQG64A5BCQcSABZAwSg/sCnzcB6YCXlxYPfWcAAAAASUVORK5CYII="
+  },
+  37207: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAR0lEQVR42mMoqmr9D8JZhdUoGCbOACLaN+r9X3bGBIxB7PRpGmAMVgBSDZKYtMPwf+0SXTgGKQDJwRUgS5KnAKcVBB1JyJsAJ7uXl7aCxCMAAAAASUVORK5CYII="
+  },
+  37238: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8d/EM+t//OBuMQWyQGFwBsiSyIhQF2DCKAvs4MxRMmgKYI5ExiiPxeRMAQsJ6SaLJvUQAAAAASUVORK5CYII="
+  },
+  37246: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOElEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkIB9nBkYg9j9j7PBNF4FIEyZAhQrCDoSnzcBoPJ6STqadRYAAAAASUVORK5CYII="
+  },
+  37249: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkIB9nBkKBomRpgAbRlHQ/zgbBaMogDkSWRLFkfi8CQBZgXpJ4SbswQAAAABJRU5ErkJggg=="
+  },
+  37256: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkED/42wwbR9nBsYgNlwBSJIyBQStIOhIfN4EAPtCekkU2s7XAAAAAElFTkSuQmCC"
+  },
+  37263: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUUlEQVR42mPYoKf2v09BAQWDxM55u4BpBpgCEA3DID5IAQgzwHTBBEAYRQGycTA2snUoCtBpuAKYIDaFDGcn1qA4ENktIDmwCSAGsgRMDORNAFDjiVqgPow8AAAAAElFTkSuQmCC"
+  },
+  37272: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAATElEQVR42mPYoKf2/+zEmv8gGob7FBTgbAZkyXPeLmAMUgDDDCABmCSyQphJKArQFcMVoOtGUYAsiG4/3JHIJoAkkDUwwLyJrBvZGgBdnolatMtI1QAAAABJRU5ErkJggg=="
+  },
+  37274: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAT0lEQVR42mPYoKf2/+zEmv8g+py3CxzDxBhADGQJkCAMg+QYYILINLJChj4FBQwFyDRYAQwj64QrgBkJU4DMB2EUBcgOhPEZkI1Dtg6mAAAn8YlaiGyJGAAAAABJRU5ErkJggg=="
+  },
+  37277: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUUlEQVR42mPYoKf2/5y3Cxj3KSiAMYh9dmLNf5AcA0wSpgAkCNMEUsQA4sB0wnTDMNgEmC5kQWQ+igJ0hVgVoCtmwGY/TCHckTCHwtgwSZAjARs2iVqHrGxYAAAAAElFTkSuQmCC"
+  },
+  37279: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mOYoqHyHx9mQOas1dcCY6wKYJLoihiwSSIrIt4K6ijA5k0AF/N6bVaz6f0AAAAASUVORK5CYII="
+  },
+  37285: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mOYoqHyHx9mQBdYq69FWAGyIgZkQXRMvAKCVpDkSHRvAgD8bnptDFD08QAAAABJRU5ErkJggg=="
+  },
+  37288: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mOYoqHyHx9mQOas1dcCYxoogEmgYxQTsEmS7gZs3gQA5uh6bU7aRtYAAAAASUVORK5CYII="
+  },
+  37290: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mOYoqHyHx9mQOas1dfCrQAkiVMBTBIdE6+AoBVEORKXNwECbXptaTyrtwAAAABJRU5ErkJggg=="
+  },
+  37298: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8l5FT+T8r5j8Yg9ggMbgCZElkRSgKsGEUBS6eQSiYNAUwRyJjFEfi8yYAUPZyJ0cvZnEAAAAASUVORK5CYII="
+  },
+  37302: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkICLZxAYg9izYv6DabwKQJgyBShWEHQkPm8CAF7vcicGWtM1AAAAAElFTkSuQmCC"
+  },
+  37307: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkICLZxAKBomRpgAbRlEwK+Y/CkZRAHMksiSKI/F5EwDYkHIn+9AcGwAAAABJRU5ErkJggg=="
+  },
+  37310: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkMCsmP9g2sUzCIxBbLgCkCRlCghaQdCR+LwJAMqXcieTEDwrAAAAAElFTkSuQmCC"
+  },
+  37316: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mPQ1tH9jw8zIHP+b+QAY6wKYJLoihiwSSIrIt4K6ijA5k0ApXV2add4ZHsAAAAASUVORK5CYII="
+  },
+  37321: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mPQ1tH9jw8zoAv838hBWAGyIgZkQXRMvAKCVpDkSHRvAgDG0nZpwBr8SQAAAABJRU5ErkJggg=="
+  },
+  37325: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mPQ1tH9jw8zIHP+b+QAYxoogEmgYxQTsEmS7gZs3gQAGF52aVupcAIAAAAASUVORK5CYII="
+  },
+  37327: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mPQ1tH9jw8zIHP+b+TArQAkiVMBTBIdE6+AoBVEORKXNwH28nZp6oFM1wAAAABJRU5ErkJggg=="
+  },
+  37331: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mMwy+76jw8zIHP+b+QAY6wKYJLoihiwSSIrIt4K6ijA5k0AtACUa87/TgEAAAAASUVORK5CYII="
+  },
+  37337: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mMwy+76jw8zoAv838hBWAGyIgZkQXRMvAKCVpDkSHRvAgBOG5RrHnvzJAAAAABJRU5ErkJggg=="
+  },
+  37343: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mMwy+76jw8zIHP+b+QAYxoogEmgYxQTsEmS7gZs3gQA/i+Ua586yx0AAAAASUVORK5CYII="
+  },
+  37347: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mMwy+76jw8zIHP+b+TArQAkiVMBTBIdE6+AoBVEORKXNwFkI5RrGXEGiQAAAABJRU5ErkJggg=="
+  },
+  37350: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8d/EM+h/78xsYg9ggMbgCZElkRSgKsGEUBWExaSiYNAUwRyJjFEfi8yYACl9/C5cIgdAAAAAASUVORK5CYII="
+  },
+  37353: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkEBYTBoYg9ixP7+BabwKQJgyBShWEHQkPm8CAAfefwvB/dfFAAAAAElFTkSuQmCC"
+  },
+  37362: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkEBYTBoKBomRpgAbRlEQ+/MbCkZRAHMksiSKI/F5EwB0lX8LZPDV2QAAAABJRU5ErkJggg=="
+  },
+  37370: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8d/EMQsEgMbgCkEDsz29gOiwmDYxBbLgCkCRlCghaQdCR+LwJAHcWfwuX37JWAAAAAElFTkSuQmCC"
+  },
+  37377: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8zzNT+///QRcYg9ggMbgCZElkRSgKsGEUBXMinFEwaQpgjkTGKI7E500AQhN/N/IUPY0AAAAASUVORK5CYII="
+  },
+  37383: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8zzNTQ8EgMbgCkMCcCGcwBrH/P+gC03gVgDBlClCsIOhIfN4EACw0fzdxt8evAAAAAElFTkSuQmCC"
+  },
+  37391: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8zzNTQ8EgMbgCkMCcCGcUDBIjTQE2jKLg/4MuFIyiAOZIZEkUR+LzJgCJvX83AzeahAAAAABJRU5ErkJggg=="
+  },
+  37398: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8zzNTQ8EgMbgCkMD/B11gek6EMxiD2HAFIEnKFBC0gqAj8XkTAJ+cfzeUyfoDAAAAAElFTkSuQmCC"
+  },
+  37407: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASElEQVR42mPYvPvs/xmzV/1fvW4fCgaJgeQYQIR/itH/iEIdFAwSAyuAcdIbdFEwTBMDiANiwGhkNogmTQEyRlGAy5FwBfgwAPwFi3X4ME+IAAAAAElFTkSuQmCC"
+  },
+  37413: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAP0lEQVR42mNIb9D9j44jCnX+b959FowZQAL+KUZgQRgG8UF4xuxVEAUgQWymrF63D1UBzATyFeC0gqAj8XkTADkZi3UmDpWHAAAAAElFTkSuQmCC"
+  },
+  37418: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAASElEQVR42mNIb9D9jw8zgAj/FKP/EYU6KBgkBlcAEkDXCRNDUQDTTZoCZPuQMcxdDJt3n8XpSJAcWMGM2av+r163DwWDxEAKAH2ti3V2PhQRAAAAAElFTkSuQmCC"
+  },
+  37425: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPYvPvsfxCOKNT5n96gi4EZZsxe9d8/xQiMQYpgGMQHK1i9bh9W3TAxFAUw3eQrwGoFQUcS8iYAQKiLdb3LW/kAAAAASUVORK5CYII="
+  },
+  37432: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8l5FT+Z+/zw2MQWyQGFwBsiSyIhQF2DCKApMkJRRMmgKYI5ExiiPxeRMAj81t4wHeNc8AAAAASUVORK5CYII="
+  },
+  37434: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOElEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkIBJkhIYg9j5+9zANF4FIEyZAhQrCDoSnzcBP2tt41wA2JsAAAAASUVORK5CYII="
+  },
+  37442: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkIBJkhIKBomRpgAbRlGQv88NBaMogDkSWRLFkfi8CQA3wW3jwgziJQAAAABJRU5ErkJggg=="
+  },
+  37446: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8l5FTQcEgMbgCkED+PjcwbZKkBMYgNlwBSJIyBQStIOhIfN4EAIgjbeOnvacoAAAAAElFTkSuQmCC"
+  },
+  37448: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAU0lEQVR42mP4dyfsPwj//P8PTlttvvVfufM4mM2ALAljwyTBCpB1ImOYBgZknSCjQRhZEwOyLmQFIGtAbAZkB8EwiA9XAJOEWQWTRHEkuheRrQEASirWs9IODPYAAAAASUVORK5CYII="
+  },
+  37454: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAVElEQVR42mP4+f/ff+XO4/+tNt/6D2L/uxMGp0GYAcSBKUKWgLEZkAWQMUyMAZkDsgbZKrAJIAGY8cgKYBiuAKYI2U0gORRHgjCym0B8BmzGIzsaAO7L1rO9lmBLAAAAAElFTkSuQmCC"
+  },
+  37456: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAVklEQVR42mNQ7jz+/+f/f/+tNt8CYxD7350wMA3CDDAGSCEIgyRhCkB8BpAumCRMMUwSJAdXgG4NihUwI9HdAcIMyHYiY5gYiiORdcLYDMgOQtYJswIA/UrWs5kLWoMAAAAASUVORK5CYII="
+  },
+  37458: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAVklEQVR42mP4+f/ffxD+dycMTFttvgXGILZy5/H/DCACpgCEQXyYGAgzgFQjC8B0gjBIjgFZAt14sAKY0egKYGIMyBxkDNPIAJNENgnFkcgSyFbBFAEAWKnWs+XDdUcAAAAASUVORK5CYII="
+  },
+  37462: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKklEQVR42mN4/OTJf3yYAZnz+88fMMaqACaJrogBmySyIuKtoI4CbN4EALTt75E3hOoLAAAAAElFTkSuQmCC"
+  },
+  37468: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mN4/OTJf3yYAV3g958/hBUgK2JAFkTHxCsgaAVJjkT3JgCA5e+RWXY02QAAAABJRU5ErkJggg=="
+  },
+  37476: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mN4/OTJf3yYAZnz+88fMKaBApgEOkYxAZsk6W7A5k0AWB3vkdaNar4AAAAASUVORK5CYII="
+  },
+  37481: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mN4/OTJf3yYAZnz+88f3ApAkjgVwCTRMfEKCFpBlCNxeRMAjCXvkZ8RFqUAAAAASUVORK5CYII="
+  },
+  37483: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPklEQVR42mPQN7b6jw8zgIjFq7b8r7KS+///yCwwBrFBYnAFyJLIilAUYMMoCpYEaKFg0hTAHImMURyJz5sAB49+t2seOv0AAAAASUVORK5CYII="
+  },
+  37488: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8r7KSQ8EgMbgCkMCSAC0wBrH/H5kFpvEqAGHKFKBYQdCR+LwJAOtFfrfITfbPAAAAAElFTkSuQmCC"
+  },
+  37497: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAPUlEQVR42mPQN7b6jw8zgIjFq7b8r7KSQ8EgMbgCkMCSAC0UDBIjTQE2jKLg/5FZKBhFAcyRyJIojsTnTQBD4X63jw1N/wAAAABJRU5ErkJggg=="
+  },
+  37499: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAOUlEQVR42mPQN7b6jw8zgIjFq7b8r7KSQ8EgMbgCkMD/I7PA9JIALTAGseEKQJKUKSBoBUFH4vMmAGAcfrfaTSn1AAAAAElFTkSuQmCC"
+  },
+  37503: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAN0lEQVR42mPYdfz2fxDevPssCoaJM4CI1ev2YcVgBSDVIA6MRmaDaAZkCXRMmgKcVhB0JCFvAgDbosuNH/ORcAAAAABJRU5ErkJggg=="
+  },
+  37509: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUklEQVR42mP4d8P2//83c+EYxn+3ivf/kjKf/wwgzqcNonAM44MUgmi4AmQa2TScJsBoBnQ3gOxFZmO1AiQBwwwg12IzBaQYrADGgbkaWTdIMwATKMBs9AQAIwAAAABJRU5ErkJggg=="
+  },
+  37517: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAV0lEQVR42mNYUubz/90q3v//38z9/++GLZiGYRCf4dMGUTADRIMEQTQMg/gM6LqQFYIVoAtgmAByA0w3MhvuBpAgDGO1AiQB4mDTDfIdA4hANgXZVyA+AHdtwGxXz1qaAAAAAElFTkSuQmCC"
+  },
+  37519: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAVUlEQVR42mN4t4r3/5IyHzj+tEH0/78btmAaxGeACYLo/2/mwjFIEUgzA7JukARIMTLNgKwTmykM6DpANAyDTQCpQtaFYQWyq7GaALIX5FqYnehuAABy18BsetyiFQAAAABJRU5ErkJggg=="
+  },
+  37527: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAUklEQVR42mNYUubz/9MG0f//btiCaRAfht+t4v3PACJAkv/fzIVjmCYQzQASAHGQaWRTGLDpRmbDTYBhdBOxWgHDINNxmgDzFYYbYHyQ70BuAAAOksBsMssoMQAAAABJRU5ErkJggg=="
+  },
+  37532: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mN4dcD2Pz7MgMz5f9EJjLEqgEmiK2LAJomsiHgrqKMAmzcBYqm8h9MX3TYAAAAASUVORK5CYII="
+  },
+  37537: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKElEQVR42mN4dcD2Pz7MgC7w/6ITYQXIihiQBdEx8QoIWkGSI9G9CQBDlryHxhnHiAAAAABJRU5ErkJggg=="
+  },
+  37543: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAJklEQVR42mN4dcD2Pz7MgMz5f9EJjGmgACaBjlFMwCZJuhuweRMAKzu8h7I0MecAAAAASUVORK5CYII="
+  },
+  37546: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAKUlEQVR42mN4dcD2Pz7MgMz5f9EJtwKQJE4FMEl0TLwCglYQ5Uhc3gQASk68hx6jQsMAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

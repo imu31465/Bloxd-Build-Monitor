@@ -1,291 +1,291 @@
-export const id = 53;
-export const ids = [53, 232];
+export const id = 54;
+export const ids = [54, 237];
 export const modules = {
-  35316: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      packDisplayName: () => bW,
-      packModelMessage: () => jW,
-      packModelSummary: () => kW,
-      refusedPackModels: () => UW
+  35992: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      packDisplayName: () => rC,
+      packModelMessage: () => yC,
+      packModelSummary: () => XC,
+      refusedPackModels: () => iC
     });
-    var mW = OW(35324),
-      EW = OW(35330);
-    const NW = "DRACO",
-      PW = 0,
-      LW = 1,
-      cW = 0,
-      wW = 1,
-      tW = 32768;
+    var oC = lC(35997),
+      aC = lC(36004);
+    const PC = "DRACO",
+      AC = 0,
+      KC = 1,
+      LC = 0,
+      vC = 1,
+      bC = 32768;
 
-    function ZW(WW) {
-      const iW = new DataView(WW.buffer, WW.byteOffset, WW.byteLength);
-      let OW = 0;
-      const mW = () => {
-          if (OW >= WW.byteLength) throw new RangeError("past the stream");
-          return WW[OW++]
+    function cC(CC) {
+      const DC = new DataView(CC.buffer, CC.byteOffset, CC.byteLength);
+      let lC = 0;
+      const oC = () => {
+          if (lC >= CC.byteLength) throw new RangeError("past the stream");
+          return CC[lC++]
         },
-        EW = () => {
-          if (OW + 4 > WW.byteLength) throw new RangeError("past the stream");
-          const mW = iW.getUint32(OW, !0);
-          return OW += 4, mW
+        aC = () => {
+          if (lC + 4 > CC.byteLength) throw new RangeError("past the stream");
+          const oC = DC.getUint32(lC, !0);
+          return lC += 4, oC
         },
-        ZW = () => {
-          let WW = 0;
-          for (let iW = 0; iW < 35; iW += 7) {
-            const OW = mW();
-            if (WW += (127 & OW) * 2 ** iW, 0 === (128 & OW)) return WW
+        cC = () => {
+          let CC = 0;
+          for (let DC = 0; DC < 35; DC += 7) {
+            const lC = oC();
+            if (CC += (127 & lC) * 2 ** DC, 0 === (128 & lC)) return CC
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let WW = 0; WW < NW.length; WW++)
-          if (mW() !== NW.charCodeAt(WW)) return null;
-        const iW = mW(),
-          xW = mW(),
-          lW = mW(),
-          AW = mW(),
-          bW = mW() | mW() << 8;
-        if (2 !== iW) return null;
-        0 !== (bW & tW) && function(WW, iW, OW) {
-          const mW = () => {
-              iW(OW())
+        for (let CC = 0; CC < PC.length; CC++)
+          if (oC() !== PC.charCodeAt(CC)) return null;
+        const DC = oC(),
+          hC = oC(),
+          kC = oC(),
+          QC = oC(),
+          rC = oC() | oC() << 8;
+        if (2 !== DC) return null;
+        0 !== (rC & bC) && function(CC, DC, lC) {
+          const oC = () => {
+              DC(lC())
             },
-            EW = () => {
-              let OW = 1,
-                EW = !0;
-              for (; OW > 0;) {
-                OW--, EW || mW(), EW = !1;
-                const NW = WW();
-                for (let OW = 0; OW < NW; OW++) mW(), iW(WW());
-                OW += WW()
+            aC = () => {
+              let lC = 1,
+                aC = !0;
+              for (; lC > 0;) {
+                lC--, aC || oC(), aC = !1;
+                const PC = CC();
+                for (let lC = 0; lC < PC; lC++) oC(), DC(CC());
+                lC += CC()
               }
             },
-            NW = WW();
-          for (let PW = 0; PW < NW; PW++) WW(), EW();
-          EW()
-        }(ZW, (iW => {
-          if (OW + iW > WW.byteLength) throw new RangeError("past the stream");
-          OW += iW
-        }), mW);
-        const jW = xW < 2 ? EW : ZW;
-        if (lW === PW) return {
+            PC = CC();
+          for (let AC = 0; AC < PC; AC++) CC(), aC();
+          aC()
+        }(cC, (DC => {
+          if (lC + DC > CC.byteLength) throw new RangeError("past the stream");
+          lC += DC
+        }), oC);
+        const yC = hC < 2 ? aC : cC;
+        if (kC === AC) return {
           faces: 0,
-          vertices: EW(),
-          minor: xW
+          vertices: aC(),
+          minor: hC
         };
-        if (lW !== LW) return null;
-        if (AW === cW) {
+        if (kC !== KC) return null;
+        if (QC === LC) {
           return {
-            faces: jW(),
-            vertices: jW(),
-            minor: xW
+            faces: yC(),
+            vertices: yC(),
+            minor: hC
           }
         }
-        if (AW !== wW) return null;
-        mW(), xW < 2 && ZW();
-        const UW = ZW();
+        if (QC !== vC) return null;
+        oC(), hC < 2 && cC();
+        const iC = cC();
         return {
-          faces: ZW(),
-          vertices: UW,
-          minor: xW
+          faces: cC(),
+          vertices: iC,
+          minor: hC
         }
       } catch {
         return null
       }
     }
 
-    function xW(WW, iW, OW) {
-      var mW, EW;
-      if (null === (mW = null === (EW = WW.extensionsUsed) || void 0 === EW ? void 0 : EW.includes("KHR_draco_mesh_compression")) || void 0 === mW || !mW) return null;
-      for (const bW of null !== (NW = WW.meshes) && void 0 !== NW ? NW : []) {
-        var NW;
-        for (const mW of bW.primitives) {
-          var PW, LW, cW, wW, tW, xW;
-          const EW = null === (PW = mW.extensions) || void 0 === PW ? void 0 : PW.KHR_draco_mesh_compression;
-          if ("object" !== typeof EW || null === EW) continue;
-          const NW = null === (LW = WW.bufferViews) || void 0 === LW ? void 0 : LW[EW.bufferView];
-          if (null === iW || void 0 === NW) return lW;
-          const bW = null !== (cW = NW.byteOffset) && void 0 !== cW ? cW : 0,
-            jW = ZW(iW.subarray(bW, bW + NW.byteLength));
-          if (null === jW && !OW) continue;
-          const UW = null !== (wW = WW.accessors) && void 0 !== wW ? wW : [],
-            kW = null === (tW = UW[mW.attributes.POSITION]) || void 0 === tW ? void 0 : tW.count,
-            sW = void 0 === mW.indices ? 0 : null === (xW = UW[mW.indices]) || void 0 === xW ? void 0 : xW.count;
-          if (null === jW || void 0 === kW || void 0 === sW || 3 * jW.faces !== sW || jW.vertices > kW) return lW;
-          if (OW && jW.minor < 2) return AW
+    function hC(CC, DC, lC) {
+      var oC, aC;
+      if (null === (oC = null === (aC = CC.extensionsUsed) || void 0 === aC ? void 0 : aC.includes("KHR_draco_mesh_compression")) || void 0 === oC || !oC) return null;
+      for (const rC of null !== (PC = CC.meshes) && void 0 !== PC ? PC : []) {
+        var PC;
+        for (const oC of rC.primitives) {
+          var AC, KC, LC, vC, bC, hC;
+          const aC = null === (AC = oC.extensions) || void 0 === AC ? void 0 : AC.KHR_draco_mesh_compression;
+          if ("object" !== typeof aC || null === aC) continue;
+          const PC = null === (KC = CC.bufferViews) || void 0 === KC ? void 0 : KC[aC.bufferView];
+          if (null === DC || void 0 === PC) return kC;
+          const rC = null !== (LC = PC.byteOffset) && void 0 !== LC ? LC : 0,
+            yC = cC(DC.subarray(rC, rC + PC.byteLength));
+          if (null === yC && !lC) continue;
+          const iC = null !== (vC = CC.accessors) && void 0 !== vC ? vC : [],
+            XC = null === (bC = iC[oC.attributes.POSITION]) || void 0 === bC ? void 0 : bC.count,
+            RC = void 0 === oC.indices ? 0 : null === (hC = iC[oC.indices]) || void 0 === hC ? void 0 : hC.count;
+          if (null === yC || void 0 === XC || void 0 === RC || 3 * yC.faces !== RC || yC.vertices > XC) return kC;
+          if (lC && yC.minor < 2) return QC
         }
       }
       return null
     }
-    const lW = "has a Draco stream whose counts don't match its accessors",
-      AW = "has a Draco stream too old to decode: export it again";
+    const kC = "has a Draco stream whose counts don't match its accessors",
+      QC = "has a Draco stream too old to decode: export it again";
 
-    function bW(WW) {
-      var iW;
-      return null !== (iW = WW.name) && void 0 !== iW ? iW : WW.fromFolderName || WW.id
+    function rC(CC) {
+      var DC;
+      return null !== (DC = CC.name) && void 0 !== DC ? DC : CC.fromFolderName || CC.id
     }
 
-    function jW(WW, iW, OW) {
-      return `Texture pack "${WW}": model "${iW}" was not loaded because it ${OW}. The default model is used instead.`
+    function yC(CC, DC, lC) {
+      return `Texture pack "${CC}": model "${DC}" was not loaded because it ${lC}. The default model is used instead.`
     }
 
-    function UW(WW, iW, OW) {
+    function iC(CC, DC, lC) {
       let {
-        strictDraco: NW = !1
+        strictDraco: PC = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const PW = {};
-      for (const [LW, cW] of Object.entries(iW)) {
-        let iW;
-        if (cW.startsWith("data:")) try {
-          const WW = new Uint8Array((0, EW.r)(cW));
-          if (iW = (0, mW.d)(WW), null === iW) {
+      const AC = {};
+      for (const [KC, LC] of Object.entries(DC)) {
+        let DC;
+        if (LC.startsWith("data:")) try {
+          const CC = new Uint8Array((0, aC.q)(LC));
+          if (DC = (0, oC.d)(CC), null === DC) {
             const {
-              json: OW,
-              bin: mW
-            } = (0, EW.y)(WW);
-            iW = xW(OW, mW, NW)
+              json: lC,
+              bin: oC
+            } = (0, aC.w)(CC);
+            DC = hC(lC, oC, PC)
           }
         } catch {
-          iW = "is not a binary glTF 2.0 file"
-        } else iW = "loads data from outside the file";
-        iW && (PW[LW] = iW, OW && console.warn(jW(WW, LW, iW)))
+          DC = "is not a binary glTF 2.0 file"
+        } else DC = "loads data from outside the file";
+        DC && (AC[KC] = DC, lC && console.warn(yC(CC, KC, DC)))
       }
-      return PW
+      return AC
     }
 
-    function kW(WW, iW) {
-      const OW = Object.keys(iW);
-      if (0 === OW.length) return null;
-      if (1 === OW.length) return jW(WW, OW[0], iW[OW[0]]);
-      const mW = OW.map((WW => `"${WW}" ${iW[WW]}`)).join("; ");
-      return `Texture pack "${WW}": ${OW.length} models were not loaded (${mW}). The default models are used instead.`
+    function XC(CC, DC) {
+      const lC = Object.keys(DC);
+      if (0 === lC.length) return null;
+      if (1 === lC.length) return yC(CC, lC[0], DC[lC[0]]);
+      const oC = lC.map((CC => `"${CC}" ${DC[CC]}`)).join("; ");
+      return `Texture pack "${CC}": ${lC.length} models were not loaded (${oC}). The default models are used instead.`
     }
   },
-  64622: (WW, iW, OW) => {
-    OW.d(iW, {
-      packAssets: () => UW
+  65261: (CC, DC, lC) => {
+    lC.d(DC, {
+      packAssets: () => iC
     });
-    var mW = OW(2300),
-      EW = OW(2283),
-      NW = OW(35316),
-      PW = OW(4395),
-      LW = OW(4426);
+    var oC = lC(2479),
+      aC = lC(2462),
+      PC = lC(35992),
+      AC = lC(4665),
+      KC = lC(4696);
 
-    function cW(WW, iW, OW, mW) {
-      const EW = `${(0,PW.e)(WW,iW)}|sheets${OW}`;
-      return mW === LW.e ? EW : `${EW}|layers${mW}`
+    function LC(CC, DC, lC, oC) {
+      const aC = `${(0,AC.e)(CC,DC)}|sheets${lC}`;
+      return oC === KC.b ? aC : `${aC}|layers${oC}`
     }
-    var wW = OW(4429),
-      tW = OW(4366),
-      ZW = OW(4356),
-      xW = OW(4403);
-    var lW = OW(54820);
-    const AW = 256;
-    let bW = null,
-      jW = null;
+    var vC = lC(4703),
+      bC = lC(4625),
+      cC = lC(4615),
+      hC = lC(4667);
+    var kC = lC(55457);
+    const QC = 256;
+    let rC = null,
+      yC = null;
 
-    function UW(WW) {
-      var iW;
-      let OW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : LW.e;
-      if ((null === (iW = bW) || void 0 === iW ? void 0 : iW.pack) === WW.pack && bW.maxLayerWidth === OW) return bW.assets;
-      const UW = (0, lW.f)(WW.pack, (0, lW.k)(WW));
-      if (null === UW || !(0, EW.d)(UW)) return Promise.resolve(null);
-      const sW = async function(WW, iW, OW) {
-        var lW;
-        const bW = null !== (lW = WW.textureOverrides) && void 0 !== lW ? lW : {},
+    function iC(CC) {
+      var DC;
+      let lC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KC.b;
+      if ((null === (DC = rC) || void 0 === DC ? void 0 : DC.pack) === CC.pack && rC.maxLayerWidth === lC) return rC.assets;
+      const iC = (0, kC.h)(CC.pack, (0, kC.k)(CC));
+      if (null === iC || !(0, aC.h)(iC)) return Promise.resolve(null);
+      const RC = async function(CC, DC, lC) {
+        var kC;
+        const rC = null !== (kC = CC.textureOverrides) && void 0 !== kC ? kC : {},
           {
-            id: UW,
-            version: sW
-          } = WW.metaData,
-          MW = iW && UW !== mW.n.CUSTOM,
-          KW = {};
-        MW && (jW = KW);
-        let SW, YW, yW = MW ? await async function(WW, iW, OW, mW) {
-          const EW = cW(WW, iW, OW, LW.e),
-            NW = cW(WW, iW, OW, mW),
-            wW = await (0, PW.k)((WW => WW === EW || WW === NW));
-          return null !== wW && (mW === LW.e || wW.blockAtlasWidth <= mW) ? wW : null
-        }(UW, sW, AW, OW): null;
-        if (null === yW) {
+            id: iC,
+            version: RC
+          } = CC.metaData,
+          EC = DC && iC !== oC.p.CUSTOM,
+          xC = {};
+        EC && (yC = xC);
+        let nC, wC, uC = EC ? await async function(CC, DC, lC, oC) {
+          const aC = LC(CC, DC, lC, KC.b),
+            PC = LC(CC, DC, lC, oC),
+            vC = await (0, AC.k)((CC => CC === aC || CC === PC));
+          return null !== vC && (oC === KC.b || vC.blockAtlasWidth <= oC) ? vC : null
+        }(iC, RC, QC, lC): null;
+        if (null === uC) {
           const {
-            blockMetadata: WW,
-            getDefaultTexture: iW,
-            textureNameToIndex: NW
-          } = await (0, EW.k)(), LW = (0, tW.b)(WW, ((WW, OW) => ({
-            url: kW(bW, iW, WW, "block" === OW ? ZW.h.BLOCK : ZW.h.ITEM)
-          }))), wW = await
-          function(WW, iW, OW, mW, EW, NW) {
-            return (0, xW.d)((PW => PW.WasmTextureWorker.generateRequired(WW, iW, OW, mW, EW, NW)))
-          }(WW, NW, LW, UW === mW.d, OW, AW), lW = wW.assets;
-          yW = {
-            ...lW,
+            blockMetadata: CC,
+            getDefaultTexture: DC,
+            textureNameToIndex: PC
+          } = await (0, aC.l)(), KC = (0, bC.d)(CC, ((CC, lC) => ({
+            url: XC(rC, DC, CC, "block" === lC ? cC.f.BLOCK : cC.f.ITEM)
+          }))), vC = await
+          function(CC, DC, lC, oC, aC, PC) {
+            return (0, hC.d)((AC => AC.WasmTextureWorker.generateRequired(CC, DC, lC, oC, aC, PC)))
+          }(CC, PC, KC, iC === oC.b, lC, QC), kC = vC.assets;
+          uC = {
+            ...kC,
             averageColors: {}
-          }, SW = wW.averageColors(), MW && (YW = SW.then((async WW => {
-            null !== WW && jW === KW && await
-            function(WW, iW, OW, mW, EW) {
-              return (0, PW.p)(cW(WW, iW, mW, EW), OW)
-            }(UW, sW, {
-              ...lW,
-              averageColors: WW
-            }, AW, wW.layerCap)
+          }, nC = vC.averageColors(), EC && (wC = nC.then((async CC => {
+            null !== CC && yC === xC && await
+            function(CC, DC, lC, oC, aC) {
+              return (0, AC.q)(LC(CC, DC, oC, aC), lC)
+            }(iC, RC, {
+              ...kC,
+              averageColors: CC
+            }, QC, vC.layerCap)
           })))
         }
-        return function(WW, iW) {
-          var OW, mW;
-          let EW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((LW = WW.averageColors, 0 === Object.keys(null !== LW && void 0 !== LW ? LW : {}).length ? null : WW.averageColors)),
-            PW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var LW;
-          const cW = null !== (OW = iW.textureOverrides) && void 0 !== OW ? OW : {},
-            tW = null !== (mW = iW.modelOverrides) && void 0 !== mW ? mW : {},
-            ZW = 0 === Object.keys(tW).length ? {} : (0, NW.refusedPackModels)((0, NW.packDisplayName)(iW.metaData), tW, !0, {
+        return function(CC, DC) {
+          var lC, oC;
+          let aC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((KC = CC.averageColors, 0 === Object.keys(null !== KC && void 0 !== KC ? KC : {}).length ? null : CC.averageColors)),
+            AC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var KC;
+          const LC = null !== (lC = DC.textureOverrides) && void 0 !== lC ? lC : {},
+            bC = null !== (oC = DC.modelOverrides) && void 0 !== oC ? oC : {},
+            cC = 0 === Object.keys(bC).length ? {} : (0, PC.refusedPackModels)((0, PC.packDisplayName)(DC.metaData), bC, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: xW,
-              rotatedBlockTextures: lW
-            } = WW,
-            AW = WW => {
-              var iW, OW;
-              return null !== (iW = null !== (OW = xW[WW]) && void 0 !== OW ? OW : lW[WW]) && void 0 !== iW ? iW : null
+              animatedBlockTextures: hC,
+              rotatedBlockTextures: kC
+            } = CC,
+            QC = CC => {
+              var DC, lC;
+              return null !== (DC = null !== (lC = hC[CC]) && void 0 !== lC ? lC : kC[CC]) && void 0 !== DC ? DC : null
             };
           return {
             terrain: {
-              atlasSheets: WW.blockAtlasArr,
-              texture: AW
+              atlasSheets: CC.blockAtlasArr,
+              texture: QC
             },
-            sheetPixels: [...WW.blockAtlasPixels],
-            heldUntil: PW,
-            sheetLayout: WW.imagesPerAtlas,
-            sheetWidth: WW.blockAtlasWidth,
-            armourAtlasUrl: WW.armourAtlas,
-            texture: WW => {
-              var iW, OW;
-              return null !== (iW = null !== (OW = AW(WW)) && void 0 !== OW ? OW : (0, wW.e)(cW, WW)) && void 0 !== iW ? iW : null
+            sheetPixels: [...CC.blockAtlasPixels],
+            heldUntil: AC,
+            sheetLayout: CC.imagesPerAtlas,
+            sheetWidth: CC.blockAtlasWidth,
+            armourAtlasUrl: CC.armourAtlas,
+            texture: CC => {
+              var DC, lC;
+              return null !== (DC = null !== (lC = QC(CC)) && void 0 !== lC ? lC : (0, vC.e)(LC, CC)) && void 0 !== DC ? DC : null
             },
-            model: WW => void 0 === ZW[WW] && tW[WW] || null,
-            averageColours: EW
+            model: CC => void 0 === cC[CC] && bC[CC] || null,
+            averageColours: aC
           }
-        }(yW, WW, SW, YW)
-      }(UW, null === WW.gameSource, OW), MW = {
-        pack: WW.pack,
-        maxLayerWidth: OW,
-        assets: sW
+        }(uC, CC, nC, wC)
+      }(iC, null === CC.gameSource, lC), EC = {
+        pack: CC.pack,
+        maxLayerWidth: lC,
+        assets: RC
       };
-      return bW = MW, sW.catch((() => {
-        bW === MW && (bW = null)
-      })), sW
+      return rC = EC, RC.catch((() => {
+        rC === EC && (rC = null)
+      })), RC
     }
 
-    function kW(WW, iW, mW, EW) {
-      const NW = (0, wW.e)(WW, mW);
-      if (NW) return NW;
+    function XC(CC, DC, oC, aC) {
+      const PC = (0, vC.e)(CC, oC);
+      if (PC) return PC;
       try {
-        return iW(mW, EW).url
+        return DC(oC, aC).url
       } catch {
-        return OW(4475)
+        return lC(4771)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

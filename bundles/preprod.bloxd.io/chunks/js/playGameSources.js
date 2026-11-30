@@ -1,184 +1,200 @@
-export const id = 55;
-export const ids = [55];
+export const id = 56;
+export const ids = [56];
 export const modules = {
-  40976: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => cW,
-      e: () => NW,
-      i: () => EW
+  41936: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => LC,
+      e: () => PC,
+      i: () => aC
     });
-    const mW = 6e3;
+    const oC = 6e3;
 
-    function EW(WW, iW) {
-      return [Math.floor(WW[0] / iW) * iW, Math.floor(WW[1] / iW) * iW, Math.floor(WW[2] / iW) * iW]
+    function aC(CC, DC) {
+      return [Math.floor(CC[0] / DC) * DC, Math.floor(CC[1] / DC) * DC, Math.floor(CC[2] / DC) * DC]
     }
 
-    function NW(WW) {
-      const iW = (null !== WW && void 0 !== WW ? WW : "").match(/-?\d+(?:\.\d+)?/g);
-      return iW && iW.length >= 3 ? [Number(iW[0]), Number(iW[1]), Number(iW[2])] : null
+    function PC(CC) {
+      const DC = (null !== CC && void 0 !== CC ? CC : "").match(/-?\d+(?:\.\d+)?/g);
+      return DC && DC.length >= 3 ? [Number(DC[0]), Number(DC[1]), Number(DC[2])] : null
     }
 
-    function PW(WW, iW) {
-      return WW === iW ? String(WW) : `${WW}-${iW}`
+    function AC(CC, DC) {
+      return CC === DC ? String(CC) : `${CC}-${DC}`
     }
 
-    function LW(WW, iW, OW, mW) {
-      const EW = [];
-      let NW = new Map;
-      for (let PW = WW[2]; PW < WW[2] + iW; PW++) {
-        const LW = new Map;
-        let cW = WW[0];
-        for (; cW < WW[0] + iW;) {
-          const EW = mW(cW, OW, PW);
-          let wW = cW;
-          for (; wW + 1 < WW[0] + iW && mW(wW + 1, OW, PW) === EW;) wW++;
-          if (null !== EW) {
-            const WW = `${cW} ${wW} ${EW}`,
-              iW = NW.get(WW);
-            iW ? (iW.z1 = PW, NW.delete(WW), LW.set(WW, iW)) : LW.set(WW, {
-              x0: cW,
-              x1: wW,
-              z0: PW,
-              z1: PW,
-              name: EW
+    function KC(CC, DC, lC, oC) {
+      const aC = [];
+      let PC = new Map;
+      for (let AC = CC[2]; AC < CC[2] + DC; AC++) {
+        const KC = new Map;
+        let LC = CC[0];
+        for (; LC < CC[0] + DC;) {
+          const aC = oC(LC, lC, AC);
+          let vC = LC;
+          for (; vC + 1 < CC[0] + DC && oC(vC + 1, lC, AC) === aC;) vC++;
+          if (null !== aC) {
+            const CC = `${LC} ${vC} ${aC}`,
+              DC = PC.get(CC);
+            DC ? (DC.z1 = AC, PC.delete(CC), KC.set(CC, DC)) : KC.set(CC, {
+              x0: LC,
+              x1: vC,
+              z0: AC,
+              z1: AC,
+              name: aC
             })
           }
-          cW = wW + 1
+          LC = vC + 1
         }
-        EW.push(...NW.values()), NW = LW
+        aC.push(...PC.values()), PC = KC
       }
-      return EW.push(...NW.values()), EW.sort(((WW, iW) => WW.z0 - iW.z0 || WW.x0 - iW.x0)).map((WW => `x${PW(WW.x0,WW.x1)} z${PW(WW.z0,WW.z1)} ${WW.name}`))
+      return aC.push(...PC.values()), aC.sort(((CC, DC) => CC.z0 - DC.z0 || CC.x0 - DC.x0)).map((CC => `x${AC(CC.x0,CC.x1)} z${AC(CC.z0,CC.z1)} ${CC.name}`))
     }
 
-    function cW(WW, iW, OW, EW) {
-      let NW = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : mW;
-      const cW = [WW[0] + iW - 1, WW[1] + iW - 1, WW[2] + iW - 1],
-        wW = null !== EW && EW.every(((iW, OW) => Math.floor(iW) >= WW[OW] && Math.floor(iW) <= cW[OW])),
-        tW = [`The chunk from ${WW.join(" ")} to ${cW.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
-      null !== EW && tW.push(`The player's feet are at ${EW.map(Math.floor).join(" ")}, ${wW?"in this chunk":"outside this chunk"}.`);
-      const ZW = [];
-      for (let mW = WW[1]; mW <= cW[1]; mW++) {
-        const EW = LW(WW, iW, mW, OW).join("; "),
-          NW = ZW[ZW.length - 1];
-        (null === NW || void 0 === NW ? void 0 : NW.boxes) === EW ? NW.to = mW : ZW.push({
-          from: mW,
-          to: mW,
-          boxes: EW
+    function LC(CC, DC, lC, aC) {
+      let PC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : oC;
+      const LC = [CC[0] + DC - 1, CC[1] + DC - 1, CC[2] + DC - 1],
+        vC = null !== aC && aC.every(((DC, lC) => Math.floor(DC) >= CC[lC] && Math.floor(DC) <= LC[lC])),
+        bC = [`The chunk from ${CC.join(" ")} to ${LC.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
+      null !== aC && bC.push(`The player's feet are at ${aC.map(Math.floor).join(" ")}, ${vC?"in this chunk":"outside this chunk"}.`);
+      const cC = [];
+      for (let oC = CC[1]; oC <= LC[1]; oC++) {
+        const aC = KC(CC, DC, oC, lC).join("; "),
+          PC = cC[cC.length - 1];
+        (null === PC || void 0 === PC ? void 0 : PC.boxes) === aC ? PC.to = oC : cC.push({
+          from: oC,
+          to: oC,
+          boxes: aC
         })
       }
-      const xW = ZW.filter((WW => "" !== WW.boxes));
-      0 === xW.length && tW.push("It is all air.");
-      let lW = tW.join("\n").length;
-      for (const mW of xW) {
-        const WW = `y${PW(mW.from,mW.to)}: ${mW.boxes}`;
-        if (lW += WW.length + 1, lW > NW) {
-          tW.push(`Cut short: the layers from y${mW.from} up aren't shown, as there are too many blocks.`);
+      const hC = cC.filter((CC => "" !== CC.boxes));
+      0 === hC.length && bC.push("It is all air.");
+      let kC = bC.join("\n").length;
+      for (const oC of hC) {
+        const CC = `y${AC(oC.from,oC.to)}: ${oC.boxes}`;
+        if (kC += CC.length + 1, kC > PC) {
+          bC.push(`Cut short: the layers from y${oC.from} up aren't shown, as there are too many blocks.`);
           break
         }
-        tW.push(WW)
+        bC.push(CC)
       }
-      return tW.join("\n")
+      return bC.join("\n")
     }
   },
-  10027: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => EW
+  10188: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => aC
     });
-    var mW = OW(25);
+    var oC = lC(22);
 
-    function EW() {
-      return !mW.d.get("isTouchScreen") && null !== document.pointerLockElement
+    function aC() {
+      return !oC.e.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  38107: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => PW,
-      h: () => NW,
-      k: () => EW
+  39001: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => AC,
+      f: () => PC,
+      j: () => aC
     });
-    const mW = [.25, .5, 1, 2, 4, 8, 16];
+    const oC = [.25, .5, 1, 2, 4, 8, 16];
 
-    function EW(WW, iW) {
-      const OW = mW;
-      let EW = OW.indexOf(WW);
-      return -1 === EW && (EW = OW.findIndex((iW => iW >= WW)), -1 === EW && (EW = OW.length - 1)), "up" === iW ? OW[Math.min(EW + 1, OW.length - 1)] : OW[Math.max(EW - 1, 0)]
+    function aC(CC, DC) {
+      const lC = oC;
+      let aC = lC.indexOf(CC);
+      return -1 === aC && (aC = lC.findIndex((DC => DC >= CC)), -1 === aC && (aC = lC.length - 1)), "up" === DC ? lC[Math.min(aC + 1, lC.length - 1)] : lC[Math.max(aC - 1, 0)]
     }
 
-    function NW(WW) {
-      return WW <= mW[0]
+    function PC(CC) {
+      return CC <= oC[0]
     }
 
-    function PW(WW) {
-      return WW >= mW[mW.length - 1]
+    function AC(CC) {
+      return CC >= oC[oC.length - 1]
     }
   },
-  37735: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW,
-      g: () => NW
+  41185: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => PC,
+      d: () => AC
     });
-    let mW = !1;
+    var oC = lC(29);
+    let aC = !1;
 
-    function EW() {
-      return mW
+    function PC() {
+      return aC
     }
 
-    function NW(WW) {
-      return mW !== WW && (mW = WW, !0)
+    function AC(CC) {
+      aC !== CC && (aC = CC, oC.h.zb("replayViewer|videoExportChanged"))
     }
   },
-  40229: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW
+  38638: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => aC,
+      g: () => PC
     });
-    var mW = OW(27),
-      EW = OW(2061);
+    let oC = !1;
 
-    function NW(WW) {
+    function aC() {
+      return oC
+    }
+
+    function PC(CC) {
+      return oC !== CC && (oC = CC, !0)
+    }
+  },
+  41127: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => PC
+    });
+    var oC = lC(29),
+      aC = lC(2238);
+
+    function PC(CC) {
       let {
-        taskId: iW,
-        progress: OW
-      } = WW;
-      const mW = EW.d.get("_tasks");
-      null !== mW && void 0 !== mW && mW[iW] && EW.d.apply({
+        taskId: DC,
+        progress: lC
+      } = CC;
+      const oC = aC.d.get("_tasks");
+      null !== oC && void 0 !== oC && oC[DC] && aC.d.apply({
         _tasks: {
-          ...mW,
-          [iW]: {
-            ...mW[iW],
-            progress: OW
+          ...oC,
+          [DC]: {
+            ...oC[DC],
+            progress: lC
           }
         }
       })
     }
-    mW.l.subscribe("clientTaskProgress", (WW => {
-      NW(WW)
+    oC.h.subscribe("clientTaskProgress", (CC => {
+      PC(CC)
     }))
   },
-  40951: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => lW,
-      h: () => bW,
-      i: () => wW,
-      k: () => ZW,
-      o: () => xW,
-      p: () => cW,
-      r: () => PW,
-      t: () => tW,
-      v: () => jW
+  41906: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => kC,
+      g: () => rC,
+      h: () => vC,
+      i: () => cC,
+      l: () => hC,
+      m: () => LC,
+      n: () => AC,
+      p: () => bC,
+      q: () => yC
     });
-    var mW = OW(2061),
-      EW = OW(27),
-      NW = OW(2072);
-    const PW = (0, NW.r)((function() {
-        var WW, iW, OW, EW;
+    var oC = lC(2238),
+      aC = lC(29),
+      PC = lC(2250);
+    const AC = (0, PC.m)((function() {
+        var CC, DC, lC, aC;
         return {
-          health: null !== (WW = mW.d.get("_health")) && void 0 !== WW ? WW : null,
-          maxHealth: null !== (iW = mW.d.get("_totalMaxHealth")) && void 0 !== iW ? iW : null,
-          shield: null !== (OW = mW.d.get("_shield")) && void 0 !== OW ? OW : null,
-          maxShield: null !== (EW = mW.d.get("maxShield")) && void 0 !== EW ? EW : null
+          health: null !== (CC = oC.d.get("_health")) && void 0 !== CC ? CC : null,
+          maxHealth: null !== (DC = oC.d.get("_totalMaxHealth")) && void 0 !== DC ? DC : null,
+          shield: null !== (lC = oC.d.get("_shield")) && void 0 !== lC ? lC : null,
+          maxShield: null !== (aC = oC.d.get("maxShield")) && void 0 !== aC ? aC : null
         }
-      }), [], (0, NW.o)("_health", "_totalMaxHealth", "_shield", "maxShield")),
-      LW = [{
+      }), [], (0, PC.i)("_health", "_totalMaxHealth", "_shield", "maxShield")),
+      KC = [{
         canFly: !1,
         flying: !1
       }, {
@@ -192,767 +208,906 @@ export const modules = {
         flying: !0
       }];
 
-    function cW(WW, iW) {
-      return LW[(WW ? 2 : 0) + (iW ? 1 : 0)]
+    function LC(CC, DC) {
+      return KC[(CC ? 2 : 0) + (DC ? 1 : 0)]
     }
-    const wW = (0, NW.r)((function() {
-      var WW;
-      return null !== (WW = mW.d.get("_aura")) && void 0 !== WW ? WW : null
-    }), [], (0, NW.o)("_aura"));
+    const vC = (0, PC.m)((function() {
+      var CC;
+      return null !== (CC = oC.d.get("_aura")) && void 0 !== CC ? CC : null
+    }), [], (0, PC.i)("_aura"));
 
-    function tW(WW) {
+    function bC(CC) {
       return {
-        watch: iW => (0, EW.n)("shotPlayer", (OW => {
+        watch: DC => (0, aC.j)("shotPlayer", (lC => {
           let {
-            playerId: mW,
-            damage: EW,
-            wasCrit: NW,
-            distance: PW
-          } = OW;
-          WW(mW) && iW({
-            damage: EW,
-            wasCrit: NW,
-            distance: PW
+            playerId: oC,
+            damage: aC,
+            wasCrit: PC,
+            distance: AC
+          } = lC;
+          CC(oC) && DC({
+            damage: aC,
+            wasCrit: PC,
+            distance: AC
           })
         }))
       }
     }
 
-    function ZW(WW) {
-      return (0, NW.d)("chat", (iW => {
+    function cC(CC) {
+      return (0, PC.c)("chat", (DC => {
         let {
-          serverChatMsgId: OW,
-          worldCodeLineId: mW,
-          content: EW,
-          chatterEId: NW,
-          chatterObjectsToReplay: PW
-        } = iW;
+          serverChatMsgId: lC,
+          worldCodeLineId: oC,
+          content: aC,
+          chatterEId: PC,
+          chatterObjectsToReplay: AC
+        } = DC;
         return {
-          serverChatMsgId: null !== OW && void 0 !== OW ? OW : null,
-          worldCodeLineId: null !== mW && void 0 !== mW ? mW : null,
-          content: EW,
-          author: NW ? WW(NW) : null,
-          hiddenFromReplay: !0 === PW
+          serverChatMsgId: null !== lC && void 0 !== lC ? lC : null,
+          worldCodeLineId: null !== oC && void 0 !== oC ? oC : null,
+          content: aC,
+          author: PC ? CC(PC) : null,
+          hiddenFromReplay: !0 === AC
         }
       }))
     }
-    const xW = (0, NW.d)("chatRemoved");
-    class lW {
+    const hC = (0, PC.c)("chatRemoved");
+    class kC {
       constructor() {
         this.shown = null, this.needed = null, this.neededSince = 0
       }
-      update(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const OW = this.shown;
-        return WW !== this.needed && (this.needed = WW, this.neededSince = iW, null === WW && (this.shown = null)), this.shown !== this.needed && iW - this.neededSince > 200 && (this.shown = this.needed), this.shown !== OW
+      update(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const lC = this.shown;
+        return CC !== this.needed && (this.needed = CC, this.neededSince = DC, null === CC && (this.shown = null)), this.shown !== this.needed && DC - this.neededSince > 200 && (this.shown = this.needed), this.shown !== lC
       }
     }
 
-    function AW(WW) {
+    function QC(CC) {
       return [{
-        translationKey: `touchKeys:${WW}`
+        translationKey: `touchKeys:${CC}`
       }]
     }
-    const bW = {
-      open: AW("open"),
-      close: AW("close"),
-      milk: AW("milk"),
-      shear: AW("shear"),
-      tame: AW("tame"),
-      feed: AW("feed"),
-      ride: AW("ride")
+    const rC = {
+      open: QC("open"),
+      close: QC("close"),
+      milk: QC("milk"),
+      shear: QC("shear"),
+      tame: QC("tame"),
+      feed: QC("feed"),
+      ride: QC("ride")
     };
 
-    function jW(WW) {
+    function yC(CC) {
       return [{
         translationKey: "touchKeys:tameWith"
       }, " ", {
-        icon: WW
+        icon: CC
       }]
     }
   },
-  37444: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => LW,
-      e: () => PW
+  38148: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC,
+      e: () => AC
     });
-    var mW = OW(4459);
-    let EW = null,
-      NW = null;
+    var oC = lC(4747);
+    let aC = null,
+      PC = null;
 
-    function PW() {
-      return NW ??= OW.e(241).then((() => OW(37314))).then((WW => {
+    function AC() {
+      return PC ??= lC.e(248).then((() => lC(38025))).then((CC => {
         let {
-          ITEM_SPRITES: iW,
-          ITEM_SPRITES_WITHOUT_FILE: OW,
-          ITEM_FILES_WITHOUT_SPRITE: NW
-        } = WW;
-        EW = function(WW, iW, OW) {
-          const EW = new Set,
-            NW = (0, mW.w)(iW);
-          let PW = 0;
-          for (const [mW, LW] of WW.entries()) mW === NW[PW] ? PW++ : EW.add(LW);
-          if ("" !== OW)
-            for (const LW of OW.split(mW.s)) EW.add(LW);
-          return EW
-        }(iW.split(mW.s), OW, NW)
-      }), (WW => {
-        throw NW = null, WW
-      })), NW
+          ITEM_SPRITES: DC,
+          ITEM_SPRITES_WITHOUT_FILE: lC,
+          ITEM_FILES_WITHOUT_SPRITE: PC
+        } = CC;
+        aC = function(CC, DC, lC) {
+          const aC = new Set,
+            PC = (0, oC.x)(DC);
+          let AC = 0;
+          for (const [oC, KC] of CC.entries()) oC === PC[AC] ? AC++ : aC.add(KC);
+          if ("" !== lC)
+            for (const KC of lC.split(oC.r)) aC.add(KC);
+          return aC
+        }(DC.split(oC.r), lC, PC)
+      }), (CC => {
+        throw PC = null, CC
+      })), PC
     }
 
-    function LW(WW) {
-      var iW, OW;
-      return null !== (iW = null === (OW = EW) || void 0 === OW ? void 0 : OW.has(WW)) && void 0 !== iW && iW
+    function KC(CC) {
+      var DC, lC;
+      return null !== (DC = null === (lC = aC) || void 0 === lC ? void 0 : lC.has(CC)) && void 0 !== DC && DC
     }
   },
-  40960: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => mW,
-      h: () => NW,
-      k: () => EW
+  41920: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => oC,
+      h: () => PC,
+      i: () => aC
     });
-    const mW = 128;
+    const oC = 128;
 
-    function EW(WW, iW, OW, mW) {
-      const EW = 2 * iW - 1,
-        NW = 1 - 2 * OW,
-        PW = WW(0) - EW * WW(3),
-        LW = WW(4) - EW * WW(7),
-        cW = WW(8) - EW * WW(11),
-        wW = WW(1) - NW * WW(3),
-        tW = WW(5) - NW * WW(7),
-        ZW = WW(9) - NW * WW(11);
-      mW[0] = LW * ZW - cW * tW, mW[1] = cW * wW - PW * ZW, mW[2] = PW * tW - LW * wW;
-      const xW = mW[0] * WW(3) + mW[1] * WW(7) + mW[2] * WW(11) < 0 ? -1 : 1,
-        lW = Math.hypot(mW[0], mW[1], mW[2]) * xW;
-      return mW[0] /= lW, mW[1] /= lW, mW[2] /= lW, mW
+    function aC(CC, DC, lC, oC) {
+      const aC = 2 * DC - 1,
+        PC = 1 - 2 * lC,
+        AC = CC(0) - aC * CC(3),
+        KC = CC(4) - aC * CC(7),
+        LC = CC(8) - aC * CC(11),
+        vC = CC(1) - PC * CC(3),
+        bC = CC(5) - PC * CC(7),
+        cC = CC(9) - PC * CC(11);
+      oC[0] = KC * cC - LC * bC, oC[1] = LC * vC - AC * cC, oC[2] = AC * bC - KC * vC;
+      const hC = oC[0] * CC(3) + oC[1] * CC(7) + oC[2] * CC(11) < 0 ? -1 : 1,
+        kC = Math.hypot(oC[0], oC[1], oC[2]) * hC;
+      return oC[0] /= kC, oC[1] /= kC, oC[2] /= kC, oC
     }
 
-    function NW(WW, iW, OW, mW, EW, NW) {
-      const PW = [Math.floor(iW[0]), Math.floor(iW[1]), Math.floor(iW[2])],
-        LW = [0, 0, 0],
-        cW = [1 / 0, 1 / 0, 1 / 0],
-        wW = [1 / 0, 1 / 0, 1 / 0];
-      for (let xW = 0; xW < 3; xW++) LW[xW] = Math.sign(OW[xW]), 0 !== LW[xW] && (wW[xW] = Math.abs(1 / OW[xW]), cW[xW] = (PW[xW] + (LW[xW] > 0 ? 1 : 0) - iW[xW]) / OW[xW]);
-      let tW = 0,
-        ZW = Math.abs(OW[0]) > Math.abs(OW[1]) ? 0 : 1;
-      for (Math.abs(OW[2]) > Math.abs(OW[ZW]) && (ZW = 2); tW <= mW;) {
-        if (WW(PW[0], PW[1], PW[2])) return EW[0] = PW[0], EW[1] = PW[1], EW[2] = PW[2], NW[0] = 0, NW[1] = 0, NW[2] = 0, NW[ZW] = -LW[ZW], !0;
-        ZW = cW[0] < cW[1] ? 0 : 1, cW[2] < cW[ZW] && (ZW = 2), tW = cW[ZW], PW[ZW] += LW[ZW], cW[ZW] += wW[ZW]
+    function PC(CC, DC, lC, oC, aC, PC) {
+      const AC = [Math.floor(DC[0]), Math.floor(DC[1]), Math.floor(DC[2])],
+        KC = [0, 0, 0],
+        LC = [1 / 0, 1 / 0, 1 / 0],
+        vC = [1 / 0, 1 / 0, 1 / 0];
+      for (let hC = 0; hC < 3; hC++) KC[hC] = Math.sign(lC[hC]), 0 !== KC[hC] && (vC[hC] = Math.abs(1 / lC[hC]), LC[hC] = (AC[hC] + (KC[hC] > 0 ? 1 : 0) - DC[hC]) / lC[hC]);
+      let bC = 0,
+        cC = Math.abs(lC[0]) > Math.abs(lC[1]) ? 0 : 1;
+      for (Math.abs(lC[2]) > Math.abs(lC[cC]) && (cC = 2); bC <= oC;) {
+        if (CC(AC[0], AC[1], AC[2])) return aC[0] = AC[0], aC[1] = AC[1], aC[2] = AC[2], PC[0] = 0, PC[1] = 0, PC[2] = 0, PC[cC] = -KC[cC], !0;
+        cC = LC[0] < LC[1] ? 0 : 1, LC[2] < LC[cC] && (cC = 2), bC = LC[cC], AC[cC] += KC[cC], LC[cC] += vC[cC]
       }
       return !1
     }
   },
-  37640: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => hW,
-      c: () => HW,
-      f: () => KW,
-      g: () => sW,
-      h: () => SW
+  35672: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => QC,
+      c: () => kC,
+      g: () => bC,
+      h: () => cC,
+      j: () => LC,
+      l: () => vC,
+      p: () => KC
     });
-    var mW = OW(259),
-      EW = OW(100);
-    const NW = new(OW(37646).e)(new URL(OW.p + OW.u(3), OW.b), {
+    var oC = lC(4101),
+      aC = lC(29);
+    const PC = {
+      pageDraws: 0,
+      modelPageDraws: 0,
+      textureMs: 0,
+      rasterMs: 0,
+      encodeMs: 0,
+      modelMs: 0,
+      maxMs: 0,
+      workerDraws: 0,
+      workerAskedMs: -1,
+      workerStartedMs: -1
+    };
+
+    function AC() {
+      return (0, oC.s)("frame")
+    }
+
+    function KC(CC, DC) {
+      if (!AC()) return DC();
+      const lC = performance.now();
+      try {
+        return DC()
+      } finally {
+        const DC = performance.now() - lC;
+        PC[CC] += DC, PC.maxMs = Math.max(PC.maxMs, DC)
+      }
+    }
+
+    function LC(CC) {
+      AC() && (CC ? PC.modelPageDraws++ : PC.pageDraws++)
+    }
+
+    function vC() {
+      AC() && PC.workerDraws++
+    }
+
+    function bC() {
+      AC() && PC.workerAskedMs < 0 && (PC.workerAskedMs = performance.now())
+    }
+
+    function cC() {
+      AC() && PC.workerStartedMs < 0 && (PC.workerStartedMs = performance.now())
+    }
+    let hC = null;
+
+    function kC() {
+      return hC
+    }
+
+    function QC() {
+      return {
+        ...PC
+      }
+    }
+    aC.h.subscribe("gameJoined", (() => {
+      AC() && (PC.maxMs = 0, hC = {
+        atJoin: QC(),
+        joinedMs: performance.now()
+      })
+    }))
+  },
+  38560: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => sC,
+      d: () => ZC,
+      e: () => nC,
+      h: () => EC,
+      i: () => wC
+    });
+    var oC = lC(305),
+      aC = lC(125);
+    const PC = new(lC(38175).e)(new URL(lC.p + lC.u(3), lC.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var PW = OW(1755),
-      LW = OW(2289);
-    const cW = 1e4,
-      wW = 3e4;
-    let tW = null,
-      ZW = null,
-      xW = null,
-      lW = !1,
-      AW = 0;
-    const bW = new Map;
-    let jW = null;
-    const UW = new Map,
-      kW = new Map;
+    var AC = lC(1907),
+      KC = lC(2471),
+      LC = lC(35672);
+    const vC = 1e4,
+      bC = 3e4;
+    let cC = null,
+      hC = null,
+      kC = null,
+      QC = !1,
+      rC = 0;
+    const yC = new Map;
+    let iC = null;
+    const XC = new Map,
+      RC = new Map;
 
-    function sW(WW) {
-      const iW = new Promise(((iW, OW) => {
-        const mW = new Image;
-        mW.crossOrigin = "anonymous", mW.fetchPriority = "high", mW.onload = () => {
-          iW(mW)
-        }, mW.onerror = () => {
-          OW(new Error(`A block icon's texture did not load: ${WW.slice(0,100)}`))
-        }, mW.src = WW
+    function EC(CC) {
+      const DC = new Promise(((DC, lC) => {
+        const oC = new Image;
+        oC.crossOrigin = "anonymous", oC.fetchPriority = "high", oC.onload = () => {
+          DC(oC)
+        }, oC.onerror = () => {
+          lC(new Error(`A block icon's texture did not load: ${CC.slice(0,100)}`))
+        }, oC.src = CC
       }));
-      return (0, LW.f)(iW)
+      return (0, KC.g)(DC)
     }
 
-    function MW(WW) {
-      var iW, OW;
-      lW || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${WW}`), lW = !0, null === (iW = tW) || void 0 === iW || iW.terminate(), tW = null, ZW = null, UW.clear(), kW.clear();
-      for (const mW of bW.values()) mW(null);
-      bW.clear(), null === (OW = jW) || void 0 === OW || OW()
+    function xC(CC) {
+      var DC, lC;
+      QC || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${CC}`), QC = !0, null === (DC = cC) || void 0 === DC || DC.terminate(), cC = null, hC = null, XC.clear(), RC.clear();
+      for (const oC of yC.values()) oC(null);
+      yC.clear(), null === (lC = iC) || void 0 === lC || lC()
     }
 
-    function KW() {
-      return null !== ZW
+    function nC() {
+      return null !== hC
     }
 
-    function SW() {
-      return xW ??= async function() {
+    function wC() {
+      return (0, LC.g)(), kC ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === mW.d.ios_icon_worker_v1 && (0, EW.isWebKit)()) return;
+        if ("page" === oC.e.ios_icon_worker_v1 && (0, aC.isWebKit)()) return;
         try {
-          tW = await async function() {
-            return await NW.ready(), NW.start()
+          cC = await async function() {
+            return await PC.ready(), PC.start()
           }()
-        } catch (LW) {
-          return void MW(`did not start (${String(LW)})`)
+        } catch (KC) {
+          return void xC(`did not start (${String(KC)})`)
         }
-        let WW = () => {};
-        const iW = new Promise((iW => {
-          WW = iW
+        let CC = () => {};
+        const DC = new Promise((DC => {
+          CC = DC
         }));
-        tW.onmessage = iW => {
+        cC.onmessage = DC => {
           let {
-            data: OW
-          } = iW;
-          if ("started" === OW.type) ZW = tW, WW();
-          else if ("failed" === OW.type) MW(`failed a draw (${OW.message})`);
+            data: lC
+          } = DC;
+          if ("started" === lC.type) hC = cC, (0, LC.h)(), CC();
+          else if ("failed" === lC.type) xC(`failed a draw (${lC.message})`);
           else {
-            var mW, EW;
-            null === (mW = bW.get(OW.id)) || void 0 === mW || mW(OW.url), bW.delete(OW.id), null === (EW = jW) || void 0 === EW || EW()
+            var oC;
+            const CC = yC.get(lC.id);
+            CC && ((0, LC.l)(), CC(lC.url), yC.delete(lC.id)), null === (oC = iC) || void 0 === oC || oC()
           }
-        }, tW.onerror = iW => {
-          iW.preventDefault(), MW(`stopped (${iW.message||"its script did not load or run"})`), WW()
+        }, cC.onerror = DC => {
+          DC.preventDefault(), xC(`stopped (${DC.message||"its script did not load or run"})`), CC()
         };
-        const OW = `did not start in ${wW/1e3} s`;
-        await (0, PW.o)(iW, wW, OW).catch((() => {
-          MW(OW)
+        const lC = `did not start in ${bC/1e3} s`;
+        await (0, AC.j)(DC, bC, lC).catch((() => {
+          xC(lC)
         }))
-      }(), xW
+      }(), kC
     }
 
-    function YW() {
-      if (null !== jW || 0 === bW.size) return;
-      const WW = new Promise((WW => {
-          jW = WW
+    function uC() {
+      if (null !== iC || 0 === yC.size) return;
+      const CC = new Promise((CC => {
+          iC = CC
         })),
-        iW = `did not answer in ${cW/1e3} s`;
-      (0, PW.o)(WW, cW, iW).then((() => {
-        jW = null, YW()
+        DC = `did not answer in ${vC/1e3} s`;
+      (0, AC.j)(CC, vC, DC).then((() => {
+        iC = null, uC()
       }), (() => {
-        jW = null, MW(iW)
+        iC = null, xC(DC)
       }))
     }
 
-    function yW(WW, iW) {
-      let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      WW.postMessage(iW, OW)
+    function jC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      CC.postMessage(DC, lC)
     }
 
-    function TW(WW, iW, OW, mW) {
-      let EW = iW.get(OW);
-      return void 0 === EW && (EW = mW().then((async iW => {
+    function SC(CC, DC, lC, oC) {
+      let aC = DC.get(lC);
+      return void 0 === aC && (aC = oC().then((async DC => {
         let {
-          image: OW,
-          request: mW
-        } = iW;
+          image: lC,
+          request: oC
+        } = DC;
         try {
-          const iW = await createImageBitmap(OW);
-          yW(WW, mW(iW), [iW])
-        } catch (EW) {
-          MW(`could not take an image (${String(EW)})`)
+          const DC = await createImageBitmap(lC);
+          jC(CC, oC(DC), [DC])
+        } catch (aC) {
+          xC(`could not take an image (${String(aC)})`)
         }
-      })), EW.catch((() => {
-        iW.get(OW) === EW && iW.delete(OW)
-      })), iW.set(OW, EW)), EW
+      })), aC.catch((() => {
+        DC.get(lC) === aC && DC.delete(lC)
+      })), DC.set(lC, aC)), aC
     }
-    async function JW(WW, iW) {
-      SW();
-      const OW = ZW;
-      if (null === OW) return null;
-      if (await WW(OW), ZW !== OW) return null;
-      const mW = ++AW;
-      return new Promise((WW => {
-        bW.set(mW, WW), yW(OW, iW(mW)), YW()
+    async function BC(CC, DC) {
+      wC();
+      const lC = hC;
+      if (null === lC) return null;
+      if (await CC(lC), hC !== lC) return null;
+      const oC = ++rC;
+      return new Promise((CC => {
+        yC.set(oC, CC), jC(lC, DC(oC)), uC()
       }))
     }
 
-    function hW(WW, iW, OW) {
-      return JW((iW => Promise.all([WW.top, WW.left, WW.right].map((WW => function(WW, iW) {
-        return TW(WW, UW, iW, (async () => ({
-          image: await sW(iW),
-          request: WW => ({
+    function sC(CC, DC, lC) {
+      return BC((DC => Promise.all([CC.top, CC.left, CC.right].map((CC => function(CC, DC) {
+        return SC(CC, XC, DC, (async () => ({
+          image: await EC(DC),
+          request: CC => ({
             type: "texture",
-            url: iW,
-            bitmap: WW
+            url: DC,
+            bitmap: CC
           })
         })))
-      }(iW, WW))))), (mW => ({
+      }(DC, CC))))), (oC => ({
         type: "draw",
-        id: mW,
-        ...WW,
-        size: iW,
-        outlineWidth: OW
+        id: oC,
+        ...CC,
+        size: DC,
+        outlineWidth: lC
       })))
     }
 
-    function HW(WW, iW, OW, mW) {
-      return JW((OW => function(WW, iW, OW) {
-        return TW(WW, kW, iW, (async () => {
+    function ZC(CC, DC, lC, oC) {
+      return BC((lC => function(CC, DC, lC) {
+        return SC(CC, RC, DC, (async () => {
           const {
-            texture: WW,
-            ...mW
-          } = await OW();
+            texture: CC,
+            ...oC
+          } = await lC();
           return {
-            image: await sW(WW),
-            request: WW => ({
+            image: await EC(CC),
+            request: CC => ({
               type: "model",
-              name: iW,
-              bitmap: WW,
-              geometry: mW
+              name: DC,
+              bitmap: CC,
+              geometry: oC
             })
           }
         }))
-      }(OW, WW, iW)), (iW => ({
+      }(lC, CC, DC)), (DC => ({
         type: "drawModel",
-        id: iW,
-        name: WW,
-        size: OW,
-        outlineWidth: mW
+        id: DC,
+        name: CC,
+        size: lC,
+        outlineWidth: oC
       })))
     }
   },
-  40943: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => EW
+  41902: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => aC
     });
-    var mW = OW(2012);
+    var oC = lC(2178);
 
-    function EW(WW, iW, OW) {
-      return (0, mW.l)(WW, iW) < OW
+    function aC(CC, DC, lC) {
+      return (0, oC.r)(CC, DC) < lC
     }
   },
-  9957: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW
+  40456: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => aC,
+      c: () => oC
     });
-    var mW = OW(1250);
+    const oC = 3e3,
+      aC = oC - 500
+  },
+  10118: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC
+    });
+    var oC = lC(1393);
 
-    function EW(WW, iW) {
-      var OW, EW;
+    function aC(CC, DC) {
+      var lC, aC;
       try {
-        const OW = (0, mW.e)();
-        if ("function" === typeof OW) {
-          const mW = new OW(WW, iW);
-          if (mW.type === WW) return mW
+        const lC = (0, oC.d)();
+        if ("function" === typeof lC) {
+          const oC = new lC(CC, DC);
+          if (oC.type === CC) return oC
         }
       } catch {}
-      const NW = document.createEvent("Event");
-      return NW.initEvent(WW, null !== (OW = null === iW || void 0 === iW ? void 0 : iW.bubbles) && void 0 !== OW && OW, null !== (EW = null === iW || void 0 === iW ? void 0 : iW.cancelable) && void 0 !== EW && EW), NW
+      const PC = document.createEvent("Event");
+      return PC.initEvent(CC, null !== (lC = null === DC || void 0 === DC ? void 0 : DC.bubbles) && void 0 !== lC && lC, null !== (aC = null === DC || void 0 === DC ? void 0 : DC.cancelable) && void 0 !== aC && aC), PC
     }
   },
-  40216: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => tW
+  38623: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => hC,
+      c: () => bC,
+      d: () => kC,
+      e: () => cC
     });
-    var mW = OW(1217),
-      EW = OW(1365),
-      NW = OW(25),
-      PW = OW(1339),
-      LW = OW(1351),
-      cW = OW(1605),
-      wW = OW(37709);
+    var oC = lC(382),
+      aC = lC(741),
+      PC = lC(751),
+      AC = lC(46);
+    const KC = {
+        idStorageKey: "playSessionId",
+        lastActivityStorageKey: "playSessionLastActivityMs",
+        expiryMs: 3e5
+      },
+      LC = "playSessionGameNameWithVariation",
+      vC = "wasMatchmakePlayer";
 
-    function tW(WW) {
+    function bC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m;
+      (0, PC.j)(CC, KC)
+    }
+
+    function cC() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m).setItem(vC, !0)
+    }
+
+    function hC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m;
+      return (0, PC.c)(CC, KC)
+    }
+
+    function kC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AC.m;
+      const lC = (0, PC.c)(DC, KC),
+        bC = function(CC) {
+          const DC = CC.getItem(LC);
+          return "string" !== typeof DC ? null : DC
+        }(DC),
+        cC = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m).getItem(vC)
+        }(DC);
+      let hC;
+      return hC = null !== lC && null !== bC && (0, PC.g)(DC, KC) && function(CC, DC, lC) {
+          const aC = (0, oC._b)(CC),
+            PC = (0, oC._b)(DC),
+            AC = (0, oC.Vb)(CC),
+            KC = (0, oC.Vb)(DC);
+          return !(aC !== PC || !lC) || aC === PC && AC === KC
+        }(bC, CC, cC) ? lC : (0, aC.h)(), (0, PC.k)(DC, KC, hC), DC.setItem(LC, CC),
+        function() {
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m).removeItem(vC)
+        }(DC), hC
+    }
+  },
+  41121: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => bC
+    });
+    var oC = lC(1355),
+      aC = lC(1557),
+      PC = lC(22),
+      AC = lC(1523),
+      KC = lC(1541),
+      LC = lC(1763),
+      vC = lC(38623);
+
+    function bC(CC) {
       let {
-        cN: iW,
-        wN: OW
-      } = WW;
-      const tW = null !== iW && void 0 !== iW ? iW : (0, LW.d)().gameNameWithVariation;
-      (0, mW.N)(tW) && ((0, wW.j)(), (0, PW.$)((() => {
-        console.log("Received matchmaking order from game server to game", iW), (0, NW.l)("inGameReplay"), (0, cW.navigatePreserveSearch)((0, EW.e)(tW, null !== OW && void 0 !== OW ? OW : void 0))
+        dD: DC,
+        MD: lC
+      } = CC;
+      const bC = null !== DC && void 0 !== DC ? DC : (0, KC.e)().gameNameWithVariation;
+      (0, oC.B)(bC) && ((0, vC.e)(), (0, AC.cb)((() => {
+        console.log("Received matchmaking order from game server to game", DC), (0, PC.k)("inGameReplay"), (0, LC.navigatePreserveSearch)((0, aC.e)(bC, null !== lC && void 0 !== lC ? lC : void 0))
       }), "video_start"))
     }
   },
-  40416: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => NW
+  41294: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC
     });
-    var mW = OW(27),
-      EW = OW(2085);
+    var oC = lC(29),
+      aC = lC(2282);
 
-    function NW(WW) {
-      var iW, OW;
-      const NW = (0, EW.m)(null !== (iW = null === (OW = EW.v.toggleFreeCam) || void 0 === OW ? void 0 : OW[0]) && void 0 !== iW ? iW : null);
-      mW.l.iZ("showBottomMessage", {
-        message: `Free Camera ${WW?"Enabled":"Disabled"}${NW?` - Press ${NW} to toggle`:""}`,
+    function PC(CC) {
+      var DC, lC;
+      const PC = (0, aC.n)(null !== (DC = null === (lC = aC.x.toggleFreeCam) || void 0 === lC ? void 0 : lC[0]) && void 0 !== DC ? DC : null);
+      oC.h.zb("showBottomMessage", {
+        message: `Free Camera ${CC?"Enabled":"Disabled"}${PC?` - Press ${PC} to toggle`:""}`,
         timeoutLength: 2e3,
         type: "Warning"
       })
     }
   },
-  40213: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => tW,
-      f: () => cW,
-      h: () => wW,
-      j: () => ZW
+  41115: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => bC,
+      f: () => LC,
+      g: () => vC,
+      k: () => cC
     });
-    var mW = OW(2037),
-      EW = OW(27),
-      NW = OW(1422),
-      PW = OW(1255);
-    const LW = new Map;
+    var oC = lC(2215),
+      aC = lC(29),
+      PC = lC(1607),
+      AC = lC(1396);
+    const KC = new Map;
 
-    function cW(WW, iW) {
-      EW.l.iZ("newUiRequest", {
-        id: WW,
-        clientParameters: iW
+    function LC(CC, DC) {
+      aC.h.zb("newUiRequest", {
+        id: CC,
+        clientParameters: DC
       }, !0)
     }
 
-    function wW(WW) {
-      EW.l.iZ("removeUiRequest", WW, !0);
-      const iW = LW.get(WW);
-      iW && (iW.tearDownNotification(), LW.delete(WW))
+    function vC(CC) {
+      aC.h.zb("removeUiRequest", CC, !0);
+      const DC = KC.get(CC);
+      DC && (DC.tearDownNotification(), KC.delete(CC))
     }
 
-    function tW() {
-      EW.l.iZ("clearUiRequests");
-      for (const WW of LW.values()) WW.tearDownNotification();
-      LW.clear()
+    function bC() {
+      aC.h.zb("clearUiRequests");
+      for (const CC of KC.values()) CC.tearDownNotification();
+      KC.clear()
     }
 
-    function ZW(WW, iW, OW, EW) {
-      const cW = "string" === typeof iW ? {
-          translationKey: iW
-        } : iW,
-        wW = NW.NotificationProvider.showPromptPopup({
-          title: cW.translationKey,
+    function cC(CC, DC, lC, aC) {
+      const LC = "string" === typeof DC ? {
+          translationKey: DC
+        } : DC,
+        vC = PC.NotificationProvider.showPromptPopup({
+          title: LC.translationKey,
           textOpts: {
-            title: (0, PW.j)(cW.params, mW.gameBridge.latest("hiddenPlayerNames"))
+            title: (0, AC.i)(LC.params, oC.gameBridge.latest("hiddenPlayerNames"))
           },
           confirmText: "general:yes",
           cancelText: "general:no",
-          destructive: OW,
+          destructive: lC,
           unlockPointerKey: "uiRequestPopup"
         });
-      LW.set(WW, wW), wW.getResult().then((iW => {
-        LW.delete(WW), "notificationTornDown" !== iW && EW(iW)
+      KC.set(CC, vC), vC.getResult().then((DC => {
+        KC.delete(CC), "notificationTornDown" !== DC && aC(DC)
       }))
     }
   },
-  40969: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => ZW,
-      e: () => xW
+  41929: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => cC,
+      i: () => hC
     });
-    var mW = OW(182),
-      EW = OW(40976);
-    const NW = 20;
+    var oC = lC(226),
+      aC = lC(41936);
+    const PC = 20;
 
-    function PW(WW) {
-      return WW.map(Math.floor).join(" ")
+    function AC(CC) {
+      return CC.map(Math.floor).join(" ")
     }
 
-    function LW(WW) {
-      return null === WW.amount || 1 === WW.amount ? WW.name : `${WW.amount} ${WW.name}`
+    function KC(CC) {
+      return null === CC.amount || 1 === CC.amount ? CC.name : `${CC.amount} ${CC.name}`
     }
-    var cW = OW(40980),
-      wW = OW(2061),
-      tW = OW(1351);
+    var LC = lC(41939),
+      vC = lC(2238),
+      bC = lC(1541);
 
-    function ZW(WW, iW) {
-      if (!WW) return cW.c;
-      const OW = WW.playerFeet();
-      if (!OW) return "The player isn't in the world yet, so no blocks can be seen.";
-      const NW = mW.f.jZ,
-        PW = (0, EW.i)(null !== iW && void 0 !== iW ? iW : OW, NW),
-        LW = WW.chunkBlocks(PW);
-      return LW ? (0, EW.b)(PW, NW, ((iW, OW, mW) => {
-        const EW = LW(iW, OW, mW);
-        return 0 === EW ? null : WW.blockName(EW).split("|")[0]
-      }), OW) : `The chunk from ${PW.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${OW.map(Math.floor).join(" ")}.`
+    function cC(CC, DC) {
+      if (!CC) return LC.b;
+      const lC = CC.playerFeet();
+      if (!lC) return "The player isn't in the world yet, so no blocks can be seen.";
+      const PC = oC.c.kc,
+        AC = (0, aC.i)(null !== DC && void 0 !== DC ? DC : lC, PC),
+        KC = CC.chunkBlocks(AC);
+      return KC ? (0, aC.d)(AC, PC, ((DC, lC, oC) => {
+        const aC = KC(DC, lC, oC);
+        return 0 === aC ? null : CC.blockName(aC).split("|")[0]
+      }), lC) : `The chunk from ${AC.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${lC.map(Math.floor).join(" ")}.`
     }
 
-    function xW(WW) {
-      var iW, OW, mW;
-      if (!WW) return cW.e;
-      const EW = WW.playerFeet();
-      if (!EW) return "The player isn't in the world yet, so nothing in it can be seen.";
+    function hC(CC) {
+      var DC, lC, oC;
+      if (!CC) return LC.c;
+      const aC = CC.playerFeet();
+      if (!aC) return "The player isn't in the world yet, so nothing in it can be seen.";
       const {
-        slots: ZW,
-        heldSlot: xW
-      } = WW.inventory();
-      return function(WW) {
-        const iW = [];
-        null !== WW.game && iW.push(`Game: ${WW.game}.`);
-        const OW = null === WW.health ? "" : `, health ${Math.round(WW.health)}${null===WW.maxHealth?"":` of ${Math.round(WW.maxHealth)}`}`;
-        iW.push(`The player (the creator) stands at ${PW(WW.position)}${OW}, ${WW.creative?"in":"not in"} creative mode.`);
-        const mW = WW.slots[WW.heldSlot];
-        iW.push(mW ? `Holding (slot ${WW.heldSlot}): ${LW(mW)}.` : `Holding nothing (slot ${WW.heldSlot} is empty).`);
-        const EW = WW.slots.flatMap(((WW, iW) => WW ? [`slot ${iW}: ${LW(WW)}`] : []));
-        iW.push(EW.length > 0 ? `Inventory: ${EW.join(", ")}.` : "Inventory: empty.");
-        const cW = iW => Math.hypot(iW.position[0] - WW.position[0], iW.position[1] - WW.position[1], iW.position[2] - WW.position[2]),
-          wW = [...WW.nearby].sort(((WW, iW) => cW(WW) - cW(iW)));
-        if (0 === wW.length) iW.push("No other players or mobs are near enough to see.");
+        slots: cC,
+        heldSlot: hC
+      } = CC.inventory();
+      return function(CC) {
+        const DC = [];
+        null !== CC.game && DC.push(`Game: ${CC.game}.`);
+        const lC = null === CC.health ? "" : `, health ${Math.round(CC.health)}${null===CC.maxHealth?"":` of ${Math.round(CC.maxHealth)}`}`;
+        DC.push(`The player (the creator) stands at ${AC(CC.position)}${lC}, ${CC.creative?"in":"not in"} creative mode.`);
+        const oC = CC.slots[CC.heldSlot];
+        DC.push(oC ? `Holding (slot ${CC.heldSlot}): ${KC(oC)}.` : `Holding nothing (slot ${CC.heldSlot} is empty).`);
+        const aC = CC.slots.flatMap(((CC, DC) => CC ? [`slot ${DC}: ${KC(CC)}`] : []));
+        DC.push(aC.length > 0 ? `Inventory: ${aC.join(", ")}.` : "Inventory: empty.");
+        const LC = DC => Math.hypot(DC.position[0] - CC.position[0], DC.position[1] - CC.position[1], DC.position[2] - CC.position[2]),
+          vC = [...CC.nearby].sort(((CC, DC) => LC(CC) - LC(DC)));
+        if (0 === vC.length) DC.push("No other players or mobs are near enough to see.");
         else {
-          iW.push("Near them, nearest first:");
-          for (const WW of wW.slice(0, NW)) {
-            const OW = "player" === WW.kind ? `player "${WW.name||"?"}"` : WW.name && WW.name !== WW.kind ? `${WW.kind} "${WW.name}"` : WW.kind,
-              mW = Math.round(cW(WW));
-            iW.push(`- ${OW} at ${PW(WW.position)}, ${mW} block${1===mW?"":"s"} away`)
+          DC.push("Near them, nearest first:");
+          for (const CC of vC.slice(0, PC)) {
+            const lC = "player" === CC.kind ? `player "${CC.name||"?"}"` : CC.name && CC.name !== CC.kind ? `${CC.kind} "${CC.name}"` : CC.kind,
+              oC = Math.round(LC(CC));
+            DC.push(`- ${lC} at ${AC(CC.position)}, ${oC} block${1===oC?"":"s"} away`)
           }
-          wW.length > NW && iW.push(`- and ${wW.length-NW} more further away`)
+          vC.length > PC && DC.push(`- and ${vC.length-PC} more further away`)
         }
-        return WW.droppedItems > 0 && iW.push(`${WW.droppedItems} dropped item${1===WW.droppedItems?" is":"s are"} on the ground nearby.`), iW.join("\n")
+        return CC.droppedItems > 0 && DC.push(`${CC.droppedItems} dropped item${1===CC.droppedItems?" is":"s are"} on the ground nearby.`), DC.join("\n")
       }({
-        game: null !== (iW = (0, tW.d)().gameNameWithVariation) && void 0 !== iW ? iW : null,
-        position: EW,
-        health: null !== (OW = wW.d.get("_health")) && void 0 !== OW ? OW : null,
-        maxHealth: null !== (mW = wW.d.get("_totalMaxHealth")) && void 0 !== mW ? mW : null,
-        creative: !0 === wW.d.get("creative"),
-        heldSlot: xW,
-        slots: ZW,
-        nearby: WW.nearby(),
-        droppedItems: WW.droppedItems()
+        game: null !== (DC = (0, bC.e)().gameNameWithVariation) && void 0 !== DC ? DC : null,
+        position: aC,
+        health: null !== (lC = vC.d.get("_health")) && void 0 !== lC ? lC : null,
+        maxHealth: null !== (oC = vC.d.get("_totalMaxHealth")) && void 0 !== oC ? oC : null,
+        creative: !0 === vC.d.get("creative"),
+        heldSlot: hC,
+        slots: cC,
+        nearby: CC.nearby(),
+        droppedItems: CC.droppedItems()
       })
     }
   },
-  42495: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      attachPlayGameSources: () => am,
-      playGameSources: () => Im
+  43341: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      attachPlayGameSources: () => go,
+      playGameSources: () => Go
     });
-    var mW = OW(2037),
-      EW = OW(42373),
-      NW = OW(5533),
-      PW = OW(42109),
-      LW = OW(42479),
-      cW = OW(40951),
-      wW = OW(27),
-      tW = OW(5551),
-      ZW = OW(5546),
-      xW = OW(42137),
-      lW = OW(42174),
-      AW = OW(42502),
-      bW = OW(42149);
-    (0, bW.j)(tW.uc.Chat, (WW => {
-      if (WW.payloadKind !== ZW.hc.Msgpack) return;
-      const iW = function(WW) {
-        if (null === WW || "object" !== typeof WW || !("content" in WW)) return null;
+    var oC = lC(2215),
+      aC = lC(43212),
+      PC = lC(5912),
+      AC = lC(38313),
+      KC = lC(43329),
+      LC = lC(41906),
+      vC = lC(29),
+      bC = lC(5932),
+      cC = lC(5928),
+      hC = lC(43141),
+      kC = lC(43162),
+      QC = lC(43348),
+      rC = lC(43154);
+    (0, rC.m)(bC.kc.Chat, (CC => {
+      if (CC.payloadKind !== cC.hc.Msgpack) return;
+      const DC = function(CC) {
+        if (null === CC || "object" !== typeof CC || !("content" in CC)) return null;
         const {
-          chatMsgId: iW,
-          worldCodeLineId: OW,
-          content: mW,
-          chatterEId: EW,
-          chatterObjectsToReplay: NW
-        } = WW;
+          chatMsgId: DC,
+          worldCodeLineId: lC,
+          content: oC,
+          chatterEId: aC,
+          chatterObjectsToReplay: PC
+        } = CC;
         return {
-          serverChatMsgId: null !== iW && void 0 !== iW ? iW : void 0,
-          worldCodeLineId: null !== OW && void 0 !== OW ? OW : void 0,
-          content: mW,
-          chatterEId: void 0 === EW || null === EW ? void 0 : String(EW),
-          chatterObjectsToReplay: NW
+          serverChatMsgId: null !== DC && void 0 !== DC ? DC : void 0,
+          worldCodeLineId: null !== lC && void 0 !== lC ? lC : void 0,
+          content: oC,
+          chatterEId: void 0 === aC || null === aC ? void 0 : String(aC),
+          chatterObjectsToReplay: PC
         }
-      }((0, xW.d)(WW.payload));
-      null !== iW && wW.l.iZ("chat", iW, !0)
-    })), (0, bW.j)(tW.uc.ChatRemoved, (WW => {
-      if (WW.payloadKind === ZW.hc.Msgpack) {
+      }((0, hC.d)(CC.payload));
+      null !== DC && vC.h.zb("chat", DC, !0)
+    })), (0, rC.m)(bC.kc.ChatRemoved, (CC => {
+      if (CC.payloadKind === cC.hc.Msgpack) {
         const {
-          chatMsgId: iW
-        } = (0, xW.d)(WW.payload);
-        wW.l.iZ("chatRemoved", iW, !0)
+          chatMsgId: DC
+        } = (0, hC.d)(CC.payload);
+        vC.h.zb("chatRemoved", DC, !0)
       }
     }));
-    const jW = {
-        chatReceived: (0, cW.k)((function(WW) {
-          var iW, OW, mW;
+    const yC = {
+        chatReceived: (0, LC.i)((function(CC) {
+          var DC, lC, oC;
           return {
-            id: WW,
-            name: null !== (iW = AW.i.getName(WW)) && void 0 !== iW ? iW : null,
-            local: (0, lW.g)() === WW,
-            profileEffect: null !== (OW = null === (mW = (0, AW.m)(WW)) || void 0 === mW ? void 0 : mW.profileEffect) && void 0 !== OW ? OW : null
+            id: CC,
+            name: null !== (DC = QC.c.getName(CC)) && void 0 !== DC ? DC : null,
+            local: (0, kC.d)() === CC,
+            profileEffect: null !== (lC = null === (oC = (0, QC.g)(CC)) || void 0 === oC ? void 0 : oC.profileEffect) && void 0 !== lC ? lC : null
           }
         })),
-        chatRemoved: cW.o
+        chatRemoved: LC.l
       },
-      UW = {
-        sendChatMessage(WW) {
-          var iW, OW;
+      iC = {
+        sendChatMessage(CC) {
+          var DC, lC;
           let {
-            tP: mW,
-            channelName: EW
-          } = WW;
-          return null !== (iW = null === (OW = (0, PW.f)()) || void 0 === OW ? void 0 : OW.clientApi.sendChat(mW, EW)) && void 0 !== iW && iW
+            IA: oC,
+            channelName: aC
+          } = CC;
+          return null !== (DC = null === (lC = (0, AC.h)()) || void 0 === lC ? void 0 : lC.clientApi.sendChat(oC, aC)) && void 0 !== DC && DC
         }
       };
-    var kW = OW(182),
-      sW = OW(2061),
-      MW = OW(42094),
-      KW = OW(40943);
-    const SW = [0, 0, 0],
-      YW = {
-        codeBlockClickable(WW) {
-          var iW;
-          const OW = (0, PW.f)();
-          if (null === OW || void 0 === OW || !OW.isSessionLive) return !1;
-          const mW = OW.api;
-          if (0 !== (MW.z.playerFlags(mW.apiView, 0) & MW.Ud.Crouching)) return !1;
-          const EW = mW.queries.directorEntity(mW.localId) >= MW.zb.BYTES ? mW.memoryData(mW.scratch(), MW.zb.BYTES, 8, "the local player's DirectorEntity") : null;
-          if (null === EW) return !1;
-          for (let NW = 0; NW < 3; NW++) SW[NW] = MW.zb.feet(EW, 0, NW);
-          return SW[1] += MW.zb.eyeHeight(EW, 0), (0, KW.b)(SW, WW, null !== (iW = sW.d.get("blockReach")) && void 0 !== iW ? iW : kW.f.lU)
+    var XC = lC(226),
+      RC = lC(2238),
+      EC = lC(43104),
+      xC = lC(41902);
+    const nC = [0, 0, 0],
+      wC = {
+        codeBlockClickable(CC) {
+          var DC;
+          const lC = (0, AC.h)();
+          if (null === lC || void 0 === lC || !lC.isSessionLive) return !1;
+          const oC = lC.api;
+          if (0 !== (EC.v.playerFlags(oC.apiView, 0) & EC.wd.Crouching)) return !1;
+          const aC = oC.queries.directorEntity(oC.localId) >= EC.nb.BYTES ? oC.memoryData(oC.scratch(), EC.nb.BYTES, 8, "the local player's DirectorEntity") : null;
+          if (null === aC) return !1;
+          for (let PC = 0; PC < 3; PC++) nC[PC] = EC.nb.feet(aC, 0, PC);
+          return nC[1] += EC.nb.eyeHeight(aC, 0), (0, xC.b)(nC, CC, null !== (DC = RC.d.get("blockReach")) && void 0 !== DC ? DC : XC.c.Ei)
         }
       },
-      yW = {
-        clickCodeBlock(WW) {
-          var iW;
-          null === (iW = (0, PW.f)()) || void 0 === iW || iW.clickCodeBlock(WW)
+      uC = {
+        clickCodeBlock(CC) {
+          var DC;
+          null === (DC = (0, AC.h)()) || void 0 === DC || DC.clickCodeBlock(CC)
         }
       };
-    var TW = OW(42118),
-      JW = OW(42508),
-      hW = OW(1052),
-      HW = OW(40242),
-      nW = OW(5525),
-      uW = OW(42131),
-      oW = OW(42116),
-      dW = OW(42134);
+    var jC = lC(43115),
+      SC = lC(43355),
+      BC = lC(1180),
+      sC = lC(41138),
+      ZC = lC(5907),
+      UC = lC(43129),
+      TC = lC(43111),
+      dC = lC(43137);
 
-    function eW(WW) {
-      if (null === WW) return null;
-      const iW = [];
-      for (const OW of WW) {
-        const WW = Object.keys(OW)[0];
-        if ("Ii" === WW) {
+    function MC(CC) {
+      if (null === CC) return null;
+      const DC = [];
+      for (const lC of CC) {
+        const CC = Object.keys(lC)[0];
+        if ("UC" === CC) {
           const {
-            str: WW,
-            style: mW,
-            clickableUrl: EW
-          } = OW.Ii, NW = Object.keys(WW)[0], PW = WW[NW];
-          "string" !== NW && "styledEntityName" !== NW && "styledTranslatedText" !== NW || iW.push({
-            str: PW,
-            style: mW,
-            clickableUrl: EW
+            str: CC,
+            style: oC,
+            clickableUrl: aC
+          } = lC.UC, PC = Object.keys(CC)[0], AC = CC[PC];
+          "string" !== PC && "styledEntityName" !== PC && "styledTranslatedText" !== PC || DC.push({
+            str: AC,
+            style: oC,
+            clickableUrl: aC
           })
-        } else iW.push(OW[WW])
+        } else DC.push(lC[CC])
       }
-      return iW
+      return DC
     }
-    const vW = {
-      screenPos(WW) {
-        var iW, OW;
-        return null !== (iW = null === (OW = (0, PW.f)()) || void 0 === OW ? void 0 : OW.renderFrame.projectWorldPosToScreenPos(WW)) && void 0 !== iW ? iW : {
+    const IC = {
+      screenPos(CC) {
+        var DC, lC;
+        return null !== (DC = null === (lC = (0, AC.h)()) || void 0 === lC ? void 0 : lC.renderFrame.projectWorldPosToScreenPos(CC)) && void 0 !== DC ? DC : {
           x: 0,
           y: 0
         }
       }
     };
-    let gW = !1;
+    let eC = !1;
 
-    function DW() {
-      gW || (gW = !0, (0, bW.j)(tW.uc.ProgressBarUpdate, (WW => {
-        const iW = (0, dW.j)(WW);
-        (0, dW.d)(iW) && wW.l.iZ("progressBarUpdate", iW, !0)
-      })), (0, bW.j)(uW.v, (WW => {
-        const iW = (0, dW.g)(uW.v, WW);
-        iW && wW.l.iZ("middleScreenBarInitiate", {
-          duration: iW.xN,
-          lN: iW.lN,
-          horizBarRemOffset: iW.bN
+    function qC() {
+      eC || (eC = !0, (0, rC.m)(bC.kc.ProgressBarUpdate, (CC => {
+        const DC = (0, dC.f)(CC);
+        (0, dC.b)(DC) && vC.h.zb("progressBarUpdate", DC, !0)
+      })), (0, rC.m)(UC.t, (CC => {
+        const DC = (0, dC.e)(UC.t, CC);
+        DC && vC.h.zb("middleScreenBarInitiate", {
+          duration: DC.HP,
+          WP: DC.WP,
+          horizBarRemOffset: DC.mP
         }, !0)
-      })), (0, bW.j)(tW.uc.RemoveMiddleScreenBar, (() => {
-        wW.l.iZ("middleScreenBarRemove")
-      })), (0, bW.j)(uW.hb, (WW => {
-        const iW = (0, dW.g)(uW.hb, WW);
-        if (iW) {
-          var OW;
-          const WW = iW.oi ? null === (OW = (0, PW.f)()) || void 0 === OW ? void 0 : OW.renderFrame.projectDirectionToScreenPos(iW.oi) : void 0;
-          wW.l.iZ("sendHitmarker", {
-            ui: iW.ui,
-            screenPos: WW
+      })), (0, rC.m)(bC.kc.RemoveMiddleScreenBar, (() => {
+        vC.h.zb("middleScreenBarRemove")
+      })), (0, rC.m)(UC.T, (CC => {
+        const DC = (0, dC.e)(UC.T, CC);
+        if (DC) {
+          var lC;
+          const CC = DC.La ? null === (lC = (0, AC.h)()) || void 0 === lC ? void 0 : lC.renderFrame.projectDirectionToScreenPos(DC.La) : void 0;
+          vC.h.zb("sendHitmarker", {
+            OP: DC.OP,
+            screenPos: CC
           }, !0)
         }
-      })), (0, bW.j)(uW.mb, (WW => {
-        const iW = (0, dW.g)(uW.mb, WW);
-        if (iW) {
+      })), (0, rC.m)(UC.Z, (CC => {
+        const DC = (0, dC.e)(UC.Z, CC);
+        if (DC) {
           const {
-            id: WW,
-            position: OW,
-            style: mW,
-            Gi: EW,
-            zi: NW
-          } = iW;
-          wW.l.iZ("setDirectionArrow", {
-            id: WW,
-            position: OW,
-            style: mW,
-            text: eW(EW),
-            zi: NW
+            id: CC,
+            position: lC,
+            style: oC,
+            ZD: aC,
+            TD: PC
+          } = DC;
+          vC.h.zb("setDirectionArrow", {
+            id: CC,
+            position: lC,
+            style: oC,
+            text: MC(aC),
+            TD: PC
           }, !0)
         }
-      })), (0, bW.j)(uW.d, (WW => {
-        const iW = (0, dW.g)(uW.d, WW);
-        iW && wW.l.iZ("clearDirectionArrow", {
-          id: iW.id
+      })), (0, rC.m)(UC.c, (CC => {
+        const DC = (0, dC.e)(UC.c, CC);
+        DC && vC.h.zb("clearDirectionArrow", {
+          id: DC.id
         }, !0)
-      })), (0, bW.j)(uW.n, (WW => {
-        const iW = (0, dW.g)(uW.n, WW);
-        iW && wW.l.iZ("flyingMiddleMessage", {
-          content: eW(iW.qN),
-          RN: iW.RN,
-          GN: iW.GN
+      })), (0, rC.m)(UC.l, (CC => {
+        const DC = (0, dC.e)(UC.l, CC);
+        DC && vC.h.zb("flyingMiddleMessage", {
+          content: MC(DC.ZC),
+          dC: DC.dC,
+          MC: DC.MC
         }, !0)
-      })), (0, bW.j)(tW.uc.WorldVariation, (WW => {
-        const iW = (0, dW.j)(WW);
-        if ("string" === typeof iW) {
-          const WW = iW === hW.e ? null : {
-            message: `Currently loaded as variation: ${iW}`,
+      })), (0, rC.m)(bC.kc.WorldVariation, (CC => {
+        const DC = (0, dC.f)(CC);
+        if ("string" === typeof DC) {
+          const CC = DC === BC.f ? null : {
+            message: `Currently loaded as variation: ${DC}`,
             type: "Warning"
           };
-          wW.l.iZ("showPermanentBottomMessage", WW, !0)
+          vC.h.zb("showPermanentBottomMessage", CC, !0)
         }
-      })), (0, bW.j)(uW.J, (WW => {
-        const iW = (0, dW.g)(uW.J, WW);
-        iW && function(WW, iW) {
+      })), (0, rC.m)(UC.C, (CC => {
+        const DC = (0, dC.e)(UC.C, CC);
+        DC && function(CC, DC) {
           const {
-            type: OW,
-            params: mW
-          } = (0, HW.f)(iW), EW = {
-            ...mW
+            type: lC,
+            params: oC
+          } = (0, sC.e)(DC), aC = {
+            ...oC
           };
-          for (const NW of HW.c) EW[NW] && (EW[NW] = eW(EW[NW]));
-          nW.d.queueQTE(WW, OW, EW).getResult().then((iW => {
-            var OW;
-            "boolean" === typeof iW && (null === (OW = (0, PW.f)()) || void 0 === OW || OW.send(oW.e.QteResponse, {
-              qteId: WW,
-              qteResponse: iW
+          for (const PC of sC.d) aC[PC] && (aC[PC] = MC(aC[PC]));
+          ZC.e.queueQTE(CC, lC, aC).getResult().then((DC => {
+            var lC;
+            "boolean" === typeof DC && (null === (lC = (0, AC.h)()) || void 0 === lC || lC.send(TC.b.QteResponse, {
+              qteId: CC,
+              qteResponse: DC
             }))
           }))
-        }(iW.id, iW.jN)
-      })), (0, bW.j)(uW.Y, (WW => {
-        const iW = (0, dW.g)(uW.Y, WW);
-        "number" === typeof iW && nW.d.cancelQTE(iW)
-      })), (0, bW.e)((() => {
-        nW.d.reset()
-      })), (0, bW.i)((() => {
-        nW.d.reset()
-      })), (0, bW.j)(tW.uc.EditItemCraftingRecipes, (WW => {
-        const iW = (0, dW.j)(WW);
-        (0, dW.d)(iW) && wW.l.iZ("craftingRecipesEdited", {
-          itemName: iW.craftingRecipeItemName,
-          recipesForItem: iW.recipesForItem
+        }(DC.id, DC.Ml)
+      })), (0, rC.m)(UC.M, (CC => {
+        const DC = (0, dC.e)(UC.M, CC);
+        "number" === typeof DC && ZC.e.cancelQTE(DC)
+      })), (0, rC.i)((() => {
+        ZC.e.reset()
+      })), (0, rC.l)((() => {
+        ZC.e.reset()
+      })), (0, rC.m)(bC.kc.EditItemCraftingRecipes, (CC => {
+        const DC = (0, dC.f)(CC);
+        (0, dC.b)(DC) && vC.h.zb("craftingRecipesEdited", {
+          itemName: DC.craftingRecipeItemName,
+          recipesForItem: DC.recipesForItem
         })
-      })), (0, bW.j)(uW.V, (WW => {
-        const iW = (0, dW.g)(uW.V, WW);
-        iW && wW.l.iZ("craftingRecipesEdited", {
-          itemName: iW.Oi,
+      })), (0, rC.m)(UC.J, (CC => {
+        const DC = (0, dC.e)(UC.J, CC);
+        DC && vC.h.zb("craftingRecipesEdited", {
+          itemName: DC.tD,
           recipesForItem: []
         })
       })))
     }
-    var VW = OW(25);
-    const pW = [{
+    var tC = lC(22);
+    const FC = [{
       allowed: !1,
       movesFly: !1
     }, {
@@ -966,1621 +1121,1623 @@ export const modules = {
       movesFly: !0
     }];
 
-    function fW(WW) {
-      return MW.z.playerFlags(WW.api.apiView, 0)
+    function JC(CC) {
+      return EC.v.playerFlags(CC.api.apiView, 0)
     }
-    const CW = {
-        freeCamera: (0, lW.e)((WW => () => {
-          const iW = WW.isSessionLive && 0 !== (fW(WW) & MW.Ud.FreeCamMoves),
-            OW = WW.freeCameraAllowed() && null === VW.d.get("scriptedCameraFacing");
-          return pW[(OW ? 2 : 0) + (iW ? 1 : 0)]
-        }), pW[0], (WW => (0, NW.v)(WW)))
+    const OC = {
+        freeCamera: (0, kC.b)((CC => () => {
+          const DC = CC.isSessionLive && 0 !== (JC(CC) & EC.wd.FreeCamMoves),
+            lC = CC.freeCameraAllowed() && null === tC.e.get("scriptedCameraFacing");
+          return FC[(lC ? 2 : 0) + (DC ? 1 : 0)]
+        }), FC[0], (CC => (0, PC.s)(CC)))
       },
-      XW = {
-        setFreeCameraMovesFly: WW => {
-          var iW;
-          null === (iW = (0, PW.f)()) || void 0 === iW || iW.setFreeCameraMovesFly(WW)
+      VC = {
+        setFreeCameraMovesFly: CC => {
+          var DC;
+          null === (DC = (0, AC.h)()) || void 0 === DC || DC.setFreeCameraMovesFly(CC)
         }
       },
-      BW = {
+      HC = {
         freeCameraPos: () => {
-          const WW = (0, PW.f)();
-          return null !== WW && void 0 !== WW && WW.isSessionLive && WW.renderFrame.hasView && 0 !== (fW(WW) & MW.Ud.FreeCam) ? WW.renderFrame.cameraPosition : null
+          const CC = (0, AC.h)();
+          return null !== CC && void 0 !== CC && CC.isSessionLive && CC.renderFrame.hasView && 0 !== (JC(CC) & EC.wd.FreeCam) ? CC.renderFrame.cameraPosition : null
         }
       };
-    var qW = OW(40416);
-    let RW = !1,
-      GW = !1;
+    var WC = lC(41294);
+    let mC = !1,
+      fC = !1;
 
-    function IW() {
-      const WW = (0, PW.f)();
-      if (null === WW || void 0 === WW || !WW.isSessionLive) return void(RW = !1);
-      const iW = 0 !== (MW.z.playerFlags(WW.api.apiView, 0) & MW.Ud.FreeCam);
-      iW !== RW && (RW = iW, (0, qW.e)(iW))
+    function GC() {
+      const CC = (0, AC.h)();
+      if (null === CC || void 0 === CC || !CC.isSessionLive) return void(mC = !1);
+      const DC = 0 !== (EC.v.playerFlags(CC.api.apiView, 0) & EC.wd.FreeCam);
+      DC !== mC && (mC = DC, (0, WC.c)(DC))
     }
-    var aW = OW(344),
-      rW = OW(38195),
-      zW = OW(2072);
-    var FW = OW(42513),
-      QW = OW(42165);
-    const Wi = {
+    var gC = lC(382),
+      zC = lC(39094),
+      YC = lC(2250);
+    var NC = lC(40456),
+      pC = lC(43364),
+      CD = lC(43157);
+    const DD = {
       interactPrompt: null,
       blockText: null,
       neededTool: null
     };
-    let ii = "off";
+    let lD = "off";
 
-    function Oi(WW) {
-      var iW;
-      return null === WW ? null : {
-        label: null !== (iW = (0, FW.c)(WW, "interactionPrompt")) && void 0 !== iW ? iW : null
+    function oD(CC) {
+      var DC;
+      return null === CC ? null : {
+        label: null !== (DC = (0, pC.c)(CC, "interactionPrompt")) && void 0 !== DC ? DC : null
       }
     }
-    const mi = new Map([
-      [MW.Jc.Open, {
-        label: cW.h.open
+    const aD = new Map([
+      [EC.oc.Open, {
+        label: LC.g.open
       }],
-      [MW.Jc.Close, {
-        label: cW.h.close
+      [EC.oc.Close, {
+        label: LC.g.close
       }],
-      [MW.Jc.Milk, {
-        label: cW.h.milk
+      [EC.oc.Milk, {
+        label: LC.g.milk
       }],
-      [MW.Jc.Shear, {
-        label: cW.h.shear
+      [EC.oc.Shear, {
+        label: LC.g.shear
       }],
-      [MW.Jc.Tame, {
-        label: cW.h.tame
+      [EC.oc.Tame, {
+        label: LC.g.tame
       }],
-      [MW.Jc.Feed, {
-        label: cW.h.feed
+      [EC.oc.Feed, {
+        label: LC.g.feed
       }],
-      [MW.Jc.Ride, {
-        label: cW.h.ride
+      [EC.oc.Ride, {
+        label: LC.g.ride
       }]
     ]);
-    class Ei {
+    class PD {
       constructor() {
-        this.target = Wi, this.NL = MW.nd, this.optionName = null, this.pickaxe = new cW.d
+        this.target = DD, this.xK = EC.Xc, this.optionName = null, this.pickaxe = new LC.d
       }
-      read(WW) {
-        var iW;
-        const OW = MW.z.targetBlockId(WW.api.apiView, 0);
-        OW !== this.NL && (this.NL = OW, this.optionName = OW === MW.nd ? null : `${WW.tables.getMetaInfo(OW).rootName}CrosshairText`);
-        const mW = null === this.optionName ? null : null !== (iW = WW.tables.getClientOption(this.optionName)) && void 0 !== iW ? iW : null;
-        this.pickaxe.update(function(WW, iW) {
-          var OW, mW, EW;
-          if (0 === (MW.z.playerFlags(WW.api.apiView, 0) & MW.Ud.Breaking) || iW === MW.nd || 0 === iW) return null;
+      read(CC) {
+        var DC;
+        const lC = EC.v.targetBlockId(CC.api.apiView, 0);
+        lC !== this.xK && (this.xK = lC, this.optionName = lC === EC.Xc ? null : `${CC.tables.getMetaInfo(lC).rootName}CrosshairText`);
+        const oC = null === this.optionName ? null : null !== (DC = CC.tables.getClientOption(this.optionName)) && void 0 !== DC ? DC : null;
+        this.pickaxe.update(function(CC, DC) {
+          var lC, oC, aC;
+          if (0 === (EC.v.playerFlags(CC.api.apiView, 0) & EC.wd.Breaking) || DC === EC.Xc || 0 === DC) return null;
           const {
-            tables: NW
-          } = WW;
-          if (!0 === NW.getClientOption("creative")) return null;
-          const PW = NW.nameOfId(iW),
-            LW = null === (OW = WW.items.BL()) || void 0 === OW ? void 0 : OW.name,
-            cW = null !== (mW = NW.getItemStat(PW, "harvestLevel")) && void 0 !== mW ? mW : 0;
-          return (0, aW.uc)({
-            blockHarvestType: NW.getDefaultItemStat(PW, "harvestType"),
-            blockHarvestLevel: NW.getDefaultItemStat(PW, "harvestLevel"),
-            harvestLevel: cW,
-            heldToolType: void 0 === LW ? void 0 : NW.getDefaultItemStat(LW, "harvests"),
-            heldToolLevel: void 0 === LW ? void 0 : NW.getDefaultItemStat(LW, "level")
-          }) && null !== (EW = rW.p[cW]) && void 0 !== EW ? EW : null
-        }(WW, OW)), WW.watchPromptPick(ii);
-        const EW = "touch" === ii ? function(WW) {
-          var iW;
-          const OW = WW.interactLabel;
-          return OW === MW.Jc.Entity ? Oi(WW.promptEntity) : OW === MW.Jc.TameWith ? {
-            label: (0, cW.v)(WW.tables.nameOfId(WW.interactIcon))
-          } : null !== (iW = mi.get(OW)) && void 0 !== iW ? iW : null
-        }(WW) : Oi(WW.promptEntity);
-        return this.target = (0, zW.t)(this.target, {
-          interactPrompt: EW,
-          blockText: mW,
+            tables: PC
+          } = CC;
+          if (!0 === PC.getClientOption("creative")) return null;
+          const AC = PC.nameOfId(DC),
+            KC = null === (lC = CC.items.eK()) || void 0 === lC ? void 0 : lC.name,
+            LC = null !== (oC = PC.getItemStat(AC, "harvestLevel")) && void 0 !== oC ? oC : 0;
+          return (0, gC.Oc)({
+            blockHarvestType: PC.getDefaultItemStat(AC, "harvestType"),
+            blockHarvestLevel: PC.getDefaultItemStat(AC, "harvestLevel"),
+            harvestLevel: LC,
+            heldToolType: void 0 === KC ? void 0 : PC.getDefaultItemStat(KC, "harvests"),
+            heldToolLevel: void 0 === KC ? void 0 : PC.getDefaultItemStat(KC, "level")
+          }) && null !== (aC = zC.w[LC]) && void 0 !== aC ? aC : null
+        }(CC, lC)), CC.watchPromptPick(lD);
+        const aC = "touch" === lD ? function(CC) {
+          var DC;
+          const lC = CC.interactLabel;
+          return lC === EC.oc.Entity ? oD(CC.promptEntity) : lC === EC.oc.TameWith ? {
+            label: (0, LC.q)(CC.tables.nameOfId(CC.interactIcon))
+          } : null !== (DC = aD.get(lC)) && void 0 !== DC ? DC : null
+        }(CC) : oD(CC.promptEntity);
+        return this.target = (0, YC.o)(this.target, {
+          interactPrompt: aC,
+          blockText: oC,
           neededTool: this.pickaxe.shown
         }), this.target
       }
     }
-    let Ni = null;
-    const Pi = {
+    let AD = null;
+    const KD = {
       current: () => {
-        var WW, iW;
-        return null !== (WW = null === (iW = Ni) || void 0 === iW ? void 0 : iW.target) && void 0 !== WW ? WW : Wi
+        var CC, DC;
+        return null !== (CC = null === (DC = AD) || void 0 === DC ? void 0 : DC.target) && void 0 !== CC ? CC : DD
       },
-      watch: WW => {
-        const iW = new Ei;
-        Ni = iW;
-        const OW = (0, lW.k)((OW => {
-          let mW = iW.read(OW);
-          WW(mW);
-          const EW = (0, NW.x)((() => {
-            const EW = iW.read(OW);
-            EW !== mW && (mW = EW, WW(EW))
+      watch: CC => {
+        const DC = new PD;
+        AD = DC;
+        const lC = (0, kC.g)((lC => {
+          let oC = DC.read(lC);
+          CC(oC);
+          const aC = (0, PC.v)((() => {
+            const aC = DC.read(lC);
+            aC !== oC && (oC = aC, CC(aC))
           }));
           return () => {
-            EW(), OW.watchPromptPick("off")
+            aC(), lC.watchPromptPick("off")
           }
         }));
         return () => {
-          OW(), Ni === iW && (Ni = null)
+          lC(), AD === DC && (AD = null)
         }
       }
     };
-    let Li = 0,
-      ci = 0;
-    const wi = {
-        health: cW.r,
-        aura: cW.i,
-        hotbar: QW.c.states.hotbar,
-        heldItemAim: QW.c.states.heldItemAim,
-        crouching: (0, lW.e)((WW => function(WW) {
-          const iW = () => 0 !== (MW.z.playerFlags(WW.apiView, 0) & MW.Ud.Crouching);
+    let LD = Number.NEGATIVE_INFINITY;
+    const vD = {
+        health: LC.n,
+        aura: LC.h,
+        hotbar: CD.b.states.hotbar,
+        heldItemAim: CD.b.states.heldItemAim,
+        crouching: (0, kC.b)((CC => function(CC) {
+          const DC = () => 0 !== (EC.v.playerFlags(CC.apiView, 0) & EC.wd.Crouching);
           return {
-            current: iW,
-            watch(WW) {
-              let OW = iW();
-              return (0, NW.v)((() => {
-                const mW = iW();
-                mW !== OW && (OW = mW, WW(mW))
+            current: DC,
+            watch(CC) {
+              let lC = DC();
+              return (0, PC.s)((() => {
+                const oC = DC();
+                oC !== lC && (lC = oC, CC(oC))
               }))
             }
           }
-        }(WW.api).current), !1, (WW => (0, NW.v)(WW))),
-        flight: (0, lW.e)((WW => () => function(WW) {
-          const iW = MW.z.playerFlags(WW.apiView, 0);
-          return (0, cW.p)(0 !== (iW & MW.Ud.CanFly), 0 !== (iW & MW.Ud.Flying))
-        }(WW.api)), (0, cW.p)(!1, !1), (WW => (0, NW.v)(WW))),
-        gliderBoostFuel: (0, lW.e)((WW => () => MW.z.gliderBoostFuel(WW.api.apiView, 0)), 0, (WW => (0, NW.v)(WW))),
-        crosshairTarget: Pi
+        }(CC.api).current), !1, (CC => (0, PC.s)(CC))),
+        flight: (0, kC.b)((CC => () => function(CC) {
+          const DC = EC.v.playerFlags(CC.apiView, 0);
+          return (0, LC.m)(0 !== (DC & EC.wd.CanFly), 0 !== (DC & EC.wd.Flying))
+        }(CC.api)), (0, LC.m)(!1, !1), (CC => (0, PC.s)(CC))),
+        gliderBoostFuel: (0, kC.b)((CC => () => EC.v.gliderBoostFuel(CC.api.apiView, 0)), 0, (CC => (0, PC.s)(CC))),
+        crosshairTarget: KD
       },
-      ti = {
-        hotbarSlotRequested: QW.c.events.hotbarSlotRequested,
-        hotbarScrolled: QW.c.events.hotbarScrolled,
-        numberKeyPressed: QW.c.events.numberKeyPressed,
-        shotDamageToShow: (0, cW.t)((WW => !0 === (0, FW.c)(WW, "showDamageAmounts")))
+      bD = {
+        hotbarSlotRequested: CD.b.events.hotbarSlotRequested,
+        hotbarScrolled: CD.b.events.hotbarScrolled,
+        numberKeyPressed: CD.b.events.numberKeyPressed,
+        shotDamageToShow: (0, LC.p)((CC => !0 === (0, pC.c)(CC, "showDamageAmounts")))
       },
-      Zi = {
-        selectHotbarSlot: QW.c.commands.selectHotbarSlot,
-        setCrosshairInteractPrompt: WW => {
-          ii = WW
+      cD = {
+        selectHotbarSlot: CD.b.commands.selectHotbarSlot,
+        setCrosshairInteractPrompt: CC => {
+          lD = CC
         }
       },
-      xi = {
+      hD = {
         momentumFrac: function() {
-          var WW, iW, OW;
-          const mW = (0, PW.f)(),
-            EW = performance.now(),
-            NW = null === mW || void 0 === mW || null === (WW = mW.items.BL()) || void 0 === WW || null === (iW = WW.attributes) || void 0 === iW || null === (OW = iW.customAttributes) || void 0 === OW ? void 0 : OW.enchantments;
-          return Li = null !== mW && null !== NW && void 0 !== NW && NW.Momentum ? 0 !== (MW.z.playerFlags(mW.api.apiView, 0) & MW.Ud.Breaking) ? Math.max(0, MW.z.momentumFrac(mW.api.apiView, 0)) : Math.max(0, Li - (EW - ci) / 1500) : 0, ci = EW, Li
+          var CC, DC, lC;
+          const oC = (0, AC.h)(),
+            aC = null === oC || void 0 === oC || null === (CC = oC.items.eK()) || void 0 === CC || null === (DC = CC.attributes) || void 0 === DC || null === (lC = DC.customAttributes) || void 0 === lC ? void 0 : lC.enchantments;
+          if (null === oC) return LD = Number.NEGATIVE_INFINITY, 0;
+          const PC = performance.now();
+          return 0 !== (EC.v.playerFlags(oC.api.apiView, 0) & EC.wd.Breaking) && (LD = PC), null === aC || void 0 === aC || !aC.Momentum || PC - LD >= NC.c ? 0 : Math.max(0, EC.v.momentumFrac(oC.api.apiView, 0))
         }
       };
-    var li = OW(42103);
-    const Ai = {
-      lobbyManage(WW) {
-        var iW;
-        null === (iW = (0, PW.f)()) || void 0 === iW || iW.send(oW.e.LobbyManage, WW)
+    var kD = lC(43107);
+    const QD = {
+      lobbyManage(CC) {
+        var DC;
+        null === (DC = (0, AC.h)()) || void 0 === DC || DC.send(TC.b.LobbyManage, CC)
       }
     };
-    var bi = OW(1230),
-      ji = OW(37735),
-      Ui = OW(10027),
-      ki = OW(1729),
-      si = OW(3305),
-      Mi = OW(5560);
-    let Ki = !1;
+    var rD = lC(1370),
+      yD = lC(38638),
+      iD = lC(10188),
+      XD = lC(1885),
+      RD = lC(3533),
+      ED = lC(5940);
+    let xD = !1;
 
-    function Si(WW) {
-      Ki = WW
+    function nD(CC) {
+      xD = CC
     }
 
-    function Yi() {
-      "inGame" !== VW.d.get("gameState") || (0, ki.m)() || wW.l.iZ("ctrlCrouchWithoutFullscreen")
+    function wD() {
+      "inGame" !== tC.e.get("gameState") || (0, XD.s)() || vC.h.zb("ctrlCrouchWithoutFullscreen")
     }
-    let yi = !1;
-    const Ti = {
+    let uD = !1;
+    const jD = {
         OpenEmoteWheel: () => {
-          Si(!0), yi = !0, queueMicrotask((() => {
-            yi && (yi = !1, wW.l.iZ("requestEmoteWheelHoldOpen"))
+          nD(!0), uD = !0, queueMicrotask((() => {
+            uD && (uD = !1, vC.h.zb("requestEmoteWheelHoldOpen"))
           }))
         },
         ToggleFullCoordinateOverlay: () => {
-          wW.l.iZ("toggleFullCoordinateOverlay")
+          vC.h.zb("toggleFullCoordinateOverlay")
         },
         KeyYPressed: () => {
-          (0, ji.e)() || wW.l.iZ("YKeyPressed")
+          (0, yD.d)() || vC.h.zb("YKeyPressed")
         },
         KeyXPressed: () => {
-          (0, ji.e)() || wW.l.iZ("XKeyPressed")
+          (0, yD.d)() || vC.h.zb("XKeyPressed")
         },
-        CtrlCrouch: Yi,
+        CtrlCrouch: wD,
         "primary-fire": () => {
-          wW.l.iZ("mouseState", {
-            IL: bi.c.DownFirePrimary,
+          vC.h.zb("mouseState", {
+            QK: rD.c.DownFirePrimary,
             isDown: !0
           })
         },
         "alt-fire": () => {
-          wW.l.iZ("mouseState", {
-            IL: bi.c.DownFireSecondary,
+          vC.h.zb("mouseState", {
+            QK: rD.c.DownFireSecondary,
             isDown: !0
           })
         },
         TouchHold: () => {
-          wW.l.iZ("mouseState", {
-            IL: bi.c.TouchDownLong,
+          vC.h.zb("mouseState", {
+            QK: rD.c.TouchDownLong,
             isDown: !0
           })
         }
       },
-      Ji = {
+      SD = {
         OpenEmoteWheel: () => {
-          Si(!1), yi ? (yi = !1, (0, Ui.d)() || wW.l.iZ("requestEmoteWheelHoldOpen")) : wW.l.iZ("requestEmoteWheelHoldRelease")
+          nD(!1), uD ? (uD = !1, (0, iD.b)() || vC.h.zb("requestEmoteWheelHoldOpen")) : vC.h.zb("requestEmoteWheelHoldRelease")
         },
-        CtrlCrouch: Yi,
+        CtrlCrouch: wD,
         "primary-fire": () => {
-          wW.l.iZ("mouseState", {
-            IL: bi.c.UpFirePrimary,
+          vC.h.zb("mouseState", {
+            QK: rD.c.UpFirePrimary,
             isDown: !1
           })
         },
         "alt-fire": () => {
-          wW.l.iZ("mouseState", {
-            IL: bi.c.UpFireSecondary,
+          vC.h.zb("mouseState", {
+            QK: rD.c.UpFireSecondary,
             isDown: !1
           })
         },
         TouchDig: () => {
-          wW.l.iZ("mouseState", {
-            IL: bi.c.UpFirePrimary,
+          vC.h.zb("mouseState", {
+            QK: rD.c.UpFirePrimary,
             isDown: !1
           })
         }
       };
-    let Hi = !1;
+    let BD = !1;
 
-    function ni() {
-      Hi || (Hi = !0, (0, Mi.g)((WW => {
-        if ((0, EW.d)()) return;
-        const iW = (0, Mi.f)(WW) ? "primary-fire" : WW.action;
-        var OW;
-        if (WW.down) {
-          if (0 === (WW.flags & si.e.Synthetic)) {
-            var mW;
-            null === (mW = Ti[iW]) || void 0 === mW || mW.call(Ti)
+    function sD() {
+      BD || (BD = !0, (0, ED.h)((CC => {
+        if ((0, aC.d)()) return;
+        const DC = (0, ED.e)(CC) ? "primary-fire" : CC.action;
+        var lC;
+        if (CC.down) {
+          if (0 === (CC.flags & RD.b.Synthetic)) {
+            var oC;
+            null === (oC = jD[DC]) || void 0 === oC || oC.call(jD)
           }
-        } else null === (OW = Ji[iW]) || void 0 === OW || OW.call(Ji)
+        } else null === (lC = SD[DC]) || void 0 === lC || lC.call(SD)
       })))
     }
-    var ui = OW(327),
-      oi = OW(100),
-      di = OW(39),
-      ei = OW(42394),
-      vi = OW(1351),
-      gi = OW(3323);
-    let Di = !1;
-    const Vi = {
-      sendCodeCollab(WW) {
-        var iW;
-        null === (iW = (0, PW.f)()) || void 0 === iW || iW.send(oW.e.CodeCollab, (0, oW.r)(WW), (0, gi.h)(WW))
+    var ZD = lC(368),
+      UD = lC(125),
+      TD = lC(46),
+      dD = lC(43234),
+      MD = lC(1541),
+      ID = lC(3557);
+    let eD = !1;
+    const qD = {
+      sendCodeCollab(CC) {
+        var DC;
+        null === (DC = (0, AC.h)()) || void 0 === DC || DC.send(TC.b.CodeCollab, (0, TC.k)(CC), (0, ID.g)(CC))
       }
     };
-    var fi = OW(40305),
-      Ci = OW(9957);
-    let Xi = null,
-      Bi = !1,
-      qi = null;
+    var tD = lC(41204),
+      FD = lC(10118);
+    let JD = null,
+      OD = !1,
+      VD = null;
 
-    function Ri() {
-      return "inGame" === VW.d.get("gameState") && !(0, ji.e)()
+    function HD() {
+      return "inGame" === tC.e.get("gameState") && !(0, yD.d)()
     }
-    const Gi = {
-        OpenInventory: WW => {
-          (0, ki.t)(WW, "inventory", (0, li.h)())
+    const WD = {
+        OpenInventory: CC => {
+          (0, XD.H)(CC, "inventory", (0, kD.l)())
         },
-        OpenShop: WW => {
-          Xi && Ri() && (0, ki.s)(WW, ui.m.SHOP, !Xi.shopIsEmpty(sW.d.get("shopInfo")))
+        OpenShop: CC => {
+          JD && HD() && (0, XD.G)(CC, ZD.n.SHOP, !JD.shopIsEmpty(RC.d.get("shopInfo")))
         },
-        OpenLobbyLeaderboard: WW => {
-          var iW, OW;
-          Ri() && (0, ki.x)(WW, (0, fi.d)({
-            lobbyLeaderboardInfo: sW.d.get("lobbyLeaderboardInfo"),
-            lobbyManage: sW.d.get("lobbyManage")
-          }), null !== (iW = null === (OW = Xi) || void 0 === OW ? void 0 : OW.getClientGameLeaderboardKey()) && void 0 !== iW ? iW : null)
+        OpenLobbyLeaderboard: CC => {
+          var DC, lC;
+          HD() && (0, XD.L)(CC, (0, tD.d)({
+            lobbyLeaderboardInfo: RC.d.get("lobbyLeaderboardInfo"),
+            lobbyManage: RC.d.get("lobbyManage")
+          }), null !== (DC = null === (lC = JD) || void 0 === lC ? void 0 : lC.getClientGameLeaderboardKey()) && void 0 !== DC ? DC : null)
         },
-        OpenTasksAndLeaderboard: WW => {
-          var iW;
-          const OW = null === (iW = Xi) || void 0 === iW ? void 0 : iW.getClientGameMapKey();
-          OW ? (0, ki.A)(WW, !0, OW) : (0, ki.t)(WW, "retentionFeatures", !(!sW.d.get("_tasks") && !sW.d.get("_availableLeaderboards")))
+        OpenTasksAndLeaderboard: CC => {
+          var DC;
+          const lC = null === (DC = JD) || void 0 === DC ? void 0 : DC.getClientGameMapKey();
+          lC ? (0, XD.O)(CC, !0, lC) : (0, XD.H)(CC, "retentionFeatures", !(!RC.d.get("_tasks") && !RC.d.get("_availableLeaderboards")))
         },
-        OpenInviteLink: WW => {
-          (0, ki.t)(WW, "inviteLink", oi.featureFlags.canUseInviteLinks)
+        OpenInviteLink: CC => {
+          (0, XD.H)(CC, "inviteLink", UD.featureFlags.canUseInviteLinks)
         },
-        OpenCodeEditor: WW => {
-          Ri() && function(WW) {
-            const iW = (0, PW.f)(),
-              OW = null !== iW && void 0 !== iW && iW.isSessionLive ? iW.api : null,
-              mW = OW ? OW.Vk(OW.localId) : null;
-            (0, ki.A)(WW, null !== mW && (0, gi.d)((0, vi.d)()), (() => {
-              (0, gi.i)(mW)
+        OpenCodeEditor: CC => {
+          HD() && function(CC) {
+            const DC = (0, AC.h)(),
+              lC = null !== DC && void 0 !== DC && DC.isSessionLive ? DC.api : null,
+              oC = lC ? lC.ZE(lC.localId) : null;
+            (0, XD.O)(CC, null !== oC && (0, ID.d)((0, MD.e)()), (() => {
+              (0, ID.k)(oC)
             }))
-          }(WW)
+          }(CC)
         },
         HideUi: () => {
-          wW.l.iZ("showUi", !1)
+          vC.h.zb("showUi", !1)
         }
       },
-      Ii = {
+      mD = {
         HideUi: () => {
-          wW.l.iZ("showUi", !0)
+          vC.h.zb("showUi", !0)
         }
       };
 
-    function ai() {
-      Bi || (Bi = !0, OW.e(183).then((() => OW(64355))).then((WW => {
-        Xi = WW
-      }), (WW => {
-        console.error("[bloxd-wasm-client] the menu keys' checks did not load", WW)
-      })), (0, ei.z)((WW => {
-        WW || !(0, ei.i)() || (0, oi.isMobile)() || !di.i.getItem("disableFullscreen") || (0, ki.l)() || VW.d.set({
-          openEverythingMenuName: ui.m.SETTINGS
+    function fD() {
+      OD || (OD = !0, lC.e(179).then((() => lC(64999))).then((CC => {
+        JD = CC
+      }), (CC => {
+        console.error("[bloxd-wasm-client] the menu keys' checks did not load", CC)
+      })), (0, dD.y)((CC => {
+        CC || !(0, dD.k)() || (0, UD.isMobile)() || !TD.i.getItem("disableFullscreen") || (0, XD.p)() || tC.e.set({
+          openEverythingMenuName: ZD.n.SETTINGS
         })
-      })), (0, Mi.g)((WW => {
+      })), (0, ED.h)((CC => {
         let {
-          action: iW,
-          down: OW,
-          press: mW
-        } = WW;
-        var NW, PW;
-        (0, EW.d)() || (OW ? null === (NW = Gi[iW]) || void 0 === NW || NW.call(Gi, function(WW) {
-          var iW;
-          if (0 === WW || (null === (iW = qi) || void 0 === iW ? void 0 : iW.press) !== WW) {
-            const iW = {
-              press: WW,
-              event: (0, Ci.e)("inputAction")
+          action: DC,
+          down: lC,
+          press: oC
+        } = CC;
+        var PC, AC;
+        (0, aC.d)() || (lC ? null === (PC = WD[DC]) || void 0 === PC || PC.call(WD, function(CC) {
+          var DC;
+          if (0 === CC || (null === (DC = VD) || void 0 === DC ? void 0 : DC.press) !== CC) {
+            const DC = {
+              press: CC,
+              event: (0, FD.e)("inputAction")
             };
-            qi = iW, queueMicrotask((() => {
-              qi === iW && (qi = null)
+            VD = DC, queueMicrotask((() => {
+              VD === DC && (VD = null)
             }))
           }
-          return qi.event
-        }(mW)) : null === (PW = Ii[iW]) || void 0 === PW || PW.call(Ii))
+          return VD.event
+        }(oC)) : null === (AC = mD[DC]) || void 0 === AC || AC.call(mD))
       })))
     }
-    var ri = OW(40229),
-      zi = OW(40216),
-      Fi = OW(40213);
-    const Qi = {
-      completeTask(WW) {
-        var iW;
-        null === (iW = (0, PW.f)()) || void 0 === iW || iW.send(oW.e.CompleteTask, (0, oW.s)(WW))
+    var GD = lC(41127),
+      gD = lC(41121),
+      zD = lC(41115);
+    const YD = {
+      completeTask(CC) {
+        var DC;
+        null === (DC = (0, AC.h)()) || void 0 === DC || DC.send(TC.b.CompleteTask, (0, TC.m)(CC))
       },
-      setServerCookie(WW) {
-        var iW;
+      setServerCookie(CC) {
+        var DC;
         let {
-          key: OW,
-          value: mW
-        } = WW;
-        null === (iW = (0, PW.f)()) || void 0 === iW || iW.send(oW.e.GeneralCookieSet, (0, oW.A)({
-          bt: OW,
-          jt: mW
+          key: lC,
+          value: oC
+        } = CC;
+        null === (DC = (0, AC.h)()) || void 0 === DC || DC.send(TC.b.GeneralCookieSet, (0, TC.t)({
+          OA: lC,
+          VA: oC
         }))
       },
-      answerUiRequest(WW) {
-        var iW;
+      answerUiRequest(CC) {
+        var DC;
         let {
-          id: OW,
-          ct: mW
-        } = WW;
-        null === (iW = (0, PW.f)()) || void 0 === iW || iW.send(oW.e.UiRequestResp, (0, oW.V)({
-          jP: OW,
-          UP: mW,
-          kP: 5
+          id: lC,
+          PL: oC
+        } = CC;
+        null === (DC = (0, AC.h)()) || void 0 === DC || DC.send(TC.b.UiRequestResp, (0, TC.N)({
+          iL: lC,
+          XL: oC,
+          RL: 5
         }))
       },
-      chooseRewardedAd(WW) {
-        var iW;
+      chooseRewardedAd(CC) {
+        var DC;
         let {
-          id: OW,
-          ct: mW
-        } = WW;
-        null === (iW = (0, PW.f)()) || void 0 === iW || iW.send(oW.e.UiRequestResponded, (0, oW.U)({
-          id: OW,
-          ct: mW
+          id: lC,
+          PL: oC
+        } = CC;
+        null === (DC = (0, AC.h)()) || void 0 === DC || DC.send(TC.b.UiRequestResponded, (0, TC.K)({
+          id: lC,
+          PL: oC
         }))
       },
-      requestLeaderboard(WW) {
-        var iW;
+      requestLeaderboard(CC) {
+        var DC;
         let {
-          category: OW,
-          timeframe: mW,
-          seeTop: EW
-        } = WW;
-        null === (iW = (0, PW.f)()) || void 0 === iW || iW.send(oW.e.LeaderboardRequest, {
-          category: OW,
-          timeframe: mW,
-          seeTop: EW
+          category: lC,
+          timeframe: oC,
+          seeTop: aC
+        } = CC;
+        null === (DC = (0, AC.h)()) || void 0 === DC || DC.send(TC.b.LeaderboardRequest, {
+          category: lC,
+          timeframe: oC,
+          seeTop: aC
         })
       }
     };
-    let WO = !1;
-    const iO = kW.f.tU / 2,
-      OO = [iO, -iO, -iO, -iO, iO, iO, -iO, iO],
-      mO = [0, 0, 0];
+    let ND = !1;
+    const pD = XC.c.ii / 2,
+      Cl = [pD, -pD, -pD, -pD, pD, pD, -pD, pD],
+      Dl = [0, 0, 0];
 
-    function EO(WW, iW, OW) {
-      for (let mW = 0; mW < WW.length; mW += 2)
-        if (WW[mW] === iW && WW[mW + 1] === OW) return !0;
+    function ll(CC, DC, lC) {
+      for (let oC = 0; oC < CC.length; oC += 2)
+        if (CC[oC] === DC && CC[oC + 1] === lC) return !0;
       return !1
     }
-    const NO = {
+    const ol = {
       blocksStandingOn: function() {
-        const WW = (0, PW.f)();
-        if (null === WW) return [];
+        const CC = (0, AC.h)();
+        if (null === CC) return [];
         const {
-          api: iW,
-          chunks: OW,
-          tables: mW
-        } = WW;
-        if (!iW.readPosition(iW.localId, mO)) return [];
-        const [EW, NW, LW] = mO, cW = Math.ceil(NW) - 1, wW = [], tW = [];
-        for (let PW = 0; PW < OO.length; PW += 2) {
-          const WW = EW + OO[PW],
-            iW = LW + OO[PW + 1];
-          if (Number.isInteger(WW) || Number.isInteger(iW)) continue;
-          const NW = Math.floor(WW),
-            ZW = Math.floor(iW);
-          if (EO(tW, NW, ZW)) continue;
-          const xW = OW.NL(NW, cW, ZW);
-          mW.isSolidBlockId(xW) && (tW.push(NW, ZW), wW.push(mW.nameOfId(xW)))
+          api: DC,
+          chunks: lC,
+          tables: oC
+        } = CC;
+        if (!DC.readPosition(DC.localId, Dl)) return [];
+        const [aC, PC, KC] = Dl, LC = Math.ceil(PC) - 1, vC = [], bC = [];
+        for (let AC = 0; AC < Cl.length; AC += 2) {
+          const CC = aC + Cl[AC],
+            DC = KC + Cl[AC + 1];
+          if (Number.isInteger(CC) || Number.isInteger(DC)) continue;
+          const PC = Math.floor(CC),
+            cC = Math.floor(DC);
+          if (ll(bC, PC, cC)) continue;
+          const hC = lC.xK(PC, LC, cC);
+          oC.isSolidBlockId(hC) && (bC.push(PC, cC), vC.push(oC.nameOfId(hC)))
         }
-        return wW
+        return vC
       },
       dropAhead: function() {
-        const WW = (0, PW.f)();
-        return null !== WW && 0 !== (MW.z.playerFlags(WW.api.apiView, 0) & MW.Ud.DropAhead)
+        const CC = (0, AC.h)();
+        return null !== CC && 0 !== (EC.v.playerFlags(CC.api.apiView, 0) & EC.wd.DropAhead)
       }
     };
-    var PO = OW(38107),
-      LO = OW(40287),
-      cO = OW(1422),
-      wO = OW(42176);
-    const tO = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
-      ZO = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
+    var al = lC(39001),
+      Pl = lC(41185),
+      Al = lC(35948),
+      Kl = lC(1607),
+      Ll = lC(43171);
+    const vl = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
+      bl = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
 
-    function xO() {
-      const WW = new Set;
+    function cl() {
+      const CC = new Set;
       return {
-        add: iW => (WW.add(iW), () => {
-          WW.delete(iW)
+        add: DC => (CC.add(DC), () => {
+          CC.delete(DC)
         }),
         fire() {
-          for (const iW of WW) iW()
+          for (const DC of CC) DC()
         }
       }
     }
-    const lO = Object.freeze([]);
+    const hl = Object.freeze([]);
 
-    function AO(WW, iW) {
-      let OW, {
-        rereads: mW,
-        followLocalId: EW
-      } = iW;
-      const PW = () => (OW = (0, zW.t)(OW, WW()), OW);
+    function kl(CC, DC) {
+      let lC, {
+        rereads: oC,
+        followLocalId: aC
+      } = DC;
+      const AC = () => (lC = (0, YC.o)(lC, CC()), lC);
       return {
-        current: PW,
-        watch(WW) {
-          const iW = (0, AW.e)((iW => {
-            mW(iW) && WW(PW())
+        current: AC,
+        watch(CC) {
+          const DC = (0, QC.b)((DC => {
+            oC(DC) && CC(AC())
           }));
-          if (!EW) return iW;
-          let OW = (0, lW.g)();
-          const LW = (0, NW.x)((() => {
-            const iW = (0, lW.g)();
-            iW !== OW && (OW = iW, WW(PW()))
+          if (!aC) return DC;
+          let lC = (0, kC.d)();
+          const KC = (0, PC.v)((() => {
+            const DC = (0, kC.d)();
+            DC !== lC && (lC = DC, CC(AC()))
           }));
           return () => {
-            iW(), LW()
+            DC(), KC()
           }
         }
       }
     }
-    const bO = {
-        players: AO((function() {
-          const WW = AW.i.ids(),
-            iW = {};
-          for (const NW of WW) {
-            var OW, mW, EW;
-            iW[NW] = {
-              name: null !== (OW = AW.i.getName(NW)) && void 0 !== OW ? OW : null,
-              ranks: null !== (mW = AW.i.getSetting(NW, "ranks")) && void 0 !== mW ? mW : lO,
-              cosmetics: null !== (EW = (0, AW.m)(NW)) && void 0 !== EW ? EW : null
+    const Ql = {
+        players: kl((function() {
+          const CC = QC.c.ids(),
+            DC = {};
+          for (const PC of CC) {
+            var lC, oC, aC;
+            DC[PC] = {
+              name: null !== (lC = QC.c.getName(PC)) && void 0 !== lC ? lC : null,
+              ranks: null !== (oC = QC.c.getSetting(PC, "ranks")) && void 0 !== oC ? oC : hl,
+              cosmetics: null !== (aC = (0, QC.g)(PC)) && void 0 !== aC ? aC : null
             }
           }
           return {
-            ids: WW,
-            byId: iW,
-            localId: (0, lW.g)()
+            ids: CC,
+            byId: DC,
+            localId: (0, kC.d)()
           }
         }), {
-          rereads: WW => "roster" !== WW.kind || WW.members || WW.settings.has("ranks"),
+          rereads: CC => "roster" !== CC.kind || CC.members || CC.settings.has("ranks"),
           followLocalId: !0
         }),
-        lobbyLeaderboardRows: AO((function() {
-          const WW = {};
-          for (const EW of AW.i.ids()) {
-            var iW, OW, mW;
-            WW[EW] = {
-              colour: null !== (iW = AW.i.getSetting(EW, "colorInLobbyLeaderboard")) && void 0 !== iW ? iW : null,
-              values: null !== (OW = AW.i.getSetting(EW, "lobbyLeaderboardValues")) && void 0 !== OW ? OW : null,
-              tags: null !== (mW = AW.i.getSetting(EW, "lobbyLeaderboardTags")) && void 0 !== mW ? mW : null
+        lobbyLeaderboardRows: kl((function() {
+          const CC = {};
+          for (const aC of QC.c.ids()) {
+            var DC, lC, oC;
+            CC[aC] = {
+              colour: null !== (DC = QC.c.getSetting(aC, "colorInLobbyLeaderboard")) && void 0 !== DC ? DC : null,
+              values: null !== (lC = QC.c.getSetting(aC, "lobbyLeaderboardValues")) && void 0 !== lC ? lC : null,
+              tags: null !== (oC = QC.c.getSetting(aC, "lobbyLeaderboardTags")) && void 0 !== oC ? oC : null
             }
           }
-          return WW
+          return CC
         }), {
-          rereads: function(WW) {
-            if ("roster" !== WW.kind) return "reset" === WW.kind;
+          rereads: function(CC) {
+            if ("roster" !== CC.kind) return "reset" === CC.kind;
             const {
-              members: iW,
-              settings: OW
-            } = WW;
-            return iW || OW.has("colorInLobbyLeaderboard") || OW.has("lobbyLeaderboardValues") || OW.has("lobbyLeaderboardTags")
+              members: DC,
+              settings: lC
+            } = CC;
+            return DC || lC.has("colorInLobbyLeaderboard") || lC.has("lobbyLeaderboardValues") || lC.has("lobbyLeaderboardTags")
           },
           followLocalId: !1
         })
       },
-      jO = {
+      rl = {
         cosmeticsUpdated: {
-          watch: WW => (0, AW.e)((iW => {
-            if ("cosmetics" !== iW.kind) return;
-            const OW = (0, lW.g)();
-            WW(iW.updates.map((WW => {
+          watch: CC => (0, QC.b)((DC => {
+            if ("cosmetics" !== DC.kind) return;
+            const lC = (0, kC.d)();
+            CC(DC.updates.map((CC => {
               let {
-                EE: iW,
-                NE: mW,
-                PE: EW
-              } = WW;
+                SD: DC,
+                BD: oC,
+                sD: aC
+              } = CC;
               return {
-                local: iW === OW,
-                NE: mW,
-                PE: EW
+                local: DC === lC,
+                BD: oC,
+                sD: aC
               }
             })))
           }))
         }
       };
-    var UO = OW(3960),
-      kO = OW(1856),
-      sO = OW(683),
-      MO = OW(42432);
-    let KO = !1,
-      SO = null;
-    const YO = {
-      setShopOpen(WW) {
-        var iW;
-        null === (iW = (0, PW.f)()) || void 0 === iW || iW.send(oW.e.ShopMenuChanged, (0, oW.P)(WW))
+    var yl = lC(4178),
+      il = lC(2004),
+      Xl = lC(748),
+      Rl = lC(43282);
+    let El = !1,
+      xl = null;
+    const nl = {
+      setShopOpen(CC) {
+        var DC;
+        null === (DC = (0, AC.h)()) || void 0 === DC || DC.send(TC.b.ShopMenuChanged, (0, TC.I)(CC))
       },
-      buyShopItem(WW) {
-        var iW;
+      buyShopItem(CC) {
+        var DC;
         let {
-          categoryKey: OW,
-          itemKey: mW,
-          userInput: EW
-        } = WW;
-        null === (iW = (0, PW.f)()) || void 0 === iW || iW.send(oW.e.ItemBought, {
-          categoryKey: OW,
-          itemKey: mW,
-          shopVersion: sW.d.get("_shopVersion"),
-          userInput: EW
+          categoryKey: lC,
+          itemKey: oC,
+          userInput: aC
+        } = CC;
+        null === (DC = (0, AC.h)()) || void 0 === DC || DC.send(TC.b.ItemBought, {
+          categoryKey: lC,
+          itemKey: oC,
+          shopVersion: RC.d.get("_shopVersion"),
+          userInput: aC
         })
       }
     };
-    let yO = !1;
-    var TO = OW(5575);
-    const JO = si.y.LookFrozen | si.y.ClicksSuppressed;
+    let wl = !1;
+    var ul = lC(5949);
+    const jl = RD.v.LookFrozen | RD.v.ClicksSuppressed;
 
-    function hO(WW, iW) {
-      var OW;
-      null !== (OW = (0, PW.f)()) && void 0 !== OW && OW.send(WW, iW) || console.warn(`[bloxd-wasm-client] message ${WW} not sent: no live game or the core's command ring is full`)
-    }(0, bW.j)(uW.pb, (WW => {
-      const iW = (0, dW.g)(uW.pb, WW);
-      void 0 !== iW && wW.l.iZ("setDiscordReportKey", iW)
+    function Sl(CC, DC) {
+      var lC;
+      null !== (lC = (0, AC.h)()) && void 0 !== lC && lC.send(CC, DC) || console.warn(`[bloxd-wasm-client] message ${CC} not sent: no live game or the core's command ring is full`)
+    }(0, rC.m)(UC.bb, (CC => {
+      const DC = (0, dC.e)(UC.bb, CC);
+      void 0 !== DC && vC.h.zb("setDiscordReportKey", DC)
     }));
-    const HO = {
-      ignorePlayer(WW) {
-        hO(oW.e.IgnoreUser, (0, oW.B)({
-          Nt: WW
+    const Bl = {
+      ignorePlayer(CC) {
+        Sl(TC.b.IgnoreUser, (0, TC.u)({
+          nK: CC
         }))
       },
-      reportPlayer(WW) {
+      reportPlayer(CC) {
         let {
-          playerId: iW,
-          chatMsgId: OW,
-          contextChatMsgIds: mW,
-          policy: EW,
-          details: NW
-        } = WW;
-        hO(oW.e.UserReport, (0, oW.gb)({
-          et: iW,
-          vt: OW,
-          policy: EW,
-          PL: NW,
-          gt: mW
+          playerId: DC,
+          chatMsgId: lC,
+          contextChatMsgIds: oC,
+          policy: aC,
+          details: PC
+        } = CC;
+        Sl(TC.b.UserReport, (0, TC.Y)({
+          nL: DC,
+          wL: lC,
+          policy: aC,
+          kA: PC,
+          uL: oC
         }))
       },
-      reportWorldCodeChat(WW) {
+      reportWorldCodeChat(CC) {
         let {
-          chatMsgId: iW,
-          policy: OW,
-          details: mW
-        } = WW;
-        hO(oW.e.UserReport, (0, oW.gb)({
-          et: "",
-          vt: iW,
-          policy: OW,
-          PL: mW,
-          gt: []
+          chatMsgId: DC,
+          policy: lC,
+          details: oC
+        } = CC;
+        Sl(TC.b.UserReport, (0, TC.Y)({
+          nL: "",
+          wL: DC,
+          policy: lC,
+          kA: oC,
+          uL: []
         }))
       },
-      requestDiscordReportKey(WW) {
-        hO(oW.e.ReqDiscordReportKey, (0, oW.L)(WW))
+      requestDiscordReportKey(CC) {
+        Sl(TC.b.ReqDiscordReportKey, (0, TC.D)(CC))
       },
-      reportLobbyOrGame(WW) {
+      reportLobbyOrGame(CC) {
         let {
-          target: iW,
-          policy: OW,
-          details: mW
-        } = WW;
-        "customGame" === iW ? hO(oW.e.CustomGameReport, (0, oW.w)({
-          policy: OW,
-          PL: mW
-        })) : hO(oW.e.LobbyReport, (0, oW.E)({
-          policy: OW,
-          PL: mW
+          target: DC,
+          policy: lC,
+          details: oC
+        } = CC;
+        "customGame" === DC ? Sl(TC.b.CustomGameReport, (0, TC.p)({
+          policy: lC,
+          kA: oC
+        })) : Sl(TC.b.LobbyReport, (0, TC.w)({
+          policy: lC,
+          kA: oC
         }))
       },
-      updateMyCosmetic(WW) {
-        hO(oW.e.UpdateMyCosmetic, (0, oW.db)(WW))
+      updateMyCosmetic(CC) {
+        Sl(TC.b.UpdateMyCosmetic, (0, TC.X)(CC))
       },
-      holdEmoteWheel(WW) {
-        !WW || Ki ? (0, TO.j)(JO, WW ? JO : 0) : wW.l.iZ("requestEmoteWheelHoldRelease")
+      holdEmoteWheel(CC) {
+        !CC || xD ? (0, ul.h)(jl, CC ? jl : 0) : vC.h.zb("requestEmoteWheelHoldRelease")
       }
     };
-    var nO = OW(42519),
-      uO = OW(5725),
-      oO = OW(40960);
-    const dO = [0, 0, 0],
-      eO = [0, 0, 0],
-      vO = [0, 0, 0],
-      gO = {
-        blockAtViewPoint(WW) {
+    var sl = lC(43373),
+      Zl = lC(10709),
+      Ul = lC(41920);
+    const Tl = [0, 0, 0],
+      dl = [0, 0, 0],
+      Ml = [0, 0, 0],
+      Il = {
+        blockAtViewPoint(CC) {
           let {
-            x: iW,
-            y: OW
-          } = WW;
-          const mW = (0, PW.f)();
-          if (null === mW || void 0 === mW || !mW.renderFrame.hasView) return null;
+            x: DC,
+            y: lC
+          } = CC;
+          const oC = (0, AC.h)();
+          if (null === oC || void 0 === oC || !oC.renderFrame.hasView) return null;
           const {
-            renderFrame: EW,
-            clientApi: NW,
-            api: LW
-          } = mW;
-          let cW = 0;
-          return (0, oO.h)(((WW, iW, OW) => (cW = NW.getBlockId(WW, iW, OW), 0 !== cW)), EW.cameraPosition, (0, oO.k)((WW => MW.z.viewProj(LW.apiView, 0, WW)), iW, OW, dO), oO.d, eO, vO) ? {
-            pos: [eO[0], eO[1], eO[2]],
-            normal: [vO[0], vO[1], vO[2]],
-            name: (0, uO.f)(cW)
+            renderFrame: aC,
+            clientApi: PC,
+            api: KC
+          } = oC;
+          let LC = 0;
+          return (0, Ul.h)(((CC, DC, lC) => (LC = PC.getBlockId(CC, DC, lC), 0 !== LC)), aC.cameraPosition, (0, Ul.i)((CC => EC.v.viewProj(KC.apiView, 0, CC)), DC, lC, Tl), Ul.d, dl, Ml) ? {
+            pos: [dl[0], dl[1], dl[2]],
+            normal: [Ml[0], Ml[1], Ml[2]],
+            name: (0, Zl.h)(LC)
           } : null
         }
       },
-      DO = {
-        setBlockHighlight(WW) {
-          var iW;
-          null === (iW = (0, PW.f)()) || void 0 === iW || iW.setBlockHighlight(WW)
+      el = {
+        setBlockHighlight(CC) {
+          var DC;
+          null === (DC = (0, AC.h)()) || void 0 === DC || DC.setBlockHighlight(CC)
         }
       };
-    var VO = OW(2047),
-      pO = OW(42427),
-      fO = OW(42528),
-      CO = OW(2077),
-      XO = OW(37640),
-      BO = OW(232);
-    const qO = {
+    var ql = lC(2223),
+      tl = lC(38560),
+      Fl = lC(43269),
+      Jl = lC(43380),
+      Ol = lC(2263),
+      Vl = lC(284);
+    const Hl = {
         icon: ".EntireInventoryWrapper .InvenBodyRight .InvenItem .DrawnBlockIcon",
         fallbackRem: 3.4,
         asked: new Set
       },
-      RO = {
+      Wl = {
         icon: ".EntireInventoryWrapper .LazyLoadedItemWrapper .InvenItem .DrawnBlockIcon",
-        fallbackRem: .9 * qO.fallbackRem,
+        fallbackRem: .9 * Hl.fallbackRem,
         asked: new Set
       },
-      GO = 2e3,
-      IO = 4;
-    let aO = [],
-      rO = !1,
-      zO = !1,
-      FO = !1;
-    const QO = new Set,
-      Wm = [];
-    let im = 0,
-      Om = null;
+      ml = 2e3,
+      fl = 4;
+    let Gl = [],
+      gl = !1,
+      zl = !1,
+      Yl = !1;
+    const Nl = new Set,
+      pl = [];
+    let Co = 0,
+      Do = null;
 
-    function mm() {
-      return rO && (0, XO.f)()
+    function oo() {
+      return gl && (0, tl.e)()
     }
 
-    function Em() {
-      let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mW.gameBridge.latest("inventory");
-      if (FO && !zO) {
-        for (const OW of WW.player) {
-          var iW;
-          if (null !== OW) Nm(null !== (iW = OW.icon) && void 0 !== iW ? iW : OW.name, qO)
+    function ao() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : oC.gameBridge.latest("inventory");
+      if (Yl && !zl) {
+        for (const lC of CC.player) {
+          var DC;
+          if (null !== lC) Po(null !== (DC = lC.icon) && void 0 !== DC ? DC : lC.name, Hl)
         }
-        for (const WW of [...MW.P, ...aO]) Nm(WW, RO);
-        Lm()
+        for (const CC of [...EC.H, ...Gl]) Po(CC, Wl);
+        Ko()
       }
     }
 
-    function Nm(WW, iW) {
-      iW.asked.has(WW) || QO.has(WW) || ("model" === mW.gameBridge.lookup("itemIcon", WW).kind ? (iW.asked.add(WW), Wm.push({
-        name: WW,
-        slot: iW
-      })) : QO.add(WW))
+    function Po(CC, DC) {
+      DC.asked.has(CC) || Nl.has(CC) || ("model" === oC.gameBridge.lookup("itemIcon", CC).kind ? (DC.asked.add(CC), pl.push({
+        name: CC,
+        slot: DC
+      })) : Nl.add(CC))
     }
 
-    function Pm(WW) {
-      aO = WW, Em()
+    function Ao(CC) {
+      Gl = CC, ao()
     }
 
-    function Lm() {
-      !FO || zO || null !== Om || 0 === Wm.length || im >= IO || (Om = (0, BO.d)((() => {
-        Om = null;
-        const WW = Wm.shift();
-        void 0 !== WW && FO && (im++, async function(WW, iW) {
-          var OW, EW;
-          if (await (0, XO.h)(), !FO) return void iW.asked.delete(WW);
-          if (!(0, XO.f)()) return void(zO = !0);
-          const NW = window.devicePixelRatio,
-            PW = null !== (OW = null === (EW = document.querySelector(iW.icon)) || void 0 === EW ? void 0 : EW.getBoundingClientRect().width) && void 0 !== OW ? OW : 0,
-            LW = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-            cW = Math.round((PW > 0 ? PW : iW.fallbackRem * LW) * NW);
+    function Ko() {
+      !Yl || zl || null !== Do || 0 === pl.length || Co >= fl || (Do = (0, Vl.e)((() => {
+        Do = null;
+        const CC = pl.shift();
+        void 0 !== CC && Yl && (Co++, async function(CC, DC) {
+          var lC, aC;
+          if (await (0, tl.i)(), !Yl) return void DC.asked.delete(CC);
+          if (!(0, tl.e)()) return void(zl = !0);
+          const PC = window.devicePixelRatio,
+            AC = null !== (lC = null === (aC = document.querySelector(DC.icon)) || void 0 === aC ? void 0 : aC.getBoundingClientRect().width) && void 0 !== lC ? lC : 0,
+            KC = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+            LC = Math.round((AC > 0 ? AC : DC.fallbackRem * KC) * PC);
           try {
-            await mW.gameBridge.query("blockIcon", {
-              name: WW,
-              size: cW,
-              lineWidth: (0, CO.d)(NW)
-            }) || iW.asked.delete(WW)
+            await oC.gameBridge.query("blockIcon", {
+              name: CC,
+              size: LC,
+              lineWidth: (0, Ol.b)(PC)
+            }) || DC.asked.delete(CC)
           } catch {
-            iW.asked.delete(WW)
+            DC.asked.delete(CC)
           }
-        }(WW.name, WW.slot).finally((() => {
-          im--, Lm()
-        })), Lm())
+        }(CC.name, CC.slot).finally((() => {
+          Co--, Ko()
+        })), Ko())
       }), {
-        timeoutMs: GO
+        timeoutMs: ml
       }))
     }
-    var cm = OW(5199),
-      wm = OW(5178),
-      tm = OW(42533),
-      Zm = OW(4454),
-      xm = OW(4459);
-    let lm = null,
-      Am = null;
+    var Lo = lC(5546),
+      vo = lC(5514),
+      bo = lC(43386),
+      co = lC(4738),
+      ho = lC(4747);
+    let ko = null,
+      Qo = null;
 
-    function bm(WW) {
-      const iW = WW.startsWith(xm.k),
-        [OW, mW = OW, EW = OW] = (iW ? WW.slice(xm.k.length) : WW).split(xm.i);
+    function ro(CC) {
+      const DC = CC.startsWith(ho.l),
+        [lC, oC = lC, aC = lC] = (DC ? CC.slice(ho.l.length) : CC).split(ho.k);
       return {
-        top: OW,
-        left: mW,
-        right: EW,
-        half: iW
+        top: lC,
+        left: oC,
+        right: aC,
+        half: DC
       }
     }
 
-    function jm(WW) {
-      const iW = null === lm ? void 0 : (0, Zm.b)(WW),
-        OW = void 0 === iW ? 0 : lm.codes[iW];
-      return 0 === OW ? void 0 : lm.pool[OW - 1]
+    function yo(CC) {
+      const DC = null === ko ? void 0 : (0, co.c)(CC),
+        lC = void 0 === DC ? 0 : ko.codes[DC];
+      return 0 === lC ? void 0 : ko.pool[lC - 1]
     }
-    var Um = OW(4448),
-      km = OW(5166),
-      sm = OW(5195),
-      Mm = OW(37436),
-      Km = OW(37441);
-    const Sm = "item:";
-    let Ym = null,
-      ym = null,
-      Tm = null,
-      Jm = null,
-      hm = !1,
-      Hm = !1;
+    var io = lC(4731),
+      Xo = lC(5505),
+      Ro = lC(5537),
+      Eo = lC(38135),
+      xo = lC(38142);
+    const no = "item:";
+    let wo = null,
+      uo = null,
+      jo = null,
+      So = null,
+      Bo = !1,
+      so = !1;
 
-    function nm() {
-      return Hm || (Hm = !0, (0, sm.n)().then((WW => {
-        WW && (0, VO.b)()
-      }))), Tm ??= Promise.all([(0, Um.f)(), (Am ??= OW.e(1).then((() => OW(64378))).then((WW => {
+    function Zo() {
+      return so || (so = !0, (0, Ro.l)().then((CC => {
+        CC && (0, ql.d)()
+      }))), jo ??= Promise.all([(0, io.e)(), (Qo ??= lC.e(1).then((() => lC(65019))).then((CC => {
         let {
-          BLOCK_FACE_RUNS: iW,
-          BLOCK_FACES: OW,
-          MAX_FACE_ITEM_ID: mW
-        } = WW;
-        lm = {
-          codes: (0, xm.y)(iW, mW + 1),
-          pool: OW.split(xm.s).map(bm)
+          BLOCK_FACE_RUNS: DC,
+          BLOCK_FACES: lC,
+          MAX_FACE_ITEM_ID: oC
+        } = CC;
+        ko = {
+          codes: (0, ho.z)(DC, oC + 1),
+          pool: lC.split(ho.r).map(ro)
         }
-      }), (WW => {
-        throw Am = null, WW
-      })), Am), (0, Km.d)(), OW.e(224).then((() => OW(35231)))]).then((WW => {
-        let [, , iW, OW] = WW;
-        iW.followBundledTextures(), Ym = iW, ym = OW, (0, VO.b)()
-      }), (WW => {
-        Tm = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", WW)
-      })), Tm
+      }), (CC => {
+        throw Qo = null, CC
+      })), Qo), (0, xo.i)(), lC.e(227).then((() => lC(35846)))]).then((CC => {
+        let [, , DC, lC] = CC;
+        DC.followBundledTextures(), wo = DC, uo = lC, (0, ql.d)()
+      }), (CC => {
+        jo = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", CC)
+      })), jo
     }
 
-    function um(WW) {
-      var iW, OW;
-      return null !== (iW = null === (OW = (0, Mm.f)()) || void 0 === OW ? void 0 : OW.textureUrl(WW)) && void 0 !== iW ? iW : Ym.itemSpriteUrl(WW)
+    function Uo(CC) {
+      var DC, lC;
+      return null !== (DC = null === (lC = (0, Eo.j)()) || void 0 === lC ? void 0 : lC.textureUrl(CC)) && void 0 !== DC ? DC : wo.itemSpriteUrl(CC)
     }
 
-    function om(WW) {
-      var iW, OW;
-      return null !== (iW = null === (OW = (0, Mm.f)()) || void 0 === OW ? void 0 : OW.textureUrl(WW)) && void 0 !== iW ? iW : Ym.blockTextureUrl(WW)
+    function To(CC) {
+      var DC, lC;
+      return null !== (DC = null === (lC = (0, Eo.j)()) || void 0 === lC ? void 0 : lC.textureUrl(CC)) && void 0 !== DC ? DC : wo.blockTextureUrl(CC)
     }
 
-    function dm(WW) {
-      var iW;
-      return null !== (iW = (0, Um.b)(WW)) && void 0 !== iW ? iW : WW
+    function Mo(CC) {
+      var DC;
+      return null !== (DC = (0, io.b)(CC)) && void 0 !== DC ? DC : CC
     }
 
-    function em(WW, iW) {
-      var OW, mW, EW;
-      return null !== (OW = null !== (mW = null !== (EW = om(WW)) && void 0 !== EW ? EW : null === iW || void 0 === iW ? void 0 : iW.rotated[WW]) && void 0 !== mW ? mW : null === iW || void 0 === iW ? void 0 : iW.animated[WW]) && void 0 !== OW ? OW : Ym.notFoundUrl()
+    function Io(CC, DC) {
+      var lC, oC, aC;
+      return null !== (lC = null !== (oC = null !== (aC = To(CC)) && void 0 !== aC ? aC : null === DC || void 0 === DC ? void 0 : DC.rotated[CC]) && void 0 !== oC ? oC : null === DC || void 0 === DC ? void 0 : DC.animated[CC]) && void 0 !== lC ? lC : wo.notFoundUrl()
     }
 
-    function gm(WW) {
-      return void 0 !== (0, Zm.b)(WW) ? WW : /^[1-9][0-9]*$/.test(WW) ? (0, Zm.d)(Number(WW)) : void 0
+    function eo(CC) {
+      return void 0 !== (0, co.c)(CC) ? CC : /^[1-9][0-9]*$/.test(CC) ? (0, co.g)(Number(CC)) : void 0
     }
 
-    function Dm(WW) {
-      var iW;
-      if (WW.startsWith(Sm)) {
-        var OW;
-        const iW = (0, Um.b)(WW.slice(5));
-        return null !== (OW = void 0 === iW ? null : um(iW)) && void 0 !== OW ? OW : Ym.notFoundUrl()
+    function qo(CC) {
+      var DC;
+      if (CC.startsWith(no)) {
+        var lC;
+        const DC = (0, io.b)(CC.slice(5));
+        return null !== (lC = void 0 === DC ? null : Uo(DC)) && void 0 !== lC ? lC : wo.notFoundUrl()
       }
-      return null !== (iW = Ym.particleUrl(WW)) && void 0 !== iW ? iW : Ym.notFoundUrl()
+      return null !== (DC = wo.particleUrl(CC)) && void 0 !== DC ? DC : wo.notFoundUrl()
     }
 
-    function Vm(WW, iW) {
-      return "StairsBlock" === WW ? WW : iW ? "SlabBlock" : "CubeBlock"
+    function to(CC, DC) {
+      return "StairsBlock" === CC ? CC : DC ? "SlabBlock" : "CubeBlock"
     }
-    const pm = {
-        async blockIcon(WW) {
-          var iW;
+    const Fo = {
+        async blockIcon(CC) {
+          var DC;
           let {
-            name: mW,
-            size: EW,
-            lineWidth: NW
-          } = WW;
-          await nm();
-          const PW = null !== (iW = gm(mW)) && void 0 !== iW ? iW : mW,
-            LW = (0, sm.e)(PW, EW, NW);
-          if (null !== LW) return LW;
-          const cW = jm(PW),
-            wW = (0, Zm.b)(PW),
-            tW = void 0 === wW || null === ym ? void 0 : ym.itemTypeNameOf(wW);
-          if (null === Ym || void 0 === cW) return "";
-          const ZW = [cW.top, cW.left, cW.right].some((WW => null === om(WW))),
-            xW = ZW ? await (Jm ??= OW.e(234).then((() => OW(35332))).then((WW => (hm && (hm = !1, (0, VO.b)()), {
-              rotated: WW.rotatedBlockTextures,
-              animated: WW.animatedBlockTextures
-            })), (WW => (Jm = null, hm = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so some block icons stay blank", WW), null))), Jm) : null;
-          if (ZW && null === xW) return "";
-          const lW = {
-              top: em(cW.top, xW),
-              left: em(cW.left, xW),
-              right: em(cW.right, xW),
-              itemType: Vm(tW, cW.half)
+            name: oC,
+            size: aC,
+            lineWidth: PC
+          } = CC;
+          await Zo();
+          const AC = null !== (DC = eo(oC)) && void 0 !== DC ? DC : oC,
+            KC = (0, Ro.f)(AC, aC, PC);
+          if (null !== KC) return KC;
+          const LC = yo(AC),
+            vC = (0, co.c)(AC),
+            bC = void 0 === vC || null === uo ? void 0 : uo.itemTypeNameOf(vC);
+          if (null === wo || void 0 === LC) return "";
+          const cC = [LC.top, LC.left, LC.right].some((CC => null === To(CC))),
+            hC = cC ? await (So ??= lC.e(239).then((() => lC(36008))).then((CC => (Bo && (Bo = !1, (0, ql.d)()), {
+              rotated: CC.rotatedBlockTextures,
+              animated: CC.animatedBlockTextures
+            })), (CC => (So = null, Bo = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so some block icons stay blank", CC), null))), So) : null;
+          if (cC && null === hC) return "";
+          const kC = {
+              top: Io(LC.top, hC),
+              left: Io(LC.left, hC),
+              right: Io(LC.right, hC),
+              itemType: to(bC, LC.half)
             },
-            AW = (0, Mm.d)(),
-            bW = 0 === AW ? PW : `${PW}#${AW}`;
-          return (await (0, km.e)()).drawBlockIconUrl(bW, EW, NW, (() => lW))
+            QC = (0, Eo.i)(),
+            rC = 0 === QC ? AC : `${AC}#${QC}`;
+          return (await (0, Xo.e)()).drawBlockIconUrl(rC, aC, PC, (() => kC))
         }
       },
-      fm = {
-        itemIcon: function(WW) {
-          var iW, OW, EW, NW;
-          if (null === Ym) return nm(), mW.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(WW);
-          if ((0, wm.h)(WW)) return {
+      Jo = {
+        itemIcon: function(CC) {
+          var DC, lC, aC, PC;
+          if (null === wo) return Zo(), oC.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(CC);
+          if ((0, vo.k)(CC)) return {
             kind: "icon",
-            url: null !== (OW = null !== (EW = null === (NW = (0, Mm.f)()) || void 0 === NW ? void 0 : NW.textureUrl(WW)) && void 0 !== EW ? EW : Ym.ingameIconUrl(WW)) && void 0 !== OW ? OW : Ym.notFoundUrl()
+            url: null !== (lC = null !== (aC = null === (PC = (0, Eo.j)()) || void 0 === PC ? void 0 : PC.textureUrl(CC)) && void 0 !== aC ? aC : wo.ingameIconUrl(CC)) && void 0 !== lC ? lC : wo.notFoundUrl()
           };
-          if (WW.startsWith(wm.d)) return {
+          if (CC.startsWith(vo.e)) return {
             kind: "icon",
-            url: Dm(WW.slice(wm.d.length))
+            url: qo(CC.slice(vo.e.length))
           };
-          if (0 === (0, Zm.f)()) return (0, tm.e)(), mW.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(WW);
-          const PW = null !== (iW = gm(WW)) && void 0 !== iW ? iW : WW,
-            LW = (0, Zm.b)(PW),
-            cW = void 0 === LW ? void 0 : ym.itemTypeNameOf(LW);
-          if (void 0 !== jm(PW)) return {
+          if (0 === (0, co.i)()) return (0, bo.b)(), oC.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(CC);
+          const AC = null !== (DC = eo(CC)) && void 0 !== DC ? DC : CC,
+            KC = (0, co.c)(AC),
+            LC = void 0 === KC ? void 0 : uo.itemTypeNameOf(KC);
+          if (void 0 !== yo(AC)) return {
             kind: "drawnBlock"
           };
-          const wW = function(WW) {
-            var iW;
-            return null !== (iW = um(dm(WW))) && void 0 !== iW ? iW : Ym.notFoundUrl()
-          }(PW);
-          if ((0, sm.k)(PW) && ! function(WW) {
-              const iW = (0, Mm.f)();
-              return null !== iW && (null !== iW.textureUrl(dm(WW)) || (0, sm.d)(WW).some((WW => null !== iW.modelUrl(WW))))
-            }(PW)) return {
+          const vC = function(CC) {
+            var DC;
+            return null !== (DC = Uo(Mo(CC))) && void 0 !== DC ? DC : wo.notFoundUrl()
+          }(AC);
+          if ((0, Ro.j)(AC) && ! function(CC) {
+              const DC = (0, Eo.j)();
+              return null !== DC && (null !== DC.textureUrl(Mo(CC)) || (0, Ro.e)(CC).some((CC => null !== DC.modelUrl(CC))))
+            }(AC)) return {
             kind: "model",
-            url: wW,
-            drawn: (0, sm.h)(PW)
+            url: vC,
+            drawn: (0, Ro.h)(AC)
           };
-          if ("Gun" === cW) return {
+          if ("Gun" === LC) return {
             kind: "gun",
-            url: wW
+            url: vC
           };
-          if (void 0 !== LW && "GrayscaleArmour" === ym.itemTypeOf(LW) || Object.hasOwn(cm.b, PW)) {
-            var tW;
-            const iW = null !== (tW = (0, cm.c)(WW)) && void 0 !== tW ? tW : (0, cm.c)(PW);
-            if (iW) return {
+          if (void 0 !== KC && "GrayscaleArmour" === uo.itemTypeOf(KC) || Object.hasOwn(Lo.c, AC)) {
+            var bC;
+            const DC = null !== (bC = (0, Lo.f)(CC)) && void 0 !== bC ? bC : (0, Lo.f)(AC);
+            if (DC) return {
               kind: "item",
-              url: wW,
-              tint: iW
+              url: vC,
+              tint: DC
             }
           }
           return {
             kind: "item",
-            url: wW
+            url: vC
           }
         },
-        hasIcon: function(WW) {
-          return void 0 !== gm(WW) || (0, wm.h)(WW) || WW.startsWith(wm.d)
+        hasIcon: function(CC) {
+          return void 0 !== eo(CC) || (0, vo.k)(CC) || CC.startsWith(vo.e)
         },
-        isItemName: function(WW) {
-          return void 0 !== gm(WW)
+        isItemName: function(CC) {
+          return void 0 !== eo(CC)
         }
       };
 
-    function Cm() {
-      (0, mW.installPageSources)({
+    function Oo() {
+      (0, oC.installPageSources)({
         commands: {
-          ...mW.DEFAULT_CLIENT_PAGE_SOURCES.commands,
-          setChunkAddDistance: pO.m,
-          prewarmCreativeIcons: Pm
+          ...oC.DEFAULT_CLIENT_PAGE_SOURCES.commands,
+          setChunkAddDistance: Fl.l,
+          prewarmCreativeIcons: Ao
         },
-        queries: pm,
+        queries: Fo,
         lookups: {
-          ...mW.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
-          ...fm,
-          YM: pO.f,
-          drawCallStats: fO.f,
-          iconsDrawAhead: mm
+          ...oC.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
+          ...Jo,
+          WE: Fl.e,
+          drawCallStats: Jl.i,
+          iconsDrawAhead: oo
         }
-      }), (0, VO.b)(), nm(), rO || (rO = !0, wW.l.subscribe("gameJoined", (() => {
-        var WW;
-        FO = !1, null === (WW = Om) || void 0 === WW || WW(), Om = null;
+      }), (0, ql.d)(), Zo(), (0, UD.isWebKit)() || (0, tl.i)(), gl || (gl = !0, vC.h.subscribe("gameJoined", (() => {
+        var CC;
+        Yl = !1, null === (CC = Do) || void 0 === CC || CC(), Do = null;
         for (const {
-            name: iW,
-            slot: OW
+            name: DC,
+            slot: lC
           }
-          of Wm.splice(0)) OW.asked.delete(iW)
-      })), wW.l.subscribe("gamePlayable", (() => {
-        FO = !0, Em()
-      })), mW.gameBridge.subscribe("inventory", Em), mW.gameBridge.subscribe("itemIconsVersion", (() => {
-        QO.clear(), Em()
+          of pl.splice(0)) lC.asked.delete(DC)
+      })), vC.h.subscribe("gamePlayable", (() => {
+        Yl = !0, ao()
+      })), oC.gameBridge.subscribe("inventory", ao), oC.gameBridge.subscribe("itemIconsVersion", (() => {
+        Nl.clear(), ao()
       })))
     }
-    var Xm = OW(632),
-      Bm = OW(40969);
+    var Vo = lC(684),
+      Ho = lC(41929);
 
-    function qm(WW) {
-      if (null === WW || void 0 === WW || !WW.isCoreRunning) return null;
+    function Wo(CC) {
+      if (null === CC || void 0 === CC || !CC.isCoreRunning) return null;
       const {
-        api: iW,
-        chunks: OW,
-        items: mW,
-        tables: EW
-      } = WW;
+        api: DC,
+        chunks: lC,
+        items: oC,
+        tables: aC
+      } = CC;
       return {
         playerFeet() {
-          const WW = iW.Vk(iW.localId);
-          return null !== WW && void 0 !== WW && WW.every(Number.isFinite) ? WW : null
+          const CC = DC.ZE(DC.localId);
+          return null !== CC && void 0 !== CC && CC.every(Number.isFinite) ? CC : null
         },
-        chunkBlocks: WW => OW.isLoaded(WW[0], WW[1], WW[2]) ? (WW, iW, mW) => OW.NL(WW, iW, mW) : null,
-        blockName: WW => EW.nameOfId(WW),
+        chunkBlocks: CC => lC.isLoaded(CC[0], CC[1], CC[2]) ? (CC, DC, oC) => lC.xK(CC, DC, oC) : null,
+        blockName: CC => aC.nameOfId(CC),
         inventory: () => ({
-          slots: mW.playerItems().map((WW => WW ? {
-            name: WW.name,
-            amount: WW.amount
+          slots: oC.playerItems().map((CC => CC ? {
+            name: CC.name,
+            amount: CC.amount
           } : null)),
-          heldSlot: mW.selectedSlot
+          heldSlot: oC.selectedSlot
         }),
         nearby() {
-          const OW = [];
-          for (let EW = 0; EW < iW.idStr.length; EW++) {
-            var mW;
-            const NW = iW.idStr[EW],
-              PW = iW.serverIds[EW],
-              LW = iW.kinds[EW];
-            if (null === NW || iW.isLocal(PW) || LW >>> MW.e !== MW.v.Lifeform) continue;
-            const cW = iW.Vk(PW),
-              wW = Xm.i[LW & MW.g];
-            cW && void 0 !== wW && OW.push({
-              kind: "Player" === wW ? "player" : wW,
-              name: null !== (mW = WW.clientApi.getEntityName(NW)) && void 0 !== mW ? mW : null,
-              position: cW
+          const lC = [];
+          for (let aC = 0; aC < DC.idStr.length; aC++) {
+            var oC;
+            const PC = DC.idStr[aC],
+              AC = DC.serverIds[aC],
+              KC = DC.kinds[aC];
+            if (null === PC || DC.isLocal(AC) || KC >>> EC.d !== EC.u.Lifeform) continue;
+            const LC = DC.ZE(AC),
+              vC = Vo.k[KC & EC.e];
+            LC && void 0 !== vC && lC.push({
+              kind: "Player" === vC ? "player" : vC,
+              name: null !== (oC = CC.clientApi.getEntityName(PC)) && void 0 !== oC ? oC : null,
+              position: LC
             })
           }
-          return OW
+          return lC
         },
         droppedItems() {
-          let WW = 0;
-          for (let OW = 0; OW < iW.idStr.length; OW++) null !== iW.idStr[OW] && iW.kinds[OW] >>> MW.e === MW.v.Item && WW++;
-          return WW
+          let CC = 0;
+          for (let lC = 0; lC < DC.idStr.length; lC++) null !== DC.idStr[lC] && DC.kinds[lC] >>> EC.d === EC.u.Item && CC++;
+          return CC
         }
       }
     }
-    const Rm = {
-        worldCodeAiChunk: WW => Promise.resolve((0, Bm.d)(qm((0, PW.f)()), WW)),
-        worldCodeAiGameState: () => Promise.resolve((0, Bm.e)(qm((0, PW.f)())))
+    const mo = {
+        worldCodeAiChunk: CC => Promise.resolve((0, Ho.e)(Wo((0, AC.h)()), CC)),
+        worldCodeAiGameState: () => Promise.resolve((0, Ho.i)(Wo((0, AC.h)())))
       },
-      Gm = function(WW) {
-        const iW = xO(),
-          mW = xO(),
-          EW = new Set,
-          NW = new Set,
-          PW = () => {
-            var iW, OW;
-            return null !== (iW = null === (OW = WW.runtime()) || void 0 === OW ? void 0 : OW.currentViewer) && void 0 !== iW ? iW : null
+      fo = function(CC) {
+        const DC = cl(),
+          oC = cl(),
+          aC = new Set,
+          PC = new Set,
+          AC = () => {
+            var DC, lC;
+            return null !== (DC = null === (lC = CC.runtime()) || void 0 === lC ? void 0 : lC.currentViewer) && void 0 !== DC ? DC : null
           };
-        let LW = null,
-          cW = null;
-        const tW = (WW, iW) => ({
-            current: WW,
-            watch(OW) {
-              let mW = WW();
-              return iW.add((() => {
-                const iW = WW();
-                iW !== mW && (mW = iW, OW(iW))
+        let KC = null,
+          LC = null;
+        const bC = (CC, DC) => ({
+            current: CC,
+            watch(lC) {
+              let oC = CC();
+              return DC.add((() => {
+                const DC = CC();
+                DC !== oC && (oC = DC, lC(DC))
               }))
             }
           }),
-          xW = WW => ({
-            watch: iW => (WW.add(iW), () => {
-              WW.delete(iW)
+          hC = CC => ({
+            watch: DC => (CC.add(DC), () => {
+              CC.delete(DC)
             })
           }),
-          lW = WW => {
-            const iW = PW(),
-              OW = null === iW || void 0 === iW ? void 0 : iW.view;
-            iW && OW && iW.seek(Math.max(0, Math.min(OW.totalTicks - 1, OW.hZ + WW * ZW.Jd)))
+          kC = CC => {
+            const DC = AC(),
+              lC = null === DC || void 0 === DC ? void 0 : DC.view;
+            DC && lC && DC.seek(Math.max(0, Math.min(lC.totalTicks - 1, lC.jc + CC * cC.Gd)))
           },
-          AW = {
-            replay: tW((() => {
-              var WW;
-              const iW = PW(),
-                OW = null !== (WW = null === iW || void 0 === iW ? void 0 : iW.view) && void 0 !== WW ? WW : null;
-              return null === iW || null === OW || OW.state === ZW.td.None ? (LW = null, null) : (LW = (0, zW.t)(LW, {
-                id: iW.id,
-                hZ: OW.hZ,
-                totalTicks: OW.totalTicks,
-                Fv: ZW.Jd,
-                playing: OW.state === ZW.td.Playing,
-                speed: OW.speed,
-                cameraMode: OW.cameraMode,
-                freecam: "freecam" === OW.cameraMode
-              }), LW)
-            }), iW),
-            replayEdits: tW((() => {
-              var WW;
-              const iW = PW(),
-                OW = null !== (WW = null === iW || void 0 === iW ? void 0 : iW.view) && void 0 !== WW ? WW : null;
-              return null === iW || null === OW || OW.state === ZW.td.None ? (cW = null, null) : (cW = (0, zW.t)(cW, {
-                cameraKeyframes: [...iW.keyframes],
-                playbackMark: OW.mark,
-                fileName: iW.fileName,
-                unsavedChanges: iW.unsavedChanges,
-                suggestSaveAs: iW.suggestSaveAs
-              }), cW)
-            }), iW),
-            replayRecorder: tW((() => {
-              var iW, OW;
-              return null !== (iW = null === (OW = WW.runtime()) || void 0 === OW ? void 0 : OW.recorder.current) && void 0 !== iW ? iW : wO.c.states.replayRecorder.current()
-            }), mW),
+          QC = {
+            replay: bC((() => {
+              var CC;
+              const DC = AC(),
+                lC = null !== (CC = null === DC || void 0 === DC ? void 0 : DC.view) && void 0 !== CC ? CC : null;
+              return null === DC || null === lC || lC.state === cC.od.None ? (KC = null, null) : (KC = (0, YC.o)(KC, {
+                id: DC.id,
+                jc: lC.jc,
+                totalTicks: lC.totalTicks,
+                Yy: cC.Gd,
+                playing: lC.state === cC.od.Playing,
+                speed: lC.speed,
+                cameraMode: lC.cameraMode,
+                freecam: "freecam" === lC.cameraMode
+              }), KC)
+            }), DC),
+            replayEdits: bC((() => {
+              var CC;
+              const DC = AC(),
+                lC = null !== (CC = null === DC || void 0 === DC ? void 0 : DC.view) && void 0 !== CC ? CC : null;
+              return null === DC || null === lC || lC.state === cC.od.None ? (LC = null, null) : (LC = (0, YC.o)(LC, {
+                cameraKeyframes: [...DC.keyframes],
+                playbackMark: lC.mark,
+                fileName: DC.fileName,
+                unsavedChanges: DC.unsavedChanges,
+                suggestSaveAs: DC.suggestSaveAs
+              }), LC)
+            }), DC),
+            replayRecorder: bC((() => {
+              var DC, lC;
+              return null !== (DC = null === (lC = CC.runtime()) || void 0 === lC ? void 0 : lC.recorder.current) && void 0 !== DC ? DC : Ll.c.states.replayRecorder.current()
+            }), oC),
             replayVideoExporting: {
-              current: LO.b,
-              watch: WW => (0, wW.n)("replayViewer|videoExportChanged", (() => {
-                WW((0, LO.b)())
+              current: Pl.b,
+              watch: CC => (0, vC.j)("replayViewer|videoExportChanged", (() => {
+                CC((0, Pl.b)())
               }))
             }
           },
-          bW = {
-            replayUiActionRequested: xW(NW),
-            replayViewerRequested: xW(EW)
+          rC = {
+            replayUiActionRequested: hC(PC),
+            replayViewerRequested: hC(aC)
           },
-          jW = WW => {
-            for (const iW of EW) iW(WW)
+          yC = CC => {
+            for (const DC of aC) DC(CC)
           },
-          UW = () => {
-            var mW;
-            !0 === (null === (mW = PW()) || void 0 === mW ? void 0 : mW.isOpen) && Promise.all([OW.e(113), OW.e(79)]).then((() => OW(64363))).then((OW => {
+          iC = () => {
+            var oC;
+            !0 === (null === (oC = AC()) || void 0 === oC ? void 0 : oC.isOpen) && Promise.all([lC.e(114), lC.e(80)]).then((() => lC(65008))).then((lC => {
               let {
-                startWasmReplayVideoExport: mW
-              } = OW;
-              return mW({
-                viewer: PW,
+                startWasmReplayVideoExport: oC
+              } = lC;
+              return oC({
+                viewer: AC,
                 canvas: () => {
-                  var iW, OW;
-                  return null !== (iW = null === (OW = WW.canvas) || void 0 === OW ? void 0 : OW.call(WW)) && void 0 !== iW ? iW : null
+                  var DC, lC;
+                  return null !== (DC = null === (lC = CC.canvas) || void 0 === lC ? void 0 : lC.call(CC)) && void 0 !== DC ? DC : null
                 },
-                watchViewer: iW.add,
-                requestViewer: jW
+                watchViewer: DC.add,
+                requestViewer: yC
               })
-            }), (WW => {
-              console.error("Couldn't load the video export", WW), cO.NotificationProvider.showAlertPopup({
+            }), (CC => {
+              console.error("Couldn't load the video export", CC), Kl.NotificationProvider.showAlertPopup({
                 title: "Video export failed",
                 subtitle: "Check your connection, then try again."
               })
-            })).catch((WW => {
-              console.error("The video export failed", WW)
+            })).catch((CC => {
+              console.error("The video export failed", CC)
             }))
           },
-          kW = {
-            replayAction(WW) {
-              if ((0, LO.b)()) return;
-              const iW = PW();
-              switch (WW) {
+          XC = {
+            replayAction(CC) {
+              if ((0, Pl.b)()) return;
+              const DC = AC();
+              switch (CC) {
                 case "replaySkipBack":
-                  lW(-1);
+                  kC(-1);
                   break;
                 case "replaySkipForward":
-                  lW(1);
+                  kC(1);
                   break;
                 case "replaySpeedUp":
                 case "replaySpeedDown":
-                  null !== iW && void 0 !== iW && iW.view && iW.setSpeed((0, PO.k)(iW.view.speed, "replaySpeedUp" === WW ? "up" : "down"));
+                  null !== DC && void 0 !== DC && DC.view && DC.setSpeed((0, al.j)(DC.view.speed, "replaySpeedUp" === CC ? "up" : "down"));
                   break;
                 case "replayRecordKeyframe":
-                  null === iW || void 0 === iW || iW.addKeyframe()
+                  null === DC || void 0 === DC || DC.addKeyframe()
               }
             },
-            setReplayPlaying(WW) {
-              var iW, OW;
-              (0, LO.b)() || (WW ? null === (iW = PW()) || void 0 === iW || iW.play() : null === (OW = PW()) || void 0 === OW || OW.pause())
+            setReplayPlaying(CC) {
+              var DC, lC;
+              (0, Pl.b)() || (CC ? null === (DC = AC()) || void 0 === DC || DC.play() : null === (lC = AC()) || void 0 === lC || lC.pause())
             },
-            seekReplay(WW) {
-              var iW;
+            seekReplay(CC) {
+              var DC;
               let {
-                hZ: OW,
-                ignorePlaybackMark: mW
-              } = WW;
-              null === (iW = PW()) || void 0 === iW || iW.seek(OW, null !== mW && void 0 !== mW && mW)
+                jc: lC,
+                ignorePlaybackMark: oC
+              } = CC;
+              null === (DC = AC()) || void 0 === DC || DC.seek(lC, null !== oC && void 0 !== oC && oC)
             },
-            setReplayCameraMode(WW) {
-              var iW;
-              null === (iW = PW()) || void 0 === iW || iW.setCameraMode(WW)
+            setReplayCameraMode(CC) {
+              var DC;
+              null === (DC = AC()) || void 0 === DC || DC.setCameraMode(CC)
             },
             syncReplayCameraMode() {},
-            setReplayCameraKeyframe(WW) {
-              var iW;
-              null === (iW = PW()) || void 0 === iW || iW.setKeyframe(WW)
+            setReplayCameraKeyframe(CC) {
+              var DC;
+              null === (DC = AC()) || void 0 === DC || DC.setKeyframe(CC)
             },
-            moveReplayCameraKeyframe(WW) {
-              var iW;
+            moveReplayCameraKeyframe(CC) {
+              var DC;
               let {
-                from: OW,
-                to: mW
-              } = WW;
-              null === (iW = PW()) || void 0 === iW || iW.moveKeyframe(OW, mW)
+                from: lC,
+                to: oC
+              } = CC;
+              null === (DC = AC()) || void 0 === DC || DC.moveKeyframe(lC, oC)
             },
-            deleteReplayCameraKeyframes(WW) {
-              var iW;
+            deleteReplayCameraKeyframes(CC) {
+              var DC;
               let {
-                start: OW,
-                end: mW
-              } = WW;
-              null === (iW = PW()) || void 0 === iW || iW.deleteKeyframes(OW, mW)
+                start: lC,
+                end: oC
+              } = CC;
+              null === (DC = AC()) || void 0 === DC || DC.deleteKeyframes(lC, oC)
             },
-            setReplayPlaybackMark(WW) {
-              var iW;
-              null === (iW = PW()) || void 0 === iW || iW.setMark(WW)
+            setReplayPlaybackMark(CC) {
+              var DC;
+              null === (DC = AC()) || void 0 === DC || DC.setMark(CC)
             },
-            cropReplay(WW) {
-              var iW, OW;
+            cropReplay(CC) {
+              var DC, lC;
               let {
-                start: mW,
-                end: EW
-              } = WW;
-              return !(0, LO.b)() && (null !== (iW = null === (OW = PW()) || void 0 === OW ? void 0 : OW.crop(mW, EW)) && void 0 !== iW && iW)
+                start: oC,
+                end: aC
+              } = CC;
+              return !(0, Pl.b)() && (null !== (DC = null === (lC = AC()) || void 0 === lC ? void 0 : lC.crop(oC, aC)) && void 0 !== DC && DC)
             },
-            holdReplayForShaderPackFailure(WW) {
-              const iW = PW();
-              iW && (iW.holdForShaderPackFailure(), function(WW) {
-                OW.e(138).then((() => OW(40448))).then((iW => {
+            holdReplayForShaderPackFailure(CC) {
+              const DC = AC();
+              DC && (DC.holdForShaderPackFailure(), function(CC) {
+                lC.e(133).then((() => lC(41335))).then((DC => {
                   let {
-                    shaderPackPage: OW
-                  } = iW;
-                  OW.block(WW)
-                })).catch((WW => {
-                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", WW)
+                    shaderPackPage: lC
+                  } = DC;
+                  lC.block(CC)
+                })).catch((CC => {
+                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", CC)
                 }))
-              }(WW))
+              }(CC))
             },
             exportReplayVideo() {
-              UW()
+              iC()
             },
             toggleRecording() {
-              var iW;
-              null === (iW = WW.runtime()) || void 0 === iW || iW.recorder.toggleRecording()
+              var DC;
+              null === (DC = CC.runtime()) || void 0 === DC || DC.recorder.toggleRecording()
             },
             saveClip() {
-              var iW;
-              null === (iW = WW.runtime()) || void 0 === iW || iW.recorder.saveClip()
+              var DC;
+              null === (DC = CC.runtime()) || void 0 === DC || DC.recorder.saveClip()
             },
-            setRecorderPrefs(iW) {
-              var OW;
+            setRecorderPrefs(DC) {
+              var lC;
               let {
-                clipping: mW,
-                clipSeconds: EW
-              } = iW;
-              null === (OW = WW.runtime()) || void 0 === OW || OW.recorder.setPrefs(mW, EW)
+                clipping: oC,
+                clipSeconds: aC
+              } = DC;
+              null === (lC = CC.runtime()) || void 0 === lC || lC.recorder.setPrefs(oC, aC)
             },
-            setReplayViewerOpen(iW) {
-              var OW;
-              (0, ji.g)(iW) && (null === (OW = WW.runtime()) || void 0 === OW || OW.recorder.viewerShown(iW))
+            setReplayViewerOpen(DC) {
+              var lC;
+              (0, yD.g)(DC) && (null === (lC = CC.runtime()) || void 0 === lC || lC.recorder.viewerShown(DC))
             },
-            recordFlyingMiddleText(iW) {
-              var OW;
+            recordFlyingMiddleText(DC) {
+              var lC;
               let {
-                content: mW,
-                RN: EW,
-                angle: NW,
-                GN: PW
-              } = iW;
-              null === (OW = WW.runtime()) || void 0 === OW || OW.recorder.recordFlyingText(JSON.stringify(mW), EW, NW, PW)
+                content: oC,
+                dC: aC,
+                angle: PC,
+                MC: AC
+              } = DC;
+              null === (lC = CC.runtime()) || void 0 === lC || lC.recorder.recordFlyingText(JSON.stringify(oC), aC, PC, AC)
             },
-            dragReplayCamera(iW) {
-              var OW;
+            dragReplayCamera(DC) {
+              var lC;
               let {
-                dx: mW,
-                dy: EW
-              } = iW;
-              null === (OW = WW.freecam()) || void 0 === OW || OW.drag(mW, EW)
+                dx: oC,
+                dy: aC
+              } = DC;
+              null === (lC = CC.freecam()) || void 0 === lC || lC.drag(oC, aC)
             },
-            moveReplayFreecam(iW) {
-              var OW;
-              null === (OW = WW.freecam()) || void 0 === OW || OW.move(iW)
+            moveReplayFreecam(DC) {
+              var lC;
+              null === (lC = CC.freecam()) || void 0 === lC || lC.move(DC)
             },
-            holdReplayFreecamVertical(iW) {
-              var OW;
+            holdReplayFreecamVertical(DC) {
+              var lC;
               let {
-                action: mW,
-                BL: EW
-              } = iW;
-              null === (OW = WW.freecam()) || void 0 === OW || OW.holdVertical(mW, EW)
+                action: oC,
+                eK: aC
+              } = DC;
+              null === (lC = CC.freecam()) || void 0 === lC || lC.holdVertical(oC, aC)
             }
           },
-          sW = WW => {
-            var iW;
-            const OW = PW(),
-              mW = null !== (iW = null === OW || void 0 === OW ? void 0 : OW.view) && void 0 !== iW ? iW : null;
-            tO.has(WW) ? (WW => {
-              for (const iW of NW) iW(WW)
-            })(WW) : ZO.has(WW) ? kW.replayAction(WW) : "replayPlayPause" === WW ? OW && mW && mW.state !== ZW.td.None && kW.setReplayPlaying(mW.state !== ZW.td.Playing) : "replayChangeCameraMode" === WW ? null === OW || void 0 === OW || OW.cycleCameraMode() : "replayExit" === WW ? !0 === (null === OW || void 0 === OW ? void 0 : OW.inPlayback) && (0, vi.k)("/") : "replayExportVideo" === WW && UW()
+          RC = CC => {
+            var DC;
+            const lC = AC(),
+              oC = null !== (DC = null === lC || void 0 === lC ? void 0 : lC.view) && void 0 !== DC ? DC : null;
+            vl.has(CC) ? (CC => {
+              for (const DC of PC) DC(CC)
+            })(CC) : bl.has(CC) ? XC.replayAction(CC) : "replayPlayPause" === CC ? lC && oC && oC.state !== cC.od.None && XC.setReplayPlaying(oC.state !== cC.od.Playing) : "replayChangeCameraMode" === CC ? null === lC || void 0 === lC || lC.cycleCameraMode() : "replayExit" === CC ? !0 === (null === lC || void 0 === lC ? void 0 : lC.inPlayback) && (0, MD.k)((0, Al.d)()) : "replayExportVideo" === CC && iC()
           };
-        let MW = !1;
+        let EC = !1;
         return {
-          states: AW,
-          events: bW,
-          commands: kW,
+          states: QC,
+          events: rC,
+          commands: XC,
           lookups: {
             replayCamera() {
-              var iW, OW, mW;
-              return !0 !== (null === (iW = PW()) || void 0 === iW ? void 0 : iW.isOpen) ? null : null !== (OW = null === (mW = WW.cameraView) || void 0 === mW ? void 0 : mW.call(WW)) && void 0 !== OW ? OW : null
+              var DC, lC, oC;
+              return !0 !== (null === (DC = AC()) || void 0 === DC ? void 0 : DC.isOpen) ? null : null !== (lC = null === (oC = CC.cameraView) || void 0 === oC ? void 0 : oC.call(CC)) && void 0 !== lC ? lC : null
             },
             leaveGameReloadsPage() {
-              var WW;
-              return !0 === (null === (WW = PW()) || void 0 === WW ? void 0 : WW.inPlayback)
+              var CC;
+              return !0 === (null === (CC = AC()) || void 0 === CC ? void 0 : CC.inPlayback)
             }
           },
           feed: {
             viewerChanged: () => {
-              var WW;
-              const OW = !0 === (null === (WW = PW()) || void 0 === WW ? void 0 : WW.inPlayback);
-              OW !== MW && (MW = OW, wW.l.iZ("connectedGameChanged")), iW.fire()
+              var CC;
+              const lC = !0 === (null === (CC = AC()) || void 0 === CC ? void 0 : CC.inPlayback);
+              lC !== EC && (EC = lC, vC.h.zb("connectedGameChanged")), DC.fire()
             },
-            recorderChanged: mW.fire,
-            keyDown: WW => {
-              var iW;
-              switch (WW) {
+            recorderChanged: oC.fire,
+            keyDown: CC => {
+              var DC;
+              switch (CC) {
                 case "recordGame":
-                  return void kW.toggleRecording();
+                  return void XC.toggleRecording();
                 case "recordClip":
-                  return void((0, ji.e)() || kW.saveClip())
-              }(0, LO.b)() || ("replayViewerOpen" !== WW ? WW.startsWith("replay") && ((0, ji.e)() || !0 === (null === (iW = PW()) || void 0 === iW ? void 0 : iW.inPlayback)) && sW(WW) : jW("toggle"))
+                  return void((0, yD.d)() || XC.saveClip())
+              }(0, Pl.b)() || ("replayViewerOpen" !== CC ? CC.startsWith("replay") && ((0, yD.d)() || !0 === (null === (DC = AC()) || void 0 === DC ? void 0 : DC.inPlayback)) && RC(CC) : yC("toggle"))
             }
           }
         }
       }({
-        runtime: EW.n,
+        runtime: aC.l,
         cameraView: () => {
-          var WW;
-          const iW = null === (WW = (0, PW.f)()) || void 0 === WW ? void 0 : WW.renderFrame;
-          if (!iW) return null;
-          const [OW, mW, EW] = iW.cameraPosition, [NW, LW, cW] = iW.cameraDirection;
+          var CC;
+          const DC = null === (CC = (0, AC.h)()) || void 0 === CC ? void 0 : CC.renderFrame;
+          if (!DC) return null;
+          const [lC, oC, aC] = DC.cameraPosition, [PC, KC, LC] = DC.cameraDirection;
           return {
-            position: [OW, mW, EW],
-            direction: [NW, LW, cW]
+            position: [lC, oC, aC],
+            direction: [PC, KC, LC]
           }
         },
         canvas: () => {
-          var WW, iW, OW;
-          return null !== (WW = null === (iW = (OW = (0, NW.K)()).canvas) || void 0 === iW ? void 0 : iW.call(OW)) && void 0 !== WW ? WW : null
+          var CC, DC, lC;
+          return null !== (CC = null === (DC = (lC = (0, PC.F)()).canvas) || void 0 === DC ? void 0 : DC.call(lC)) && void 0 !== CC ? CC : null
         },
-        freecam: EW.j
+        freecam: aC.h
       }),
-      Im = {
+      Go = {
         states: {
-          ...wi,
-          ...li.f,
-          ...Gm.states,
-          ...bO,
-          ...CW
+          ...vD,
+          ...kD.h,
+          ...fo.states,
+          ...Ql,
+          ...OC
         },
         events: {
-          ...ti,
-          ...jW,
-          ...li.d,
-          ...JW.b,
-          ...nO.k,
-          ...Gm.events,
-          ...jO,
-          ...TW.k
+          ...bD,
+          ...yC,
+          ...kD.d,
+          ...SC.b,
+          ...sl.e,
+          ...fo.events,
+          ...rl,
+          ...jC.j
         },
         commands: {
-          ...yW,
-          ...Zi,
-          ...UW,
-          ...li.b,
-          ...Qi,
-          ...HO,
-          ...TW.g,
-          ...Vi,
-          ...Gm.commands,
-          ...YO,
-          ...XW,
-          ...DO,
-          ...Ai
+          ...uC,
+          ...cD,
+          ...iC,
+          ...kD.c,
+          ...YD,
+          ...Bl,
+          ...jC.g,
+          ...qD,
+          ...fo.commands,
+          ...nl,
+          ...VC,
+          ...el,
+          ...QD
         },
         queries: {
-          ...li.e,
-          ...Rm
+          ...kD.f,
+          ...mo
         },
         lookups: {
-          ...xi,
-          ...vW,
-          ...nO.l,
-          ...Gm.lookups,
-          ...YW,
-          ...NO,
-          ...gO,
-          ...BW
+          ...hD,
+          ...IC,
+          ...sl.h,
+          ...fo.lookups,
+          ...wC,
+          ...ol,
+          ...Il,
+          ...HC
         }
       };
 
-    function am() {
-      (0, LW.e)(bW.k), (0, EW.q)(Gm.feed), (0, JW.c)(), WO || (WO = !0, (0, bW.j)(uW.g, (WW => {
-        const iW = (0, dW.g)(uW.g, WW);
-        "string" === typeof iW && Promise.resolve().then((() => OW(4866))).then((WW => {
+    function go() {
+      (0, KC.f)(rC.n), (0, aC.o)(fo.feed), (0, SC.d)(), ND || (ND = !0, (0, rC.m)(UC.h, (CC => {
+        const DC = (0, dC.e)(UC.h, CC);
+        "string" === typeof DC && Promise.resolve().then((() => lC(5173))).then((CC => {
           let {
-            onCosmeticPackGranted: OW
-          } = WW;
-          OW(iW)
+            onCosmeticPackGranted: lC
+          } = CC;
+          lC(DC)
         }))
-      })), (0, bW.j)(uW.kb, (WW => {
-        const iW = (0, dW.g)(uW.kb, WW);
-        "number" === typeof iW && wW.l.iZ("serverUpdating", Date.now() + iW, !0)
-      })), (0, bW.j)(uW.F, (WW => {
-        const iW = (0, dW.g)(uW.F, WW);
-        if ((0, dW.d)(iW)) {
+      })), (0, rC.m)(UC.W, (CC => {
+        const DC = (0, dC.e)(UC.W, CC);
+        "number" === typeof DC && vC.h.zb("serverUpdating", Date.now() + DC, !0)
+      })), (0, rC.m)(UC.B, (CC => {
+        const DC = (0, dC.e)(UC.B, CC);
+        if ((0, dC.b)(DC)) {
           const {
-            cN: WW,
-            wN: OW
-          } = iW;
-          (0, zi.d)({
-            cN: "string" === typeof WW ? WW : null,
-            wN: "string" === typeof OW ? OW : null
+            dD: CC,
+            MD: lC
+          } = DC;
+          (0, gD.e)({
+            dD: "string" === typeof CC ? CC : null,
+            MD: "string" === typeof lC ? lC : null
           })
         }
-      })), (0, bW.j)(tW.uc.NewUiRequest, (WW => {
-        const iW = (0, dW.j)(WW);
-        (0, dW.d)(iW) && "number" === typeof iW.id && (0, dW.d)(iW.clientParameters) && (0, Fi.f)(iW.id, iW.clientParameters)
-      })), (0, bW.j)(uW.ab, (WW => {
-        const iW = (0, dW.g)(uW.ab, WW);
-        "number" === typeof iW && (0, Fi.h)(iW)
-      })), (0, bW.i)(Fi.c), (0, bW.j)(tW.uc.UiRequestPopup, (WW => {
-        const iW = (0, dW.j)(WW);
-        if ((0, dW.d)(iW) && "number" === typeof iW.id && ("string" === typeof iW.text || (0, dW.d)(iW.text) && "string" === typeof iW.text.translationKey)) {
-          const WW = iW.id;
-          (0, Fi.j)(WW, iW.text, !0 === iW.destructive, (iW => {
-            Qi.answerUiRequest({
-              id: WW,
-              ct: iW
+      })), (0, rC.m)(bC.kc.NewUiRequest, (CC => {
+        const DC = (0, dC.f)(CC);
+        (0, dC.b)(DC) && "number" === typeof DC.id && (0, dC.b)(DC.clientParameters) && (0, zD.f)(DC.id, DC.clientParameters)
+      })), (0, rC.m)(UC.P, (CC => {
+        const DC = (0, dC.e)(UC.P, CC);
+        "number" === typeof DC && (0, zD.g)(DC)
+      })), (0, rC.l)(zD.d), (0, rC.m)(bC.kc.UiRequestPopup, (CC => {
+        const DC = (0, dC.f)(CC);
+        if ((0, dC.b)(DC) && "number" === typeof DC.id && ("string" === typeof DC.text || (0, dC.b)(DC.text) && "string" === typeof DC.text.translationKey)) {
+          const CC = DC.id;
+          (0, zD.k)(CC, DC.text, !0 === DC.destructive, (DC => {
+            YD.answerUiRequest({
+              id: CC,
+              PL: DC
             })
           }))
         }
-      })), (0, bW.j)(tW.uc.TopRightHelper, (WW => {
-        const iW = (0, dW.j)(WW);
-        void 0 !== iW && wW.l.iZ("TopRightHelper", iW, !0)
-      })), (0, bW.j)(tW.uc.TaskProgress, (WW => {
-        const iW = (0, dW.j)(WW);
-        (0, dW.d)(iW) && "string" === typeof iW.taskId && "number" === typeof iW.progress && (0, ri.d)({
-          taskId: iW.taskId,
-          progress: iW.progress
+      })), (0, rC.m)(bC.kc.TopRightHelper, (CC => {
+        const DC = (0, dC.f)(CC);
+        void 0 !== DC && vC.h.zb("TopRightHelper", DC, !0)
+      })), (0, rC.m)(bC.kc.TaskProgress, (CC => {
+        const DC = (0, dC.f)(CC);
+        (0, dC.b)(DC) && "string" === typeof DC.taskId && "number" === typeof DC.progress && (0, GD.b)({
+          taskId: DC.taskId,
+          progress: DC.progress
         })
-      }))), yO || (yO = !0, (0, bW.j)(uW.o, (WW => {
-        const iW = (0, dW.g)(uW.o, WW);
-        (0, dW.d)(iW) && wW.l.iZ("showShopFromServer", {
-          toggle: iW.Hi,
-          ni: iW.ni
+      }))), wl || (wl = !0, (0, rC.m)(UC.p, (CC => {
+        const DC = (0, dC.e)(UC.p, CC);
+        (0, dC.b)(DC) && vC.h.zb("showShopFromServer", {
+          toggle: DC.NP,
+          pP: DC.pP
         }, !0)
-      })), (0, bW.j)(tW.uc.OverShopInfo, (WW => {
-        const iW = (0, dW.j)(WW);
-        (0, dW.d)(iW) && wW.l.iZ("overShopInfo", iW.info, !0)
-      })), (0, bW.j)(tW.uc.ShowShopTutorial, (() => {
-        wW.l.iZ("showShopTutorial", null, !0)
-      }))), KO || (KO = !0, (0, bW.e)((() => {
-        var WW;
-        (0, UO.resetLeaveEvents)(), null === (WW = SO) || void 0 === WW || WW(), SO = (0, bW.c)() ? (0, sO.onVisitSessionGameServerConnected)(bW.c) : null, (0, bW.c)() || wW.l.pU()
-      })), (0, bW.j)(tW.uc.SetCookie, (WW => {
-        const iW = (0, dW.j)(WW),
-          OW = (0, vi.d)().gameNameWithVariation;
-        (0, dW.d)(iW) && "string" === typeof iW.key && null !== OW && (0, kO.setCookie)(OW, iW.key, iW.value)
-      })), (0, bW.j)(tW.uc.LeaveValues, (WW => {
-        const iW = (0, dW.j)(WW);
-        if ((0, dW.d)(iW) && "string" === typeof iW.leaveEventType) {
+      })), (0, rC.m)(bC.kc.OverShopInfo, (CC => {
+        const DC = (0, dC.f)(CC);
+        (0, dC.b)(DC) && vC.h.zb("overShopInfo", DC.info, !0)
+      })), (0, rC.m)(bC.kc.ShowShopTutorial, (() => {
+        vC.h.zb("showShopTutorial", null, !0)
+      }))), El || (El = !0, (0, rC.i)((() => {
+        var CC;
+        (0, yl.resetLeaveEvents)(), null === (CC = xl) || void 0 === CC || CC(), xl = (0, rC.e)() ? (0, Xl.onVisitSessionGameServerConnected)(rC.e) : null, (0, rC.e)() || vC.h.jR()
+      })), (0, rC.m)(bC.kc.SetCookie, (CC => {
+        const DC = (0, dC.f)(CC),
+          lC = (0, MD.e)().gameNameWithVariation;
+        (0, dC.b)(DC) && "string" === typeof DC.key && null !== lC && (0, il.setCookie)(lC, DC.key, DC.value)
+      })), (0, rC.m)(bC.kc.LeaveValues, (CC => {
+        const DC = (0, dC.f)(CC);
+        if ((0, dC.b)(DC) && "string" === typeof DC.leaveEventType) {
           const {
-            leaveEventType: WW,
-            category: OW,
-            subCategory: mW,
-            value: EW
-          } = iW;
-          (0, UO.updateLeaveValue)({
-            leaveEventType: WW,
-            category: OW,
-            subCategory: mW,
-            value: EW
+            leaveEventType: CC,
+            category: lC,
+            subCategory: oC,
+            value: aC
+          } = DC;
+          (0, yl.updateLeaveValue)({
+            leaveEventType: CC,
+            category: lC,
+            subCategory: oC,
+            value: aC
           })
         }
-      })), (0, bW.j)(tW.uc.CustomAnalyticsEvent, (WW => {
-        const iW = (0, dW.j)(WW);
-        if ((0, dW.d)(iW) && "string" === typeof iW.cat1) {
+      })), (0, rC.m)(bC.kc.CustomAnalyticsEvent, (CC => {
+        const DC = (0, dC.f)(CC);
+        if ((0, dC.b)(DC) && "string" === typeof DC.cat1) {
           const {
-            cat1: WW,
-            cat2: OW,
-            cat3: mW,
-            value: EW
-          } = iW;
-          (0, UO.logCustomAnalyticsEvent)({
-            cat1: WW,
-            cat2: OW,
-            cat3: mW,
-            value: EW
+            cat1: CC,
+            cat2: lC,
+            cat3: oC,
+            value: aC
+          } = DC;
+          (0, yl.logCustomAnalyticsEvent)({
+            cat1: CC,
+            cat2: lC,
+            cat3: oC,
+            value: aC
           })
         }
-      })), (0, bW.j)(tW.uc.ProgressionEvent, (WW => {
-        const iW = (0, dW.j)(WW);
-        if ((0, dW.d)(iW)) {
+      })), (0, rC.m)(bC.kc.ProgressionEvent, (CC => {
+        const DC = (0, dC.f)(CC);
+        if ((0, dC.b)(DC)) {
           const {
-            type: WW,
-            location1: OW,
-            location2: mW,
-            location3: EW,
-            score: NW
-          } = iW;
-          (0, UO.logProgressionEvent)({
-            type: WW,
-            location1: OW,
-            location2: mW,
-            location3: EW,
-            score: NW
+            type: CC,
+            location1: lC,
+            location2: oC,
+            location3: aC,
+            score: PC
+          } = DC;
+          (0, yl.logProgressionEvent)({
+            type: CC,
+            location1: lC,
+            location2: oC,
+            location3: aC,
+            score: PC
           })
         }
-      })), (0, bW.j)(tW.uc.ResourceEvent, (WW => {
-        const iW = (0, dW.j)(WW);
-        if ((0, dW.d)(iW)) {
+      })), (0, rC.m)(bC.kc.ResourceEvent, (CC => {
+        const DC = (0, dC.f)(CC);
+        if ((0, dC.b)(DC)) {
           const {
-            type: WW,
-            resourceType: OW,
-            amount: mW,
-            category: EW,
-            itemName: NW
-          } = iW;
-          (0, UO.logResourceEvent)({
-            type: WW,
-            resourceType: OW,
-            amount: mW,
-            category: EW,
-            itemName: NW
+            type: CC,
+            resourceType: lC,
+            amount: oC,
+            category: aC,
+            itemName: PC
+          } = DC;
+          (0, yl.logResourceEvent)({
+            type: CC,
+            resourceType: lC,
+            amount: oC,
+            category: aC,
+            itemName: PC
           })
         }
-      })), (0, bW.j)(tW.uc.LeaderboardResponse, (WW => {
-        const iW = (0, dW.j)(WW);
-        if ((0, dW.d)(iW)) {
+      })), (0, rC.m)(bC.kc.LeaderboardResponse, (CC => {
+        const DC = (0, dC.f)(CC);
+        if ((0, dC.b)(DC)) {
           const {
-            category: WW,
-            timeframe: OW,
-            data: mW
-          } = iW;
-          wW.l.iZ("leaderboardResponse", {
-            category: WW,
-            timeframe: OW,
-            data: mW
+            category: CC,
+            timeframe: lC,
+            data: oC
+          } = DC;
+          vC.h.zb("leaderboardResponse", {
+            category: CC,
+            timeframe: lC,
+            data: oC
           })
         }
-      })), (0, bW.j)(uW.z, (WW => {
-        const iW = (0, dW.g)(uW.z, WW);
-        "string" === typeof iW && (0, MO.b)(WW.conn, iW)
-      })), (0, bW.j)(uW.C, (WW => {
-        const iW = (0, dW.g)(uW.C, WW);
-        "string" === typeof iW && console.error(`[logErrorToConsole]: ${iW}`)
-      }))), DW(), (0, nO.c)(), Di || (Di = !0, (0, bW.j)(uW.f, (WW => {
-        const iW = (0, dW.g)(uW.f, WW);
-        void 0 !== iW && (0, gi.k)(iW)
-      }))), ai(), ni(), GW || (GW = !0, (0, NW.v)(IW)), mW.gameBridge.attach(Im), Cm()
+      })), (0, rC.m)(UC.u, (CC => {
+        const DC = (0, dC.e)(UC.u, CC);
+        "string" === typeof DC && (0, Rl.b)(CC.conn, DC)
+      })), (0, rC.m)(UC.y, (CC => {
+        const DC = (0, dC.e)(UC.y, CC);
+        "string" === typeof DC && console.error(`[logErrorToConsole]: ${DC}`)
+      }))), qC(), (0, sl.c)(), eD || (eD = !0, (0, rC.m)(UC.e, (CC => {
+        const DC = (0, dC.e)(UC.e, CC);
+        void 0 !== DC && (0, ID.l)(DC)
+      }))), fD(), sD(), fC || (fC = !0, (0, PC.s)(GC)), oC.gameBridge.attach(Go), Oo()
     }
   },
-  37441: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => PW,
-      d: () => LW
+  38142: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => AC,
+      i: () => KC
     });
-    var mW = OW(37444);
-    let EW = null,
-      NW = null;
+    var oC = lC(38148);
+    let aC = null,
+      PC = null;
 
-    function PW() {
-      return EW ??= OW.e(74).then((() => OW(42663))).catch((WW => {
-        throw EW = null, WW
-      })), EW
+    function AC() {
+      return aC ??= lC.e(75).then((() => lC(43540))).catch((CC => {
+        throw aC = null, CC
+      })), aC
     }
 
-    function LW() {
-      return NW ??= Promise.all([PW(), (0, mW.e)()]).then((WW => {
-        let [iW] = WW;
-        return iW
-      }), (WW => {
-        throw NW = null, WW
-      })), NW
+    function KC() {
+      return PC ??= Promise.all([AC(), (0, oC.e)()]).then((CC => {
+        let [DC] = CC;
+        return DC
+      }), (CC => {
+        throw PC = null, CC
+      })), PC
     }
   },
-  37646: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW
+  38175: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC
     });
-    const mW = {
-      wait: function(WW) {
-        return new Promise((iW => {
-          setTimeout(iW, WW)
+    const oC = {
+      wait: function(CC) {
+        return new Promise((DC => {
+          setTimeout(DC, CC)
         }))
       },
       stallMs: 2e4
     };
-    class EW {
-      constructor(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mW;
-        this.url = WW, this.options = iW, this.timing = OW, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = WW
+    class aC {
+      constructor(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : oC;
+        this.url = CC, this.options = DC, this.timing = lC, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = CC
       }
       ready() {
         if (null === this.fetched) {
-          const WW = new AbortController;
-          this.fetchAbort = WW, this.fetched = this.fetchWithRetries(WW.signal).then((iW => (this.fetchAbort === WW && (this.fetchAbort = null), iW)))
+          const CC = new AbortController;
+          this.fetchAbort = CC, this.fetched = this.fetchWithRetries(CC.signal).then((DC => (this.fetchAbort === CC && (this.fetchAbort = null), DC)))
         }
         return this.fetched
       }
@@ -2596,56 +2753,56 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(WW) {
-        for (let iW = 0;; iW++) {
-          const OW = new URL(this.url);
-          if (iW > 0 && OW.searchParams.set("cache-bust", `${Date.now()}-${iW}`), await this.fetchWhole(OW, WW)) return this.scriptUrl = OW, !0;
-          if (iW >= 3 || WW.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** iW), WW.aborted) return !1
+      async fetchWithRetries(CC) {
+        for (let DC = 0;; DC++) {
+          const lC = new URL(this.url);
+          if (DC > 0 && lC.searchParams.set("cache-bust", `${Date.now()}-${DC}`), await this.fetchWhole(lC, CC)) return this.scriptUrl = lC, !0;
+          if (DC >= 3 || CC.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** DC), CC.aborted) return !1
         }
       }
-      async fetchWhole(WW, iW) {
-        const OW = new AbortController;
-        let mW;
-        const EW = () => {
-            clearTimeout(mW), mW = setTimeout((() => {
-              OW.abort()
+      async fetchWhole(CC, DC) {
+        const lC = new AbortController;
+        let oC;
+        const aC = () => {
+            clearTimeout(oC), oC = setTimeout((() => {
+              lC.abort()
             }), this.timing.stallMs)
           },
-          NW = () => {
-            OW.abort()
+          PC = () => {
+            lC.abort()
           };
-        iW.addEventListener("abort", NW, {
+        DC.addEventListener("abort", PC, {
           once: !0
-        }), EW();
+        }), aC();
         try {
-          var PW;
-          const iW = await fetch(WW, {
-            signal: OW.signal
+          var AC;
+          const DC = await fetch(CC, {
+            signal: lC.signal
           });
-          if (!iW.ok) return !1;
-          const mW = null === (PW = iW.body) || void 0 === PW ? void 0 : PW.getReader();
-          if (!mW) return !1;
+          if (!DC.ok) return !1;
+          const oC = null === (AC = DC.body) || void 0 === AC ? void 0 : AC.getReader();
+          if (!oC) return !1;
           for (;;) {
             const {
-              done: WW
-            } = await mW.read();
-            if (WW) return !0;
-            EW()
+              done: CC
+            } = await oC.read();
+            if (CC) return !0;
+            aC()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(mW), iW.removeEventListener("abort", NW)
+          clearTimeout(oC), DC.removeEventListener("abort", PC)
         }
       }
     }
   },
-  38214: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => mW
+  39121: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => oC
     });
-    const mW = {
+    const oC = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -2805,21 +2962,21 @@ export const modules = {
       }
     }
   },
-  40242: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => mW,
-      f: () => EW
+  41138: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => oC,
+      e: () => aC
     });
-    const mW = ["description", "label"];
+    const oC = ["description", "label"];
 
-    function EW(WW) {
-      const iW = WW.type;
+    function aC(CC) {
+      const DC = CC.type;
       return {
-        type: iW,
-        params: WW[iW]
+        type: DC,
+        params: CC[DC]
       }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

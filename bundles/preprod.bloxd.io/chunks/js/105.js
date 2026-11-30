@@ -1,981 +1,794 @@
 export const id = 105;
-export const ids = [105, 106];
+export const ids = [105];
 export const modules = {
-  5551: (WW, iW, OW) => {
-    OW.d(iW, {
-      $b: () => qW,
-      Bb: () => eW,
-      C: () => SW,
-      D: () => PW,
-      Db: () => RW,
-      Eb: () => BW,
-      H: () => LW,
-      Hb: () => fW,
-      Jb: () => vW,
-      K: () => mW,
-      M: () => NW,
-      N: () => MW,
-      Nb: () => VW,
-      Ob: () => gW,
-      Qb: () => jW,
-      R: () => FW,
-      Rb: () => HW,
-      T: () => ZW,
-      U: () => xW,
-      Ub: () => hW,
-      V: () => tW,
-      Y: () => wW,
-      Yb: () => DW,
-      ab: () => KW,
-      c: () => kW,
-      cb: () => cW,
-      dc: () => pW,
-      e: () => UW,
-      gb: () => bW,
-      gc: () => CW,
-      h: () => rW,
-      ic: () => XW,
-      k: () => sW,
-      kb: () => AW,
-      kc: () => TW,
-      lc: () => JW,
-      nb: () => nW,
-      nc: () => GW,
-      o: () => aW,
-      pb: () => oW,
-      q: () => lW,
-      rc: () => EW,
-      tb: () => dW,
-      u: () => yW,
-      uc: () => zW,
-      x: () => IW,
-      xb: () => uW,
-      z: () => YW
+  43059: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      startWasmPadGameplay: () => FC
     });
-    const mW = 32,
-      EW = 33.333333333333336,
-      NW = {
-        AbiVersion: 0,
-        Status: 1,
-        LastError: 2,
-        ErrorCount: 3,
-        FrameIndex: 4,
-        TicksRun: 5,
-        TicksDropped: 6,
-        Alpha: 7,
-        NetOutPtr: 8,
-        NetOutLen: 9,
-        WorkerOutPtr: 10,
-        WorkerOutLen: 11,
-        EventsPtr: 12,
-        EventsLen: 13,
-        ScenePtr: 14,
-        SceneLen: 15,
-        TickIndex: 16,
-        LastErrorDetail: 17,
-        RenderPending: 18,
-        GpuSampled: 19,
-        GpuTimed: 20,
-        GpuFrameUs: 21,
-        TickUs: 22,
-        RenderUs: 23,
-        FirstView: 24,
-        ChunksCancelled: 25,
-        PingSent: 26,
-        NetInKept: 27,
-        FrameDraw: 28,
-        Pacing: 29,
-        PacingLagUs: 30,
-        LoadSteps: 31
+    lC(43067);
+    var oC = lC(43072),
+      aC = lC(43089),
+      PC = lC(2238),
+      AC = lC(43104),
+      KC = lC(5932),
+      LC = lC(5912),
+      vC = lC(43107),
+      bC = lC(38313),
+      cC = lC(5943),
+      hC = lC(43174),
+      kC = lC(3541),
+      QC = lC(10238),
+      rC = lC(43075),
+      yC = lC(10216),
+      iC = lC(41204);
+    const XC = CC => {
+        const DC = cC.e.indexOf(CC);
+        if (DC < 0) throw new Error(`No core action "${CC}"`);
+        return DC
       },
-      PW = {
-        NotYet: 0,
-        Drawn: 1,
-        Backstop: 2,
-        HeldBackstop: 3
+      RC = XC("primary-fire"),
+      EC = XC("alt-fire"),
+      xC = XC("mid-fire"),
+      nC = XC("jump"),
+      wC = XC("ReloadGun"),
+      uC = XC("SwapCameraZoom"),
+      jC = XC("Zoom"),
+      SC = XC("TouchAction1"),
+      BC = {
+        SpecialAction1: XC("SpecialAction1"),
+        SpecialAction2: XC("SpecialAction2")
       },
-      LW = {
-        NotDrawn: 0,
-        Drawn: 1,
-        Paced: 2
+      sC = (CC, DC) => {
+        (0, kC.n)(KC.M.PadAction, CC, 0, 0, (0, kC.l)(DC, performance.now()))
       },
-      cW = {
-        AheadMask: 15,
-        Defaulted: 128,
-        LagsShift: 8,
-        CountMask: 4095
+      ZC = CC => {
+        sC(CC, AC.md.Down)
       },
-      wW = {
-        TerrainDrawn: 1,
-        ChunkRequested: 2,
-        ChunkStored: 4,
-        MeshLanded: 8,
-        PlayerChunk: 16
+      UC = CC => {
+        sC(CC, 0)
       },
-      tW = {
-        PlayerBound: 32,
-        JoinPreload: 64
+      TC = CC => {
+        ZC(CC), UC(CC)
       },
-      ZW = 14,
-      xW = {
-        ChunksReceived: 0,
-        ChunksStored: 1,
-        JobsSent: 2,
-        JobsDone: 3,
-        JobsInFlight: 4,
-        WorkersLive: 5,
-        WorkersRetired: 6,
-        ViewQueuedPrograms: 7,
-        FirstViewLinkMs: 8,
-        FirstViewTerrainMs: 9,
-        FirstViewHeldMs: 10,
-        FirstViewOtherMs: 11,
-        FirstViewGaps: 12,
-        FirstViewGapMs: 13
+      dC = () => {
+        const CC = (0, bC.h)();
+        return null !== CC && void 0 !== CC && CC.isCoreRunning ? CC : null
       },
-      lW = {
-        Look: 0,
-        Remesh: 1,
-        CameraSet: 2
+      MC = CC => AC.v.playerFlags(CC.api.apiView, 0),
+      IC = CC => null !== CC && AC.v.targetBlockId(CC.api.apiView, 0) !== AC.Xc,
+      eC = () => {
+        const CC = (0, QC.b)(),
+          DC = new rC.e;
+        let lC = !1;
+        const oC = (CC, DC) => {
+            (0, kC.n)(KC.M.PadLook, AC.qd.Rate, CC, DC, 0)
+          },
+          aC = () => {
+            lC = !1, DC.reset(), oC(0, 0)
+          };
+        return {
+          update: (aC, PC, LC) => {
+            lC || (CC.discardPending(), lC = !0);
+            const vC = (0, rC.n)(DC, aC, PC, LC, performance.now());
+            oC(vC.yawRadPerSec, vC.pitchRadPerSec);
+            const bC = CC.drainLookDelta();
+            0 === bC.mJ && 0 === bC.GJ || (0, kC.n)(KC.M.PadLook, AC.qd.Gyro, bC.mJ, bC.GJ, 0)
+          },
+          release: aC,
+          uninstall: aC
+        }
       },
-      AW = 8,
-      bW = 1,
-      jW = {
-        Edit: 0,
-        Sent: 1,
-        Done: 2,
-        Failed: 3,
-        Shown: 4,
-        Replaced: 5,
-        Emptied: 6
+      qC = () => {
+        const CC = dC();
+        return null !== CC && 0 !== (MC(CC) & AC.wd.PadSneakToggled)
       },
-      UW = 6,
-      kW = 1,
-      sW = {
-        SetCamDir: 0,
-        Forced: 1,
-        ScriptedTake: 2,
-        ScriptedPose: 3,
-        ScriptedRelease: 4
+      tC = () => {
+        const CC = (CC => {
+          const DC = CC => function() {
+            return (0, hC.c)(), CC(...arguments)
+          };
+          return {
+            primaryFireDown: DC((CC => (sC(RC, AC.md.Down | (CC ? AC.md.Repeat : 0)), 0))),
+            primaryFireUp: DC((() => {
+              UC(RC)
+            })),
+            altFireDown: DC((() => (ZC(EC), 0))),
+            altFireUp: DC((() => {
+              UC(EC)
+            })),
+            jumpDown: DC((() => {
+              TC(nC)
+            })),
+            specialActionDown: DC((CC => {
+              ZC(BC[CC])
+            })),
+            specialActionUp: DC((CC => {
+              UC(BC[CC])
+            })),
+            reloadGun: DC((() => {
+              TC(wC)
+            })),
+            dropItem: DC((CC => {
+              sC(AC.nd.Drop, AC.md.Down | (CC ? AC.md.Stack : 0))
+            })),
+            swapCameraZoom: DC((() => {
+              TC(uC)
+            })),
+            zoom: DC((CC => {
+              CC ? ZC(jC) : UC(jC)
+            })),
+            pickBlock: DC((() => (TC(xC), IC(CC()))))
+          }
+        })(dC);
+        let DC = !1,
+          lC = null;
+        const oC = () => {
+          var CC;
+          null === (CC = lC) || void 0 === CC || CC(), lC = null
+        };
+        return {
+          bodies: () => CC,
+          look: eC(),
+          move: (CC, lC) => {
+            var aC;
+            oC();
+            const {
+              bits: PC,
+              flips: KC
+            } = (CC => {
+              if (null === CC) return {
+                bits: AC.pd.Peek,
+                flips: 0
+              };
+              const DC = CC.sneakHeld ? AC.pd.SneakHeld : 0;
+              return "hold" === CC.mode ? {
+                bits: DC | AC.pd.SneakHoldMode,
+                flips: CC.sneakTogglePressed ? 1 : 0
+              } : {
+                bits: DC,
+                flips: CC.sneakPressed || CC.sneakTogglePressed ? 1 : 0
+              }
+            })(lC);
+            null !== (aC = dC()) && void 0 !== aC && aC.padMove(CC.x, CC.y, CC.magnitude, CC.headingOffset, (CC => AC.pd.Active | (CC.jumpHeld ? AC.pd.JumpHeld : 0) | (CC.jumpPressed ? AC.pd.JumpPressed : 0) | (CC.running ? AC.pd.Running : 0) | (CC.sprintHeld ? AC.pd.SprintHeld : 0))(CC) | PC, KC) && (DC = !0), (0, yC.d)(qC())
+          },
+          stopMoving: () => {
+            var CC;
+            DC && (DC = !(null !== (CC = dC()) && void 0 !== CC && CC.padMove(0, 0, 0, 0, 0, 0)), oC(), lC = (0, LC.v)((() => {
+              oC(), (0, yC.d)(qC())
+            })))
+          },
+          uninstall: oC,
+          deviceChanged: CC => {
+            var lC;
+            "touch" === CC ? ((0, yC.d)(!1), null !== (lC = dC()) && void 0 !== lC && lC.padMove(0, 0, 0, 0, AC.pd.EndToggle, 0) && (DC = !1)) : "gamepad" === CC && (0, yC.d)(qC())
+          },
+          hasPlayer: () => null !== dC(),
+          isPlayerDead: () => {
+            var CC;
+            return !1 === (null === (CC = dC()) || void 0 === CC ? void 0 : CC.localPlayerAlive())
+          },
+          isReplayMode: () => {
+            const CC = dC();
+            return null !== CC && 0 !== (MC(CC) & AC.wd.Replay)
+          },
+          isFreeCameraOn: () => {
+            const CC = dC();
+            return null !== CC && 0 !== (MC(CC) & AC.wd.FreeCam)
+          },
+          targetsBlock: () => IC(dC()),
+          selectedSlotEmpty: () => {
+            var CC;
+            return !(null !== (CC = dC()) && void 0 !== CC && CC.items.eK())
+          },
+          pickBlockAllowed: () => !!PC.d.get("creative") && !!PC.d.get("canPickBlocks"),
+          zoomAllowed: () => !!PC.d.get("canUseZoomKey"),
+          scrollHotbar: CC => {
+            sC(AC.nd.Hotbar, AC.md.Down | (CC > 0 ? AC.md.Next : 0))
+          },
+          hasFullInventory: vC.l,
+          hasLobbyTab: () => (0, iC.d)({
+            lobbyLeaderboardInfo: PC.d.get("lobbyLeaderboardInfo"),
+            lobbyManage: PC.d.get("lobbyManage")
+          }),
+          contextActionInputs: () => {
+            var CC, DC, lC, oC;
+            const aC = dC();
+            return {
+              holdingGun: !1 !== (null === aC || void 0 === aC ? void 0 : aC.localPlayerAlive()) && "Gun" === (null === aC || void 0 === aC || null === (CC = aC.items.eK()) || void 0 === CC || null === (DC = CC.typeObj) || void 0 === DC ? void 0 : DC.type),
+              customButtons: null !== (lC = PC.d.get("customButtons")) && void 0 !== lC ? lC : null,
+              touchscreenActionButton: null !== (oC = PC.d.get("touchscreenActionButton")) && void 0 !== oC ? oC : null
+            }
+          },
+          pressTouchButton: CC => {
+            CC ? ZC(SC) : UC(SC)
+          }
+        }
       },
-      MW = {
-        KeyDown: 1,
-        KeyUp: 2,
-        MouseMove: 3,
-        MouseDown: 4,
-        MouseUp: 5,
-        Wheel: 6,
-        TouchStart: 7,
-        TouchMove: 8,
-        TouchEnd: 9,
-        TouchCancel: 10,
-        PointerLock: 11,
-        Resize: 12,
-        Focus: 13,
-        Blur: 14,
-        UiPrefs: 15,
-        Binding: 16,
-        UiCapture: 17,
-        Sensitivity: 18,
-        Joystick: 19,
-        TouchButton: 20,
-        TouchZone: 21,
-        Options: 22,
-        AntiCheat: 23,
-        PadAction: 24,
-        PadLook: 25,
-        EnvPrefs: 32
-      },
-      KW = {
-        Frame: 1,
-        Open: 2,
-        Close: 3
-      },
-      SW = {
-        RawMessage: 1,
-        CoreErrors: 2,
-        LocalHurt: 16,
-        AttackHit: 17,
-        HealthChanged: 18,
-        LocalPlayerBound: 19,
-        ConnectionState: 20,
-        ReconnectGrace: 5,
-        GameCalls: 96,
-        JoinPreloadEnded: 6,
-        LocalTeleported: 21,
-        PhysicsType: 22,
-        VehicleEffect: 23,
-        InputAction: 24,
-        ZoomChanged: 25,
-        ZoomDisabled: 26,
-        SendRefused: 27,
-        KeepAliveDue: 28,
-        GameCamera: 29,
-        BhopDisabled: 30,
-        TickEnd: 32,
-        EntitySpawned: 33,
-        EntityDespawned: 34,
-        ChangeBlockFail: 39,
-        ChangeBlockFailEnd: 46,
-        InventoryEvent: 48,
-        HeldItemChanged: 49,
-        ShotDamage: 50,
-        EnchantOffer: 51,
-        UiEvent: 52,
-        EntityInfoChanged: 53,
-        ChunkSlot: 55,
-        PlaySound: 40,
-        SoundPos: 41,
-        SoundSet: 42,
-        SoundFade: 43,
-        SoundStop: 44,
-        SoundReset: 45,
-        EnvLighting: 54,
-        SkyImages: 64,
-        ReplayFailed: 56,
-        ReplayOption: 57,
-        ReplayFilePart: 58,
-        ReplayFileReady: 59,
-        ReplayOpened: 60,
-        ReplayUiEvent: 61,
-        RecorderEvent: 62,
-        Images: 128,
-        ModelRequests: 129,
-        ModelTaken: 130,
-        RenderReload: 3,
-        TerrainTexturesWanted: 4
-      },
-      YW = {
-        EntityInfo: 1,
-        EntityTable: 2,
-        CoreErrors: 4,
-        Other: 8,
-        NetSession: 16,
-        ItemsUi: 32,
-        PlayerHud: 64,
-        GameCalls: 128
-      },
-      yW = 4,
-      TW = 4,
-      JW = 65535,
-      hW = {
-        Open: 1,
-        TooLarge: 2,
-        NothingStaged: 3,
-        NotPlayback: 4,
-        NotOpen: 5,
-        BadValue: 6,
-        Crop: 7,
-        NotLive: 8,
-        ModuleLoad: 9,
-        ModuleTrap: 10,
-        Port: 11
-      },
-      HW = {
-        Busy: 0,
-        Range: 1,
-        OtherBody: 2,
-        TooLarge: 3,
-        Corrupt: 4,
-        Ended: 5
-      },
-      nW = 88,
-      uW = 0,
-      oW = 24,
-      dW = 48,
-      eW = 80,
-      vW = {
-        FilePartDone: 526,
-        FileDone: 527,
-        Control: 528,
-        Prefs: 529,
-        Option: 530,
-        FlyingText: 531,
-        PlayerKilled: 532,
-        Killfeed: 533,
-        Session: 534
-      },
-      gW = {
-        ToggleRecording: 0,
-        SaveClip: 1,
-        ViewerOpened: 2,
-        ViewerClosed: 3
-      },
-      DW = {
-        Clip: 0,
-        Recording: 1,
-        Edited: 2
-      },
-      VW = {
-        RecordingStarted: 0,
-        RecordingStopped: 1,
-        RecordingDiscarded: 2,
-        ClipSaved: 3,
-        ClipEmpty: 4,
-        ClippingNotOn: 5,
-        Disallowed: 6,
-        ClippingOn: 7,
-        ClippingOff: 8,
-        LimitReached: 9,
-        ClipSettingsChanged: 10,
-        SaveBusy: 11,
-        CloseViewerFirst: 12,
-        FileDiscarded: 13,
-        SaveFailed: 14,
-        RecordingTurnedOff: 15
-      },
-      pW = {
-        Cleared: 0,
-        Text: 1,
-        Int: 2,
-        Double: 3
-      },
-      fW = 65535,
-      CW = {
-        FlyingText: 1,
-        PlayerKilled: 2,
-        Killfeed: 3
-      },
-      XW = {
-        None: 0,
-        Paused: 1,
-        Playing: 2,
-        Cropping: 3,
-        Loading: 4
-      },
-      BW = 2,
-      qW = {
-        UiText: 0,
-        Environment: 6,
-        Hud: 12,
-        Count: 19
-      },
-      RW = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      GW = {
-        SkyTable: 600,
-        SkyImagesReady: 601,
-        SkyTableHeaderBytes: 8,
-        SkyTableEntryBytes: 92,
-        SkyImagesReadyBytes: 32,
-        KindNone: 0,
-        KindCustom: 1,
-        KindEarth: 2,
-        AddedId: 65534,
-        MaxAdded: 32,
-        CubeFaces: 6,
-        Failed: 0
-      },
-      IW = {
-        Bytes: 88,
-        Inclination: 0,
-        Turbidity: 1,
-        Luminance: 2,
-        Rayleigh: 3,
-        MieCoefficient: 4,
-        MieDirectionalG: 5,
-        Distance: 6,
-        Azimuth: 7,
-        Params: 8,
-        SunPosition: 256,
-        CameraOffsetX: 512,
-        CameraOffsetY: 1024,
-        CameraOffsetZ: 2048,
-        Up: 4096,
-        VertexTint: 8192,
-        UseSunPosition: 16384,
-        Dithering: 32768,
-        InfiniteDistance: 65536,
-        SunPositionAt: 32,
-        CameraOffsetAt: 44,
-        UpAt: 56,
-        VertexTintAt: 68,
-        PresentAt: 80,
-        FlagsAt: 84
-      },
-      aW = {
-        None: 0,
-        InputOverCapacity: 1,
-        InputTruncated: 2,
-        InputUnknownKind: 3,
-        InputNonFinite: 4,
-        NetOverCapacity: 16,
-        NetTruncated: 17,
-        NetOversize: 18,
-        NetBadKind: 19,
-        NetConnUnknown: 20,
-        NetConnBackwards: 21,
-        WorkerOverCapacity: 32,
-        WorkerTruncated: 33,
-        WorkerUnknownKind: 34,
-        TimeNonFinite: 48,
-        TimeBackwards: 49,
-        GameCallThrew: 50,
-        ResumeUnconsumed: 51,
-        CallLogMismatch: 52,
-        TerrainTextureRefused: 53,
-        TerrainTextureMissing: 54,
-        ShaderPackRefused: 55,
-        ReserveTooLarge: 64,
-        ReserveFailed: 65,
-        GrowFailed: 66,
-        EventOversize: 80,
-        OutputFull: 81,
-        StateCorrupt: 128,
-        OriginRefused: 129,
-        CoreBusy: 138,
-        WorldWorldgenRefused: 88,
-        WorldWorldgenResultMalformed: 89,
-        WorldBlockDataInvalid: 90,
-        WorldNetDecode: 96,
-        WorldChunkId: 97,
-        WorldChunkVoxels: 98,
-        WorldChunkLight: 99,
-        WorldSendFailed: 100,
-        WorldEditInvalid: 101,
-        WorldPlayerInvalid: 102,
-        WorldNoVoxels: 103,
-        WorldStoreCorrupt: 224,
-        WorldWorldgenTrapped: 226,
-        WorldRegistryInvalid: 227,
-        WorldStreamStartInvalid: 228,
-        PresentationRigRefused: 160,
-        PresentationSceneRefused: 161,
-        PresentationModelMissing: 162,
-        PresentationAnimDecode: 163,
-        PresentationSettingDecode: 164,
-        PresentationParticleDecode: 165,
-        PresentationNodeUnknown: 166,
-        PresentationStateFull: 167,
-        PresentationBindingUnfit: 168,
-        PresentationClipUnplayable: 169,
-        PresentationObjectOpsDropped: 170,
-        PresentationImageFailed: 171,
-        PresentationDracoFailure: 144,
-        NetNotGameRoom: 184,
-        NetEnvelope: 185,
-        NetMessageDecode: 186,
-        NetNoHandshake: 187,
-        NetRejoin: 188,
-        NetHandshake: 189,
-        NetSchemaDesync: 136,
-        ReplicationUnknownType: 192,
-        ReplicationBadId: 193,
-        ReplicationFull: 194,
-        ReplicationNamesFull: 195,
-        ReplicationRosterFull: 196,
-        ReplicationEffectsFull: 197,
-        ReplicationNoDecoder: 198,
-        ReplicationResetFailed: 137,
-        OptionsMalformed: 56,
-        OptionsRecordBad: 57,
-        ItemsDeadlinesFull: 73,
-        ItemsThrowablesFull: 75,
-        ItemsSendLatchFull: 76,
-        ItemsBadSlotJson: 77,
-        ItemsUnknownItem: 78,
-        ItemsMessageDecode: 79,
-        ItemsRecipeBad: 82,
-        ItemsSendFailed: 83,
-        ItemsMarkerLost: 84,
-        ItemsCallStackFull: 85,
-        ItemsUiDropsFull: 272,
-        ItemsReplayRefused: 273,
-        ApiCmdUnknownKind: 67,
-        ApiCmdBadLength: 68,
-        ApiCmdTruncated: 69,
-        ApiQueryBadArgs: 70,
-        ApiScratchTooLarge: 71,
-        AudioUnknownSound: 86,
-        JobsRefused: 104,
-        JobsResultMalformed: 105,
-        JobsUnknownJob: 106,
-        JobsWorkerIndexInvalid: 107,
-        JobsWorkerOutFull: 108,
-        JobsTablesRefused: 109,
-        JobsVisInputRefused: 110,
-        JobsKeyInvalid: 111,
-        JobsTrapped: 288,
-        JobsTrapGaveUp: 289,
-        JobsTablesRetired: 290,
-        JobsHeapGaveUp: 291,
-        JobsTablesTrapped: 232,
-        JobsWorkerTablesRefused: 233,
-        EffectsUnknownPreset: 256,
-        EffectsParticleCmdBad: 257,
-        EffectsParticleKeysFull: 258,
-        EffectsUnknownAnchor: 259,
-        EffectsGrowingFull: 260,
-        EffectsMessageDecode: 261,
-        EnvUnknownSky: 264,
-        EnvSkyTableBad: 265,
-        EnvSkyRowsRefused: 266,
-        EnvSkyReleasesLost: 267,
-        EnvOverlayRowsRefused: 268,
-        SendsSendRefused: 58,
-        SendsSendMalformed: 59,
-        SendsSendQueueFull: 60,
-        SendsAntiCheatRecordBad: 61,
-        SendsSendFailed: 62,
-        RenderDeviceLost: 176,
-        RenderSceneRowNotDrawn: 177,
-        RenderChunkMeshNotDrawn: 178,
-        RenderShaderPackNotRun: 179,
-        RenderInternal: 180,
-        RenderCaveCullingOff: 181,
-        RenderGlErrorAfterRestore: 182,
-        RenderSerialLinks: 183,
-        RenderOutOfMemory: 200,
-        RenderValidation: 201,
-        RenderSurfaceUnusable: 202,
-        RenderPipelineFailed: 203,
-        RenderStateCorrupt: 204,
-        RenderDeviceUnrecoverable: 205,
-        PlayerMessageDecode: 112,
-        PlayerMovementFailed: 113,
-        PlayerPhysicsFailed: 114,
-        PlayerConfirmQueueFull: 115,
-        PlayerSendFailed: 116,
-        PlayerBadPhysicsState: 117,
-        PlayerBadOverride: 118,
-        PlayerNonFinitePosition: 119,
-        PlayerEventsFull: 120,
-        PlayerMultiplierSetDropped: 121,
-        CameraNonFinite: 126,
-        CameraCmdBad: 127,
-        CameraScriptedPoseRefused: 296,
-        InputBadKey: 122,
-        InputBadAction: 123,
-        InputBadTouch: 124,
-        InputEdgesFull: 125,
-        ReplayDrops: 87,
-        ReplayRecorderDrops: 304
-      },
-      rW = 8,
-      zW = {
-        GameCodeMessage: 4,
-        NewOtherEntitySettings: 23,
-        NewClientOptions: 37,
-        Chat: 64,
-        ChatRemoved: 108,
-        UiRequestPopup: 8,
-        TaskProgress: 9,
-        CustomKillfeed: 15,
-        TopRightHelper: 24,
-        NewUiRequest: 51,
-        PlayerKilled: 61,
-        OverShopInfo: 43,
-        ShowShopTutorial: 76,
-        SetCookie: 0,
-        LeaveValues: 85,
-        CustomAnalyticsEvent: 31,
-        ProgressionEvent: 19,
-        ResourceEvent: 22,
-        LeaderboardResponse: 30,
-        ResumeComplete: 105,
-        ProgressBarUpdate: 33,
-        RemoveMiddleScreenBar: 90,
-        WorldVariation: 5,
-        EditItemCraftingRecipes: 78
-      },
-      FW = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
-  },
-  5546: (WW, iW, OW) => {
-    OW.d(iW, {
-      $d: () => GW,
-      A: () => bi,
-      Ac: () => mW.pb,
-      Bb: () => Ei,
-      Be: () => AW,
-      C: () => FW,
-      Cd: () => mW.kc,
-      D: () => mW.o,
-      Dc: () => mW.tb,
-      E: () => wW,
-      Eb: () => mW.U,
-      Ed: () => mW.lc,
-      G: () => mW.q,
-      Hb: () => EW.h,
-      Hc: () => mW.xb,
-      Ic: () => mW.Bb,
-      Id: () => mW.rc,
-      Jd: () => NW,
-      K: () => Wi,
-      Kd: () => UW,
-      Lb: () => TW,
-      Lc: () => mW.Hb,
-      Ld: () => ti,
-      M: () => mW.u,
-      Mb: () => VW,
-      Md: () => fW,
-      N: () => rW,
-      Oc: () => ji,
-      Od: () => XW,
-      Pd: () => pW,
-      Q: () => mW.C,
-      Qb: () => uW,
-      S: () => mW.D,
-      Sc: () => xi,
-      Sd: () => RW,
-      Tc: () => Pi,
-      Ub: () => HW,
-      Uc: () => mW.Jb,
-      V: () => mW.H,
-      Wb: () => mW.ab,
-      Xd: () => BW,
-      Y: () => ZW,
-      Yc: () => mW.Nb,
-      Z: () => sW,
-      _: () => mW.K,
-      _b: () => oW,
-      _d: () => IW,
-      ab: () => mW.M,
-      ad: () => mW.Ob,
-      b: () => mi,
-      bb: () => CW,
-      bc: () => SW,
-      be: () => wi,
-      cd: () => QW,
-      db: () => Li,
-      de: () => Ui,
-      e: () => jW,
-      fc: () => ci,
-      fd: () => mW.Rb,
-      gb: () => tW,
-      gc: () => MW,
-      gd: () => mW.Ub,
-      ge: () => KW,
-      h: () => bW,
-      hb: () => mW.N,
-      hc: () => li,
-      ib: () => qW,
-      j: () => Zi,
-      je: () => aW,
-      k: () => JW,
-      kd: () => mW.Yb,
-      lc: () => EW.n,
-      ld: () => mW.dc,
-      mb: () => ii,
-      me: () => gW,
-      n: () => yW,
-      ne: () => vW,
-      o: () => mW.h,
-      pc: () => kW,
-      pd: () => mW.gc,
-      qb: () => zW,
-      r: () => Ai,
-      re: () => eW,
-      tb: () => mW.T,
-      tc: () => Ni,
-      td: () => mW.ic,
-      te: () => cW,
-      u: () => nW,
-      v: () => PW,
-      vd: () => xW,
-      wc: () => mW.nb,
-      x: () => dW,
-      xb: () => Oi,
-      xe: () => DW,
-      ye: () => ki,
-      zd: () => hW
-    });
-    var mW = OW(5551),
-      EW = OW(3305);
-    const NW = Math.round(1e3 / mW.rc),
-      PW = 4,
-      LW = 2;
-
-    function cW() {
-      return crypto.getRandomValues(new Uint32Array(LW))
-    }
-    const wW = {
-        Ok: 0,
-        Errors: 1,
-        Fatal: 2
-      },
-      tW = 16,
-      ZW = {
-        Draws: 1,
-        NetAll: 2,
-        StopForSends: 4
-      },
-      xW = 3,
-      lW = {
-        ShowFog: 1,
-        Lighting: 2,
-        ChunkFade: 4,
-        CellLight: 8,
-        CellLightUnlit: 16
-      };
-
-    function AW(WW) {
-      return (WW.nametagsHidden ? YW.NametagsHidden : 0) | (WW.crouchToggle ? YW.CrouchToggle : 0) | (WW.bhopDisabled ? YW.BhopDisabled : 0) | (WW.disableBobbing ? YW.DisableBobbing : 0) | (null !== WW.ezTowering ? YW.EzTowering : 0) | ("jump" === WW.ezTowering ? YW.EzTowerJump : 0) | (WW.ezBridging ? YW.EzBridging : 0) | (WW.showChunkBorders ? YW.ShowChunkBorders : 0) | (WW.touchWalk ? YW.TouchWalk : 0) | (WW.edgeGuard ? YW.EdgeGuard : 0) | (WW.edgeGuardLong ? YW.EdgeGuardLong : 0)
-    }
-    const bW = {
-        Flags: 0,
-        PhysicsVersion: 1,
-        InbuiltOverwritten: 2,
-        AltComplete: 3,
-        ProbeUsedProp: 4
-      },
-      jW = {
-        Ready: 1,
-        SendFnReplaced: 2,
-        Butto: 4,
-        IdentityChanged: 32,
-        CheckFuncHit: 128,
-        OriginStackHit: 256
-      },
-      UW = {
-        None: 0,
-        Untrusted: 2,
-        FewProperties: 3,
-        CheckFunc: 4,
-        NotEvent: 5,
-        En: 6,
-        Fr: 7
-      },
-      kW = {
-        StackCheck: 0,
-        ConfirmMesh: 1,
-        IndexPassReplaced: 2,
-        ProductSubChanged: 3,
-        RenderStatus: 4,
-        Held: 6,
-        PlayerKilledSubs: 7
-      },
-      sW = 5,
-      MW = 4294967295;
-
-    function KW(WW) {
-      const iW = {
-        off: 0,
-        lit: lW.CellLight,
-        all: lW.CellLight | lW.CellLightUnlit
-      } [WW.cellLight];
-      return (WW.showFog ? lW.ShowFog : 0) | (WW.lighting ? lW.Lighting : 0) | (WW.chunkFade ? lW.ChunkFade : 0) | iW
-    }
-    const SW = {
-        ResetFirst: 1,
-        AdStart: 2,
-        PreventMovement: 4,
-        AdEnd: 8,
-        PayloadMaxBytes: 1 << 20
-      },
-      YW = {
-        NametagsHidden: 1,
-        CrouchToggle: 2,
-        BhopDisabled: 4,
-        DisableBobbing: 8,
-        EzTowering: 16,
-        EzBridging: 32,
-        ShowChunkBorders: 64,
-        TouchWalk: 128,
-        EdgeGuard: 256,
-        EdgeGuardLong: 512,
-        EzTowerJump: 1024,
-        All: 2047
-      },
-      yW = {
-        Release: 1,
-        KeepTouches: 2
-      },
-      TW = {
-        Point: 1,
-        Stamped: 2
-      },
-      JW = {
-        Add: 1,
-        Clear: 2
-      },
-      hW = 1,
-      HW = 8,
-      nW = 16777215,
-      uW = 4,
-      oW = {
-        Resume: 1
-      },
-      dW = {
-        Held: 1
-      };
-
-    function eW(WW, iW) {
-      return (WW | iW << 8) >>> 0
-    }
-
-    function vW(WW) {
-      return 255 & WW
-    }
-
-    function gW(WW) {
-      return WW >>> 8
-    }
-
-    function DW(WW) {
-      return WW + 3 & -4
-    }
-    const VW = 16777216,
-      pW = 20;
-    const fW = 8,
-      CW = 8,
-      XW = 16777216,
-      BW = {
-        JobResult: 1,
-        WorkerStarted: 2,
-        WorkerLost: 3,
-        WorldgenResult: 4,
-        WorldgenStarted: 5,
-        WorldgenLost: 6
-      },
-      qW = {
-        Ok: 0,
-        Refused: 1,
-        Trapped: 2,
-        NotHeld: 3,
-        HeapRefused: 4
-      },
-      RW = 16,
-      GW = {
-        Lost: 0,
-        Gone: 1
-      },
-      IW = {
-        Init: 1,
-        Mesh: 2,
-        WorldgenSeed: 3,
-        Generate: 4,
-        Retire: 5
-      };
-
-    function aW(WW) {
-      return WW === IW.WorldgenSeed || WW === IW.Generate
-    }
-    const rW = 4,
-      zW = 99,
-      FW = {
-        PAIRS_MAX: 16,
-        FIXED_WORDS: 2,
-        PAIR_WORDS: 2,
-        WORDS_MAX: 34
-      },
-      QW = {
-        BYTES: 12,
-        WEBGPU: 1,
-        GL: 2,
-        WEBGPU_LOSSES_MAX: 2,
-        LOST: 0,
-        PIPELINE_FAILED: 1,
-        RESTORE_LOST: 2
-      },
-      Wi = {
-        FRAMES: 65535,
-        RESTORE_UNHELD: 65536,
-        LINKS_RUNNING: 1 << 17,
-        LINKS_IN_FLIGHT_SHIFT: 18,
-        LINKS_IN_FLIGHT_MAX: 15,
-        OLDEST_LINK_SHIFT: 22,
-        OLDEST_LINK_MAX: 1023,
-        OLDEST_LINK_UNIT_MS: 100
-      },
-      ii = {
-        BYTES: 20,
-        CHUNKS: 0,
-        BYTES_HELD: 1,
-        ASKED: 2,
-        REPLACED: 3,
-        DROPPED: 4
-      },
-      Oi = 12,
-      mi = 16,
-      Ei = 4,
-      Ni = 12,
-      Pi = {
-        SessionBased: 1,
-        ReplayOffer: 2
-      },
-      Li = 4,
-      ci = 8,
-      wi = 8,
-      ti = {
-        HEAD_BYTES: 28,
-        UPDATE: 1,
-        REMOVE: 2
-      },
-      Zi = {
-        Crit: 1,
-        HitSelf: 2
-      },
-      xi = {
-        BYTES: 16,
-        STRING_TYPE_BYTES: 24,
-        STRING_TYPE: 65535,
-        ERROR: 65534
-      },
-      li = {
-        None: 0,
-        Bytes: 1,
-        Msgpack: 2,
-        MsgpackBin: 3
-      },
-      Ai = 12,
-      bi = {
-        Activated: 1,
-        Error: 2,
-        Left: 3,
-        Closed: 4,
-        Held: 5,
-        Resumed: 6,
-        ResumeRefused: 7
-      },
-      ji = 67108864;
-
-    function Ui(WW) {
-      for (const [iW, OW] of Object.entries(mW.o))
-        if (OW === WW) return iW;
-      return `Unknown${WW}`
-    }
-
-    function ki(WW) {
-      return {
-        status: WW[mW.M.Status],
-        lastError: WW[mW.M.LastError],
-        lastErrorDetail: WW[mW.M.LastErrorDetail],
-        errorCount: WW[mW.M.ErrorCount],
-        frameIndex: WW[mW.M.FrameIndex],
-        tickIndex: WW[mW.M.TickIndex],
-        renderPending: WW[mW.M.RenderPending],
-        firstView: WW[mW.M.FirstView],
-        chunksCancelled: WW[mW.M.ChunksCancelled]
+      FC = () => {
+        const CC = (0, aC.b)(tC()),
+          DC = (0, oC.c)(),
+          lC = null;
+        return () => {
+          CC(), DC(), null === lC || void 0 === lC || lC()
+        }
       }
-    }
   },
-  5540: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => PW,
-      f: () => NW,
-      g: () => EW
+  5912: (CC, DC, lC) => {
+    lC.d(DC, {
+      B: () => XC,
+      C: () => AC,
+      F: () => KC,
+      G: () => jC,
+      d: () => uC,
+      e: () => EC,
+      f: () => UC,
+      g: () => ZC,
+      j: () => iC,
+      m: () => nC,
+      p: () => RC,
+      s: () => xC,
+      v: () => SC,
+      x: () => BC,
+      z: () => sC
     });
-    var mW = OW(5546);
+    var oC = lC(5920);
+    const aC = {
+      lockPointer: () => !1,
+      unlockPointer: () => {},
+      leaveGame: () => {}
+    };
+    let PC = aC;
 
-    function EW(WW) {
-      return "none" !== WW
+    function AC(CC) {
+      PC = null !== CC && void 0 !== CC ? CC : aC
     }
 
-    function NW(WW, iW) {
-      if (!WW) return "none";
-      switch (iW) {
-        case mW.V.Drawn:
-          return "drawn";
-        case mW.V.Paced:
-          return "paced";
-        default:
-          return "skipped"
+    function KC() {
+      return PC
+    }
+    const LC = new Set,
+      vC = new Set;
+    let bC = -1;
+    const cC = new Set,
+      hC = new Set;
+    let kC = 0,
+      QC = 0;
+    const rC = new Set,
+      yC = new Set;
+
+    function iC(CC) {
+      return LC.add(CC), () => {
+        LC.delete(CC)
       }
     }
 
-    function PW(WW) {
-      return "drawn" === WW
+    function XC(CC, DC) {
+      for (const oC of LC) try {
+        oC(CC)
+      } catch (lC) {
+        DC(lC)
+      }
     }
+
+    function RC(CC) {
+      return vC.add(CC), () => {
+        vC.delete(CC)
+      }
+    }
+
+    function EC(CC, DC) {
+      const lC = bC < 0 ? 0 : CC - bC;
+      bC = CC;
+      for (const aC of vC) try {
+        aC(lC)
+      } catch (oC) {
+        DC(oC)
+      }
+    }
+
+    function xC(CC) {
+      return cC.add(CC), () => {
+        cC.delete(CC)
+      }
+    }
+
+    function nC(CC) {
+      return hC.add(CC), () => {
+        hC.delete(CC)
+      }
+    }
+    let wC = 0;
+
+    function uC(CC) {
+      wC += CC
+    }
+
+    function jC() {
+      const CC = wC;
+      return wC = 0, CC
+    }
+
+    function SC(CC) {
+      return rC.add(CC), () => {
+        rC.delete(CC)
+      }
+    }
+
+    function BC(CC) {
+      return yC.add(CC), () => {
+        yC.delete(CC)
+      }
+    }
+
+    function sC() {
+      kC = 0, QC = 0, bC = -1
+    }
+
+    function ZC(CC, DC) {
+      if ("paced" === CC) return QC += DC, null;
+      if ("drawn" !== CC && "skipped" !== CC) return null;
+      const lC = DC + QC;
+      return QC = 0, lC
+    }
+
+    function UC(CC, DC, lC, aC) {
+      const PC = (0, oC.e)(DC),
+        AC = CC > 0 ? performance.now() : 0;
+      for (let oC = 0; oC < CC; oC++)
+        for (const CC of rC) try {
+          CC()
+        } catch (KC) {
+          aC(KC)
+        }
+      if (CC > 0 && uC(performance.now() - AC), null !== lC) {
+        for (const CC of cC) try {
+          CC(lC)
+        } catch (KC) {
+          aC(KC)
+        }
+        kC += lC
+      }
+      if ("drawn" === DC) {
+        const CC = kC;
+        kC = 0;
+        for (const DC of hC) try {
+          DC(CC)
+        } catch (KC) {
+          aC(KC)
+        }
+      }
+      for (const oC of yC) try {
+        oC(CC, PC)
+      } catch (KC) {
+        aC(KC)
+      }
+    }
+  },
+  5943: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC,
+      h: () => PC,
+      l: () => AC,
+      n: () => oC,
+      o: () => KC
+    });
+    const oC = {
+        Mouse1: 1,
+        Mouse2: 2,
+        Mouse3: 3,
+        "Alt+Left Click": 4,
+        F2: 5,
+        F4: 6,
+        F5: 7,
+        F8: 8,
+        F9: 9,
+        Digit0: 10,
+        Digit1: 11,
+        Digit2: 12,
+        Digit3: 13,
+        Digit4: 14,
+        Digit5: 15,
+        Digit6: 16,
+        Digit7: 17,
+        Digit8: 18,
+        Digit9: 19,
+        KeyQ: 20,
+        KeyW: 21,
+        KeyE: 22,
+        KeyR: 23,
+        KeyT: 24,
+        KeyY: 25,
+        KeyU: 26,
+        KeyI: 27,
+        KeyO: 28,
+        KeyP: 29,
+        KeyA: 30,
+        KeyS: 31,
+        KeyD: 32,
+        KeyF: 33,
+        KeyG: 34,
+        KeyH: 35,
+        KeyJ: 36,
+        KeyK: 37,
+        KeyL: 38,
+        KeyZ: 39,
+        KeyX: 40,
+        KeyC: 41,
+        KeyV: 42,
+        KeyB: 43,
+        KeyN: 44,
+        KeyM: 45,
+        ArrowUp: 46,
+        ArrowLeft: 47,
+        ArrowRight: 48,
+        ArrowDown: 49,
+        ShiftLeft: 50,
+        ShiftRight: 51,
+        ControlLeft: 52,
+        ControlRight: 53,
+        Minus: 54,
+        Equal: 55,
+        BracketLeft: 56,
+        BracketRight: 57,
+        Tab: 58,
+        Space: 59,
+        CapsLock: 60,
+        Backslash: 61,
+        IntlBackslash: 62,
+        PageUp: 63,
+        PageDown: 64,
+        Backquote: 65,
+        Comma: 66,
+        IntlRo: 67,
+        IntlYen: 68,
+        Period: 69,
+        Quote: 70,
+        Semicolon: 71,
+        Slash: 72,
+        AltLeft: 73,
+        AltRight: 74,
+        Backspace: 75,
+        ContextMenu: 76,
+        Enter: 77,
+        MetaLeft: 78,
+        MetaRight: 79,
+        Convert: 80,
+        KanaMode: 81,
+        Lang1: 82,
+        Lang2: 83,
+        Lang3: 84,
+        Lang4: 85,
+        Lang5: 86,
+        NonConvert: 87,
+        Delete: 88,
+        End: 89,
+        Help: 90,
+        Home: 91,
+        Insert: 92,
+        NumLock: 93,
+        Numpad0: 94,
+        Numpad1: 95,
+        Numpad2: 96,
+        Numpad3: 97,
+        Numpad4: 98,
+        Numpad5: 99,
+        Numpad6: 100,
+        Numpad7: 101,
+        Numpad8: 102,
+        Numpad9: 103,
+        NumpadAdd: 104,
+        NumpadBackspace: 105,
+        NumpadClear: 106,
+        NumpadClearEntry: 107,
+        NumpadComma: 108,
+        NumpadDecimal: 109,
+        NumpadDivide: 110,
+        NumpadEnter: 111,
+        NumpadEqual: 112,
+        NumpadHash: 113,
+        NumpadMemoryAdd: 114,
+        NumpadMemoryClear: 115,
+        NumpadMemoryRecall: 116,
+        NumpadMemoryStore: 117,
+        NumpadMemorySubtract: 118,
+        NumpadMultiply: 119,
+        NumpadParenLeft: 120,
+        NumpadParenRight: 121,
+        NumpadStar: 122,
+        NumpadSubtract: 123,
+        Escape: 124,
+        F1: 125,
+        F3: 126,
+        F6: 127,
+        F7: 128,
+        F10: 129,
+        F11: 130,
+        F12: 131,
+        F13: 132,
+        F14: 133,
+        F15: 134,
+        F16: 135,
+        F17: 136,
+        F18: 137,
+        F19: 138,
+        F20: 139,
+        F21: 140,
+        F22: 141,
+        F23: 142,
+        F24: 143,
+        Fn: 144,
+        FnLock: 145,
+        PrintScreen: 146,
+        ScrollLock: 147,
+        Pause: 148,
+        BrowserBack: 149,
+        BrowserFavorites: 150,
+        BrowserForward: 151,
+        BrowserHome: 152,
+        BrowserRefresh: 153,
+        BrowserSearch: 154,
+        BrowserStop: 155,
+        Eject: 156,
+        LaunchApp1: 157,
+        LaunchApp2: 158,
+        LaunchMail: 159,
+        MediaPlayPause: 160,
+        MediaSelect: 161,
+        MediaStop: 162,
+        MediaTrackNext: 163,
+        MediaTrackPrevious: 164,
+        Power: 165,
+        Sleep: 166,
+        AudioVolumeDown: 167,
+        AudioVolumeMute: 168,
+        AudioVolumeUp: 169,
+        WakeUp: 170,
+        Hyper: 171,
+        Super: 172,
+        Turbo: 173,
+        Abort: 174,
+        Resume: 175,
+        Suspend: 176,
+        Again: 177,
+        Copy: 178,
+        Cut: 179,
+        Find: 180,
+        Open: 181,
+        Paste: 182,
+        Props: 183,
+        Select: 184,
+        Undo: 185,
+        Hiragana: 186,
+        Katakana: 187,
+        TouchJump: 188,
+        TouchCrouch: 189,
+        TouchPov: 190,
+        TouchZoom: 191,
+        TouchAction1: 192,
+        TouchAction2: 193,
+        TouchAction3: 194,
+        TouchAttack: 195,
+        TouchUse: 196
+      },
+      aC = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      PC = {
+        forward: [21, 46],
+        backward: [31, 49],
+        left: [30, 47],
+        right: [32, 48],
+        sprint: [50, 51],
+        jump: [59],
+        crouch: [52, 41, 60, 61, 62, 53],
+        "primary-fire": [1],
+        "alt-fire": [3, 22],
+        SpecialAction1: [23],
+        SpecialAction2: [33],
+        ReloadGun: [23],
+        DropItem: [20],
+        "mid-fire": [2, 4],
+        Zoom: [42],
+        SwapCameraZoom: [29, 7],
+        OpenInventory: [58],
+        OpenLobbyLeaderboard: [34],
+        OpenShop: [43],
+        OpenCharacterCustomization: [44],
+        OpenSettings: [28],
+        OpenInviteLink: [27],
+        OpenTasksAndLeaderboard: [45],
+        OpenCodeEditor: [8],
+        OpenEmoteWheel: [39, 2],
+        HideUi: [6],
+        ShowDebugOverlay: [5],
+        HotBarSlot1: [11],
+        HotBarSlot2: [12],
+        HotBarSlot3: [13],
+        HotBarSlot4: [14],
+        HotBarSlot5: [15],
+        HotBarSlot6: [16],
+        HotBarSlot7: [17],
+        HotBarSlot8: [18],
+        HotBarSlot9: [19],
+        HotBarSlot10: [10],
+        toggleFreeCam: [9],
+        freeCamForward: [46],
+        freeCamBackward: [49],
+        freeCamLeft: [47],
+        freeCamRight: [48],
+        freeCamUp: [63],
+        freeCamDown: [64],
+        recordGame: [56],
+        recordClip: [35],
+        replayViewerOpen: [26],
+        replayPlayPause: [42, 58],
+        replaySkipBack: [20],
+        replaySkipForward: [22],
+        replayChangeCameraMode: [23],
+        replayLoad: [38],
+        replaySave: [37],
+        replaySaveAs: [36],
+        replayExit: [29],
+        replaySpeedUp: [55],
+        replaySpeedDown: [54],
+        replayTimelineZoomIn: [10],
+        replayTimelineZoomOut: [19],
+        replayRecordKeyframe: [24],
+        replayExportVideo: [40]
+      },
+      AC = {
+        jump: [188],
+        crouch: [189],
+        SwapCameraZoom: [190],
+        Zoom: [191],
+        "primary-fire": [195],
+        "alt-fire": [196]
+      },
+      KC = [16]
+  },
+  43174: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => AC,
+      g: () => PC,
+      i: () => aC
+    });
+    let oC = null;
+
+    function aC(CC) {
+      oC = CC
+    }
+
+    function PC(CC) {
+      oC === CC && (oC = null)
+    }
+
+    function AC() {
+      var CC;
+      null === (CC = oC) || void 0 === CC || CC()
+    }
+  },
+  5949: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC,
+      d: () => AC,
+      h: () => vC
+    });
+    var oC = lC(3533),
+      aC = lC(3541);
+    const PC = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
+
+    function AC(CC) {
+      return CC instanceof HTMLElement && (!!(CC.isContentEditable || CC instanceof HTMLTextAreaElement || CC instanceof HTMLSelectElement) || CC instanceof HTMLInputElement && !PC.has(CC.type))
+    }
+
+    function KC(CC) {
+      let DC = null;
+      const lC = lC => {
+          const aC = AC(lC);
+          aC !== DC && (DC = aC, CC(oC.f.UiCapture, oC.v.Keyboard, 0, 0, aC ? oC.v.Keyboard : 0))
+        },
+        aC = CC => {
+          lC(CC.target)
+        },
+        PC = CC => {
+          lC(CC.relatedTarget)
+        },
+        KC = () => {
+          lC(document.activeElement)
+        },
+        LC = {
+          capture: !0,
+          passive: !0
+        };
+      return document.addEventListener("focusin", aC, LC), document.addEventListener("focusout", PC, LC), document.addEventListener("keydown", KC, LC), lC(document.activeElement), () => {
+        document.removeEventListener("focusin", aC, LC), document.removeEventListener("focusout", PC, LC), document.removeEventListener("keydown", KC, LC)
+      }
+    }
+    const LC = new Map;
+
+    function vC(CC, DC) {
+      var lC;
+      let oC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      LC.set(oC, (null !== (lC = LC.get(oC)) && void 0 !== lC ? lC : 0) & ~CC | DC & CC);
+      let PC = 0;
+      for (const aC of LC.values()) PC |= aC;
+      return (0, aC.u)(CC, PC & CC)
+    }
+  },
+  38996: (CC, DC, lC) => {
+    function oC(CC) {
+      return CC.includes("Leaf Bed")
+    }
+
+    function aC(CC) {
+      return / Bed(?: Head)?(?:\||$)/.test(CC) && !oC(CC)
+    }
+
+    function PC(CC) {
+      return CC.includes(" Strongbed")
+    }
+
+    function AC(CC) {
+      return oC(CC) || aC(CC) || PC(CC)
+    }
+    lC.d(DC, {
+      c: () => AC,
+      f: () => oC,
+      g: () => PC,
+      k: () => aC
+    })
+  },
+  38991: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => vC
+    });
+    var oC = lC(38996),
+      aC = lC(10709);
+    const PC = [],
+      AC = [],
+      KC = [],
+      LC = [];
+    for (const bC of Object.keys(aC.n))(0, oC.f)(bC) ? PC.push(bC) : (0, oC.k)(bC) && AC.push(bC), (0, oC.g)(bC) && KC.push(bC), (bC.includes(" Bed Head") || bC.includes(" Strongbed Head")) && LC.push(bC);
+    const vC = {
+      leafBeds: PC,
+      woolBeds: AC,
+      strongBeds: KC,
+      beds: [...PC, ...AC, ...KC],
+      bedHeads: LC,
+      blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
+    }
+  },
+  7668: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => AC,
+      d: () => aC,
+      g: () => LC,
+      i: () => PC,
+      j: () => vC,
+      k: () => oC,
+      l: () => KC
+    });
+    let oC = function(CC) {
+        return CC[CC.DEFAULT = 0] = "DEFAULT", CC[CC.BOAT = 1] = "BOAT", CC[CC.GLIDER = 2] = "GLIDER", CC[CC.BALLOON = 3] = "BALLOON", CC[CC.SLEEPING = 4] = "SLEEPING", CC[CC.RIDING_MOB = 5] = "RIDING_MOB", CC[CC.CAR = 6] = "CAR", CC[CC.HOVERCRAFT = 7] = "HOVERCRAFT", CC
+      }({}),
+      aC = function(CC) {
+        return CC[CC.WOOD = 0] = "WOOD", CC[CC.OBSIDIAN = 1] = "OBSIDIAN", CC[CC.SPEED = 2] = "SPEED", CC
+      }({}),
+      PC = function(CC) {
+        return CC[CC.WOOD = 0] = "WOOD", CC[CC.IRON = 1] = "IRON", CC[CC.GOLD = 2] = "GOLD", CC[CC.DIAMOND = 3] = "DIAMOND", CC
+      }({}),
+      AC = function(CC) {
+        return CC[CC.YELLOW = 0] = "YELLOW", CC[CC.WHITE = 1] = "WHITE", CC[CC.RED = 2] = "RED", CC[CC.PURPLE = 3] = "PURPLE", CC[CC.PINK = 4] = "PINK", CC[CC.ORANGE = 5] = "ORANGE", CC[CC.MAGENTA = 6] = "MAGENTA", CC[CC.LIME = 7] = "LIME", CC[CC.LIGHT_GRAY = 8] = "LIGHT_GRAY", CC[CC.LIGHT_BLUE = 9] = "LIGHT_BLUE", CC[CC.GREEN = 10] = "GREEN", CC[CC.GRAY = 11] = "GRAY", CC[CC.CYAN = 12] = "CYAN", CC[CC.BROWN = 13] = "BROWN", CC[CC.BLUE = 14] = "BLUE", CC[CC.BLACK = 15] = "BLACK", CC
+      }({}),
+      KC = function(CC) {
+        return CC[CC.ROTATION_1 = 0] = "ROTATION_1", CC[CC.ROTATION_2 = 1] = "ROTATION_2", CC[CC.ROTATION_3 = 2] = "ROTATION_3", CC[CC.ROTATION_4 = 3] = "ROTATION_4", CC
+      }({}),
+      LC = function(CC) {
+        return CC[CC.KART = 0] = "KART", CC[CC.OFF_ROADER = 1] = "OFF_ROADER", CC[CC.CAR = 2] = "CAR", CC[CC.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", CC[CC.ARMORED_CAR = 4] = "ARMORED_CAR", CC[CC.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", CC[CC.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", CC[CC.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", CC
+      }({});
+    oC.DEFAULT, oC.BOAT, aC.SPEED, oC.GLIDER, PC.DIAMOND, oC.BALLOON, AC.BLACK, oC.SLEEPING, KC.ROTATION_4, oC.RIDING_MOB, oC.CAR, LC.MOONSTONE_MINING_DRILL, oC.HOVERCRAFT;
+    let vC = function(CC) {
+      return CC[CC.NORMAL = 0] = "NORMAL", CC[CC.GLIDING = 1] = "GLIDING", CC[CC.FLOATING = 2] = "FLOATING", CC
+    }({})
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

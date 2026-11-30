@@ -1,805 +1,805 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  38372: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => ZW,
-      d: () => xW,
-      f: () => bW,
-      j: () => lW
+  38983: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => xC,
+      h: () => EC
     });
-    var mW = OW(38253),
-      EW = OW(38249),
-      NW = OW(38285),
-      PW = OW(38299);
+    var oC = lC(3333),
+      aC = lC(1692),
+      PC = lC(81),
+      AC = lC(7668),
+      KC = lC(3183),
+      LC = lC(1438),
+      vC = lC(2215),
+      bC = lC(2186),
+      cC = lC(1700),
+      hC = lC(1312),
+      kC = lC(38991),
+      QC = lC(1214),
+      rC = lC.n(QC),
+      yC = lC(1523),
+      iC = lC(1581),
+      XC = lC(1413),
+      RC = lC(1431);
+    const EC = "SleepingOverlay";
 
-    function LW(WW) {
-      return Math.pow(WW, EW.i)
-    }
+    function xC() {
+      const {
+        t: CC
+      } = (0, hC.E)(), [DC, lC] = (0, PC.useState)(!1), [QC, xC] = (0, PC.useState)(null), [wC, uC] = (0, PC.useState)(1), [jC, SC] = (0, PC.useState)(!1), [BC, sC] = (0, PC.useState)(!1), ZC = (0, PC.useRef)(0), UC = (0, PC.useRef)(!1), TC = (0, PC.useRef)(!1), dC = (0, PC.useRef)(), MC = (0, PC.useRef)(null);
 
-    function cW(WW) {
-      return WW <= .04045 ? .0773993808 * WW : Math.pow(.947867299 * (WW + .055), 2.4)
-    }
+      function IC() {
+        const CC = null !== QC && void 0 !== QC ? QC : "Rested Speed";
+        vC.gameBridge.send("wakeUp", BC ? CC : null), MC.current = null, lC(!1), xC(null), uC(1), SC(!1), sC(!1)
+      }
 
-    function wW(WW) {
-      return Math.pow(WW, EW.h)
-    }
-
-    function tW(WW) {
-      return WW <= .0031308 ? 12.92 * WW : 1.055 * Math.pow(WW, .41666) - .055
-    }
-    class ZW {
-      constructor() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        this.r = WW, this.g = iW, this.b = OW
-      }
-      toString() {
-        return "{R: " + this.r + " G:" + this.g + " B:" + this.b + "}"
-      }
-      getClassName() {
-        return "Color3"
-      }
-      getHashCode() {
-        let WW = 255 * this.r | 0;
-        return WW = 397 * WW ^ 255 * this.g, WW = 397 * WW ^ 255 * this.b, WW
-      }
-      toArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return WW[iW] = this.r, WW[iW + 1] = this.g, WW[iW + 2] = this.b, this
-      }
-      mZ(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return ZW.FromArrayToRef(WW, iW, this), this
-      }
-      toColor4() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        return new xW(this.r, this.g, this.b, WW)
-      }
-      wEW() {
-        return [this.r, this.g, this.b]
-      }
-      toLuminance() {
-        return .3 * this.r + .59 * this.g + .11 * this.b
-      }
-      multiply(WW) {
-        return new ZW(this.r * WW.r, this.g * WW.g, this.b * WW.b)
-      }
-      multiplyToRef(WW, iW) {
-        return iW.r = this.r * WW.r, iW.g = this.g * WW.g, iW.b = this.b * WW.b, iW
-      }
-      multiplyInPlace(WW) {
-        return this.r *= WW.r, this.g *= WW.g, this.b *= WW.b, this
-      }
-      multiplyByFloats(WW, iW, OW) {
-        return new ZW(this.r * WW, this.g * iW, this.b * OW)
-      }
-      divide(WW) {
-        throw new ReferenceError("Can not divide a color")
-      }
-      divideToRef(WW, iW) {
-        throw new ReferenceError("Can not divide a color")
-      }
-      divideInPlace(WW) {
-        throw new ReferenceError("Can not divide a color")
-      }
-      minimizeInPlace(WW) {
-        return this.minimizeInPlaceFromFloats(WW.r, WW.g, WW.b)
-      }
-      maximizeInPlace(WW) {
-        return this.maximizeInPlaceFromFloats(WW.r, WW.g, WW.b)
-      }
-      minimizeInPlaceFromFloats(WW, iW, OW) {
-        return this.r = Math.min(WW, this.r), this.g = Math.min(iW, this.g), this.b = Math.min(OW, this.b), this
-      }
-      maximizeInPlaceFromFloats(WW, iW, OW) {
-        return this.r = Math.max(WW, this.r), this.g = Math.max(iW, this.g), this.b = Math.max(OW, this.b), this
-      }
-      floorToRef(WW) {
-        throw new ReferenceError("Can not floor a color")
-      }
-      floor() {
-        throw new ReferenceError("Can not floor a color")
-      }
-      fractToRef(WW) {
-        throw new ReferenceError("Can not fract a color")
-      }
-      fract() {
-        throw new ReferenceError("Can not fract a color")
-      }
-      equals(WW) {
-        return WW && this.r === WW.r && this.g === WW.g && this.b === WW.b
-      }
-      equalsFloats(WW, iW, OW) {
-        return this.jLW(WW, iW, OW)
-      }
-      jLW(WW, iW, OW) {
-        return this.r === WW && this.g === iW && this.b === OW
-      }
-      equalsWithEpsilon(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EW.e;
-        return (0, NW.WithinEpsilon)(this.r, WW.r, iW) && (0, NW.WithinEpsilon)(this.g, WW.g, iW) && (0, NW.WithinEpsilon)(this.b, WW.b, iW)
-      }
-      Lj() {
-        throw new ReferenceError("Can not negate a color")
-      }
-      negateInPlace() {
-        throw new ReferenceError("Can not negate a color")
-      }
-      negateToRef(WW) {
-        throw new ReferenceError("Can not negate a color")
-      }
-      scale(WW) {
-        return new ZW(this.r * WW, this.g * WW, this.b * WW)
-      }
-      scaleInPlace(WW) {
-        return this.r *= WW, this.g *= WW, this.b *= WW, this
-      }
-      scaleToRef(WW, iW) {
-        return iW.r = this.r * WW, iW.g = this.g * WW, iW.b = this.b * WW, iW
-      }
-      scaleAndAddToRef(WW, iW) {
-        return iW.r += this.r * WW, iW.g += this.g * WW, iW.b += this.b * WW, iW
-      }
-      clampToRef() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          OW = arguments.length > 2 ? arguments[2] : void 0;
-        return OW.r = (0, NW.Clamp)(this.r, WW, iW), OW.g = (0, NW.Clamp)(this.g, WW, iW), OW.b = (0, NW.Clamp)(this.b, WW, iW), OW
-      }
-      add(WW) {
-        return new ZW(this.r + WW.r, this.g + WW.g, this.b + WW.b)
-      }
-      addInPlace(WW) {
-        return this.r += WW.r, this.g += WW.g, this.b += WW.b, this
-      }
-      addInPlaceFromFloats(WW, iW, OW) {
-        return this.r += WW, this.g += iW, this.b += OW, this
-      }
-      addToRef(WW, iW) {
-        return iW.r = this.r + WW.r, iW.g = this.g + WW.g, iW.b = this.b + WW.b, iW
-      }
-      subtract(WW) {
-        return new ZW(this.r - WW.r, this.g - WW.g, this.b - WW.b)
-      }
-      subtractToRef(WW, iW) {
-        return iW.r = this.r - WW.r, iW.g = this.g - WW.g, iW.b = this.b - WW.b, iW
-      }
-      yEW(WW) {
-        return this.r -= WW.r, this.g -= WW.g, this.b -= WW.b, this
-      }
-      subtractFromFloats(WW, iW, OW) {
-        return new ZW(this.r - WW, this.g - iW, this.b - OW)
-      }
-      subtractFromFloatsToRef(WW, iW, OW, mW) {
-        return mW.r = this.r - WW, mW.g = this.g - iW, mW.b = this.b - OW, mW
-      }
-      clone() {
-        return new ZW(this.r, this.g, this.b)
-      }
-      HJ(WW) {
-        return this.r = WW.r, this.g = WW.g, this.b = WW.b, this
-      }
-      yWW(WW, iW, OW) {
-        return this.r = WW, this.g = iW, this.b = OW, this
-      }
-      set(WW, iW, OW) {
-        return this.yWW(WW, iW, OW)
-      }
-      Z5(WW) {
-        return this.r = this.g = this.b = WW, this
-      }
-      toHexString() {
-        const WW = Math.round(255 * this.r),
-          iW = Math.round(255 * this.g),
-          OW = Math.round(255 * this.b);
-        return "#" + (0, NW.ToHex)(WW) + (0, NW.ToHex)(iW) + (0, NW.ToHex)(OW)
-      }
-      fromHexString(WW) {
-        return "#" !== WW.substring(0, 1) || 7 !== WW.length || (this.r = parseInt(WW.substring(1, 3), 16) / 255, this.g = parseInt(WW.substring(3, 5), 16) / 255, this.b = parseInt(WW.substring(5, 7), 16) / 255), this
-      }
-      toHSV() {
-        return this.toHSVToRef(new ZW)
-      }
-      toHSVToRef(WW) {
-        const iW = this.r,
-          OW = this.g,
-          mW = this.b,
-          EW = Math.max(iW, OW, mW),
-          NW = Math.min(iW, OW, mW);
-        let PW = 0,
-          LW = 0;
-        const cW = EW,
-          wW = EW - NW;
-        return 0 !== EW && (LW = wW / EW), EW != NW && (EW == iW ? (PW = (OW - mW) / wW, OW < mW && (PW += 6)) : EW == OW ? PW = (mW - iW) / wW + 2 : EW == mW && (PW = (iW - OW) / wW + 4), PW *= 60), WW.r = PW, WW.g = LW, WW.b = cW, WW
-      }
-      toLinearSpace() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const iW = new ZW;
-        return this.toLinearSpaceToRef(iW, WW), iW
-      }
-      toLinearSpaceToRef(WW) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (WW.r = cW(this.r), WW.g = cW(this.g), WW.b = cW(this.b)) : (WW.r = LW(this.r), WW.g = LW(this.g), WW.b = LW(this.b)), this
-      }
-      toGammaSpace() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const iW = new ZW;
-        return this.toGammaSpaceToRef(iW, WW), iW
-      }
-      toGammaSpaceToRef(WW) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (WW.r = tW(this.r), WW.g = tW(this.g), WW.b = tW(this.b)) : (WW.r = wW(this.r), WW.g = wW(this.g), WW.b = wW(this.b)), this
-      }
-      static HSVtoRGBToRef(WW, iW, OW, mW) {
-        const EW = OW * iW,
-          NW = WW / 60,
-          PW = EW * (1 - Math.abs(NW % 2 - 1));
-        let LW = 0,
-          cW = 0,
-          wW = 0;
-        NW >= 0 && NW <= 1 ? (LW = EW, cW = PW) : NW >= 1 && NW <= 2 ? (LW = PW, cW = EW) : NW >= 2 && NW <= 3 ? (cW = EW, wW = PW) : NW >= 3 && NW <= 4 ? (cW = PW, wW = EW) : NW >= 4 && NW <= 5 ? (LW = PW, wW = EW) : NW >= 5 && NW <= 6 && (LW = EW, wW = PW);
-        const tW = OW - EW;
-        return mW.r = LW + tW, mW.g = cW + tW, mW.b = wW + tW, mW
-      }
-      static FromHSV(WW, iW, OW) {
-        const mW = new ZW(0, 0, 0);
-        return ZW.HSVtoRGBToRef(WW, iW, OW, mW), mW
-      }
-      static FromHexString(WW) {
-        return new ZW(0, 0, 0).fromHexString(WW)
-      }
-      static FromArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new ZW(WW[iW], WW[iW + 1], WW[iW + 2])
-      }
-      static FromArrayToRef(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          OW = arguments.length > 2 ? arguments[2] : void 0;
-        OW.r = WW[iW], OW.g = WW[iW + 1], OW.b = WW[iW + 2]
-      }
-      static FromInts(WW, iW, OW) {
-        return new ZW(WW / 255, iW / 255, OW / 255)
-      }
-      static Lerp(WW, iW, OW) {
-        const mW = new ZW(0, 0, 0);
-        return ZW.LerpToRef(WW, iW, OW, mW), mW
-      }
-      static LerpToRef(WW, iW, OW, mW) {
-        mW.r = WW.r + (iW.r - WW.r) * OW, mW.g = WW.g + (iW.g - WW.g) * OW, mW.b = WW.b + (iW.b - WW.b) * OW
-      }
-      static Hermite(WW, iW, OW, mW, EW) {
-        const NW = EW * EW,
-          PW = EW * NW,
-          LW = 2 * PW - 3 * NW + 1,
-          cW = -2 * PW + 3 * NW,
-          wW = PW - 2 * NW + EW,
-          tW = PW - NW,
-          xW = WW.r * LW + OW.r * cW + iW.r * wW + mW.r * tW,
-          lW = WW.g * LW + OW.g * cW + iW.g * wW + mW.g * tW,
-          AW = WW.b * LW + OW.b * cW + iW.b * wW + mW.b * tW;
-        return new ZW(xW, lW, AW)
-      }
-      static Hermite1stDerivative(WW, iW, OW, mW, EW) {
-        const NW = ZW.Black();
-        return this.Hermite1stDerivativeToRef(WW, iW, OW, mW, EW, NW), NW
-      }
-      static Hermite1stDerivativeToRef(WW, iW, OW, mW, EW, NW) {
-        const PW = EW * EW;
-        NW.r = 6 * (PW - EW) * WW.r + (3 * PW - 4 * EW + 1) * iW.r + 6 * (-PW + EW) * OW.r + (3 * PW - 2 * EW) * mW.r, NW.g = 6 * (PW - EW) * WW.g + (3 * PW - 4 * EW + 1) * iW.g + 6 * (-PW + EW) * OW.g + (3 * PW - 2 * EW) * mW.g, NW.b = 6 * (PW - EW) * WW.b + (3 * PW - 4 * EW + 1) * iW.b + 6 * (-PW + EW) * OW.b + (3 * PW - 2 * EW) * mW.b
-      }
-      static Red() {
-        return new ZW(1, 0, 0)
-      }
-      static Green() {
-        return new ZW(0, 1, 0)
-      }
-      static Blue() {
-        return new ZW(0, 0, 1)
-      }
-      static Black() {
-        return new ZW(0, 0, 0)
-      }
-      static get BlackReadOnly() {
-        return ZW._BlackReadOnly
-      }
-      static White() {
-        return new ZW(1, 1, 1)
-      }
-      static Purple() {
-        return new ZW(.5, 0, .5)
-      }
-      static Magenta() {
-        return new ZW(1, 0, 1)
-      }
-      static Yellow() {
-        return new ZW(1, 1, 0)
-      }
-      static Gray() {
-        return new ZW(.5, .5, .5)
-      }
-      static Teal() {
-        return new ZW(0, 1, 1)
-      }
-      static Random() {
-        return new ZW(Math.random(), Math.random(), Math.random())
-      }
-    }
-    ZW._V8PerformanceHack = new ZW(.5, .5, .5), ZW._BlackReadOnly = ZW.Black();
-    class xW {
-      constructor() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          mW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1;
-        this.r = WW, this.g = iW, this.b = OW, this.a = mW
-      }
-      wEW() {
-        return [this.r, this.g, this.b, this.a]
-      }
-      toArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return WW[iW] = this.r, WW[iW + 1] = this.g, WW[iW + 2] = this.b, WW[iW + 3] = this.a, this
-      }
-      mZ(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return this.r = WW[iW], this.g = WW[iW + 1], this.b = WW[iW + 2], this.a = WW[iW + 3], this
-      }
-      equals(WW) {
-        return WW && this.r === WW.r && this.g === WW.g && this.b === WW.b && this.a === WW.a
-      }
-      add(WW) {
-        return new xW(this.r + WW.r, this.g + WW.g, this.b + WW.b, this.a + WW.a)
-      }
-      addToRef(WW, iW) {
-        return iW.r = this.r + WW.r, iW.g = this.g + WW.g, iW.b = this.b + WW.b, iW.a = this.a + WW.a, iW
-      }
-      addInPlace(WW) {
-        return this.r += WW.r, this.g += WW.g, this.b += WW.b, this.a += WW.a, this
-      }
-      addInPlaceFromFloats(WW, iW, OW, mW) {
-        return this.r += WW, this.g += iW, this.b += OW, this.a += mW, this
-      }
-      subtract(WW) {
-        return new xW(this.r - WW.r, this.g - WW.g, this.b - WW.b, this.a - WW.a)
-      }
-      subtractToRef(WW, iW) {
-        return iW.r = this.r - WW.r, iW.g = this.g - WW.g, iW.b = this.b - WW.b, iW.a = this.a - WW.a, iW
-      }
-      yEW(WW) {
-        return this.r -= WW.r, this.g -= WW.g, this.b -= WW.b, this.a -= WW.a, this
-      }
-      subtractFromFloats(WW, iW, OW, mW) {
-        return new xW(this.r - WW, this.g - iW, this.b - OW, this.a - mW)
-      }
-      subtractFromFloatsToRef(WW, iW, OW, mW, EW) {
-        return EW.r = this.r - WW, EW.g = this.g - iW, EW.b = this.b - OW, EW.a = this.a - mW, EW
-      }
-      scale(WW) {
-        return new xW(this.r * WW, this.g * WW, this.b * WW, this.a * WW)
-      }
-      scaleInPlace(WW) {
-        return this.r *= WW, this.g *= WW, this.b *= WW, this.a *= WW, this
-      }
-      scaleToRef(WW, iW) {
-        return iW.r = this.r * WW, iW.g = this.g * WW, iW.b = this.b * WW, iW.a = this.a * WW, iW
-      }
-      scaleAndAddToRef(WW, iW) {
-        return iW.r += this.r * WW, iW.g += this.g * WW, iW.b += this.b * WW, iW.a += this.a * WW, iW
-      }
-      clampToRef() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1,
-          OW = arguments.length > 2 ? arguments[2] : void 0;
-        return OW.r = (0, NW.Clamp)(this.r, WW, iW), OW.g = (0, NW.Clamp)(this.g, WW, iW), OW.b = (0, NW.Clamp)(this.b, WW, iW), OW.a = (0, NW.Clamp)(this.a, WW, iW), OW
-      }
-      multiply(WW) {
-        return new xW(this.r * WW.r, this.g * WW.g, this.b * WW.b, this.a * WW.a)
-      }
-      multiplyToRef(WW, iW) {
-        return iW.r = this.r * WW.r, iW.g = this.g * WW.g, iW.b = this.b * WW.b, iW.a = this.a * WW.a, iW
-      }
-      multiplyInPlace(WW) {
-        return this.r *= WW.r, this.g *= WW.g, this.b *= WW.b, this.a *= WW.a, this
-      }
-      multiplyByFloats(WW, iW, OW, mW) {
-        return new xW(this.r * WW, this.g * iW, this.b * OW, this.a * mW)
-      }
-      divide(WW) {
-        throw new ReferenceError("Can not divide a color")
-      }
-      divideToRef(WW, iW) {
-        throw new ReferenceError("Can not divide a color")
-      }
-      divideInPlace(WW) {
-        throw new ReferenceError("Can not divide a color")
-      }
-      minimizeInPlace(WW) {
-        return this.r = Math.min(this.r, WW.r), this.g = Math.min(this.g, WW.g), this.b = Math.min(this.b, WW.b), this.a = Math.min(this.a, WW.a), this
-      }
-      maximizeInPlace(WW) {
-        return this.r = Math.max(this.r, WW.r), this.g = Math.max(this.g, WW.g), this.b = Math.max(this.b, WW.b), this.a = Math.max(this.a, WW.a), this
-      }
-      minimizeInPlaceFromFloats(WW, iW, OW, mW) {
-        return this.r = Math.min(WW, this.r), this.g = Math.min(iW, this.g), this.b = Math.min(OW, this.b), this.a = Math.min(mW, this.a), this
-      }
-      maximizeInPlaceFromFloats(WW, iW, OW, mW) {
-        return this.r = Math.max(WW, this.r), this.g = Math.max(iW, this.g), this.b = Math.max(OW, this.b), this.a = Math.max(mW, this.a), this
-      }
-      floorToRef(WW) {
-        throw new ReferenceError("Can not floor a color")
-      }
-      floor() {
-        throw new ReferenceError("Can not floor a color")
-      }
-      fractToRef(WW) {
-        throw new ReferenceError("Can not fract a color")
-      }
-      fract() {
-        throw new ReferenceError("Can not fract a color")
-      }
-      Lj() {
-        throw new ReferenceError("Can not negate a color")
-      }
-      negateInPlace() {
-        throw new ReferenceError("Can not negate a color")
-      }
-      negateToRef(WW) {
-        throw new ReferenceError("Can not negate a color")
-      }
-      equalsWithEpsilon(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : EW.e;
-        return (0, NW.WithinEpsilon)(this.r, WW.r, iW) && (0, NW.WithinEpsilon)(this.g, WW.g, iW) && (0, NW.WithinEpsilon)(this.b, WW.b, iW) && (0, NW.WithinEpsilon)(this.a, WW.a, iW)
-      }
-      jLW(WW, iW, OW, mW) {
-        return this.r === WW && this.g === iW && this.b === OW && this.a === mW
-      }
-      toString() {
-        return "{R: " + this.r + " G:" + this.g + " B:" + this.b + " A:" + this.a + "}"
-      }
-      getClassName() {
-        return "Color4"
-      }
-      getHashCode() {
-        let WW = 255 * this.r | 0;
-        return WW = 397 * WW ^ 255 * this.g, WW = 397 * WW ^ 255 * this.b, WW = 397 * WW ^ 255 * this.a, WW
-      }
-      clone() {
-        return (new xW).HJ(this)
-      }
-      HJ(WW) {
-        return this.r = WW.r, this.g = WW.g, this.b = WW.b, this.a = WW.a, this
-      }
-      yWW(WW, iW, OW, mW) {
-        return this.r = WW, this.g = iW, this.b = OW, this.a = mW, this
-      }
-      set(WW, iW, OW, mW) {
-        return this.yWW(WW, iW, OW, mW)
-      }
-      Z5(WW) {
-        return this.r = this.g = this.b = this.a = WW, this
-      }
-      toHexString() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const iW = Math.round(255 * this.r),
-          OW = Math.round(255 * this.g),
-          mW = Math.round(255 * this.b);
-        if (WW) return "#" + (0, NW.ToHex)(iW) + (0, NW.ToHex)(OW) + (0, NW.ToHex)(mW);
-        const EW = Math.round(255 * this.a);
-        return "#" + (0, NW.ToHex)(iW) + (0, NW.ToHex)(OW) + (0, NW.ToHex)(mW) + (0, NW.ToHex)(EW)
-      }
-      fromHexString(WW) {
-        return "#" !== WW.substring(0, 1) || 9 !== WW.length && 7 !== WW.length || (this.r = parseInt(WW.substring(1, 3), 16) / 255, this.g = parseInt(WW.substring(3, 5), 16) / 255, this.b = parseInt(WW.substring(5, 7), 16) / 255, 9 === WW.length && (this.a = parseInt(WW.substring(7, 9), 16) / 255)), this
-      }
-      toLinearSpace() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const iW = new xW;
-        return this.toLinearSpaceToRef(iW, WW), iW
-      }
-      toLinearSpaceToRef(WW) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (WW.r = cW(this.r), WW.g = cW(this.g), WW.b = cW(this.b)) : (WW.r = LW(this.r), WW.g = LW(this.g), WW.b = LW(this.b)), WW.a = this.a, this
-      }
-      toGammaSpace() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const iW = new xW;
-        return this.toGammaSpaceToRef(iW, WW), iW
-      }
-      toGammaSpaceToRef(WW) {
-        return arguments.length > 1 && void 0 !== arguments[1] && arguments[1] ? (WW.r = tW(this.r), WW.g = tW(this.g), WW.b = tW(this.b)) : (WW.r = wW(this.r), WW.g = wW(this.g), WW.b = wW(this.b)), WW.a = this.a, this
-      }
-      static FromHexString(WW) {
-        return "#" !== WW.substring(0, 1) || 9 !== WW.length && 7 !== WW.length ? new xW(0, 0, 0, 0) : new xW(0, 0, 0, 1).fromHexString(WW)
-      }
-      static Lerp(WW, iW, OW) {
-        return xW.LerpToRef(WW, iW, OW, new xW)
-      }
-      static LerpToRef(WW, iW, OW, mW) {
-        return mW.r = WW.r + (iW.r - WW.r) * OW, mW.g = WW.g + (iW.g - WW.g) * OW, mW.b = WW.b + (iW.b - WW.b) * OW, mW.a = WW.a + (iW.a - WW.a) * OW, mW
-      }
-      static Hermite(WW, iW, OW, mW, EW) {
-        const NW = EW * EW,
-          PW = EW * NW,
-          LW = 2 * PW - 3 * NW + 1,
-          cW = -2 * PW + 3 * NW,
-          wW = PW - 2 * NW + EW,
-          tW = PW - NW,
-          ZW = WW.r * LW + OW.r * cW + iW.r * wW + mW.r * tW,
-          lW = WW.g * LW + OW.g * cW + iW.g * wW + mW.g * tW,
-          AW = WW.b * LW + OW.b * cW + iW.b * wW + mW.b * tW,
-          bW = WW.a * LW + OW.a * cW + iW.a * wW + mW.a * tW;
-        return new xW(ZW, lW, AW, bW)
-      }
-      static Hermite1stDerivative(WW, iW, OW, mW, EW) {
-        const NW = new xW;
-        return this.Hermite1stDerivativeToRef(WW, iW, OW, mW, EW, NW), NW
-      }
-      static Hermite1stDerivativeToRef(WW, iW, OW, mW, EW, NW) {
-        const PW = EW * EW;
-        NW.r = 6 * (PW - EW) * WW.r + (3 * PW - 4 * EW + 1) * iW.r + 6 * (-PW + EW) * OW.r + (3 * PW - 2 * EW) * mW.r, NW.g = 6 * (PW - EW) * WW.g + (3 * PW - 4 * EW + 1) * iW.g + 6 * (-PW + EW) * OW.g + (3 * PW - 2 * EW) * mW.g, NW.b = 6 * (PW - EW) * WW.b + (3 * PW - 4 * EW + 1) * iW.b + 6 * (-PW + EW) * OW.b + (3 * PW - 2 * EW) * mW.b, NW.a = 6 * (PW - EW) * WW.a + (3 * PW - 4 * EW + 1) * iW.a + 6 * (-PW + EW) * OW.a + (3 * PW - 2 * EW) * mW.a
-      }
-      static FromColor3(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        return new xW(WW.r, WW.g, WW.b, iW)
-      }
-      static FromArray(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return new xW(WW[iW], WW[iW + 1], WW[iW + 2], WW[iW + 3])
-      }
-      static FromArrayToRef(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          OW = arguments.length > 2 ? arguments[2] : void 0;
-        OW.r = WW[iW], OW.g = WW[iW + 1], OW.b = WW[iW + 2], OW.a = WW[iW + 3]
-      }
-      static FromInts(WW, iW, OW, mW) {
-        return new xW(WW / 255, iW / 255, OW / 255, mW / 255)
-      }
-      static CheckColors4(WW, iW) {
-        if (WW.length === 3 * iW) {
-          const iW = [];
-          for (let OW = 0; OW < WW.length; OW += 3) {
-            const mW = OW / 3 * 4;
-            iW[mW] = WW[OW], iW[mW + 1] = WW[OW + 1], iW[mW + 2] = WW[OW + 2], iW[mW + 3] = 1
+      function eC() {
+        return !jC && (IC(), !0)
+      }
+      return (0, aC.h)("PlayerPhysicsTypeUpdate", (CC => {
+        CC !== MC.current && (MC.current = CC, CC === AC.k.SLEEPING ? (TC.current || (ZC.current = vC.gameBridge.lookup("cameraZoom", null), TC.current = !0), UC.current = !0, vC.gameBridge.send("setCameraZoom", 3), lC(!0), uC(function() {
+          for (const CC of vC.gameBridge.lookup("blocksStandingOn", null)) {
+            if (kC.c.leafBeds.includes(CC)) return console.log(`Found leaf bed: ${CC}`), 1;
+            if (kC.c.woolBeds.includes(CC)) return console.log(`Found woold bed: ${CC}`), 2;
+            if (kC.c.strongBeds.includes(CC)) return console.log(`Found strong bed ${CC}`), 3
           }
-          return iW
-        }
-        return WW
+          return 1
+        }())) : (TC.current = !1, lC(!1), xC(null), uC(1)))
+      })), (0, PC.useEffect)((() => () => {
+        (0, LC.t)(EC)
+      }), []), (0, PC.useEffect)((() => {
+        DC ? (0, LC.w)(EC) : ((0, LC.t)(EC), UC.current && (vC.gameBridge.send("setCameraZoom", ZC.current), UC.current = !1))
+      }), [DC]), (0, XC.r)("overlay", dC, eC, DC), (0, RC.jsx)(oC.e, {
+        className: "SleepingOverlay",
+        "data-camera-keeper": "",
+        in: DC,
+        timeout: 300,
+        nodeRef: dC,
+        unmountOnExit: !0,
+        children: (0, RC.jsx)("div", {
+          ref: dC,
+          onClick: CC => {
+            eC() && CC.stopPropagation()
+          },
+          children: (0, RC.jsxs)("div", {
+            className: "SleepingOverlayBody",
+            children: [(0, RC.jsx)("div", {
+              className: "SleepingOverlayPerkList",
+              children: KC.i.map((DC => (0, RC.jsxs)(nC, {
+                restedEffect: DC,
+                WK: QC,
+                setChosenRestedEffect: xC,
+                children: [(0, RC.jsxs)("div", {
+                  className: "SleepingOverlayPerkTitle",
+                  children: [(0, RC.jsx)(bC.b, {
+                    text: [{
+                      icon: DC
+                    }]
+                  }), KC.g[DC].shortName]
+                }), (0, RC.jsx)("div", {
+                  className: "SleepingOverlayPerkDescription",
+                  children: CC(KC.g[DC].description, {
+                    time: KC.g[DC].effectLevelDurations[wC] / 6e4
+                  })
+                })]
+              }, DC)))
+            }), (0, RC.jsxs)("div", {
+              className: "SleepingOverlayPerkBottom",
+              children: [(0, RC.jsx)("div", {
+                className: "SleepingOverlayPerkBottomSide"
+              }), (0, RC.jsxs)(cC.f, {
+                className: "SleepingOverlayWakeUpButton",
+                onClick: CC => {
+                  BC ? IC() : (SC(!0), (0, yC.ab)((() => {
+                    SC(!1), sC(!0)
+                  }), !0)), CC.stopPropagation()
+                },
+                loading: jC,
+                children: [!BC && (0, RC.jsxs)(RC.Fragment, {
+                  children: [(0, RC.jsx)(iC.b, {
+                    name: "film"
+                  }), " ", CC("classicGame:watchAdToGetRestedPerk")]
+                }), BC && CC("classicGame:wakeUp")]
+              }), (0, RC.jsxs)("div", {
+                className: "SleepingOverlayPerkBottomSide",
+                children: [(0, RC.jsx)("div", {
+                  className: rC()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 1 === wC
+                  }),
+                  children: (0, RC.jsx)(bC.b, {
+                    text: [{
+                      icon: "Leaf Bed"
+                    }]
+                  })
+                }), (0, RC.jsx)("div", {
+                  className: rC()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 2 === wC
+                  }),
+                  children: (0, RC.jsx)(bC.b, {
+                    text: [{
+                      icon: "Red Bed"
+                    }]
+                  })
+                }), (0, RC.jsx)("div", {
+                  className: rC()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 3 === wC
+                  }),
+                  children: (0, RC.jsx)(bC.b, {
+                    text: [{
+                      icon: "Red Strongbed"
+                    }]
+                  })
+                })]
+              })]
+            })]
+          })
+        })
+      })
+    }
+    const nC = (0, PC.memo)((function(CC) {
+      let {
+        children: DC,
+        restedEffect: lC,
+        WK: oC,
+        setChosenRestedEffect: aC
+      } = CC;
+      return lC === oC ? (0, RC.jsx)(cC.k, {
+        onClick: CC => {
+          CC.stopPropagation()
+        },
+        children: DC
+      }) : (0, RC.jsx)(cC.h, {
+        onClick: CC => {
+          aC(lC), CC.stopPropagation()
+        },
+        children: DC
+      })
+    }))
+  },
+  43089: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => NC
+    });
+    var oC = lC(22),
+      aC = lC(29),
+      PC = lC(5218),
+      AC = lC(368),
+      KC = lC(1885),
+      LC = lC(9583),
+      vC = lC(5251),
+      bC = lC(10099),
+      cC = lC(9612),
+      hC = lC(9589),
+      kC = lC(9621),
+      QC = lC(1642),
+      rC = lC(1934),
+      yC = lC(9628),
+      iC = lC(10052),
+      XC = lC(10196),
+      RC = lC(10107),
+      EC = lC(10198),
+      xC = lC(2215),
+      nC = lC(9572),
+      wC = lC(10132),
+      uC = lC(10130),
+      jC = lC(10104);
+    class SC {
+      constructor() {
+        this.lostAtMs = null
+      }
+      update(CC, DC) {
+        return CC ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= DC, DC - this.lostAtMs >= 250)
+      }
+      reset() {
+        this.lostAtMs = null
       }
     }
-    xW._V8PerformanceHack = new xW(.5, .5, .5, .5);
-    class lW {}
-    lW.Color3 = (0, mW.c)(3, ZW.Black), lW.Color4 = (0, mW.c)(3, (() => new xW(0, 0, 0, 0)));
-    let AW = !1;
-
-    function bW() {
-      AW || (AW = !0, Object.defineProperties(ZW.prototype, {
-        dimension: {
-          value: [3]
-        },
-        rank: {
-          value: 1
+    class BC {
+      constructor(CC, DC) {
+        this.press = CC, this.release = DC, this.downAtMs = null, this.token = null, this.latched = !1
+      }
+      update(CC, DC, lC, oC) {
+        if (CC && null === this.downAtMs) return this.downAtMs = lC, this.latched = oC, void(this.token = this.press(oC));
+        null !== this.downAtMs && (this.latched ? CC && this.end() : !DC && lC - this.downAtMs >= 40 && this.end())
+      }
+      isLatched() {
+        return null !== this.downAtMs && this.latched
+      }
+      unlatch() {
+        this.latched = !1
+      }
+      cancel() {
+        null !== this.downAtMs && this.end()
+      }
+      end() {
+        const CC = this.token;
+        this.downAtMs = null, this.token = null, this.latched = !1, this.release(CC)
+      }
+    }
+    const sC = {
+        kind: "specialAction",
+        action: "SpecialAction2"
+      },
+      ZC = CC => {
+        let DC = null;
+        const lC = new jC.b,
+          oC = () => {
+            DC && (((CC, DC, lC) => {
+              switch (lC.kind) {
+                case "reload":
+                  return void DC.specialActionUp("SpecialAction1");
+                case "specialAction":
+                  return void DC.specialActionUp(lC.action);
+                case "customButton":
+                  return void xC.gameBridge.send("pressCustomButton", {
+                    id: lC.id,
+                    down: !1
+                  });
+                case "touchButton":
+                  CC.pressTouchButton(!1)
+              }
+            })(CC, DC.bodies, DC.action), DC = null)
+          },
+          PC = (lC, aC, PC, AC) => {
+            oC(), DC = {
+              action: aC,
+              bodies: lC,
+              heldBy: PC,
+              atMs: AC
+            }, ((CC, DC, lC) => {
+              switch (lC.kind) {
+                case "reload":
+                  return DC.reloadGun(), void DC.specialActionDown("SpecialAction1");
+                case "specialAction":
+                  return void DC.specialActionDown(lC.action);
+                case "customButton":
+                  return void xC.gameBridge.send("pressCustomButton", {
+                    id: lC.id,
+                    down: !0
+                  });
+                case "touchButton":
+                  CC.pressTouchButton(!0)
+              }
+            })(CC, lC, aC)
+          };
+        return {
+          update: (AC, KC, vC, bC) => {
+            var hC;
+            const kC = (0, wC.j)(CC.contextActionInputs()),
+              QC = null !== (hC = kC[0]) && void 0 !== hC ? hC : sC;
+            (0, uC.c)((0, wC.f)(QC) ? QC : null);
+            const rC = (0, wC.e)(kC);
+            (0, uC.d)(rC);
+            const yC = (0, LC.i)("actionButton");
+            if (rC) {
+              const CC = lC.update(KC.wasPressed(yC), KC.isHeld(yC), vC, bC);
+              "tap" === CC ? PC(AC, QC, [yC], vC) : "hold" === CC && (cC.c.consumeButton(yC), aC.h.zb(EC.i, kC))
+            } else lC.release(), KC.wasPressed(yC) && PC(AC, QC, [yC], vC);
+            DC && vC - DC.atMs >= 40 && !DC.heldBy.some((CC => (0, nC.J)(KC.frame.values, CC))) && oC()
+          },
+          pressPicked: (CC, DC) => {
+            PC(CC, DC, [(0, LC.i)("menuConfirm"), (0, LC.i)("actionButton")], performance.now())
+          },
+          release: () => {
+            lC.release(), oC(), (0, uC.c)(null), (0, uC.d)(!1)
+          }
         }
-      }), Object.defineProperties(xW.prototype, {
-        dimension: {
-          value: [4]
-        },
-        rank: {
-          value: 1
+      };
+    var UC = lC(9569);
+    var TC = lC(43082),
+      dC = lC(10139),
+      MC = lC(3597),
+      IC = lC(9608),
+      eC = lC(10232);
+    var qC = lC(43075),
+      tC = lC(10238),
+      FC = lC(43097),
+      JC = lC(10216),
+      OC = lC(10141),
+      VC = lC(10145),
+      HC = lC(10154);
+    class WC {
+      constructor(CC) {
+        this.bodies = CC, this.gesture = new jC.b, this.zoomBodies = null
+      }
+      update(CC, DC, lC, oC, aC) {
+        if (!aC) return this.release(), CC.wasPressed(DC);
+        if (null !== this.zoomBodies) return CC.isHeld(DC) || this.endZoom(), !1;
+        const PC = this.gesture.update(CC.wasPressed(DC), CC.isHeld(DC), lC, oC);
+        return "hold" === PC && CC.isHeld(DC) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === PC
+      }
+      release() {
+        this.gesture.release(), this.endZoom()
+      }
+      endZoom() {
+        var CC;
+        null === (CC = this.zoomBodies) || void 0 === CC || CC.zoom(!1), this.zoomBodies = null
+      }
+    }
+    var mC = lC(10057),
+      fC = lC(10118);
+    const GC = () => mC.c[(0, hC.k)().tapHoldTime].wheelMs,
+      gC = () => ((0, bC.e)(), (0, fC.e)("controllerMenuKey")),
+      zC = (CC, DC, lC) => new BC((lC => {
+        const oC = CC.bodies();
+        return {
+          bodies: oC,
+          press: DC(oC, lC)
         }
-      }), (0, PW.h)("BABYLON.Color3", ZW), (0, PW.h)("BABYLON.Color4", xW))
-    }
-  },
-  38249: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => NW,
-      h: () => mW,
-      i: () => EW
-    });
-    const mW = 1 / 2.2,
-      EW = 2.2;
-    Math.sqrt(5);
-    let NW = .001
-  },
-  38285: (WW, iW, OW) => {
-    function mW(WW) {
-      return parseInt(WW.toString().replace(/\W/g, ""))
-    }
-
-    function EW(WW, iW) {
-      let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
-      return Math.abs(WW - iW) <= OW
-    }
-
-    function NW(WW, iW, OW) {
-      let mW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
-      return WW < iW - mW || WW > OW + mW
-    }
-
-    function PW(WW, iW) {
-      return WW === iW ? WW : Math.random() * (iW - WW) + WW
-    }
-
-    function LW(WW, iW, OW) {
-      return WW + (iW - WW) * OW
-    }
-
-    function cW(WW, iW, OW) {
-      let mW = jW(iW - WW, 360);
-      return mW > 180 && (mW -= 360), WW + mW * xW(OW)
-    }
-
-    function wW(WW, iW, OW) {
-      let mW;
-      return mW = WW != iW ? xW((OW - WW) / (iW - WW)) : 0, mW
-    }
-
-    function tW(WW, iW, OW, mW, EW) {
-      const NW = EW * EW,
-        PW = EW * NW;
-      return WW * (2 * PW - 3 * NW + 1) + OW * (-2 * PW + 3 * NW) + iW * (PW - 2 * NW + EW) + mW * (PW - NW)
-    }
-
-    function ZW(WW, iW, OW, mW, EW) {
-      const NW = EW * EW;
-      return 6 * (NW - EW) * WW + (3 * NW - 4 * EW + 1) * iW + 6 * (-NW + EW) * OW + (3 * NW - 2 * EW) * mW
-    }
-
-    function xW(WW) {
-      let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return Math.min(OW, Math.max(iW, WW))
-    }
-
-    function lW(WW) {
-      return WW -= 2 * Math.PI * Math.floor((WW + Math.PI) / (2 * Math.PI))
-    }
-
-    function AW(WW) {
-      const iW = WW.toString(16);
-      return WW <= 15 ? ("0" + iW).toUpperCase() : iW.toUpperCase()
-    }
-
-    function bW(WW) {
-      if (Math.log2) return Math.floor(Math.log2(WW));
-      if (WW < 0) return NaN;
-      if (0 === WW) return -1 / 0;
-      let iW = 0;
-      if (WW < 1) {
-        for (; WW < 1;) iW++, WW *= 2;
-        iW = -iW
-      } else if (WW > 1)
-        for (; WW > 1;) iW++, WW = Math.floor(WW / 2);
-      return iW
-    }
-
-    function jW(WW, iW) {
-      return WW - Math.floor(WW / iW) * iW
-    }
-
-    function UW(WW, iW, OW) {
-      return (WW - iW) / (OW - iW)
-    }
-
-    function kW(WW, iW, OW) {
-      return WW * (OW - iW) + iW
-    }
-
-    function sW(WW, iW) {
-      let OW = jW(iW - WW, 360);
-      return OW > 180 && (OW -= 360), OW
-    }
-
-    function MW(WW, iW) {
-      const OW = jW(WW, 2 * iW);
-      return iW - Math.abs(OW - iW)
-    }
-
-    function KW(WW, iW, OW) {
-      let mW = xW(OW);
-      return mW = -2 * mW * mW * mW + 3 * mW * mW, iW * mW + WW * (1 - mW)
-    }
-
-    function SW(WW, iW, OW) {
-      let mW;
-      return mW = Math.abs(iW - WW) <= OW ? iW : WW + Math.sign(iW - WW) * OW, mW
-    }
-
-    function YW(WW, iW, OW) {
-      const mW = sW(WW, iW);
-      let EW;
-      return EW = -OW < mW && mW < OW ? iW : SW(WW, iW = WW + mW, OW), EW
-    }
-
-    function yW(WW, iW, OW) {
-      return (WW - iW) / (OW - iW)
-    }
-
-    function TW(WW, iW, OW) {
-      return (OW - iW) * WW + iW
-    }
-
-    function JW(WW, iW) {
-      const OW = WW % iW;
-      return 0 === OW ? iW : JW(iW, OW)
-    }
-    OW.r(iW), OW.d(iW, {
-      Clamp: () => xW,
-      DeltaAngle: () => sW,
-      Denormalize: () => kW,
-      ExtractAsInt: () => mW,
-      Hermite: () => tW,
-      Hermite1stDerivative: () => ZW,
-      HighestCommonFactor: () => JW,
-      ILog2: () => bW,
-      InverseLerp: () => wW,
-      Lerp: () => LW,
-      LerpAngle: () => cW,
-      MoveTowards: () => SW,
-      MoveTowardsAngle: () => YW,
-      Normalize: () => UW,
-      NormalizeRadians: () => lW,
-      OutsideRange: () => NW,
-      PercentToRange: () => TW,
-      PingPong: () => MW,
-      RandomRange: () => PW,
-      RangeToPercent: () => yW,
-      Repeat: () => jW,
-      SmoothStep: () => KW,
-      ToHex: () => AW,
-      WithinEpsilon: () => EW
-    })
-  },
-  38253: (WW, iW, OW) => {
-    function mW(WW, iW) {
-      const OW = [];
-      for (let mW = 0; mW < WW; ++mW) OW.push(iW());
-      return OW
-    }
-
-    function EW(WW, iW) {
-      return mW(WW, iW)
-    }
-    OW.d(iW, {
-      c: () => mW,
-      f: () => EW,
-      j: () => PW
-    });
-    const NW = ["push", "splice", "pop", "shift", "unshift"];
-
-    function PW(WW, iW) {
-      const OW = NW.map((OW => function(WW, iW, OW) {
-        const mW = WW[iW];
-        if ("function" !== typeof mW) return null;
-        const EW = function() {
-          const mW = WW.length,
-            NW = EW.previous.apply(WW, arguments);
-          return OW(iW, mW), NW
+      }), (CC => {
+        let {
+          bodies: DC,
+          press: oC
+        } = CC;
+        lC(DC, oC)
+      })),
+      YC = {
+        running: !1,
+        latchedAtMs: -1 / 0
+      },
+      NC = CC => {
+        const DC = {
+          x: 0,
+          y: 0,
+          magnitude: 0,
+          headingOffset: 0,
+          jumpHeld: !1,
+          jumpPressed: !1,
+          running: !1,
+          sprintHeld: !1
         };
-        return mW.next = EW, EW.previous = mW, WW[iW] = EW, () => {
-          const OW = EW.previous;
-          if (!OW) return;
-          const mW = EW.next;
-          mW ? (OW.next = mW, mW.previous = OW) : (OW.next = void 0, WW[iW] = OW), EW.next = void 0, EW.previous = void 0
+        let lC = YC;
+        const bC = new FC.b,
+          xC = aC.h.subscribe("appManagerUpdated|activeInputDevice", (DC => {
+            CC.deviceChanged(DC)
+          }));
+        let wC = null,
+          uC = 0;
+        const BC = () => {
+          wC = null, (0, OC.h)(null)
+        };
+        let sC = !1;
+        const fC = new SC,
+          NC = CC.look,
+          pC = new jC.b,
+          CD = new jC.b,
+          DD = ZC(CC),
+          lD = aC.h.subscribe(EC.k, (DC => {
+            DD.pressPicked(CC.bodies(), DC)
+          })),
+          oD = zC(CC, ((CC, DC) => CC.primaryFireDown(!DC)), ((CC, DC) => {
+            CC.primaryFireUp(DC)
+          })),
+          aD = zC(CC, (CC => CC.altFireDown()), ((CC, DC) => {
+            CC.altFireUp(DC)
+          }));
+        let PD = !1,
+          AD = -1 / 0,
+          KD = !1,
+          LD = !1;
+        const vD = (0, iC.e)(nC.$),
+          bD = (0, iC.e)(nC.$),
+          cD = new jC.b;
+        let hD = !1;
+        const kD = new WC((() => CC.bodies())),
+          QD = () => {
+            vD.reset(), bD.reset(), cD.release(), kD.release(), (0, HC.d)(!1), NC.release(), oD.cancel(), (0, VC.g)(!1), aD.cancel(), DD.release(), pC.release(), CD.release(), BC()
+          },
+          rD = function() {
+            let oC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            QD(), KD = !1, oC || (PD = !1, lC = YC, Object.assign(DC, {
+              x: 0,
+              y: 0,
+              magnitude: 0,
+              headingOffset: 0,
+              jumpHeld: !1,
+              jumpPressed: !1,
+              running: !1,
+              sprintHeld: !1
+            }), CC.stopMoving())
+          };
+        let yD = !1;
+        const iD = function(oC, PC, AC) {
+            let KC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (!(0, QC.f)()) return void(yD || (yD = !0, PD = !1, CC.stopMoving()));
+            yD = !1;
+            const vC = (0, hC.k)(),
+              cC = (0, qC.g)(PC, vC.moveDeadzone),
+              kC = (0, LC.i)("sprint");
+            lC = (0, qC.o)(lC, {
+              sprintPressed: oC.wasPressed(kC),
+              magnitude: cC.magnitude,
+              autoSprint: vC.autoSprint,
+              nowMs: AC
+            }), DC.running = lC.running, DC.sprintHeld = oC.isHeld(kC), DC.x = cC.x, DC.y = cC.y, DC.magnitude = cC.speed, DC.headingOffset = cC.headingOffset, cC.magnitude > 0 && (!PD || AC - AD >= 1e3) && (AD = AC, aC.h.zb("stickMoved")), PD = cC.magnitude > 0;
+            const rC = (0, LC.i)("jump");
+            if (DC.jumpHeld = oC.isHeld(rC), DC.jumpPressed = oC.wasPressed(rC), DC.jumpPressed && CC.bodies().jumpDown(), KC) return void CC.move(DC, null);
+            const yC = (0, LC.i)("sneak"),
+              iC = bC.filter({
+                sneakHeld: oC.isHeld(yC),
+                sneakPressed: oC.wasPressed(yC),
+                sneakTogglePressed: kD.update(oC, (0, LC.i)("sneakToggle"), AC, GC(), CC.zoomAllowed())
+              }, AC);
+            CC.move(DC, {
+              ...iC,
+              mode: vC.sneakMode
+            })
+          },
+          XD = (CC, DC) => {
+            const lC = (0, LC.i)("chat");
+            if ("off" === (0, hC.k)().quickChat) return void(CC.wasPressed(lC) && (cC.c.consumeButton(lC), aC.h.zb(dC.c)));
+            const oC = pC.update(CC.wasPressed(lC), CC.isHeld(lC), DC, GC());
+            "tap" === oC || "hold" === oC && null === (0, rC.b)() ? aC.h.zb(dC.c) : "hold" === oC && (cC.c.consumeButton(lC), aC.h.zb(RC.n))
+          },
+          RD = (DC, lC) => {
+            ((CC, DC) => {
+              const lC = (0, XC.c)(),
+                oC = (0, LC.i)("emoteWheel");
+              if ("wheel" === (0, hC.k)().emoteButton) return CC.wasPressed(oC) && (cC.c.consumeButton(oC), aC.h.zb("requestEmoteWheelPadOpen", !0)), (0, XC.c)() !== lC;
+              const PC = CD.update(CC.wasPressed(oC), CC.isHeld(oC), DC, GC());
+              return "tap" === PC ? aC.h.zb("requestEmoteRepeatLast") : "hold" === PC && (cC.c.consumeButton(oC), aC.h.zb("requestEmoteWheelPadOpen", !1)), (0, XC.c)() !== lC
+            })(DC, lC) || XD(DC, lC), DC.wasPressed((0, LC.i)("inventory")) && (cC.c.consumeButton((0, LC.i)("inventory")), (0, KC.H)(gC(), "inventory", CC.hasFullInventory())), DC.wasPressed((0, LC.i)("pause")) && (cC.c.consumeButton((0, LC.i)("pause")), (0, vC.e)() === AC.n.SOCIAL ? (0, KC.G)(gC(), AC.n.SOCIAL) : (0, KC.f)(gC())), DC.wasPressed((0, LC.i)("leaderboard")) && !(0, PC.g)() && (cC.c.consumeButton((0, LC.i)("leaderboard")), ((CC, DC) => {
+              if ("shop" === (0, IC.e)()) return aC.h.zb(eC.m), void(0, KC.G)(CC, AC.n.SHOP, !0);
+              (0, KC.L)(CC, DC, (0, MC.m)())
+            })(gC(), CC.hasLobbyTab()))
+          },
+          ED = (DC, lC) => {
+            const oC = CC.bodies();
+            ((DC, lC) => {
+              const oC = (0, LC.i)("attack"),
+                aC = DC.wasPressed(oC);
+              aC && !oD.isLatched() && (sC = CC.targetsBlock()), oD.update(aC, DC.isHeld(oC), lC, "toggle" === (0, hC.k)().attackMode), oD.isLatched() && sC ? fC.update(CC.targetsBlock(), lC) && oD.unlatch() : fC.reset(), (0, VC.g)(oD.isLatched())
+            })(DC, lC), aD.update(DC.wasPressed((0, LC.i)("use")), DC.isHeld((0, LC.i)("use")), lC, !1), vD.update(DC.isHeld((0, LC.i)("hotbarPrevious")), lC) && CC.scrollHotbar(-1), bD.update(DC.isHeld((0, LC.i)("hotbarNext")), lC) && CC.scrollHotbar(1), ((DC, lC, oC) => {
+              const aC = (0, LC.i)("perspective"),
+                PC = (0, LC.i)("pickBlock"),
+                AC = CC.pickBlockAllowed();
+              (0, HC.d)(AC && !hD && CC.targetsBlock());
+              const KC = () => {
+                lC.pickBlock() && (hD = !0, (0, HC.d)(!1))
+              };
+              if (!AC || PC !== aC) return cD.release(), DC.wasPressed(aC) && lC.swapCameraZoom(), void(AC && DC.wasPressed(PC) && KC());
+              const vC = cD.update(DC.wasPressed(PC), DC.isHeld(PC), oC, GC());
+              "tap" === vC ? KC() : "hold" === vC && lC.swapCameraZoom()
+            })(DC, oC, lC), ((DC, lC, oC) => {
+              const aC = (0, LC.i)("drop");
+              if (DC.wasPressed(aC)) {
+                lC.dropItem(!1);
+                const CC = (0, hC.k)();
+                "off" !== CC.buttonRepeat && (wC = oC, uC = mC.c[CC.tapHoldTime].dropStackMs, (0, OC.h)(uC))
+              }
+              null !== wC && (!DC.isHeld(aC) || CC.selectedSlotEmpty() ? BC() : oC - wC >= uC && (BC(), lC.dropItem(!0)))
+            })(DC, oC, lC), DD.update(oC, DC, lC, GC()), RD(DC, lC)
+          },
+          xD = cC.c.register({
+            name: "gameplay",
+            isActive: () => {
+              const DC = PD && "keyboardMouse" === oC.e.get("activeInputDevice") && !(0, kC.K)(),
+                lC = (0, kC.k)() ? [TC.d] : [];
+              return ((0, kC.k)() || DC) && (0, yC.e)(lC) && CC.hasPlayer()
+            },
+            onFrame: CC => {
+              const DC = performance.now(),
+                lC = (0, hC.k)(),
+                oC = (0, qC.p)(CC, (0, qC.i)(lC, (0, LC.i)("pause"), (0, tC.b)().isSupported())),
+                aC = (0, qC.h)(oC, lC.swapSticks);
+              return (0, kC.k)() ? (KD = !1, (0, yC.e)() ? (LD = !1, NC.update(aC.look, lC, oC.isHeld((0, LC.i)("use"))), iD(oC, aC.move, DC), void ED(oC, DC)) : (LD || (LD = !0, bC.lostToPadScreen(), rD()), void XD(oC, DC))) : (KD || (QD(), KD = !0), void iD(oC, aC.move, DC))
+            },
+            onDeactivate: CC => {
+              (0, kC.k)() && bC.lostToPadScreen(), rD(CC)
+            },
+            onPeekFrame: DC => {
+              (0, kC.k)() && (0, yC.e)(TC.g) && CC.hasPlayer() ? iD(DC, (0, qC.h)(DC, (0, hC.k)().swapSticks).move, performance.now(), !0) : rD()
+            }
+          }),
+          nD = (0, TC.e)(CC),
+          wD = (() => {
+            const CC = aC.h.subscribe(UC.b, (CC => {
+              !CC && (0, kC.k)() && "inGame" === oC.e.get("gameState") && aC.h.zb("showBottomMessage", {
+                message: [{
+                  translationKey: "controller:disconnected"
+                }],
+                timeoutLength: 3e3,
+                type: "Warning"
+              })
+            }));
+            return () => {
+              aC.h.unsubscribe(CC)
+            }
+          })();
+        return () => {
+          rD(), CC.uninstall(), (0, JC.d)(!1), (0, HC.d)(!1), aC.h.unsubscribe(xC), aC.h.unsubscribe(lD), xD(), nD(), wD(), NC.uninstall()
         }
-      }(WW, OW, iW)));
-      return () => {
-        for (const WW of OW) WW?.()
+      }
+  },
+  43082: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => QC,
+      e: () => yC,
+      g: () => kC
+    });
+    var oC = lC(1438),
+      aC = lC(5218),
+      PC = lC(10181),
+      AC = lC(38983),
+      KC = lC(1980),
+      LC = lC(1304),
+      vC = lC(9628),
+      bC = lC(10107),
+      cC = lC(10198);
+    const hC = {
+        emoteWheel: PC.g,
+        quickChatWheel: bC.d,
+        actionWheel: cC.o
+      },
+      kC = Object.keys(hC),
+      QC = "dead",
+      rC = CC => (0, oC.r)().includes(CC),
+      yC = CC => {
+        const DC = [(0, vC.g)(QC, (() => CC.hasPlayer() && CC.isPlayerDead())), (0, vC.g)("sleeping", (() => rC(AC.h))), (0, vC.g)("turnstile", (() => rC(LC.e))), (0, vC.g)("videoAd", KC.c), (0, vC.g)("replay", (() => (0, aC.g)() || CC.isReplayMode())), (0, vC.g)("freeCamera", (() => CC.isFreeCameraOn())), ...Object.entries(hC).map((CC => {
+          let [DC, lC] = CC;
+          return (0, vC.g)(DC, lC)
+        }))];
+        return () => {
+          for (const CC of DC) CC()
+        }
+      }
+  },
+  43075: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC,
+      g: () => LC,
+      h: () => KC,
+      i: () => bC,
+      l: () => AC,
+      n: () => PC,
+      o: () => vC,
+      p: () => cC
+    });
+    var oC = lC(9572);
+    class aC {
+      constructor() {
+        this.fullTiltSinceMs = null
+      }
+      update(CC, DC, lC) {
+        const aC = (0, oC.m)(CC, DC.lookDeadzone);
+        if (Math.hypot(aC.x, aC.y) < .9 || Math.abs(aC.x) < Math.abs(aC.y)) return this.fullTiltSinceMs = null, 1;
+        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = lC);
+        const PC = (AC = DC.lookSensitivityX, Math.min(1, 100 / AC));
+        var AC;
+        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (lC - this.fullTiltSinceMs - 250 * PC) / (200 * PC)))
+      }
+      reset() {
+        this.fullTiltSinceMs = null
+      }
+    }
+    const PC = (CC, DC, lC, aC, PC) => {
+        let AC = 1;
+        return "boost" === lC.lookCurve ? AC = CC.update(DC, lC, PC) : CC.reset(),
+          function(CC, DC) {
+            let {
+              yawBoost: lC = 1,
+              aiming: aC = !1
+            } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+            const PC = (0, oC.j)((0, oC.m)(CC, DC.lookDeadzone), DC.lookCurve),
+              AC = 220 * Math.PI / 180,
+              KC = aC ? DC.aimLookSensitivity / 100 : 1,
+              LC = DC.lookSensitivityX / 100 * KC,
+              vC = DC.lookSensitivityY / 100 * KC;
+            return {
+              yawRadPerSec: PC.x * AC * LC * lC * (DC.invertLookX ? -1 : 1),
+              pitchRadPerSec: PC.y * AC * .7 * vC * (DC.invertLookY ? -1 : 1)
+            }
+          }(DC, lC, {
+            yawBoost: AC,
+            aiming: aC
+          })
+      },
+      AC = (CC, DC) => {
+        const lC = Math.max(0, Math.min(250, DC)) / 1e3;
+        return {
+          mJ: CC.yawRadPerSec * lC,
+          GJ: CC.pitchRadPerSec * lC
+        }
+      },
+      KC = (CC, DC) => DC ? {
+        move: CC.rightStick,
+        look: CC.leftStick
+      } : {
+        move: CC.leftStick,
+        look: CC.rightStick
+      },
+      LC = (CC, DC) => {
+        const lC = (0, oC.m)(CC, DC),
+          aC = Math.min(1, Math.hypot(lC.x, lC.y));
+        return {
+          magnitude: aC,
+          speed: Math.min(1, aC / .8),
+          headingOffset: 0 === aC ? 0 : Math.atan2(lC.x, -lC.y),
+          x: lC.x,
+          y: lC.y
+        }
+      },
+      vC = (CC, DC) => {
+        let {
+          sprintPressed: lC,
+          magnitude: oC,
+          autoSprint: aC,
+          nowMs: PC
+        } = DC;
+        const AC = lC ? PC : CC.latchedAtMs,
+          KC = (CC => {
+            let {
+              running: DC,
+              magnitude: lC,
+              sprintPressed: oC,
+              autoSprint: aC
+            } = CC;
+            return !(lC < .5) && (!!oC || !!(aC && lC >= .9) || DC)
+          })({
+            running: CC.running,
+            magnitude: oC,
+            sprintPressed: PC - AC <= 1e3,
+            autoSprint: aC
+          });
+        return {
+          running: KC,
+          latchedAtMs: KC ? -1 / 0 : AC
+        }
+      },
+      bC = (CC, DC, lC) => lC && CC.gyroAiming && "button" === CC.gyroActivation && CC.gyroButton !== DC ? CC.gyroButton : null,
+      cC = (CC, DC) => DC ? {
+        ...CC,
+        isHeld: lC => lC !== DC && CC.isHeld(lC),
+        wasPressed: lC => lC !== DC && CC.wasPressed(lC),
+        wasReleased: lC => lC !== DC && CC.wasReleased(lC),
+        value: lC => lC === DC ? 0 : CC.value(lC)
+      } : CC
+  },
+  43097: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => aC,
+      f: () => oC
+    });
+    const oC = CC => {
+      let {
+        mode: DC,
+        sneakHeld: lC,
+        sneakPressed: oC,
+        sneakTogglePressed: aC,
+        descending: PC,
+        canCrouch: AC,
+        toggled: KC
+      } = CC;
+      return AC ? PC ? {
+        crouchHeld: lC,
+        toggled: !1
+      } : "hold" === DC ? {
+        crouchHeld: lC,
+        toggled: aC ? !KC : KC
+      } : {
+        crouchHeld: !1,
+        toggled: oC || aC ? !KC : KC
+      } : {
+        crouchHeld: !1,
+        toggled: !1
+      }
+    };
+    class aC {
+      constructor() {
+        this.regainPending = !1, this.regainedAtMs = -1 / 0, this.graceEndsMs = -1 / 0, this.ignoringHeld = !1
+      }
+      lostToPadScreen() {
+        this.regainPending = !0
+      }
+      filter(CC, DC) {
+        this.regainPending && (this.regainPending = !1, this.regainedAtMs = DC, this.graceEndsMs = DC + 500);
+        const lC = DC < this.graceEndsMs;
+        return lC && (CC.sneakPressed || CC.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, DC + 300))), CC.sneakHeld ? lC && CC.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
+          sneakHeld: CC.sneakHeld && !this.ignoringHeld,
+          sneakPressed: CC.sneakPressed && !this.ignoringHeld,
+          sneakTogglePressed: CC.sneakTogglePressed && !lC
+        }
       }
     }
   },
-  38299: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW,
-      h: () => EW
+  43067: (CC, DC, lC) => {
+    lC(10238)
+  },
+  43072: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => RC
     });
-    const mW = {};
-
-    function EW(WW, iW) {
-      mW[WW] = iW
-    }
-
-    function NW(WW) {
-      return mW[WW]
-    }
+    var oC = lC(29),
+      aC = lC(10181),
+      PC = lC(10193),
+      AC = lC(9583),
+      KC = lC(9612),
+      LC = lC(9589),
+      vC = lC(43075),
+      bC = lC(43082),
+      cC = lC(9628),
+      hC = lC(9572),
+      kC = lC(10107),
+      QC = lC(10198);
+    const rC = [{
+        isOpen: aC.j,
+        openButton: () => (0, AC.i)("emoteWheel"),
+        aim: CC => {
+          oC.h.zb("emoteWheelPadAim", CC)
+        },
+        commit: CC => {
+          oC.h.zb("requestEmoteWheelPadCommit", CC)
+        },
+        close: () => {
+          oC.h.zb("requestEmoteWheelClose")
+        }
+      }, {
+        isOpen: kC.d,
+        openButton: () => (0, AC.i)("chat"),
+        aim: CC => {
+          oC.h.zb(kC.f, CC)
+        },
+        commit: CC => {
+          oC.h.zb(kC.k, CC)
+        },
+        close: () => {
+          oC.h.zb(kC.i)
+        },
+        keptOpenBy: [bC.d]
+      }, {
+        isOpen: QC.o,
+        openButton: () => (0, AC.i)("actionButton"),
+        aim: CC => {
+          oC.h.zb(QC.c, CC)
+        },
+        commit: CC => {
+          oC.h.zb(QC.g, CC)
+        },
+        close: () => {
+          oC.h.zb(QC.f)
+        }
+      }],
+      yC = () => {
+        var CC;
+        return null !== (CC = rC.find((CC => CC.isOpen()))) && void 0 !== CC ? CC : null
+      },
+      iC = CC => (0, AC.S)(CC.openButton()),
+      XC = (CC, DC) => !(0, hC.J)(CC.frame.values, DC),
+      RC = () => {
+        let CC = null,
+          DC = !1,
+          lC = !1;
+        return KC.c.register({
+          name: "wheel",
+          isActive: () => null !== yC(),
+          peek: () => {
+            const CC = yC();
+            return CC && iC(CC) ? null : {
+              over: "gameplay",
+              stick: (0, LC.k)().swapSticks ? "right" : "left"
+            }
+          },
+          onFrame: oC => {
+            var aC;
+            const hC = yC();
+            if (!hC) return;
+            if (null !== (0, cC.b)([...bC.g, ...null !== (aC = hC.keptOpenBy) && void 0 !== aC ? aC : []])) return void hC.close();
+            const kC = hC.openButton(),
+              QC = (0, vC.h)(oC.frame, (0, LC.k)().swapSticks),
+              rC = iC(hC) ? QC.move : QC.look;
+            CC !== hC ? (CC = hC, DC = !XC(oC, kC) || Math.hypot(rC.x, rC.y) >= PC.y, lC = !1) : lC && (lC = !1, XC(oC, kC) && (DC = !1)), hC.aim(rC);
+            const RC = (0, AC.i)("menuConfirm"),
+              EC = (0, AC.i)("menuBack");
+            return oC.wasPressed(EC) ? (KC.c.consumeButton(EC), void hC.close()) : oC.wasPressed(RC) || oC.wasPressed(kC) ? (KC.c.consumeButton(RC), KC.c.consumeButton(kC), void hC.commit(!1)) : void(DC && XC(oC, kC) && (DC = !1, hC.commit(!0)))
+          },
+          onDeactivate: () => {
+            lC = null !== CC && yC() === CC, lC || (CC = null, DC = !1)
+          }
+        })
+      }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

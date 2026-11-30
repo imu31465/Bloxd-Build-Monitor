@@ -1,187 +1,187 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  37868: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => jW,
-      h: () => UW,
-      l: () => xW,
-      o: () => ZW
+  38756: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => yC,
+      f: () => iC,
+      j: () => hC,
+      m: () => cC
     });
-    var mW = OW(35220),
-      EW = OW(3361),
-      NW = OW(3368),
-      PW = OW(9954),
-      LW = OW(1526),
-      cW = OW(62),
-      wW = OW(80),
-      tW = OW(1283);
+    var oC = lC(35823),
+      aC = lC(3597),
+      PC = lC(3603),
+      AC = lC(10116),
+      KC = lC(1692),
+      LC = lC(81),
+      vC = lC(100),
+      bC = lC(1431);
 
-    function ZW() {
-      var WW;
-      return (0, LW.g)(EW.g, (0, EW.F)()), (0, tW.jsx)(tW.Fragment, {
-        children: null === (WW = (0, EW.F)()) || void 0 === WW ? void 0 : WW.content
+    function cC() {
+      var CC;
+      return (0, KC.k)(aC.g, (0, aC.w)()), (0, bC.jsx)(bC.Fragment, {
+        children: null === (CC = (0, aC.w)()) || void 0 === CC ? void 0 : CC.content
       })
     }
 
-    function xW(WW) {
-      var iW;
+    function hC(CC) {
+      var DC;
       let {
-        show: OW
-      } = WW;
-      (0, LW.g)(EW.g, (0, EW.F)());
-      const wW = null === (iW = (0, EW.F)()) || void 0 === iW ? void 0 : iW.menu;
-      return (0, cW.useEffect)((() => {
-        var WW;
-        OW || (null === wW || void 0 === wW || null === (WW = wW.onClose) || void 0 === WW || WW.call(wW), (0, NW.s)())
-      }), [OW, wW]), (0, cW.useEffect)((() => OW ? (0, PW.e)(NW.C, NW.f) : void 0), [OW]), (0, tW.jsx)(mW.d, {
-        showing: OW,
+        show: lC
+      } = CC;
+      (0, KC.k)(aC.g, (0, aC.w)());
+      const vC = null === (DC = (0, aC.w)()) || void 0 === DC ? void 0 : DC.menu;
+      return (0, LC.useEffect)((() => {
+        var CC;
+        lC || (null === vC || void 0 === vC || null === (CC = vC.onClose) || void 0 === CC || CC.call(vC), (0, PC.q)())
+      }), [lC, vC]), (0, LC.useEffect)((() => lC ? (0, AC.g)(PC.B, PC.i) : void 0), [lC]), (0, bC.jsx)(oC.e, {
+        showing: lC,
         globallyUniqueKey: "clientGameMenu",
-        children: null === wW || void 0 === wW ? void 0 : wW.content
+        children: null === vC || void 0 === vC ? void 0 : vC.content
       })
     }
-    const lW = new Map,
-      AW = new Set;
+    const kC = new Map,
+      QC = new Set;
 
-    function bW(WW, iW) {
-      iW ? lW.set(WW, iW) : lW.delete(WW);
-      for (const OW of AW) OW()
+    function rC(CC, DC) {
+      DC ? kC.set(CC, DC) : kC.delete(CC);
+      for (const lC of QC) lC()
     }
 
-    function jW(WW) {
+    function yC(CC) {
       let {
-        placement: iW = "bottom"
-      } = WW;
-      const OW = (0, cW.useRef)(null);
-      return (0, cW.useLayoutEffect)((() => {
-        const WW = OW.current;
-        return bW(iW, WW), () => {
-          lW.get(iW) === WW && bW(iW, null)
+        placement: DC = "bottom"
+      } = CC;
+      const lC = (0, LC.useRef)(null);
+      return (0, LC.useLayoutEffect)((() => {
+        const CC = lC.current;
+        return rC(DC, CC), () => {
+          kC.get(DC) === CC && rC(DC, null)
         }
-      }), [iW]), (0, tW.jsx)("div", {
-        ref: OW,
-        id: `clientGameHud-${iW}`,
+      }), [DC]), (0, bC.jsx)("div", {
+        ref: lC,
+        id: `clientGameHud-${DC}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function UW(WW) {
+    function iC(CC) {
       let {
-        children: iW,
-        placement: OW = "bottom"
-      } = WW;
-      const [mW, EW] = (0, cW.useState)((() => {
-        var WW;
-        return null !== (WW = lW.get(OW)) && void 0 !== WW ? WW : null
+        children: DC,
+        placement: lC = "bottom"
+      } = CC;
+      const [oC, aC] = (0, LC.useState)((() => {
+        var CC;
+        return null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null
       }));
-      return (0, cW.useEffect)((() => {
-        const WW = () => {
-          var WW;
-          EW(null !== (WW = lW.get(OW)) && void 0 !== WW ? WW : null)
+      return (0, LC.useEffect)((() => {
+        const CC = () => {
+          var CC;
+          aC(null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null)
         };
-        return AW.add(WW), WW(), () => {
-          AW.delete(WW)
+        return QC.add(CC), CC(), () => {
+          QC.delete(CC)
         }
-      }), [OW]), mW ? (0, wW.createPortal)(iW, mW) : null
+      }), [lC]), oC ? (0, vC.createPortal)(DC, oC) : null
     }
   },
-  35220: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW
+  35823: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC
     });
-    var mW = OW(5243),
-      EW = OW(5251);
+    var oC = lC(5590),
+      aC = lC(5593);
 
-    function NW(WW) {
+    function PC(CC) {
       let {
-        children: iW,
-        showing: OW,
-        globallyUniqueKey: NW,
-        alwaysMountChildren: PW = !1,
-        doGameplayStartStopOnShow: LW = !0,
-        keepsMovement: cW = !1
-      } = WW;
-      return (0, EW.b)(!0, OW, NW, cW), (0, mW.b)(LW, OW), OW || PW ? iW : null
+        children: DC,
+        showing: lC,
+        globallyUniqueKey: PC,
+        alwaysMountChildren: AC = !1,
+        doGameplayStartStopOnShow: KC = !0,
+        keepsMovement: LC = !1
+      } = CC;
+      return (0, aC.c)(!0, lC, PC, LC), (0, oC.c)(KC, lC), lC || AC ? DC : null
     }
   },
-  9954: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW,
-      e: () => EW
+  10116: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC,
+      g: () => aC
     });
-    let mW = null;
-    const EW = function(WW) {
-        const iW = {
-          cycle: WW,
+    let oC = null;
+    const aC = function(CC) {
+        const DC = {
+          cycle: CC,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return mW = iW, () => {
-          mW === iW && (mW = null)
+        return oC = DC, () => {
+          oC === DC && (oC = null)
         }
       },
-      NW = () => {
-        var WW;
-        return null !== (WW = mW) && void 0 !== WW && WW.canCycle() ? mW.cycle : null
+      PC = () => {
+        var CC;
+        return null !== (CC = oC) && void 0 !== CC && CC.canCycle() ? oC.cycle : null
       }
   },
-  37980: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => EW,
-      c: () => NW
+  38883: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC,
+      g: () => PC
     });
-    const mW = new Map;
+    const oC = new Map;
 
-    function EW(WW) {
-      var iW;
-      return null === WW ? null : null !== (iW = mW.get(WW)) && void 0 !== iW ? iW : null
+    function aC(CC) {
+      var DC;
+      return null === CC ? null : null !== (DC = oC.get(CC)) && void 0 !== DC ? DC : null
     }
 
-    function NW(WW, iW) {
-      return mW.set(WW, iW), () => {
-        mW.get(WW) === iW && mW.delete(WW)
+    function PC(CC, DC) {
+      return oC.set(CC, DC), () => {
+        oC.get(CC) === DC && oC.delete(CC)
       }
     }
   },
-  39606: (WW, iW, OW) => {
-    OW.d(iW, {
-      C: () => yW,
-      F: () => KW,
-      G: () => MW,
-      J: () => xW,
-      M: () => bW,
-      N: () => UW,
-      O: () => EW,
-      c: () => tW,
-      f: () => cW,
-      j: () => sW,
-      l: () => wW,
-      n: () => LW,
-      q: () => PW,
-      t: () => NW,
-      w: () => YW,
-      x: () => lW,
-      y: () => SW
+  40497: (CC, DC, lC) => {
+    lC.d(DC, {
+      B: () => uC,
+      D: () => xC,
+      F: () => EC,
+      I: () => hC,
+      L: () => rC,
+      M: () => iC,
+      O: () => aC,
+      c: () => bC,
+      e: () => LC,
+      i: () => RC,
+      j: () => vC,
+      n: () => KC,
+      o: () => AC,
+      s: () => PC,
+      u: () => wC,
+      w: () => kC,
+      x: () => nC
     });
-    var mW = OW(5797);
+    var oC = lC(10796);
 
-    function EW(WW) {
-      return Math.floor(WW).toLocaleString("en-US")
+    function aC(CC) {
+      return Math.floor(CC).toLocaleString("en-US")
     }
-    const NW = 2e3,
-      PW = .005,
-      LW = .001,
-      cW = 2,
-      wW = "Fluid Tank",
-      tW = "Coolant Mixer",
-      ZW = 144;
+    const PC = 2e3,
+      AC = .005,
+      KC = .001,
+      LC = 2,
+      vC = "Fluid Tank",
+      bC = "Coolant Mixer",
+      cC = 144;
 
-    function xW(WW) {
-      const iW = WW.split("|")[0];
-      return (0, mW.p)(iW) ? iW === mW.e ? "cryo" : "water" : null
+    function hC(CC) {
+      const DC = CC.split("|")[0];
+      return (0, oC.g)(DC) ? DC === oC.c ? "cryo" : "water" : null
     }
-    const lW = [
+    const kC = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 1, 0],
@@ -189,43 +189,43 @@ export const modules = {
         [0, 0, 1],
         [0, 0, -1]
       ],
-      AW = 63;
+      QC = 63;
 
-    function bW(WW) {
-      let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      const OW = iW ? function(WW, iW, OW) {
-        const mW = lW.findIndex((mW => {
-          let [EW, NW, PW] = mW;
-          return EW === WW && NW === iW && PW === OW
+    function rC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      const lC = DC ? function(CC, DC, lC) {
+        const oC = kC.findIndex((oC => {
+          let [aC, PC, AC] = oC;
+          return aC === CC && PC === DC && AC === lC
         }));
-        return mW < 0 ? 0 : 1 << mW
-      }(iW[0], iW[1], iW[2]) : 0;
-      return "maker" === WW ? {
-        kind: WW,
-        faces: OW
-      } : "user" === WW ? {
-        kind: WW,
-        faces: AW & ~OW
+        return oC < 0 ? 0 : 1 << oC
+      }(DC[0], DC[1], DC[2]) : 0;
+      return "maker" === CC ? {
+        kind: CC,
+        faces: lC
+      } : "user" === CC ? {
+        kind: CC,
+        faces: QC & ~lC
       } : {
-        kind: WW,
-        faces: AW
+        kind: CC,
+        faces: QC
       }
     }
 
-    function jW(WW) {
-      return "pipe" === WW || "tank" === WW || "maker" === WW
+    function yC(CC) {
+      return "pipe" === CC || "tank" === CC || "maker" === CC
     }
 
-    function UW(WW, iW, OW) {
-      return 0 !== (WW.faces & 1 << OW) && 0 !== (iW.faces & 1 << (1 ^ OW)) && (jW(WW.kind) || jW(iW.kind))
+    function iC(CC, DC, lC) {
+      return 0 !== (CC.faces & 1 << lC) && 0 !== (DC.faces & 1 << (1 ^ lC)) && (yC(CC.kind) || yC(DC.kind))
     }
-    const kW = (WW, iW, OW, mW) => ({
-        input: WW,
-        inputAmount: mW,
-        output: iW,
-        outputAmount: OW
+    const XC = (CC, DC, lC, oC) => ({
+        input: CC,
+        inputAmount: oC,
+        output: DC,
+        outputAmount: lC
       }),
-      sW = {
+      RC = {
         Condenser: {
           kind: "Condenser",
           opMs: 2e3,
@@ -244,7 +244,7 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [1, 2, 3],
-          recipes: [kW("Uranium Grit", "Uranium Pellet", 1, 12), kW("Spent Pellet", "Plutonium Pellet", 1, 4)],
+          recipes: [XC("Uranium Grit", "Uranium Pellet", 1, 12), XC("Spent Pellet", "Plutonium Pellet", 1, 4)],
           powerPerOp: 600,
           waterPerOp: 24
         },
@@ -265,57 +265,57 @@ export const modules = {
           inputSlot: 0,
           fuelSlot: null,
           outputSlots: [],
-          recipes: [kW("Biomass", "", 0, 1)],
+          recipes: [XC("Biomass", "", 0, 1)],
           powerPerOp: 720,
           waterPerOp: 144,
-          cryoMade: ZW,
+          cryoMade: cC,
           couplable: !0,
           couplerSlot: 1
         }
       };
 
-    function MW(WW, iW) {
-      return 1e3 * (null !== iW && void 0 !== iW ? iW : 0) / WW.opMs
+    function EC(CC, DC) {
+      return 1e3 * (null !== DC && void 0 !== DC ? DC : 0) / CC.opMs
     }
 
-    function KW(WW) {
-      let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-      const OW = MW(sW["Coolant Mixer"], ZW) * iW;
-      return WW <= 0 ? 0 : Math.ceil(WW / OW - 1e-9)
+    function xC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+      const lC = EC(RC["Coolant Mixer"], cC) * DC;
+      return CC <= 0 ? 0 : Math.ceil(CC / lC - 1e-9)
     }
-    const SW = "baf2Water",
-      YW = "baf2waterclose",
-      yW = "baf2wateropen"
+    const nC = "baf2Water",
+      wC = "baf2waterclose",
+      uC = "baf2wateropen"
   },
-  39602: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => TW,
-      g: () => MW,
-      i: () => sW
+  40489: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => jC,
+      f: () => EC,
+      g: () => RC
     });
-    var mW = OW(5725),
-      EW = OW(5745),
-      NW = OW(5797),
-      PW = OW(39606),
-      LW = OW(5790);
-    const cW = (0, PW.M)("pipe"),
-      wW = (0, PW.M)("tank"),
-      tW = (0, PW.M)("port"),
-      ZW = "Reactor Port";
+    var oC = lC(10709),
+      aC = lC(10727),
+      PC = lC(10796),
+      AC = lC(40497),
+      KC = lC(10787);
+    const LC = (0, AC.L)("pipe"),
+      vC = (0, AC.L)("tank"),
+      bC = (0, AC.L)("port"),
+      cC = "Reactor Port";
 
-    function xW(WW, iW, OW) {
-      const mW = new Set([NW.h, NW.e, ZW, ...iW, ...OW, ...WW ? [PW.l] : []]);
+    function hC(CC, DC, lC) {
+      const oC = new Set([PC.e, PC.c, cC, ...DC, ...lC, ...CC ? [AC.j] : []]);
       return {
-        makers: new Set(iW),
-        roots: mW
+        makers: new Set(DC),
+        roots: oC
       }
     }
-    const lW = {
-        water: xW(!0, ["Condenser"], ["Centrifuge", "Synthesizer", PW.c]),
-        cryo: xW(!1, [PW.c], [])
+    const kC = {
+        water: hC(!0, ["Condenser"], ["Centrifuge", "Synthesizer", AC.c]),
+        cryo: hC(!1, [AC.c], [])
       },
-      AW = new Set([...lW.water.roots, ...lW.cryo.roots]),
-      bW = {
+      QC = new Set([...kC.water.roots, ...kC.cryo.roots]),
+      rC = {
         nx: [-1, 0, 0],
         ny: [0, -1, 0],
         nz: [0, 0, -1],
@@ -323,120 +323,120 @@ export const modules = {
         py: [0, 1, 0],
         pz: [0, 0, 1]
       },
-      jW = EW.g.map((WW => bW[WW])),
-      UW = jW.map((WW => {
-        let [iW, OW, mW] = WW;
-        return PW.x.findIndex((WW => {
-          let [EW, NW, PW] = WW;
-          return EW === iW && NW === OW && PW === mW
+      yC = aC.d.map((CC => rC[CC])),
+      iC = yC.map((CC => {
+        let [DC, lC, oC] = CC;
+        return AC.w.findIndex((CC => {
+          let [aC, PC, AC] = CC;
+          return aC === DC && PC === lC && AC === oC
         }))
       }));
 
-    function kW(WW) {
-      let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
-      const OW = mW.j[WW],
-        EW = null === OW || void 0 === OW ? void 0 : OW.meta.rootName,
-        xW = lW[iW];
-      if (!EW || !xW.roots.has(EW)) return null;
-      if ((0, NW.p)(EW)) return (0, PW.J)(OW.name) === iW ? cW : null;
-      if (EW === PW.l) return wW;
-      if (EW === ZW) return OW.name.endsWith("|Water") ? tW : null;
-      const [AW, bW] = LW.h[(OW.meta.rot || 1) - 1];
-      return (0, PW.M)(xW.makers.has(EW) ? "maker" : "user", [-AW, 0, -bW])
+    function XC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "water";
+      const lC = oC.j[CC],
+        aC = null === lC || void 0 === lC ? void 0 : lC.meta.rootName,
+        hC = kC[DC];
+      if (!aC || !hC.roots.has(aC)) return null;
+      if ((0, PC.g)(aC)) return (0, AC.I)(lC.name) === DC ? LC : null;
+      if (aC === AC.j) return vC;
+      if (aC === cC) return lC.name.endsWith("|Water") ? bC : null;
+      const [QC, rC] = KC.e[(lC.meta.rot || 1) - 1];
+      return (0, AC.L)(hC.makers.has(aC) ? "maker" : "user", [-QC, 0, -rC])
     }
 
-    function sW(WW, iW, OW, EW) {
-      let NW = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
+    function RC(CC, DC, lC, aC) {
+      let PC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water";
       const {
-        makers: LW
-      } = lW[NW];
-      return jW.some(((wW, tW) => {
-        var ZW, xW;
-        let [lW, AW, bW] = wW;
-        const jW = WW(iW + lW, OW + AW, EW + bW),
-          sW = kW(jW, NW);
-        return null !== sW && LW.has(null !== (ZW = null === (xW = mW.j[jW]) || void 0 === xW ? void 0 : xW.meta.rootName) && void 0 !== ZW ? ZW : "") && !(0, PW.N)(cW, sW, UW[tW])
+        makers: KC
+      } = kC[PC];
+      return yC.some(((vC, bC) => {
+        var cC, hC;
+        let [kC, QC, rC] = vC;
+        const yC = CC(DC + kC, lC + QC, aC + rC),
+          RC = XC(yC, PC);
+        return null !== RC && KC.has(null !== (cC = null === (hC = oC.j[yC]) || void 0 === hC ? void 0 : hC.meta.rootName) && void 0 !== cC ? cC : "") && !(0, AC.M)(LC, RC, iC[bC])
       }))
     }
 
-    function MW(WW) {
-      const iW = mW.j[WW];
-      return iW ? (0, PW.J)(iW.name) : null
+    function EC(CC) {
+      const DC = oC.j[CC];
+      return DC ? (0, AC.I)(DC.name) : null
     }
-    let KW = null;
+    let xC = null;
 
-    function SW(WW) {
-      if (!KW) {
-        KW = new Map;
-        for (const WW of ["water", "cryo"])
-          for (let iW = 0; iW < 64; iW++)
-            for (const OW of [!1, !0]) KW.set((0, NW.s)(WW, iW, OW), {
-              dl: WW,
-              mask: iW,
-              full: OW
+    function nC(CC) {
+      if (!xC) {
+        xC = new Map;
+        for (const CC of ["water", "cryo"])
+          for (let DC = 0; DC < 64; DC++)
+            for (const lC of [!1, !0]) xC.set((0, PC.k)(CC, DC, lC), {
+              Bk: CC,
+              mask: DC,
+              full: lC
             })
       }
-      return KW.get(WW)
+      return xC.get(CC)
     }
-    const YW = new Map(Array.from({
-      length: NW.l + 1
-    }, ((WW, iW) => [(0, NW.u)(iW), iW])));
+    const wC = new Map(Array.from({
+      length: PC.f + 1
+    }, ((CC, DC) => [(0, PC.n)(DC), DC])));
 
-    function yW(WW, iW, OW, EW, NW, PW) {
-      return jW.some(((LW, cW) => {
-        var wW, tW, ZW;
-        let [xW, lW, AW] = LW;
-        if (0 === (PW >> cW & 1)) return !1;
-        const bW = null !== (wW = null === (tW = mW.j[WW(iW + xW, OW + lW, EW + AW)]) || void 0 === tW ? void 0 : tW.name) && void 0 !== wW ? wW : "",
-          jW = SW(bW);
-        return jW ? jW.dl === NW && jW.full : (null !== (ZW = function(WW) {
-          var iW;
-          return null !== (iW = YW.get(WW)) && void 0 !== iW ? iW : null
-        }(bW)) && void 0 !== ZW ? ZW : 0) > 0
+    function uC(CC, DC, lC, aC, PC, AC) {
+      return yC.some(((KC, LC) => {
+        var vC, bC, cC;
+        let [hC, kC, QC] = KC;
+        if (0 === (AC >> LC & 1)) return !1;
+        const rC = null !== (vC = null === (bC = oC.j[CC(DC + hC, lC + kC, aC + QC)]) || void 0 === bC ? void 0 : bC.name) && void 0 !== vC ? vC : "",
+          yC = nC(rC);
+        return yC ? yC.Bk === PC && yC.full : (null !== (cC = function(CC) {
+          var DC;
+          return null !== (DC = wC.get(CC)) && void 0 !== DC ? DC : null
+        }(rC)) && void 0 !== cC ? cC : 0) > 0
       }))
     }
-    class TW {
+    class jC {
       constructor() {
-        this.reshapeOffsets = jW
+        this.reshapeOffsets = yC
       }
-      handles(WW) {
-        return null !== MW(WW)
+      handles(CC) {
+        return null !== EC(CC)
       }
-      affects(WW) {
-        var iW, OW;
-        return AW.has(null !== (iW = null === (OW = mW.j[WW]) || void 0 === OW ? void 0 : OW.meta.rootName) && void 0 !== iW ? iW : "")
+      affects(CC) {
+        var DC, lC;
+        return QC.has(null !== (DC = null === (lC = oC.j[CC]) || void 0 === lC ? void 0 : lC.meta.rootName) && void 0 !== DC ? DC : "")
       }
-      placedBy(WW) {
-        var iW;
-        return (null === (iW = mW.j[WW]) || void 0 === iW ? void 0 : iW.meta.rootName) === NW.e ? NW.h : null
+      placedBy(CC) {
+        var DC;
+        return (null === (DC = oC.j[CC]) || void 0 === DC ? void 0 : DC.meta.rootName) === PC.c ? PC.e : null
       }
-      shape(WW, iW, OW, EW, LW, wW) {
-        var tW, ZW, xW;
-        const lW = null !== (tW = null === (ZW = mW.j[LW]) || void 0 === ZW ? void 0 : ZW.name) && void 0 !== tW ? tW : "",
-          AW = wW || lW !== NW.h ? null !== (xW = (0, PW.J)(lW)) && void 0 !== xW ? xW : "water" : function(WW, iW, OW, mW) {
-            return jW.some(((EW, NW) => {
-              let [LW, wW, tW] = EW;
-              const ZW = kW(WW(iW + LW, OW + wW, mW + tW), "cryo");
-              return null !== ZW && "port" !== ZW.kind && (0, PW.N)(cW, ZW, UW[NW])
+      shape(CC, DC, lC, aC, KC, vC) {
+        var bC, cC, hC;
+        const kC = null !== (bC = null === (cC = oC.j[KC]) || void 0 === cC ? void 0 : cC.name) && void 0 !== bC ? bC : "",
+          QC = vC || kC !== PC.e ? null !== (hC = (0, AC.I)(kC)) && void 0 !== hC ? hC : "water" : function(CC, DC, lC, oC) {
+            return yC.some(((aC, PC) => {
+              let [KC, vC, bC] = aC;
+              const cC = XC(CC(DC + KC, lC + vC, oC + bC), "cryo");
+              return null !== cC && "port" !== cC.kind && (0, AC.M)(LC, cC, iC[PC])
             })) ? "cryo" : "water"
-          }(WW, iW, OW, EW),
-          bW = function(WW, iW, OW, mW) {
-            let EW = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
-              NW = 0;
-            return jW.forEach(((LW, wW) => {
-              let [tW, ZW, xW] = LW;
-              const lW = kW(WW(iW + tW, OW + ZW, mW + xW), EW);
-              lW && (0, PW.N)(cW, lW, UW[wW]) && (NW |= 1 << wW)
-            })), NW
-          }(WW, iW, OW, EW, AW),
-          sW = wW ? function(WW) {
-            var iW;
-            return !0 === (null === (iW = SW(WW)) || void 0 === iW ? void 0 : iW.full)
-          }(lW) : yW(WW, iW, OW, EW, AW, bW);
-        return (0, mW.l)((0, NW.s)(AW, bW, sW))
+          }(CC, DC, lC, aC),
+          rC = function(CC, DC, lC, oC) {
+            let aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "water",
+              PC = 0;
+            return yC.forEach(((KC, vC) => {
+              let [bC, cC, hC] = KC;
+              const kC = XC(CC(DC + bC, lC + cC, oC + hC), aC);
+              kC && (0, AC.M)(LC, kC, iC[vC]) && (PC |= 1 << vC)
+            })), PC
+          }(CC, DC, lC, aC, QC),
+          RC = vC ? function(CC) {
+            var DC;
+            return !0 === (null === (DC = nC(CC)) || void 0 === DC ? void 0 : DC.full)
+          }(kC) : uC(CC, DC, lC, aC, QC, rC);
+        return (0, oC.m)((0, PC.k)(QC, rC, RC))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

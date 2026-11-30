@@ -1,22 +1,22 @@
 export const id = 14;
 export const ids = [14];
 export const modules = {
-  40548: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      default: () => mW
+  41437: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => oC
     });
-    const mW = function(WW, iW, OW) {
-      let mW;
+    const oC = function(CC, DC, lC) {
+      let oC;
       return {
-        onCreate: WW => {
-          mW = WW
+        onCreate: CC => {
+          oC = CC
         },
-        onPlayerAltAction: (WW, iW, OW, EW, NW, PW) => {
-          PW && "Mesh" === mW.getEntityType(PW) && "Quartermaster" === mW.getEntityName(PW) && mW.openShop(WW, !1, "Armoury")
+        onPlayerAltAction: (CC, DC, lC, aC, PC, AC) => {
+          AC && "Mesh" === oC.getEntityType(AC) && "Quartermaster" === oC.getEntityName(AC) && oC.openShop(CC, !1, "Armoury")
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,218 +1,556 @@
 export const id = 103;
 export const ids = [103];
 export const modules = {
-  5533: (WW, iW, OW) => {
-    OW.d(iW, {
-      B: () => hW,
-      D: () => HW,
-      F: () => kW,
-      G: () => PW,
-      K: () => LW,
-      N: () => TW,
-      e: () => yW,
-      g: () => MW,
-      k: () => uW,
-      m: () => nW,
-      n: () => UW,
-      o: () => SW,
-      r: () => sW,
-      v: () => KW,
-      x: () => JW
+  5907: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => EC,
+      f: () => iC
     });
-    var mW = OW(5540);
-    const EW = {
+    var oC = lC(1514),
+      aC = lC(29);
+    var PC = lC(382);
+    var AC = lC(702);
+    var KC = lC(3533),
+      LC = lC(5912),
+      vC = lC(5940),
+      bC = lC(5949);
+    class cC {
+      constructor(CC, DC, lC, oC, aC, PC) {
+        this.id = CC, this.type = DC, this.parameters = lC, this.tearDownNotification = oC, this.onDonePromise = aC, this.resolveRequest = PC
+      }
+    }
+    const hC = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class kC {
+      constructor(CC, DC, lC, oC, aC, PC) {
+        this.id = CC, this.type = DC, this.parameters = lC, this.resolveRequest = oC, this.onDonePromise = aC, this.tearDownNotification = PC, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const AC = iC[DC];
+        if (!AC) throw console.error(`No QTE implementation registered for type: ${DC}`), new Error(`No QTE implementation registered for type: ${DC}`);
+        this.implementation = new AC(lC, (CC => {
+          this.isCompleted = !0, this.resolveRequest(CC)
+        }), this.tearDownNotification), this.setupInputHandlers()
+      }
+      setupInputHandlers() {
+        this.mouseSub = aC.h.subscribe("QTEMouseState", (CC => {
+          let {
+            isDown: DC
+          } = CC;
+          this.isCompleted || this.implementation.handleMouseInput(DC)
+        })), this.stopInputActions = (0, vC.h)((CC => {
+          this.isCompleted || !hC.has(CC.action) && !(0, vC.e)(CC) || this.implementation.handleMouseInput(CC.down)
+        })), this.tickSub = aC.h.subscribe("noaTick", (CC => {
+          if (this.isCompleted) return;
+          const DC = CC / 1e3;
+          this.implementation.handleTick(DC)
+        })), this.stopShellTicks = (0, LC.v)((() => {
+          this.isCompleted || this.implementation.handleTick(KC.o / 1e3)
+        }))
+      }
+      cleanup() {
+        var CC, DC;
+        this.mouseSub && (aC.h.unsubscribe(this.mouseSub), this.mouseSub = null), null === (CC = this.stopInputActions) || void 0 === CC || CC.call(this), this.stopInputActions = null, null === (DC = this.stopShellTicks) || void 0 === DC || DC.call(this), this.stopShellTicks = null, this.tickSub && (aC.h.unsubscribe(this.tickSub), this.tickSub = null)
+      }
+      async waitUntilDone() {
+        await this.onDonePromise
+      }
+      getState() {
+        return this.implementation.getState()
+      }
+      tearDown() {
+        this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
+      }
+    }
+    const QC = new oC.c,
+      rC = new Map;
+    let yC = null;
+    const iC = {
+      progressBar: class {
+        constructor(CC, DC, lC) {
+          var oC, aC, PC, AC;
+          this.resolveRequest = DC, this.tearDownNotification = lC, this.progress = 0, this.Fl = void 0, this.Jl = void 0, this.Ol = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const KC = CC;
+          this.Fl = null !== (oC = KC.Fl) && void 0 !== oC ? oC : .075, this.Jl = null !== (aC = KC.Jl) && void 0 !== aC ? aC : 1, this.progress = null !== (PC = KC.tl) && void 0 !== PC ? PC : 30, this.Ol = null !== (AC = KC.Ol) && void 0 !== AC && AC, this.parameters = KC
+        }
+        handleMouseInput(CC) {
+          CC && !this.isCompleted && (this.clickCount++, this.progress += this.Jl, this.progress >= 100 && this.complete(!0))
+        }
+        handleTick() {
+          if (!this.isCompleted)
+            if (this.progress -= this.Fl, this.Ol && this.progress <= 0) this.complete(!1);
+            else if (this.progress <= 0) this.progress = 0;
+          else if (this.progress >= 100) return void this.complete(!0)
+        }
+        complete(CC) {
+          this.isCompleted = !0, this.resolveRequest(CC)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              progress: this.progress,
+              clickCount: this.clickCount
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      timedClick: class {
+        constructor(CC, DC, lC) {
+          var oC;
+          this.resolveRequest = DC, this.tearDownNotification = lC, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = CC, this.timeWindowMs = null !== (oC = this.parameters.Wl) && void 0 !== oC ? oC : 3e3, this.startTime = Date.now()
+        }
+        handleMouseInput(CC) {
+          if (!CC || this.isCompleted) return;
+          Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
+        }
+        handleTick() {
+          if (this.isCompleted) return;
+          Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
+        }
+        complete(CC) {
+          this.isCompleted = !0, this.resolveRequest(CC)
+        }
+        getState() {
+          const CC = Date.now() - this.startTime,
+            DC = Math.max(0, this.timeWindowMs - CC);
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              timeRemaining: DC,
+              Wl: this.timeWindowMs
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      gravityBar: class {
+        constructor(CC, DC, lC) {
+          var oC;
+          this.resolveRequest = DC, this.tearDownNotification = lC, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const aC = CC;
+          this.parameters = {
+            ...aC,
+            gl: PC.d.clamp(aC.gl, .05, 1)
+          }, this.progress = null !== (oC = aC.tl) && void 0 !== oC ? oC : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+        }
+        handleMouseInput(CC) {
+          this.isMouseDown = CC
+        }
+        handleTick(CC) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(CC))
+        }
+        updateMover() {
+          this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
+          const CC = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += CC * this.parameters.zl * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+        }
+        pickNewMoverTarget() {
+          this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+        }
+        randomNumTicksUntilDirectionChange() {
+          const CC = PC.d.clamp(1 - .7 * this.parameters.Yl, 0, 1.4);
+          return Math.floor(60 * CC + 40 * Math.random())
+        }
+        updateCatchZone() {
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.Nl : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = PC.d.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const CC = this.parameters.gl / 2,
+            DC = CC,
+            lC = 1 - CC;
+          this.catchZonePosition <= DC ? (this.catchZonePosition = DC, this.catchZoneVelocity = 0) : this.catchZonePosition >= lC && (this.catchZonePosition = lC, this.catchZoneVelocity = 0)
+        }
+        isMoverInCatchZone() {
+          const CC = this.parameters.gl / 2;
+          return this.moverPosition >= this.catchZonePosition - CC && this.moverPosition <= this.catchZonePosition + CC
+        }
+        updateProgress(CC) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.pl * CC : this.progress -= this.parameters.Co * CC, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.Ol && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        }
+        complete(CC) {
+          this.isCompleted = !0, this.resolveRequest(CC)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              catchZonePosition: this.catchZonePosition,
+              gl: this.parameters.gl,
+              moverPosition: this.moverPosition,
+              progress: this.progress,
+              isCatching: this.isMoverInCatchZone()
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      precisionBar: class {
+        constructor(CC, DC, lC) {
+          var oC, aC, AC, KC, LC;
+          this.resolveRequest = DC, this.tearDownNotification = lC, this.startTime = void 0, this.speed = void 0, this.ao = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const vC = CC;
+          this.parameters = {
+            ...vC,
+            speed: null !== (oC = vC.speed) && void 0 !== oC ? oC : .5,
+            ao: PC.d.clamp(vC.ao, .05, 1),
+            label: null !== (aC = vC.label) && void 0 !== aC ? aC : [{
+              str: "Click when the marker is within the green zone."
+            }],
+            icon: null !== (AC = vC.icon) && void 0 !== AC ? AC : null,
+            scale: null !== (KC = vC.scale) && void 0 !== KC ? KC : 1,
+            rotation: null !== (LC = vC.rotation) && void 0 !== LC ? LC : 0
+          }, this.speed = this.parameters.speed, this.ao = this.parameters.ao, this.startTime = Date.now()
+        }
+        handleMouseInput(CC) {
+          if (CC) {
+            this.updateMarkerPosition();
+            const CC = Math.abs(this.markerPosition - .5) <= this.ao / 2;
+            this.complete(CC)
+          }
+        }
+        handleTick() {
+          this.isCompleted || this.updateMarkerPosition()
+        }
+        updateMarkerPosition() {
+          const CC = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = CC <= .5 ? 2 * CC : 2 - 2 * CC
+        }
+        complete(CC) {
+          this.isCompleted = !0, this.resolveRequest(CC)
+        }
+        getState() {
+          return this.updateMarkerPosition(), {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              markerPosition: this.markerPosition
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      },
+      rhythmClick: class {
+        constructor(CC, DC, lC) {
+          this.resolveRequest = DC, this.tearDownNotification = lC, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = CC, this.shrinkStartTime = Date.now()
+        }
+        handleMouseInput(CC) {
+          if (!CC || this.isCompleted) return;
+          const DC = this.getOuterCircleProgress();
+          if (DC <= this.parameters.vo && DC >= -this.parameters.vo) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.Ao) return void this.complete(!0)
+          } else this.handleMiss();
+          this.shrinkStartTime = Date.now()
+        }
+        handleMiss() {
+          this.misses++, this.lastClickResult = !1, !(0, AC.O)(this.parameters.bo) && this.misses > this.parameters.bo ? this.complete(!1) : this.shrinkStartTime = Date.now()
+        }
+        handleTick() {
+          if (this.isCompleted) return;
+          this.getOuterCircleProgress() < -this.parameters.vo && this.handleMiss()
+        }
+        getOuterCircleProgress() {
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.Ko
+        }
+        complete(CC) {
+          this.isCompleted = !0, this.resolveRequest(CC)
+        }
+        getState() {
+          return {
+            type: this.type,
+            parameters: this.parameters,
+            state: {
+              outerCircleProgress: this.getOuterCircleProgress(),
+              successes: this.successes,
+              Ao: this.parameters.Ao,
+              misses: this.misses,
+              lastClickResult: this.lastClickResult
+            },
+            isActive: !0
+          }
+        }
+        tearDown() {
+          this.tearDownNotification()
+        }
+      }
+    };
+
+    function XC() {
+      (0, bC.h)(KC.v.Qte, yC ? KC.v.Qte : 0), yC ? aC.h.zb("qteStateUpdated", yC.getState()) : aC.h.zb("qteStateUpdated", {
+        type: null,
+        typeSpecificParameters: null,
+        isActive: !1
+      })
+    }
+    class RC {
+      constructor(CC, DC) {
+        this.resultPromise = CC, this.tearDownQTE = DC
+      }
+      static create(CC, DC, lC) {
+        const oC = Promise.race([CC, DC]);
+        return new RC(oC, lC)
+      }
+      async getResult() {
+        return await this.resultPromise
+      }
+    }
+    class EC {
+      static queueQTE(CC, DC, lC) {
+        let oC, aC;
+        const PC = new Promise((CC => {
+            oC = CC
+          })),
+          AC = new Promise((CC => {
+            aC = () => {
+              CC("qteTornDown")
+            }
+          })),
+          KC = Promise.race([PC, AC]).then((() => {})),
+          LC = new cC(CC, DC, lC, aC, KC, oC);
+        return rC.set(CC, LC), QC.enqueue(LC), yC || this.processNextQTE(), RC.create(PC, AC, aC)
+      }
+      static async processNextQTE() {
+        if (yC || QC.yc()) return void(QC.yc() && yC && (yC = null, XC()));
+        const CC = await QC.dequeue();
+        if (!rC.has(CC.id)) return void await this.processNextQTE();
+        rC.delete(CC.id);
+        const DC = new kC(CC.id, CC.type, CC.parameters, CC.resolveRequest, CC.onDonePromise, CC.tearDownNotification);
+        yC = DC, XC();
+        try {
+          await DC.waitUntilDone()
+        } catch (lC) {
+          console.error("Error while waiting for QTE to resolve:", lC.stack)
+        }
+        yC === DC && (yC.cleanup(), yC = null, XC()), await this.processNextQTE()
+      }
+      static cancelQTE(CC) {
+        if (yC && yC.id === CC) return yC.tearDown(), yC = null, XC(), void this.processNextQTE();
+        const DC = rC.get(CC);
+        DC && (rC.delete(CC), DC.tearDownNotification())
+      }
+      static getCurrentState() {
+        return yC ? yC.getState() : {
+          type: null,
+          parameters: null,
+          state: null,
+          isActive: !1
+        }
+      }
+      static reset() {
+        yC && (yC.tearDown(), yC = null), rC.forEach(((CC, DC) => {
+          this.cancelQTE(DC)
+        })), QC.emptyQueue(), rC.clear(), XC()
+      }
+    }
+  },
+  5912: (CC, DC, lC) => {
+    lC.d(DC, {
+      B: () => XC,
+      C: () => AC,
+      F: () => KC,
+      G: () => jC,
+      d: () => uC,
+      e: () => EC,
+      f: () => UC,
+      g: () => ZC,
+      j: () => iC,
+      m: () => nC,
+      p: () => RC,
+      s: () => xC,
+      v: () => SC,
+      x: () => BC,
+      z: () => sC
+    });
+    var oC = lC(5920);
+    const aC = {
       lockPointer: () => !1,
       unlockPointer: () => {},
       leaveGame: () => {}
     };
-    let NW = EW;
+    let PC = aC;
 
-    function PW(WW) {
-      NW = null !== WW && void 0 !== WW ? WW : EW
+    function AC(CC) {
+      PC = null !== CC && void 0 !== CC ? CC : aC
     }
 
-    function LW() {
-      return NW
+    function KC() {
+      return PC
     }
-    const cW = new Set,
-      wW = new Set;
-    let tW = -1;
-    const ZW = new Set,
-      xW = new Set;
-    let lW = 0,
-      AW = 0;
-    const bW = new Set,
-      jW = new Set;
+    const LC = new Set,
+      vC = new Set;
+    let bC = -1;
+    const cC = new Set,
+      hC = new Set;
+    let kC = 0,
+      QC = 0;
+    const rC = new Set,
+      yC = new Set;
 
-    function UW(WW) {
-      return cW.add(WW), () => {
-        cW.delete(WW)
+    function iC(CC) {
+      return LC.add(CC), () => {
+        LC.delete(CC)
       }
     }
 
-    function kW(WW, iW) {
-      for (const mW of cW) try {
-        mW(WW)
-      } catch (OW) {
-        iW(OW)
+    function XC(CC, DC) {
+      for (const oC of LC) try {
+        oC(CC)
+      } catch (lC) {
+        DC(lC)
       }
     }
 
-    function sW(WW) {
-      return wW.add(WW), () => {
-        wW.delete(WW)
+    function RC(CC) {
+      return vC.add(CC), () => {
+        vC.delete(CC)
       }
     }
 
-    function MW(WW, iW) {
-      const OW = tW < 0 ? 0 : WW - tW;
-      tW = WW;
-      for (const EW of wW) try {
-        EW(OW)
-      } catch (mW) {
-        iW(mW)
+    function EC(CC, DC) {
+      const lC = bC < 0 ? 0 : CC - bC;
+      bC = CC;
+      for (const aC of vC) try {
+        aC(lC)
+      } catch (oC) {
+        DC(oC)
       }
     }
 
-    function KW(WW) {
-      return ZW.add(WW), () => {
-        ZW.delete(WW)
+    function xC(CC) {
+      return cC.add(CC), () => {
+        cC.delete(CC)
       }
     }
 
-    function SW(WW) {
-      return xW.add(WW), () => {
-        xW.delete(WW)
+    function nC(CC) {
+      return hC.add(CC), () => {
+        hC.delete(CC)
       }
     }
-    let YW = 0;
+    let wC = 0;
 
-    function yW(WW) {
-      YW += WW
+    function uC(CC) {
+      wC += CC
     }
 
-    function TW() {
-      const WW = YW;
-      return YW = 0, WW
+    function jC() {
+      const CC = wC;
+      return wC = 0, CC
     }
 
-    function JW(WW) {
-      return bW.add(WW), () => {
-        bW.delete(WW)
-      }
-    }
-
-    function hW(WW) {
-      return jW.add(WW), () => {
-        jW.delete(WW)
+    function SC(CC) {
+      return rC.add(CC), () => {
+        rC.delete(CC)
       }
     }
 
-    function HW() {
-      lW = 0, AW = 0, tW = -1
+    function BC(CC) {
+      return yC.add(CC), () => {
+        yC.delete(CC)
+      }
     }
 
-    function nW(WW, iW) {
-      if ("paced" === WW) return AW += iW, null;
-      if ("drawn" !== WW && "skipped" !== WW) return null;
-      const OW = iW + AW;
-      return AW = 0, OW
+    function sC() {
+      kC = 0, QC = 0, bC = -1
     }
 
-    function uW(WW, iW, OW, EW) {
-      const NW = (0, mW.g)(iW),
-        PW = WW > 0 ? performance.now() : 0;
-      for (let mW = 0; mW < WW; mW++)
-        for (const WW of bW) try {
-          WW()
-        } catch (LW) {
-          EW(LW)
+    function ZC(CC, DC) {
+      if ("paced" === CC) return QC += DC, null;
+      if ("drawn" !== CC && "skipped" !== CC) return null;
+      const lC = DC + QC;
+      return QC = 0, lC
+    }
+
+    function UC(CC, DC, lC, aC) {
+      const PC = (0, oC.e)(DC),
+        AC = CC > 0 ? performance.now() : 0;
+      for (let oC = 0; oC < CC; oC++)
+        for (const CC of rC) try {
+          CC()
+        } catch (KC) {
+          aC(KC)
         }
-      if (WW > 0 && yW(performance.now() - PW), null !== OW) {
-        for (const WW of ZW) try {
-          WW(OW)
-        } catch (LW) {
-          EW(LW)
+      if (CC > 0 && uC(performance.now() - AC), null !== lC) {
+        for (const CC of cC) try {
+          CC(lC)
+        } catch (KC) {
+          aC(KC)
         }
-        lW += OW
+        kC += lC
       }
-      if ("drawn" === iW) {
-        const WW = lW;
-        lW = 0;
-        for (const iW of xW) try {
-          iW(WW)
-        } catch (LW) {
-          EW(LW)
+      if ("drawn" === DC) {
+        const CC = kC;
+        kC = 0;
+        for (const DC of hC) try {
+          DC(CC)
+        } catch (KC) {
+          aC(KC)
         }
       }
-      for (const mW of jW) try {
-        mW(WW, NW)
-      } catch (LW) {
-        EW(LW)
+      for (const oC of yC) try {
+        oC(CC, PC)
+      } catch (KC) {
+        aC(KC)
       }
     }
   },
-  42411: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => mW
+  5940: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => LC,
+      e: () => PC,
+      h: () => KC
     });
-    const mW = {
-      stop: () => mW,
-      fade: () => mW,
-      rate: () => mW,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => mW,
-      setPannerAttr: () => mW,
-      setPosition: () => mW
-    }
-  },
-  5560: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => cW,
-      f: () => NW,
-      g: () => LW
-    });
-    var mW = OW(3305),
-      EW = OW(5568);
+    var oC = lC(3533),
+      aC = lC(5943);
 
-    function NW(WW) {
+    function PC(CC) {
       let {
-        action: iW,
-        flags: OW
-      } = WW;
-      return "mid-fire" === iW && 0 !== (OW & mW.e.AltLeftClick)
+        action: DC,
+        flags: lC
+      } = CC;
+      return "mid-fire" === DC && 0 !== (lC & oC.b.AltLeftClick)
     }
-    const PW = new Set;
+    const AC = new Set;
 
-    function LW(WW) {
-      return PW.add(WW), () => {
-        PW.delete(WW)
+    function KC(CC) {
+      return AC.add(CC), () => {
+        AC.delete(CC)
       }
     }
 
-    function cW(WW) {
-      const iW = EW.e[255 & WW];
-      if (void 0 === iW) return;
-      const OW = WW >>> 8 & 255,
-        NW = {
-          action: iW,
-          down: 0 !== (OW & mW.e.Down),
-          flags: OW,
-          press: WW >>> 16
+    function LC(CC) {
+      const DC = aC.e[255 & CC];
+      if (void 0 === DC) return;
+      const lC = CC >>> 8 & 255,
+        PC = {
+          action: DC,
+          down: 0 !== (lC & oC.b.Down),
+          flags: lC,
+          press: CC >>> 16
         };
-      for (const mW of PW) mW(NW)
+      for (const oC of AC) oC(PC)
     }
   },
-  5568: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW,
-      i: () => NW,
-      m: () => PW,
-      n: () => mW,
-      q: () => LW
+  5943: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC,
+      h: () => PC,
+      l: () => AC,
+      n: () => oC,
+      o: () => KC
     });
-    const mW = {
+    const oC = {
         Mouse1: 1,
         Mouse2: 2,
         Mouse3: 3,
@@ -410,8 +748,8 @@ export const modules = {
         TouchAttack: 195,
         TouchUse: 196
       },
-      EW = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
-      NW = {
+      aC = ["forward", "backward", "left", "right", "sprint", "jump", "crouch", "primary-fire", "alt-fire", "SpecialAction1", "SpecialAction2", "ReloadGun", "DropItem", "mid-fire", "Zoom", "SwapCameraZoom", "OpenInventory", "OpenLobbyLeaderboard", "OpenShop", "OpenCharacterCustomization", "OpenSettings", "OpenInviteLink", "OpenTasksAndLeaderboard", "OpenCodeEditor", "OpenEmoteWheel", "HideUi", "ShowDebugOverlay", "HotBarSlot1", "HotBarSlot2", "HotBarSlot3", "HotBarSlot4", "HotBarSlot5", "HotBarSlot6", "HotBarSlot7", "HotBarSlot8", "HotBarSlot9", "HotBarSlot10", "toggleFreeCam", "freeCamForward", "freeCamBackward", "freeCamLeft", "freeCamRight", "freeCamUp", "freeCamDown", "recordGame", "recordClip", "replayViewerOpen", "replayPlayPause", "replaySkipBack", "replaySkipForward", "replayChangeCameraMode", "replayLoad", "replaySave", "replaySaveAs", "replayExit", "replaySpeedUp", "replaySpeedDown", "replayTimelineZoomIn", "replayTimelineZoomOut", "replayRecordKeyframe", "replayExportVideo", "AltHeld", "CtrlCrouch", "KeyYPressed", "KeyXPressed", "ToggleFullCoordinateOverlay", "TouchAction1", "TouchAction2", "TouchAction3", "TouchDig", "TouchHold", "TouchTap", "TouchInteract", "TouchBoost", "Custom0", "Custom1", "Custom2", "Custom3", "Custom4", "Custom5", "Custom6", "Custom7", "Custom8", "Custom9", "Custom10", "Custom11", "Custom12", "Custom13", "Custom14", "Custom15"],
+      PC = {
         forward: [21, 46],
         backward: [31, 49],
         left: [30, 47],
@@ -474,7 +812,7 @@ export const modules = {
         replayRecordKeyframe: [24],
         replayExportVideo: [40]
       },
-      PW = {
+      AC = {
         jump: [188],
         crouch: [189],
         SwapCameraZoom: [190],
@@ -482,147 +820,56 @@ export const modules = {
         "primary-fire": [195],
         "alt-fire": [196]
       },
-      LW = [16]
+      KC = [16]
   },
-  42429: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => tW,
-      f: () => wW,
-      i: () => cW
+  5949: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC,
+      d: () => AC,
+      h: () => vC
     });
-    var mW = OW(5551),
-      EW = OW(3305),
-      NW = OW(5575);
-    let PW = !1,
-      LW = !1;
+    var oC = lC(3533),
+      aC = lC(3541);
+    const PC = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
 
-    function cW(WW) {
-      PW = !0;
-      try {
-        WW()
-      } finally {
-        PW = !1
-      }
+    function AC(CC) {
+      return CC instanceof HTMLElement && (!!(CC.isContentEditable || CC instanceof HTMLTextAreaElement || CC instanceof HTMLSelectElement) || CC instanceof HTMLInputElement && !PC.has(CC.type))
     }
 
-    function wW(WW, iW) {
-      if (PW) return !1;
-      switch (WW) {
-        case mW.N.MouseDown:
-        case mW.N.MouseUp:
-        case mW.N.TouchStart:
-        case mW.N.TouchEnd:
-        case mW.N.TouchCancel:
-        case mW.N.TouchButton:
-          return !0;
-        case mW.N.KeyDown:
-        case mW.N.KeyUp:
-          return 0 === (iW & EW.h.Repeat) && !(0, NW.h)(document.activeElement);
-        default:
-          return !1
-      }
-    }
-
-    function tW(WW) {
-      LW || (LW = !0, queueMicrotask((() => {
-        LW = !1, WW()
-      })))
-    }
-  },
-  5575: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => LW,
-      h: () => PW,
-      j: () => wW
-    });
-    var mW = OW(3305),
-      EW = OW(3308);
-    const NW = new Set(["button", "checkbox", "color", "file", "image", "radio", "range", "reset", "submit"]);
-
-    function PW(WW) {
-      return WW instanceof HTMLElement && (!!(WW.isContentEditable || WW instanceof HTMLTextAreaElement || WW instanceof HTMLSelectElement) || WW instanceof HTMLInputElement && !NW.has(WW.type))
-    }
-
-    function LW(WW) {
-      let iW = null;
-      const OW = OW => {
-          const EW = PW(OW);
-          EW !== iW && (iW = EW, WW(mW.k.UiCapture, mW.y.Keyboard, 0, 0, EW ? mW.y.Keyboard : 0))
+    function KC(CC) {
+      let DC = null;
+      const lC = lC => {
+          const aC = AC(lC);
+          aC !== DC && (DC = aC, CC(oC.f.UiCapture, oC.v.Keyboard, 0, 0, aC ? oC.v.Keyboard : 0))
         },
-        EW = WW => {
-          OW(WW.target)
+        aC = CC => {
+          lC(CC.target)
         },
-        NW = WW => {
-          OW(WW.relatedTarget)
+        PC = CC => {
+          lC(CC.relatedTarget)
         },
-        LW = () => {
-          OW(document.activeElement)
+        KC = () => {
+          lC(document.activeElement)
         },
-        cW = {
+        LC = {
           capture: !0,
           passive: !0
         };
-      return document.addEventListener("focusin", EW, cW), document.addEventListener("focusout", NW, cW), document.addEventListener("keydown", LW, cW), OW(document.activeElement), () => {
-        document.removeEventListener("focusin", EW, cW), document.removeEventListener("focusout", NW, cW), document.removeEventListener("keydown", LW, cW)
+      return document.addEventListener("focusin", aC, LC), document.addEventListener("focusout", PC, LC), document.addEventListener("keydown", KC, LC), lC(document.activeElement), () => {
+        document.removeEventListener("focusin", aC, LC), document.removeEventListener("focusout", PC, LC), document.removeEventListener("keydown", KC, LC)
       }
     }
-    const cW = new Map;
+    const LC = new Map;
 
-    function wW(WW, iW) {
-      var OW;
-      let mW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
-      cW.set(mW, (null !== (OW = cW.get(mW)) && void 0 !== OW ? OW : 0) & ~WW | iW & WW);
-      let NW = 0;
-      for (const EW of cW.values()) NW |= EW;
-      return (0, EW.z)(WW, NW & WW)
-    }
-  },
-  42482: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => mW
-    });
-    const mW = 2e3
-  },
-  42491: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => PW,
-      f: () => NW,
-      i: () => EW
-    });
-    let mW = null;
-
-    function EW(WW) {
-      mW = WW
-    }
-
-    function NW(WW) {
-      mW === WW && (mW = null)
-    }
-
-    function PW() {
-      var WW;
-      null === (WW = mW) || void 0 === WW || WW()
-    }
-  },
-  42416: (WW, iW, OW) => {
-    function mW(WW, iW) {
-      if (!Object.prototype.hasOwnProperty.call(WW, iW)) throw new TypeError("attempted to use private field on non-instance");
-      return WW
-    }
-    OW.d(iW, {
-      d: () => mW
-    })
-  },
-  42419: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => EW
-    });
-    var mW = 0;
-
-    function EW(WW) {
-      return "__private_" + mW++ + "_" + WW
+    function vC(CC, DC) {
+      var lC;
+      let oC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ui";
+      LC.set(oC, (null !== (lC = LC.get(oC)) && void 0 !== lC ? lC : 0) & ~CC | DC & CC);
+      let PC = 0;
+      for (const aC of LC.values()) PC |= aC;
+      return (0, aC.u)(CC, PC & CC)
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

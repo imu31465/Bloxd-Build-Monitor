@@ -1,56 +1,75 @@
 export const id = 20;
 export const ids = [20];
 export const modules = {
-  37888: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => PW,
-      e: () => EW,
-      f: () => NW
+  35823: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC
     });
-    var mW = OW(62);
+    var oC = lC(5590),
+      aC = lC(5593);
 
-    function EW(WW) {
-      return LW(WW, cW)
+    function PC(CC) {
+      let {
+        children: DC,
+        showing: lC,
+        globallyUniqueKey: PC,
+        alwaysMountChildren: AC = !1,
+        doGameplayStartStopOnShow: KC = !0,
+        keepsMovement: LC = !1
+      } = CC;
+      return (0, aC.c)(!0, lC, PC, LC), (0, oC.c)(KC, lC), lC || AC ? DC : null
+    }
+  },
+  38770: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => AC,
+      e: () => aC,
+      i: () => PC
+    });
+    var oC = lC(81);
+
+    function aC(CC) {
+      return KC(CC, LC)
     }
 
-    function NW(WW) {
-      return LW(WW, wW)
+    function PC(CC) {
+      return KC(CC, vC)
     }
 
-    function PW(WW) {
-      return `${Math.floor(WW/60)}:${String(WW%60).padStart(2,"0")}`
+    function AC(CC) {
+      return `${Math.floor(CC/60)}:${String(CC%60).padStart(2,"0")}`
     }
 
-    function LW(WW, iW) {
-      const [, OW] = (0, mW.useState)(null);
-      return (0, mW.useEffect)((() => {
-        if (0 === WW) return;
-        const mW = window.setInterval((() => {
-          const mW = iW(WW);
-          OW((iW => (null === iW || void 0 === iW ? void 0 : iW.endsAt) === WW && iW.value === mW ? iW : {
-            endsAt: WW,
-            value: mW
+    function KC(CC, DC) {
+      const [, lC] = (0, oC.useState)(null);
+      return (0, oC.useEffect)((() => {
+        if (0 === CC) return;
+        const oC = window.setInterval((() => {
+          const oC = DC(CC);
+          lC((DC => (null === DC || void 0 === DC ? void 0 : DC.endsAt) === CC && DC.value === oC ? DC : {
+            endsAt: CC,
+            value: oC
           }))
         }), 250);
         return () => {
-          window.clearInterval(mW)
+          window.clearInterval(oC)
         }
-      }), [WW, iW]), iW(WW)
+      }), [CC, DC]), DC(CC)
     }
 
-    function cW(WW) {
-      return (WW - performance.now()) / 1e3
+    function LC(CC) {
+      return (CC - performance.now()) / 1e3
     }
 
-    function wW(WW) {
-      return Math.max(0, Math.ceil(cW(WW)))
+    function vC(CC) {
+      return Math.max(0, Math.ceil(LC(CC)))
     }
   },
-  37917: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW
+  38808: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => aC
     });
-    const mW = [{
+    const oC = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -67,79 +86,79 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function EW(WW, iW, OW) {
-      const EW = Math.abs(WW - iW),
-        NW = Date.now() - OW;
-      for (const PW of mW)
-        if (WW < PW.maxDist) return EW >= PW.hardUpdateDist || NW > PW.timeBetweenSoftChecks && EW >= PW.softUpdateDist;
+    function aC(CC, DC, lC) {
+      const aC = Math.abs(CC - DC),
+        PC = Date.now() - lC;
+      for (const AC of oC)
+        if (CC < AC.maxDist) return aC >= AC.hardUpdateDist || PC > AC.timeBetweenSoftChecks && aC >= AC.softUpdateDist;
       return !1
     }
   },
-  39672: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => PW,
-      g: () => LW
+  40557: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => AC,
+      h: () => KC
     });
-    var mW = OW(344),
-      EW = OW(35231),
-      NW = OW(4454);
+    var oC = lC(382),
+      aC = lC(35846),
+      PC = lC(4738);
 
-    function PW(WW) {
-      const iW = (0, NW.b)(WW);
-      return (0, mW.Wb)(WW, void 0 === iW ? void 0 : (0, EW.displayNameOf)(iW))
+    function AC(CC) {
+      const DC = (0, PC.c)(CC);
+      return (0, oC.ac)(CC, void 0 === DC ? void 0 : (0, aC.displayNameOf)(DC))
     }
 
-    function LW(WW, iW) {
-      return WW(PW(iW))
+    function KC(CC, DC) {
+      return CC(AC(DC))
     }
   },
-  39677: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => NW,
-      e: () => LW,
-      g: () => PW
+  40566: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => PC,
+      h: () => KC,
+      k: () => AC
     });
-    var mW = OW(3451);
-    const EW = "(max-height: 420px), (max-width: 650px)";
+    var oC = lC(850);
+    const aC = "(max-height: 420px), (max-width: 650px)";
 
-    function NW() {
-      return (0, mW.b)(EW)
+    function PC() {
+      return (0, oC.b)(aC)
     }
 
-    function PW(WW) {
-      return (0, mW.e)(EW, WW)
+    function AC(CC) {
+      return (0, oC.h)(aC, CC)
     }
 
-    function LW() {
-      return (0, mW.c)(EW)
+    function KC() {
+      return (0, oC.f)(aC)
     }
   },
-  39679: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => PW,
-      h: () => NW
+  40568: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => AC,
+      f: () => PC
     });
-    const mW = new WeakMap;
+    const oC = new WeakMap;
 
-    function EW(WW) {
-      let iW = mW.get(WW);
-      return iW || (iW = {
-        hidden: WW.hidden,
+    function aC(CC) {
+      let DC = oC.get(CC);
+      return DC || (DC = {
+        hidden: CC.hidden,
         x: NaN,
         y: NaN
-      }, mW.set(WW, iW)), iW
+      }, oC.set(CC, DC)), DC
     }
 
-    function NW(WW, iW) {
-      const OW = EW(WW);
-      OW.hidden !== iW && (OW.hidden = iW, WW.hidden = iW)
+    function PC(CC, DC) {
+      const lC = aC(CC);
+      lC.hidden !== DC && (lC.hidden = DC, CC.hidden = DC)
     }
 
-    function PW(WW, iW, OW) {
-      const mW = EW(WW);
-      mW.x === iW && mW.y === OW || (mW.x = iW, mW.y = OW, WW.style.translate = `${iW}vw ${OW}vh`)
+    function AC(CC, DC, lC) {
+      const oC = aC(CC);
+      oC.x === DC && oC.y === lC || (oC.x = DC, oC.y = lC, CC.style.translate = `${DC}vw ${lC}vh`)
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

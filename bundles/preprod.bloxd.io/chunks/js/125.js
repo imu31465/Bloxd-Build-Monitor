@@ -1,717 +1,475 @@
 export const id = 125;
-export const ids = [125];
+export const ids = [125, 721];
 export const modules = {
-  37474: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      CreateCustomLobby: () => nW
-    });
-    OW(37480);
-    var mW = OW(5318),
-      EW = OW(62),
-      NW = OW(1782),
-      PW = OW(1089),
-      LW = OW.n(PW),
-      cW = OW(4292),
-      wW = OW(1111),
-      tW = OW(1185),
-      ZW = OW(5282),
-      xW = OW(1532),
-      lW = OW(37486),
-      AW = OW(1172),
-      bW = OW(1365),
-      jW = OW(1605),
-      UW = OW(25),
-      kW = OW(1536),
-      sW = OW(643),
-      MW = OW(5693),
-      KW = OW(805),
-      SW = OW(1230),
-      YW = OW(1217),
-      yW = OW(5706),
-      TW = OW(1391),
-      JW = OW(37489),
-      hW = OW(37497),
-      HW = OW(1283);
+  6131: (CC, DC, lC) => {
+    var oC = lC(6135);
 
-    function nW(WW) {
-      var iW, OW, PW, nW;
-      let {
-        gameNameWithVariation: uW,
-        close: oW,
-        initialDefaultGamemode: dW
-      } = WW;
-      const {
-        t: eW
-      } = (0, AW.B)(), vW = (0, jW.useNavigatePreserveSearch)(), [gW, DW] = (0, EW.useState)("Enter"), [VW, pW] = (0, EW.useState)(""), fW = EW.useRef(null), CW = null === (iW = KW.d[uW]) || void 0 === iW ? void 0 : iW.showWorldsInsteadOfCustomLobbies, XW = CW ? 1 : null === (OW = KW.d[uW]) || void 0 === OW ? void 0 : OW.customLobbyCustomSchematicLimit, [BW, qW] = (0, EW.useState)(!CW);
-      dW || (dW = "classic_creative" === uW || "classic_creativeFlat" === uW ? "creative" : "classic" === uW ? "peaceful" : "survival");
-      const RW = {
-        baseOptions: {
-          gameNameWithVariation: CW ? "classic" : uW,
-          name: "",
-          visibility: "unlisted"
-        },
-        listedOptions: {
-          description: "",
-          color: "",
-          emojis: ""
-        },
-        mapOptions: {
-          mapType: "classic_creativeFlat" === uW ? "flat" : "default",
-          schematicIdList: []
-        },
-        worldOptions: null
+    function aC() {}
+
+    function PC() {}
+    PC.resetWarningCache = aC, CC.exports = function() {
+      function CC(CC, DC, lC, aC, PC, AC) {
+        if (AC !== oC) {
+          var KC = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw KC.name = "Invariant Violation", KC
+        }
+      }
+
+      function DC() {
+        return CC
+      }
+      CC.isRequired = CC;
+      var lC = {
+        array: CC,
+        bigint: CC,
+        bool: CC,
+        func: CC,
+        number: CC,
+        object: CC,
+        string: CC,
+        symbol: CC,
+        any: CC,
+        arrayOf: DC,
+        element: CC,
+        elementType: CC,
+        instanceOf: DC,
+        node: CC,
+        objectOf: DC,
+        oneOf: DC,
+        oneOfType: DC,
+        shape: DC,
+        exact: DC,
+        checkPropTypes: PC,
+        resetWarningCache: aC
       };
-      CW && (RW.worldOptions = {
-        defaultGamemode: dW,
-        disableProtectors: !1,
-        spawnProtection: !0,
-        disableTpRequests: !1,
-        disableTribeCreation: !1,
-        disableLobbySpawn: !1,
-        voidDeathHeight: -1e4,
-        worldBorder: null,
-        disableFallDamage: !0,
-        disableMobs: !1,
-        worldGenSeed: "",
-        enableSmpMarketplace: !1,
-        enableSurvivalGuns: !1,
-        enableSpawnReset: !1,
-        enableDayNight: !0
-      });
-      const [GW, IW] = (0, EW.useState)(RW), [aW, rW] = (0, EW.useState)(null);
+      return lC.PropTypes = lC, lC
+    }
+  },
+  6128: (CC, DC, lC) => {
+    CC.exports = lC(6131)()
+  },
+  6135: CC => {
+    CC.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  },
+  7824: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => bC
+    });
+    var oC = lC(1763),
+      aC = lC(1700),
+      PC = lC(1312),
+      AC = lC(7832),
+      KC = lC(7808),
+      LC = lC(7792),
+      vC = lC(1431);
 
-      function zW(WW, iW) {
-        IW({
-          ...GW,
-          baseOptions: {
-            ...GW.baseOptions,
-            [WW]: iW
+    function bC() {
+      const {
+        t: CC
+      } = (0, PC.E)(), DC = (0, oC.useNavigatePreserveSearch)();
+      return (0, KC.e)(), (0, vC.jsxs)("div", {
+        className: "ShaderPackPublishPage AnimFadeIn",
+        children: [(0, vC.jsx)("div", {
+          className: "ShaderPackPublishBack",
+          children: (0, vC.jsx)(aC.c, {
+            onClick: () => {
+              DC(LC.P)
+            },
+            children: CC("shaderPackListing:backToPacks")
+          })
+        }), (0, vC.jsx)("h1", {
+          className: "ShaderPackPublishTitle",
+          children: CC("shaderPackListing:publishTitle")
+        }), (0, vC.jsx)(AC.ShaderPackPublishForm, {
+          existing: null,
+          onPublished: CC => {
+            DC((0, LC.U)(CC.packId), {
+              replace: !0
+            })
           }
-        })
+        })]
+      })
+    }
+  },
+  7808: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => hC,
+      f: () => kC,
+      i: () => cC,
+      j: () => QC
+    });
+    var oC = lC(81),
+      aC = lC(7801),
+      PC = lC(1750),
+      AC = lC(7792),
+      KC = lC(7811),
+      LC = lC(1228);
+    const vC = "shaderPackListingView",
+      bC = "shaderPackListingFilterOpen";
+
+    function cC() {
+      var CC;
+      const [DC, lC] = (0, KC.e)(vC, aC.F[0]);
+      return [null !== (CC = aC.F.find((CC => CC === DC))) && void 0 !== CC ? CC : aC.F[0], lC]
+    }
+
+    function hC() {
+      (0, oC.useEffect)((() => () => {
+        window.location.pathname.startsWith(AC.P) || (0, AC.i)()
+      }), [])
+    }
+
+    function kC() {
+      return (0, KC.e)(bC, !1)
+    }
+
+    function QC() {
+      const {
+        userContext: CC,
+        isUserContextUpdating: DC
+      } = (0, LC.b)(), [lC, aC] = (0, oC.useState)(null), AC = (0, oC.useRef)(new Set);
+
+      function KC(CC, DC) {
+        aC((lC => {
+          const oC = new Set(lC);
+          return DC ? oC.add(CC) : oC.delete(CC), oC
+        }))
       }
-
-      function FW(WW, iW) {
-        IW({
-          ...GW,
-          listedOptions: {
-            ...GW.listedOptions,
-            [WW]: iW
-          }
-        })
-      }
-
-      function QW(WW, iW) {
-        IW({
-          ...GW,
-          worldOptions: {
-            ...GW.worldOptions,
-            [WW]: iW
-          }
-        })
-      }
-
-      function Wi(WW) {
-        IW({
-          ...GW,
-          mapOptions: {
-            ...GW.mapOptions,
-            ...WW
-          }
-        })
-      }(0, EW.useEffect)((() => {
-        ZW.b.getNewStarterName().then((WW => {
-          IW((iW => "" !== iW.baseOptions.name ? iW : {
-            ...iW,
-            baseOptions: {
-              ...iW.baseOptions,
-              name: WW
-            }
+      return (0, oC.useEffect)((() => {
+        if (DC) return;
+        let lC = !1;
+        return PC.e.getFavouriteShaderPacks(CC).then((CC => {
+          lC || aC(new Set(CC))
+        })).catch((CC => {
+          console.error("Failed to get favourite shader packs", CC), lC || aC(new Set)
+        })), () => {
+          lC = !0
+        }
+      }), [CC, DC]), {
+        isFavourite: CC => null === lC ? null : lC.has(CC),
+        toggle: function(DC) {
+          if (null === lC || AC.current.has(DC)) return;
+          AC.current.add(DC);
+          const oC = !lC.has(DC);
+          KC(DC, oC), (oC ? PC.e.favouriteShaderPack(CC, DC) : PC.e.unfavouriteShaderPack(CC, DC)).catch((CC => {
+            console.error("Failed to change a favourite shader pack", CC), KC(DC, !oC)
+          })).finally((() => {
+            AC.current.delete(DC)
           }))
-        })).catch((WW => {
-          console.error("Error getting new starter name:", WW)
-        }))
-      }), []), (0, EW.useEffect)((() => {
-        "customSchematic" === GW.mapOptions.mapType && null === aW && (0, wW.postJsonWithMetricsCookiesAndJsonResponse)(`${tW.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
-          retries: 0,
-          minTimeout: 3e3
-        }).then((WW => {
-          rW(WW)
-        }))
-      }), [GW.mapOptions.mapType, aW]);
-      const ii = {
-          tpRequests: {
-            isEnabled: () => !GW.worldOptions.disableTpRequests,
-            WK: WW => {
-              QW("disableTpRequests", !WW)
-            }
-          },
-          spawnProtection: {
-            isEnabled: () => GW.worldOptions.spawnProtection,
-            WK: WW => {
-              QW("spawnProtection", WW)
-            }
-          },
-          spawnReset: {
-            isEnabled: () => GW.worldOptions.enableSpawnReset,
-            WK: WW => {
-              QW("enableSpawnReset", WW)
-            }
-          },
-          smpMarketplace: {
-            isEnabled: () => GW.worldOptions.enableSmpMarketplace,
-            WK: WW => {
-              QW("enableSmpMarketplace", WW)
-            }
-          },
-          survivalGuns: {
-            isEnabled: () => GW.worldOptions.enableSurvivalGuns,
-            WK: WW => {
-              QW("enableSurvivalGuns", WW)
-            }
-          },
-          fallDamage: {
-            isEnabled: () => !GW.worldOptions.disableFallDamage,
-            WK: WW => {
-              QW("disableFallDamage", !WW)
-            }
-          },
-          dayNight: {
-            isEnabled: () => GW.worldOptions.enableDayNight,
-            WK: WW => {
-              QW("enableDayNight", WW)
-            }
-          }
+        }
+      }
+    }
+  },
+  7792: (CC, DC, lC) => {
+    lC.d(DC, {
+      A: () => QC,
+      B: () => iC,
+      D: () => BC,
+      E: () => bC,
+      H: () => ZC,
+      I: () => rC,
+      K: () => tC,
+      L: () => eC,
+      P: () => AC,
+      T: () => qC,
+      U: () => LC,
+      Y: () => KC,
+      ab: () => MC,
+      d: () => XC,
+      db: () => IC,
+      e: () => jC,
+      g: () => yC,
+      gb: () => RC,
+      i: () => hC,
+      ib: () => sC,
+      j: () => cC,
+      n: () => UC,
+      r: () => kC,
+      t: () => TC,
+      w: () => FC
+    });
+    var oC = lC(7801),
+      aC = lC(191),
+      PC = lC(5614);
+    const AC = "/shader-packs",
+      KC = `${AC}/publish`;
+
+    function LC(CC) {
+      return `${AC}/${encodeURIComponent(CC)}`
+    }
+    let vC = null;
+
+    function bC(CC) {
+      vC = CC
+    }
+
+    function cC() {
+      return vC
+    }
+
+    function hC() {
+      vC = null
+    }
+
+    function kC(CC) {
+      return CC.playerHasRank("developer") || CC.playerHasRank("admin")
+    }
+    const QC = ["terrain", "water", "models", "sunShadows", "strict"],
+      rC = {
+        terrain: "shaderPackListing:filterTerrain",
+        water: "shaderPackListing:filterWater",
+        models: "shaderPackListing:filterModels",
+        sunShadows: "shaderPackListing:filterShadows",
+        strict: "shaderPackListing:filterAllGames"
+      };
+
+    function yC(CC, DC) {
+      return CC.withFeatures.includes(DC) ? "with" : CC.withoutFeatures.includes(DC) ? "without" : null
+    }
+
+    function iC(CC) {
+      return null === CC ? "with" : "with" === CC ? "without" : null
+    }
+
+    function XC(CC) {
+      return "with" === CC ? "only" : null === CC ? "include" : void 0
+    }
+
+    function RC(CC, DC) {
+      const lC = yC(CC, DC),
+        oC = CC => CC.filter((CC => CC !== DC));
+      return {
+        withFeatures: null === lC ? [...CC.withFeatures, DC] : oC(CC.withFeatures),
+        withoutFeatures: "with" === lC ? [...CC.withoutFeatures, DC] : oC(CC.withoutFeatures)
+      }
+    }
+    const EC = "section",
+      xC = "sort",
+      nC = "filters",
+      wC = "q",
+      uC = "banned",
+      jC = "popular",
+      SC = "strict";
+
+    function BC(CC) {
+      var DC, lC, aC;
+      const AC = CC.get(EC),
+        KC = (null !== (DC = CC.get(nC)) && void 0 !== DC ? DC : SC).split(","),
+        LC = CC.get(uC);
+      return {
+        section: "favourites" === AC || "mine" === AC ? AC : "explore",
+        sort: null !== (lC = oC.z.find((DC => DC === CC.get(xC)))) && void 0 !== lC ? lC : jC,
+        withFeatures: QC.filter((CC => KC.includes(CC) && !KC.includes(`-${CC}`))),
+        withoutFeatures: QC.filter((CC => KC.includes(`-${CC}`))),
+        searchQuery: (null === (aC = CC.get(wC)) || void 0 === aC ? void 0 : aC.slice(0, oC.J)) || null,
+        pageNumber: (0, PC.e)(CC.get(PC.c)),
+        banned: "only" === LC ? "with" : "include" === LC ? null : "without"
+      }
+    }
+
+    function sC(CC, DC) {
+      var lC;
+      const oC = dC(DC);
+      (0, PC.h)(CC, EC, "explore" === DC.section ? null : DC.section), (0, PC.h)(CC, xC, DC.sort === jC ? null : DC.sort), (0, PC.h)(CC, nC, oC === SC ? null : oC), (0, PC.h)(CC, wC, DC.searchQuery), (0, PC.h)(CC, uC, null !== (lC = XC(DC.banned)) && void 0 !== lC ? lC : null), (0, PC.l)(CC, DC.pageNumber)
+    }
+
+    function ZC(CC) {
+      const DC = new URLSearchParams;
+      return sC(DC, {
+        section: "explore",
+        sort: jC,
+        withFeatures: "strict" === CC ? [CC] : [CC, "strict"],
+        withoutFeatures: [],
+        searchQuery: null,
+        pageNumber: 1,
+        banned: "without"
+      }), `${AC}?${DC.toString()}`
+    }
+
+    function UC(CC) {
+      return dC(CC) === SC
+    }
+
+    function TC(CC) {
+      return null !== CC.searchQuery || "with" === CC.banned || dC(CC) !== SC
+    }
+
+    function dC(CC) {
+      return QC.flatMap((DC => {
+        const lC = yC(CC, DC);
+        return "with" === lC ? [DC] : "without" === lC ? [`-${DC}`] : []
+      })).join(",")
+    }
+    const MC = {
+        popular: "shaderPackListing:sortPopular",
+        updated: "shaderPackListing:sortUpdated",
+        newest: "shaderPackListing:sortNewest"
+      },
+      IC = {
+        forest: "shaderPackListing:viewForest",
+        desert: "shaderPackListing:viewDesert",
+        water: "shaderPackListing:viewWater",
+        night: "shaderPackListing:viewNight",
+        cave: "shaderPackListing:viewCave"
+      };
+
+    function eC(CC) {
+      return Math.round(100 * Math.max(0, 1 - 1 / CC))
+    }
+
+    function qC(CC, DC, lC, aC) {
+      const PC = [];
+      CC.isBanned && PC.push({
+        tone: "warning",
+        text: aC("shaderPackListing:ownerBanned"),
+        detail: null
+      });
+      const {
+        pending: AC
+      } = CC;
+      if (null === CC.brokenError || AC && !AC.error || PC.push({
+          tone: "warning",
+          text: aC("shaderPackListing:ownerBroken"),
+          detail: CC.brokenError
+        }), null !== AC && void 0 !== AC && AC.error) PC.push({
+        tone: "warning",
+        text: aC(DC ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, oC.o)(AC.error) ? null : AC.error
+      });
+      else if (AC) {
+        const CC = null === AC.renderNotBefore ? 0 : AC.renderNotBefore - lC,
+          oC = String(Math.ceil(CC / 6e4)),
+          KC = aC(DC ? CC > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : CC > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: oC
+          });
+        PC.push({
+          tone: "info",
+          text: KC,
+          detail: null
+        })
+      }
+      return CC.listed || PC.push({
+        tone: "info",
+        text: aC("shaderPackListing:ownerUnlisted"),
+        detail: null
+      }), PC
+    }
+
+    function tC(CC) {
+      return Math.max(1, Math.round(CC / 1024))
+    }
+
+    function FC(CC, DC, lC) {
+      return CC instanceof aC.e && CC.errorMessageForUser ? CC.errorMessageForUser : DC(lC)
+    }
+  },
+  7811: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC
+    });
+    var oC = lC(81),
+      aC = lC(46);
+
+    function PC(CC, DC) {
+      var lC;
+      const [PC, AC] = (0, oC.useState)(null !== (lC = aC.i.getItem(CC)) && void 0 !== lC ? lC : DC);
+      return [PC, DC => {
+        aC.i.setItem(CC, DC), AC(DC)
+      }]
+    }
+  },
+  7893: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => aC,
+      h: () => PC
+    });
+    var oC = lC(46);
+    const aC = "shaderPack";
+    async function PC() {
+      var CC;
+      let DC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (CC = await oC.h.getItem(aC, DC)) && void 0 !== CC ? CC : null
+    }
+  },
+  7801: (CC, DC, lC) => {
+    lC.d(DC, {
+      C: () => KC,
+      D: () => AC,
+      F: () => oC,
+      I: () => hC,
+      J: () => bC,
+      M: () => EC,
+      Q: () => cC,
+      R: () => vC,
+      b: () => QC,
+      f: () => yC,
+      g: () => rC,
+      k: () => kC,
+      o: () => RC,
+      q: () => nC,
+      s: () => LC,
+      t: () => aC,
+      v: () => xC,
+      z: () => PC
+    });
+    const oC = ["forest", "desert", "water", "night", "cave"];
+    const aC = {
+        full: {
+          width: 3840,
+          height: 2160
         },
-        Oi = "Enter" !== gW,
-        mi = (0, HW.jsx)(MW.e, {
-          className: "NameInput",
-          label: "general:name",
-          disabled: "Enter" !== gW,
-          children: (0, HW.jsx)(NW.b, {
-            domRef: fW,
-            onValueChange: (WW, iW) => {
-              const OW = (0, YW.Cb)(WW);
-              zW("name", OW), fW.current.value = OW
-            },
-            maxLength: YW.T,
-            defaultValue: GW.baseOptions.name
-          })
-        });
-      return (0, HW.jsxs)("div", {
-        className: LW()("CreateCustomLobby", {
-          CreateCustomLobbySuccess: "Success" === gW,
-          AdvancedMode: BW
-        }),
-        children: ["Success" === gW && (0, HW.jsxs)("div", {
-          className: "CreateCustomLobbySuccessOverlay",
-          children: [(0, HW.jsxs)("div", {
-            className: "CreateCustomLobbySuccessTitle FullyFancyText AnimFadeInScaleUp",
-            children: [(0, HW.jsx)(TW.c, {
-              name: "check"
-            }), (0, HW.jsx)(kW.d, {})]
-          }), (0, HW.jsx)("div", {
-            className: "CreateCustomLobbySuccessButtons AnimFadeInScaleUp",
-            children: (0, HW.jsx)(xW.n, {
-              padDefaultFocus: !0,
-              onClick: () => {
-                (0, UW.l)("worldCreation"), vW((0, bW.e)(uW, GW.baseOptions.name))
-              },
-              children: eW("homePage:joinLobbyName", {
-                lobbyName: GW.baseOptions.name
-              })
-            })
-          })]
-        }), (0, HW.jsx)("div", {
-          className: "CreateCustomLobbyTitleContainer",
-          children: (0, HW.jsx)("div", {
-            className: "CreateCustomLobbyTitle",
-            children: eW(CW ? "homePage:createWorld" : "homePage:createCustomLobby")
-          })
-        }), (0, HW.jsx)(hW.b, {
-          locked: Oi,
-          children: (0, HW.jsxs)("div", {
-            className: "CreateCustomLobbyFields",
-            children: [!BW && mi, BW && (0, HW.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, HW.jsx)("div", {
-                className: "SectionTitle",
-                children: eW("customLobby:generalOptions")
-              }), (0, HW.jsxs)("div", {
-                className: "SectionBody",
-                children: [mi, (0, HW.jsx)(MW.e, {
-                  label: "customLobby:visibility",
-                  circleInfoText: eW("customLobby:visibilityDescription"),
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)(cW.e, {
-                    options: mW.y.map((WW => ({
-                      value: WW,
-                      label: mW.h[WW]
-                    }))),
-                    value: GW.baseOptions.visibility,
-                    onChange: WW => {
-                      zW("visibility", WW.value)
-                    }
-                  })
-                })]
-              })]
-            }), CW && (0, HW.jsx)(JW.c, {
-              value: GW.worldOptions.defaultGamemode,
-              onChange: WW => {
-                QW("defaultGamemode", WW)
-              },
-              showAll: BW,
-              disabled: Oi
-            }), (CW || !(0, sW.K)(XW) && XW > 0) && (0, HW.jsx)(JW.f, {
-              mapTypes: CW ? mW.Q : mW.v,
-              value: GW.mapOptions.mapType,
-              onChange: WW => {
-                const iW = {
-                  mapType: WW
-                };
-                "customSchematic" !== WW && (iW.schematicIdList = []), Wi(iW)
-              },
-              showAll: BW,
-              disabled: Oi,
-              children: "customSchematic" === GW.mapOptions.mapType && (0, HW.jsxs)(HW.Fragment, {
-                children: [(0, HW.jsxs)("div", {
-                  className: "SchematicListTitle AnimFadeIn",
-                  children: [CW && eW("customLobby:selectWorldSchematic"), !CW && eW("customLobby:selectCustomLobbySchematics", {
-                    schematicLimit: XW
-                  })]
-                }), (0, HW.jsx)("div", {
-                  className: LW()("SchematicListContainer AnimFadeIn", {
-                    SchematicListContainerDisabled: "Enter" !== gW
-                  }),
-                  children: (0, HW.jsx)(lW.d, {
-                    loading: null === aW,
-                    schematics: null !== aW && void 0 !== aW ? aW : [],
-                    onSchematicPicked: function(WW) {
-                      const iW = GW.mapOptions.schematicIdList;
-                      if (iW.includes(WW.schematicId)) Wi({
-                        schematicIdList: iW.filter((iW => iW !== WW.schematicId))
-                      });
-                      else {
-                        if (XW && GW.mapOptions.schematicIdList.length >= XW) return;
-                        Wi({
-                          schematicIdList: [...GW.mapOptions.schematicIdList, WW.schematicId]
-                        })
-                      }
-                    },
-                    selectedSchematicIdList: GW.mapOptions.schematicIdList,
-                    disableAutoExport: !0
-                  })
-                })]
-              })
-            }), BW && (0, HW.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, HW.jsx)("div", {
-                className: "SectionTitle",
-                children: eW("customLobby:listedOptions")
-              }), (0, HW.jsxs)("div", {
-                className: "SectionBody",
-                children: [(0, HW.jsx)(MW.e, {
-                  label: "general:description",
-                  className: "CustomLobbyDescription",
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)(NW.b, {
-                    onValueChange: (WW, iW) => {
-                      FW("description", WW)
-                    },
-                    maxLength: 100,
-                    defaultValue: GW.listedOptions.description
-                  })
-                }), (0, HW.jsx)(MW.e, {
-                  label: "general:color",
-                  circleInfoText: "customLobby:lobbyColorDescription",
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)("div", {
-                    className: "OtherInput",
-                    children: (0, HW.jsx)("input", {
-                      type: "color",
-                      value: GW.listedOptions.color,
-                      onChange: WW => {
-                        FW("color", WW.target.value)
-                      }
-                    })
-                  })
-                }), (0, HW.jsx)(MW.e, {
-                  label: "general:emojis",
-                  circleInfoText: "customLobby:lobbyEmojisDescription",
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)(NW.b, {
-                    onValueChange: (WW, iW) => {
-                      FW("emojis", WW)
-                    },
-                    maxLength: 6,
-                    defaultValue: GW.listedOptions.emojis
-                  })
-                })]
-              })]
-            }), BW && CW && (0, HW.jsxs)("div", {
-              className: "BloxdForm",
-              children: [(0, HW.jsx)("div", {
-                className: "SectionTitle",
-                children: eW("customLobby:advancedOptions")
-              }), (0, HW.jsxs)("div", {
-                className: "SectionBody",
-                children: [(0, HW.jsx)(MW.e, {
-                  label: "classic:worldGenSeed",
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)(NW.b, {
-                    onValueChange: (WW, iW) => {
-                      QW("worldGenSeed", WW)
-                    },
-                    maxLength: YW.T
-                  })
-                }), (0, HW.jsx)(MW.e, {
-                  label: "classic:disableProtectors",
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)(MW.d, {
-                    checked: GW.worldOptions.disableProtectors,
-                    setChecked: WW => {
-                      QW("disableProtectors", WW)
-                    }
-                  })
-                }), (0, HW.jsx)(MW.e, {
-                  label: "classic:disableTribeCreation",
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)(MW.d, {
-                    checked: GW.worldOptions.disableTribeCreation,
-                    setChecked: WW => {
-                      QW("disableTribeCreation", WW)
-                    }
-                  })
-                }), (0, HW.jsx)(MW.e, {
-                  label: "classic:voidDeathHeight",
-                  circleInfoText: "classic:voidDeathHeightDescription",
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)("input", {
-                    type: "number",
-                    max: SW.v,
-                    value: null !== (PW = GW.worldOptions.voidDeathHeight) && void 0 !== PW ? PW : "",
-                    onChange: WW => {
-                      const iW = parseInt(WW.target.value);
-                      QW("voidDeathHeight", isNaN(iW) ? null : iW)
-                    }
-                  })
-                }), (0, HW.jsx)(MW.e, {
-                  label: "classic:disableLobbySpawn",
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)(MW.d, {
-                    checked: GW.worldOptions.disableLobbySpawn,
-                    setChecked: WW => {
-                      QW("disableLobbySpawn", WW)
-                    }
-                  })
-                }), (0, HW.jsx)(MW.e, {
-                  label: "classic:worldBorder",
-                  circleInfoText: "classic:worldBorderDescription",
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)("input", {
-                    type: "number",
-                    min: SW.D,
-                    max: SW.z,
-                    value: null !== (nW = GW.worldOptions.worldBorder) && void 0 !== nW ? nW : "",
-                    onChange: WW => {
-                      const iW = parseInt(WW.target.value);
-                      QW("worldBorder", isNaN(iW) ? null : iW)
-                    }
-                  })
-                }), (0, HW.jsx)(MW.e, {
-                  label: "classic:disableMobs",
-                  disabled: "Enter" !== gW,
-                  children: (0, HW.jsx)(MW.d, {
-                    checked: GW.worldOptions.disableMobs,
-                    setChecked: WW => {
-                      QW("disableMobs", WW)
-                    }
-                  })
-                })]
-              })]
-            }), CW && (0, HW.jsx)(yW.b, {
-              callbacks: ii,
-              disabled: "Enter" !== gW,
-              advancedMode: BW
-            })]
-          })
-        }), (0, HW.jsxs)("div", {
-          className: "CreateCustomLobbyFooter",
-          children: [(0, HW.jsx)(xW.n, {
-            className: "CreateCustomLobbyButton",
-            padDefaultFocus: !0,
-            loading: "Enter" !== gW,
-            onClick: () => {
-              !async function() {
-                if ("Enter" === gW) {
-                  DW("Loading"), pW("");
-                  try {
-                    await ZW.b.createCustomLobby(GW), DW("Success")
-                  } catch (WW) {
-                    pW(WW.message), console.error(WW.message), DW("Enter")
-                  }
-                }
-              }()
-            },
-            children: eW("general:create")
-          }), CW && (0, HW.jsx)("div", {
-            className: "CreateCustomLobbyAdvancedToggle",
-            "data-pad-ignore": Oi || void 0,
-            children: (0, HW.jsx)(MW.e, {
-              label: "customLobby:showAdvancedOptions",
-              disabled: Oi,
-              onLabelClick: () => {
-                qW(!BW)
-              },
-              children: (0, HW.jsx)(MW.d, {
-                checked: BW,
-                setChecked: qW
-              })
-            })
-          }), VW && (0, HW.jsx)("div", {
-            className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: VW
-          })]
-        })]
-      })
-    }
-  },
-  37497: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => cW
-    });
-    var mW = OW(1089),
-      EW = OW.n(mW),
-      NW = OW(62),
-      PW = OW(5277),
-      LW = OW(1283);
+        large: {
+          width: 1920,
+          height: 1080
+        },
+        thumb: {
+          width: 640,
+          height: 360
+        }
+      },
+      PC = ["popular", "updated", "newest"],
+      AC = 3,
+      KC = 32,
+      LC = 300;
 
-    function cW(WW) {
-      let {
-        locked: iW,
-        children: OW
-      } = WW;
-      const mW = (0, NW.useRef)(null),
-        cW = (0, PW.d)(mW, "y");
-      return (0, LW.jsx)("div", {
-        ref: mW,
-        className: EW()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: cW.before,
-          CreateCustomLobbyBodyMoreBelow: cW.after
-        }),
-        "data-pad-ignore": iW || void 0,
-        children: OW
-      })
+    function vC(CC, DC) {
+      return CC.slice(0, DC).replace(/[\uD800-\uDBFF]$/, "")
     }
-  },
-  37486: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => tW,
-      g: () => xW
-    });
-    var mW = OW(62),
-      EW = OW(1422),
-      NW = OW(1172),
-      PW = OW(1383),
-      LW = OW(4718),
-      cW = OW(5686),
-      wW = OW(1283);
+    const bC = 64,
+      cC = 512,
+      hC = 18e5;
 
-    function tW(WW) {
-      let {
-        loading: iW,
-        schematics: OW,
-        onSchematicPicked: mW,
-        selectedSchematicIdList: EW = [],
-        disableAutoExport: cW
-      } = WW;
-      const {
-        t: tW
-      } = (0, NW.B)();
-      return (0, wW.jsxs)("div", {
-        className: "SchematicList",
-        children: [iW && (0, wW.jsx)(PW.d, {}), !iW && 0 === OW.length && (0, wW.jsx)("div", {
-          className: "NoSchematicsText",
-          children: tW("worldBuilder:noSavedSchematic")
-        }), !iW && OW.map((WW => (0, wW.jsx)(LW.d, {
-          source: {
-            type: "schematic",
-            schematic: WW
-          },
-          gameWidth: "25%",
-          useLongRatio: !0,
-          onClick: () => {
-            mW(WW)
-          },
-          isSelected: EW.includes(WW.schematicId),
-          hideCcu: !0,
-          hideFavourites: !0,
-          showPublishedChip: !0,
-          hideUnpublishedChip: !0,
-          disabled: WW.isAutoExported && cW,
-          disabledReason: "worldBuilder:autoExportDisabled"
-        }, WW.schematicId)))]
-      })
+    function kC(CC) {
+      const DC = CC,
+        lC = null === DC || void 0 === DC ? void 0 : DC.files;
+      return "number" === typeof(null === DC || void 0 === DC ? void 0 : DC.apiVersion) && "string" === typeof DC.name && (null === DC.author || "string" === typeof DC.author) && (void 0 === DC.keepCircleShadows || "boolean" === typeof DC.keepCircleShadows) && "object" === typeof lC && null !== lC && Object.values(lC).every((CC => "string" === typeof CC))
+    }
+    const QC = "Bloxdhub",
+      rC = "https://bloxdhub.com/shaders";
+
+    function yC(CC) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(CC)}`
+    }
+    const iC = "Screenshot generation failed.",
+      XC = "Its screenshots couldn't be generated:";
+
+    function RC(CC) {
+      var DC;
+      return CC === iC || null !== (DC = null === CC || void 0 === CC ? void 0 : CC.startsWith(XC)) && void 0 !== DC && DC
     }
 
-    function ZW(WW) {
-      let {
-        ownedSchematics: iW,
-        currentWorldSchematicId: OW,
-        onClose: EW
-      } = WW;
-      const {
-        t: PW
-      } = (0, NW.B)(), [LW, ZW] = (0, mW.useState)(null);
-      return (0, wW.jsxs)("div", {
-        className: "SchematicListWindow",
-        children: [null === LW && (0, wW.jsxs)(wW.Fragment, {
-          children: [(0, wW.jsx)("h1", {
-            className: "SchematicPopupTitle",
-            children: PW("worldBuilder:schematicList")
-          }), (0, wW.jsx)("h2", {
-            className: "SchematicPopupSubtitle",
-            children: PW("worldBuilder:clickSchematicForOptions")
-          }), (0, wW.jsx)("div", {
-            className: "SchematicPopupSchematicListContainer",
-            children: (0, wW.jsx)(tW, {
-              loading: !1,
-              schematics: iW,
-              onSchematicPicked: WW => {
-                ZW(WW)
-              },
-              disableAutoExport: !1
-            })
-          })]
-        }), null !== LW && (0, wW.jsx)(cW.h, {
-          schematic: LW,
-          inSourceWorld: LW.schematicId === OW,
-          onSchematicUpdate: WW => {
-            ZW(WW)
-          },
-          onClose: () => {
-            ZW(null), EW()
-          }
-        })]
-      })
+    function EC(CC, DC) {
+      return `shaderPacks/${CC}/${DC}.json`
     }
 
-    function xW(WW) {
-      let {
-        ownedSchematics: iW,
-        currentWorldSchematicId: OW,
-        onClose: mW
-      } = WW;
-      EW.NotificationProvider.showCustomPopup({
-        body: WW => (0, wW.jsx)(ZW, {
-          ownedSchematics: iW,
-          currentWorldSchematicId: OW,
-          onClose: WW
-        }),
-        middleScreenPopupClassName: "SchematicPopup",
-        onClose: mW,
-        unlockPointerKey: "schematicListPopup"
-      })
-    }
-  },
-  37489: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => wW,
-      f: () => tW
-    });
-    OW(62);
-    var mW = OW(1089),
-      EW = OW.n(mW),
-      NW = OW(5318),
-      PW = OW(327),
-      LW = OW(1172),
-      cW = OW(1283);
-
-    function wW(WW) {
-      let {
-        value: iW,
-        onChange: OW,
-        showAll: mW,
-        disabled: wW = !1
-      } = WW;
-      const {
-        t: tW
-      } = (0, LW.B)();
-      return (0, cW.jsxs)("div", {
-        className: EW()("BloxdForm GamemodeForm", {
-          BasicOptions: !mW
-        }),
-        children: [(0, cW.jsx)("div", {
-          className: "SectionTitle",
-          children: tW("classic:defaultGamemode")
-        }), (0, cW.jsx)("div", {
-          className: "SectionBody",
-          children: NW.M.map((WW => mW || (0, NW.D)(WW) ? (0, cW.jsx)("button", {
-            type: "button",
-            className: EW()("WorldGamemode", {
-              Selected: iW === WW
-            }),
-            disabled: wW,
-            onClick: () => {
-              OW(WW)
-            },
-            style: {
-              "--background-image": `url(${PW.s[WW]})`
-            },
-            children: PW.p[WW]
-          }, WW) : null))
-        })]
-      })
+    function xC(CC, DC, lC, oC) {
+      return null === DC.renderId ? nC(CC, DC.baselineVersion, lC, oC) : `${CC}/${function(CC,DC,lC,oC){return`shaderPacks/${CC}/${DC}/${lC}-${oC}.webp`}(DC.packId,DC.renderId,lC,oC)}`
     }
 
-    function tW(WW) {
-      let {
-        mapTypes: iW,
-        value: OW,
-        onChange: mW,
-        showAll: wW,
-        disabled: tW = !1,
-        children: ZW
-      } = WW;
-      const {
-        t: xW
-      } = (0, LW.B)();
-      return (0, cW.jsxs)("div", {
-        className: EW()("BloxdForm MapTypeForm", {
-          BasicOptions: !wW
-        }),
-        children: [(0, cW.jsx)("div", {
-          className: "SectionTitle",
-          children: xW("customLobby:mapType")
-        }), (0, cW.jsx)("div", {
-          className: "SectionBody",
-          children: iW.map((WW => wW || (0, NW.F)(WW) ? (0, cW.jsx)("button", {
-            type: "button",
-            className: EW()("MapType", {
-              Selected: OW === WW
-            }),
-            disabled: tW,
-            onClick: () => {
-              mW(WW)
-            },
-            style: {
-              "--background-image": `url(${PW.j[WW]})`
-            },
-            children: PW.h[WW]
-          }, WW) : null))
-        }), ZW]
-      })
+    function nC(CC, DC, lC, oC) {
+      return `${CC}/${function(CC,DC,lC){return`shaderPacks/baseline/${CC}/${DC}-${lC}.webp`}(DC,lC,oC)}`
     }
-  },
-  5807: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => EW,
-      f: () => NW
-    });
-    var mW = OW(5766);
-    const EW = "Air",
-      NW = Object.freeze(new mW.h(EW, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
-  },
-  37480: () => {}
+  }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

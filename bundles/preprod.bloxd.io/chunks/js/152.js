@@ -1,444 +1,506 @@
 export const id = 152;
-export const ids = [152];
+export const ids = [152, 155, 156];
 export const modules = {
-  7574: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => LW
+  7841: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => AC
     });
-    var mW = OW(1089),
-      EW = OW.n(mW),
-      NW = OW(1172),
-      PW = OW(1283);
+    var oC = lC(6189),
+      aC = lC(1431);
+    const PC = {
+      strict: "shaderPack:variantStrict",
+      nonStrict: "shaderPack:variantNonStrict",
+      terrain: "shaderPack:variantTerrain",
+      liquid: "shaderPack:variantLiquid",
+      model: "shaderPack:variantModel"
+    };
 
-    function LW(WW) {
+    function AC(CC) {
       let {
-        item: iW,
-        className: OW
-      } = WW;
-      const {
-        t: mW
-      } = (0, NW.B)();
-      return null === iW.renderId || iW.previewsOutdated ? (0, PW.jsx)("div", {
-        className: EW()("ShaderPackPreviewsNotice", OW),
-        children: (0, PW.jsx)("span", {
-          children: mW(null === iW.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
-        })
-      }) : null
-    }
-  },
-  7591: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => wW
-    });
-    var mW = OW(1089),
-      EW = OW.n(mW),
-      NW = OW(7570),
-      PW = OW(1172),
-      LW = OW(7567),
-      cW = OW(1283);
-
-    function wW(WW) {
-      let {
-        selected: iW,
-        onSelect: OW,
-        imageUrl: mW
-      } = WW;
-      const {
-        t: wW
-      } = (0, PW.B)();
-      return (0, cW.jsx)("div", {
-        className: "ShaderPackViewPicker",
-        children: NW.F.map((WW => {
-          const NW = mW(WW);
-          return (0, cW.jsxs)("button", {
-            type: "button",
-            "aria-pressed": WW === iW,
-            className: EW()("ShaderPackViewOption", {
-              Selected: WW === iW
-            }),
-            onClick: () => {
-              OW(WW)
-            },
-            children: [null !== NW && (0, cW.jsx)("img", {
-              src: NW,
-              alt: "",
-              loading: "lazy",
-              draggable: !1
-            }), (0, cW.jsx)("span", {
-              className: "SmallTextBold",
-              children: wW(LW.fb[WW])
+        diagnostics: DC,
+        more: lC = 0,
+        t: AC
+      } = CC;
+      return (0, aC.jsxs)("ul", {
+        className: "ShaderPackDiagnostics",
+        children: [DC.map(((CC, DC) => {
+          const lC = (0, oC.h)(CC),
+            KC = function(CC, DC) {
+              const lC = (0, oC.d)(null !== CC && void 0 !== CC ? CC : []);
+              if (0 === lC.length) return null;
+              return lC.map((CC => CC.map((CC => DC(PC[CC]))).join(", "))).join("; ")
+            }(CC.variants, AC);
+          return (0, aC.jsxs)("li", {
+            children: [lC && (0, aC.jsx)("span", {
+              className: "ShaderPackDiagnosticLocation",
+              children: lC
+            }), CC.message, KC && (0, aC.jsx)("span", {
+              className: "ShaderPackDiagnosticVariants",
+              children: AC("shaderPack:onlyIn", {
+                variants: KC
+              })
             })]
-          }, WW)
-        }))
+          }, DC)
+        })), lC > 0 && (0, aC.jsx)("li", {
+          children: AC("shaderPack:moreErrors", {
+            count: String(lC)
+          })
+        })]
       })
     }
   },
-  7577: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => xW,
-      c: () => lW,
-      f: () => ZW,
-      j: () => AW
+  7849: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => nC,
+      f: () => wC
     });
-    var mW = OW(62),
-      EW = OW(7570),
-      NW = OW(1584),
-      PW = OW(7567),
-      LW = OW(7583),
-      cW = OW(1107);
-    const wW = "shaderPackListingView",
-      tW = "shaderPackListingFilterOpen";
-
-    function ZW() {
-      var WW;
-      const [iW, OW] = (0, LW.d)(wW, EW.F[0]);
-      return [null !== (WW = EW.F.find((WW => WW === iW))) && void 0 !== WW ? WW : EW.F[0], OW]
-    }
-
-    function xW() {
-      (0, mW.useEffect)((() => () => {
-        window.location.pathname.startsWith(PW.W) || (0, PW.j)()
-      }), [])
-    }
-
-    function lW() {
-      return (0, LW.d)(tW, !1)
-    }
-
-    function AW() {
-      const {
-        userContext: WW,
-        isUserContextUpdating: iW
-      } = (0, cW.e)(), [OW, EW] = (0, mW.useState)(null), PW = (0, mW.useRef)(new Set);
-
-      function LW(WW, iW) {
-        EW((OW => {
-          const mW = new Set(OW);
-          return iW ? mW.add(WW) : mW.delete(WW), mW
-        }))
+    var oC = lC(81),
+      aC = lC(1214),
+      PC = lC.n(aC),
+      AC = lC(6126),
+      KC = lC(1572),
+      LC = lC(1581),
+      vC = lC(1312),
+      bC = lC(6206),
+      cC = lC(6198),
+      hC = lC(4609);
+    const kC = 33554432,
+      QC = 1024,
+      rC = 65536;
+    async function yC(CC) {
+      const DC = (0, hC.r)(CC);
+      if (DC) {
+        if (DC.size > kC) throw new hC.c("shaderPack:loadZipTooBig", {
+          megabytes: String(kC / 1048576)
+        });
+        return async function(CC) {
+          return iC((0, hC.g)(CC, QC).map((DC => ({
+            path: DC.path,
+            read: lC => (0, hC.o)(CC, DC, lC)
+          }))))
+        }(new Uint8Array(await DC.arrayBuffer()))
       }
-      return (0, mW.useEffect)((() => {
-        if (iW) return;
-        let OW = !1;
-        return NW.e.getFavouriteShaderPacks(WW).then((WW => {
-          OW || EW(new Set(WW))
-        })).catch((WW => {
-          console.error("Failed to get favourite shader packs", WW), OW || EW(new Set)
-        })), () => {
-          OW = !0
-        }
-      }), [WW, iW]), {
-        isFavourite: WW => null === OW ? null : OW.has(WW),
-        toggle: function(iW) {
-          if (null === OW || PW.current.has(iW)) return;
-          PW.current.add(iW);
-          const mW = !OW.has(iW);
-          LW(iW, mW), (mW ? NW.e.favouriteShaderPack(WW, iW) : NW.e.unfavouriteShaderPack(WW, iW)).catch((WW => {
-            console.error("Failed to change a favourite shader pack", WW), LW(iW, !mW)
-          })).finally((() => {
-            PW.current.delete(iW)
-          }))
-        }
-      }
+      return iC(CC.map((CC => ({
+        path: (0, hC.k)(CC),
+        read: DC => async function(CC, DC) {
+          return CC.size > DC ? null : new Uint8Array(await CC.arrayBuffer())
+        }(CC, DC)
+      }))))
     }
-  },
-  7567: (WW, iW, OW) => {
-    OW.d(iW, {
-      $: () => cW,
-      B: () => AW,
-      E: () => UW,
-      G: () => hW,
-      K: () => tW,
-      M: () => nW,
-      N: () => bW,
-      Q: () => VW,
-      S: () => gW,
-      W: () => PW,
-      _: () => DW,
-      bb: () => LW,
-      cb: () => eW,
-      d: () => kW,
-      e: () => TW,
-      f: () => jW,
-      fb: () => vW,
-      j: () => xW,
-      jb: () => sW,
-      kb: () => HW,
-      l: () => ZW,
-      p: () => uW,
-      q: () => lW,
-      u: () => oW,
-      y: () => pW
-    });
-    var mW = OW(7570),
-      EW = OW(154),
-      NW = OW(5268);
-    const PW = "/shader-packs",
-      LW = `${PW}/publish`;
-
-    function cW(WW) {
-      return `${PW}/${encodeURIComponent(WW)}`
-    }
-    let wW = null;
-
-    function tW(WW) {
-      wW = WW
-    }
-
-    function ZW() {
-      return wW
-    }
-
-    function xW() {
-      wW = null
-    }
-
-    function lW(WW) {
-      return WW.playerHasRank("developer") || WW.playerHasRank("admin")
-    }
-    const AW = ["terrain", "water", "models", "sunShadows", "strict"],
-      bW = {
-        terrain: "shaderPackListing:filterTerrain",
-        water: "shaderPackListing:filterWater",
-        models: "shaderPackListing:filterModels",
-        sunShadows: "shaderPackListing:filterShadows",
-        strict: "shaderPackListing:filterAllGames"
-      };
-
-    function jW(WW, iW) {
-      return WW.withFeatures.includes(iW) ? "with" : WW.withoutFeatures.includes(iW) ? "without" : null
-    }
-
-    function UW(WW) {
-      return null === WW ? "with" : "with" === WW ? "without" : null
-    }
-
-    function kW(WW) {
-      return "with" === WW ? "only" : null === WW ? "include" : void 0
-    }
-
-    function sW(WW, iW) {
-      const OW = jW(WW, iW),
-        mW = WW => WW.filter((WW => WW !== iW));
-      return {
-        withFeatures: null === OW ? [...WW.withFeatures, iW] : mW(WW.withFeatures),
-        withoutFeatures: "with" === OW ? [...WW.withoutFeatures, iW] : mW(WW.withoutFeatures)
-      }
-    }
-    const MW = "section",
-      KW = "sort",
-      SW = "filters",
-      YW = "q",
-      yW = "banned",
-      TW = "popular",
-      JW = "strict";
-
-    function hW(WW) {
-      var iW, OW, EW;
-      const PW = WW.get(MW),
-        LW = (null !== (iW = WW.get(SW)) && void 0 !== iW ? iW : JW).split(","),
-        cW = WW.get(yW);
-      return {
-        section: "favourites" === PW || "mine" === PW ? PW : "explore",
-        sort: null !== (OW = mW.u.find((iW => iW === WW.get(KW)))) && void 0 !== OW ? OW : TW,
-        withFeatures: AW.filter((WW => LW.includes(WW) && !LW.includes(`-${WW}`))),
-        withoutFeatures: AW.filter((WW => LW.includes(`-${WW}`))),
-        searchQuery: (null === (EW = WW.get(YW)) || void 0 === EW ? void 0 : EW.slice(0, mW.K)) || null,
-        pageNumber: (0, NW.f)(WW.get(NW.b)),
-        banned: "only" === cW ? "with" : "include" === cW ? null : "without"
-      }
-    }
-
-    function HW(WW, iW) {
-      var OW;
-      const mW = dW(iW);
-      (0, NW.j)(WW, MW, "explore" === iW.section ? null : iW.section), (0, NW.j)(WW, KW, iW.sort === TW ? null : iW.sort), (0, NW.j)(WW, SW, mW === JW ? null : mW), (0, NW.j)(WW, YW, iW.searchQuery), (0, NW.j)(WW, yW, null !== (OW = kW(iW.banned)) && void 0 !== OW ? OW : null), (0, NW.m)(WW, iW.pageNumber)
-    }
-
-    function nW(WW) {
-      const iW = new URLSearchParams;
-      return HW(iW, {
-        section: "explore",
-        sort: TW,
-        withFeatures: "strict" === WW ? [WW] : [WW, "strict"],
-        withoutFeatures: [],
-        searchQuery: null,
-        pageNumber: 1,
-        banned: "without"
-      }), `${PW}?${iW.toString()}`
-    }
-
-    function uW(WW) {
-      return dW(WW) === JW
-    }
-
-    function oW(WW) {
-      return null !== WW.searchQuery || "with" === WW.banned || dW(WW) !== JW
-    }
-
-    function dW(WW) {
-      return AW.flatMap((iW => {
-        const OW = jW(WW, iW);
-        return "with" === OW ? [iW] : "without" === OW ? [`-${iW}`] : []
-      })).join(",")
-    }
-    const eW = {
-        popular: "shaderPackListing:sortPopular",
-        updated: "shaderPackListing:sortUpdated",
-        newest: "shaderPackListing:sortNewest"
-      },
-      vW = {
-        forest: "shaderPackListing:viewForest",
-        desert: "shaderPackListing:viewDesert",
-        water: "shaderPackListing:viewWater",
-        night: "shaderPackListing:viewNight",
-        cave: "shaderPackListing:viewCave"
-      };
-
-    function gW(WW) {
-      return Math.round(100 * Math.max(0, 1 - 1 / WW))
-    }
-
-    function DW(WW, iW, OW, EW) {
-      const NW = [];
-      WW.isBanned && NW.push({
-        tone: "warning",
-        text: EW("shaderPackListing:ownerBanned"),
-        detail: null
+    async function iC(CC) {
+      const DC = function(CC) {
+          const DC = CC.length > 0 ? CC[0].path.indexOf("/") : -1;
+          if (-1 === DC) return CC;
+          const lC = CC[0].path.slice(0, DC + 1);
+          if (!CC.every((CC => CC.path.startsWith(lC)))) return CC;
+          return CC.map((CC => ({
+            ...CC,
+            path: CC.path.slice(lC.length)
+          })))
+        }(CC.filter((CC => !(0, hC.f)(CC.path)))),
+        lC = DC.filter((CC => "pack.json" === CC.path.toLowerCase()));
+      if (0 === lC.length) throw new hC.c("shaderPack:loadNoManifest");
+      if (lC.length > 1) throw new hC.c("shaderPack:loadDuplicateManifest");
+      const oC = lC[0],
+        aC = await oC.read(rC);
+      if (null === aC) throw new hC.c("shaderPack:loadManifestTooBig", {
+        kilobytes: String(rC / 1024)
       });
-      const {
-        pending: PW
-      } = WW;
-      if (null === WW.brokenError || PW && !PW.error || NW.push({
-          tone: "warning",
-          text: EW("shaderPackListing:ownerBroken"),
-          detail: WW.brokenError
-        }), null !== PW && void 0 !== PW && PW.error) NW.push({
-        tone: "warning",
-        text: EW(iW ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, mW.g)(PW.error) ? null : PW.error
-      });
-      else if (PW) {
-        const WW = null === PW.renderNotBefore ? 0 : PW.renderNotBefore - OW,
-          mW = String(Math.ceil(WW / 6e4)),
-          LW = EW(iW ? WW > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : WW > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: mW
+      const PC = function(CC) {
+          let DC;
+          try {
+            DC = JSON.parse(CC)
+          } catch (KC) {
+            throw new hC.c("shaderPack:loadManifestNotJson", {
+              error: KC.message
+            }, {
+              cause: KC
+            })
+          }
+          if ("object" !== typeof DC || null === DC || Array.isArray(DC)) throw new hC.c("shaderPack:loadManifestNotObject");
+          const {
+            apiVersion: lC,
+            name: oC,
+            author: aC,
+            description: PC,
+            keepCircleShadows: AC
+          } = DC;
+          if (void 0 === lC) throw new hC.c("shaderPack:loadNoApiVersion", {
+            version: String(cC.d)
           });
-        NW.push({
-          tone: "info",
-          text: LW,
-          detail: null
+          if (!(0, cC.i)(lC)) throw new hC.c("shaderPack:loadWrongApiVersion", {
+            packVersion: JSON.stringify(lC),
+            version: String(cC.d)
+          });
+          if ("string" !== typeof oC || "" === oC.trim()) throw new hC.c("shaderPack:loadNoName");
+          if (void 0 !== aC && null !== aC && "string" !== typeof aC) throw new hC.c("shaderPack:loadAuthorNotString");
+          if (void 0 !== PC && null !== PC && "string" !== typeof PC) throw new hC.c("shaderPack:loadDescriptionNotString");
+          if (void 0 !== AC && "boolean" !== typeof AC) throw new hC.c("shaderPack:loadKeepCircleShadowsNotBoolean");
+          return {
+            apiVersion: lC,
+            name: oC,
+            author: "string" === typeof aC ? aC : null,
+            description: "string" === typeof PC && "" !== PC.trim() ? PC : null,
+            keepCircleShadows: !0 === AC
+          }
+        }(XC(aC, oC.path)),
+        AC = DC.filter((CC => CC.path.toLowerCase().endsWith(".wgsl"))).sort(((CC, DC) => (0, bC.q)(CC.path, DC.path)));
+      if (0 === AC.length) throw new hC.c("shaderPack:loadNoWgsl");
+      if (AC.length > bC.e) throw new hC.c("shaderPack:loadTooManyWgsl", {
+        count: String(bC.e)
+      });
+      const KC = AC.find(((CC, DC) => DC > 0 && CC.path === AC[DC - 1].path));
+      if (KC) throw new hC.c("shaderPack:loadDuplicatePath", {
+        path: KC.path
+      });
+      const LC = [];
+      let vC = bC.i;
+      for (const cC of AC) {
+        const CC = await cC.read(vC);
+        if (null === CC) throw new hC.c("shaderPack:loadSourceTooBig", {
+          kilobytes: String(bC.i / 1024)
+        });
+        vC -= CC.byteLength, LC.push({
+          path: cC.path,
+          source: XC(CC, cC.path)
         })
       }
-      return WW.listed || NW.push({
-        tone: "info",
-        text: EW("shaderPackListing:ownerUnlisted"),
-        detail: null
-      }), NW
+      return {
+        manifest: PC,
+        files: LC
+      }
     }
 
-    function VW(WW) {
-      return Math.max(1, Math.round(WW / 1024))
+    function XC(CC, DC) {
+      try {
+        return new TextDecoder("utf-8", {
+          fatal: !0
+        }).decode(CC)
+      } catch (lC) {
+        throw new hC.c("shaderPack:loadNotUtf8", {
+          path: DC
+        }, {
+          cause: lC
+        })
+      }
+    }
+    var RC = lC(6189),
+      EC = lC(6214),
+      xC = lC(1431);
+
+    function nC(CC) {
+      let {
+        busy: DC,
+        disabled: lC,
+        onFiles: oC
+      } = CC;
+      const {
+        t: aC
+      } = (0, vC.E)(), {
+        getRootProps: bC,
+        getInputProps: cC,
+        isDragActive: hC,
+        open: kC
+      } = (0, AC.d)({
+        onDrop: oC,
+        noClick: !0,
+        noKeyboard: !0,
+        useFsAccessApi: !1,
+        disabled: lC
+      });
+      return (0, xC.jsxs)("div", {
+        ...bC({
+          className: PC()("ShaderPackDropZone", {
+            ActiveDrag: hC,
+            Disabled: lC
+          })
+        }),
+        children: [(0, xC.jsx)("input", {
+          ...cC({
+            webkitdirectory: "true"
+          })
+        }), DC && (0, xC.jsx)(KC.e, {}), !DC && (0, xC.jsxs)(xC.Fragment, {
+          children: [(0, xC.jsx)("div", {
+            className: "ShaderPackDropZoneIcon",
+            children: (0, xC.jsx)(LC.b, {
+              name: "up-from-bracket"
+            })
+          }), (0, xC.jsx)("div", {
+            className: "ShaderPackDropZoneInstructions",
+            children: aC((0, EC.i)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+          }), (0, xC.jsx)(EC.e, {
+            disabled: lC,
+            openFolderPicker: kC,
+            onFiles: oC
+          })]
+        })]
+      })
     }
 
-    function pW(WW, iW, OW) {
-      return WW instanceof EW.c && WW.errorMessageForUser ? WW.errorMessageForUser : iW(OW)
-    }
-  },
-  7583: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW
-    });
-    var mW = OW(62),
-      EW = OW(39);
-
-    function NW(WW, iW) {
-      var OW;
-      const [NW, PW] = (0, mW.useState)(null !== (OW = EW.i.getItem(WW)) && void 0 !== OW ? OW : iW);
-      return [NW, iW => {
-        EW.i.setItem(WW, iW), PW(iW)
-      }]
-    }
-  },
-  7570: (WW, iW, OW) => {
-    OW.d(iW, {
-      B: () => PW,
-      F: () => mW,
-      G: () => xW,
-      K: () => tW,
-      L: () => MW,
-      M: () => ZW,
-      N: () => wW,
-      c: () => AW,
-      d: () => jW,
-      e: () => bW,
-      f: () => lW,
-      g: () => sW,
-      i: () => SW,
-      j: () => cW,
-      n: () => EW,
-      q: () => KW,
-      u: () => NW,
-      x: () => LW
-    });
-    const mW = ["forest", "desert", "water", "night", "cave"];
-    const EW = {
-        full: {
-          width: 3840,
-          height: 2160
-        },
-        large: {
-          width: 1920,
-          height: 1080
-        },
-        thumb: {
-          width: 640,
-          height: 360
+    function wC(CC) {
+      const {
+        t: DC
+      } = (0, vC.E)(), [lC, aC] = (0, oC.useState)(!1), [PC, AC] = (0, oC.useState)(null), KC = (0, oC.useRef)(!1);
+      return {
+        loading: lC,
+        error: PC,
+        setError: AC,
+        onFiles: async function(lC) {
+          if (!KC.current) {
+            KC.current = !0, aC(!0), AC(null);
+            try {
+              await CC(await yC(lC))
+            } catch (oC) {
+              oC instanceof hC.c ? AC((0, RC.k)(DC, oC.translationKey, oC.params)) : (console.error("Failed to load the shader pack", oC), AC(DC("shaderPack:unexpectedError")))
+            } finally {
+              KC.current = !1, aC(!1)
+            }
+          }
         }
-      },
-      NW = ["popular", "updated", "newest"],
-      PW = 3,
-      LW = 32,
-      cW = 300;
-
-    function wW(WW, iW) {
-      return WW.slice(0, iW).replace(/[\uD800-\uDBFF]$/, "")
+      }
     }
-    const tW = 64,
-      ZW = 512,
-      xW = 18e5;
+  },
+  7886: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      forgetShaderPackActiveHint: () => sC,
+      isOtherApiVersion: () => uC,
+      isShaderPackActive: () => EC,
+      isShaderPackChangePending: () => wC,
+      markShaderPackChangePending: () => nC,
+      pageShaderPackValidationVersion: () => jC,
+      reconcileStoredShaderPackHint: () => BC,
+      removeShaderPack: () => RC,
+      replaceShaderPack: () => yC,
+      saveShaderPack: () => rC,
+      shaderPackNeedsCheck: () => SC,
+      storedPackOutcome: () => xC,
+      storedShaderPackFiles: () => hC,
+      toStoredShaderPack: () => cC
+    });
+    var oC = lC(6206),
+      aC = lC(6198),
+      PC = lC(46),
+      AC = lC(4965),
+      KC = lC(7893),
+      LC = lC(7869);
+    const vC = "shaderPackChangePending";
+    let bC = null;
 
-    function lW(WW) {
-      const iW = WW,
-        OW = null === iW || void 0 === iW ? void 0 : iW.files;
-      return "number" === typeof(null === iW || void 0 === iW ? void 0 : iW.apiVersion) && "string" === typeof iW.name && (null === iW.author || "string" === typeof iW.author) && (void 0 === iW.keepCircleShadows || "boolean" === typeof iW.keepCircleShadows) && "object" === typeof OW && null !== OW && Object.values(OW).every((WW => "string" === typeof WW))
+    function cC(CC, DC, lC) {
+      return {
+        manifest: CC.manifest,
+        files: (0, oC.A)(CC.files),
+        validation: DC,
+        ...lC && {
+          listing: lC
+        }
+      }
     }
-    const AW = "Bloxdhub",
-      bW = "https://bloxdhub.com/shaders";
 
-    function jW(WW) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(WW)}`
+    function hC(CC) {
+      return Object.keys(CC.files).map((DC => ({
+        path: DC,
+        source: CC.files[DC]
+      })))
     }
-    const UW = "Screenshot generation failed.",
-      kW = "Its screenshots couldn't be generated:";
+    let kC = Promise.resolve();
 
-    function sW(WW) {
-      var iW;
-      return WW === UW || null !== (iW = null === WW || void 0 === WW ? void 0 : WW.startsWith(kW)) && void 0 !== iW && iW
-    }
-
-    function MW(WW, iW) {
-      return `shaderPacks/${WW}/${iW}.json`
+    function QC(CC) {
+      const DC = kC.then(CC);
+      return kC = DC.catch((() => {})), DC
     }
 
-    function KW(WW, iW, OW, mW) {
-      return null === iW.renderId ? SW(WW, iW.baselineVersion, OW, mW) : `${WW}/${function(WW,iW,OW,mW){return`shaderPacks/${WW}/${iW}/${OW}-${mW}.webp`}(iW.packId,iW.renderId,OW,mW)}`
+    function rC(CC, DC) {
+      return QC((() => iC(CC, DC)))
     }
 
-    function SW(WW, iW, OW, mW) {
-      return `${WW}/${function(WW,iW,OW){return`shaderPacks/baseline/${WW}/${iW}-${OW}.webp`}(iW,OW,mW)}`
+    function yC(CC, DC, lC) {
+      return QC((async () => JSON.stringify(await (0, KC.h)()) === JSON.stringify(CC) && (null === DC ? (await XC(), !0) : iC(DC, lC))))
+    }
+    async function iC(CC, DC) {
+      const lC = await PC.h.setItem(KC.d, CC);
+      return lC && ZC(CC, DC), lC
+    }
+    async function XC() {
+      await PC.h.removeItem(KC.d), PC.i.removeItem(AC.e)
+    }
+
+    function RC() {
+      return QC(XC)
+    }
+
+    function EC(CC, DC) {
+      return "active" === xC(CC, DC).kind
+    }
+
+    function xC(CC, DC) {
+      var lC;
+      return null === CC ? {
+        kind: "none",
+        reason: "nothingStored"
+      } : uC(CC) ? {
+        kind: "none",
+        reason: "otherApiVersion"
+      } : !1 !== (null === (lC = CC.validation) || void 0 === lC ? void 0 : lC.ok) || CC.validation.fromRecheck ? null === DC ? {
+        kind: "none",
+        reason: "noCompiler"
+      } : SC(CC, DC) ? {
+        kind: "blocked",
+        messageKey: "shaderPack:failedUnchecked"
+      } : CC.validation.ok ? {
+        kind: "active"
+      } : {
+        kind: "blocked",
+        messageKey: "shaderPack:failedValidation"
+      } : {
+        kind: "none",
+        reason: "failedWhenLoaded"
+      }
+    }
+
+    function nC() {
+      PC.m.setItem(vC, performance.timeOrigin)
+    }
+
+    function wC() {
+      return PC.m.getItem(vC) === performance.timeOrigin
+    }
+
+    function uC(CC) {
+      return !(0, aC.i)(CC.manifest.apiVersion)
+    }
+
+    function jC(CC) {
+      return bC ??= CC.tV((0, LC.shaderPackTextures)()), bC
+    }
+
+    function SC(CC, DC) {
+      var lC;
+      return (null === (lC = CC.validation) || void 0 === lC ? void 0 : lC.headerVersion) !== jC(DC)
+    }
+
+    function BC(CC) {
+      return QC((async () => {
+        ZC(await (0, KC.h)(!0), CC)
+      }))
+    }
+
+    function sC() {
+      return QC((async () => {
+        PC.i.removeItem(AC.e)
+      }))
+    }
+
+    function ZC(CC, DC) {
+      EC(CC, DC) ? PC.i.setItem(AC.e, !0) : PC.i.removeItem(AC.e)
+    }
+  },
+  7869: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      loadShaderPackTextures: () => AC,
+      shaderPackTextures: () => KC
+    });
+    var oC = lC(6206);
+    let aC = null,
+      PC = null;
+
+    function AC() {
+      return PC ??= Promise.all([lC.e(86), lC.e(215)]).then((() => lC(43023))).then((CC => {
+        let {
+          FORMER_BLOCK_IMAGE_NAMES: DC,
+          textureNameToIndex: lC,
+          textureAnimationData: PC
+        } = CC;
+        return aC ??= (0, oC.m)(lC, PC, DC), aC
+      })), PC
+    }
+
+    function KC() {
+      if (null === aC) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return aC
+    }
+  },
+  7882: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => LC,
+      i: () => KC
+    });
+    var oC = lC(7886),
+      aC = lC(7869),
+      PC = lC(143);
+    const AC = 100;
+    async function KC(CC, DC) {
+      var lC;
+      let oC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (lC = navigator.gpu) && void 0 !== lC ? lC : null;
+      const AC = CC.FDC(DC, (0, aC.shaderPackTextures)());
+      if (AC.errors.length > 0) return vC(CC, AC.errors, AC.offInStrict);
+      const KC = await async function(CC) {
+        if (!CC) return null;
+        try {
+          const DC = await (0, PC.z)(CC);
+          return DC ? await DC.requestDevice() : null
+        } catch (DC) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", DC), null
+        }
+      }(oC);
+      if (!KC) return null;
+      let LC = !1;
+      KC.lost.then((() => {
+        LC = !0
+      }));
+      try {
+        const DC = await Promise.all(AC.validationModules.map((DC => async function(CC, DC, lC) {
+          DC.pushErrorScope("validation");
+          const oC = DC.createShaderModule({
+              code: lC.code
+            }),
+            aC = DC.popErrorScope(),
+            {
+              messages: PC
+            } = await oC.getCompilationInfo(),
+            AC = PC.filter((CC => "error" === CC.type)).map((DC => CC.mapValidationMessage(lC, DC))),
+            KC = await aC;
+          KC && 0 === AC.length && AC.push({
+            file: null,
+            line: 0,
+            message: KC.message,
+            variants: [lC.key]
+          });
+          return AC
+        }(CC, KC, DC))));
+        return LC ? null : vC(CC, CC.BaC(DC.flat()), AC.offInStrict)
+      } catch (bC) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", bC), null
+      } finally {
+        KC.destroy()
+      }
+    }
+    async function LC(CC, DC) {
+      var lC;
+      if (!(0, oC.shaderPackNeedsCheck)(CC, DC) || (0, oC.isOtherApiVersion)(CC)) return CC;
+      const aC = await KC(DC, (0, oC.storedShaderPackFiles)(CC));
+      if (!aC) return CC;
+      const PC = !1 === (null === (lC = CC.validation) || void 0 === lC ? void 0 : lC.ok) && !CC.validation.fromRecheck,
+        AC = {
+          ...CC,
+          validation: PC ? aC : {
+            ...aC,
+            fromRecheck: !0
+          }
+        };
+      return await (0, oC.replaceShaderPack)(CC, AC, DC) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), AC
+    }
+
+    function vC(CC, DC, lC) {
+      return {
+        headerVersion: (0, oC.pageShaderPackValidationVersion)(CC),
+        ok: 0 === DC.length,
+        errors: DC.slice(0, AC),
+        moreErrors: Math.max(0, DC.length - AC),
+        offInStrict: lC
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,161 +1,161 @@
-export const id = 62;
-export const ids = [62];
+export const id = 63;
+export const ids = [63];
 export const modules = {
-  41104: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      ReplayPostHog: () => OO
+  42051: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      ReplayPostHog: () => Cl
     });
-    var mW = OW(4605),
-      EW = OW(41109),
-      NW = OW(41091);
-    const PW = new Set(["partycode", "lobby", "vm", "invite", "invitecode", "code", "token", "access_token", "id_token", "refresh_token", "auth", "key", "state", "ticket", "jointicket", "secret", "password", "sig", "signature"]),
-      LW = new Set(["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "bfcid", "irclid", "_kx", "_gl", "yclid", "srsltid", "mc_eid", "s_kwcid", "ef_id", "_hsenc", "mkt_tok"]),
-      cW = "redacted",
-      wW = /([?&#])([^=&#?\s"']+)=([^&#?\s"'<>\\]*)/g,
-      tW = /(\/play\/[^/?#\s"'<>\\]+\/)[^/?#\s"'<>\\]+/gi,
-      ZW = /\/play\//i,
-      xW = /lobby|party/i;
+    var oC = lC(4876),
+      aC = lC(42055),
+      PC = lC(42034);
+    const AC = new Set(["partycode", "lobby", "vm", "invite", "invitecode", "code", "token", "access_token", "id_token", "refresh_token", "auth", "key", "state", "ticket", "jointicket", "secret", "password", "sig", "signature"]),
+      KC = new Set(["gclid", "gclsrc", "dclid", "gbraid", "wbraid", "fbclid", "msclkid", "twclid", "li_fat_id", "igshid", "ttclid", "rdt_cid", "epik", "qclid", "sccid", "oppref", "bfcid", "irclid", "_kx", "_gl", "yclid", "srsltid", "mc_eid", "s_kwcid", "ef_id", "_hsenc", "mkt_tok"]),
+      LC = "redacted",
+      vC = /([?&#])([^=&#?\s"']+)=([^&#?\s"'<>\\]*)/g,
+      bC = /(\/play\/[^/?#\s"'<>\\]+\/)[^/?#\s"'<>\\]+/gi,
+      cC = /\/play\//i,
+      hC = /lobby|party/i;
 
-    function lW(WW) {
+    function kC(CC) {
       try {
-        return decodeURIComponent(WW)
+        return decodeURIComponent(CC)
       } catch {
         return null
       }
     }
 
-    function AW(WW) {
-      const iW = WW.includes("%") ? lW(WW) : null;
-      if (null === iW || iW === WW) return WW;
-      let OW = bW(`?${iW}`).slice(1);
-      return OW === iW && (OW = AW(iW)), OW === iW ? WW : encodeURIComponent(OW)
+    function QC(CC) {
+      const DC = CC.includes("%") ? kC(CC) : null;
+      if (null === DC || DC === CC) return CC;
+      let lC = rC(`?${DC}`).slice(1);
+      return lC === DC && (lC = QC(DC)), lC === DC ? CC : encodeURIComponent(lC)
     }
 
-    function bW(WW) {
-      return WW.includes("=") || ZW.test(WW) ? WW.replace(wW, ((WW, iW, OW, mW) => {
-        var EW;
-        const NW = (null !== (EW = lW(OW)) && void 0 !== EW ? EW : OW).toLowerCase();
-        if (PW.has(NW)) return `${iW}${OW}=${cW}`;
-        if (LW.has(NW) && "" !== mW) return `${iW}${OW}=<masked>`;
-        const wW = AW(mW);
-        return wW === mW ? WW : `${iW}${OW}=${wW}`
-      })).replace(tW, `$1${cW}`) : WW
+    function rC(CC) {
+      return CC.includes("=") || cC.test(CC) ? CC.replace(vC, ((CC, DC, lC, oC) => {
+        var aC;
+        const PC = (null !== (aC = kC(lC)) && void 0 !== aC ? aC : lC).toLowerCase();
+        if (AC.has(PC)) return `${DC}${lC}=${LC}`;
+        if (KC.has(PC) && "" !== oC) return `${DC}${lC}=<masked>`;
+        const vC = QC(oC);
+        return vC === oC ? CC : `${DC}${lC}=${vC}`
+      })).replace(bC, `$1${LC}`) : CC
     }
-    const jW = new Set(["href", "src", "srcset", "action", "formaction", "poster", "xlink:href"]);
+    const yC = new Set(["href", "src", "srcset", "action", "formaction", "poster", "xlink:href"]);
 
-    function UW(WW, iW) {
-      return jW.has(WW.toLowerCase()) ? bW(iW) : iW
-    }
-
-    function kW(WW) {
-      return xW.test(WW) ? cW : bW(WW)
+    function iC(CC, DC) {
+      return yC.has(CC.toLowerCase()) ? rC(DC) : DC
     }
 
-    function sW(WW) {
-      if (WW)
-        for (const [iW, OW] of Object.entries(WW)) "string" === typeof OW && (WW[iW] = bW(OW))
+    function XC(CC) {
+      return hC.test(CC) ? LC : rC(CC)
     }
 
-    function MW(WW) {
-      var iW;
-      Array.isArray(WW.payload) && (WW.payload = (iW = WW.payload).some((WW => "string" === typeof WW && xW.test(WW))) ? [JSON.stringify(cW)] : iW.map((WW => "string" === typeof WW ? bW(WW) : WW))), Array.isArray(WW.trace) && (WW.trace = WW.trace.map((WW => "string" === typeof WW ? bW(WW) : WW)))
+    function RC(CC) {
+      if (CC)
+        for (const [DC, lC] of Object.entries(CC)) "string" === typeof lC && (CC[DC] = rC(lC))
     }
 
-    function KW(WW) {
-      if (null === WW) return null;
-      const iW = WW.properties.$snapshot_data;
-      return sW(WW.properties), sW(WW.properties.$set), sW(WW.properties.$set_once), sW(WW.$set), sW(WW.$set_once),
-        function(WW) {
-          if (Array.isArray(WW))
-            for (const iW of WW) {
-              const WW = null === iW || void 0 === iW ? void 0 : iW.data;
-              if (!WW || "object" !== typeof WW) continue;
-              "string" === typeof WW.href && (WW.href = bW(WW.href));
-              const OW = WW.payload;
-              OW && "object" === typeof OW && (iW.type === mW.c.Plugin && "string" === typeof WW.plugin && WW.plugin.includes("console") ? MW(OW) : sW(OW))
+    function EC(CC) {
+      var DC;
+      Array.isArray(CC.payload) && (CC.payload = (DC = CC.payload).some((CC => "string" === typeof CC && hC.test(CC))) ? [JSON.stringify(LC)] : DC.map((CC => "string" === typeof CC ? rC(CC) : CC))), Array.isArray(CC.trace) && (CC.trace = CC.trace.map((CC => "string" === typeof CC ? rC(CC) : CC)))
+    }
+
+    function xC(CC) {
+      if (null === CC) return null;
+      const DC = CC.properties.$snapshot_data;
+      return RC(CC.properties), RC(CC.properties.$set), RC(CC.properties.$set_once), RC(CC.$set), RC(CC.$set_once),
+        function(CC) {
+          if (Array.isArray(CC))
+            for (const DC of CC) {
+              const CC = null === DC || void 0 === DC ? void 0 : DC.data;
+              if (!CC || "object" !== typeof CC) continue;
+              "string" === typeof CC.href && (CC.href = rC(CC.href));
+              const lC = CC.payload;
+              lC && "object" === typeof lC && (DC.type === oC.e.Plugin && "string" === typeof CC.plugin && CC.plugin.includes("console") ? EC(lC) : RC(lC))
             }
-        }(iW), WW
+        }(DC), CC
     }
-    const SW = new Set(["class", "id", "rel", "type", "role", "tabindex", "width", "height", "dir", "lang", "disabled", "hidden", "checked", "selected", "readonly", "draggable", "media", "charset", "crossorigin", "aria-hidden", "aria-expanded", "aria-selected", "aria-pressed", "aria-checked", "aria-disabled", "xmlns", "viewbox", "d", "fill", "stroke", "stroke-width", "transform", "x", "y", "cx", "cy", "r", "points", "x1", "y1", "x2", "y2", "rx", "ry", "opacity", "fill-rule", "clip-rule", "stroke-linecap", "stroke-linejoin", "preserveaspectratio", "xmlns:xlink", "colspan", "rowspan"]),
-      YW = new Set(["_csstext", "rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]),
-      yW = new Set(["data-pad-key", "data-pad-repeat"]),
-      TW = new Set(["href", "src", "srcset", "xlink:href"]),
-      JW = new Set(["title", "$title", "message", "detail", "game_display_name"]),
-      hW = "img, picture, video";
+    const nC = new Set(["class", "id", "rel", "type", "role", "tabindex", "width", "height", "dir", "lang", "disabled", "hidden", "checked", "selected", "readonly", "draggable", "media", "charset", "crossorigin", "aria-hidden", "aria-expanded", "aria-selected", "aria-pressed", "aria-checked", "aria-disabled", "xmlns", "viewbox", "d", "fill", "stroke", "stroke-width", "transform", "x", "y", "cx", "cy", "r", "points", "x1", "y1", "x2", "y2", "rx", "ry", "opacity", "fill-rule", "clip-rule", "stroke-linecap", "stroke-linejoin", "preserveaspectratio", "xmlns:xlink", "colspan", "rowspan"]),
+      wC = new Set(["_csstext", "rr_width", "rr_height", "rr_left", "rr_top", "rr_position", "rr_transform", "rr_display", "rr_scrollleft", "rr_scrolltop", "rr_mediastate", "rr_open_mode"]),
+      uC = new Set(["data-pad-key", "data-pad-repeat"]),
+      jC = new Set(["href", "src", "srcset", "xlink:href"]),
+      SC = new Set(["title", "$title", "message", "detail", "game_display_name"]),
+      BC = "img, picture, video";
 
-    function HW(WW, iW, OW) {
-      const mW = WW.toLowerCase();
-      return "style" === mW ? iW.replace(/url\((?:"[^"]*"|'[^']*'|[^)]*)\)/gi, "none") : TW.has(mW) && "A" !== OW.tagName ? UW(WW, iW) : SW.has(mW) || YW.has(mW) || mW.startsWith("data-pad-") && !yW.has(mW) ? iW : iW.replace(/\S/g, "*")
+    function sC(CC, DC, lC) {
+      const oC = CC.toLowerCase();
+      return "style" === oC ? DC.replace(/url\((?:"[^"]*"|'[^']*'|[^)]*)\)/gi, "none") : jC.has(oC) && "A" !== lC.tagName ? iC(CC, DC) : nC.has(oC) || wC.has(oC) || oC.startsWith("data-pad-") && !uC.has(oC) ? DC : DC.replace(/\S/g, "*")
     }
 
-    function nW(WW) {
-      if (!/^(https?:\/\/|\/)/i.test(WW)) return WW;
-      let iW;
+    function ZC(CC) {
+      if (!/^(https?:\/\/|\/)/i.test(CC)) return CC;
+      let DC;
       try {
-        iW = new URL(WW, "https://bloxd.invalid")
+        DC = new URL(CC, "https://bloxd.invalid")
       } catch {
-        return WW
+        return CC
       }
-      const [OW = "", ...mW] = iW.pathname.split("/").slice(1), EW = `/${OW}${mW.some((WW=>""!==WW))?"/*":""}`;
-      return WW.startsWith("/") ? EW : `${iW.origin}${EW}`
+      const [lC = "", ...oC] = DC.pathname.split("/").slice(1), aC = `/${lC}${oC.some((CC=>""!==CC))?"/*":""}`;
+      return CC.startsWith("/") ? aC : `${DC.origin}${aC}`
     }
 
-    function uW(WW) {
-      if (WW)
-        for (const [iW, OW] of Object.entries(WW)) JW.has(iW) ? delete WW[iW] : "string" === typeof OW && (WW[iW] = nW(OW))
+    function UC(CC) {
+      if (CC)
+        for (const [DC, lC] of Object.entries(CC)) SC.has(DC) ? delete CC[DC] : "string" === typeof lC && (CC[DC] = ZC(lC))
     }
 
-    function oW(WW) {
-      ! function(WW) {
-        if (Array.isArray(WW))
-          for (const iW of WW) {
-            const WW = null === iW || void 0 === iW ? void 0 : iW.data;
-            WW && "object" === typeof WW && ("string" === typeof WW.href && (WW.href = nW(WW.href)), WW.payload && "object" === typeof WW.payload && uW(WW.payload))
+    function TC(CC) {
+      ! function(CC) {
+        if (Array.isArray(CC))
+          for (const DC of CC) {
+            const CC = null === DC || void 0 === DC ? void 0 : DC.data;
+            CC && "object" === typeof CC && ("string" === typeof CC.href && (CC.href = ZC(CC.href)), CC.payload && "object" === typeof CC.payload && UC(CC.payload))
           }
-      }(WW.properties.$snapshot_data), uW(WW.properties), "$screen" === WW.event && String(WW.properties.$screen_name).startsWith("custom: ") && (WW.properties.$screen_name = `custom: ${String(WW.properties.game_analytics_id)}`), uW(WW.properties.$set), uW(WW.properties.$set_once), uW(WW.$set), uW(WW.$set_once)
+      }(CC.properties.$snapshot_data), UC(CC.properties), "$screen" === CC.event && String(CC.properties.$screen_name).startsWith("custom: ") && (CC.properties.$screen_name = `custom: ${String(CC.properties.game_analytics_id)}`), UC(CC.properties.$set), UC(CC.properties.$set_once), UC(CC.$set), UC(CC.$set_once)
     }
-    const dW = mW.i.map((WW => `.${WW}`)).join(", "),
-      eW = ["iframe", "script", 'link:not([rel~="stylesheet"])', ".AdBannerContainer > [id]", "#GenericVideoInner", "ins.adsbygoogle", '[id^="google_ads_"]'],
-      vW = [".PadKeyboardPreviewText", ".PadKeyboardPhraseRow"].join(", ");
+    const dC = oC.j.map((CC => `.${CC}`)).join(", "),
+      MC = ["iframe", "script", 'link:not([rel~="stylesheet"])', ".AdBannerContainer > [id]", "#GenericVideoInner", "ins.adsbygoogle", '[id^="google_ads_"]'],
+      IC = [".PadKeyboardPreviewText", ".PadKeyboardPhraseRow"].join(", ");
 
-    function gW(WW, iW) {
-      return null !== iW && void 0 !== iW && iW.closest(dW) ? WW : WW.replace(/\S/g, "*")
+    function eC(CC, DC) {
+      return null !== DC && void 0 !== DC && DC.closest(dC) ? CC : CC.replace(/\S/g, "*")
     }
 
-    function DW(WW) {
-      const iW = function(WW) {
-        return WW.anonymised ? {
+    function qC(CC) {
+      const DC = function(CC) {
+        return CC.anonymised ? {
           enable_recording_console_log: !1,
           session_recording: {
-            blockSelector: [...eW, hW].join(", "),
+            blockSelector: [...MC, BC].join(", "),
             maskTextSelector: "*",
-            maskTextFn: WW.showsChat ? gW : null,
-            maskAttributeFn: HW
+            maskTextFn: CC.showsChat ? eC : null,
+            maskAttributeFn: sC
           }
         } : {
           enable_recording_console_log: !0,
           session_recording: {
-            blockSelector: [...eW, (iW = WW.ownOrigins, `img[src^="http"]${iW.map((WW=>`:not([src^="${WW}/"])`)).join("")}`)].join(", "),
-            maskTextSelector: WW.showsChat ? vW : `${vW}, ${dW}`,
-            maskAttributeFn: UW
+            blockSelector: [...MC, (DC = CC.ownOrigins, `img[src^="http"]${DC.map((CC=>`:not([src^="${CC}/"])`)).join("")}`)].join(", "),
+            maskTextSelector: CC.showsChat ? IC : `${IC}, ${dC}`,
+            maskAttributeFn: iC
           }
         };
-        var iW
-      }(WW);
+        var DC
+      }(CC);
       return {
-        api_host: WW.apiHost,
+        api_host: CC.apiHost,
         persistence: "memory",
         bootstrap: {
-          distinctID: WW.recordingId,
+          distinctID: CC.recordingId,
           isIdentifiedID: !1,
-          sessionID: WW.recordingId
+          sessionID: CC.recordingId
         },
         person_profiles: "always",
         mask_personal_data_properties: !0,
-        custom_personal_data_properties: [...LW],
+        custom_personal_data_properties: [...KC],
         session_idle_timeout_seconds: 36e3,
         disable_external_dependency_loading: !0,
-        opt_out_useragent_filter: WW.allowAutomatedBrowsers,
+        opt_out_useragent_filter: CC.allowAutomatedBrowsers,
         capture_pageview: !0,
         capture_pageleave: !0,
         autocapture: !1,
@@ -170,25 +170,25 @@ export const modules = {
         disable_web_experiments: !0,
         advanced_disable_feature_flags: !0,
         advanced_disable_flags: !0,
-        enable_recording_console_log: iW.enable_recording_console_log,
-        before_send: iW => {
-          const OW = KW(iW);
-          return null === OW || (WW.anonymised && oW(OW), "$snapshot" === OW.event ? function(WW, iW) {
+        enable_recording_console_log: DC.enable_recording_console_log,
+        before_send: DC => {
+          const lC = xC(DC);
+          return null === lC || (CC.anonymised && TC(lC), "$snapshot" === lC.event ? function(CC, DC) {
             const {
-              $snapshot_data: OW,
-              $window_id: mW
-            } = WW.properties;
+              $snapshot_data: lC,
+              $window_id: oC
+            } = CC.properties;
             try {
-              iW({
-                windowId: mW,
-                events: OW
+              DC({
+                windowId: oC,
+                events: lC
               })
-            } catch (EW) {
-              console.error("Session replay couldn't take a page recording batch.", EW)
+            } catch (aC) {
+              console.error("Session replay couldn't take a page recording batch.", aC)
             }
-          }(OW, WW.onDomBatch) : WW.onTimelineEvent(OW)), null
+          }(lC, CC.onDomBatch) : CC.onTimelineEvent(lC)), null
         },
-        disable_session_recording: !WW.recordDom,
+        disable_session_recording: !CC.recordDom,
         session_recording: {
           captureCanvas: {
             recordCanvas: !1
@@ -204,165 +204,165 @@ export const modules = {
           full_snapshot_interval_millis: 9e5,
           session_idle_threshold_ms: 18e5,
           sampleRate: 1,
-          ...iW.session_recording
+          ...DC.session_recording
         }
       }
     }
 
-    function VW() {
+    function tC() {
       return window.__PosthogExtensions__
     }
-    var pW = OW(649),
-      fW = OW(136);
+    var FC = lC(710),
+      JC = lC(157);
 
-    function CW() {
-      var WW;
-      const iW = navigator,
-        OW = new Date;
+    function OC() {
+      var CC;
+      const DC = navigator,
+        lC = new Date;
       return {
-        local_hour: OW.getHours(),
-        local_weekday: OW.getDay(),
-        ...iW.hardwareConcurrency ? {
-          cpu_cores: iW.hardwareConcurrency
+        local_hour: lC.getHours(),
+        local_weekday: lC.getDay(),
+        ...DC.hardwareConcurrency ? {
+          cpu_cores: DC.hardwareConcurrency
         } : {},
-        ...iW.deviceMemory ? {
-          device_memory_gb: iW.deviceMemory
+        ...DC.deviceMemory ? {
+          device_memory_gb: DC.deviceMemory
         } : {},
-        ...null !== (WW = iW.connection) && void 0 !== WW && WW.effectiveType ? {
-          network_type: iW.connection.effectiveType
+        ...null !== (CC = DC.connection) && void 0 !== CC && CC.effectiveType ? {
+          network_type: DC.connection.effectiveType
         } : {}
       }
     }
 
-    function XW(WW) {
-      var iW;
-      const OW = WW.tags;
+    function VC(CC) {
+      var DC;
+      const lC = CC.tags;
       return {
-        panel_entry_reason: null !== (iW = OW.recording_reason) && void 0 !== iW ? iW : "unknown",
+        panel_entry_reason: null !== (DC = lC.recording_reason) && void 0 !== DC ? DC : "unknown",
         panel_entry_date: (new Date).toISOString().slice(0, 10),
-        ...void 0 === OW.sample_rate ? {} : {
-          panel_entry_sample_rate: OW.sample_rate
+        ...void 0 === lC.sample_rate ? {} : {
+          panel_entry_sample_rate: lC.sample_rate
         }
       }
     }
 
-    function BW(WW, iW) {
+    function HC(CC, DC) {
       return {
-        recording_id: WW.recordingId,
-        recording_scopes: WW.scopes.join(","),
-        dom_recorded: iW
+        recording_id: CC.recordingId,
+        recording_scopes: CC.scopes.join(","),
+        dom_recorded: DC
       }
     }
 
-    function qW(WW, iW) {
-      const OW = {};
-      for (const [mW, EW] of Object.entries(iW)) OW[`${WW}${mW}`] = EW;
-      return OW
+    function WC(CC, DC) {
+      const lC = {};
+      for (const [oC, aC] of Object.entries(DC)) lC[`${CC}${oC}`] = aC;
+      return lC
     }
-    class RW {
-      constructor(WW) {
-        this.options = WW, this.buckets = new Map, this.lastEvictionMs = -1 / 0
+    class mC {
+      constructor(CC) {
+        this.options = CC, this.buckets = new Map, this.lastEvictionMs = -1 / 0
       }
-      allow(WW, iW) {
-        this.evictExpired(WW, iW);
-        let OW = this.buckets.get(WW);
-        var mW, EW;
-        (void 0 === OW || iW - OW.startMs >= this.options.windowMs) && (OW = {
-          startMs: iW,
+      allow(CC, DC) {
+        this.evictExpired(CC, DC);
+        let lC = this.buckets.get(CC);
+        var oC, aC;
+        (void 0 === lC || DC - lC.startMs >= this.options.windowMs) && (lC = {
+          startMs: DC,
           count: 0,
-          suppressed: null !== (mW = null === (EW = OW) || void 0 === EW ? void 0 : EW.suppressed) && void 0 !== mW ? mW : 0
-        }, this.buckets.set(WW, OW));
-        if (OW.count >= this.options.maxPerWindow) return OW.suppressed++, null;
-        OW.count++;
-        const NW = OW.suppressed;
-        return OW.suppressed = 0, NW
+          suppressed: null !== (oC = null === (aC = lC) || void 0 === aC ? void 0 : aC.suppressed) && void 0 !== oC ? oC : 0
+        }, this.buckets.set(CC, lC));
+        if (lC.count >= this.options.maxPerWindow) return lC.suppressed++, null;
+        lC.count++;
+        const PC = lC.suppressed;
+        return lC.suppressed = 0, PC
       }
-      evictExpired(WW, iW) {
-        if (!(iW - this.lastEvictionMs < this.options.windowMs)) {
-          this.lastEvictionMs = iW;
-          for (const [OW, mW] of this.buckets) {
-            const EW = (iW - mW.startMs) / this.options.windowMs;
-            OW !== WW && EW >= (0 === mW.suppressed ? 1 : 10) && this.buckets.delete(OW)
+      evictExpired(CC, DC) {
+        if (!(DC - this.lastEvictionMs < this.options.windowMs)) {
+          this.lastEvictionMs = DC;
+          for (const [lC, oC] of this.buckets) {
+            const aC = (DC - oC.startMs) / this.options.windowMs;
+            lC !== CC && aC >= (0 === oC.suppressed ? 1 : 10) && this.buckets.delete(lC)
           }
         }
       }
     }
 
-    function GW(WW, iW, OW) {
-      const mW = new URL(WW);
-      return mW.pathname = `${mW.pathname.replace(/\/+$/,"")}/replay/${encodeURIComponent(iW)}`, mW.searchParams.set("timestamp", String(Math.round(OW - 5e3))), mW.toString()
+    function fC(CC, DC, lC) {
+      const oC = new URL(CC);
+      return oC.pathname = `${oC.pathname.replace(/\/+$/,"")}/replay/${encodeURIComponent(DC)}`, oC.searchParams.set("timestamp", String(Math.round(lC - 5e3))), oC.toString()
     }
-    class IW {
-      constructor(WW) {
-        this.options = WW, this.throttle = new RW({
+    class GC {
+      constructor(CC) {
+        this.options = CC, this.throttle = new mC({
           maxPerWindow: 3,
           windowMs: 6e4
         })
       }
-      annotate(WW, iW) {
-        const OW = Date.now(),
-          mW = this.throttle.allow("logged", OW);
-        var EW;
-        null !== mW && this.options.captureError(WW.message || WW.name, {
-          error_name: WW.name || null,
-          error_fingerprint: null !== (EW = iW.fingerprint) && void 0 !== EW ? EW : null,
-          suppressed_since_last: mW
+      annotate(CC, DC) {
+        const lC = Date.now(),
+          oC = this.throttle.allow("logged", lC);
+        var aC;
+        null !== oC && this.options.captureError(CC.message || CC.name, {
+          error_name: CC.name || null,
+          error_fingerprint: null !== (aC = DC.fingerprint) && void 0 !== aC ? aC : null,
+          suppressed_since_last: oC
         });
         return {
           replay_recording_id: this.options.recordingId,
           ...this.options.domRecorded ? {
-            replay_url: GW(this.options.dashboardHost, this.options.getSessionId(), OW)
+            replay_url: fC(this.options.dashboardHost, this.options.getSessionId(), lC)
           } : {}
         }
       }
     }
 
-    function aW(WW) {
-      return WW < 50 ? "<50" : WW < 100 ? "50-100" : WW < 200 ? "100-200" : WW < 400 ? "200-400" : "400+"
+    function gC(CC) {
+      return CC < 50 ? "<50" : CC < 100 ? "50-100" : CC < 200 ? "100-200" : CC < 400 ? "200-400" : "400+"
     }
-    class rW {
+    class zC {
       constructor() {
         this.gamesJoined = [], this.flags = new Set, this.firstGame = null, this.fpsTags = null, this.maxHitchMs = 0, this.pingSumMs = 0, this.pingSamples = 0, this.maxPingMs = 0, this.unboundKeyPresses = new Map
       }
-      gameJoined(WW, iW) {
-        this.gamesJoined.includes(WW) || this.gamesJoined.push(WW), null === this.firstGame && (this.firstGame = {
-          joinedAtMs: iW,
+      gameJoined(CC, DC) {
+        this.gamesJoined.includes(CC) || this.gamesJoined.push(CC), null === this.firstGame && (this.firstGame = {
+          joinedAtMs: DC,
           leftAtMs: null
         })
       }
-      gameLeft(WW) {
-        null !== this.firstGame && null === this.firstGame.leftAtMs && (this.firstGame.leftAtMs = WW)
+      gameLeft(CC) {
+        null !== this.firstGame && null === this.firstGame.leftAtMs && (this.firstGame.leftAtMs = CC)
       }
-      setFlag(WW) {
-        return !this.flags.has(WW) && (this.flags.add(WW), !0)
+      setFlag(CC) {
+        return !this.flags.has(CC) && (this.flags.add(CC), !0)
       }
-      setFpsTags(WW) {
-        this.fpsTags = WW
+      setFpsTags(CC) {
+        this.fpsTags = CC
       }
-      addHitch(WW) {
-        return !(WW <= this.maxHitchMs) && (this.maxHitchMs = WW, !0)
+      addHitch(CC) {
+        return !(CC <= this.maxHitchMs) && (this.maxHitchMs = CC, !0)
       }
-      addPingSample(WW) {
-        const iW = this.pingTags();
-        this.pingSumMs += WW, this.pingSamples++, this.maxPingMs = Math.max(this.maxPingMs, WW);
-        const OW = this.pingTags();
-        return (null === iW || void 0 === iW ? void 0 : iW.ping_avg_bucket) !== (null === OW || void 0 === OW ? void 0 : OW.ping_avg_bucket) || (null === iW || void 0 === iW ? void 0 : iW.ping_max_bucket) !== (null === OW || void 0 === OW ? void 0 : OW.ping_max_bucket)
+      addPingSample(CC) {
+        const DC = this.pingTags();
+        this.pingSumMs += CC, this.pingSamples++, this.maxPingMs = Math.max(this.maxPingMs, CC);
+        const lC = this.pingTags();
+        return (null === DC || void 0 === DC ? void 0 : DC.ping_avg_bucket) !== (null === lC || void 0 === lC ? void 0 : lC.ping_avg_bucket) || (null === DC || void 0 === DC ? void 0 : DC.ping_max_bucket) !== (null === lC || void 0 === lC ? void 0 : lC.ping_max_bucket)
       }
-      addUnboundKeyPresses(WW) {
-        for (const [OW, mW] of WW) {
-          var iW;
-          this.unboundKeyPresses.set(OW, (null !== (iW = this.unboundKeyPresses.get(OW)) && void 0 !== iW ? iW : 0) + mW)
+      addUnboundKeyPresses(CC) {
+        for (const [lC, oC] of CC) {
+          var DC;
+          this.unboundKeyPresses.set(lC, (null !== (DC = this.unboundKeyPresses.get(lC)) && void 0 !== DC ? DC : 0) + oC)
         }
       }
       toProperties() {
-        var WW;
-        let iW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        var CC;
+        let DC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         return {
           ...{
-            first_game: null !== (WW = this.gamesJoined[0]) && void 0 !== WW ? WW : "",
+            first_game: null !== (CC = this.gamesJoined[0]) && void 0 !== CC ? CC : "",
             games_joined: this.gamesJoined.join(","),
             games_joined_count: this.gamesJoined.length,
-            quick_quit: this.isQuickQuit(iW),
+            quick_quit: this.isQuickQuit(DC),
             had_error: this.flags.has("had_error"),
             disconnected: this.flags.has("disconnected"),
             purchase_intent: this.flags.has("purchase_intent"),
@@ -375,144 +375,148 @@ export const modules = {
         }
       }
       unboundKeyTags() {
-        let WW = 0,
-          iW = "",
-          OW = 0;
-        for (const [mW, EW] of this.unboundKeyPresses) WW += EW, (EW > OW || EW === OW && mW < iW) && (iW = mW, OW = EW);
+        let CC = 0,
+          DC = "",
+          lC = 0;
+        for (const [oC, aC] of this.unboundKeyPresses) CC += aC, (aC > lC || aC === lC && oC < DC) && (DC = oC, lC = aC);
         return {
-          unbound_key_presses: WW,
-          top_unbound_key: iW
+          unbound_key_presses: CC,
+          top_unbound_key: DC
         }
       }
       pingTags() {
         return 0 === this.pingSamples ? null : {
-          ping_avg_bucket: aW(this.pingSumMs / this.pingSamples),
-          ping_max_bucket: aW(this.maxPingMs)
+          ping_avg_bucket: gC(this.pingSumMs / this.pingSamples),
+          ping_max_bucket: gC(this.maxPingMs)
         }
       }
-      isQuickQuit(WW) {
-        var iW;
+      isQuickQuit(CC) {
+        var DC;
         if (null === this.firstGame) return !1;
-        const OW = null !== (iW = this.firstGame.leftAtMs) && void 0 !== iW ? iW : WW;
-        return null !== OW && OW - this.firstGame.joinedAtMs < mW.n
+        const lC = null !== (DC = this.firstGame.leftAtMs) && void 0 !== DC ? DC : CC;
+        return null !== lC && lC - this.firstGame.joinedAtMs < oC.m
       }
     }
-    var zW = OW(1217),
-      FW = OW(1061),
-      QW = OW(344),
-      Wi = OW(1065),
-      ii = OW(1052),
-      Oi = OW(3822),
-      mi = OW(25),
-      Ei = OW(2037),
-      Ni = OW(27),
-      Pi = OW(1351),
-      Li = OW(1301),
-      ci = OW(1593),
-      wi = OW(2306),
-      ti = OW(1729),
-      Zi = OW(41082),
-      xi = OW(100),
-      li = OW(41073),
-      Ai = OW(1319);
-    class bi {
-      constructor(WW, iW, OW) {
-        this.replay = WW, this.quitContext = iW, this.flows = OW, this.errorThrottle = new RW({
+    var YC = lC(1355),
+      NC = lC(1185),
+      pC = lC(382),
+      CD = lC(1194),
+      DD = lC(1180),
+      lD = lC(4048),
+      oD = lC(22),
+      aD = lC(2215),
+      PD = lC(29),
+      AD = lC(1541),
+      KD = lC(1450),
+      LD = lC(1755),
+      vD = lC(2482),
+      bD = lC(1885),
+      cD = lC(42023),
+      hD = lC(125),
+      kD = lC(42021),
+      QD = lC(1475);
+    class rD {
+      constructor(CC, DC, lC) {
+        this.replay = CC, this.quitContext = DC, this.flows = lC, this.errorThrottle = new mC({
           maxPerWindow: 3,
           windowMs: 6e4
-        }), this.hitchThrottle = new RW({
+        }), this.hitchThrottle = new mC({
           maxPerWindow: 5,
           windowMs: 6e4
         }), this.attachedToRender = !1
       }
       start() {
-        window.addEventListener("error", (WW => {
-            const iW = WW.error;
-            this.captureError("error", WW.message, WW.filename ? `${WW.filename}:${WW.lineno}:${WW.colno}` : null, iW instanceof Error ? iW.name : null, (0, li.c)(WW))
-          })), window.addEventListener("unhandledrejection", (WW => {
-            const iW = WW.reason;
-            this.captureError("unhandled_rejection", iW instanceof Error ? iW.message : String(iW), null, iW instanceof Error ? iW.name : null, (0, li.c)(WW))
-          })), Ni.l.subscribe("unrecoverableError", (WW => {
-            this.captureError("unrecoverable", WW, null, null, !0)
+        window.addEventListener("error", (CC => {
+            const DC = CC.error;
+            this.captureError("error", CC.message, CC.filename ? `${CC.filename}:${CC.lineno}:${CC.colno}` : null, DC instanceof Error ? DC.name : null, (0, kD.e)(CC))
+          })), window.addEventListener("unhandledrejection", (CC => {
+            const DC = CC.reason;
+            this.captureError("unhandled_rejection", DC instanceof Error ? DC.message : String(DC), null, DC instanceof Error ? DC.name : null, (0, kD.e)(CC))
+          })), PD.h.subscribe("unrecoverableError", (CC => {
+            this.captureError("unrecoverable", CC, null, null, !0)
           })),
-          function(WW) {
-            var iW, OW;
-            if ("undefined" === typeof PerformanceObserver || null === (iW = null === (OW = PerformanceObserver.supportedEntryTypes) || void 0 === OW ? void 0 : OW.includes("long-animation-frame")) || void 0 === iW || !iW) return;
-            let mW = null;
-            new PerformanceObserver((iW => {
-              for (const NW of iW.getEntries()) {
-                var OW, EW;
-                const iW = NW,
-                  PW = !(null !== mW && iW.startTime - mW.endMs < 50) || iW.duration >= 3 * (null !== (OW = null === (EW = mW) || void 0 === EW ? void 0 : EW.durationMs) && void 0 !== OW ? OW : 0);
-                mW = {
-                  endMs: iW.startTime + iW.duration,
-                  durationMs: iW.duration
-                }, !document.hidden && iW.duration >= 100 && PW && WW({
-                  frameMs: iW.duration,
-                  mainThreadMs: (0, Ai.l)(iW)
+          function(CC) {
+            var DC, lC;
+            if ("undefined" === typeof PerformanceObserver || null === (DC = null === (lC = PerformanceObserver.supportedEntryTypes) || void 0 === lC ? void 0 : lC.includes("long-animation-frame")) || void 0 === DC || !DC) return;
+            let oC = null;
+            new PerformanceObserver((DC => {
+              for (const PC of DC.getEntries()) {
+                var lC, aC;
+                const DC = PC,
+                  AC = !(null !== oC && DC.startTime - oC.endMs < 50) || DC.duration >= 3 * (null !== (lC = null === (aC = oC) || void 0 === aC ? void 0 : aC.durationMs) && void 0 !== lC ? lC : 0);
+                oC = {
+                  endMs: DC.startTime + DC.duration,
+                  durationMs: DC.duration
+                }, !document.hidden && DC.duration >= 100 && AC && CC({
+                  frameMs: DC.duration,
+                  mainThreadMs: (0, QD.l)(DC)
                 })
               }
             })).observe({
               type: "long-animation-frame"
             })
-          }((WW => {
-            this.onFrameHitch(WW)
+          }((CC => {
+            this.onFrameHitch(CC)
           }))
       }
       attachToRender() {
+        var CC;
         if (this.attachedToRender) return;
-        const WW = (0, Li.y)().gameRender();
-        null !== WW && (this.attachedToRender = !0, this.replay.setSessionProperties(Object.fromEntries([
-          ["renderer", WW.renderer],
-          ["gpu_vendor", (0, xi.getGpuVendor)()]
-        ])), WW.canvas.addEventListener("webglcontextlost", (() => {
+        const DC = (0, KD.U)().gameRender();
+        if (null === DC) return;
+        this.attachedToRender = !0, this.replay.setSessionProperties(Object.fromEntries([
+          ["renderer", DC.renderer],
+          ["gpu_vendor", (0, hD.getGpuVendor)()]
+        ]));
+        const lC = null !== (CC = DC.contextEvents) && void 0 !== CC ? CC : DC.canvas;
+        lC.addEventListener("webglcontextlost", (() => {
           this.replay.setFlag("had_error"), this.replay.capture("webgl_context_lost")
-        })), WW.canvas.addEventListener("webglcontextrestored", (() => {
+        })), lC.addEventListener("webglcontextrestored", (() => {
           this.replay.capture("webgl_context_restored")
-        })))
-      }
-      captureError(WW, iW, OW, EW, NW) {
-        const PW = kW(iW).slice(0, 300);
-        NW && null !== this.flows.stay && this.quitContext.noteError(performance.now());
-        const LW = this.errorThrottle.allow(`${WW}:${PW}`, Date.now());
-        null !== LW && (this.replay.captureClientError(WW, PW, {
-          source: OW,
-          error_name: EW,
-          suppressed_since_last: LW
-        }), this.replay.addReplayMarker(mW.l.error, {
-          kind: WW,
-          message: PW
         }))
       }
-      onFrameHitch(WW) {
+      captureError(CC, DC, lC, aC, PC) {
+        const AC = XC(DC).slice(0, 300);
+        PC && null !== this.flows.stay && this.quitContext.noteError(performance.now());
+        const KC = this.errorThrottle.allow(`${CC}:${AC}`, Date.now());
+        null !== KC && (this.replay.captureClientError(CC, AC, {
+          source: lC,
+          error_name: aC,
+          suppressed_since_last: KC
+        }), this.replay.addReplayMarker(oC.l.error, {
+          kind: CC,
+          message: AC
+        }))
+      }
+      onFrameHitch(CC) {
         let {
-          frameMs: iW,
-          mainThreadMs: OW
-        } = WW;
-        const mW = this.flows.stay;
-        if (null === mW || null === mW.playableAtMs || performance.now() - mW.playableAtMs < 2e3) return;
-        (0, ti.l)() || this.quitContext.noteHitch(performance.now()), this.replay.addHitch(Math.round(iW));
-        const EW = this.hitchThrottle.allow("frame_hitch", Date.now());
-        null !== EW && this.replay.capture("frame_hitch", {
-          Mc: Math.round(iW),
-          main_thread_ms: Math.round(OW),
-          game_name_with_variation: mW.name,
-          suppressed_since_last: EW
+          frameMs: DC,
+          mainThreadMs: lC
+        } = CC;
+        const oC = this.flows.stay;
+        if (null === oC || null === oC.playableAtMs || performance.now() - oC.playableAtMs < 2e3) return;
+        (0, bD.p)() || this.quitContext.noteHitch(performance.now()), this.replay.addHitch(Math.round(DC));
+        const aC = this.hitchThrottle.allow("frame_hitch", Date.now());
+        null !== aC && this.replay.capture("frame_hitch", {
+          pL: Math.round(DC),
+          main_thread_ms: Math.round(lC),
+          game_name_with_variation: oC.name,
+          suppressed_since_last: aC
         })
       }
     }
-    var ji = OW(7493),
-      Ui = OW(327);
-    class ki {
-      constructor(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.steps = WW, this.furthestIndex = -1, this.heldIndex = -1, this.gateIndex = void 0, this.gateIndex = null === iW ? 1 / 0 : WW.indexOf(iW)
+    var yD = lC(7713),
+      iD = lC(368);
+    class XD {
+      constructor(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.steps = CC, this.furthestIndex = -1, this.heldIndex = -1, this.gateIndex = void 0, this.gateIndex = null === DC ? 1 / 0 : CC.indexOf(DC)
       }
-      reach(WW) {
-        const iW = this.steps.indexOf(WW);
-        if (iW > this.gateIndex && this.furthestIndex < this.gateIndex) return this.heldIndex = Math.max(this.heldIndex, iW), null;
-        const OW = iW === this.gateIndex ? Math.max(iW, this.heldIndex) : iW;
-        return OW <= this.furthestIndex ? null : (this.furthestIndex = OW, OW)
+      reach(CC) {
+        const DC = this.steps.indexOf(CC);
+        if (DC > this.gateIndex && this.furthestIndex < this.gateIndex) return this.heldIndex = Math.max(this.heldIndex, DC), null;
+        const lC = DC === this.gateIndex ? Math.max(DC, this.heldIndex) : DC;
+        return lC <= this.furthestIndex ? null : (this.furthestIndex = lC, lC)
       }
       get furthest() {
         return -1 === this.furthestIndex ? null : this.steps[this.furthestIndex]
@@ -521,7 +525,7 @@ export const modules = {
         return this.furthestIndex
       }
     }
-    const si = {
+    const RD = {
       unbound_key_burst: {
         count: 4,
         windowMs: 5e3
@@ -539,123 +543,123 @@ export const modules = {
         windowMs: 1e4
       }
     };
-    class Mi {
-      constructor(WW) {
-        this.threshold = WW, this.times = [], this.armed = !0, this.lastAtMs = -1 / 0
+    class ED {
+      constructor(CC) {
+        this.threshold = CC, this.times = [], this.armed = !0, this.lastAtMs = -1 / 0
       }
-      note(WW) {
+      note(CC) {
         const {
-          count: iW,
-          windowMs: OW
+          count: DC,
+          windowMs: lC
         } = this.threshold;
-        if (!this.armed && WW - this.lastAtMs >= OW && (this.armed = !0), this.lastAtMs = WW, !this.armed) return !1;
-        for (this.times.push(WW); this.times.length > 0 && WW - this.times[0] >= OW;) this.times.shift();
-        return !(this.times.length < iW) && (this.times.length = 0, this.armed = !1, !0)
+        if (!this.armed && CC - this.lastAtMs >= lC && (this.armed = !0), this.lastAtMs = CC, !this.armed) return !1;
+        for (this.times.push(CC); this.times.length > 0 && CC - this.times[0] >= lC;) this.times.shift();
+        return !(this.times.length < DC) && (this.times.length = 0, this.armed = !1, !0)
       }
     }
-    class Ki {
-      constructor(WW) {
-        this.onSignal = WW, this.bursts = new Map, this.seen = [], this.signalCount = 0, this.idleCounted = !1;
-        for (const [iW, OW] of Object.entries(si)) this.bursts.set(iW, new Mi(OW))
+    class xD {
+      constructor(CC) {
+        this.onSignal = CC, this.bursts = new Map, this.seen = [], this.signalCount = 0, this.idleCounted = !1;
+        for (const [DC, lC] of Object.entries(RD)) this.bursts.set(DC, new ED(lC))
       }
-      note(WW, iW) {
-        if (this.bursts.get(WW).note(iW)) {
+      note(CC, DC) {
+        if (this.bursts.get(CC).note(DC)) {
           const {
-            count: iW,
-            windowMs: OW
-          } = si[WW];
-          this.signal(WW, iW, OW)
+            count: DC,
+            windowMs: lC
+          } = RD[CC];
+          this.signal(CC, DC, lC)
         }
       }
-      checkIdle(WW) {
+      checkIdle(CC) {
         let {
-          nowMs: iW,
-          lastInputAtMs: OW,
-          pointerLocked: mW,
-          playable: EW,
-          visible: NW
-        } = WW;
-        iW - (null !== OW && void 0 !== OW ? OW : 0) < 3e4 ? this.idleCounted = !1 : !this.idleCounted && mW && EW && NW && (this.idleCounted = !0, this.signal("idle_pointer_locked", 1, 3e4))
+          nowMs: DC,
+          lastInputAtMs: lC,
+          pointerLocked: oC,
+          playable: aC,
+          visible: PC
+        } = CC;
+        DC - (null !== lC && void 0 !== lC ? lC : 0) < 3e4 ? this.idleCounted = !1 : !this.idleCounted && oC && aC && PC && (this.idleCounted = !0, this.signal("idle_pointer_locked", 1, 3e4))
       }
       tags() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const iW = WW && !this.seen.includes("rage_quit") ? [...this.seen, "rage_quit"] : this.seen;
+        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const DC = CC && !this.seen.includes("rage_quit") ? [...this.seen, "rage_quit"] : this.seen;
         return {
-          frustration_score: this.signalCount + (WW ? 1 : 0),
-          frustration_signals: iW.join(",")
+          frustration_score: this.signalCount + (CC ? 1 : 0),
+          frustration_signals: DC.join(",")
         }
       }
-      signal(WW, iW, OW) {
-        this.signalCount++, this.seen.includes(WW) || this.seen.push(WW), this.onSignal(WW, iW, OW)
+      signal(CC, DC, lC) {
+        this.signalCount++, this.seen.includes(CC) || this.seen.push(CC), this.onSignal(CC, DC, lC)
       }
     }
-    const Si = ji.j.indexOf("first_input"),
-      Yi = ji.j.indexOf("first_move"),
-      yi = {
+    const nD = yD.g.indexOf("first_input"),
+      wD = yD.g.indexOf("first_move"),
+      uD = {
         keyboardMouse: "keyboard",
         touch: "touch",
         gamepad: "pad"
       };
-    class Ti {
-      constructor(WW, iW, OW) {
-        this.replay = WW, this.quitContext = iW, this.deps = OW, this.ladder = new ki(ji.e, "first_move"), this.frustration = void 0, this.frustrationThrottle = new RW({
+    class jD {
+      constructor(CC, DC, lC) {
+        this.replay = CC, this.quitContext = DC, this.deps = lC, this.ladder = new XD(yD.d, "first_move"), this.frustration = void 0, this.frustrationThrottle = new mC({
           maxPerWindow: 5,
           windowMs: 6e4
-        }), this.activations = new Set, this.currentStay = null, this.moveSubscriptions = [], this.everPlayable = !1, this.everPointerLocked = !1, this.pointerUnlockedAtMs = -1 / 0, this.everythingMenu = null, this.lastGameName = null, this.unsentStepMarkers = [], this.frustration = new Ki(((WW, iW, OW) => {
-          this.onFrustration(WW, iW, OW)
-        })), iW.setFlowProperties((WW => this.quitProperties(WW)))
+        }), this.activations = new Set, this.currentStay = null, this.moveSubscriptions = [], this.everPlayable = !1, this.everPointerLocked = !1, this.pointerUnlockedAtMs = -1 / 0, this.everythingMenu = null, this.lastGameName = null, this.unsentStepMarkers = [], this.frustration = new xD(((CC, DC, lC) => {
+          this.onFrustration(CC, DC, lC)
+        })), DC.setFlowProperties((CC => this.quitProperties(CC)))
       }
       get stay() {
         return this.currentStay
       }
       start() {
-        var WW;
-        this.reachStep("page_loaded"), Ni.l.subscribe("sessionReplayStayOpened", (WW => {
-          this.resendStay(WW)
-        })), Ni.l.subscribe("pointerLockUpdate", (WW => {
-          this.pointerLockChanged(WW)
-        })), Ni.l.subscribe("localBlockMined", (() => {
+        var CC;
+        this.reachStep("page_loaded"), PD.h.subscribe("sessionReplayStayOpened", (CC => {
+          this.resendStay(CC)
+        })), PD.h.subscribe("pointerLockUpdate", (CC => {
+          this.pointerLockChanged(CC)
+        })), PD.h.subscribe("localBlockMined", (() => {
           this.blockBroken()
-        })), Ni.l.subscribe("blockChangeRefused", (() => {
+        })), PD.h.subscribe("blockChangeRefused", (() => {
           this.noteFrustration("block_change_refused")
-        })), Ni.l.subscribe("controlsTutorialShown", (WW => {
-          this.controlsTutorialShown(WW)
-        })), Ni.l.subscribe("showShopTouchTutorial", (WW => {
-          !1 !== WW && this.controlsTutorialShown("shop")
-        })), Ni.l.subscribe("appManagerUpdated|openInGameMenuName", (WW => {
-          this.inGameMenuChanged(WW)
-        })), Ni.l.subscribe("appManagerUpdated|openEverythingMenuName", (WW => {
-          this.everythingMenuChanged(WW)
+        })), PD.h.subscribe("controlsTutorialShown", (CC => {
+          this.controlsTutorialShown(CC)
+        })), PD.h.subscribe("showShopTouchTutorial", (CC => {
+          !1 !== CC && this.controlsTutorialShown("shop")
+        })), PD.h.subscribe("appManagerUpdated|openInGameMenuName", (CC => {
+          this.inGameMenuChanged(CC)
+        })), PD.h.subscribe("appManagerUpdated|openEverythingMenuName", (CC => {
+          this.everythingMenuChanged(CC)
         })), document.addEventListener("pointerlockerror", (() => {
           this.pointerLockFailed()
-        })), null === (WW = (0, Zi.e)()) || void 0 === WW || WW.onUnboundKey((() => {
+        })), null === (CC = (0, cD.b)()) || void 0 === CC || CC.onUnboundKey((() => {
           this.unboundKeyPressed()
         }))
       }
       gameLoading() {
         this.reachStep("game_loading")
       }
-      gameJoined(WW, iW, OW) {
-        const mW = OW && iW === this.lastGameName;
-        this.lastGameName = iW, this.stopWatchingMoves();
-        const EW = {
-          name: iW,
+      gameJoined(CC, DC, lC) {
+        const oC = lC && DC === this.lastGameName;
+        this.lastGameName = DC, this.stopWatchingMoves();
+        const aC = {
+          name: DC,
           joinedAtMs: Date.now(),
           playableAtMs: null,
           visiblePlayedMs: 0,
           deaths: 0,
-          ladder: new ki(ji.j, "first_move"),
+          ladder: new XD(yD.g, "first_move"),
           unboundKeyPresses: 0
         };
-        return this.currentStay = EW, this.reachStayStep("joined"), WW >= 2 && !mW && this.reachStep("second_game"), EW
+        return this.currentStay = aC, this.reachStayStep("joined"), CC >= 2 && !oC && this.reachStep("second_game"), aC
       }
       gamePlayable() {
-        const WW = this.currentStay;
-        null !== WW && (WW.playableAtMs = this.deps.now(), this.everPlayable = !0, this.reachStep("game_playable"), this.reachStayStep("game_playable"), this.deps.isPointerLocked() && this.pointerLocked(), this.watchMoves())
+        const CC = this.currentStay;
+        null !== CC && (CC.playableAtMs = this.deps.now(), this.everPlayable = !0, this.reachStep("game_playable"), this.reachStayStep("game_playable"), this.deps.isPointerLocked() && this.pointerLocked(), this.watchMoves())
       }
       input() {
-        const WW = this.currentStay;
-        null === WW || null === WW.playableAtMs || WW.ladder.furthestStepIndex >= Si || (this.reachStep("first_input"), this.reachStayStep("first_input"))
+        const CC = this.currentStay;
+        null === CC || null === CC.playableAtMs || CC.ladder.furthestStepIndex >= nD || (this.reachStep("first_input"), this.reachStayStep("first_input"))
       }
       played60s() {
         this.reachStep("played_60s"), this.reachStayStep("played_60s")
@@ -663,11 +667,11 @@ export const modules = {
       gameLeft() {
         this.stopWatchingMoves(), this.currentStay = null
       }
-      hZ() {
-        var WW, iW, OW;
+      jc() {
+        var CC, DC, lC;
         this.sendStepMarkers(), this.frustration.checkIdle({
           nowMs: this.deps.now(),
-          lastInputAtMs: Math.max(null !== (WW = this.quitContext.getLastInputAtMs()) && void 0 !== WW ? WW : 0, null !== (iW = null === (OW = this.currentStay) || void 0 === OW ? void 0 : OW.playableAtMs) && void 0 !== iW ? iW : 0),
+          lastInputAtMs: Math.max(null !== (CC = this.quitContext.getLastInputAtMs()) && void 0 !== CC ? CC : 0, null !== (DC = null === (lC = this.currentStay) || void 0 === lC ? void 0 : lC.playableAtMs) && void 0 !== DC ? DC : 0),
           pointerLocked: this.deps.isPointerLocked() && "gamepad" !== this.deps.getInputDevice(),
           playable: this.isPlayable(),
           visible: this.deps.isPageVisible()
@@ -681,43 +685,43 @@ export const modules = {
       }
       moved() {
         this.stopWatchingMoves(), this.activate("first_move", {
-          input: yi[this.deps.getInputDevice()]
+          input: uD[this.deps.getInputDevice()]
         }), this.reachStep("first_move"), this.reachStayStep("first_move")
       }
       blockBroken() {
         this.isPlayable() && (this.activate("first_block_broken"), this.reachStep("first_block"), this.reachStayStep("first_block"))
       }
-      inGameMenuChanged(WW) {
-        null !== WW && this.menuOpened(WW, "inventory" === WW ? "first_inventory_open" : null)
+      inGameMenuChanged(CC) {
+        null !== CC && this.menuOpened(CC, "inventory" === CC ? "first_inventory_open" : null)
       }
-      everythingMenuChanged(WW) {
-        const iW = null === this.everythingMenu;
-        this.everythingMenu = WW, null !== WW && (this.menuOpened(WW, WW === Ui.m.SETTINGS ? "first_settings_open" : null), WW === Ui.m.SETTINGS && iW && null !== this.currentStay && this.noteFrustration("menu_toggling"))
+      everythingMenuChanged(CC) {
+        const DC = null === this.everythingMenu;
+        this.everythingMenu = CC, null !== CC && (this.menuOpened(CC, CC === iD.n.SETTINGS ? "first_settings_open" : null), CC === iD.n.SETTINGS && DC && null !== this.currentStay && this.noteFrustration("menu_toggling"))
       }
-      pointerLockChanged(WW) {
-        WW ? this.pointerLocked() : this.pointerUnlockedAtMs = this.deps.now()
+      pointerLockChanged(CC) {
+        CC ? this.pointerLocked() : this.pointerUnlockedAtMs = this.deps.now()
       }
-      controlsTutorialShown(WW) {
-        const iW = `controls_tutorial_${WW}`;
-        this.activations.has(iW) || (this.activations.add(iW), this.replay.capture("controls_tutorial_shown", {
-          tutorial: WW,
+      controlsTutorialShown(CC) {
+        const DC = `controls_tutorial_${CC}`;
+        this.activations.has(DC) || (this.activations.add(DC), this.replay.capture("controls_tutorial_shown", {
+          tutorial: CC,
           ...this.timing()
         }))
       }
       unboundKeyPressed() {
         this.noteFrustration("unbound_key_burst");
-        const WW = this.currentStay;
-        null !== WW && WW.unboundKeyPresses < ji.n && (WW.unboundKeyPresses++, this.deps.publishStayProgress({
-          unboundKeyPresses: WW.unboundKeyPresses
+        const CC = this.currentStay;
+        null !== CC && CC.unboundKeyPresses < yD.k && (CC.unboundKeyPresses++, this.deps.publishStayProgress({
+          unboundKeyPresses: CC.unboundKeyPresses
         }))
       }
-      noteFrustration(WW) {
-        this.frustration.note(WW, this.deps.now())
+      noteFrustration(CC) {
+        this.frustration.note(CC, this.deps.now())
       }
-      quitProperties(WW) {
+      quitProperties(CC) {
         return {
           ...this.ladderTags(),
-          ...this.frustration.tags(WW),
+          ...this.frustration.tags(CC),
           never_pointer_locked: this.everPlayable && !this.everPointerLocked && !this.deps.isTouchScreen() && "gamepad" !== this.deps.getInputDevice()
         }
       }
@@ -725,94 +729,94 @@ export const modules = {
         return null !== this.currentStay && null !== this.currentStay.playableAtMs
       }
       ladderTags() {
-        var WW;
+        var CC;
         return {
-          furthest_step: null !== (WW = this.ladder.furthest) && void 0 !== WW ? WW : "",
+          furthest_step: null !== (CC = this.ladder.furthest) && void 0 !== CC ? CC : "",
           furthest_step_index: this.ladder.furthestStepIndex
         }
       }
-      reachStep(WW) {
-        null !== this.ladder.reach(WW) && (this.replay.setSessionProperties(this.ladderTags(), !1), this.unsentStepMarkers.push(ji.e.indexOf(WW)), this.sendStepMarkers())
+      reachStep(CC) {
+        null !== this.ladder.reach(CC) && (this.replay.setSessionProperties(this.ladderTags(), !1), this.unsentStepMarkers.push(yD.d.indexOf(CC)), this.sendStepMarkers())
       }
       sendStepMarkers() {
-        for (; this.unsentStepMarkers.length > 0 && this.replay.addReplayMarker(mW.l.step, {
+        for (; this.unsentStepMarkers.length > 0 && this.replay.addReplayMarker(oC.l.step, {
             step: this.unsentStepMarkers[0]
           }, !0);) this.unsentStepMarkers.shift()
       }
-      resendStay(WW) {
-        const iW = this.currentStay;
-        var OW;
-        null !== iW && iW.name === WW && this.deps.publishStayProgress({
-          furthestStep: null !== (OW = iW.ladder.furthest) && void 0 !== OW ? OW : void 0,
-          unboundKeyPresses: iW.unboundKeyPresses
+      resendStay(CC) {
+        const DC = this.currentStay;
+        var lC;
+        null !== DC && DC.name === CC && this.deps.publishStayProgress({
+          furthestStep: null !== (lC = DC.ladder.furthest) && void 0 !== lC ? lC : void 0,
+          unboundKeyPresses: DC.unboundKeyPresses
         })
       }
-      reachStayStep(WW) {
-        var iW;
-        const OW = null === (iW = this.currentStay) || void 0 === iW ? void 0 : iW.ladder;
-        void 0 !== OW && null !== OW.reach(WW) && this.deps.publishStayProgress({
-          furthestStep: OW.furthest
+      reachStayStep(CC) {
+        var DC;
+        const lC = null === (DC = this.currentStay) || void 0 === DC ? void 0 : DC.ladder;
+        void 0 !== lC && null !== lC.reach(CC) && this.deps.publishStayProgress({
+          furthestStep: lC.furthest
         })
       }
-      menuOpened(WW, iW) {
+      menuOpened(CC, DC) {
         this.replay.capture("menu_opened", {
-          menu: WW
-        }), null !== iW && this.activate(iW)
+          menu: CC
+        }), null !== DC && this.activate(DC)
       }
-      activate(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.activations.has(WW) || (this.activations.add(WW), this.replay.capture(WW, {
-          ...iW,
+      activate(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.activations.has(CC) || (this.activations.add(CC), this.replay.capture(CC, {
+          ...DC,
           ...this.timing()
         }))
       }
       timing() {
-        var WW, iW;
-        const OW = this.deps.now(),
-          mW = null !== (WW = null === (iW = this.currentStay) || void 0 === iW ? void 0 : iW.playableAtMs) && void 0 !== WW ? WW : null;
+        var CC, DC;
+        const lC = this.deps.now(),
+          oC = null !== (CC = null === (DC = this.currentStay) || void 0 === DC ? void 0 : DC.playableAtMs) && void 0 !== CC ? CC : null;
         return {
-          ms_since_page_load: Math.round(OW),
-          ms_since_playable: null === mW ? null : Math.round(OW - mW)
+          ms_since_page_load: Math.round(lC),
+          ms_since_playable: null === oC ? null : Math.round(lC - oC)
         }
       }
-      onFrustration(WW, iW, OW) {
-        this.replay.setSessionProperties(this.frustration.tags(), !1), this.replay.addReplayMarker(mW.l.frustration, {
-          signal: ji.h.indexOf(WW)
+      onFrustration(CC, DC, lC) {
+        this.replay.setSessionProperties(this.frustration.tags(), !1), this.replay.addReplayMarker(oC.l.frustration, {
+          signal: yD.f.indexOf(CC)
         });
-        const EW = this.frustrationThrottle.allow(WW, Date.now());
-        null !== EW && this.replay.capture("frustration_signal", {
-          signal: WW,
-          count: iW,
-          window_ms: OW,
-          suppressed_since_last: EW
+        const aC = this.frustrationThrottle.allow(CC, Date.now());
+        null !== aC && this.replay.capture("frustration_signal", {
+          signal: CC,
+          count: DC,
+          window_ms: lC,
+          suppressed_since_last: aC
         })
       }
       watchMoves() {
-        var WW, iW;
-        if (0 === this.moveSubscriptions.length && (null !== (WW = null === (iW = this.currentStay) || void 0 === iW ? void 0 : iW.ladder.furthestStepIndex) && void 0 !== WW ? WW : 1 / 0) < Yi) {
-          const WW = () => {
+        var CC, DC;
+        if (0 === this.moveSubscriptions.length && (null !== (CC = null === (DC = this.currentStay) || void 0 === DC ? void 0 : DC.ladder.furthestStepIndex) && void 0 !== CC ? CC : 1 / 0) < wD) {
+          const CC = () => {
             this.moved()
           };
-          this.moveSubscriptions = [Ni.l.subscribe("usedKeyboard", WW), Ni.l.subscribe("stickMoved", WW)]
+          this.moveSubscriptions = [PD.h.subscribe("usedKeyboard", CC), PD.h.subscribe("stickMoved", CC)]
         }
       }
       stopWatchingMoves() {
-        for (const WW of this.moveSubscriptions) Ni.l.unsubscribe(WW);
+        for (const CC of this.moveSubscriptions) PD.h.unsubscribe(CC);
         this.moveSubscriptions = []
       }
     }
-    const Ji = ["quit_after_hitch", "quit_after_death", "quit_during_load", "quit_in_menu", "quit_idle", "quit_after_ad"],
-      Hi = ["quit_during_load", "quit_after_ad", "quit_after_death", "quit_after_hitch", "quit_idle", "quit_in_menu"];
+    const SD = ["quit_after_hitch", "quit_after_death", "quit_during_load", "quit_in_menu", "quit_idle", "quit_after_ad"],
+      BD = ["quit_during_load", "quit_after_ad", "quit_after_death", "quit_after_hitch", "quit_idle", "quit_in_menu"];
 
-    function ni(WW) {
-      var iW;
-      return null !== (iW = Hi.find((iW => WW.includes(iW)))) && void 0 !== iW ? iW : "none"
+    function sD(CC) {
+      var DC;
+      return null !== (DC = BD.find((DC => CC.includes(DC)))) && void 0 !== DC ? DC : "none"
     }
 
-    function ui(WW, iW, OW) {
-      return null !== WW && iW - WW < OW
+    function ZD(CC, DC, lC) {
+      return null !== CC && DC - CC < lC
     }
-    class oi {
+    class UD {
       constructor() {
         this.history = {
           lastHitchAtMs: null,
@@ -823,20 +827,20 @@ export const modules = {
           adPlaying: !1
         }, this.lastLoadStep = null, this.flowProperties = () => ({})
       }
-      setFlowProperties(WW) {
-        this.flowProperties = WW
+      setFlowProperties(CC) {
+        this.flowProperties = CC
       }
-      noteInput(WW) {
-        this.history.lastInputAtMs = WW
+      noteInput(CC) {
+        this.history.lastInputAtMs = CC
       }
-      noteHitch(WW) {
-        this.history.lastHitchAtMs = WW
+      noteHitch(CC) {
+        this.history.lastHitchAtMs = CC
       }
-      noteDeath(WW) {
-        this.history.lastDeathAtMs = WW
+      noteDeath(CC) {
+        this.history.lastDeathAtMs = CC
       }
-      noteError(WW) {
-        this.history.lastErrorAtMs = WW
+      noteError(CC) {
+        this.history.lastErrorAtMs = CC
       }
       getLastInputAtMs() {
         return this.history.lastInputAtMs
@@ -847,46 +851,46 @@ export const modules = {
       noteAdStarted() {
         this.history.adPlaying = !0
       }
-      noteAdFinished(WW) {
-        this.history.adPlaying = !1, this.history.lastAdFinishedAtMs = WW
+      noteAdFinished(CC) {
+        this.history.adPlaying = !1, this.history.lastAdFinishedAtMs = CC
       }
-      noteLoadStep(WW) {
-        this.lastLoadStep = WW
+      noteLoadStep(CC) {
+        this.lastLoadStep = CC
       }
       getLastLoadStep() {
         return this.lastLoadStep
       }
-      quit(WW) {
-        const iW = function(WW, iW) {
-            var OW, mW;
-            const EW = [];
-            return ui(iW.lastHitchAtMs, WW.nowMs, 15e3) && EW.push("quit_after_hitch"), ui(iW.lastDeathAtMs, WW.nowMs, 15e3) && EW.push("quit_after_death"), WW.loading ? EW.push("quit_during_load") : "page" !== WW.quitFrom || WW.inGame && !WW.menuOpen || EW.push("quit_in_menu"), ui(null !== (OW = iW.lastInputAtMs) && void 0 !== OW ? OW : 0, WW.nowMs, 6e4) || EW.push("quit_idle"), (!0 === iW.adPlaying || ui(null !== (mW = iW.lastAdFinishedAtMs) && void 0 !== mW ? mW : null, WW.nowMs, 3e4)) && EW.push("quit_after_ad"), EW
-          }(WW, this.history),
-          OW = function(WW, iW) {
-            var OW;
-            return ui(iW.lastDeathAtMs, WW, 1e4) || ui(null !== (OW = iW.lastErrorAtMs) && void 0 !== OW ? OW : null, WW, 1e4)
-          }(WW.nowMs, this.history),
-          mW = {
-            quit_from: WW.quitFrom,
-            in_game: WW.inGame,
-            quit_reasons: iW.join(","),
-            quit_reason: ni(iW),
-            rage_quit: OW,
-            ...this.flowProperties(OW)
+      quit(CC) {
+        const DC = function(CC, DC) {
+            var lC, oC;
+            const aC = [];
+            return ZD(DC.lastHitchAtMs, CC.nowMs, 15e3) && aC.push("quit_after_hitch"), ZD(DC.lastDeathAtMs, CC.nowMs, 15e3) && aC.push("quit_after_death"), CC.loading ? aC.push("quit_during_load") : "page" !== CC.quitFrom || CC.inGame && !CC.menuOpen || aC.push("quit_in_menu"), ZD(null !== (lC = DC.lastInputAtMs) && void 0 !== lC ? lC : 0, CC.nowMs, 6e4) || aC.push("quit_idle"), (!0 === DC.adPlaying || ZD(null !== (oC = DC.lastAdFinishedAtMs) && void 0 !== oC ? oC : null, CC.nowMs, 3e4)) && aC.push("quit_after_ad"), aC
+          }(CC, this.history),
+          lC = function(CC, DC) {
+            var lC;
+            return ZD(DC.lastDeathAtMs, CC, 1e4) || ZD(null !== (lC = DC.lastErrorAtMs) && void 0 !== lC ? lC : null, CC, 1e4)
+          }(CC.nowMs, this.history),
+          oC = {
+            quit_from: CC.quitFrom,
+            in_game: CC.inGame,
+            quit_reasons: DC.join(","),
+            quit_reason: sD(DC),
+            rage_quit: lC,
+            ...this.flowProperties(lC)
           };
-        var EW;
-        iW.includes("quit_during_load") && (mW.last_load_step = null !== (EW = this.lastLoadStep) && void 0 !== EW ? EW : "none");
-        null !== WW.gameName && (mW.game_name_with_variation = WW.gameName, mW.game_name = (0, QW.Tb)(WW.gameName));
-        for (const NW of Ji) mW[NW] = iW.includes(NW);
+        var aC;
+        DC.includes("quit_during_load") && (oC.last_load_step = null !== (aC = this.lastLoadStep) && void 0 !== aC ? aC : "none");
+        null !== CC.gameName && (oC.game_name_with_variation = CC.gameName, oC.game_name = (0, pC._b)(CC.gameName));
+        for (const PC of SD) oC[PC] = DC.includes(PC);
         return {
-          reasons: iW,
-          properties: mW
+          reasons: DC,
+          properties: oC
         }
       }
     }
-    class di {
-      constructor(WW) {
-        this.deps = WW, this.quitContext = new oi, this.loading = !1, this.inGame = !1, this.switching = !1, this.nextLeaveIsNotAQuit = !1, this.pendingQuit = null, this.exited = !1
+    class TD {
+      constructor(CC) {
+        this.deps = CC, this.quitContext = new UD, this.loading = !1, this.inGame = !1, this.switching = !1, this.nextLeaveIsNotAQuit = !1, this.pendingQuit = null, this.exited = !1
       }
       joinStarted() {
         this.loading = !0, this.nextLeaveIsNotAQuit = !1, this.inGame && (this.switching = !0), this.resolvePendingQuitAsSwitch()
@@ -897,36 +901,36 @@ export const modules = {
       gamePlayable() {
         this.loading = !1
       }
-      joinFailed(WW) {
-        this.loading = !1, this.nextLeaveIsNotAQuit = this.inGame, this.deps.capture("join_failed", WW)
+      joinFailed(CC) {
+        this.loading = !1, this.nextLeaveIsNotAQuit = this.inGame, this.deps.capture("join_failed", CC)
       }
       disconnected() {
         this.nextLeaveIsNotAQuit = !0
       }
-      kickedForAfk(WW) {
+      kickedForAfk(CC) {
         this.nextLeaveIsNotAQuit = !0, this.deps.capture("kicked_afk", {
-          game_name_with_variation: WW
+          game_name_with_variation: CC
         })
       }
-      gameLeft(WW) {
-        const iW = this.nextLeaveIsNotAQuit || this.deps.isJoinAbandoned(),
-          OW = this.switching,
-          mW = this.loading;
-        if (this.nextLeaveIsNotAQuit = !1, this.switching = !1, this.inGame = !1, null === WW) return;
-        if (OW || (this.loading = !1), iW) return void this.quitContext.forgetGame();
-        const EW = this.quitContext.quit({
+      gameLeft(CC) {
+        const DC = this.nextLeaveIsNotAQuit || this.deps.isJoinAbandoned(),
+          lC = this.switching,
+          oC = this.loading;
+        if (this.nextLeaveIsNotAQuit = !1, this.switching = !1, this.inGame = !1, null === CC) return;
+        if (lC || (this.loading = !1), DC) return void this.quitContext.forgetGame();
+        const aC = this.quitContext.quit({
           quitFrom: "game",
-          gameName: WW,
+          gameName: CC,
           nowMs: this.deps.now(),
           inGame: !0,
-          loading: mW,
+          loading: oC,
           menuOpen: !1
         });
-        this.quitContext.forgetGame(), OW ? this.captureSwitch(EW) : this.startPendingQuit(EW)
+        this.quitContext.forgetGame(), lC ? this.captureSwitch(aC) : this.startPendingQuit(aC)
       }
-      gameReplayOpened(WW) {
-        this.nextLeaveIsNotAQuit = !0, this.gameLeft(WW), this.deps.capture("game_replay_opened", {
-          from_game_name_with_variation: WW
+      gameReplayOpened(CC) {
+        this.nextLeaveIsNotAQuit = !0, this.gameLeft(CC), this.deps.capture("game_replay_opened", {
+          from_game_name_with_variation: CC
         })
       }
       playPageLeft() {
@@ -939,12 +943,12 @@ export const modules = {
           menuOpen: !1
         })))
       }
-      pageHidden(WW) {
+      pageHidden(CC) {
         if (this.exited) return;
         this.exited = !0;
-        const iW = this.pendingQuit;
-        null !== iW && (clearTimeout(iW.timer), this.pendingQuit = null, this.deps.onGameQuit(iW.quit), this.deps.captureOnExit("quit_context", iW.quit.properties, iW.atEpochMs));
-        const OW = {
+        const DC = this.pendingQuit;
+        null !== DC && (clearTimeout(DC.timer), this.pendingQuit = null, this.deps.onGameQuit(DC.quit), this.deps.captureOnExit("quit_context", DC.quit.properties, DC.atEpochMs));
+        const lC = {
             quitFrom: "page",
             gameName: null,
             nowMs: this.deps.now(),
@@ -952,115 +956,115 @@ export const modules = {
             loading: this.loading,
             menuOpen: this.deps.isMenuOpen()
           },
-          mW = this.quitContext.quit(OW);
-        this.inGame && this.deps.onGameQuit(mW), this.deps.captureOnExit("quit_context", {
-          ...WW,
-          ...mW.properties
+          oC = this.quitContext.quit(lC);
+        this.inGame && this.deps.onGameQuit(oC), this.deps.captureOnExit("quit_context", {
+          ...CC,
+          ...oC.properties
         })
       }
       pageRestored() {
         this.exited = !1, this.deps.capture("page_restored", {})
       }
-      startPendingQuit(WW) {
+      startPendingQuit(CC) {
         this.resolvePendingQuitAsSwitch();
-        const iW = {
-          quit: WW,
+        const DC = {
+          quit: CC,
           atEpochMs: Date.now(),
           timer: setTimeout((() => {
-            this.pendingQuit === iW && (this.pendingQuit = null, this.deps.onGameQuit(WW), this.deps.capture("quit_context", WW.properties, iW.atEpochMs))
+            this.pendingQuit === DC && (this.pendingQuit = null, this.deps.onGameQuit(CC), this.deps.capture("quit_context", CC.properties, DC.atEpochMs))
           }), 1e4)
         };
-        this.pendingQuit = iW
+        this.pendingQuit = DC
       }
       resolvePendingQuitAsSwitch() {
-        const WW = this.pendingQuit;
-        null !== WW && (clearTimeout(WW.timer), this.pendingQuit = null, "string" === typeof WW.quit.properties.game_name_with_variation && this.captureSwitch(WW.quit))
+        const CC = this.pendingQuit;
+        null !== CC && (clearTimeout(CC.timer), this.pendingQuit = null, "string" === typeof CC.quit.properties.game_name_with_variation && this.captureSwitch(CC.quit))
       }
-      captureSwitch(WW) {
+      captureSwitch(CC) {
         this.deps.capture("game_switched", {
-          from_game_name_with_variation: WW.properties.game_name_with_variation,
-          from_game_name: WW.properties.game_name,
-          after_death: WW.reasons.includes("quit_after_death"),
-          after_hitch: WW.reasons.includes("quit_after_hitch")
+          from_game_name_with_variation: CC.properties.game_name_with_variation,
+          from_game_name: CC.properties.game_name,
+          after_death: CC.reasons.includes("quit_after_death"),
+          after_hitch: CC.reasons.includes("quit_after_hitch")
         })
       }
     }
-    var ei = OW(7502);
-    class vi {
-      constructor(WW) {
-        this.replay = WW, this.pointerLockThrottle = new RW({
+    var dD = lC(7730);
+    class MD {
+      constructor(CC) {
+        this.replay = CC, this.pointerLockThrottle = new mC({
           maxPerWindow: 10,
           windowMs: 6e4
         }), this.counts = new Map, this.game = null, this.timer = null
       }
-      start(WW) {
-        WW.onUnboundKey((WW => {
-          this.onUnboundKey(WW)
-        })), WW.onPointerLock((WW => {
-          const iW = this.pointerLockThrottle.allow("pointer_lock_changed", Date.now());
-          null !== iW && this.replay.capture("pointer_lock_changed", {
-            locked: WW,
-            in_game: "inGame" === mi.d.get("gameState"),
-            menu_open: (0, ti.l)(),
-            suppressed_since_last: iW
+      start(CC) {
+        CC.onUnboundKey((CC => {
+          this.onUnboundKey(CC)
+        })), CC.onPointerLock((CC => {
+          const DC = this.pointerLockThrottle.allow("pointer_lock_changed", Date.now());
+          null !== DC && this.replay.capture("pointer_lock_changed", {
+            locked: CC,
+            in_game: "inGame" === oD.e.get("gameState"),
+            menu_open: (0, bD.p)(),
+            suppressed_since_last: DC
           })
-        })), Ni.l.subscribe("leaveGame", (() => {
+        })), PD.h.subscribe("leaveGame", (() => {
           this.flush(!1)
         })), document.addEventListener("visibilitychange", (() => {
           document.hidden && this.flush(!0)
         }))
       }
-      onUnboundKey(WW) {
-        var iW, OW;
-        const mW = (0, Pi.d)().gameNameWithVariation;
-        mW !== this.game && (this.flush(!1), this.game = mW);
-        const EW = null !== (iW = (0, ei.g)(WW)) && void 0 !== iW ? iW : WW;
-        this.counts.set(EW, (null !== (OW = this.counts.get(EW)) && void 0 !== OW ? OW : 0) + 1), this.timer ??= setTimeout((() => {
+      onUnboundKey(CC) {
+        var DC, lC;
+        const oC = (0, AD.e)().gameNameWithVariation;
+        oC !== this.game && (this.flush(!1), this.game = oC);
+        const aC = null !== (DC = (0, dD.h)(CC)) && void 0 !== DC ? DC : CC;
+        this.counts.set(aC, (null !== (lC = this.counts.get(aC)) && void 0 !== lC ? lC : 0) + 1), this.timer ??= setTimeout((() => {
           this.flush(!1)
         }), 1e4 - Date.now() % 1e4)
       }
-      flush(WW) {
+      flush(CC) {
         if (null !== this.timer && (clearTimeout(this.timer), this.timer = null), 0 === this.counts.size) return;
-        const iW = (OW = this.counts, [...OW].sort(((WW, iW) => iW[1] - WW[1] || (WW[0] < iW[0] ? -1 : 1))));
-        var OW;
-        let mW = 0;
-        for (const [, NW] of iW) mW += NW;
-        const EW = {
-          key_counts: Object.fromEntries(iW),
-          keys: iW.map((WW => {
-            let [iW] = WW;
-            return iW
+        const DC = (lC = this.counts, [...lC].sort(((CC, DC) => DC[1] - CC[1] || (CC[0] < DC[0] ? -1 : 1))));
+        var lC;
+        let oC = 0;
+        for (const [, PC] of DC) oC += PC;
+        const aC = {
+          key_counts: Object.fromEntries(DC),
+          keys: DC.map((CC => {
+            let [DC] = CC;
+            return DC
           })).join(","),
-          top_key: iW[0][0],
-          presses: mW,
-          game_name: null === this.game ? null : (0, QW.Tb)(this.game),
+          top_key: DC[0][0],
+          presses: oC,
+          game_name: null === this.game ? null : (0, pC._b)(this.game),
           game_name_with_variation: this.game
         };
-        this.replay.addUnboundKeyPresses(this.counts), this.counts.clear(), WW ? this.replay.captureOnExit("unbound_keys", EW) : this.replay.capture("unbound_keys", EW)
+        this.replay.addUnboundKeyPresses(this.counts), this.counts.clear(), CC ? this.replay.captureOnExit("unbound_keys", aC) : this.replay.capture("unbound_keys", aC)
       }
     }
-    var gi = OW(154);
+    var ID = lC(191);
 
-    function Di(WW) {
-      var iW, OW;
-      return null !== (iW = null === (OW = gi.k[WW]) || void 0 === OW ? void 0 : OW.toLowerCase()) && void 0 !== iW ? iW : String(WW)
+    function eD(CC) {
+      var DC, lC;
+      return null !== (DC = null === (lC = ID.k[CC]) || void 0 === lC ? void 0 : lC.toLowerCase()) && void 0 !== DC ? DC : String(CC)
     }
-    class Vi {
-      constructor(WW, iW) {
-        this.replay = WW, this.quitContext = iW, this.startedAtMs = null, this.steps = new Map, this.firstGamePlayable = !1
+    class qD {
+      constructor(CC, DC) {
+        this.replay = CC, this.quitContext = DC, this.startedAtMs = null, this.steps = new Map, this.firstGamePlayable = !1
       }
       started() {
         this.startedAtMs = Date.now()
       }
-      stepCompleted(WW) {
-        if (this.steps.has(WW)) return;
-        const iW = performance.now();
-        this.steps.set(WW, iW);
-        const OW = Di(WW);
-        this.quitContext.noteLoadStep(OW), this.firstGamePlayable || this.replay.capture("game_load_step", {
-          load_step: OW,
-          step_number: WW,
-          ms_since_page_load: Math.round(iW),
+      stepCompleted(CC) {
+        if (this.steps.has(CC)) return;
+        const DC = performance.now();
+        this.steps.set(CC, DC);
+        const lC = eD(CC);
+        this.quitContext.noteLoadStep(lC), this.firstGamePlayable || this.replay.capture("game_load_step", {
+          load_step: lC,
+          step_number: CC,
+          ms_since_page_load: Math.round(DC),
           ms_since_load_start: null === this.startedAtMs ? null : Date.now() - this.startedAtMs
         })
       }
@@ -1071,151 +1075,151 @@ export const modules = {
         this.startedAtMs = null
       }
       playable() {
-        let WW = null,
-          iW = null;
-        for (const [mW, EW] of [...this.steps].sort(((WW, iW) => WW[1] - iW[1]))) null !== iW && (null === WW || EW - iW > WW.ms) && (WW = {
-          step: mW,
-          ms: EW - iW
-        }), iW = EW;
-        const OW = null === this.startedAtMs ? null : Date.now() - this.startedAtMs;
+        let CC = null,
+          DC = null;
+        for (const [oC, aC] of [...this.steps].sort(((CC, DC) => CC[1] - DC[1]))) null !== DC && (null === CC || aC - DC > CC.ms) && (CC = {
+          step: oC,
+          ms: aC - DC
+        }), DC = aC;
+        const lC = null === this.startedAtMs ? null : Date.now() - this.startedAtMs;
         return this.firstGamePlayable = !0, this.ended(), {
-          load_ms: OW,
-          slowest_load_step: null === WW ? null : Di(WW.step),
-          slowest_load_step_ms: null === WW ? null : Math.round(WW.ms)
+          load_ms: lC,
+          slowest_load_step: null === CC ? null : eD(CC.step),
+          slowest_load_step_ms: null === CC ? null : Math.round(CC.ms)
         }
       }
       resetSteps() {
         this.steps.clear(), this.quitContext.noteLoadStep(null)
       }
     }
-    const fi = ["keydown", "pointerdown", "touchstart"];
-    class Ci {
-      constructor(WW) {
-        this.replay = WW, this.firstInGameInputSent = !1
+    const tD = ["keydown", "pointerdown", "touchstart"];
+    class FD {
+      constructor(CC) {
+        this.replay = CC, this.firstInGameInputSent = !1
       }
       startFirstInputWatch() {
         setTimeout((() => {
-          ! function(WW) {
-            var iW;
-            let OW = !1;
-            const mW = (iW, mW, EW) => {
-              OW || (OW = !0, WW(iW, mW, EW))
+          ! function(CC) {
+            var DC;
+            let lC = !1;
+            const oC = (DC, oC, aC) => {
+              lC || (lC = !0, CC(DC, oC, aC))
             };
-            if ("undefined" !== typeof PerformanceObserver && null !== (iW = PerformanceObserver.supportedEntryTypes) && void 0 !== iW && iW.includes("first-input")) {
-              const WW = new PerformanceObserver((iW => {
-                const [OW] = iW.getEntries();
-                WW.disconnect(), mW(OW.name, OW.startTime, !0)
+            if ("undefined" !== typeof PerformanceObserver && null !== (DC = PerformanceObserver.supportedEntryTypes) && void 0 !== DC && DC.includes("first-input")) {
+              const CC = new PerformanceObserver((DC => {
+                const [lC] = DC.getEntries();
+                CC.disconnect(), oC(lC.name, lC.startTime, !0)
               }));
-              return void WW.observe({
+              return void CC.observe({
                 type: "first-input",
                 buffered: !0
               })
             }
-            const EW = new AbortController,
-              NW = WW => {
-                EW.abort(), mW(WW.type, WW.timeStamp, !1)
+            const aC = new AbortController,
+              PC = CC => {
+                aC.abort(), oC(CC.type, CC.timeStamp, !1)
               };
-            for (const PW of fi) window.addEventListener(PW, NW, {
+            for (const AC of tD) window.addEventListener(AC, PC, {
               capture: !0,
               passive: !0,
-              signal: EW.signal
+              signal: aC.signal
             })
-          }(((WW, iW, OW) => {
+          }(((CC, DC, lC) => {
             this.replay.capture("first_input", Object.fromEntries([
-              ["input_type", WW],
-              ["ms_since_page_load", Math.round(iW)],
-              ["buffered", OW]
+              ["input_type", CC],
+              ["ms_since_page_load", Math.round(DC)],
+              ["buffered", lC]
             ]))
           }))
         }), 100)
       }
-      onFirstInGameInput(WW, iW) {
+      onFirstInGameInput(CC, DC) {
         this.firstInGameInputSent = !0, this.replay.capture("first_ingame_input", Object.fromEntries([
-          ["input_type", WW],
-          ["ms_since_playable", Math.round(performance.now() - iW)],
+          ["input_type", CC],
+          ["ms_since_playable", Math.round(performance.now() - DC)],
           ["ms_since_page_load", Math.round(performance.now())]
         ]))
       }
       capturePageLoadTiming() {
-        const WW = performance.getEntriesByType("navigation")[0],
-          iW = performance.getEntriesByName("first-contentful-paint")[0];
+        const CC = performance.getEntriesByType("navigation")[0],
+          DC = performance.getEntriesByName("first-contentful-paint")[0];
         this.replay.capture("page_load_timing", {
-          ttfb_ms: WW ? Math.round(WW.responseStart) : null,
-          first_contentful_paint_ms: iW ? Math.round(iW.startTime) : null,
-          dom_content_loaded_ms: WW ? Math.round(WW.domContentLoadedEventEnd) : null,
-          load_ms: WW ? Math.round(WW.loadEventEnd) : null,
-          transfer_kb: WW ? Math.round(WW.transferSize / 1024) : null,
+          ttfb_ms: CC ? Math.round(CC.responseStart) : null,
+          first_contentful_paint_ms: DC ? Math.round(DC.startTime) : null,
+          dom_content_loaded_ms: CC ? Math.round(CC.domContentLoadedEventEnd) : null,
+          load_ms: CC ? Math.round(CC.loadEventEnd) : null,
+          transfer_kb: CC ? Math.round(CC.transferSize / 1024) : null,
           recording_started_ms: Math.round(performance.now())
         })
       }
     }
-    class Xi {
-      constructor(WW, iW) {
-        this.replay = WW, this.quitContext = iW, this.settings = mi.d.get("clientEscMenuOptions"), this.pendingSettings = {}, this.settingsTimer = null, this.adRequest = null, this.playingAd = null
+    class JD {
+      constructor(CC, DC) {
+        this.replay = CC, this.quitContext = DC, this.settings = oD.e.get("clientEscMenuOptions"), this.pendingSettings = {}, this.settingsTimer = null, this.adRequest = null, this.playingAd = null
       }
       start() {
-        Ni.l.subscribe("purchaseStarted", (WW => {
+        PD.h.subscribe("purchaseStarted", (CC => {
           let {
-            product: iW
-          } = WW;
+            product: DC
+          } = CC;
           this.replay.setFlag("purchase_intent"), this.replay.capture("purchase_started", {
-            product: iW
+            product: DC
           })
-        })), Ni.l.subscribe("purchaseEnded", (WW => {
+        })), PD.h.subscribe("purchaseEnded", (CC => {
           let {
-            outcome: iW
-          } = WW;
+            outcome: DC
+          } = CC;
           this.replay.capture("purchase_ended", {
-            outcome: iW
+            outcome: DC
           })
-        })), Ni.l.subscribe("adRequested", (WW => {
+        })), PD.h.subscribe("adRequested", (CC => {
           let {
-            adKind: iW,
-            provider: OW
-          } = WW;
+            adKind: DC,
+            provider: lC
+          } = CC;
           this.adRequest = {
-            adKind: iW,
-            provider: OW,
+            adKind: DC,
+            provider: lC,
             atMs: performance.now()
           }
-        })), Ni.l.subscribe("appManagerUpdated|soundOnFromAd", (WW => {
-          WW && null !== this.playingAd ? this.onAdFinished() : WW || null !== this.playingAd || this.onAdStarted()
-        })), Ni.l.subscribe("appManagerUpdated|clientEscMenuOptions", (WW => {
-          mi.d.isApplyingDefaults ? this.settings = WW : this.onSettingsChanged(WW)
+        })), PD.h.subscribe("appManagerUpdated|soundOnFromAd", (CC => {
+          CC && null !== this.playingAd ? this.onAdFinished() : CC || null !== this.playingAd || this.onAdStarted()
+        })), PD.h.subscribe("appManagerUpdated|clientEscMenuOptions", (CC => {
+          oD.e.isApplyingDefaults ? this.settings = CC : this.onSettingsChanged(CC)
         }))
       }
       onAdStarted() {
-        var WW, iW;
-        const OW = performance.now(),
-          mW = null !== this.adRequest && OW - this.adRequest.atMs < 6e4 ? this.adRequest : null;
+        var CC, DC;
+        const lC = performance.now(),
+          oC = null !== this.adRequest && lC - this.adRequest.atMs < 6e4 ? this.adRequest : null;
         this.adRequest = null, this.playingAd = {
-          ad_kind: null !== (WW = null === mW || void 0 === mW ? void 0 : mW.adKind) && void 0 !== WW ? WW : "unknown",
-          provider: null !== (iW = null === mW || void 0 === mW ? void 0 : mW.provider) && void 0 !== iW ? iW : null,
-          startedAtMs: OW
-        }, this.replay.setFlag("ad_shown"), this.quitContext.noteAdStarted(), this.replay.capture("ad_started", this.adProperties(this.playingAd, OW))
+          ad_kind: null !== (CC = null === oC || void 0 === oC ? void 0 : oC.adKind) && void 0 !== CC ? CC : "unknown",
+          provider: null !== (DC = null === oC || void 0 === oC ? void 0 : oC.provider) && void 0 !== DC ? DC : null,
+          startedAtMs: lC
+        }, this.replay.setFlag("ad_shown"), this.quitContext.noteAdStarted(), this.replay.capture("ad_started", this.adProperties(this.playingAd, lC))
       }
       onAdFinished() {
-        const WW = performance.now(),
-          iW = this.playingAd;
-        this.playingAd = null, this.quitContext.noteAdFinished(WW), this.replay.capture("ad_finished", {
-          ...this.adProperties(iW, WW),
-          ad_ms: Math.round(WW - iW.startedAtMs)
+        const CC = performance.now(),
+          DC = this.playingAd;
+        this.playingAd = null, this.quitContext.noteAdFinished(CC), this.replay.capture("ad_finished", {
+          ...this.adProperties(DC, CC),
+          ad_ms: Math.round(CC - DC.startedAtMs)
         })
       }
-      adProperties(WW, iW) {
+      adProperties(CC, DC) {
         return {
-          ad_kind: WW.ad_kind,
-          provider: WW.provider,
-          minutes_since_page_load: Math.floor(iW / 6e4),
-          in_game: "inGame" === mi.d.get("gameState")
+          ad_kind: CC.ad_kind,
+          provider: CC.provider,
+          minutes_since_page_load: Math.floor(DC / 6e4),
+          in_game: "inGame" === oD.e.get("gameState")
         }
       }
-      onSettingsChanged(WW) {
-        Object.assign(this.pendingSettings, function(WW, iW) {
-          const OW = {};
-          for (const mW of Object.keys(iW)) WW[mW] !== iW[mW] && (OW[mW] = iW[mW]);
-          return OW
-        }(this.settings, WW)), this.settings = WW, null !== this.settingsTimer && clearTimeout(this.settingsTimer), this.settingsTimer = setTimeout((() => {
+      onSettingsChanged(CC) {
+        Object.assign(this.pendingSettings, function(CC, DC) {
+          const lC = {};
+          for (const oC of Object.keys(DC)) CC[oC] !== DC[oC] && (lC[oC] = DC[oC]);
+          return lC
+        }(this.settings, CC)), this.settings = CC, null !== this.settingsTimer && clearTimeout(this.settingsTimer), this.settingsTimer = setTimeout((() => {
           this.settingsTimer = null, Object.keys(this.pendingSettings).length > 0 && (this.replay.capture("settings_changed", {
             changed_settings: Object.keys(this.pendingSettings),
             values: this.pendingSettings
@@ -1224,257 +1228,257 @@ export const modules = {
       }
     }
 
-    function Bi(WW) {
-      switch ((0, zW.A)(WW)) {
-        case FW.b.DISCORD_GUILD:
+    function OD(CC) {
+      switch ((0, YC.s)(CC)) {
+        case NC.c.DISCORD_GUILD:
           return "discord_guild";
-        case FW.b.DISCORD_DM:
+        case NC.c.DISCORD_DM:
           return "discord_dm";
         default:
-          return (0, zW.R)(WW) ? "public" : "private"
+          return (0, YC.E)(CC) ? "public" : "private"
       }
     }
-    class qi {
-      constructor(WW) {
-        this.replay = WW, this.framesThisTick = 0, this.lastTickMs = performance.now(), this.ticks = 0, this.gamesJoined = 0, this.pageEvents = void 0, this.flows = void 0, this.health = void 0, this.leaves = void 0, this.joinLoad = void 0, this.unsubscribeDeaths = () => {}, this.inputSinceActiveMarker = !1, this.firstMinutePlayedSent = !1, this.pageEvents = new Ci(WW), this.leaves = new di({
-          capture: (iW, OW, mW) => {
-            void 0 === mW ? WW.capture(iW, OW) : WW.captureAt(iW, OW, mW)
+    class VD {
+      constructor(CC) {
+        this.replay = CC, this.framesThisTick = 0, this.lastTickMs = performance.now(), this.ticks = 0, this.gamesJoined = 0, this.pageEvents = void 0, this.flows = void 0, this.health = void 0, this.leaves = void 0, this.joinLoad = void 0, this.unsubscribeDeaths = () => {}, this.inputSinceActiveMarker = !1, this.firstMinutePlayedSent = !1, this.pageEvents = new FD(CC), this.leaves = new TD({
+          capture: (DC, lC, oC) => {
+            void 0 === oC ? CC.capture(DC, lC) : CC.captureAt(DC, lC, oC)
           },
-          captureOnExit: (iW, OW, mW) => {
-            WW.captureOnExit(iW, OW, mW)
+          captureOnExit: (DC, lC, oC) => {
+            CC.captureOnExit(DC, lC, oC)
           },
-          onGameQuit: WW => {
+          onGameQuit: CC => {
             let {
-              reasons: iW,
-              properties: OW
-            } = WW;
-            const mW = OW.game_name_with_variation;
-            Ni.l.iZ("sessionReplayGameQuit", {
-              reasons: iW,
-              gameName: "string" === typeof mW ? mW : null
+              reasons: DC,
+              properties: lC
+            } = CC;
+            const oC = lC.game_name_with_variation;
+            PD.h.zb("sessionReplayGameQuit", {
+              reasons: DC,
+              gameName: "string" === typeof oC ? oC : null
             })
           },
-          isMenuOpen: ti.l,
-          isJoinAbandoned: wi.f,
+          isMenuOpen: bD.p,
+          isJoinAbandoned: vD.d,
           now: () => performance.now()
-        }), this.joinLoad = new Vi(WW, this.leaves.quitContext), this.flows = function(WW, iW) {
-          return new Ti(WW, iW, {
+        }), this.joinLoad = new qD(CC, this.leaves.quitContext), this.flows = function(CC, DC) {
+          return new jD(CC, DC, {
             now: () => performance.now(),
-            isTouchScreen: () => mi.d.get("isTouchScreen"),
-            getInputDevice: () => mi.d.get("activeInputDevice"),
+            isTouchScreen: () => oD.e.get("isTouchScreen"),
+            getInputDevice: () => oD.e.get("activeInputDevice"),
             isPointerLocked: () => null !== document.pointerLockElement,
             isPageVisible: () => !document.hidden,
-            publishStayProgress: WW => {
-              Ni.l.iZ("sessionReplayStayProgress", WW)
+            publishStayProgress: CC => {
+              PD.h.zb("sessionReplayStayProgress", CC)
             }
           })
-        }(WW, this.leaves.quitContext), this.health = new bi(WW, this.leaves.quitContext, this.flows)
+        }(CC, this.leaves.quitContext), this.health = new rD(CC, this.leaves.quitContext, this.flows)
       }
       start() {
-        const WW = (0, Zi.e)(),
-          iW = new vi(this.replay);
-        null !== WW && iW.start(WW), this.pageEvents.capturePageLoadTiming(), this.flows.start();
-        const OW = mi.d.get("gameState");
-        "inGame" === OW ? this.joinConnectedGame() : "loadingScreen" !== OW && "findingLobby" !== OW || this.leaves.joinStarted(), this.subscribeToGameFlow(), new Xi(this.replay, this.leaves.quitContext).start(), this.health.start(), this.trackInput(), this.pageEvents.startFirstInputWatch(), (0, Li.r)((() => {
+        const CC = (0, cD.b)(),
+          DC = new MD(this.replay);
+        null !== CC && DC.start(CC), this.pageEvents.capturePageLoadTiming(), this.flows.start();
+        const lC = oD.e.get("gameState");
+        "inGame" === lC ? this.joinConnectedGame() : "loadingScreen" !== lC && "findingLobby" !== lC || this.leaves.joinStarted(), this.subscribeToGameFlow(), new JD(this.replay, this.leaves.quitContext).start(), this.health.start(), this.trackInput(), this.pageEvents.startFirstInputWatch(), (0, KD.L)((() => {
           this.framesThisTick++
         })), setInterval((() => {
-          this.Hk()
+          this.uE()
         }), 1e3), window.addEventListener("pagehide", (() => {
-          iW.flush(!0), this.leaves.pageHidden(this.replay.finalTags())
-        })), window.addEventListener("pageshow", (WW => {
-          WW.persisted && this.leaves.pageRestored()
+          DC.flush(!0), this.leaves.pageHidden(this.replay.finalTags())
+        })), window.addEventListener("pageshow", (CC => {
+          CC.persisted && this.leaves.pageRestored()
         }))
       }
       trackInput() {
-        const WW = WW => {
-          var iW, OW;
-          this.inputSinceActiveMarker = !0, this.leaves.quitContext.noteInput(WW.timeStamp), this.flows.input();
-          const mW = null !== (iW = null === (OW = this.flows.stay) || void 0 === OW ? void 0 : OW.playableAtMs) && void 0 !== iW ? iW : null;
-          this.pageEvents.firstInGameInputSent || null === mW || this.pageEvents.onFirstInGameInput(WW.type, mW)
+        const CC = CC => {
+          var DC, lC;
+          this.inputSinceActiveMarker = !0, this.leaves.quitContext.noteInput(CC.timeStamp), this.flows.input();
+          const oC = null !== (DC = null === (lC = this.flows.stay) || void 0 === lC ? void 0 : lC.playableAtMs) && void 0 !== DC ? DC : null;
+          this.pageEvents.firstInGameInputSent || null === oC || this.pageEvents.onFirstInGameInput(CC.type, oC)
         };
-        for (const iW of ["keydown", "pointerdown", "pointermove", "wheel"]) window.addEventListener(iW, WW, {
+        for (const DC of ["keydown", "pointerdown", "pointermove", "wheel"]) window.addEventListener(DC, CC, {
           capture: !0,
           passive: !0
         })
       }
       subscribeToGameFlow() {
-        Ni.l.subscribe("joinedGame", (WW => {
+        PD.h.subscribe("joinedGame", (CC => {
           let {
-            gameNameWithVariation: iW,
-            lobbyName: OW
-          } = WW;
-          (0, wi.f)() || this.onJoinedGame(iW, OW)
-        })), Ni.l.subscribe("leaveGame", (() => {
-          var WW, iW;
-          const OW = null !== (WW = null === (iW = this.flows.stay) || void 0 === iW ? void 0 : iW.name) && void 0 !== WW ? WW : null;
-          this.onLeftGame(), this.leaves.gameLeft(OW)
-        })), Ni.l.subscribe("replayViewer|replayLoaded", (() => {
-          const WW = this.flows.stay;
-          null !== WW && (this.onLeftGame(), this.leaves.gameReplayOpened(WW.name))
-        })), Ni.l.subscribe("matchmakeAndPlayStepCompleted", (WW => {
+            gameNameWithVariation: DC,
+            lobbyName: lC
+          } = CC;
+          (0, vD.d)() || this.onJoinedGame(DC, lC)
+        })), PD.h.subscribe("leaveGame", (() => {
+          var CC, DC;
+          const lC = null !== (CC = null === (DC = this.flows.stay) || void 0 === DC ? void 0 : DC.name) && void 0 !== CC ? CC : null;
+          this.onLeftGame(), this.leaves.gameLeft(lC)
+        })), PD.h.subscribe("replayViewer|replayLoaded", (() => {
+          const CC = this.flows.stay;
+          null !== CC && (this.onLeftGame(), this.leaves.gameReplayOpened(CC.name))
+        })), PD.h.subscribe("matchmakeAndPlayStepCompleted", (CC => {
           let {
-            step: iW
-          } = WW;
-          this.joinLoad.stepCompleted(iW)
-        })), Ni.l.subscribe("leftPlayPage", (() => {
+            step: DC
+          } = CC;
+          this.joinLoad.stepCompleted(DC)
+        })), PD.h.subscribe("leftPlayPage", (() => {
           this.leaves.playPageLeft(), this.joinLoad.ended()
-        })), Ni.l.subscribe("joinFailed", (WW => {
+        })), PD.h.subscribe("joinFailed", (CC => {
           let {
-            step: iW,
-            severity: OW
-          } = WW;
+            step: DC,
+            severity: lC
+          } = CC;
           this.leaves.joinFailed({
-            step: iW,
-            severity: OW,
-            game_name_with_variation: (0, Pi.d)().requestedGameNameWithVariation,
+            step: DC,
+            severity: lC,
+            game_name_with_variation: (0, AD.e)().requestedGameNameWithVariation,
             last_load_step: this.leaves.quitContext.getLastLoadStep()
           }), this.joinLoad.ended()
-        })), Ni.l.subscribe("kickedForAfk", (() => {
-          var WW, iW;
-          this.leaves.kickedForAfk(null !== (WW = null === (iW = this.flows.stay) || void 0 === iW ? void 0 : iW.name) && void 0 !== WW ? WW : null)
-        })), Ni.l.subscribe("unwantedLeftGame", (WW => {
+        })), PD.h.subscribe("kickedForAfk", (() => {
+          var CC, DC;
+          this.leaves.kickedForAfk(null !== (CC = null === (DC = this.flows.stay) || void 0 === DC ? void 0 : DC.name) && void 0 !== CC ? CC : null)
+        })), PD.h.subscribe("unwantedLeftGame", (CC => {
           this.leaves.disconnected(), this.replay.setFlag("disconnected"), this.replay.capture("disconnected", {
-            reason: WW.reason,
-            can_reconnect: WW.canReconnect,
-            automatically_reconnect: WW.automaticallyReconnect,
-            requires_refresh: WW.requiresRefresh
+            reason: CC.reason,
+            can_reconnect: CC.canReconnect,
+            automatically_reconnect: CC.automaticallyReconnect,
+            requires_refresh: CC.requiresRefresh
           })
-        })), Ni.l.subscribe("appManagerUpdated|gameState", (WW => {
-          "loadingScreen" === WW ? this.leaves.joinStarted() : "findingLobby" === WW ? (this.leaves.joinStarted(), this.joinLoad.started(), this.replay.capture("game_loading_started", {
-            entry_source: mi.d.get("gameEntrySource")
-          }), this.flows.gameLoading()) : "inGame" === WW ? this.onPlayable() : "landingPage" === WW && (this.replay.capture("homepage_viewed"), this.replay.capture("$screen", {
+        })), PD.h.subscribe("appManagerUpdated|gameState", (CC => {
+          "loadingScreen" === CC ? this.leaves.joinStarted() : "findingLobby" === CC ? (this.leaves.joinStarted(), this.joinLoad.started(), this.replay.capture("game_loading_started", {
+            entry_source: oD.e.get("gameEntrySource")
+          }), this.flows.gameLoading()) : "inGame" === CC ? this.onPlayable() : "landingPage" === CC && (this.replay.capture("homepage_viewed"), this.replay.capture("$screen", {
             $screen_name: "homepage"
           }))
-        })), Ni.l.subscribe("appManagerUpdated|gameEntrySource", (WW => {
-          "autoReconnect" !== WW && "manualReconnect" !== WW || this.replay.capture("reconnect_attempted", {
-            automatic: "autoReconnect" === WW
+        })), PD.h.subscribe("appManagerUpdated|gameEntrySource", (CC => {
+          "autoReconnect" !== CC && "manualReconnect" !== CC || this.replay.capture("reconnect_attempted", {
+            automatic: "autoReconnect" === CC
           })
-        })), Ni.l.subscribe("sessionReplayPlayerKill", (WW => {
+        })), PD.h.subscribe("sessionReplayPlayerKill", (CC => {
           let {
-            killstreak: iW
-          } = WW;
+            killstreak: DC
+          } = CC;
           this.replay.capture("player_kill", {
-            killstreak: iW
+            killstreak: DC
           })
         }))
       }
       onPlayable() {
-        (0, wi.f)() || (0, Pi.f)() || (null === this.flows.stay && this.joinConnectedGame(), this.replay.capture("game_playable", {
+        (0, vD.d)() || (0, AD.f)() || (null === this.flows.stay && this.joinConnectedGame(), this.replay.capture("game_playable", {
           ms_since_page_load: Math.round(performance.now()),
           ...this.joinLoad.playable()
         }), this.leaves.gamePlayable(), this.flows.gamePlayable())
       }
       joinConnectedGame() {
-        if ((0, Pi.f)()) return;
+        if ((0, AD.f)()) return;
         const {
-          gameNameWithVariation: WW,
-          lobbyName: iW
-        } = (0, Pi.d)();
-        null !== WW && null !== iW ? this.onJoinedGame(WW, iW) : console.warn("Session replay found a game playable with no game joined; not labelling it")
+          gameNameWithVariation: CC,
+          lobbyName: DC
+        } = (0, AD.e)();
+        null !== CC && null !== DC ? this.onJoinedGame(CC, DC) : console.warn("Session replay found a game playable with no game joined; not labelling it")
       }
-      onJoinedGame(WW, iW) {
+      onJoinedGame(CC, DC) {
         this.replay.takeFullSnapshot();
-        const OW = (0, zW.R)(iW),
-          mW = mi.d.get("gameEntrySource");
-        this.gamesJoined++, this.leaves.gameJoined(), this.flows.gameJoined(this.gamesJoined, WW, "autoReconnect" === mW || "manualReconnect" === mW), "inGame" === mi.d.get("gameState") && this.flows.gamePlayable();
-        const EW = ci.clientSidePartyStateManager.getPartyInformation(),
-          NW = {
-            game_name: (0, QW.Tb)(WW),
-            game_name_with_variation: WW,
+        const lC = (0, YC.E)(DC),
+          oC = oD.e.get("gameEntrySource");
+        this.gamesJoined++, this.leaves.gameJoined(), this.flows.gameJoined(this.gamesJoined, CC, "autoReconnect" === oC || "manualReconnect" === oC), "inGame" === oD.e.get("gameState") && this.flows.gamePlayable();
+        const aC = LD.clientSidePartyStateManager.getPartyInformation(),
+          PC = {
+            game_name: (0, pC._b)(CC),
+            game_name_with_variation: CC,
             game_number: this.gamesJoined,
-            game_analytics_id: (0, Wi.e)(WW, OW),
-            is_custom_game: (0, ii.i)(WW),
-            lobby_type: Bi(iW),
-            in_party: null !== EW,
-            party_size: null === EW ? 0 : EW.memberSocialPreviews.length + 1
+            game_analytics_id: (0, CD.f)(CC, lC),
+            is_custom_game: (0, DD.l)(CC),
+            lobby_type: OD(DC),
+            in_party: null !== aC,
+            party_size: null === aC ? 0 : aC.memberSocialPreviews.length + 1
           };
-        this.replay.gameJoined(WW, NW), this.replay.capture("game_joined", {
-          ...NW,
-          entry_source: mW
+        this.replay.gameJoined(CC, PC), this.replay.capture("game_joined", {
+          ...PC,
+          entry_source: oC
         }), this.replay.capture("$screen", {
-          $screen_name: NW.is_custom_game ? `custom: ${NW.game_analytics_id}` : NW.game_name
-        }), this.subscribeToDeaths(WW)
+          $screen_name: PC.is_custom_game ? `custom: ${PC.game_analytics_id}` : PC.game_name
+        }), this.subscribeToDeaths(CC)
       }
       onLeftGame() {
         this.joinLoad.forgetStart();
-        const WW = this.flows.stay;
-        null !== WW && (this.replay.capture("game_left", {
-          game_name_with_variation: WW.name,
-          duration_ms: Date.now() - WW.joinedAtMs
+        const CC = this.flows.stay;
+        null !== CC && (this.replay.capture("game_left", {
+          game_name_with_variation: CC.name,
+          duration_ms: Date.now() - CC.joinedAtMs
         }), this.flows.gameLeft(), this.replay.gameLeft(), this.unsubscribeDeaths(), this.unsubscribeDeaths = () => {})
       }
-      subscribeToDeaths(WW) {
+      subscribeToDeaths(CC) {
         this.unsubscribeDeaths();
-        let iW = !0;
-        this.unsubscribeDeaths = Ei.gameBridge.subscribe("localPlayerAliveSet", (OW => {
-          const EW = iW && !OW;
-          if (iW = OW, EW) {
+        let DC = !0;
+        this.unsubscribeDeaths = aD.gameBridge.subscribe("localPlayerAliveSet", (lC => {
+          const aC = DC && !lC;
+          if (DC = lC, aC) {
             this.leaves.quitContext.noteDeath(performance.now());
-            const [iW, OW, EW] = Ei.gameBridge.lookup("localPos", null), NW = {
-              x: Math.round(iW),
-              y: Math.round(OW),
-              z: Math.round(EW)
-            }, PW = this.flows.stay, LW = null === PW ? {} : {
-              death_number: ++PW.deaths,
-              seconds_since_join: Math.round((Date.now() - PW.joinedAtMs) / 1e3)
+            const [DC, lC, aC] = aD.gameBridge.lookup("localPos", null), PC = {
+              x: Math.round(DC),
+              y: Math.round(lC),
+              z: Math.round(aC)
+            }, AC = this.flows.stay, KC = null === AC ? {} : {
+              death_number: ++AC.deaths,
+              seconds_since_join: Math.round((Date.now() - AC.joinedAtMs) / 1e3)
             };
             this.replay.capture("player_died", {
-              ...NW,
-              game_name_with_variation: WW,
-              ...LW
-            }), this.replay.addReplayMarker(mW.l.death, NW)
+              ...PC,
+              game_name_with_variation: CC,
+              ...KC
+            }), this.replay.addReplayMarker(oC.l.death, PC)
           }
         }))
       }
-      Hk() {
+      uE() {
         this.health.attachToRender();
-        const WW = performance.now(),
-          iW = WW - this.lastTickMs,
-          OW = iW <= 5e3,
-          EW = this.flows.stay;
-        if (null !== EW && null !== EW.playableAtMs && !document.hidden && OW && EW.visiblePlayedMs < 6e4 && (EW.visiblePlayedMs += iW, EW.visiblePlayedMs >= 6e4)) {
-          const iW = Math.round(WW);
+        const CC = performance.now(),
+          DC = CC - this.lastTickMs,
+          lC = DC <= 5e3,
+          aC = this.flows.stay;
+        if (null !== aC && null !== aC.playableAtMs && !document.hidden && lC && aC.visiblePlayedMs < 6e4 && (aC.visiblePlayedMs += DC, aC.visiblePlayedMs >= 6e4)) {
+          const DC = Math.round(CC);
           this.replay.capture("game_played_60s", {
-            game_name_with_variation: EW.name,
-            ms_since_page_load: iW,
+            game_name_with_variation: aC.name,
+            ms_since_page_load: DC,
             ...this.firstMinutePlayedSent ? {} : {
-              ttff_ms: iW
+              ttff_ms: DC
             }
           }), this.firstMinutePlayedSent = !0, this.flows.played60s()
         }
-        this.flows.hZ();
-        const NW = null !== this.flows.stay && !document.hidden;
-        this.replay.addFpsSample(NW && OW && this.framesThisTick > 0 ? 1e3 * this.framesThisTick / iW : null);
-        const PW = NW ? Oi.b.getLastColyseusPingMs() : null;
-        null !== PW && this.replay.addPingSample(PW), this.framesThisTick = 0, this.lastTickMs = WW, this.ticks++, this.ticks % 2 === 0 && (NW && this.inputSinceActiveMarker && this.replay.addReplayMarker(mW.l.active), this.inputSinceActiveMarker = !1), this.replay.markClockIfDue(this.ticks, 30)
+        this.flows.jc();
+        const PC = null !== this.flows.stay && !document.hidden;
+        this.replay.addFpsSample(PC && lC && this.framesThisTick > 0 ? 1e3 * this.framesThisTick / DC : null);
+        const AC = PC ? lD.b.getLastColyseusPingMs() : null;
+        null !== AC && this.replay.addPingSample(AC), this.framesThisTick = 0, this.lastTickMs = CC, this.ticks++, this.ticks % 2 === 0 && (PC && this.inputSinceActiveMarker && this.replay.addReplayMarker(oC.l.active), this.inputSinceActiveMarker = !1), this.replay.markClockIfDue(this.ticks, 30)
       }
     }
-    var Ri = OW(1194),
-      Gi = OW(1185),
-      Ii = OW(41035);
+    var HD = lC(1331),
+      WD = lC(1321),
+      mD = lC(41986);
 
-    function ai(WW) {
-      return WW.length + 64
+    function fD(CC) {
+      return CC.length + 64
     }
-    async function ri() {
+    async function GD() {
       return new Response("{}")
     }
 
-    function zi(WW, iW, OW) {
-      return Ii.f.fetch(WW, {
+    function gD(CC, DC, lC) {
+      return mD.f.fetch(CC, {
         method: "POST",
         headers: {
           "Content-Type": "text/plain"
         },
-        body: iW,
-        signal: (0, Ri.t)(3e4)
-      }, OW)
+        body: DC,
+        signal: (0, HD.u)(3e4)
+      }, lC)
     }
-    class Fi {
-      constructor(WW) {
-        var iW, OW, mW;
-        let EW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.uploadToken = WW, this.url = void 0, this.post = void 0, this.isHidden = void 0, this.queue = [], this.retries = [], this.refusedTokens = new Set, this.overflowWarned = !1, this.unloading = !1, this.sendScheduled = !1, this.url = null !== (iW = EW.url) && void 0 !== iW ? iW : `${Gi.clientSideServerUrls.indexUrl}/index/replay/timeline`, this.post = null !== (OW = EW.post) && void 0 !== OW ? OW : zi, this.isHidden = null !== (mW = EW.isHidden) && void 0 !== mW ? mW : () => "hidden" === document.visibilityState
+    class zD {
+      constructor(CC) {
+        var DC, lC, oC;
+        let aC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.uploadToken = CC, this.url = void 0, this.post = void 0, this.isHidden = void 0, this.queue = [], this.retries = [], this.refusedTokens = new Set, this.overflowWarned = !1, this.unloading = !1, this.sendScheduled = !1, this.url = null !== (DC = aC.url) && void 0 !== DC ? DC : `${WD.clientSideServerUrls.indexUrl}/index/replay/timeline`, this.post = null !== (lC = aC.post) && void 0 !== lC ? lC : gD, this.isHidden = null !== (oC = aC.isHidden) && void 0 !== oC ? oC : () => "hidden" === document.visibilityState
       }
       start() {
         setInterval((() => {
@@ -1487,30 +1491,30 @@ export const modules = {
           this.unloading = !1
         }))
       }
-      add(WW) {
+      add(CC) {
         if (this.refusedTokens.has(this.uploadToken)) return;
-        const iW = function(WW) {
-            const iW = {
-              ...WW.properties
+        const DC = function(CC) {
+            const DC = {
+              ...CC.properties
             };
-            return void 0 !== WW.$set && (iW.$set = {
-              ...WW.properties.$set,
-              ...WW.$set
-            }), void 0 !== WW.$set_once && (iW.$set_once = {
-              ...WW.$set_once,
-              ...WW.properties.$set_once
-            }), void 0 !== WW.$unset && (iW.$unset = WW.$unset), {
-              uuid: WW.uuid,
-              event: WW.event,
-              timestampMs: WW.timestamp.getTime(),
-              properties: JSON.stringify(iW)
+            return void 0 !== CC.$set && (DC.$set = {
+              ...CC.properties.$set,
+              ...CC.$set
+            }), void 0 !== CC.$set_once && (DC.$set_once = {
+              ...CC.$set_once,
+              ...CC.properties.$set_once
+            }), void 0 !== CC.$unset && (DC.$unset = CC.$unset), {
+              uuid: CC.uuid,
+              event: CC.event,
+              timestampMs: CC.timestamp.getTime(),
+              properties: JSON.stringify(DC)
             }
-          }(WW),
-          OW = (0, Ii.i)(JSON.stringify(iW));
-        iW.properties.length > 32768 || iW.event.length > 64 || ai(this.uploadToken) + OW > 102400 ? console.warn(`Session replay timeline event ${iW.event.slice(0,64)} is too large for index-server; dropped.`) : (this.queue.push({
+          }(CC),
+          lC = (0, mD.j)(JSON.stringify(DC));
+        DC.properties.length > 32768 || DC.event.length > 64 || fD(this.uploadToken) + lC > 102400 ? console.warn(`Session replay timeline event ${DC.event.slice(0,64)} is too large for index-server; dropped.`) : (this.queue.push({
           uploadToken: this.uploadToken,
-          event: iW,
-          bytes: OW,
+          event: DC,
+          bytes: lC,
           attempts: 0
         }), this.trimToCap(), this.queue.length >= 50 ? this.sendQueued() : (this.unloading || this.isHidden()) && this.sendSoon())
       }
@@ -1520,73 +1524,73 @@ export const modules = {
         })))
       }
       flush() {
-        this.retries.length > 0 && (this.queue = [...this.retries, ...this.queue].sort(((WW, iW) => WW.event.timestampMs - iW.event.timestampMs)), this.retries = []), this.sendQueued()
+        this.retries.length > 0 && (this.queue = [...this.retries, ...this.queue].sort(((CC, DC) => CC.event.timestampMs - DC.event.timestampMs)), this.retries = []), this.sendQueued()
       }
       sendQueued() {
         for (; this.queue.length > 0;) {
-          const WW = this.takeBatch();
-          this.refusedTokens.has(WW.uploadToken) || this.send(WW)
+          const CC = this.takeBatch();
+          this.refusedTokens.has(CC.uploadToken) || this.send(CC)
         }
       }
       trimToCap() {
-        let WW = this.retries.length + this.queue.length - 1e3;
-        if (WW <= 0) return void(this.overflowWarned = !1);
-        const iW = Math.min(WW, this.retries.length);
-        this.retries.splice(0, iW), WW -= iW, this.queue.splice(0, WW), this.overflowWarned || (this.overflowWarned = !0, console.warn("Session replay timeline queue is full; dropping its oldest events until it drains."))
+        let CC = this.retries.length + this.queue.length - 1e3;
+        if (CC <= 0) return void(this.overflowWarned = !1);
+        const DC = Math.min(CC, this.retries.length);
+        this.retries.splice(0, DC), CC -= DC, this.queue.splice(0, CC), this.overflowWarned || (this.overflowWarned = !0, console.warn("Session replay timeline queue is full; dropping its oldest events until it drains."))
       }
       takeBatch() {
-        const WW = this.queue.shift(),
-          iW = [WW];
-        let OW = ai(WW.uploadToken) + WW.bytes;
-        for (; this.queue.length > 0 && iW.length < 100 && this.queue[0].uploadToken === WW.uploadToken && OW + this.queue[0].bytes <= 32768;) {
-          const WW = this.queue.shift();
-          iW.push(WW), OW += WW.bytes
+        const CC = this.queue.shift(),
+          DC = [CC];
+        let lC = fD(CC.uploadToken) + CC.bytes;
+        for (; this.queue.length > 0 && DC.length < 100 && this.queue[0].uploadToken === CC.uploadToken && lC + this.queue[0].bytes <= 32768;) {
+          const CC = this.queue.shift();
+          DC.push(CC), lC += CC.bytes
         }
         return {
-          uploadToken: WW.uploadToken,
-          events: iW
+          uploadToken: CC.uploadToken,
+          events: DC
         }
       }
-      async send(WW) {
-        const iW = await this.sendOnce(WW);
-        if ("refused" === iW && this.refusedTokens.add(WW.uploadToken), "retryLater" !== iW) return;
-        const OW = WW.events.filter((WW => ++WW.attempts < 3));
-        OW.length < WW.events.length && console.error(`Session replay timeline: dropped ${WW.events.length-OW.length} events after 3 attempts.`), this.retries.push(...OW), this.trimToCap()
+      async send(CC) {
+        const DC = await this.sendOnce(CC);
+        if ("refused" === DC && this.refusedTokens.add(CC.uploadToken), "retryLater" !== DC) return;
+        const lC = CC.events.filter((CC => ++CC.attempts < 3));
+        lC.length < CC.events.length && console.error(`Session replay timeline: dropped ${CC.events.length-lC.length} events after 3 attempts.`), this.retries.push(...lC), this.trimToCap()
       }
-      async sendOnce(WW) {
-        const iW = {
-            uploadToken: WW.uploadToken,
+      async sendOnce(CC) {
+        const DC = {
+            uploadToken: CC.uploadToken,
             sentAtMs: Date.now(),
-            events: WW.events.map((WW => WW.event))
+            events: CC.events.map((CC => CC.event))
           },
-          OW = JSON.stringify(iW);
-        let mW, EW = null;
+          lC = JSON.stringify(DC);
+        let oC, aC = null;
         try {
-          mW = await this.post(this.url, OW, (0, Ii.i)(OW)), mW.ok && (EW = await mW.json())
-        } catch (NW) {
-          return console.warn("Session replay timeline upload failed.", NW), "retryLater"
+          oC = await this.post(this.url, lC, (0, mD.j)(lC)), oC.ok && (aC = await oC.json())
+        } catch (PC) {
+          return console.warn("Session replay timeline upload failed.", PC), "retryLater"
         }
-        return null === EW ? 408 === mW.status || 429 === mW.status || mW.status >= 500 ? "retryLater" : (console.error(`Session replay timeline upload failed with ${mW.status}; dropped ${WW.events.length} events.`), "dropped") : "rejected" in EW ? EW.retryable ? "retryLater" : (console.warn(`Session replay timeline refused: ${EW.reason}; dropping this recording's events.`), "refused") : "sent"
+        return null === aC ? 408 === oC.status || 429 === oC.status || oC.status >= 500 ? "retryLater" : (console.error(`Session replay timeline upload failed with ${oC.status}; dropped ${CC.events.length} events.`), "dropped") : "rejected" in aC ? aC.retryable ? "retryLater" : (console.warn(`Session replay timeline refused: ${aC.reason}; dropping this recording's events.`), "refused") : "sent"
       }
     }
-    var Qi = OW(41052),
-      WO = OW(5386),
-      iO = OW(1303);
-    class OO {
-      constructor(WW) {
-        var iW;
-        this.tags = new rW, this.fpsMonitor = void 0, this.errorLogLink = void 0, this.lastTagsJson = "", this.clockMarked = !1, this.personUpdateTimer = null, this.expectedSessionId = "", this.recorderPatched = !1, this.gameContextKeys = [], this.firstGameJoined = !1, this.timeline = void 0, this.onDomBatch = void 0;
+    var YD = lC(41995),
+      ND = lC(5743),
+      pD = lC(1458);
+    class Cl {
+      constructor(CC) {
+        var DC;
+        this.tags = new zC, this.fpsMonitor = void 0, this.errorLogLink = void 0, this.lastTagsJson = "", this.clockMarked = !1, this.personUpdateTimer = null, this.expectedSessionId = "", this.recorderPatched = !1, this.gameContextKeys = [], this.firstGameJoined = !1, this.timeline = void 0, this.onDomBatch = void 0;
         const {
-          recording: OW
-        } = WW;
-        this.onDomBatch = WW.onDomBatch;
-        const PW = null !== WW.onDomBatch;
-        PW && this.patchRecorder(), this.timeline = new Fi(OW.uploadToken, WW.dryRun ? {
-            post: ri
+          recording: lC
+        } = CC;
+        this.onDomBatch = CC.onDomBatch;
+        const AC = null !== CC.onDomBatch;
+        AC && this.patchRecorder(), this.timeline = new zD(lC.uploadToken, CC.dryRun ? {
+            post: GD
           } : {}), this.timeline.start(),
-          function(WW) {
-            const iW = {
-                supportedCompression: [EW.c.GZipJS],
+          function(CC) {
+            const DC = {
+                supportedCompression: [aC.e.GZipJS],
                 hasFeatureFlags: !1,
                 sessionRecording: {
                   endpoint: "/s/"
@@ -1596,288 +1600,288 @@ export const modules = {
                 toolbarVersion: "toolbar",
                 isAuthenticated: !1
               },
-              OW = window;
-            OW._POSTHOG_REMOTE_CONFIG = {
-              ...OW._POSTHOG_REMOTE_CONFIG,
-              [WW]: {
-                config: iW
+              lC = window;
+            lC._POSTHOG_REMOTE_CONFIG = {
+              ...lC._POSTHOG_REMOTE_CONFIG,
+              [CC]: {
+                config: DC
               }
             }
-          }(WW.posthog.projectApiKey), EW.g.init(WW.posthog.projectApiKey, DW({
-            apiHost: WW.posthog.apiHost,
-            recordingId: OW.recordingId,
-            recordDom: PW,
-            ownOrigins: [window.location.origin, new URL(Gi.clientSideServerUrls.s3Url, window.location.href).origin],
-            anonymised: OW.anonymised,
-            showsChat: (0, mW.s)(OW),
-            allowAutomatedBrowsers: (0, WO.d)((0, WO.g)(), !1),
-            onTimelineEvent: WW => {
-              this.timeline.add(WW), "$pageview" === WW.event && WW.properties.$current_url && this.addReplayMarker("$pageview", {
-                href: WW.properties.$current_url
+          }(CC.posthog.projectApiKey), aC.f.init(CC.posthog.projectApiKey, qC({
+            apiHost: CC.posthog.apiHost,
+            recordingId: lC.recordingId,
+            recordDom: AC,
+            ownOrigins: [window.location.origin, new URL(WD.clientSideServerUrls.s3Url, window.location.href).origin],
+            anonymised: lC.anonymised,
+            showsChat: (0, oC.u)(lC),
+            allowAutomatedBrowsers: (0, ND.b)((0, ND.h)(), !1),
+            onTimelineEvent: CC => {
+              this.timeline.add(CC), "$pageview" === CC.event && CC.properties.$current_url && this.addReplayMarker("$pageview", {
+                href: CC.properties.$current_url
               })
             },
-            onDomBatch: WW => {
-              this.takeDomBatch(WW)
+            onDomBatch: CC => {
+              this.takeDomBatch(CC)
             }
-          })), PW && EW.g.startSessionRecording({
+          })), AC && aC.f.startSessionRecording({
             sampling: !0
-          }), this.expectedSessionId = OW.recordingId, EW.g.onSessionId((WW => {
-            WW !== this.expectedSessionId && console.warn(`Session replay: PostHog session ${WW} differs from recording ${this.expectedSessionId}; events carry recording_id.`)
+          }), this.expectedSessionId = lC.recordingId, aC.f.onSessionId((CC => {
+            CC !== this.expectedSessionId && console.warn(`Session replay: PostHog session ${CC} differs from recording ${this.expectedSessionId}; events carry recording_id.`)
           })),
-          function(WW, iW) {
+          function(CC, DC) {
             const {
-              recording: OW
-            } = WW, mW = {
-              ...OW.tags,
-              site_used: fW.siteUsed,
-              subsite_used: null !== fW.subsiteUsed && void 0 !== fW.subsiteUsed ? fW.subsiteUsed : "",
-              is_iframed: fW.isIframed,
+              recording: lC
+            } = CC, oC = {
+              ...lC.tags,
+              site_used: JC.siteUsed,
+              subsite_used: null !== JC.subsiteUsed && void 0 !== JC.subsiteUsed ? JC.subsiteUsed : "",
+              is_iframed: JC.isIframed,
               entry_path: location.pathname,
-              ...CW(),
-              ...BW(OW, iW),
-              client_build: pW.d
+              ...OC(),
+              ...HC(lC, DC),
+              client_build: FC.c
             };
-            EW.g.register(mW), null !== WW.videoStatus && EW.g.register({
-              replay_video_status: WW.videoStatus
-            }), EW.g.setPersonProperties(mW, {
-              ...qW("initial_", mW),
-              ...XW(OW)
+            aC.f.register(oC), null !== CC.videoStatus && aC.f.register({
+              replay_video_status: CC.videoStatus
+            }), aC.f.setPersonProperties(oC, {
+              ...WC("initial_", oC),
+              ...VC(lC)
             })
-          }(WW, PW), this.fpsMonitor = new NW.b({
-            onEpisodeStarted: WW => {
+          }(CC, AC), this.fpsMonitor = new PC.e({
+            onEpisodeStarted: CC => {
               this.capture("low_fps_started", {
-                avg_fps: Math.round(WW)
-              }), Ni.l.iZ("sessionReplayLowFps", {
+                avg_fps: Math.round(CC)
+              }), PD.h.zb("sessionReplayLowFps", {
                 low: !0
               })
             },
-            onEpisodeEnded: WW => {
+            onEpisodeEnded: CC => {
               this.capture("low_fps_episode", {
-                duration_ms: WW.durationMs,
-                min_fps: WW.minFps,
-                avg_fps: WW.avgFps
-              }), Ni.l.iZ("sessionReplayLowFps", {
+                duration_ms: CC.durationMs,
+                min_fps: CC.minFps,
+                avg_fps: CC.avgFps
+              }), PD.h.zb("sessionReplayLowFps", {
                 low: !1
               })
             }
-          }), this.errorLogLink = new IW({
-            dashboardHost: null !== (iW = WW.posthog.dashboardHost) && void 0 !== iW ? iW : WW.posthog.apiHost,
-            recordingId: OW.recordingId,
-            getSessionId: () => EW.g.get_session_id(),
-            domRecorded: PW,
-            captureError: (WW, iW) => {
-              this.captureClientError("logged", WW, iW)
+          }), this.errorLogLink = new GC({
+            dashboardHost: null !== (DC = CC.posthog.dashboardHost) && void 0 !== DC ? DC : CC.posthog.apiHost,
+            recordingId: lC.recordingId,
+            getSessionId: () => aC.f.get_session_id(),
+            domRecorded: AC,
+            captureError: (CC, DC) => {
+              this.captureClientError("logged", CC, DC)
             }
-          }), (0, iO.annotateLoggedErrors)(((WW, iW) => this.errorLogLink.annotate(WW, iW))), new qi(this).start()
+          }), (0, pD.annotateLoggedErrors)(((CC, DC) => this.errorLogLink.annotate(CC, DC))), new VD(this).start()
       }
-      capture(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        EW.g.capture(WW, iW)
+      capture(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        aC.f.capture(CC, DC)
       }
-      captureAt(WW, iW, OW) {
-        EW.g.capture(WW, iW, {
-          timestamp: new Date(OW)
+      captureAt(CC, DC, lC) {
+        aC.f.capture(CC, DC, {
+          timestamp: new Date(lC)
         })
       }
-      captureOnExit(WW, iW) {
-        let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
-        EW.g.capture(WW, iW, {
-          timestamp: new Date(OW)
+      captureOnExit(CC, DC) {
+        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now();
+        aC.f.capture(CC, DC, {
+          timestamp: new Date(lC)
         })
       }
-      captureClientError(WW, iW, OW) {
+      captureClientError(CC, DC, lC) {
         this.setFlag("had_error"), this.capture("client_error", {
-          kind: WW,
-          message: kW(iW).slice(0, 300),
+          kind: CC,
+          message: XC(DC).slice(0, 300),
           source: null,
           error_name: null,
-          ...OW
+          ...lC
         })
       }
       takeFullSnapshot() {
         if (this.tryFullSnapshot()) return;
-        const WW = performance.now() + 1500,
-          iW = setInterval((() => {
-            (this.tryFullSnapshot() || performance.now() >= WW) && clearInterval(iW)
+        const CC = performance.now() + 1500,
+          DC = setInterval((() => {
+            (this.tryFullSnapshot() || performance.now() >= CC) && clearInterval(DC)
           }), 100)
       }
-      setVideoStatus(WW, iW) {
-        EW.g.register({
-          replay_video_status: WW
+      setVideoStatus(CC, DC) {
+        aC.f.register({
+          replay_video_status: CC
         });
-        const OW = "stopped_cellular" === WW ? "cellular" : "stopped_error" === WW ? "error" : null;
-        null !== OW && (this.capture("replay_video_stopped", {
-          reason: OW,
-          detail: null === iW ? null : kW(iW).slice(0, 300)
+        const lC = "stopped_cellular" === CC ? "cellular" : "stopped_error" === CC ? "error" : null;
+        null !== lC && (this.capture("replay_video_stopped", {
+          reason: lC,
+          detail: null === DC ? null : XC(DC).slice(0, 300)
         }), this.addReplayMarker("replay_video_stopped", {
-          reason: OW
+          reason: lC
         }))
       }
       stopDomRecording() {
-        EW.g.stopSessionRecording(), EW.g.register({
+        aC.f.stopSessionRecording(), aC.f.register({
           dom_recorded: !1
         })
       }
       optOut() {
-        this.stopDomRecording(), EW.g.set_config({
+        this.stopDomRecording(), aC.f.set_config({
           before_send: () => null
         })
       }
-      takeDomBatch(WW) {
-        null !== this.onDomBatch ? this.onDomBatch(WW) : console.warn("Session replay: posthog-js recorded the page of an events-only recording; dropped it")
+      takeDomBatch(CC) {
+        null !== this.onDomBatch ? this.onDomBatch(CC) : console.warn("Session replay: posthog-js recorded the page of an events-only recording; dropped it")
       }
       tryFullSnapshot() {
-        var WW;
-        return !(null === (WW = EW.g.sessionRecording) || void 0 === WW || !WW.started) && (VW().rrweb.record.takeFullSnapshot(), !0)
+        var CC;
+        return !(null === (CC = aC.f.sessionRecording) || void 0 === CC || !CC.started) && (tC().rrweb.record.takeFullSnapshot(), !0)
       }
       patchRecorder() {
         this.recorderPatched || (this.recorderPatched = !0, function() {
-          const WW = VW().rrwebPlugins,
-            iW = WW.getRecordConsolePlugin;
-          WW.getRecordConsolePlugin = () => iW({
+          const CC = tC().rrwebPlugins,
+            DC = CC.getRecordConsolePlugin;
+          CC.getRecordConsolePlugin = () => DC({
             level: ["warn", "error", "assert"]
           })
         }(), this.markClockOnFullSnapshots())
       }
       markClockOnFullSnapshots() {
-        const WW = VW().rrweb.record,
-          iW = WW.takeFullSnapshot;
-        WW.takeFullSnapshot = WW => {
-          iW(WW), this.markClock()
+        const CC = tC().rrweb.record,
+          DC = CC.takeFullSnapshot;
+        CC.takeFullSnapshot = CC => {
+          DC(CC), this.markClock()
         }
       }
       markClock() {
-        this.clockMarked = this.addReplayMarker(mW.l.clock, {
-          epochMs: (0, Qi.e)(),
+        this.clockMarked = this.addReplayMarker(oC.l.clock, {
+          epochMs: (0, YD.d)(),
           perfNowMs: performance.now()
         }) || this.clockMarked
       }
-      markClockIfDue(WW, iW) {
-        this.clockMarked && WW % iW !== 0 || this.markClock()
+      markClockIfDue(CC, DC) {
+        this.clockMarked && CC % DC !== 0 || this.markClock()
       }
-      addReplayMarker(WW) {
-        var iW, OW;
-        let mW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return (!(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]) || EW.g.sessionRecordingStarted()) && null !== (iW = null === (OW = EW.g.sessionRecording) || void 0 === OW ? void 0 : OW.tryAddCustomEvent(WW, mW)) && void 0 !== iW && iW
+      addReplayMarker(CC) {
+        var DC, lC;
+        let oC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return (!(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]) || aC.f.sessionRecordingStarted()) && null !== (DC = null === (lC = aC.f.sessionRecording) || void 0 === lC ? void 0 : lC.tryAddCustomEvent(CC, oC)) && void 0 !== DC && DC
       }
-      gameJoined(WW, iW) {
-        this.unregisterGameContext(), this.gameContextKeys = Object.keys(iW), EW.g.register(iW), this.firstGameJoined || (this.firstGameJoined = !0, EW.g.setPersonProperties(void 0, {
-          first_game_ever: iW.game_name,
-          first_game_ever_with_variation: iW.game_name_with_variation,
-          first_game_ever_analytics_id: iW.game_analytics_id
-        })), this.tags.gameJoined(WW, Date.now()), this.updateTags()
+      gameJoined(CC, DC) {
+        this.unregisterGameContext(), this.gameContextKeys = Object.keys(DC), aC.f.register(DC), this.firstGameJoined || (this.firstGameJoined = !0, aC.f.setPersonProperties(void 0, {
+          first_game_ever: DC.game_name,
+          first_game_ever_with_variation: DC.game_name_with_variation,
+          first_game_ever_analytics_id: DC.game_analytics_id
+        })), this.tags.gameJoined(CC, Date.now()), this.updateTags()
       }
       gameLeft() {
         this.unregisterGameContext(), this.tags.gameLeft(Date.now()), this.fpsMonitor.endEpisode(Date.now()), this.updateTags()
       }
-      setFlag(WW) {
-        this.tags.setFlag(WW) && this.updateTags()
+      setFlag(CC) {
+        this.tags.setFlag(CC) && this.updateTags()
       }
-      addHitch(WW) {
-        this.tags.addHitch(WW) && this.updateTags()
+      addHitch(CC) {
+        this.tags.addHitch(CC) && this.updateTags()
       }
-      setSessionProperties(WW) {
-        let iW = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        EW.g.register(WW), iW && EW.g.setPersonProperties(WW)
+      setSessionProperties(CC) {
+        let DC = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        aC.f.register(CC), DC && aC.f.setPersonProperties(CC)
       }
-      addPingSample(WW) {
-        this.tags.addPingSample(WW) && this.updateTags()
+      addPingSample(CC) {
+        this.tags.addPingSample(CC) && this.updateTags()
       }
-      addFpsSample(WW) {
-        this.fpsMonitor.addSample(WW, Date.now());
-        const iW = this.fpsMonitor.getTags();
-        null !== iW && (this.tags.setFpsTags(iW), this.updateTags())
+      addFpsSample(CC) {
+        this.fpsMonitor.addSample(CC, Date.now());
+        const DC = this.fpsMonitor.getTags();
+        null !== DC && (this.tags.setFpsTags(DC), this.updateTags())
       }
-      addUnboundKeyPresses(WW) {
-        this.tags.addUnboundKeyPresses(WW), this.updateTags()
+      addUnboundKeyPresses(CC) {
+        this.tags.addUnboundKeyPresses(CC), this.updateTags()
       }
       finalTags() {
         return this.fpsMonitor.endEpisode(Date.now()), this.tags.toProperties(Date.now())
       }
       updateTags() {
-        const WW = this.tags.toProperties(),
-          iW = JSON.stringify(WW);
-        iW !== this.lastTagsJson && (this.lastTagsJson = iW, EW.g.register(WW), null === this.personUpdateTimer && (this.personUpdateTimer = setTimeout((() => {
-          this.personUpdateTimer = null, EW.g.setPersonProperties(this.tags.toProperties())
+        const CC = this.tags.toProperties(),
+          DC = JSON.stringify(CC);
+        DC !== this.lastTagsJson && (this.lastTagsJson = DC, aC.f.register(CC), null === this.personUpdateTimer && (this.personUpdateTimer = setTimeout((() => {
+          this.personUpdateTimer = null, aC.f.setPersonProperties(this.tags.toProperties())
         }), 0)))
       }
       unregisterGameContext() {
-        for (const WW of this.gameContextKeys) EW.g.unregister(WW);
+        for (const CC of this.gameContextKeys) aC.f.unregister(CC);
         this.gameContextKeys = []
       }
     }
   },
-  41052: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => NW
+  41995: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => PC
     });
-    const mW = 20;
-    let EW = Date.now() - performance.now();
+    const oC = 20;
+    let aC = Date.now() - performance.now();
 
-    function NW() {
-      const WW = performance.now(),
-        iW = Date.now();
-      return Math.abs(iW - (WW + EW)) > mW && (EW = iW - WW), WW + EW
+    function PC() {
+      const CC = performance.now(),
+        DC = Date.now();
+      return Math.abs(DC - (CC + aC)) > oC && (aC = DC - CC), CC + aC
     }
   },
-  41035: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => mW,
-      f: () => NW,
-      i: () => EW
+  41986: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => oC,
+      f: () => PC,
+      j: () => aC
     });
-    const mW = 32768;
+    const oC = 32768;
 
-    function EW(WW) {
-      return (new TextEncoder).encode(WW).byteLength
+    function aC(CC) {
+      return (new TextEncoder).encode(CC).byteLength
     }
-    const NW = new class {
+    const PC = new class {
       constructor() {
         this.inFlightBytes = 0, this.inFlightLabels = new Map
       }
-      async fetch(WW, iW, OW, mW) {
-        if (this.inFlightBytes + OW > 49152) return await fetch(WW, iW);
-        this.inFlightBytes += OW, this.countLabel(mW, 1);
-        const EW = () => {
-          this.inFlightBytes -= OW, this.countLabel(mW, -1)
+      async fetch(CC, DC, lC, oC) {
+        if (this.inFlightBytes + lC > 49152) return await fetch(CC, DC);
+        this.inFlightBytes += lC, this.countLabel(oC, 1);
+        const aC = () => {
+          this.inFlightBytes -= lC, this.countLabel(oC, -1)
         };
-        let NW;
+        let PC;
         try {
-          NW = await fetch(WW, {
-            ...iW,
+          PC = await fetch(CC, {
+            ...DC,
             keepalive: !0
           })
-        } catch (LW) {
-          var PW;
-          if (EW(), null !== (PW = iW.signal) && void 0 !== PW && PW.aborted) throw LW;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", LW), await fetch(WW, iW)
+        } catch (KC) {
+          var AC;
+          if (aC(), null !== (AC = DC.signal) && void 0 !== AC && AC.aborted) throw KC;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", KC), await fetch(CC, DC)
         }
-        return EW(), NW
+        return aC(), PC
       }
-      isInFlight(WW) {
-        var iW;
-        return (null !== (iW = this.inFlightLabels.get(WW)) && void 0 !== iW ? iW : 0) > 0
+      isInFlight(CC) {
+        var DC;
+        return (null !== (DC = this.inFlightLabels.get(CC)) && void 0 !== DC ? DC : 0) > 0
       }
-      sendBeacon(WW, iW) {
-        const OW = EW(iW);
-        return !(this.inFlightBytes + OW > 57344) && this.beaconSent(navigator.sendBeacon(WW, new Blob([iW], {
+      sendBeacon(CC, DC) {
+        const lC = aC(DC);
+        return !(this.inFlightBytes + lC > 57344) && this.beaconSent(navigator.sendBeacon(CC, new Blob([DC], {
           type: "text/plain"
-        })), OW)
+        })), lC)
       }
-      sendUploadBeacon(WW, iW, OW) {
-        return !(this.inFlightBytes + OW > 40960) && this.beaconSent(navigator.sendBeacon(WW, iW), OW)
+      sendUploadBeacon(CC, DC, lC) {
+        return !(this.inFlightBytes + lC > 40960) && this.beaconSent(navigator.sendBeacon(CC, DC), lC)
       }
-      countLabel(WW, iW) {
-        var OW;
-        void 0 !== WW && this.inFlightLabels.set(WW, (null !== (OW = this.inFlightLabels.get(WW)) && void 0 !== OW ? OW : 0) + iW)
+      countLabel(CC, DC) {
+        var lC;
+        void 0 !== CC && this.inFlightLabels.set(CC, (null !== (lC = this.inFlightLabels.get(CC)) && void 0 !== lC ? lC : 0) + DC)
       }
-      beaconSent(WW, iW) {
-        return WW && (this.inFlightBytes += iW, setTimeout((() => {
-          this.inFlightBytes -= iW
-        }), 1e4)), WW
+      beaconSent(CC, DC) {
+        return CC && (this.inFlightBytes += DC, setTimeout((() => {
+          this.inFlightBytes -= DC
+        }), 1e4)), CC
       }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

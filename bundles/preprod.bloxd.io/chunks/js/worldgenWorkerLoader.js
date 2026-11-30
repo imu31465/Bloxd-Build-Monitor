@@ -1,28 +1,28 @@
-export const id = 84;
-export const ids = [84];
+export const id = 85;
+export const ids = [85];
 export const modules = {
-  37646: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW
+  38175: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC
     });
-    const mW = {
-      wait: function(WW) {
-        return new Promise((iW => {
-          setTimeout(iW, WW)
+    const oC = {
+      wait: function(CC) {
+        return new Promise((DC => {
+          setTimeout(DC, CC)
         }))
       },
       stallMs: 2e4
     };
-    class EW {
-      constructor(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mW;
-        this.url = WW, this.options = iW, this.timing = OW, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = WW
+    class aC {
+      constructor(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : oC;
+        this.url = CC, this.options = DC, this.timing = lC, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = CC
       }
       ready() {
         if (null === this.fetched) {
-          const WW = new AbortController;
-          this.fetchAbort = WW, this.fetched = this.fetchWithRetries(WW.signal).then((iW => (this.fetchAbort === WW && (this.fetchAbort = null), iW)))
+          const CC = new AbortController;
+          this.fetchAbort = CC, this.fetched = this.fetchWithRetries(CC.signal).then((DC => (this.fetchAbort === CC && (this.fetchAbort = null), DC)))
         }
         return this.fetched
       }
@@ -38,86 +38,86 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(WW) {
-        for (let iW = 0;; iW++) {
-          const OW = new URL(this.url);
-          if (iW > 0 && OW.searchParams.set("cache-bust", `${Date.now()}-${iW}`), await this.fetchWhole(OW, WW)) return this.scriptUrl = OW, !0;
-          if (iW >= 3 || WW.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** iW), WW.aborted) return !1
+      async fetchWithRetries(CC) {
+        for (let DC = 0;; DC++) {
+          const lC = new URL(this.url);
+          if (DC > 0 && lC.searchParams.set("cache-bust", `${Date.now()}-${DC}`), await this.fetchWhole(lC, CC)) return this.scriptUrl = lC, !0;
+          if (DC >= 3 || CC.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** DC), CC.aborted) return !1
         }
       }
-      async fetchWhole(WW, iW) {
-        const OW = new AbortController;
-        let mW;
-        const EW = () => {
-            clearTimeout(mW), mW = setTimeout((() => {
-              OW.abort()
+      async fetchWhole(CC, DC) {
+        const lC = new AbortController;
+        let oC;
+        const aC = () => {
+            clearTimeout(oC), oC = setTimeout((() => {
+              lC.abort()
             }), this.timing.stallMs)
           },
-          NW = () => {
-            OW.abort()
+          PC = () => {
+            lC.abort()
           };
-        iW.addEventListener("abort", NW, {
+        DC.addEventListener("abort", PC, {
           once: !0
-        }), EW();
+        }), aC();
         try {
-          var PW;
-          const iW = await fetch(WW, {
-            signal: OW.signal
+          var AC;
+          const DC = await fetch(CC, {
+            signal: lC.signal
           });
-          if (!iW.ok) return !1;
-          const mW = null === (PW = iW.body) || void 0 === PW ? void 0 : PW.getReader();
-          if (!mW) return !1;
+          if (!DC.ok) return !1;
+          const oC = null === (AC = DC.body) || void 0 === AC ? void 0 : AC.getReader();
+          if (!oC) return !1;
           for (;;) {
             const {
-              done: WW
-            } = await mW.read();
-            if (WW) return !0;
-            EW()
+              done: CC
+            } = await oC.read();
+            if (CC) return !0;
+            aC()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(mW), iW.removeEventListener("abort", NW)
+          clearTimeout(oC), DC.removeEventListener("abort", PC)
         }
       }
     }
   },
-  54840: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      createWorldgenWorker: () => tW,
-      prefetchWorldgenWorker: () => LW,
-      stopWorldgenWorkerPrefetch: () => cW,
-      worldgenWorkerReady: () => PW,
-      worldgenWorkerScriptUrl: () => wW
+  55479: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      createWorldgenWorker: () => bC,
+      prefetchWorldgenWorker: () => KC,
+      stopWorldgenWorkerPrefetch: () => LC,
+      worldgenWorkerReady: () => AC,
+      worldgenWorkerScriptUrl: () => vC
     });
-    const mW = new(OW(37646).e)(new URL(OW.p + OW.u(83), OW.b), {
+    const oC = new(lC(38175).e)(new URL(lC.p + lC.u(84), lC.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let EW = !1,
-      NW = !1;
+    let aC = !1,
+      PC = !1;
 
-    function PW() {
-      return EW = !0, mW.ready()
+    function AC() {
+      return aC = !0, oC.ready()
     }
 
-    function LW() {
-      mW.ready()
+    function KC() {
+      oC.ready()
     }
 
-    function cW() {
-      EW || NW || (NW = !0, mW.cancel())
+    function LC() {
+      aC || PC || (PC = !0, oC.cancel())
     }
 
-    function wW() {
-      return mW.href
+    function vC() {
+      return oC.href
     }
 
-    function tW() {
-      return mW.start()
+    function bC() {
+      return oC.start()
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

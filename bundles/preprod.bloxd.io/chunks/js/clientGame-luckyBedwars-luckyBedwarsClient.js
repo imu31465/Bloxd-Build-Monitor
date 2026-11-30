@@ -1,136 +1,136 @@
 export const id = 22;
 export const ids = [22];
 export const modules = {
-  37868: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => jW,
-      h: () => UW,
-      l: () => xW,
-      o: () => ZW
+  38756: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => yC,
+      f: () => iC,
+      j: () => hC,
+      m: () => cC
     });
-    var mW = OW(35220),
-      EW = OW(3361),
-      NW = OW(3368),
-      PW = OW(9954),
-      LW = OW(1526),
-      cW = OW(62),
-      wW = OW(80),
-      tW = OW(1283);
+    var oC = lC(35823),
+      aC = lC(3597),
+      PC = lC(3603),
+      AC = lC(10116),
+      KC = lC(1692),
+      LC = lC(81),
+      vC = lC(100),
+      bC = lC(1431);
 
-    function ZW() {
-      var WW;
-      return (0, LW.g)(EW.g, (0, EW.F)()), (0, tW.jsx)(tW.Fragment, {
-        children: null === (WW = (0, EW.F)()) || void 0 === WW ? void 0 : WW.content
+    function cC() {
+      var CC;
+      return (0, KC.k)(aC.g, (0, aC.w)()), (0, bC.jsx)(bC.Fragment, {
+        children: null === (CC = (0, aC.w)()) || void 0 === CC ? void 0 : CC.content
       })
     }
 
-    function xW(WW) {
-      var iW;
+    function hC(CC) {
+      var DC;
       let {
-        show: OW
-      } = WW;
-      (0, LW.g)(EW.g, (0, EW.F)());
-      const wW = null === (iW = (0, EW.F)()) || void 0 === iW ? void 0 : iW.menu;
-      return (0, cW.useEffect)((() => {
-        var WW;
-        OW || (null === wW || void 0 === wW || null === (WW = wW.onClose) || void 0 === WW || WW.call(wW), (0, NW.s)())
-      }), [OW, wW]), (0, cW.useEffect)((() => OW ? (0, PW.e)(NW.C, NW.f) : void 0), [OW]), (0, tW.jsx)(mW.d, {
-        showing: OW,
+        show: lC
+      } = CC;
+      (0, KC.k)(aC.g, (0, aC.w)());
+      const vC = null === (DC = (0, aC.w)()) || void 0 === DC ? void 0 : DC.menu;
+      return (0, LC.useEffect)((() => {
+        var CC;
+        lC || (null === vC || void 0 === vC || null === (CC = vC.onClose) || void 0 === CC || CC.call(vC), (0, PC.q)())
+      }), [lC, vC]), (0, LC.useEffect)((() => lC ? (0, AC.g)(PC.B, PC.i) : void 0), [lC]), (0, bC.jsx)(oC.e, {
+        showing: lC,
         globallyUniqueKey: "clientGameMenu",
-        children: null === wW || void 0 === wW ? void 0 : wW.content
+        children: null === vC || void 0 === vC ? void 0 : vC.content
       })
     }
-    const lW = new Map,
-      AW = new Set;
+    const kC = new Map,
+      QC = new Set;
 
-    function bW(WW, iW) {
-      iW ? lW.set(WW, iW) : lW.delete(WW);
-      for (const OW of AW) OW()
+    function rC(CC, DC) {
+      DC ? kC.set(CC, DC) : kC.delete(CC);
+      for (const lC of QC) lC()
     }
 
-    function jW(WW) {
+    function yC(CC) {
       let {
-        placement: iW = "bottom"
-      } = WW;
-      const OW = (0, cW.useRef)(null);
-      return (0, cW.useLayoutEffect)((() => {
-        const WW = OW.current;
-        return bW(iW, WW), () => {
-          lW.get(iW) === WW && bW(iW, null)
+        placement: DC = "bottom"
+      } = CC;
+      const lC = (0, LC.useRef)(null);
+      return (0, LC.useLayoutEffect)((() => {
+        const CC = lC.current;
+        return rC(DC, CC), () => {
+          kC.get(DC) === CC && rC(DC, null)
         }
-      }), [iW]), (0, tW.jsx)("div", {
-        ref: OW,
-        id: `clientGameHud-${iW}`,
+      }), [DC]), (0, bC.jsx)("div", {
+        ref: lC,
+        id: `clientGameHud-${DC}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function UW(WW) {
+    function iC(CC) {
       let {
-        children: iW,
-        placement: OW = "bottom"
-      } = WW;
-      const [mW, EW] = (0, cW.useState)((() => {
-        var WW;
-        return null !== (WW = lW.get(OW)) && void 0 !== WW ? WW : null
+        children: DC,
+        placement: lC = "bottom"
+      } = CC;
+      const [oC, aC] = (0, LC.useState)((() => {
+        var CC;
+        return null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null
       }));
-      return (0, cW.useEffect)((() => {
-        const WW = () => {
-          var WW;
-          EW(null !== (WW = lW.get(OW)) && void 0 !== WW ? WW : null)
+      return (0, LC.useEffect)((() => {
+        const CC = () => {
+          var CC;
+          aC(null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null)
         };
-        return AW.add(WW), WW(), () => {
-          AW.delete(WW)
+        return QC.add(CC), CC(), () => {
+          QC.delete(CC)
         }
-      }), [OW]), mW ? (0, wW.createPortal)(iW, mW) : null
+      }), [lC]), oC ? (0, vC.createPortal)(DC, oC) : null
     }
   },
-  35220: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW
+  35823: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC
     });
-    var mW = OW(5243),
-      EW = OW(5251);
+    var oC = lC(5590),
+      aC = lC(5593);
 
-    function NW(WW) {
+    function PC(CC) {
       let {
-        children: iW,
-        showing: OW,
-        globallyUniqueKey: NW,
-        alwaysMountChildren: PW = !1,
-        doGameplayStartStopOnShow: LW = !0,
-        keepsMovement: cW = !1
-      } = WW;
-      return (0, EW.b)(!0, OW, NW, cW), (0, mW.b)(LW, OW), OW || PW ? iW : null
+        children: DC,
+        showing: lC,
+        globallyUniqueKey: PC,
+        alwaysMountChildren: AC = !1,
+        doGameplayStartStopOnShow: KC = !0,
+        keepsMovement: LC = !1
+      } = CC;
+      return (0, aC.c)(!0, lC, PC, LC), (0, oC.c)(KC, lC), lC || AC ? DC : null
     }
   },
-  9954: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW,
-      e: () => EW
+  10116: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC,
+      g: () => aC
     });
-    let mW = null;
-    const EW = function(WW) {
-        const iW = {
-          cycle: WW,
+    let oC = null;
+    const aC = function(CC) {
+        const DC = {
+          cycle: CC,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return mW = iW, () => {
-          mW === iW && (mW = null)
+        return oC = DC, () => {
+          oC === DC && (oC = null)
         }
       },
-      NW = () => {
-        var WW;
-        return null !== (WW = mW) && void 0 !== WW && WW.canCycle() ? mW.cycle : null
+      PC = () => {
+        var CC;
+        return null !== (CC = oC) && void 0 !== CC && CC.canCycle() ? oC.cycle : null
       }
   },
-  40771: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      default: () => QW
+  41696: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => pC
     });
-    const mW = {
+    const oC = {
       trader: {
         name: "Lucky Trader",
         shopTab: "Basic Blocks"
@@ -140,270 +140,270 @@ export const modules = {
         shopTab: "Team Upgrades"
       }
     };
-    var EW = OW(62),
-      NW = OW(39220),
-      PW = OW(344);
-    const LW = ["Basic", "Rare", "Super"];
+    var aC = lC(81),
+      PC = lC(40117),
+      AC = lC(382);
+    const KC = ["Basic", "Rare", "Super"];
 
-    function cW(WW, iW) {
-      return `${"Basic"===iW?"":`${iW} `}${"Simple"===WW?"":`${WW} `}Lucky Block`
+    function LC(CC, DC) {
+      return `${"Basic"===DC?"":`${DC} `}${"Simple"===CC?"":`${CC} `}Lucky Block`
     }
-    const wW = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((WW => LW.map((iW => [cW(WW, iW), {
-      category: WW,
-      rarity: iW
+    const vC = new Map(["Simple", "Building", "Weapon", "Armour", "Tools", "Food", "Potion"].flatMap((CC => KC.map((DC => [LC(CC, DC), {
+      category: CC,
+      rarity: DC
     }])))));
-    wW.keys();
+    vC.keys();
 
-    function tW(WW) {
-      return wW.get(WW)
+    function bC(CC) {
+      return vC.get(CC)
     }
-    const ZW = "Obsidian",
-      xW = ["Cobweb"],
-      lW = [...["Red", "Blue", "Green", "Yellow"].map((WW => `${(0,PW.Z)(WW)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", ZW, ...xW];
+    const cC = "Obsidian",
+      hC = ["Cobweb"],
+      kC = [...["Red", "Blue", "Green", "Yellow"].map((CC => `${(0,AC.W)(CC)} Wool`)), "Maple Wood Planks", "Cracked Stone Bricks", "Baked Clay", cC, ...hC];
 
-    function AW(WW) {
-      return lW.includes(WW)
+    function QC(CC) {
+      return kC.includes(CC)
     }
-    var bW = OW(643);
+    var rC = lC(702);
 
-    function jW(WW, iW) {
-      const OW = tW(WW);
-      if (OW) {
-        const WW = tW(iW);
-        if (!WW) return;
-        const mW = LW.length - 1 - LW.indexOf(WW.rarity);
-        return (WW.category === OW.category ? 0 : 1) * LW.length + mW
+    function yC(CC, DC) {
+      const lC = bC(CC);
+      if (lC) {
+        const CC = bC(DC);
+        if (!CC) return;
+        const oC = KC.length - 1 - KC.indexOf(CC.rarity);
+        return (CC.category === lC.category ? 0 : 1) * KC.length + oC
       }
-      if (!AW(WW)) return;
-      if (iW === WW) return 0;
-      const mW = WW => AW(WW) && !xW.includes(WW) && WW !== ZW;
-      return mW(WW) && mW(iW) ? 1 : void 0
+      if (!QC(CC)) return;
+      if (DC === CC) return 0;
+      const oC = CC => QC(CC) && !hC.includes(CC) && CC !== cC;
+      return oC(CC) && oC(DC) ? 1 : void 0
     }
-    const UW = [...Array.from({
-      length: bW.o - bW.m
-    }, ((WW, iW) => bW.m + iW)), ...Array.from({
-      length: bW.m
-    }, ((WW, iW) => iW))];
-    class kW {
-      constructor(WW) {
-        this.inventory = WW, this.pending = new Map
+    const iC = [...Array.from({
+      length: rC.r - rC.o
+    }, ((CC, DC) => rC.o + DC)), ...Array.from({
+      length: rC.o
+    }, ((CC, DC) => DC))];
+    class XC {
+      constructor(CC) {
+        this.inventory = CC, this.pending = new Map
       }
-      onPlace(WW) {
-        var iW;
-        const OW = this.inventory.selectedSlot(),
-          mW = this.inventory.itemAt(OW);
-        (null === mW || void 0 === mW ? void 0 : mW.name) === WW && (null !== (iW = mW.amount) && void 0 !== iW ? iW : 1) <= 1 && sW(WW) && this.pending.set(OW, WW)
+      onPlace(CC) {
+        var DC;
+        const lC = this.inventory.selectedSlot(),
+          oC = this.inventory.itemAt(lC);
+        (null === oC || void 0 === oC ? void 0 : oC.name) === CC && (null !== (DC = oC.amount) && void 0 !== DC ? DC : 1) <= 1 && RC(CC) && this.pending.set(lC, CC)
       }
-      onDrop(WW, iW) {
-        iW < bW.m && null === this.inventory.itemAt(iW) && sW(WW) && this.refill(iW, WW)
+      onDrop(CC, DC) {
+        DC < rC.o && null === this.inventory.itemAt(DC) && RC(CC) && this.refill(DC, CC)
       }
-      hZ() {
-        const WW = [...this.pending];
+      jc() {
+        const CC = [...this.pending];
         this.pending.clear();
-        for (const [iW, OW] of WW) null === this.inventory.itemAt(iW) && this.refill(iW, OW)
+        for (const [DC, lC] of CC) null === this.inventory.itemAt(DC) && this.refill(DC, lC)
       }
-      refill(WW, iW) {
-        const OW = function(WW, iW, OW, mW) {
-          let EW, NW = 1 / 0;
-          for (const PW of UW) {
-            if (PW === iW) continue;
-            const LW = mW(PW);
-            if (!LW || PW < bW.m && iW !== OW) continue;
-            const cW = jW(WW, LW.name);
-            void 0 !== cW && cW < NW && (EW = PW, NW = cW)
+      refill(CC, DC) {
+        const lC = function(CC, DC, lC, oC) {
+          let aC, PC = 1 / 0;
+          for (const AC of iC) {
+            if (AC === DC) continue;
+            const KC = oC(AC);
+            if (!KC || AC < rC.o && DC !== lC) continue;
+            const LC = yC(CC, KC.name);
+            void 0 !== LC && LC < PC && (aC = AC, PC = LC)
           }
-          return EW
-        }(iW, WW, this.inventory.selectedSlot(), this.inventory.itemAt);
-        void 0 !== OW && this.inventory.swap(WW, OW)
+          return aC
+        }(DC, CC, this.inventory.selectedSlot(), this.inventory.itemAt);
+        void 0 !== lC && this.inventory.swap(CC, lC)
       }
     }
 
-    function sW(WW) {
-      return !!tW(WW) || AW(WW)
+    function RC(CC) {
+      return !!bC(CC) || QC(CC)
     }
-    var MW = OW(3361),
-      KW = OW(80),
-      SW = OW(1089),
-      YW = OW.n(SW);
-    const yW = "Lucky Clover",
-      TW = {
+    var EC = lC(3597),
+      xC = lC(100),
+      nC = lC(1214),
+      wC = lC.n(nC);
+    const uC = "Lucky Clover",
+      jC = {
         Basic: [35, 45],
         Rare: [100, 130],
         Super: [250, 330]
       };
 
-    function JW(WW) {
-      return TW[WW][0]
+    function SC(CC) {
+      return jC[CC][0]
     }
 
-    function hW(WW) {
-      return LW.filter((iW => WW >= JW(iW)))
+    function BC(CC) {
+      return KC.filter((DC => CC >= SC(DC)))
     }
-    var HW = OW(327),
-      nW = OW(3332),
-      uW = OW(25),
-      oW = OW(3599),
-      dW = OW(2032),
-      eW = OW(37868),
-      vW = OW(1391);
-    var gW = OW(1283);
-    const DW = {
-      Basic: PW.M.whiteUiText,
-      Rare: PW.M.goldUiText,
-      Super: PW.M.cyanUiText
+    var sC = lC(368),
+      ZC = lC(3564),
+      UC = lC(22),
+      TC = lC(3875),
+      dC = lC(2203),
+      MC = lC(38756),
+      IC = lC(1581);
+    var eC = lC(1431);
+    const qC = {
+      Basic: AC.I.whiteUiText,
+      Rare: AC.I.goldUiText,
+      Super: AC.I.cyanUiText
     };
-    let VW = 1;
+    let tC = 1;
 
-    function pW() {
-      const WW = (0, nW.e)("currencyAmounts"),
-        iW = null === WW || void 0 === WW ? void 0 : WW.Clovers;
-      return !iW || iW.hidden ? null : (0, gW.jsx)(eW.h, {
-        children: (0, gW.jsx)(fW, {
-          amount: iW.amount
+    function FC() {
+      const CC = (0, ZC.h)("currencyAmounts"),
+        DC = null === CC || void 0 === CC ? void 0 : CC.Clovers;
+      return !DC || DC.hidden ? null : (0, eC.jsx)(MC.f, {
+        children: (0, eC.jsx)(JC, {
+          amount: DC.amount
         })
       })
     }
 
-    function fW(WW) {
-      var iW, OW, mW;
+    function JC(CC) {
+      var DC, lC, oC;
       let {
-        amount: NW
-      } = WW;
+        amount: PC
+      } = CC;
       const {
-        openEverythingMenuName: cW
-      } = (0, uW.p)(["openEverythingMenuName"]), wW = (0, oW.e)(), [tW, ZW] = (0, EW.useState)(NW), [xW, lW] = (0, EW.useState)(null), [AW, bW] = (0, EW.useState)(0), [jW, UW] = (0, EW.useState)([]), kW = (0, EW.useRef)(NW), sW = (0, EW.useRef)(!1), MW = (0, EW.useRef)(null), SW = cW === HW.m.SHOP;
-      (0, EW.useEffect)((() => {
-        const WW = kW.current;
-        if (kW.current = NW, NW <= WW || SW) return void ZW(NW);
-        const iW = wW || jW.length > 0 || window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : (OW = NW - WW, mW = !sW.current, OW <= 0 || !mW && OW < 40 ? 0 : Math.min(4, Math.ceil(OW / 30)));
-        var OW, mW;
-        if (sW.current = !0, hW(NW).length > hW(WW).length && bW(VW++), iW > 0) {
-          const WW = [];
-          for (let OW = 0; OW < iW; OW++) WW.push({
-            id: VW++,
+        openEverythingMenuName: LC
+      } = (0, UC.n)(["openEverythingMenuName"]), vC = (0, TC.c)(), [bC, cC] = (0, aC.useState)(PC), [hC, kC] = (0, aC.useState)(null), [QC, rC] = (0, aC.useState)(0), [yC, iC] = (0, aC.useState)([]), XC = (0, aC.useRef)(PC), RC = (0, aC.useRef)(!1), EC = (0, aC.useRef)(null), nC = LC === sC.n.SHOP;
+      (0, aC.useEffect)((() => {
+        const CC = XC.current;
+        if (XC.current = PC, PC <= CC || nC) return void cC(PC);
+        const DC = vC || yC.length > 0 || window.matchMedia("(prefers-reduced-motion: reduce)").matches ? 0 : (lC = PC - CC, oC = !RC.current, lC <= 0 || !oC && lC < 40 ? 0 : Math.min(4, Math.ceil(lC / 30)));
+        var lC, oC;
+        if (RC.current = !0, BC(PC).length > BC(CC).length && rC(tC++), DC > 0) {
+          const CC = [];
+          for (let lC = 0; lC < DC; lC++) CC.push({
+            id: tC++,
             x: window.innerWidth / 2 + 60 * (Math.random() - .5),
             y: .58 * window.innerHeight + 30 * (Math.random() - .5),
-            delayMs: 70 * OW
+            delayMs: 70 * lC
           });
-          UW((iW => [...iW, ...WW]))
+          iC((DC => [...DC, ...CC]))
         }
-        const EW = iW > 0 ? 600 : 0;
-        lW({
-          id: VW++,
-          delayMs: EW
+        const aC = DC > 0 ? 600 : 0;
+        kC({
+          id: tC++,
+          delayMs: aC
         });
-        const LW = performance.now() + EW;
-        let cW = 0;
-        const tW = iW => {
-          const OW = PW.e.clamp((iW - LW) / 600, 0, 1);
-          ZW(Math.round(WW + (NW - WW) * OW)), OW < 1 && (cW = requestAnimationFrame(tW))
+        const KC = performance.now() + aC;
+        let LC = 0;
+        const bC = DC => {
+          const lC = AC.d.clamp((DC - KC) / 600, 0, 1);
+          cC(Math.round(CC + (PC - CC) * lC)), lC < 1 && (LC = requestAnimationFrame(bC))
         };
-        return cW = requestAnimationFrame(tW), () => {
-          cancelAnimationFrame(cW)
+        return LC = requestAnimationFrame(bC), () => {
+          cancelAnimationFrame(LC)
         }
-      }), [NW, SW]);
-      const TW = function(WW) {
-          var iW;
-          const OW = null !== (iW = LW.find((iW => WW < JW(iW)))) && void 0 !== iW ? iW : "Super";
+      }), [PC, nC]);
+      const jC = function(CC) {
+          var DC;
+          const lC = null !== (DC = KC.find((DC => CC < SC(DC)))) && void 0 !== DC ? DC : "Super";
           return {
-            rarity: OW,
-            progress: PW.e.clamp(WW / JW(OW), 0, 1)
+            rarity: lC,
+            progress: AC.d.clamp(CC / SC(lC), 0, 1)
           }
-        }(tW),
-        nW = hW(tW).at(-1);
-      return (0, gW.jsxs)(gW.Fragment, {
-        children: [(0, gW.jsx)("div", {
+        }(bC),
+        ZC = BC(bC).at(-1);
+      return (0, eC.jsxs)(eC.Fragment, {
+        children: [(0, eC.jsx)("div", {
           className: "LuckyCloverWalletAnchor",
-          children: (0, gW.jsxs)("div", {
-            className: YW()("LuckyCloverWallet", {
-              Capped: nW && "Basic" !== nW
+          children: (0, eC.jsxs)("div", {
+            className: wC()("LuckyCloverWallet", {
+              Capped: ZC && "Basic" !== ZC
             }),
-            style: nW && {
-              "--luckyTierColour": DW[nW]
+            style: ZC && {
+              "--luckyTierColour": qC[ZC]
             },
-            children: [(0, gW.jsx)("div", {
+            children: [(0, eC.jsx)("div", {
               className: "LuckyCloverWalletFill",
               style: {
-                transform: `scaleX(${TW.progress})`
+                transform: `scaleX(${jC.progress})`
               }
-            }), AW > 0 && (0, gW.jsx)("div", {
+            }), QC > 0 && (0, eC.jsx)("div", {
               className: "LuckyCloverWalletReached",
               style: {
-                animationDelay: `${null!==(iW=null===xW||void 0===xW?void 0:xW.delayMs)&&void 0!==iW?iW:0}ms`
+                animationDelay: `${null!==(DC=null===hC||void 0===hC?void 0:hC.delayMs)&&void 0!==DC?DC:0}ms`
               }
-            }, AW), (0, gW.jsx)("div", {
-              ref: MW,
-              className: YW()("LuckyCloverWalletIcon", xW && "Bounce"),
+            }, QC), (0, eC.jsx)("div", {
+              ref: EC,
+              className: wC()("LuckyCloverWalletIcon", hC && "Bounce"),
               style: {
-                animationDelay: `${null!==(mW=null===xW||void 0===xW?void 0:xW.delayMs)&&void 0!==mW?mW:0}ms`
+                animationDelay: `${null!==(oC=null===hC||void 0===hC?void 0:hC.delayMs)&&void 0!==oC?oC:0}ms`
               },
-              children: (0, gW.jsx)(dW.b, {
-                itemName: yW,
+              children: (0, eC.jsx)(dC.c, {
+                itemName: uC,
                 amount: 0
               })
-            }, null !== (OW = null === xW || void 0 === xW ? void 0 : xW.id) && void 0 !== OW ? OW : 0), (0, gW.jsx)("span", {
+            }, null !== (lC = null === hC || void 0 === hC ? void 0 : hC.id) && void 0 !== lC ? lC : 0), (0, eC.jsx)("span", {
               className: "LuckyCloverWalletAmount SmallTextBold",
-              children: tW
-            }), nW && (0, gW.jsx)(vW.c, {
+              children: bC
+            }), ZC && (0, eC.jsx)(IC.b, {
               className: "LuckyCloverWalletShop",
               name: "cart-shopping"
             })]
           })
-        }), (0, KW.createPortal)(jW.map((WW => (0, gW.jsx)(CW, {
-          flyer: WW,
-          target: MW,
+        }), (0, xC.createPortal)(yC.map((CC => (0, eC.jsx)(OC, {
+          flyer: CC,
+          target: EC,
           onDone: () => {
-            UW((iW => iW.filter((iW => iW.id !== WW.id))))
+            iC((DC => DC.filter((DC => DC.id !== CC.id))))
           }
-        }, WW.id))), document.body)]
+        }, CC.id))), document.body)]
       })
     }
 
-    function CW(WW) {
+    function OC(CC) {
       let {
-        flyer: iW,
-        target: OW,
-        onDone: mW
-      } = WW;
-      const NW = (0, EW.useRef)(null);
-      return (0, EW.useEffect)((() => {
-        var WW;
-        const EW = null === (WW = OW.current) || void 0 === WW ? void 0 : WW.getBoundingClientRect();
-        if (!NW.current || !EW) return void mW();
+        flyer: DC,
+        target: lC,
+        onDone: oC
+      } = CC;
+      const PC = (0, aC.useRef)(null);
+      return (0, aC.useEffect)((() => {
+        var CC;
+        const aC = null === (CC = lC.current) || void 0 === CC ? void 0 : CC.getBoundingClientRect();
+        if (!PC.current || !aC) return void oC();
         const {
-          x: PW,
-          y: LW
-        } = iW, cW = PW + 140 * (Math.random() - .5), wW = LW - 30 - 40 * Math.random(), tW = NW.current.animate([{
-          transform: `translate(${PW}px, ${LW}px) scale(0.3)`,
+          x: AC,
+          y: KC
+        } = DC, LC = AC + 140 * (Math.random() - .5), vC = KC - 30 - 40 * Math.random(), bC = PC.current.animate([{
+          transform: `translate(${AC}px, ${KC}px) scale(0.3)`,
           opacity: 0
         }, {
-          transform: `translate(${cW}px, ${wW}px) scale(1.3)`,
+          transform: `translate(${LC}px, ${vC}px) scale(1.3)`,
           opacity: 1,
           offset: .3
         }, {
-          transform: `translate(${EW.left}px, ${EW.top}px) scale(0.8)`,
+          transform: `translate(${aC.left}px, ${aC.top}px) scale(0.8)`,
           opacity: .9
         }], {
           duration: 750,
           easing: "ease-in",
-          delay: iW.delayMs,
+          delay: DC.delayMs,
           fill: "backwards"
         });
-        return tW.onfinish = mW, () => {
-          tW.cancel()
+        return bC.onfinish = oC, () => {
+          bC.cancel()
         }
-      }), []), (0, gW.jsx)("div", {
-        ref: NW,
+      }), []), (0, eC.jsx)("div", {
+        ref: PC,
         className: "LuckyCloverFlying",
-        children: (0, gW.jsx)(dW.b, {
-          itemName: yW,
+        children: (0, eC.jsx)(dC.c, {
+          itemName: uC,
           amount: 0
         })
       })
     }
-    var XW = OW(27);
-    const BW = "luckyGearUpgradeView",
-      qW = {
+    var VC = lC(29);
+    const HC = "luckyGearUpgradeView",
+      WC = {
         Wood: "#c8964f",
         Stone: "#b4b4b4",
         Iron: "#f2f2f2",
@@ -411,13 +411,13 @@ export const modules = {
         Diamond: "#5cf2ea"
       };
 
-    function RW(WW) {
-      var iW;
-      return null !== (iW = qW[WW.split(" ")[0]]) && void 0 !== iW ? iW : "#e07bff"
+    function mC(CC) {
+      var DC;
+      return null !== (DC = WC[CC.split(" ")[0]]) && void 0 !== DC ? DC : "#e07bff"
     }
-    class GW {
-      constructor(WW, iW) {
-        this.selectedSlot = WW, this.itemAt = iW, this.rings = [], this.unseen = new Map, this.view = {
+    class fC {
+      constructor(CC, DC) {
+        this.selectedSlot = CC, this.itemAt = DC, this.rings = [], this.unseen = new Map, this.view = {
           rings: [],
           unseenSlots: []
         }, this.nextId = 0
@@ -425,200 +425,203 @@ export const modules = {
       getView() {
         return this.view
       }
-      yZ(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        for (const [OW, mW, EW] of WW) this.rings.push({
+      nc(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        for (const [lC, oC, aC] of CC) this.rings.push({
           id: this.nextId++,
-          slot: OW,
-          colour: RW(EW),
-          until: iW + 1200
-        }), OW !== this.selectedSlot() && this.unseen.set(OW, {
-          from: mW,
-          to: EW
+          slot: lC,
+          colour: mC(aC),
+          until: DC + 1200
+        }), lC !== this.selectedSlot() && this.unseen.set(lC, {
+          from: oC,
+          to: aC
         });
-        this.iZ()
+        this.zb()
       }
-      hZ() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
+      jc() {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : performance.now();
         if (!this.rings.length && !this.unseen.size) return;
-        const iW = this.rings.filter((iW => iW.until > WW));
-        let OW = iW.length !== this.rings.length;
-        this.rings = iW;
-        for (const [mW, {
-            from: EW,
-            to: NW
+        const DC = this.rings.filter((DC => DC.until > CC));
+        let lC = DC.length !== this.rings.length;
+        this.rings = DC;
+        for (const [oC, {
+            from: aC,
+            to: PC
           }] of this.unseen) {
-          const WW = this.itemAt(mW);
-          (mW === this.selectedSlot() || WW !== NW && WW !== EW) && (this.unseen.delete(mW), OW = !0)
+          const CC = this.itemAt(oC);
+          (oC === this.selectedSlot() || CC !== PC && CC !== aC) && (this.unseen.delete(oC), lC = !0)
         }
-        OW && this.iZ()
+        lC && this.zb()
       }
-      iZ() {
+      zb() {
         this.view = {
           rings: [...this.rings],
           unseenSlots: [...this.unseen.keys()]
-        }, XW.l.iZ(BW, this.view)
+        }, VC.h.zb(HC, this.view)
       }
     }
-    var IW = OW(1526);
+    var GC = lC(1692);
 
-    function aW(WW) {
-      return document.querySelector(`.HotBar [data-inven-idx="${WW}"]`)
+    function gC(CC) {
+      return document.querySelector(`.HotBar [data-inven-idx="${CC}"]`)
     }
 
-    function rW(WW) {
+    function zC(CC) {
       let {
-        ring: iW
-      } = WW;
-      const [OW, mW] = (0, EW.useState)(null);
-      return (0, EW.useLayoutEffect)((() => {
-        var WW, OW;
-        mW(null !== (WW = null === (OW = aW(iW.slot)) || void 0 === OW ? void 0 : OW.getBoundingClientRect()) && void 0 !== WW ? WW : null)
-      }), [iW]), OW ? (0, gW.jsx)("div", {
+        ring: DC
+      } = CC;
+      const [lC, oC] = (0, aC.useState)(null);
+      return (0, aC.useLayoutEffect)((() => {
+        var CC, lC;
+        oC(null !== (CC = null === (lC = gC(DC.slot)) || void 0 === lC ? void 0 : lC.getBoundingClientRect()) && void 0 !== CC ? CC : null)
+      }), [DC]), lC ? (0, eC.jsx)("div", {
         className: "LuckyGearRing",
         style: {
-          left: OW.left,
-          top: OW.top,
-          width: OW.width,
-          height: OW.height,
-          "--ringColour": iW.colour,
+          left: lC.left,
+          top: lC.top,
+          width: lC.width,
+          height: lC.height,
+          "--ringColour": DC.colour,
           "--ringMs": "1200ms"
         }
       }) : null
     }
 
-    function zW(WW) {
+    function YC(CC) {
       let {
-        slot: iW
-      } = WW;
-      const [OW, mW] = (0, EW.useState)(null);
-      return (0, EW.useLayoutEffect)((() => {
-        const WW = () => {
-          mW(aW(iW))
+        slot: DC
+      } = CC;
+      const [lC, oC] = (0, aC.useState)(null);
+      return (0, aC.useLayoutEffect)((() => {
+        const CC = new MutationObserver((() => {
+          aC()
+        }));
+        let lC = null;
+        const aC = () => {
+          var aC, PC;
+          const AC = null !== (aC = null !== (PC = document.querySelector(".BottomMiddleElements")) && void 0 !== PC ? PC : document.querySelector(".InGameUi")) && void 0 !== aC ? aC : document.body;
+          AC !== lC && (CC.disconnect(), CC.observe(AC, {
+            childList: !0,
+            subtree: !0
+          }), lC = AC), oC(gC(DC))
         };
-        WW();
-        const OW = new MutationObserver(WW),
-          EW = document.querySelector(".BottomMiddleElements");
-        return EW && OW.observe(EW, {
-          childList: !0,
-          subtree: !0
-        }), () => {
-          OW.disconnect()
+        return aC(), () => {
+          CC.disconnect()
         }
-      }), [iW]), OW ? (0, KW.createPortal)((0, gW.jsx)("div", {
+      }), [DC]), lC ? (0, xC.createPortal)((0, eC.jsx)("div", {
         className: "LuckyGearUnseen"
-      }), OW) : null
+      }), lC) : null
     }
 
-    function FW(WW) {
+    function NC(CC) {
       let {
-        controller: iW
-      } = WW;
-      const OW = (0, IW.g)(BW, iW.getView());
-      return (0, gW.jsxs)(gW.Fragment, {
-        children: [OW.rings.map((WW => (0, gW.jsx)(rW, {
-          ring: WW
-        }, WW.id))), OW.unseenSlots.map((WW => (0, gW.jsx)(zW, {
-          slot: WW
-        }, WW)))]
+        controller: DC
+      } = CC;
+      const lC = (0, GC.k)(HC, DC.getView());
+      return (0, eC.jsxs)(eC.Fragment, {
+        children: [lC.rings.map((CC => (0, eC.jsx)(zC, {
+          ring: CC
+        }, CC.id))), lC.unseenSlots.map((CC => (0, eC.jsx)(YC, {
+          slot: CC
+        }, CC)))]
       })
     }
-    const QW = function(WW, iW, OW, PW) {
-      let LW, {
-          localPlayerId: cW
-        } = PW,
-        wW = null;
-      const tW = new kW({
-          itemAt: WW => LW.getItemSlot(cW, WW),
-          selectedSlot: () => LW.getSelectedInventorySlotI(cW),
-          swap: (WW, iW) => {
-            LW.swapInventorySlots(WW, iW)
+    const pC = function(CC, DC, lC, AC) {
+      let KC, {
+          localPlayerId: LC
+        } = AC,
+        vC = null;
+      const bC = new XC({
+          itemAt: CC => KC.getItemSlot(LC, CC),
+          selectedSlot: () => KC.getSelectedInventorySlotI(LC),
+          swap: (CC, DC) => {
+            KC.swapInventorySlots(CC, DC)
           }
         }),
-        ZW = new GW((() => LW.getSelectedInventorySlotI(cW)), (WW => {
-          var iW;
-          return null === (iW = LW.getItemSlot(cW, WW)) || void 0 === iW ? void 0 : iW.name
+        cC = new fC((() => KC.getSelectedInventorySlotI(LC)), (CC => {
+          var DC;
+          return null === (DC = KC.getItemSlot(LC, CC)) || void 0 === DC ? void 0 : DC.name
         }));
       return {
         plugins: {
-          placeAgainstBeds: (0, NW.d)()
+          placeAgainstBeds: (0, PC.d)()
         },
-        onCreate: WW => {
-          LW = WW, wW = (0, MW.O)((0, EW.createElement)(EW.Fragment, null, (0, EW.createElement)(pW), (0, EW.createElement)(FW, {
-            controller: ZW
+        onCreate: CC => {
+          KC = CC, vC = (0, EC.I)((0, aC.createElement)(aC.Fragment, null, (0, aC.createElement)(FC), (0, aC.createElement)(NC, {
+            controller: cC
           })))
         },
         onClose: () => {
-          var WW;
-          null === (WW = wW) || void 0 === WW || WW()
+          var CC;
+          null === (CC = vC) || void 0 === CC || CC()
         },
-        hZ: () => {
-          tW.hZ(), ZW.hZ()
+        jc: () => {
+          bC.jc(), cC.jc()
         },
-        onReceivedMessageFromServer: (WW, iW) => {
-          "luckyGearUpgrade" === WW && ZW.yZ(iW)
+        onReceivedMessageFromServer: (CC, DC) => {
+          "luckyGearUpgrade" === CC && cC.nc(DC)
         },
-        onPlayerChangeBlock: (WW, iW, OW, mW, EW, NW) => {
-          "Air" !== NW && tW.onPlace(NW)
+        onPlayerChangeBlock: (CC, DC, lC, oC, aC, PC) => {
+          "Air" !== PC && bC.onPlace(PC)
         },
-        onPlayerDropItem: (WW, iW, OW, mW) => {
-          tW.onDrop(iW, mW)
+        onPlayerDropItem: (CC, DC, lC, oC) => {
+          bC.onDrop(DC, oC)
         },
-        onPlayerAltAction: (WW, iW, OW, EW, NW, PW) => {
-          if (!PW || "Mesh" !== LW.getEntityType(PW)) return;
-          const cW = LW.getEntityName(PW),
-            wW = Object.values(mW).find((WW => WW.name === cW));
-          wW && LW.openShop(WW, !1, wW.shopTab)
+        onPlayerAltAction: (CC, DC, lC, aC, PC, AC) => {
+          if (!AC || "Mesh" !== KC.getEntityType(AC)) return;
+          const LC = KC.getEntityName(AC),
+            vC = Object.values(oC).find((CC => CC.name === LC));
+          vC && KC.openShop(CC, !1, vC.shopTab)
         }
       }
     }
   },
-  39220: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => LW
+  40117: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => KC
     });
-    var mW = OW(344),
-      EW = OW(38097),
-      NW = OW(5187);
-    const PW = ["Leaf Bed", "_Leaf Bed Head", ...mW.yc.flatMap((WW => [`${WW} Bed`, `_${WW} Bed Head`, `${WW} Strongbed`, `_${WW} Strongbed Head`]))];
+    var oC = lC(382),
+      aC = lC(38996),
+      PC = lC(5525);
+    const AC = ["Leaf Bed", "_Leaf Bed Head", ...oC.Tc.flatMap((CC => [`${CC} Bed`, `_${CC} Bed Head`, `${CC} Strongbed`, `_${CC} Strongbed Head`]))];
 
-    function LW() {
-      let WW;
+    function KC() {
+      let CC;
       return {
-        onCreate(iW) {
-          WW = iW
+        onCreate(DC) {
+          CC = DC
         },
-        altVetoBlocks: PW,
-        onPlayerAttemptAltAction(iW, OW, mW, PW, LW, cW) {
-          var wW;
-          if ((0, EW.d)(WW.getMetaInfo(LW).rootName) && !WW.isEntityInteractable(cW) && (0, NW.f)(null === (wW = WW.kOW(iW)) || void 0 === wW ? void 0 : wW.typeObj.type)) return "preventAction"
+        altVetoBlocks: AC,
+        onPlayerAttemptAltAction(DC, lC, oC, AC, KC, LC) {
+          var vC;
+          if ((0, aC.c)(CC.getMetaInfo(KC).rootName) && !CC.isEntityInteractable(LC) && (0, PC.e)(null === (vC = CC.joC(DC)) || void 0 === vC ? void 0 : vC.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  38097: (WW, iW, OW) => {
-    function mW(WW) {
-      return WW.includes("Leaf Bed")
+  38996: (CC, DC, lC) => {
+    function oC(CC) {
+      return CC.includes("Leaf Bed")
     }
 
-    function EW(WW) {
-      return / Bed(?: Head)?(?:\||$)/.test(WW) && !mW(WW)
+    function aC(CC) {
+      return / Bed(?: Head)?(?:\||$)/.test(CC) && !oC(CC)
     }
 
-    function NW(WW) {
-      return WW.includes(" Strongbed")
+    function PC(CC) {
+      return CC.includes(" Strongbed")
     }
 
-    function PW(WW) {
-      return mW(WW) || EW(WW) || NW(WW)
+    function AC(CC) {
+      return oC(CC) || aC(CC) || PC(CC)
     }
-    OW.d(iW, {
-      d: () => PW,
-      f: () => mW,
-      j: () => NW,
-      l: () => EW
+    lC.d(DC, {
+      c: () => AC,
+      f: () => oC,
+      g: () => PC,
+      k: () => aC
     })
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

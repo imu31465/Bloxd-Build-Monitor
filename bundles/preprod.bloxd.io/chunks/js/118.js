@@ -1,947 +1,489 @@
 export const id = 118;
 export const ids = [118];
 export const modules = {
-  5668: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => xW
+  6051: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => hC
     });
-    var mW = OW(1089),
-      EW = OW.n(mW),
-      NW = OW(1391),
-      PW = OW(1383),
-      LW = OW(4746),
-      cW = OW(136),
-      wW = OW(4787),
-      tW = OW(4776),
-      ZW = OW(1283);
+    var oC = lC(1214),
+      aC = lC.n(oC),
+      PC = lC(1581),
+      AC = lC(1572),
+      KC = lC(5039),
+      LC = lC(157),
+      vC = lC(5103),
+      bC = lC(5075),
+      cC = lC(1431);
 
-    function xW(WW) {
+    function hC(CC) {
       let {
-        game: iW
-      } = WW;
-      const OW = (0, cW.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        mW = (0, wW.f)(iW, OW),
-        xW = (0, LW.f)(mW),
-        lW = void 0 !== xW.blurhash;
-      return (0, ZW.jsxs)("div", {
+        game: DC
+      } = CC;
+      const lC = (0, LC.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        oC = (0, vC.h)(DC, lC),
+        hC = (0, KC.h)(oC),
+        kC = void 0 !== hC.blurhash;
+      return (0, cC.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [xW.isLoading && !lW && (0, ZW.jsx)(PW.d, {
+        children: [hC.isLoading && !kC && (0, cC.jsx)(AC.e, {
           loaderType: "Secondary"
-        }), !xW.failed && (null !== xW.src || lW) && (0, ZW.jsx)("div", {
-          className: EW()("SchematicImage", tW.j, {
-            SchematicImageFadeIn: xW.fadeIn && !lW
+        }), !hC.failed && (null !== hC.src || kC) && (0, cC.jsx)("div", {
+          className: aC()("SchematicImage", bC.j, {
+            SchematicImageFadeIn: hC.fadeIn && !kC
           }),
-          style: (0, tW.f)(xW),
-          children: (0, ZW.jsx)(tW.b, {
-            image: xW
+          style: (0, bC.i)(hC),
+          children: (0, cC.jsx)(bC.e, {
+            image: hC
           })
-        }), xW.failed && (0, ZW.jsx)("div", {
+        }), hC.failed && (0, cC.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ZW.jsx)(NW.c, {
+          children: (0, cC.jsx)(PC.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  5947: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => jW
+  7739: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => tC
     });
-    var mW = OW(62),
-      EW = OW(1089),
-      NW = OW.n(EW),
-      PW = OW(5864),
-      LW = OW(1383),
-      cW = OW(1172),
-      wW = OW(4344),
-      tW = OW(4464),
-      ZW = OW(1391),
-      xW = OW(4349),
-      lW = OW(5952),
-      AW = OW(5978),
-      bW = OW(1283);
+    lC(6044);
+    var oC = lC(81),
+      aC = lC(1214),
+      PC = lC.n(aC),
+      AC = lC(368),
+      KC = lC(1194),
+      LC = lC(1355),
+      vC = lC(1177),
+      bC = lC(1312),
+      cC = lC(1750),
+      hC = lC(5108),
+      kC = lC(1228),
+      QC = lC(6051),
+      rC = lC(3877),
+      yC = lC(1700),
+      iC = lC(5622),
+      XC = lC(6056),
+      RC = lC(1572),
+      EC = lC(1763),
+      xC = lC(5614),
+      nC = lC(3720),
+      wC = lC(6060),
+      uC = lC(7612),
+      jC = lC(1790),
+      SC = lC(1431);
+    const BC = [{
+        scope: "customGames",
+        title: "studio:leaderboardCustomGames"
+      }, {
+        scope: "allGames",
+        title: "studio:leaderboardAllGames"
+      }, {
+        scope: "dormantGames",
+        title: "studio:leaderboardDormantGames"
+      }],
+      sC = 25,
+      ZC = "scope",
+      UC = "category",
+      TC = "customGames";
+    const dC = 7,
+      MC = {
+        playsPerDay: null,
+        avgPlaytimeMinutes: null,
+        retention: null
+      };
 
-    function jW(WW) {
+    function IC(CC) {
       let {
-        folderName: iW,
-        onTexturePackUpdated: EW,
-        disabled: jW = !1,
-        maxFileSizeMb: UW,
-        packOwner: kW
-      } = WW;
-      const {
-        t: sW
-      } = (0, cW.B)(), [MW, KW] = (0, mW.useState)(!1), [SW, YW] = (0, mW.useState)(null), [yW, TW] = (0, mW.useState)(null), JW = (0, mW.useRef)(null);
-      async function hW(WW) {
-        KW(!0);
-        try {
-          const iW = await (0, wW.m)(WW);
-          if ("customGame" === kW && (0, tW.q)(iW)) return void YW(sW(tW.e));
-          if (void 0 !== UW) {
-            const WW = JSON.stringify(iW).length / 1048576;
-            if (WW > UW) return void YW(sW("customTexturePack:packTooBig", {
-              size: WW.toFixed(1),
-              max: UW
-            }))
-          }
-          YW(null), TW(null), EW(iW), JW.current = iW,
-            function(WW, iW) {
-              const mW = WW.modelOverrides;
-              mW && Promise.all([OW.e(233), OW.e(232)]).then((() => OW(35316))).then((OW => {
-                let {
-                  packDisplayName: EW,
-                  refusedPackModels: NW,
-                  packModelSummary: PW
-                } = OW;
-                const LW = EW(WW.metaData);
-                iW(PW(LW, NW(LW, mW, !1)))
-              })).catch((WW => {
-                console.error("Checking the texture pack's models failed:", WW)
-              }))
-            }(iW, (WW => {
-              JW.current === iW && TW(WW)
-            }))
-        } catch (iW) {
-          if (iW instanceof xW.e) {
-            const WW = "customTexturePack:invalidPack" !== iW.translationKey || (0, AW.e)() ? iW.translationKey : "customTexturePack:invalidPackZip";
-            YW((0, lW.h)(sW, WW, iW.params))
-          } else console.error("Couldn't read the texture pack", iW), YW(sW("customTexturePack:errorTitle"))
-        } finally {
-          KW(!1)
-        }
-      }
-      const {
-        getRootProps: HW,
-        getInputProps: nW,
-        isDragActive: uW,
-        open: oW
-      } = (0, PW.e)({
-        onDrop: hW,
-        noClick: !0,
-        noKeyboard: !0,
-        useFsAccessApi: !1,
-        disabled: jW
-      });
-      return (0, bW.jsxs)("div", {
-        className: "CustomTexturePackContainer",
-        children: [(0, bW.jsxs)("div", {
-          className: "CustomTextureWarning",
-          children: [sW("settingsMenu:customTextureWarning"), ".", (0, bW.jsx)("br", {}), sW("settingsMenu:viewDocumentation"), ":", " ", (0, bW.jsx)("a", {
-            href: "https://github.com/Bloxdy/texturePacks",
-            target: "_blank",
-            rel: "noreferrer",
-            children: "github.com/Bloxdy/texturePacks"
-          })]
-        }), SW && (0, bW.jsxs)("div", {
-          className: "CustomTextureError",
-          children: [sW("general:error"), ": ", SW]
-        }), yW && (0, bW.jsx)("div", {
-          className: "CustomTextureError",
-          children: yW
-        }), (0, bW.jsxs)("div", {
-          ...HW({
-            className: NW()("CustomTextureFolderUpload", {
-              ActiveDrag: uW,
-              Disabled: jW
-            })
-          }),
-          children: [(0, bW.jsx)("input", {
-            ...nW({
-              webkitdirectory: "true"
-            })
-          }), MW && (0, bW.jsx)("div", {
-            className: "CustomTextureFolderUploadLoading",
-            children: (0, bW.jsx)(LW.d, {})
-          }), !MW && !uW && iW && (0, bW.jsxs)(bW.Fragment, {
-            children: [(0, bW.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon Active",
-              children: (0, bW.jsx)(ZW.c, {
-                name: "folder-image"
-              })
-            }), (0, bW.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions Active",
-              children: iW
-            })]
-          }), !MW && (uW || !iW) && (0, bW.jsxs)(bW.Fragment, {
-            children: [(0, bW.jsx)("div", {
-              className: "CustomTextureFolderUploadIcon",
-              children: (0, bW.jsx)(ZW.c, {
-                name: "up-from-bracket"
-              })
-            }), (0, bW.jsx)("div", {
-              className: "CustomTextureFolderUploadInstructions",
-              children: sW((0, AW.e)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
-            })]
-          }), !MW && (0, bW.jsx)(AW.b, {
-            disabled: jW,
-            openFolderPicker: oW,
-            onFiles: WW => {
-              hW(WW)
-            }
-          })]
-        })]
-      })
-    }
-  },
-  5978: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => tW,
-      e: () => wW
-    });
-    var mW = OW(62),
-      EW = OW(1532),
-      NW = OW(1172),
-      PW = OW(100),
-      LW = OW(4304),
-      cW = OW(1283);
-
-    function wW() {
-      return !(0, PW.isMobile)()
-    }
-
-    function tW(WW) {
-      let {
-        disabled: iW,
-        openFolderPicker: OW,
-        onFiles: PW
-      } = WW;
-      const {
-        t: tW
-      } = (0, NW.B)(), ZW = (0, mW.useRef)(null);
-      return (0, cW.jsxs)("div", {
-        className: "PackPickButtons",
-        "data-pad-mouse-only": !0,
-        children: [(0, cW.jsx)("input", {
-          ref: ZW,
-          type: "file",
-          accept: ".zip,application/zip",
-          hidden: !0,
-          onChange: function(WW) {
-            const iW = Array.from(WW.target.files);
-            WW.target.value = "", PW(iW)
-          }
-        }), wW() && (0, cW.jsx)(EW.f, {
-          disabled: iW,
-          onClick: OW,
-          children: tW("general:chooseFolder")
-        }), (0, cW.jsx)(EW.f, {
-          disabled: iW,
-          onClick: () => {
-            (0, LW.f)(ZW.current)
-          },
-          children: tW("general:chooseZip")
-        })]
-      })
-    }
-  },
-  5910: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => AW,
-      h: () => MW,
-      k: () => bW,
-      n: () => sW
-    });
-    var mW = OW(62),
-      EW = OW(5919),
-      NW = OW(5041),
-      PW = OW(1434),
-      LW = OW(4171),
-      cW = OW(1089),
-      wW = OW.n(cW),
-      tW = OW(1422),
-      ZW = OW(1856),
-      xW = OW(5940),
-      lW = OW(1283);
-
-    function AW(WW) {
-      let {
-        label: iW,
-        onClick: OW,
-        checked: mW,
-        circleInfoText: EW,
-        className: LW,
-        disabled: cW,
-        note: tW
-      } = WW;
-      return (0, lW.jsxs)("div", {
-        "aria-disabled": cW || void 0,
-        "data-pad-focusable": !0,
-        className: wW()("SettingBox CheckboxContainer", {
-          [LW]: LW,
-          SettingBoxDisabled: cW
+        position: DC
+      } = CC;
+      const lC = uC.e[DC];
+      return (0, SC.jsxs)("td", {
+        className: PC()("StudioLeaderboardPosition", {
+          StudioLeaderboardTopPosition: void 0 !== lC,
+          [`StudioLeaderboardTopPosition${DC}`]: void 0 !== lC
         }),
-        onClick: () => {
-          cW || OW(!mW)
-        },
-        children: [(0, lW.jsxs)("div", {
-          className: "CheckboxInputAndText",
-          children: [(0, lW.jsx)("label", {
-            className: "CheckboxClickableLabel",
-            children: (0, lW.jsx)(NW.e, {
-              className: "SettingsCheckbox",
-              checked: mW,
-              disabled: cW,
-              onChange: () => {}
-            })
-          }), (0, lW.jsxs)("div", {
-            className: "CheckboxText",
-            children: [iW, EW && (0, lW.jsx)("span", {
-              onClick: WW => WW.stopPropagation(),
-              children: (0, lW.jsx)(PW.d, {
-                className: "SettingsTextInputCircleInfo",
-                hoverInfo: EW
-              })
-            })]
-          })]
-        }), tW && (0, lW.jsx)("div", {
-          className: "SettingNote",
-          children: tW
+        children: [void 0 !== lC && (0, SC.jsx)("img", {
+          className: "StudioLeaderboardPositionItem",
+          src: lC,
+          alt: ""
+        }), DC]
+      })
+    }
+
+    function eC(CC) {
+      let {
+        discoverability: DC
+      } = CC;
+      const {
+        playsPerDay: lC,
+        avgPlaytimeMinutes: aC,
+        retention: PC
+      } = null === DC ? MC : (0, hC.m)(DC);
+      return (0, SC.jsxs)(oC.Fragment, {
+        children: [(0, SC.jsx)("td", {
+          children: null !== lC ? (0, hC.e)(lC) : "-"
+        }), (0, SC.jsx)("td", {
+          children: null !== aC ? (0, hC.f)(aC) : "-"
+        }), (0, SC.jsx)("td", {
+          children: null !== PC ? (0, hC.i)(PC) : "-"
         })]
       })
     }
 
-    function bW(WW) {
+    function qC(CC) {
       let {
-        name: iW,
-        onChange: OW,
-        min: EW,
-        max: NW,
-        step: LW,
-        initValue: cW,
-        circleInfoText: tW,
-        format: ZW,
-        className: xW,
-        padStep: AW,
-        disabled: bW = !1,
-        selectableMax: jW,
-        cappedNote: UW,
-        note: sW,
-        onChangeComplete: MW
-      } = WW;
-      const [KW, SW] = (0, mW.useState)(cW), YW = (0, mW.useRef)(cW);
-      (0, mW.useEffect)((() => {
-        YW.current = cW, SW(cW)
-      }), [cW]);
-      const yW = void 0 !== jW && jW < NW,
-        TW = yW ? {
-          "--slider-selectable": (jW - EW) / (NW - EW)
-        } : void 0,
-        JW = yW && UW ? UW : sW;
-      return (0, lW.jsxs)("div", {
-        className: wW()("SettingBox SettingsSliderDiv", {
-          [xW]: xW,
-          SettingBoxDisabled: bW,
-          SliderCapped: yW
-        }),
-        style: TW,
-        children: [(0, lW.jsxs)("div", {
-          className: "SliderText",
-          children: [`${iW}: ${ZW?ZW(KW):KW}`, tW && (0, lW.jsx)(PW.d, {
-            className: "SettingsTextInputCircleInfo",
-            hoverInfo: tW
-          })]
-        }), (0, lW.jsx)("div", {
-          className: "SliderDiv",
-          children: (0, lW.jsx)(kW, {
-            value: KW,
-            min: EW,
-            max: NW,
-            step: LW,
-            onChange: WW => {
-              if (yW && WW >= jW && KW === jW) return;
-              const iW = yW ? Math.min(WW, jW) : WW;
-              YW.current = iW, SW(iW), OW(iW)
-            },
-            onChangeComplete: MW && (() => {
-              MW(YW.current)
-            }),
-            format: ZW,
-            padStep: AW,
-            disabled: bW
-          })
-        }), JW && (0, lW.jsx)("div", {
-          className: "SettingNote",
-          children: JW
-        })]
-      })
-    }
-    const jW = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
-
-    function UW(WW) {
-      var iW;
-      return (null !== (iW = String(WW).split(".")[1]) && void 0 !== iW ? iW : "").length
-    }
-
-    function kW(WW) {
-      let {
-        value: iW,
-        min: OW,
-        max: NW,
-        step: PW,
-        onChange: LW,
-        orientation: cW,
-        reverse: wW,
-        setIsChanging: tW,
-        tooltip: ZW,
-        labels: AW,
-        handleLabel: bW,
-        format: kW,
-        onChangeStart: sW,
-        onChangeComplete: MW,
-        padStep: KW,
-        disabled: SW = !1
-      } = WW;
-      const YW = (0, mW.useRef)(null),
-        yW = (0, mW.useRef)(null);
-      (0, mW.useLayoutEffect)((() => {
-        var WW, iW, OW;
-        const mW = null !== (WW = null === (iW = YW.current) || void 0 === iW ? void 0 : iW.querySelector(".rangeslider")) && void 0 !== WW ? WW : null;
-        null === mW || void 0 === mW || mW.setAttribute("data-pad-slider", ""), null === mW || void 0 === mW || mW.setAttribute("data-pad-focusable", ""), null === mW || void 0 === mW || null === (OW = mW.querySelector(".rangeslider__handle")) || void 0 === OW || OW.setAttribute("data-pad-slider-handle", ""), yW.current = mW
-      }), []), (0, mW.useLayoutEffect)((() => {
-        var WW, iW;
-        SW ? null === (WW = yW.current) || void 0 === WW || WW.setAttribute("aria-disabled", "true") : null === (iW = yW.current) || void 0 === iW || iW.removeAttribute("aria-disabled")
-      }), [SW]);
-      const TW = Math.max(UW(PW), UW(OW)),
-        JW = WW => {
-          if (WW >= NW) return NW;
-          if (WW <= OW) return OW;
-          const iW = Number((Math.round((WW - OW) / PW) * PW + OW).toFixed(TW));
-          return Math.min(NW, Math.max(OW, iW))
-        },
-        hW = (0, mW.useRef)(MW);
-      hW.current = MW, (0, mW.useEffect)((() => {
-        const WW = YW.current;
-        if (!WW) return;
-        const iW = WW => {
-          var iW;
-          jW.has(WW.key) && (null === (iW = hW.current) || void 0 === iW || iW.call(hW))
-        };
-        return WW.addEventListener("keyup", iW), () => {
-          WW.removeEventListener("keyup", iW)
-        }
-      }), []);
-      const HW = (0, mW.useRef)(!1);
-      return (0, xW.d)(yW, {
-        adjust: WW => {
-          if (SW) return;
-          const mW = null !== KW && void 0 !== KW ? KW : Math.max(PW, Math.round((NW - OW) / 20 / PW) * PW),
-            EW = JW(iW + WW * mW * (wW ? -1 : 1));
-          EW !== iW && (null === sW || void 0 === sW || sW(), LW(EW), null === MW || void 0 === MW || MW())
-        },
-        setFraction: WW => {
-          if (SW) return;
-          const mW = JW(OW + (wW ? 1 - WW : WW) * (NW - OW));
-          mW !== iW && (HW.current || (HW.current = !0, null === sW || void 0 === sW || sW()), LW(mW))
-        },
-        endDrag: () => {
-          HW.current && (HW.current = !1, null === MW || void 0 === MW || MW())
-        }
-      }), (0, lW.jsx)("div", {
-        ref: YW,
-        style: {
-          display: "contents"
-        },
-        children: (0, lW.jsx)(EW.c, {
-          value: iW,
-          min: OW,
-          max: NW,
-          step: PW,
-          onChange: WW => {
-            LW(JW(WW))
-          },
-          orientation: cW,
-          reverse: wW,
-          tooltip: ZW,
-          labels: AW,
-          handleLabel: bW,
-          format: kW,
-          onChangeStart: () => {
-            null === sW || void 0 === sW || sW(), null === tW || void 0 === tW || tW(!0)
-          },
-          onChangeComplete: () => {
-            null === tW || void 0 === tW || tW(!1), null === MW || void 0 === MW || MW()
-          }
-        })
-      })
-    }
-    async function sW() {
-      const WW = tW.NotificationProvider.showPromptPopup({
-        title: "settingsMenu:reloadPagePopupTitle",
-        subtitle: "settingsMenu:reloadPagePopupSubtitle",
-        confirmText: "settingsMenu:reloadPagePopupConfirm",
-        confirmTooltip: "",
-        cancelText: "general:cancel",
-        cancelTooltip: ""
-      });
-      !0 === await WW.getResult() && (0, ZW.reloadBloxd)()
-    }
-
-    function MW(WW) {
-      let {
-        label: iW,
-        options: OW,
-        value: mW,
-        onChange: EW,
-        circleInfoText: NW
-      } = WW;
-      return (0, lW.jsxs)("div", {
-        className: "SettingBox SegmentedSettingRow",
-        children: [(0, lW.jsxs)("div", {
-          className: "SliderText",
-          children: [iW, NW && (0, lW.jsx)(PW.d, {
-            className: "SettingsTextInputCircleInfo",
-            hoverInfo: NW
-          })]
-        }), (0, lW.jsx)(LW.c, {
-          ariaLabel: iW,
-          options: OW,
-          value: mW,
-          onChange: EW
-        })]
-      })
-    }
-  },
-  5903: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => jW,
-      d: () => UW
-    });
-    var mW = OW(4344),
-      EW = OW(2300),
-      NW = OW(62),
-      PW = OW(1089),
-      LW = OW.n(PW),
-      cW = OW(1383),
-      wW = OW(4337),
-      tW = OW(1422),
-      ZW = OW(5910),
-      xW = OW(5947),
-      lW = OW(671),
-      AW = OW(5981),
-      bW = OW(1283);
-
-    function jW(WW) {
-      var iW;
-      let {
-        setApplySettingsCallback: OW
-      } = WW;
-      const [, PW] = (0, NW.useReducer)((WW => WW + 1), 0), LW = (0, NW.useRef)(!1), cW = (0, NW.useRef)(null);
-
-      function jW(WW, iW) {
-        wW.d.setFromJson(WW, "player");
-        const mW = wW.d.saveTexturePack();
-        if (lW.K) {
-          const WW = wW.d.toJson();
-          mW.then((iW => {
-            iW && (0, AW.c)(WW)
-          }))
-        } else LW.current ||= iW, cW.current !== wW.d.getId() || wW.d.getId() === EW.n.CUSTOM && LW.current ? OW((() => ZW.n)) : OW(null);
-        PW()
-      }
-      async function kW(WW) {
-        if (wW.d.getId() !== WW.metaData.id) {
-          if (wW.d.getId() === EW.n.CUSTOM && wW.d.getFromFolderName()) {
-            const WW = tW.NotificationProvider.showPromptPopup({
-              title: "settingsMenu:loseChangesTitle",
-              subtitle: "settingsMenu:loseChangesSubtitle",
-              confirmText: "general:continue",
-              destructive: !0,
-              confirmTooltip: "",
-              cancelText: "general:cancel",
-              cancelTooltip: ""
-            });
-            if (!0 !== await WW.getResult()) return
-          }
-          jW(WW, !1)
-        }
-      }(0, NW.useEffect)((() => {
-        cW.current = wW.d.getId()
-      }), []);
-      const sW = mW.d,
-        MW = [sW, ...Object.values(EW.n).filter((WW => WW !== sW))];
-      return (0, bW.jsx)(bW.Fragment, {
-        children: (0, bW.jsxs)("div", {
-          className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, bW.jsx)("div", {
-            className: "TexturePackList",
-            children: MW.map((WW => (0, bW.jsx)(UW, {
-              id: WW,
-              isSelected: WW === wW.d.getId(),
-              setSelected: kW
-            }, WW)))
-          }), wW.d.getId() === EW.n.CUSTOM && (0, bW.jsx)(xW.c, {
-            folderName: null !== (iW = wW.d.getFromFolderName()) && void 0 !== iW ? iW : null,
-            onTexturePackUpdated: function(WW) {
-              jW(WW, !0)
-            },
-            packOwner: "player"
-          })]
-        })
+        discoverability: DC
+      } = CC;
+      return (0, SC.jsx)("td", {
+        className: "StudioLeaderboardEngagementScore",
+        children: void 0 !== (null === DC || void 0 === DC ? void 0 : DC.engagementScore) ? (0, LC.I)(Math.round(DC.engagementScore)) : "-"
       })
     }
 
-    function UW(WW) {
-      let {
-        id: iW,
-        isSelected: OW,
-        setSelected: PW,
-        disabled: wW = !1
-      } = WW;
-      const [tW, ZW] = (0, NW.useState)(!0), [xW, lW] = (0, NW.useState)(""), [AW, jW] = (0, NW.useState)(""), [UW, kW] = (0, NW.useState)(""), sW = (0, NW.useRef)({});
-      return (0, NW.useEffect)((() => {
-        (0, mW.j)(iW).then((WW => {
-          var iW;
-          WW && (sW.current = WW, ZW(!1), lW(sW.current.metaData.name), jW(sW.current.metaData.author), kW(null !== (iW = sW.current.metaData.previewImage) && void 0 !== iW ? iW : ""))
-        })).catch((WW => {
-          console.warn(`Failed to fetch texture pack ${iW}`, WW)
+    function tC() {
+      var CC, DC;
+      const {
+        t: lC
+      } = (0, bC.E)(), aC = (0, EC.useNavigatePreserveSearch)(), {
+        userContext: PC,
+        isUserContextUpdating: uC
+      } = (0, kC.b)(), MC = (0, nC.p)(), [tC, FC] = (0, xC.m)(), JC = (OC = tC.get(ZC), BC.some((CC => CC.scope === OC)) ? OC : TC);
+      var OC;
+      const VC = function(CC) {
+          return AC.W.includes(CC) ? CC : null
+        }(tC.get(UC)),
+        HC = (0, xC.e)(tC.get(xC.c)),
+        [WC, mC] = (0, oC.useState)(null),
+        [fC, GC] = (0, oC.useState)(!1);
+
+      function gC(CC) {
+        FC((DC => {
+          (0, xC.h)(DC, ZC, CC.scope === TC ? null : CC.scope), (0, xC.h)(DC, UC, CC.category), (0, xC.l)(DC, CC.page)
         }))
-      }), [iW]), (0, bW.jsxs)("div", {
-        "data-pad-focusable": !0,
-        "aria-disabled": wW || void 0,
-        className: LW()("TexturePack", {
-          Selected: OW,
-          Custom: iW === EW.n.CUSTOM,
-          Disabled: wW
-        }),
-        onClick: () => {
-          tW || wW || PW(sW.current)
-        },
-        children: [(0, bW.jsx)("div", {
-          className: "TexturePackBg",
-          style: {
-            backgroundImage: UW ? `url(${UW})` : void 0
+      }
+      const zC = !uC && PC.playerHasRank("developer"),
+        YC = zC && "allGames" === JC,
+        NC = zC && "dormantGames" === JC;
+      (0, oC.useEffect)((() => {
+        if (uC) return;
+        let CC = !1;
+        return mC(null), GC(!1), cC.e.getPublishedGamePreviews(PC, {
+          searchQuery: null,
+          pageNumber: HC,
+          pageSize: sC,
+          onlyFavouriteGames: !1,
+          onlyOwnedGames: !1,
+          onlyApprovedGames: !1,
+          schematicIdsToExclude: [],
+          gameCategories: null !== VC ? [VC] : [],
+          upAndComing: !1,
+          dormantGames: NC,
+          sortByEngagementScore: !0,
+          firstPartyGameNames: YC ? vC.b : void 0,
+          includeOwners: !0
+        }).then((DC => {
+          CC || mC(DC)
+        })).catch((DC => {
+          console.error("Failed to load the studio leaderboard", DC), CC || GC(!0)
+        })), () => {
+          CC = !0
+        }
+      }), [uC, YC, NC, VC, HC, PC]);
+      const pC = null !== (CC = null === WC || void 0 === WC ? void 0 : WC.results) && void 0 !== CC ? CC : null,
+        CD = function(CC, DC, lC) {
+          const [aC, PC] = (0, oC.useState)({}), AC = lC ? (null !== CC && void 0 !== CC ? CC : []).flatMap((CC => "firstPartyGame" === CC.type ? [(0, KC.f)(CC.gameNameWithVariation, !0)] : [])).join(",") : "", LC = (0, oC.useMemo)((() => "" === AC ? [] : AC.split(",")), [AC]);
+          return (0, oC.useEffect)((() => {
+            if (0 === LC.length) return void PC({});
+            let CC = !1;
+            return cC.e.getGamesByAnalyticsIds(DC, LC).then((DC => {
+              CC || PC(DC)
+            })).catch((CC => {
+              console.error("Failed to load first party discoverability for the studio leaderboard", CC)
+            })), () => {
+              CC = !0
+            }
+          }), [LC, DC]), aC
+        }(pC, PC, zC),
+        DD = null !== pC ? function(CC, DC, lC, oC, aC) {
+          return CC.map(((CC, PC) => {
+            var AC;
+            const LC = oC + PC + 1;
+            if ("customGame" === CC.type) {
+              const DC = CC.preview;
+              return {
+                key: DC.schematicId,
+                position: LC,
+                thumbnail: (0, SC.jsx)(QC.d, {
+                  game: DC
+                }),
+                name: DC.name,
+                owner: CC.owner,
+                category: DC.gameCategory,
+                ccu: DC.ccu,
+                favourites: DC.favourites,
+                discoverability: (0, hC.n)(DC) ? DC : null,
+                url: (0, jC.r)((0, KC.d)(DC.schematicId))
+              }
+            }
+            const vC = CC.gameNameWithVariation,
+              bC = (0, KC.f)(vC, !0);
+            return {
+              key: vC,
+              position: LC,
+              thumbnail: (0, SC.jsx)(wC.b, {
+                game: vC
+              }),
+              name: (0, jC.p)(vC, aC),
+              owner: null,
+              category: (0, jC.g)(vC),
+              ccu: (0, nC.e)(vC, DC),
+              favourites: null,
+              discoverability: null !== (AC = lC[bC]) && void 0 !== AC ? AC : null,
+              url: (0, jC.r)(bC)
+            }
+          }))
+        }(pC, MC, CD, (HC - 1) * sC, lC) : [],
+        lD = !fC && null === WC,
+        oD = !lD && !fC && 0 === DD.length,
+        aD = null !== (DC = null === WC || void 0 === WC ? void 0 : WC.totalPages) && void 0 !== DC ? DC : 1;
+      return (0, SC.jsxs)("div", {
+        className: "StudioPage StudioLeaderboard",
+        children: [(0, SC.jsx)("div", {
+          className: "StudioPageHeader",
+          children: (0, SC.jsx)("h1", {
+            className: "StudioPageTitle",
+            children: lC("studio:leaderboard")
+          })
+        }), (0, SC.jsxs)("div", {
+          className: "StudioLeaderboardBanner",
+          children: [!NC && (0, SC.jsx)("div", {
+            children: lC("studio:leaderboardBanner")
+          }), NC && (0, SC.jsx)("div", {
+            children: lC("studio:leaderboardDormantBanner")
+          }), (0, SC.jsx)("div", {
+            children: lC("studio:leaderboardMetricsBanner", {
+              days: dC
+            })
+          })]
+        }), zC && (0, SC.jsx)("div", {
+          className: "StudioLeaderboardScopes",
+          children: BC.map((CC => (0, SC.jsx)(yC.P, {
+            active: JC === CC.scope,
+            onClick: () => {
+              gC({
+                scope: CC.scope,
+                category: VC,
+                page: 1
+              })
+            },
+            children: lC(CC.title)
+          }, CC.scope)))
+        }), (0, SC.jsxs)("div", {
+          className: "StudioLeaderboardCategories",
+          children: [(0, SC.jsx)(yC.P, {
+            active: null === VC,
+            onClick: () => {
+              gC({
+                scope: JC,
+                category: null,
+                page: 1
+              })
+            },
+            children: lC("studio:leaderboardAllCategories")
+          }), AC.W.map((CC => (0, SC.jsx)(yC.P, {
+            active: VC === CC,
+            onClick: () => {
+              gC({
+                scope: JC,
+                category: CC,
+                page: 1
+              })
+            },
+            children: (0, AC.kb)(CC)
+          }, CC)))]
+        }), lD && (0, SC.jsx)("div", {
+          className: "StudioPageLoader AnimFadeIn",
+          children: (0, SC.jsx)(RC.e, {})
+        }), fC && (0, SC.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: lC("studio:failedToLoadLeaderboard")
+        }), oD && (0, SC.jsx)("div", {
+          className: "StudioPageMessage AnimFadeIn",
+          children: lC("studio:leaderboardEmpty")
+        }), !lD && !fC && !oD && (0, SC.jsx)("div", {
+          className: "StudioLeaderboardTableScroll AnimFadeIn",
+          children: (0, SC.jsx)(XC.c, {
+            className: "StudioTable",
+            columns: [{
+              key: "position",
+              header: "#"
+            }, {
+              key: "game",
+              header: lC("general:game")
+            }, {
+              key: "owner",
+              header: lC("general:owner")
+            }, ...null === VC ? [{
+              key: "category",
+              header: lC("general:category")
+            }] : [], ...zC ? [{
+              key: "engagementScore",
+              header: "engagementScore"
+            }] : [], {
+              key: "playsPerDay",
+              header: lC("studio:leaderboardPlaysPerDay")
+            }, {
+              key: "sessionLength",
+              header: lC("studio:leaderboardSessionLength")
+            }, {
+              key: "retention",
+              header: lC("studio:leaderboardSessionsPerPlayer")
+            }, ...NC ? [] : [{
+              key: "ccu",
+              header: lC("studio:metricCcu")
+            }], {
+              key: "favourites",
+              header: lC("general:favourites")
+            }],
+            rows: DD,
+            getRowKey: CC => CC.key,
+            renderRow: CC => (0, SC.jsxs)("tr", {
+              onClick: () => {
+                aC(CC.url)
+              },
+              children: [(0, SC.jsx)(IC, {
+                position: CC.position
+              }), (0, SC.jsx)("td", {
+                children: (0, SC.jsx)(wC.f, {
+                  thumbnail: CC.thumbnail,
+                  name: CC.name
+                })
+              }), (0, SC.jsxs)("td", {
+                className: "StudioLeaderboardOwner",
+                children: [null === CC.owner && "-", null !== CC.owner && (0, SC.jsx)(rC.g, {
+                  playerSocialPreview: CC.owner,
+                  showLocation: !1,
+                  opensProfileCard: !1
+                })]
+              }), null === VC && (0, SC.jsx)("td", {
+                children: (0, AC.kb)(CC.category)
+              }), zC && (0, SC.jsx)(qC, {
+                discoverability: CC.discoverability
+              }), (0, SC.jsx)(eC, {
+                discoverability: CC.discoverability
+              }), !NC && (0, SC.jsx)("td", {
+                children: null !== CC.ccu ? (0, LC.I)(CC.ccu) : "-"
+              }), (0, SC.jsx)("td", {
+                children: null !== CC.favourites ? (0, LC.I)(CC.favourites) : "-"
+              })]
+            })
+          })
+        }), !fC && (0, SC.jsx)(iC.b, {
+          className: "AnimFadeIn",
+          page: HC,
+          totalPages: aD,
+          onSetPage: CC => {
+            gC({
+              scope: JC,
+              category: VC,
+              page: CC
+            })
           }
-        }), tW && (0, bW.jsx)("div", {
-          className: "TexturePackName",
-          children: (0, bW.jsx)(cW.d, {})
-        }), !tW && xW && (0, bW.jsx)("div", {
-          className: "TexturePackName",
-          children: xW
-        }), !tW && AW && (0, bW.jsx)("div", {
-          className: "TexturePackAuthor",
-          children: AW
         })]
       })
     }
   },
-  5952: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => LW,
-      e: () => PW,
-      h: () => NW
+  6060: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => AC,
+      f: () => PC
     });
-    var mW = OW(5961);
-    const EW = [WW => WW.strict ? "strict" : "nonStrict", WW => WW.program];
+    var oC = lC(1790),
+      aC = lC(1431);
 
-    function NW(WW, iW) {
-      let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const mW = {};
-      for (const EW in OW) mW[EW] = `\0${EW}\0`;
-      return WW(iW, mW).replace(/\0(\w+)\0/g, ((WW, iW) => OW[iW]))
+    function PC(CC) {
+      let {
+        thumbnail: DC,
+        name: lC
+      } = CC;
+      return (0, aC.jsxs)("div", {
+        className: "StudioTableGameCell",
+        children: [(0, aC.jsx)("div", {
+          className: "StudioTableThumbnail",
+          children: DC
+        }), (0, aC.jsx)("span", {
+          className: "StudioTableGameName",
+          children: lC
+        })]
+      })
     }
 
-    function PW(WW) {
-      return null === WW.file ? null : WW.line > 0 ? `${WW.file}:${WW.line}` : WW.file
-    }
-
-    function LW(WW) {
-      const iW = new Map(WW.map((WW => [cW(WW).join("."), WW])));
-      if (0 === iW.size) return [];
-      const OW = tW([...iW.values()]);
-      return 0 === OW[0].length ? [] : OW
-    }
-
-    function cW(WW) {
-      return EW.map((iW => iW(WW)))
-    }
-    const wW = EW.map((WW => new Set(mW.c.map(WW)).size));
-
-    function tW(WW) {
-      const iW = EW.map((iW => new Set(WW.map(iW)))),
-        OW = iW.reduce(((WW, iW) => WW * iW.size), 1),
-        mW = iW.every(((WW, iW) => 1 === WW.size || WW.size === wW[iW]));
-      if (OW === WW.length && mW) return [EW.filter(((WW, OW) => 1 === iW[OW].size)).map((iW => iW(WW[0])))];
-      let NW = null;
-      for (let PW = 0; PW < EW.length; PW++) {
-        if (1 === iW[PW].size) continue;
-        const OW = ZW(WW, EW[PW]).flatMap(tW);
-        (null === NW || OW.length < NW.length) && (NW = OW)
-      }
-      return NW
-    }
-
-    function ZW(WW, iW) {
-      const OW = new Map;
-      for (const EW of WW) {
-        var mW;
-        const WW = iW(EW);
-        OW.set(WW, [...null !== (mW = OW.get(WW)) && void 0 !== mW ? mW : [], EW])
-      }
-      return [...OW.values()]
+    function AC(CC) {
+      let {
+        game: DC
+      } = CC;
+      return (0, aC.jsx)("img", {
+        className: "StudioTableThumbnailImage",
+        src: (0, oC.m)(DC),
+        alt: ""
+      })
     }
   },
-  5940: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => NW,
-      d: () => PW
+  7612: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => oC
     });
-    var mW = OW(62);
-    const EW = new WeakMap,
-      NW = WW => {
-        var iW;
-        const OW = WW.closest("[data-pad-slider]");
-        return OW && null !== (iW = EW.get(OW)) && void 0 !== iW ? iW : null
-      },
-      PW = (WW, iW) => {
-        const OW = (0, mW.useRef)(iW);
-        OW.current = iW, (0, mW.useEffect)((() => {
-          if (WW.current) return ((WW, iW) => (EW.set(WW, iW), () => {
-            EW.get(WW) === iW && EW.delete(WW)
-          }))(WW.current, {
-            adjust: WW => {
-              OW.current.adjust(WW)
-            },
-            setFraction: WW => {
-              OW.current.setFraction(WW)
-            },
-            endDrag: () => {
-              OW.current.endDrag()
-            }
+    const oC = {
+      1: lC(7621),
+      2: lC(7627),
+      3: lC(7633)
+    }
+  },
+  6056: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC
+    });
+    var oC = lC(81),
+      aC = lC(1214),
+      PC = lC.n(aC),
+      AC = lC(1431);
+
+    function KC(CC) {
+      let {
+        columns: DC,
+        rows: lC,
+        getRowKey: aC,
+        renderRow: KC,
+        className: LC
+      } = CC;
+      return (0, AC.jsxs)("table", {
+        className: PC()("Table", LC),
+        children: [(0, AC.jsx)("thead", {
+          children: (0, AC.jsx)("tr", {
+            children: DC.map((CC => (0, AC.jsx)("th", {
+              children: CC.header
+            }, CC.key)))
           })
-        }), [WW])
-      }
-  },
-  5961: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => mW.l,
-      c: () => EW,
-      g: () => mW.r
-    });
-    var mW = OW(5970);
-    const EW = [!1, !0].flatMap((WW => ["terrain", "liquid", "model"].map((iW => ({
-      strict: WW,
-      program: iW
-    })))))
-  },
-  5984: (WW, iW, OW) => {
-    function mW(WW, iW) {
-      return EW(WW, iW)
-    }
-
-    function EW(WW, iW) {
-      if (WW === iW) return !0;
-      if ("object" !== typeof WW || "object" !== typeof iW || null === WW || null === iW || Array.isArray(WW) !== Array.isArray(iW)) return !1;
-      const OW = WW,
-        mW = iW,
-        NW = Object.keys(OW);
-      return NW.length === Object.keys(mW).length && NW.every((WW => Object.prototype.hasOwnProperty.call(mW, WW) && EW(OW[WW], mW[WW])))
-    }
-    OW.d(iW, {
-      c: () => mW
-    })
-  },
-  5981: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => PW,
-      e: () => LW
-    });
-    var mW = OW(2300),
-      EW = OW(5984);
-    let NW = null;
-
-    function PW(WW) {
-      NW = {
-        pack: WW.metaData.id === mW.d ? null : WW
-      }
-    }
-
-    function LW(WW) {
-      return !(null === NW || !(0, EW.c)(NW.pack, WW)) && (NW = null, !0)
+        }), (0, AC.jsx)("tbody", {
+          children: lC.map(((CC, DC) => (0, AC.jsx)(oC.Fragment, {
+            children: KC(CC, DC)
+          }, aC(CC))))
+        })]
+      })
     }
   },
-  5970: (WW, iW, OW) => {
-    OW.d(iW, {
-      A: () => tW,
-      D: () => xW,
-      e: () => LW,
-      i: () => PW,
-      l: () => mW,
-      o: () => bW,
-      p: () => ZW,
-      r: () => EW,
-      v: () => NW,
-      x: () => wW
-    });
-    const mW = 5;
-
-    function EW(WW) {
-      return WW === mW
-    }
-
-    function NW(WW) {
-      return [...WW.features]
-    }
-    const PW = 262144,
-      LW = 256,
-      cW = 256;
-
-    function wW(WW) {
-      if ("object" !== typeof WW || null === WW || Array.isArray(WW)) return "The pack has no files.";
-      const iW = [];
-      for (const [OW, mW] of Object.entries(WW)) {
-        if ("string" !== typeof mW) return `${OW} isn't text.`;
-        iW.push({
-          path: OW,
-          source: mW
-        })
-      }
-      return iW.sort(((WW, iW) => ZW(WW.path, iW.path))),
-        function(WW) {
-          if (0 === WW.length) return "The pack has no .wgsl files.";
-          if (WW.length > LW) return `The pack has more than ${LW} .wgsl files.`;
-          const iW = new Set;
-          for (const {
-              path: OW
-            }
-            of WW) {
-            const WW = lW(OW);
-            if (null !== WW) return WW;
-            if (iW.has(OW)) return `The pack has two files at ${OW}.`;
-            iW.add(OW)
-          }
-          return xW(WW) > PW ? `The pack's .wgsl files are over ${PW/1024} KB in total.` : null
-        }(iW) ?? iW
-    }
-
-    function tW(WW) {
-      const iW = {};
-      for (const OW of WW) iW[OW.path] = OW.source;
-      return iW
-    }
-
-    function ZW(WW, iW) {
-      return WW < iW ? -1 : WW > iW ? 1 : 0
-    }
-
-    function xW(WW) {
-      const iW = new TextEncoder;
-      let OW = 0;
-      for (const {
-          source: mW
-        }
-        of WW) OW += iW.encode(mW).byteLength;
-      return OW
-    }
-
-    function lW(WW) {
-      if (!WW.toLowerCase().endsWith(".wgsl")) return `${WW} isn't a .wgsl file.`;
-      if (WW.length > cW) return `A file path is over ${cW} characters.`;
-      if (WW.includes("\\") || /[\u0000-\u001f]/.test(WW)) return `${WW} isn't a valid file path.`;
-      return WW.split("/").some((WW => "" === WW || "." === WW || ".." === WW)) ? `${WW} isn't a valid file path.` : null
-    }
-    const AW = /^(.*)\[rot\[([1-4])$/;
-
-    function bW(WW, iW) {
-      let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const mW = new Map;
-      iW.forEach(((WW, iW) => {
-        let {
-          numAnimStates: OW,
-          animStartIdx: EW
-        } = WW;
-        for (let NW = 1; NW < OW; NW++) mW.set(EW + NW - 1, iW)
-      }));
-      const EW = Object.entries(WW),
-        NW = new Map;
-      for (const [bW, jW] of EW) {
-        const WW = AW.exec(bW);
-        "1" === WW?.[2] && NW.set(WW[1], jW + 1)
-      }
-      const PW = WW => {
-          const iW = AW.exec(WW);
-          return iW && NW.has(iW[1]) ? {
-            root: iW[1],
-            rotation: Number(iW[2]) - 1
-          } : null
-        },
-        LW = new Set(EW.map((WW => {
-          let [iW] = WW;
-          return PW(iW)?.root ?? iW
-        }))),
-        cW = (WW, OW) => {
-          const mW = WW.replace(/_?0$/, "");
-          return (iW[OW]?.numAnimStates ?? 0) > 1 && !LW.has(mW) ? mW : WW
-        },
-        wW = new Map;
-      for (const [AW, bW] of EW) wW.set(bW, cW(PW(AW)?.root ?? AW, bW));
-      const tW = EW.reduce(((WW, iW) => {
-          let [, OW] = iW;
-          return Math.max(WW, OW + 1)
-        }), 0),
-        ZW = Array.from({
-          length: tW
-        }, ((WW, iW) => ({
-          id: iW + 1,
-          rotation: 0
-        }))),
-        xW = new Map,
-        lW = new Map;
-      for (const [AW, bW] of EW) {
-        const WW = PW(AW),
-          iW = mW.get(bW);
-        if (void 0 !== iW) {
-          const OW = wW.get(iW);
-          lW.set(AW, {
-            name: AW,
-            texture: OW,
-            kind: "frame"
-          }), WW && !lW.has(WW.root) && lW.set(WW.root, {
-            name: WW.root,
-            texture: OW,
-            kind: "frame"
-          });
-          continue
-        }
-        const OW = wW.get(bW),
-          EW = WW?.root ?? AW;
-        if (OW !== EW && lW.set(EW, {
-            name: EW,
-            texture: OW,
-            kind: "frame"
-          }), WW) {
-          const iW = NW.get(WW.root);
-          ZW[bW] = {
-            id: iW,
-            rotation: WW.rotation
-          }, xW.set(OW, iW), lW.set(AW, {
-            name: AW,
-            texture: OW,
-            kind: "rotation"
-          })
-        } else xW.set(OW, bW + 1)
-      }
-      for (const AW of xW.keys()) lW.delete(AW);
-      for (const [AW, bW] of OW) {
-        const WW = xW.get(bW);
-        void 0 === WW || xW.has(AW) || (xW.set(AW, WW), lW.delete(AW))
-      }
-      return {
-        named: [...xW].sort(((WW, iW) => {
-          let [OW] = WW, [mW] = iW;
-          return OW < mW ? -1 : OW > mW ? 1 : 0
-        })).map((WW => {
-          let [iW, OW] = WW;
-          return {
-            name: iW,
-            id: OW
-          }
-        })),
-        aliases: [...lW.values()],
-        layers: ZW
-      }
-    }
+  6044: () => {},
+  7621: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  },
+  7627: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  },
+  7633: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

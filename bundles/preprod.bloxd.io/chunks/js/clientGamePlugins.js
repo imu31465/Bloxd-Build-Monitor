@@ -1,68 +1,68 @@
 export const id = 33;
 export const ids = [33];
 export const modules = {
-  40380: (WW, iW, OW) => {
-    function mW(WW) {
-      return void 0 === WW ? void 0 : [WW[0], WW[1], WW[2]]
+  41257: (CC, DC, lC) => {
+    function oC(CC) {
+      return void 0 === CC ? void 0 : [CC[0], CC[1], CC[2]]
     }
 
-    function EW(WW) {
-      const iW = WW.particles;
+    function aC(CC) {
+      const DC = CC.particles;
       return {
         opts: {
-          texture: iW.texture,
-          aZ: iW.aZ,
-          minLifeTime: iW.minLifeTime,
-          maxLifeTime: iW.maxLifeTime,
-          minSize: iW.minSize,
-          maxSize: iW.maxSize,
-          minEmitPower: iW.minEmitPower,
-          maxEmitPower: iW.maxEmitPower,
-          emitRate: iW.emitRate,
-          gravity: mW(iW.gravity),
-          dir1: mW(iW.dir1),
-          dir2: mW(iW.dir2),
-          colorGradients: iW.colorGradients,
-          blendMode: iW.blendMode
+          texture: DC.texture,
+          mc: DC.mc,
+          minLifeTime: DC.minLifeTime,
+          maxLifeTime: DC.maxLifeTime,
+          minSize: DC.minSize,
+          maxSize: DC.maxSize,
+          minEmitPower: DC.minEmitPower,
+          maxEmitPower: DC.maxEmitPower,
+          emitRate: DC.emitRate,
+          gravity: oC(DC.gravity),
+          dir1: oC(DC.dir1),
+          dir2: oC(DC.dir2),
+          colorGradients: DC.colorGradients,
+          blendMode: DC.blendMode
         },
-        half: [iW.width / 2, iW.height / 2, iW.depth / 2]
+        half: [DC.width / 2, DC.height / 2, DC.depth / 2]
       }
     }
-    OW.d(iW, {
-      d: () => EW
+    lC.d(DC, {
+      c: () => aC
     })
   },
-  40337: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW,
-      g: () => wW,
-      h: () => cW,
-      i: () => PW
+  41239: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => PC,
+      e: () => vC,
+      i: () => LC,
+      l: () => AC
     });
-    var mW = OW(192);
-    const EW = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
-      NW = "PetRoot";
-    let PW = JSON.parse('{"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      LW = EW;
+    var oC = lC(235);
+    const aC = JSON.parse('{"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}'),
+      PC = "PetRoot";
+    let AC = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      KC = aC;
     new Map, new Map;
 
-    function cW(WW) {
-      var iW;
-      return null !== (iW = (0, mW.c)(PW, WW)) && void 0 !== iW ? iW : null
+    function LC(CC) {
+      var DC;
+      return null !== (DC = (0, oC.d)(AC, CC)) && void 0 !== DC ? DC : null
     }
 
-    function wW(WW) {
-      var iW;
-      return null !== (iW = (0, mW.c)(LW, WW)) && void 0 !== iW ? iW : null
+    function vC(CC) {
+      var DC;
+      return null !== (DC = (0, oC.d)(KC, CC)) && void 0 !== DC ? DC : null
     }
   },
-  40384: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => mW,
-      f: () => EW,
-      j: () => NW
+  41262: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => oC,
+      h: () => aC,
+      i: () => PC
     });
-    class mW {
+    class oC {
       constructor() {
         this.pose = {
           pos: [0, 0, 0],
@@ -70,355 +70,355 @@ export const modules = {
           mode: "flying",
           seated: !1,
           clip: void 0
-        }, this.Sj = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
+        }, this.Zy = [0, 0, 0], this.lastFeet = [0, 0, 0], this.target = [0, 0, 0], this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0
       }
-      step(WW) {
-        var iW;
+      step(CC) {
+        var DC;
         const {
-          feet: OW,
-          heading: mW,
-          tuning: PW
-        } = WW, LW = Math.min(Math.max(WW.dt, 0), .1), {
-          pose: cW,
-          Sj: wW,
-          target: tW
+          feet: lC,
+          heading: oC,
+          tuning: AC
+        } = CC, KC = Math.min(Math.max(CC.dt, 0), .1), {
+          pose: LC,
+          Zy: vC,
+          target: bC
         } = this;
-        if (this.started && LW > 0) {
-          const WW = Math.hypot(OW[0] - this.lastFeet[0], OW[1] - this.lastFeet[1], OW[2] - this.lastFeet[2]);
-          this.speed += (WW / LW - this.speed) * Math.min(LW / .15, 1)
+        if (this.started && KC > 0) {
+          const CC = Math.hypot(lC[0] - this.lastFeet[0], lC[1] - this.lastFeet[1], lC[2] - this.lastFeet[2]);
+          this.speed += (CC / KC - this.speed) * Math.min(KC / .15, 1)
         }
-        this.lastFeet[0] = OW[0], this.lastFeet[1] = OW[1], this.lastFeet[2] = OW[2], this.stillS = this.speed > .3 ? 0 : this.stillS + LW;
-        const ZW = this.stillS >= .6 ? "perched" : "flying";
-        "flying" === ZW && "perched" === cW.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += LW, cW.mode = ZW;
-        const xW = Math.sin(mW),
-          lW = Math.cos(mW);
-        "perched" === ZW ? (NW(tW, OW, PW.perchOffset, xW, lW), tW[1] += WW.headTopY - OW[1]) : (NW(tW, OW, PW.followOffset, xW, lW), tW[1] += EW(PW, WW.timeS));
+        this.lastFeet[0] = lC[0], this.lastFeet[1] = lC[1], this.lastFeet[2] = lC[2], this.stillS = this.speed > .3 ? 0 : this.stillS + KC;
+        const cC = this.stillS >= .6 ? "perched" : "flying";
+        "flying" === cC && "perched" === LC.mode && (this.sinceTakeOffS = 0, this.perchLocked = !1), this.sinceTakeOffS += KC, LC.mode = cC;
+        const hC = Math.sin(oC),
+          kC = Math.cos(oC);
+        "perched" === cC ? (PC(bC, lC, AC.perchOffset, hC, kC), bC[1] += CC.headTopY - lC[1]) : (PC(bC, lC, AC.followOffset, hC, kC), bC[1] += aC(AC, CC.timeS));
         const {
-          pos: AW
-        } = cW, bW = Math.hypot(tW[0] - AW[0], tW[1] - AW[1], tW[2] - AW[2]);
-        if (!this.started || bW > 8 || "perched" === ZW && (this.perchLocked || bW < .05)) this.perchLocked = this.started && "perched" === ZW, AW[0] = tW[0], AW[1] = tW[1], AW[2] = tW[2], wW[0] = wW[1] = wW[2] = 0;
+          pos: QC
+        } = LC, rC = Math.hypot(bC[0] - QC[0], bC[1] - QC[1], bC[2] - QC[2]);
+        if (!this.started || rC > 8 || "perched" === cC && (this.perchLocked || rC < .05)) this.perchLocked = this.started && "perched" === cC, QC[0] = bC[0], QC[1] = bC[1], QC[2] = bC[2], vC[0] = vC[1] = vC[2] = 0;
         else {
-          const WW = PW.followStiffness;
-          for (let iW = 0; iW < 3; iW++) wW[iW] += (WW * WW * (tW[iW] - AW[iW]) - 2 * WW * wW[iW]) * LW, AW[iW] += wW[iW] * LW
+          const CC = AC.followStiffness;
+          for (let DC = 0; DC < 3; DC++) vC[DC] += (CC * CC * (bC[DC] - QC[DC]) - 2 * CC * vC[DC]) * KC, QC[DC] += vC[DC] * KC
         }
-        const jW = mW + PW.yawOffset;
-        var UW;
-        return this.started ? cW.yaw += ((UW = jW - cW.yaw) - 2 * Math.PI * Math.round(UW / (2 * Math.PI))) * Math.min(8 * LW, 1) : cW.yaw = jW, this.started = !0, cW.seated = "perched" === ZW && this.perchLocked, cW.clip = null === (iW = PW.clips) || void 0 === iW ? void 0 : iW[this.bO(ZW)], cW
+        const yC = oC + AC.yawOffset;
+        var iC;
+        return this.started ? LC.yaw += ((iC = yC - LC.yaw) - 2 * Math.PI * Math.round(iC / (2 * Math.PI))) * Math.min(8 * KC, 1) : LC.yaw = yC, this.started = !0, LC.seated = "perched" === cC && this.perchLocked, LC.clip = null === (DC = AC.clips) || void 0 === DC ? void 0 : DC[this.yP(cC)], LC
       }
       reset() {
         this.started = !1, this.speed = 0, this.stillS = 0, this.perchLocked = !1, this.sinceTakeOffS = 1 / 0, this.pose.mode = "flying", this.pose.seated = !1
       }
-      bO(WW) {
-        return "perched" === WW ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
+      yP(CC) {
+        return "perched" === CC ? this.perchLocked ? "perch" : "land" : this.sinceTakeOffS < .4 ? "takeOff" : "fly"
       }
     }
 
-    function EW(WW, iW) {
-      return WW.bobAmplitude * Math.sin(2 * Math.PI * WW.bobHz * iW)
+    function aC(CC, DC) {
+      return CC.bobAmplitude * Math.sin(2 * Math.PI * CC.bobHz * DC)
     }
 
-    function NW(WW, iW, OW, mW, EW) {
-      const [NW, PW, LW] = OW;
-      WW[0] = iW[0] + NW * EW + LW * mW, WW[1] = iW[1] + PW, WW[2] = iW[2] - NW * mW + LW * EW
+    function PC(CC, DC, lC, oC, aC) {
+      const [PC, AC, KC] = lC;
+      CC[0] = DC[0] + PC * aC + KC * oC, CC[1] = DC[1] + AC, CC[2] = DC[2] - PC * oC + KC * aC
     }
   },
-  5599: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => eW,
-      g: () => dW
+  5975: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => MC,
+      g: () => dC
     });
-    var mW = OW(5605),
-      EW = OW(327);
-    const NW = 120,
-      PW = 260,
-      LW = 1.15,
-      cW = 1.2,
-      wW = 2,
-      tW = 1.08,
-      ZW = .8,
-      xW = .95,
-      lW = 8,
-      AW = "[\"')\\]\u300d\u300f\uff09]*",
-      bW = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${AW}$`),
-      jW = new RegExp(`[?\uff1f]${AW}$`),
-      UW = new RegExp(`[!\uff01]${AW}$`),
-      kW = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      sW = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      MW = new RegExp(`[${sW}]`),
-      KW = new RegExp(`[${sW}]|[^${sW}]+`, "g"),
-      SW = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var oC = lC(5977),
+      aC = lC(368);
+    const PC = 120,
+      AC = 260,
+      KC = 1.15,
+      LC = 1.2,
+      vC = 2,
+      bC = 1.08,
+      cC = .8,
+      hC = .95,
+      kC = 8,
+      QC = "[\"')\\]\u300d\u300f\uff09]*",
+      rC = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${QC}$`),
+      yC = new RegExp(`[?\uff1f]${QC}$`),
+      iC = new RegExp(`[!\uff01]${QC}$`),
+      XC = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      RC = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      EC = new RegExp(`[${RC}]`),
+      xC = new RegExp(`[${RC}]|[^${RC}]+`, "g"),
+      nC = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function YW(WW) {
-      let iW = 2166136261;
-      for (let OW = 0; OW < WW.length; OW++) iW ^= WW.charCodeAt(OW), iW = Math.imul(iW, 16777619);
-      return (iW >>> 0) / 4294967295 * 2 - 1
+    function wC(CC) {
+      let DC = 2166136261;
+      for (let lC = 0; lC < CC.length; lC++) DC ^= CC.charCodeAt(lC), DC = Math.imul(DC, 16777619);
+      return (DC >>> 0) / 4294967295 * 2 - 1
     }
 
-    function yW(WW) {
-      var iW;
-      if (MW.test(WW)) return 1;
-      const OW = WW.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        mW = OW.replace(/[^0-9]/g, "");
-      if (mW.length > 0 && !/\p{L}/u.test(OW)) return Math.min(mW.length, 4);
-      const EW = null !== (iW = OW.match(SW)) && void 0 !== iW ? iW : [];
-      if (0 === EW.length) {
-        var NW, PW;
-        const WW = null !== (NW = null === (PW = OW.match(/\p{L}/gu)) || void 0 === PW ? void 0 : PW.length) && void 0 !== NW ? NW : 0;
-        return 0 === WW ? 0 : Math.min(Math.max(1, Math.round(WW / 2.5)), lW)
+    function uC(CC) {
+      var DC;
+      if (EC.test(CC)) return 1;
+      const lC = CC.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        oC = lC.replace(/[^0-9]/g, "");
+      if (oC.length > 0 && !/\p{L}/u.test(lC)) return Math.min(oC.length, 4);
+      const aC = null !== (DC = lC.match(nC)) && void 0 !== DC ? DC : [];
+      if (0 === aC.length) {
+        var PC, AC;
+        const CC = null !== (PC = null === (AC = lC.match(/\p{L}/gu)) || void 0 === AC ? void 0 : AC.length) && void 0 !== PC ? PC : 0;
+        return 0 === CC ? 0 : Math.min(Math.max(1, Math.round(CC / 2.5)), kC)
       }
-      const LW = OW.replace(/[^\p{L}]/gu, ""),
-        cW = EW.length > 1 && "e" === EW.at(-1) && LW.endsWith("e") && !LW.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(WW.replace(/[^\p{L}]/gu, ""));
-      return Math.min(EW.length - (cW ? 1 : 0), lW)
+      const KC = lC.replace(/[^\p{L}]/gu, ""),
+        LC = aC.length > 1 && "e" === aC.at(-1) && KC.endsWith("e") && !KC.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(CC.replace(/[^\p{L}]/gu, ""));
+      return Math.min(aC.length - (LC ? 1 : 0), kC)
     }
 
-    function TW(WW) {
-      return WW.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function jC(CC) {
+      return CC.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function JW(WW) {
-      const iW = WW.replace(/[^\p{L}]/gu, "");
-      return iW.length >= 2 && iW === iW.toUpperCase() && iW !== iW.toLowerCase()
+    function SC(CC) {
+      const DC = CC.replace(/[^\p{L}]/gu, "");
+      return DC.length >= 2 && DC === DC.toUpperCase() && DC !== DC.toLowerCase()
     }
 
-    function hW(WW, iW) {
-      var OW;
-      const lW = iW && (0, mW.h)(iW),
-        AW = null !== (OW = null === lW || void 0 === lW ? void 0 : lW.syllableMs) && void 0 !== OW ? OW : mW.d,
-        sW = function(WW) {
-          const iW = [];
-          for (const mW of (0, EW.kc)(WW))
-            if ("string" === typeof mW)
-              for (const WW of mW.split(/(\s+)/)) {
-                if ("" === WW) continue;
-                if (/^\s+$/.test(WW)) {
-                  iW.push({
+    function BC(CC, DC) {
+      var lC;
+      const kC = DC && (0, oC.h)(DC),
+        QC = null !== (lC = null === kC || void 0 === kC ? void 0 : kC.syllableMs) && void 0 !== lC ? lC : oC.b,
+        RC = function(CC) {
+          const DC = [];
+          for (const oC of (0, aC.fc)(CC))
+            if ("string" === typeof oC)
+              for (const CC of oC.split(/(\s+)/)) {
+                if ("" === CC) continue;
+                if (/^\s+$/.test(CC)) {
+                  DC.push({
                     kind: "space",
-                    text: WW
+                    text: CC
                   });
                   continue
                 }
-                if (!MW.test(WW)) {
-                  iW.push({
+                if (!EC.test(CC)) {
+                  DC.push({
                     kind: "word",
-                    text: WW,
+                    text: CC,
                     delayMs: 0
                   });
                   continue
                 }
-                let mW = !0;
-                for (const EW of null !== (OW = WW.match(KW)) && void 0 !== OW ? OW : []) {
-                  var OW;
-                  const WW = iW.at(-1);
-                  mW || "word" !== (null === WW || void 0 === WW ? void 0 : WW.kind) || MW.test(EW) || /[\p{L}\p{N}]/u.test(EW) ? (mW || iW.push({
+                let oC = !0;
+                for (const aC of null !== (lC = CC.match(xC)) && void 0 !== lC ? lC : []) {
+                  var lC;
+                  const CC = DC.at(-1);
+                  oC || "word" !== (null === CC || void 0 === CC ? void 0 : CC.kind) || EC.test(aC) || /[\p{L}\p{N}]/u.test(aC) ? (oC || DC.push({
                     kind: "space",
                     text: "\u200b"
-                  }), iW.push({
+                  }), DC.push({
                     kind: "word",
-                    text: EW,
+                    text: aC,
                     delayMs: 0
-                  }), mW = !1) : WW.text += EW
+                  }), oC = !1) : CC.text += aC
                 }
-              } else iW.push({
+              } else DC.push({
                 kind: "icon",
-                text: mW.icon,
+                text: oC.icon,
                 delayMs: 0
               });
-          return iW
-        }(WW),
-        SW = [];
-      let hW = [];
-      for (const mW of sW) "space" !== mW.kind && (hW.push(mW), bW.test(mW.text) && (SW.push(hW), hW = []));
-      SW.push(hW);
-      const HW = [];
-      let nW = 0;
-      for (const mW of SW) {
-        var uW, oW;
-        const WW = null !== (uW = null === (oW = mW.at(-1)) || void 0 === oW ? void 0 : oW.text) && void 0 !== uW ? uW : "",
-          iW = jW.test(WW),
-          OW = UW.test(WW),
-          EW = mW.map((WW => "word" === WW.kind ? yW(WW.text) : 1)),
-          sW = EW.findLastIndex((WW => WW > 0));
-        for (const [jW, UW] of mW.entries()) {
-          const WW = "word" === UW.kind,
-            mW = EW[jW];
-          UW.delayMs = nW;
-          for (let EW = 0; lW && EW < mW; EW++) {
+          return DC
+        }(CC),
+        nC = [];
+      let BC = [];
+      for (const oC of RC) "space" !== oC.kind && (BC.push(oC), rC.test(oC.text) && (nC.push(BC), BC = []));
+      nC.push(BC);
+      const sC = [];
+      let ZC = 0;
+      for (const oC of nC) {
+        var UC, TC;
+        const CC = null !== (UC = null === (TC = oC.at(-1)) || void 0 === TC ? void 0 : TC.text) && void 0 !== UC ? UC : "",
+          DC = yC.test(CC),
+          lC = iC.test(CC),
+          aC = oC.map((CC => "word" === CC.kind ? uC(CC.text) : 1)),
+          RC = aC.findLastIndex((CC => CC > 0));
+        for (const [yC, iC] of oC.entries()) {
+          const CC = "word" === iC.kind,
+            oC = aC[yC];
+          iC.delayMs = ZC;
+          for (let aC = 0; kC && aC < oC; aC++) {
             const {
-              intonation: NW
-            } = lW;
-            let PW = sW > 0 ? -NW.declineSemitones * (jW / sW) : 0;
-            PW += YW(`${TW(UW.text)}|${EW}`) * NW.variationSemitones;
-            const bW = Math.min(1, NW.variationSemitones);
-            let kW = lW.glideSemitones,
-              MW = 1;
-            OW && (PW += NW.exclaimLiftSemitones, MW *= LW), iW && jW === sW && (PW += NW.questionRiseSemitones * (mW > 1 ? .5 + .5 * EW / (mW - 1) : 1), EW === mW - 1 && (kW = Math.abs(kW) + NW.questionRiseSemitones / 2)), WW && JW(UW.text) && (PW += wW * bW, MW *= cW), mW > 1 && 0 === EW && (PW += ZW * bW, MW *= tW), HW.push({
-              atMs: nW + EW * AW,
-              semitones: PW,
-              glideSemitones: kW,
-              durationMs: EW < mW - 1 ? Math.min(lW.durationMs, AW * xW) : lW.durationMs,
-              level: MW
+              intonation: PC
+            } = kC;
+            let AC = RC > 0 ? -PC.declineSemitones * (yC / RC) : 0;
+            AC += wC(`${jC(iC.text)}|${aC}`) * PC.variationSemitones;
+            const rC = Math.min(1, PC.variationSemitones);
+            let XC = kC.glideSemitones,
+              EC = 1;
+            lC && (AC += PC.exclaimLiftSemitones, EC *= KC), DC && yC === RC && (AC += PC.questionRiseSemitones * (oC > 1 ? .5 + .5 * aC / (oC - 1) : 1), aC === oC - 1 && (XC = Math.abs(XC) + PC.questionRiseSemitones / 2)), CC && SC(iC.text) && (AC += vC * rC, EC *= LC), oC > 1 && 0 === aC && (AC += cC * rC, EC *= bC), sC.push({
+              atMs: ZC + aC * QC,
+              semitones: AC,
+              glideSemitones: XC,
+              durationMs: aC < oC - 1 ? Math.min(kC.durationMs, QC * hC) : kC.durationMs,
+              level: EC
             })
           }
-          nW += mW * AW + (bW.test(UW.text) ? PW : kW.test(UW.text) ? NW : 0)
+          ZC += oC * QC + (rC.test(iC.text) ? AC : XC.test(iC.text) ? PC : 0)
         }
       }
       return {
-        pieces: sW.map((WW => "space" === WW.kind ? WW : "icon" === WW.kind ? {
+        pieces: RC.map((CC => "space" === CC.kind ? CC : "icon" === CC.kind ? {
           kind: "icon",
-          icon: WW.text,
-          delayMs: WW.delayMs
+          icon: CC.text,
+          delayMs: CC.delayMs
         } : {
           kind: "word",
-          text: WW.text,
-          delayMs: WW.delayMs
+          text: CC.text,
+          delayMs: CC.delayMs
         })),
-        blips: HW
+        blips: sC
       }
     }
-    var HW = OW(1172),
-      nW = OW(1244),
-      uW = OW(2042);
+    var sC = lC(1312),
+      ZC = lC(1386),
+      UC = lC(2220);
 
-    function oW(WW) {
-      if ("string" === typeof WW) return WW;
-      const iW = nW.e.get().getCurrentLanguageCode();
-      return (0, HW.p)(iW, WW.translationKey, (0, HW.o)(WW.params, uW.e.shown))
+    function TC(CC) {
+      if ("string" === typeof CC) return CC;
+      const DC = ZC.e.get().getCurrentLanguageCode();
+      return (0, sC.t)(DC, CC.translationKey, (0, sC.s)(CC.params, UC.e.shown))
     }
 
-    function dW(WW) {
-      const iW = void 0 === WW.voice ? null : (0, mW.j)(WW.voice),
-        OW = iW && (0, mW.h)(iW);
+    function dC(CC) {
+      const DC = void 0 === CC.voice ? null : (0, oC.l)(CC.voice),
+        lC = DC && (0, oC.h)(DC);
       return {
-        plan: hW(oW(WW.line), OW),
-        synth: OW
+        plan: BC(TC(CC.line), lC),
+        synth: lC
       }
     }
 
-    function eW(WW) {
-      const iW = [];
-      let OW = [];
-      for (const [EW, NW] of WW.entries()) {
-        var mW;
-        "space" === NW.kind && (" " !== NW.text || "icon" !== (null === (mW = WW[EW + 1]) || void 0 === mW ? void 0 : mW.kind)) ? (OW.length > 0 && iW.push(OW), iW.push([NW]), OW = []) : OW.push(NW)
+    function MC(CC) {
+      const DC = [];
+      let lC = [];
+      for (const [aC, PC] of CC.entries()) {
+        var oC;
+        "space" === PC.kind && (" " !== PC.text || "icon" !== (null === (oC = CC[aC + 1]) || void 0 === oC ? void 0 : oC.kind)) ? (lC.length > 0 && DC.push(lC), DC.push([PC]), lC = []) : lC.push(PC)
       }
-      return OW.length > 0 && iW.push(OW), iW
+      return lC.length > 0 && DC.push(lC), DC
     }
   },
-  5610: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => tW,
-      h: () => ZW
+  5982: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => bC,
+      d: () => cC
     });
-    var mW = OW(5615),
-      EW = OW(25);
-    const NW = .25,
-      PW = .85,
-      LW = .02,
-      cW = .01;
+    var oC = lC(5990),
+      aC = lC(22);
+    const PC = .25,
+      AC = .85,
+      KC = .02,
+      LC = .01;
 
-    function wW(WW, iW, OW, mW, EW, NW, LW) {
+    function vC(CC, DC, lC, oC, aC, PC, KC) {
       const {
-        waveform: cW,
-        pitchHz: wW,
-        attackMs: tW,
-        releaseMs: ZW,
-        lowpassHz: xW
-      } = OW, lW = EW + mW.durationMs / 1e3, AW = wW * 2 ** (mW.semitones / 12), bW = WW.createOscillator();
-      bW.type = cW, bW.frequency.setValueAtTime(AW, EW), bW.frequency.exponentialRampToValueAtTime(AW * 2 ** (mW.glideSemitones / 12), lW);
-      const jW = EW + Math.min(tW, mW.durationMs) / 1e3,
-        UW = WW.createGain();
-      UW.gain.setValueAtTime(0, EW), UW.gain.linearRampToValueAtTime(NW, jW), UW.gain.linearRampToValueAtTime(NW * PW, Math.max(jW, lW - ZW / 1e3)), UW.gain.linearRampToValueAtTime(0, lW);
-      const kW = [bW];
-      if (null !== xW) {
-        const iW = WW.createBiquadFilter();
-        iW.type = "lowpass", iW.frequency.value = xW, kW.push(iW)
+        waveform: LC,
+        pitchHz: vC,
+        attackMs: bC,
+        releaseMs: cC,
+        lowpassHz: hC
+      } = lC, kC = aC + oC.durationMs / 1e3, QC = vC * 2 ** (oC.semitones / 12), rC = CC.createOscillator();
+      rC.type = LC, rC.frequency.setValueAtTime(QC, aC), rC.frequency.exponentialRampToValueAtTime(QC * 2 ** (oC.glideSemitones / 12), kC);
+      const yC = aC + Math.min(bC, oC.durationMs) / 1e3,
+        iC = CC.createGain();
+      iC.gain.setValueAtTime(0, aC), iC.gain.linearRampToValueAtTime(PC, yC), iC.gain.linearRampToValueAtTime(PC * AC, Math.max(yC, kC - cC / 1e3)), iC.gain.linearRampToValueAtTime(0, kC);
+      const XC = [rC];
+      if (null !== hC) {
+        const DC = CC.createBiquadFilter();
+        DC.type = "lowpass", DC.frequency.value = hC, XC.push(DC)
       }
-      kW.push(UW, iW);
-      for (let PW = 1; PW < kW.length; PW++) kW[PW - 1].connect(kW[PW]);
-      return bW.onended = () => {
-        for (const WW of kW.slice(0, -1)) WW.disconnect();
-        LW()
-      }, bW.start(EW), bW.stop(lW), bW
+      XC.push(iC, DC);
+      for (let AC = 1; AC < XC.length; AC++) XC[AC - 1].connect(XC[AC]);
+      return rC.onended = () => {
+        for (const CC of XC.slice(0, -1)) CC.disconnect();
+        KC()
+      }, rC.start(aC), rC.stop(kC), rC
     }
 
-    function tW(WW, iW, OW, mW, EW, PW) {
-      if (0 === mW.length) return PW(), () => {};
-      const tW = NW * OW.volume * EW,
-        ZW = WW.createGain();
-      ZW.connect(iW);
-      const xW = WW.currentTime + LW,
-        lW = new Set;
-      for (const NW of mW) {
-        const iW = wW(WW, ZW, OW, NW, xW + NW.atMs / 1e3, tW * NW.level, (() => {
-          lW.delete(iW), 0 === lW.size && (ZW.disconnect(), PW())
+    function bC(CC, DC, lC, oC, aC, AC) {
+      if (0 === oC.length) return AC(), () => {};
+      const bC = PC * lC.volume * aC,
+        cC = CC.createGain();
+      cC.connect(DC);
+      const hC = CC.currentTime + KC,
+        kC = new Set;
+      for (const PC of oC) {
+        const DC = vC(CC, cC, lC, PC, hC + PC.atMs / 1e3, bC * PC.level, (() => {
+          kC.delete(DC), 0 === kC.size && (cC.disconnect(), AC())
         }));
-        lW.add(iW)
+        kC.add(DC)
       }
       return () => {
-        const iW = WW.currentTime;
-        ZW.gain.setTargetAtTime(0, iW, cW);
-        for (const WW of lW) try {
-          WW.stop(iW + 5 * cW)
+        const DC = CC.currentTime;
+        cC.gain.setTargetAtTime(0, DC, LC);
+        for (const CC of kC) try {
+          CC.stop(DC + 5 * LC)
         } catch {}
       }
     }
 
-    function ZW(WW, iW) {
-      var OW;
-      const NW = mW.Howler.ctx,
-        PW = mW.Howler.masterGain;
-      if (!NW || !PW || !EW.d.get("soundOnFromAd")) return () => {};
-      const LW = mW.Howler;
-      return null === (OW = LW._autoResume) || void 0 === OW || OW.call(LW), tW(NW, PW, WW, iW, EW.d.get("soundVolume"), (() => {
-        var WW;
-        null === (WW = LW._autoSuspend) || void 0 === WW || WW.call(LW)
+    function cC(CC, DC) {
+      var lC;
+      const PC = oC.Howler.ctx,
+        AC = oC.Howler.masterGain;
+      if (!PC || !AC || !aC.e.get("soundOnFromAd")) return () => {};
+      const KC = oC.Howler;
+      return null === (lC = KC._autoResume) || void 0 === lC || lC.call(KC), bC(PC, AC, CC, DC, aC.e.get("soundVolume"), (() => {
+        var CC;
+        null === (CC = KC._autoSuspend) || void 0 === CC || CC.call(KC)
       }))
     }
   },
-  40366: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      closeClientGame: () => Zi,
-      createDefaultClientPlugins: () => ti
+  41251: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      closeClientGame: () => cD,
+      createDefaultClientPlugins: () => bD
     });
-    var mW = OW(344);
+    var oC = lC(382);
 
-    function EW() {
-      let WW;
+    function aC() {
+      let CC;
       return {
-        onCreate(iW) {
-          WW = iW
+        onCreate(DC) {
+          CC = DC
         },
         altVetoBlocks: ["Iron Chest"],
-        onPlayerAttemptAltAction(iW, OW, EW, NW, PW, LW) {
-          var cW, wW;
-          if ("Iron Chest" !== WW.getMetaInfo(PW).rootName) return;
-          if (!WW.hasEffect(iW, "Thief")) return;
-          const tW = WW.getBlockData(OW, EW, NW);
-          return WW.getPlayerDbId(iW) !== (null === tW || void 0 === tW || null === (cW = tW.persisted) || void 0 === cW || null === (wW = cW.shared) || void 0 === wW ? void 0 : wW.ownerDbId) ? (WW.sendMessage(iW, [{
+        onPlayerAttemptAltAction(DC, lC, aC, PC, AC, KC) {
+          var LC, vC;
+          if ("Iron Chest" !== CC.getMetaInfo(AC).rootName) return;
+          if (!CC.hasEffect(DC, "Thief")) return;
+          const bC = CC.getBlockData(lC, aC, PC);
+          return CC.getPlayerDbId(DC) !== (null === bC || void 0 === bC || null === (LC = bC.persisted) || void 0 === LC || null === (vC = LC.shared) || void 0 === vC ? void 0 : vC.ownerDbId) ? (CC.sendMessage(DC, [{
             str: {
               translationKey: "ironChest:thievesCannotOpen"
             },
             style: {
-              color: mW.M.redUiText
+              color: oC.I.redUiText
             }
           }]), "preventAction") : void 0
         }
       }
     }
-    var NW = OW(2937),
-      PW = OW(1230);
-    const LW = 8.4,
-      cW = 1e-4,
-      wW = .15,
-      tW = .04,
-      ZW = [.12, .04, .12],
-      xW = 26,
-      lW = {
+    var PC = lC(3176),
+      AC = lC(1370);
+    const KC = 8.4,
+      LC = 1e-4,
+      vC = .15,
+      bC = .04,
+      cC = [.12, .04, .12],
+      hC = 26,
+      kC = {
         texture: "fishingFishSilhouette",
         mipmaps: !1,
-        aZ: 1,
-        minLifeTime: cW,
-        maxLifeTime: cW,
+        mc: 1,
+        minLifeTime: LC,
+        maxLifeTime: LC,
         minSize: .55,
         maxSize: .55,
         minEmitPower: 0,
@@ -431,19 +431,19 @@ export const modules = {
           timeFraction: 1,
           minColor: [0, 0, 0, 1]
         }],
-        blendMode: NW.d.Standard
+        blendMode: PC.g.Standard
       },
-      AW = {
+      QC = {
         texture: "bubble",
         mipmaps: !1,
-        aZ: 96,
+        mc: 96,
         minLifeTime: .3,
         maxLifeTime: .65,
         minSize: .08,
         maxSize: .19,
         minEmitPower: .2,
         maxEmitPower: .55,
-        emitRate: xW,
+        emitRate: hC,
         gravity: [0, .3, 0],
         dir1: [-.3, .3, -.3],
         dir2: [.3, .7, .3],
@@ -457,159 +457,159 @@ export const modules = {
           timeFraction: 1,
           minColor: [178.5, 229.5, 255, 0]
         }],
-        blendMode: NW.d.Standard
+        blendMode: PC.g.Standard
       },
-      bW = [0, 0, 0],
-      jW = [0, 0, 0];
+      rC = [0, 0, 0],
+      yC = [0, 0, 0];
 
-    function UW(WW) {
-      const iW = new Map;
-      let OW = null;
+    function iC(CC) {
+      const DC = new Map;
+      let lC = null;
 
-      function mW(WW) {
-        var iW, OW;
-        null === (iW = WW.bubbles) || void 0 === iW || iW.stop(), null === (OW = WW.fish) || void 0 === OW || OW.stop()
+      function oC(CC) {
+        var DC, lC;
+        null === (DC = CC.bubbles) || void 0 === DC || DC.stop(), null === (lC = CC.fish) || void 0 === lC || lC.stop()
       }
 
-      function EW(OW) {
-        if (!OW.readDrawnPosition(WW, jW)) {
-          for (const WW of iW.values()) {
-            var mW;
-            null === (mW = WW.bubbles) || void 0 === mW || mW.setEmitRate(0)
+      function aC(lC) {
+        if (!lC.readDrawnPosition(CC, yC)) {
+          for (const CC of DC.values()) {
+            var oC;
+            null === (oC = CC.bubbles) || void 0 === oC || oC.setEmitRate(0)
           }
           return
         }
-        const EW = performance.now();
-        for (const [WW, PW] of iW) {
-          var NW;
-          if (null === (NW = PW.bubbles) || void 0 === NW || NW.setEmitRate(0), !OW.readDrawnPosition(WW, bW)) continue;
-          if (!((bW[0] - jW[0]) ** 2 + (bW[1] - jW[1]) ** 2 + (bW[2] - jW[2]) ** 2 < 900)) continue;
-          const iW = Math.max(0, PW.biteAt - EW),
-            mW = PW.approachDurationMs > 0 ? Math.min(1, 1 - iW / PW.approachDurationMs) : 1,
-            cW = (PW.approachDurationMs - iW) / 1e3,
-            UW = PW.phase + .25 * Math.sin(1.7 * cW + PW.phase),
-            kW = Math.min(PW.approachDurationMs / 3e3 * 2.8, LW) * (1 - mW) * (1 + .15 * Math.sin(2.1 * cW + PW.phase)),
-            sW = Math.min(1, 4 * (1 - mW)),
-            MW = (.45 * Math.sin(4.1 * cW + PW.phase) + .18 * Math.sin(9.7 * cW + 2 * PW.phase)) * sW,
-            KW = bW[0] + Math.cos(UW) * kW - Math.sin(UW) * MW,
-            SW = Math.ceil(PW.surfaceY),
-            YW = bW[2] + Math.sin(UW) * kW + Math.cos(UW) * MW,
+        const aC = performance.now();
+        for (const [CC, AC] of DC) {
+          var PC;
+          if (null === (PC = AC.bubbles) || void 0 === PC || PC.setEmitRate(0), !lC.readDrawnPosition(CC, rC)) continue;
+          if (!((rC[0] - yC[0]) ** 2 + (rC[1] - yC[1]) ** 2 + (rC[2] - yC[2]) ** 2 < 900)) continue;
+          const DC = Math.max(0, AC.biteAt - aC),
+            oC = AC.approachDurationMs > 0 ? Math.min(1, 1 - DC / AC.approachDurationMs) : 1,
+            LC = (AC.approachDurationMs - DC) / 1e3,
+            iC = AC.phase + .25 * Math.sin(1.7 * LC + AC.phase),
+            XC = Math.min(AC.approachDurationMs / 3e3 * 2.8, KC) * (1 - oC) * (1 + .15 * Math.sin(2.1 * LC + AC.phase)),
+            RC = Math.min(1, 4 * (1 - oC)),
+            EC = (.45 * Math.sin(4.1 * LC + AC.phase) + .18 * Math.sin(9.7 * LC + 2 * AC.phase)) * RC,
+            xC = rC[0] + Math.cos(iC) * XC - Math.sin(iC) * EC,
+            nC = Math.ceil(AC.surfaceY),
+            wC = rC[2] + Math.sin(iC) * XC + Math.cos(iC) * EC,
             {
-              fishAt: yW,
-              bubblesAt: TW
-            } = PW;
-          yW[0] = TW[0] = KW, yW[1] = SW + wW, TW[1] = SW + tW, yW[2] = TW[2] = YW, PW.fish ??= OW.createParticles(lW, {
-            pos: yW
-          }), PW.fish.moveTo(yW), PW.fish.emit(1), PW.bubbles ??= OW.createParticles(AW, {
-            pos: TW,
-            half: ZW
-          }), PW.bubbles.moveTo(TW), PW.bubbles.setEmitRate(xW + 32 * (.5 + .5 * Math.sin(9 * cW + PW.phase)) ** 4 + 13 * mW)
+              fishAt: uC,
+              bubblesAt: jC
+            } = AC;
+          uC[0] = jC[0] = xC, uC[1] = nC + vC, jC[1] = nC + bC, uC[2] = jC[2] = wC, AC.fish ??= lC.createParticles(kC, {
+            pos: uC
+          }), AC.fish.moveTo(uC), AC.fish.emit(1), AC.bubbles ??= lC.createParticles(QC, {
+            pos: jC,
+            half: cC
+          }), AC.bubbles.moveTo(jC), AC.bubbles.setEmitRate(hC + 32 * (.5 + .5 * Math.sin(9 * LC + AC.phase)) ** 4 + 13 * oC)
         }
       }
       return {
-        onCreate(WW) {
-          OW = WW
+        onCreate(CC) {
+          lC = CC
         },
         onAfterRender() {
-          OW && EW(OW)
+          lC && aC(lC)
         },
         onClose() {
-          for (const WW of iW.values()) mW(WW);
-          iW.clear(), OW = null
+          for (const CC of DC.values()) oC(CC);
+          DC.clear(), lC = null
         },
-        onReceivedMessageFromServer(WW, OW) {
-          if (WW !== PW.r) return;
+        onReceivedMessageFromServer(CC, lC) {
+          if (CC !== AC.B) return;
           const {
-            hookId: EW,
-            waiting: NW
-          } = OW;
-          if (NW) iW.has(EW) || iW.set(EW, {
+            hookId: aC,
+            waiting: PC
+          } = lC;
+          if (PC) DC.has(aC) || DC.set(aC, {
             bubbles: null,
             fish: null,
             fishAt: [0, 0, 0],
             bubblesAt: [0, 0, 0],
-            biteAt: performance.now() + NW.remainingMs,
-            approachDurationMs: NW.durationMs,
-            surfaceY: NW.surfaceY,
+            biteAt: performance.now() + PC.remainingMs,
+            approachDurationMs: PC.durationMs,
+            surfaceY: PC.surfaceY,
             phase: Math.random() * Math.PI * 2
           });
           else {
-            const WW = iW.get(EW);
-            WW && mW(WW), iW.delete(EW)
+            const CC = DC.get(aC);
+            CC && oC(CC), DC.delete(aC)
           }
         }
       }
     }
-    var kW = OW(5610),
-      sW = OW(5599);
+    var XC = lC(5982),
+      RC = lC(5975);
 
-    function MW(WW) {
-      let iW, OW = null,
-        mW = null;
-      const EW = () => {
-        var WW;
-        null === (WW = mW) || void 0 === WW || WW(), mW = null
+    function EC(CC) {
+      let DC, lC = null,
+        oC = null;
+      const aC = () => {
+        var CC;
+        null === (CC = oC) || void 0 === CC || CC(), oC = null
       };
       return {
-        onCreate(mW) {
-          iW = mW, OW = iW.getClientOption(WW, "dialogue")
+        onCreate(oC) {
+          DC = oC, lC = DC.getClientOption(CC, "dialogue")
         },
         onAfterRender() {
-          if (!iW) return;
-          const NW = iW.getClientOption(WW, "dialogue");
-          if (NW === OW) return;
-          if (OW = NW, EW(), !NW || !1 === NW.animateIn) return;
+          if (!DC) return;
+          const PC = DC.getClientOption(CC, "dialogue");
+          if (PC === lC) return;
+          if (lC = PC, aC(), !PC || !1 === PC.animateIn) return;
           const {
-            plan: PW,
-            synth: LW
-          } = (0, sW.g)(NW);
-          LW && (mW = (0, kW.h)(LW, PW.blips))
+            plan: AC,
+            synth: KC
+          } = (0, RC.g)(PC);
+          KC && (oC = (0, XC.d)(KC, AC.blips))
         },
-        onClose: EW
+        onClose: aC
       }
     }
-    var KW = OW(40371);
-    const SW = [
+    var xC = lC(41255);
+    const nC = [
         [-.3125, -.25],
         [.3125, -.25],
         [.3125, .25],
         [-.3125, .25]
       ],
-      YW = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
-      yW = [0, 1, 2, 0, 2, 3];
+      wC = [0, 1 / 3, 1, 1 / 3, 1, 0, 0, 0],
+      uC = [0, 1, 2, 0, 2, 3];
 
-    function TW(WW, iW, OW) {
-      var mW;
-      let [EW, NW, PW] = iW;
-      if (WW.hasPackModel("Furnace")) return null;
-      const LW = ((null !== (mW = WW.getMetaInfo(OW).rot) && void 0 !== mW ? mW : 1) - 1) * Math.PI / 2,
-        cW = Math.PI + LW,
-        wW = Math.cos(cW),
-        tW = Math.sin(cW),
-        ZW = [];
-      for (const [AW, bW] of SW) ZW.push(AW * wW, bW, -AW * tW);
-      const xW = {
-          positions: ZW,
-          indices: yW,
-          uvs: YW
+    function jC(CC, DC, lC) {
+      var oC;
+      let [aC, PC, AC] = DC;
+      if (CC.hasPackModel("Furnace")) return null;
+      const KC = ((null !== (oC = CC.getMetaInfo(lC).rot) && void 0 !== oC ? oC : 1) - 1) * Math.PI / 2,
+        LC = Math.PI + KC,
+        vC = Math.cos(LC),
+        bC = Math.sin(LC),
+        cC = [];
+      for (const [QC, rC] of nC) cC.push(QC * vC, rC, -QC * bC);
+      const hC = {
+          positions: cC,
+          indices: uC,
+          uvs: wC
         },
-        lW = [EW + .5 + .51 * Math.sin(LW), NW + .375, PW + .5 + .51 * Math.cos(LW)];
-      return WW.createGameMesh(xW, {
+        kC = [aC + .5 + .51 * Math.sin(KC), PC + .375, AC + .5 + .51 * Math.cos(KC)];
+      return CC.createGameMesh(hC, {
         kind: "furnaceFire"
-      }, lW)
+      }, kC)
     }
 
-    function JW(WW) {
-      return Math.floor(WW / 200) % 3
+    function SC(CC) {
+      return Math.floor(CC / 200) % 3
     }
 
-    function hW(WW, iW, OW) {
-      WW.setGameMesh(iW, {
-        uvOffset: [0, OW / 3]
+    function BC(CC, DC, lC) {
+      CC.setGameMesh(DC, {
+        uvOffset: [0, lC / 3]
       })
     }
-    const HW = [.12, .025, .12],
-      nW = [{
+    const sC = [.12, .025, .12],
+      ZC = [{
         style: {
           colours: [
             [176, 176, 182],
@@ -622,7 +622,7 @@ export const modules = {
           lift: .12,
           spread: .12,
           count: 6,
-          blendMode: NW.d.Standard,
+          blendMode: PC.g.Standard,
           soft: !0
         },
         perSecond: 7
@@ -639,140 +639,140 @@ export const modules = {
           lift: -.6,
           spread: .35,
           count: 10,
-          blendMode: NW.d.Add,
+          blendMode: PC.g.Add,
           soft: !1
         },
         perSecond: 6
       }];
-    class uW {
+    class UC {
       constructor() {
         this.puffers = null, this.smokes = [], this.renderFrame = 0, this.shownFireFrame = -1, this.centre = [0, 0, 0]
       }
-      start(WW, iW) {
-        const OW = WW.getBlockId(iW[0], iW[1], iW[2]);
-        if ("Furnace" !== WW.getMetaInfo(OW).rootName) return;
-        const mW = performance.now();
-        let EW = this.smokes.find((WW => WW.pos[0] === iW[0] && WW.pos[1] === iW[1] && WW.pos[2] === iW[2] && WW.NL === OW));
-        if (EW || (EW = {
-            pos: [iW[0], iW[1], iW[2]],
-            NL: OW,
-            endMs: mW,
+      start(CC, DC) {
+        const lC = CC.getBlockId(DC[0], DC[1], DC[2]);
+        if ("Furnace" !== CC.getMetaInfo(lC).rootName) return;
+        const oC = performance.now();
+        let aC = this.smokes.find((CC => CC.pos[0] === DC[0] && CC.pos[1] === DC[1] && CC.pos[2] === DC[2] && CC.xK === lC));
+        if (aC || (aC = {
+            pos: [DC[0], DC[1], DC[2]],
+            xK: lC,
+            endMs: oC,
             lastBurstMs: -1 / 0,
-            pending: new Array(nW.length).fill(0),
-            fire: TW(WW, iW, OW)
-          }, this.smokes.push(EW), null !== EW.fire && (hW(WW, EW.fire, JW(mW)), this.shownFireFrame = -1)), EW.endMs = mW + 6e3, this.smokes.length > 4) {
-          const iW = this.smokes.reduce(((WW, iW) => iW.endMs < WW.endMs ? iW : WW));
-          oW(WW, iW), this.smokes.splice(this.smokes.indexOf(iW), 1)
+            pending: new Array(ZC.length).fill(0),
+            fire: jC(CC, DC, lC)
+          }, this.smokes.push(aC), null !== aC.fire && (BC(CC, aC.fire, SC(oC)), this.shownFireFrame = -1)), aC.endMs = oC + 6e3, this.smokes.length > 4) {
+          const DC = this.smokes.reduce(((CC, DC) => DC.endMs < CC.endMs ? DC : CC));
+          TC(CC, DC), this.smokes.splice(this.smokes.indexOf(DC), 1)
         }
-        mW - EW.lastBurstMs >= 300 && (EW.lastBurstMs = mW, nW.forEach(((WW, iW) => {
-          EW.pending[iW] += WW.style.count
+        oC - aC.lastBurstMs >= 300 && (aC.lastBurstMs = oC, ZC.forEach(((CC, DC) => {
+          aC.pending[DC] += CC.style.count
         })))
       }
-      onAfterRender(WW, iW) {
+      onAfterRender(CC, DC) {
         if (0 === this.smokes.length) return;
         this.renderFrame++;
-        const OW = performance.now();
-        this.smokes = this.smokes.filter((iW => {
-          const [mW, EW, NW] = iW.pos, PW = OW < iW.endMs && WW.getBlockId(mW, EW, NW) === iW.NL;
-          return PW || oW(WW, iW), PW
+        const lC = performance.now();
+        this.smokes = this.smokes.filter((DC => {
+          const [oC, aC, PC] = DC.pos, AC = lC < DC.endMs && CC.getBlockId(oC, aC, PC) === DC.xK;
+          return AC || TC(CC, DC), AC
         }));
-        const mW = JW(OW);
-        if (mW !== this.shownFireFrame) {
-          this.shownFireFrame = mW;
-          for (const iW of this.smokes) null !== iW.fire && hW(WW, iW.fire, mW)
+        const oC = SC(lC);
+        if (oC !== this.shownFireFrame) {
+          this.shownFireFrame = oC;
+          for (const DC of this.smokes) null !== DC.fire && BC(CC, DC.fire, oC)
         }
-        if (!WW.particlesEnabled()) {
-          for (const WW of this.smokes) WW.pending.fill(0);
+        if (!CC.particlesEnabled()) {
+          for (const CC of this.smokes) CC.pending.fill(0);
           return
         }
-        const EW = Math.min(iW, 250) / 1e3;
-        for (const NW of this.smokes) {
-          const [iW, mW, PW] = NW.pos;
-          if (0 !== WW.getBlockId(iW, mW + 1, PW)) {
-            NW.pending.fill(0);
+        const aC = Math.min(DC, 250) / 1e3;
+        for (const PC of this.smokes) {
+          const [DC, oC, AC] = PC.pos;
+          if (0 !== CC.getBlockId(DC, oC + 1, AC)) {
+            PC.pending.fill(0);
             continue
           }
-          const LW = (NW.endMs - OW) / 6e3,
-            cW = this.centre;
-          cW[0] = iW + .5, cW[1] = mW + 1.275, cW[2] = PW + .5, nW.forEach(((iW, OW) => {
-            NW.pending[OW] += iW.perSecond * LW * EW;
-            const mW = Math.floor(NW.pending[OW]);
-            mW > 0 && this.emit(WW, OW, cW, mW) && (NW.pending[OW] -= mW)
+          const KC = (PC.endMs - lC) / 6e3,
+            LC = this.centre;
+          LC[0] = DC + .5, LC[1] = oC + 1.275, LC[2] = AC + .5, ZC.forEach(((DC, lC) => {
+            PC.pending[lC] += DC.perSecond * KC * aC;
+            const oC = Math.floor(PC.pending[lC]);
+            oC > 0 && this.emit(CC, lC, LC, oC) && (PC.pending[lC] -= oC)
           }))
         }
       }
-      dispose(WW) {
-        for (const OW of this.smokes) oW(WW, OW);
+      dispose(CC) {
+        for (const lC of this.smokes) TC(CC, lC);
         this.smokes = [];
-        for (const OW of null !== (iW = this.puffers) && void 0 !== iW ? iW : []) {
-          var iW;
-          OW.dispose()
+        for (const lC of null !== (DC = this.puffers) && void 0 !== DC ? DC : []) {
+          var DC;
+          lC.dispose()
         }
         this.puffers = null
       }
-      emit(WW, iW, OW, mW) {
-        return this.puffers ??= nW.map((WW => {
+      emit(CC, DC, lC, oC) {
+        return this.puffers ??= ZC.map((CC => {
           let {
-            style: iW,
-            perSecond: OW
-          } = WW;
-          const mW = (iW.count / .3 + OW) * iW.life[1];
-          return new KW.h(iW, Math.ceil(4 * mW), HW)
-        })), this.puffers[iW].emit(WW, OW, this.renderFrame, mW)
+            style: DC,
+            perSecond: lC
+          } = CC;
+          const oC = (DC.count / .3 + lC) * DC.life[1];
+          return new xC.d(DC, Math.ceil(4 * oC), sC)
+        })), this.puffers[DC].emit(CC, lC, this.renderFrame, oC)
       }
     }
 
-    function oW(WW, iW) {
-      null !== iW.fire && (WW.disposeGameMesh(iW.fire), iW.fire = null)
+    function TC(CC, DC) {
+      null !== DC.fire && (CC.disposeGameMesh(DC.fire), DC.fire = null)
     }
 
-    function dW() {
-      let WW;
-      const iW = new uW;
+    function dC() {
+      let CC;
+      const DC = new UC;
       return {
-        onCreate(iW) {
-          WW = iW
+        onCreate(DC) {
+          CC = DC
         },
-        onReceivedMessageFromServer(OW, mW) {
-          OW === PW.s && iW.start(WW, mW)
+        onReceivedMessageFromServer(lC, oC) {
+          lC === AC.F && DC.start(CC, oC)
         },
-        onAfterRender(OW) {
-          iW.onAfterRender(WW, OW)
+        onAfterRender(lC) {
+          DC.onAfterRender(CC, lC)
         },
         onClose() {
-          iW.dispose(WW)
+          DC.dispose(CC)
         }
       }
     }
-    var eW = OW(182),
-      vW = OW(40337),
-      gW = OW(40380),
-      DW = OW(40384);
-    class VW {
-      constructor(WW, iW, OW) {
-        this.api = WW, this.wearer = iW, this.name = OW, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new DW.e, this.shown = !1, this.raised = 0
+    var MC = lC(226),
+      IC = lC(41239),
+      eC = lC(41257),
+      qC = lC(41262);
+    class tC {
+      constructor(CC, DC, lC) {
+        this.api = CC, this.wearer = DC, this.name = lC, this.model = null, this.madeFrom = null, this.perchedWith = null, this.motion = new qC.d, this.shown = !1, this.raised = 0
       }
-      update(WW) {
-        var iW;
-        const OW = (0, vW.h)(this.name);
-        if (!OW) return void this.dispose();
-        if (!this.madeFrom || this.madeFrom.model === OW.model && this.madeFrom.scale === OW.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(OW.model, OW.scale), this.madeFrom = OW, !this.model)) return void this.raiseNametag(0);
-        if (!(WW.drawn && !WW.ownFirstPerson)) return this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
-        const mW = this.motion.step({
-          dt: WW.dt,
-          feet: WW.feet,
-          heading: WW.heading,
-          headTopY: WW.headTopY,
-          tuning: OW,
-          timeS: WW.timeS
+      update(CC) {
+        var DC;
+        const lC = (0, IC.i)(this.name);
+        if (!lC) return void this.dispose();
+        if (!this.madeFrom || this.madeFrom.model === lC.model && this.madeFrom.scale === lC.scale || this.freeModel(), !this.model && (this.model = this.api.createCosmeticModel(lC.model, lC.scale), this.madeFrom = lC, !this.model)) return void this.raiseNametag(0);
+        if (!(CC.drawn && !CC.ownFirstPerson)) return this.setShown(!1), this.raiseNametag(0), void this.motion.reset();
+        const oC = this.motion.step({
+          dt: CC.dt,
+          feet: CC.feet,
+          heading: CC.heading,
+          headTopY: CC.headTopY,
+          tuning: lC,
+          timeS: CC.timeS
         });
-        this.model.setPose(mW.pos, mW.yaw + Math.PI), this.model.setClip(null !== (iW = mW.clip) && void 0 !== iW ? iW : null);
-        const EW = mW.seated ? OW : null;
-        EW !== this.perchedWith && (this.perchedWith = EW, this.model.setPerch(EW && {
-          ZO: this.wearer,
-          offset: EW.perchOffset,
-          yaw: EW.yawOffset
-        })), this.setShown(!0), this.raiseNametag(OW.nametagRaise)
+        this.model.setPose(oC.pos, oC.yaw + Math.PI), this.model.setClip(null !== (DC = oC.clip) && void 0 !== DC ? DC : null);
+        const aC = oC.seated ? lC : null;
+        aC !== this.perchedWith && (this.perchedWith = aC, this.model.setPerch(aC && {
+          hP: this.wearer,
+          offset: aC.perchOffset,
+          yaw: aC.yawOffset
+        })), this.setShown(!0), this.raiseNametag(lC.nametagRaise)
       }
       refreshNametag() {
         0 !== this.raised && this.api.setNametagOffset(this.wearer, this.raised)
@@ -780,66 +780,66 @@ export const modules = {
       dispose() {
         this.freeModel(), this.raiseNametag(0)
       }
-      raiseNametag(WW) {
-        WW !== this.raised && (this.raised = WW, this.api.setNametagOffset(this.wearer, WW))
+      raiseNametag(CC) {
+        CC !== this.raised && (this.raised = CC, this.api.setNametagOffset(this.wearer, CC))
       }
       freeModel() {
-        var WW;
-        null === (WW = this.model) || void 0 === WW || WW.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
+        var CC;
+        null === (CC = this.model) || void 0 === CC || CC.dispose(), this.model = null, this.madeFrom = null, this.perchedWith = null, this.shown = !1, this.motion.reset()
       }
-      setShown(WW) {
-        this.model && WW !== this.shown && (this.shown = WW, this.model.setVisible(WW))
+      setShown(CC) {
+        this.model && CC !== this.shown && (this.shown = CC, this.model.setVisible(CC))
       }
     }
-    class pW {
-      constructor(WW, iW) {
-        this.api = WW, this.name = iW, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !0, this.centre = [0, 0, 0]
+    class FC {
+      constructor(CC, DC) {
+        this.api = CC, this.name = DC, this.particles = null, this.madeFrom = null, this.half = [0, 0, 0], this.emitting = !0, this.centre = [0, 0, 0]
       }
-      update(WW) {
-        const iW = (0, vW.g)(this.name);
-        if (iW !== this.madeFrom && this.stop(), !iW) return;
-        const OW = WW.ownFirstPerson ? iW.ownInFirstPerson : WW.drawn;
-        if (OW) {
+      update(CC) {
+        const DC = (0, IC.e)(this.name);
+        if (DC !== this.madeFrom && this.stop(), !DC) return;
+        const lC = CC.ownFirstPerson ? DC.ownInFirstPerson : CC.drawn;
+        if (lC) {
           const {
-            centre: OW
+            centre: lC
           } = this;
-          if ((0, DW.j)(OW, WW.feet, iW.offset, Math.sin(WW.heading), Math.cos(WW.heading)), this.particles) this.particles.moveTo(OW, this.half);
+          if ((0, qC.i)(lC, CC.feet, DC.offset, Math.sin(CC.heading), Math.cos(CC.heading)), this.particles) this.particles.moveTo(lC, this.half);
           else {
-            const WW = (0, gW.d)(iW);
-            this.half = WW.half, this.particles = this.api.createParticles(WW.opts, {
-              pos: OW,
-              half: WW.half
-            }), this.madeFrom = iW, this.emitting = !0
+            const CC = (0, eC.c)(DC);
+            this.half = CC.half, this.particles = this.api.createParticles(CC.opts, {
+              pos: lC,
+              half: CC.half
+            }), this.madeFrom = DC, this.emitting = !0
           }
         }
-        this.particles && OW !== this.emitting && (this.emitting = OW, this.particles.setEmitRate(OW ? iW.particles.emitRate : 0))
+        this.particles && lC !== this.emitting && (this.emitting = lC, this.particles.setEmitRate(lC ? DC.particles.emitRate : 0))
       }
       stop() {
-        var WW;
-        null === (WW = this.particles) || void 0 === WW || WW.stop(), this.particles = null, this.madeFrom = null
+        var CC;
+        null === (CC = this.particles) || void 0 === CC || CC.stop(), this.particles = null, this.madeFrom = null
       }
     }
-    const fW = .25,
-      CW = 48,
-      XW = 4,
-      BW = 24,
-      qW = 12,
-      RW = .6,
-      GW = 1 / eW.f.playerEyeToHeightRatio;
+    const JC = .25,
+      OC = 48,
+      VC = 4,
+      HC = 24,
+      WC = 12,
+      mC = .6,
+      fC = 1 / MC.c.playerEyeToHeightRatio;
 
-    function IW(WW, iW, OW) {
-      const mW = WW.filter((WW => WW[iW] <= CW));
-      return mW.sort(((WW, OW) => WW[iW] - OW[iW])), new Set(mW.slice(0, OW).map((WW => WW.id)))
+    function GC(CC, DC, lC) {
+      const oC = CC.filter((CC => CC[DC] <= OC));
+      return oC.sort(((CC, lC) => CC[DC] - lC[DC])), new Set(oC.slice(0, lC).map((CC => CC.id)))
     }
 
-    function aW() {
-      let WW;
-      const iW = new Map;
-      let OW = 0,
-        mW = 0;
-      const EW = [0, 0, 0],
-        NW = {
-          feet: EW,
+    function gC() {
+      let CC;
+      const DC = new Map;
+      let lC = 0,
+        oC = 0;
+      const aC = [0, 0, 0],
+        PC = {
+          feet: aC,
           heading: 0,
           headTopY: 0,
           drawn: !1,
@@ -848,96 +848,96 @@ export const modules = {
           timeS: 0
         };
 
-      function PW(WW) {
-        var iW, OW;
-        null === (iW = WW.pet) || void 0 === iW || iW.dispose(), null === (OW = WW.aura) || void 0 === OW || OW.stop()
+      function AC(CC) {
+        var DC, lC;
+        null === (DC = CC.pet) || void 0 === DC || DC.dispose(), null === (lC = CC.aura) || void 0 === lC || lC.stop()
       }
 
-      function LW(iW, OW) {
-        var mW, PW;
+      function KC(DC, lC) {
+        var oC, AC;
         const {
-          id: LW
-        } = iW, cW = WW.readDrawnPosition(LW, EW) ? WW.getDrawnHeading(LW) : null, wW = null === cW ? null : WW.getDrawnEyeHeight(LW);
-        if (null === cW || null === wW) NW.drawn = !1, NW.ownFirstPerson = !1;
+          id: KC
+        } = DC, LC = CC.readDrawnPosition(KC, aC) ? CC.getDrawnHeading(KC) : null, vC = null === LC ? null : CC.getDrawnEyeHeight(KC);
+        if (null === LC || null === vC) PC.drawn = !1, PC.ownFirstPerson = !1;
         else {
-          const iW = OW.cameraPosition;
-          NW.heading = cW, NW.headTopY = EW[1] + wW * GW, NW.drawn = WW.isAlive(LW) && WW.isEntityDrawn(LW), NW.ownFirstPerson = WW.isLocalPlayer(LW) && WW.isAlive(LW) && Math.hypot(iW[0] - EW[0], iW[1] - EW[1] - wW, iW[2] - EW[2]) < RW
+          const DC = lC.cameraPosition;
+          PC.heading = LC, PC.headTopY = aC[1] + vC * fC, PC.drawn = CC.isAlive(KC) && CC.isEntityDrawn(KC), PC.ownFirstPerson = CC.isLocalPlayer(KC) && CC.isAlive(KC) && Math.hypot(DC[0] - aC[0], DC[1] - aC[1] - vC, DC[2] - aC[2]) < mC
         }
-        null === (mW = iW.pet) || void 0 === mW || mW.update(NW), null === (PW = iW.aura) || void 0 === PW || PW.update(NW)
+        null === (oC = DC.pet) || void 0 === oC || oC.update(PC), null === (AC = DC.aura) || void 0 === AC || AC.update(PC)
       }
       return {
-        onCreate(iW) {
-          WW = iW
+        onCreate(DC) {
+          CC = DC
         },
-        onAfterRender(cW, wW) {
-          const tW = cW / 1e3;
-          mW += tW, OW -= tW, OW <= 0 && (OW = fW, function(OW) {
-            const mW = [];
-            for (const PW of WW.getPlayerIds()) {
-              const NW = WW.getPlayerCosmetics(PW),
-                LW = void 0 !== (null === NW || void 0 === NW ? void 0 : NW.pet) && (0, vW.h)(NW.pet) ? NW.pet : null,
-                cW = void 0 !== (null === NW || void 0 === NW ? void 0 : NW.aura) && (0, vW.g)(NW.aura) ? NW.aura : null;
-              if (null === LW && null === cW || !WW.readDrawnPosition(PW, EW)) continue;
-              const wW = Math.hypot(EW[0] - OW[0], EW[1] - OW[1], EW[2] - OW[2]),
-                tW = iW.get(PW);
-              mW.push({
-                id: PW,
-                pet: LW,
-                aura: cW,
-                petDist: null === LW ? 1 / 0 : wW - (null !== tW && void 0 !== tW && tW.pet ? XW : 0),
-                auraDist: null === cW ? 1 / 0 : wW - (null !== tW && void 0 !== tW && tW.aura ? XW : 0)
+        onAfterRender(LC, vC) {
+          const bC = LC / 1e3;
+          oC += bC, lC -= bC, lC <= 0 && (lC = JC, function(lC) {
+            const oC = [];
+            for (const AC of CC.getPlayerIds()) {
+              const PC = CC.getPlayerCosmetics(AC),
+                KC = void 0 !== (null === PC || void 0 === PC ? void 0 : PC.pet) && (0, IC.i)(PC.pet) ? PC.pet : null,
+                LC = void 0 !== (null === PC || void 0 === PC ? void 0 : PC.aura) && (0, IC.e)(PC.aura) ? PC.aura : null;
+              if (null === KC && null === LC || !CC.readDrawnPosition(AC, aC)) continue;
+              const vC = Math.hypot(aC[0] - lC[0], aC[1] - lC[1], aC[2] - lC[2]),
+                bC = DC.get(AC);
+              oC.push({
+                id: AC,
+                pet: KC,
+                aura: LC,
+                petDist: null === KC ? 1 / 0 : vC - (null !== bC && void 0 !== bC && bC.pet ? VC : 0),
+                auraDist: null === LC ? 1 / 0 : vC - (null !== bC && void 0 !== bC && bC.aura ? VC : 0)
               })
             }
-            const NW = IW(mW, "petDist", BW),
-              LW = WW.particlesEnabled() ? IW(mW, "auraDist", qW) : new Set,
-              cW = new Set;
+            const PC = GC(oC, "petDist", HC),
+              KC = CC.particlesEnabled() ? GC(oC, "auraDist", WC) : new Set,
+              LC = new Set;
             for (const {
-                id: EW,
-                pet: PW,
-                aura: bW
+                id: aC,
+                pet: AC,
+                aura: rC
               }
-              of mW) {
-              var wW, tW, ZW;
-              const OW = null !== (wW = iW.get(EW)) && void 0 !== wW ? wW : {
-                  id: EW,
+              of oC) {
+              var vC, bC, cC;
+              const lC = null !== (vC = DC.get(aC)) && void 0 !== vC ? vC : {
+                  id: aC,
                   pet: null,
                   aura: null
                 },
-                mW = NW.has(EW) ? PW : null,
-                jW = LW.has(EW) ? bW : null;
-              var xW, lW, AW;
-              (null === (tW = OW.pet) || void 0 === tW ? void 0 : tW.name) !== mW ? (null === (xW = OW.pet) || void 0 === xW || xW.dispose(), OW.pet = null === mW ? null : new VW(WW, EW, mW)) : null === (lW = OW.pet) || void 0 === lW || lW.refreshNametag(), (null === (ZW = OW.aura) || void 0 === ZW ? void 0 : ZW.name) !== jW && (null === (AW = OW.aura) || void 0 === AW || AW.stop(), OW.aura = null === jW ? null : new pW(WW, jW)), (OW.pet || OW.aura) && (iW.set(EW, OW), cW.add(EW))
+                oC = PC.has(aC) ? AC : null,
+                yC = KC.has(aC) ? rC : null;
+              var hC, kC, QC;
+              (null === (bC = lC.pet) || void 0 === bC ? void 0 : bC.name) !== oC ? (null === (hC = lC.pet) || void 0 === hC || hC.dispose(), lC.pet = null === oC ? null : new tC(CC, aC, oC)) : null === (kC = lC.pet) || void 0 === kC || kC.refreshNametag(), (null === (cC = lC.aura) || void 0 === cC ? void 0 : cC.name) !== yC && (null === (QC = lC.aura) || void 0 === QC || QC.stop(), lC.aura = null === yC ? null : new FC(CC, yC)), (lC.pet || lC.aura) && (DC.set(aC, lC), LC.add(aC))
             }
-            for (const [WW, EW] of iW) cW.has(WW) || (PW(EW), iW.delete(WW))
-          }(wW.cameraPosition)), NW.dt = tW, NW.timeS = mW;
-          for (const WW of iW.values()) LW(WW, wW)
+            for (const [CC, aC] of DC) LC.has(CC) || (AC(aC), DC.delete(CC))
+          }(vC.cameraPosition)), PC.dt = bC, PC.timeS = oC;
+          for (const CC of DC.values()) KC(CC, vC)
         },
         onClose() {
-          for (const WW of iW.values()) PW(WW);
-          iW.clear()
+          for (const CC of DC.values()) AC(CC);
+          DC.clear()
         }
       }
     }
-    var rW = OW(9963);
-    const zW = "skyblockLoot",
-      FW = "autoPickupClick";
-    var QW = OW(1770);
+    var zC = lC(10122);
+    const YC = "skyblockLoot",
+      NC = "autoPickupClick";
+    var pC = lC(1917);
 
-    function Wi(WW, iW) {
+    function CD(CC, DC) {
       return [{
         timeFraction: 0,
-        minColor: [255 * WW[0], 255 * WW[1], 255 * WW[2], 1],
-        maxColor: [255 * iW[0], 255 * iW[1], 255 * iW[2], 1]
+        minColor: [255 * CC[0], 255 * CC[1], 255 * CC[2], 1],
+        maxColor: [255 * DC[0], 255 * DC[1], 255 * DC[2], 1]
       }, {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }]
     }
-    const ii = [0, 0, 0],
-      Oi = {
+    const DD = [0, 0, 0],
+      lD = {
         texture: "glint",
         mipmaps: !1,
-        aZ: 24,
+        mc: 24,
         minLifeTime: .18,
         maxLifeTime: .35,
         minSize: .07,
@@ -945,23 +945,23 @@ export const modules = {
         minEmitPower: 0,
         maxEmitPower: 0,
         emitRate: 12,
-        dir1: ii,
-        dir2: ii,
-        blendMode: NW.d.OneOne
+        dir1: DD,
+        dir2: DD,
+        blendMode: PC.g.OneOne
       },
-      mi = {
-        ...Oi,
-        colorGradients: Wi([1, .88, .38], [1, .65, .15])
+      oD = {
+        ...lD,
+        colorGradients: CD([1, .88, .38], [1, .65, .15])
       },
-      Ei = {
-        ...Oi,
-        colorGradients: Wi([.55, .95, 1], [.9, 1, 1])
+      aD = {
+        ...lD,
+        colorGradients: CD([.55, .95, 1], [.9, 1, 1])
       },
-      Ni = [.5, .5, .5],
-      Pi = {
+      PD = [.5, .5, .5],
+      AD = {
         texture: "glint",
         mipmaps: !1,
-        aZ: 24,
+        mc: 24,
         minLifeTime: .2,
         maxLifeTime: .4,
         minSize: .12,
@@ -969,24 +969,24 @@ export const modules = {
         minEmitPower: .5,
         maxEmitPower: 1.5,
         emitRate: 0,
-        colorGradients: Wi([1, .12, .12], [1, .35, .2]),
-        blendMode: NW.d.OneOne
+        colorGradients: CD([1, .12, .12], [1, .35, .2]),
+        blendMode: PC.g.OneOne
       };
-    class Li {
+    class KD {
       constructor() {
         this.drops = new Map
       }
-      yZ(WW, iW) {
-        if ("overflowFlash" === iW.kind) {
-          const [OW, mW, EW] = iW.position, NW = WW.createParticles(Pi, {
-            pos: [OW, mW, EW],
-            half: Ni
+      nc(CC, DC) {
+        if ("overflowFlash" === DC.kind) {
+          const [lC, oC, aC] = DC.position, PC = CC.createParticles(AD, {
+            pos: [lC, oC, aC],
+            half: PD
           });
-          return NW.emit(18), void NW.stop()
+          return PC.emit(18), void PC.stop()
         }
-        this.drops.has(iW.itemId) || this.drops.set(iW.itemId, {
-          owner: iW.owner,
-          cosmetic: iW.cosmetic,
+        this.drops.has(DC.itemId) || this.drops.set(DC.itemId, {
+          owner: DC.owner,
+          cosmetic: DC.cosmetic,
           pickupDelayCleared: !1,
           seen: !1,
           markedAt: performance.now(),
@@ -995,168 +995,168 @@ export const modules = {
           particles: null
         })
       }
-      hZ(WW) {
+      jc(CC) {
         if (0 === this.drops.size) return;
-        const iW = performance.now(),
-          OW = WW.getCameraPosition();
-        let mW = 0;
-        for (const NW of this.drops.values()) null !== NW.particles && mW++;
-        for (const [NW, PW] of this.drops) {
-          const LW = WW.getPositionView(NW);
-          if (null === LW) {
-            var EW;
-            if (PW.seen || iW - PW.markedAt > 5e3) null !== PW.particles && mW--, null === (EW = PW.particles) || void 0 === EW || EW.stop(), this.drops.delete(NW);
+        const DC = performance.now(),
+          lC = CC.getCameraPosition();
+        let oC = 0;
+        for (const PC of this.drops.values()) null !== PC.particles && oC++;
+        for (const [PC, AC] of this.drops) {
+          const KC = CC.getPositionView(PC);
+          if (null === KC) {
+            var aC;
+            if (AC.seen || DC - AC.markedAt > 5e3) null !== AC.particles && oC--, null === (aC = AC.particles) || void 0 === aC || aC.stop(), this.drops.delete(PC);
             continue
           }
-          PW.cosmetic || !WW.isLocalPlayer(PW.owner) || PW.pickupDelayCleared || (WW.clearPickupDelay(NW), PW.pickupDelayCleared = !0);
-          const cW = PW.lastPosition,
-            wW = PW.seen && (LW[0] - cW[0]) ** 2 + (LW[1] - cW[1]) ** 2 + (LW[2] - cW[2]) ** 2 > 4e-4,
-            tW = (LW[0] - OW[0]) ** 2 + (LW[1] - OW[1]) ** 2 + (LW[2] - OW[2]) ** 2 < 2025;
-          PW.seen = !0, cW[0] = LW[0], cW[1] = LW[1], cW[2] = LW[2], wW && (PW.lastMovingAt = iW), null !== PW.particles && (!tW || iW - PW.lastMovingAt > 500) && (PW.particles.stop(), PW.particles = null, mW--), wW && tW && null === PW.particles && mW < 32 && (PW.particles = WW.createParticles(PW.cosmetic ? Ei : mi, {
-            pos: LW
-          }), mW++), null !== PW.particles && (PW.particles.moveTo(LW), PW.particles.setEmitRate(wW ? 12 : 0)), !wW && null === PW.particles && iW - Math.max(PW.lastMovingAt, PW.markedAt) > 2e3 && this.drops.delete(NW)
+          AC.cosmetic || !CC.isLocalPlayer(AC.owner) || AC.pickupDelayCleared || (CC.clearPickupDelay(PC), AC.pickupDelayCleared = !0);
+          const LC = AC.lastPosition,
+            vC = AC.seen && (KC[0] - LC[0]) ** 2 + (KC[1] - LC[1]) ** 2 + (KC[2] - LC[2]) ** 2 > 4e-4,
+            bC = (KC[0] - lC[0]) ** 2 + (KC[1] - lC[1]) ** 2 + (KC[2] - lC[2]) ** 2 < 2025;
+          AC.seen = !0, LC[0] = KC[0], LC[1] = KC[1], LC[2] = KC[2], vC && (AC.lastMovingAt = DC), null !== AC.particles && (!bC || DC - AC.lastMovingAt > 500) && (AC.particles.stop(), AC.particles = null, oC--), vC && bC && null === AC.particles && oC < 32 && (AC.particles = CC.createParticles(AC.cosmetic ? aD : oD, {
+            pos: KC
+          }), oC++), null !== AC.particles && (AC.particles.moveTo(KC), AC.particles.setEmitRate(vC ? 12 : 0)), !vC && null === AC.particles && DC - Math.max(AC.lastMovingAt, AC.markedAt) > 2e3 && this.drops.delete(PC)
         }
       }
       dispose() {
-        for (const iW of this.drops.values()) {
-          var WW;
-          null === (WW = iW.particles) || void 0 === WW || WW.stop()
+        for (const DC of this.drops.values()) {
+          var CC;
+          null === (CC = DC.particles) || void 0 === CC || CC.stop()
         }
         this.drops.clear()
       }
     }
-    const ci = new Set;
+    const LD = new Set;
 
-    function wi() {
-      let WW;
-      const iW = new Li;
+    function vD() {
+      let CC;
+      const DC = new KD;
       return {
-        onCreate(iW) {
-          WW = iW
+        onCreate(DC) {
+          CC = DC
         },
-        onReceivedMessageFromServer(OW, mW) {
-          if (OW === zW) iW.yZ(WW, mW);
-          else if (OW === FW) {
-            const WW = mW,
-              iW = `${WW.id}|${WW.value}`;
-            ci.has(iW) || (ci.add(iW), (0, QW.e)({
-              id: WW.id,
-              value: WW.value
+        onReceivedMessageFromServer(lC, oC) {
+          if (lC === YC) DC.nc(CC, oC);
+          else if (lC === NC) {
+            const CC = oC,
+              DC = `${CC.id}|${CC.value}`;
+            LD.has(DC) || (LD.add(DC), (0, pC.f)({
+              id: CC.id,
+              value: CC.value
             }))
           }
         },
-        hZ() {
-          iW.hZ(WW)
+        jc() {
+          DC.jc(CC)
         },
         onClose() {
-          iW.dispose()
+          DC.dispose()
         }
       }
     }
 
-    function ti(WW, iW, OW, mW) {
+    function bD(CC, DC, lC, oC) {
       return {
-        cosmeticCompanions: aW(),
-        dialogue: MW(mW.localPlayerId),
-        fishing: UW(mW.localPlayerId),
-        furnaceSmoke: dW(),
-        ironChest: EW(),
-        localBlockBroken: (0, rW.b)(),
-        magnetLoot: wi()
+        cosmeticCompanions: gC(),
+        dialogue: EC(oC.localPlayerId),
+        fishing: iC(oC.localPlayerId),
+        furnaceSmoke: dC(),
+        ironChest: aC(),
+        localBlockBroken: (0, zC.c)(),
+        magnetLoot: vD()
       }
     }
 
-    function Zi(WW, iW) {
-      for (const EW of [WW, ...null !== iW && void 0 !== iW ? iW : []]) try {
-        var OW;
-        null === EW || void 0 === EW || null === (OW = EW.onClose) || void 0 === OW || OW.call(EW)
-      } catch (mW) {
-        console.error("Error in client onClose callback", mW)
+    function cD(CC, DC) {
+      for (const aC of [CC, ...null !== DC && void 0 !== DC ? DC : []]) try {
+        var lC;
+        null === aC || void 0 === aC || null === (lC = aC.onClose) || void 0 === lC || lC.call(aC)
+      } catch (oC) {
+        console.error("Error in client onClose callback", oC)
       }
     }
   },
-  9963: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => NW,
-      e: () => EW
+  10122: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC,
+      f: () => aC
     });
-    var mW = OW(27);
-    const EW = "localBlockBroken";
+    var oC = lC(29);
+    const aC = "localBlockBroken";
 
-    function NW() {
+    function PC() {
       return {
-        onPlayerChangeBlock(WW, iW, OW, NW, PW, LW) {
-          "Air" === LW && mW.l.iZ(EW)
+        onPlayerChangeBlock(CC, DC, lC, PC, AC, KC) {
+          "Air" === KC && oC.h.zb(aC)
         }
       }
     }
   },
-  40371: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => mW,
-      h: () => NW
+  41255: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => oC,
+      d: () => PC
     });
-    const mW = 1 / .6,
-      EW = {
+    const oC = 1 / .6,
+      aC = {
         kind: "smokePuff"
       };
-    class NW {
-      constructor(WW, iW, OW) {
-        this.style = WW, this.aZ = iW, this.half = OW, this.particles = null, this.lastFrame = -1
+    class PC {
+      constructor(CC, DC, lC) {
+        this.style = CC, this.mc = DC, this.half = lC, this.particles = null, this.lastFrame = -1
       }
-      emit(WW, iW, OW) {
-        let NW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        return OW !== this.lastFrame && (this.lastFrame = OW, this.particles || (this.particles = WW.createParticles(function(WW, iW) {
+      emit(CC, DC, lC) {
+        let PC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        return lC !== this.lastFrame && (this.lastFrame = lC, this.particles || (this.particles = CC.createParticles(function(CC, DC) {
           const [
-            [OW, NW, PW],
-            [LW, cW, wW]
-          ] = WW.colours;
+            [lC, PC, AC],
+            [KC, LC, vC]
+          ] = CC.colours;
           return {
-            texture: WW.soft ? EW : "square_particle",
-            aZ: iW,
-            minLifeTime: WW.life[0] / mW,
-            maxLifeTime: WW.life[1] / mW,
-            minEmitPower: WW.power[0] * mW,
-            maxEmitPower: WW.power[1] * mW,
-            minSize: WW.size[0],
-            maxSize: WW.size[1],
+            texture: CC.soft ? aC : "square_particle",
+            mc: DC,
+            minLifeTime: CC.life[0] / oC,
+            maxLifeTime: CC.life[1] / oC,
+            minEmitPower: CC.power[0] * oC,
+            maxEmitPower: CC.power[1] * oC,
+            minSize: CC.size[0],
+            maxSize: CC.size[1],
             emitRate: 0,
-            gravity: [0, WW.lift * mW * mW, 0],
-            dir1: [-WW.spread, 1, -WW.spread],
-            dir2: [WW.spread, 1, WW.spread],
+            gravity: [0, CC.lift * oC * oC, 0],
+            dir1: [-CC.spread, 1, -CC.spread],
+            dir2: [CC.spread, 1, CC.spread],
             colorGradients: [{
               timeFraction: 0,
-              minColor: [OW, NW, PW, WW.alpha],
-              maxColor: [LW, cW, wW, WW.alpha]
+              minColor: [lC, PC, AC, CC.alpha],
+              maxColor: [KC, LC, vC, CC.alpha]
             }, {
               timeFraction: 1,
-              minColor: [OW, NW, PW, 0],
-              maxColor: [LW, cW, wW, 0]
+              minColor: [lC, PC, AC, 0],
+              maxColor: [KC, LC, vC, 0]
             }],
-            blendMode: WW.blendMode
+            blendMode: CC.blendMode
           }
-        }(this.style, this.aZ), {
-          pos: iW,
+        }(this.style, this.mc), {
+          pos: DC,
           half: this.half
-        })), this.particles.moveTo(iW, this.half), this.particles.emit(NW), !0)
+        })), this.particles.moveTo(DC, this.half), this.particles.emit(PC), !0)
       }
       dispose() {
-        var WW;
-        null === (WW = this.particles) || void 0 === WW || WW.stop(), this.particles = null
+        var CC;
+        null === (CC = this.particles) || void 0 === CC || CC.stop(), this.particles = null
       }
     }
   },
-  5605: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => EW,
-      e: () => mW,
-      g: () => NW,
-      h: () => cW,
-      j: () => PW
+  5977: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => aC,
+      d: () => oC,
+      g: () => PC,
+      h: () => LC,
+      l: () => AC
     });
-    const mW = ["sine", "triangle", "square", "sawtooth"],
-      EW = 55,
-      NW = {
+    const oC = ["sine", "triangle", "square", "sawtooth"],
+      aC = 55,
+      PC = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1295,39 +1295,39 @@ export const modules = {
         }
       };
 
-    function PW(WW) {
-      return "string" !== typeof WW ? WW : Object.hasOwn(NW, WW) ? NW[WW] : null
+    function AC(CC) {
+      return "string" !== typeof CC ? CC : Object.hasOwn(PC, CC) ? PC[CC] : null
     }
 
-    function LW(WW, iW, OW) {
-      return Math.min(OW, Math.max(iW, WW))
+    function KC(CC, DC, lC) {
+      return Math.min(lC, Math.max(DC, CC))
     }
 
-    function cW(WW) {
-      const iW = LW(WW.durationMs, 10, 500),
-        OW = LW(WW.attackMs, 0, iW),
+    function LC(CC) {
+      const DC = KC(CC.durationMs, 10, 500),
+        lC = KC(CC.attackMs, 0, DC),
         {
-          intonation: EW
-        } = WW;
+          intonation: aC
+        } = CC;
       return {
-        waveform: mW.includes(WW.waveform) ? WW.waveform : "sine",
-        pitchHz: LW(WW.pitchHz, 20, 4e3),
-        glideSemitones: LW(WW.glideSemitones, -24, 24),
-        durationMs: iW,
-        attackMs: OW,
-        releaseMs: LW(WW.releaseMs, 0, iW - OW),
-        lowpassHz: null === WW.lowpassHz ? null : LW(WW.lowpassHz, 20, 2e4),
-        volume: LW(WW.volume, 0, 2),
+        waveform: oC.includes(CC.waveform) ? CC.waveform : "sine",
+        pitchHz: KC(CC.pitchHz, 20, 4e3),
+        glideSemitones: KC(CC.glideSemitones, -24, 24),
+        durationMs: DC,
+        attackMs: lC,
+        releaseMs: KC(CC.releaseMs, 0, DC - lC),
+        lowpassHz: null === CC.lowpassHz ? null : KC(CC.lowpassHz, 20, 2e4),
+        volume: KC(CC.volume, 0, 2),
         intonation: {
-          variationSemitones: LW(EW.variationSemitones, 0, 6),
-          declineSemitones: LW(EW.declineSemitones, 0, 12),
-          questionRiseSemitones: LW(EW.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: LW(EW.exclaimLiftSemitones, 0, 12)
+          variationSemitones: KC(aC.variationSemitones, 0, 6),
+          declineSemitones: KC(aC.declineSemitones, 0, 12),
+          questionRiseSemitones: KC(aC.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: KC(aC.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: LW(WW.syllableMs, 25, 200)
+        syllableMs: KC(CC.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

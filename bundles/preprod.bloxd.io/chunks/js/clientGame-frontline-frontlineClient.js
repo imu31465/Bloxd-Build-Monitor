@@ -1,242 +1,242 @@
 export const id = 18;
 export const ids = [18];
 export const modules = {
-  37868: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => jW,
-      h: () => UW,
-      l: () => xW,
-      o: () => ZW
+  38756: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => yC,
+      f: () => iC,
+      j: () => hC,
+      m: () => cC
     });
-    var mW = OW(35220),
-      EW = OW(3361),
-      NW = OW(3368),
-      PW = OW(9954),
-      LW = OW(1526),
-      cW = OW(62),
-      wW = OW(80),
-      tW = OW(1283);
+    var oC = lC(35823),
+      aC = lC(3597),
+      PC = lC(3603),
+      AC = lC(10116),
+      KC = lC(1692),
+      LC = lC(81),
+      vC = lC(100),
+      bC = lC(1431);
 
-    function ZW() {
-      var WW;
-      return (0, LW.g)(EW.g, (0, EW.F)()), (0, tW.jsx)(tW.Fragment, {
-        children: null === (WW = (0, EW.F)()) || void 0 === WW ? void 0 : WW.content
+    function cC() {
+      var CC;
+      return (0, KC.k)(aC.g, (0, aC.w)()), (0, bC.jsx)(bC.Fragment, {
+        children: null === (CC = (0, aC.w)()) || void 0 === CC ? void 0 : CC.content
       })
     }
 
-    function xW(WW) {
-      var iW;
+    function hC(CC) {
+      var DC;
       let {
-        show: OW
-      } = WW;
-      (0, LW.g)(EW.g, (0, EW.F)());
-      const wW = null === (iW = (0, EW.F)()) || void 0 === iW ? void 0 : iW.menu;
-      return (0, cW.useEffect)((() => {
-        var WW;
-        OW || (null === wW || void 0 === wW || null === (WW = wW.onClose) || void 0 === WW || WW.call(wW), (0, NW.s)())
-      }), [OW, wW]), (0, cW.useEffect)((() => OW ? (0, PW.e)(NW.C, NW.f) : void 0), [OW]), (0, tW.jsx)(mW.d, {
-        showing: OW,
+        show: lC
+      } = CC;
+      (0, KC.k)(aC.g, (0, aC.w)());
+      const vC = null === (DC = (0, aC.w)()) || void 0 === DC ? void 0 : DC.menu;
+      return (0, LC.useEffect)((() => {
+        var CC;
+        lC || (null === vC || void 0 === vC || null === (CC = vC.onClose) || void 0 === CC || CC.call(vC), (0, PC.q)())
+      }), [lC, vC]), (0, LC.useEffect)((() => lC ? (0, AC.g)(PC.B, PC.i) : void 0), [lC]), (0, bC.jsx)(oC.e, {
+        showing: lC,
         globallyUniqueKey: "clientGameMenu",
-        children: null === wW || void 0 === wW ? void 0 : wW.content
+        children: null === vC || void 0 === vC ? void 0 : vC.content
       })
     }
-    const lW = new Map,
-      AW = new Set;
+    const kC = new Map,
+      QC = new Set;
 
-    function bW(WW, iW) {
-      iW ? lW.set(WW, iW) : lW.delete(WW);
-      for (const OW of AW) OW()
+    function rC(CC, DC) {
+      DC ? kC.set(CC, DC) : kC.delete(CC);
+      for (const lC of QC) lC()
     }
 
-    function jW(WW) {
+    function yC(CC) {
       let {
-        placement: iW = "bottom"
-      } = WW;
-      const OW = (0, cW.useRef)(null);
-      return (0, cW.useLayoutEffect)((() => {
-        const WW = OW.current;
-        return bW(iW, WW), () => {
-          lW.get(iW) === WW && bW(iW, null)
+        placement: DC = "bottom"
+      } = CC;
+      const lC = (0, LC.useRef)(null);
+      return (0, LC.useLayoutEffect)((() => {
+        const CC = lC.current;
+        return rC(DC, CC), () => {
+          kC.get(DC) === CC && rC(DC, null)
         }
-      }), [iW]), (0, tW.jsx)("div", {
-        ref: OW,
-        id: `clientGameHud-${iW}`,
+      }), [DC]), (0, bC.jsx)("div", {
+        ref: lC,
+        id: `clientGameHud-${DC}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function UW(WW) {
+    function iC(CC) {
       let {
-        children: iW,
-        placement: OW = "bottom"
-      } = WW;
-      const [mW, EW] = (0, cW.useState)((() => {
-        var WW;
-        return null !== (WW = lW.get(OW)) && void 0 !== WW ? WW : null
+        children: DC,
+        placement: lC = "bottom"
+      } = CC;
+      const [oC, aC] = (0, LC.useState)((() => {
+        var CC;
+        return null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null
       }));
-      return (0, cW.useEffect)((() => {
-        const WW = () => {
-          var WW;
-          EW(null !== (WW = lW.get(OW)) && void 0 !== WW ? WW : null)
+      return (0, LC.useEffect)((() => {
+        const CC = () => {
+          var CC;
+          aC(null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null)
         };
-        return AW.add(WW), WW(), () => {
-          AW.delete(WW)
+        return QC.add(CC), CC(), () => {
+          QC.delete(CC)
         }
-      }), [OW]), mW ? (0, wW.createPortal)(iW, mW) : null
+      }), [lC]), oC ? (0, vC.createPortal)(DC, oC) : null
     }
   },
-  35220: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW
+  35823: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC
     });
-    var mW = OW(5243),
-      EW = OW(5251);
+    var oC = lC(5590),
+      aC = lC(5593);
 
-    function NW(WW) {
+    function PC(CC) {
       let {
-        children: iW,
-        showing: OW,
-        globallyUniqueKey: NW,
-        alwaysMountChildren: PW = !1,
-        doGameplayStartStopOnShow: LW = !0,
-        keepsMovement: cW = !1
-      } = WW;
-      return (0, EW.b)(!0, OW, NW, cW), (0, mW.b)(LW, OW), OW || PW ? iW : null
+        children: DC,
+        showing: lC,
+        globallyUniqueKey: PC,
+        alwaysMountChildren: AC = !1,
+        doGameplayStartStopOnShow: KC = !0,
+        keepsMovement: LC = !1
+      } = CC;
+      return (0, aC.c)(!0, lC, PC, LC), (0, oC.c)(KC, lC), lC || AC ? DC : null
     }
   },
-  37919: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => LW,
-      e: () => cW,
-      h: () => wW,
-      i: () => tW,
-      j: () => AW
+  35967: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => KC,
+      g: () => LC,
+      j: () => vC,
+      k: () => bC,
+      o: () => QC
     });
-    var mW = OW(62),
-      EW = OW(4275),
-      NW = OW(3457),
-      PW = OW(27);
-    const LW = 8,
-      cW = "InGameHeaderContainer",
-      wW = "TopRightElements";
+    var oC = lC(81),
+      aC = lC(4542),
+      PC = lC(3691),
+      AC = lC(29);
+    const KC = 8,
+      LC = "InGameHeaderContainer",
+      vC = "TopRightElements";
 
-    function tW(WW) {
-      const [iW] = (0, EW.d)(), [OW, NW] = (0, mW.useState)(!1);
-      return (0, mW.useLayoutEffect)((() => {
-        if (!WW) return;
-        const iW = document.querySelector(`.${cW}`),
-          OW = document.querySelector(`.${wW}`),
-          mW = () => {
-            const mW = WW.getBoundingClientRect(),
-              EW = iW ? iW.getBoundingClientRect().right : 0,
-              PW = OW ? OW.getBoundingClientRect().left : window.innerWidth,
-              cW = mW.left < EW + LW,
-              wW = mW.right > PW - LW;
-            NW(cW || wW)
+    function bC(CC) {
+      const [DC] = (0, aC.b)(), [lC, PC] = (0, oC.useState)(!1);
+      return (0, oC.useLayoutEffect)((() => {
+        if (!CC) return;
+        const DC = document.querySelector(`.${LC}`),
+          lC = document.querySelector(`.${vC}`),
+          oC = () => {
+            const oC = CC.getBoundingClientRect(),
+              aC = DC ? DC.getBoundingClientRect().right : 0,
+              AC = lC ? lC.getBoundingClientRect().left : window.innerWidth,
+              LC = oC.left < aC + KC,
+              vC = oC.right > AC - KC;
+            PC(LC || vC)
           };
-        mW();
-        const EW = new ResizeObserver(mW);
-        return EW.observe(WW), iW && EW.observe(iW), OW && EW.observe(OW), () => {
-          EW.disconnect()
+        oC();
+        const aC = new ResizeObserver(oC);
+        return aC.observe(CC), DC && aC.observe(DC), lC && aC.observe(lC), () => {
+          aC.disconnect()
         }
-      }), [WW, iW]), OW
+      }), [CC, DC]), lC
     }
-    const ZW = `.InGameUi .${cW}`,
-      xW = [ZW, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      lW = 1e3;
+    const cC = `.InGameUi .${LC}`,
+      hC = [cC, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      kC = 1e3;
 
-    function AW(WW) {
-      let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WW,
-        OW = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [EW, cW] = (0, mW.useState)(null);
-      return (0, mW.useLayoutEffect)((() => {
-        if (!WW) return;
-        const mW = new ResizeObserver((() => {
-          wW()
+    function QC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC,
+        lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [aC, LC] = (0, oC.useState)(null);
+      return (0, oC.useLayoutEffect)((() => {
+        if (!CC) return;
+        const oC = new ResizeObserver((() => {
+          vC()
         }));
-        mW.observe(WW), iW && iW !== WW && mW.observe(iW);
-        let EW = [];
+        oC.observe(CC), DC && DC !== CC && oC.observe(DC);
+        let aC = [];
 
-        function wW() {
-          var NW, PW, wW;
-          const tW = WW.getBoundingClientRect(),
-            lW = function() {
-              const WW = xW.map((WW => document.querySelector(WW))).filter((WW => null !== WW));
-              for (const iW of WW) EW.includes(iW) || mW.observe(iW);
-              for (const iW of EW) WW.includes(iW) || mW.unobserve(iW);
-              return EW = WW, WW
+        function vC() {
+          var PC, AC, vC;
+          const bC = CC.getBoundingClientRect(),
+            kC = function() {
+              const CC = hC.map((CC => document.querySelector(CC))).filter((CC => null !== CC));
+              for (const DC of CC) aC.includes(DC) || oC.observe(DC);
+              for (const DC of aC) CC.includes(DC) || oC.unobserve(DC);
+              return aC = CC, CC
             }(),
-            AW = lW.filter((WW => {
-              const iW = WW.getBoundingClientRect();
-              return iW.width > 0 && iW.height > 0 && tW.left < iW.right + LW && tW.right > iW.left - LW
+            QC = kC.filter((CC => {
+              const DC = CC.getBoundingClientRect();
+              return DC.width > 0 && DC.height > 0 && bC.left < DC.right + KC && bC.right > DC.left - KC
             }));
-          if (0 === AW.length && !OW) return void cW(null);
-          const bW = lW.find((WW => WW.matches(ZW))),
-            jW = Math.max(null !== (NW = null === bW || void 0 === bW ? void 0 : bW.getBoundingClientRect().bottom) && void 0 !== NW ? NW : 0, ...AW.map((WW => WW.getBoundingClientRect().bottom))),
-            UW = null !== (PW = null === iW || void 0 === iW || null === (wW = iW.offsetParent) || void 0 === wW ? void 0 : wW.getBoundingClientRect().top) && void 0 !== PW ? PW : 0;
-          cW(Math.ceil(jW + LW / 2) - Math.round(UW))
+          if (0 === QC.length && !lC) return void LC(null);
+          const rC = kC.find((CC => CC.matches(cC))),
+            yC = Math.max(null !== (PC = null === rC || void 0 === rC ? void 0 : rC.getBoundingClientRect().bottom) && void 0 !== PC ? PC : 0, ...QC.map((CC => CC.getBoundingClientRect().bottom))),
+            iC = null !== (AC = null === DC || void 0 === DC || null === (vC = DC.offsetParent) || void 0 === vC ? void 0 : vC.getBoundingClientRect().top) && void 0 !== AC ? AC : 0;
+          LC(Math.ceil(yC + KC / 2) - Math.round(iC))
         }
-        const tW = setInterval(wW, lW);
-        wW(), window.addEventListener("resize", wW);
-        const AW = (0, PW.n)(NW.d, wW);
+        const bC = setInterval(vC, kC);
+        vC(), window.addEventListener("resize", vC);
+        const QC = (0, AC.j)(PC.f, vC);
         return () => {
-          mW.disconnect(), clearInterval(tW), window.removeEventListener("resize", wW), AW()
+          oC.disconnect(), clearInterval(bC), window.removeEventListener("resize", vC), QC()
         }
-      }), [WW, iW, OW]), EW
+      }), [CC, DC, lC]), aC
     }
   },
-  37888: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => PW,
-      e: () => EW,
-      f: () => NW
+  38770: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => AC,
+      e: () => aC,
+      i: () => PC
     });
-    var mW = OW(62);
+    var oC = lC(81);
 
-    function EW(WW) {
-      return LW(WW, cW)
+    function aC(CC) {
+      return KC(CC, LC)
     }
 
-    function NW(WW) {
-      return LW(WW, wW)
+    function PC(CC) {
+      return KC(CC, vC)
     }
 
-    function PW(WW) {
-      return `${Math.floor(WW/60)}:${String(WW%60).padStart(2,"0")}`
+    function AC(CC) {
+      return `${Math.floor(CC/60)}:${String(CC%60).padStart(2,"0")}`
     }
 
-    function LW(WW, iW) {
-      const [, OW] = (0, mW.useState)(null);
-      return (0, mW.useEffect)((() => {
-        if (0 === WW) return;
-        const mW = window.setInterval((() => {
-          const mW = iW(WW);
-          OW((iW => (null === iW || void 0 === iW ? void 0 : iW.endsAt) === WW && iW.value === mW ? iW : {
-            endsAt: WW,
-            value: mW
+    function KC(CC, DC) {
+      const [, lC] = (0, oC.useState)(null);
+      return (0, oC.useEffect)((() => {
+        if (0 === CC) return;
+        const oC = window.setInterval((() => {
+          const oC = DC(CC);
+          lC((DC => (null === DC || void 0 === DC ? void 0 : DC.endsAt) === CC && DC.value === oC ? DC : {
+            endsAt: CC,
+            value: oC
           }))
         }), 250);
         return () => {
-          window.clearInterval(mW)
+          window.clearInterval(oC)
         }
-      }), [WW, iW]), iW(WW)
+      }), [CC, DC]), DC(CC)
     }
 
-    function cW(WW) {
-      return (WW - performance.now()) / 1e3
+    function LC(CC) {
+      return (CC - performance.now()) / 1e3
     }
 
-    function wW(WW) {
-      return Math.max(0, Math.ceil(cW(WW)))
+    function vC(CC) {
+      return Math.max(0, Math.ceil(LC(CC)))
     }
   },
-  37917: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW
+  38808: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => aC
     });
-    const mW = [{
+    const oC = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -253,148 +253,148 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function EW(WW, iW, OW) {
-      const EW = Math.abs(WW - iW),
-        NW = Date.now() - OW;
-      for (const PW of mW)
-        if (WW < PW.maxDist) return EW >= PW.hardUpdateDist || NW > PW.timeBetweenSoftChecks && EW >= PW.softUpdateDist;
+    function aC(CC, DC, lC) {
+      const aC = Math.abs(CC - DC),
+        PC = Date.now() - lC;
+      for (const AC of oC)
+        if (CC < AC.maxDist) return aC >= AC.hardUpdateDist || PC > AC.timeBetweenSoftChecks && aC >= AC.softUpdateDist;
       return !1
     }
   },
-  9954: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW,
-      e: () => EW
+  10116: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC,
+      g: () => aC
     });
-    let mW = null;
-    const EW = function(WW) {
-        const iW = {
-          cycle: WW,
+    let oC = null;
+    const aC = function(CC) {
+        const DC = {
+          cycle: CC,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return mW = iW, () => {
-          mW === iW && (mW = null)
+        return oC = DC, () => {
+          oC === DC && (oC = null)
         }
       },
-      NW = () => {
-        var WW;
-        return null !== (WW = mW) && void 0 !== WW && WW.canCycle() ? mW.cycle : null
+      PC = () => {
+        var CC;
+        return null !== (CC = oC) && void 0 !== CC && CC.canCycle() ? oC.cycle : null
       }
   },
-  39739: (WW, iW, OW) => {
-    function mW(WW, iW, OW) {
-      var mW;
+  40619: (CC, DC, lC) => {
+    function oC(CC, DC, lC) {
+      var oC;
       const {
-        width: EW,
-        height: NW
-      } = OW, PW = null !== (mW = WW.text) && void 0 !== mW ? mW : WW, LW = (PW.x / 100 - .5) * EW, cW = (PW.y / 100 - .5) * NW, wW = EW / 2 - iW.x;
-      if (null !== WW.text && Math.abs(LW) <= wW && cW >= iW.top - NW / 2 && cW <= NW / 2 - iW.bottom) return {
-        x: PW.x,
-        y: PW.y
+        width: aC,
+        height: PC
+      } = lC, AC = null !== (oC = CC.text) && void 0 !== oC ? oC : CC, KC = (AC.x / 100 - .5) * aC, LC = (AC.y / 100 - .5) * PC, vC = aC / 2 - DC.x;
+      if (null !== CC.text && Math.abs(KC) <= vC && LC >= DC.top - PC / 2 && LC <= PC / 2 - DC.bottom) return {
+        x: AC.x,
+        y: AC.y
       };
-      const tW = Math.min(0 === LW ? 1 / 0 : wW / Math.abs(LW), cW > 0 ? (NW / 2 - iW.bottom) / cW : cW < 0 ? (iW.top - NW / 2) / cW : 1 / 0);
-      return !Number.isFinite(tW) || tW < 0 ? {
+      const bC = Math.min(0 === KC ? 1 / 0 : vC / Math.abs(KC), LC > 0 ? (PC / 2 - DC.bottom) / LC : LC < 0 ? (DC.top - PC / 2) / LC : 1 / 0);
+      return !Number.isFinite(bC) || bC < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + LW * tW / EW * 100,
-        y: 50 + cW * tW / NW * 100
+        x: 50 + KC * bC / aC * 100,
+        y: 50 + LC * bC / PC * 100
       }
     }
-    OW.d(iW, {
-      b: () => mW
+    lC.d(DC, {
+      e: () => oC
     })
   },
-  40712: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW
+  41628: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => aC
     });
-    const mW = 1e3;
+    const oC = 1e3;
 
-    function EW(WW, iW) {
-      const OW = performance.now() + WW;
-      return 0 !== iW && Math.abs(OW - iW) < mW ? iW : OW
+    function aC(CC, DC) {
+      const lC = performance.now() + CC;
+      return 0 !== DC && Math.abs(lC - DC) < oC ? DC : lC
     }
   },
-  40719: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => cW
+  41632: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => LC
     });
-    var mW = OW(37917),
-      EW = OW(1172),
-      NW = OW(1244),
-      PW = OW(39679),
-      LW = OW(39739);
-    class cW {
-      constructor(WW, iW) {
-        var OW;
-        this.classes = WW, this.distanceKey = iW, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var oC = lC(38808),
+      aC = lC(1312),
+      PC = lC(1386),
+      AC = lC(40568),
+      KC = lC(40619);
+    class LC {
+      constructor(CC, DC) {
+        var lC;
+        this.classes = CC, this.distanceKey = DC, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.JA = !1, this.Lk = () => {
+        }, this.render = null, this.uQ = !1, this.aE = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.Lk), null === (OW = window.visualViewport) || void 0 === OW || OW.addEventListener("resize", this.Lk)
+        }, window.addEventListener("resize", this.aE), null === (lC = window.visualViewport) || void 0 === lC || lC.addEventListener("resize", this.aE)
       }
-      bindMarker(WW) {
-        const iW = this.refs.get(WW);
-        if (iW) return iW;
-        const OW = iW => {
-          var mW;
-          null === (mW = this.markers.get(WW)) || void 0 === mW || mW.stopObserving(), this.markers.delete(WW), iW && !this.JA ? (this.markers.set(WW, this.mount(iW)), this.refs.set(WW, OW)) : this.refs.delete(WW)
+      bindMarker(CC) {
+        const DC = this.refs.get(CC);
+        if (DC) return DC;
+        const lC = DC => {
+          var oC;
+          null === (oC = this.markers.get(CC)) || void 0 === oC || oC.stopObserving(), this.markers.delete(CC), DC && !this.uQ ? (this.markers.set(CC, this.mount(DC)), this.refs.set(CC, lC)) : this.refs.delete(CC)
         };
-        return this.refs.set(WW, OW), OW
+        return this.refs.set(CC, lC), lC
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(WW) {
-        this.render = WW
+      setRender(CC) {
+        this.render = CC
       }
-      update(WW, iW, OW, mW, EW) {
-        const NW = this.markers.get(WW);
-        NW && (NW.target ??= [0, 0, 0], NW.target[0] = iW, NW.target[1] = OW, NW.target[2] = mW, this.place(NW), this.zi(NW, EW && Math.hypot(iW - EW[0], OW - EW[1], mW - EW[2])))
+      update(CC, DC, lC, oC, aC) {
+        const PC = this.markers.get(CC);
+        PC && (PC.target ??= [0, 0, 0], PC.target[0] = DC, PC.target[1] = lC, PC.target[2] = oC, this.place(PC), this.TD(PC, aC && Math.hypot(DC - aC[0], lC - aC[1], oC - aC[2])))
       }
       dispose() {
-        var WW;
-        this.JA = !0, window.removeEventListener("resize", this.Lk), null === (WW = window.visualViewport) || void 0 === WW || WW.removeEventListener("resize", this.Lk);
-        for (const iW of this.markers.values()) iW.stopObserving();
+        var CC;
+        this.uQ = !0, window.removeEventListener("resize", this.aE), null === (CC = window.visualViewport) || void 0 === CC || CC.removeEventListener("resize", this.aE);
+        for (const DC of this.markers.values()) DC.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(WW) {
+      place(CC) {
         const {
-          render: iW,
-          viewport: OW
+          render: DC,
+          viewport: lC
         } = this;
-        if (!iW || !WW.target) return;
-        const mW = (50 - iW.screenBandPct.y) / 100 * OW.height,
-          EW = {
-            x: WW.halfSize.width + 8,
-            top: WW.halfSize.height + 8,
-            bottom: WW.halfSize.height + WW.labelsBelow + mW
+        if (!DC || !CC.target) return;
+        const oC = (50 - DC.screenBandPct.y) / 100 * lC.height,
+          aC = {
+            x: CC.halfSize.width + 8,
+            top: CC.halfSize.height + 8,
+            bottom: CC.halfSize.height + CC.labelsBelow + oC
           },
-          NW = iW.projectWorldPosToViewport(WW.target),
-          cW = null !== NW && void 0 !== NW ? NW : iW.projectWorldPosToScreenPos(WW.target),
-          wW = (0, LW.b)({
-            x: cW.x,
-            y: cW.y,
-            text: NW
-          }, EW, OW);
-        (0, PW.e)(WW.root, Math.round(100 * wW.x) / 100, Math.round(100 * wW.y) / 100)
+          PC = DC.projectWorldPosToViewport(CC.target),
+          LC = null !== PC && void 0 !== PC ? PC : DC.projectWorldPosToScreenPos(CC.target),
+          vC = (0, KC.e)({
+            x: LC.x,
+            y: LC.y,
+            text: PC
+          }, aC, lC);
+        (0, AC.e)(CC.root, Math.round(100 * vC.x) / 100, Math.round(100 * vC.y) / 100)
       }
-      zi(WW, iW) {
-        if (null === iW) return void(null !== WW.metres && (WW.metres = null, WW.distance.textContent = ""));
-        const OW = Date.now();
-        (null === WW.metres || (0, mW.e)(iW, WW.metres, WW.metresShownAt)) && (WW.metres = Math.round(iW), WW.metresShownAt = OW, WW.distance.textContent = (0, EW.u)(NW.e.get().getCurrentLanguageCode(), this.distanceKey, {
-          distance: String(WW.metres)
+      TD(CC, DC) {
+        if (null === DC) return void(null !== CC.metres && (CC.metres = null, CC.distance.textContent = ""));
+        const lC = Date.now();
+        (null === CC.metres || (0, oC.c)(DC, CC.metres, CC.metresShownAt)) && (CC.metres = Math.round(DC), CC.metresShownAt = lC, CC.distance.textContent = (0, aC.A)(PC.e.get().getCurrentLanguageCode(), this.distanceKey, {
+          distance: String(CC.metres)
         }))
       }
-      mount(WW) {
-        const iW = {
-            root: WW,
-            distance: WW.querySelector(`.${this.classes.distance}`),
+      mount(CC) {
+        const DC = {
+            root: CC,
+            distance: CC.querySelector(`.${this.classes.distance}`),
             halfSize: {
               width: 0,
               height: 0
@@ -405,36 +405,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          OW = WW.querySelector(`.${this.classes.labels}`),
-          mW = new ResizeObserver((() => {
-            iW.halfSize = {
-              width: Math.max(WW.offsetWidth, OW.offsetWidth) / 2,
-              height: WW.offsetHeight / 2
-            }, iW.labelsBelow = OW.offsetTop + OW.offsetHeight - WW.offsetHeight, this.place(iW)
+          lC = CC.querySelector(`.${this.classes.labels}`),
+          oC = new ResizeObserver((() => {
+            DC.halfSize = {
+              width: Math.max(CC.offsetWidth, lC.offsetWidth) / 2,
+              height: CC.offsetHeight / 2
+            }, DC.labelsBelow = lC.offsetTop + lC.offsetHeight - CC.offsetHeight, this.place(DC)
           }));
-        return mW.observe(WW, {
+        return oC.observe(CC, {
           box: "border-box"
-        }), mW.observe(OW, {
+        }), oC.observe(lC, {
           box: "border-box"
-        }), iW.stopObserving = () => {
-          mW.disconnect()
-        }, iW
+        }), DC.stopObserving = () => {
+          oC.disconnect()
+        }, DC
       }
     }
   },
-  40701: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      default: () => wi
+  41602: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => vD
     });
-    const mW = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back"];
-    var EW = OW(62),
-      NW = OW(3361),
-      PW = OW(40706),
-      LW = OW(38195),
-      cW = OW(37898),
-      wW = OW(1856),
-      tW = OW(27);
-    const ZW = {
+    const oC = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back"];
+    var aC = lC(81),
+      PC = lC(3597),
+      AC = lC(41611),
+      KC = lC(39094),
+      LC = lC(38783),
+      vC = lC(2004),
+      bC = lC(29);
+    const cC = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -460,187 +460,187 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const xW = 32;
+    const hC = 32;
 
-    function lW(WW, iW, OW, mW) {
+    function kC(CC, DC, lC, oC) {
       return {
         tag: "line",
         attrs: {
-          x1: WW,
-          y1: iW,
-          x2: OW,
-          y2: mW,
+          x1: CC,
+          y1: DC,
+          x2: lC,
+          y2: oC,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function AW(WW) {
+    function QC(CC) {
       return {
         tag: "circle",
         attrs: {
-          cx: xW,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xW,
-          r: WW,
+          cx: hC,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hC,
+          r: CC,
           class: "Fill"
         }
       }
     }
 
-    function bW(WW, iW) {
+    function rC(CC, DC) {
       return {
         tag: "path",
         attrs: {
-          d: WW,
-          "stroke-width": iW
+          d: CC,
+          "stroke-width": DC
         }
       }
     }
 
-    function jW(WW, iW, OW) {
+    function yC(CC, DC, lC) {
       return {
         tag: "circle",
         attrs: {
-          cx: xW,
-          cy: xW,
-          r: WW,
-          "stroke-width": iW,
-          class: OW
+          cx: hC,
+          cy: hC,
+          r: CC,
+          "stroke-width": DC,
+          class: lC
         }
       }
     }
 
-    function UW(WW, iW, OW) {
+    function iC(CC, DC, lC) {
       return {
         tag: "text",
         attrs: {
-          x: WW,
-          y: iW,
+          x: CC,
+          y: DC,
           class: "Fill Label"
         },
-        text: OW
+        text: lC
       }
     }
-    const kW = {
-      pistol: WW => [lW(xW, xW - WW - 5, xW, xW - WW), lW(xW - WW - 5, xW, xW - WW, xW), lW(xW + WW, xW, xW + WW + 5, xW), AW(1.4)],
-      rifle: WW => [lW(xW, xW - WW - 8, xW, xW - WW), lW(xW, xW + WW, xW, xW + WW + 8), lW(xW - WW - 8, xW, xW - WW, xW), lW(xW + WW, xW, xW + WW + 8, xW), AW(1)],
-      smg: WW => {
-        const iW = Math.PI / 2,
-          OW = [];
-        for (let PW = 0; PW < 4; PW++) OW.push((EW = PW * iW + .35, NW = (PW + 1) * iW - .35, bW(`M${xW+(mW=6+WW)*Math.cos(EW)} ${xW+mW*Math.sin(EW)} A${mW} ${mW} 0 0 1 ${xW+mW*Math.cos(NW)} ${xW+mW*Math.sin(NW)}`, 2)));
-        var mW, EW, NW;
-        return [...OW, AW(1.4)]
+    const XC = {
+      pistol: CC => [kC(hC, hC - CC - 5, hC, hC - CC), kC(hC - CC - 5, hC, hC - CC, hC), kC(hC + CC, hC, hC + CC + 5, hC), QC(1.4)],
+      rifle: CC => [kC(hC, hC - CC - 8, hC, hC - CC), kC(hC, hC + CC, hC, hC + CC + 8), kC(hC - CC - 8, hC, hC - CC, hC), kC(hC + CC, hC, hC + CC + 8, hC), QC(1)],
+      smg: CC => {
+        const DC = Math.PI / 2,
+          lC = [];
+        for (let AC = 0; AC < 4; AC++) lC.push((aC = AC * DC + .35, PC = (AC + 1) * DC - .35, rC(`M${hC+(oC=6+CC)*Math.cos(aC)} ${hC+oC*Math.sin(aC)} A${oC} ${oC} 0 0 1 ${hC+oC*Math.cos(PC)} ${hC+oC*Math.sin(PC)}`, 2)));
+        var oC, aC, PC;
+        return [...lC, QC(1.4)]
       },
-      shotgun: WW => [jW(WW, 3, "Ring Outline"), jW(WW, 1.5, "Ring")],
-      marksman: WW => [bW(`M${26-WW/2} ${39+WW/2} L32 33 L${38+WW/2} ${39+WW/2}`, 2), lW(14 - WW, xW, 24 - WW, xW, 1.5), lW(40 + WW, xW, 50 + WW, xW, 1.5), lW(14 - WW, 30, 14 - WW, 34, 1.5), lW(50 + WW, 30, 50 + WW, 34, 1.5)],
-      machineGun: WW => {
-        const iW = 10 + WW,
-          OW = [];
-        for (const [mW, EW] of [
+      shotgun: CC => [yC(CC, 3, "Ring Outline"), yC(CC, 1.5, "Ring")],
+      marksman: CC => [rC(`M${26-CC/2} ${39+CC/2} L32 33 L${38+CC/2} ${39+CC/2}`, 2), kC(14 - CC, hC, 24 - CC, hC, 1.5), kC(40 + CC, hC, 50 + CC, hC, 1.5), kC(14 - CC, 30, 14 - CC, 34, 1.5), kC(50 + CC, 30, 50 + CC, 34, 1.5)],
+      machineGun: CC => {
+        const DC = 10 + CC,
+          lC = [];
+        for (const [oC, aC] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) OW.push(bW(`M${xW+mW*iW} ${xW+EW*(iW-5)} L${xW+mW*iW} ${xW+EW*iW} L${xW+mW*(iW-5)} ${xW+EW*iW}`, 2));
-        return [...OW, lW(xW, 28, xW, 36, 1.5), lW(28, xW, 36, xW, 1.5)]
+          ]) lC.push(rC(`M${hC+oC*DC} ${hC+aC*(DC-5)} L${hC+oC*DC} ${hC+aC*DC} L${hC+oC*(DC-5)} ${hC+aC*DC}`, 2));
+        return [...lC, kC(hC, 28, hC, 36, 1.5), kC(28, hC, 36, hC, 1.5)]
       },
-      launcher: () => [lW(14, 30, 50, 30, 1.5), lW(xW, 24, xW, 52, 1.5), lW(28, 38, 36, 38, 1.5), lW(29, 44, 35, 44, 1.5), lW(30, 50, 34, 50, 1.5), UW(38, 40, "100"), UW(37, 46, "200"), AW(1.4, 30)],
-      melee: () => [bW("M32 26 L38 32 L32 38 L26 32 Z", 1.5), AW(1.2)],
-      throwable: () => [AW(1.6)]
+      launcher: () => [kC(14, 30, 50, 30, 1.5), kC(hC, 24, hC, 52, 1.5), kC(28, 38, 36, 38, 1.5), kC(29, 44, 35, 44, 1.5), kC(30, 50, 34, 50, 1.5), iC(38, 40, "100"), iC(37, 46, "200"), QC(1.4, 30)],
+      melee: () => [rC("M32 26 L38 32 L32 38 L26 32 Z", 1.5), QC(1.2)],
+      throwable: () => [QC(1.6)]
     };
 
-    function sW(WW) {
+    function RC(CC) {
       let {
-        tag: iW,
-        attrs: OW,
-        text: mW
-      } = WW, EW = `<${iW}`;
-      for (const [NW, PW] of Object.entries(OW)) EW += ` ${NW}="${PW}"`;
-      return void 0 === mW ? `${EW}/>` : `${EW}>${mW}</${iW}>`
+        tag: DC,
+        attrs: lC,
+        text: oC
+      } = CC, aC = `<${DC}`;
+      for (const [PC, AC] of Object.entries(lC)) aC += ` ${PC}="${AC}"`;
+      return void 0 === oC ? `${aC}/>` : `${aC}>${oC}</${DC}>`
     }
-    class MW {
-      constructor(WW, iW) {
-        this.api = WW, this.localPlayerId = iW, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = WW => {
-          this.element = WW, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, WW && !this.enabled && (WW.style.display = "none")
+    class EC {
+      constructor(CC, DC) {
+        this.api = CC, this.localPlayerId = DC, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = CC => {
+          this.element = CC, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, CC && !this.enabled && (CC.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, wW.getRemInPx)()))
-        }, this.tokens = [tW.l.subscribe("aimingOverlay", (WW => {
-          this.sniperOverlay = "sniper" === WW
-        })), tW.l.subscribe("mouseState", (WW => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, vC.getRemInPx)()))
+        }, this.tokens = [bC.h.subscribe("aimingOverlay", (CC => {
+          this.sniperOverlay = "sniper" === CC
+        })), bC.h.subscribe("mouseState", (CC => {
           let {
-            isDown: iW
-          } = WW;
-          this.mouseDown = iW
+            isDown: DC
+          } = CC;
+          this.mouseDown = DC
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      WK(WW) {
-        WW !== this.enabled && (this.enabled = WW, this.drawnVisible = null, WW || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      fn(CC) {
+        CC !== this.enabled && (this.enabled = CC, this.drawnVisible = null, CC || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(WW, iW) {
-        var OW, mW;
+      frame(CC, DC) {
+        var lC, oC;
         if (!this.enabled) return;
         const {
-          api: EW
-        } = this, NW = EW.isAlive(this.localPlayerId) && null !== (OW = null === (mW = EW.kOW(this.localPlayerId)) || void 0 === mW ? void 0 : mW.name) && void 0 !== OW ? OW : null, PW = (LW = NW) && ZW[LW] || null;
-        var LW;
-        if (this.setOwnsCrosshair(null !== PW), !this.element) return;
-        const cW = EW.getHeldGunInaccuracy(),
-          wW = null !== cW,
-          tW = null !== PW && !this.sniperOverlay && EW.isCrosshairShown();
-        if (tW !== this.drawnVisible && (this.drawnVisible = tW, this.element.style.display = tW ? "block" : "none"), !tW) return;
-        const xW = wW ? function(WW) {
-            return "launcher" === WW || "melee" === WW || "throwable" === WW ? "none" : "shotgun" === WW ? "cone" : "offset"
-          }(PW) : "none",
-          lW = null !== cW && void 0 !== cW ? cW : 0;
-        "cone" === xW ? this.drawCone(PW, this.coneRadiusVh(lW, iW) * this.gapPerVh, WW) : (this.coneDrawn = !1, this.draw(PW, "none" === xW ? 2 : this.offsetGap(lW)));
-        const AW = !wW && this.mouseDown;
-        AW !== this.drawnPressed && (this.drawnPressed = AW, this.element.classList.toggle("Pressed", AW))
+          api: aC
+        } = this, PC = aC.isAlive(this.localPlayerId) && null !== (lC = null === (oC = aC.joC(this.localPlayerId)) || void 0 === oC ? void 0 : oC.name) && void 0 !== lC ? lC : null, AC = (KC = PC) && cC[KC] || null;
+        var KC;
+        if (this.setOwnsCrosshair(null !== AC), !this.element) return;
+        const LC = aC.getHeldGunInaccuracy(),
+          vC = null !== LC,
+          bC = null !== AC && !this.sniperOverlay && aC.isCrosshairShown();
+        if (bC !== this.drawnVisible && (this.drawnVisible = bC, this.element.style.display = bC ? "block" : "none"), !bC) return;
+        const hC = vC ? function(CC) {
+            return "launcher" === CC || "melee" === CC || "throwable" === CC ? "none" : "shotgun" === CC ? "cone" : "offset"
+          }(AC) : "none",
+          kC = null !== LC && void 0 !== LC ? LC : 0;
+        "cone" === hC ? this.drawCone(AC, this.coneRadiusVh(kC, DC) * this.gapPerVh, CC) : (this.coneDrawn = !1, this.draw(AC, "none" === hC ? 2 : this.offsetGap(kC)));
+        const QC = !vC && this.mouseDown;
+        QC !== this.drawnPressed && (this.drawnPressed = QC, this.element.classList.toggle("Pressed", QC))
       }
       dispose() {
-        for (const WW of this.tokens) tW.l.unsubscribe(WW);
+        for (const CC of this.tokens) bC.h.unsubscribe(CC);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(WW, iW) {
-        var OW, mW;
-        WW !== this.drawnFamily ? (this.drawnFamily = WW, this.drawnGap = iW, this.element.innerHTML = function(WW, iW) {
-          return `<svg viewBox="0 0 64 64">${kW[WW](iW).map(sW).join("")}</svg>`
-        }(WW, iW), this.shapes = Array.from(null !== (OW = null === (mW = this.element.firstElementChild) || void 0 === mW ? void 0 : mW.children) && void 0 !== OW ? OW : [])) : iW !== this.drawnGap && (this.drawnGap = iW, function(WW, iW, OW) {
-          const mW = kW[iW](OW);
-          for (let EW = 0; EW < mW.length; EW++)
-            for (const [iW, OW] of Object.entries(mW[EW].attrs)) {
-              const mW = String(OW);
-              WW[EW].getAttribute(iW) !== mW && WW[EW].setAttribute(iW, mW)
+      draw(CC, DC) {
+        var lC, oC;
+        CC !== this.drawnFamily ? (this.drawnFamily = CC, this.drawnGap = DC, this.element.innerHTML = function(CC, DC) {
+          return `<svg viewBox="0 0 64 64">${XC[CC](DC).map(RC).join("")}</svg>`
+        }(CC, DC), this.shapes = Array.from(null !== (lC = null === (oC = this.element.firstElementChild) || void 0 === oC ? void 0 : oC.children) && void 0 !== lC ? lC : [])) : DC !== this.drawnGap && (this.drawnGap = DC, function(CC, DC, lC) {
+          const oC = XC[DC](lC);
+          for (let aC = 0; aC < oC.length; aC++)
+            for (const [DC, lC] of Object.entries(oC[aC].attrs)) {
+              const oC = String(lC);
+              CC[aC].getAttribute(DC) !== oC && CC[aC].setAttribute(DC, oC)
             }
-        }(this.shapes, WW, iW))
+        }(this.shapes, CC, DC))
       }
-      drawCone(WW, iW, OW) {
-        WW === this.drawnFamily && this.coneDrawn ? this.shownRadius += (iW - this.shownRadius) * (1 - Math.exp(-OW / 80)) : this.shownRadius = iW, this.coneDrawn = !0, this.draw(WW, Math.round(4 * this.shownRadius) / 4)
+      drawCone(CC, DC, lC) {
+        CC === this.drawnFamily && this.coneDrawn ? this.shownRadius += (DC - this.shownRadius) * (1 - Math.exp(-lC / 80)) : this.shownRadius = DC, this.coneDrawn = !0, this.draw(CC, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(WW, iW) {
-        if (!(iW > 0)) return 1;
-        const OW = WW * LW.i / 2;
-        return Math.max(50 * Math.tan(OW) / iW, 1)
+      coneRadiusVh(CC, DC) {
+        if (!(DC > 0)) return 1;
+        const lC = CC * KC.l / 2;
+        return Math.max(50 * Math.tan(lC) / DC, 1)
       }
-      offsetGap(WW) {
-        const iW = 2 + ((0, cW.f)(WW) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * iW) / 2)
+      offsetGap(CC) {
+        const DC = 2 + ((0, LC.h)(CC) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * DC) / 2)
       }
-      setOwnsCrosshair(WW) {
-        WW !== this.ownsCrosshair && (this.ownsCrosshair = WW, document.body.classList.toggle("FrontlineCustomCrosshair", WW))
+      setOwnsCrosshair(CC) {
+        CC !== this.ownsCrosshair && (this.ownsCrosshair = CC, document.body.classList.toggle("FrontlineCustomCrosshair", CC))
       }
     }
-    var KW = OW(1089),
-      SW = OW.n(KW),
-      YW = OW(37868),
-      yW = OW(37919),
-      TW = OW(1172),
-      JW = OW(1526),
-      hW = OW(37888),
-      HW = OW(40710),
-      nW = OW(40712);
-    const uW = "frontlineHudChanged",
-      oW = "frontlineScoreboardChanged";
-    class dW {
+    var xC = lC(1214),
+      nC = lC.n(xC),
+      wC = lC(38756),
+      uC = lC(35967),
+      jC = lC(1312),
+      SC = lC(1692),
+      BC = lC(38770),
+      sC = lC(41620),
+      ZC = lC(41628);
+    const UC = "frontlineHudChanged",
+      TC = "frontlineScoreboardChanged";
+    class dC {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -653,85 +653,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      yZ(WW) {
-        this.wire = WW, tW.l.iZ(uW, WW, !0)
+      nc(CC) {
+        this.wire = CC, bC.h.zb(UC, CC, !0)
       }
-      receiveScoreboard(WW) {
-        const iW = "scoreboard" === WW[0] ? (0, nW.e)(WW[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(CC) {
+        const DC = "scoreboard" === CC[0] ? (0, ZC.c)(CC[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: WW,
-          endsAt: iW
-        }, tW.l.iZ(oW, this.scoreboard, !0)
+          wire: CC,
+          endsAt: DC
+        }, bC.h.zb(TC, this.scoreboard, !0)
       }
     }
-    var eW = OW(1283);
-    const vW = {
+    var MC = lC(1431);
+    const IC = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function gW(WW) {
+    function eC(CC) {
       let {
-        className: iW,
-        point: OW
-      } = WW;
-      const [mW, EW, NW, PW, LW, cW] = OW;
-      return (0, eW.jsxs)("div", {
-        className: SW()(iW, `Owner-${EW||"None"}`, `Leader-${PW||"None"}`, {
-          Contested: LW,
-          Here: cW
+        className: DC,
+        point: lC
+      } = CC;
+      const [oC, aC, PC, AC, KC, LC] = lC;
+      return (0, MC.jsxs)("div", {
+        className: nC()(DC, `Owner-${aC||"None"}`, `Leader-${AC||"None"}`, {
+          Contested: KC,
+          Here: LC
         }),
-        children: [(0, eW.jsx)("span", {
+        children: [(0, MC.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: mW
-        }), (0, eW.jsx)("i", {
+          children: oC
+        }), (0, MC.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${NW}%`
+            width: `${PC}%`
           }
         })]
       })
     }
-    const DW = (0, EW.memo)((function(WW) {
+    const qC = (0, aC.memo)((function(CC) {
         let {
-          points: iW,
-          markers: OW
-        } = WW;
+          points: DC,
+          markers: lC
+        } = CC;
         const {
-          t: mW
-        } = (0, TW.B)();
-        return iW ? (0, eW.jsx)("div", {
+          t: oC
+        } = (0, jC.E)();
+        return DC ? (0, MC.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: iW.map((WW => {
-            const [iW, , , , , , , EW] = WW;
-            return (0, eW.jsxs)("div", {
-              ref: OW.points.bindMarker(iW),
+          children: DC.map((CC => {
+            const [DC, , , , , , , aC] = CC;
+            return (0, MC.jsxs)("div", {
+              ref: lC.points.bindMarker(DC),
               className: "FrontlinePointMarker",
-              children: [(0, eW.jsx)(gW, {
+              children: [(0, MC.jsx)(eC, {
                 className: "FrontlinePointMarkerTile",
-                point: WW
-              }), (0, eW.jsxs)("div", {
+                point: CC
+              }), (0, MC.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [EW && (0, eW.jsx)("span", {
-                  className: SW()("FrontlinePointMarkerHomeTurf", `Team-${EW}`),
-                  children: mW("frontlineHud:homeTurf", {
-                    team: mW(vW[EW])
+                children: [aC && (0, MC.jsx)("span", {
+                  className: nC()("FrontlinePointMarkerHomeTurf", `Team-${aC}`),
+                  children: oC("frontlineHud:homeTurf", {
+                    team: oC(IC[aC])
                   })
-                }), (0, eW.jsx)("span", {
+                }), (0, MC.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, iW)
+            }, DC)
           }))
         }) : null
       })),
-      VW = {
+      tC = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      pW = {
+      FC = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -739,252 +739,252 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function fW(WW) {
+    function JC(CC) {
       let {
-        hud: iW,
-        crosshair: OW,
-        damage: mW,
-        markers: EW
-      } = WW;
-      const NW = (0, JW.g)(uW, iW.getWire()),
-        PW = (0, JW.g)(oW, iW.getScoreboard());
-      return (0, eW.jsxs)(eW.Fragment, {
-        children: [(0, eW.jsx)(HW.e, {
-          controller: mW
-        }), (0, eW.jsx)(DW, {
-          points: "scoreboard" === PW.wire[0] ? PW.wire[6] : null,
-          markers: EW
-        }), (0, eW.jsx)(XW, {
-          view: PW
-        }), (0, eW.jsx)("div", {
+        hud: DC,
+        crosshair: lC,
+        damage: oC,
+        markers: aC
+      } = CC;
+      const PC = (0, SC.k)(UC, DC.getWire()),
+        AC = (0, SC.k)(TC, DC.getScoreboard());
+      return (0, MC.jsxs)(MC.Fragment, {
+        children: [(0, MC.jsx)(sC.c, {
+          controller: oC
+        }), (0, MC.jsx)(qC, {
+          points: "scoreboard" === AC.wire[0] ? AC.wire[6] : null,
+          markers: aC
+        }), (0, MC.jsx)(VC, {
+          view: AC
+        }), (0, MC.jsx)("div", {
           className: "FrontlineReticle",
-          ref: OW.bindElement
-        }), (0, eW.jsx)(YW.h, {
-          children: (0, eW.jsx)(CW, {
-            wire: NW
+          ref: lC.bindElement
+        }), (0, MC.jsx)(wC.f, {
+          children: (0, MC.jsx)(OC, {
+            wire: PC
           })
         })]
       })
     }
-    const CW = (0, EW.memo)((function(WW) {
+    const OC = (0, aC.memo)((function(CC) {
         let {
-          wire: iW
-        } = WW;
+          wire: DC
+        } = CC;
         const {
-          t: OW
-        } = (0, TW.B)();
-        if ("capture" === iW[0]) {
-          const [, WW, mW, EW, NW, PW, LW] = iW, cW = Math.round(EW / 100 * 24);
-          return (0, eW.jsxs)("div", {
-            className: SW()("FrontlinePlate", `Status-${mW}`, `Leader-${NW||"None"}`),
-            children: [(0, eW.jsx)(GW, {}), (0, eW.jsxs)("div", {
+          t: lC
+        } = (0, jC.E)();
+        if ("capture" === DC[0]) {
+          const [, CC, oC, aC, PC, AC, KC] = DC, LC = Math.round(aC / 100 * 24);
+          return (0, MC.jsxs)("div", {
+            className: nC()("FrontlinePlate", `Status-${oC}`, `Leader-${PC||"None"}`),
+            children: [(0, MC.jsx)(fC, {}), (0, MC.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, eW.jsx)("span", {
+              children: [(0, MC.jsx)("span", {
                 className: "FrontlineObjective",
-                children: WW
-              }), (0, eW.jsxs)("div", {
+                children: CC
+              }), (0, MC.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, eW.jsx)("div", {
+                children: [(0, MC.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: OW("frontlineHud:objective", {
-                    point: WW,
-                    friendly: PW,
-                    enemy: LW
+                  children: lC("frontlineHud:objective", {
+                    point: CC,
+                    friendly: AC,
+                    enemy: KC
                   })
-                }), (0, eW.jsx)("div", {
+                }), (0, MC.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: OW(VW[mW])
+                  children: lC(tC[oC])
                 })]
-              }), (0, eW.jsxs)("span", {
+              }), (0, MC.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(EW).padStart(3, "0"), (0, eW.jsx)("small", {
+                children: [String(aC).padStart(3, "0"), (0, MC.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, eW.jsx)(qW, {
+            }), (0, MC.jsx)(WC, {
               segments: 24,
-              lit: cW
+              lit: LC
             })]
           })
         }
-        if ("alert" === iW[0]) {
-          const [, WW, mW, EW] = iW;
-          return (0, eW.jsxs)("div", {
-            className: SW()("FrontlinePlate", "FrontlineAlert", `Tone-${EW}`),
-            children: [(0, eW.jsx)(GW, {}), (0, eW.jsx)("div", {
+        if ("alert" === DC[0]) {
+          const [, CC, oC, aC] = DC;
+          return (0, MC.jsxs)("div", {
+            className: nC()("FrontlinePlate", "FrontlineAlert", `Tone-${aC}`),
+            children: [(0, MC.jsx)(fC, {}), (0, MC.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: OW(pW[WW])
-            }), (0, eW.jsx)("div", {
+              children: lC(FC[CC])
+            }), (0, MC.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: mW
+              children: oC
             })]
           })
         }
         return null
       })),
-      XW = (0, EW.memo)((function(WW) {
+      VC = (0, aC.memo)((function(CC) {
         let {
-          view: iW
-        } = WW;
+          view: DC
+        } = CC;
         const {
-          t: OW
-        } = (0, TW.B)(), mW = (0, EW.useRef)(null), NW = function(WW, iW) {
-          const [OW, mW] = (0, EW.useState)(!1);
-          return (0, EW.useLayoutEffect)((() => {
-            const iW = WW.current;
-            if (!iW) return;
-            const OW = document.querySelector(`.${yW.e}`),
-              EW = document.querySelector(`.${yW.h}`),
-              NW = () => {
-                var WW;
-                const NW = iW.querySelector(".FrontlineTeamTrack"),
-                  PW = (0, wW.getRemInPx)(),
-                  LW = iW.getBoundingClientRect().width - 2 * (null !== (WW = null === NW || void 0 === NW ? void 0 : NW.getBoundingClientRect().width) && void 0 !== WW ? WW : 0),
-                  cW = window.innerWidth / 2,
-                  tW = OW ? OW.getBoundingClientRect().right : 0,
-                  ZW = EW ? EW.getBoundingClientRect().left : window.innerWidth,
-                  xW = Math.min(cW - tW, ZW - cW) - yW.b - LW / 2,
-                  lW = xW < 6 * PW,
-                  AW = lW ? (window.innerWidth - LW) / 2 - yW.b : xW;
-                iW.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(AW,14*PW)))}px`), mW(lW)
+          t: lC
+        } = (0, jC.E)(), oC = (0, aC.useRef)(null), PC = function(CC, DC) {
+          const [lC, oC] = (0, aC.useState)(!1);
+          return (0, aC.useLayoutEffect)((() => {
+            const DC = CC.current;
+            if (!DC) return;
+            const lC = document.querySelector(`.${uC.g}`),
+              aC = document.querySelector(`.${uC.j}`),
+              PC = () => {
+                var CC;
+                const PC = DC.querySelector(".FrontlineTeamTrack"),
+                  AC = (0, vC.getRemInPx)(),
+                  KC = DC.getBoundingClientRect().width - 2 * (null !== (CC = null === PC || void 0 === PC ? void 0 : PC.getBoundingClientRect().width) && void 0 !== CC ? CC : 0),
+                  LC = window.innerWidth / 2,
+                  bC = lC ? lC.getBoundingClientRect().right : 0,
+                  cC = aC ? aC.getBoundingClientRect().left : window.innerWidth,
+                  hC = Math.min(LC - bC, cC - LC) - uC.e - KC / 2,
+                  kC = hC < 6 * AC,
+                  QC = kC ? (window.innerWidth - KC) / 2 - uC.e : hC;
+                DC.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(QC,14*AC)))}px`), oC(kC)
               };
-            NW();
-            const PW = new ResizeObserver(NW);
-            for (const WW of [iW, OW, EW]) WW && PW.observe(WW);
-            return window.addEventListener("resize", NW), () => {
-              PW.disconnect(), window.removeEventListener("resize", NW)
+            PC();
+            const AC = new ResizeObserver(PC);
+            for (const CC of [DC, lC, aC]) CC && AC.observe(CC);
+            return window.addEventListener("resize", PC), () => {
+              AC.disconnect(), window.removeEventListener("resize", PC)
             }
-          }), [WW, iW]), OW
-        }(mW, "scoreboard" === iW.wire[0]);
-        if ("scoreboard" !== iW.wire[0]) return null;
-        const [, PW, LW, cW, tW, , ZW] = iW.wire, xW = "Red" === PW ? "Blue" : "Red";
-        return (0, eW.jsxs)("div", {
-          className: SW()("FrontlineScoreboardContainer", {
-            Below: NW
+          }), [CC, DC]), lC
+        }(oC, "scoreboard" === DC.wire[0]);
+        if ("scoreboard" !== DC.wire[0]) return null;
+        const [, AC, KC, LC, bC, , cC] = DC.wire, hC = "Red" === AC ? "Blue" : "Red";
+        return (0, MC.jsxs)("div", {
+          className: nC()("FrontlineScoreboardContainer", {
+            Below: PC
           }),
-          children: [(0, eW.jsxs)("div", {
-            ref: mW,
+          children: [(0, MC.jsxs)("div", {
+            ref: oC,
             className: "FrontlineScoreboard",
-            children: [(0, eW.jsx)(GW, {}), (0, eW.jsx)(BW, {
-              team: PW,
-              tickets: LW,
-              goal: tW,
+            children: [(0, MC.jsx)(fC, {}), (0, MC.jsx)(HC, {
+              team: AC,
+              tickets: KC,
+              goal: bC,
               side: "Friendly"
-            }), (0, eW.jsx)("div", {
+            }), (0, MC.jsx)("div", {
               className: "FrontlinePoints",
-              children: ZW.map((WW => (0, eW.jsx)(gW, {
+              children: cC.map((CC => (0, MC.jsx)(eC, {
                 className: "FrontlinePoint",
-                point: WW
-              }, WW[0])))
-            }), (0, eW.jsx)(BW, {
-              team: xW,
-              tickets: cW,
-              goal: tW,
+                point: CC
+              }, CC[0])))
+            }), (0, MC.jsx)(HC, {
+              team: hC,
+              tickets: LC,
+              goal: bC,
               side: "Enemy"
             })]
-          }), (0, eW.jsxs)("div", {
+          }), (0, MC.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, eW.jsx)(RW, {
-              endsAt: iW.endsAt
-            }), (0, eW.jsx)("div", {
+            children: [(0, MC.jsx)(mC, {
+              endsAt: DC.endsAt
+            }), (0, MC.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: OW("frontlineHud:ticketGoal", {
-                goal: tW
+              children: lC("frontlineHud:ticketGoal", {
+                goal: bC
               })
             })]
           })]
         })
       }));
 
-    function BW(WW) {
+    function HC(CC) {
       let {
-        team: iW,
-        tickets: OW,
-        goal: mW,
-        side: EW
-      } = WW;
+        team: DC,
+        tickets: lC,
+        goal: oC,
+        side: aC
+      } = CC;
       const {
-        t: NW
-      } = (0, TW.B)(), PW = String(OW).padStart(3, "0"), LW = PW.search(/[1-9]/), cW = -1 === LW ? PW : PW.slice(0, LW), wW = Math.min(20, Math.floor(OW / mW * 20));
-      return (0, eW.jsxs)("div", {
-        className: SW()("FrontlineTeamScore", EW, `Team-${iW}`),
-        children: [(0, eW.jsxs)("div", {
+        t: PC
+      } = (0, jC.E)(), AC = String(lC).padStart(3, "0"), KC = AC.search(/[1-9]/), LC = -1 === KC ? AC : AC.slice(0, KC), vC = Math.min(20, Math.floor(lC / oC * 20));
+      return (0, MC.jsxs)("div", {
+        className: nC()("FrontlineTeamScore", aC, `Team-${DC}`),
+        children: [(0, MC.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, eW.jsx)("span", {
+          children: [(0, MC.jsx)("span", {
             className: "Lead",
-            children: cW
-          }), -1 !== LW && PW.slice(LW)]
-        }), (0, eW.jsxs)("div", {
+            children: LC
+          }), -1 !== KC && AC.slice(KC)]
+        }), (0, MC.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, eW.jsx)("div", {
+          children: [(0, MC.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: NW(vW[iW])
-          }), (0, eW.jsx)(qW, {
+            children: PC(IC[DC])
+          }), (0, MC.jsx)(WC, {
             segments: 20,
-            lit: wW
+            lit: vC
           })]
         })]
       })
     }
 
-    function qW(WW) {
+    function WC(CC) {
       let {
-        segments: iW,
-        lit: OW
-      } = WW;
-      return (0, eW.jsx)("div", {
+        segments: DC,
+        lit: lC
+      } = CC;
+      return (0, MC.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: iW
-        }, ((WW, iW) => (0, eW.jsx)("i", {
-          className: SW()({
-            Lit: iW < OW
+          length: DC
+        }, ((CC, DC) => (0, MC.jsx)("i", {
+          className: nC()({
+            Lit: DC < lC
           })
-        }, iW)))
+        }, DC)))
       })
     }
 
-    function RW(WW) {
+    function mC(CC) {
       let {
-        endsAt: iW
-      } = WW;
-      const OW = (0, hW.f)(iW);
-      return (0, eW.jsx)("div", {
-        className: SW()("FrontlineClock", {
-          Urgent: OW <= 60
+        endsAt: DC
+      } = CC;
+      const lC = (0, BC.i)(DC);
+      return (0, MC.jsx)("div", {
+        className: nC()("FrontlineClock", {
+          Urgent: lC <= 60
         }),
-        children: (0, hW.d)(OW)
+        children: (0, BC.d)(lC)
       })
     }
 
-    function GW() {
-      return (0, eW.jsxs)(eW.Fragment, {
-        children: [(0, eW.jsx)("i", {
+    function fC() {
+      return (0, MC.jsxs)(MC.Fragment, {
+        children: [(0, MC.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, eW.jsx)("i", {
+        }), (0, MC.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var IW = OW(40719);
-    class aW {
-      constructor(WW) {
-        this.hud = WW, this.points = new IW.d({
+    var GC = lC(41632);
+    class gC {
+      constructor(CC) {
+        this.hud = CC, this.points = new GC.b({
           labels: "FrontlinePointMarkerLabels",
           distance: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(WW, iW) {
-        this.points.setRender(WW);
-        const OW = this.hud.getScoreboard().wire;
-        if ("scoreboard" === OW[0] && this.points.hasMarkers())
-          for (const [mW, , , , , , EW] of OW[6]) EW && this.points.update(mW, EW[0], EW[1] + 2.5, EW[2], iW)
+      frame(CC, DC) {
+        this.points.setRender(CC);
+        const lC = this.hud.getScoreboard().wire;
+        if ("scoreboard" === lC[0] && this.points.hasMarkers())
+          for (const [oC, , , , , , aC] of lC[6]) aC && this.points.update(oC, aC[0], aC[1] + 2.5, aC[2], DC)
       }
     }
-    var rW = OW(7421),
-      zW = OW(3637);
-    const FW = "frontlineRoundEndChanged";
-    class QW {
+    var zC = lC(7645),
+      YC = lC(3907);
+    const NC = "frontlineRoundEndChanged";
+    class pC {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -995,351 +995,351 @@ export const modules = {
       getView() {
         return this.view
       }
-      yZ(WW) {
-        const iW = "roundEnd" === WW[0] ? performance.now() + WW[5] : 0;
+      nc(CC) {
+        const DC = "roundEnd" === CC[0] ? performance.now() + CC[5] : 0;
         this.view = {
-          wire: WW,
+          wire: CC,
           key: this.view.key + 1,
-          endsAt: iW
-        }, tW.l.iZ(FW, this.view, !0)
+          endsAt: DC
+        }, bC.h.zb(NC, this.view, !0)
       }
     }
-    var Wi = OW(2983);
-    const ii = (0, EW.lazy)((() => (0, zW.b)(Promise.all([OW.e(266), OW.e(228)]).then((() => OW(53944))), (WW => WW.FrontlineMvpLineup)))),
-      Oi = [4800, 4e3, 3200],
-      mi = [1, 0, 2],
-      Ei = {
+    var CD = lC(3353);
+    const DD = (0, aC.lazy)((() => (0, YC.e)(Promise.all([lC.e(274), lC.e(232)]).then((() => lC(54636))), (CC => CC.FrontlineMvpLineup)))),
+      lD = [4800, 4e3, 3200],
+      oD = [1, 0, 2],
+      aD = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      Ni = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      PD = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function Pi(WW) {
+    function AD(CC) {
       let {
-        controller: iW
-      } = WW;
-      const OW = (0, JW.g)(FW, iW.getView()),
-        mW = (0, hW.e)(OW.endsAt);
-      return "roundEnd" !== OW.wire[0] || 1e3 * mW < -2e3 ? null : (0, eW.jsx)(Li, {
-        wire: OW.wire,
-        secondsLeft: Math.max(0, Math.ceil(mW))
-      }, OW.key)
+        controller: DC
+      } = CC;
+      const lC = (0, SC.k)(NC, DC.getView()),
+        oC = (0, BC.e)(lC.endsAt);
+      return "roundEnd" !== lC.wire[0] || 1e3 * oC < -2e3 ? null : (0, MC.jsx)(KD, {
+        wire: lC.wire,
+        secondsLeft: Math.max(0, Math.ceil(oC))
+      }, lC.key)
     }
-    const Li = (0, EW.memo)((function(WW) {
+    const KD = (0, aC.memo)((function(CC) {
       let {
-        wire: iW,
-        secondsLeft: OW
-      } = WW;
+        wire: DC,
+        secondsLeft: lC
+      } = CC;
       const {
-        t: NW
-      } = (0, TW.B)();
-      (0, EW.useEffect)((() => (0, Wi.c)()), []);
-      const [, PW, LW, cW, wW, , tW, ZW] = iW, xW = (0, EW.useMemo)((() => mi.filter((WW => WW < ZW.length))), [ZW]), lW = (0, EW.useMemo)((() => xW.map((WW => {
-        const [, , , , , iW, OW] = ZW[WW];
+        t: PC
+      } = (0, jC.E)();
+      (0, aC.useEffect)((() => (0, CD.g)()), []);
+      const [, AC, KC, LC, vC, , bC, cC] = DC, hC = (0, aC.useMemo)((() => oD.filter((CC => CC < cC.length))), [cC]), kC = (0, aC.useMemo)((() => hC.map((CC => {
+        const [, , , , , DC, lC] = cC[CC];
         return {
-          cosmetics: mW.map(((WW, OW) => [WW, iW[OW]])),
-          size: 0 === WW ? 1.15 : .85,
+          cosmetics: oC.map(((CC, lC) => [CC, DC[lC]])),
+          size: 0 === CC ? 1.15 : .85,
           heldGun: {
-            name: OW,
-            aimed: 0 === WW
+            name: lC,
+            aimed: 0 === CC
           },
-          showAfterMs: Oi[WW]
+          showAfterMs: lD[CC]
         }
-      }))), [ZW, xW]);
-      return (0, eW.jsxs)("div", {
-        className: SW()("FrontlineRoundEnd", `Result-${PW}`),
+      }))), [cC, hC]);
+      return (0, MC.jsxs)("div", {
+        className: nC()("FrontlineRoundEnd", `Result-${AC}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, eW.jsx)("div", {
+        children: [(0, MC.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, eW.jsxs)("div", {
+        }), (0, MC.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, eW.jsxs)("div", {
+          children: [(0, MC.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, eW.jsx)("i", {
+            children: [(0, MC.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, eW.jsx)("i", {
+            }), (0, MC.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (AW = NW(Ei[PW]), /\p{Script=Arabic}/u.test(AW) ? [AW] : (0, rW.c)(AW)).map(((WW, iW) => (0, eW.jsx)("span", {
+            }), (QC = PC(aD[AC]), /\p{Script=Arabic}/u.test(QC) ? [QC] : (0, zC.b)(QC)).map(((CC, DC) => (0, MC.jsx)("span", {
               style: {
-                "--letter": iW
+                "--letter": DC
               },
-              children: WW
-            }, iW)))]
-          }), (0, eW.jsxs)("div", {
+              children: CC
+            }, DC)))]
+          }), (0, MC.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [LW && "victory" === PW && (0, eW.jsx)("span", {
+            children: [KC && "victory" === AC && (0, MC.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: NW("frontlineRoundEnd:comeback")
-            }), (0, eW.jsxs)("span", {
+              children: PC("frontlineRoundEnd:comeback")
+            }), (0, MC.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, eW.jsx)("b", {
+              children: [(0, MC.jsx)("b", {
                 className: "Friendly",
-                children: cW
-              }), " \u2013 ", (0, eW.jsx)("b", {
+                children: LC
+              }), " \u2013 ", (0, MC.jsx)("b", {
                 className: "Enemy",
-                children: wW
+                children: vC
               })]
             })]
           })]
-        }), xW.length > 0 && (0, eW.jsxs)("div", {
+        }), hC.length > 0 && (0, MC.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": xW.length
+            "--columns": hC.length
           },
-          children: [(0, eW.jsx)(EW.Suspense, {
+          children: [(0, MC.jsx)(aC.Suspense, {
             fallback: null,
-            children: (0, eW.jsx)(ii, {
+            children: (0, MC.jsx)(DD, {
               className: "FrontlineRoundEndLineup",
-              players: lW
+              players: kC
             })
-          }), xW.map((WW => (0, eW.jsx)(ci, {
-            mvp: ZW[WW],
-            place: WW
-          }, WW)))]
-        }), (0, eW.jsx)("div", {
+          }), hC.map((CC => (0, MC.jsx)(LD, {
+            mvp: cC[CC],
+            place: CC
+          }, CC)))]
+        }), (0, MC.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: NW("frontlineRoundEnd:nextFront", {
-            map: tW,
-            seconds: String(OW)
+          children: PC("frontlineRoundEnd:nextFront", {
+            map: bC,
+            seconds: String(lC)
           })
         })]
       });
-      var AW
+      var QC
     }));
 
-    function ci(WW) {
+    function LD(CC) {
       let {
-        mvp: iW,
-        place: OW
-      } = WW;
+        mvp: DC,
+        place: lC
+      } = CC;
       const {
-        t: mW
-      } = (0, TW.B)(), [EW, NW, PW, LW, cW] = iW, [wW, tW] = mW(function(WW, iW) {
-        return 1 === iW && "damage" !== WW ? `frontlineRoundEnd:${WW}One` : `frontlineRoundEnd:${WW}`
-      }(PW, LW), {
+        t: oC
+      } = (0, jC.E)(), [aC, PC, AC, KC, LC] = DC, [vC, bC] = oC(function(CC, DC) {
+        return 1 === DC && "damage" !== CC ? `frontlineRoundEnd:${CC}One` : `frontlineRoundEnd:${CC}`
+      }(AC, KC), {
         name: "\0",
-        count: LW.toLocaleString()
+        count: KC.toLocaleString()
       }).split("\0");
-      return (0, eW.jsxs)("div", {
-        className: SW()("FrontlineMvpCard", `Place-${OW+1}`, `Team-${NW}`),
+      return (0, MC.jsxs)("div", {
+        className: nC()("FrontlineMvpCard", `Place-${lC+1}`, `Team-${PC}`),
         style: {
-          "--revealMs": `${Oi[OW]}ms`
+          "--revealMs": `${lD[lC]}ms`
         },
-        children: [(0, eW.jsx)("i", {
+        children: [(0, MC.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, eW.jsx)("i", {
+        }), (0, MC.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, eW.jsx)("div", {
+        }), (0, MC.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: mW(Ni[OW])
-        }), (0, eW.jsxs)("div", {
+          children: oC(PD[lC])
+        }), (0, MC.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [wW, (0, eW.jsx)("span", {
+          children: [vC, (0, MC.jsx)("span", {
             className: "FrontlineMvpName",
-            children: EW
-          }), tW]
-        }), (0, eW.jsx)("div", {
+            children: aC
+          }), bC]
+        }), (0, MC.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: cW
+          children: LC
         })]
       })
     }
-    const wi = function(WW, iW, OW, mW) {
+    const vD = function(CC, DC, lC, oC) {
       let {
-        localPlayerId: LW
-      } = mW;
-      const cW = new dW,
-        wW = new QW;
-      let tW = null,
-        ZW = null,
-        xW = null,
-        lW = null,
-        AW = null,
-        bW = [!1, !1];
-      const jW = () => {
-        var WW, iW;
-        const [OW, mW] = bW;
-        null === (WW = ZW) || void 0 === WW || WW.WK(!OW), null === (iW = xW) || void 0 === iW || iW.WK(!mW)
+        localPlayerId: KC
+      } = oC;
+      const LC = new dC,
+        vC = new pC;
+      let bC = null,
+        cC = null,
+        hC = null,
+        kC = null,
+        QC = null,
+        rC = [!1, !1];
+      const yC = () => {
+        var CC, DC;
+        const [lC, oC] = rC;
+        null === (CC = cC) || void 0 === CC || CC.fn(!lC), null === (DC = hC) || void 0 === DC || DC.fn(!oC)
       };
       return {
-        onCreate: WW => {
-          tW = WW, ZW = new MW(WW, LW), xW = new PW.d(WW, LW), lW = new aW(cW), jW(), AW = (0, NW.O)((0, EW.createElement)(EW.Fragment, null, (0, EW.createElement)(fW, {
-            hud: cW,
-            crosshair: ZW,
-            damage: xW,
-            markers: lW
-          }), (0, EW.createElement)(Pi, {
-            controller: wW
+        onCreate: CC => {
+          bC = CC, cC = new EC(CC, KC), hC = new AC.c(CC, KC), kC = new gC(LC), yC(), QC = (0, PC.I)((0, aC.createElement)(aC.Fragment, null, (0, aC.createElement)(JC, {
+            hud: LC,
+            crosshair: cC,
+            damage: hC,
+            markers: kC
+          }), (0, aC.createElement)(AD, {
+            controller: vC
           })))
         },
         onClose: () => {
-          var WW, iW, OW, mW;
-          null === (WW = AW) || void 0 === WW || WW(), null === (iW = ZW) || void 0 === iW || iW.dispose(), ZW = null, null === (OW = xW) || void 0 === OW || OW.dispose(), xW = null, null === (mW = lW) || void 0 === mW || mW.points.dispose(), lW = null, tW = null
+          var CC, DC, lC, oC;
+          null === (CC = QC) || void 0 === CC || CC(), null === (DC = cC) || void 0 === DC || DC.dispose(), cC = null, null === (lC = hC) || void 0 === lC || lC.dispose(), hC = null, null === (oC = kC) || void 0 === oC || oC.points.dispose(), kC = null, bC = null
         },
-        onAfterRender: (WW, iW) => {
-          var OW, mW, EW, NW, PW;
-          null === (OW = ZW) || void 0 === OW || OW.frame(WW, iW.tanHalfFovY), null === (mW = xW) || void 0 === mW || mW.frame(iW.cameraHeading), null === (EW = lW) || void 0 === EW || EW.frame(iW, null !== (NW = null === (PW = tW) || void 0 === PW ? void 0 : PW.getPositionView(LW)) && void 0 !== NW ? NW : null)
+        onAfterRender: (CC, DC) => {
+          var lC, oC, aC, PC, AC;
+          null === (lC = cC) || void 0 === lC || lC.frame(CC, DC.tanHalfFovY), null === (oC = hC) || void 0 === oC || oC.frame(DC.cameraHeading), null === (aC = kC) || void 0 === aC || aC.frame(DC, null !== (PC = null === (AC = bC) || void 0 === AC ? void 0 : AC.getPositionView(KC)) && void 0 !== PC ? PC : null)
         },
-        onReceivedMessageFromServer: (WW, iW) => {
-          "frontlineHud" === WW ? cW.yZ(iW) : "frontlineScoreboard" === WW ? cW.receiveScoreboard(iW) : "frontlineRoundEnd" === WW ? wW.yZ(iW) : "frontlinePrefs" === WW && (bW = iW, jW())
+        onReceivedMessageFromServer: (CC, DC) => {
+          "frontlineHud" === CC ? LC.nc(DC) : "frontlineScoreboard" === CC ? LC.receiveScoreboard(DC) : "frontlineRoundEnd" === CC ? vC.nc(DC) : "frontlinePrefs" === CC && (rC = DC, yC())
         }
       }
     }
   },
-  40710: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => NW
+  41620: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC
     });
-    var mW = OW(62),
-      EW = OW(1283);
-    const NW = (0, mW.memo)((function(WW) {
+    var oC = lC(81),
+      aC = lC(1431);
+    const PC = (0, oC.memo)((function(CC) {
       let {
-        controller: iW
-      } = WW;
-      return (0, EW.jsxs)("div", {
+        controller: DC
+      } = CC;
+      return (0, aC.jsxs)("div", {
         className: "DamageFeedback",
-        ref: iW.bindElement,
-        children: [(0, EW.jsx)("div", {
+        ref: DC.bindElement,
+        children: [(0, aC.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, EW.jsx)("div", {
+          children: (0, aC.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, EW.jsx)("div", {
+        }), (0, aC.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  40706: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => LW
+  41611: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC
     });
-    var mW = OW(27);
-    const EW = "DamageFeedbackArcsShown",
-      NW = .45,
-      PW = .2;
-    class LW {
-      constructor(WW, iW) {
+    var oC = lC(29);
+    const aC = "DamageFeedbackArcsShown",
+      PC = .45,
+      AC = .2;
+    class KC {
+      constructor(CC, DC) {
         let {
-          arcs: OW = !0,
-          edgeGlow: EW = !0,
-          lowHealthShade: NW = !0,
-          enabled: PW = !0
+          arcs: lC = !0,
+          edgeGlow: aC = !0,
+          lowHealthShade: PC = !0,
+          enabled: AC = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = WW, this.localPlayerId = iW, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = CC, this.localPlayerId = DC, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.DE = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.bindElement = WW => {
-          var iW, OW;
-          this.clearHits(), this.root = WW, this.lowLayer = null !== (iW = null === WW || void 0 === WW ? void 0 : WW.querySelector(".DamageFeedbackLow")) && void 0 !== iW ? iW : null, this.arcLayer = null !== (OW = null === WW || void 0 === WW ? void 0 : WW.querySelector(".DamageFeedbackArcs")) && void 0 !== OW ? OW : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.ka = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.bindElement = CC => {
+          var DC, lC;
+          this.clearHits(), this.root = CC, this.lowLayer = null !== (DC = null === CC || void 0 === CC ? void 0 : CC.querySelector(".DamageFeedbackLow")) && void 0 !== DC ? DC : null, this.arcLayer = null !== (lC = null === CC || void 0 === CC ? void 0 : CC.querySelector(".DamageFeedbackArcs")) && void 0 !== lC ? lC : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: OW,
-          edgeGlow: EW,
-          lowHealthShade: NW
-        }, this.enabled = PW, this.token = mW.l.subscribe("damagedByOtherPlayer", (WW => {
+          arcs: lC,
+          edgeGlow: aC,
+          lowHealthShade: PC
+        }, this.enabled = AC, this.token = oC.h.subscribe("damagedByOtherPlayer", (CC => {
           let {
-            direction: iW,
-            vE: OW
-          } = WW;
-          this.onHurt(iW, OW)
+            direction: DC,
+            ca: lC
+          } = CC;
+          this.onHurt(DC, lC)
         })), this.syncHealth(), this.showCustomDamage()
       }
-      WK(WW) {
-        WW !== this.enabled && (this.enabled = WW, this.showCustomDamage(), WW || this.clearHits(), this.showRoot())
+      fn(CC) {
+        CC !== this.enabled && (this.enabled = CC, this.showCustomDamage(), CC || this.clearHits(), this.showRoot())
       }
-      frame(WW) {
-        this.syncHealth(), this.cameraHeading = WW;
-        for (const iW of this.arcs) this.drawArcAngle(iW)
+      frame(CC) {
+        this.syncHealth(), this.cameraHeading = CC;
+        for (const DC of this.arcs) this.drawArcAngle(DC)
       }
       dispose() {
-        mW.l.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(EW)
+        oC.h.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(aC)
       }
       showCustomDamage() {
-        document.body.classList.toggle(EW, this.enabled && this.parts.arcs)
+        document.body.classList.toggle(aC, this.enabled && this.parts.arcs)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        const WW = this.api.getClientOption(this.localPlayerId, "_health"),
-          iW = this.api.getClientOption(this.localPlayerId, "_shield"),
-          OW = this.api.getClientOption(this.localPlayerId, "_totalMaxHealth");
-        if (Object.is(WW, this.readHealth) && Object.is(iW, this.readShield) && Object.is(OW, this.readMaxHealth)) return;
-        if (this.readHealth = WW, this.readShield = iW, this.readMaxHealth = OW, null === WW || void 0 === WW || !OW) return this.lastHealthPool = null, this.maxHealth = null, this.DE = 1, this.dead = !1, void this.drawLow();
-        const mW = WW + (null !== iW && void 0 !== iW ? iW : 0);
-        if (null !== this.lastHealthPool && mW < this.lastHealthPool) {
-          const WW = performance.now(),
-            iW = (this.lastHealthPool - mW) / OW;
-          this.lastDrop = WW - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + iW,
+        const CC = this.api.getClientOption(this.localPlayerId, "_health"),
+          DC = this.api.getClientOption(this.localPlayerId, "_shield"),
+          lC = this.api.getClientOption(this.localPlayerId, "_totalMaxHealth");
+        if (Object.is(CC, this.readHealth) && Object.is(DC, this.readShield) && Object.is(lC, this.readMaxHealth)) return;
+        if (this.readHealth = CC, this.readShield = DC, this.readMaxHealth = lC, null === CC || void 0 === CC || !lC) return this.lastHealthPool = null, this.maxHealth = null, this.ka = 1, this.dead = !1, void this.drawLow();
+        const oC = CC + (null !== DC && void 0 !== DC ? DC : 0);
+        if (null !== this.lastHealthPool && oC < this.lastHealthPool) {
+          const CC = performance.now(),
+            DC = (this.lastHealthPool - oC) / lC;
+          this.lastDrop = CC - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + DC,
             at: this.lastDrop.at
           } : {
-            frac: iW,
-            at: WW
+            frac: DC,
+            at: CC
           }
         }
-        this.dead = WW <= 0, this.dead && this.clearHits(), this.lastHealthPool = mW, this.maxHealth = OW, this.DE = WW > 0 ? WW / OW : 1, this.drawLow()
+        this.dead = CC <= 0, this.dead && this.clearHits(), this.lastHealthPool = oC, this.maxHealth = lC, this.ka = CC > 0 ? CC / lC : 1, this.drawLow()
       }
-      onHurt(WW, iW) {
+      onHurt(CC, DC) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const OW = Math.min(1, this.takeDamageFrac(iW) / .3);
-        null !== WW && this.parts.arcs && this.showArc(WW, OW), this.parts.edgeGlow && this.flashEdge(null === WW ? null : WW - this.cameraHeading, .4 + .6 * OW)
+        const lC = Math.min(1, this.takeDamageFrac(DC) / .3);
+        null !== CC && this.parts.arcs && this.showArc(CC, lC), this.parts.edgeGlow && this.flashEdge(null === CC ? null : CC - this.cameraHeading, .4 + .6 * lC)
       }
-      takeDamageFrac(WW) {
-        if (void 0 !== WW && this.maxHealth) return WW / this.maxHealth;
+      takeDamageFrac(CC) {
+        if (void 0 !== CC && this.maxHealth) return CC / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: iW
+          frac: DC
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, iW
+        }, DC
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const WW = wW((NW - this.DE) / .25),
-          iW = wW((PW - this.DE) / .15000000000000002),
-          OW = this.DE < NW;
-        this.lowLayer.classList.toggle("Active", OW), this.lowLayer.classList.toggle("Critical", this.DE < PW), this.lowLayer.style.opacity = String(OW ? .55 + .3 * WW + .15 * iW : 0)
+        const CC = vC((PC - this.ka) / .25),
+          DC = vC((AC - this.ka) / .15000000000000002),
+          lC = this.ka < PC;
+        this.lowLayer.classList.toggle("Active", lC), this.lowLayer.classList.toggle("Critical", this.ka < AC), this.lowLayer.style.opacity = String(lC ? .55 + .3 * CC + .15 * DC : 0)
       }
-      showArc(WW, iW) {
-        var OW, mW;
+      showArc(CC, DC) {
+        var lC, oC;
         if (!this.arcLayer) return;
-        let EW = this.arcs.find((iW => cW(iW.direction, WW) < .6));
-        if (!EW) {
-          const iW = document.createElement("div");
-          iW.className = "DamageFeedbackArc", iW.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(iW), EW = {
-            element: iW,
-            direction: WW,
+        let aC = this.arcs.find((DC => LC(DC.direction, CC) < .6));
+        if (!aC) {
+          const DC = document.createElement("div");
+          DC.className = "DamageFeedbackArc", DC.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(DC), aC = {
+            element: DC,
+            direction: CC,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(EW)
+          }, this.arcs.push(aC)
         }
-        EW.direction = WW, this.drawArcAngle(EW);
-        const NW = EW.fade ? Number(getComputedStyle(EW.element).opacity) : 0;
-        null === (OW = EW.fade) || void 0 === OW || OW.cancel(), null === (mW = EW.pop) || void 0 === mW || mW.cancel(), EW.element.style.opacity = "1";
-        const PW = EW.element.animate([{
-          opacity: NW
+        aC.direction = CC, this.drawArcAngle(aC);
+        const PC = aC.fade ? Number(getComputedStyle(aC.element).opacity) : 0;
+        null === (lC = aC.fade) || void 0 === lC || lC.cancel(), null === (oC = aC.pop) || void 0 === oC || oC.cancel(), aC.element.style.opacity = "1";
+        const AC = aC.element.animate([{
+          opacity: PC
         }, {
           opacity: 1
         }], 144);
-        EW.fade = PW, EW.pop = EW.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * iW
+        aC.fade = AC, aC.pop = aC.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * DC
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const LW = EW;
-        PW.onfinish = () => {
-          if (LW.fade !== PW) return;
-          const WW = LW.element.animate([{
+        const KC = aC;
+        AC.onfinish = () => {
+          if (KC.fade !== AC) return;
+          const CC = KC.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -1349,168 +1349,168 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          WW.startTime = PW.startTime, LW.fade = WW, WW.onfinish = () => {
-            LW.fade === WW && (LW.element.remove(), tW(this.arcs, LW))
+          CC.startTime = AC.startTime, KC.fade = CC, CC.onfinish = () => {
+            KC.fade === CC && (KC.element.remove(), bC(this.arcs, KC))
           }
         }
       }
-      drawArcAngle(WW) {
-        const iW = WW.direction - this.cameraHeading;
-        (null === WW.drawnAngle || Math.abs(iW - WW.drawnAngle) > .005) && (WW.drawnAngle = iW, WW.element.style.rotate = `${iW}rad`)
+      drawArcAngle(CC) {
+        const DC = CC.direction - this.cameraHeading;
+        (null === CC.drawnAngle || Math.abs(DC - CC.drawnAngle) > .005) && (CC.drawnAngle = DC, CC.element.style.rotate = `${DC}rad`)
       }
-      flashEdge(WW, iW) {
-        var OW, mW, EW;
+      flashEdge(CC, DC) {
+        var lC, oC, aC;
         if (!this.root) return;
-        let NW = this.flashes.find((iW => null === iW.angle || null === WW ? iW.angle === WW : cW(iW.angle, WW) < .5));
-        if (!NW) {
-          const iW = document.createElement("div");
-          iW.className = "DamageFeedbackFlash";
-          const OW = iW.appendChild(document.createElement("div"));
-          OW.className = "DamageFeedbackFlashGlow", this.root.insertBefore(iW, this.arcLayer), NW = {
-            element: iW,
-            glow: OW,
-            angle: WW,
+        let PC = this.flashes.find((DC => null === DC.angle || null === CC ? DC.angle === CC : LC(DC.angle, CC) < .5));
+        if (!PC) {
+          const DC = document.createElement("div");
+          DC.className = "DamageFeedbackFlash";
+          const lC = DC.appendChild(document.createElement("div"));
+          lC.className = "DamageFeedbackFlashGlow", this.root.insertBefore(DC, this.arcLayer), PC = {
+            element: DC,
+            glow: lC,
+            angle: CC,
             level: 0,
             animation: null
-          }, this.flashes.push(NW)
+          }, this.flashes.push(PC)
         }
-        const PW = null === (OW = NW.animation) || void 0 === OW || null === (mW = OW.effect) || void 0 === mW ? void 0 : mW.getComputedTiming().progress,
-          LW = null === PW || void 0 === PW ? 0 : NW.level * (1 - PW);
-        NW.level = Math.min(1, Math.max(iW, LW + .6 * iW)), NW.angle = WW;
+        const AC = null === (lC = PC.animation) || void 0 === lC || null === (oC = lC.effect) || void 0 === oC ? void 0 : oC.getComputedTiming().progress,
+          KC = null === AC || void 0 === AC ? 0 : PC.level * (1 - AC);
+        PC.level = Math.min(1, Math.max(DC, KC + .6 * DC)), PC.angle = CC;
         const {
-          x: wW,
-          y: ZW,
-          rx: xW,
-          ry: lW
-        } = function(WW, iW) {
-          const OW = window.innerWidth,
-            mW = window.innerHeight;
-          if (null === WW) return {
-            x: OW / 2,
-            y: mW / 2,
+          x: vC,
+          y: cC,
+          rx: hC,
+          ry: kC
+        } = function(CC, DC) {
+          const lC = window.innerWidth,
+            oC = window.innerHeight;
+          if (null === CC) return {
+            x: lC / 2,
+            y: oC / 2,
             rx: 0,
             ry: 0
           };
-          const EW = Math.sin(WW),
-            NW = -Math.cos(WW),
-            PW = OW / 2 / Math.max(1e-6, Math.abs(EW)),
-            LW = mW / 2 / Math.max(1e-6, Math.abs(NW)),
-            cW = Math.min(PW, LW),
-            wW = Math.round(OW / 2 + EW * cW),
-            tW = Math.round(mW / 2 + NW * cW),
-            ZW = mW / 100 * (.85 + .25 * iW),
-            xW = PW <= LW,
-            lW = Math.round((xW ? 30 : 74) * ZW),
-            AW = Math.round((xW ? 58 : 26) * ZW);
+          const aC = Math.sin(CC),
+            PC = -Math.cos(CC),
+            AC = lC / 2 / Math.max(1e-6, Math.abs(aC)),
+            KC = oC / 2 / Math.max(1e-6, Math.abs(PC)),
+            LC = Math.min(AC, KC),
+            vC = Math.round(lC / 2 + aC * LC),
+            bC = Math.round(oC / 2 + PC * LC),
+            cC = oC / 100 * (.85 + .25 * DC),
+            hC = AC <= KC,
+            kC = Math.round((hC ? 30 : 74) * cC),
+            QC = Math.round((hC ? 58 : 26) * cC);
           return {
-            x: wW,
-            y: tW,
-            rx: lW,
-            ry: AW
+            x: vC,
+            y: bC,
+            rx: kC,
+            ry: QC
           }
-        }(WW, NW.level), {
-          style: AW
-        } = NW.glow;
-        NW.glow.classList.toggle("Everywhere", null === WW), AW.setProperty("--glowX", `${wW}px`), AW.setProperty("--glowY", `${ZW}px`), AW.setProperty("--glowRx", `${xW}px`), AW.setProperty("--glowRy", `${lW}px`), NW.element.style.transformOrigin = `${wW}px ${ZW}px`, null === (EW = NW.animation) || void 0 === EW || EW.cancel();
-        const bW = NW.element.animate([{
+        }(CC, PC.level), {
+          style: QC
+        } = PC.glow;
+        PC.glow.classList.toggle("Everywhere", null === CC), QC.setProperty("--glowX", `${vC}px`), QC.setProperty("--glowY", `${cC}px`), QC.setProperty("--glowRx", `${hC}px`), QC.setProperty("--glowRy", `${kC}px`), PC.element.style.transformOrigin = `${vC}px ${cC}px`, null === (aC = PC.animation) || void 0 === aC || aC.cancel();
+        const rC = PC.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: NW.level,
+          opacity: PC.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * NW.level,
+          opacity: .8 * PC.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * NW.level
+          duration: 520 + 180 * PC.level
         });
-        NW.animation = bW;
-        const jW = NW;
-        bW.onfinish = () => {
-          jW.animation === bW && (jW.element.remove(), tW(this.flashes, jW))
+        PC.animation = rC;
+        const yC = PC;
+        rC.onfinish = () => {
+          yC.animation === rC && (yC.element.remove(), bC(this.flashes, yC))
         }
       }
       clearHits() {
-        for (const mW of this.arcs) {
-          var WW, iW;
-          null === (WW = mW.fade) || void 0 === WW || WW.cancel(), mW.fade = null, null === (iW = mW.pop) || void 0 === iW || iW.cancel(), mW.element.remove()
+        for (const oC of this.arcs) {
+          var CC, DC;
+          null === (CC = oC.fade) || void 0 === CC || CC.cancel(), oC.fade = null, null === (DC = oC.pop) || void 0 === DC || DC.cancel(), oC.element.remove()
         }
         this.arcs.length = 0;
-        for (const mW of this.flashes) {
-          var OW;
-          null === (OW = mW.animation) || void 0 === OW || OW.cancel(), mW.element.remove()
+        for (const oC of this.flashes) {
+          var lC;
+          null === (lC = oC.animation) || void 0 === lC || lC.cancel(), oC.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function cW(WW, iW) {
-      return Math.abs(Math.atan2(Math.sin(WW - iW), Math.cos(WW - iW)))
+    function LC(CC, DC) {
+      return Math.abs(Math.atan2(Math.sin(CC - DC), Math.cos(CC - DC)))
     }
 
-    function wW(WW) {
-      return Math.max(0, Math.min(1, WW))
+    function vC(CC) {
+      return Math.max(0, Math.min(1, CC))
     }
 
-    function tW(WW, iW) {
-      const OW = WW.indexOf(iW); - 1 !== OW && WW.splice(OW, 1)
+    function bC(CC, DC) {
+      const lC = CC.indexOf(DC); - 1 !== lC && CC.splice(lC, 1)
     }
   },
-  7421: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => EW
+  7645: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => aC
     });
-    const mW = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const oC = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function EW(WW) {
-      return null === mW ? Array.from(WW) : Array.from(mW.segment(WW), (WW => {
+    function aC(CC) {
+      return null === oC ? Array.from(CC) : Array.from(oC.segment(CC), (CC => {
         let {
-          segment: iW
-        } = WW;
-        return iW
+          segment: DC
+        } = CC;
+        return DC
       }))
     }
   },
-  39679: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => PW,
-      h: () => NW
+  40568: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => AC,
+      f: () => PC
     });
-    const mW = new WeakMap;
+    const oC = new WeakMap;
 
-    function EW(WW) {
-      let iW = mW.get(WW);
-      return iW || (iW = {
-        hidden: WW.hidden,
+    function aC(CC) {
+      let DC = oC.get(CC);
+      return DC || (DC = {
+        hidden: CC.hidden,
         x: NaN,
         y: NaN
-      }, mW.set(WW, iW)), iW
+      }, oC.set(CC, DC)), DC
     }
 
-    function NW(WW, iW) {
-      const OW = EW(WW);
-      OW.hidden !== iW && (OW.hidden = iW, WW.hidden = iW)
+    function PC(CC, DC) {
+      const lC = aC(CC);
+      lC.hidden !== DC && (lC.hidden = DC, CC.hidden = DC)
     }
 
-    function PW(WW, iW, OW) {
-      const mW = EW(WW);
-      mW.x === iW && mW.y === OW || (mW.x = iW, mW.y = OW, WW.style.translate = `${iW}vw ${OW}vh`)
+    function AC(CC, DC, lC) {
+      const oC = aC(CC);
+      oC.x === DC && oC.y === lC || (oC.x = DC, oC.y = lC, CC.style.translate = `${DC}vw ${lC}vh`)
     }
   },
-  38214: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => mW
+  39121: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => oC
     });
-    const mW = {
+    const oC = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1672,4 +1672,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

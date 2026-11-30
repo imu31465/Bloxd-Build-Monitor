@@ -1,1039 +1,521 @@
 export const id = 131;
-export const ids = [131, 186];
+export const ids = [131, 134, 155, 156];
 export const modules = {
-  10163: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      default: () => Mi
+  6198: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => oC.k,
+      g: () => aC,
+      i: () => oC.u
     });
-    var mW = OW(1616),
-      EW = OW(25),
-      NW = OW(5361),
-      PW = OW(62),
-      LW = OW(1526);
-    var cW = OW(2037),
-      wW = OW(1605),
-      tW = OW(1422),
-      ZW = OW(1172),
-      xW = OW(10167),
-      lW = OW(10176),
-      AW = OW(5282),
-      bW = OW(154),
-      jW = OW(1111),
-      UW = OW(27),
-      kW = OW(1239),
-      sW = OW(1856),
-      MW = OW(100),
-      KW = OW(1339),
-      SW = OW(1515),
-      YW = OW(5232),
-      yW = OW(5033),
-      TW = OW(4984),
-      JW = OW(4426),
-      hW = OW(3245),
-      HW = OW(1365),
-      nW = OW(805),
-      uW = OW(1220),
-      oW = OW(1052),
-      dW = OW(1217),
-      eW = OW(4464),
-      vW = OW(4337),
-      gW = OW(1427),
-      DW = OW(1383),
-      VW = OW(5897),
-      pW = OW(10189),
-      fW = OW(4031),
-      CW = OW(1283);
-
-    function XW(WW) {
-      let {
-        onApply: iW,
-        onSkip: OW
-      } = WW;
-      const {
-        t: mW
-      } = (0, ZW.B)();
-      return (0, PW.useEffect)((() => {
-        fW.d.skipPlayWait()
-      }), []), (0, CW.jsx)(gW.i, {
-        icon: "download",
-        title: "customTexturePack:downloadTitle",
-        subtitle: (0, CW.jsxs)("div", {
-          className: "CustomTexturePackDownloaderSubtitleText",
-          children: [mW("customTexturePack:downloadPrompt"), (0, CW.jsx)("div", {
-            className: "CustomTexturePackDownloaderWarningText",
-            children: mW("customTexturePack:authorWarning")
-          }), (0, CW.jsx)("div", {
-            className: "CustomTexturePackDownloaderSecondaryText",
-            children: mW("customTexturePack:existingPackSaved")
-          })]
-        }),
-        confirm: {
-          text: "general:apply",
-          onClick: iW
-        },
-        cancel: {
-          text: "customTexturePack:skip",
-          onClick: OW
-        }
-      })
-    }
-    async function BW() {
-      let WW = !1;
-      const iW = tW.NotificationProvider.showCustomPopup({
-        body: iW => (0, CW.jsx)(XW, {
-          onApply: () => {
-            WW = !0, iW()
-          },
-          onSkip: iW
-        }),
-        disableExitButton: !0,
-        disablePressBackgroundToClose: !0
-      });
-      return await iW.getResult(), WW
-    }
-    let qW = {
-      wanted: !1
-    };
-    let RW = null;
-
-    function GW(WW) {
-      WW.setGamePackConfirm(BW), RW = WW
-    }
-    var IW = OW(4723),
-      aW = OW(1584),
-      rW = OW(39),
-      zW = OW(4431);
-
-    function FW(WW) {
-      let {
-        schematicId: iW,
-        texturePackKey: OW,
-        onClose: mW
-      } = WW;
-      const [EW, NW] = (0, PW.useState)("prompt"), [LW, cW] = (0, PW.useState)(null), wW = (0, IW.c)();
-
-      function tW() {
-        mW()
-      }
-      return "prompt" === EW ? (0, CW.jsx)(XW, {
-        onApply: async function() {
-          NW("downloading");
-          try {
-            const WW = await async function(WW, iW) {
-              const OW = await (0, VW.b)(iW);
-              if (OW) return {
-                pack: OW,
-                key: iW
-              };
-              const mW = await jW.userContextManager.getCurrentUserContext(),
-                EW = (await aW.e.getGame(mW, WW, !0)).customTexturePackKey;
-              if (!EW) return null;
-              const NW = await (0, VW.b)(EW);
-              if (!NW) throw new Error("The texture pack could not be found");
-              return {
-                pack: NW,
-                key: EW
-              }
-            }(iW, OW);
-            if (!wW.current) return;
-            if (!WW) return void mW();
-            if ((0, eW.q)(WW.pack)) return void NW("refused");
-            const EW = vW.d.toJson(),
-              PW = vW.d.isUsingTemporaryTexturePack() ? "customGame" : "player";
-            if (vW.d.setFromJson(WW.pack, "customGame"), await vW.d.saveTemporaryTexturePack(WW.key), wW.current) return void(0, sW.reloadBloxd)();
-            vW.d.setFromJson(EW, PW), await (0, zW.p)(rW.f)
-          } catch (WW) {
-            cW(WW instanceof Error ? WW.message : String(WW)), NW("error")
-          }
-        },
-        onSkip: tW
-      }) : "downloading" === EW ? (0, CW.jsx)(gW.i, {
-        icon: "download",
-        title: "customTexturePack:downloading",
-        subtitle: (0, CW.jsx)("div", {
-          className: "CustomTexturePackDownloaderLogoLoaderContainer",
-          children: (0, CW.jsx)(DW.d, {
-            showFace: !0
-          })
-        })
-      }) : "error" === EW ? (0, CW.jsx)(gW.i, {
-        icon: "face-worried",
-        title: "customTexturePack:errorTitle",
-        subtitle: LW,
-        confirm: {
-          text: "customTexturePack:refreshPage",
-          onClick: () => {
-            window.location.reload()
-          }
-        },
-        cancel: {
-          text: "customTexturePack:skip",
-          onClick: tW
-        }
-      }) : "refused" === EW ? (0, CW.jsx)(gW.i, {
-        icon: "face-worried",
-        title: "customTexturePack:cantApplyTitle",
-        subtitle: "customTexturePack:gamePackHasExternalUrls",
-        confirm: {
-          text: "general:continue",
-          onClick: tW
-        }
-      }) : null
-    }
-    var QW = OW(10206),
-      Wi = OW(4979),
-      ii = OW(1907),
-      Oi = OW(10198),
-      mi = OW(1888),
-      Ei = OW(10209),
-      Ni = OW(2276),
-      Pi = OW(10215);
-    var Li = OW(5417),
-      ci = OW(10219),
-      wi = OW(1301),
-      ti = OW(1850),
-      Zi = OW(671),
-      xi = OW(10223),
-      li = OW(745),
-      Ai = OW(1755);
-
-    function bi() {
-      const WW = EW.d.get("clientEscMenuOptions");
-      cW.gameBridge.send("setLookSensitivity", EW.d.get("isTouchScreen") ? (0, li.s)(WW) : WW.mouseSensitivity)
-    }
-    const ji = 45e3;
-
-    function Ui(WW) {
-      if (null === WW || void 0 === WW || !WW.isError()) return !1;
-      const iW = WW.asError();
-      return iW.code === bW.k.REQUEST_TO_MATCHMAKING && !(0, ti.c)(iW.debugResult.error)
-    }
-
-    function ki(WW) {
-      return !0 === (null === WW || void 0 === WW ? void 0 : WW.isError()) && !0 === WW.asError().debugResult.serverWaitEnded
-    }
-    async function si(WW, iW, OW, mW) {
-      const PW = (0, Li.P)(iW);
-      async function LW(WW, iW, OW, LW) {
-        if (LW.aborted) return null;
-        null === EW.d.get("gameEntrySource") && (0, EW.l)("directPlayUrl"), Zi.K && (0, pW.loadWasmPlay)().catch((() => {})), EW.d.set({
-          gameState: "findingLobby"
-        }), UW.l.iZ("loadingScreenState", "loadingPage:findingLobby");
-        const wW = await jW.userContextManager.getCurrentUserContext();
-        cW.gameBridge.send("setRequestedGame", {
-          gameNameWithVariation: iW,
-          discordContext: WW instanceof uW.g ? WW.getSerialisableParams() : null
-        });
-        const tW = fW.d.playInputAt();
-        (0, ii.f)(null !== tW && void 0 !== tW ? tW : performance.now()), mW.fromTap = null !== tW, mW.mark("phase_join_started");
-        const ZW = await async function(WW, iW, OW, mW, EW, PW, LW) {
-          try {
-            await (0, Ai.o)(NW.reqLibsLoadedPromise, ji, "Required libraries timed out")
-          } catch (cW) {
-            const WW = cW instanceof Ai.g ? `Required libraries still loading after ${ji/1e3} s: ${(0,NW.requiredLibsPending)().join(", ")}` : cW.toString();
-            return kW.b.errorWithCode(WW, bW.k.LOAD_REQUIRED_LIBS, {
-              error: cW,
-              severity: "medium"
-            })
-          }
-          return UW.l.iZ("matchmakeAndPlayStepCompleted", {
-            step: bW.k.LOAD_REQUIRED_LIBS,
-            totalSubSteps: 1
-          }), LW.mark("phase_libs"), (0, NW.matchmakeAndPlayMaybeUnloaded)(WW, iW, OW, mW, EW, PW, LW)
-        }(WW, iW, OW, wW, LW, PW, mW), xW = ZW.isError() ? ZW.asError() : null;
-        if (LW.aborted) return xW && (0, Ei.h)(ZW), cW.gameBridge.send("leaveGame", {
-          reloadPath: null
-        }), null;
-        if (null !== xW && void 0 !== xW && xW.debugResult.uW) return console.log("Join cancelled:", xW.message), null;
-        if (xW) return ZW;
-        const {
-          gameNameWithVariation: lW,
-          lobbyName: AW
-        } = ZW.getValue();
-        return bi(), (0, wi.y)().setGameViewShown(!0), wW.recordJoin(lW, AW), (0, KW.K)(), ZW
-      }
-      return PW && (0, EW.l)("updateRejoin"), (0, Ni.i)((async EW => {
-        mW.mark("phase_prepared");
-        try {
-          var NW;
-          let mW = WW,
-            cW = await LW(mW, iW, OW, EW);
-          for (let WW = 0; PW && WW < Li.n; WW++) {
-            if (ki(cW)) {
-              if ("string" !== typeof mW || !(0, dW.R)(mW)) break;
-              WW = Li.n - 1, (0, ci.i)(EW)
-            }
-            if (!Ui(cW) || !await (0, Li.T)((0, Li.x)(WW), EW)) break;
-            mW = (0, Li.y)(mW, WW + 1, "string" === typeof mW && (0, dW.R)(mW)), cW = await LW(mW, iW, OW, EW)
-          }
-          return null !== (NW = cW) && void 0 !== NW && NW.isError() && (0, Ei.h)(cW), cW
-        } catch (wW) {
-          if ((0, mi.reportClientError)("matchmake_failed", wW, "unexpected"), cW.gameBridge.send("leaveGame", {
-              reloadPath: EW.aborted ? null : "/"
-            }), EW.aborted) return null;
-          throw wW
-        }
-      }), (async WW => {
-        var OW;
-        if (PW) return;
-        const mW = (0, KW.C)();
-        null !== mW && (await mW, WW.aborted) || (null !== (OW = nW.d[iW]) && void 0 !== OW && OW.playAdBeforeMatchmaking ? (fW.d.skipPlayWait(), await new Promise((WW => {
-          (0, KW.$)((() => {
-            WW(!0)
-          }), "video_start")
-        }))) : (0, KW.$)((() => {}), "video_start"))
-      }))
-    }
-
-    function Mi() {
-      const {
-        t: WW
-      } = (0, ZW.B)(), iW = (0, wW.useNavigatePreserveSearch)(), OW = (0, mW.u)(), uW = (0, mW.z)(), eW = (0, PW.useRef)({
-        t: WW,
-        navigate: iW
-      });
-      eW.current = {
-        t: WW,
-        navigate: iW
+    var oC = lC(6206);
+    const aC = [!1, !0].flatMap((CC => ["terrain", "liquid", "model"].map((DC => ({
+      strict: CC,
+      program: DC
+    })))))
+  },
+  43027: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => cC,
+      installListedShaderPack: () => bC
+    });
+    var oC = lC(7801),
+      aC = lC(6206),
+      PC = lC(1321),
+      AC = lC(7851),
+      KC = lC(6198),
+      LC = lC(7886),
+      vC = lC(7882);
+    async function bC(CC) {
+      const DC = await (0, AC.loadPageShaderPackCompiler)();
+      if (null === DC) return {
+        kind: "failed",
+        reason: "compiler"
       };
-      const gW = (0, PW.useRef)("");
-      gW.current = OW.pathname + OW.search;
-      const {
-        gameState: DW,
-        clientEscMenuOptions: VW
-      } = (0, EW.p)(["gameState", "clientEscMenuOptions"]), fW = (0, PW.useRef)(null), XW = (0, PW.useRef)(!1), BW = (0, PW.useRef)(!1), [IW, rW] = (0, PW.useState)(0);
-      var zW;
-      (0, LW.e)(wi.b, (() => {
-        BW.current = !0, rW((WW => WW + 1))
-      })), (0, PW.useEffect)((() => () => {
-        UW.l.iZ("leftPlayPage")
-      }), []), (0, Ni.j)(), (0, Ni.m)(), zW = Zi.K, (0, PW.useEffect)((() => {
-        if (!zW) return;
-        let WW = !0;
-        return (0, pW.loadWasmPlay)().then((iW => {
-          WW && GW(iW)
-        })).catch((() => {})), () => {
-          var iW;
-          WW = !1, qW.wanted = !1, null === (iW = RW) || void 0 === iW || iW.setGamePackConfirm(null), RW = null
-        }
-      }), [zW]), (0, PW.useEffect)((() => {
-        var WW, iW, mW;
-        (0, NW.needGameClientNow)();
-        const PW = BW.current;
-        BW.current = !1;
-        const {
-          t: LW,
-          navigate: ZW
-        } = eW.current, SW = (0, QW.e)(uW, OW.search);
-        if (uW.lobbyName && !new URLSearchParams(OW.search).has("lobby")) return void ZW((0, HW.e)(SW.gameNameWithVariation, SW.lobbyName), {
-          replace: !0
-        });
-        let DW = Promise.resolve({
-          shouldMatchmake: !0
-        });
-        const VW = new AbortController;
-        if ("/play/discord-custom-lobby" === OW.pathname) {
-          const WW = EW.d.get("discordContext");
-          if (!WW) return void ZW("/");
-          DW = AW.b.setupDiscordLobby(WW, "classic").then((() => ({
-            shouldMatchmake: !0,
-            discordContext: WW
-          }))).catch((iW => (console.error("Failed to setup discord lobby", iW), {
-            shouldMatchmake: !1,
-            discordContext: WW
-          })))
-        } else if (!SW.gameNameWithVariation || !(0, dW.N)(SW.gameNameWithVariation)) return console.error(`Valid game name with variation is required. Received ${SW.gameNameWithVariation}`), void ZW(-1);
-        const RW = fW.current;
-        if (!PW && null !== RW && SW.gameNameWithVariation === RW.gameNameWithVariation && SW.lobbyName === RW.lobbyName) return;
-        if (cW.gameBridge.latest("connectedGame").replay) return void(0, Ni.g)(null);
-        if ("releaseCountdown" === (null === (WW = (0, hW.k)(SW.gameNameWithVariation)) || void 0 === WW ? void 0 : WW.type)) return console.error(`Game hasn't been released yet: ${SW.gameNameWithVariation}`), void ZW(-1);
-        const IW = XW.current;
-        XW.current = !1, (0, KW.E)(), EW.d.set({
-          gameState: "loadingScreen"
-        });
-        const rW = function() {
-            qW.wanted = !1;
-            const WW = {
-              wanted: !0
-            };
-            return qW = WW, () => WW.wanted
-          }(),
-          zW = new Oi.e,
-          ii = SW.gameNameWithVariation,
-          mi = void 0 !== ii && (0, oW.i)(ii);
-        let Ei = Promise.resolve();
-        if (ii && (Zi.K || mi)) {
-          const WW = Zi.K ? Promise.all([(0, pW.loadWasmPlay)(), jW.userContextManager.getCurrentUserContext()]).then((WW => {
-            let [iW, OW] = WW;
-            if (zW.mark("phase_pack_begin"), rW()) return GW(iW), iW.packForGame(ii, OW, rW)
-          })) : async function(WW, iW) {
-            await vW.d.indexedDbValuesAreLoaded();
-            const OW = await jW.userContextManager.getCurrentUserContext(),
-              mW = (0, oW.n)(WW);
-            let EW;
-            try {
-              EW = await aW.e.getGame(OW, mW, !0)
-            } catch (cW) {
-              return void console.error("Failed to get game", cW)
-            }
-            if (null !== iW && void 0 !== iW && iW.aborted) return;
-            const NW = EW.customTexturePackKey;
-            if (!NW) return void(vW.d.isUsingTemporaryTexturePack() && ((0, sW.reloadBloxd)(), await new Promise((() => {}))));
-            if (vW.d.isUsingTemporaryTexturePack() && vW.d.getTemporaryTexturePackSource() === NW) return;
-            const PW = tW.NotificationProvider.showCustomPopup({
-                body: WW => (0, CW.jsx)(FW, {
-                  schematicId: mW,
-                  texturePackKey: NW,
-                  onClose: WW
-                }),
-                disableExitButton: !0,
-                disablePressBackgroundToClose: !0
-              }),
-              LW = () => {
-                PW.tearDownNotification()
-              };
-            null === iW || void 0 === iW || iW.addEventListener("abort", LW, {
-              once: !0
-            }), await PW.getResult(), null === iW || void 0 === iW || iW.removeEventListener("abort", LW)
-          }(ii, VW.signal), iW = WW.catch((WW => {
-            console.error("Failed to check for custom texture pack", WW)
-          })).then((() => {
-            zW.mark("phase_pack")
-          }));
-          Ei = iW;
-          const OW = Zi.K && !mi ? (0, pW.loadWasmPlay)().catch((() => {})) : iW,
-            mW = DW;
-          DW = OW.then((() => mW))
-        }
-        Zi.K && (0, xi.f)(Ei);
-        const Li = {
-          wasm: Zi.K,
-          game: SW.gameNameWithVariation,
-          custom: mi,
-          lobbyName: null !== (iW = SW.lobbyName) && void 0 !== iW ? iW : null,
-          direct: null !== SW.directJoinVmUrl && void 0 !== SW.directJoinVmUrl,
-          discord: "/play/discord-custom-lobby" === OW.pathname,
-          adBeforeMatchmaking: void 0 !== ii && !0 === (null === (mW = nW.d[ii]) || void 0 === mW ? void 0 : mW.playAdBeforeMatchmaking),
-          afterAnother: null !== fW.current || (0, Ni.b)()
-        };
-        (0, Pi.g)(null);
-        const ci = !(wi = Li).wasm || void 0 === wi.game || wi.custom || wi.direct || wi.discord || wi.adBeforeMatchmaking || wi.afterAnother ? null : () => {
-          ! function(WW, iW, OW) {
-            (0, Pi.g)({
-              key: (0, Pi.f)(WW, iW),
-              settled: Promise.all([NW.matchmakingLibrariesPromise, jW.userContextManager.getCurrentUserContext()]).then((mW => {
-                let [EW, NW] = mW;
-                if (void 0 === EW.matchmakeForAhead) throw new Error("the matchmaking chunk has no matchmaking ahead");
-                return OW.mark("phase_ahead_sent"), EW.matchmakeForAhead(WW, iW, NW).then((WW => (OW.mark("phase_ahead_answered", WW.at), WW)))
-              })).catch((WW => ({
-                result: kW.b.errorWithCode(String(WW), bW.k.REQUEST_TO_MATCHMAKING, {
-                  error: WW,
-                  severity: "medium"
-                }),
-                at: performance.now()
-              })))
-            })
-          }(Li.lobbyName, Li.game, zW)
-        };
-        var wi;
-        const li = null !== fW.current;
-        fW.current = null, (0, Ni.g)(null);
-        const bi = () => {
-          IW ? (0, wW.navigateToHomePage)() : (XW.current = li, ZW(-1))
-        };
-        let ji = !1;
-        const Ui = OW.pathname + OW.search,
-          ki = () => !ji && gW.current === Ui;
-        return (0, Pi.e)(DW, ci, (WW => {
-          let {
-            shouldMatchmake: iW,
-            discordContext: OW
-          } = WW;
-          ki() && (zW.mark("phase_gate"), iW ? si(null !== OW && void 0 !== OW ? OW : SW.lobbyName, OW ? "classic" : SW.gameNameWithVariation, SW.directJoinVmUrl, zW).then((WW => {
-            if (null !== WW && ki())
-              if (WW.isError()) {
-                var iW, OW;
-                const mW = WW.asError(),
-                  NW = null !== (iW = mW.debugResult.severity) && void 0 !== iW ? iW : "high";
-                if (UW.l.iZ("joinFailed", {
-                    step: null !== (OW = mW.code) && void 0 !== OW ? OW : null,
-                    severity: NW
-                  }), (0, ti.c)(mW.debugResult.error)) return void ti.f.reload();
-                if (mW.code === bW.k.SHADER_PACK) return void(0, Wi.b)(mW.message, ZW);
-                const PW = EW.d.get("gameEntrySource"),
-                  wW = mW.code === bW.k.INITIALISE_WEBGL ? (0, yW.b)() : null,
-                  {
-                    error: AW
-                  } = mW.debugResult;
-                let jW;
-                if ((0, lW.b)(LW, mW)) jW = Promise.resolve(!1);
-                else if (null !== wW) jW = (0, yW.m)(wW);
-                else if (AW instanceof JW.n) jW = (0, TW.d)(AW);
-                else {
-                  let WW;
-                  switch (NW) {
-                    case "low":
-                      WW = "face-diagonal-mouth";
-                      break;
-                    case "medium":
-                      WW = "face-worried";
-                      break;
-                    case "high":
-                      WW = "face-dizzy"
-                  }
-                  const iW = AW instanceof Ai.g;
-                  let OW = (0, xW.f)(mW.message);
-                  iW ? OW = LW("general:gameFilesStalled") : mW.debugResult.gameServerUnreachable && (OW = LW((0, MW.isMobile)() ? "general:gameServerUnreachableMobile" : "general:gameServerUnreachable"));
-                  jW = tW.NotificationProvider.showPromptPopup({
-                    icon: WW,
-                    title: bW.E[mW.code],
-                    subtitle: (0, CW.jsxs)(CW.Fragment, {
-                      children: [OW, AW instanceof Error && !iW && (0, CW.jsx)("div", {
-                        style: {
-                          fontSize: "0.9rem",
-                          paddingTop: "1rem"
-                        },
-                        children: (0, CW.jsx)(YW.c, {
-                          errorString: AW.stack
-                        })
-                      })]
-                    }),
-                    confirmText: LW("general:tryAgain"),
-                    cancelText: LW("general:cancel")
-                  }).getResult().then((WW => !0 === WW))
-                }
-                jW.then((WW => {
-                  if (WW) {
-                    (0, EW.l)(PW);
-                    const WW = (0, HW.e)(SW.gameNameWithVariation, SW.lobbyName);
-                    "low" === NW ? ZW(WW) : (0, sW.reloadBloxd)(WW)
-                  }
-                })), cW.gameBridge.send("leaveGame", {
-                  reloadPath: "/"
-                }), bi()
-              } else {
-                const {
-                  gameNameWithVariation: iW,
-                  lobbyName: OW
-                } = WW.getValue();
-                fW.current = {
-                  gameNameWithVariation: iW,
-                  lobbyName: OW
-                };
-                const mW = (0, HW.e)(iW, OW);
-                ZW(mW, {
-                  replace: !0
-                })
-              }
-          })).catch((WW => {
-            if (!ki()) return;
-            UW.l.iZ("joinFailed", {
-              step: null,
-              severity: "unexpected"
-            });
-            tW.NotificationProvider.showPromptPopup({
-              icon: "face-dizzy",
-              title: "Unexpected Error",
-              subtitle: (0, CW.jsxs)(CW.Fragment, {
-                children: [LW("homePage:pleaseCopyError"), (0, CW.jsx)("div", {
-                  style: {
-                    fontSize: "0.9rem",
-                    paddingTop: "1rem"
-                  },
-                  children: (0, CW.jsx)(YW.c, {
-                    errorString: WW.stack
-                  })
-                })]
-              }),
-              confirmText: LW("general:tryAgain"),
-              cancelText: LW("general:cancel")
-            }).getResult().then((WW => {
-              !0 === WW && (0, sW.reloadBloxd)((0, HW.e)(SW.gameNameWithVariation, SW.lobbyName))
-            })), bi()
-          })) : ZW(-1))
-        }), ki), () => {
-          ji = !0, VW.abort()
-        }
-      }), [uW, OW.search, OW.pathname, IW]), (0, PW.useEffect)((() => {
-        VW.disableFullscreen && (0, SW.h)() ? (0, SW.m)() : !VW.disableFullscreen && (0, SW.j)() && (0, SW.s)({
-          automatic: !0
-        })
-      }), [DW, VW]), (0, PW.useEffect)((() => {
-        "inGame" === DW && bi()
-      }), [DW, VW]), (0, PW.useEffect)((() => {
-        "inGame" !== DW && EW.d.set({
-          openInGameMenuName: null
-        })
-      }), [DW]);
-      const ii = function(WW) {
-        const iW = (0, EW.i)(WW),
-          [OW, mW] = (0, PW.useState)(0),
-          [NW, cW] = (0, PW.useState)(!1);
-        (0, LW.e)("gameJoined", (() => {
-          (0, EW.i)(EW.d.get("gameState")) && (mW((WW => WW + 1)), cW(!0))
-        })), (0, PW.useEffect)((() => {
-          iW || cW(!1)
-        }), [iW]);
-        const wW = "inGame" === WW;
-        return {
-          mounted: wW || iW && NW,
-          shown: wW,
-          key: OW
-        }
-      }(DW);
-      return (0, CW.jsx)(CW.Fragment, {
-        children: ii.mounted && (0, CW.jsx)(NW.InGameUi, {
-          shown: ii.shown
-        }, ii.key)
-      })
-    }
-  },
-  5897: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => EW
-    });
-    var mW = OW(1185);
-    async function EW(WW) {
-      const iW = await fetch(`${mW.clientSideServerUrls.s3Url}/${WW}`, {
-        headers: {
-          Accept: "application/json"
-        }
-      });
-      if (404 === iW.status || 403 === iW.status) return null;
-      if (!iW.ok) throw new Error(`Failed to download the texture pack (${iW.status})`);
-      return await iW.json()
-    }
-  },
-  10176: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => jW,
-      c: () => UW
-    });
-    var mW = OW(154),
-      EW = OW(182),
-      NW = OW(1052),
-      PW = OW(1065),
-      LW = OW(1217),
-      cW = OW(2037),
-      wW = OW(3245),
-      tW = OW(1584),
-      ZW = OW(1422),
-      xW = OW(1111),
-      lW = OW(10181),
-      AW = OW(1605),
-      bW = OW(1638);
-
-    function jW(WW, iW) {
-      const OW = !0 === iW.debugResult.gameRefused,
-        NW = OW || iW.code === mW.k.REQUEST_TO_MATCHMAKING ? (0, lW.h)(iW.message) : null;
-      if (null !== NW) return KW(WW, WW((0, lW.n)(NW)), WW(lW.k[NW])), !0;
-      if (OW) return async function(WW) {
-        const {
-          gameNameWithVariation: iW,
-          lobbyName: OW,
-          shownLobbyName: mW
-        } = cW.gameBridge.latest("connectedGame"), EW = "classic" === iW && (0, LW.M)(OW) ? mW : await (0, wW.i)(WW, iW, OW);
-        return "" !== EW ? WW("general:cantJoinGame", {
-          game: EW
-        }) : WW("general:cantJoinThisGame")
-      }(WW).then((OW => {
-        KW(WW, OW, iW.message)
-      })), !0;
-      const {
-        joinFailure: PW
-      } = iW.debugResult, tW = "refused" === (null === PW || void 0 === PW ? void 0 : PW.at) ? PW.code : null;
-      return tW === EW.e.schematicNotPublished.code ? (async function(WW, iW) {
-        const OW = kW(),
-          mW = await MW(OW);
-        if (null === mW || mW.gamePublished) return void KW(WW, WW("general:cantJoinThisGame"), iW);
-        await sW(WW, "rocket-launch", WW("studio:gameNotPublishedTitle", {
-          game: mW.name
-        }), WW("studio:publishInStudio"), OW)
-      }(WW, iW.message), !0) : (tW === EW.e.schematicBanned.code || tW === EW.e.customGameTakenDown.code) && (MW(kW()).then((iW => {
-        UW(WW, iW)
-      })), !0)
-    }
-
-    function UW(WW, iW) {
-      !0 !== (null === iW || void 0 === iW ? void 0 : iW.takenDown) ? KW(WW, WW("general:cantJoinThisGame"), EW.e.customGameTakenDown.text) : sW(WW, "lock", WW("studio:gameTakenDownTitle", {
-        game: iW.name
-      }), WW("studio:viewInStudio"), iW.schematicId)
-    }
-
-    function kW() {
-      return (0, NW.n)(cW.gameBridge.latest("connectedGame").gameNameWithVariation)
-    }
-    async function sW(WW, iW, OW, mW, EW) {
-      !0 === await ZW.NotificationProvider.showPromptPopup({
-        icon: iW,
-        title: OW,
-        confirmText: mW,
-        cancelText: WW("general:cancel")
-      }).getResult() && (0, AW.navigatePreserveSearch)((0, bW.v)((0, PW.d)(EW), "manage"))
-    }
-    async function MW(WW) {
-      try {
-        return await tW.e.getGame(await xW.userContextManager.getCurrentUserContext(), WW, !0)
-      } catch (iW) {
-        return (0, tW.f)(iW) || console.error(`Failed to get game ${WW}`, iW), null
+      const lC = await cC(CC, DC);
+      return "failed" === lC.kind ? lC : await (0, LC.saveShaderPack)(lC.stored, DC) ? ((0, LC.markShaderPackChangePending)(), lC) : {
+        kind: "failed",
+        reason: "save"
       }
     }
-
-    function KW(WW, iW, OW) {
-      ZW.NotificationProvider.showPromptPopup({
-        icon: "lock",
-        title: iW,
-        subtitle: OW,
-        confirmText: WW("general:ok"),
-        cancelText: ""
-      })
-    }
-  },
-  10206: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => PW
-    });
-    var mW = OW(1365),
-      EW = OW(1217),
-      NW = OW(643);
-
-    function PW(WW) {
-      return WW = function(WW, iW) {
-        var OW;
-        const mW = new URLSearchParams(iW),
-          EW = mW.get("lobby"),
-          NW = mW.get("vm"),
-          PW = null !== (OW = EW) && void 0 !== OW ? OW : WW.lobbyName,
-          LW = null !== NW && void 0 !== NW ? NW : WW.directJoinVmUrl;
-        if (PW === WW.lobbyName && LW === WW.directJoinVmUrl) return WW;
-        return {
-          ...WW,
-          lobbyName: PW,
-          directJoinVmUrl: LW
-        }
-      }(WW, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ""), WW = function(WW) {
-        if ((0, NW.K)(WW.directJoinVmUrl)) return WW;
-        const iW = (0, EW.fb)(WW.directJoinVmUrl);
-        null === iW && (WW.directJoinVmUrl = void 0);
-        return WW
-      }(WW = function(WW) {
-        if ((0, NW.K)(WW.gameNameWithVariation)) return WW;
-        return WW.gameNameWithVariation = (0, mW.h)(WW.gameNameWithVariation), WW
-      }(WW))
-    }
-  },
-  10198: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW,
-      f: () => PW
-    });
-    var mW = OW(172);
-    class EW {
-      constructor() {
-        this.marks = new Map, this.fromTap = !1
-      }
-      mark(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(WW) || this.marks.set(WW, iW)
-      }
-      marked() {
-        return mW.U.flatMap((WW => {
-          var iW;
-          const OW = null !== (iW = this.marks.get(WW)) && void 0 !== iW ? iW : NW.marks.get(WW);
-          return void 0 === OW ? [] : [
-            [WW, OW]
-          ]
-        }))
-      }
-    }
-    const NW = new EW;
-
-    function PW(WW) {
-      NW.mark(WW)
-    }
-  },
-  10223: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => NW,
-      f: () => EW
-    });
-    let mW = Promise.resolve();
-
-    function EW(WW) {
-      mW = WW
-    }
-
-    function NW() {
-      return mW
-    }
-  },
-  10215: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => LW,
-      f: () => EW,
-      g: () => NW,
-      k: () => PW
-    });
-    let mW = null;
-
-    function EW(WW, iW) {
-      return `${iW}\n${null!==WW&&void 0!==WW?WW:""}`
-    }
-
-    function NW(WW) {
-      mW = WW
-    }
-
-    function PW(WW) {
-      const iW = mW;
-      return mW = null, null !== iW && iW.key === WW ? iW.settled : null
-    }
-
-    function LW(WW, iW, OW, mW) {
-      let EW = !1;
-      const NW = () => {
-        null !== iW && !EW && mW() && (EW = !0, iW())
-      };
-      null !== iW && setTimeout(NW, 0), WW.then((WW => {
-        NW(), OW(WW)
-      }))
-    }
-  },
-  10189: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      importClientLoad: () => ZW,
-      loadWasmPlay: () => AW,
-      loadWasmPlayAhead: () => bW,
-      loadWasmPreviews: () => jW
-    });
-    var mW = OW(4337),
-      EW = OW(3153),
-      NW = OW(2283),
-      PW = OW(5348),
-      LW = OW(4746),
-      cW = OW(5368),
-      wW = OW(10198);
-    let tW = null;
-
-    function ZW() {
-      return Promise.all([OW.e(91), OW.e(105), OW.e(240), OW.e(158), OW.e(244), OW.e(161), OW.e(255), OW.e(71)]).then((() => OW(42198)))
-    }
-
-    function xW() {
-      return Promise.all([OW.e(88), OW.e(91), OW.e(105), OW.e(240), OW.e(158), OW.e(244), OW.e(222), OW.e(161), OW.e(250), OW.e(242), OW.e(103), OW.e(246), OW.e(255), OW.e(76)]).then((() => OW(42371)))
-    }
-
-    function lW() {
-      Promise.all([OW.e(85), OW.e(89), OW.e(86), OW.e(87), OW.e(88), OW.e(105), OW.e(102), OW.e(306), OW.e(127), OW.e(280), OW.e(254), OW.e(246), OW.e(55)]).then((() => OW(42495))).catch((() => {}))
-    }
-
-    function AW() {
-      return PW.b.cancelDownloadForJoin(), (0, LW.c)(), (0, EW.c)(), (0, cW.g)(), (0, NW.h)(), lW(), ZW().then((WW => {
+    async function cC(CC, DC) {
+      const lC = await async function(CC) {
         let {
-          startJoinLoad: iW
-        } = WW;
-        iW()
-      }), (() => {})), tW ??= xW().then((WW => ((0, wW.f)("phase_chunk"), WW.startWasmPlay(), (0, wW.f)("phase_start"), WW.followPageUiPack((WW => {
-        mW.d.showGamePack(WW)
-      })), WW)), (WW => {
-        throw tW = null, WW
-      })), tW
-    }
-
-    function bW() {
-      return lW(), OW.e(132).then((() => OW(42537))).catch((() => {})), xW().then((() => {
-        (0, wW.f)("phase_chunk")
-      }))
-    }
-
-    function jW() {
-      return xW().then((WW => {
-        WW.startWasmPreviews(), WW.prefetchWasmPreviews()
-      }))
-    }
-  },
-  10209: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => wW,
-      h: () => tW
-    });
-    var mW = OW(154),
-      EW = OW(1888),
-      NW = OW(4426),
-      PW = OW(4981),
-      LW = OW(1850);
-    const cW = new WeakSet;
-
-    function wW(WW) {
-      return !0 !== WW.uW && !(0, LW.c)(WW.error)
-    }
-
-    function tW(WW) {
-      const iW = WW.asError(),
-        {
-          debugResult: OW
-        } = iW;
-      if (cW.has(OW) || !wW(OW)) return;
-      cW.add(OW), console.log("Failed to join lobby:", iW.message);
-      const LW = "timedOut" === OW.gameServerUnreachable;
-      (0, EW.reportClientError)("matchmake_failed", iW.message, LW ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : mW.k[iW.code]);
-      const {
-        error: tW
-      } = OW;
-      if (tW instanceof NW.n && "default" !== tW.packSource) {
-        const WW = (0, PW.e)("js", "game" === tW.packSource ? "game" : "page", (0, PW.h)(tW));
-        (0, EW.reportClientError)("texture_pack", tW, WW)
+          packId: DC,
+          sourceHash: lC
+        } = CC;
+        try {
+          const CC = await fetch(`${PC.clientSideServerUrls.s3Url}/${(0,oC.M)(DC,lC)}`, {
+            headers: {
+              Accept: "application/json"
+            }
+          });
+          if (!CC.ok) return console.error(`Failed to download shader pack ${DC} (${CC.status})`), null;
+          const aC = await CC.json();
+          return "object" !== typeof aC || null === aC ? (console.error(`Shader pack ${DC}'s source isn't an object`), null) : aC
+        } catch (aC) {
+          return console.error(`Failed to download shader pack ${DC}`, aC), null
+        }
+      }(CC);
+      if (null === lC) return {
+        kind: "failed",
+        reason: "download"
+      };
+      if (!(0, KC.i)(lC.apiVersion)) return {
+        kind: "failed",
+        reason: "apiVersion"
+      };
+      const AC = (0, aC.x)(lC.files);
+      if ("string" === typeof AC) return console.error(`A listed shader pack breaks the pack rules: ${AC}`), {
+        kind: "failed",
+        reason: "invalid"
+      };
+      const bC = await (0, vC.i)(DC, AC);
+      if (!1 === (null === bC || void 0 === bC ? void 0 : bC.ok)) return {
+        kind: "failed",
+        reason: "errors"
+      };
+      const cC = {
+        manifest: {
+          apiVersion: lC.apiVersion,
+          name: CC.name,
+          author: CC.ownerName,
+          description: CC.description || null,
+          keepCircleShadows: !0 === lC.keepCircleShadows
+        },
+        files: AC
+      };
+      return {
+        kind: "loaded",
+        stored: (0, LC.toStoredShaderPack)(cC, bC, {
+          packId: CC.packId,
+          sourceHash: CC.sourceHash
+        })
       }
     }
   },
-  10181: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => NW,
-      f: () => PW,
-      h: () => LW,
-      k: () => wW,
-      n: () => cW
+  7886: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      forgetShaderPackActiveHint: () => sC,
+      isOtherApiVersion: () => uC,
+      isShaderPackActive: () => EC,
+      isShaderPackChangePending: () => wC,
+      markShaderPackChangePending: () => nC,
+      pageShaderPackValidationVersion: () => jC,
+      reconcileStoredShaderPackHint: () => BC,
+      removeShaderPack: () => RC,
+      replaceShaderPack: () => yC,
+      saveShaderPack: () => rC,
+      shaderPackNeedsCheck: () => SC,
+      storedPackOutcome: () => xC,
+      storedShaderPackFiles: () => hC,
+      toStoredShaderPack: () => cC
     });
-    var mW = OW(182),
-      EW = OW(5318);
+    var oC = lC(6206),
+      aC = lC(6198),
+      PC = lC(46),
+      AC = lC(4965),
+      KC = lC(7893),
+      LC = lC(7869);
+    const vC = "shaderPackChangePending";
+    let bC = null;
 
-    function NW(WW) {
-      return PW(WW) === mW.e.gameOrPluginOnPlayerAuthRejected.code
+    function cC(CC, DC, lC) {
+      return {
+        manifest: CC.manifest,
+        files: (0, oC.A)(CC.files),
+        validation: DC,
+        ...lC && {
+          listing: lC
+        }
+      }
     }
 
-    function PW(WW) {
-      return "object" === typeof WW && null !== WW ? WW.code : void 0
+    function hC(CC) {
+      return Object.keys(CC.files).map((DC => ({
+        path: DC,
+        source: CC.files[DC]
+      })))
+    }
+    let kC = Promise.resolve();
+
+    function QC(CC) {
+      const DC = kC.then(CC);
+      return kC = DC.catch((() => {})), DC
     }
 
-    function LW(WW) {
-      var iW;
-      return null !== (iW = Object.keys(EW.d).find((iW => EW.d[iW] === WW))) && void 0 !== iW ? iW : null
+    function rC(CC, DC) {
+      return QC((() => iC(CC, DC)))
     }
 
-    function cW(WW) {
-      return "notWhitelisted" === WW ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
+    function yC(CC, DC, lC) {
+      return QC((async () => JSON.stringify(await (0, KC.h)()) === JSON.stringify(CC) && (null === DC ? (await XC(), !0) : iC(DC, lC))))
     }
-    const wW = {
-      private: "customLobby:cantJoinPrivate",
-      notWhitelisted: "customLobby:cantJoinNotWhitelisted",
-      banned: "customLobby:cantJoinBanned",
-      adminLocked: "customLobby:cantJoinAdminLocked"
+    async function iC(CC, DC) {
+      const lC = await PC.h.setItem(KC.d, CC);
+      return lC && ZC(CC, DC), lC
+    }
+    async function XC() {
+      await PC.h.removeItem(KC.d), PC.i.removeItem(AC.e)
+    }
+
+    function RC() {
+      return QC(XC)
+    }
+
+    function EC(CC, DC) {
+      return "active" === xC(CC, DC).kind
+    }
+
+    function xC(CC, DC) {
+      var lC;
+      return null === CC ? {
+        kind: "none",
+        reason: "nothingStored"
+      } : uC(CC) ? {
+        kind: "none",
+        reason: "otherApiVersion"
+      } : !1 !== (null === (lC = CC.validation) || void 0 === lC ? void 0 : lC.ok) || CC.validation.fromRecheck ? null === DC ? {
+        kind: "none",
+        reason: "noCompiler"
+      } : SC(CC, DC) ? {
+        kind: "blocked",
+        messageKey: "shaderPack:failedUnchecked"
+      } : CC.validation.ok ? {
+        kind: "active"
+      } : {
+        kind: "blocked",
+        messageKey: "shaderPack:failedValidation"
+      } : {
+        kind: "none",
+        reason: "failedWhenLoaded"
+      }
+    }
+
+    function nC() {
+      PC.m.setItem(vC, performance.timeOrigin)
+    }
+
+    function wC() {
+      return PC.m.getItem(vC) === performance.timeOrigin
+    }
+
+    function uC(CC) {
+      return !(0, aC.i)(CC.manifest.apiVersion)
+    }
+
+    function jC(CC) {
+      return bC ??= CC.tV((0, LC.shaderPackTextures)()), bC
+    }
+
+    function SC(CC, DC) {
+      var lC;
+      return (null === (lC = CC.validation) || void 0 === lC ? void 0 : lC.headerVersion) !== jC(DC)
+    }
+
+    function BC(CC) {
+      return QC((async () => {
+        ZC(await (0, KC.h)(!0), CC)
+      }))
+    }
+
+    function sC() {
+      return QC((async () => {
+        PC.i.removeItem(AC.e)
+      }))
+    }
+
+    function ZC(CC, DC) {
+      EC(CC, DC) ? PC.i.setItem(AC.e, !0) : PC.i.removeItem(AC.e)
     }
   },
-  10167: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => wW,
-      f: () => cW
+  7869: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      loadShaderPackTextures: () => AC,
+      shaderPackTextures: () => KC
     });
-    var mW = OW(344);
+    var oC = lC(6206);
+    let aC = null,
+      PC = null;
 
-    function EW(WW) {
-      if (!WW.startsWith("{")) return WW;
-      let iW;
+    function AC() {
+      return PC ??= Promise.all([lC.e(86), lC.e(215)]).then((() => lC(43023))).then((CC => {
+        let {
+          FORMER_BLOCK_IMAGE_NAMES: DC,
+          textureNameToIndex: lC,
+          textureAnimationData: PC
+        } = CC;
+        return aC ??= (0, oC.m)(lC, PC, DC), aC
+      })), PC
+    }
+
+    function KC() {
+      if (null === aC) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return aC
+    }
+  },
+  7882: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => LC,
+      i: () => KC
+    });
+    var oC = lC(7886),
+      aC = lC(7869),
+      PC = lC(143);
+    const AC = 100;
+    async function KC(CC, DC) {
+      var lC;
+      let oC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null !== (lC = navigator.gpu) && void 0 !== lC ? lC : null;
+      const AC = CC.FDC(DC, (0, aC.shaderPackTextures)());
+      if (AC.errors.length > 0) return vC(CC, AC.errors, AC.offInStrict);
+      const KC = await async function(CC) {
+        if (!CC) return null;
+        try {
+          const DC = await (0, PC.z)(CC);
+          return DC ? await DC.requestDevice() : null
+        } catch (DC) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", DC), null
+        }
+      }(oC);
+      if (!KC) return null;
+      let LC = !1;
+      KC.lost.then((() => {
+        LC = !0
+      }));
       try {
-        iW = JSON.parse(WW)
-      } catch {
-        return WW
+        const DC = await Promise.all(AC.validationModules.map((DC => async function(CC, DC, lC) {
+          DC.pushErrorScope("validation");
+          const oC = DC.createShaderModule({
+              code: lC.code
+            }),
+            aC = DC.popErrorScope(),
+            {
+              messages: PC
+            } = await oC.getCompilationInfo(),
+            AC = PC.filter((CC => "error" === CC.type)).map((DC => CC.mapValidationMessage(lC, DC))),
+            KC = await aC;
+          KC && 0 === AC.length && AC.push({
+            file: null,
+            line: 0,
+            message: KC.message,
+            variants: [lC.key]
+          });
+          return AC
+        }(CC, KC, DC))));
+        return LC ? null : vC(CC, CC.BaC(DC.flat()), AC.offInStrict)
+      } catch (bC) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", bC), null
+      } finally {
+        KC.destroy()
       }
-      return function(WW) {
-        if (null === (0, mW.ye)(WW)) return !1;
-        const {
-          params: iW
-        } = WW;
-        return void 0 === iW || "object" === typeof iW && null !== iW && Object.values(iW).every((WW => "string" === typeof WW))
-      }(iW) ? iW : WW
     }
-    var NW = OW(1172),
-      PW = OW(1244);
-
-    function LW(WW) {
-      return (0, NW.u)(PW.e.get().getCurrentLanguageCode(), WW.translationKey, WW.params)
-    }
-
-    function cW(WW) {
-      const iW = EW(WW);
-      return "string" === typeof iW ? iW : LW(iW)
+    async function LC(CC, DC) {
+      var lC;
+      if (!(0, oC.shaderPackNeedsCheck)(CC, DC) || (0, oC.isOtherApiVersion)(CC)) return CC;
+      const aC = await KC(DC, (0, oC.storedShaderPackFiles)(CC));
+      if (!aC) return CC;
+      const PC = !1 === (null === (lC = CC.validation) || void 0 === lC ? void 0 : lC.ok) && !CC.validation.fromRecheck,
+        AC = {
+          ...CC,
+          validation: PC ? aC : {
+            ...aC,
+            fromRecheck: !0
+          }
+        };
+      return await (0, oC.replaceShaderPack)(CC, AC, DC) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), AC
     }
 
-    function wW(WW) {
-      const iW = EW(WW);
-      return "string" === typeof iW ? iW : LW({
-        translationKey: "moderation:kicked",
-        params: {
-          reason: LW(iW)
-        }
-      })
+    function vC(CC, DC, lC) {
+      return {
+        headerVersion: (0, oC.pageShaderPackValidationVersion)(CC),
+        ok: 0 === DC.length,
+        errors: DC.slice(0, AC),
+        moreErrors: Math.max(0, DC.length - AC),
+        offInStrict: lC
+      }
     }
   },
-  10219: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => PW,
-      i: () => NW,
-      j: () => LW
+  6206: (CC, DC, lC) => {
+    lC.d(DC, {
+      A: () => bC,
+      B: () => hC,
+      e: () => KC,
+      i: () => AC,
+      k: () => oC,
+      m: () => rC,
+      q: () => cC,
+      u: () => aC,
+      w: () => PC,
+      x: () => vC
     });
-    var mW = OW(1239);
-    const EW = new WeakSet;
+    const oC = 5;
 
-    function NW(WW) {
-      EW.add(WW)
+    function aC(CC) {
+      return CC === oC
     }
-    class PW {
-      constructor(WW, iW) {
-        this.joinSignal = WW, this.onWaiting = iW, this.deadline = null, this.waits = 0, EW.has(WW) && (this.deadline = performance.now())
-      }
-      async waitToAskAgain(WW) {
-        if (this.joinSignal.aborted) return "left";
-        const iW = function(WW, iW) {
-            let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const mW = Math.min(Math.max(WW * 2 ** iW, 2e3), 15e3);
-            return Math.round(mW * (.75 + .5 * OW()))
-          }(WW, this.waits),
-          OW = performance.now();
-        return this.deadline ??= OW + 18e4, OW + iW > this.deadline ? "over" : (this.waits++, this.onWaiting(!0), await
-          function(WW, iW) {
-            if (iW.aborted) return Promise.resolve(!1);
-            return new Promise((OW => {
-              const mW = () => {
-                  clearTimeout(EW), OW(!1)
-                },
-                EW = setTimeout((() => {
-                  iW.removeEventListener("abort", mW), OW(!0)
-                }), WW);
-              iW.addEventListener("abort", mW, {
-                once: !0
-              })
-            }))
-          }(iW, this.joinSignal) ? "again" : "left")
-      }
-      placed() {
-        this.waits > 0 && this.onWaiting(!1)
-      }
+
+    function PC(CC) {
+      return [...CC.features]
     }
-    async function LW(WW, iW, OW) {
-      let EW = WW;
-      for (;;) {
-        if (!EW.result.isError()) return OW.placed(), EW;
-        const WW = EW.result.asError(),
-          {
-            retryAfterMs: NW,
-            ...PW
-          } = WW.debugResult;
-        if (void 0 === NW) return EW;
-        const LW = await OW.waitToAskAgain(NW);
-        if ("left" === LW) return null;
-        if ("over" === LW) {
-          return {
-            result: mW.b.errorWithCode(WW.message, WW.code, {
-              ...PW,
-              serverWaitEnded: !0
-            }),
-            at: EW.at
+    const AC = 262144,
+      KC = 256,
+      LC = 256;
+
+    function vC(CC) {
+      if ("object" !== typeof CC || null === CC || Array.isArray(CC)) return "The pack has no files.";
+      const DC = [];
+      for (const [lC, oC] of Object.entries(CC)) {
+        if ("string" !== typeof oC) return `${lC} isn't text.`;
+        DC.push({
+          path: lC,
+          source: oC
+        })
+      }
+      return DC.sort(((CC, DC) => cC(CC.path, DC.path))),
+        function(CC) {
+          if (0 === CC.length) return "The pack has no .wgsl files.";
+          if (CC.length > KC) return `The pack has more than ${KC} .wgsl files.`;
+          const DC = new Set;
+          for (const {
+              path: lC
+            }
+            of CC) {
+            const CC = kC(lC);
+            if (null !== CC) return CC;
+            if (DC.has(lC)) return `The pack has two files at ${lC}.`;
+            DC.add(lC)
           }
+          return hC(CC) > AC ? `The pack's .wgsl files are over ${AC/1024} KB in total.` : null
+        }(DC) ?? DC
+    }
+
+    function bC(CC) {
+      const DC = {};
+      for (const lC of CC) DC[lC.path] = lC.source;
+      return DC
+    }
+
+    function cC(CC, DC) {
+      return CC < DC ? -1 : CC > DC ? 1 : 0
+    }
+
+    function hC(CC) {
+      const DC = new TextEncoder;
+      let lC = 0;
+      for (const {
+          source: oC
         }
-        EW = await iW()
+        of CC) lC += DC.encode(oC).byteLength;
+      return lC
+    }
+
+    function kC(CC) {
+      if (!CC.toLowerCase().endsWith(".wgsl")) return `${CC} isn't a .wgsl file.`;
+      if (CC.length > LC) return `A file path is over ${LC} characters.`;
+      if (CC.includes("\\") || /[\u0000-\u001f]/.test(CC)) return `${CC} isn't a valid file path.`;
+      return CC.split("/").some((CC => "" === CC || "." === CC || ".." === CC)) ? `${CC} isn't a valid file path.` : null
+    }
+    const QC = /^(.*)\[rot\[([1-4])$/;
+
+    function rC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const oC = new Map;
+      DC.forEach(((CC, DC) => {
+        let {
+          numAnimStates: lC,
+          animStartIdx: aC
+        } = CC;
+        for (let PC = 1; PC < lC; PC++) oC.set(aC + PC - 1, DC)
+      }));
+      const aC = Object.entries(CC),
+        PC = new Map;
+      for (const [rC, yC] of aC) {
+        const CC = QC.exec(rC);
+        "1" === CC?.[2] && PC.set(CC[1], yC + 1)
+      }
+      const AC = CC => {
+          const DC = QC.exec(CC);
+          return DC && PC.has(DC[1]) ? {
+            root: DC[1],
+            rotation: Number(DC[2]) - 1
+          } : null
+        },
+        KC = new Set(aC.map((CC => {
+          let [DC] = CC;
+          return AC(DC)?.root ?? DC
+        }))),
+        LC = (CC, lC) => {
+          const oC = CC.replace(/_?0$/, "");
+          return (DC[lC]?.numAnimStates ?? 0) > 1 && !KC.has(oC) ? oC : CC
+        },
+        vC = new Map;
+      for (const [QC, rC] of aC) vC.set(rC, LC(AC(QC)?.root ?? QC, rC));
+      const bC = aC.reduce(((CC, DC) => {
+          let [, lC] = DC;
+          return Math.max(CC, lC + 1)
+        }), 0),
+        cC = Array.from({
+          length: bC
+        }, ((CC, DC) => ({
+          id: DC + 1,
+          rotation: 0
+        }))),
+        hC = new Map,
+        kC = new Map;
+      for (const [QC, rC] of aC) {
+        const CC = AC(QC),
+          DC = oC.get(rC);
+        if (void 0 !== DC) {
+          const lC = vC.get(DC);
+          kC.set(QC, {
+            name: QC,
+            texture: lC,
+            kind: "frame"
+          }), CC && !kC.has(CC.root) && kC.set(CC.root, {
+            name: CC.root,
+            texture: lC,
+            kind: "frame"
+          });
+          continue
+        }
+        const lC = vC.get(rC),
+          aC = CC?.root ?? QC;
+        if (lC !== aC && kC.set(aC, {
+            name: aC,
+            texture: lC,
+            kind: "frame"
+          }), CC) {
+          const DC = PC.get(CC.root);
+          cC[rC] = {
+            id: DC,
+            rotation: CC.rotation
+          }, hC.set(lC, DC), kC.set(QC, {
+            name: QC,
+            texture: lC,
+            kind: "rotation"
+          })
+        } else hC.set(lC, rC + 1)
+      }
+      for (const QC of hC.keys()) kC.delete(QC);
+      for (const [QC, rC] of lC) {
+        const CC = hC.get(rC);
+        void 0 === CC || hC.has(QC) || (hC.set(QC, CC), kC.delete(QC))
+      }
+      return {
+        named: [...hC].sort(((CC, DC) => {
+          let [lC] = CC, [oC] = DC;
+          return lC < oC ? -1 : lC > oC ? 1 : 0
+        })).map((CC => {
+          let [DC, lC] = CC;
+          return {
+            name: DC,
+            id: lC
+          }
+        })),
+        aliases: [...kC.values()],
+        layers: cC
       }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

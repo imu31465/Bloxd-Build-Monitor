@@ -1,31 +1,31 @@
-export const id = 70;
-export const ids = [70];
+export const id = 71;
+export const ids = [71];
 export const modules = {
-  42137: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => EW,
-      e: () => tW
+  43141: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => aC,
+      e: () => bC
     });
-    const mW = new TextDecoder;
+    const oC = new TextDecoder;
 
-    function EW(WW) {
-      const iW = new NW(WW),
-        OW = iW.value();
-      if (iW.at !== WW.length) throw new Error(`msgpack: ${WW.length-iW.at} bytes after the value`);
-      return OW
+    function aC(CC) {
+      const DC = new PC(CC),
+        lC = DC.value();
+      if (DC.at !== CC.length) throw new Error(`msgpack: ${CC.length-DC.at} bytes after the value`);
+      return lC
     }
-    class NW {
-      constructor(WW) {
-        this.bytes = WW, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(WW.buffer, WW.byteOffset, WW.byteLength)
+    class PC {
+      constructor(CC) {
+        this.bytes = CC, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(CC.buffer, CC.byteOffset, CC.byteLength)
       }
       value() {
-        const WW = this.u8();
-        if (WW <= 127) return WW;
-        if (WW >= 224) return WW - 256;
-        if (WW >= 128 && WW <= 143) return this.map(15 & WW);
-        if (WW >= 144 && WW <= 159) return this.array(15 & WW);
-        if (WW >= 160 && WW <= 191) return this.str(31 & WW);
-        switch (WW) {
+        const CC = this.u8();
+        if (CC <= 127) return CC;
+        if (CC >= 224) return CC - 256;
+        if (CC >= 128 && CC <= 143) return this.map(15 & CC);
+        if (CC >= 144 && CC <= 159) return this.array(15 & CC);
+        if (CC >= 160 && CC <= 191) return this.str(31 & CC);
+        switch (CC) {
           case 192:
             return null;
           case 194:
@@ -89,13 +89,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${WW.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${CC.toString(16)} at ${this.at-1}`)
         }
       }
-      take(WW) {
-        const iW = this.at;
-        if (iW + WW > this.bytes.length) throw new Error(`msgpack: ${WW} bytes past the end at ${iW}`);
-        return this.at = iW + WW, iW
+      take(CC) {
+        const DC = this.at;
+        if (DC + CC > this.bytes.length) throw new Error(`msgpack: ${CC} bytes past the end at ${DC}`);
+        return this.at = DC + CC, DC
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -106,323 +106,323 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(WW) {
-        const iW = this.take(8);
-        return WW ? this.view.getBigInt64(iW, !1) : this.view.getBigUint64(iW, !1)
+      int64(CC) {
+        const DC = this.take(8);
+        return CC ? this.view.getBigInt64(DC, !1) : this.view.getBigUint64(DC, !1)
       }
-      str(WW) {
-        const iW = this.take(WW),
-          OW = this.bytes;
-        if (WW < 16) {
-          let EW = "";
-          for (let NW = iW; NW < iW + WW; NW++) {
-            const PW = OW[NW];
-            if (PW >= 128) return mW.decode(OW.subarray(iW, iW + WW));
-            EW += String.fromCharCode(PW)
+      str(CC) {
+        const DC = this.take(CC),
+          lC = this.bytes;
+        if (CC < 16) {
+          let aC = "";
+          for (let PC = DC; PC < DC + CC; PC++) {
+            const AC = lC[PC];
+            if (AC >= 128) return oC.decode(lC.subarray(DC, DC + CC));
+            aC += String.fromCharCode(AC)
           }
-          return EW
+          return aC
         }
-        return mW.decode(OW.subarray(iW, iW + WW))
+        return oC.decode(lC.subarray(DC, DC + CC))
       }
-      bin(WW) {
-        const iW = this.take(WW);
-        return this.bytes.subarray(iW, iW + WW)
+      bin(CC) {
+        const DC = this.take(CC);
+        return this.bytes.subarray(DC, DC + CC)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(WW) {
+      array(CC) {
         this.enter();
-        const iW = [];
-        for (let OW = 0; OW < WW; OW++) iW.push(this.value());
-        return this.depth--, iW
+        const DC = [];
+        for (let lC = 0; lC < CC; lC++) DC.push(this.value());
+        return this.depth--, DC
       }
-      map(WW) {
+      map(CC) {
         this.enter();
-        const iW = {};
-        for (let OW = 0; OW < WW; OW++) {
-          const WW = this.value(),
-            OW = this.value();
-          iW["__proto__" === WW ? "__proto_" : String(WW)] = OW
+        const DC = {};
+        for (let lC = 0; lC < CC; lC++) {
+          const CC = this.value(),
+            lC = this.value();
+          DC["__proto__" === CC ? "__proto_" : String(CC)] = lC
         }
-        return this.depth--, iW
+        return this.depth--, DC
       }
-      ext(WW) {
-        const iW = this.view.getInt8(this.take(1)),
-          OW = this.take(WW);
-        if (0 !== iW) {
-          if (-1 === iW) {
-            if (1 === WW) return new Date(NaN);
-            if (4 === WW) return new Date(1e3 * this.view.getUint32(OW, !1));
-            if (8 === WW) {
-              const WW = this.view.getUint32(OW, !1),
-                iW = WW >>> 2,
-                mW = 4294967296 * (3 & WW) + this.view.getUint32(OW + 4, !1);
-              return new Date(1e3 * mW + iW / 1e6)
+      ext(CC) {
+        const DC = this.view.getInt8(this.take(1)),
+          lC = this.take(CC);
+        if (0 !== DC) {
+          if (-1 === DC) {
+            if (1 === CC) return new Date(NaN);
+            if (4 === CC) return new Date(1e3 * this.view.getUint32(lC, !1));
+            if (8 === CC) {
+              const CC = this.view.getUint32(lC, !1),
+                DC = CC >>> 2,
+                oC = 4294967296 * (3 & CC) + this.view.getUint32(lC + 4, !1);
+              return new Date(1e3 * oC + DC / 1e6)
             }
-            if (12 === WW) {
-              const WW = this.view.getUint32(OW, !1),
-                iW = 4294967296 * this.view.getInt32(OW + 4, !1) + this.view.getUint32(OW + 8, !1);
-              return new Date(1e3 * iW + WW / 1e6)
+            if (12 === CC) {
+              const CC = this.view.getUint32(lC, !1),
+                DC = 4294967296 * this.view.getInt32(lC + 4, !1) + this.view.getUint32(lC + 8, !1);
+              return new Date(1e3 * DC + CC / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${iW} of ${WW} bytes`)
+          throw new Error(`msgpack: ext type ${DC} of ${CC} bytes`)
         }
       }
     }
-    const PW = new TextEncoder,
-      LW = -(2n ** 63n),
-      cW = 2n ** 63n - 1n,
-      wW = 2n ** 64n - 1n;
+    const AC = new TextEncoder,
+      KC = -(2n ** 63n),
+      LC = 2n ** 63n - 1n,
+      vC = 2n ** 64n - 1n;
 
-    function tW(WW) {
-      const iW = new ZW;
-      return iW.value(WW, 0), iW.bytes()
+    function bC(CC) {
+      const DC = new cC;
+      return DC.value(CC, 0), DC.bytes()
     }
-    class ZW {
+    class cC {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(WW, iW) {
-        if (iW > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof WW) {
+      value(CC, DC) {
+        if (DC > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof CC) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(WW ? 195 : 194);
+            return void this.u8(CC ? 195 : 194);
           case "number":
-            return void this.number(WW);
+            return void this.number(CC);
           case "bigint":
-            return void this.bigint(WW);
+            return void this.bigint(CC);
           case "string":
-            return void this.string(WW);
+            return void this.string(CC);
           case "object":
-            if (null === WW) this.u8(192);
-            else if (WW instanceof Uint8Array) this.head(WW.length, 196, -1, 197, 198), this.room(WW.length), this.buf.set(WW, this.at), this.at += WW.length;
-            else if (Array.isArray(WW)) {
-              this.head(WW.length, 220, 144, 220, 221);
-              for (const OW of WW) this.value(OW, iW + 1)
+            if (null === CC) this.u8(192);
+            else if (CC instanceof Uint8Array) this.head(CC.length, 196, -1, 197, 198), this.room(CC.length), this.buf.set(CC, this.at), this.at += CC.length;
+            else if (Array.isArray(CC)) {
+              this.head(CC.length, 220, 144, 220, 221);
+              for (const lC of CC) this.value(lC, DC + 1)
             } else {
-              var OW, mW;
-              if (Object.getPrototypeOf(WW) !== Object.prototype && null !== Object.getPrototypeOf(WW)) throw new Error(`msgpack: can't encode a ${null!==(OW=null===(mW=WW.constructor)||void 0===mW?void 0:mW.name)&&void 0!==OW?OW:"object"}`);
+              var lC, oC;
+              if (Object.getPrototypeOf(CC) !== Object.prototype && null !== Object.getPrototypeOf(CC)) throw new Error(`msgpack: can't encode a ${null!==(lC=null===(oC=CC.constructor)||void 0===oC?void 0:oC.name)&&void 0!==lC?lC:"object"}`);
               {
-                const OW = Object.keys(WW);
-                this.head(OW.length, 222, 128, 222, 223);
-                for (const mW of OW) this.string(mW), this.value(WW[mW], iW + 1)
+                const lC = Object.keys(CC);
+                this.head(lC.length, 222, 128, 222, 223);
+                for (const oC of lC) this.string(oC), this.value(CC[oC], DC + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof WW)
+            throw new Error("msgpack: can't encode a " + typeof CC)
         }
       }
-      number(WW) {
-        Number.isInteger(WW) && WW >= -2147483648 && WW <= 4294967295 ? WW >= 0 ? WW < 128 ? this.u8(WW) : WW < 256 ? (this.u8(204), this.u8(WW)) : WW < 65536 ? (this.u8(205), this.u16(WW)) : (this.u8(206), this.u32(WW)) : WW >= -32 ? this.u8(WW + 256) : WW >= -128 ? (this.u8(208), this.u8(WW + 256)) : WW >= -32768 ? (this.u8(209), this.u16(WW + 65536)) : (this.u8(210), this.u32(WW >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, WW, !1), this.at += 8)
+      number(CC) {
+        Number.isInteger(CC) && CC >= -2147483648 && CC <= 4294967295 ? CC >= 0 ? CC < 128 ? this.u8(CC) : CC < 256 ? (this.u8(204), this.u8(CC)) : CC < 65536 ? (this.u8(205), this.u16(CC)) : (this.u8(206), this.u32(CC)) : CC >= -32 ? this.u8(CC + 256) : CC >= -128 ? (this.u8(208), this.u8(CC + 256)) : CC >= -32768 ? (this.u8(209), this.u16(CC + 65536)) : (this.u8(210), this.u32(CC >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, CC, !1), this.at += 8)
       }
-      bigint(WW) {
-        const iW = WW >= LW && WW <= cW;
-        if (!iW && (WW < 0n || WW > wW)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(iW ? 211 : 207), this.room(8), iW ? this.view.setBigInt64(this.at, WW, !1) : this.view.setBigUint64(this.at, WW, !1), this.at += 8
+      bigint(CC) {
+        const DC = CC >= KC && CC <= LC;
+        if (!DC && (CC < 0n || CC > vC)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(DC ? 211 : 207), this.room(8), DC ? this.view.setBigInt64(this.at, CC, !1) : this.view.setBigUint64(this.at, CC, !1), this.at += 8
       }
-      string(WW) {
-        const iW = PW.encode(WW);
-        this.head(iW.length, 217, 160, 218, 219), this.room(iW.length), this.buf.set(iW, this.at), this.at += iW.length
+      string(CC) {
+        const DC = AC.encode(CC);
+        this.head(DC.length, 217, 160, 218, 219), this.room(DC.length), this.buf.set(DC, this.at), this.at += DC.length
       }
-      head(WW, iW, OW, mW, EW) {
-        OW >= 0 && WW < (160 === OW ? 32 : 16) ? this.u8(OW | WW) : iW !== mW && WW < 256 ? (this.u8(iW), this.u8(WW)) : WW < 65536 ? (this.u8(mW), this.u16(WW)) : (this.u8(EW), this.u32(WW))
+      head(CC, DC, lC, oC, aC) {
+        lC >= 0 && CC < (160 === lC ? 32 : 16) ? this.u8(lC | CC) : DC !== oC && CC < 256 ? (this.u8(DC), this.u8(CC)) : CC < 65536 ? (this.u8(oC), this.u16(CC)) : (this.u8(aC), this.u32(CC))
       }
-      room(WW) {
-        if (this.at + WW <= this.buf.length) return;
-        let iW = 2 * this.buf.length;
-        for (; iW < this.at + WW;) iW *= 2;
-        const OW = new Uint8Array(iW);
-        OW.set(this.buf.subarray(0, this.at)), this.buf = OW, this.view = new DataView(OW.buffer)
+      room(CC) {
+        if (this.at + CC <= this.buf.length) return;
+        let DC = 2 * this.buf.length;
+        for (; DC < this.at + CC;) DC *= 2;
+        const lC = new Uint8Array(DC);
+        lC.set(this.buf.subarray(0, this.at)), this.buf = lC, this.view = new DataView(lC.buffer)
       }
-      u8(WW) {
-        this.room(1), this.buf[this.at++] = WW
+      u8(CC) {
+        this.room(1), this.buf[this.at++] = CC
       }
-      u16(WW) {
-        this.room(2), this.view.setUint16(this.at, WW, !1), this.at += 2
+      u16(CC) {
+        this.room(2), this.view.setUint16(this.at, CC, !1), this.at += 2
       }
-      u32(WW) {
-        this.room(4), this.view.setUint32(this.at, WW, !1), this.at += 4
+      u32(CC) {
+        this.room(4), this.view.setUint32(this.at, CC, !1), this.at += 4
       }
     }
   },
-  54800: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      joinRoom: () => ZW,
-      leaveHeldSeat: () => UW,
-      resumeRoom: () => lW
+  55438: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      joinRoom: () => cC,
+      leaveHeldSeat: () => iC,
+      resumeRoom: () => kC
     });
-    var mW = OW(154),
-      EW = OW(1194),
-      NW = OW(37727),
-      PW = OW(42137),
-      LW = OW(5546),
-      cW = OW(42307),
-      wW = OW(42422);
-    const tW = Uint8Array.of(13, ...(0, PW.e)(mW.f));
-    async function ZW(WW, iW) {
-      let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+    var oC = lC(191),
+      aC = lC(1331),
+      PC = lC(38277),
+      AC = lC(43141),
+      KC = lC(5928),
+      LC = lC(38320),
+      vC = lC(43265);
+    const bC = Uint8Array.of(13, ...(0, AC.e)(oC.f));
+    async function cC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       try {
-        return await xW(WW, iW, OW)
-      } catch (EW) {
-        var mW;
-        const NW = await (null === (mW = iW.optionsAfterRefusal) || void 0 === mW ? void 0 : mW.call(iW, EW));
-        if (!NW) throw EW;
-        return xW(WW, {
-          ...iW,
-          joinOptions: NW
+        return await hC(CC, DC, lC)
+      } catch (aC) {
+        var oC;
+        const PC = await (null === (oC = DC.optionsAfterRefusal) || void 0 === oC ? void 0 : oC.call(DC, aC));
+        if (!PC) throw aC;
+        return hC(CC, {
+          ...DC,
+          joinOptions: PC
         }, {
-          ...OW,
+          ...lC,
           early: void 0
         })
       }
     }
-    async function xW(WW, iW, OW) {
-      var mW;
+    async function hC(CC, DC, lC) {
+      var oC;
       const {
-        signal: NW
-      } = OW, PW = () => (0, wW.f)(iW.endpoint, iW.roomName, iW.joinOptions, OW), {
-        early: LW
-      } = OW, cW = LW ? null !== (mW = await LW.take(NW)) && void 0 !== mW ? mW : await LW.reserveInstead(PW, NW) : await PW();
-      return (0, EW.s)(NW), jW(WW, iW.endpoint, cW, OW, !1)
+        signal: PC
+      } = lC, AC = () => (0, vC.l)(DC.endpoint, DC.roomName, DC.joinOptions, lC), {
+        early: KC
+      } = lC, LC = KC ? null !== (oC = await KC.take(PC)) && void 0 !== oC ? oC : await KC.reserveInstead(AC, PC) : await AC();
+      return (0, aC.s)(PC), yC(CC, DC.endpoint, LC, lC, !1)
     }
-    async function lW(WW, iW, OW, mW) {
-      let NW = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const PW = await (0, wW.d)(iW, OW, mW, NW);
-      return (0, EW.s)(NW.signal), jW(WW, iW, PW, NW, !0)
-    }
-
-    function AW(WW, iW, OW) {
-      const mW = (0, wW.h)(WW, iW);
-      return OW.createSocket ? OW.createSocket(mW) : new WebSocket(mW)
+    async function kC(CC, DC, lC, oC) {
+      let PC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const AC = await (0, vC.h)(DC, lC, oC, PC);
+      return (0, aC.s)(PC.signal), yC(CC, DC, AC, PC, !0)
     }
 
-    function bW(WW, iW, OW) {
-      var mW;
-      let EW = !1;
-      return (null !== (mW = WW.setTimer) && void 0 !== mW ? mW : (WW, iW) => {
-        setTimeout(WW, iW)
+    function QC(CC, DC, lC) {
+      const oC = (0, vC.n)(CC, DC);
+      return lC.createSocket ? lC.createSocket(oC) : new WebSocket(oC)
+    }
+
+    function rC(CC, DC, lC) {
+      var oC;
+      let aC = !1;
+      return (null !== (oC = CC.setTimer) && void 0 !== oC ? oC : (CC, DC) => {
+        setTimeout(CC, DC)
       })((() => {
-        EW || iW()
-      }), OW), () => {
-        EW = !0
+        aC || DC()
+      }), lC), () => {
+        aC = !0
       }
     }
-    async function jW(WW, iW, OW, mW, PW) {
+    async function yC(CC, DC, lC, oC, AC) {
       const {
-        signal: wW
-      } = mW, ZW = AW(iW, OW, mW);
-      let xW = !1,
-        lW = null,
-        jW = null;
-      const UW = [];
-      let kW = !1,
-        sW = !1;
-      const MW = WW => {
-        var iW;
-        sW = !0, null === (iW = jW) || void 0 === iW || iW.reject(new cW.c("the room socket closed before the resume", "closed", WW.code))
+        signal: vC
+      } = oC, cC = QC(DC, lC, oC);
+      let hC = !1,
+        kC = null,
+        yC = null;
+      const iC = [];
+      let XC = !1,
+        RC = !1;
+      const EC = CC => {
+        var DC;
+        RC = !0, null === (DC = yC) || void 0 === DC || DC.reject(new LC.e("the room socket closed before the resume", "closed", CC.code))
       };
-      PW && ZW.addEventListener("close", MW);
-      const KW = (WW, iW) => {
-          var OW;
-          if (WW === (PW ? LW.A.Resumed : LW.A.Activated)) kW = !0, null === (OW = jW) || void 0 === OW || OW.resolve();
-          else if (!PW || WW !== LW.A.ResumeRefused && WW !== LW.A.Activated)
-            if (WW === LW.A.Error) {
-              var mW;
-              null === (mW = jW) || void 0 === mW || mW.reject(new cW.c(`the room refused the join (code ${iW})`, "roomError", iW))
+      AC && cC.addEventListener("close", EC);
+      const xC = (CC, DC) => {
+          var lC;
+          if (CC === (AC ? KC.C.Resumed : KC.C.Activated)) XC = !0, null === (lC = yC) || void 0 === lC || lC.resolve();
+          else if (!AC || CC !== KC.C.ResumeRefused && CC !== KC.C.Activated)
+            if (CC === KC.C.Error) {
+              var oC;
+              null === (oC = yC) || void 0 === oC || oC.reject(new LC.e(`the room refused the join (code ${DC})`, "roomError", DC))
             } else {
-              var EW;
-              null === (EW = jW) || void 0 === EW || EW.reject(new cW.c("the room socket closed before the join", "closed", iW, null, xW))
+              var aC;
+              null === (aC = yC) || void 0 === aC || aC.reject(new LC.e("the room socket closed before the join", "closed", DC, null, hC))
             }
           else {
-            var NW;
-            null === (NW = jW) || void 0 === NW || NW.reject(new cW.p("the core refused the resume: it held no game"))
+            var PC;
+            null === (PC = yC) || void 0 === PC || PC.reject(new LC.s("the core refused the resume: it held no game"))
           }
         },
-        SW = WW.onConnection(((WW, iW, OW) => {
-          null === lW ? UW.push([WW, iW, OW]) : WW === lW && KW(iW, OW)
+        nC = CC.onConnection(((CC, DC, lC) => {
+          null === kC ? iC.push([CC, DC, lC]) : CC === kC && xC(DC, lC)
         })),
-        YW = WW.attachSocket(ZW);
-      if (null === YW) throw SW(), new cW.c("the core could not take the room socket", "attach");
-      var yW;
-      (lW = YW, PW) && (null === (yW = mW.onAttached) || void 0 === yW || yW.call(mW));
-      const TW = PW ? null : new NW.b((() => {
-        var iW, OW;
-        null === (iW = WW.flushNet) || void 0 === iW || iW.call(WW), null === (OW = jW) || void 0 === OW || OW.reject(new NW.c(xW ? "socket" : "socket_unopened"))
+        wC = CC.attachSocket(cC);
+      if (null === wC) throw nC(), new LC.e("the core could not take the room socket", "attach");
+      var uC;
+      (kC = wC, AC) && (null === (uC = oC.onAttached) || void 0 === uC || uC.call(oC));
+      const jC = AC ? null : new PC.c((() => {
+        var DC, lC;
+        null === (DC = CC.flushNet) || void 0 === DC || DC.call(CC), null === (lC = yC) || void 0 === lC || lC.reject(new PC.d(hC ? "socket" : "socket_unopened"))
       }));
-      ZW.addEventListener("open", (() => {
-        xW = !0, null === TW || void 0 === TW || TW.socketOpened()
+      cC.addEventListener("open", (() => {
+        hC = !0, null === jC || void 0 === jC || jC.socketOpened()
       }), {
         once: !0
       });
-      let JW = !1;
-      const hW = () => {
-        if (JW) return;
-        if (JW = !0, SW(), PW && (ZW.removeEventListener("close", MW), !kW && !(null !== wW && void 0 !== wW && wW.aborted && (0, EW.f)(wW) instanceof cW.t))) return void(sW || WW.closeSocket(YW));
-        kW && WW.leaveRoom(YW) || WW.sendRaw(YW, cW.j) ? bW(mW, (() => {
-          WW.closeSocket(YW)
-        }), cW.e) : WW.closeSocket(YW)
+      let SC = !1;
+      const BC = () => {
+        if (SC) return;
+        if (SC = !0, nC(), AC && (cC.removeEventListener("close", EC), !XC && !(null !== vC && void 0 !== vC && vC.aborted && (0, aC.i)(vC) instanceof LC.w))) return void(RC || CC.closeSocket(wC));
+        XC && CC.leaveRoom(wC) || CC.sendRaw(wC, LC.m) ? rC(oC, (() => {
+          CC.closeSocket(wC)
+        }), LC.i) : CC.closeSocket(wC)
       };
       try {
-        await new Promise(((iW, OW) => {
-          const mW = () => {
-            var iW;
-            PW && (null === (iW = WW.flushNet) || void 0 === iW || iW.call(WW));
-            OW((0, EW.f)(wW))
+        await new Promise(((DC, lC) => {
+          const oC = () => {
+            var DC;
+            AC && (null === (DC = CC.flushNet) || void 0 === DC || DC.call(CC));
+            lC((0, aC.i)(vC))
           };
-          null === wW || void 0 === wW || wW.addEventListener("abort", mW, {
+          null === vC || void 0 === vC || vC.addEventListener("abort", oC, {
             once: !0
-          }), jW = {
+          }), yC = {
             resolve: () => {
-              null === wW || void 0 === wW || wW.removeEventListener("abort", mW), iW()
+              null === vC || void 0 === vC || vC.removeEventListener("abort", oC), DC()
             },
-            reject: WW => {
-              null === wW || void 0 === wW || wW.removeEventListener("abort", mW), OW(WW)
+            reject: CC => {
+              null === vC || void 0 === vC || vC.removeEventListener("abort", oC), lC(CC)
             }
           };
-          for (const [WW, EW, NW] of UW.splice(0)) WW === lW && KW(EW, NW)
-        })), null === TW || void 0 === TW || TW.answered()
-      } catch (HW) {
-        throw hW(), HW
+          for (const [CC, aC, PC] of iC.splice(0)) CC === kC && xC(aC, PC)
+        })), null === jC || void 0 === jC || jC.answered()
+      } catch (sC) {
+        throw BC(), sC
       } finally {
-        null === TW || void 0 === TW || TW.stop()
+        null === jC || void 0 === jC || jC.stop()
       }
-      PW && ZW.removeEventListener("close", MW);
+      AC && cC.removeEventListener("close", EC);
       return {
-        conn: YW,
-        seat: OW,
-        leave: hW,
+        conn: wC,
+        seat: lC,
+        leave: BC,
         detach: () => {
-          JW = !0, SW()
+          SC = !0, nC()
         },
-        endJoinAd: () => !JW && WW.sendRaw(YW, tW)
+        endJoinAd: () => !SC && CC.sendRaw(wC, bC)
       }
     }
-    async function UW(WW, iW, OW) {
-      let mW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function iC(CC, DC, lC) {
+      let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       try {
-        const EW = AW(WW, await (0, wW.d)(WW, iW, OW, mW), mW);
-        EW.binaryType = "arraybuffer", await new Promise((WW => {
-          const iW = bW(mW, (() => {
-            EW.close(), WW()
-          }), cW.e);
-          EW.addEventListener("open", (() => {
-            EW.send(cW.j)
-          })), EW.addEventListener("close", (() => {
-            iW(), WW()
+        const aC = QC(CC, await (0, vC.h)(CC, DC, lC, oC), oC);
+        aC.binaryType = "arraybuffer", await new Promise((CC => {
+          const DC = rC(oC, (() => {
+            aC.close(), CC()
+          }), LC.i);
+          aC.addEventListener("open", (() => {
+            aC.send(LC.m)
+          })), aC.addEventListener("close", (() => {
+            DC(), CC()
           }))
         }))
-      } catch (EW) {
-        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", EW)
+      } catch (aC) {
+        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", aC)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

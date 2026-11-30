@@ -1,369 +1,1294 @@
 export const id = 298;
 export const ids = [298];
 export const modules = {
-  53769: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => mW
+  42964: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => oC
     });
-    class mW {}
-    mW.AUTOSAMPLERSUFFIX = "Sampler", mW.DISABLEUA = "#define DISABLE_UNIFORMITY_ANALYSIS", mW.ALPHA_DISABLE = 0, mW.ALPHA_ADD = 1, mW.ALPHA_COMBINE = 2, mW.ALPHA_SUBTRACT = 3, mW.ALPHA_MULTIPLY = 4, mW.ALPHA_MAXIMIZED = 5, mW.ALPHA_ONEONE = 6, mW.ALPHA_PREMULTIPLIED = 7, mW.ALPHA_PREMULTIPLIED_PORTERDUFF = 8, mW.ALPHA_INTERPOLATE = 9, mW.ALPHA_SCREENMODE = 10, mW.ALPHA_ONEONE_ONEONE = 11, mW.ALPHA_ALPHATOCOLOR = 12, mW.ALPHA_REVERSEONEMINUS = 13, mW.ALPHA_SRC_DSTONEMINUSSRCALPHA = 14, mW.ALPHA_ONEONE_ONEZERO = 15, mW.ALPHA_EXCLUSION = 16, mW.ALPHA_LAYER_ACCUMULATE = 17, mW.ALPHA_MIN = 18, mW.ALPHA_MAX = 19, mW.ALPHA_DUAL_SRC0_ADD_SRC1xDST = 20, mW.ALPHA_REPLACE_COLOR = 21, mW.ALPHA_EQUATION_ADD = 0, mW.ALPHA_EQUATION_SUBSTRACT = 1, mW.ALPHA_EQUATION_REVERSE_SUBTRACT = 2, mW.ALPHA_EQUATION_MAX = 3, mW.ALPHA_EQUATION_MIN = 4, mW.ALPHA_EQUATION_DARKEN = 5, mW.DELAYLOADSTATE_NONE = 0, mW.DELAYLOADSTATE_LOADED = 1, mW.DELAYLOADSTATE_LOADING = 2, mW.DELAYLOADSTATE_NOTLOADED = 4, mW.NEVER = 512, mW.ALWAYS = 519, mW.LESS = 513, mW.EQUAL = 514, mW.LEQUAL = 515, mW.GREATER = 516, mW.GEQUAL = 518, mW.NOTEQUAL = 517, mW.KEEP = 7680, mW.ZERO = 0, mW.REPLACE = 7681, mW.INCR = 7682, mW.DECR = 7683, mW.INVERT = 5386, mW.INCR_WRAP = 34055, mW.DECR_WRAP = 34056, mW.TEXTURE_CLAMP_ADDRESSMODE = 0, mW.TEXTURE_WRAP_ADDRESSMODE = 1, mW.TEXTURE_MIRROR_ADDRESSMODE = 2, mW.TEXTURE_REPETITION_NONE = 0, mW.TEXTURE_REPETITION_NOISE_BLEND = 1, mW.TEXTURE_REPETITION_HEX_TILING = 2, mW.TEXTURE_REPETITION_TILE_RANDOMIZATION = 3, mW.TEXTURE_REPETITION_VORONOI_BOMBING = 4, mW.TEXTURE_CREATIONFLAG_STORAGE = 1, mW.TEXTUREFORMAT_ALPHA = 0, mW.TEXTUREFORMAT_LUMINANCE = 1, mW.TEXTUREFORMAT_LUMINANCE_ALPHA = 2, mW.TEXTUREFORMAT_RGB = 4, mW.TEXTUREFORMAT_RGBA = 5, mW.TEXTUREFORMAT_RED = 6, mW.TEXTUREFORMAT_R = 6, mW.TEXTUREFORMAT_R16_UNORM = 33322, mW.TEXTUREFORMAT_RG16_UNORM = 33324, mW.TEXTUREFORMAT_RGB16_UNORM = 32852, mW.TEXTUREFORMAT_RGBA16_UNORM = 32859, mW.TEXTUREFORMAT_R16_SNORM = 36760, mW.TEXTUREFORMAT_RG16_SNORM = 36761, mW.TEXTUREFORMAT_RGB16_SNORM = 36762, mW.TEXTUREFORMAT_RGBA16_SNORM = 36763, mW.TEXTUREFORMAT_RG = 7, mW.TEXTUREFORMAT_RED_INTEGER = 8, mW.TEXTUREFORMAT_R_INTEGER = 8, mW.TEXTUREFORMAT_RG_INTEGER = 9, mW.TEXTUREFORMAT_RGB_INTEGER = 10, mW.TEXTUREFORMAT_RGBA_INTEGER = 11, mW.TEXTUREFORMAT_BGRA = 12, mW.TEXTUREFORMAT_DEPTH24_STENCIL8 = 13, mW.TEXTUREFORMAT_DEPTH32_FLOAT = 14, mW.TEXTUREFORMAT_DEPTH16 = 15, mW.TEXTUREFORMAT_DEPTH24 = 16, mW.TEXTUREFORMAT_DEPTH24UNORM_STENCIL8 = 17, mW.TEXTUREFORMAT_DEPTH32FLOAT_STENCIL8 = 18, mW.TEXTUREFORMAT_STENCIL8 = 19, mW.TEXTUREFORMAT_UNDEFINED = 4294967295, mW.TEXTUREFORMAT_COMPRESSED_RGBA_BPTC_UNORM = 36492, mW.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_BPTC_UNORM = 36493, mW.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_UNSIGNED_FLOAT = 36495, mW.TEXTUREFORMAT_COMPRESSED_RGB_BPTC_SIGNED_FLOAT = 36494, mW.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT5 = 33779, mW.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT5_EXT = 35919, mW.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT3 = 33778, mW.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT3_EXT = 35918, mW.TEXTUREFORMAT_COMPRESSED_RGBA_S3TC_DXT1 = 33777, mW.TEXTUREFORMAT_COMPRESSED_RGB_S3TC_DXT1 = 33776, mW.TEXTUREFORMAT_COMPRESSED_SRGB_ALPHA_S3TC_DXT1_EXT = 35917, mW.TEXTUREFORMAT_COMPRESSED_SRGB_S3TC_DXT1_EXT = 35916, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_4x4 = 37808, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x4 = 37809, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_5x5 = 37810, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x5 = 37811, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_6x6 = 37812, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x5 = 37813, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x6 = 37814, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_8x8 = 37815, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x5 = 37816, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x6 = 37817, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x8 = 37818, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_10x10 = 37819, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x10 = 37820, mW.TEXTUREFORMAT_COMPRESSED_RGBA_ASTC_12x12 = 37821, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_4x4_KHR = 37840, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x4_KHR = 37841, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_5x5_KHR = 37842, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x5_KHR = 37843, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_6x6_KHR = 37844, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x5_KHR = 37845, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x6_KHR = 37846, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_8x8_KHR = 37847, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x5_KHR = 37848, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x6_KHR = 37849, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x8_KHR = 37850, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_10x10_KHR = 37851, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x10_KHR = 37852, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ASTC_12x12_KHR = 37853, mW.TEXTUREFORMAT_COMPRESSED_RGB_ETC1_WEBGL = 36196, mW.TEXTUREFORMAT_COMPRESSED_RGB8_ETC2 = 37492, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ETC2 = 37493, mW.TEXTUREFORMAT_COMPRESSED_RGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37494, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_PUNCHTHROUGH_ALPHA1_ETC2 = 37495, mW.TEXTUREFORMAT_COMPRESSED_RGBA8_ETC2_EAC = 37496, mW.TEXTUREFORMAT_COMPRESSED_SRGB8_ALPHA8_ETC2_EAC = 37497, mW.TEXTURETYPE_UNSIGNED_BYTE = 0, mW.TEXTURETYPE_UNSIGNED_INT = 0, mW.TEXTURETYPE_FLOAT = 1, mW.TEXTURETYPE_HALF_FLOAT = 2, mW.TEXTURETYPE_BYTE = 3, mW.TEXTURETYPE_SHORT = 4, mW.TEXTURETYPE_UNSIGNED_SHORT = 5, mW.TEXTURETYPE_INT = 6, mW.TEXTURETYPE_UNSIGNED_INTEGER = 7, mW.TEXTURETYPE_UNSIGNED_SHORT_4_4_4_4 = 8, mW.TEXTURETYPE_UNSIGNED_SHORT_5_5_5_1 = 9, mW.TEXTURETYPE_UNSIGNED_SHORT_5_6_5 = 10, mW.TEXTURETYPE_UNSIGNED_INT_2_10_10_10_REV = 11, mW.TEXTURETYPE_UNSIGNED_INT_24_8 = 12, mW.TEXTURETYPE_UNSIGNED_INT_10F_11F_11F_REV = 13, mW.TEXTURETYPE_UNSIGNED_INT_5_9_9_9_REV = 14, mW.TEXTURETYPE_FLOAT_32_UNSIGNED_INT_24_8_REV = 15, mW.TEXTURETYPE_UNDEFINED = 16, mW.TEXTURE_2D = 3553, mW.TEXTURE_2D_ARRAY = 35866, mW.TEXTURE_CUBE_MAP = 34067, mW.TEXTURE_CUBE_MAP_ARRAY = 3735928559, mW.TEXTURE_3D = 32879, mW.TEXTURE_NEAREST_SAMPLINGMODE = 1, mW.TEXTURE_NEAREST_NEAREST = 1, mW.TEXTURE_BILINEAR_SAMPLINGMODE = 2, mW.TEXTURE_LINEAR_LINEAR = 2, mW.TEXTURE_TRILINEAR_SAMPLINGMODE = 3, mW.TEXTURE_LINEAR_LINEAR_MIPLINEAR = 3, mW.TEXTURE_NEAREST_NEAREST_MIPNEAREST = 4, mW.TEXTURE_NEAREST_LINEAR_MIPNEAREST = 5, mW.TEXTURE_NEAREST_LINEAR_MIPLINEAR = 6, mW.TEXTURE_NEAREST_LINEAR = 7, mW.TEXTURE_NEAREST_NEAREST_MIPLINEAR = 8, mW.TEXTURE_LINEAR_NEAREST_MIPNEAREST = 9, mW.TEXTURE_LINEAR_NEAREST_MIPLINEAR = 10, mW.TEXTURE_LINEAR_LINEAR_MIPNEAREST = 11, mW.TEXTURE_LINEAR_NEAREST = 12, mW.TEXTURE_EXPLICIT_MODE = 0, mW.TEXTURE_SPHERICAL_MODE = 1, mW.TEXTURE_PLANAR_MODE = 2, mW.TEXTURE_CUBIC_MODE = 3, mW.TEXTURE_PROJECTION_MODE = 4, mW.TEXTURE_SKYBOX_MODE = 5, mW.TEXTURE_INVCUBIC_MODE = 6, mW.TEXTURE_EQUIRECTANGULAR_MODE = 7, mW.TEXTURE_FIXED_EQUIRECTANGULAR_MODE = 8, mW.TEXTURE_FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, mW.TEXTURE_FILTERING_QUALITY_OFFLINE = 4096, mW.TEXTURE_FILTERING_QUALITY_HIGH = 64, mW.TEXTURE_FILTERING_QUALITY_MEDIUM = 16, mW.TEXTURE_FILTERING_QUALITY_LOW = 8, mW.SCALEMODE_FLOOR = 1, mW.SCALEMODE_NEAREST = 2, mW.SCALEMODE_CEILING = 3, mW.MATERIAL_TextureDirtyFlag = 1, mW.MATERIAL_LightDirtyFlag = 2, mW.MATERIAL_FresnelDirtyFlag = 4, mW.MATERIAL_AttributesDirtyFlag = 8, mW.MATERIAL_MiscDirtyFlag = 16, mW.MATERIAL_PrePassDirtyFlag = 32, mW.MATERIAL_ImageProcessingDirtyFlag = 64, mW.MATERIAL_AllDirtyFlag = 127, mW.MATERIAL_TriangleFillMode = 0, mW.MATERIAL_WireFrameFillMode = 1, mW.MATERIAL_PointFillMode = 2, mW.MATERIAL_PointListDrawMode = 3, mW.MATERIAL_LineListDrawMode = 4, mW.MATERIAL_LineLoopDrawMode = 5, mW.MATERIAL_LineStripDrawMode = 6, mW.MATERIAL_TriangleStripDrawMode = 7, mW.MATERIAL_TriangleFanDrawMode = 8, mW.MATERIAL_ClockWiseSideOrientation = 0, mW.MATERIAL_CounterClockWiseSideOrientation = 1, mW.MATERIAL_DIFFUSE_MODEL_E_OREN_NAYAR = 0, mW.MATERIAL_DIFFUSE_MODEL_BURLEY = 1, mW.MATERIAL_DIFFUSE_MODEL_LAMBERT = 2, mW.MATERIAL_DIFFUSE_MODEL_LEGACY = 3, mW.MATERIAL_DIELECTRIC_SPECULAR_MODEL_GLTF = 0, mW.MATERIAL_DIELECTRIC_SPECULAR_MODEL_OPENPBR = 1, mW.MATERIAL_CONDUCTOR_SPECULAR_MODEL_GLTF = 0, mW.MATERIAL_CONDUCTOR_SPECULAR_MODEL_OPENPBR = 1, mW.ACTION_NothingTrigger = 0, mW.ACTION_OnPickTrigger = 1, mW.ACTION_OnLeftPickTrigger = 2, mW.ACTION_OnRightPickTrigger = 3, mW.ACTION_OnCenterPickTrigger = 4, mW.ACTION_OnPickDownTrigger = 5, mW.ACTION_OnDoublePickTrigger = 6, mW.ACTION_OnPickUpTrigger = 7, mW.ACTION_OnPickOutTrigger = 16, mW.ACTION_OnLongPressTrigger = 8, mW.ACTION_OnPointerOverTrigger = 9, mW.ACTION_OnPointerOutTrigger = 10, mW.ACTION_OnEveryFrameTrigger = 11, mW.ACTION_OnIntersectionEnterTrigger = 12, mW.ACTION_OnIntersectionExitTrigger = 13, mW.ACTION_OnKeyDownTrigger = 14, mW.ACTION_OnKeyUpTrigger = 15, mW.PARTICLES_BILLBOARDMODE_Y = 2, mW.PARTICLES_BILLBOARDMODE_ALL = 7, mW.PARTICLES_BILLBOARDMODE_STRETCHED = 8, mW.PARTICLES_BILLBOARDMODE_STRETCHED_LOCAL = 9, mW.MESHES_CULLINGSTRATEGY_STANDARD = 0, mW.MESHES_CULLINGSTRATEGY_BOUNDINGSPHERE_ONLY = 1, mW.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION = 2, mW.MESHES_CULLINGSTRATEGY_OPTIMISTIC_INCLUSION_THEN_BSPHERE_ONLY = 3, mW.SCENELOADER_NO_LOGGING = 0, mW.SCENELOADER_MINIMAL_LOGGING = 1, mW.SCENELOADER_SUMMARY_LOGGING = 2, mW.SCENELOADER_DETAILED_LOGGING = 3, mW.PREPASS_IRRADIANCE_LEGACY_TEXTURE_TYPE = 0, mW.PREPASS_POSITION_TEXTURE_TYPE = 1, mW.PREPASS_VELOCITY_TEXTURE_TYPE = 2, mW.PREPASS_REFLECTIVITY_TEXTURE_TYPE = 3, mW.PREPASS_COLOR_TEXTURE_TYPE = 4, mW.PREPASS_DEPTH_TEXTURE_TYPE = 5, mW.PREPASS_NORMAL_TEXTURE_TYPE = 6, mW.PREPASS_ALBEDO_SQRT_TEXTURE_TYPE = 7, mW.PREPASS_WORLD_NORMAL_TEXTURE_TYPE = 8, mW.PREPASS_LOCAL_POSITION_TEXTURE_TYPE = 9, mW.PREPASS_SCREENSPACE_DEPTH_TEXTURE_TYPE = 10, mW.PREPASS_VELOCITY_LINEAR_TEXTURE_TYPE = 11, mW.PREPASS_ALBEDO_TEXTURE_TYPE = 12, mW.PREPASS_NORMALIZED_VIEW_DEPTH_TEXTURE_TYPE = 13, mW.PREPASS_IRRADIANCE_TEXTURE_TYPE = 14, mW.PREPASS_OBJECT_ID_TEXTURE_TYPE = 15, mW.PREPASS_MESH_BLEND_TAG_TEXTURE_TYPE = 16, mW.BUFFER_CREATIONFLAG_READ = 1, mW.BUFFER_CREATIONFLAG_WRITE = 2, mW.BUFFER_CREATIONFLAG_READWRITE = 3, mW.BUFFER_CREATIONFLAG_UNIFORM = 4, mW.BUFFER_CREATIONFLAG_VERTEX = 8, mW.BUFFER_CREATIONFLAG_INDEX = 16, mW.BUFFER_CREATIONFLAG_STORAGE = 32, mW.BUFFER_CREATIONFLAG_INDIRECT = 64, mW.RENDERPASS_MAIN = 0, mW.INPUT_ALT_KEY = 18, mW.INPUT_CTRL_KEY = 17, mW.INPUT_META_KEY1 = 91, mW.INPUT_META_KEY2 = 92, mW.INPUT_META_KEY3 = 93, mW.INPUT_SHIFT_KEY = 16, mW.SNAPSHOTRENDERING_STANDARD = 0, mW.SNAPSHOTRENDERING_FAST = 1, mW.PERSPECTIVE_CAMERA = 0, mW.ORTHOGRAPHIC_CAMERA = 1, mW.FOVMODE_VERTICAL_FIXED = 0, mW.FOVMODE_HORIZONTAL_FIXED = 1, mW.RIG_MODE_NONE = 0, mW.RIG_MODE_STEREOSCOPIC_ANAGLYPH = 10, mW.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL = 11, mW.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED = 12, mW.RIG_MODE_STEREOSCOPIC_OVERUNDER = 13, mW.RIG_MODE_STEREOSCOPIC_INTERLACED = 14, mW.RIG_MODE_VR = 20, mW.RIG_MODE_CUSTOM = 22, mW.MAX_SUPPORTED_UV_SETS = 6, mW.GL_ALPHA_EQUATION_ADD = 32774, mW.GL_ALPHA_EQUATION_MIN = 32775, mW.GL_ALPHA_EQUATION_MAX = 32776, mW.GL_ALPHA_EQUATION_SUBTRACT = 32778, mW.GL_ALPHA_EQUATION_REVERSE_SUBTRACT = 32779, mW.GL_ALPHA_FUNCTION_SRC = 768, mW.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_COLOR = 769, mW.GL_ALPHA_FUNCTION_SRC_ALPHA = 770, mW.GL_ALPHA_FUNCTION_ONE_MINUS_SRC_ALPHA = 771, mW.GL_ALPHA_FUNCTION_DST_ALPHA = 772, mW.GL_ALPHA_FUNCTION_ONE_MINUS_DST_ALPHA = 773, mW.GL_ALPHA_FUNCTION_DST_COLOR = 774, mW.GL_ALPHA_FUNCTION_ONE_MINUS_DST_COLOR = 775, mW.GL_ALPHA_FUNCTION_SRC_ALPHA_SATURATED = 776, mW.GL_ALPHA_FUNCTION_CONSTANT_COLOR = 32769, mW.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_COLOR = 32770, mW.GL_ALPHA_FUNCTION_CONSTANT_ALPHA = 32771, mW.GL_ALPHA_FUNCTION_ONE_MINUS_CONSTANT_ALPHA = 32772, mW.GL_ALPHA_FUNCTION_SRC1_COLOR = 35065, mW.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_COLOR = 35066, mW.GL_ALPHA_FUNCTION_SRC1_ALPHA = 34185, mW.GL_ALPHA_FUNCTION_ONE_MINUS_SRC1_ALPHA = 35067, mW.SnippetUrl = "https://snippet.babylonjs.com", mW.FOGMODE_NONE = 0, mW.FOGMODE_EXP = 1, mW.FOGMODE_EXP2 = 2, mW.FOGMODE_LINEAR = 3, mW.BYTE = 5120, mW.UNSIGNED_BYTE = 5121, mW.SHORT = 5122, mW.UNSIGNED_SHORT = 5123, mW.INT = 5124, mW.UNSIGNED_INT = 5125, mW.FLOAT = 5126, mW.HALF_FLOAT = 5131, mW.PositionKind = "position", mW.NormalKind = "normal", mW.TangentKind = "tangent", mW.UVKind = "uv", mW.UV2Kind = "uv2", mW.UV3Kind = "uv3", mW.UV4Kind = "uv4", mW.UV5Kind = "uv5", mW.UV6Kind = "uv6", mW.ColorKind = "color", mW.ColorInstanceKind = "instanceColor", mW.MatricesIndicesKind = "matricesIndices", mW.MatricesWeightsKind = "matricesWeights", mW.MatricesIndicesExtraKind = "matricesIndicesExtra", mW.MatricesWeightsExtraKind = "matricesWeightsExtra", mW.ANIMATIONTYPE_FLOAT = 0, mW.ANIMATIONTYPE_VECTOR3 = 1, mW.ANIMATIONTYPE_QUATERNION = 2, mW.ANIMATIONTYPE_MATRIX = 3, mW.ANIMATIONTYPE_COLOR3 = 4, mW.ANIMATIONTYPE_COLOR4 = 7, mW.ANIMATIONTYPE_VECTOR2 = 5, mW.ANIMATIONTYPE_SIZE = 6, mW.ShadowMinZ = 0, mW.ShadowMaxZ = 1e4, mW.OUTLINELAYER_SAMPLING_TRIDIRECTIONAL = 0, mW.OUTLINELAYER_SAMPLING_OCTADIRECTIONAL = 1
+    let oC = !1
   },
-  53745: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => cW
+  42521: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => QC
     });
-    var mW = OW(41516),
-      EW = OW(41519),
-      NW = OW(38241),
-      PW = OW(41773),
-      LW = OW(41739);
-    let cW = (() => {
-      var WW;
-      let iW, OW, cW, wW, tW = PW.b,
-        ZW = [];
-      return WW = class extends tW {
-        constructor() {
-          super(...arguments), this._position = (0, mW.g)(this, ZW), this._needProjectionMatrixCompute = !0, this._viewMatrix = NW.d.Identity(), this._projectionMatrix = NW.d.Identity()
+    var oC = lC(42530),
+      aC = lC(42534),
+      PC = lC(39174),
+      AC = lC(39144),
+      KC = lC(39165),
+      LC = lC(40003),
+      vC = lC(42552);
+    class bC {
+      get wrapU() {
+        return this._wrapU
+      }
+      set wrapU(CC) {
+        this._wrapU = CC
+      }
+      get wrapV() {
+        return this._wrapV
+      }
+      set wrapV(CC) {
+        this._wrapV = CC
+      }
+      get coordinatesMode() {
+        return 0
+      }
+      get isCube() {
+        return !!this._texture && this._texture.isCube
+      }
+      set isCube(CC) {
+        this._texture && (this._texture.isCube = CC)
+      }
+      get is3D() {
+        return !!this._texture && this._texture.is3D
+      }
+      set is3D(CC) {
+        this._texture && (this._texture.is3D = CC)
+      }
+      get is2DArray() {
+        return !!this._texture && this._texture.is2DArray
+      }
+      set is2DArray(CC) {
+        this._texture && (this._texture.is2DArray = CC)
+      }
+      getClassName() {
+        return "ThinTexture"
+      }
+      static _IsRenderTargetWrapper(CC) {
+        return void 0 !== CC?.shareDepth
+      }
+      constructor(CC) {
+        this._wrapU = 1, this._wrapV = 1, this.wrapR = 1, this.anisotropicFilteringLevel = 4, this.delayLoadState = 0, this._texture = null, this._engine = null, this._cachedSize = vC.b.Zero(), this._cachedBaseSize = vC.b.Zero(), this._initialSamplingMode = 2, this._texture = bC._IsRenderTargetWrapper(CC) ? CC.texture : CC, this._texture && (this._engine = this._texture.eQ(), this.wrapU = this._texture._cachedWrapU ?? this.wrapU, this.wrapV = this._texture._cachedWrapV ?? this.wrapV, this.wrapR = this._texture._cachedWrapR ?? this.wrapR)
+      }
+      isReady() {
+        return 4 === this.delayLoadState ? (this.delayLoad(), !1) : !!this._texture && this._texture.isReady
+      }
+      delayLoad() {}
+      getInternalTexture() {
+        return this._texture
+      }
+      getSize() {
+        if (this._texture) {
+          if (this._texture.width) return this._cachedSize.width = this._texture.width, this._cachedSize.height = this._texture.height, this._cachedSize;
+          if (this._texture._size) return this._cachedSize.width = this._texture._size, this._cachedSize.height = this._texture._size, this._cachedSize
         }
-        _setPosition(WW) {
-          this._position = WW
+        return this._cachedSize
+      }
+      getBaseSize() {
+        return this.isReady() && this._texture ? this._texture._size ? (this._cachedBaseSize.width = this._texture._size, this._cachedBaseSize.height = this._texture._size, this._cachedBaseSize) : (this._cachedBaseSize.width = this._texture.baseWidth, this._cachedBaseSize.height = this._texture.baseHeight, this._cachedBaseSize) : (this._cachedBaseSize.width = 0, this._cachedBaseSize.height = 0, this._cachedBaseSize)
+      }
+      get samplingMode() {
+        return this._texture ? this._texture.samplingMode : this._initialSamplingMode
+      }
+      updateSamplingMode(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        this._texture && this._engine && this._engine.updateTextureSamplingMode(CC, this._texture, this._texture.generateMipMaps && DC)
+      }
+      releaseInternalTexture() {
+        this._texture && (this._texture.dispose(), this._texture = null)
+      }
+      dispose() {
+        this._texture && (this.releaseInternalTexture(), this._engine = null)
+      }
+    }
+    var cC, hC = lC(42557),
+      kC = lC(42405);
+    let QC = (() => {
+      var CC;
+      let DC, lC, vC, cC, kC, QC, rC, yC, iC, XC, RC, EC, xC, nC, wC, uC, jC, SC, BC, sC, ZC, UC, TC, dC, MC, IC = bC,
+        eC = [],
+        qC = [],
+        tC = [],
+        FC = [],
+        JC = [],
+        OC = [],
+        VC = [],
+        HC = [],
+        WC = [],
+        mC = [],
+        fC = [],
+        GC = [],
+        gC = [],
+        zC = [],
+        YC = [],
+        NC = [],
+        pC = [],
+        CD = [],
+        DD = [],
+        lD = [],
+        oD = [],
+        aD = [],
+        PD = [],
+        AD = [],
+        KD = [],
+        LD = [],
+        vD = [],
+        bD = [],
+        cD = [],
+        hD = [],
+        kD = [];
+      return CC = class extends IC {
+        set hasAlpha(CC) {
+          this._hasAlpha = CC
         }
-        get position() {
-          return this._position
+        get hasAlpha() {
+          return this._hasAlpha
         }
-        set position(WW) {
-          this._setPosition(WW)
+        set getAlphaFromRGB(CC) {
+          this._getAlphaFromRGB !== CC && (this._getAlphaFromRGB = CC, this._scene && this._scene.markAllMaterialsAsDirty(1, (CC => CC.hasTexture(this))))
         }
-        _setDirection(WW) {
-          this._direction = WW
+        get getAlphaFromRGB() {
+          return this._getAlphaFromRGB
         }
-        get direction() {
-          return this._direction
+        set coordinatesIndex(CC) {
+          this._coordinatesIndex !== CC && (this._coordinatesIndex = CC, this._scene && this._scene.markAllMaterialsAsDirty(1, (CC => CC.hasTexture(this))))
         }
-        set direction(WW) {
-          this._setDirection(WW)
+        get coordinatesIndex() {
+          return this._coordinatesIndex
         }
-        get shadowMinZ() {
-          return this._shadowMinZ
+        set coordinatesMode(CC) {
+          this._coordinatesMode !== CC && (this._coordinatesMode = CC, this._scene && this._scene.markAllMaterialsAsDirty(1, (CC => CC.hasTexture(this))))
         }
-        set shadowMinZ(WW) {
-          this._shadowMinZ = WW, this.forceProjectionMatrixCompute()
+        get coordinatesMode() {
+          return this._coordinatesMode
         }
-        get shadowMaxZ() {
-          return this._shadowMaxZ
+        get wrapU() {
+          return this._wrapU
         }
-        set shadowMaxZ(WW) {
-          this._shadowMaxZ = WW, this.forceProjectionMatrixCompute()
+        set wrapU(CC) {
+          this._wrapU = CC
         }
-        computeTransformedInformation() {
-          return !(!this.parent || !this.parent.getWorldMatrix) && (this.transformedPosition || (this.transformedPosition = NW.q.Zero()), NW.q.TransformCoordinatesToRef(this.position, this.parent.getWorldMatrix(), this.transformedPosition), this.direction && (this.transformedDirection || (this.transformedDirection = NW.q.Zero()), NW.q.TransformNormalToRef(this.direction, this.parent.getWorldMatrix(), this.transformedDirection)), !0)
+        get wrapV() {
+          return this._wrapV
         }
-        getDepthScale() {
-          return 50
+        set wrapV(CC) {
+          this._wrapV = CC
         }
-        getShadowDirection(WW) {
-          return this.transformedDirection ? this.transformedDirection : this.direction
+        get isCube() {
+          return this._texture ? this._texture.isCube : this._isCube
         }
-        getAbsolutePosition() {
-          return this.transformedPosition ? this.transformedPosition : this.position
+        set isCube(CC) {
+          this._texture ? this._texture.isCube = CC : this._isCube = CC
         }
-        setDirectionToTarget(WW) {
-          return this.direction = NW.q.Normalize(WW.subtract(this.position)), this.direction
+        get is3D() {
+          return !!this._texture && this._texture.is3D
         }
-        getRotation() {
-          this.direction.normalize();
-          const WW = NW.q.Cross(this.direction, LW.c.Y),
-            iW = NW.q.Cross(WW, this.direction);
-          return NW.q.RotationFromAxis(WW, iW, this.direction)
+        set is3D(CC) {
+          this._texture && (this._texture.is3D = CC)
         }
-        needCube() {
+        get is2DArray() {
+          return !!this._texture && this._texture.is2DArray
+        }
+        set is2DArray(CC) {
+          this._texture && (this._texture.is2DArray = CC)
+        }
+        get gammaSpace() {
+          return this._texture ? (null === this._texture._gammaSpace && (this._texture._gammaSpace = this._gammaSpace), this._texture._gammaSpace && !this._texture._useSRGBBuffer) : this._gammaSpace
+        }
+        set gammaSpace(CC) {
+          if (this._texture) {
+            if (this._texture._gammaSpace === CC) return;
+            this._texture._gammaSpace = CC
+          } else {
+            if (this._gammaSpace === CC) return;
+            this._gammaSpace = CC
+          }
+          this.YV()?.markAllMaterialsAsDirty(1, (CC => CC.hasTexture(this)))
+        }
+        get isRGBD() {
+          return null != this._texture && this._texture._isRGBD
+        }
+        set isRGBD(CC) {
+          CC !== this.isRGBD && (this._texture && (this._texture._isRGBD = CC), this.YV()?.markAllMaterialsAsDirty(1, (CC => CC.hasTexture(this))))
+        }
+        get noMipmap() {
           return !1
         }
-        needProjectionMatrixCompute() {
-          return this._needProjectionMatrixCompute
+        get lodGenerationOffset() {
+          return this._texture ? this._texture._lodGenerationOffset : 0
         }
-        forceProjectionMatrixCompute() {
-          this._needProjectionMatrixCompute = !0
+        set lodGenerationOffset(CC) {
+          this._texture && (this._texture._lodGenerationOffset = CC)
         }
-        _initCache() {
-          super._initCache(), this._cache.position = NW.q.Zero()
+        get lodGenerationScale() {
+          return this._texture ? this._texture._lodGenerationScale : 0
         }
-        _isSynchronized() {
-          return !!this._cache.position.equals(this.position)
+        set lodGenerationScale(CC) {
+          this._texture && (this._texture._lodGenerationScale = CC)
         }
-        computeWorldMatrix(WW) {
-          return !WW && this.isSynchronized() ? (this._currentRenderId = this.bD().getRenderId(), this._worldMatrix) : (this._updateCache(), this._cache.position.HJ(this.position), this._worldMatrix || (this._worldMatrix = NW.d.Identity()), NW.d.TranslationToRef(this.position.x, this.position.y, this.position.z, this._worldMatrix), this.parent && this.parent.getWorldMatrix && (this._worldMatrix.multiplyToRef(this.parent.getWorldMatrix(), this._worldMatrix), this._markSyncedWithParent()), this._worldMatrixDeterminantIsDirty = !0, this._worldMatrix)
+        get linearSpecularLOD() {
+          return !!this._texture && this._texture._linearSpecularLOD
         }
-        getDepthMinZ(WW) {
-          return void 0 !== this.shadowMinZ ? this.shadowMinZ : WW?.minZ || 0
+        set linearSpecularLOD(CC) {
+          this._texture && (this._texture._linearSpecularLOD = CC)
         }
-        getDepthMaxZ(WW) {
-          return void 0 !== this.shadowMaxZ ? this.shadowMaxZ : WW?.maxZ || 1e4
+        get irradianceTexture() {
+          return this._texture ? this._texture._irradianceTexture : null
         }
-        setShadowProjectionMatrix(WW, iW, OW) {
-          return this.customProjectionMatrixBuilder ? this.customProjectionMatrixBuilder(iW, OW, WW) : this._setDefaultShadowProjectionMatrix(WW, iW, OW), this
+        set irradianceTexture(CC) {
+          this._texture && (this._texture._irradianceTexture = CC)
         }
-        _syncParentEnabledState() {
-          super._syncParentEnabledState(), this.parent && this.parent.getWorldMatrix || (this.transformedPosition = null, this.transformedDirection = null)
+        get uid() {
+          return this._uid || (this._uid = (0, LC.e)()), this._uid
         }
-        getViewMatrix(WW) {
-          const iW = NW.l.fA[0];
-          let OW = this.position;
-          this.computeTransformedInformation() && (OW = this.transformedPosition), NW.q.NormalizeToRef(this.getShadowDirection(WW), iW), 1 === Math.abs(NW.q.Dot(iW, NW.q.Up())) && (iW.z = 1e-13);
-          const mW = NW.l.fA[1];
-          return OW.addToRef(iW, mW), NW.d.LookAtLHToRef(OW, mW, NW.q.Up(), this._viewMatrix), this._viewMatrix
+        toString() {
+          return this.name
         }
-        getProjectionMatrix(WW, iW) {
-          return this.setShadowProjectionMatrix(this._projectionMatrix, WW ?? this._viewMatrix, iW ?? []), this._projectionMatrix
+        getClassName() {
+          return "BaseTexture"
+        }
+        set onDispose(CC) {
+          this._onDisposeObserver && this.DH.remove(this._onDisposeObserver), this._onDisposeObserver = this.DH.add(CC)
+        }
+        get isBlocking() {
+          return !0
+        }
+        get loadingError() {
+          return this._loadingError
+        }
+        get errorObject() {
+          return this._errorObject
+        }
+        constructor(DC) {
+          let lC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          super(null), this.uniqueId = ((0, oC.k)(this, eC), (0, oC.k)(this, qC, void 0)), this.name = ((0, oC.k)(this, tC), (0, oC.k)(this, FC, void 0)), this.displayName = ((0, oC.k)(this, JC), (0, oC.k)(this, OC, void 0)), this.metadata = ((0, oC.k)(this, VC), (0, oC.k)(this, HC, null)), this._internalMetadata = (0, oC.k)(this, WC), this.reservedDataStore = null, this._hasAlpha = (0, oC.k)(this, mC, !1), this._getAlphaFromRGB = ((0, oC.k)(this, fC), (0, oC.k)(this, GC, !1)), this.level = ((0, oC.k)(this, gC), (0, oC.k)(this, zC, 1)), this._coordinatesIndex = ((0, oC.k)(this, YC), (0, oC.k)(this, NC, 0)), this.optimizeUVAllocation = ((0, oC.k)(this, pC), (0, oC.k)(this, CD, !0)), this._coordinatesMode = ((0, oC.k)(this, DD), (0, oC.k)(this, lD, 0)), this.wrapR = ((0, oC.k)(this, oD), (0, oC.k)(this, aD, 1)), this.anisotropicFilteringLevel = ((0, oC.k)(this, PD), (0, oC.k)(this, AD, CC.DEFAULT_ANISOTROPIC_FILTERING_LEVEL)), this._isCube = ((0, oC.k)(this, KD), !1), this._gammaSpace = !0, this.invertZ = (0, oC.k)(this, LD, !1), this.lodLevelInAlpha = ((0, oC.k)(this, vD), (0, oC.k)(this, bD, !1)), this._dominantDirection = ((0, oC.k)(this, cD), null), this.isRenderTarget = (0, oC.k)(this, hD, !1), this._prefiltered = ((0, oC.k)(this, kD), !1), this._forceSerialize = !1, this.animations = [], this.DH = new PC.c, this._onDisposeObserver = null, this._scene = null, this._uid = null, this._parentContainer = null, this._loadingError = !1, DC ? CC._IsScene(DC) ? this._scene = DC : this._engine = DC : this._scene = KC.b.LastCreatedScene, this._scene && (this.uniqueId = this._scene.getUniqueId(), this._scene.addTexture(this), this._engine = this._scene.eQ()), this._texture = lC, this._uid = null
+        }
+        YV() {
+          return this._scene
+        }
+        _getEngine() {
+          return this._engine
+        }
+        getTextureMatrix() {
+          return AC.d.IdentityReadOnly
+        }
+        getReflectionTextureMatrix() {
+          return AC.d.IdentityReadOnly
+        }
+        getRefractionTextureMatrix() {
+          return this.getReflectionTextureMatrix()
+        }
+        isReadyOrNotBlocking() {
+          return !this.isBlocking || this.isReady() || this.loadingError
+        }
+        scale(CC) {}
+        get canRescale() {
+          return !1
+        }
+        _getFromCache(CC, DC, lC, oC, aC, PC) {
+          const AC = this._getEngine();
+          if (!AC) return null;
+          const KC = AC._getUseSRGBBuffer(!!aC, DC),
+            LC = AC.getLoadedTexturesCache();
+          for (let vC = 0; vC < LC.length; vC++) {
+            const AC = LC[vC];
+            if ((void 0 === aC || KC === AC._useSRGBBuffer) && (void 0 === oC || oC === AC.invertY) && AC.url === CC && AC.generateMipMaps === !DC && (!lC || lC === AC.samplingMode) && (void 0 === PC || PC === AC.isCube)) return AC.incrementReferences(), AC
+          }
+          return null
+        }
+        _rebuild() {}
+        clone() {
+          return null
+        }
+        get textureType() {
+          return this._texture && void 0 !== this._texture.type ? this._texture.type : 0
+        }
+        get textureFormat() {
+          return this._texture && void 0 !== this._texture.format ? this._texture.format : 5
+        }
+        _markAllSubMeshesAsTexturesDirty() {
+          const CC = this.YV();
+          CC && CC.markAllMaterialsAsDirty(1)
+        }
+        readPixels() {
+          let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+            DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            oC = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+            aC = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+            PC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0,
+            AC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 0,
+            KC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : Number.MAX_VALUE,
+            LC = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : Number.MAX_VALUE;
+          if (!this._texture) return null;
+          const vC = this._getEngine();
+          if (!vC) return null;
+          const bC = this.getSize();
+          let cC = bC.width,
+            hC = bC.height;
+          0 !== DC && (cC /= Math.pow(2, DC), hC /= Math.pow(2, DC), cC = Math.round(cC), hC = Math.round(hC)), KC = Math.min(cC, KC), LC = Math.min(hC, LC);
+          try {
+            return this._texture.isCube || this._texture.is2DArray ? vC._readTexturePixels(this._texture, KC, LC, CC, DC, lC, oC, aC, PC, AC) : vC._readTexturePixels(this._texture, KC, LC, -1, DC, lC, oC, aC, PC, AC)
+          } catch (kC) {
+            return null
+          }
+        }
+        _readPixelsSync() {
+          let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+            DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+            lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null,
+            oC = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3],
+            aC = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+          if (!this._texture) return null;
+          const PC = this.getSize();
+          let AC = PC.width,
+            KC = PC.height;
+          const LC = this._getEngine();
+          if (!LC) return null;
+          0 != DC && (AC /= Math.pow(2, DC), KC /= Math.pow(2, DC), AC = Math.round(AC), KC = Math.round(KC));
+          try {
+            return this._texture.isCube ? LC._readTexturePixelsSync(this._texture, AC, KC, CC, DC, lC, oC, aC) : LC._readTexturePixelsSync(this._texture, AC, KC, -1, DC, lC, oC, aC)
+          } catch (vC) {
+            return null
+          }
+        }
+        get _lodTextureHigh() {
+          return this._texture ? this._texture._lodTextureHigh : null
+        }
+        get _lodTextureMid() {
+          return this._texture ? this._texture._lodTextureMid : null
+        }
+        get _lodTextureLow() {
+          return this._texture ? this._texture._lodTextureLow : null
+        }
+        dispose() {
+          if (this._scene) {
+            this._scene.stopAnimation && this._scene.stopAnimation(this), this._scene.removePendingData(this);
+            const CC = this._scene.textures.indexOf(this);
+            if (CC >= 0 && this._scene.textures.splice(CC, 1), this._scene.onTextureRemovedObservable.notifyObservers(this), this._scene = null, this._parentContainer) {
+              const CC = this._parentContainer.textures.indexOf(this);
+              CC > -1 && this._parentContainer.textures.splice(CC, 1), this._parentContainer = null
+            }
+          }
+          this.DH.notifyObservers(this), this.DH.clear(), this.metadata = null, super.dispose()
+        }
+        serialize() {
+          let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+          if (!this.name && !CC) return null;
+          const DC = hC.e.Serialize(this);
+          return hC.e.AppendSerializedAnimations(this, DC), DC
+        }
+        static WhenAllReady(CC, DC) {
+          let lC = CC.length;
+          if (0 !== lC)
+            for (let oC = 0; oC < CC.length; oC++) {
+              const aC = CC[oC];
+              if (aC.isReady()) 0 === --lC && DC();
+              else {
+                const CC = aC.onLoadObservable;
+                CC ? CC.addOnce((() => {
+                  0 === --lC && DC()
+                })) : 0 === --lC && DC()
+              }
+            } else DC()
+        }
+        static _IsScene(CC) {
+          return "Scene" === CC.getClassName()
         }
       }, (() => {
-        const NW = "function" === typeof Symbol && Symbol.metadata ? Object.create(tW[Symbol.metadata] ?? null) : void 0;
-        iW = [(0, EW.K)()], OW = [(0, EW.K)()], cW = [(0, EW.M)()], wW = [(0, EW.M)()], (0, mW.e)(WW, null, iW, {
+        const PC = "function" === typeof Symbol && Symbol.metadata ? Object.create(IC[Symbol.metadata] ?? null) : void 0;
+        DC = [(0, aC.J)()], lC = [(0, aC.J)()], vC = [(0, aC.J)()], cC = [(0, aC.J)()], kC = [(0, aC.J)("hasAlpha")], QC = [(0, aC.J)("getAlphaFromRGB")], rC = [(0, aC.J)()], yC = [(0, aC.J)("coordinatesIndex")], iC = [(0, aC.J)()], XC = [(0, aC.J)("coordinatesMode")], RC = [(0, aC.J)()], EC = [(0, aC.J)()], xC = [(0, aC.J)()], nC = [(0, aC.J)()], wC = [(0, aC.J)()], uC = [(0, aC.J)()], jC = [(0, aC.J)()], SC = [(0, aC.J)()], BC = [(0, aC.J)()], sC = [(0, aC.J)()], ZC = [(0, aC.J)()], UC = [(0, aC.J)()], TC = [(0, aC.J)()], dC = [(0, aC.z)()], MC = [(0, aC.J)()], (0, oC.g)(CC, null, RC, {
           kind: "getter",
-          name: "position",
+          name: "wrapU",
           static: !1,
           private: !1,
           access: {
-            has: WW => "position" in WW,
-            get: WW => WW.position
+            has: CC => "wrapU" in CC,
+            get: CC => CC.wrapU
           },
-          metadata: NW
-        }, null, ZW), (0, mW.e)(WW, null, OW, {
+          metadata: PC
+        }, null, eC), (0, oC.g)(CC, null, EC, {
           kind: "getter",
-          name: "direction",
+          name: "wrapV",
           static: !1,
           private: !1,
           access: {
-            has: WW => "direction" in WW,
-            get: WW => WW.direction
+            has: CC => "wrapV" in CC,
+            get: CC => CC.wrapV
           },
-          metadata: NW
-        }, null, ZW), (0, mW.e)(WW, null, cW, {
+          metadata: PC
+        }, null, eC), (0, oC.g)(CC, null, wC, {
           kind: "getter",
-          name: "shadowMinZ",
+          name: "isCube",
           static: !1,
           private: !1,
           access: {
-            has: WW => "shadowMinZ" in WW,
-            get: WW => WW.shadowMinZ
+            has: CC => "isCube" in CC,
+            get: CC => CC.isCube
           },
-          metadata: NW
-        }, null, ZW), (0, mW.e)(WW, null, wW, {
+          metadata: PC
+        }, null, eC), (0, oC.g)(CC, null, uC, {
           kind: "getter",
-          name: "shadowMaxZ",
+          name: "is3D",
           static: !1,
           private: !1,
           access: {
-            has: WW => "shadowMaxZ" in WW,
-            get: WW => WW.shadowMaxZ
+            has: CC => "is3D" in CC,
+            get: CC => CC.is3D
           },
-          metadata: NW
-        }, null, ZW), NW && Object.defineProperty(WW, Symbol.metadata, {
+          metadata: PC
+        }, null, eC), (0, oC.g)(CC, null, jC, {
+          kind: "getter",
+          name: "is2DArray",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "is2DArray" in CC,
+            get: CC => CC.is2DArray
+          },
+          metadata: PC
+        }, null, eC), (0, oC.g)(CC, null, SC, {
+          kind: "getter",
+          name: "gammaSpace",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "gammaSpace" in CC,
+            get: CC => CC.gammaSpace
+          },
+          metadata: PC
+        }, null, eC), (0, oC.g)(CC, null, ZC, {
+          kind: "getter",
+          name: "lodGenerationOffset",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "lodGenerationOffset" in CC,
+            get: CC => CC.lodGenerationOffset
+          },
+          metadata: PC
+        }, null, eC), (0, oC.g)(CC, null, UC, {
+          kind: "getter",
+          name: "lodGenerationScale",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "lodGenerationScale" in CC,
+            get: CC => CC.lodGenerationScale
+          },
+          metadata: PC
+        }, null, eC), (0, oC.g)(CC, null, TC, {
+          kind: "getter",
+          name: "linearSpecularLOD",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "linearSpecularLOD" in CC,
+            get: CC => CC.linearSpecularLOD
+          },
+          metadata: PC
+        }, null, eC), (0, oC.g)(CC, null, dC, {
+          kind: "getter",
+          name: "irradianceTexture",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "irradianceTexture" in CC,
+            get: CC => CC.irradianceTexture
+          },
+          metadata: PC
+        }, null, eC), (0, oC.g)(null, null, DC, {
+          kind: "field",
+          name: "uniqueId",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "uniqueId" in CC,
+            get: CC => CC.uniqueId,
+            set: (CC, DC) => {
+              CC.uniqueId = DC
+            }
+          },
+          metadata: PC
+        }, qC, tC), (0, oC.g)(null, null, lC, {
+          kind: "field",
+          name: "name",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "name" in CC,
+            get: CC => CC.name,
+            set: (CC, DC) => {
+              CC.name = DC
+            }
+          },
+          metadata: PC
+        }, FC, JC), (0, oC.g)(null, null, vC, {
+          kind: "field",
+          name: "displayName",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "displayName" in CC,
+            get: CC => CC.displayName,
+            set: (CC, DC) => {
+              CC.displayName = DC
+            }
+          },
+          metadata: PC
+        }, OC, VC), (0, oC.g)(null, null, cC, {
+          kind: "field",
+          name: "metadata",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "metadata" in CC,
+            get: CC => CC.metadata,
+            set: (CC, DC) => {
+              CC.metadata = DC
+            }
+          },
+          metadata: PC
+        }, HC, WC), (0, oC.g)(null, null, kC, {
+          kind: "field",
+          name: "_hasAlpha",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "_hasAlpha" in CC,
+            get: CC => CC._hasAlpha,
+            set: (CC, DC) => {
+              CC._hasAlpha = DC
+            }
+          },
+          metadata: PC
+        }, mC, fC), (0, oC.g)(null, null, QC, {
+          kind: "field",
+          name: "_getAlphaFromRGB",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "_getAlphaFromRGB" in CC,
+            get: CC => CC._getAlphaFromRGB,
+            set: (CC, DC) => {
+              CC._getAlphaFromRGB = DC
+            }
+          },
+          metadata: PC
+        }, GC, gC), (0, oC.g)(null, null, rC, {
+          kind: "field",
+          name: "level",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "level" in CC,
+            get: CC => CC.level,
+            set: (CC, DC) => {
+              CC.level = DC
+            }
+          },
+          metadata: PC
+        }, zC, YC), (0, oC.g)(null, null, yC, {
+          kind: "field",
+          name: "_coordinatesIndex",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "_coordinatesIndex" in CC,
+            get: CC => CC._coordinatesIndex,
+            set: (CC, DC) => {
+              CC._coordinatesIndex = DC
+            }
+          },
+          metadata: PC
+        }, NC, pC), (0, oC.g)(null, null, iC, {
+          kind: "field",
+          name: "optimizeUVAllocation",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "optimizeUVAllocation" in CC,
+            get: CC => CC.optimizeUVAllocation,
+            set: (CC, DC) => {
+              CC.optimizeUVAllocation = DC
+            }
+          },
+          metadata: PC
+        }, CD, DD), (0, oC.g)(null, null, XC, {
+          kind: "field",
+          name: "_coordinatesMode",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "_coordinatesMode" in CC,
+            get: CC => CC._coordinatesMode,
+            set: (CC, DC) => {
+              CC._coordinatesMode = DC
+            }
+          },
+          metadata: PC
+        }, lD, oD), (0, oC.g)(null, null, xC, {
+          kind: "field",
+          name: "wrapR",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "wrapR" in CC,
+            get: CC => CC.wrapR,
+            set: (CC, DC) => {
+              CC.wrapR = DC
+            }
+          },
+          metadata: PC
+        }, aD, PD), (0, oC.g)(null, null, nC, {
+          kind: "field",
+          name: "anisotropicFilteringLevel",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "anisotropicFilteringLevel" in CC,
+            get: CC => CC.anisotropicFilteringLevel,
+            set: (CC, DC) => {
+              CC.anisotropicFilteringLevel = DC
+            }
+          },
+          metadata: PC
+        }, AD, KD), (0, oC.g)(null, null, BC, {
+          kind: "field",
+          name: "invertZ",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "invertZ" in CC,
+            get: CC => CC.invertZ,
+            set: (CC, DC) => {
+              CC.invertZ = DC
+            }
+          },
+          metadata: PC
+        }, LD, vD), (0, oC.g)(null, null, sC, {
+          kind: "field",
+          name: "lodLevelInAlpha",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "lodLevelInAlpha" in CC,
+            get: CC => CC.lodLevelInAlpha,
+            set: (CC, DC) => {
+              CC.lodLevelInAlpha = DC
+            }
+          },
+          metadata: PC
+        }, bD, cD), (0, oC.g)(null, null, MC, {
+          kind: "field",
+          name: "isRenderTarget",
+          static: !1,
+          private: !1,
+          access: {
+            has: CC => "isRenderTarget" in CC,
+            get: CC => CC.isRenderTarget,
+            set: (CC, DC) => {
+              CC.isRenderTarget = DC
+            }
+          },
+          metadata: PC
+        }, hD, kD), PC && Object.defineProperty(CC, Symbol.metadata, {
           enumerable: !0,
           configurable: !0,
           writable: !0,
-          value: NW
+          value: PC
         })
-      })(), WW
-    })()
+      })(), CC.DEFAULT_ANISOTROPIC_FILTERING_LEVEL = 4, CC
+    })();
+    (cC = QC.prototype).forceSphericalPolynomialsRecompute ?? (cC.forceSphericalPolynomialsRecompute = (0, kC.i)("BaseTexture", "forceSphericalPolynomialsRecompute")), Object.getOwnPropertyDescriptor(QC.prototype, "sphericalPolynomial") || Object.defineProperty(QC.prototype, "sphericalPolynomial", (0, kC.h)("BaseTexture", "sphericalPolynomial"))
   },
-  53763: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => EW
+  43006: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => xC,
+      c: () => RC
     });
-    var mW = OW(41992);
-    class EW extends mW.h {
-      constructor(WW, iW, OW, EW, NW) {
-        let PW = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
-          LW = arguments.length > 6 && void 0 !== arguments[6] && arguments[6],
-          cW = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 3,
-          wW = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0,
-          tW = arguments.length > 9 ? arguments[9] : void 0,
-          ZW = arguments.length > 10 ? arguments[10] : void 0,
-          xW = arguments.length > 11 ? arguments[11] : void 0,
-          lW = arguments.length > 12 ? arguments[12] : void 0;
-        super(null, NW, !PW, LW, void 0, void 0, void 0, void 0, void 0, void 0, void 0, void 0, tW), this.format = EW, this._engine && (this._engine._caps.textureFloatLinearFiltering || 1 !== wW || (cW = 1), this._engine._caps.textureHalfFloatLinearFiltering || 2 !== wW || (cW = 1), this._texture = this._engine.createRawTexture(WW, iW, OW, EW, PW, LW, cW, null, wW, tW ?? 0, ZW ?? !1, lW), this.wrapU = mW.h.CLAMP_ADDRESSMODE, this.wrapV = mW.h.CLAMP_ADDRESSMODE, this._waitingForData = !!xW && !WW)
+    var oC = lC(42530),
+      aC = lC(42534),
+      PC = lC(39174),
+      AC = lC(39144),
+      KC = lC(42521),
+      LC = lC(39182),
+      vC = lC(42405),
+      bC = lC(42417),
+      cC = lC(42660),
+      hC = lC(39854),
+      kC = lC(42605);
+
+    function QC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const oC = DC.width,
+        aC = DC.height;
+      if (CC instanceof Float32Array) {
+        let DC = CC.byteLength / CC.BYTES_PER_ELEMENT;
+        const lC = new Uint8Array(DC);
+        for (; --DC >= 0;) {
+          let oC = CC[DC];
+          oC < 0 ? oC = 0 : oC > 1 && (oC = 1), lC[DC] = 255 * oC
+        }
+        CC = lC
       }
-      update(WW) {
-        this.updateMipLevel(WW, 0)
+      const PC = document.createElement("canvas");
+      PC.width = oC, PC.height = aC;
+      const AC = PC.getContext("2d");
+      if (!AC) return null;
+      const KC = AC.createImageData(oC, aC);
+      if (KC.data.set(CC), AC.putImageData(KC, 0, 0), lC) {
+        const CC = document.createElement("canvas");
+        CC.width = oC, CC.height = aC;
+        const DC = CC.getContext("2d");
+        return DC ? (DC.translate(0, aC), DC.scale(1, -1), DC.drawImage(PC, 0, 0), CC.toDataURL("image/png")) : null
       }
-      updateMipLevel(WW, iW) {
-        this._getEngine().updateRawTexture(this._texture, WW, this._texture.format, this._texture.invertY, null, this._texture.type, this._texture._useSRGBBuffer, iW), this._waitingForData = !1
+      return PC.toDataURL("image/png")
+    }
+
+    function rC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const oC = CC.getInternalTexture();
+      if (!oC) return null;
+      const aC = CC._readPixelsSync(DC, lC);
+      return aC ? QC(aC, CC.getSize(), oC.invertY) : null
+    }
+    async function yC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      const oC = CC.getInternalTexture();
+      if (!oC) return null;
+      const aC = await CC.readPixels(DC, lC);
+      return aC ? QC(aC, CC.getSize(), oC.invertY) : null
+    }
+    var iC = lC(42964),
+      XC = lC(42557);
+    let RC = (() => {
+        var CC;
+        let DC, lC, QC, RC, EC, xC, nC, wC, uC, jC, SC, BC, sC, ZC = KC.b,
+          UC = [],
+          TC = [],
+          dC = [],
+          MC = [],
+          IC = [],
+          eC = [],
+          qC = [],
+          tC = [],
+          FC = [],
+          JC = [],
+          OC = [],
+          VC = [],
+          HC = [],
+          WC = [],
+          mC = [],
+          fC = [],
+          GC = [],
+          gC = [],
+          zC = [],
+          YC = [],
+          NC = [],
+          pC = [],
+          CD = [],
+          DD = [],
+          lD = [];
+        return CC = class extends ZC {
+          static _CreateVideoTexture(DC, lC, oC) {
+            arguments.length > 5 && void 0 !== arguments[5] || CC.TRILINEAR_SAMPLINGMODE;
+            throw (0, vC.l)("VideoTexture")
+          }
+          get noMipmap() {
+            return this._noMipmap
+          }
+          get mimeType() {
+            return this._mimeType
+          }
+          set isBlocking(CC) {
+            this._isBlocking = CC
+          }
+          get isBlocking() {
+            return this._isBlocking
+          }
+          get invertY() {
+            return this._invertY
+          }
+          constructor(DC, lC, aC, AC) {
+            let KC, LC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : CC.TRILINEAR_SAMPLINGMODE,
+              vC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+              cC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null,
+              hC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              kC = arguments.length > 8 && void 0 !== arguments[8] && arguments[8],
+              QC = arguments.length > 9 ? arguments[9] : void 0,
+              rC = arguments.length > 10 ? arguments[10] : void 0,
+              yC = arguments.length > 11 ? arguments[11] : void 0,
+              XC = arguments.length > 12 ? arguments[12] : void 0,
+              RC = arguments.length > 13 ? arguments[13] : void 0;
+            super(lC), this.url = ((0, oC.k)(this, UC), (0, oC.k)(this, TC, null)), this.uOffset = ((0, oC.k)(this, dC), (0, oC.k)(this, MC, 0)), this.vOffset = ((0, oC.k)(this, IC), (0, oC.k)(this, eC, 0)), this.uScale = ((0, oC.k)(this, qC), (0, oC.k)(this, tC, 1)), this.vScale = ((0, oC.k)(this, FC), (0, oC.k)(this, JC, 1)), this.uAng = ((0, oC.k)(this, OC), (0, oC.k)(this, VC, 0)), this.vAng = ((0, oC.k)(this, HC), (0, oC.k)(this, WC, 0)), this.wAng = ((0, oC.k)(this, mC), (0, oC.k)(this, fC, 0)), this.uRotationCenter = ((0, oC.k)(this, GC), (0, oC.k)(this, gC, .5)), this.vRotationCenter = ((0, oC.k)(this, zC), (0, oC.k)(this, YC, .5)), this.wRotationCenter = ((0, oC.k)(this, NC), (0, oC.k)(this, pC, .5)), this.homogeneousRotationInUVTransform = ((0, oC.k)(this, CD), (0, oC.k)(this, DD, !1)), this.inspectableCustomProperties = ((0, oC.k)(this, lD), null), this._noMipmap = !1, this._invertY = !1, this._rowGenerationMatrix = null, this._cachedTextureMatrix = null, this._projectionModeMatrix = null, this._t0 = null, this._t1 = null, this._t2 = null, this._cachedUOffset = -1, this._cachedVOffset = -1, this._cachedUScale = 0, this._cachedVScale = 0, this._cachedUAng = -1, this._cachedVAng = -1, this._cachedWAng = -1, this._cachedReflectionProjectionMatrixId = -1, this._cachedURotationCenter = -1, this._cachedVRotationCenter = -1, this._cachedWRotationCenter = -1, this._cachedHomogeneousRotationInUVTransform = !1, this._cachedIdentity3x2 = !0, this._cachedReflectionTextureMatrix = null, this._cachedReflectionUOffset = -1, this._cachedReflectionVOffset = -1, this._cachedReflectionUScale = 0, this._cachedReflectionVScale = 0, this._cachedReflectionCoordinatesMode = -1, this._buffer = null, this._deleteBuffer = !1, this._format = null, this._delayedOnLoad = null, this._delayedOnError = null, this.onLoadObservable = new PC.c, this._isBlocking = !0, this.name = DC || "", this.url = DC;
+            let EC = !1,
+              xC = null,
+              nC = !0;
+            "object" === typeof aC && null !== aC ? (KC = aC.noMipmap ?? !1, AC = aC.invertY ?? !iC.d, LC = aC.samplingMode ?? CC.TRILINEAR_SAMPLINGMODE, vC = aC.onLoad ?? null, cC = aC.onError ?? null, hC = aC.buffer ?? null, kC = aC.deleteBuffer ?? !1, QC = aC.format, rC = aC.mimeType, yC = aC.loaderOptions, XC = aC.creationFlags, EC = aC.useSRGBBuffer ?? !1, xC = aC.internalTexture ?? null, nC = aC.gammaSpace ?? nC, RC = aC.forcedExtension ?? RC) : KC = !!aC, this._gammaSpace = nC, this._noMipmap = KC, this._invertY = void 0 === AC ? !iC.d : AC, this._initialSamplingMode = LC, this._buffer = hC, this._deleteBuffer = kC, this._mimeType = rC, this._loaderOptions = yC, this._creationFlags = XC, this._useSRGBBuffer = EC, this._forcedExtension = RC, void 0 !== QC && (this._format = QC);
+            const wC = this.YV(),
+              uC = this._getEngine();
+            if (!uC) return;
+            uC.onBeforeTextureInitObservable.notifyObservers(this);
+            const jC = () => {
+                this._texture && (this._texture._invertVScale && (this.vScale *= -1, this.vOffset += 1), null !== this._texture._cachedWrapU && (this.wrapU = this._texture._cachedWrapU, this._texture._cachedWrapU = null), null !== this._texture._cachedWrapV && (this.wrapV = this._texture._cachedWrapV, this._texture._cachedWrapV = null), null !== this._texture._cachedWrapR && (this.wrapR = this._texture._cachedWrapR, this._texture._cachedWrapR = null)), this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), vC && vC(), !this.isBlocking && wC && wC.resetCachedMaterial()
+              },
+              SC = (DC, lC) => {
+                this._loadingError = !0, this._errorObject = {
+                  message: DC,
+                  exception: lC
+                }, cC && cC(DC, lC), CC.OnTextureLoadErrorObservable.notifyObservers(this)
+              };
+            if (!this.url && !xC) return this._delayedOnLoad = jC, void(this._delayedOnError = SC);
+            if (this._texture = xC ?? this._getFromCache(this.url, KC, LC, this._invertY, EC, this.isCube), this._texture)
+              if (this._texture.isReady) bC.d.SetImmediate((() => jC()));
+              else {
+                const CC = this._texture.onLoadedObservable.add(jC);
+                this._texture.onErrorObservable.add((DC => {
+                  SC(DC.message, DC.exception), this._texture?.onLoadedObservable.remove(CC)
+                }))
+              }
+            else if (wC && wC.useDelayedTextureLoading) this.delayLoadState = 4, this._delayedOnLoad = jC, this._delayedOnError = SC;
+            else {
+              try {
+                this._texture = uC.createTexture(this.url, KC, this._invertY, wC, LC, jC, SC, this._buffer, void 0, this._format, this._forcedExtension, rC, yC, XC, EC)
+              } catch (BC) {
+                throw SC("error loading", BC), BC
+              }
+              kC && (this._buffer = null)
+            }
+          }
+          updateURL(CC) {
+            let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+              lC = arguments.length > 2 ? arguments[2] : void 0,
+              oC = arguments.length > 3 ? arguments[3] : void 0;
+            this.url && (this.releaseInternalTexture(), this.YV().markAllMaterialsAsDirty(1, (CC => CC.hasTexture(this)))), this.name && !this.name.startsWith("data:") || (this.name = CC), this.url = CC, this._buffer = DC, this._forcedExtension = oC, this.delayLoadState = 4;
+            const aC = this._delayedOnLoad;
+            this._delayedOnLoad = () => {
+              aC ? aC() : this.onLoadObservable.hasObservers() && this.onLoadObservable.notifyObservers(this), lC && lC()
+            }, this.delayLoad()
+          }
+          delayLoad() {
+            if (4 !== this.delayLoadState) return;
+            const CC = this.YV();
+            if (!CC) return;
+            let DC = this.url;
+            !DC && (this.name.indexOf("://") > 0 || this.name.startsWith("data:")) && (DC = this.name), this.delayLoadState = 1, this._texture = this._getFromCache(DC, this._noMipmap, this.samplingMode, this._invertY, this._useSRGBBuffer, this.isCube), this._texture ? this._delayedOnLoad && (this._texture.isReady ? bC.d.SetImmediate(this._delayedOnLoad) : this._texture.onLoadedObservable.add(this._delayedOnLoad)) : (this._texture = CC.eQ().createTexture(DC, this._noMipmap, this._invertY, CC, this.samplingMode, this._delayedOnLoad, this._delayedOnError, this._buffer, null, this._format, this._forcedExtension, this._mimeType, this._loaderOptions, this._creationFlags, this._useSRGBBuffer), this._deleteBuffer && (this._buffer = null)), this._delayedOnLoad = null, this._delayedOnError = null
+          }
+          _prepareRowForTextureGeneration(CC, DC, lC, oC) {
+            CC *= this._cachedUScale, DC *= this._cachedVScale, CC -= this.uRotationCenter * this._cachedUScale, DC -= this.vRotationCenter * this._cachedVScale, lC -= this.wRotationCenter, AC.k.TransformCoordinatesFromFloatsToRef(CC, DC, lC, this._rowGenerationMatrix, oC), oC.x += this.uRotationCenter * this._cachedUScale + this._cachedUOffset, oC.y += this.vRotationCenter * this._cachedVScale + this._cachedVOffset, oC.z += this.wRotationCenter
+          }
+          getTextureMatrix() {
+            let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
+            if (this.uOffset === this._cachedUOffset && this.vOffset === this._cachedVOffset && this.uScale * CC === this._cachedUScale && this.vScale === this._cachedVScale && this.uAng === this._cachedUAng && this.vAng === this._cachedVAng && this.wAng === this._cachedWAng && this.uRotationCenter === this._cachedURotationCenter && this.vRotationCenter === this._cachedVRotationCenter && this.wRotationCenter === this._cachedWRotationCenter && this.homogeneousRotationInUVTransform === this._cachedHomogeneousRotationInUVTransform) return this._cachedTextureMatrix;
+            this._cachedUOffset = this.uOffset, this._cachedVOffset = this.vOffset, this._cachedUScale = this.uScale * CC, this._cachedVScale = this.vScale, this._cachedUAng = this.uAng, this._cachedVAng = this.vAng, this._cachedWAng = this.wAng, this._cachedURotationCenter = this.uRotationCenter, this._cachedVRotationCenter = this.vRotationCenter, this._cachedWRotationCenter = this.wRotationCenter, this._cachedHomogeneousRotationInUVTransform = this.homogeneousRotationInUVTransform, this._cachedTextureMatrix && this._rowGenerationMatrix || (this._cachedTextureMatrix = AC.d.Zero(), this._rowGenerationMatrix = new AC.d, this._t0 = AC.k.Zero(), this._t1 = AC.k.Zero(), this._t2 = AC.k.Zero()), AC.d.RotationYawPitchRollToRef(this.vAng, this.uAng, this.wAng, this._rowGenerationMatrix), this.homogeneousRotationInUVTransform ? (AC.d.TranslationToRef(-this._cachedURotationCenter, -this._cachedVRotationCenter, -this._cachedWRotationCenter, AC.g.Matrix[0]), AC.d.TranslationToRef(this._cachedURotationCenter, this._cachedVRotationCenter, this._cachedWRotationCenter, AC.g.Matrix[1]), AC.d.ScalingToRef(this._cachedUScale, this._cachedVScale, 0, AC.g.Matrix[2]), AC.d.TranslationToRef(this._cachedUOffset, this._cachedVOffset, 0, AC.g.Matrix[3]), AC.g.Matrix[0].multiplyToRef(this._rowGenerationMatrix, this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(AC.g.Matrix[1], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(AC.g.Matrix[2], this._cachedTextureMatrix), this._cachedTextureMatrix.multiplyToRef(AC.g.Matrix[3], this._cachedTextureMatrix), this._cachedTextureMatrix.setRowFromFloats(2, this._cachedTextureMatrix.m[12], this._cachedTextureMatrix.m[13], this._cachedTextureMatrix.m[14], 1)) : (this._prepareRowForTextureGeneration(0, 0, 0, this._t0), this._prepareRowForTextureGeneration(1, 0, 0, this._t1), this._prepareRowForTextureGeneration(0, 1, 0, this._t2), this._t1.fKC(this._t0), this._t2.fKC(this._t0), AC.d.FromValuesToRef(this._t1.x, this._t1.y, this._t1.z, 0, this._t2.x, this._t2.y, this._t2.z, 0, this._t0.x, this._t0.y, this._t0.z, 0, 0, 0, 0, 1, this._cachedTextureMatrix));
+            const DC = this.YV();
+            if (!DC) return this._cachedTextureMatrix;
+            const lC = this._cachedIdentity3x2;
+            return this._cachedIdentity3x2 = this._cachedTextureMatrix.isIdentityAs3x2(), this.optimizeUVAllocation && lC !== this._cachedIdentity3x2 && DC.markAllMaterialsAsDirty(1, (CC => CC.hasTexture(this))), this._cachedTextureMatrix
+          }
+          getReflectionTextureMatrix() {
+            const DC = this.YV();
+            if (!DC) return this._cachedReflectionTextureMatrix;
+            if (this.uOffset === this._cachedReflectionUOffset && this.vOffset === this._cachedReflectionVOffset && this.uScale === this._cachedReflectionUScale && this.vScale === this._cachedReflectionVScale && this.coordinatesMode === this._cachedReflectionCoordinatesMode) {
+              if (this.coordinatesMode !== CC.PROJECTION_MODE) return this._cachedReflectionTextureMatrix;
+              if (this._cachedReflectionProjectionMatrixId === DC.getProjectionMatrix().updateFlag) return this._cachedReflectionTextureMatrix
+            }
+            this._cachedReflectionTextureMatrix || (this._cachedReflectionTextureMatrix = AC.d.Zero()), this._projectionModeMatrix || (this._projectionModeMatrix = AC.d.Zero());
+            const lC = this._cachedReflectionCoordinatesMode !== this.coordinatesMode;
+            switch (this._cachedReflectionUOffset = this.uOffset, this._cachedReflectionVOffset = this.vOffset, this._cachedReflectionUScale = this.uScale, this._cachedReflectionVScale = this.vScale, this._cachedReflectionCoordinatesMode = this.coordinatesMode, this.coordinatesMode) {
+              case CC.PLANAR_MODE:
+                AC.d.IdentityToRef(this._cachedReflectionTextureMatrix), this._cachedReflectionTextureMatrix[0] = this.uScale, this._cachedReflectionTextureMatrix[5] = this.vScale, this._cachedReflectionTextureMatrix[12] = this.uOffset, this._cachedReflectionTextureMatrix[13] = this.vOffset;
+                break;
+              case CC.PROJECTION_MODE: {
+                AC.d.FromValuesToRef(.5, 0, 0, 0, 0, -.5, 0, 0, 0, 0, 0, 0, .5, .5, 1, 1, this._projectionModeMatrix);
+                const CC = DC.getProjectionMatrix();
+                this._cachedReflectionProjectionMatrixId = CC.updateFlag, CC.multiplyToRef(this._projectionModeMatrix, this._cachedReflectionTextureMatrix);
+                break
+              }
+              default:
+                AC.d.IdentityToRef(this._cachedReflectionTextureMatrix)
+            }
+            return lC && DC.markAllMaterialsAsDirty(1, (CC => CC.hasTexture(this))), this._cachedReflectionTextureMatrix
+          }
+          clone() {
+            const DC = {
+              noMipmap: this._noMipmap,
+              invertY: this._invertY,
+              samplingMode: this.samplingMode,
+              onLoad: void 0,
+              onError: void 0,
+              buffer: this._texture ? this._texture._buffer : void 0,
+              deleteBuffer: this._deleteBuffer,
+              format: this.textureFormat,
+              mimeType: this.mimeType,
+              loaderOptions: this._loaderOptions,
+              creationFlags: this._creationFlags,
+              useSRGBBuffer: this._useSRGBBuffer
+            };
+            return XC.e.Clone((() => new CC(this._texture ? this._texture.url : null, this.YV(), DC)), this)
+          }
+          serialize() {
+            const DC = this.name;
+            CC.SerializeBuffers || this.name.startsWith("data:") && (this.name = ""), this.name.startsWith("data:") && this.url === this.name && (this.url = "");
+            const lC = super.serialize(CC._SerializeInternalTextureUniqueId);
+            if (!lC) return null;
+            if (CC.SerializeBuffers || CC.ForceSerializeBuffers)
+              if ("string" === typeof this._buffer && this._buffer.startsWith("data:")) lC.base64String = this._buffer, lC.name = lC.name.replace("data:", "");
+              else if (this.url && this.url.startsWith("data:") && this._buffer instanceof Uint8Array) {
+              const CC = this.mimeType || "image/png";
+              lC.base64String = `data:${CC};base64,${(0,kC.g)(this._buffer)}`
+            } else(CC.ForceSerializeBuffers || this.url && this.url.startsWith("blob:") || this._forceSerialize) && (lC.base64String = !this._engine || this._engine._features.supportSyncTextureRead ? rC(this) : yC(this));
+            return lC.invertY = this._invertY, lC.samplingMode = this.samplingMode, lC._creationFlags = this._creationFlags, lC._useSRGBBuffer = this._useSRGBBuffer, CC._SerializeInternalTextureUniqueId && (lC.internalTextureUniqueId = this._texture?.uniqueId), lC.internalTextureLabel = this._texture?.label, lC.noMipmap = this._noMipmap, this.name = DC, lC
+          }
+          getClassName() {
+            return "Texture"
+          }
+          dispose() {
+            super.dispose(), this.onLoadObservable.clear(), this._delayedOnLoad = null, this._delayedOnError = null, this._buffer = null
+          }
+          static Parse(DC, lC, oC) {
+            if (DC.customType) {
+              const CC = cC.c.Instantiate(DC.customType).Parse(DC, lC, oC);
+              return DC.samplingMode && CC.updateSamplingMode && CC._samplingMode && CC._samplingMode !== DC.samplingMode && CC.updateSamplingMode(DC.samplingMode), CC
+            }
+            if (DC.isCube && !DC.isRenderTarget) return CC._CubeTextureParser(DC, lC, oC);
+            const aC = void 0 !== DC.internalTextureUniqueId;
+            if (!DC.name && !DC.isRenderTarget && !aC) return null;
+            let PC;
+            if (aC) {
+              const CC = lC.eQ().getLoadedTexturesCache();
+              for (const lC of CC)
+                if (lC.uniqueId === DC.internalTextureUniqueId) {
+                  PC = lC;
+                  break
+                }
+            }
+            const AC = CC => {
+              if (CC && CC._texture && (CC._texture._cachedWrapU = null, CC._texture._cachedWrapV = null, CC._texture._cachedWrapR = null), DC.samplingMode) {
+                const lC = DC.samplingMode;
+                CC && CC.samplingMode !== lC && CC.updateSamplingMode(lC)
+              }
+              if (CC && DC.animations)
+                for (let lC = 0; lC < DC.animations.length; lC++) {
+                  const oC = DC.animations[lC],
+                    aC = (0, LC.e)("BABYLON.Animation");
+                  aC && CC.animations.push(aC.Parse(oC))
+                }
+              CC && CC._texture && (aC && !PC && CC._texture._setUniqueId(DC.internalTextureUniqueId), CC._texture.label = DC.internalTextureLabel)
+            };
+            return XC.e.Parse((() => {
+              let aC = !0;
+              if (DC.noMipmap && (aC = !1), DC.mirrorPlane) {
+                const oC = CC._CreateMirror(DC.name, DC.renderTargetSize, lC, aC);
+                return oC._waitingRenderList = DC.renderList, oC.mirrorPlane = hC.c.FromArray(DC.mirrorPlane), AC(oC), oC
+              }
+              if (DC.isRenderTarget && !DC.base64String) {
+                let oC = null;
+                if (DC.isCube) {
+                  if (lC.reflectionProbes)
+                    for (let CC = 0; CC < lC.reflectionProbes.length; CC++) {
+                      const oC = lC.reflectionProbes[CC];
+                      if (oC.name === DC.name) return oC.cubeTexture
+                    }
+                } else oC = CC._CreateRenderTargetTexture(DC.name, DC.renderTargetSize, lC, aC, DC._creationFlags ?? 0), oC._waitingRenderList = DC.renderList;
+                return AC(oC), oC
+              }
+              if (DC.isVideo) {
+                const PC = CC._CreateVideoTexture(oC + (DC.url || DC.name), oC + (DC.src || DC.url), lC, aC, DC.invertY, DC.samplingMode, DC.settings || {});
+                return AC(PC), PC
+              } {
+                let KC;
+                if ("string" === typeof DC.base64String && DC.base64String && !PC) {
+                  const oC = {
+                      buffer: DC.base64String,
+                      noMipmap: !aC,
+                      invertY: DC.invertY,
+                      samplingMode: DC.samplingMode,
+                      useSRGBBuffer: DC._useSRGBBuffer ?? !1,
+                      creationFlags: DC._creationFlags ?? 0,
+                      onLoad: () => {
+                        AC(KC)
+                      }
+                    },
+                    PC = DC.base64String,
+                    LC = PC.startsWith("data:") ? PC.substring(5) : PC;
+                  KC = CC.CreateFromBase64String("", LC, lC, oC), KC.name = DC.name
+                } else {
+                  let LC;
+                  LC = DC.name && (DC.name.indexOf("://") > 0 || DC.name.startsWith("data:")) ? DC.name : oC + DC.name, DC.url && (DC.url.startsWith("data:") || CC.UseSerializedUrlIfAny) && (LC = DC.url);
+                  const vC = {
+                    noMipmap: !aC,
+                    invertY: DC.invertY,
+                    samplingMode: DC.samplingMode,
+                    useSRGBBuffer: DC._useSRGBBuffer ?? !1,
+                    creationFlags: DC._creationFlags ?? 0,
+                    onLoad: () => {
+                      AC(KC)
+                    },
+                    internalTexture: PC
+                  };
+                  KC = new CC(LC, lC, vC)
+                }
+                return KC
+              }
+            }), DC, lC)
+          }
+          static CreateFromBase64String(DC, lC, oC, aC, PC) {
+            let AC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : CC.TRILINEAR_SAMPLINGMODE;
+            return new CC("data:" + lC, oC, aC, PC, AC, arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : null, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null, DC, !1, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 5, void 0, void 0, arguments.length > 9 ? arguments[9] : void 0, arguments.length > 10 ? arguments[10] : void 0)
+          }
+          static LoadFromDataString(DC, lC, oC) {
+            let aC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+              PC = arguments.length > 4 ? arguments[4] : void 0,
+              AC = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5],
+              KC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : CC.TRILINEAR_SAMPLINGMODE,
+              LC = arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null,
+              vC = arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : null,
+              bC = arguments.length > 9 && void 0 !== arguments[9] ? arguments[9] : 5,
+              cC = arguments.length > 10 ? arguments[10] : void 0,
+              hC = arguments.length > 11 ? arguments[11] : void 0;
+            return "data:" !== DC.substring(0, 5) && (DC = "data:" + DC), new CC(DC, oC, PC, AC, KC, LC, vC, lC, aC, bC, void 0, void 0, cC, hC)
+          }
+        }, (() => {
+          const PC = "function" === typeof Symbol && Symbol.metadata ? Object.create(ZC[Symbol.metadata] ?? null) : void 0;
+          DC = [(0, aC.J)()], lC = [(0, aC.J)()], QC = [(0, aC.J)()], RC = [(0, aC.J)()], EC = [(0, aC.J)()], xC = [(0, aC.J)()], nC = [(0, aC.J)()], wC = [(0, aC.J)()], uC = [(0, aC.J)()], jC = [(0, aC.J)()], SC = [(0, aC.J)()], BC = [(0, aC.J)()], sC = [(0, aC.J)()], (0, oC.g)(CC, null, sC, {
+            kind: "getter",
+            name: "isBlocking",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "isBlocking" in CC,
+              get: CC => CC.isBlocking
+            },
+            metadata: PC
+          }, null, UC), (0, oC.g)(null, null, DC, {
+            kind: "field",
+            name: "url",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "url" in CC,
+              get: CC => CC.url,
+              set: (CC, DC) => {
+                CC.url = DC
+              }
+            },
+            metadata: PC
+          }, TC, dC), (0, oC.g)(null, null, lC, {
+            kind: "field",
+            name: "uOffset",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "uOffset" in CC,
+              get: CC => CC.uOffset,
+              set: (CC, DC) => {
+                CC.uOffset = DC
+              }
+            },
+            metadata: PC
+          }, MC, IC), (0, oC.g)(null, null, QC, {
+            kind: "field",
+            name: "vOffset",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "vOffset" in CC,
+              get: CC => CC.vOffset,
+              set: (CC, DC) => {
+                CC.vOffset = DC
+              }
+            },
+            metadata: PC
+          }, eC, qC), (0, oC.g)(null, null, RC, {
+            kind: "field",
+            name: "uScale",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "uScale" in CC,
+              get: CC => CC.uScale,
+              set: (CC, DC) => {
+                CC.uScale = DC
+              }
+            },
+            metadata: PC
+          }, tC, FC), (0, oC.g)(null, null, EC, {
+            kind: "field",
+            name: "vScale",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "vScale" in CC,
+              get: CC => CC.vScale,
+              set: (CC, DC) => {
+                CC.vScale = DC
+              }
+            },
+            metadata: PC
+          }, JC, OC), (0, oC.g)(null, null, xC, {
+            kind: "field",
+            name: "uAng",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "uAng" in CC,
+              get: CC => CC.uAng,
+              set: (CC, DC) => {
+                CC.uAng = DC
+              }
+            },
+            metadata: PC
+          }, VC, HC), (0, oC.g)(null, null, nC, {
+            kind: "field",
+            name: "vAng",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "vAng" in CC,
+              get: CC => CC.vAng,
+              set: (CC, DC) => {
+                CC.vAng = DC
+              }
+            },
+            metadata: PC
+          }, WC, mC), (0, oC.g)(null, null, wC, {
+            kind: "field",
+            name: "wAng",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "wAng" in CC,
+              get: CC => CC.wAng,
+              set: (CC, DC) => {
+                CC.wAng = DC
+              }
+            },
+            metadata: PC
+          }, fC, GC), (0, oC.g)(null, null, uC, {
+            kind: "field",
+            name: "uRotationCenter",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "uRotationCenter" in CC,
+              get: CC => CC.uRotationCenter,
+              set: (CC, DC) => {
+                CC.uRotationCenter = DC
+              }
+            },
+            metadata: PC
+          }, gC, zC), (0, oC.g)(null, null, jC, {
+            kind: "field",
+            name: "vRotationCenter",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "vRotationCenter" in CC,
+              get: CC => CC.vRotationCenter,
+              set: (CC, DC) => {
+                CC.vRotationCenter = DC
+              }
+            },
+            metadata: PC
+          }, YC, NC), (0, oC.g)(null, null, SC, {
+            kind: "field",
+            name: "wRotationCenter",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "wRotationCenter" in CC,
+              get: CC => CC.wRotationCenter,
+              set: (CC, DC) => {
+                CC.wRotationCenter = DC
+              }
+            },
+            metadata: PC
+          }, pC, CD), (0, oC.g)(null, null, BC, {
+            kind: "field",
+            name: "homogeneousRotationInUVTransform",
+            static: !1,
+            private: !1,
+            access: {
+              has: CC => "homogeneousRotationInUVTransform" in CC,
+              get: CC => CC.homogeneousRotationInUVTransform,
+              set: (CC, DC) => {
+                CC.homogeneousRotationInUVTransform = DC
+              }
+            },
+            metadata: PC
+          }, DD, lD), PC && Object.defineProperty(CC, Symbol.metadata, {
+            enumerable: !0,
+            configurable: !0,
+            writable: !0,
+            value: PC
+          })
+        })(), CC.SerializeBuffers = !0, CC.ForceSerializeBuffers = !1, CC.OnTextureLoadErrorObservable = new PC.c, CC._SerializeInternalTextureUniqueId = !1, CC._CubeTextureParser = (CC, DC, lC) => {
+          throw (0, vC.l)("CubeTexture")
+        }, CC._CreateMirror = (CC, DC, lC, oC) => {
+          throw (0, vC.l)("MirrorTexture")
+        }, CC._CreateRenderTargetTexture = (CC, DC, lC, oC, aC) => {
+          throw (0, vC.l)("RenderTargetTexture")
+        }, CC.NEAREST_SAMPLINGMODE = 1, CC.NEAREST_NEAREST_MIPLINEAR = 8, CC.BILINEAR_SAMPLINGMODE = 2, CC.LINEAR_LINEAR_MIPNEAREST = 11, CC.TRILINEAR_SAMPLINGMODE = 3, CC.LINEAR_LINEAR_MIPLINEAR = 3, CC.NEAREST_NEAREST_MIPNEAREST = 4, CC.NEAREST_LINEAR_MIPNEAREST = 5, CC.NEAREST_LINEAR_MIPLINEAR = 6, CC.NEAREST_LINEAR = 7, CC.NEAREST_NEAREST = 1, CC.LINEAR_NEAREST_MIPNEAREST = 9, CC.LINEAR_NEAREST_MIPLINEAR = 10, CC.LINEAR_LINEAR = 2, CC.LINEAR_NEAREST = 12, CC.EXPLICIT_MODE = 0, CC.SPHERICAL_MODE = 1, CC.PLANAR_MODE = 2, CC.CUBIC_MODE = 3, CC.PROJECTION_MODE = 4, CC.SKYBOX_MODE = 5, CC.INVCUBIC_MODE = 6, CC.EQUIRECTANGULAR_MODE = 7, CC.FIXED_EQUIRECTANGULAR_MODE = 8, CC.FIXED_EQUIRECTANGULAR_MIRRORED_MODE = 9, CC.CLAMP_ADDRESSMODE = 0, CC.WRAP_ADDRESSMODE = 1, CC.MIRROR_ADDRESSMODE = 2, CC.UseSerializedUrlIfAny = !1, CC
+      })(),
+      EC = !1;
+
+    function xC() {
+      EC || (EC = !0, (0, LC.f)("BABYLON.Texture", RC), XC.e._TextureParser = RC.Parse)
+    }
+  },
+  42552: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => oC
+    });
+    class oC {
+      constructor(CC, DC) {
+        this.width = CC, this.height = DC
+      }
+      toString() {
+        return `{W: ${this.width}, H: ${this.height}}`
+      }
+      getClassName() {
+        return "Size"
+      }
+      getHashCode() {
+        let CC = 0 | this.width;
+        return CC = 397 * CC ^ this.height, CC
+      }
+      mF(CC) {
+        this.width = CC.width, this.height = CC.height
+      }
+      ZDC(CC, DC) {
+        return this.width = CC, this.height = DC, this
+      }
+      set(CC, DC) {
+        return this.ZDC(CC, DC)
+      }
+      multiplyByFloats(CC, DC) {
+        return new oC(this.width * CC, this.height * DC)
       }
       clone() {
-        if (!this._texture) return super.clone();
-        const WW = new EW(null, this.getSize().width, this.getSize().height, this.format, this.bD(), this._texture.generateMipMaps, this._invertY, this.samplingMode, this._texture.type, this._texture._creationFlags, this._useSRGBBuffer);
-        return WW._texture = this._texture, this._texture.incrementReferences(), WW
+        return new oC(this.width, this.height)
       }
-      isReady() {
-        return super.isReady() && !this._waitingForData
+      equals(CC) {
+        return !!CC && (this.width === CC.width && this.height === CC.height)
       }
-      static CreateLuminanceTexture(WW, iW, OW, mW) {
-        return new EW(WW, iW, OW, 1, mW, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      get surface() {
+        return this.width * this.height
       }
-      static CreateLuminanceAlphaTexture(WW, iW, OW, mW) {
-        return new EW(WW, iW, OW, 2, mW, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      static Zero() {
+        return new oC(0, 0)
       }
-      static CreateAlphaTexture(WW, iW, OW, mW) {
-        return new EW(WW, iW, OW, 0, mW, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3)
+      add(CC) {
+        return new oC(this.width + CC.width, this.height + CC.height)
       }
-      static CreateRGBTexture(WW, iW, OW, mW) {
-        return new EW(WW, iW, OW, 4, mW, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9])
+      subtract(CC) {
+        return new oC(this.width - CC.width, this.height - CC.height)
       }
-      static CreateRGBATexture(WW, iW, OW, mW) {
-        return new EW(WW, iW, OW, 5, mW, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, arguments.length > 8 && void 0 !== arguments[8] ? arguments[8] : 0, arguments.length > 9 && void 0 !== arguments[9] && arguments[9], arguments.length > 10 && void 0 !== arguments[10] && arguments[10])
+      scale(CC) {
+        return new oC(this.width * CC, this.height * CC)
       }
-      static CreateRGBAStorageTexture(WW, iW, OW, mW) {
-        return new EW(WW, iW, OW, 5, mW, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4], arguments.length > 5 && void 0 !== arguments[5] && arguments[5], arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : 3, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 0, 1, arguments.length > 8 && void 0 !== arguments[8] && arguments[8])
-      }
-      static CreateRTexture(WW, iW, OW, NW) {
-        let PW = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          LW = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          cW = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : mW.h.TRILINEAR_SAMPLINGMODE;
-        return new EW(WW, iW, OW, 6, NW, PW, LW, cW, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1)
-      }
-      static CreateRStorageTexture(WW, iW, OW, NW) {
-        let PW = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          LW = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          cW = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : mW.h.TRILINEAR_SAMPLINGMODE;
-        return new EW(WW, iW, OW, 6, NW, PW, LW, cW, arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : 1, 1)
+      static Lerp(CC, DC, lC) {
+        const aC = CC.width + (DC.width - CC.width) * lC,
+          PC = CC.height + (DC.height - CC.height) * lC;
+        return new oC(aC, PC)
       }
     }
-  },
-  53801: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => mW.b
-    });
-    var mW = OW(41942);
-    (0, mW.d)()
-  },
-  53752: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => mW.c
-    });
-    var mW = OW(41969);
-    (0, mW.d)()
-  },
-  41969: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => xW,
-      d: () => bW
-    });
-    var mW, EW, NW = OW(38372),
-      PW = OW(41660),
-      LW = OW(41919),
-      cW = OW(41976),
-      wW = OW(41805),
-      tW = OW(41985),
-      ZW = OW(41415);
-    class xW extends LW.e {
-      _isShaderMaterial(WW) {
-        return !!WW && "ShaderMaterial" === WW.getClassName()
-      }
-      constructor(WW) {
-        let iW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null,
-          mW = arguments.length > 5 ? arguments[5] : void 0,
-          EW = arguments.length > 6 ? arguments[6] : void 0,
-          LW = arguments.length > 7 ? arguments[7] : void 0;
-        super(WW, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null, iW, arguments.length > 4 ? arguments[4] : void 0), this.useVertexColor = mW, this.useVertexAlpha = EW, this.color = new NW.b(1, 1, 1), this.alpha = 1, this._shaderLanguage = 0, this._ownsMaterial = !1, iW && (this.color = iW.color.clone(), this.alpha = iW.alpha, this.useVertexColor = iW.useVertexColor, this.useVertexAlpha = iW.useVertexAlpha), this.intersectionThreshold = .1;
-        const cW = {
-          attributes: [PW.k.PositionKind],
-          uniforms: ["world", "viewProjection"],
-          needAlphaBlending: !0,
-          defines: [],
-          useClipPlane: null,
-          shaderLanguage: 0
-        };
-        if (this.useVertexAlpha ? cW.defines.push("#define VERTEXALPHA") : cW.needAlphaBlending = !1, this.useVertexColor ? (cW.defines.push("#define VERTEXCOLOR"), cW.attributes.push(PW.k.ColorKind)) : (cW.uniforms.push("color"), this._color4 = new NW.d), LW) this.material = LW;
-        else {
-          this.bD().VA().isWebGPU && !xW.ForceGLSL && (this._shaderLanguage = 1), cW.shaderLanguage = this._shaderLanguage, cW.extraInitializationsAsync = async () => {
-            1 === this._shaderLanguage ? await Promise.all([OW.e(662).then((() => OW(54717))), OW.e(668).then((() => OW(54719)))]) : await Promise.all([OW.e(644).then((() => OW(54721))), OW.e(650).then((() => OW(54726)))])
-          };
-          const WW = new tW.o("colorShader", this.bD(), "color", cW, !1);
-          WW.doNotSerialize = !0, this._ownsMaterial = !0, this._setInternalMaterial(WW)
-        }
-      }
-      getClassName() {
-        return "LinesMesh"
-      }
-      get material() {
-        return this._internalAbstractMeshDataInfo._material
-      }
-      set material(WW) {
-        const iW = this.material;
-        if (iW === WW) return;
-        const OW = iW && this._ownsMaterial;
-        this._ownsMaterial = !1, this._setInternalMaterial(WW), OW && iW?.dispose()
-      }
-      _setInternalMaterial(WW) {
-        this._setMaterial(WW), this.material && (this.material.fillMode = wW.d.LineListDrawMode, this.material.disableLighting = !0)
-      }
-      get checkCollisions() {
-        return !1
-      }
-      set checkCollisions(WW) {}
-      _bind(WW, iW) {
-        if (!this._geometry) return this;
-        const OW = this.isUnIndexed ? null : this._geometry.getIndexBuffer();
-        if (!this._userInstancedBuffersStorage || this.hasThinInstances ? this._geometry._bind(iW, OW) : this._geometry._bind(iW, OW, this._userInstancedBuffersStorage.vertexBuffers, this._userInstancedBuffersStorage.vertexArrayObjects), !this.useVertexColor && this._isShaderMaterial(this.material)) {
-          const {
-            r: WW,
-            g: iW,
-            b: OW
-          } = this.color;
-          this._color4.set(WW, iW, OW, this.alpha), this.material.setColor4("color", this._color4)
-        }
-        return this
-      }
-      _draw(WW, iW, OW) {
-        if (!this._geometry || !this._geometry.getVertexBuffers() || !this._unIndexed && !this._geometry.getIndexBuffer()) return this;
-        const mW = this.bD().VA();
-        return this._unIndexed ? mW.drawArraysType(wW.d.LineListDrawMode, WW.verticesStart, WW.verticesCount, OW) : mW.drawElementsType(wW.d.LineListDrawMode, WW.indexStart, WW.indexCount, OW), this
-      }
-      dispose(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        (arguments.length > 2 ? arguments[2] : void 0) || (this._ownsMaterial || iW) && this.material?.dispose(!1, !1, !0), super.dispose(WW)
-      }
-      clone(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          OW = arguments.length > 2 ? arguments[2] : void 0;
-        if (iW && void 0 === iW._addToSceneRootNodes) {
-          const OW = iW;
-          return OW.source = this, new xW(WW, this.bD(), OW.parent, OW.source, OW.doNotCloneChildren)
-        }
-        return new xW(WW, this.bD(), iW, this, OW)
-      }
-      createInstance(WW) {
-        const iW = new lW(WW, this);
-        if (this.bV) {
-          iW.bV = {};
-          for (const WW in this.bV) iW.bV[WW] = this.bV[WW]
-        }
-        return iW
-      }
-      serialize(WW) {
-        super.serialize(WW), WW.color = this.color.wEW(), WW.alpha = this.alpha
-      }
-      static Parse(WW, iW) {
-        const OW = new xW(WW.name, iW);
-        return OW.color = NW.b.FromArray(WW.color), OW.alpha = WW.alpha, OW
-      }
-    }
-    xW.ForceGLSL = !1;
-    class lW extends cW.e {
-      constructor(WW, iW) {
-        super(WW, iW), this.intersectionThreshold = iW.intersectionThreshold
-      }
-      getClassName() {
-        return "InstancedLinesMesh"
-      }
-    }
-    let AW = !1;
-
-    function bW() {
-      AW || (AW = !0, LW.e._LinesMeshParser = (WW, iW) => xW.Parse(WW, iW))
-    }(mW = xW.prototype).enableEdgesRendering ?? (mW.enableEdgesRendering = (0, ZW.k)("LinesMesh", "enableEdgesRendering")), (EW = lW.prototype).enableEdgesRendering ?? (EW.enableEdgesRendering = (0, ZW.k)("InstancedLinesMesh", "enableEdgesRendering"))
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

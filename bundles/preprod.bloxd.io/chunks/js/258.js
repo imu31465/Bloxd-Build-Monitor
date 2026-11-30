@@ -1,241 +1,219 @@
 export const id = 258;
 export const ids = [258];
 export const modules = {
-  41327: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      getBlockFaces: () => xW,
-      getIngameIconUrl: () => bW,
-      getItemIconUrl: () => AW,
-      getItemTextureUrl: () => lW,
-      getParticleTextureUrl: () => jW
+  38424: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => uC
     });
-    var mW = OW(5174),
-      EW = OW(38195),
-      NW = OW(10484),
-      PW = OW(4344);
-    const LW = new Set,
-      cW = new Set;
-    let wW = null;
+    var oC = lC(1214),
+      aC = lC.n(oC),
+      PC = lC(1767),
+      AC = lC(1208),
+      KC = lC(907),
+      LC = lC(1312),
+      vC = lC(1700),
+      bC = lC(1763),
+      cC = lC(5114),
+      hC = lC(1581),
+      kC = lC(5018),
+      QC = lC(3828),
+      rC = lC(1431);
+    const yC = 2;
 
-    function tW(WW) {
-      LW.has(WW) || (LW.add(WW), cW.add(WW), wW ??= setTimeout((() => {
-        console.warn(`Docs gallery: no default texture for ${cW.size} names`, [...cW]), cW.clear(), wW = null
-      }), 1e3))
-    }
-
-    function ZW(WW, iW) {
-      try {
-        return (0, NW.getDefaultTexture)(WW, iW).url
-      } catch {
-        return tW(WW), null
+    function iC(CC) {
+      return "firstPartyGame" === CC.type ? {
+        type: "game",
+        gameNameWithVariation: CC.gameNameWithVariation
+      } : {
+        type: "preview",
+        preview: CC.preview
       }
     }
 
-    function xW(WW) {
-      var iW, OW;
-      const NW = EW.n[WW];
-      if (!NW || NW.itemTexture || !NW.textureInfo) return null;
+    function XC(CC) {
+      let {
+        game: DC,
+        disabled: lC,
+        showPlaceholder: oC
+      } = CC;
+      return null !== DC ? (0, rC.jsx)(kC.i, {
+        source: iC(DC),
+        gameWidth: "100%",
+        useLongRatio: !0,
+        disabled: lC,
+        entrySource: "customGamePlace"
+      }) : oC ? (0, rC.jsx)(kC.e, {
+        gameWidth: "100%",
+        useLongRatio: !0
+      }) : null
+    }
+
+    function RC(CC) {
+      var DC;
+      let {
+        category: lC,
+        title: oC,
+        tintColour: aC,
+        layout: PC,
+        gameCount: AC,
+        games: KC,
+        landscape: LC = !1
+      } = CC;
       const {
-        textureInfo: LW,
-        texturePerSide: cW
-      } = NW, wW = WW => {
-        return "string" === typeof(iW = cW && Array.isArray(LW) ? LW[cW[WW]] : LW) ? ZW(iW, PW.g.BLOCK) : iW && "object" === typeof iW && "animTextures" in iW ? ZW((0, mW.l)(iW), PW.g.BLOCK) : null;
-        var iW
-      }, tW = wW(2);
-      return tW ? {
-        top: tW,
-        left: null !== (iW = wW(4)) && void 0 !== iW ? iW : tW,
-        right: null !== (OW = wW(0)) && void 0 !== OW ? OW : tW
-      } : null
+        followsLeader: vC
+      } = (0, QC.e)(), cC = null !== (DC = null === KC || void 0 === KC ? void 0 : KC.slice(0, AC)) && void 0 !== DC ? DC : [], kC = {
+        "--custom-game-place-tint": aC
+      }, iC = PC.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)", RC = PC.bigTiles ? 1 : yC;
+      return (0, rC.jsxs)("div", {
+        className: "CustomGamePlacePanel AnimFadeIn",
+        style: kC,
+        children: [(0, rC.jsx)("h2", {
+          className: "CustomGamePlacePanelHeading",
+          children: (0, rC.jsxs)(bC.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(lC)}`,
+            className: "CustomGamePlacePanelTitle SmallTextBold",
+            children: [(0, rC.jsx)("span", {
+              children: oC
+            }), (0, rC.jsx)(hC.b, {
+              name: "arrow-up"
+            })]
+          })
+        }), (0, rC.jsx)("div", {
+          className: "CustomGamePlacePanelGames",
+          style: {
+            gridTemplateColumns: `repeat(${LC?PC.columnCount:RC}, ${LC?iC:"minmax(0, 1fr)"})`
+          },
+          children: Array.from({
+            length: AC
+          }, ((CC, DC) => {
+            var lC;
+            return (0, rC.jsx)(XC, {
+              game: null !== (lC = cC[DC]) && void 0 !== lC ? lC : null,
+              disabled: vC,
+              showPlaceholder: !KC
+            }, DC)
+          }))
+        })]
+      })
     }
+    const EC = {
+      parkourPlace: CC => (0, rC.jsxs)("div", {
+        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
+        children: [(0, rC.jsxs)("div", {
+          className: "CustomGamePlaceUpper",
+          children: [(0, rC.jsxs)("div", {
+            className: "CustomGamePlaceMain",
+            children: [(0, rC.jsxs)("div", {
+              className: "CustomGamePlaceRow",
+              children: [CC(0), CC(2)]
+            }), CC(1)]
+          }), CC(4)]
+        }), (0, rC.jsxs)("div", {
+          className: "CustomGamePlaceRow",
+          children: [CC(3), CC(5)]
+        })]
+      }),
+      holidayPlace: CC => (0, rC.jsx)("div", {
+        className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
+        children: (0, rC.jsxs)("div", {
+          className: "CustomGamePlaceRow",
+          children: [CC(0), CC(1)]
+        })
+      })
+    };
 
-    function lW(WW) {
-      var iW;
-      const OW = EW.n[WW];
-      return ZW(null !== (iW = null === OW || void 0 === OW ? void 0 : OW.itemTexture) && void 0 !== iW ? iW : "string" === typeof(null === OW || void 0 === OW ? void 0 : OW.textureInfo) ? OW.textureInfo : WW, PW.g.ITEM)
+    function xC(CC) {
+      let {
+        place: DC,
+        categories: lC
+      } = CC;
+      return EC[DC]((CC => {
+        const DC = lC[CC];
+        return (0, rC.jsx)(RC, {
+          ...DC,
+          landscape: !0
+        }, DC.id)
+      }))
     }
+    const nC = {
+      parkourPlace: [{
+        columnCount: 2
+      }, {
+        columnCount: 6
+      }, {
+        columnCount: 4
+      }, {
+        columnCount: 3
+      }, {
+        columnCount: 1
+      }, {
+        columnCount: 4
+      }],
+      holidayPlace: [{
+        columnCount: 1,
+        bigTiles: !0
+      }, {
+        columnCount: 5
+      }]
+    };
+    var wC = lC(1223);
 
-    function AW(WW) {
-      var iW, OW;
-      return EW.n[WW] ? null !== (iW = null === (OW = xW(WW)) || void 0 === OW ? void 0 : OW.top) && void 0 !== iW ? iW : lW(WW) : null
-    }
-
-    function bW(WW) {
-      return ZW(WW, PW.g.ICON)
-    }
-
-    function jW(WW) {
-      try {
-        return OW(4478)(`./${WW}.png`)
-      } catch {
-        return tW(WW), null
-      }
-    }
-  },
-  38214: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => mW
-    });
-    const mW = {
-      "skyblock:forged:astral-astral-astral": {
-        name: "Heart of the Cosmos",
-        lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
-        damageMultiplier: 1.8,
-        cooldownMultiplier: .8,
-        ability: "starfall"
-      },
-      "skyblock:forged:astral-moonstone-sanguine": {
-        name: "Eclipse Edge",
-        lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
-        damageMultiplier: 1.7,
-        cooldownMultiplier: .81,
-        ability: "eclipseField"
-      },
-      "skyblock:forged:astral-diamond-moonstone": {
-        name: "Starcutter",
-        lore: "A blade so sharp the Forge Mother swears it once cut a falling star in two.",
-        damageMultiplier: 1.65,
-        cooldownMultiplier: .83,
-        ability: "starfall"
-      },
-      "skyblock:forged:astral-sanguine-magmasteel": {
-        name: "Triune Flame",
-        lore: "Each of Lord Vulcan's three faces, bound into one burning edge.",
-        damageMultiplier: 1.65,
-        cooldownMultiplier: .83,
-        ability: "magmaWave"
-      },
-      "skyblock:forged:magmasteel-magmasteel-magmasteel": {
-        name: "Vulcan's Bane",
-        lore: "Forged in the heat of his own rift. It remembers the way down.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "magmaWave"
-      },
-      "skyblock:forged:magmasteel-astral-sanguine": {
-        name: "Comet's Wake",
-        lore: "It leaves a trail of fire through the air, like something falling from very far up.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "starfall"
-      },
-      "skyblock:forged:magmasteel-sanguine-astral": {
-        name: "Vulcan's Ruin",
-        lore: "The Forge Mother made only one, then sat down for a long while.",
-        damageMultiplier: 1.6,
-        cooldownMultiplier: .83,
-        ability: "warcry"
-      },
-      "skyblock:forged:magmasteel-iron-stone": {
-        name: "Forgehand",
-        lore: "A smith's sword: plain to look at, and it hits like a hammer.",
-        damageMultiplier: 1.4,
-        cooldownMultiplier: .9,
-        ability: "quake"
-      },
-      "skyblock:forged:sanguine-sanguine-sanguine": {
-        name: "Crimson Covenant",
-        lore: "It drinks, and so do you.",
-        damageMultiplier: 1.53,
-        cooldownMultiplier: .83,
-        ability: "bloodPact"
-      },
-      "skyblock:forged:sanguine-astral-moonstone": {
-        name: "Nightbloom",
-        lore: "A red flower that only opens after dark.",
-        damageMultiplier: 1.56,
-        cooldownMultiplier: .83,
-        ability: "eclipseField"
-      },
-      "skyblock:forged:sanguine-iron-wood": {
-        name: "Butcher's Oath",
-        lore: "Heavy, honest and always hungry.",
-        damageMultiplier: 1.35,
-        cooldownMultiplier: .95,
-        ability: "bloodPact"
-      },
-      "skyblock:forged:moonstone-moonstone-moonstone": {
-        name: "Lunar Requiem",
-        lore: "Swung, it leaves a pale arc that lingers like a second moon.",
-        damageMultiplier: 1.35,
-        cooldownMultiplier: .85,
-        ability: "moonDash"
-      },
-      "skyblock:forged:moonstone-astral-moonstone": {
-        name: "Silver Tide",
-        lore: "Pulled by the same moon that pulls the sea.",
-        damageMultiplier: 1.4,
-        cooldownMultiplier: .84,
-        ability: "moonDash"
-      },
-      "skyblock:forged:diamond-diamond-diamond": {
-        name: "Prism Fang",
-        lore: "Every facet catches a different light, and every strike finds a different weakness.",
-        damageMultiplier: 1.29,
-        cooldownMultiplier: .88,
-        ability: "gildedEdge",
-        traits: {
-          crit: 1.8
-        }
-      },
-      "skyblock:forged:diamond-moonstone-gold": {
-        name: "Jeweller's Pride",
-        lore: "Too pretty to fight with. Fight with it anyway.",
-        damageMultiplier: 1.24,
-        cooldownMultiplier: .91,
-        ability: "gildedEdge"
-      },
-      "skyblock:forged:gold-gold-gold": {
-        name: "King's Ransom",
-        lore: "Worth more than the treasure it guards.",
-        damageMultiplier: 1.18,
-        cooldownMultiplier: .91,
-        ability: "gildedEdge",
-        traits: {
-          coins: 2.5
-        }
-      },
-      "skyblock:forged:gold-moonstone-gold": {
-        name: "Midas Moon",
-        lore: "Mobs it fells seem to rattle with coins.",
-        damageMultiplier: 1.18,
-        cooldownMultiplier: .92,
-        ability: "gildedEdge",
-        traits: {
-          coins: 2,
-          bossBane: .6
-        }
-      },
-      "skyblock:forged:iron-iron-iron": {
-        name: "Old Faithful",
-        lore: "It has never let anyone down. It never will.",
-        damageMultiplier: 1.15,
-        cooldownMultiplier: .94,
-        ability: "warcry"
-      },
-      "skyblock:forged:iron-wood-wood": {
-        name: "Militia Blade",
-        lore: "Handed out at the outpost gate when the rift first opened.",
-        damageMultiplier: 1.09,
-        cooldownMultiplier: .97,
-        ability: "warcry"
-      },
-      "skyblock:forged:stone-stone-stone": {
-        name: "Quarryman's Cleaver",
-        lore: "Chipped from one block of stone, handle and all.",
-        damageMultiplier: 1.09,
-        cooldownMultiplier: .97,
-        ability: "quake"
-      },
-      "skyblock:forged:wood-wood-wood": {
-        name: "Lorenzo's Lesson",
-        lore: "Courage matters more than the blade. This one is mostly courage.",
-        damageMultiplier: 1.06,
-        cooldownMultiplier: .97,
-        ability: "warcry"
-      }
+    function uC() {
+      var CC;
+      const {
+        t: DC
+      } = (0, LC.E)(), lC = (0, PC.z)(), oC = (0, wC.g)(), hC = (0, cC.d)({
+        refresh: !0
+      }), kC = lC.customGamePlace;
+      if (!(0, AC.o)(kC)) return (0, rC.jsx)(bC.NavigatePreserveSearch, {
+        to: "/"
+      });
+      const QC = KC.d[kC],
+        yC = AC.c[kC],
+        iC = null !== (CC = null === hC || void 0 === hC ? void 0 : hC[kC]) && void 0 !== CC ? CC : null,
+        XC = nC[kC],
+        EC = yC.map(((CC, lC) => {
+          var oC;
+          return {
+            id: CC.id,
+            category: CC.category,
+            title: DC(CC.displayTranslationKey),
+            tintColour: CC.tintColour,
+            layout: XC[lC],
+            gameCount: CC.maxGames,
+            games: null !== (oC = null === iC || void 0 === iC ? void 0 : iC[CC.id]) && void 0 !== oC ? oC : null
+          }
+        }));
+      return (0, rC.jsxs)("div", {
+        className: aC()("CustomGamePlaceContainer", "AnimFadeIn", {
+          HolidayPlace: "holidayPlace" === kC
+        }),
+        children: [(0, rC.jsx)("div", {
+          className: "BackgroundImage",
+          style: {
+            backgroundImage: `url(/textures/games/${kC}/${QC.largePicture}.png)`
+          }
+        }), (0, rC.jsx)("h1", {
+          className: "VisuallyHidden",
+          children: DC(QC.title)
+        }), (0, rC.jsx)("div", {
+          className: "CustomGamePlaceHeaderContainer",
+          children: (0, rC.jsx)(vC.c, {
+            onClick: () => (0, bC.navigatePreserveSearch)("/"),
+            children: DC("homePage:backToGames")
+          })
+        }), !oC && (0, rC.jsx)(xC, {
+          place: kC,
+          categories: EC
+        }), oC && (0, rC.jsx)("div", {
+          className: aC()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: EC.map((CC => (0, rC.jsx)(RC, {
+            ...CC
+          }, CC.id)))
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

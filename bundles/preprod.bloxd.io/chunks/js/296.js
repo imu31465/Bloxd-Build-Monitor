@@ -1,2734 +1,1512 @@
 export const id = 296;
 export const ids = [296];
 export const modules = {
-  41912: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => EW
+  42614: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => hC,
+      e: () => cC,
+      f: () => LC,
+      j: () => kC,
+      m: () => vC,
+      o: () => KC,
+      p: () => bC
     });
-    var mW = OW(41523);
+    var oC = lC(40814),
+      aC = lC(42619);
 
-    function EW(WW) {
-      return class extends WW {
-        constructor() {
-          super(...arguments);
-          const WW = new.target;
-          if (!WW[Symbol.metadata]) {
-            const iW = Object.getPrototypeOf(WW)?.[Symbol.metadata];
-            WW[Symbol.metadata] = iW ? Object.create(iW) : {}
-          }
-          const iW = (0, mW.b)(WW[Symbol.metadata]);
-          iW._imageProcessingConfiguration || (iW._imageProcessingConfiguration = {
-            type: 9,
-            sourceName: void 0
-          })
+    function PC(CC, DC, lC, oC) {
+      switch (DC) {
+        case 5120: {
+          let DC = CC.getInt8(lC);
+          return oC && (DC = Math.max(DC / 127, -1)), DC
         }
-        get imageProcessingConfiguration() {
-          return this._imageProcessingConfiguration
+        case 5121: {
+          let DC = CC.getUint8(lC);
+          return oC && (DC /= 255), DC
         }
-        set imageProcessingConfiguration(WW) {
-          this._attachImageProcessingConfiguration(WW), this._markAllSubMeshesAsImageProcessingDirty && this._markAllSubMeshesAsImageProcessingDirty()
+        case 5122: {
+          let DC = CC.getInt16(lC, !0);
+          return oC && (DC = Math.max(DC / 32767, -1)), DC
         }
-        _attachImageProcessingConfiguration(WW) {
-          WW !== this._imageProcessingConfiguration && (this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), !WW && this.bD ? this._imageProcessingConfiguration = this.bD().imageProcessingConfiguration : WW && (this._imageProcessingConfiguration = WW), this._imageProcessingConfiguration && (this._imageProcessingObserver = this._imageProcessingConfiguration.onUpdateParameters.add((() => {
-            this._markAllSubMeshesAsImageProcessingDirty && this._markAllSubMeshesAsImageProcessingDirty()
-          }))))
+        case 5123: {
+          let DC = CC.getUint16(lC, !0);
+          return oC && (DC /= 65535), DC
         }
-        get cameraColorCurvesEnabled() {
-          return this.imageProcessingConfiguration.colorCurvesEnabled
-        }
-        set cameraColorCurvesEnabled(WW) {
-          this.imageProcessingConfiguration.colorCurvesEnabled = WW
-        }
-        get cameraColorGradingEnabled() {
-          return this.imageProcessingConfiguration.colorGradingEnabled
-        }
-        set cameraColorGradingEnabled(WW) {
-          this.imageProcessingConfiguration.colorGradingEnabled = WW
-        }
-        get cameraToneMappingEnabled() {
-          return this._imageProcessingConfiguration.toneMappingEnabled
-        }
-        set cameraToneMappingEnabled(WW) {
-          this._imageProcessingConfiguration.toneMappingEnabled = WW
-        }
-        get cameraExposure() {
-          return this._imageProcessingConfiguration.exposure
-        }
-        set cameraExposure(WW) {
-          this._imageProcessingConfiguration.exposure = WW
-        }
-        get cameraContrast() {
-          return this._imageProcessingConfiguration.contrast
-        }
-        set cameraContrast(WW) {
-          this._imageProcessingConfiguration.contrast = WW
-        }
-        get cameraColorGradingTexture() {
-          return this._imageProcessingConfiguration.colorGradingTexture
-        }
-        set cameraColorGradingTexture(WW) {
-          this._imageProcessingConfiguration.colorGradingTexture = WW
-        }
-        get cameraColorCurves() {
-          return this._imageProcessingConfiguration.colorCurves
-        }
-        set cameraColorCurves(WW) {
-          this._imageProcessingConfiguration.colorCurves = WW
-        }
+        case 5131:
+          return (0, aC.d)(CC.getUint16(lC, !0));
+        case 5124:
+          return CC.getInt32(lC, !0);
+        case 5125:
+          return CC.getUint32(lC, !0);
+        case 5126:
+          return CC.getFloat32(lC, !0);
+        default:
+          throw new Error(`Invalid component type ${DC}`)
       }
     }
-  },
-  41795: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => NW,
-      f: () => EW
-    });
-    var mW = OW(41801);
 
-    function EW(WW) {
-      return class extends WW {
-        constructor() {
-          super(...arguments), this.IMAGEPROCESSING = !1, this.WHITEBALANCE = !1, this.VIGNETTE = !1, this.VIGNETTEBLENDMODEMULTIPLY = !1, this.VIGNETTEBLENDMODEOPAQUE = !1, this.TONEMAPPING = 0, this.CONTRAST = !1, this.COLORCURVES = !1, this.COLORGRADING = !1, this.COLORGRADING3D = !1, this.SAMPLER3DGREENDEPTH = !1, this.SAMPLER3DBGRMAP = !1, this.DITHER = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.SKIPFINALCOLORCLAMP = !1, this.EXPOSURE = !1
+    function AC(CC, DC, lC, oC, PC) {
+      switch (DC) {
+        case 5120:
+          oC && (PC = Math.round(127 * PC)), CC.setInt8(lC, PC);
+          break;
+        case 5121:
+          oC && (PC = Math.round(255 * PC)), CC.setUint8(lC, PC);
+          break;
+        case 5122:
+          oC && (PC = Math.round(32767 * PC)), CC.setInt16(lC, PC, !0);
+          break;
+        case 5123:
+          oC && (PC = Math.round(65535 * PC)), CC.setUint16(lC, PC, !0);
+          break;
+        case 5131:
+          CC.setUint16(lC, (0, aC.g)(PC), !0);
+          break;
+        case 5124:
+          CC.setInt32(lC, PC, !0);
+          break;
+        case 5125:
+          CC.setUint32(lC, PC, !0);
+          break;
+        case 5126:
+          CC.setFloat32(lC, PC, !0);
+          break;
+        default:
+          throw new Error(`Invalid component type ${DC}`)
+      }
+    }
+
+    function KC(CC) {
+      switch (CC) {
+        case 5120:
+        case 5121:
+          return 1;
+        case 5122:
+        case 5123:
+        case 5131:
+          return 2;
+        case 5124:
+        case 5125:
+        case 5126:
+          return 4;
+        default:
+          throw new Error(`Invalid type '${CC}'`)
+      }
+    }
+
+    function LC(CC, DC, lC, oC, aC, LC, vC, bC) {
+      const cC = new Array(oC),
+        hC = new Array(oC);
+      if (CC instanceof Array) {
+        let aC = DC / 4;
+        const PC = lC / 4;
+        for (let DC = 0; DC < LC; DC += oC) {
+          for (let DC = 0; DC < oC; DC++) cC[DC] = hC[DC] = CC[aC + DC];
+          bC(hC, DC);
+          for (let DC = 0; DC < oC; DC++) cC[DC] !== hC[DC] && (CC[aC + DC] = hC[DC]);
+          aC += PC
+        }
+      } else {
+        const kC = ArrayBuffer.isView(CC) ? new DataView(CC.buffer, CC.byteOffset, CC.byteLength) : new DataView(CC),
+          QC = KC(aC);
+        for (let CC = 0; CC < LC; CC += oC) {
+          for (let CC = 0, lC = DC; CC < oC; CC++, lC += QC) cC[CC] = hC[CC] = PC(kC, aC, lC, vC);
+          bC(hC, CC);
+          for (let CC = 0, lC = DC; CC < oC; CC++, lC += QC) cC[CC] !== hC[CC] && AC(kC, aC, lC, vC, hC[CC]);
+          DC += lC
         }
       }
     }
-    class NW extends mW.c {
-      constructor() {
-        super(), this.IMAGEPROCESSING = !1, this.WHITEBALANCE = !1, this.VIGNETTE = !1, this.VIGNETTEBLENDMODEMULTIPLY = !1, this.VIGNETTEBLENDMODEOPAQUE = !1, this.TONEMAPPING = 0, this.CONTRAST = !1, this.COLORCURVES = !1, this.COLORGRADING = !1, this.COLORGRADING3D = !1, this.SAMPLER3DGREENDEPTH = !1, this.SAMPLER3DBGRMAP = !1, this.DITHER = !1, this.IMAGEPROCESSINGPOSTPROCESS = !1, this.EXPOSURE = !1, this.SKIPFINALCOLORCLAMP = !1, this.rebuild()
+
+    function vC(CC, DC, lC, aC, PC, AC, vC, bC) {
+      const cC = DC * KC(lC),
+        hC = vC * DC;
+      if (5126 !== lC || PC !== cC) {
+        const oC = new Float32Array(hC);
+        return LC(CC, aC, PC, DC, lC, hC, AC, ((CC, lC) => {
+          for (let aC = 0; aC < DC; aC++) oC[lC + aC] = CC[aC]
+        })), oC
       }
+      if (!(CC instanceof Array || CC instanceof Float32Array) || 0 !== aC || CC.length !== hC) {
+        if (CC instanceof Array) {
+          const DC = aC / 4;
+          return CC.slice(DC, DC + hC)
+        }
+        if (ArrayBuffer.isView(CC)) {
+          const DC = CC.byteOffset + aC;
+          return 0 !== (3 & DC) && (oC.c.Warn("Float array must be aligned to 4-bytes border"), bC = !0), bC ? new Float32Array(CC.buffer.slice(DC, DC + hC * Float32Array.BYTES_PER_ELEMENT)) : new Float32Array(CC.buffer, DC, hC)
+        }
+        return new Float32Array(CC, aC, hC)
+      }
+      return bC ? CC.slice() : CC
     }
-  },
-  41873: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => ZW
-    });
-    var mW = OW(41516),
-      EW = OW(41805),
-      NW = OW(41519),
-      PW = OW(41857),
-      LW = OW(41801),
-      cW = OW(41877),
-      wW = OW(41845);
-    class tW extends LW.c {
-      constructor() {
-        super(...arguments), this.DETAIL = !1, this.DETAILDIRECTUV = 0, this.DETAIL_NORMALBLENDMETHOD = 0
-      }
-    }
-    let ZW = (() => {
-      var WW, iW, OW, LW;
-      let ZW, xW, lW, AW, bW, jW, UW = cW.e,
-        kW = [],
-        sW = [],
-        MW = [],
-        KW = [],
-        SW = [],
-        YW = [],
-        yW = [],
-        TW = [],
-        JW = [],
-        hW = [],
-        HW = [],
-        nW = [];
-      return WW = class extends UW {
-        get texture() {
-          return (0, mW.b)(this, iW, "f")
-        }
-        set texture(WW) {
-          (0, mW.d)(this, iW, WW, "f")
-        }
-        get normalBlendMethod() {
-          return (0, mW.b)(this, OW, "f")
-        }
-        set normalBlendMethod(WW) {
-          (0, mW.d)(this, OW, WW, "f")
-        }
-        get isEnabled() {
-          return (0, mW.b)(this, LW, "f")
-        }
-        set isEnabled(WW) {
-          (0, mW.d)(this, LW, WW, "f")
-        }
-        _markAllSubMeshesAsTexturesDirty() {
-          this._enable(this._isEnabled), this._internalMarkAllSubMeshesAsTexturesDirty()
-        }
-        isCompatible() {
-          return !0
-        }
-        constructor(WW) {
-          let NW = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-          super(WW, "DetailMap", 140, new tW, NW), this._texture = null, iW.set(this, (0, mW.g)(this, kW, void 0)), this.diffuseBlendLevel = ((0, mW.g)(this, sW), (0, mW.g)(this, MW, 1)), this.roughnessBlendLevel = ((0, mW.g)(this, KW), (0, mW.g)(this, SW, 1)), this.bumpLevel = ((0, mW.g)(this, YW), (0, mW.g)(this, yW, 1)), this._normalBlendMethod = ((0, mW.g)(this, TW), EW.d.MATERIAL_NORMALBLENDMETHOD_WHITEOUT), OW.set(this, (0, mW.g)(this, JW, void 0)), this._isEnabled = ((0, mW.g)(this, hW), !1), LW.set(this, (0, mW.g)(this, HW, !1)), this._internalMarkAllSubMeshesAsTexturesDirty = (0, mW.g)(this, nW), this._internalMarkAllSubMeshesAsTexturesDirty = WW._dirtyCallbacks[1]
-        }
-        isReadyForSubMesh(WW, iW, OW) {
-          return !this._isEnabled || !(WW._areTexturesDirty && iW.texturesEnabled && OW.getCaps().standardDerivatives && this._texture && PW.e.DetailTextureEnabled && !this._texture.isReady())
-        }
-        prepareDefines(WW, iW) {
-          if (this._isEnabled) {
-            WW.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod;
-            const OW = iW.VA();
-            WW._areTexturesDirty && (OW.getCaps().standardDerivatives && this._texture && PW.e.DetailTextureEnabled && this._isEnabled ? ((0, wW.W)(this._texture, WW, "DETAIL"), WW.DETAIL_NORMALBLENDMETHOD = this._normalBlendMethod) : WW.DETAIL = !1)
-          } else WW.DETAIL = !1
-        }
-        bindForSubMesh(WW, iW) {
-          if (!this._isEnabled) return;
-          const OW = this._material.isFrozen;
-          WW.useUbo && OW && WW.isSync || this._texture && PW.e.DetailTextureEnabled && (WW.updateFloat4("vDetailInfos", this._texture.coordinatesIndex, this.diffuseBlendLevel, this.bumpLevel, this.roughnessBlendLevel), (0, wW.v)(this._texture, WW, "detail")), iW.texturesEnabled && this._texture && PW.e.DetailTextureEnabled && WW.setTexture("detailSampler", this._texture)
-        }
-        hasTexture(WW) {
-          return this._texture === WW
-        }
-        getActiveTextures(WW) {
-          this._texture && WW.push(this._texture)
-        }
-        getAnimatables(WW) {
-          this._texture && this._texture.animations && this._texture.animations.length > 0 && WW.push(this._texture)
-        }
-        dispose(WW) {
-          WW && this._texture?.dispose()
-        }
-        getClassName() {
-          return "DetailMapConfiguration"
-        }
-        getSamplers(WW) {
-          WW.push("detailSampler")
-        }
-        getUniforms() {
-          return {
-            ubo: [{
-              name: "vDetailInfos",
-              size: 4,
-              type: "vec4"
-            }, {
-              name: "detailMatrix",
-              size: 16,
-              type: "mat4"
-            }]
-          }
-        }
-      }, iW = new WeakMap, OW = new WeakMap, LW = new WeakMap, (() => {
-        const iW = "function" === typeof Symbol && Symbol.metadata ? Object.create(UW[Symbol.metadata] ?? null) : void 0;
-        ZW = [(0, NW.F)("detailTexture"), (0, NW.h)("_markAllSubMeshesAsTexturesDirty")], xW = [(0, NW.M)()], lW = [(0, NW.M)()], AW = [(0, NW.M)()], bW = [(0, NW.M)(), (0, NW.h)("_markAllSubMeshesAsTexturesDirty")], jW = [(0, NW.M)(), (0, NW.h)("_markAllSubMeshesAsTexturesDirty")], (0, mW.e)(WW, null, ZW, {
-          kind: "accessor",
-          name: "texture",
-          static: !1,
-          private: !1,
-          access: {
-            has: WW => "texture" in WW,
-            get: WW => WW.texture,
-            set: (WW, iW) => {
-              WW.texture = iW
-            }
-          },
-          metadata: iW
-        }, kW, sW), (0, mW.e)(WW, null, bW, {
-          kind: "accessor",
-          name: "normalBlendMethod",
-          static: !1,
-          private: !1,
-          access: {
-            has: WW => "normalBlendMethod" in WW,
-            get: WW => WW.normalBlendMethod,
-            set: (WW, iW) => {
-              WW.normalBlendMethod = iW
-            }
-          },
-          metadata: iW
-        }, JW, hW), (0, mW.e)(WW, null, jW, {
-          kind: "accessor",
-          name: "isEnabled",
-          static: !1,
-          private: !1,
-          access: {
-            has: WW => "isEnabled" in WW,
-            get: WW => WW.isEnabled,
-            set: (WW, iW) => {
-              WW.isEnabled = iW
-            }
-          },
-          metadata: iW
-        }, HW, nW), (0, mW.e)(null, null, xW, {
-          kind: "field",
-          name: "diffuseBlendLevel",
-          static: !1,
-          private: !1,
-          access: {
-            has: WW => "diffuseBlendLevel" in WW,
-            get: WW => WW.diffuseBlendLevel,
-            set: (WW, iW) => {
-              WW.diffuseBlendLevel = iW
-            }
-          },
-          metadata: iW
-        }, MW, KW), (0, mW.e)(null, null, lW, {
-          kind: "field",
-          name: "roughnessBlendLevel",
-          static: !1,
-          private: !1,
-          access: {
-            has: WW => "roughnessBlendLevel" in WW,
-            get: WW => WW.roughnessBlendLevel,
-            set: (WW, iW) => {
-              WW.roughnessBlendLevel = iW
-            }
-          },
-          metadata: iW
-        }, SW, YW), (0, mW.e)(null, null, AW, {
-          kind: "field",
-          name: "bumpLevel",
-          static: !1,
-          private: !1,
-          access: {
-            has: WW => "bumpLevel" in WW,
-            get: WW => WW.bumpLevel,
-            set: (WW, iW) => {
-              WW.bumpLevel = iW
-            }
-          },
-          metadata: iW
-        }, yW, TW), iW && Object.defineProperty(WW, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: iW
-        })
-      })(), WW
-    })()
-  },
-  41801: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => mW
-    });
-    class mW {
-      constructor(WW) {
-        if (this.VERTEXOUTPUT_INVARIANT = !1, this._keys = [], this._isDirty = !0, this._areLightsDirty = !0, this._areLightsDisposed = !1, this._areAttributesDirty = !0, this._areTexturesDirty = !0, this._areFresnelDirty = !0, this._areMiscDirty = !0, this._arePrePassDirty = !0, this._areImageProcessingDirty = !0, this._normals = !1, this._uvs = !1, this._needNormals = !1, this._needUVs = !1, this._externalProperties = WW, WW)
-          for (const iW in WW) Object.prototype.hasOwnProperty.call(WW, iW) && this._setDefaultValue(iW)
-      }
-      get isDirty() {
-        return this._isDirty
-      }
-      markAsProcessed() {
-        this._isDirty = !1, this._areAttributesDirty = !1, this._areTexturesDirty = !1, this._areFresnelDirty = !1, this._areLightsDirty = !1, this._areLightsDisposed = !1, this._areMiscDirty = !1, this._arePrePassDirty = !1, this._areImageProcessingDirty = !1
-      }
-      markAsUnprocessed() {
-        this._isDirty = !0
-      }
-      markAllAsDirty() {
-        this._areTexturesDirty = !0, this._areAttributesDirty = !0, this._areLightsDirty = !0, this._areFresnelDirty = !0, this._areMiscDirty = !0, this._arePrePassDirty = !0, this._areImageProcessingDirty = !0, this._isDirty = !0
-      }
-      markAsImageProcessingDirty() {
-        this._areImageProcessingDirty = !0, this._isDirty = !0
-      }
-      markAsLightDirty() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._areLightsDirty = !0, this._areLightsDisposed = this._areLightsDisposed || WW, this._isDirty = !0
-      }
-      markAsAttributesDirty() {
-        this._areAttributesDirty = !0, this._isDirty = !0
-      }
-      markAsTexturesDirty() {
-        this._areTexturesDirty = !0, this._isDirty = !0
-      }
-      markAsFresnelDirty() {
-        this._areFresnelDirty = !0, this._isDirty = !0
-      }
-      markAsMiscDirty() {
-        this._areMiscDirty = !0, this._isDirty = !0
-      }
-      markAsPrePassDirty() {
-        this._arePrePassDirty = !0, this._isDirty = !0
-      }
-      rebuild() {
-        this._keys.length = 0;
-        for (const WW of Object.keys(this)) "_" !== WW[0] && this._keys.push(WW);
-        if (this._externalProperties)
-          for (const WW in this._externalProperties) - 1 === this._keys.indexOf(WW) && this._keys.push(WW)
-      }
-      isEqual(WW) {
-        if (this._keys.length !== WW._keys.length) return !1;
-        for (let iW = 0; iW < this._keys.length; iW++) {
-          const OW = this._keys[iW];
-          if (this[OW] !== WW[OW]) return !1
-        }
-        return !0
-      }
-      cloneTo(WW) {
-        this._keys.length !== WW._keys.length && (WW._keys = this._keys.slice(0));
-        for (let iW = 0; iW < this._keys.length; iW++) {
-          const OW = this._keys[iW];
-          WW[OW] = this[OW]
-        }
-      }
-      reset() {
-        for (const WW of this._keys) this._setDefaultValue(WW)
-      }
-      _setDefaultValue(WW) {
-        const iW = this._externalProperties?.[WW]?.type ?? typeof this[WW],
-          OW = this._externalProperties?.[WW]?.default;
-        switch (iW) {
-          case "number":
-            this[WW] = OW ?? 0;
-            break;
-          case "string":
-            this[WW] = OW ?? "";
-            break;
-          default:
-            this[WW] = OW ?? !1
-        }
-      }
-      toString() {
-        let WW = "";
-        for (let iW = 0; iW < this._keys.length; iW++) {
-          const OW = this._keys[iW],
-            mW = this[OW];
-          switch (typeof mW) {
-            case "number":
-            case "string":
-              WW += "#define " + OW + " " + mW + "\n";
-              break;
+
+    function bC(CC, DC, lC, aC, PC, AC, vC) {
+      const bC = KC(lC),
+        cC = function(CC) {
+          switch (CC) {
+            case 5120:
+              return Int8Array;
+            case 5121:
+              return Uint8Array;
+            case 5122:
+              return Int16Array;
+            case 5123:
+            case 5131:
+              return Uint16Array;
+            case 5124:
+              return Int32Array;
+            case 5125:
+              return Uint32Array;
+            case 5126:
+              return Float32Array;
             default:
-              mW && (WW += "#define " + OW + "\n")
+              throw new Error(`Invalid component type '${CC}'`)
           }
+        }(lC),
+        hC = AC * DC;
+      if (Array.isArray(CC)) {
+        if (0 !== (3 & aC) || 0 !== (3 & PC)) throw new Error("byteOffset and byteStride must be a multiple of 4 for number[] data.");
+        const oC = aC / 4,
+          KC = PC / 4;
+        if (oC + (AC - 1) * KC + DC > CC.length) throw new Error("Last accessed index is out of bounds.");
+        if (KC < DC) throw new Error("Data stride cannot be smaller than the component size.");
+        if (KC !== DC) {
+          const oC = new cC(hC);
+          return LC(CC, aC, PC, DC, lC, hC, !1, ((CC, lC) => {
+            for (let aC = 0; aC < DC; aC++) oC[lC + aC] = CC[aC]
+          })), oC
         }
-        return WW
+        return new cC(CC.slice(oC, oC + hC))
       }
+      let kC, QC = aC;
+      ArrayBuffer.isView(CC) ? (kC = CC.buffer, QC += CC.byteOffset) : kC = CC;
+      if (QC + (AC - 1) * PC + DC * bC > kC.byteLength) throw new Error("Last accessed byte is out of bounds.");
+      const rC = DC * bC;
+      if (PC < rC) throw new Error("Byte stride cannot be smaller than the component's byte size.");
+      if (PC !== rC) {
+        const CC = new cC(hC),
+          lC = new Uint8Array(kC, QC),
+          oC = new Uint8Array(CC.buffer),
+          aC = DC * bC;
+        for (let DC = 0, KC = 0, LC = 0; DC < AC; DC++, KC += PC, LC += aC) oC.set(lC.subarray(KC, KC + aC), LC);
+        return CC
+      }
+      return 1 !== bC && 0 !== (QC & bC - 1) && (oC.c.Warn("Array must be aligned to border of element size. Data will be copied."), vC = !0), vC ? new cC(kC.slice(QC, QC + hC * bC)) : new cC(kC, QC, hC)
     }
-  },
-  41892: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => LW,
-      e: () => PW,
-      i: () => NW
-    });
-    var mW, EW = OW(38241);
 
-    function NW(WW, iW) {
-      let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 16777215;
-      const mW = iW(WW);
-      if (!Number.isInteger(mW) || mW < 0 || mW > OW) throw new Error(`Invalid geometry object ID ${mW} for mesh "${WW.name}". Object IDs must be integers between 0 and 0x${OW.toString(16).toUpperCase()}.`);
-      return mW
-    }
-
-    function PW(WW, iW) {
-      const OW = iW(WW);
-      if (!Number.isInteger(OW) || OW < 0 || OW > 255 || 0 !== OW && 0 === (63 & OW)) throw new Error(`Invalid geometry mesh-blending tag ${OW} for mesh "${WW.name}". Tags must be 0 or contain a group ID between 1 and 63.`);
-      return OW
-    }! function(WW) {
-      WW[WW.Zero = 0] = "Zero", WW[WW.One = 1] = "One", WW[WW.MaxViewZ = 2] = "MaxViewZ", WW[WW.NoClear = 3] = "NoClear"
-    }(mW || (mW = {}));
-    class LW {
-      static CreateConfiguration(WW) {
-        return LW._Configurations[WW] = {
-          defines: {},
-          previousWorldMatrices: {},
-          previousViewProjection: EW.d.Zero(),
-          currentViewProjection: EW.d.Zero(),
-          previousBones: {},
-          lastUpdateFrameId: -1,
-          excludedSkinnedMesh: [],
-          reverseCulling: !1,
-          objectIdIsRedFormat: !1
-        }, LW._Configurations[WW]
-      }
-      static DeleteConfiguration(WW) {
-        delete LW._Configurations[WW]
-      }
-      static GetConfiguration(WW) {
-        return LW._Configurations[WW]
-      }
-      static _PrepareConfiguration(WW, iW, OW) {
-        const mW = LW._Configurations[WW];
-        mW._attachments = iW, mW._colorAttachments = OW, mW._mrtCount = iW.length;
-        let EW = "#define PREPASS\n";
-        for (const NW of LW.GeometryTextureDescriptions) {
-          const WW = mW.defines[NW.defineIndex];
-          void 0 !== WW && (EW += `#define ${NW.define}\n#define ${NW.defineIndex} ${WW}\n`)
-        }
-        mW.objectIdIsRedFormat && (EW += "#define PREPASS_OBJECT_ID_R8\n"), mW._defines = EW + `#define SCENE_MRT_COUNT ${iW.length}\n`
-      }
-      static _PrepareStringDefines(WW, iW) {
-        const OW = LW._Configurations[WW];
-        return !!OW?._defines && (iW.push(OW._defines), !0)
-      }
-      static _BindAttachmentsForEffect(WW, iW) {
-        const OW = LW._Configurations[WW.currentRenderPassId];
-        return !OW?._attachments || (WW.bindAttachments(iW._multiTarget ? OW._attachments : OW._colorAttachments), iW._multiTarget || void 0 !== OW.defines.PREPASS_COLOR_INDEX)
-      }
-      static _RestoreAttachments(WW) {
-        const iW = LW._Configurations[WW.currentRenderPassId];
-        iW?._colorAttachments && WW.bindAttachments(iW._colorAttachments)
-      }
-      static _BindColorAttachments(WW) {
-        const iW = LW._Configurations[WW.currentRenderPassId];
-        return !iW?._colorAttachments || (WW.bindAttachments(iW._colorAttachments), void 0 !== iW.defines.PREPASS_COLOR_INDEX)
-      }
-      static _IsColorAttachmentEnabled(WW) {
-        const iW = LW._Configurations[WW.currentRenderPassId];
-        return !iW?._colorAttachments || void 0 !== iW.defines.PREPASS_COLOR_INDEX
-      }
-      static _BindZeroAlphaDiscard(WW, iW) {
-        const OW = LW._Configurations[WW.currentRenderPassId];
-        if (!OW) return;
-        const mW = WW.getAlphaMode(),
-          EW = void 0 === OW.defines.PREPASS_COLOR_INDEX || 2 === mW || 1 === mW || 17 === mW;
-        iW.setFloat("geometryZeroAlphaDiscard", EW ? 1 : 0)
-      }
-      static AddUniformsAndSamplers(WW, iW) {
-        WW.push("previousWorld", "previousViewProjection", "mPreviousBones", "objectId", "meshBlendTag")
-      }
-      static MarkAsDirty(WW, iW) {
-        for (const OW of iW)
-          if (OW.hY)
-            for (const iW of OW.hY) iW._removeDrawWrapper(WW)
-      }
-      static PrepareDefines(WW, iW, OW) {
-        if (!OW._arePrePassDirty) return;
-        const mW = LW._Configurations[WW];
-        if (!mW) return;
-        OW.PREPASS = !0;
-        let EW = 0;
-        for (let NW = 0; NW < LW.GeometryTextureDescriptions.length; NW++) {
-          const WW = LW.GeometryTextureDescriptions[NW],
-            iW = WW.define,
-            PW = WW.defineIndex,
-            cW = mW.defines[PW];
-          void 0 !== cW ? (OW[iW] = !0, OW[PW] = cW, EW++) : (OW[iW] = !1, delete OW[PW])
-        }
-        OW.PREPASS_OBJECT_ID_R8 = mW.objectIdIsRedFormat, OW.SCENE_MRT_COUNT = mW._mrtCount ?? EW, OW.BONES_VELOCITY_ENABLED = iW.useBones && iW.computeBonesUsingShaders && iW.skeleton && !iW.skeleton.isUsingTextureForMatrices && -1 === mW.excludedSkinnedMesh.indexOf(iW)
-      }
-      static Bind(WW, iW, OW, mW, EW) {
-        const cW = LW._Configurations[WW];
-        if (!cW) return;
-        const wW = OW.bD(),
-          tW = wW.VA();
-        if (cW.reverseCulling && tW.setStateCullFaceType(wW._mirroredCameraPosition ? EW.cullBackFaces : !EW.cullBackFaces), void 0 !== cW.defines.PREPASS_OBJECT_ID_INDEX) {
-          const WW = cW.objectIdIsRedFormat ? 255 : 16777215;
-          let mW = OW.uniqueId;
-          if (cW.objectIdProvider) mW = NW(OW, cW.objectIdProvider, WW);
-          else if (mW > WW) throw new Error(`Invalid geometry object ID ${mW} for mesh "${OW.name}". Object IDs must be integers between 0 and 0x${WW.toString(16).toUpperCase()}.`);
-          iW.setFloat("objectId", mW)
-        }
-        if (void 0 !== cW.defines.PREPASS_MESH_BLEND_TAG_INDEX) {
-          const WW = cW.meshBlendTagProvider ? PW(OW, cW.meshBlendTagProvider) : OW.meshBlendingTag;
-          iW.setInt("meshBlendTag", WW)
-        }
-        if (void 0 !== cW.defines.PREPASS_VELOCITY_INDEX || void 0 !== cW.defines.PREPASS_VELOCITY_LINEAR_INDEX) {
-          const WW = cW._currentWorldMatrices ?? (cW._currentWorldMatrices = {}),
-            EW = cW._worldMatrixFrameIds ?? (cW._worldMatrixFrameIds = {});
-          if (WW[OW.uniqueId] || (WW[OW.uniqueId] = mW.clone(), cW.previousWorldMatrices[OW.uniqueId] = mW.clone()), EW[OW.uniqueId] !== tW.frameId && (cW.previousWorldMatrices[OW.uniqueId].HJ(WW[OW.uniqueId]), EW[OW.uniqueId] = tW.frameId), WW[OW.uniqueId].HJ(mW), -1 === cW.lastUpdateFrameId ? (cW.lastUpdateFrameId = tW.frameId, cW.previousViewProjection.HJ(wW.getTransformMatrix()), cW.currentViewProjection.HJ(wW.getTransformMatrix())) : cW.currentViewProjection.updateFlag !== wW.getTransformMatrix().updateFlag ? (cW.lastUpdateFrameId = tW.frameId, cW.previousViewProjection.HJ(cW.currentViewProjection), cW.currentViewProjection.HJ(wW.getTransformMatrix())) : cW.lastUpdateFrameId !== tW.frameId && (cW.lastUpdateFrameId = tW.frameId, cW.previousViewProjection.HJ(cW.currentViewProjection)), iW.setMatrix("previousWorld", cW.previousWorldMatrices[OW.uniqueId]), iW.setMatrix("previousViewProjection", cW.previousViewProjection), OW.useBones && OW.computeBonesUsingShaders && OW.skeleton) {
-            const WW = OW.skeleton;
-            if (!WW.isUsingTextureForMatrices || -1 === iW.getUniformIndex("boneTextureInfo")) {
-              const mW = WW.getTransformMatrices(OW);
-              mW && (cW.previousBones[OW.uniqueId] || (cW.previousBones[OW.uniqueId] = mW.slice()), iW.setMatrices("mPreviousBones", cW.previousBones[OW.uniqueId]), cW.previousBones[OW.uniqueId].set(mW))
-            }
-          }
-        }
-      }
-    }
-    LW.GeometryTextureDescriptions = [{
-      type: 0,
-      name: "IrradianceLegacy",
-      clearType: 0,
-      define: "PREPASS_IRRADIANCE_LEGACY",
-      defineIndex: "PREPASS_IRRADIANCE_LEGACY_INDEX"
-    }, {
-      type: 1,
-      name: "WorldPosition",
-      clearType: 0,
-      define: "PREPASS_POSITION",
-      defineIndex: "PREPASS_POSITION_INDEX"
-    }, {
-      type: 2,
-      name: "Velocity",
-      clearType: 0,
-      define: "PREPASS_VELOCITY",
-      defineIndex: "PREPASS_VELOCITY_INDEX"
-    }, {
-      type: 3,
-      name: "Reflectivity",
-      clearType: 0,
-      define: "PREPASS_REFLECTIVITY",
-      defineIndex: "PREPASS_REFLECTIVITY_INDEX"
-    }, {
-      type: 5,
-      name: "ViewDepth",
-      clearType: 2,
-      define: "PREPASS_DEPTH",
-      defineIndex: "PREPASS_DEPTH_INDEX"
-    }, {
-      type: 6,
-      name: "ViewNormal",
-      clearType: 0,
-      define: "PREPASS_NORMAL",
-      defineIndex: "PREPASS_NORMAL_INDEX"
-    }, {
-      type: 7,
-      name: "AlbedoSqrt",
-      clearType: 0,
-      define: "PREPASS_ALBEDO_SQRT",
-      defineIndex: "PREPASS_ALBEDO_SQRT_INDEX"
-    }, {
-      type: 8,
-      name: "WorldNormal",
-      clearType: 0,
-      define: "PREPASS_WORLD_NORMAL",
-      defineIndex: "PREPASS_WORLD_NORMAL_INDEX"
-    }, {
-      type: 9,
-      name: "LocalPosition",
-      clearType: 0,
-      define: "PREPASS_LOCAL_POSITION",
-      defineIndex: "PREPASS_LOCAL_POSITION_INDEX"
-    }, {
-      type: 10,
-      name: "ScreenDepth",
-      clearType: 1,
-      define: "PREPASS_SCREENSPACE_DEPTH",
-      defineIndex: "PREPASS_SCREENSPACE_DEPTH_INDEX"
-    }, {
-      type: 11,
-      name: "LinearVelocity",
-      clearType: 0,
-      define: "PREPASS_VELOCITY_LINEAR",
-      defineIndex: "PREPASS_VELOCITY_LINEAR_INDEX"
-    }, {
-      type: 12,
-      name: "Albedo",
-      clearType: 0,
-      define: "PREPASS_ALBEDO",
-      defineIndex: "PREPASS_ALBEDO_INDEX"
-    }, {
-      type: 13,
-      name: "NormalizedViewDepth",
-      clearType: 1,
-      define: "PREPASS_NORMALIZED_VIEW_DEPTH",
-      defineIndex: "PREPASS_NORMALIZED_VIEW_DEPTH_INDEX"
-    }, {
-      type: 4,
-      name: "Color",
-      clearType: 3,
-      define: "PREPASS_COLOR",
-      defineIndex: "PREPASS_COLOR_INDEX"
-    }, {
-      type: 14,
-      name: "Irradiance",
-      clearType: 0,
-      define: "PREPASS_IRRADIANCE",
-      defineIndex: "PREPASS_IRRADIANCE_INDEX"
-    }, {
-      type: 15,
-      name: "ObjectId",
-      clearType: 0,
-      define: "PREPASS_OBJECT_ID",
-      defineIndex: "PREPASS_OBJECT_ID_INDEX"
-    }, {
-      type: 16,
-      name: "MeshBlendTag",
-      clearType: 0,
-      define: "PREPASS_MESH_BLEND_TAG",
-      defineIndex: "PREPASS_MESH_BLEND_TAG_INDEX"
-    }], LW._Configurations = {}
-  },
-  41877: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => xW,
-      f: () => AW
-    });
-    var mW = OW(41516),
-      EW = OW(41519),
-      NW = OW(41418),
-      PW = OW(41392);
-    const LW = new RegExp("^([gimus]+)!");
-    class cW {
-      constructor(WW) {
-        this._plugins = [], this._activePlugins = [], this._activePluginsForExtraEvents = [], this._material = WW, this._scene = WW.bD(), this._engine = this._scene.VA()
-      }
-      _addPlugin(WW) {
-        for (let mW = 0; mW < this._plugins.length; ++mW)
-          if (this._plugins[mW].name === WW.name) return !1;
-        if (this._material._uniformBufferLayoutBuilt && (this._material.resetDrawCache(), this._material._createUniformBuffer()), !WW.isCompatible(this._material.shaderLanguage)) throw `The plugin "${WW.name}" can't be added to the material "${this._material.name}" because the plugin is not compatible with the shader language of the material.`;
-        const iW = WW.getClassName();
-        cW._MaterialPluginClassToMainDefine[iW] || (cW._MaterialPluginClassToMainDefine[iW] = "MATERIALPLUGIN_" + ++cW._MaterialPluginCounter), this._material._callbackPluginEventGeneric = (WW, iW) => this._handlePluginEvent(WW, iW), this._plugins.push(WW), this._plugins.sort(((WW, iW) => WW.priority - iW.priority)), this._codeInjectionPoints = {};
-        const OW = {};
-        OW[cW._MaterialPluginClassToMainDefine[iW]] = {
-          type: "boolean",
-          default: !0
-        };
-        for (const mW of this._plugins) mW.collectDefines(OW), this._collectPointNames("vertex", mW.getCustomCode("vertex", this._material.shaderLanguage)), this._collectPointNames("fragment", mW.getCustomCode("fragment", this._material.shaderLanguage));
-        return this._defineNamesFromPlugins = OW, !0
-      }
-      _activatePlugin(WW) {
-        -1 === this._activePlugins.indexOf(WW) && (this._activePlugins.push(WW), this._activePlugins.sort(((WW, iW) => WW.priority - iW.priority)), this._material._callbackPluginEventIsReadyForSubMesh = this._handlePluginEventIsReadyForSubMesh.bind(this), this._material._callbackPluginEventPrepareDefinesBeforeAttributes = this._handlePluginEventPrepareDefinesBeforeAttributes.bind(this), this._material._callbackPluginEventPrepareDefines = this._handlePluginEventPrepareDefines.bind(this), this._material._callbackPluginEventBindForSubMesh = this._handlePluginEventBindForSubMesh.bind(this), WW.registerForExtraEvents && (this._activePluginsForExtraEvents.push(WW), this._activePluginsForExtraEvents.sort(((WW, iW) => WW.priority - iW.priority)), this._material._callbackPluginEventHasRenderTargetTextures = this._handlePluginEventHasRenderTargetTextures.bind(this), this._material._callbackPluginEventFillRenderTargetTextures = this._handlePluginEventFillRenderTargetTextures.bind(this), this._material._callbackPluginEventHardBindForSubMesh = this._handlePluginEventHardBindForSubMesh.bind(this)))
-      }
-      getPlugin(WW) {
-        for (let iW = 0; iW < this._plugins.length; ++iW)
-          if (this._plugins[iW].name === WW) return this._plugins[iW];
-        return null
-      }
-      _handlePluginEventIsReadyForSubMesh(WW) {
-        let iW = !0;
-        for (const OW of this._activePlugins) iW = iW && OW.isReadyForSubMesh(WW.defines, this._scene, this._engine, WW.subMesh);
-        WW.isReadyForSubMesh = iW
-      }
-      _handlePluginEventPrepareDefinesBeforeAttributes(WW) {
-        for (const iW of this._activePlugins) iW.prepareDefinesBeforeAttributes(WW.defines, this._scene, WW.mesh)
-      }
-      _handlePluginEventPrepareDefines(WW) {
-        for (const iW of this._activePlugins) iW.prepareDefines(WW.defines, this._scene, WW.mesh)
-      }
-      _handlePluginEventHardBindForSubMesh(WW) {
-        for (const iW of this._activePluginsForExtraEvents) iW.hardBindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, WW.subMesh)
-      }
-      _handlePluginEventBindForSubMesh(WW) {
-        for (const iW of this._activePlugins) iW.bindForSubMesh(this._material._uniformBuffer, this._scene, this._engine, WW.subMesh)
-      }
-      _handlePluginEventHasRenderTargetTextures(WW) {
-        let iW = !1;
-        for (const OW of this._activePluginsForExtraEvents)
-          if (iW = OW.hasRenderTargetTextures(), iW) break;
-        WW.hasRenderTargetTextures = iW
-      }
-      _handlePluginEventFillRenderTargetTextures(WW) {
-        for (const iW of this._activePluginsForExtraEvents) iW.fillRenderTargetTextures(WW.renderTargets)
-      }
-      _handlePluginEvent(WW, iW) {
-        switch (WW) {
-          case 512: {
-            const WW = iW;
-            for (const iW of this._activePlugins) iW.getActiveTextures(WW.activeTextures);
-            break
-          }
-          case 256: {
-            const WW = iW;
-            for (const iW of this._activePlugins) iW.getAnimatables(WW.animatables);
-            break
-          }
-          case 1024: {
-            const WW = iW;
-            let OW = !1;
-            for (const iW of this._activePlugins)
-              if (OW = iW.hasTexture(WW.texture), OW) break;
-            WW.hasTexture = OW;
-            break
-          }
-          case 2: {
-            const WW = iW;
-            for (const iW of this._plugins) iW.dispose(WW.forceDisposeTextures);
-            break
-          }
-          case 4:
-            iW.defineNames = this._defineNamesFromPlugins;
-            break;
-          case 128: {
-            const WW = iW;
-            for (const iW of this._activePlugins) WW.fallbackRank = iW.addFallbacks(WW.defines, WW.fallbacks, WW.fallbackRank), iW.getAttributes(WW.attributes, this._scene, WW.mesh);
-            this._uniformList.length > 0 && WW.uniforms.push(...this._uniformList), this._samplerList.length > 0 && WW.samplers.push(...this._samplerList), this._uboList.length > 0 && WW.uniformBuffersNames.push(...this._uboList), WW.customCode = this._injectCustomCode(WW, WW.customCode);
-            break
-          }
-          case 8: {
-            const WW = iW;
-            this._uboDeclaration = "", this._vertexDeclaration = "", this._fragmentDeclaration = "", this._uniformList = [], this._samplerList = [], this._uboList = [];
-            const OW = 1 === this._material.shaderLanguage;
-            for (const iW of this._plugins) {
-              const mW = iW.getUniforms(this._material.shaderLanguage);
-              if (mW) {
-                if (mW.ubo)
-                  for (const iW of mW.ubo) {
-                    if (iW.size && iW.type) {
-                      const mW = iW.arraySize ?? 0;
-                      if (WW.ubo.addUniform(iW.name, iW.size, mW), OW) {
-                        let WW;
-                        switch (iW.type) {
-                          case "mat4":
-                            WW = "mat4x4f";
-                            break;
-                          case "float":
-                            WW = "f32";
-                            break;
-                          default:
-                            WW = `${iW.type}f`
-                        }
-                        this._uboDeclaration += mW > 0 ? `uniform ${iW.name}: array<${WW}, ${mW}>;\n` : `uniform ${iW.name}: ${WW};\n`
-                      } else this._uboDeclaration += `${iW.type} ${iW.name}${mW>0?`[${mW}]`:""};\n`
-                    }
-                    this._uniformList.push(iW.name)
-                  }
-                mW.vertex && (this._vertexDeclaration += mW.vertex + "\n"), mW.fragment && (this._fragmentDeclaration += mW.fragment + "\n"), mW.externalUniforms && this._uniformList.push(...mW.externalUniforms)
-              }
-              iW.getSamplers(this._samplerList), iW.getUniformBuffersNames(this._uboList)
-            }
-            break
-          }
-        }
-      }
-      _collectPointNames(WW, iW) {
-        if (iW)
-          for (const OW in iW) this._codeInjectionPoints[WW] || (this._codeInjectionPoints[WW] = {}), this._codeInjectionPoints[WW][OW] = !0
-      }
-      _injectCustomCode(WW, iW) {
-        return (OW, mW) => {
-          iW && (mW = iW(OW, mW)), this._uboDeclaration && (mW = mW.replace("#define ADDITIONAL_UBO_DECLARATION", this._uboDeclaration)), this._vertexDeclaration && (mW = mW.replace("#define ADDITIONAL_VERTEX_DECLARATION", this._vertexDeclaration)), this._fragmentDeclaration && (mW = mW.replace("#define ADDITIONAL_FRAGMENT_DECLARATION", this._fragmentDeclaration));
-          const EW = this._codeInjectionPoints?.[OW];
-          if (!EW) return mW;
-          let cW = null;
-          for (let iW in EW) {
-            let EW = "";
-            for (const mW of this._activePlugins) {
-              const LW = this._material.shaderLanguage;
-              let wW = mW.getCustomCode(OW, LW)?.[iW];
-              wW && (mW.resolveIncludes && (null === cW && (cW = {
-                defines: [],
-                indexParameters: WW.indexParameters,
-                isFragment: !1,
-                shouldUseHighPrecisionShader: this._engine._shouldUseHighPrecisionShader,
-                processor: void 0,
-                supportsUniformBuffers: this._engine.supportsUniformBuffers,
-                shadersRepository: PW.c.GetShadersRepository(LW),
-                includesShadersStore: PW.c.GetIncludesShadersStore(LW),
-                version: void 0,
-                platformName: this._engine.shaderPlatformName,
-                processingContext: void 0,
-                isNDCHalfZRange: this._engine.isNDCHalfZRange,
-                nmW: this._engine.nmW,
-                processCodeAfterIncludes: void 0
-              }), cW.isFragment = "fragment" === OW, (0, NW.e)(wW, cW, (WW => wW = WW))), EW += wW + "\n")
-            }
-            if (EW.length > 0)
-              if ("!" === iW.charAt(0)) {
-                iW = iW.substring(1);
-                let WW = "g";
-                if ("!" === iW.charAt(0)) WW = "", iW = iW.substring(1);
-                else {
-                  const OW = LW.exec(iW);
-                  OW && OW.length >= 2 && (WW = OW[1], iW = iW.substring(WW.length + 1))
-                }
-                WW.indexOf("g") < 0 && (WW += "g");
-                const OW = new RegExp(iW, WW);
-                let NW = OW.exec(mW);
-                for (; null !== NW;) {
-                  const {
-                    index: WW
-                  } = NW, iW = wW(EW, NW);
-                  mW = mW.substring(0, WW) + iW + mW.substring(WW + NW[0].length), OW.lastIndex = WW + iW.length, NW = OW.exec(mW)
-                }
-              } else {
-                const WW = "#define " + iW;
-                mW = mW.replace(WW, "\n" + EW + "\n" + WW)
-              }
-          }
-          return mW
-        }
-      }
-    }
-    cW._MaterialPluginClassToMainDefine = {}, cW._MaterialPluginCounter = 0;
-
-    function wW(WW, iW) {
-      return WW.replace(/\$(\d+)/g, ((WW, OW) => {
-        const mW = Number(OW);
-        return mW < iW.length ? iW[mW] : ""
+    function cC(CC, DC, lC, aC, PC, AC, vC, bC) {
+      const cC = DC * KC(lC),
+        hC = vC * DC;
+      if (bC.length !== hC) throw new Error("Output length is not valid");
+      if (5126 === lC && PC === cC)
+        if (CC instanceof Array) {
+          const DC = aC / 4;
+          bC.set(CC, DC)
+        } else if (ArrayBuffer.isView(CC)) {
+        const DC = CC.byteOffset + aC;
+        if (0 !== (3 & DC)) return oC.c.Warn("Float array must be aligned to 4-bytes border"), void bC.set(new Float32Array(CC.buffer.slice(DC, DC + hC * Float32Array.BYTES_PER_ELEMENT)));
+        const lC = new Float32Array(CC.buffer, DC, hC);
+        bC.set(lC)
+      } else {
+        const DC = new Float32Array(CC, aC, hC);
+        bC.set(DC)
+      } else LC(CC, aC, PC, DC, lC, hC, AC, ((CC, lC) => {
+        for (let oC = 0; oC < DC; oC++) bC[lC + oC] = CC[oC]
       }))
     }
-    var tW = OW(41538),
-      ZW = OW(38299);
-    let xW = (() => {
-        var WW;
-        let iW, OW, NW, PW, LW = [],
-          wW = [],
-          ZW = [],
-          xW = [],
-          lW = [],
-          AW = [],
-          bW = [],
-          jW = [];
-        return WW = class {
-          isCompatible(WW) {
-            return 0 === WW
-          }
-          _enable(WW) {
-            WW && this._pluginManager._activatePlugin(this)
-          }
-          constructor(WW, iW, OW, EW) {
-            let NW = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-              PW = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-              tW = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-            this.name = (0, mW.g)(this, LW, void 0), this.priority = ((0, mW.g)(this, wW), (0, mW.g)(this, ZW, 500)), this.resolveIncludes = ((0, mW.g)(this, xW), (0, mW.g)(this, lW, !1)), this.registerForExtraEvents = ((0, mW.g)(this, AW), (0, mW.g)(this, bW, !1)), this.doNotSerialize = ((0, mW.g)(this, jW), !1), this._material = WW, this.name = iW, this.priority = OW, this.resolveIncludes = tW, WW.pluginManager || (WW.pluginManager = new cW(WW), WW.jD.add((() => {
-              WW.pluginManager = void 0
-            }))), this._pluginDefineNames = EW, this._pluginManager = WW.pluginManager, NW && this._pluginManager._addPlugin(this), PW && this._enable(!0), this.markAllDefinesAsDirty = WW._dirtyCallbacks[127]
-          }
-          getClassName() {
-            return "MaterialPluginBase"
-          }
-          isReadyForSubMesh(WW, iW, OW, mW) {
-            return !0
-          }
-          hardBindForSubMesh(WW, iW, OW, mW) {}
-          bindForSubMesh(WW, iW, OW, mW) {}
-          dispose(WW) {}
-          getCustomCode(WW) {
-            return null
-          }
-          collectDefines(WW) {
-            if (this._pluginDefineNames)
-              for (const iW of Object.keys(this._pluginDefineNames)) {
-                if ("_" === iW[0]) continue;
-                const OW = typeof this._pluginDefineNames[iW];
-                WW[iW] = {
-                  type: "number" === OW ? "number" : "string" === OW ? "string" : "boolean" === OW ? "boolean" : "object",
-                  default: this._pluginDefineNames[iW]
-                }
-              }
-          }
-          prepareDefinesBeforeAttributes(WW, iW, OW) {}
-          prepareDefines(WW, iW, OW) {}
-          hasTexture(WW) {
-            return !1
-          }
-          hasRenderTargetTextures() {
-            return !1
-          }
-          fillRenderTargetTextures(WW) {}
-          getActiveTextures(WW) {}
-          getAnimatables(WW) {}
-          addFallbacks(WW, iW, OW) {
-            return OW
-          }
-          getSamplers(WW) {}
-          getAttributes(WW, iW, OW) {}
-          getUniformBuffersNames(WW) {}
-          getUniforms() {
-            return {}
-          }
-          copyTo(WW) {
-            tW.d.Clone((() => WW), this)
-          }
-          serialize() {
-            return tW.d.Serialize(this)
-          }
-          parse(WW, iW, OW) {
-            tW.d.Parse((() => this), WW, iW, OW)
-          }
-        }, (() => {
-          const cW = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          iW = [(0, EW.M)()], OW = [(0, EW.M)()], NW = [(0, EW.M)()], PW = [(0, EW.M)()], (0, mW.e)(null, null, iW, {
-            kind: "field",
-            name: "name",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "name" in WW,
-              get: WW => WW.name,
-              set: (WW, iW) => {
-                WW.name = iW
-              }
-            },
-            metadata: cW
-          }, LW, wW), (0, mW.e)(null, null, OW, {
-            kind: "field",
-            name: "priority",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "priority" in WW,
-              get: WW => WW.priority,
-              set: (WW, iW) => {
-                WW.priority = iW
-              }
-            },
-            metadata: cW
-          }, ZW, xW), (0, mW.e)(null, null, NW, {
-            kind: "field",
-            name: "resolveIncludes",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "resolveIncludes" in WW,
-              get: WW => WW.resolveIncludes,
-              set: (WW, iW) => {
-                WW.resolveIncludes = iW
-              }
-            },
-            metadata: cW
-          }, lW, AW), (0, mW.e)(null, null, PW, {
-            kind: "field",
-            name: "registerForExtraEvents",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "registerForExtraEvents" in WW,
-              get: WW => WW.registerForExtraEvents,
-              set: (WW, iW) => {
-                WW.registerForExtraEvents = iW
-              }
-            },
-            metadata: cW
-          }, bW, jW), cW && Object.defineProperty(WW, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: cW
-          })
-        })(), WW
-      })(),
-      lW = !1;
 
-    function AW() {
-      lW || (lW = !0, (0, ZW.h)("BABYLON.MaterialPluginBase", xW))
+    function hC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      if (Array.isArray(CC)) {
+        for (let aC = 0; aC < DC; aC++)
+          if (CC[lC + aC] - oC > 65535) return !0;
+        return !1
+      }
+      return 4 === CC.BYTES_PER_ELEMENT
+    }
+
+    function kC(CC) {
+      const DC = CC.buffer;
+      if (DC instanceof ArrayBuffer) return CC;
+      const lC = new ArrayBuffer(CC.byteLength);
+      return new Uint8Array(lC).set(new Uint8Array(DC, CC.byteOffset, CC.byteLength)), lC
     }
   },
-  41792: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => mW
+  42411: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => uC,
+      i: () => nC,
+      q: () => wC,
+      m: () => TC,
+      u: () => dC
     });
-    class mW {
+    class oC {
       constructor() {
-        this.previousWorldMatrices = {}, this.previousBones = {}
+        this.children = []
       }
-      static AddUniforms(WW) {
-        WW.push("previousWorld", "previousViewProjection", "mPreviousBones")
+      isValid(CC) {
+        return !0
       }
-      static AddSamplers(WW) {}
-      bindForSubMesh(WW, iW, OW, mW, EW) {
-        if (iW.prePassRenderer && iW.prePassRenderer.enabled && iW.prePassRenderer.currentRTisSceneRT && (-1 !== iW.prePassRenderer.getIndex(2) || -1 !== iW.prePassRenderer.getIndex(11))) {
-          this.previousWorldMatrices[OW.uniqueId] || (this.previousWorldMatrices[OW.uniqueId] = mW.clone()), this.previousViewProjection || (this.previousViewProjection = iW.getTransformMatrix().clone(), this.currentViewProjection = iW.getTransformMatrix().clone());
-          const EW = iW.VA();
-          this.currentViewProjection.updateFlag !== iW.getTransformMatrix().updateFlag ? (this._lastUpdateFrameId = EW.frameId, this.previousViewProjection.HJ(this.currentViewProjection), this.currentViewProjection.HJ(iW.getTransformMatrix())) : this._lastUpdateFrameId !== EW.frameId && (this._lastUpdateFrameId = EW.frameId, this.previousViewProjection.HJ(this.currentViewProjection)), WW.setMatrix("previousWorld", this.previousWorldMatrices[OW.uniqueId]), WW.setMatrix("previousViewProjection", this.previousViewProjection), this.previousWorldMatrices[OW.uniqueId] = mW.clone()
+      process(CC, DC, lC) {
+        let oC = "";
+        if (this.line) {
+          let lC = this.line;
+          const aC = DC.processor;
+          if (aC) {
+            aC.lineProcessor && (lC = aC.lineProcessor(lC, DC.isFragment, DC.processingContext));
+            const oC = DC.processor?.attributeKeywordName ?? "attribute",
+              PC = DC.isFragment && DC.processor?.varyingFragmentKeywordName ? DC.processor?.varyingFragmentKeywordName : !DC.isFragment && DC.processor?.varyingVertexKeywordName ? DC.processor?.varyingVertexKeywordName : "varying";
+            if (!DC.isFragment && aC.attributeProcessor && this.line.startsWith(oC)) lC = aC.attributeProcessor(this.line, CC, DC.processingContext);
+            else if (aC.varyingProcessor && (aC.varyingCheck?.(this.line, DC.isFragment) || !aC.varyingCheck && this.line.startsWith(PC))) lC = aC.varyingProcessor(this.line, DC.isFragment, CC, DC.processingContext);
+            else if (aC.uniformProcessor && aC.uniformRegexp && aC.uniformRegexp.test(this.line)) DC.lookForClosingBracketForUniformBuffer || (lC = aC.uniformProcessor(this.line, DC.isFragment, CC, DC.processingContext));
+            else if (aC.uniformBufferProcessor && aC.uniformBufferRegexp && aC.uniformBufferRegexp.test(this.line)) DC.lookForClosingBracketForUniformBuffer || (lC = aC.uniformBufferProcessor(this.line, DC.isFragment, DC.processingContext), DC.lookForClosingBracketForUniformBuffer = !0);
+            else if (aC.textureProcessor && aC.textureRegexp && aC.textureRegexp.test(this.line)) lC = aC.textureProcessor(this.line, DC.isFragment, CC, DC.processingContext);
+            else if ((aC.uniformProcessor || aC.uniformBufferProcessor) && this.line.startsWith("uniform") && !DC.lookForClosingBracketForUniformBuffer) {
+              /uniform\s+(?:(?:highp)?|(?:lowp)?)\s*(\S+)\s+(\S+)\s*;/.test(this.line) ? aC.uniformProcessor && (lC = aC.uniformProcessor(this.line, DC.isFragment, CC, DC.processingContext)) : aC.uniformBufferProcessor && (lC = aC.uniformBufferProcessor(this.line, DC.isFragment, DC.processingContext), DC.lookForClosingBracketForUniformBuffer = !0)
+            }
+            DC.lookForClosingBracketForUniformBuffer && -1 !== this.line.indexOf("}") && (DC.lookForClosingBracketForUniformBuffer = !1, aC.endOfUniformBufferProcessor && (lC = aC.endOfUniformBufferProcessor(this.line, DC.isFragment, DC.processingContext)))
+          }
+          oC += lC + "\n"
+        }
+        for (const aC of this.children) oC += aC.process(CC, DC, lC);
+        return this.additionalDefineKey && (CC[this.additionalDefineKey] = this.additionalDefineValue || "true", lC[this.additionalDefineKey] = CC[this.additionalDefineKey]), oC
+      }
+    }
+    class aC {
+      constructor() {
+        this._lines = []
+      }
+      get currentLine() {
+        return this._lines[this.lineIndex]
+      }
+      get canRead() {
+        return this.lineIndex < this._lines.length - 1
+      }
+      set lines(CC) {
+        this._lines.length = 0;
+        for (const DC of CC) {
+          if (!DC || "\r" === DC) continue;
+          if ("#" === DC[0]) {
+            this._lines.push(DC);
+            continue
+          }
+          const CC = DC.trim();
+          if (!CC) continue;
+          if (CC.startsWith("//")) {
+            this._lines.push(DC);
+            continue
+          }
+          const lC = CC.indexOf(";");
+          if (-1 === lC) this._lines.push(CC);
+          else if (lC === CC.length - 1) CC.length > 1 && this._lines.push(CC);
+          else {
+            const CC = DC.split(";");
+            for (let DC = 0; DC < CC.length; DC++) {
+              let lC = CC[DC];
+              lC && (lC = lC.trim(), lC && this._lines.push(lC + (DC !== CC.length - 1 ? ";" : "")))
+            }
+          }
         }
       }
     }
-  },
-  41904: (WW, iW, OW) => {
-    function mW(WW) {
-      return class extends WW {
-        constructor() {
-          super(...arguments), this.PREPASS = !1, this.PREPASS_COLOR = !1, this.PREPASS_COLOR_INDEX = -1, this.PREPASS_IRRADIANCE_LEGACY = !1, this.PREPASS_IRRADIANCE_LEGACY_INDEX = -1, this.PREPASS_IRRADIANCE = !1, this.PREPASS_IRRADIANCE_INDEX = -1, this.PREPASS_ALBEDO = !1, this.PREPASS_ALBEDO_INDEX = -1, this.PREPASS_ALBEDO_SQRT = !1, this.PREPASS_ALBEDO_SQRT_INDEX = -1, this.PREPASS_DEPTH = !1, this.PREPASS_DEPTH_INDEX = -1, this.PREPASS_SCREENSPACE_DEPTH = !1, this.PREPASS_SCREENSPACE_DEPTH_INDEX = -1, this.PREPASS_NORMALIZED_VIEW_DEPTH = !1, this.PREPASS_NORMALIZED_VIEW_DEPTH_INDEX = -1, this.PREPASS_NORMAL = !1, this.PREPASS_NORMAL_INDEX = -1, this.PREPASS_NORMAL_WORLDSPACE = !1, this.PREPASS_WORLD_NORMAL = !1, this.PREPASS_WORLD_NORMAL_INDEX = -1, this.PREPASS_POSITION = !1, this.PREPASS_POSITION_INDEX = -1, this.PREPASS_LOCAL_POSITION = !1, this.PREPASS_LOCAL_POSITION_INDEX = -1, this.PREPASS_VELOCITY = !1, this.PREPASS_VELOCITY_INDEX = -1, this.PREPASS_VELOCITY_LINEAR = !1, this.PREPASS_VELOCITY_LINEAR_INDEX = -1, this.PREPASS_REFLECTIVITY = !1, this.PREPASS_REFLECTIVITY_INDEX = -1, this.PREPASS_OBJECT_ID = !1, this.PREPASS_OBJECT_ID_INDEX = -1, this.PREPASS_OBJECT_ID_R8 = !1, this.PREPASS_MESH_BLEND_TAG = !1, this.PREPASS_MESH_BLEND_TAG_INDEX = -1, this.SCENE_MRT_COUNT = 0
+    class PC extends oC {
+      process(CC, DC, lC) {
+        for (let oC = 0; oC < this.children.length; oC++) {
+          const aC = this.children[oC];
+          if (aC.isValid(CC)) return aC.process(CC, DC, lC)
         }
+        return ""
       }
     }
-    OW.d(iW, {
-      b: () => mW
-    })
-  },
-  41782: (WW, iW, OW) => {
-    OW.d(iW, {
-      StandardMaterial: () => mW.f
-    });
-    var mW = OW(41784);
-    (0, mW.b)()
-  },
-  41784: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => gW,
-      f: () => eW
-    });
-    var mW = OW(41516),
-      EW = OW(41519),
-      NW = OW(41628),
-      PW = OW(41612),
-      LW = OW(38372),
-      cW = OW(41660),
-      wW = OW(41792),
-      tW = OW(41795),
-      ZW = OW(41634),
-      xW = OW(41805),
-      lW = OW(41801),
-      AW = OW(41861),
-      bW = OW(41857),
-      jW = OW(41867),
-      UW = OW(41873),
-      kW = OW(41853),
-      sW = OW(41886),
-      MW = OW(41845),
-      KW = OW(41538),
-      SW = OW(41889),
-      YW = OW(41892),
-      yW = OW(41895),
-      TW = OW(41904),
-      JW = OW(41912),
-      hW = OW(38299),
-      HW = OW(41415);
-    const nW = {
-      effect: null,
-      subMesh: null
-    };
-    class uW extends((0, TW.b)((0, yW.d)(lW.c))) {}
-    class oW extends((0, tW.f)(uW)) {
-      constructor(WW) {
-        super(WW), this.DIFFUSE = !1, this.DIFFUSEDIRECTUV = 0, this.BAKED_VERTEX_ANIMATION_TEXTURE = !1, this.AMBIENT = !1, this.AMBIENTDIRECTUV = 0, this.OPACITY = !1, this.OPACITYDIRECTUV = 0, this.OPACITYRGB = !1, this.REFLECTION = !1, this.EMISSIVE = !1, this.EMISSIVEDIRECTUV = 0, this.SPECULAR = !1, this.SPECULARDIRECTUV = 0, this.BUMP = !1, this.BUMPDIRECTUV = 0, this.PARALLAX = !1, this.PARALLAX_RHS = !1, this.PARALLAXOCCLUSION = !1, this.SPECULAROVERALPHA = !1, this.CLIPPLANE = !1, this.CLIPPLANE2 = !1, this.CLIPPLANE3 = !1, this.CLIPPLANE4 = !1, this.CLIPPLANE5 = !1, this.CLIPPLANE6 = !1, this.ALPHATEST = !1, this.DEPTHPREPASS = !1, this.ALPHAFROMDIFFUSE = !1, this.POINTSIZE = !1, this.FOG = !1, this.SPECULARTERM = !1, this.DIFFUSEFRESNEL = !1, this.OPACITYFRESNEL = !1, this.REFLECTIONFRESNEL = !1, this.REFRACTIONFRESNEL = !1, this.EMISSIVEFRESNEL = !1, this.FRESNEL = !1, this.NORMAL = !1, this.TANGENT = !1, this.VERTEXCOLOR = !1, this.VERTEXALPHA = !1, this.NUM_BONE_INFLUENCERS = 0, this.BonesPerMesh = 0, this.BONETEXTURE = !1, this.BONES_VELOCITY_ENABLED = !1, this.INSTANCES = !1, this.THIN_INSTANCES = !1, this.INSTANCESCOLOR = !1, this.GLOSSINESS = !1, this.ROUGHNESS = !1, this.EMISSIVEASILLUMINATION = !1, this.LINKEMISSIVEWITHDIFFUSE = !1, this.REFLECTIONFRESNELFROMSPECULAR = !1, this.LIGHTMAP = !1, this.LIGHTMAPDIRECTUV = 0, this.OBJECTSPACE_NORMALMAP = !1, this.USELIGHTMAPASSHADOWMAP = !1, this.REFLECTIONMAP_3D = !1, this.REFLECTIONMAP_SPHERICAL = !1, this.REFLECTIONMAP_PLANAR = !1, this.REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFLECTIONMAP_CUBIC = !1, this.USE_LOCAL_REFRACTIONMAP_CUBIC = !1, this.REFLECTIONMAP_PROJECTION = !1, this.REFLECTIONMAP_SKYBOX = !1, this.REFLECTIONMAP_EXPLICIT = !1, this.REFLECTIONMAP_EQUIRECTANGULAR = !1, this.REFLECTIONMAP_EQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_MIRROREDEQUIRECTANGULAR_FIXED = !1, this.REFLECTIONMAP_OPPOSITEZ = !1, this.INVERTCUBICMAP = !1, this.LOGARITHMICDEPTH = !1, this.REFRACTION = !1, this.REFRACTIONMAP_3D = !1, this.REFLECTIONOVERALPHA = !1, this.TWOSIDEDLIGHTING = !1, this.SHADOWFLOAT = !1, this.MORPHTARGETS = !1, this.MORPHTARGETS_POSITION = !1, this.MORPHTARGETS_NORMAL = !1, this.MORPHTARGETS_TANGENT = !1, this.MORPHTARGETS_UV = !1, this.MORPHTARGETS_UV2 = !1, this.MORPHTARGETS_COLOR = !1, this.MORPHTARGETTEXTURE_HASPOSITIONS = !1, this.MORPHTARGETTEXTURE_HASNORMALS = !1, this.MORPHTARGETTEXTURE_HASTANGENTS = !1, this.MORPHTARGETTEXTURE_HASUVS = !1, this.MORPHTARGETTEXTURE_HASUV2S = !1, this.MORPHTARGETTEXTURE_HASCOLORS = !1, this.NUM_MORPH_INFLUENCERS = 0, this.MORPHTARGETS_TEXTURE = !1, this.NONUNIFORMSCALING = !1, this.PREMULTIPLYALPHA = !1, this.ALPHATEST_AFTERALLALPHACOMPUTATIONS = !1, this.ALPHABLEND = !0, this.RGBDLIGHTMAP = !1, this.RGBDREFLECTION = !1, this.RGBDREFRACTION = !1, this.MULTIVIEW = !1, this.ORDER_INDEPENDENT_TRANSPARENCY = !1, this.ORDER_INDEPENDENT_TRANSPARENCY_16BITS = !1, this.CAMERA_ORTHOGRAPHIC = !1, this.CAMERA_PERSPECTIVE = !1, this.AREALIGHTSUPPORTED = !0, this.USE_VERTEX_PULLING = !1, this.VERTEX_PULLING_USE_INDEX_BUFFER = !1, this.VERTEX_PULLING_INDEX_BUFFER_32BITS = !1, this.RIGHT_HANDED = !1, this.CLUSTLIGHT_SLICES = 0, this.CLUSTLIGHT_BATCH = 0, this.IS_REFLECTION_LINEAR = !1, this.IS_REFRACTION_LINEAR = !1, this.DECAL_AFTER_DETAIL = !1, this.TEXTURE_REPETITION_MODE = 0, this.rebuild()
+    class AC extends oC {
+      isValid(CC) {
+        return this.testExpression.isTrue(CC)
       }
     }
-    class dW extends((0, JW.b)(AW.e)) {}
-    let eW = (() => {
-        var WW, iW, tW, lW, yW, TW, JW, hW, HW, uW, eW, vW, gW, DW, VW, pW, fW, CW, XW, BW, qW, RW, GW, IW, aW, rW, zW, FW, QW, Wi, ii, Oi, mi;
-        let Ei, Ni, Pi, Li, ci, wi, ti, Zi, xi, li, Ai, bi, ji, Ui, ki, si, Mi, Ki, Si, Yi, yi, Ti, Ji, Hi, ni, ui, oi, di, ei, vi, gi, Di, Vi, fi, Ci, Xi, Bi, qi, Ri, Gi, Ii, ai, ri, zi, Fi, Qi, WO, iO, OO, mO, EO, NO, PO, LO, cO, wO, tO, ZO, xO, lO, AO, bO, jO, UO, kO, sO, MO, KO, SO, YO, yO, TO, JO, hO = dW,
-          HO = [],
-          nO = [],
-          uO = [],
-          oO = [],
-          dO = [],
-          eO = [],
-          vO = [],
-          gO = [],
-          DO = [],
-          VO = [],
-          pO = [],
-          fO = [],
-          CO = [],
-          XO = [],
-          BO = [],
-          qO = [],
-          RO = [],
-          GO = [],
-          IO = [],
-          aO = [],
-          rO = [],
-          zO = [],
-          FO = [],
-          QO = [],
-          Wm = [],
-          im = [],
-          Om = [],
-          mm = [],
-          Em = [],
-          Nm = [],
-          Pm = [],
-          Lm = [],
-          cm = [],
-          wm = [],
-          tm = [],
-          Zm = [],
-          xm = [],
-          lm = [],
-          Am = [],
-          bm = [],
-          jm = [],
-          Um = [],
-          km = [],
-          sm = [],
-          Mm = [],
-          Km = [],
-          Sm = [],
-          Ym = [],
-          ym = [],
-          Tm = [],
-          Jm = [],
-          hm = [],
-          Hm = [],
-          nm = [],
-          um = [],
-          om = [],
-          dm = [],
-          em = [],
-          gm = [],
-          Dm = [],
-          Vm = [],
-          pm = [],
-          fm = [],
-          Cm = [],
-          Xm = [],
-          Bm = [],
-          qm = [],
-          Rm = [],
-          Gm = [],
-          Im = [],
-          am = [],
-          rm = [],
-          zm = [],
-          Fm = [],
-          Qm = [],
-          WE = [],
-          iE = [],
-          OE = [],
-          mE = [],
-          EE = [],
-          NE = [],
-          PE = [],
-          LE = [],
-          cE = [],
-          wE = [],
-          tE = [],
-          ZE = [],
-          xE = [],
-          lE = [],
-          AE = [],
-          bE = [],
-          jE = [],
-          UE = [],
-          kE = [],
-          sE = [],
-          ME = [],
-          KE = [],
-          SE = [],
-          YE = [],
-          yE = [],
-          TE = [],
-          JE = [],
-          hE = [],
-          HE = [],
-          nE = [],
-          uE = [],
-          oE = [],
-          dE = [],
-          eE = [],
-          vE = [],
-          gE = [],
-          DE = [],
-          VE = [],
-          pE = [],
-          fE = [],
-          CE = [],
-          XE = [],
-          BE = [],
-          qE = [],
-          RE = [],
-          GE = [],
-          IE = [],
-          aE = [],
-          rE = [],
-          zE = [],
-          FE = [],
-          QE = [],
-          WN = [],
-          iN = [],
-          ON = [],
-          mN = [],
-          EN = [],
-          NN = [],
-          PN = [],
-          LN = [],
-          cN = [],
-          wN = [],
-          tN = [],
-          ZN = [],
-          xN = [],
-          lN = [],
-          AN = [],
-          bN = [],
-          jN = [],
-          UN = [],
-          kN = [];
-        return WW = class extends hO {
-          get diffuseTexture() {
-            return (0, mW.b)(this, iW, "f")
-          }
-          set diffuseTexture(WW) {
-            (0, mW.d)(this, iW, WW, "f")
-          }
-          get ambientTexture() {
-            return (0, mW.b)(this, tW, "f")
-          }
-          set ambientTexture(WW) {
-            (0, mW.d)(this, tW, WW, "f")
-          }
-          get opacityTexture() {
-            return (0, mW.b)(this, lW, "f")
-          }
-          set opacityTexture(WW) {
-            (0, mW.d)(this, lW, WW, "f")
-          }
-          get reflectionTexture() {
-            return (0, mW.b)(this, yW, "f")
-          }
-          set reflectionTexture(WW) {
-            (0, mW.d)(this, yW, WW, "f")
-          }
-          get emissiveTexture() {
-            return (0, mW.b)(this, TW, "f")
-          }
-          set emissiveTexture(WW) {
-            (0, mW.d)(this, TW, WW, "f")
-          }
-          get specularTexture() {
-            return (0, mW.b)(this, JW, "f")
-          }
-          set specularTexture(WW) {
-            (0, mW.d)(this, JW, WW, "f")
-          }
-          get bumpTexture() {
-            return (0, mW.b)(this, hW, "f")
-          }
-          set bumpTexture(WW) {
-            (0, mW.d)(this, hW, WW, "f")
-          }
-          get lightmapTexture() {
-            return (0, mW.b)(this, HW, "f")
-          }
-          set lightmapTexture(WW) {
-            (0, mW.d)(this, HW, WW, "f")
-          }
-          get refractionTexture() {
-            return (0, mW.b)(this, uW, "f")
-          }
-          set refractionTexture(WW) {
-            (0, mW.d)(this, uW, WW, "f")
-          }
-          get useAlphaFromDiffuseTexture() {
-            return (0, mW.b)(this, eW, "f")
-          }
-          set useAlphaFromDiffuseTexture(WW) {
-            (0, mW.d)(this, eW, WW, "f")
-          }
-          get useEmissiveAsIllumination() {
-            return (0, mW.b)(this, vW, "f")
-          }
-          set useEmissiveAsIllumination(WW) {
-            (0, mW.d)(this, vW, WW, "f")
-          }
-          get linkEmissiveWithDiffuse() {
-            return (0, mW.b)(this, gW, "f")
-          }
-          set linkEmissiveWithDiffuse(WW) {
-            (0, mW.d)(this, gW, WW, "f")
-          }
-          get useSpecularOverAlpha() {
-            return (0, mW.b)(this, DW, "f")
-          }
-          set useSpecularOverAlpha(WW) {
-            (0, mW.d)(this, DW, WW, "f")
-          }
-          get useReflectionOverAlpha() {
-            return (0, mW.b)(this, VW, "f")
-          }
-          set useReflectionOverAlpha(WW) {
-            (0, mW.d)(this, VW, WW, "f")
-          }
-          get disableLighting() {
-            return (0, mW.b)(this, pW, "f")
-          }
-          set disableLighting(WW) {
-            (0, mW.d)(this, pW, WW, "f")
-          }
-          get useObjectSpaceNormalMap() {
-            return (0, mW.b)(this, fW, "f")
-          }
-          set useObjectSpaceNormalMap(WW) {
-            (0, mW.d)(this, fW, WW, "f")
-          }
-          get useParallax() {
-            return (0, mW.b)(this, CW, "f")
-          }
-          set useParallax(WW) {
-            (0, mW.d)(this, CW, WW, "f")
-          }
-          get useParallaxOcclusion() {
-            return (0, mW.b)(this, XW, "f")
-          }
-          set useParallaxOcclusion(WW) {
-            (0, mW.d)(this, XW, WW, "f")
-          }
-          get roughness() {
-            return (0, mW.b)(this, BW, "f")
-          }
-          set roughness(WW) {
-            (0, mW.d)(this, BW, WW, "f")
-          }
-          get useLightmapAsShadowmap() {
-            return (0, mW.b)(this, qW, "f")
-          }
-          set useLightmapAsShadowmap(WW) {
-            (0, mW.d)(this, qW, WW, "f")
-          }
-          get diffuseFresnelParameters() {
-            return (0, mW.b)(this, RW, "f")
-          }
-          set diffuseFresnelParameters(WW) {
-            (0, mW.d)(this, RW, WW, "f")
-          }
-          get opacityFresnelParameters() {
-            return (0, mW.b)(this, GW, "f")
-          }
-          set opacityFresnelParameters(WW) {
-            (0, mW.d)(this, GW, WW, "f")
-          }
-          get reflectionFresnelParameters() {
-            return (0, mW.b)(this, IW, "f")
-          }
-          set reflectionFresnelParameters(WW) {
-            (0, mW.d)(this, IW, WW, "f")
-          }
-          get refractionFresnelParameters() {
-            return (0, mW.b)(this, aW, "f")
-          }
-          set refractionFresnelParameters(WW) {
-            (0, mW.d)(this, aW, WW, "f")
-          }
-          get emissiveFresnelParameters() {
-            return (0, mW.b)(this, rW, "f")
-          }
-          set emissiveFresnelParameters(WW) {
-            (0, mW.d)(this, rW, WW, "f")
-          }
-          get useReflectionFresnelFromSpecular() {
-            return (0, mW.b)(this, zW, "f")
-          }
-          set useReflectionFresnelFromSpecular(WW) {
-            (0, mW.d)(this, zW, WW, "f")
-          }
-          get useGlossinessFromSpecularMapAlpha() {
-            return (0, mW.b)(this, FW, "f")
-          }
-          set useGlossinessFromSpecularMapAlpha(WW) {
-            (0, mW.d)(this, FW, WW, "f")
-          }
-          get maxSimultaneousLights() {
-            return (0, mW.b)(this, QW, "f")
-          }
-          set maxSimultaneousLights(WW) {
-            (0, mW.d)(this, QW, WW, "f")
-          }
-          get invertNormalMapX() {
-            return (0, mW.b)(this, Wi, "f")
-          }
-          set invertNormalMapX(WW) {
-            (0, mW.d)(this, Wi, WW, "f")
-          }
-          get invertNormalMapY() {
-            return (0, mW.b)(this, ii, "f")
-          }
-          set invertNormalMapY(WW) {
-            (0, mW.d)(this, ii, WW, "f")
-          }
-          get twoSidedLighting() {
-            return (0, mW.b)(this, Oi, "f")
-          }
-          set twoSidedLighting(WW) {
-            (0, mW.d)(this, Oi, WW, "f")
-          }
-          get applyDecalMapAfterDetailMap() {
-            return (0, mW.b)(this, mi, "f")
-          }
-          set applyDecalMapAfterDetailMap(WW) {
-            (0, mW.d)(this, mi, WW, "f")
-          }
-          get isPrePassCapable() {
-            return !this.disableDepthWrite
-          }
-          get canRenderToMRT() {
-            return !0
-          }
-          constructor(OW, EW) {
-            super(OW, EW, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2] || WW.ForceGLSL), this._diffuseTexture = (0, mW.g)(this, HO, null), iW.set(this, ((0, mW.g)(this, nO), (0, mW.g)(this, uO, void 0))), this._ambientTexture = ((0, mW.g)(this, oO), (0, mW.g)(this, dO, null)), tW.set(this, ((0, mW.g)(this, eO), (0, mW.g)(this, vO, void 0))), this._opacityTexture = ((0, mW.g)(this, gO), (0, mW.g)(this, DO, null)), lW.set(this, ((0, mW.g)(this, VO), (0, mW.g)(this, pO, void 0))), this._reflectionTexture = ((0, mW.g)(this, fO), (0, mW.g)(this, CO, null)), yW.set(this, ((0, mW.g)(this, XO), (0, mW.g)(this, BO, void 0))), this._emissiveTexture = ((0, mW.g)(this, qO), (0, mW.g)(this, RO, null)), TW.set(this, ((0, mW.g)(this, GO), (0, mW.g)(this, IO, void 0))), this._specularTexture = ((0, mW.g)(this, aO), (0, mW.g)(this, rO, null)), JW.set(this, ((0, mW.g)(this, zO), (0, mW.g)(this, FO, void 0))), this._bumpTexture = ((0, mW.g)(this, QO), (0, mW.g)(this, Wm, null)), hW.set(this, ((0, mW.g)(this, im), (0, mW.g)(this, Om, void 0))), this._lightmapTexture = ((0, mW.g)(this, mm), (0, mW.g)(this, Em, null)), HW.set(this, ((0, mW.g)(this, Nm), (0, mW.g)(this, Pm, void 0))), this._refractionTexture = ((0, mW.g)(this, Lm), (0, mW.g)(this, cm, null)), uW.set(this, ((0, mW.g)(this, wm), (0, mW.g)(this, tm, void 0))), this.ambientColor = ((0, mW.g)(this, Zm), (0, mW.g)(this, xm, new LW.b(0, 0, 0))), this.diffuseColor = ((0, mW.g)(this, lm), (0, mW.g)(this, Am, new LW.b(1, 1, 1))), this.specularColor = ((0, mW.g)(this, bm), (0, mW.g)(this, jm, new LW.b(1, 1, 1))), this.emissiveColor = ((0, mW.g)(this, Um), (0, mW.g)(this, km, new LW.b(0, 0, 0))), this.specularPower = ((0, mW.g)(this, sm), (0, mW.g)(this, Mm, 64)), this._useAlphaFromDiffuseTexture = ((0, mW.g)(this, Km), (0, mW.g)(this, Sm, !1)), eW.set(this, ((0, mW.g)(this, Ym), (0, mW.g)(this, ym, void 0))), this._useEmissiveAsIllumination = ((0, mW.g)(this, Tm), (0, mW.g)(this, Jm, !1)), vW.set(this, ((0, mW.g)(this, hm), (0, mW.g)(this, Hm, void 0))), this._linkEmissiveWithDiffuse = ((0, mW.g)(this, nm), (0, mW.g)(this, um, !1)), gW.set(this, ((0, mW.g)(this, om), (0, mW.g)(this, dm, void 0))), this._useSpecularOverAlpha = ((0, mW.g)(this, em), (0, mW.g)(this, gm, !1)), DW.set(this, ((0, mW.g)(this, Dm), (0, mW.g)(this, Vm, void 0))), this._useReflectionOverAlpha = ((0, mW.g)(this, pm), (0, mW.g)(this, fm, !1)), VW.set(this, ((0, mW.g)(this, Cm), (0, mW.g)(this, Xm, void 0))), this._disableLighting = ((0, mW.g)(this, Bm), (0, mW.g)(this, qm, !1)), pW.set(this, ((0, mW.g)(this, Rm), (0, mW.g)(this, Gm, void 0))), this._useObjectSpaceNormalMap = ((0, mW.g)(this, Im), (0, mW.g)(this, am, !1)), fW.set(this, ((0, mW.g)(this, rm), (0, mW.g)(this, zm, void 0))), this._useParallax = ((0, mW.g)(this, Fm), (0, mW.g)(this, Qm, !1)), CW.set(this, ((0, mW.g)(this, WE), (0, mW.g)(this, iE, void 0))), this._useParallaxOcclusion = ((0, mW.g)(this, OE), (0, mW.g)(this, mE, !1)), XW.set(this, ((0, mW.g)(this, EE), (0, mW.g)(this, NE, void 0))), this.parallaxScaleBias = ((0, mW.g)(this, PE), (0, mW.g)(this, LE, .05)), this._roughness = ((0, mW.g)(this, cE), (0, mW.g)(this, wE, 0)), BW.set(this, ((0, mW.g)(this, tE), (0, mW.g)(this, ZE, void 0))), this.indexOfRefraction = ((0, mW.g)(this, xE), (0, mW.g)(this, lE, .98)), this.invertRefractionY = ((0, mW.g)(this, AE), (0, mW.g)(this, bE, !0)), this.alphaCutOff = ((0, mW.g)(this, jE), (0, mW.g)(this, UE, .4)), this._useLightmapAsShadowmap = ((0, mW.g)(this, kE), (0, mW.g)(this, sE, !1)), qW.set(this, ((0, mW.g)(this, ME), (0, mW.g)(this, KE, void 0))), this._diffuseFresnelParameters = ((0, mW.g)(this, SE), (0, mW.g)(this, YE, void 0)), RW.set(this, ((0, mW.g)(this, yE), (0, mW.g)(this, TE, void 0))), this._opacityFresnelParameters = ((0, mW.g)(this, JE), (0, mW.g)(this, hE, void 0)), GW.set(this, ((0, mW.g)(this, HE), (0, mW.g)(this, nE, void 0))), this._reflectionFresnelParameters = ((0, mW.g)(this, uE), (0, mW.g)(this, oE, void 0)), IW.set(this, ((0, mW.g)(this, dE), (0, mW.g)(this, eE, void 0))), this._refractionFresnelParameters = ((0, mW.g)(this, vE), (0, mW.g)(this, gE, void 0)), aW.set(this, ((0, mW.g)(this, DE), (0, mW.g)(this, VE, void 0))), this._emissiveFresnelParameters = ((0, mW.g)(this, pE), (0, mW.g)(this, fE, void 0)), rW.set(this, ((0, mW.g)(this, CE), (0, mW.g)(this, XE, void 0))), this._useReflectionFresnelFromSpecular = ((0, mW.g)(this, BE), (0, mW.g)(this, qE, !1)), zW.set(this, ((0, mW.g)(this, RE), (0, mW.g)(this, GE, void 0))), this._useGlossinessFromSpecularMapAlpha = ((0, mW.g)(this, IE), (0, mW.g)(this, aE, !1)), FW.set(this, ((0, mW.g)(this, rE), (0, mW.g)(this, zE, void 0))), this._maxSimultaneousLights = ((0, mW.g)(this, FE), (0, mW.g)(this, QE, 4)), QW.set(this, ((0, mW.g)(this, WN), (0, mW.g)(this, iN, void 0))), this._invertNormalMapX = ((0, mW.g)(this, ON), (0, mW.g)(this, mN, !1)), Wi.set(this, ((0, mW.g)(this, EN), (0, mW.g)(this, NN, void 0))), this._invertNormalMapY = ((0, mW.g)(this, PN), (0, mW.g)(this, LN, !1)), ii.set(this, ((0, mW.g)(this, cN), (0, mW.g)(this, wN, void 0))), this._twoSidedLighting = ((0, mW.g)(this, tN), (0, mW.g)(this, ZN, !1)), Oi.set(this, ((0, mW.g)(this, xN), (0, mW.g)(this, lN, void 0))), this._applyDecalMapAfterDetailMap = ((0, mW.g)(this, AN), (0, mW.g)(this, bN, !1)), mi.set(this, ((0, mW.g)(this, jN), (0, mW.g)(this, UN, void 0))), this._vertexPullingMetadata = ((0, mW.g)(this, kN), null), this._renderTargets = new NW.g(16), this._globalAmbientColor = new LW.b(0, 0, 0), this._cacheHasRenderTargetTextures = !1, this.detailMap = new UW.c(this), this._attachImageProcessingConfiguration(null), this.prePassConfiguration = new wW.e, this.getRenderTargetTextures = () => (this._renderTargets.reset(), WW.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget && this._renderTargets.push(this._reflectionTexture), WW.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget && this._renderTargets.push(this._refractionTexture), this._eventInfo.renderTargets = this._renderTargets, this._callbackPluginEventFillRenderTargetTextures(this._eventInfo), this._renderTargets)
-          }
-          get hasRenderTargetTextures() {
-            return !!(WW.ReflectionTextureEnabled && this._reflectionTexture && this._reflectionTexture.isRenderTarget) || (!!(WW.RefractionTextureEnabled && this._refractionTexture && this._refractionTexture.isRenderTarget) || this._cacheHasRenderTargetTextures)
-          }
-          getClassName() {
-            return "StandardMaterial"
-          }
-          needAlphaBlending() {
-            return this._hasTransparencyMode ? this._transparencyModeIsBlend : !this._disableAlphaBlending && (this.alpha < 1 || null != this._opacityTexture || this._shouldUseAlphaFromDiffuseTexture() || this._opacityFresnelParameters && this._opacityFresnelParameters.isEnabled)
-          }
-          needAlphaTesting() {
-            return this._hasTransparencyMode ? this._transparencyModeIsTest : this._hasAlphaChannel() && (null == this._transparencyMode || this._transparencyMode === xW.d.MATERIAL_ALPHATEST)
-          }
-          _shouldUseAlphaFromDiffuseTexture() {
-            return null != this._diffuseTexture && this._diffuseTexture.hasAlpha && this._useAlphaFromDiffuseTexture && this._transparencyMode !== xW.d.MATERIAL_OPAQUE
-          }
-          _hasAlphaChannel() {
-            return null != this._diffuseTexture && this._diffuseTexture.hasAlpha || null != this._opacityTexture
-          }
-          getAlphaTestTexture() {
-            return this._diffuseTexture
-          }
-          isReadyForSubMesh(iW, OW) {
-            let mW = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-            this._uniformBufferLayoutBuilt || this.buildUniformLayout();
-            const EW = OW._drawWrapper;
-            if (EW.effect && this.isFrozen && EW._wasPreviouslyReady && EW._wasPreviouslyUsingInstances === mW) return !0;
-            OW.materialDefines || (this._callbackPluginEventGeneric(4, this._eventInfo), OW.materialDefines = new oW(this._eventInfo.defineNames));
-            const NW = this.bD(),
-              PW = OW.materialDefines;
-            if (this._isReadyForSubMesh(OW)) return !0;
-            const LW = NW.VA();
-            if (PW._needNormals = (0, MW.U)(NW, iW, PW, !0, this._maxSimultaneousLights, this._disableLighting), !(0, MW.c)(NW, iW, this._maxSimultaneousLights, this._disableLighting)) return !1;
-            (0, MW.$)(NW, PW);
-            const tW = this.needAlphaBlendingForMesh(iW) && this.bD().useOrderIndependentTransparency;
-            if ((0, MW.hb)(NW, PW, this.canRenderToMRT && !tW), (0, MW.db)(NW, PW, tW), YW.d.PrepareDefines(LW.currentRenderPassId, iW, PW), PW._areTexturesDirty) {
-              this._eventInfo.hasRenderTargetTextures = !1, this._callbackPluginEventHasRenderTargetTextures(this._eventInfo), this._cacheHasRenderTargetTextures = this._eventInfo.hasRenderTargetTextures, PW._needUVs = !1;
-              for (let WW = 1; WW <= 6; ++WW) PW["MAINUV" + WW] = !1;
-              if (NW.texturesEnabled) {
-                if (PW.DIFFUSEDIRECTUV = 0, PW.BUMPDIRECTUV = 0, PW.AMBIENTDIRECTUV = 0, PW.OPACITYDIRECTUV = 0, PW.EMISSIVEDIRECTUV = 0, PW.SPECULARDIRECTUV = 0, PW.LIGHTMAPDIRECTUV = 0, this._diffuseTexture && WW.DiffuseTextureEnabled) {
-                  if (!this._diffuseTexture.isReadyOrNotBlocking()) return !1;
-                  (0, MW.W)(this._diffuseTexture, PW, "DIFFUSE")
-                } else PW.DIFFUSE = !1;
-                if (this._ambientTexture && WW.AmbientTextureEnabled) {
-                  if (!this._ambientTexture.isReadyOrNotBlocking()) return !1;
-                  (0, MW.W)(this._ambientTexture, PW, "AMBIENT")
-                } else PW.AMBIENT = !1;
-                if (this._opacityTexture && WW.OpacityTextureEnabled) {
-                  if (!this._opacityTexture.isReadyOrNotBlocking()) return !1;
-                  (0, MW.W)(this._opacityTexture, PW, "OPACITY"), PW.OPACITYRGB = this._opacityTexture.getAlphaFromRGB
-                } else PW.OPACITY = !1;
-                if (this._reflectionTexture && WW.ReflectionTextureEnabled ? (PW.ROUGHNESS = this._roughness > 0, PW.REFLECTIONOVERALPHA = this._useReflectionOverAlpha) : (PW.ROUGHNESS = !1, PW.REFLECTIONOVERALPHA = !1), !(0, MW.R)(NW, this._reflectionTexture, PW)) return !1;
-                if (this._emissiveTexture && WW.EmissiveTextureEnabled) {
-                  if (!this._emissiveTexture.isReadyOrNotBlocking()) return !1;
-                  (0, MW.W)(this._emissiveTexture, PW, "EMISSIVE")
-                } else PW.EMISSIVE = !1;
-                if (this._lightmapTexture && WW.LightmapTextureEnabled) {
-                  if (!this._lightmapTexture.isReadyOrNotBlocking()) return !1;
-                  (0, MW.W)(this._lightmapTexture, PW, "LIGHTMAP"), PW.USELIGHTMAPASSHADOWMAP = this._useLightmapAsShadowmap, PW.RGBDLIGHTMAP = this._lightmapTexture.isRGBD
-                } else PW.LIGHTMAP = !1;
-                if (this._specularTexture && WW.SpecularTextureEnabled) {
-                  if (!this._specularTexture.isReadyOrNotBlocking()) return !1;
-                  (0, MW.W)(this._specularTexture, PW, "SPECULAR"), PW.GLOSSINESS = this._useGlossinessFromSpecularMapAlpha
-                } else PW.SPECULAR = !1;
-                if (NW.VA().getCaps().standardDerivatives && this._bumpTexture && WW.BumpTextureEnabled) {
-                  if (!this._bumpTexture.isReady()) return !1;
-                  (0, MW.W)(this._bumpTexture, PW, "BUMP"), PW.PARALLAX = this._useParallax, PW.PARALLAX_RHS = NW.useRightHandedSystem, PW.PARALLAXOCCLUSION = this._useParallaxOcclusion, PW.OBJECTSPACE_NORMALMAP = this._useObjectSpaceNormalMap
-                } else PW.BUMP = !1, PW.PARALLAX = !1, PW.PARALLAX_RHS = !1, PW.PARALLAXOCCLUSION = !1;
-                if (this._refractionTexture && WW.RefractionTextureEnabled) {
-                  if (!this._refractionTexture.isReadyOrNotBlocking()) return !1;
-                  PW._needUVs = !0, PW.REFRACTION = !0, PW.REFRACTIONMAP_3D = this._refractionTexture.isCube, PW.RGBDREFRACTION = this._refractionTexture.isRGBD, PW.USE_LOCAL_REFRACTIONMAP_CUBIC = !!this._refractionTexture.boundingBoxSize
-                } else PW.REFRACTION = !1;
-                PW.TWOSIDEDLIGHTING = !this._backFaceCulling && this._twoSidedLighting
-              } else PW.DIFFUSE = !1, PW.AMBIENT = !1, PW.OPACITY = !1, PW.REFLECTION = !1, PW.EMISSIVE = !1, PW.LIGHTMAP = !1, PW.BUMP = !1, PW.REFRACTION = !1;
-              PW.ALPHAFROMDIFFUSE = this._shouldUseAlphaFromDiffuseTexture(), PW.EMISSIVEASILLUMINATION = this._useEmissiveAsIllumination, PW.LINKEMISSIVEWITHDIFFUSE = this._linkEmissiveWithDiffuse, PW.SPECULAROVERALPHA = this._useSpecularOverAlpha, PW.PREMULTIPLYALPHA = 7 === this.alphaMode || 8 === this.alphaMode, PW.ALPHATEST_AFTERALLALPHACOMPUTATIONS = null !== this.transparencyMode, PW.ALPHABLEND = null === this.transparencyMode || this.needAlphaBlendingForMesh(iW), PW.TEXTURE_REPETITION_MODE = LW.version > 1 || LW.isWebGPU ? this.textureRepetitionMode : 0
-            }
-            if (this._eventInfo.isReadyForSubMesh = !0, this._eventInfo.defines = PW, this._eventInfo.subMesh = OW, this._callbackPluginEventIsReadyForSubMesh(this._eventInfo), !this._eventInfo.isReadyForSubMesh) return !1;
-            if (PW._areImageProcessingDirty && this._imageProcessingConfiguration) {
-              if (!this._imageProcessingConfiguration.isReady()) return !1;
-              this._imageProcessingConfiguration.prepareDefines(PW), PW.IS_REFLECTION_LINEAR = null != this.reflectionTexture && !this.reflectionTexture.gammaSpace, PW.IS_REFRACTION_LINEAR = null != this.refractionTexture && !this.refractionTexture.gammaSpace
-            }
-            if (PW._areFresnelDirty && (WW.FresnelEnabled ? (this._diffuseFresnelParameters || this._opacityFresnelParameters || this._emissiveFresnelParameters || this._refractionFresnelParameters || this._reflectionFresnelParameters) && (PW.DIFFUSEFRESNEL = this._diffuseFresnelParameters && this._diffuseFresnelParameters.isEnabled, PW.OPACITYFRESNEL = this._opacityFresnelParameters && this._opacityFresnelParameters.isEnabled, PW.REFLECTIONFRESNEL = this._reflectionFresnelParameters && this._reflectionFresnelParameters.isEnabled, PW.REFLECTIONFRESNELFROMSPECULAR = this._useReflectionFresnelFromSpecular, PW.REFRACTIONFRESNEL = this._refractionFresnelParameters && this._refractionFresnelParameters.isEnabled, PW.EMISSIVEFRESNEL = this._emissiveFresnelParameters && this._emissiveFresnelParameters.isEnabled, PW._needNormals = !0, PW.FRESNEL = !0) : PW.FRESNEL = !1), PW.AREALIGHTUSED || PW.CLUSTLIGHT_BATCH)
-              for (let WW = 0; WW < iW.lightSources.length; WW++)
-                if (!iW.lightSources[WW]._isReady()) return !1;
-            (0, MW.Z)(iW, NW, this._useLogarithmicDepth, this.pointsCloud, this.fogEnabled, this.needAlphaTestingForMesh(iW), PW, this._applyDecalMapAfterDetailMap, this._useVertexPulling, OW.getRenderingMesh(), this._isVertexOutputInvariant), (0, MW.O)(NW, LW, this, PW, mW, null, OW.getRenderingMesh().hasThinInstances), this._eventInfo.defines = PW, this._eventInfo.mesh = iW, this._callbackPluginEventPrepareDefinesBeforeAttributes(this._eventInfo), (0, MW.M)(iW, PW, !0, !0, !0), this._callbackPluginEventPrepareDefines(this._eventInfo);
-            let xW = !1;
-            if (PW.isDirty) {
-              const mW = PW._areLightsDisposed;
-              PW.markAsProcessed();
-              const EW = new jW.e;
-              PW.REFLECTION && EW.addFallback(0, "REFLECTION"), PW.SPECULAR && EW.addFallback(0, "SPECULAR"), PW.BUMP && EW.addFallback(0, "BUMP"), PW.PARALLAX && EW.addFallback(1, "PARALLAX"), PW.PARALLAX_RHS && EW.addFallback(1, "PARALLAX_RHS"), PW.PARALLAXOCCLUSION && EW.addFallback(0, "PARALLAXOCCLUSION"), PW.SPECULAROVERALPHA && EW.addFallback(0, "SPECULAROVERALPHA"), PW.FOG && EW.addFallback(1, "FOG"), PW.POINTSIZE && EW.addFallback(0, "POINTSIZE"), PW.LOGARITHMICDEPTH && EW.addFallback(0, "LOGARITHMICDEPTH"), (0, MW.w)(PW, EW, this._maxSimultaneousLights), PW.SPECULARTERM && EW.addFallback(0, "SPECULARTERM"), PW.DIFFUSEFRESNEL && EW.addFallback(1, "DIFFUSEFRESNEL"), PW.OPACITYFRESNEL && EW.addFallback(2, "OPACITYFRESNEL"), PW.REFLECTIONFRESNEL && EW.addFallback(3, "REFLECTIONFRESNEL"), PW.EMISSIVEFRESNEL && EW.addFallback(4, "EMISSIVEFRESNEL"), PW.FRESNEL && EW.addFallback(4, "FRESNEL"), PW.MULTIVIEW && EW.addFallback(0, "MULTIVIEW");
-              const tW = [cW.k.PositionKind];
-              PW.NORMAL && tW.push(cW.k.NormalKind), PW.TANGENT && tW.push(cW.k.TangentKind);
-              for (let WW = 1; WW <= 6; ++WW) PW["UV" + WW] && tW.push(`uv${1===WW?"":WW}`);
-              PW.VERTEXCOLOR && tW.push(cW.k.ColorKind), (0, MW.B)(tW, iW, PW, EW), (0, MW.F)(tW, PW), (0, MW.I)(tW, iW, PW), (0, MW.z)(tW, iW, PW);
-              let lW = "default";
-              const AW = ["world", "view", "viewProjection", "vEyePosition", "vLightsType", "vAmbientColor", "vDiffuseColor", "vSpecularColor", "vEmissiveColor", "visibility", "vFogInfos", "vFogColor", "pointSize", "vDiffuseInfos", "vAmbientInfos", "vOpacityInfos", "vEmissiveInfos", "vSpecularInfos", "vBumpInfos", "vLightmapInfos", "vRefractionInfos", "mBones", "diffuseMatrix", "ambientMatrix", "opacityMatrix", "emissiveMatrix", "specularMatrix", "bumpMatrix", "normalMatrix", "lightmapMatrix", "refractionMatrix", "diffuseLeftColor", "diffuseRightColor", "opacityParts", "reflectionLeftColor", "reflectionRightColor", "emissiveLeftColor", "emissiveRightColor", "refractionLeftColor", "refractionRightColor", "vRefractionPosition", "vRefractionSize", "logarithmicDepthConstant", "vTangentSpaceParams", "alphaCutOff", "boneTextureInfo", "morphTargetTextureInfo", "morphTargetTextureIndices", "cameraInfo", "vTextureRepetitionHexTilingParams"],
-                bW = ["diffuseSampler", "ambientSampler", "opacitySampler", "reflectionCubeSampler", "reflection2DSampler", "emissiveSampler", "specularSampler", "bumpSampler", "lightmapSampler", "refractionCubeSampler", "refraction2DSampler", "boneSampler", "morphTargets", "oitDepthSampler", "oitFrontColorSampler", "areaLightsLTC1Sampler", "areaLightsLTC2Sampler"];
-              (0, MW.jb)(AW, bW, !1);
-              const UW = ["Material", "Scene", "Mesh"],
-                KW = {
-                  maxSimultaneousLights: this._maxSimultaneousLights,
-                  maxSimultaneousMorphTargets: PW.NUM_MORPH_INFLUENCERS
-                };
-              if (this._eventInfo.fallbacks = EW, this._eventInfo.fallbackRank = 0, this._eventInfo.defines = PW, this._eventInfo.uniforms = AW, this._eventInfo.attributes = tW, this._eventInfo.samplers = bW, this._eventInfo.uniformBuffersNames = UW, this._eventInfo.customCode = void 0, this._eventInfo.mesh = iW, this._eventInfo.indexParameters = KW, this._callbackPluginEventGeneric(128, this._eventInfo), YW.d.AddUniformsAndSamplers(AW, bW), wW.e.AddUniforms(AW), wW.e.AddSamplers(bW), ZW.e && (ZW.e.PrepareUniforms(AW, PW), ZW.e.PrepareSamplers(bW, PW)), (0, MW.mb)({
-                  uniformsNames: AW,
-                  uniformBuffersNames: UW,
-                  samplers: bW,
-                  defines: PW,
-                  maxSimultaneousLights: this._maxSimultaneousLights,
-                  shaderLanguage: this._shaderLanguage
-                }), (0, kW.d)(AW), this._useVertexPulling) {
-                const WW = OW.getRenderingMesh(),
-                  iW = WW?.geometry;
-                iW && (this._vertexPullingMetadata = (0, sW.c)(iW), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((WW, iW) => {
-                  AW.push(`vp_${iW}_info`)
-                })))
-              } else this._vertexPullingMetadata = null;
-              const SW = {};
-              this.customShaderNameResolve && (lW = this.customShaderNameResolve(lW, AW, UW, bW, PW, tW, SW));
-              const yW = PW.toString(),
-                TW = OW.effect,
-                JW = NW.VA().createEffect(lW, {
-                  attributes: tW,
-                  uniformsNames: AW,
-                  uniformBuffersNames: UW,
-                  samplers: bW,
-                  defines: yW,
-                  fallbacks: EW,
-                  onCompiled: this.onCompiled,
-                  onError: this.onError,
-                  indexParameters: KW,
-                  processFinalCode: SW.processFinalCode,
-                  processCodeAfterIncludes: this._eventInfo.customCode,
-                  multiTarget: PW.PREPASS,
-                  shaderLanguage: this._shaderLanguage,
-                  extraInitializationsAsync: WW._ShaderLoader.getLoadCallback(this._shaderLanguage)
-                }, LW);
-              if (this._eventInfo.customCode = void 0, JW)
-                if (this._onEffectCreatedObservable && (nW.effect = JW, nW.subMesh = OW, this._onEffectCreatedObservable.notifyObservers(nW)), this.allowShaderHotSwapping && TW && !JW.isReady()) {
-                  if (PW.markAsUnprocessed(), xW = this.isFrozen, mW) return PW._areLightsDisposed = !0, !1
-                } else NW.resetCachedMaterial(), OW.setEffect(JW, PW, this._materialContext)
-            }
-            return !(!OW.effect || !OW.effect.isReady()) && (PW._renderId = NW.getRenderId(), EW._wasPreviouslyReady = !xW, EW._wasPreviouslyUsingInstances = mW, this._checkScenePerformancePriority(), !0)
-          }
-          buildUniformLayout() {
-            const WW = this._uniformBuffer;
-            WW.addUniform("diffuseLeftColor", 4), WW.addUniform("diffuseRightColor", 4), WW.addUniform("opacityParts", 4), WW.addUniform("reflectionLeftColor", 4), WW.addUniform("reflectionRightColor", 4), WW.addUniform("refractionLeftColor", 4), WW.addUniform("refractionRightColor", 4), WW.addUniform("emissiveLeftColor", 4), WW.addUniform("emissiveRightColor", 4), WW.addUniform("vDiffuseInfos", 2), WW.addUniform("vAmbientInfos", 2), WW.addUniform("vOpacityInfos", 2), WW.addUniform("vEmissiveInfos", 2), WW.addUniform("vLightmapInfos", 2), WW.addUniform("vSpecularInfos", 2), WW.addUniform("vBumpInfos", 3), WW.addUniform("diffuseMatrix", 16), WW.addUniform("ambientMatrix", 16), WW.addUniform("opacityMatrix", 16), WW.addUniform("emissiveMatrix", 16), WW.addUniform("lightmapMatrix", 16), WW.addUniform("specularMatrix", 16), WW.addUniform("bumpMatrix", 16), WW.addUniform("vTangentSpaceParams", 2), WW.addUniform("pointSize", 1), WW.addUniform("alphaCutOff", 1), WW.addUniform("refractionMatrix", 16), WW.addUniform("vRefractionInfos", 4), WW.addUniform("vRefractionPosition", 3), WW.addUniform("vRefractionSize", 3), WW.addUniform("vSpecularColor", 4), WW.addUniform("vEmissiveColor", 3), WW.addUniform("vDiffuseColor", 4), WW.addUniform("vAmbientColor", 3), WW.addUniform("cameraInfo", 4), WW.addUniform("vTextureRepetitionHexTilingParams", 4), (0, MW.ib)(WW, !1, !0), super.buildUniformLayout()
-          }
-          bindForSubMesh(iW, OW, mW) {
-            const EW = this.bD(),
-              NW = mW.materialDefines;
-            if (!NW) return;
-            const cW = mW.effect;
-            if (!cW) return;
-            this._activeEffect = cW, OW.getMeshUniformBuffer().bindToEffect(cW, "Mesh"), OW.transferToEffect(iW), this._uniformBuffer.bindToEffect(cW, "Material"), this.prePassConfiguration.bindForSubMesh(this._activeEffect, EW, OW, iW, this.isFrozen), YW.d.Bind(EW.VA().currentRenderPassId, this._activeEffect, OW, iW, this);
-            const wW = EW.activeCamera;
-            wW ? this._uniformBuffer.updateFloat4("cameraInfo", wW.minZ, wW.maxZ, 0, 0) : this._uniformBuffer.updateFloat4("cameraInfo", 0, 0, 0, 0);
-            const tW = this.textureRepetitionHexTilingParams;
-            this._uniformBuffer.updateFloat4("vTextureRepetitionHexTilingParams", tW[0], tW[1], tW[2], tW[3]), this._eventInfo.subMesh = mW, this._callbackPluginEventHardBindForSubMesh(this._eventInfo), NW.OBJECTSPACE_NORMALMAP && (iW.toNormalMatrix(this._normalMatrix), this.bindOnlyNormalMatrix(this._normalMatrix));
-            const ZW = this._mustRebind(EW, cW, mW, OW.visibility),
-              xW = EW.VA()._features.needToAlwaysBindUniformBuffers;
-            (0, MW.f)(OW, cW), this._vertexPullingMetadata && (0, sW.b)(cW, this._vertexPullingMetadata);
-            const lW = this._uniformBuffer;
-            if (ZW) {
-              if (this.bindViewProjection(cW), !lW.useUbo || !this.isFrozen || !lW.isSync || mW._drawWrapper._forceRebindOnNextCall) {
-                if (WW.FresnelEnabled && NW.FRESNEL) {
-                  if (this.diffuseFresnelParameters && this.diffuseFresnelParameters.isEnabled && (lW.updateColor4("diffuseLeftColor", this.diffuseFresnelParameters.leftColor, this.diffuseFresnelParameters.power), lW.updateColor4("diffuseRightColor", this.diffuseFresnelParameters.rightColor, this.diffuseFresnelParameters.bias)), this.opacityFresnelParameters && this.opacityFresnelParameters.isEnabled) {
-                    const WW = LW.j.Color3[0];
-                    WW.set(this.opacityFresnelParameters.leftColor.toLuminance(), this.opacityFresnelParameters.rightColor.toLuminance(), this.opacityFresnelParameters.bias), lW.updateColor4("opacityParts", WW, this.opacityFresnelParameters.power)
-                  }
-                  this.reflectionFresnelParameters && this.reflectionFresnelParameters.isEnabled && (lW.updateColor4("reflectionLeftColor", this.reflectionFresnelParameters.leftColor, this.reflectionFresnelParameters.power), lW.updateColor4("reflectionRightColor", this.reflectionFresnelParameters.rightColor, this.reflectionFresnelParameters.bias)), this.refractionFresnelParameters && this.refractionFresnelParameters.isEnabled && (lW.updateColor4("refractionLeftColor", this.refractionFresnelParameters.leftColor, this.refractionFresnelParameters.power), lW.updateColor4("refractionRightColor", this.refractionFresnelParameters.rightColor, this.refractionFresnelParameters.bias)), this.emissiveFresnelParameters && this.emissiveFresnelParameters.isEnabled && (lW.updateColor4("emissiveLeftColor", this.emissiveFresnelParameters.leftColor, this.emissiveFresnelParameters.power), lW.updateColor4("emissiveRightColor", this.emissiveFresnelParameters.rightColor, this.emissiveFresnelParameters.bias))
-                }
-                if (NW.ALPHATEST && lW.updateFloat("alphaCutOff", this.alphaCutOff), EW.texturesEnabled && (this._diffuseTexture && WW.DiffuseTextureEnabled && (lW.updateFloat2("vDiffuseInfos", this._diffuseTexture.coordinatesIndex, this._diffuseTexture.level), (0, MW.v)(this._diffuseTexture, lW, "diffuse")), this._ambientTexture && WW.AmbientTextureEnabled && (lW.updateFloat2("vAmbientInfos", this._ambientTexture.coordinatesIndex, this._ambientTexture.level), (0, MW.v)(this._ambientTexture, lW, "ambient")), this._opacityTexture && WW.OpacityTextureEnabled && (lW.updateFloat2("vOpacityInfos", this._opacityTexture.coordinatesIndex, this._opacityTexture.level), (0, MW.v)(this._opacityTexture, lW, "opacity")), (0, MW.h)(EW, NW, lW, LW.b.White(), this._reflectionTexture, !1, !1, !0, !1, !1, !1, this.roughness), this._reflectionTexture && WW.ReflectionTextureEnabled || lW.updateFloat2("vReflectionInfos", 0, this.roughness), this._emissiveTexture && WW.EmissiveTextureEnabled && (lW.updateFloat2("vEmissiveInfos", this._emissiveTexture.coordinatesIndex, this._emissiveTexture.level), (0, MW.v)(this._emissiveTexture, lW, "emissive")), this._lightmapTexture && WW.LightmapTextureEnabled && (lW.updateFloat2("vLightmapInfos", this._lightmapTexture.coordinatesIndex, this._lightmapTexture.level), (0, MW.v)(this._lightmapTexture, lW, "lightmap")), this._specularTexture && WW.SpecularTextureEnabled && (lW.updateFloat2("vSpecularInfos", this._specularTexture.coordinatesIndex, this._specularTexture.level), (0, MW.v)(this._specularTexture, lW, "specular")), this._bumpTexture && EW.VA().getCaps().standardDerivatives && WW.BumpTextureEnabled && (lW.updateFloat3("vBumpInfos", this._bumpTexture.coordinatesIndex, 1 / this._bumpTexture.level, this.parallaxScaleBias), (0, MW.v)(this._bumpTexture, lW, "bump"), EW._mirroredCameraPosition ? lW.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? 1 : -1, this._invertNormalMapY ? 1 : -1) : lW.updateFloat2("vTangentSpaceParams", this._invertNormalMapX ? -1 : 1, this._invertNormalMapY ? -1 : 1)), this._refractionTexture && WW.RefractionTextureEnabled)) {
-                  let WW = 1;
-                  if (this._refractionTexture.isCube || (lW.tWW("refractionMatrix", this._refractionTexture.getReflectionTextureMatrix()), this._refractionTexture.depth && (WW = this._refractionTexture.depth)), lW.updateFloat4("vRefractionInfos", this._refractionTexture.level, this.indexOfRefraction, WW, this.invertRefractionY ? -1 : 1), this._refractionTexture.boundingBoxSize) {
-                    const WW = this._refractionTexture;
-                    lW.updateVector3("vRefractionPosition", WW.boundingBoxPosition), lW.updateVector3("vRefractionSize", WW.boundingBoxSize)
-                  }
-                }
-                this.pointsCloud && lW.updateFloat("pointSize", this.pointSize), lW.updateColor4("vSpecularColor", this.specularColor, this.specularPower), lW.updateColor3("vEmissiveColor", WW.EmissiveTextureEnabled ? this.emissiveColor : LW.b.BlackReadOnly), lW.updateColor4("vDiffuseColor", this.diffuseColor, this.alpha), EW.ambientColor.multiplyToRef(this.ambientColor, this._globalAmbientColor), lW.updateColor3("vAmbientColor", this._globalAmbientColor)
-              }
-              EW.texturesEnabled && (this._diffuseTexture && WW.DiffuseTextureEnabled && cW.setTexture("diffuseSampler", this._diffuseTexture), this._ambientTexture && WW.AmbientTextureEnabled && cW.setTexture("ambientSampler", this._ambientTexture), this._opacityTexture && WW.OpacityTextureEnabled && cW.setTexture("opacitySampler", this._opacityTexture), this._reflectionTexture && WW.ReflectionTextureEnabled && (this._reflectionTexture.isCube ? cW.setTexture("reflectionCubeSampler", this._reflectionTexture) : cW.setTexture("reflection2DSampler", this._reflectionTexture)), this._emissiveTexture && WW.EmissiveTextureEnabled && cW.setTexture("emissiveSampler", this._emissiveTexture), this._lightmapTexture && WW.LightmapTextureEnabled && cW.setTexture("lightmapSampler", this._lightmapTexture), this._specularTexture && WW.SpecularTextureEnabled && cW.setTexture("specularSampler", this._specularTexture), this._bumpTexture && EW.VA().getCaps().standardDerivatives && WW.BumpTextureEnabled && cW.setTexture("bumpSampler", this._bumpTexture), this._refractionTexture && WW.RefractionTextureEnabled && (this._refractionTexture.isCube ? cW.setTexture("refractionCubeSampler", this._refractionTexture) : cW.setTexture("refraction2DSampler", this._refractionTexture))), this.bD().useOrderIndependentTransparency && this.needAlphaBlendingForMesh(OW) && this.bD().depthPeelingRenderer.bind(cW), this._eventInfo.subMesh = mW, this._callbackPluginEventBindForSubMesh(this._eventInfo), (0, kW.g)(cW, this, EW), this.bindEyePosition(cW)
-            } else xW && (this._needToBindSceneUbo = !0);
-            !ZW && this.isFrozen && !xW || !EW.lightsEnabled || this._disableLighting || (0, MW.l)(EW, OW, cW, NW, this._maxSimultaneousLights), !ZW && this.isFrozen || ((EW.fogEnabled && OW.applyFog && EW.fogMode !== PW.i.FOGMODE_NONE || this._reflectionTexture || this._refractionTexture || OW.receiveShadows || NW.PREPASS || NW.CLUSTLIGHT_BATCH) && this.bindView(cW), (0, MW.g)(EW, OW, cW), NW.NUM_MORPH_INFLUENCERS && (0, MW.r)(OW, cW), NW.BAKED_VERTEX_ANIMATION_TEXTURE && OW.bakedVertexAnimationManager?.bind(cW, NW.INSTANCES), this.useLogarithmicDepth && (0, MW.p)(NW, cW, EW), this._imageProcessingConfiguration && !this._imageProcessingConfiguration.applyByPostProcess && this._imageProcessingConfiguration.bind(this._activeEffect)), this._afterBind(OW, this._activeEffect, mW), lW.update()
-          }
-          _canBindRunFollower(iW, OW, mW, EW, NW) {
-            const PW = iW.prePassRenderer;
-            return this.isFrozen && this._storeEffectOnSubMeshes && this._uniformBufferLayoutBuilt && !this._needToBindSceneUbo && this.isReadyForSubMesh === WW.prototype.isReadyForSubMesh && this.bindForSubMesh === WW.prototype.bindForSubMesh && this._mustRebind === AW.e.prototype._mustRebind && !(!this.backFaceCulling && this.separateCullingPass) && !(this.pluginManager && 0 !== this.pluginManager._activePluginsForExtraEvents.length) && !this._vertexPullingMetadata && !OW._features.needToAlwaysBindUniformBuffers && !(PW && PW.enabled && PW.currentRTisSceneRT) && !YW.d._Configurations[OW.currentRenderPassId] && !EW.materialDefines?.OBJECTSPACE_NORMALMAP && !mW.skeleton && !NW._bonesComputationForcedToCPU
-          }
-          _bindRunFollower(WW, iW, OW, mW) {
-            this._activeEffect = mW, iW.getMeshUniformBuffer().bindToEffect(mW, "Mesh"), iW.transferToEffect(WW);
-            const EW = this._uniformBuffer;
-            EW.bindToEffect(mW, "Material");
-            const NW = this._scene.activeCamera;
-            NW ? EW.updateFloat4("cameraInfo", NW.minZ, NW.maxZ, 0, 0) : EW.updateFloat4("cameraInfo", 0, 0, 0, 0);
-            const PW = this.textureRepetitionHexTilingParams;
-            EW.updateFloat4("vTextureRepetitionHexTilingParams", PW[0], PW[1], PW[2], PW[3]), this._afterBind(iW, mW, OW), EW.update()
-          }
-          getAnimatables() {
-            const WW = super.getAnimatables();
-            return this._diffuseTexture && this._diffuseTexture.animations && this._diffuseTexture.animations.length > 0 && WW.push(this._diffuseTexture), this._ambientTexture && this._ambientTexture.animations && this._ambientTexture.animations.length > 0 && WW.push(this._ambientTexture), this._opacityTexture && this._opacityTexture.animations && this._opacityTexture.animations.length > 0 && WW.push(this._opacityTexture), this._reflectionTexture && this._reflectionTexture.animations && this._reflectionTexture.animations.length > 0 && WW.push(this._reflectionTexture), this._emissiveTexture && this._emissiveTexture.animations && this._emissiveTexture.animations.length > 0 && WW.push(this._emissiveTexture), this._specularTexture && this._specularTexture.animations && this._specularTexture.animations.length > 0 && WW.push(this._specularTexture), this._bumpTexture && this._bumpTexture.animations && this._bumpTexture.animations.length > 0 && WW.push(this._bumpTexture), this._lightmapTexture && this._lightmapTexture.animations && this._lightmapTexture.animations.length > 0 && WW.push(this._lightmapTexture), this._refractionTexture && this._refractionTexture.animations && this._refractionTexture.animations.length > 0 && WW.push(this._refractionTexture), WW
-          }
-          getActiveTextures() {
-            const WW = super.getActiveTextures();
-            return this._diffuseTexture && WW.push(this._diffuseTexture), this._ambientTexture && WW.push(this._ambientTexture), this._opacityTexture && WW.push(this._opacityTexture), this._reflectionTexture && WW.push(this._reflectionTexture), this._emissiveTexture && WW.push(this._emissiveTexture), this._specularTexture && WW.push(this._specularTexture), this._bumpTexture && WW.push(this._bumpTexture), this._lightmapTexture && WW.push(this._lightmapTexture), this._refractionTexture && WW.push(this._refractionTexture), WW
-          }
-          hasTexture(WW) {
-            return !!super.hasTexture(WW) || (this._diffuseTexture === WW || (this._ambientTexture === WW || (this._opacityTexture === WW || (this._reflectionTexture === WW || (this._emissiveTexture === WW || (this._specularTexture === WW || (this._bumpTexture === WW || (this._lightmapTexture === WW || this._refractionTexture === WW))))))))
-          }
-          dispose(WW, iW) {
-            iW && (this._diffuseTexture?.dispose(), this._ambientTexture?.dispose(), this._opacityTexture?.dispose(), this._reflectionTexture?.dispose(), this._emissiveTexture?.dispose(), this._specularTexture?.dispose(), this._bumpTexture?.dispose(), this._lightmapTexture?.dispose(), this._refractionTexture?.dispose()), this._imageProcessingConfiguration && this._imageProcessingObserver && this._imageProcessingConfiguration.onUpdateParameters.remove(this._imageProcessingObserver), super.dispose(WW, iW)
-          }
-          clone(iW) {
-            let OW = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-              mW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
-            const EW = KW.d.Clone((() => new WW(iW, this.bD())), this, {
-              cloneTexturesOnlyOnce: OW
-            });
-            return EW.name = iW, EW.id = iW, this.stencil.copyTo(EW.stencil), this._clonePlugins(EW, mW), EW
-          }
-          static Parse(iW, OW, mW) {
-            const EW = KW.d.Parse((() => new WW(iW.name, OW)), iW, OW, mW);
-            return iW.stencil && EW.stencil.parse(iW.stencil, OW, mW), xW.d._ParsePlugins(iW, EW, OW, mW), EW
-          }
-          static get DiffuseTextureEnabled() {
-            return bW.e.DiffuseTextureEnabled
-          }
-          static set DiffuseTextureEnabled(WW) {
-            bW.e.DiffuseTextureEnabled = WW
-          }
-          static get DetailTextureEnabled() {
-            return bW.e.DetailTextureEnabled
-          }
-          static set DetailTextureEnabled(WW) {
-            bW.e.DetailTextureEnabled = WW
-          }
-          static get AmbientTextureEnabled() {
-            return bW.e.AmbientTextureEnabled
-          }
-          static set AmbientTextureEnabled(WW) {
-            bW.e.AmbientTextureEnabled = WW
-          }
-          static get OpacityTextureEnabled() {
-            return bW.e.OpacityTextureEnabled
-          }
-          static set OpacityTextureEnabled(WW) {
-            bW.e.OpacityTextureEnabled = WW
-          }
-          static get ReflectionTextureEnabled() {
-            return bW.e.ReflectionTextureEnabled
-          }
-          static set ReflectionTextureEnabled(WW) {
-            bW.e.ReflectionTextureEnabled = WW
-          }
-          static get EmissiveTextureEnabled() {
-            return bW.e.EmissiveTextureEnabled
-          }
-          static set EmissiveTextureEnabled(WW) {
-            bW.e.EmissiveTextureEnabled = WW
-          }
-          static get SpecularTextureEnabled() {
-            return bW.e.SpecularTextureEnabled
-          }
-          static set SpecularTextureEnabled(WW) {
-            bW.e.SpecularTextureEnabled = WW
-          }
-          static get BumpTextureEnabled() {
-            return bW.e.BumpTextureEnabled
-          }
-          static set BumpTextureEnabled(WW) {
-            bW.e.BumpTextureEnabled = WW
-          }
-          static get LightmapTextureEnabled() {
-            return bW.e.LightmapTextureEnabled
-          }
-          static set LightmapTextureEnabled(WW) {
-            bW.e.LightmapTextureEnabled = WW
-          }
-          static get RefractionTextureEnabled() {
-            return bW.e.RefractionTextureEnabled
-          }
-          static set RefractionTextureEnabled(WW) {
-            bW.e.RefractionTextureEnabled = WW
-          }
-          static get ColorGradingTextureEnabled() {
-            return bW.e.ColorGradingTextureEnabled
-          }
-          static set ColorGradingTextureEnabled(WW) {
-            bW.e.ColorGradingTextureEnabled = WW
-          }
-          static get FresnelEnabled() {
-            return bW.e.FresnelEnabled
-          }
-          static set FresnelEnabled(WW) {
-            bW.e.FresnelEnabled = WW
-          }
-        }, iW = new WeakMap, tW = new WeakMap, lW = new WeakMap, yW = new WeakMap, TW = new WeakMap, JW = new WeakMap, hW = new WeakMap, HW = new WeakMap, uW = new WeakMap, eW = new WeakMap, vW = new WeakMap, gW = new WeakMap, DW = new WeakMap, VW = new WeakMap, pW = new WeakMap, fW = new WeakMap, CW = new WeakMap, XW = new WeakMap, BW = new WeakMap, qW = new WeakMap, RW = new WeakMap, GW = new WeakMap, IW = new WeakMap, aW = new WeakMap, rW = new WeakMap, zW = new WeakMap, FW = new WeakMap, QW = new WeakMap, Wi = new WeakMap, ii = new WeakMap, Oi = new WeakMap, mi = new WeakMap, (() => {
-          const iW = "function" === typeof Symbol && Symbol.metadata ? Object.create(hO[Symbol.metadata] ?? null) : void 0;
-          Ei = [(0, EW.F)("diffuseTexture")], Ni = [(0, EW.h)("_markAllSubMeshesAsTexturesAndMiscDirty")], Pi = [(0, EW.F)("ambientTexture")], Li = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], ci = [(0, EW.F)("opacityTexture")], wi = [(0, EW.h)("_markAllSubMeshesAsTexturesAndMiscDirty")], ti = [(0, EW.F)("reflectionTexture")], Zi = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], xi = [(0, EW.F)("emissiveTexture")], li = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], Ai = [(0, EW.F)("specularTexture")], bi = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], ji = [(0, EW.F)("bumpTexture")], Ui = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], ki = [(0, EW.F)("lightmapTexture")], si = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], Mi = [(0, EW.F)("refractionTexture")], Ki = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], Si = [(0, EW.n)("ambient")], Yi = [(0, EW.n)("diffuse")], yi = [(0, EW.n)("specular")], Ti = [(0, EW.n)("emissive")], Ji = [(0, EW.M)()], Hi = [(0, EW.M)("useAlphaFromDiffuseTexture")], ni = [() => ({
-            init(WW) {
-              return void 0 === WW && "_useAlphaFromDiffuseTexture" in this || (this._useAlphaFromDiffuseTexture = WW), WW
-            },
-            get() {
-              return this._useAlphaFromDiffuseTexture
-            },
-            set(WW) {
-              this._useAlphaFromDiffuseTexture = WW
-            }
-          })], ui = [(0, EW.M)("useEmissiveAsIllumination")], oi = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], di = [(0, EW.M)("linkEmissiveWithDiffuse")], ei = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], vi = [(0, EW.M)("useSpecularOverAlpha")], gi = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], Di = [(0, EW.M)("useReflectionOverAlpha")], Vi = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], fi = [(0, EW.M)("disableLighting")], Ci = [(0, EW.h)("_markAllSubMeshesAsLightsDirty")], Xi = [(0, EW.M)("useObjectSpaceNormalMap")], Bi = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], qi = [(0, EW.M)("useParallax")], Ri = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], Gi = [(0, EW.M)("useParallaxOcclusion")], Ii = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], ai = [(0, EW.M)()], ri = [(0, EW.M)("roughness")], zi = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], Fi = [(0, EW.M)()], Qi = [(0, EW.M)()], WO = [(0, EW.M)()], iO = [(0, EW.M)("useLightmapAsShadowmap")], OO = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], mO = [(0, EW.t)("diffuseFresnelParameters")], EO = [(0, EW.h)("_markAllSubMeshesAsFresnelDirty")], NO = [(0, EW.t)("opacityFresnelParameters")], PO = [(0, EW.h)("_markAllSubMeshesAsFresnelAndMiscDirty")], LO = [(0, EW.t)("reflectionFresnelParameters")], cO = [(0, EW.h)("_markAllSubMeshesAsFresnelDirty")], wO = [(0, EW.t)("refractionFresnelParameters")], tO = [(0, EW.h)("_markAllSubMeshesAsFresnelDirty")], ZO = [(0, EW.t)("emissiveFresnelParameters")], xO = [(0, EW.h)("_markAllSubMeshesAsFresnelDirty")], lO = [(0, EW.M)("useReflectionFresnelFromSpecular")], AO = [(0, EW.h)("_markAllSubMeshesAsFresnelDirty")], bO = [(0, EW.M)("useGlossinessFromSpecularMapAlpha")], jO = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], UO = [(0, EW.M)("maxSimultaneousLights")], kO = [(0, EW.h)("_markAllSubMeshesAsLightsDirty")], sO = [(0, EW.M)("invertNormalMapX")], MO = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], KO = [(0, EW.M)("invertNormalMapY")], SO = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], YO = [(0, EW.M)("twoSidedLighting")], yO = [(0, EW.h)("_markAllSubMeshesAsTexturesDirty")], TO = [(0, EW.M)("applyDecalMapAfterDetailMap")], JO = [(0, EW.h)("_markAllSubMeshesAsMiscDirty")], (0, mW.e)(WW, null, Ni, {
-            kind: "accessor",
-            name: "diffuseTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "diffuseTexture" in WW,
-              get: WW => WW.diffuseTexture,
-              set: (WW, iW) => {
-                WW.diffuseTexture = iW
-              }
-            },
-            metadata: iW
-          }, uO, oO), (0, mW.e)(WW, null, Li, {
-            kind: "accessor",
-            name: "ambientTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "ambientTexture" in WW,
-              get: WW => WW.ambientTexture,
-              set: (WW, iW) => {
-                WW.ambientTexture = iW
-              }
-            },
-            metadata: iW
-          }, vO, gO), (0, mW.e)(WW, null, wi, {
-            kind: "accessor",
-            name: "opacityTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "opacityTexture" in WW,
-              get: WW => WW.opacityTexture,
-              set: (WW, iW) => {
-                WW.opacityTexture = iW
-              }
-            },
-            metadata: iW
-          }, pO, fO), (0, mW.e)(WW, null, Zi, {
-            kind: "accessor",
-            name: "reflectionTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "reflectionTexture" in WW,
-              get: WW => WW.reflectionTexture,
-              set: (WW, iW) => {
-                WW.reflectionTexture = iW
-              }
-            },
-            metadata: iW
-          }, BO, qO), (0, mW.e)(WW, null, li, {
-            kind: "accessor",
-            name: "emissiveTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "emissiveTexture" in WW,
-              get: WW => WW.emissiveTexture,
-              set: (WW, iW) => {
-                WW.emissiveTexture = iW
-              }
-            },
-            metadata: iW
-          }, IO, aO), (0, mW.e)(WW, null, bi, {
-            kind: "accessor",
-            name: "specularTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "specularTexture" in WW,
-              get: WW => WW.specularTexture,
-              set: (WW, iW) => {
-                WW.specularTexture = iW
-              }
-            },
-            metadata: iW
-          }, FO, QO), (0, mW.e)(WW, null, Ui, {
-            kind: "accessor",
-            name: "bumpTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "bumpTexture" in WW,
-              get: WW => WW.bumpTexture,
-              set: (WW, iW) => {
-                WW.bumpTexture = iW
-              }
-            },
-            metadata: iW
-          }, Om, mm), (0, mW.e)(WW, null, si, {
-            kind: "accessor",
-            name: "lightmapTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "lightmapTexture" in WW,
-              get: WW => WW.lightmapTexture,
-              set: (WW, iW) => {
-                WW.lightmapTexture = iW
-              }
-            },
-            metadata: iW
-          }, Pm, Lm), (0, mW.e)(WW, null, Ki, {
-            kind: "accessor",
-            name: "refractionTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "refractionTexture" in WW,
-              get: WW => WW.refractionTexture,
-              set: (WW, iW) => {
-                WW.refractionTexture = iW
-              }
-            },
-            metadata: iW
-          }, tm, Zm), (0, mW.e)(WW, null, ni, {
-            kind: "accessor",
-            name: "useAlphaFromDiffuseTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "useAlphaFromDiffuseTexture" in WW,
-              get: WW => WW.useAlphaFromDiffuseTexture,
-              set: (WW, iW) => {
-                WW.useAlphaFromDiffuseTexture = iW
-              }
-            },
-            metadata: iW
-          }, ym, Tm), (0, mW.e)(WW, null, oi, {
-            kind: "accessor",
-            name: "useEmissiveAsIllumination",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "useEmissiveAsIllumination" in WW,
-              get: WW => WW.useEmissiveAsIllumination,
-              set: (WW, iW) => {
-                WW.useEmissiveAsIllumination = iW
-              }
-            },
-            metadata: iW
-          }, Hm, nm), (0, mW.e)(WW, null, ei, {
-            kind: "accessor",
-            name: "linkEmissiveWithDiffuse",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "linkEmissiveWithDiffuse" in WW,
-              get: WW => WW.linkEmissiveWithDiffuse,
-              set: (WW, iW) => {
-                WW.linkEmissiveWithDiffuse = iW
-              }
-            },
-            metadata: iW
-          }, dm, em), (0, mW.e)(WW, null, gi, {
-            kind: "accessor",
-            name: "useSpecularOverAlpha",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "useSpecularOverAlpha" in WW,
-              get: WW => WW.useSpecularOverAlpha,
-              set: (WW, iW) => {
-                WW.useSpecularOverAlpha = iW
-              }
-            },
-            metadata: iW
-          }, Vm, pm), (0, mW.e)(WW, null, Vi, {
-            kind: "accessor",
-            name: "useReflectionOverAlpha",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "useReflectionOverAlpha" in WW,
-              get: WW => WW.useReflectionOverAlpha,
-              set: (WW, iW) => {
-                WW.useReflectionOverAlpha = iW
-              }
-            },
-            metadata: iW
-          }, Xm, Bm), (0, mW.e)(WW, null, Ci, {
-            kind: "accessor",
-            name: "disableLighting",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "disableLighting" in WW,
-              get: WW => WW.disableLighting,
-              set: (WW, iW) => {
-                WW.disableLighting = iW
-              }
-            },
-            metadata: iW
-          }, Gm, Im), (0, mW.e)(WW, null, Bi, {
-            kind: "accessor",
-            name: "useObjectSpaceNormalMap",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "useObjectSpaceNormalMap" in WW,
-              get: WW => WW.useObjectSpaceNormalMap,
-              set: (WW, iW) => {
-                WW.useObjectSpaceNormalMap = iW
-              }
-            },
-            metadata: iW
-          }, zm, Fm), (0, mW.e)(WW, null, Ri, {
-            kind: "accessor",
-            name: "useParallax",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "useParallax" in WW,
-              get: WW => WW.useParallax,
-              set: (WW, iW) => {
-                WW.useParallax = iW
-              }
-            },
-            metadata: iW
-          }, iE, OE), (0, mW.e)(WW, null, Ii, {
-            kind: "accessor",
-            name: "useParallaxOcclusion",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "useParallaxOcclusion" in WW,
-              get: WW => WW.useParallaxOcclusion,
-              set: (WW, iW) => {
-                WW.useParallaxOcclusion = iW
-              }
-            },
-            metadata: iW
-          }, NE, PE), (0, mW.e)(WW, null, zi, {
-            kind: "accessor",
-            name: "roughness",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "roughness" in WW,
-              get: WW => WW.roughness,
-              set: (WW, iW) => {
-                WW.roughness = iW
-              }
-            },
-            metadata: iW
-          }, ZE, xE), (0, mW.e)(WW, null, OO, {
-            kind: "accessor",
-            name: "useLightmapAsShadowmap",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "useLightmapAsShadowmap" in WW,
-              get: WW => WW.useLightmapAsShadowmap,
-              set: (WW, iW) => {
-                WW.useLightmapAsShadowmap = iW
-              }
-            },
-            metadata: iW
-          }, KE, SE), (0, mW.e)(WW, null, EO, {
-            kind: "accessor",
-            name: "diffuseFresnelParameters",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "diffuseFresnelParameters" in WW,
-              get: WW => WW.diffuseFresnelParameters,
-              set: (WW, iW) => {
-                WW.diffuseFresnelParameters = iW
-              }
-            },
-            metadata: iW
-          }, TE, JE), (0, mW.e)(WW, null, PO, {
-            kind: "accessor",
-            name: "opacityFresnelParameters",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "opacityFresnelParameters" in WW,
-              get: WW => WW.opacityFresnelParameters,
-              set: (WW, iW) => {
-                WW.opacityFresnelParameters = iW
-              }
-            },
-            metadata: iW
-          }, nE, uE), (0, mW.e)(WW, null, cO, {
-            kind: "accessor",
-            name: "reflectionFresnelParameters",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "reflectionFresnelParameters" in WW,
-              get: WW => WW.reflectionFresnelParameters,
-              set: (WW, iW) => {
-                WW.reflectionFresnelParameters = iW
-              }
-            },
-            metadata: iW
-          }, eE, vE), (0, mW.e)(WW, null, tO, {
-            kind: "accessor",
-            name: "refractionFresnelParameters",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "refractionFresnelParameters" in WW,
-              get: WW => WW.refractionFresnelParameters,
-              set: (WW, iW) => {
-                WW.refractionFresnelParameters = iW
-              }
-            },
-            metadata: iW
-          }, VE, pE), (0, mW.e)(WW, null, xO, {
-            kind: "accessor",
-            name: "emissiveFresnelParameters",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "emissiveFresnelParameters" in WW,
-              get: WW => WW.emissiveFresnelParameters,
-              set: (WW, iW) => {
-                WW.emissiveFresnelParameters = iW
-              }
-            },
-            metadata: iW
-          }, XE, BE), (0, mW.e)(WW, null, AO, {
-            kind: "accessor",
-            name: "useReflectionFresnelFromSpecular",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "useReflectionFresnelFromSpecular" in WW,
-              get: WW => WW.useReflectionFresnelFromSpecular,
-              set: (WW, iW) => {
-                WW.useReflectionFresnelFromSpecular = iW
-              }
-            },
-            metadata: iW
-          }, GE, IE), (0, mW.e)(WW, null, jO, {
-            kind: "accessor",
-            name: "useGlossinessFromSpecularMapAlpha",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "useGlossinessFromSpecularMapAlpha" in WW,
-              get: WW => WW.useGlossinessFromSpecularMapAlpha,
-              set: (WW, iW) => {
-                WW.useGlossinessFromSpecularMapAlpha = iW
-              }
-            },
-            metadata: iW
-          }, zE, FE), (0, mW.e)(WW, null, kO, {
-            kind: "accessor",
-            name: "maxSimultaneousLights",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "maxSimultaneousLights" in WW,
-              get: WW => WW.maxSimultaneousLights,
-              set: (WW, iW) => {
-                WW.maxSimultaneousLights = iW
-              }
-            },
-            metadata: iW
-          }, iN, ON), (0, mW.e)(WW, null, MO, {
-            kind: "accessor",
-            name: "invertNormalMapX",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "invertNormalMapX" in WW,
-              get: WW => WW.invertNormalMapX,
-              set: (WW, iW) => {
-                WW.invertNormalMapX = iW
-              }
-            },
-            metadata: iW
-          }, NN, PN), (0, mW.e)(WW, null, SO, {
-            kind: "accessor",
-            name: "invertNormalMapY",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "invertNormalMapY" in WW,
-              get: WW => WW.invertNormalMapY,
-              set: (WW, iW) => {
-                WW.invertNormalMapY = iW
-              }
-            },
-            metadata: iW
-          }, wN, tN), (0, mW.e)(WW, null, yO, {
-            kind: "accessor",
-            name: "twoSidedLighting",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "twoSidedLighting" in WW,
-              get: WW => WW.twoSidedLighting,
-              set: (WW, iW) => {
-                WW.twoSidedLighting = iW
-              }
-            },
-            metadata: iW
-          }, lN, AN), (0, mW.e)(WW, null, JO, {
-            kind: "accessor",
-            name: "applyDecalMapAfterDetailMap",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "applyDecalMapAfterDetailMap" in WW,
-              get: WW => WW.applyDecalMapAfterDetailMap,
-              set: (WW, iW) => {
-                WW.applyDecalMapAfterDetailMap = iW
-              }
-            },
-            metadata: iW
-          }, UN, kN), (0, mW.e)(null, null, Ei, {
-            kind: "field",
-            name: "_diffuseTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_diffuseTexture" in WW,
-              get: WW => WW._diffuseTexture,
-              set: (WW, iW) => {
-                WW._diffuseTexture = iW
-              }
-            },
-            metadata: iW
-          }, HO, nO), (0, mW.e)(null, null, Pi, {
-            kind: "field",
-            name: "_ambientTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_ambientTexture" in WW,
-              get: WW => WW._ambientTexture,
-              set: (WW, iW) => {
-                WW._ambientTexture = iW
-              }
-            },
-            metadata: iW
-          }, dO, eO), (0, mW.e)(null, null, ci, {
-            kind: "field",
-            name: "_opacityTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_opacityTexture" in WW,
-              get: WW => WW._opacityTexture,
-              set: (WW, iW) => {
-                WW._opacityTexture = iW
-              }
-            },
-            metadata: iW
-          }, DO, VO), (0, mW.e)(null, null, ti, {
-            kind: "field",
-            name: "_reflectionTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_reflectionTexture" in WW,
-              get: WW => WW._reflectionTexture,
-              set: (WW, iW) => {
-                WW._reflectionTexture = iW
-              }
-            },
-            metadata: iW
-          }, CO, XO), (0, mW.e)(null, null, xi, {
-            kind: "field",
-            name: "_emissiveTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_emissiveTexture" in WW,
-              get: WW => WW._emissiveTexture,
-              set: (WW, iW) => {
-                WW._emissiveTexture = iW
-              }
-            },
-            metadata: iW
-          }, RO, GO), (0, mW.e)(null, null, Ai, {
-            kind: "field",
-            name: "_specularTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_specularTexture" in WW,
-              get: WW => WW._specularTexture,
-              set: (WW, iW) => {
-                WW._specularTexture = iW
-              }
-            },
-            metadata: iW
-          }, rO, zO), (0, mW.e)(null, null, ji, {
-            kind: "field",
-            name: "_bumpTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_bumpTexture" in WW,
-              get: WW => WW._bumpTexture,
-              set: (WW, iW) => {
-                WW._bumpTexture = iW
-              }
-            },
-            metadata: iW
-          }, Wm, im), (0, mW.e)(null, null, ki, {
-            kind: "field",
-            name: "_lightmapTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_lightmapTexture" in WW,
-              get: WW => WW._lightmapTexture,
-              set: (WW, iW) => {
-                WW._lightmapTexture = iW
-              }
-            },
-            metadata: iW
-          }, Em, Nm), (0, mW.e)(null, null, Mi, {
-            kind: "field",
-            name: "_refractionTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_refractionTexture" in WW,
-              get: WW => WW._refractionTexture,
-              set: (WW, iW) => {
-                WW._refractionTexture = iW
-              }
-            },
-            metadata: iW
-          }, cm, wm), (0, mW.e)(null, null, Si, {
-            kind: "field",
-            name: "ambientColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "ambientColor" in WW,
-              get: WW => WW.ambientColor,
-              set: (WW, iW) => {
-                WW.ambientColor = iW
-              }
-            },
-            metadata: iW
-          }, xm, lm), (0, mW.e)(null, null, Yi, {
-            kind: "field",
-            name: "diffuseColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "diffuseColor" in WW,
-              get: WW => WW.diffuseColor,
-              set: (WW, iW) => {
-                WW.diffuseColor = iW
-              }
-            },
-            metadata: iW
-          }, Am, bm), (0, mW.e)(null, null, yi, {
-            kind: "field",
-            name: "specularColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "specularColor" in WW,
-              get: WW => WW.specularColor,
-              set: (WW, iW) => {
-                WW.specularColor = iW
-              }
-            },
-            metadata: iW
-          }, jm, Um), (0, mW.e)(null, null, Ti, {
-            kind: "field",
-            name: "emissiveColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "emissiveColor" in WW,
-              get: WW => WW.emissiveColor,
-              set: (WW, iW) => {
-                WW.emissiveColor = iW
-              }
-            },
-            metadata: iW
-          }, km, sm), (0, mW.e)(null, null, Ji, {
-            kind: "field",
-            name: "specularPower",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "specularPower" in WW,
-              get: WW => WW.specularPower,
-              set: (WW, iW) => {
-                WW.specularPower = iW
-              }
-            },
-            metadata: iW
-          }, Mm, Km), (0, mW.e)(null, null, Hi, {
-            kind: "field",
-            name: "_useAlphaFromDiffuseTexture",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_useAlphaFromDiffuseTexture" in WW,
-              get: WW => WW._useAlphaFromDiffuseTexture,
-              set: (WW, iW) => {
-                WW._useAlphaFromDiffuseTexture = iW
-              }
-            },
-            metadata: iW
-          }, Sm, Ym), (0, mW.e)(null, null, ui, {
-            kind: "field",
-            name: "_useEmissiveAsIllumination",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_useEmissiveAsIllumination" in WW,
-              get: WW => WW._useEmissiveAsIllumination,
-              set: (WW, iW) => {
-                WW._useEmissiveAsIllumination = iW
-              }
-            },
-            metadata: iW
-          }, Jm, hm), (0, mW.e)(null, null, di, {
-            kind: "field",
-            name: "_linkEmissiveWithDiffuse",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_linkEmissiveWithDiffuse" in WW,
-              get: WW => WW._linkEmissiveWithDiffuse,
-              set: (WW, iW) => {
-                WW._linkEmissiveWithDiffuse = iW
-              }
-            },
-            metadata: iW
-          }, um, om), (0, mW.e)(null, null, vi, {
-            kind: "field",
-            name: "_useSpecularOverAlpha",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_useSpecularOverAlpha" in WW,
-              get: WW => WW._useSpecularOverAlpha,
-              set: (WW, iW) => {
-                WW._useSpecularOverAlpha = iW
-              }
-            },
-            metadata: iW
-          }, gm, Dm), (0, mW.e)(null, null, Di, {
-            kind: "field",
-            name: "_useReflectionOverAlpha",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_useReflectionOverAlpha" in WW,
-              get: WW => WW._useReflectionOverAlpha,
-              set: (WW, iW) => {
-                WW._useReflectionOverAlpha = iW
-              }
-            },
-            metadata: iW
-          }, fm, Cm), (0, mW.e)(null, null, fi, {
-            kind: "field",
-            name: "_disableLighting",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_disableLighting" in WW,
-              get: WW => WW._disableLighting,
-              set: (WW, iW) => {
-                WW._disableLighting = iW
-              }
-            },
-            metadata: iW
-          }, qm, Rm), (0, mW.e)(null, null, Xi, {
-            kind: "field",
-            name: "_useObjectSpaceNormalMap",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_useObjectSpaceNormalMap" in WW,
-              get: WW => WW._useObjectSpaceNormalMap,
-              set: (WW, iW) => {
-                WW._useObjectSpaceNormalMap = iW
-              }
-            },
-            metadata: iW
-          }, am, rm), (0, mW.e)(null, null, qi, {
-            kind: "field",
-            name: "_useParallax",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_useParallax" in WW,
-              get: WW => WW._useParallax,
-              set: (WW, iW) => {
-                WW._useParallax = iW
-              }
-            },
-            metadata: iW
-          }, Qm, WE), (0, mW.e)(null, null, Gi, {
-            kind: "field",
-            name: "_useParallaxOcclusion",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_useParallaxOcclusion" in WW,
-              get: WW => WW._useParallaxOcclusion,
-              set: (WW, iW) => {
-                WW._useParallaxOcclusion = iW
-              }
-            },
-            metadata: iW
-          }, mE, EE), (0, mW.e)(null, null, ai, {
-            kind: "field",
-            name: "parallaxScaleBias",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "parallaxScaleBias" in WW,
-              get: WW => WW.parallaxScaleBias,
-              set: (WW, iW) => {
-                WW.parallaxScaleBias = iW
-              }
-            },
-            metadata: iW
-          }, LE, cE), (0, mW.e)(null, null, ri, {
-            kind: "field",
-            name: "_roughness",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_roughness" in WW,
-              get: WW => WW._roughness,
-              set: (WW, iW) => {
-                WW._roughness = iW
-              }
-            },
-            metadata: iW
-          }, wE, tE), (0, mW.e)(null, null, Fi, {
-            kind: "field",
-            name: "indexOfRefraction",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "indexOfRefraction" in WW,
-              get: WW => WW.indexOfRefraction,
-              set: (WW, iW) => {
-                WW.indexOfRefraction = iW
-              }
-            },
-            metadata: iW
-          }, lE, AE), (0, mW.e)(null, null, Qi, {
-            kind: "field",
-            name: "invertRefractionY",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "invertRefractionY" in WW,
-              get: WW => WW.invertRefractionY,
-              set: (WW, iW) => {
-                WW.invertRefractionY = iW
-              }
-            },
-            metadata: iW
-          }, bE, jE), (0, mW.e)(null, null, WO, {
-            kind: "field",
-            name: "alphaCutOff",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "alphaCutOff" in WW,
-              get: WW => WW.alphaCutOff,
-              set: (WW, iW) => {
-                WW.alphaCutOff = iW
-              }
-            },
-            metadata: iW
-          }, UE, kE), (0, mW.e)(null, null, iO, {
-            kind: "field",
-            name: "_useLightmapAsShadowmap",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_useLightmapAsShadowmap" in WW,
-              get: WW => WW._useLightmapAsShadowmap,
-              set: (WW, iW) => {
-                WW._useLightmapAsShadowmap = iW
-              }
-            },
-            metadata: iW
-          }, sE, ME), (0, mW.e)(null, null, mO, {
-            kind: "field",
-            name: "_diffuseFresnelParameters",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_diffuseFresnelParameters" in WW,
-              get: WW => WW._diffuseFresnelParameters,
-              set: (WW, iW) => {
-                WW._diffuseFresnelParameters = iW
-              }
-            },
-            metadata: iW
-          }, YE, yE), (0, mW.e)(null, null, NO, {
-            kind: "field",
-            name: "_opacityFresnelParameters",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_opacityFresnelParameters" in WW,
-              get: WW => WW._opacityFresnelParameters,
-              set: (WW, iW) => {
-                WW._opacityFresnelParameters = iW
-              }
-            },
-            metadata: iW
-          }, hE, HE), (0, mW.e)(null, null, LO, {
-            kind: "field",
-            name: "_reflectionFresnelParameters",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_reflectionFresnelParameters" in WW,
-              get: WW => WW._reflectionFresnelParameters,
-              set: (WW, iW) => {
-                WW._reflectionFresnelParameters = iW
-              }
-            },
-            metadata: iW
-          }, oE, dE), (0, mW.e)(null, null, wO, {
-            kind: "field",
-            name: "_refractionFresnelParameters",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_refractionFresnelParameters" in WW,
-              get: WW => WW._refractionFresnelParameters,
-              set: (WW, iW) => {
-                WW._refractionFresnelParameters = iW
-              }
-            },
-            metadata: iW
-          }, gE, DE), (0, mW.e)(null, null, ZO, {
-            kind: "field",
-            name: "_emissiveFresnelParameters",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_emissiveFresnelParameters" in WW,
-              get: WW => WW._emissiveFresnelParameters,
-              set: (WW, iW) => {
-                WW._emissiveFresnelParameters = iW
-              }
-            },
-            metadata: iW
-          }, fE, CE), (0, mW.e)(null, null, lO, {
-            kind: "field",
-            name: "_useReflectionFresnelFromSpecular",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_useReflectionFresnelFromSpecular" in WW,
-              get: WW => WW._useReflectionFresnelFromSpecular,
-              set: (WW, iW) => {
-                WW._useReflectionFresnelFromSpecular = iW
-              }
-            },
-            metadata: iW
-          }, qE, RE), (0, mW.e)(null, null, bO, {
-            kind: "field",
-            name: "_useGlossinessFromSpecularMapAlpha",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_useGlossinessFromSpecularMapAlpha" in WW,
-              get: WW => WW._useGlossinessFromSpecularMapAlpha,
-              set: (WW, iW) => {
-                WW._useGlossinessFromSpecularMapAlpha = iW
-              }
-            },
-            metadata: iW
-          }, aE, rE), (0, mW.e)(null, null, UO, {
-            kind: "field",
-            name: "_maxSimultaneousLights",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_maxSimultaneousLights" in WW,
-              get: WW => WW._maxSimultaneousLights,
-              set: (WW, iW) => {
-                WW._maxSimultaneousLights = iW
-              }
-            },
-            metadata: iW
-          }, QE, WN), (0, mW.e)(null, null, sO, {
-            kind: "field",
-            name: "_invertNormalMapX",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_invertNormalMapX" in WW,
-              get: WW => WW._invertNormalMapX,
-              set: (WW, iW) => {
-                WW._invertNormalMapX = iW
-              }
-            },
-            metadata: iW
-          }, mN, EN), (0, mW.e)(null, null, KO, {
-            kind: "field",
-            name: "_invertNormalMapY",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_invertNormalMapY" in WW,
-              get: WW => WW._invertNormalMapY,
-              set: (WW, iW) => {
-                WW._invertNormalMapY = iW
-              }
-            },
-            metadata: iW
-          }, LN, cN), (0, mW.e)(null, null, YO, {
-            kind: "field",
-            name: "_twoSidedLighting",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_twoSidedLighting" in WW,
-              get: WW => WW._twoSidedLighting,
-              set: (WW, iW) => {
-                WW._twoSidedLighting = iW
-              }
-            },
-            metadata: iW
-          }, ZN, xN), (0, mW.e)(null, null, TO, {
-            kind: "field",
-            name: "_applyDecalMapAfterDetailMap",
-            static: !1,
-            private: !1,
-            access: {
-              has: WW => "_applyDecalMapAfterDetailMap" in WW,
-              get: WW => WW._applyDecalMapAfterDetailMap,
-              set: (WW, iW) => {
-                WW._applyDecalMapAfterDetailMap = iW
-              }
-            },
-            metadata: iW
-          }, bN, jN), iW && Object.defineProperty(WW, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: iW
-          })
-        })(), WW.ForceGLSL = !1, WW._ShaderLoader = new SW.d((() => [Promise.all([OW.e(635), OW.e(634)]).then((() => OW(54047))), Promise.all([OW.e(640), OW.e(636), OW.e(649), OW.e(639)]).then((() => OW(54248)))]), (() => [Promise.all([OW.e(656), OW.e(651)]).then((() => OW(54390))), Promise.all([OW.e(657), OW.e(667), OW.e(653)]).then((() => OW(54581)))])), WW
-      })(),
-      vW = !1;
+    class KC {
+      isTrue(CC) {
+        return !0
+      }
+      static postfixToInfix(CC) {
+        const DC = [];
+        for (const lC of CC)
+          if (void 0 === KC._OperatorPriority[lC]) DC.push(lC);
+          else {
+            const CC = DC[DC.length - 1],
+              oC = DC[DC.length - 2];
+            DC.length -= 2, DC.push(`(${oC}${lC}${CC})`)
+          } return DC[DC.length - 1]
+      }
+      static infixToPostfix(CC) {
+        const DC = KC._InfixToPostfixCache.get(CC);
+        if (DC) return DC.accessTime = Date.now(), DC.result;
+        if (!CC.includes("&&") && !CC.includes("||") && !CC.includes(")") && !CC.includes("(")) return [CC];
+        const lC = [];
+        let oC = -1;
+        const aC = () => {
+            bC = bC.trim(), "" !== bC && (lC.push(bC), bC = "")
+          },
+          PC = CC => {
+            oC < KC._Stack.length - 1 && (KC._Stack[++oC] = CC)
+          },
+          AC = () => KC._Stack[oC],
+          LC = () => -1 === oC ? "!!INVALID EXPRESSION!!" : KC._Stack[oC--];
+        let vC = 0,
+          bC = "";
+        for (; vC < CC.length;) {
+          const DC = CC.charAt(vC),
+            cC = vC < CC.length - 1 ? CC.substring(vC, 2 + vC) : "";
+          if ("(" === DC) bC = "", PC(DC);
+          else if (")" === DC) {
+            for (aC(); - 1 !== oC && "(" !== AC();) lC.push(LC());
+            LC()
+          } else if (KC._OperatorPriority[cC] > 1) {
+            for (aC(); - 1 !== oC && KC._OperatorPriority[AC()] >= KC._OperatorPriority[cC];) lC.push(LC());
+            PC(cC), vC++
+          } else bC += DC;
+          vC++
+        }
+        for (aC(); - 1 !== oC;) "(" === AC() ? LC() : lC.push(LC());
+        return KC._InfixToPostfixCache.size >= KC.InfixToPostfixCacheLimitSize && KC.ClearCache(), KC._InfixToPostfixCache.set(CC, {
+          result: lC,
+          accessTime: Date.now()
+        }), lC
+      }
+      static ClearCache() {
+        const CC = Array.from(KC._InfixToPostfixCache.entries()).sort(((CC, DC) => CC[1].accessTime - DC[1].accessTime));
+        for (let DC = 0; DC < KC.InfixToPostfixCacheCleanupSize; DC++) KC._InfixToPostfixCache.delete(CC[DC][0])
+      }
+    }
+    KC.InfixToPostfixCacheLimitSize = 5e4, KC.InfixToPostfixCacheCleanupSize = 25e3, KC._InfixToPostfixCache = new Map, KC._OperatorPriority = {
+      ")": 0,
+      "(": 1,
+      "||": 2,
+      "&&": 3
+    }, KC._Stack = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
+    class LC extends KC {
+      constructor(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        super(), this.define = CC, this.not = DC
+      }
+      isTrue(CC) {
+        let DC = void 0 !== CC[this.define];
+        return this.not && (DC = !DC), DC
+      }
+    }
+    class vC extends KC {
+      isTrue(CC) {
+        return this.leftOperand.isTrue(CC) || this.rightOperand.isTrue(CC)
+      }
+    }
+    class bC extends KC {
+      isTrue(CC) {
+        return this.leftOperand.isTrue(CC) && this.rightOperand.isTrue(CC)
+      }
+    }
+    class cC extends KC {
+      constructor(CC, DC, lC) {
+        super(), this.define = CC, this.operand = DC, this.testValue = lC
+      }
+      toString() {
+        return `${this.define} ${this.operand} ${this.testValue}`
+      }
+      isTrue(CC) {
+        let DC = !1;
+        const lC = parseInt(void 0 != CC[this.define] ? CC[this.define] : this.define),
+          oC = parseInt(void 0 != CC[this.testValue] ? CC[this.testValue] : this.testValue);
+        if (isNaN(lC) || isNaN(oC)) return !1;
+        switch (this.operand) {
+          case ">":
+            DC = lC > oC;
+            break;
+          case "<":
+            DC = lC < oC;
+            break;
+          case "<=":
+            DC = lC <= oC;
+            break;
+          case ">=":
+            DC = lC >= oC;
+            break;
+          case "==":
+            DC = lC === oC;
+            break;
+          case "!=":
+            DC = lC !== oC
+        }
+        return DC
+      }
+    }
+    var hC = lC(42405),
+      kC = lC(42401);
+    const QC = /defined\s*?\((.+?)\)/g,
+      rC = /defined\s*?\[(.+?)\]/g,
+      yC = /#include\s?<(.+)>(\((.*)\))*(\[(.*)\])*/g,
+      iC = /__decl__/,
+      XC = /light\{X\}.(\w*)/g,
+      RC = /\{X\}/g,
+      EC = [],
+      xC = /(#ifdef)|(#else)|(#elif)|(#endif)|(#ifndef)|(#if)/;
 
-    function gW() {
-      vW || (vW = !0, (0, ZW.g)(), (0, hW.h)("BABYLON.StandardMaterial", eW), PW.i.DefaultMaterialFactory = WW => new eW("default material", WW))
+    function nC(CC) {
+      CC.processor && CC.processor.initializeShaders && CC.processor.initializeShaders(CC.processingContext)
     }
-    Object.getOwnPropertyDescriptor(eW.prototype, "decalMap") || Object.defineProperty(eW.prototype, "decalMap", (0, HW.h)("StandardMaterial", "decalMap"))
-  },
-  41895: (WW, iW, OW) => {
-    function mW(WW) {
-      return class extends WW {
-        constructor() {
-          super(...arguments), this.MAINUV1 = !1, this.MAINUV2 = !1, this.MAINUV3 = !1, this.MAINUV4 = !1, this.MAINUV5 = !1, this.MAINUV6 = !1, this.UV1 = !1, this.UV2 = !1, this.UV3 = !1, this.UV4 = !1, this.UV5 = !1, this.UV6 = !1
+
+    function wC(CC, DC, lC, oC) {
+      DC.processor?.preProcessShaderCode && (CC = DC.processor.preProcessShaderCode(CC, DC.isFragment)), TC(CC, DC, (CC => {
+        DC.processCodeAfterIncludes && (CC = DC.processCodeAfterIncludes(DC.isFragment ? "fragment" : "vertex", CC, DC.defines));
+        const aC = function(CC, DC, lC) {
+          let oC = function(CC, DC) {
+            if (DC.processor?.noPrecision) return CC;
+            const lC = DC.shouldUseHighPrecisionShader; - 1 === CC.indexOf("precision highp float") ? CC = lC ? "precision highp float;\n" + CC : "precision mediump float;\n" + CC : lC || (CC = CC.replace("precision highp float", "precision mediump float"));
+            return CC
+          }(CC, DC);
+          if (!DC.processor) return oC;
+          if (0 === DC.processor.shaderLanguage && -1 !== oC.indexOf("#version 3") && (oC = oC.replace("#version 300 es", ""), !DC.processor.parseGLES3)) return oC;
+          const aC = DC.defines,
+            PC = UC(DC, lC);
+          DC.processor.preProcessor && (oC = DC.processor.preProcessor(oC, aC, PC, DC.isFragment, DC.processingContext));
+          const AC = {};
+          oC = ZC(oC, PC, DC, AC), DC.processor.postProcessor && (oC = DC.processor.postProcessor(oC, aC, DC.isFragment, DC.processingContext, lC ? {
+            drawBuffersExtensionDisabled: !lC.getCaps().drawBuffersExtension
+          } : {}, PC, AC));
+          lC?._features.needShaderCodeInlining && (oC = lC.inlineShaderCode(oC));
+          return oC
+        }(CC, DC, oC);
+        lC(aC, CC)
+      }))
+    }
+
+    function uC(CC, DC, lC) {
+      return lC.processor && lC.processor.finalizeShaders ? lC.processor.finalizeShaders(CC, DC, lC.processingContext) : {
+        vertexCode: CC,
+        fragmentCode: DC
+      }
+    }
+
+    function jC(CC) {
+      const DC = /defined\((.+)\)/.exec(CC);
+      if (DC && DC.length) return new LC(DC[1].trim(), "!" === CC[0]);
+      const lC = ["==", "!=", ">=", "<=", "<", ">"];
+      let oC = "",
+        aC = 0;
+      for (oC of lC)
+        if (aC = CC.indexOf(oC), aC > -1) break;
+      if (-1 === aC) return new LC(CC);
+      const PC = CC.substring(0, aC).trim(),
+        AC = CC.substring(aC + oC.length).trim();
+      return new cC(PC, oC, AC)
+    }
+
+    function SC(CC, DC) {
+      const lC = new AC,
+        oC = CC.substring(0, DC);
+      let aC = CC.substring(DC);
+      return aC = aC.substring(0, (aC.indexOf("//") + 1 || aC.length + 1) - 1).trim(), lC.testExpression = "#ifdef" === oC ? new LC(aC) : "#ifndef" === oC ? new LC(aC, !0) : function(CC) {
+        CC = CC.replace(QC, "defined[$1]");
+        const DC = KC.infixToPostfix(CC),
+          lC = [];
+        for (const aC of DC)
+          if ("||" !== aC && "&&" !== aC) lC.push(aC);
+          else if (lC.length >= 2) {
+          let CC = lC[lC.length - 1],
+            DC = lC[lC.length - 2];
+          lC.length -= 2;
+          const oC = "&&" == aC ? new bC : new vC;
+          "string" === typeof CC && (CC = CC.replace(rC, "defined($1)")), "string" === typeof DC && (DC = DC.replace(rC, "defined($1)")), oC.leftOperand = "string" === typeof DC ? jC(DC) : DC, oC.rightOperand = "string" === typeof CC ? jC(CC) : CC, lC.push(oC)
+        }
+        let oC = lC[lC.length - 1];
+        return "string" === typeof oC && (oC = oC.replace(rC, "defined($1)")), "string" === typeof oC ? jC(oC) : oC
+      }(aC), lC
+    }
+
+    function BC(CC, DC, lC, aC) {
+      let PC;
+      for (; sC(CC, lC, aC);) {
+        PC = CC.currentLine;
+        const AC = PC.substring(0, 5).toLowerCase();
+        if ("#else" === AC) {
+          const lC = new oC;
+          return DC.children.push(lC), void sC(CC, lC, aC)
+        }
+        if ("#elif" === AC) {
+          const CC = SC(PC, 5);
+          DC.children.push(CC), lC = CC
         }
       }
     }
-    OW.d(iW, {
-      d: () => mW
+
+    function sC(CC, DC, lC) {
+      for (; CC.canRead;) {
+        CC.lineIndex++;
+        const aC = CC.currentLine;
+        if (aC.indexOf("#") >= 0) {
+          const oC = xC.exec(aC);
+          if (oC && oC.length) {
+            switch (oC[0]) {
+              case "#ifdef": {
+                const oC = new PC;
+                DC.children.push(oC);
+                const AC = SC(aC, 6);
+                oC.children.push(AC), BC(CC, oC, AC, lC);
+                break
+              }
+              case "#else":
+              case "#elif":
+                return !0;
+              case "#endif":
+                return !1;
+              case "#ifndef": {
+                const oC = new PC;
+                DC.children.push(oC);
+                const AC = SC(aC, 7);
+                oC.children.push(AC), BC(CC, oC, AC, lC);
+                break
+              }
+              case "#if": {
+                const oC = new PC,
+                  AC = SC(aC, 3);
+                DC.children.push(oC), oC.children.push(AC), BC(CC, oC, AC, lC);
+                break
+              }
+            }
+            continue
+          }
+        }
+        const AC = new oC;
+        if (AC.line = aC, DC.children.push(AC), "#" === aC[0] && "d" === aC[1]) {
+          const CC = aC.replace(";", "").split(" ");
+          AC.additionalDefineKey = CC[1], 3 === CC.length && (AC.additionalDefineValue = CC[2])
+        }
+      }
+      return !1
+    }
+
+    function ZC(CC, DC, lC, PC) {
+      const AC = new oC,
+        KC = new aC;
+      return KC.lineIndex = -1, KC.lines = CC.split("\n"), sC(KC, AC, PC), AC.process(DC, lC, PC)
+    }
+
+    function UC(CC, DC) {
+      const lC = CC.defines,
+        oC = {};
+      for (const aC of lC) {
+        const CC = aC.replace("#define", "").replace(";", "").trim().split(" ");
+        oC[CC[0]] = CC.length > 1 ? CC[1] : ""
+      }
+      return 0 === CC.processor?.shaderLanguage && (oC.GL_ES = "true"), oC.__VERSION__ = CC.version, oC[CC.platformName] = "true", (0, kC.l)(oC, DC?.isNDCHalfZRange, DC?.FaC, DC?.useExactSrgbConversions), oC
+    }
+
+    function TC(CC, DC, lC) {
+      let oC;
+      for (EC.length = 0; null !== (oC = yC.exec(CC));) EC.push(oC);
+      let aC = [CC],
+        PC = !1;
+      for (const KC of EC) {
+        let CC = KC[1];
+        if (-1 !== CC.indexOf("__decl__") && (CC = CC.replace(iC, ""), DC.supportsUniformBuffers && (CC = CC.replace("Vertex", "Ubo").replace("Fragment", "Ubo")), CC += "Declaration"), !DC.includesShadersStore[CC]) {
+          const oC = DC.shadersRepository + "ShadersInclude/" + CC + ".fx";
+          return void dC.loadFile(oC, (oC => {
+            DC.includesShadersStore[CC] = oC, TC(aC.join(""), DC, lC)
+          }))
+        } {
+          let lC = DC.includesShadersStore[CC];
+          if (KC[2]) {
+            const CC = KC[3].split(",");
+            for (let DC = 0; DC < CC.length; DC += 2) {
+              const oC = new RegExp(CC[DC], "g"),
+                aC = CC[DC + 1];
+              lC = lC.replace(oC, aC)
+            }
+          }
+          if (KC[4]) {
+            const CC = KC[5];
+            if (-1 !== CC.indexOf("..")) {
+              const oC = CC.split(".."),
+                aC = parseInt(oC[0]);
+              let PC = parseInt(oC[1]),
+                AC = lC.slice(0);
+              lC = "", isNaN(PC) && (PC = DC.indexParameters[oC[1]]);
+              for (let CC = aC; CC < PC; CC++) DC.supportsUniformBuffers || (AC = AC.replace(XC, ((CC, DC) => DC + "{X}"))), lC += AC.replace(RC, CC.toString()) + "\n"
+            } else DC.supportsUniformBuffers || (lC = lC.replace(XC, ((CC, DC) => DC + "{X}"))), lC = lC.replace(RC, CC)
+          }
+          const oC = [];
+          for (const CC of aC) {
+            const DC = CC.split(KC[0]);
+            for (let CC = 0; CC < DC.length - 1; CC++) oC.push(DC[CC]), oC.push(lC);
+            oC.push(DC[DC.length - 1])
+          }
+          aC = oC, PC = PC || lC.indexOf("#include<") >= 0 || lC.indexOf("#include <") >= 0
+        }
+      }
+      EC.length = 0;
+      const AC = aC.join("");
+      PC ? TC(AC.toString(), DC, lC) : lC(AC)
+    }
+    const dC = {
+      loadFile: (CC, DC, lC, oC, aC, PC) => {
+        throw (0, hC.l)("FileTools")
+      }
+    }
+  },
+  42401: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC,
+      i: () => PC,
+      l: () => KC,
+      n: () => AC,
+      p: () => LC
+    });
+    var oC = lC(42405);
+    const aC = {};
+
+    function PC(CC, DC) {
+      return (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "") + (DC ? DC + "\n" : "") + CC
+    }
+
+    function AC(CC, DC, lC, PC, AC, KC, LC) {
+      const vC = LC || aC.loadFile;
+      if (!vC) throw (0, oC.l)("FileTools");
+      return vC(CC, DC, lC, PC, AC, KC)
+    }
+
+    function KC(CC, DC, lC, oC) {
+      if (CC) return DC ? CC.IS_NDC_HALF_ZRANGE = "" : delete CC.IS_NDC_HALF_ZRANGE, lC ? CC.USE_REVERSE_DEPTHBUFFER = "" : delete CC.USE_REVERSE_DEPTHBUFFER, void(oC ? CC.USE_EXACT_SRGB_CONVERSIONS = "" : delete CC.USE_EXACT_SRGB_CONVERSIONS);
+      {
+        let CC = "";
+        return DC && (CC += "#define IS_NDC_HALF_ZRANGE"), lC && (CC && (CC += "\n"), CC += "#define USE_REVERSE_DEPTHBUFFER"), oC && (CC && (CC += "\n"), CC += "#define USE_EXACT_SRGB_CONVERSIONS"), CC
+      }
+    }
+
+    function LC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        oC = arguments.length > 3 ? arguments[3] : void 0;
+      switch (CC) {
+        case 3: {
+          const CC = new Int8Array(DC);
+          return oC && CC.set(new Int8Array(oC)), CC
+        }
+        case 0: {
+          const CC = new Uint8Array(DC);
+          return oC && CC.set(new Uint8Array(oC)), CC
+        }
+        case 4: {
+          const CC = "number" !== typeof DC ? new Int16Array(DC) : new Int16Array(lC ? DC / 2 : DC);
+          return oC && CC.set(new Int16Array(oC)), CC
+        }
+        case 5:
+        case 8:
+        case 9:
+        case 10:
+        case 2: {
+          const CC = "number" !== typeof DC ? new Uint16Array(DC) : new Uint16Array(lC ? DC / 2 : DC);
+          return oC && CC.set(new Uint16Array(oC)), CC
+        }
+        case 6: {
+          const CC = "number" !== typeof DC ? new Int32Array(DC) : new Int32Array(lC ? DC / 4 : DC);
+          return oC && CC.set(new Int32Array(oC)), CC
+        }
+        case 7:
+        case 11:
+        case 12:
+        case 13:
+        case 14:
+        case 15: {
+          const CC = "number" !== typeof DC ? new Uint32Array(DC) : new Uint32Array(lC ? DC / 4 : DC);
+          return oC && CC.set(new Uint32Array(oC)), CC
+        }
+        case 1: {
+          const CC = "number" !== typeof DC ? new Float32Array(DC) : new Float32Array(lC ? DC / 4 : DC);
+          return oC && CC.set(new Float32Array(oC)), CC
+        }
+      }
+      const aC = new Uint8Array(DC);
+      return oC && aC.set(new Uint8Array(oC)), aC
+    }
+  },
+  42405: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => vC,
+      h: () => bC,
+      i: () => LC,
+      l: () => aC
+    });
+    const oC = {};
+
+    function aC(CC) {
+      if (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || !oC[CC]) return oC[CC] = !0, `${CC} needs to be imported before as it contains a side-effect required by your code.`
+    }
+    const PC = {};
+    let AC = !1,
+      KC = 0;
+
+    function LC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const oC = function() {
+        if ((lC || AC) && 0 === KC) {
+          const lC = `${CC}.${DC}`;
+          PC[lC] || (PC[lC] = !0, console.warn(`[Babylon.js] ${lC}() requires a side-effect import. See: https://doc.babylonjs.com/setup/treeshaking`))
+        }
+      };
+      return oC.__isSideEffectStub = !0, oC
+    }
+
+    function vC(CC) {
+      return !!CC && !CC.__isSideEffectStub
+    }
+
+    function bC(CC, DC) {
+      return {
+        get() {},
+        set(CC) {
+          Object.defineProperty(this, DC, {
+            value: CC,
+            writable: !0,
+            configurable: !0,
+            enumerable: !0
+          })
+        },
+        configurable: !0,
+        enumerable: !0
+      }
+    }
+  },
+  42389: (CC, DC, lC) => {
+    function oC() {
+      return "undefined" !== typeof window
+    }
+
+    function aC() {
+      return "undefined" !== typeof navigator
+    }
+
+    function PC() {
+      return "undefined" !== typeof document
+    }
+
+    function AC(CC) {
+      let DC = "",
+        lC = CC.firstChild;
+      for (; lC;) 3 === lC.nodeType && (DC += lC.textContent), lC = lC.nextSibling;
+      return DC
+    }
+    lC.d(DC, {
+      b: () => AC,
+      f: () => PC,
+      i: () => aC,
+      l: () => oC
     })
   },
-  41889: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => mW
+  42601: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => oC,
+      d: () => aC,
+      g: () => PC
     });
-    class mW {
-      constructor(WW, iW) {
-        this._webGL = {
-          load: WW,
-          loaded: !1,
-          loadPromise: null
-        }, this._webGPU = {
-          load: iW,
-          loaded: !1,
-          loadPromise: null
-        }
-      }
-      getLoadCallback(WW) {
-        const iW = 1 === WW ? this._webGPU : this._webGL;
-        return iW.loaded ? void 0 : async () => {
-          await this._loadAsync(iW)
-        }
-      }
-      async _loadAsync(WW) {
-        if (WW.loaded) return;
-        let iW = WW.loadPromise;
-        const OW = null === iW;
-        OW && (iW = Promise.all(WW.load()), WW.loadPromise = iW);
-        let mW = !1;
-        try {
-          await iW, mW = !0
-        } finally {
-          OW && this._completeLoad(WW, mW)
-        }
-      }
-      _completeLoad(WW, iW) {
-        WW.loaded = iW, WW.loadPromise = null
+    class oC extends Error {}
+    oC._setPrototypeOf = Object.setPrototypeOf || ((CC, DC) => (CC.__proto__ = DC, CC));
+    const aC = {
+      MeshInvalidPositionsError: 0,
+      UnsupportedTextureError: 1e3,
+      GLTFLoaderUnexpectedMagicError: 2e3,
+      SceneLoaderError: 3e3,
+      LoadFileError: 4e3,
+      RequestFileError: 4001,
+      ReadFileError: 4002
+    };
+    class PC extends oC {
+      constructor(CC, DC, lC) {
+        super(CC), this.errorCode = DC, this.innerError = lC, this.name = "RuntimeError", oC._setPrototypeOf(this, PC.prototype)
       }
     }
+  },
+  42585: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => UC,
+      e: () => RC,
+      i: () => SC,
+      j: () => sC,
+      k: () => uC,
+      n: () => nC,
+      o: () => wC,
+      q: () => eC,
+      r: () => jC,
+      v: () => EC
+    });
+    var oC = lC(42594),
+      aC = lC(42389),
+      PC = lC(39174);
+    class AC {}
+    AC.FilesToLoad = {};
+    var KC = lC(42601),
+      LC = lC(42605),
+      vC = lC(39165),
+      bC = lC(42401),
+      cC = lC(42411),
+      hC = lC(40814),
+      kC = lC(42417),
+      QC = lC(42614);
+    const rC = new RegExp(/^data:([^,]+\/[^,]+)?;base64,/i);
+    class yC extends KC.g {
+      constructor(CC, DC) {
+        super(CC, KC.d.LoadFileError), this.name = "LoadFileError", KC.c._setPrototypeOf(this, yC.prototype), DC instanceof oC.e ? this.request = DC : this.file = DC
+      }
+    }
+    class iC extends KC.g {
+      constructor(CC, DC) {
+        super(CC, KC.d.RequestFileError), this.request = DC, this.name = "RequestFileError", KC.c._setPrototypeOf(this, iC.prototype)
+      }
+    }
+    class XC extends KC.g {
+      constructor(CC, DC) {
+        super(CC, KC.d.ReadFileError), this.file = DC, this.name = "ReadFileError", KC.c._setPrototypeOf(this, XC.prototype)
+      }
+    }
+    const RC = {
+        DefaultRetryStrategy: class {
+          static ExponentialBackoff() {
+            let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 3,
+              DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500;
+            return (lC, oC, aC) => 0 !== oC.status || aC >= CC || -1 !== lC.indexOf("file:") ? -1 : Math.pow(2, aC) * DC
+          }
+        }.ExponentialBackoff(),
+        BaseUrl: "",
+        CorsBehavior: "anonymous",
+        PreprocessUrl: CC => CC,
+        ScriptBaseUrl: "",
+        ScriptPreprocessUrl: CC => CC,
+        CleanUrl: CC => CC = CC.replace(/#/gm, "%23")
+      },
+      EC = (CC, DC) => {
+        if ((!CC || 0 !== CC.indexOf("data:")) && RC.CorsBehavior)
+          if ("string" === typeof RC.CorsBehavior || RC.CorsBehavior instanceof String) DC.crossOrigin = RC.CorsBehavior;
+          else {
+            const lC = RC.CorsBehavior(CC);
+            lC && (DC.crossOrigin = lC)
+          }
+      },
+      xC = {
+        getRequiredSize: null
+      },
+      nC = function(CC, DC, lC, aC) {
+        let PC, KC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+          bC = arguments.length > 5 ? arguments[5] : void 0,
+          cC = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : vC.b.LastCreatedEngine;
+        if ("undefined" === typeof HTMLImageElement && !cC?._features.forceBitmapOverHTMLImageElement) return lC("LoadImage is only supported in web or BabylonNative environments."), null;
+        if (cC?._features.forceBitmapOverHTMLImageElement && "string" !== typeof CC && "undefined" !== typeof Blob) {
+          let oC;
+          if (CC instanceof Blob) oC = CC;
+          else {
+            const DC = CC instanceof ArrayBuffer ? CC : (0, QC.j)(CC);
+            oC = new Blob([DC], {
+              type: KC
+            })
+          }
+          return cC.createImageBitmap(oC, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none",
+            ...bC
+          }).then(DC).catch((DC => {
+            lC && lC("Error while trying to load image: " + CC, DC)
+          })), null
+        }
+        let hC = !1;
+        if (CC instanceof ArrayBuffer || ArrayBuffer.isView(CC))
+          if ("undefined" !== typeof Blob && "undefined" !== typeof URL) {
+            let DC;
+            DC = CC instanceof ArrayBuffer ? CC : (0, QC.j)(CC), PC = URL.createObjectURL(new Blob([DC], {
+              type: KC
+            })), hC = !0
+          } else PC = `data:${KC};base64,` + (0, LC.g)(CC);
+        else CC instanceof Blob ? (PC = URL.createObjectURL(CC), hC = !0) : (PC = RC.CleanUrl(CC), PC = RC.PreprocessUrl(PC));
+        const kC = DC => {
+          if (lC) {
+            const oC = PC || CC.toString();
+            lC(`Error while trying to load image: ${0===oC.indexOf("http")||oC.length<=128?oC:oC.slice(0,128)+"..."}`, DC)
+          }
+        };
+        if (cC?._features.forceBitmapOverHTMLImageElement) return uC(PC, (oC => {
+          cC.createImageBitmap(new Blob([oC], {
+            type: KC
+          }), {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none",
+            ...bC
+          }).then((CC => {
+            DC(CC), hC && URL.revokeObjectURL(PC)
+          })).catch((DC => {
+            lC && lC("Error while trying to load image: " + CC, DC)
+          }))
+        }), void 0, aC || void 0, !0, ((CC, DC) => {
+          kC(DC)
+        })), null;
+        const rC = new Image;
+        if (xC.getRequiredSize) {
+          const DC = xC.getRequiredSize(CC);
+          DC.width && (rC.width = DC.width), DC.height && (rC.height = DC.height)
+        }
+        EC(PC, rC);
+        const yC = [],
+          iC = () => {
+            for (const CC of yC) CC.target.removeEventListener(CC.name, CC.handler);
+            yC.length = 0
+          };
+        yC.push({
+          target: rC,
+          name: "load",
+          handler: () => {
+            iC(), DC(rC), hC && rC.src && URL.revokeObjectURL(rC.src)
+          }
+        }), yC.push({
+          target: rC,
+          name: "error",
+          handler: CC => {
+            iC(), kC(CC), hC && rC.src && URL.revokeObjectURL(rC.src)
+          }
+        }), yC.push({
+          target: document,
+          name: "securitypolicyviolation",
+          handler: CC => {
+            if (CC.blockedURI !== rC.src || "Pc" === CC.disposition) return;
+            iC();
+            const DC = new Error(`CSP violation of policy ${CC.effectiveDirective} ${CC.blockedURI}. Current policy is ${CC.originalPolicy}`);
+            vC.b.UseFallbackTexture = !1, kC(DC), hC && rC.src && URL.revokeObjectURL(rC.src), rC.src = ""
+          }
+        }), (() => {
+          for (const CC of yC) CC.target.addEventListener(CC.name, CC.handler)
+        })();
+        const XC = "blob:" === PC.substring(0, 5),
+          nC = "data:" === PC.substring(0, 5),
+          wC = () => {
+            XC || nC || !oC.e.IsCustomRequestAvailable ? rC.src = PC : uC(PC, ((CC, DC, lC) => {
+              const oC = new Blob([CC], {
+                  type: !KC && lC ? lC : KC
+                }),
+                aC = URL.createObjectURL(oC);
+              hC = !0, rC.src = aC
+            }), void 0, aC || void 0, !0, ((CC, DC) => {
+              kC(DC)
+            }))
+          },
+          jC = () => {
+            aC && aC.loadImage(PC, rC)
+          };
+        if (!XC && !nC && aC && aC.enableTexturesOffline) aC.open(jC, wC);
+        else {
+          if (-1 !== PC.indexOf("file:")) {
+            const CC = decodeURIComponent(PC.substring(5).toLowerCase());
+            if (AC.FilesToLoad[CC] && "undefined" !== typeof URL) {
+              try {
+                let DC;
+                try {
+                  DC = URL.createObjectURL(AC.FilesToLoad[CC])
+                } catch (SC) {
+                  DC = URL.createObjectURL(AC.FilesToLoad[CC])
+                }
+                rC.src = DC, hC = !0
+              } catch (BC) {
+                rC.src = ""
+              }
+              return rC
+            }
+          }
+          wC()
+        }
+        return rC
+      },
+      wC = (CC, DC, lC, oC, aC) => {
+        const AC = new FileReader,
+          KC = {
+            onCompleteObservable: new PC.c,
+            abort: () => AC.abort()
+          };
+        return AC.onloadend = () => KC.onCompleteObservable.notifyObservers(KC), aC && (AC.onerror = () => {
+          aC(new XC(`Unable to read ${CC.name}`, CC))
+        }), AC.onload = CC => {
+          DC(CC.target.result)
+        }, lC && (AC.onprogress = lC), oC ? AC.readAsArrayBuffer(CC) : AC.readAsText(CC), KC
+      },
+      uC = (CC, DC, lC, oC, aC, LC, vC) => {
+        if (CC.name) return wC(CC, DC, lC, aC, LC ? CC => {
+          LC(void 0, CC)
+        } : void 0);
+        const bC = CC;
+        if (-1 !== bC.indexOf("file:")) {
+          let CC = decodeURIComponent(bC.substring(5).toLowerCase());
+          0 === CC.indexOf("./") && (CC = CC.substring(2));
+          const oC = AC.FilesToLoad[CC];
+          if (oC) return wC(oC, DC, lC, aC, LC ? CC => LC(void 0, new yC(CC.message, CC.file)) : void 0)
+        }
+        const {
+          match: cC,
+          type: QC
+        } = ZC(bC);
+        if (cC) {
+          const CC = {
+            onCompleteObservable: new PC.c,
+            abort: () => () => {}
+          };
+          try {
+            const CC = aC ? UC(bC) : TC(bC);
+            DC(CC, void 0, QC)
+          } catch (KC) {
+            LC ? LC(void 0, KC) : hC.c.Error(KC.message || "Failed to parse the Data URL")
+          }
+          return kC.d.SetImmediate((() => {
+            CC.onCompleteObservable.notifyObservers(CC)
+          })), CC
+        }
+        return jC(bC, ((CC, lC) => {
+          DC(CC, lC?.responseURL, lC?.getResponseHeader("content-type"))
+        }), lC, oC, aC, LC ? CC => {
+          LC(CC.request, new yC(CC.message, CC.request))
+        } : void 0, vC)
+      },
+      jC = (CC, DC, lC, AC, KC, LC, bC) => {
+        null !== AC && (AC ?? (AC = vC.b.LastCreatedScene?.offlineProvider)), CC = RC.CleanUrl(CC), CC = RC.PreprocessUrl(CC);
+        const cC = RC.BaseUrl + CC;
+        let kC = !1;
+        const QC = {
+            onCompleteObservable: new PC.c,
+            abort: () => kC = !0
+          },
+          rC = () => {
+            let CC, PC = new oC.e,
+              AC = null;
+            const vC = () => {
+              PC && (lC && PC.removeEventListener("progress", lC), CC && PC.removeEventListener("readystatechange", CC), PC.removeEventListener("loadend", rC))
+            };
+            let rC = () => {
+              vC(), QC.onCompleteObservable.notifyObservers(QC), QC.onCompleteObservable.clear(), lC = void 0, CC = null, rC = null, LC = void 0, bC = void 0, DC = void 0
+            };
+            QC.abort = () => {
+              kC = !0, rC && rC(), PC && PC.readyState !== (XMLHttpRequest.DONE || 4) && PC.abort(), null !== AC && (clearTimeout(AC), AC = null), PC = null
+            };
+            const yC = CC => {
+                const DC = CC.message || "Unknown error";
+                LC && PC ? LC(new iC(DC, PC)) : hC.c.Error(DC)
+              },
+              XC = hC => {
+                if (PC) {
+                  if (PC.open("GET", cC), bC) try {
+                    bC(PC)
+                  } catch (QC) {
+                    return void yC(QC)
+                  }
+                  KC && (PC.responseType = "arraybuffer"), lC && PC.addEventListener("progress", lC), rC && PC.addEventListener("loadend", rC), CC = () => {
+                    if (!kC && PC && PC.readyState === (XMLHttpRequest.DONE || 4)) {
+                      if (CC && PC.removeEventListener("readystatechange", CC), PC.status >= 200 && PC.status < 300 || 0 === PC.status && (!(0, aC.l)() || BC())) {
+                        const CC = KC ? PC.response : PC.responseText;
+                        if (null !== CC) {
+                          try {
+                            DC && DC(CC, PC)
+                          } catch (QC) {
+                            yC(QC)
+                          }
+                          return
+                        }
+                      }
+                      const lC = RC.DefaultRetryStrategy;
+                      if (lC) {
+                        const CC = lC(cC, PC, hC);
+                        if (-1 !== CC) return vC(), PC = new oC.e, void(AC = setTimeout((() => XC(hC + 1)), CC))
+                      }
+                      const bC = new iC("Error status: " + PC.status + " " + PC.statusText + " - Unable to load " + cC, PC);
+                      LC && LC(bC)
+                    }
+                  }, PC.addEventListener("readystatechange", CC), PC.send()
+                }
+              };
+            XC(0)
+          };
+        if (AC && AC.enableSceneOffline && !CC.startsWith("blob:")) {
+          const oC = CC => {
+              CC && CC.status > 400 ? LC && LC(CC) : rC()
+            },
+            aC = () => {
+              AC && AC.loadFile(RC.BaseUrl + CC, (CC => {
+                !kC && DC && DC(CC), QC.onCompleteObservable.notifyObservers(QC)
+              }), lC ? CC => {
+                !kC && lC && lC(CC)
+              } : void 0, oC, KC)
+            };
+          AC.open(aC, oC)
+        } else rC();
+        return QC
+      },
+      SC = CC => {
+        const {
+          match: DC,
+          type: lC
+        } = ZC(CC);
+        if (DC) return lC || void 0;
+        const oC = CC.lastIndexOf(".");
+        switch (CC.substring(oC + 1).toLowerCase()) {
+          case "glb":
+            return "model/gltf-binary";
+          case "bin":
+            return "application/octet-stream";
+          case "KV":
+            return "model/gltf+json";
+          case "jpg":
+          case "jpeg":
+            return "image/jpeg";
+          case "png":
+            return "image/png";
+          case "webp":
+            return "image/webp";
+          case "ktx":
+            return "image/ktx";
+          case "ktx2":
+            return "image/ktx2";
+          case "avif":
+            return "image/avif";
+          default:
+            return
+        }
+      },
+      BC = () => "undefined" !== typeof location && "file:" === location.protocol,
+      sC = CC => rC.test(CC),
+      ZC = CC => {
+        const DC = rC.exec(CC);
+        if (null === DC || 0 === DC.length) return {
+          match: !1,
+          type: ""
+        };
+        return {
+          match: !0,
+          type: DC[0].replace("data:", "").replace(";base64,", "")
+        }
+      };
+
+    function UC(CC) {
+      return (0, LC.e)(CC.split(",")[1])
+    }
+    const TC = CC => (0, LC.f)(CC.split(",")[1]);
+    let dC;
+    const MC = (CC, DC, lC, oC, aC, PC, AC, KC, LC, vC) => {
+      dC = {
+        DecodeBase64UrlToBinary: CC,
+        DecodeBase64UrlToString: DC,
+        DefaultRetryStrategy: lC.DefaultRetryStrategy,
+        BaseUrl: lC.BaseUrl,
+        CorsBehavior: lC.CorsBehavior,
+        PreprocessUrl: lC.PreprocessUrl,
+        IsBase64DataUrl: oC,
+        IsFileURL: aC,
+        LoadFile: PC,
+        LoadImage: AC,
+        ReadFile: KC,
+        RequestFile: LC,
+        SetCorsBehavior: vC
+      }, Object.defineProperty(dC, "DefaultRetryStrategy", {
+        get: function() {
+          return lC.DefaultRetryStrategy
+        },
+        set: function(CC) {
+          lC.DefaultRetryStrategy = CC
+        }
+      }), Object.defineProperty(dC, "BaseUrl", {
+        get: function() {
+          return lC.BaseUrl
+        },
+        set: function(CC) {
+          lC.BaseUrl = CC
+        }
+      }), Object.defineProperty(dC, "PreprocessUrl", {
+        get: function() {
+          return lC.PreprocessUrl
+        },
+        set: function(CC) {
+          lC.PreprocessUrl = CC
+        }
+      }), Object.defineProperty(dC, "CorsBehavior", {
+        get: function() {
+          return lC.CorsBehavior
+        },
+        set: function(CC) {
+          lC.CorsBehavior = CC
+        }
+      })
+    };
+    let IC = !1;
+
+    function eC() {
+      IC || (IC = !0, MC(UC, TC, RC, sC, BC, uC, nC, wC, jC, EC), bC.e.loadFile = uC, bC.e.loadImage = nC, cC.u.loadFile = uC)
+    }
+  },
+  42619: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => KC,
+      f: () => PC,
+      g: () => AC
+    });
+    let oC = null;
+
+    function aC() {
+      if (oC) return oC;
+      const CC = new ArrayBuffer(4),
+        DC = new Float32Array(CC),
+        lC = new Uint32Array(CC),
+        aC = new Uint32Array(512),
+        PC = new Uint32Array(512);
+      for (let oC = 0; oC < 256; ++oC) {
+        const CC = oC - 127;
+        CC < -24 ? (aC[oC] = 0, aC[256 | oC] = 32768, PC[oC] = 24, PC[256 | oC] = 24) : CC < -14 ? (aC[oC] = 1024 >> -CC - 14, aC[256 | oC] = 1024 >> -CC - 14 | 32768, PC[oC] = -CC - 1, PC[256 | oC] = -CC - 1) : CC <= 15 ? (aC[oC] = CC + 15 << 10, aC[256 | oC] = CC + 15 << 10 | 32768, PC[oC] = 13, PC[256 | oC] = 13) : CC < 128 ? (aC[oC] = 31744, aC[256 | oC] = 64512, PC[oC] = 24, PC[256 | oC] = 24) : (aC[oC] = 31744, aC[256 | oC] = 64512, PC[oC] = 13, PC[256 | oC] = 13)
+      }
+      const AC = new Uint32Array(2048),
+        KC = new Uint32Array(64),
+        LC = new Uint32Array(64);
+      for (let oC = 1; oC < 1024; ++oC) {
+        let CC = oC << 13,
+          DC = 0;
+        for (; 0 === (8388608 & CC);) CC <<= 1, DC -= 8388608;
+        CC &= -8388609, DC += 947912704, AC[oC] = CC | DC
+      }
+      for (let oC = 1024; oC < 2048; ++oC) AC[oC] = 939524096 + (oC - 1024 << 13);
+      for (let oC = 1; oC < 31; ++oC) KC[oC] = oC << 23;
+      KC[31] = 1199570944, KC[32] = 2147483648;
+      for (let oC = 33; oC < 63; ++oC) KC[oC] = 2147483648 + (oC - 32 << 23);
+      KC[63] = 3347054592;
+      for (let oC = 1; oC < 64; ++oC) 32 !== oC && (LC[oC] = 1024);
+      return oC = {
+        floatView: DC,
+        uint32View: lC,
+        baseTable: aC,
+        shiftTable: PC,
+        mantissaTable: AC,
+        exponentTable: KC,
+        offsetTable: LC
+      }, oC
+    }
+    const PC = 65504;
+
+    function AC(CC) {
+      const DC = aC();
+      DC.floatView[0] = CC;
+      const lC = DC.uint32View[0],
+        oC = lC >> 23 & 511;
+      return DC.baseTable[oC] + ((8388607 & lC) >> DC.shiftTable[oC])
+    }
+
+    function KC(CC) {
+      const DC = aC();
+      return DC.uint32View[0] = DC.mantissaTable[DC.offsetTable[CC >> 10] + (1023 & CC)] + DC.exponentTable[CC >> 10], DC.floatView[0]
+    }
+  },
+  42605: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC,
+      f: () => aC,
+      g: () => oC
+    });
+    const oC = CC => {
+        const DC = ArrayBuffer.isView(CC) ? new Uint8Array(CC.buffer, CC.byteOffset, CC.byteLength) : new Uint8Array(CC);
+        return "function" === typeof DC.toBase64 ? DC.toBase64() : function(CC) {
+          const DC = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
+          let lC, oC, aC, PC, AC, KC, LC, vC = "",
+            bC = 0;
+          for (; bC < CC.length;) lC = CC[bC++], oC = bC < CC.length ? CC[bC++] : Number.NaN, aC = bC < CC.length ? CC[bC++] : Number.NaN, PC = lC >> 2, AC = (3 & lC) << 4 | oC >> 4, KC = (15 & oC) << 2 | aC >> 6, LC = 63 & aC, isNaN(oC) ? KC = LC = 64 : isNaN(aC) && (LC = 64), vC += DC.charAt(PC) + DC.charAt(AC) + DC.charAt(KC) + DC.charAt(LC);
+          return vC
+        }(DC)
+      },
+      aC = CC => atob(CC),
+      PC = CC => "function" === typeof Uint8Array.fromBase64 ? Uint8Array.fromBase64(CC).buffer : function(CC) {
+        const DC = aC(CC),
+          lC = DC.length,
+          oC = new Uint8Array(new ArrayBuffer(lC));
+        for (let aC = 0; aC < lC; aC++) oC[aC] = DC.charCodeAt(aC);
+        return oC.buffer
+      }(CC)
+  },
+  42417: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => aC,
+      h: () => AC
+    });
+    let oC = [];
+    class aC {
+      static SetImmediate(CC) {
+        0 === oC.length && setTimeout((() => {
+          const CC = oC;
+          oC = [];
+          for (const DC of CC) DC()
+        }), 1), oC.push(CC)
+      }
+    }
+
+    function PC(CC, DC, lC) {
+      try {
+        if (CC()) return DC(), !0
+      } catch (oC) {
+        return lC?.(oC), !0
+      }
+      return !1
+    }
+    const AC = function(CC, DC, lC) {
+      let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 16,
+        aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3e4,
+        AC = arguments.length > 6 ? arguments[6] : void 0;
+      if ((!(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5]) && PC(CC, DC, lC)) return null;
+      const KC = setInterval((() => {
+        PC(CC, DC, lC) ? clearInterval(KC) : (aC -= oC, aC < 0 && (clearInterval(KC), lC?.(new Error("Operation timed out after maximum retries. " + (AC || "")), !0)))
+      }), oC);
+      return () => clearInterval(KC)
+    }
+  },
+  42594: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => oC
+    });
+    class oC {
+      constructor() {
+        this._xhr = "undefined" !== typeof _native && _native.XMLHttpRequest ? new _native.XMLHttpRequest : new XMLHttpRequest, this._requestURL = ""
+      }
+      static get IsCustomRequestAvailable() {
+        return Object.keys(oC.CustomRequestHeaders).length > 0 || oC.CustomRequestModifiers.length > 0
+      }
+      static _CleanUrl(CC) {
+        return CC = (CC = CC.replace("file:http:", "http:")).replace("file:https:", "https:")
+      }
+      static _ShouldSkipRequestModifications(CC) {
+        return oC.SkipRequestModificationForBabylonCDN && (CC.includes("preview.babylonjs.com") || CC.includes("cdn.babylonjs.com"))
+      }
+      static _CollectCustomizations(CC) {
+        const DC = {
+          ...arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}
+        };
+        if (oC._ShouldSkipRequestModifications(CC)) return {
+          url: CC,
+          headers: DC
+        };
+        for (const aC in oC.CustomRequestHeaders) {
+          const CC = oC.CustomRequestHeaders[aC];
+          CC && (DC[aC] = CC)
+        }
+        const lC = {
+          setRequestHeader: (CC, lC) => {
+            DC[CC] = lC
+          }
+        };
+        for (const aC of oC.CustomRequestModifiers) {
+          if (oC._ShouldSkipRequestModifications(CC)) break;
+          const DC = aC(lC, CC);
+          "string" === typeof DC && (CC = DC)
+        }
+        return {
+          url: CC,
+          headers: DC
+        }
+      }
+      static async FetchAsync(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const lC = DC.method ?? "GET";
+        if ("undefined" !== typeof fetch) {
+          const {
+            url: aC,
+            headers: PC
+          } = oC._CollectCustomizations(oC._CleanUrl(CC), DC.headers ?? {});
+          return await fetch(aC, {
+            method: lC,
+            headers: PC,
+            body: DC.body ?? void 0
+          })
+        }
+        return await new Promise(((aC, PC) => {
+          const AC = new oC;
+          AC.responseType = "arraybuffer", AC.addEventListener("readystatechange", (() => {
+            if (4 === AC.readyState)
+              if (AC.status >= 200 && AC.status < 300) {
+                const CC = "undefined" !== typeof Headers ? new Headers : void 0,
+                  DC = AC.getResponseHeader("Content-Type");
+                DC && CC && CC.set("Content-Type", DC), "undefined" !== typeof Response ? aC(new Response(AC.response, {
+                  status: AC.status,
+                  statusText: AC.statusText,
+                  headers: CC
+                })) : aC({
+                  ok: !0,
+                  status: AC.status,
+                  statusText: AC.statusText,
+                  headers: {
+                    get: CC => AC.getResponseHeader(CC)
+                  },
+                  arrayBuffer: async () => await Promise.resolve(AC.response)
+                })
+              } else PC(new Error(`HTTP ${AC.status} loading '${AC.requestURL}': ${AC.statusText}`))
+          })), AC.open(lC, CC, DC.headers), AC.send(DC.body ?? null)
+        }))
+      }
+      get requestURL() {
+        return this._requestURL
+      }
+      get onprogress() {
+        return this._xhr.onprogress
+      }
+      set onprogress(CC) {
+        this._xhr.onprogress = CC
+      }
+      get readyState() {
+        return this._xhr.readyState
+      }
+      get status() {
+        return this._xhr.status
+      }
+      get statusText() {
+        return this._xhr.statusText
+      }
+      get response() {
+        return this._xhr.response
+      }
+      get responseURL() {
+        return this._xhr.responseURL
+      }
+      get responseText() {
+        return this._xhr.responseText
+      }
+      get responseType() {
+        return this._xhr.responseType
+      }
+      set responseType(CC) {
+        this._xhr.responseType = CC
+      }
+      get timeout() {
+        return this._xhr.timeout
+      }
+      set timeout(CC) {
+        this._xhr.timeout = CC
+      }
+      addEventListener(CC, DC, lC) {
+        this._xhr.addEventListener(CC, DC, lC)
+      }
+      removeEventListener(CC, DC, lC) {
+        this._xhr.removeEventListener(CC, DC, lC)
+      }
+      abort() {
+        this._xhr.abort()
+      }
+      send(CC) {
+        this._xhr.send(CC)
+      }
+      open(CC, DC, lC) {
+        const {
+          url: aC,
+          headers: PC
+        } = oC._CollectCustomizations(DC, lC);
+        this._requestURL = oC._CleanUrl(aC), this._xhr.open(CC, this._requestURL, !0);
+        for (const oC in PC) this._xhr.setRequestHeader(oC, PC[oC])
+      }
+      setRequestHeader(CC, DC) {
+        this._xhr.setRequestHeader(CC, DC)
+      }
+      getResponseHeader(CC) {
+        return this._xhr.getResponseHeader(CC)
+      }
+    }
+    oC.CustomRequestHeaders = {}, oC.CustomRequestModifiers = new Array, oC.SkipRequestModificationForBabylonCDN = !0
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

@@ -1,29 +1,35 @@
 export const id = 678;
 export const ids = [678];
 export const modules = {
-  64490: (WW, iW, OW) => {
-    function mW(WW, iW) {
-      for (const OW of WW._frameGraph._tasks)
-        if (OW?._config && OW._colorAttachment && (OW._config.rt === iW.scRT || OW._config.rst === iW.scRT)) return OW
-    }
+  65094: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      WorldCodeAiOutOfUsage: () => KC
+    });
+    var oC = lC(1312),
+      aC = lC(3221),
+      PC = lC(1700),
+      AC = lC(1431);
 
-    function EW(WW, iW) {
-      const OW = WW._renderingContexts[WW._renderingContexts.length - 1];
-      if (!OW?._frameGraph) return;
-      const EW = mW(iW, WW);
-      if (!EW) return;
-      if (1 === WW.msaaSamples) return void(EW._config.clr = !1);
-      const NW = EW.enabled;
-      EW._config.clr = !0, EW.enabled = !1, iW._beforeRender.unshift((() => {
-        const iW = mW(OW, WW),
-          PW = iW?._config.rst === WW.scRT && iW._config.rt._colorView;
-        EW.enabled = !!PW && NW, EW._config.clr = !PW, PW && (EW._colorAttachment.view = PW)
-      }))
+    function KC(CC) {
+      let {
+        onGetSuperRank: DC
+      } = CC;
+      const {
+        t: lC
+      } = (0, oC.E)(), KC = (0, aC.r)(Date.now()), LC = lC(KC.nameKey);
+      return (0, AC.jsxs)("div", {
+        className: "WorldCodeAiOutOfUsage",
+        children: [(0, AC.jsx)("p", {
+          className: "WorldCodeAiOutOfUsageText",
+          children: `You don't have any Super Bot.xd usage left - use Bot.xd or get ${LC} for more usage!`
+        }), (0, AC.jsx)(PC.k, {
+          className: "WorldCodeAiOutOfUsageButton",
+          onClick: DC,
+          children: lC(KC.getKey)
+        })]
+      })
     }
-    OW.r(iW), OW.d(iW, {
-      configureSwapchainOverlayScene: () => EW
-    })
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

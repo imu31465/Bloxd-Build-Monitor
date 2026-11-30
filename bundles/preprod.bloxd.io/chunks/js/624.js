@@ -1,433 +1,417 @@
 export const id = 624;
 export const ids = [624];
 export const modules = {
-  53951: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => wW
+  54331: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => nC
     });
-    var mW = OW(38241),
-      EW = OW(38285),
-      NW = OW(41506),
-      PW = OW(38249),
-      LW = OW(38372);
-    class cW {
-      constructor(WW, iW, OW, mW) {
-        this.name = WW, this.worldAxisForNormal = iW, this.worldAxisForFileX = OW, this.worldAxisForFileY = mW
-      }
-    }
-    class wW {
-      static _NearestPow2Floor(WW) {
-        return WW <= 1 ? 1 : 1 << Math.floor(Math.log2(WW))
-      }
-      static ConvertCubeMapTextureToSphericalPolynomial(WW) {
-        if (!WW.isCube) return null;
-        WW.bD()?.VA().flushFramebuffer();
-        const iW = WW.getSize().width,
-          OW = WW._sphericalPolynomialTargetSize,
-          mW = OW > 0 ? this._NearestPow2Floor(OW) : 0,
-          EW = !WW.noMipmap && !0 === WW._texture?.generateMipMaps,
-          NW = mW > 0 && mW < iW && EW,
-          PW = NW ? Math.max(0, Math.round(Math.log2(iW / mW))) : 0,
-          LW = NW ? Math.max(1, Math.floor(iW / Math.pow(2, PW))) : iW,
-          cW = WW.readPixels(0, PW, void 0, !1),
-          wW = WW.readPixels(1, PW, void 0, !1);
-        let tW, ZW;
-        WW.isRenderTarget ? (tW = WW.readPixels(3, PW, void 0, !1), ZW = WW.readPixels(2, PW, void 0, !1)) : (tW = WW.readPixels(2, PW, void 0, !1), ZW = WW.readPixels(3, PW, void 0, !1));
-        const xW = WW.readPixels(4, PW, void 0, !1),
-          lW = WW.readPixels(5, PW, void 0, !1),
-          AW = WW.gammaSpace,
-          bW = mW > 0 && mW < iW && !NW;
-        return new Promise((WW => {
-          Promise.all([wW, cW, tW, ZW, xW, lW]).then((OW => {
-            let [EW, NW, PW, cW, wW, tW] = OW, ZW = LW;
-            if (bW) {
-              const WW = 4;
-              EW = this._DownsampleFace(EW, iW, mW, WW), NW = this._DownsampleFace(NW, iW, mW, WW), PW = this._DownsampleFace(PW, iW, mW, WW), cW = this._DownsampleFace(cW, iW, mW, WW), wW = this._DownsampleFace(wW, iW, mW, WW), tW = this._DownsampleFace(tW, iW, mW, WW), ZW = mW
-            }
-            const xW = {
-              size: ZW,
-              right: NW,
-              left: EW,
-              up: PW,
-              down: cW,
-              front: wW,
-              back: tW,
-              format: 5,
-              type: EW instanceof Float32Array ? 1 : 0,
-              gammaSpace: AW
-            };
-            WW(this.ConvertCubeMapToSphericalPolynomial(xW))
-          }))
-        }))
-      }
-      static _AreaElement(WW, iW) {
-        return Math.atan2(WW * iW, Math.sqrt(WW * WW + iW * iW + 1))
-      }
-      static _DownsampleFace(WW, iW, OW, mW) {
-        const EW = WW instanceof Float32Array ? WW : Float32Array.from(WW),
-          NW = OW * OW * mW,
-          PW = new Float32Array(NW),
-          LW = iW / OW,
-          cW = 1 / (LW * LW);
-        for (let tW = 0; tW < OW; tW++) {
-          const WW = Math.floor(tW * LW),
-            NW = Math.floor((tW + 1) * LW);
-          for (let wW = 0; wW < OW; wW++) {
-            const ZW = Math.floor(wW * LW),
-              xW = Math.floor((wW + 1) * LW),
-              lW = (tW * OW + wW) * mW;
-            for (let OW = 0; OW < mW; OW++) {
-              let LW = 0;
-              for (let PW = WW; PW < NW; PW++)
-                for (let WW = ZW; WW < xW; WW++) LW += EW[(PW * iW + WW) * mW + OW];
-              PW[lW + OW] = LW * cW
-            }
-          }
-        }
-        if (WW instanceof Float32Array) return PW;
-        const wW = new(0, WW.constructor)(NW);
-        for (let tW = 0; tW < NW; tW++) wW[tW] = PW[tW] + .5 | 0;
-        return wW
-      }
-      static ConvertCubeMapToSphericalPolynomial(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const OW = iW > 0 ? this._NearestPow2Floor(iW) : 0;
-        if (OW > 0 && WW.size > OW) {
-          const iW = 5 === WW.format ? 4 : 3,
-            mW = ["right", "left", "up", "down", "front", "back"],
-            EW = {};
-          for (const NW of mW) EW[NW] = this._DownsampleFace(WW[NW], WW.size, OW, iW);
-          WW = {
-            ...WW,
-            ...EW,
-            size: OW
-          }
-        }
-        const mW = new NW.e;
-        let cW = 0;
-        const wW = 2 / WW.size,
-          tW = wW,
-          ZW = .5 * wW,
-          xW = ZW - 1;
-        for (let NW = 0; NW < 6; NW++) {
-          const iW = this._FileFaces[NW],
-            OW = WW[iW.name];
-          let lW = xW;
-          const AW = 5 === WW.format ? 4 : 3;
-          for (let NW = 0; NW < WW.size; NW++) {
-            let bW = xW;
-            for (let tW = 0; tW < WW.size; tW++) {
-              const xW = iW.worldAxisForFileX.scale(bW).add(iW.worldAxisForFileY.scale(lW)).add(iW.worldAxisForNormal);
-              xW.normalize();
-              const jW = this._AreaElement(bW - ZW, lW - ZW) - this._AreaElement(bW - ZW, lW + ZW) - this._AreaElement(bW + ZW, lW - ZW) + this._AreaElement(bW + ZW, lW + ZW);
-              let UW = OW[NW * WW.size * AW + tW * AW + 0],
-                kW = OW[NW * WW.size * AW + tW * AW + 1],
-                sW = OW[NW * WW.size * AW + tW * AW + 2];
-              isNaN(UW) && (UW = 0), isNaN(kW) && (kW = 0), isNaN(sW) && (sW = 0), 0 === WW.type && (UW /= 255, kW /= 255, sW /= 255), WW.gammaSpace && (UW = Math.pow((0, EW.Clamp)(UW), PW.i), kW = Math.pow((0, EW.Clamp)(kW), PW.i), sW = Math.pow((0, EW.Clamp)(sW), PW.i));
-              const MW = this.MAX_HDRI_VALUE;
-              if (this.PRESERVE_CLAMPED_COLORS) {
-                const WW = Math.max(UW, kW, sW);
-                if (WW > MW) {
-                  const iW = MW / WW;
-                  UW *= iW, kW *= iW, sW *= iW
-                }
-              } else UW = (0, EW.Clamp)(UW, 0, MW), kW = (0, EW.Clamp)(kW, 0, MW), sW = (0, EW.Clamp)(sW, 0, MW);
-              const KW = new LW.b(UW, kW, sW);
-              mW.addLight(xW, KW, jW), cW += jW, bW += wW
-            }
-            lW += tW
-          }
-        }
-        const lW = 6 * (4 * Math.PI) / 6 / cW;
-        return mW.scaleInPlace(lW), mW.convertIncidentRadianceToIrradiance(), mW.convertIrradianceToLambertianRadiance(), NW.f.FromHarmonics(mW)
-      }
-    }
-    wW._FileFaces = [new cW("right", new mW.q(1, 0, 0), new mW.q(0, 0, -1), new mW.q(0, -1, 0)), new cW("left", new mW.q(-1, 0, 0), new mW.q(0, 0, 1), new mW.q(0, -1, 0)), new cW("up", new mW.q(0, 1, 0), new mW.q(1, 0, 0), new mW.q(0, 0, 1)), new cW("down", new mW.q(0, -1, 0), new mW.q(1, 0, 0), new mW.q(0, 0, -1)), new cW("front", new mW.q(0, 0, 1), new mW.q(1, 0, 0), new mW.q(0, -1, 0)), new cW("back", new mW.q(0, 0, -1), new mW.q(-1, 0, 0), new mW.q(0, -1, 0))], wW.MAX_HDRI_VALUE = 4096, wW.PRESERVE_CLAMPED_COLORS = !1
-  },
-  53948: (WW, iW, OW) => {
-    OW.d(iW, {
-      DDSTools: () => AW
-    });
-    var mW = OW(38285),
-      EW = OW(39911),
-      NW = OW(53951),
-      PW = OW(41586);
-    const LW = 131072,
-      cW = 131072;
+    var oC = lC(81),
+      aC = lC(5878),
+      PC = lC(1929),
+      AC = lC(1214),
+      KC = lC.n(AC),
+      LC = lC(1700),
+      vC = lC(1312),
+      bC = lC(5845),
+      cC = lC(5862),
+      hC = lC(5865),
+      kC = lC(1431);
 
-    function wW(WW) {
-      return WW.charCodeAt(0) + (WW.charCodeAt(1) << 8) + (WW.charCodeAt(2) << 16) + (WW.charCodeAt(3) << 24)
+    function QC(CC) {
+      return CC.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
-    const tW = wW("DXT1"),
-      ZW = wW("DXT3"),
-      xW = wW("DXT5"),
-      lW = wW("DX10");
-    class AW {
-      static GetDDSInfo(WW) {
-        const iW = new Int32Array(WW.buffer, WW.byteOffset, 31),
-          OW = new Int32Array(WW.buffer, WW.byteOffset, 35);
-        let mW = 1;
-        iW[2] & LW && (mW = Math.max(1, iW[7]));
-        const EW = iW[21],
-          NW = EW === lW ? OW[32] : 0;
-        let PW = 0;
-        switch (EW) {
-          case 113:
-            PW = 2;
-            break;
-          case 116:
-            PW = 1;
-            break;
-          case lW:
-            if (10 === NW) {
-              PW = 2;
-              break
-            }
-            if (2 === NW) {
-              PW = 1;
-              break
-            }
+    bC.d.registerLanguage("javascript", cC.d), bC.d.registerLanguage("typescript", hC.d);
+
+    function rC(CC, DC) {
+      const lC = QC(CC).replace(/"/g, "&quot;");
+      return `<button type="button" class="DocsCopyButton ${DC}" title="${lC}" aria-label="${lC}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
+    }
+
+    function yC(CC, DC) {
+      const lC = [],
+        oC = CC.toLowerCase(),
+        aC = DC.toLowerCase();
+      let PC = 0;
+      for (; PC < CC.length;) {
+        const AC = oC.indexOf(aC, PC);
+        if (-1 === AC) {
+          lC.push(CC.slice(PC));
+          break
         }
-        return {
-          width: iW[4],
-          height: iW[3],
-          mipmapCount: mW,
-          isFourCC: 4 === (4 & iW[20]),
-          isRGB: 64 === (64 & iW[20]),
-          isLuminance: (iW[20] & cW) === cW,
-          isCube: 512 === (512 & iW[28]),
-          isCompressed: EW === tW || EW === ZW || EW === xW,
-          dxgiFormat: NW,
-          textureType: PW
+        AC > PC && lC.push(CC.slice(PC, AC)), lC.push((0, kC.jsx)("mark", {
+          className: "DocsHighlight",
+          children: CC.slice(AC, AC + DC.length)
+        }, AC)), PC = AC + DC.length
+      }
+      return lC
+    }
+    var iC = lC(1581),
+      XC = lC(1621),
+      RC = lC(38939),
+      EC = lC(38943);
+    const xC = {
+        clientOptions: {
+          tabStep: "docsClientOptionsTab",
+          tabText: "codeEditor:tutorialClientOptionsTab",
+          pageStep: "docsClientOptions",
+          pageText: "codeEditor:tutorialClientOptions"
+        },
+        apiReference: {
+          tabStep: "docsApiReferenceTab",
+          tabText: "codeEditor:tutorialApiReferenceTab",
+          pageStep: "docsApiReference",
+          pageText: "codeEditor:tutorialApiReference"
+        },
+        callbacks: {
+          tabStep: "docsCallbacksTab",
+          tabText: "codeEditor:tutorialCallbacksTab",
+          pageStep: "docsCallbacks",
+          pageText: "codeEditor:tutorialCallbacks"
         }
-      }
-      static _GetHalfFloatAsFloatRGBAArrayBuffer(WW, iW, OW, mW, EW, NW) {
-        const LW = new Float32Array(mW),
-          cW = new Uint16Array(EW, OW);
-        let wW = 0;
-        for (let tW = 0; tW < iW; tW++)
-          for (let iW = 0; iW < WW; iW++) {
-            const OW = 4 * (iW + tW * WW);
-            LW[wW] = (0, PW.d)(cW[OW]), LW[wW + 1] = (0, PW.d)(cW[OW + 1]), LW[wW + 2] = (0, PW.d)(cW[OW + 2]), AW.StoreLODInAlphaChannel ? LW[wW + 3] = NW : LW[wW + 3] = (0, PW.d)(cW[OW + 3]), wW += 4
-          }
-        return LW
-      }
-      static _GetHalfFloatRGBAArrayBuffer(WW, iW, OW, mW, EW, NW) {
-        if (AW.StoreLODInAlphaChannel) {
-          const LW = new Uint16Array(mW),
-            cW = new Uint16Array(EW, OW);
-          let wW = 0;
-          for (let OW = 0; OW < iW; OW++)
-            for (let iW = 0; iW < WW; iW++) {
-              const mW = 4 * (iW + OW * WW);
-              LW[wW] = cW[mW], LW[wW + 1] = cW[mW + 1], LW[wW + 2] = cW[mW + 2], LW[wW + 3] = (0, PW.k)(NW), wW += 4
+      },
+      nC = (0, oC.memo)((function(CC) {
+        var DC, lC, AC, cC, hC, nC, wC;
+        let {
+          popOutDocs: uC,
+          hideDocs: jC,
+          tutorialEnabled: SC
+        } = CC;
+        const [BC, sC] = (0, oC.useState)(aC.d[0].id), ZC = (0, oC.useRef)(null), UC = (0, oC.useRef)(null), [TC, dC] = (0, oC.useState)(""), [MC, IC] = (0, oC.useState)(0), [eC, qC] = (0, oC.useState)(null), [tC, FC] = (0, oC.useState)(!1), [JC, OC] = (0, oC.useState)(160), VC = (0, oC.useRef)(!1), HC = (0, oC.useRef)(null), WC = (0, RC.k)("docsOverview"), [mC, fC] = (0, oC.useState)(0), GC = Object.values(xC).some((CC => (null === CC || void 0 === CC ? void 0 : CC.tabStep) === WC));
+        (0, oC.useEffect)((() => {
+          GC && TC.length > 0 && (dC(""), fC((CC => CC + 1)))
+        }), [GC, TC]);
+        const gC = TC.length > 0,
+          zC = (0, oC.useMemo)((() => function(CC) {
+            if (!CC) return [];
+            const DC = CC.toLowerCase(),
+              lC = [];
+            for (const oC of aC.d) {
+              const CC = oC.content.toLowerCase();
+              let aC = 0,
+                PC = -1,
+                AC = 0,
+                KC = CC.indexOf(DC, AC);
+              for (; - 1 !== KC;) - 1 === PC && (PC = KC), aC++, AC = KC + DC.length, KC = CC.indexOf(DC, AC);
+              if (0 === aC) continue;
+              const LC = Math.max(0, PC - 40),
+                vC = Math.min(oC.content.length, PC + DC.length + 40),
+                bC = (LC > 0 ? "..." : "") + oC.content.slice(LC, vC).replace(/\n/g, " ") + (vC < oC.content.length ? "..." : "");
+              lC.push({
+                doc: oC,
+                matchCount: aC,
+                snippet: bC
+              })
             }
-          return LW
-        }
-        return new Uint16Array(EW, OW, mW)
-      }
-      static _GetFloatRGBAArrayBuffer(WW, iW, OW, mW, EW, NW) {
-        if (AW.StoreLODInAlphaChannel) {
-          const PW = new Float32Array(mW),
-            LW = new Float32Array(EW, OW);
-          let cW = 0;
-          for (let OW = 0; OW < iW; OW++)
-            for (let iW = 0; iW < WW; iW++) {
-              const mW = 4 * (iW + OW * WW);
-              PW[cW] = LW[mW], PW[cW + 1] = LW[mW + 1], PW[cW + 2] = LW[mW + 2], PW[cW + 3] = NW, cW += 4
-            }
-          return PW
-        }
-        return new Float32Array(EW, OW, mW)
-      }
-      static _GetFloatAsHalfFloatRGBAArrayBuffer(WW, iW, OW, mW, EW, NW) {
-        const LW = new Uint16Array(mW),
-          cW = new Float32Array(EW, OW);
-        let wW = 0;
-        for (let tW = 0; tW < iW; tW++)
-          for (let iW = 0; iW < WW; iW++) LW[wW] = (0, PW.k)(cW[wW]), LW[wW + 1] = (0, PW.k)(cW[wW + 1]), LW[wW + 2] = (0, PW.k)(cW[wW + 2]), AW.StoreLODInAlphaChannel ? LW[wW + 3] = (0, PW.k)(NW) : LW[wW + 3] = (0, PW.k)(cW[wW + 3]), wW += 4;
-        return LW
-      }
-      static _GetFloatAsUIntRGBAArrayBuffer(WW, iW, OW, EW, NW, PW) {
-        const LW = new Uint8Array(EW),
-          cW = new Float32Array(NW, OW);
-        let wW = 0;
-        for (let tW = 0; tW < iW; tW++)
-          for (let iW = 0; iW < WW; iW++) {
-            const OW = 4 * (iW + tW * WW);
-            LW[wW] = 255 * (0, mW.Clamp)(cW[OW]), LW[wW + 1] = 255 * (0, mW.Clamp)(cW[OW + 1]), LW[wW + 2] = 255 * (0, mW.Clamp)(cW[OW + 2]), AW.StoreLODInAlphaChannel ? LW[wW + 3] = PW : LW[wW + 3] = 255 * (0, mW.Clamp)(cW[OW + 3]), wW += 4
-          }
-        return LW
-      }
-      static _GetHalfFloatAsUIntRGBAArrayBuffer(WW, iW, OW, EW, NW, LW) {
-        const cW = new Uint8Array(EW),
-          wW = new Uint16Array(NW, OW);
-        let tW = 0;
-        for (let ZW = 0; ZW < iW; ZW++)
-          for (let iW = 0; iW < WW; iW++) {
-            const OW = 4 * (iW + ZW * WW);
-            cW[tW] = 255 * (0, mW.Clamp)((0, PW.d)(wW[OW])), cW[tW + 1] = 255 * (0, mW.Clamp)((0, PW.d)(wW[OW + 1])), cW[tW + 2] = 255 * (0, mW.Clamp)((0, PW.d)(wW[OW + 2])), AW.StoreLODInAlphaChannel ? cW[tW + 3] = LW : cW[tW + 3] = 255 * (0, mW.Clamp)((0, PW.d)(wW[OW + 3])), tW += 4
-          }
-        return cW
-      }
-      static _GetRGBAArrayBuffer(WW, iW, OW, mW, EW, NW, PW, LW, cW) {
-        const wW = new Uint8Array(mW),
-          tW = new Uint8Array(EW, OW);
-        let ZW = 0;
-        for (let xW = 0; xW < iW; xW++)
-          for (let iW = 0; iW < WW; iW++) {
-            const OW = 4 * (iW + xW * WW);
-            wW[ZW] = tW[OW + NW], wW[ZW + 1] = tW[OW + PW], wW[ZW + 2] = tW[OW + LW], wW[ZW + 3] = tW[OW + cW], ZW += 4
-          }
-        return wW
-      }
-      static _ExtractLongWordOrder(WW) {
-        return 0 === WW || 255 === WW || -16777216 === WW ? 0 : 1 + AW._ExtractLongWordOrder(WW >> 8)
-      }
-      static _GetRGBArrayBuffer(WW, iW, OW, mW, EW, NW, PW, LW) {
-        const cW = new Uint8Array(mW),
-          wW = new Uint8Array(EW, OW);
-        let tW = 0;
-        for (let ZW = 0; ZW < iW; ZW++)
-          for (let iW = 0; iW < WW; iW++) {
-            const OW = 3 * (iW + ZW * WW);
-            cW[tW] = wW[OW + NW], cW[tW + 1] = wW[OW + PW], cW[tW + 2] = wW[OW + LW], tW += 3
-          }
-        return cW
-      }
-      static _GetLuminanceArrayBuffer(WW, iW, OW, mW, EW) {
-        const NW = new Uint8Array(mW),
-          PW = new Uint8Array(EW, OW);
-        let LW = 0;
-        for (let cW = 0; cW < iW; cW++)
-          for (let iW = 0; iW < WW; iW++) {
-            const OW = iW + cW * WW;
-            NW[LW] = PW[OW], LW++
-          }
-        return NW
-      }
-      static UploadDDSLevels(WW, iW, OW, mW, PW, cW) {
-        let wW = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
-          bW = arguments.length > 7 ? arguments[7] : void 0,
-          jW = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
-          UW = null;
-        mW.sphericalPolynomial && (UW = []);
-        const kW = !!WW.getCaps().s3tc;
-        iW.generateMipMaps = PW;
-        const sW = new Int32Array(OW.buffer, OW.byteOffset, 31);
-        let MW, KW, SW, YW, yW, TW, JW, hW = 0,
-          HW = 0,
-          nW = 1;
-        if (542327876 !== sW[0]) return void EW.b.Error("Invalid magic number in DDS header");
-        if (!mW.isFourCC && !mW.isRGB && !mW.isLuminance) return void EW.b.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
-        if (mW.isCompressed && !kW) return void EW.b.Error("Compressed textures are not supported on this platform.");
-        let uW = sW[22];
-        YW = sW[1] + 4;
-        let oW = !1;
-        if (mW.isFourCC) switch (MW = sW[21], MW) {
-          case tW:
-            nW = 8, HW = 33777;
-            break;
-          case ZW:
-            nW = 16, HW = 33778;
-            break;
-          case xW:
-            nW = 16, HW = 33779;
-            break;
-          case 113:
-            oW = !0, uW = 64;
-            break;
-          case 116:
-            oW = !0, uW = 128;
-            break;
-          case lW: {
-            YW += 20;
-            let WW = !1;
-            switch (mW.dxgiFormat) {
-              case 10:
-                oW = !0, uW = 64, WW = !0;
-                break;
-              case 2:
-                oW = !0, uW = 128, WW = !0;
-                break;
-              case 88:
-                mW.isRGB = !0, mW.isFourCC = !1, uW = 32, WW = !0
-            }
-            if (WW) break
-          }
-          default:
-            return void EW.b.Error(["Unsupported FourCC code:", (dW = MW, String.fromCharCode(255 & dW, dW >> 8 & 255, dW >> 16 & 255, dW >> 24 & 255))])
-        }
-        var dW;
-        const eW = AW._ExtractLongWordOrder(sW[23]),
-          vW = AW._ExtractLongWordOrder(sW[24]),
-          gW = AW._ExtractLongWordOrder(sW[25]),
-          DW = AW._ExtractLongWordOrder(sW[26]);
-        oW && (HW = WW._getRGBABufferInternalSizedFormat(mW.textureType)), TW = 1, sW[2] & LW && !1 !== PW && (TW = Math.max(1, sW[7]));
-        const VW = bW || 0,
-          pW = WW.getCaps();
-        for (let EW = VW; EW < cW; EW++) {
-          for (KW = sW[4], SW = sW[3], JW = 0; JW < TW; ++JW) {
-            if (-1 === wW || wW === JW) {
-              const NW = -1 === wW ? JW : 0;
-              if (!mW.isCompressed && mW.isFourCC) {
-                iW.format = 5, hW = KW * SW * 4;
-                let mW = null;
-                if (WW._badOS || WW._badDesktopOS || !pW.textureHalfFloat && !pW.textureFloat) 128 === uW ? (mW = AW._GetFloatAsUIntRGBAArrayBuffer(KW, SW, OW.byteOffset + YW, hW, OW.buffer, NW), UW && 0 == NW && UW.push(AW._GetFloatRGBAArrayBuffer(KW, SW, OW.byteOffset + YW, hW, OW.buffer, NW))) : 64 === uW && (mW = AW._GetHalfFloatAsUIntRGBAArrayBuffer(KW, SW, OW.byteOffset + YW, hW, OW.buffer, NW), UW && 0 == NW && UW.push(AW._GetHalfFloatAsFloatRGBAArrayBuffer(KW, SW, OW.byteOffset + YW, hW, OW.buffer, NW))), iW.type = 0;
-                else {
-                  const WW = pW.textureFloat && (jW && pW.textureFloatLinearFiltering || !jW),
-                    EW = pW.textureHalfFloat && (jW && pW.textureHalfFloatLinearFiltering || !jW),
-                    PW = (128 === uW || 64 === uW && !EW) && WW ? 1 : (64 === uW || 128 === uW && !WW) && EW ? 2 : 0;
-                  let LW, cW = null;
-                  if (128 === uW) switch (PW) {
-                    case 1:
-                      LW = AW._GetFloatRGBAArrayBuffer, cW = null;
-                      break;
-                    case 2:
-                      LW = AW._GetFloatAsHalfFloatRGBAArrayBuffer, cW = AW._GetFloatRGBAArrayBuffer;
-                      break;
-                    case 0:
-                      LW = AW._GetFloatAsUIntRGBAArrayBuffer, cW = AW._GetFloatRGBAArrayBuffer
-                  } else switch (PW) {
-                    case 1:
-                      LW = AW._GetHalfFloatAsFloatRGBAArrayBuffer, cW = null;
-                      break;
-                    case 2:
-                      LW = AW._GetHalfFloatRGBAArrayBuffer, cW = AW._GetHalfFloatAsFloatRGBAArrayBuffer;
-                      break;
-                    case 0:
-                      LW = AW._GetHalfFloatAsUIntRGBAArrayBuffer, cW = AW._GetHalfFloatAsFloatRGBAArrayBuffer
-                  }
-                  iW.type = PW, mW = LW(KW, SW, OW.byteOffset + YW, hW, OW.buffer, NW), UW && 0 == NW && UW.push(cW ? cW(KW, SW, OW.byteOffset + YW, hW, OW.buffer, NW) : mW)
+            return lC.sort(((CC, DC) => DC.matchCount - CC.matchCount)), lC
+          }(TC)), [TC]),
+          YC = gC ? null !== (DC = null !== (lC = null === (AC = zC.find((CC => CC.doc.id === BC))) || void 0 === AC ? void 0 : AC.doc) && void 0 !== lC ? lC : null === (cC = zC[0]) || void 0 === cC ? void 0 : cC.doc) && void 0 !== DC ? DC : null : null !== (hC = aC.d.find((CC => CC.id === BC))) && void 0 !== hC ? hC : aC.d[0],
+          {
+            t: NC
+          } = (0, vC.E)(),
+          pC = NC("codeEditor:copySnippet"),
+          CD = (0, oC.useMemo)((() => YC ? function(CC, DC, lC, oC) {
+            let aC = DC;
+            aC = aC.replace(/\r\n/g, "\n");
+            const PC = [];
+            aC = aC.replace(/```(\w*)\n([\s\S]*?)```/g, ((CC, DC, oC) => {
+              const aC = PC.length;
+              let AC = QC(oC);
+              try {
+                AC = bC.d.highlight(oC.trimEnd(), {
+                  language: DC
+                }).value
+              } catch (KC) {
+                console.warn("Could not highlight documentation code block", KC)
+              }
+              return PC.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${DC}"><code>${AC}</code></pre>${rC(lC,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${aC}\0`
+            })), aC = aC.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((DC, oC, aC) => {
+              const AC = PC.length,
+                KC = 2 === oC.length ? aC.replace(/^ (.*) $/, "$1") : aC;
+              let LC = QC(KC);
+              try {
+                "apiReference" !== CC && "callbacks" !== CC || (LC = bC.d.highlight(KC.trimEnd().replaceAll("\\|", "|"), {
+                  language: "typescript"
+                }).value)
+              } catch (vC) {
+                console.warn("Could not highlight documentation snippet", vC)
+              }
+              return PC.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${LC}</code>${rC(lC,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${AC}\0`
+            })), aC = QC(aC), aC = aC.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), aC = aC.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), aC = aC.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), aC = aC.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), aC = aC.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), aC = aC.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((CC, DC, lC) => lC.startsWith("#") ? `<a class="DocsAnchor" data-id="${lC}">${DC}</a>` : `<a href="${lC}" target="_blank" rel="noopener noreferrer">${DC}</a>`)), aC = aC.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((CC, DC, lC, oC) => `<table class="DocsTable"><thead><tr>${DC.split("|").slice(1,-1).map((CC=>`<th>${CC.trim()}</th>`)).join("")}</tr></thead><tbody>${oC.trim().split("\n").map((CC=>`<tr>${CC.split("|").slice(1,-1).map((CC=>`<td>${CC.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), aC = aC.replace(/(?:^[ \t]*([*-])[ \t]+.+(?:\n|$))+/gm, ((CC, DC) => function(CC, DC) {
+              const lC = "*" === DC,
+                oC = [];
+              for (const KC of CC.split("\n")) {
+                const CC = KC.match(/^([ \t]*)(?:[*-])[ \t]+(.+)$/);
+                CC && oC.push({
+                  indent: CC[1].replace(/\t/g, "  ").length,
+                  content: CC[2]
+                })
+              }
+              let aC = "";
+              const PC = [],
+                AC = lC ? "ol" : "ul";
+              for (const {
+                  indent: KC,
+                  content: LC
                 }
-                mW && WW._uploadDataToTextureDirectly(iW, mW, EW, NW)
-              } else if (mW.isRGB) iW.type = 0, 24 === uW ? (iW.format = 4, hW = KW * SW * 3, yW = AW._GetRGBArrayBuffer(KW, SW, OW.byteOffset + YW, hW, OW.buffer, eW, vW, gW), WW._uploadDataToTextureDirectly(iW, yW, EW, NW)) : (iW.format = 5, hW = KW * SW * 4, yW = AW._GetRGBAArrayBuffer(KW, SW, OW.byteOffset + YW, hW, OW.buffer, eW, vW, gW, DW), WW._uploadDataToTextureDirectly(iW, yW, EW, NW));
-              else if (mW.isLuminance) {
-                const mW = WW._getUnpackAlignement(),
-                  PW = KW;
-                hW = Math.floor((KW + mW - 1) / mW) * mW * (SW - 1) + PW, yW = AW._GetLuminanceArrayBuffer(KW, SW, OW.byteOffset + YW, hW, OW.buffer), iW.format = 1, iW.type = 0, WW._uploadDataToTextureDirectly(iW, yW, EW, NW)
-              } else hW = Math.max(4, KW) / 4 * Math.max(4, SW) / 4 * nW, yW = new Uint8Array(OW.buffer, OW.byteOffset + YW, hW), iW.type = 0, WW._uploadCompressedDataToTextureDirectly(iW, HW, KW, SW, yW, EW, NW)
+                of oC) {
+                for (; PC.length > 0 && KC < PC[PC.length - 1];) aC += `</${AC}></li>`, PC.pop();
+                (0 === PC.length || KC > PC[PC.length - 1]) && (PC.length > 0 && (aC = aC.replace(/<\/li>$/, "")), aC += `<${AC} class="DocsList">`, PC.push(KC)), aC += `<li class="DocsListItem">${LC}</li>`
+              }
+              for (; PC.length > 0;) aC += `</${AC}>`, PC.pop(), PC.length > 0 && (aC += "</li>");
+              return aC
+            }(CC, DC))), aC = aC.replace(/\n{2,}/g, "\n<br/>\n");
+            for (let AC = 0; AC < PC.length; AC++) aC = aC.replace(`\0PLACEHOLDER_${AC}\0`, PC[AC]);
+            if (oC) {
+              const CC = QC(oC).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+                DC = new RegExp(CC, "gi");
+              aC = aC.replace(/([^<>]+)(?=<|$)/g, (CC => CC.replace(DC, (CC => `<mark class="DocsHighlight">${CC}</mark>`))))
             }
-            YW += uW ? KW * SW * (uW / 8) : hW, KW *= .5, SW *= .5, KW = Math.max(1, KW), SW = Math.max(1, SW)
+            return aC
+          }(YC.id, YC.content, pC, gC ? TC : void 0) : ""), [YC, pC, gC, TC]);
+        (0, oC.useEffect)((() => {
+          const CC = UC.current;
+          if (!CC) return;
+          const DC = CC => {
+            var DC, lC, oC, aC, PC;
+            const AC = null === (DC = (lC = CC.target).closest) || void 0 === DC ? void 0 : DC.call(lC, ".DocsCopyButton");
+            if (!AC) return;
+            CC.preventDefault(), CC.stopPropagation();
+            const KC = null !== (oC = null === (aC = AC.parentElement) || void 0 === aC || null === (PC = aC.querySelector("code")) || void 0 === PC ? void 0 : PC.textContent) && void 0 !== oC ? oC : "";
+            navigator.clipboard.writeText(KC.trimEnd()).then((() => {
+              AC.classList.add("Copied"), setTimeout((() => {
+                AC.classList.remove("Copied")
+              }), 1500)
+            })).catch((CC => {
+              console.warn("Could not copy documentation code", CC)
+            }))
+          };
+          return CC.addEventListener("click", DC, !0), () => {
+            CC.removeEventListener("click", DC, !0)
           }
-          if (void 0 !== bW) break
-        }
-        UW && UW.length > 0 ? mW.sphericalPolynomial = NW.b.ConvertCubeMapToSphericalPolynomial({
-          size: sW[4],
-          right: UW[0],
-          left: UW[1],
-          up: UW[2],
-          down: UW[3],
-          front: UW[4],
-          back: UW[5],
-          format: 5,
-          type: 1,
-          gammaSpace: !1
-        }) : mW.sphericalPolynomial = void 0
-      }
-    }
-    AW.StoreLODInAlphaChannel = !1
+        }), []);
+        const [DD, lD] = (0, oC.useState)(0);
+        (0, oC.useEffect)((() => {
+          if (!gC || !UC.current) return void lD(0);
+          const CC = UC.current.querySelectorAll(".DocsHighlight").length;
+          lD(CC)
+        }), [gC, CD]), (0, oC.useEffect)((() => {
+          if (null === eC || !UC.current) return;
+          qC(null);
+          const CC = UC.current.querySelectorAll(".DocsHighlight");
+          if (0 === CC.length) return;
+          const DC = Math.min(eC, CC.length - 1);
+          IC(DC), CC.forEach((CC => {
+            CC.classList.remove("DocsHighlightActive")
+          })), CC[DC].classList.add("DocsHighlightActive"), CC[DC].scrollIntoView({
+            block: "center",
+            behavior: "smooth"
+          })
+        }), [eC, CD]);
+        const oD = (0, oC.useCallback)((CC => {
+            if (!UC.current) return;
+            const DC = UC.current.querySelectorAll(".DocsHighlight");
+            if (0 === DC.length) return;
+            const lC = (MC + CC + DC.length) % DC.length;
+            IC(lC), qC(lC)
+          }), [MC]),
+          aD = (0, oC.useCallback)((CC => {
+            var DC;
+            const lC = null === (DC = xC[CC]) || void 0 === DC ? void 0 : DC.tabStep;
+            lC && lC === WC && (0, EC.d)(lC), CC !== BC ? (FC(!0), sC(CC), IC(0), UC.current && (UC.current.scrollTop = 0), gC && qC(0)) : FC(!tC)
+          }), [gC, BC, tC, WC]),
+          PD = (0, oC.useCallback)((CC => {
+            var DC;
+            const lC = Array.from((null === (DC = UC.current) || void 0 === DC ? void 0 : DC.querySelectorAll(".DocsH2, .DocsH3")) || []).find((DC => {
+              var lC;
+              return null === (lC = DC.textContent) || void 0 === lC ? void 0 : lC.includes(CC)
+            }));
+            lC && lC.scrollIntoView({
+              block: "start",
+              behavior: "smooth"
+            })
+          }), [UC]),
+          AD = (0, oC.useCallback)((CC => {
+            var DC, lC;
+            const oC = null !== (DC = null === (lC = ZC.current) || void 0 === lC ? void 0 : lC.clientWidth) && void 0 !== DC ? DC : window.innerWidth,
+              aC = Math.max(120, oC - 200);
+            return Math.min(Math.max(CC, 120), aC)
+          }), []),
+          KD = (0, oC.useCallback)((() => {
+            var CC;
+            VC.current && (VC.current = !1, null === (CC = ZC.current) || void 0 === CC || CC.classList.remove("DocsSidebarResizing"))
+          }), []),
+          LD = (0, oC.useCallback)((CC => {
+            var DC;
+            CC.preventDefault(), VC.current = !0, null === (DC = ZC.current) || void 0 === DC || DC.classList.add("DocsSidebarResizing")
+          }), []);
+        (0, oC.useEffect)((() => {
+          const CC = ZC.current,
+            DC = CC => {
+              if (!VC.current || !ZC.current) return;
+              const DC = ZC.current.getBoundingClientRect().left;
+              OC(AD(CC.clientX - DC))
+            };
+          return window.addEventListener("mousemove", DC), window.addEventListener("mouseup", KD), () => {
+            window.removeEventListener("mousemove", DC), window.removeEventListener("mouseup", KD), null === CC || void 0 === CC || CC.classList.remove("DocsSidebarResizing")
+          }
+        }), [AD, KD]);
+        const vD = (0, oC.useCallback)((CC => {
+          if (CC) {
+            const [DC, lC] = CC.slice(1).split("-");
+            lC && (HC.current = {
+              docId: DC,
+              subsection: lC
+            }), DC && aD(DC)
+          }
+        }), [aD]);
+        (0, oC.useEffect)((() => {
+          const CC = HC.current;
+          CC && BC === CC.docId && (setTimeout((() => {
+            PD(CC.subsection)
+          }), 0), HC.current = null)
+        })), (0, oC.useEffect)((() => {
+          if (!UC.current) return;
+          UC.current.querySelectorAll("a.DocsAnchor").forEach((CC => {
+            CC.addEventListener("click", (DC => {
+              DC.preventDefault(), vD(CC.dataset.id)
+            }))
+          }))
+        }), [BC, vD]);
+        const bD = Object.values(xC).find((CC => (null === CC || void 0 === CC ? void 0 : CC.pageStep) === WC));
+        return (0, kC.jsx)(RC.i, {
+          tutorial: "docsOverview",
+          step: null !== (nC = null === bD || void 0 === bD ? void 0 : bD.pageStep) && void 0 !== nC ? nC : "docsPanel",
+          text: NC(null !== (wC = null === bD || void 0 === bD ? void 0 : bD.pageText) && void 0 !== wC ? wC : "codeEditor:tutorialDocsPanel"),
+          enabled: SC,
+          placement: "left",
+          onPrevious: bD ? void 0 : jC,
+          children: (0, kC.jsxs)("div", {
+            className: "DocsPanel",
+            ref: ZC,
+            children: [(0, kC.jsxs)("div", {
+              className: "DocsSidebar",
+              style: {
+                width: JC,
+                minWidth: JC,
+                maxWidth: JC
+              },
+              children: [(0, kC.jsx)(PC.c, {
+                className: "DocsSearch",
+                placeholderText: "\ud83d\udd0e Search docs...",
+                onValueChange: CC => {
+                  dC(CC), IC(0), qC(0)
+                }
+              }, mC), (0, kC.jsx)("div", {
+                className: "DocsNavList",
+                children: gC ? zC.map((CC => (0, kC.jsxs)("div", {
+                  className: KC()("DocsNavItem", "SearchResult", {
+                    Active: CC.doc.id === (null === YC || void 0 === YC ? void 0 : YC.id)
+                  }),
+                  "data-pad-focusable": !0,
+                  onClick: () => {
+                    aD(CC.doc.id)
+                  },
+                  children: [(0, kC.jsxs)("div", {
+                    className: "SearchResultTitle",
+                    children: [CC.doc.title, (0, kC.jsx)("span", {
+                      className: "SearchResultCount",
+                      children: CC.matchCount
+                    })]
+                  }), (0, kC.jsx)("div", {
+                    className: "SearchResultSnippet",
+                    children: yC(CC.snippet, TC)
+                  })]
+                }, CC.doc.id))) : aC.d.map((CC => {
+                  const DC = (0, kC.jsxs)("div", {
+                      className: KC()("DocsNavItem", {
+                        Active: CC.id === (null === YC || void 0 === YC ? void 0 : YC.id)
+                      }),
+                      "data-pad-focusable": !0,
+                      onClick: () => {
+                        aD(CC.id)
+                      },
+                      children: [(0, kC.jsx)("span", {
+                        className: "DocsNavItemTitle",
+                        children: CC.title
+                      }), CC.subsections && CC.id === (null === YC || void 0 === YC ? void 0 : YC.id) && tC && (0, kC.jsx)("span", {
+                        className: "DocsNavItemSubsectionArrow",
+                        children: (0, kC.jsx)(iC.b, {
+                          name: "angle-down"
+                        })
+                      }), CC.subsections && (CC.id !== (null === YC || void 0 === YC ? void 0 : YC.id) || !tC) && (0, kC.jsx)("span", {
+                        className: "DocsNavItemSubsectionArrow",
+                        children: (0, kC.jsx)(iC.b, {
+                          name: "angle-up"
+                        })
+                      })]
+                    }),
+                    lC = xC[CC.id];
+                  return (0, kC.jsxs)(oC.Fragment, {
+                    children: [lC && (0, kC.jsx)(RC.i, {
+                      tutorial: "docsOverview",
+                      step: lC.tabStep,
+                      text: NC(lC.tabText),
+                      enabled: SC,
+                      placement: "left",
+                      waitForClick: !0,
+                      children: DC
+                    }), !lC && DC, tC && CC.subsections && CC.id === (null === YC || void 0 === YC ? void 0 : YC.id) && CC.subsections.map((CC => (0, kC.jsx)("div", {
+                      className: "DocsNavItem DocsSubsection",
+                      "data-pad-focusable": !0,
+                      onClick: () => {
+                        PD(CC)
+                      },
+                      children: CC
+                    }, CC)))]
+                  }, CC.id)
+                }))
+              }), (0, kC.jsx)("div", {
+                className: "DocsSidebarButtonContainer",
+                children: (0, kC.jsx)(XC.f, {
+                  tooltipInner: NC("codeEditor:popOutDocsTooltip"),
+                  placement: "top",
+                  children: (0, kC.jsx)(LC.f, {
+                    className: "DocsSidebarButton",
+                    onClick: uC,
+                    children: NC("codeEditor:popOutDocs")
+                  })
+                })
+              })]
+            }), (0, kC.jsx)("div", {
+              className: "DocsSidebarResizeHandle",
+              onMouseDown: LD
+            }), (0, kC.jsxs)("div", {
+              className: "DocsContentWrapper",
+              children: [gC && DD > 0 && (0, kC.jsxs)("div", {
+                className: "DocsMatchNav",
+                children: [(0, kC.jsxs)("span", {
+                  className: "DocsMatchNavLabel",
+                  children: [MC + 1, " / ", DD]
+                }), (0, kC.jsx)("button", {
+                  className: "DocsMatchNavButton",
+                  onClick: () => {
+                    oD(-1)
+                  },
+                  children: "\u25b2"
+                }), (0, kC.jsx)("button", {
+                  className: "DocsMatchNavButton",
+                  onClick: () => {
+                    oD(1)
+                  },
+                  children: "\u25bc"
+                })]
+              }), (0, kC.jsx)("div", {
+                className: "DocsContent",
+                ref: UC,
+                dangerouslySetInnerHTML: {
+                  __html: CD
+                }
+              })]
+            })]
+          })
+        })
+      }))
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

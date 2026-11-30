@@ -1,349 +1,349 @@
 export const id = 29;
 export const ids = [29];
 export const modules = {
-  37868: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => jW,
-      h: () => UW,
-      l: () => xW,
-      o: () => ZW
+  38756: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => yC,
+      f: () => iC,
+      j: () => hC,
+      m: () => cC
     });
-    var mW = OW(35220),
-      EW = OW(3361),
-      NW = OW(3368),
-      PW = OW(9954),
-      LW = OW(1526),
-      cW = OW(62),
-      wW = OW(80),
-      tW = OW(1283);
+    var oC = lC(35823),
+      aC = lC(3597),
+      PC = lC(3603),
+      AC = lC(10116),
+      KC = lC(1692),
+      LC = lC(81),
+      vC = lC(100),
+      bC = lC(1431);
 
-    function ZW() {
-      var WW;
-      return (0, LW.g)(EW.g, (0, EW.F)()), (0, tW.jsx)(tW.Fragment, {
-        children: null === (WW = (0, EW.F)()) || void 0 === WW ? void 0 : WW.content
+    function cC() {
+      var CC;
+      return (0, KC.k)(aC.g, (0, aC.w)()), (0, bC.jsx)(bC.Fragment, {
+        children: null === (CC = (0, aC.w)()) || void 0 === CC ? void 0 : CC.content
       })
     }
 
-    function xW(WW) {
-      var iW;
+    function hC(CC) {
+      var DC;
       let {
-        show: OW
-      } = WW;
-      (0, LW.g)(EW.g, (0, EW.F)());
-      const wW = null === (iW = (0, EW.F)()) || void 0 === iW ? void 0 : iW.menu;
-      return (0, cW.useEffect)((() => {
-        var WW;
-        OW || (null === wW || void 0 === wW || null === (WW = wW.onClose) || void 0 === WW || WW.call(wW), (0, NW.s)())
-      }), [OW, wW]), (0, cW.useEffect)((() => OW ? (0, PW.e)(NW.C, NW.f) : void 0), [OW]), (0, tW.jsx)(mW.d, {
-        showing: OW,
+        show: lC
+      } = CC;
+      (0, KC.k)(aC.g, (0, aC.w)());
+      const vC = null === (DC = (0, aC.w)()) || void 0 === DC ? void 0 : DC.menu;
+      return (0, LC.useEffect)((() => {
+        var CC;
+        lC || (null === vC || void 0 === vC || null === (CC = vC.onClose) || void 0 === CC || CC.call(vC), (0, PC.q)())
+      }), [lC, vC]), (0, LC.useEffect)((() => lC ? (0, AC.g)(PC.B, PC.i) : void 0), [lC]), (0, bC.jsx)(oC.e, {
+        showing: lC,
         globallyUniqueKey: "clientGameMenu",
-        children: null === wW || void 0 === wW ? void 0 : wW.content
+        children: null === vC || void 0 === vC ? void 0 : vC.content
       })
     }
-    const lW = new Map,
-      AW = new Set;
+    const kC = new Map,
+      QC = new Set;
 
-    function bW(WW, iW) {
-      iW ? lW.set(WW, iW) : lW.delete(WW);
-      for (const OW of AW) OW()
+    function rC(CC, DC) {
+      DC ? kC.set(CC, DC) : kC.delete(CC);
+      for (const lC of QC) lC()
     }
 
-    function jW(WW) {
+    function yC(CC) {
       let {
-        placement: iW = "bottom"
-      } = WW;
-      const OW = (0, cW.useRef)(null);
-      return (0, cW.useLayoutEffect)((() => {
-        const WW = OW.current;
-        return bW(iW, WW), () => {
-          lW.get(iW) === WW && bW(iW, null)
+        placement: DC = "bottom"
+      } = CC;
+      const lC = (0, LC.useRef)(null);
+      return (0, LC.useLayoutEffect)((() => {
+        const CC = lC.current;
+        return rC(DC, CC), () => {
+          kC.get(DC) === CC && rC(DC, null)
         }
-      }), [iW]), (0, tW.jsx)("div", {
-        ref: OW,
-        id: `clientGameHud-${iW}`,
+      }), [DC]), (0, bC.jsx)("div", {
+        ref: lC,
+        id: `clientGameHud-${DC}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function UW(WW) {
+    function iC(CC) {
       let {
-        children: iW,
-        placement: OW = "bottom"
-      } = WW;
-      const [mW, EW] = (0, cW.useState)((() => {
-        var WW;
-        return null !== (WW = lW.get(OW)) && void 0 !== WW ? WW : null
+        children: DC,
+        placement: lC = "bottom"
+      } = CC;
+      const [oC, aC] = (0, LC.useState)((() => {
+        var CC;
+        return null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null
       }));
-      return (0, cW.useEffect)((() => {
-        const WW = () => {
-          var WW;
-          EW(null !== (WW = lW.get(OW)) && void 0 !== WW ? WW : null)
+      return (0, LC.useEffect)((() => {
+        const CC = () => {
+          var CC;
+          aC(null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null)
         };
-        return AW.add(WW), WW(), () => {
-          AW.delete(WW)
+        return QC.add(CC), CC(), () => {
+          QC.delete(CC)
         }
-      }), [OW]), mW ? (0, wW.createPortal)(iW, mW) : null
+      }), [lC]), oC ? (0, vC.createPortal)(DC, oC) : null
     }
   },
-  5668: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => xW
+  6051: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => hC
     });
-    var mW = OW(1089),
-      EW = OW.n(mW),
-      NW = OW(1391),
-      PW = OW(1383),
-      LW = OW(4746),
-      cW = OW(136),
-      wW = OW(4787),
-      tW = OW(4776),
-      ZW = OW(1283);
+    var oC = lC(1214),
+      aC = lC.n(oC),
+      PC = lC(1581),
+      AC = lC(1572),
+      KC = lC(5039),
+      LC = lC(157),
+      vC = lC(5103),
+      bC = lC(5075),
+      cC = lC(1431);
 
-    function xW(WW) {
+    function hC(CC) {
       let {
-        game: iW
-      } = WW;
-      const OW = (0, cW.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        mW = (0, wW.f)(iW, OW),
-        xW = (0, LW.f)(mW),
-        lW = void 0 !== xW.blurhash;
-      return (0, ZW.jsxs)("div", {
+        game: DC
+      } = CC;
+      const lC = (0, LC.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        oC = (0, vC.h)(DC, lC),
+        hC = (0, KC.h)(oC),
+        kC = void 0 !== hC.blurhash;
+      return (0, cC.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [xW.isLoading && !lW && (0, ZW.jsx)(PW.d, {
+        children: [hC.isLoading && !kC && (0, cC.jsx)(AC.e, {
           loaderType: "Secondary"
-        }), !xW.failed && (null !== xW.src || lW) && (0, ZW.jsx)("div", {
-          className: EW()("SchematicImage", tW.j, {
-            SchematicImageFadeIn: xW.fadeIn && !lW
+        }), !hC.failed && (null !== hC.src || kC) && (0, cC.jsx)("div", {
+          className: aC()("SchematicImage", bC.j, {
+            SchematicImageFadeIn: hC.fadeIn && !kC
           }),
-          style: (0, tW.f)(xW),
-          children: (0, ZW.jsx)(tW.b, {
-            image: xW
+          style: (0, bC.i)(hC),
+          children: (0, cC.jsx)(bC.e, {
+            image: hC
           })
-        }), xW.failed && (0, ZW.jsx)("div", {
+        }), hC.failed && (0, cC.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ZW.jsx)(NW.c, {
+          children: (0, cC.jsx)(PC.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  35220: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW
+  35823: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => PC
     });
-    var mW = OW(5243),
-      EW = OW(5251);
+    var oC = lC(5590),
+      aC = lC(5593);
 
-    function NW(WW) {
+    function PC(CC) {
       let {
-        children: iW,
-        showing: OW,
-        globallyUniqueKey: NW,
-        alwaysMountChildren: PW = !1,
-        doGameplayStartStopOnShow: LW = !0,
-        keepsMovement: cW = !1
-      } = WW;
-      return (0, EW.b)(!0, OW, NW, cW), (0, mW.b)(LW, OW), OW || PW ? iW : null
+        children: DC,
+        showing: lC,
+        globallyUniqueKey: PC,
+        alwaysMountChildren: AC = !1,
+        doGameplayStartStopOnShow: KC = !0,
+        keepsMovement: LC = !1
+      } = CC;
+      return (0, aC.c)(!0, lC, PC, LC), (0, oC.c)(KC, lC), lC || AC ? DC : null
     }
   },
-  5673: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => LW
+  6056: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => KC
     });
-    var mW = OW(62),
-      EW = OW(1089),
-      NW = OW.n(EW),
-      PW = OW(1283);
+    var oC = lC(81),
+      aC = lC(1214),
+      PC = lC.n(aC),
+      AC = lC(1431);
 
-    function LW(WW) {
+    function KC(CC) {
       let {
-        columns: iW,
-        rows: OW,
-        getRowKey: EW,
-        renderRow: LW,
-        className: cW
-      } = WW;
-      return (0, PW.jsxs)("table", {
-        className: NW()("Table", cW),
-        children: [(0, PW.jsx)("thead", {
-          children: (0, PW.jsx)("tr", {
-            children: iW.map((WW => (0, PW.jsx)("th", {
-              children: WW.header
-            }, WW.key)))
+        columns: DC,
+        rows: lC,
+        getRowKey: aC,
+        renderRow: KC,
+        className: LC
+      } = CC;
+      return (0, AC.jsxs)("table", {
+        className: PC()("Table", LC),
+        children: [(0, AC.jsx)("thead", {
+          children: (0, AC.jsx)("tr", {
+            children: DC.map((CC => (0, AC.jsx)("th", {
+              children: CC.header
+            }, CC.key)))
           })
-        }), (0, PW.jsx)("tbody", {
-          children: OW.map(((WW, iW) => (0, PW.jsx)(mW.Fragment, {
-            children: LW(WW, iW)
-          }, EW(WW))))
+        }), (0, AC.jsx)("tbody", {
+          children: lC.map(((CC, DC) => (0, AC.jsx)(oC.Fragment, {
+            children: KC(CC, DC)
+          }, aC(CC))))
         })]
       })
     }
   },
-  37919: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => LW,
-      e: () => cW,
-      h: () => wW,
-      i: () => tW,
-      j: () => AW
+  35967: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => KC,
+      g: () => LC,
+      j: () => vC,
+      k: () => bC,
+      o: () => QC
     });
-    var mW = OW(62),
-      EW = OW(4275),
-      NW = OW(3457),
-      PW = OW(27);
-    const LW = 8,
-      cW = "InGameHeaderContainer",
-      wW = "TopRightElements";
+    var oC = lC(81),
+      aC = lC(4542),
+      PC = lC(3691),
+      AC = lC(29);
+    const KC = 8,
+      LC = "InGameHeaderContainer",
+      vC = "TopRightElements";
 
-    function tW(WW) {
-      const [iW] = (0, EW.d)(), [OW, NW] = (0, mW.useState)(!1);
-      return (0, mW.useLayoutEffect)((() => {
-        if (!WW) return;
-        const iW = document.querySelector(`.${cW}`),
-          OW = document.querySelector(`.${wW}`),
-          mW = () => {
-            const mW = WW.getBoundingClientRect(),
-              EW = iW ? iW.getBoundingClientRect().right : 0,
-              PW = OW ? OW.getBoundingClientRect().left : window.innerWidth,
-              cW = mW.left < EW + LW,
-              wW = mW.right > PW - LW;
-            NW(cW || wW)
+    function bC(CC) {
+      const [DC] = (0, aC.b)(), [lC, PC] = (0, oC.useState)(!1);
+      return (0, oC.useLayoutEffect)((() => {
+        if (!CC) return;
+        const DC = document.querySelector(`.${LC}`),
+          lC = document.querySelector(`.${vC}`),
+          oC = () => {
+            const oC = CC.getBoundingClientRect(),
+              aC = DC ? DC.getBoundingClientRect().right : 0,
+              AC = lC ? lC.getBoundingClientRect().left : window.innerWidth,
+              LC = oC.left < aC + KC,
+              vC = oC.right > AC - KC;
+            PC(LC || vC)
           };
-        mW();
-        const EW = new ResizeObserver(mW);
-        return EW.observe(WW), iW && EW.observe(iW), OW && EW.observe(OW), () => {
-          EW.disconnect()
+        oC();
+        const aC = new ResizeObserver(oC);
+        return aC.observe(CC), DC && aC.observe(DC), lC && aC.observe(lC), () => {
+          aC.disconnect()
         }
-      }), [WW, iW]), OW
+      }), [CC, DC]), lC
     }
-    const ZW = `.InGameUi .${cW}`,
-      xW = [ZW, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      lW = 1e3;
+    const cC = `.InGameUi .${LC}`,
+      hC = [cC, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      kC = 1e3;
 
-    function AW(WW) {
-      let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WW,
-        OW = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [EW, cW] = (0, mW.useState)(null);
-      return (0, mW.useLayoutEffect)((() => {
-        if (!WW) return;
-        const mW = new ResizeObserver((() => {
-          wW()
+    function QC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC,
+        lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [aC, LC] = (0, oC.useState)(null);
+      return (0, oC.useLayoutEffect)((() => {
+        if (!CC) return;
+        const oC = new ResizeObserver((() => {
+          vC()
         }));
-        mW.observe(WW), iW && iW !== WW && mW.observe(iW);
-        let EW = [];
+        oC.observe(CC), DC && DC !== CC && oC.observe(DC);
+        let aC = [];
 
-        function wW() {
-          var NW, PW, wW;
-          const tW = WW.getBoundingClientRect(),
-            lW = function() {
-              const WW = xW.map((WW => document.querySelector(WW))).filter((WW => null !== WW));
-              for (const iW of WW) EW.includes(iW) || mW.observe(iW);
-              for (const iW of EW) WW.includes(iW) || mW.unobserve(iW);
-              return EW = WW, WW
+        function vC() {
+          var PC, AC, vC;
+          const bC = CC.getBoundingClientRect(),
+            kC = function() {
+              const CC = hC.map((CC => document.querySelector(CC))).filter((CC => null !== CC));
+              for (const DC of CC) aC.includes(DC) || oC.observe(DC);
+              for (const DC of aC) CC.includes(DC) || oC.unobserve(DC);
+              return aC = CC, CC
             }(),
-            AW = lW.filter((WW => {
-              const iW = WW.getBoundingClientRect();
-              return iW.width > 0 && iW.height > 0 && tW.left < iW.right + LW && tW.right > iW.left - LW
+            QC = kC.filter((CC => {
+              const DC = CC.getBoundingClientRect();
+              return DC.width > 0 && DC.height > 0 && bC.left < DC.right + KC && bC.right > DC.left - KC
             }));
-          if (0 === AW.length && !OW) return void cW(null);
-          const bW = lW.find((WW => WW.matches(ZW))),
-            jW = Math.max(null !== (NW = null === bW || void 0 === bW ? void 0 : bW.getBoundingClientRect().bottom) && void 0 !== NW ? NW : 0, ...AW.map((WW => WW.getBoundingClientRect().bottom))),
-            UW = null !== (PW = null === iW || void 0 === iW || null === (wW = iW.offsetParent) || void 0 === wW ? void 0 : wW.getBoundingClientRect().top) && void 0 !== PW ? PW : 0;
-          cW(Math.ceil(jW + LW / 2) - Math.round(UW))
+          if (0 === QC.length && !lC) return void LC(null);
+          const rC = kC.find((CC => CC.matches(cC))),
+            yC = Math.max(null !== (PC = null === rC || void 0 === rC ? void 0 : rC.getBoundingClientRect().bottom) && void 0 !== PC ? PC : 0, ...QC.map((CC => CC.getBoundingClientRect().bottom))),
+            iC = null !== (AC = null === DC || void 0 === DC || null === (vC = DC.offsetParent) || void 0 === vC ? void 0 : vC.getBoundingClientRect().top) && void 0 !== AC ? AC : 0;
+          LC(Math.ceil(yC + KC / 2) - Math.round(iC))
         }
-        const tW = setInterval(wW, lW);
-        wW(), window.addEventListener("resize", wW);
-        const AW = (0, PW.n)(NW.d, wW);
+        const bC = setInterval(vC, kC);
+        vC(), window.addEventListener("resize", vC);
+        const QC = (0, AC.j)(PC.f, vC);
         return () => {
-          mW.disconnect(), clearInterval(tW), window.removeEventListener("resize", wW), AW()
+          oC.disconnect(), clearInterval(bC), window.removeEventListener("resize", vC), QC()
         }
-      }), [WW, iW, OW]), EW
+      }), [CC, DC, lC]), aC
     }
   },
-  37888: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => PW,
-      e: () => EW,
-      f: () => NW
+  38770: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => AC,
+      e: () => aC,
+      i: () => PC
     });
-    var mW = OW(62);
+    var oC = lC(81);
 
-    function EW(WW) {
-      return LW(WW, cW)
+    function aC(CC) {
+      return KC(CC, LC)
     }
 
-    function NW(WW) {
-      return LW(WW, wW)
+    function PC(CC) {
+      return KC(CC, vC)
     }
 
-    function PW(WW) {
-      return `${Math.floor(WW/60)}:${String(WW%60).padStart(2,"0")}`
+    function AC(CC) {
+      return `${Math.floor(CC/60)}:${String(CC%60).padStart(2,"0")}`
     }
 
-    function LW(WW, iW) {
-      const [, OW] = (0, mW.useState)(null);
-      return (0, mW.useEffect)((() => {
-        if (0 === WW) return;
-        const mW = window.setInterval((() => {
-          const mW = iW(WW);
-          OW((iW => (null === iW || void 0 === iW ? void 0 : iW.endsAt) === WW && iW.value === mW ? iW : {
-            endsAt: WW,
-            value: mW
+    function KC(CC, DC) {
+      const [, lC] = (0, oC.useState)(null);
+      return (0, oC.useEffect)((() => {
+        if (0 === CC) return;
+        const oC = window.setInterval((() => {
+          const oC = DC(CC);
+          lC((DC => (null === DC || void 0 === DC ? void 0 : DC.endsAt) === CC && DC.value === oC ? DC : {
+            endsAt: CC,
+            value: oC
           }))
         }), 250);
         return () => {
-          window.clearInterval(mW)
+          window.clearInterval(oC)
         }
-      }), [WW, iW]), iW(WW)
+      }), [CC, DC]), DC(CC)
     }
 
-    function cW(WW) {
-      return (WW - performance.now()) / 1e3
+    function LC(CC) {
+      return (CC - performance.now()) / 1e3
     }
 
-    function wW(WW) {
-      return Math.max(0, Math.ceil(cW(WW)))
+    function vC(CC) {
+      return Math.max(0, Math.ceil(LC(CC)))
     }
   },
-  9954: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW,
-      e: () => EW
+  10116: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC,
+      g: () => aC
     });
-    let mW = null;
-    const EW = function(WW) {
-        const iW = {
-          cycle: WW,
+    let oC = null;
+    const aC = function(CC) {
+        const DC = {
+          cycle: CC,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return mW = iW, () => {
-          mW === iW && (mW = null)
+        return oC = DC, () => {
+          oC === DC && (oC = null)
         }
       },
-      NW = () => {
-        var WW;
-        return null !== (WW = mW) && void 0 !== WW && WW.canCycle() ? mW.cycle : null
+      PC = () => {
+        var CC;
+        return null !== (CC = oC) && void 0 !== CC && CC.canCycle() ? oC.cycle : null
       }
   },
-  39775: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => PW
+  40654: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => AC
     });
-    const mW = 4,
-      EW = 12e3,
-      NW = 1e3;
-    class PW {
+    const oC = 4,
+      aC = 12e3,
+      PC = 1e3;
+    class AC {
       constructor() {
         let {
-          limit: WW = mW,
-          windowMs: iW = EW,
-          spacingMs: OW = NW,
-          now: PW = Date.now
+          limit: CC = oC,
+          windowMs: DC = aC,
+          spacingMs: lC = PC,
+          now: AC = Date.now
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = WW, this.windowMs = iW, this.spacingMs = OW, this.now = PW
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = CC, this.windowMs = DC, this.spacingMs = lC, this.now = AC
       }
       isPacing() {
         return !this.canSendPriority() || this.isPriorityWaiting()
@@ -352,87 +352,87 @@ export const modules = {
         return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
       }
       tryStart() {
-        for (const WW of this.priority) WW.flush();
+        for (const CC of this.priority) CC.flush();
         return !this.isPacing() && (this.start(), !0)
       }
       start() {
         this.prune();
-        const WW = this.now();
-        this.sent.push(WW), this.lastSentAt = WW, this.schedule(), this.notify()
+        const CC = this.now();
+        this.sent.push(CC), this.lastSentAt = CC, this.schedule(), this.notify()
       }
-      addPriority(WW) {
-        return this.priority.add(WW), () => {
-          this.priority.delete(WW)
+      addPriority(CC) {
+        return this.priority.add(CC), () => {
+          this.priority.delete(CC)
         }
       }
-      subscribe(WW) {
-        return this.listeners.add(WW), () => {
-          this.listeners.delete(WW)
+      subscribe(CC) {
+        return this.listeners.add(CC), () => {
+          this.listeners.delete(CC)
         }
       }
       dispose() {
         this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
       }
       isPriorityWaiting() {
-        for (const WW of this.priority)
-          if (WW.waiting()) return !0;
+        for (const CC of this.priority)
+          if (CC.waiting()) return !0;
         return !1
       }
       prune() {
-        const WW = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= WW;) this.sent.shift()
+        const CC = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= CC;) this.sent.shift()
       }
       schedule() {
         this.clearTimer();
-        const WW = this.now(),
-          iW = this.lastSentAt + this.spacingMs,
-          OW = Math.min(iW > WW ? iW : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        OW !== 1 / 0 && (this.timer = setTimeout((() => {
+        const CC = this.now(),
+          DC = this.lastSentAt + this.spacingMs,
+          lC = Math.min(DC > CC ? DC : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        lC !== 1 / 0 && (this.timer = setTimeout((() => {
           this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, OW - WW)))
+        }), Math.max(0, lC - CC)))
       }
       notify() {
-        for (const WW of this.listeners) WW()
+        for (const CC of this.listeners) CC()
       }
       clearTimer() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  37783: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => cW,
-      g: () => tW,
-      k: () => PW,
-      o: () => ZW,
-      r: () => LW
+  38683: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => LC,
+      f: () => bC,
+      i: () => AC,
+      j: () => cC,
+      m: () => KC
     });
-    var mW = OW(27),
-      EW = OW(1351);
-    let NW = null;
+    var oC = lC(29),
+      aC = lC(1541);
+    let PC = null;
 
-    function PW() {
-      return (0, EW.f)() ? null : NW
+    function AC() {
+      return (0, aC.f)() ? null : PC
     }
 
-    function LW(WW) {
-      return NW = WW, () => {
-        NW === WW && (NW = null)
+    function KC(CC) {
+      return PC = CC, () => {
+        PC === CC && (PC = null)
       }
     }
-    const cW = "clientGameHeldItemLabelChanged";
-    let wW = null;
+    const LC = "clientGameHeldItemLabelChanged";
+    let vC = null;
 
-    function tW() {
-      return (0, EW.f)() ? null : wW
+    function bC() {
+      return (0, aC.f)() ? null : vC
     }
 
-    function ZW(WW) {
-      return wW = WW, mW.l.iZ(cW), () => {
-        wW === WW && (wW = null, mW.l.iZ(cW))
+    function cC(CC) {
+      return vC = CC, oC.h.zb(LC), () => {
+        vC === CC && (vC = null, oC.h.zb(LC))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

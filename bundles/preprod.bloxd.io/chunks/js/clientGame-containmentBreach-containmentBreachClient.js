@@ -1,336 +1,336 @@
 export const id = 15;
 export const ids = [15];
 export const modules = {
-  40554: (WW, iW, OW) => {
-    var mW = {
-      "./breach-zero-uncaught.webp": 40559,
-      "./breach-zero.webp": 40568,
-      "./brood-father-uncaught.webp": 40574,
-      "./brood-father.webp": 40576,
-      "./carousel-uncaught.webp": 40580,
-      "./carousel.webp": 40583,
-      "./deadlock-uncaught.webp": 40591,
-      "./deadlock.webp": 40598,
-      "./doom-warlord-uncaught.webp": 40607,
-      "./doom-warlord.webp": 40616,
-      "./frost-revenant-uncaught.webp": 40619,
-      "./frost-revenant.webp": 40626,
-      "./hollow-choir-uncaught.webp": 40635,
-      "./hollow-choir.webp": 40640,
-      "./magma-warden-uncaught.webp": 40648,
-      "./magma-warden.webp": 40652,
-      "./patient-zero-uncaught.webp": 40661,
-      "./patient-zero.webp": 40665,
-      "./siege-engine-uncaught.webp": 40667,
-      "./siege-engine.webp": 40673,
-      "./warp-stalker-uncaught.webp": 40682,
-      "./warp-stalker.webp": 40686
+  41451: (CC, DC, lC) => {
+    var oC = {
+      "./breach-zero-uncaught.webp": 41457,
+      "./breach-zero.webp": 41464,
+      "./brood-father-uncaught.webp": 41469,
+      "./brood-father.webp": 41476,
+      "./carousel-uncaught.webp": 41479,
+      "./carousel.webp": 41488,
+      "./deadlock-uncaught.webp": 41494,
+      "./deadlock.webp": 41497,
+      "./doom-warlord-uncaught.webp": 41506,
+      "./doom-warlord.webp": 41514,
+      "./frost-revenant-uncaught.webp": 41517,
+      "./frost-revenant.webp": 41525,
+      "./hollow-choir-uncaught.webp": 41534,
+      "./hollow-choir.webp": 41540,
+      "./magma-warden-uncaught.webp": 41546,
+      "./magma-warden.webp": 41551,
+      "./patient-zero-uncaught.webp": 41558,
+      "./patient-zero.webp": 41565,
+      "./siege-engine-uncaught.webp": 41574,
+      "./siege-engine.webp": 41576,
+      "./warp-stalker-uncaught.webp": 41582,
+      "./warp-stalker.webp": 41586
     };
 
-    function EW(WW) {
-      var iW = NW(WW);
-      return OW(iW)
+    function aC(CC) {
+      var DC = PC(CC);
+      return lC(DC)
     }
 
-    function NW(WW) {
-      if (!OW.o(mW, WW)) {
-        var iW = new Error("Cannot find module '" + WW + "'");
-        throw iW.code = "MODULE_NOT_FOUND", iW
+    function PC(CC) {
+      if (!lC.o(oC, CC)) {
+        var DC = new Error("Cannot find module '" + CC + "'");
+        throw DC.code = "MODULE_NOT_FOUND", DC
       }
-      return mW[WW]
+      return oC[CC]
     }
-    EW.keys = function() {
-      return Object.keys(mW)
-    }, EW.resolve = NW, WW.exports = EW, EW.id = 40554
+    aC.keys = function() {
+      return Object.keys(oC)
+    }, aC.resolve = PC, CC.exports = aC, aC.id = 41451
   },
-  38030: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => yW,
-      h: () => SW,
-      j: () => YW,
-      n: () => AW
+  38939: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => uC,
+      e: () => nC,
+      i: () => wC,
+      k: () => QC
     });
-    var mW = OW(1089),
-      EW = OW.n(mW),
-      NW = OW(62),
-      PW = OW(80),
-      LW = OW(1436),
-      cW = OW(1532),
-      wW = OW(1434),
-      tW = OW(1269),
-      ZW = OW(1172),
-      xW = OW(38039),
-      lW = OW(1283);
+    var oC = lC(1214),
+      aC = lC.n(oC),
+      PC = lC(81),
+      AC = lC(100),
+      KC = lC(1627),
+      LC = lC(1700),
+      vC = lC(1621),
+      bC = lC(1413),
+      cC = lC(1312),
+      hC = lC(38943),
+      kC = lC(1431);
 
-    function AW(WW) {
-      const [iW, OW] = (0, NW.useState)((() => (0, xW.o)(WW)));
-      return (0, NW.useEffect)((() => (OW((0, xW.o)(WW)), (0, xW.M)((() => {
-        OW((0, xW.o)(WW))
-      })))), [WW]), iW
+    function QC(CC) {
+      const [DC, lC] = (0, PC.useState)((() => (0, hC.j)(CC)));
+      return (0, PC.useEffect)((() => (lC((0, hC.j)(CC)), (0, hC.J)((() => {
+        lC((0, hC.j)(CC))
+      })))), [CC]), DC
     }
 
-    function bW(WW, iW) {
-      "function" === typeof WW ? WW(iW) : WW && (WW.current = iW)
+    function rC(CC, DC) {
+      "function" === typeof CC ? CC(DC) : CC && (CC.current = DC)
     }
 
-    function jW(WW) {
+    function yC(CC) {
       let {
-        tutorial: iW,
-        step: OW,
-        enabled: mW = !0
-      } = WW;
-      const EW = AW(iW);
-      return mW && EW === OW
+        tutorial: DC,
+        step: lC,
+        enabled: oC = !0
+      } = CC;
+      const aC = QC(DC);
+      return oC && aC === lC
     }
 
-    function UW(WW, iW) {
-      const OW = (0, xW.s)(WW),
-        mW = OW.indexOf(iW);
-      return !OW.slice(mW + 1).some((iW => (0, xW.x)(WW, iW)))
+    function iC(CC, DC) {
+      const lC = (0, hC.m)(CC),
+        oC = lC.indexOf(DC);
+      return !lC.slice(oC + 1).some((DC => (0, hC.u)(CC, DC)))
     }
 
-    function kW(WW, iW, OW, mW) {
+    function XC(CC, DC, lC, oC) {
       let {
-        tutorial: EW,
-        step: NW,
-        waitForClick: PW = !1,
-        onPrevious: LW
-      } = WW;
-      const cW = iW && (0, xW.w)(EW, NW),
-        wW = iW && !UW(EW, NW),
-        ZW = PW ? mW : OW;
-      let lW = null;
-      cW ? lW = () => {
-        null === LW || void 0 === LW || LW(), (0, xW.u)(EW, NW)
-      } : wW && (lW = () => {
-        (0, xW.m)(EW)
-      }), (0, tW.r)("popup", null !== ZW && void 0 !== ZW ? ZW : OW, lW, iW && null !== ZW, null, cW ? void 0 : "controller:menusSkipTutorial")
+        tutorial: aC,
+        step: PC,
+        waitForClick: AC = !1,
+        onPrevious: KC
+      } = CC;
+      const LC = DC && (0, hC.r)(aC, PC),
+        vC = DC && !iC(aC, PC),
+        cC = AC ? oC : lC;
+      let kC = null;
+      LC ? kC = () => {
+        null === KC || void 0 === KC || KC(), (0, hC.n)(aC, PC)
+      } : vC && (kC = () => {
+        (0, hC.h)(aC)
+      }), (0, bC.r)("popup", null !== cC && void 0 !== cC ? cC : lC, kC, DC && null !== cC, null, LC ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function sW(WW) {
+    function RC(CC) {
       let {
-        tutorial: iW,
-        step: OW,
-        text: mW,
-        waitForClick: EW = !1,
-        onPrevious: NW
-      } = WW;
+        tutorial: DC,
+        step: lC,
+        text: oC,
+        waitForClick: aC = !1,
+        onPrevious: PC
+      } = CC;
       const {
-        t: PW
-      } = (0, ZW.B)(), LW = UW(iW, OW);
-      return (0, lW.jsxs)(lW.Fragment, {
-        children: [(0, lW.jsx)("div", {
+        t: AC
+      } = (0, cC.E)(), KC = iC(DC, lC);
+      return (0, kC.jsxs)(kC.Fragment, {
+        children: [(0, kC.jsx)("div", {
           className: "TutorialStepText",
-          children: mW
-        }), (0, lW.jsxs)("div", {
+          children: oC
+        }), (0, kC.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, xW.w)(iW, OW) && (0, lW.jsx)(cW.h, {
+          children: [(0, hC.r)(DC, lC) && (0, kC.jsx)(LC.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === NW || void 0 === NW || NW(), (0, xW.u)(iW, OW)
+              null === PC || void 0 === PC || PC(), (0, hC.n)(DC, lC)
             },
-            children: PW("tutorial:back")
-          }), !EW && (0, lW.jsx)(cW.f, {
+            children: AC("tutorial:back")
+          }), !aC && (0, kC.jsx)(LC.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, xW.h)(OW)
+              (0, hC.d)(lC)
             },
             padDefaultFocus: !0,
-            children: PW(LW ? "tutorial:done" : "tutorial:next")
-          }), !LW && (0, lW.jsx)(cW.h, {
+            children: AC(KC ? "tutorial:done" : "tutorial:next")
+          }), !KC && (0, kC.jsx)(LC.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, xW.m)(iW)
+              (0, hC.h)(DC)
             },
-            children: PW("tutorial:skip")
+            children: AC("tutorial:skip")
           })]
         })]
       })
     }
-    const MW = 6;
+    const EC = 6;
 
-    function KW(WW) {
+    function xC(CC) {
       let {
-        rect: iW,
-        margin: OW
-      } = WW;
-      const mW = Math.max(0, iW.top - OW),
-        EW = iW.bottom + OW,
-        NW = Math.max(0, iW.left - OW),
-        PW = iW.right + OW;
-      return (0, lW.jsxs)(lW.Fragment, {
-        children: [(0, lW.jsx)("div", {
+        rect: DC,
+        margin: lC
+      } = CC;
+      const oC = Math.max(0, DC.top - lC),
+        aC = DC.bottom + lC,
+        PC = Math.max(0, DC.left - lC),
+        AC = DC.right + lC;
+      return (0, kC.jsxs)(kC.Fragment, {
+        children: [(0, kC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: mW
+            height: oC
           }
-        }), (0, lW.jsx)("div", {
+        }), (0, kC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: EW,
+            top: aC,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, lW.jsx)("div", {
+        }), (0, kC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: mW,
+            top: oC,
             left: 0,
-            width: NW,
-            height: EW - mW
+            width: PC,
+            height: aC - oC
           }
-        }), (0, lW.jsx)("div", {
+        }), (0, kC.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: mW,
-            left: PW,
+            top: oC,
+            left: AC,
             right: 0,
-            height: EW - mW
+            height: aC - oC
           }
         })]
       })
     }
 
-    function SW(WW) {
+    function nC(CC) {
       let {
-        target: iW,
-        placement: OW,
-        boxRef: mW,
-        className: cW,
-        spotlight: tW = !0,
-        spotlightMargin: ZW = MW,
-        children: xW
-      } = WW;
+        target: DC,
+        placement: lC,
+        boxRef: oC,
+        className: LC,
+        spotlight: bC = !0,
+        spotlightMargin: cC = EC,
+        children: hC
+      } = CC;
       const {
-        getArrowProps: AW,
-        getTooltipProps: bW,
-        setTooltipRef: jW,
-        setTriggerRef: UW,
-        update: kW
-      } = (0, LW.c)({
-        placement: OW,
+        getArrowProps: QC,
+        getTooltipProps: rC,
+        setTooltipRef: yC,
+        setTriggerRef: iC,
+        update: XC
+      } = (0, KC.b)({
+        placement: lC,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, ZW]
+        offset: [0, cC]
       });
-      (0, NW.useLayoutEffect)((() => {
-        UW(iW)
-      }), [iW, UW]);
-      const sW = function(WW, iW) {
-        const [OW, mW] = (0, NW.useState)(null);
-        return (0, NW.useEffect)((() => {
-          if (!iW || !WW) return void mW(null);
-          let OW = 0,
-            EW = null;
-          const NW = () => {
-            const iW = WW.getBoundingClientRect();
-            EW && iW.left === EW.left && iW.top === EW.top && iW.width === EW.width && iW.height === EW.height || (EW = iW, mW(iW)), OW = requestAnimationFrame(NW)
+      (0, PC.useLayoutEffect)((() => {
+        iC(DC)
+      }), [DC, iC]);
+      const RC = function(CC, DC) {
+        const [lC, oC] = (0, PC.useState)(null);
+        return (0, PC.useEffect)((() => {
+          if (!DC || !CC) return void oC(null);
+          let lC = 0,
+            aC = null;
+          const PC = () => {
+            const DC = CC.getBoundingClientRect();
+            aC && DC.left === aC.left && DC.top === aC.top && DC.width === aC.width && DC.height === aC.height || (aC = DC, oC(DC)), lC = requestAnimationFrame(PC)
           };
-          return NW(), () => {
-            cancelAnimationFrame(OW)
+          return PC(), () => {
+            cancelAnimationFrame(lC)
           }
-        }), [WW, iW]), OW
-      }(iW, tW);
-      (0, NW.useEffect)((() => {
-        null === kW || void 0 === kW || kW()
-      }), [sW, kW]), (0, NW.useEffect)((() => {
-        if (tW || !iW || !kW) return;
-        const WW = new ResizeObserver((() => {
-          kW()
+        }), [CC, DC]), lC
+      }(DC, bC);
+      (0, PC.useEffect)((() => {
+        null === XC || void 0 === XC || XC()
+      }), [RC, XC]), (0, PC.useEffect)((() => {
+        if (bC || !DC || !XC) return;
+        const CC = new ResizeObserver((() => {
+          XC()
         }));
-        return WW.observe(iW), iW.parentElement && WW.observe(iW.parentElement), () => {
-          WW.disconnect()
+        return CC.observe(DC), DC.parentElement && CC.observe(DC.parentElement), () => {
+          CC.disconnect()
         }
-      }), [iW, tW, kW]), (0, NW.useEffect)((() => {
-        tW && (null === iW || void 0 === iW || iW.scrollIntoView({
+      }), [DC, bC, XC]), (0, PC.useEffect)((() => {
+        bC && (null === DC || void 0 === DC || DC.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [iW, tW]);
-      const SW = (0, NW.useCallback)((WW => {
-        jW(WW), mW && (mW.current = WW)
-      }), [jW, mW]);
-      return (0, PW.createPortal)((0, lW.jsxs)(lW.Fragment, {
-        children: [sW && (0, lW.jsx)(KW, {
-          rect: sW,
-          margin: ZW
-        }), (0, lW.jsxs)("div", {
-          ref: SW,
-          ...bW({
-            className: EW()("tooltip-container SmallTextLight TutorialStep", cW)
+      }), [DC, bC]);
+      const nC = (0, PC.useCallback)((CC => {
+        yC(CC), oC && (oC.current = CC)
+      }), [yC, oC]);
+      return (0, AC.createPortal)((0, kC.jsxs)(kC.Fragment, {
+        children: [RC && (0, kC.jsx)(xC, {
+          rect: RC,
+          margin: cC
+        }), (0, kC.jsxs)("div", {
+          ref: nC,
+          ...rC({
+            className: aC()("tooltip-container SmallTextLight TutorialStep", LC)
           }),
-          children: [xW, (0, lW.jsx)("div", {
-            ...AW({
+          children: [hC, (0, kC.jsx)("div", {
+            ...QC({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, wW.g)())
+      }), (0, vC.g)())
     }
-    const YW = (0, NW.forwardRef)((function(WW, iW) {
+    const wC = (0, PC.forwardRef)((function(CC, DC) {
       let {
-        placement: OW = "right",
-        children: mW,
-        ...EW
-      } = WW;
-      const PW = jW(EW),
-        LW = (0, NW.useRef)(null),
-        cW = (0, NW.useRef)(null);
-      kW(EW, PW, LW, cW);
-      const [wW, tW] = (0, NW.useState)(null), ZW = mW.ref, xW = (0, NW.useCallback)((WW => {
-        cW.current = WW, tW(WW), bW(iW, WW), bW(ZW, WW)
-      }), [iW, ZW]);
-      return (0, lW.jsxs)(lW.Fragment, {
-        children: [(0, NW.cloneElement)(mW, {
-          ref: xW
-        }), PW && (0, lW.jsx)(SW, {
-          target: wW,
-          placement: OW,
-          boxRef: LW,
-          children: (0, lW.jsx)(sW, {
-            ...EW
+        placement: lC = "right",
+        children: oC,
+        ...aC
+      } = CC;
+      const AC = yC(aC),
+        KC = (0, PC.useRef)(null),
+        LC = (0, PC.useRef)(null);
+      XC(aC, AC, KC, LC);
+      const [vC, bC] = (0, PC.useState)(null), cC = oC.ref, hC = (0, PC.useCallback)((CC => {
+        LC.current = CC, bC(CC), rC(DC, CC), rC(cC, CC)
+      }), [DC, cC]);
+      return (0, kC.jsxs)(kC.Fragment, {
+        children: [(0, PC.cloneElement)(oC, {
+          ref: hC
+        }), AC && (0, kC.jsx)(nC, {
+          target: vC,
+          placement: lC,
+          boxRef: KC,
+          children: (0, kC.jsx)(RC, {
+            ...aC
           })
         })]
       })
     }));
 
-    function yW(WW) {
-      const iW = jW(WW),
-        OW = (0, NW.useRef)(null);
-      return kW(WW, iW, OW, null), iW ? (0, PW.createPortal)((0, lW.jsx)("div", {
+    function uC(CC) {
+      const DC = yC(CC),
+        lC = (0, PC.useRef)(null);
+      return XC(CC, DC, lC, null), DC ? (0, AC.createPortal)((0, kC.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, lW.jsx)("div", {
-          ref: OW,
+        children: (0, kC.jsx)("div", {
+          ref: lC,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, lW.jsx)(sW, {
-            ...WW
+          children: (0, kC.jsx)(RC, {
+            ...CC
           })
         })
-      }), (0, wW.g)()) : null
+      }), (0, vC.g)()) : null
     }
   },
-  39775: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => PW
+  40654: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => AC
     });
-    const mW = 4,
-      EW = 12e3,
-      NW = 1e3;
-    class PW {
+    const oC = 4,
+      aC = 12e3,
+      PC = 1e3;
+    class AC {
       constructor() {
         let {
-          limit: WW = mW,
-          windowMs: iW = EW,
-          spacingMs: OW = NW,
-          now: PW = Date.now
+          limit: CC = oC,
+          windowMs: DC = aC,
+          spacingMs: lC = PC,
+          now: AC = Date.now
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = WW, this.windowMs = iW, this.spacingMs = OW, this.now = PW
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = CC, this.windowMs = DC, this.spacingMs = lC, this.now = AC
       }
       isPacing() {
         return !this.canSendPriority() || this.isPriorityWaiting()
@@ -339,61 +339,61 @@ export const modules = {
         return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
       }
       tryStart() {
-        for (const WW of this.priority) WW.flush();
+        for (const CC of this.priority) CC.flush();
         return !this.isPacing() && (this.start(), !0)
       }
       start() {
         this.prune();
-        const WW = this.now();
-        this.sent.push(WW), this.lastSentAt = WW, this.schedule(), this.notify()
+        const CC = this.now();
+        this.sent.push(CC), this.lastSentAt = CC, this.schedule(), this.notify()
       }
-      addPriority(WW) {
-        return this.priority.add(WW), () => {
-          this.priority.delete(WW)
+      addPriority(CC) {
+        return this.priority.add(CC), () => {
+          this.priority.delete(CC)
         }
       }
-      subscribe(WW) {
-        return this.listeners.add(WW), () => {
-          this.listeners.delete(WW)
+      subscribe(CC) {
+        return this.listeners.add(CC), () => {
+          this.listeners.delete(CC)
         }
       }
       dispose() {
         this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
       }
       isPriorityWaiting() {
-        for (const WW of this.priority)
-          if (WW.waiting()) return !0;
+        for (const CC of this.priority)
+          if (CC.waiting()) return !0;
         return !1
       }
       prune() {
-        const WW = this.now() - this.windowMs;
-        for (; this.sent.length > 0 && this.sent[0] <= WW;) this.sent.shift()
+        const CC = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= CC;) this.sent.shift()
       }
       schedule() {
         this.clearTimer();
-        const WW = this.now(),
-          iW = this.lastSentAt + this.spacingMs,
-          OW = Math.min(iW > WW ? iW : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
-        OW !== 1 / 0 && (this.timer = setTimeout((() => {
+        const CC = this.now(),
+          DC = this.lastSentAt + this.spacingMs,
+          lC = Math.min(DC > CC ? DC : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        lC !== 1 / 0 && (this.timer = setTimeout((() => {
           this.timer = null, this.prune(), this.schedule(), this.notify()
-        }), Math.max(0, OW - WW)))
+        }), Math.max(0, lC - CC)))
       }
       notify() {
-        for (const WW of this.listeners) WW()
+        for (const CC of this.listeners) CC()
       }
       clearTimer() {
         null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  39733: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => mW
+  40617: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => oC
     });
-    class mW {
-      constructor(WW, iW, OW) {
-        this.iZ = WW, this.beforeOpen = iW, this.afterClose = OW, this.open = !1, this.JA = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
-          this.isEnabled() && !this.JA && (this.open = !0, this.beforeOpen(this), this.emit())
+    class oC {
+      constructor(CC, DC, lC) {
+        this.zb = CC, this.beforeOpen = DC, this.afterClose = lC, this.open = !1, this.uQ = !1, this.snapshot = void 0, this.getSnapshot = () => this.snapshot, this.show = () => {
+          this.isEnabled() && !this.uQ && (this.open = !0, this.beforeOpen(this), this.emit())
         }, this.close = () => {
           this.closePanel(!1)
         }, this.dismiss = () => {
@@ -406,234 +406,234 @@ export const modules = {
       showOrRefresh() {
         this.open ? this.emit() : this.show()
       }
-      closePanel(WW) {
-        this.open = !1, this.onClosed(), this.emit(), this.afterClose(WW)
+      closePanel(CC) {
+        this.open = !1, this.onClosed(), this.emit(), this.afterClose(CC)
       }
       onClosed() {}
       dispose() {
-        this.open = !1, this.emit(), this.JA = !0
+        this.open = !1, this.emit(), this.uQ = !0
       }
       isEnabled() {
         return !0
       }
       emit() {
-        this.JA || (this.snapshot = this.buildSnapshot(), this.iZ(this.snapshot))
+        this.uQ || (this.snapshot = this.buildSnapshot(), this.zb(this.snapshot))
       }
     }
   },
-  40552: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      default: () => xO
+  41443: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      default: () => bl
     });
-    var mW = OW(62);
-    var EW = OW(25),
-      NW = OW(2029),
-      PW = OW(27),
-      LW = OW(3361),
-      cW = OW(1089),
-      wW = OW.n(cW),
-      tW = OW(1526),
-      ZW = OW(1172),
-      xW = OW(5238),
-      lW = OW(1414),
-      AW = OW(1532),
-      bW = OW(2032),
-      jW = OW(1434),
-      UW = OW(2021),
-      kW = OW(2075),
-      sW = OW(192);
-    const MW = OW(40554),
-      KW = Object.fromEntries(MW.keys().map((WW => [WW.replace(/^\.\/(.*)\.webp$/, "$1"), MW(WW)]))),
-      SW = new Set;
+    var oC = lC(81);
+    var aC = lC(22),
+      PC = lC(2201),
+      AC = lC(29),
+      KC = lC(3597),
+      LC = lC(1214),
+      vC = lC.n(LC),
+      bC = lC(1692),
+      cC = lC(1312),
+      hC = lC(5584),
+      kC = lC(1602),
+      QC = lC(1700),
+      rC = lC(2203),
+      yC = lC(1621),
+      iC = lC(2186),
+      XC = lC(2256),
+      RC = lC(235);
+    const EC = lC(41451),
+      xC = Object.fromEntries(EC.keys().map((CC => [CC.replace(/^\.\/(.*)\.webp$/, "$1"), EC(CC)]))),
+      nC = new Set;
 
-    function YW(WW, iW) {
-      const OW = iW ? WW : `${WW}-uncaught`,
-        mW = (0, sW.c)(KW, OW);
-      return void 0 !== mW || SW.has(OW) || (SW.add(OW), console.warn(`Containment Breach has no mugshot ${OW}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), mW
+    function wC(CC, DC) {
+      const lC = DC ? CC : `${CC}-uncaught`,
+        oC = (0, RC.d)(xC, lC);
+      return void 0 !== oC || nC.has(lC) || (nC.add(lC), console.warn(`Containment Breach has no mugshot ${lC}: run tools/harnessCutouts/ContainmentMugshotCapture.ts`)), oC
     }
-    var yW = OW(1283);
-    const TW = "containmentBreach",
-      JW = "Gold Coin";
+    var uC = lC(1431);
+    const jC = "containmentBreach",
+      SC = "Gold Coin";
 
-    function hW(WW) {
+    function BC(CC) {
       let {
-        open: iW,
-        onDismiss: OW,
-        title: mW,
-        className: EW,
-        decor: NW,
-        headerExtra: PW,
-        status: LW,
-        statusRefused: cW = !1,
-        children: tW
-      } = WW;
-      const ZW = `${EW}Title`;
-      return (0, yW.jsx)(xW.b, {
-        show: iW,
-        close: OW,
+        open: DC,
+        onDismiss: lC,
+        title: oC,
+        className: aC,
+        decor: PC,
+        headerExtra: AC,
+        status: KC,
+        statusRefused: LC = !1,
+        children: bC
+      } = CC;
+      const cC = `${aC}Title`;
+      return (0, uC.jsx)(hC.e, {
+        show: DC,
+        close: lC,
         togglePointerLock: !1,
         className: "ContainmentBoardOverlay",
-        children: (0, yW.jsxs)("section", {
-          className: wW()("ContainmentBoardPanel", EW),
+        children: (0, uC.jsxs)("section", {
+          className: vC()("ContainmentBoardPanel", aC),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": ZW,
-          children: [NW && (0, yW.jsx)("div", {
+          "aria-labelledby": cC,
+          children: [PC && (0, uC.jsx)("div", {
             className: "BoardDecor",
             "aria-hidden": "true",
-            children: NW
-          }), (0, yW.jsxs)("header", {
+            children: PC
+          }), (0, uC.jsxs)("header", {
             className: "BoardHeader",
-            children: [(0, yW.jsx)("h2", {
-              id: ZW,
+            children: [(0, uC.jsx)("h2", {
+              id: cC,
               className: "VisuallyHidden",
-              children: mW
-            }), PW, (0, yW.jsx)(AW.l, {
-              onClick: OW
+              children: oC
+            }), AC, (0, uC.jsx)(QC.i, {
+              onClick: lC
             })]
-          }), (0, yW.jsx)("div", {
+          }), (0, uC.jsx)("div", {
             className: "BoardBody",
-            children: tW
-          }), void 0 !== LW && (0, yW.jsx)("footer", {
-            className: wW()("BoardStatus", {
-              Refused: cW
+            children: bC
+          }), void 0 !== KC && (0, uC.jsx)("footer", {
+            className: vC()("BoardStatus", {
+              Refused: LC
             }),
-            children: LW
+            children: KC
           })]
         })
       })
     }
 
-    function HW(WW) {
+    function sC(CC) {
       let {
-        itemName: iW
-      } = WW;
-      return (0, yW.jsx)(bW.b, {
-        itemName: iW,
+        itemName: DC
+      } = CC;
+      return (0, uC.jsx)(rC.c, {
+        itemName: DC,
         amount: 0
       })
     }
 
-    function nW(WW) {
+    function ZC(CC) {
       let {
-        anomalyId: iW,
-        caught: OW
-      } = WW;
-      const EW = (0, mW.useRef)(null);
-      return (0, lW.b)(EW, !OW), (0, yW.jsx)("span", {
-        ref: EW,
-        className: wW()("BoardMugshot", {
-          Uncaught: !OW
+        anomalyId: DC,
+        caught: lC
+      } = CC;
+      const aC = (0, oC.useRef)(null);
+      return (0, kC.c)(aC, !lC), (0, uC.jsx)("span", {
+        ref: aC,
+        className: vC()("BoardMugshot", {
+          Uncaught: !lC
         }),
-        children: (0, yW.jsx)("img", {
-          src: YW(iW, OW),
+        children: (0, uC.jsx)("img", {
+          src: wC(DC, lC),
           alt: "",
           draggable: !1
         })
       })
     }
 
-    function uW(WW) {
+    function UC(CC) {
       let {
-        itemName: iW,
-        amount: OW,
-        BL: mW,
-        inTile: EW = !1
-      } = WW;
-      return (0, yW.jsx)(jW.f, {
+        itemName: DC,
+        amount: lC,
+        eK: oC,
+        inTile: aC = !1
+      } = CC;
+      return (0, uC.jsx)(yC.f, {
         delayShow: 200,
-        hoverOnly: EW,
+        hoverOnly: aC,
         placement: "top",
         tooltipClassName: "BoardChipTooltipBox",
-        tooltipInner: (0, yW.jsx)(dW, {
-          itemName: iW,
-          amount: OW,
-          BL: mW
+        tooltipInner: (0, uC.jsx)(dC, {
+          itemName: DC,
+          amount: lC,
+          eK: oC
         }),
-        children: (0, yW.jsxs)("span", {
-          className: wW()("BoardChip", {
-            Short: void 0 !== mW && mW < OW
+        children: (0, uC.jsxs)("span", {
+          className: vC()("BoardChip", {
+            Short: void 0 !== oC && oC < lC
           }),
-          children: [(0, yW.jsx)("span", {
+          children: [(0, uC.jsx)("span", {
             className: "BoardChipIcon",
-            children: (0, yW.jsx)(HW, {
-              itemName: iW
+            children: (0, uC.jsx)(sC, {
+              itemName: DC
             })
-          }), OW.toLocaleString()]
+          }), lC.toLocaleString()]
         })
       })
     }
-    const oW = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
+    const TC = /^(.*?)\s*Salvaged from (?:an? )?(.+?)\.?$/;
 
-    function dW(WW) {
-      var iW;
+    function dC(CC) {
+      var DC;
       let {
-        itemName: OW,
-        amount: mW,
-        BL: EW
-      } = WW;
+        itemName: lC,
+        amount: oC,
+        eK: aC
+      } = CC;
       const {
-        t: NW
-      } = (0, ZW.B)(), PW = (0, kW.f)("itemInfo", (WW => WW[OW])), {
-        lore: LW,
-        droppedBy: cW
-      } = function(WW) {
-        if ("string" !== typeof WW) return {
-          lore: WW,
+        t: PC
+      } = (0, cC.E)(), AC = (0, XC.e)("itemInfo", (CC => CC[lC])), {
+        lore: KC,
+        droppedBy: LC
+      } = function(CC) {
+        if ("string" !== typeof CC) return {
+          lore: CC,
           droppedBy: null
         };
-        const iW = oW.exec(WW);
-        return null === iW ? {
-          lore: WW,
+        const DC = TC.exec(CC);
+        return null === DC ? {
+          lore: CC,
           droppedBy: null
         } : {
-          lore: "" === iW[1] ? void 0 : iW[1],
-          droppedBy: iW[2]
+          lore: "" === DC[1] ? void 0 : DC[1],
+          droppedBy: DC[2]
         }
-      }(null === PW || void 0 === PW ? void 0 : PW.description);
-      return (0, yW.jsxs)("div", {
+      }(null === AC || void 0 === AC ? void 0 : AC.description);
+      return (0, uC.jsxs)("div", {
         className: "BoardChipTooltip",
-        children: [(0, yW.jsxs)("div", {
+        children: [(0, uC.jsxs)("div", {
           className: "BoardChipTooltipHeader",
-          children: [(0, yW.jsx)("span", {
+          children: [(0, uC.jsx)("span", {
             className: "BoardChipTooltipIcon",
-            children: (0, yW.jsx)(HW, {
-              itemName: OW
+            children: (0, uC.jsx)(sC, {
+              itemName: lC
             })
-          }), (0, yW.jsx)(UW.d, {
-            text: null !== (iW = null === PW || void 0 === PW ? void 0 : PW.displayName) && void 0 !== iW ? iW : OW,
+          }), (0, uC.jsx)(iC.b, {
+            text: null !== (DC = null === AC || void 0 === AC ? void 0 : AC.displayName) && void 0 !== DC ? DC : lC,
             className: "BoardChipTooltipName"
           })]
-        }), (void 0 !== LW || null !== cW) && (0, yW.jsxs)("div", {
+        }), (void 0 !== KC || null !== LC) && (0, uC.jsxs)("div", {
           className: "BoardChipTooltipBody",
-          children: [void 0 !== LW && (0, yW.jsx)(UW.d, {
-            text: LW,
+          children: [void 0 !== KC && (0, uC.jsx)(iC.b, {
+            text: KC,
             className: "BoardChipTooltipDescription"
-          }), null !== cW && (0, yW.jsxs)("span", {
+          }), null !== LC && (0, uC.jsxs)("span", {
             className: "BoardChipTooltipSource",
-            children: [(0, yW.jsx)("span", {
+            children: [(0, uC.jsx)("span", {
               className: "BoardChipTooltipLabel",
-              children: NW(`${TW}:chipDroppedBy`)
-            }), cW]
+              children: PC(`${jC}:chipDroppedBy`)
+            }), LC]
           })]
-        }), void 0 !== EW && (0, yW.jsxs)("div", {
-          className: wW()("BoardChipTooltipHeld", {
-            Short: EW < mW
+        }), void 0 !== aC && (0, uC.jsxs)("div", {
+          className: vC()("BoardChipTooltipHeld", {
+            Short: aC < oC
           }),
-          children: [(0, yW.jsx)("span", {
+          children: [(0, uC.jsx)("span", {
             className: "BoardChipTooltipLabel",
-            children: NW(`${TW}:chipYouHave`)
-          }), (0, yW.jsxs)("span", {
+            children: PC(`${jC}:chipYouHave`)
+          }), (0, uC.jsxs)("span", {
             className: "BoardChipTooltipCount",
-            children: [(0, yW.jsx)("span", {
+            children: [(0, uC.jsx)("span", {
               className: "BoardChipTooltipHeldAmount",
-              children: EW.toLocaleString()
-            }), ` / ${mW.toLocaleString()}`]
-          }), (0, yW.jsx)("span", {
+              children: aC.toLocaleString()
+            }), ` / ${oC.toLocaleString()}`]
+          }), (0, uC.jsx)("span", {
             className: "BoardChipTooltipMeter",
-            children: (0, yW.jsx)("span", {
+            children: (0, uC.jsx)("span", {
               style: {
-                width: (mW > 0 ? 100 * Math.min(1, EW / mW) : 100) + "%"
+                width: (oC > 0 ? 100 * Math.min(1, aC / oC) : 100) + "%"
               }
             })
           })]
@@ -641,81 +641,81 @@ export const modules = {
       })
     }
 
-    function eW(WW) {
+    function MC(CC) {
       let {
-        icon: iW,
-        name: OW,
-        selected: mW,
-        locked: EW,
-        className: NW,
-        buttonRef: PW,
-        onSelect: LW,
-        children: cW
-      } = WW;
-      return (0, yW.jsxs)("button", {
-        ref: PW,
+        icon: DC,
+        name: lC,
+        selected: oC,
+        locked: aC,
+        className: PC,
+        buttonRef: AC,
+        onSelect: KC,
+        children: LC
+      } = CC;
+      return (0, uC.jsxs)("button", {
+        ref: AC,
         type: "button",
-        className: wW()("BoardTile", NW, {
-          Selected: mW,
-          Locked: EW
+        className: vC()("BoardTile", PC, {
+          Selected: oC,
+          Locked: aC
         }),
-        onClick: LW,
-        children: [(0, yW.jsx)("span", {
+        onClick: KC,
+        children: [(0, uC.jsx)("span", {
           className: "BoardTileIcon",
-          children: iW
-        }), (0, yW.jsx)("span", {
+          children: DC
+        }), (0, uC.jsx)("span", {
           className: "BoardTileName",
-          children: OW
-        }), cW]
+          children: lC
+        }), LC]
       })
     }
 
-    function vW(WW) {
+    function IC(CC) {
       let {
-        icon: iW,
-        name: OW,
-        children: mW
-      } = WW;
-      return (0, yW.jsxs)("header", {
+        icon: DC,
+        name: lC,
+        children: oC
+      } = CC;
+      return (0, uC.jsxs)("header", {
         className: "BoardDetailHeader",
-        children: [(0, yW.jsx)("span", {
+        children: [(0, uC.jsx)("span", {
           className: "BoardDetailIcon",
-          children: iW
-        }), (0, yW.jsxs)("div", {
+          children: DC
+        }), (0, uC.jsxs)("div", {
           className: "BoardDetailHeading",
-          children: [(0, yW.jsx)("h3", {
-            children: OW
-          }), (0, yW.jsx)("span", {
+          children: [(0, uC.jsx)("h3", {
+            children: lC
+          }), (0, uC.jsx)("span", {
             className: "BoardDetailStatus",
-            children: mW
+            children: oC
           })]
         })]
       })
     }
 
-    function gW(WW) {
+    function eC(CC) {
       let {
-        coins: iW,
-        children: OW
-      } = WW;
-      return (0, yW.jsxs)("div", {
+        coins: DC,
+        children: lC
+      } = CC;
+      return (0, uC.jsxs)("div", {
         className: "BoardWallet",
-        children: [(0, yW.jsx)(uW, {
-          itemName: JW,
-          amount: iW
-        }), OW]
+        children: [(0, uC.jsx)(UC, {
+          itemName: SC,
+          amount: DC
+        }), lC]
       })
     }
-    var DW = OW(39733);
-    const VW = "containmentCodexView";
-    class pW extends DW.e {
+    var qC = lC(40617);
+    const tC = "containmentCodexView";
+    class FC extends qC.c {
       constructor() {
-        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = WW => {
-          this.selectedId = WW, this.emit()
+        super(...arguments), this.entries = [], this.selectedId = "", this.snapshot = this.buildSnapshot(), this.select = CC => {
+          this.selectedId = CC, this.emit()
         }
       }
-      yZ(WW) {
-        this.entries = WW.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
+      nc(CC) {
+        this.entries = CC.codexEntries, this.selectedId = this.entries[0].codexEntryId, this.showOrRefresh()
       }
       buildSnapshot() {
         return {
@@ -725,55 +725,55 @@ export const modules = {
         }
       }
     }
-    const fW = {
-        codexAnyDifficulty: `${TW}:codexNeedsAny`,
-        codexNormalOnly: `${TW}:codexNeedsNormal`,
-        codexHardOnly: `${TW}:codexNeedsHard`
+    const JC = {
+        codexAnyDifficulty: `${jC}:codexNeedsAny`,
+        codexNormalOnly: `${jC}:codexNeedsNormal`,
+        codexHardOnly: `${jC}:codexNeedsHard`
       },
-      CW = {
+      OC = {
         codexContained: "Contained",
         codexEncountered: "Sighted",
         codexUnidentified: "Unknown"
       },
-      XW = {
-        codexContained: `${TW}:codexContainedBadge`,
-        codexEncountered: `${TW}:codexEncounteredBadge`,
-        codexUnidentified: `${TW}:codexUnidentifiedBadge`
+      VC = {
+        codexContained: `${jC}:codexContainedBadge`,
+        codexEncountered: `${jC}:codexEncounteredBadge`,
+        codexUnidentified: `${jC}:codexUnidentifiedBadge`
       },
-      BW = ["94%", "81%", "88%", "46%", "72%"];
+      HC = ["94%", "81%", "88%", "46%", "72%"];
 
-    function qW(WW) {
+    function WC(CC) {
       let {
-        entry: iW
-      } = WW;
+        entry: DC
+      } = CC;
       const {
-        t: OW
-      } = (0, ZW.B)();
-      return (0, yW.jsx)("span", {
-        className: wW()("BoardBadge", CW[iW.codexEntryState]),
-        children: OW(XW[iW.codexEntryState])
+        t: lC
+      } = (0, cC.E)();
+      return (0, uC.jsx)("span", {
+        className: vC()("BoardBadge", OC[DC.codexEntryState]),
+        children: lC(VC[DC.codexEntryState])
       })
     }
 
-    function RW(WW) {
+    function mC(CC) {
       const {
-        t: iW
-      } = (0, ZW.B)();
-      return "codexUnidentified" === WW.codexEntryState ? iW(`${TW}:codexUnidentifiedName`) : WW.codexEntryName
+        t: DC
+      } = (0, cC.E)();
+      return "codexUnidentified" === CC.codexEntryState ? DC(`${jC}:codexUnidentifiedName`) : CC.codexEntryName
     }
 
-    function GW(WW) {
+    function fC(CC) {
       let {
-        entry: iW
-      } = WW;
-      return "codexUnidentified" === iW.codexEntryState ? (0, yW.jsx)(HW, {
+        entry: DC
+      } = CC;
+      return "codexUnidentified" === DC.codexEntryState ? (0, uC.jsx)(sC, {
         itemName: "Book"
-      }) : (0, yW.jsxs)("span", {
+      }) : (0, uC.jsxs)("span", {
         className: "CodexPhoto",
-        children: [(0, yW.jsx)(nW, {
-          anomalyId: iW.codexEntryId,
-          caught: "codexContained" === iW.codexEntryState
-        }), (0, yW.jsx)("img", {
+        children: [(0, uC.jsx)(ZC, {
+          anomalyId: DC.codexEntryId,
+          caught: "codexContained" === DC.codexEntryState
+        }), (0, uC.jsx)("img", {
           className: "CodexPaperclip",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAcAAAAMCAYAAACulacQAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGNggIIXb97/X7V57/+Wvtn/GZDBqs17UQTgClahScBATHrlf5ySeHWimo9NMbokCp9OkmD/oasGCaJLAAC5ZUIBS85GiAAAAABJRU5ErkJggg==",
           alt: "",
@@ -782,27 +782,27 @@ export const modules = {
       })
     }
 
-    function IW(WW) {
+    function GC(CC) {
       let {
-        entry: iW,
-        selected: OW,
-        onSelect: mW
-      } = WW;
-      const EW = "codexUnidentified" === iW.codexEntryState;
-      return (0, yW.jsxs)(eW, {
-        icon: (0, yW.jsx)(GW, {
-          entry: iW
+        entry: DC,
+        selected: lC,
+        onSelect: oC
+      } = CC;
+      const aC = "codexUnidentified" === DC.codexEntryState;
+      return (0, uC.jsxs)(MC, {
+        icon: (0, uC.jsx)(fC, {
+          entry: DC
         }),
-        name: RW(iW),
-        selected: OW,
-        locked: EW,
-        className: wW()("CodexFolder", CW[iW.codexEntryState]),
+        name: mC(DC),
+        selected: lC,
+        locked: aC,
+        className: vC()("CodexFolder", OC[DC.codexEntryState]),
         onSelect: () => {
-          mW(iW.codexEntryId)
+          oC(DC.codexEntryId)
         },
-        children: [!EW && (0, yW.jsx)(qW, {
-          entry: iW
-        }), EW && (0, yW.jsx)("img", {
+        children: [!aC && (0, uC.jsx)(WC, {
+          entry: DC
+        }), aC && (0, uC.jsx)("img", {
           className: "CodexSeal",
           src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARElEQVR4nGNggIIGHp7/MAzjw+TAnMf+/mB8RkQEjOGKYZLIgsiK4AqQJZA1gBXAOHgVwCRQJJEdCVOEYj8yQPciTAEAz0hgyamUqskAAAAASUVORK5CYII=",
           alt: "",
@@ -811,176 +811,176 @@ export const modules = {
       })
     }
 
-    function aW(WW) {
+    function gC(CC) {
       let {
-        count: iW
-      } = WW;
-      const OW = [];
-      for (let mW = Math.min(iW, 25); mW > 0; mW -= 5) OW.push(Math.min(mW, 5));
-      return (0, yW.jsx)("span", {
+        count: DC
+      } = CC;
+      const lC = [];
+      for (let oC = Math.min(DC, 25); oC > 0; oC -= 5) lC.push(Math.min(oC, 5));
+      return (0, uC.jsx)("span", {
         className: "CodexTallyMarks",
         "aria-hidden": "true",
-        children: OW.map(((WW, iW) => (0, yW.jsx)("span", {
-          className: wW()("CodexTallyGroup", {
-            Gate: 5 === WW
+        children: lC.map(((CC, DC) => (0, uC.jsx)("span", {
+          className: vC()("CodexTallyGroup", {
+            Gate: 5 === CC
           }),
           children: Array.from({
-            length: Math.min(WW, 4)
-          }, ((WW, iW) => (0, yW.jsx)("span", {
+            length: Math.min(CC, 4)
+          }, ((CC, DC) => (0, uC.jsx)("span", {
             className: "CodexTallyMark"
-          }, iW)))
-        }, iW)))
+          }, DC)))
+        }, DC)))
       })
     }
 
-    function rW(WW) {
+    function zC(CC) {
       let {
-        contained: iW,
-        total: OW
-      } = WW;
+        contained: DC,
+        total: lC
+      } = CC;
       const {
-        t: mW
-      } = (0, ZW.B)();
-      return (0, yW.jsxs)("div", {
+        t: oC
+      } = (0, cC.E)();
+      return (0, uC.jsxs)("div", {
         className: "CodexProgress",
-        children: [mW(`${TW}:codexProgress`, {
-          contained: String(iW),
-          total: String(OW)
-        }), (0, yW.jsx)("span", {
+        children: [oC(`${jC}:codexProgress`, {
+          contained: String(DC),
+          total: String(lC)
+        }), (0, uC.jsx)("span", {
           className: "CodexProgressMeter",
-          children: (0, yW.jsx)("span", {
+          children: (0, uC.jsx)("span", {
             style: {
-              width: iW / OW * 100 + "%"
+              width: DC / lC * 100 + "%"
             }
           })
         })]
       })
     }
 
-    function zW(WW) {
+    function YC(CC) {
       let {
-        entry: iW,
-        fileNumber: OW
-      } = WW;
+        entry: DC,
+        fileNumber: lC
+      } = CC;
       const {
-        t: mW
-      } = (0, ZW.B)(), EW = "codexContained" === iW.codexEntryState;
-      return (0, yW.jsx)("section", {
+        t: oC
+      } = (0, cC.E)(), aC = "codexContained" === DC.codexEntryState;
+      return (0, uC.jsx)("section", {
         className: "BoardDetail",
-        children: (0, yW.jsxs)("article", {
-          className: wW()("CodexDossier", CW[iW.codexEntryState]),
-          children: [(0, yW.jsx)("span", {
+        children: (0, uC.jsxs)("article", {
+          className: vC()("CodexDossier", OC[DC.codexEntryState]),
+          children: [(0, uC.jsx)("span", {
             className: "CodexFileNumber",
-            children: mW(`${TW}:codexFileNumber`, {
-              number: String(OW).padStart(3, "0")
+            children: oC(`${jC}:codexFileNumber`, {
+              number: String(lC).padStart(3, "0")
             })
-          }), (0, yW.jsx)(vW, {
-            icon: (0, yW.jsx)(GW, {
-              entry: iW
+          }), (0, uC.jsx)(IC, {
+            icon: (0, uC.jsx)(fC, {
+              entry: DC
             }),
-            name: RW(iW),
-            children: (0, yW.jsx)(qW, {
-              entry: iW
+            name: mC(DC),
+            children: (0, uC.jsx)(WC, {
+              entry: DC
             })
-          }), EW && (0, yW.jsxs)(yW.Fragment, {
-            children: [(0, yW.jsx)("p", {
+          }), aC && (0, uC.jsxs)(uC.Fragment, {
+            children: [(0, uC.jsx)("p", {
               className: "BoardDescription",
-              children: iW.codexEntryLore
-            }), (0, yW.jsxs)("p", {
+              children: DC.codexEntryLore
+            }), (0, uC.jsxs)("p", {
               className: "CodexTally",
-              children: [mW(`${TW}:codexContainments`, {
-                count: String(iW.codexEntryContainedCount)
-              }), (0, yW.jsx)(aW, {
-                count: iW.codexEntryContainedCount
+              children: [oC(`${jC}:codexContainments`, {
+                count: String(DC.codexEntryContainedCount)
+              }), (0, uC.jsx)(gC, {
+                count: DC.codexEntryContainedCount
               })]
-            }), (0, yW.jsx)("span", {
+            }), (0, uC.jsx)("span", {
               className: "CodexClosedStamp",
               "aria-hidden": "true",
-              children: mW(`${TW}:codexContainedBadge`)
+              children: oC(`${jC}:codexContainedBadge`)
             })]
-          }), !EW && (0, yW.jsxs)(yW.Fragment, {
-            children: [(0, yW.jsxs)("div", {
+          }), !aC && (0, uC.jsxs)(uC.Fragment, {
+            children: [(0, uC.jsxs)("div", {
               className: "CodexRedaction",
-              children: [BW.map((WW => (0, yW.jsx)("span", {
+              children: [HC.map((CC => (0, uC.jsx)("span", {
                 className: "CodexRedactedLine",
                 style: {
-                  width: WW
+                  width: CC
                 }
-              }, WW))), (0, yW.jsx)("p", {
+              }, CC))), (0, uC.jsx)("p", {
                 className: "CodexRedacted",
-                children: mW(`${TW}:codexRedacted`)
+                children: oC(`${jC}:codexRedacted`)
               })]
-            }), "" !== iW.codexEntryHint && (0, yW.jsxs)("aside", {
+            }), "" !== DC.codexEntryHint && (0, uC.jsxs)("aside", {
               className: "CodexNote",
-              children: [(0, yW.jsx)("h4", {
-                children: mW(`${TW}:codexHintLabel`)
-              }), (0, yW.jsx)("p", {
-                children: iW.codexEntryHint
+              children: [(0, uC.jsx)("h4", {
+                children: oC(`${jC}:codexHintLabel`)
+              }), (0, uC.jsx)("p", {
+                children: DC.codexEntryHint
               })]
-            }), (0, yW.jsx)("p", {
+            }), (0, uC.jsx)("p", {
               className: "CodexClearance",
-              children: mW(fW[iW.codexEntryDifficulty])
+              children: oC(JC[DC.codexEntryDifficulty])
             })]
           })]
         })
       })
     }
 
-    function FW(WW) {
+    function NC(CC) {
       let {
-        controller: iW
-      } = WW;
-      const OW = (0, tW.g)(VW, iW.getSnapshot()),
+        controller: DC
+      } = CC;
+      const lC = (0, bC.k)(tC, DC.getSnapshot()),
         {
-          t: mW
-        } = (0, ZW.B)();
-      if (0 === OW.entries.length) return null;
-      const EW = OW.entries.find((WW => WW.codexEntryId === OW.selectedId)),
-        NW = OW.entries.filter((WW => "codexContained" === WW.codexEntryState)).length,
-        PW = OW.entries.map((WW => WW.codexEntryId)).sort().indexOf(EW.codexEntryId) + 1;
-      return (0, yW.jsxs)(hW, {
-        open: OW.open,
-        onDismiss: iW.dismiss,
-        title: mW(`${TW}:codexTitle`),
+          t: oC
+        } = (0, cC.E)();
+      if (0 === lC.entries.length) return null;
+      const aC = lC.entries.find((CC => CC.codexEntryId === lC.selectedId)),
+        PC = lC.entries.filter((CC => "codexContained" === CC.codexEntryState)).length,
+        AC = lC.entries.map((CC => CC.codexEntryId)).sort().indexOf(aC.codexEntryId) + 1;
+      return (0, uC.jsxs)(BC, {
+        open: lC.open,
+        onDismiss: DC.dismiss,
+        title: oC(`${jC}:codexTitle`),
         className: "ContainmentCodexPanel",
-        headerExtra: (0, yW.jsx)(rW, {
-          contained: NW,
-          total: OW.entries.length
+        headerExtra: (0, uC.jsx)(zC, {
+          contained: PC,
+          total: lC.entries.length
         }),
-        children: [(0, yW.jsx)("div", {
+        children: [(0, uC.jsx)("div", {
           className: "BoardTiles",
-          children: OW.entries.map((WW => (0, yW.jsx)(IW, {
-            entry: WW,
-            selected: WW === EW,
-            onSelect: iW.select
-          }, WW.codexEntryId)))
-        }), (0, yW.jsx)(zW, {
-          entry: EW,
-          fileNumber: PW
+          children: lC.entries.map((CC => (0, uC.jsx)(GC, {
+            entry: CC,
+            selected: CC === aC,
+            onSelect: DC.select
+          }, CC.codexEntryId)))
+        }), (0, uC.jsx)(YC, {
+          entry: aC,
+          fileNumber: AC
         })]
       })
     }
-    var QW = OW(344);
-    class Wi extends DW.e {
-      constructor(WW, iW, OW, mW, EW, NW) {
-        super(WW, iW, OW), this.pacer = mW, this.command = EW, this.predict = NW, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribePacer = void 0, this.select = WW => {
-          this.selectedId = WW, this.emit()
-        }, this.act = (WW, iW) => {
-          if (!this.open || null === this.board || !this.pacer.send(`${this.command} ${WW} ${iW}`, this.rollBack)) return;
-          const OW = this.predict(this.board, WW, iW);
-          null !== OW && (this.board = OW.board, this.notice = OW.notice, this.emit())
+    var pC = lC(382);
+    class CD extends qC.c {
+      constructor(CC, DC, lC, oC, aC, PC) {
+        super(CC, DC, lC), this.pacer = oC, this.command = aC, this.predict = PC, this.board = null, this.confirmed = null, this.selectedId = "", this.notice = null, this.unsubscribePacer = void 0, this.select = CC => {
+          this.selectedId = CC, this.emit()
+        }, this.act = (CC, DC) => {
+          if (!this.open || null === this.board || !this.pacer.send(`${this.command} ${CC} ${DC}`, this.rollBack)) return;
+          const lC = this.predict(this.board, CC, DC);
+          null !== lC && (this.board = lC.board, this.notice = lC.notice, this.emit())
         }, this.rollBack = () => {
           this.board !== this.confirmed && (this.board = this.confirmed, this.notice = null)
-        }, this.unsubscribePacer = mW.subscribe((() => {
+        }, this.unsubscribePacer = oC.subscribe((() => {
           this.emit()
         }))
       }
-      yZ(WW) {
-        const iW = this.messageOpens(WW);
-        if (iW && this.open) return this.board === this.confirmed && (this.board = WW), this.confirmed = WW, void this.emit();
-        if (this.board = WW, this.confirmed = WW, this.pacer.onReply(), iW) return this.notice = null, this.selectedId = this.openingSelection(WW), void this.show();
-        const OW = this.messageNotice(WW);
-        null !== OW && (this.notice = OW), this.emit()
+      nc(CC) {
+        const DC = this.messageOpens(CC);
+        if (DC && this.open) return this.board === this.confirmed && (this.board = CC), this.confirmed = CC, void this.emit();
+        if (this.board = CC, this.confirmed = CC, this.pacer.onReply(), DC) return this.notice = null, this.selectedId = this.openingSelection(CC), void this.show();
+        const lC = this.messageNotice(CC);
+        null !== lC && (this.notice = lC), this.emit()
       }
       dispose() {
         this.unsubscribePacer(), super.dispose()
@@ -990,153 +990,153 @@ export const modules = {
       }
     }
 
-    function ii(WW, iW) {
-      return WW.loadoutCoins >= iW.loadoutCostCoins && iW.loadoutCostParts.every((iW => function(WW, iW) {
-        return Oi(WW, iW).loadoutHeldPartAmount
-      }(WW, iW.loadoutPartCurrency) >= iW.loadoutPartAmount))
+    function DD(CC, DC) {
+      return CC.loadoutCoins >= DC.loadoutCostCoins && DC.loadoutCostParts.every((DC => function(CC, DC) {
+        return lD(CC, DC).loadoutHeldPartAmount
+      }(CC, DC.loadoutPartCurrency) >= DC.loadoutPartAmount))
     }
 
-    function Oi(WW, iW) {
-      return WW.loadoutHeldParts.find((WW => WW.loadoutHeldPartCurrency === iW))
+    function lD(CC, DC) {
+      return CC.loadoutHeldParts.find((CC => CC.loadoutHeldPartCurrency === DC))
     }
 
-    function mi(WW, iW) {
-      return WW.loadoutSlots.find((WW => WW.loadoutSlotKind === iW))
+    function oD(CC, DC) {
+      return CC.loadoutSlots.find((CC => CC.loadoutSlotKind === DC))
     }
 
-    function Ei(WW) {
-      return WW.loadoutPerks.filter((WW => WW.loadoutPerkEquipped)).length >= WW.loadoutMaxPerks
+    function aD(CC) {
+      return CC.loadoutPerks.filter((CC => CC.loadoutPerkEquipped)).length >= CC.loadoutMaxPerks
     }
 
-    function Ni(WW, iW, OW) {
-      for (const EW of WW.loadoutSlots) {
-        const mW = EW.loadoutSlotOptions.find((WW => WW.loadoutOptionId === OW));
-        if (mW) return "loadoutArmour" === EW.loadoutSlotKind ? Li(WW, EW, mW, iW) : Pi(WW, EW, mW, iW)
+    function PD(CC, DC, lC) {
+      for (const aC of CC.loadoutSlots) {
+        const oC = aC.loadoutSlotOptions.find((CC => CC.loadoutOptionId === lC));
+        if (oC) return "loadoutArmour" === aC.loadoutSlotKind ? KD(CC, aC, oC, DC) : AD(CC, aC, oC, DC)
       }
-      const mW = WW.loadoutPerks.find((WW => WW.loadoutPerkId === OW));
-      return mW ? function(WW, iW, OW) {
-        const mW = iW.loadoutPerkOwned,
-          EW = iW.loadoutPerkEquipped,
-          NW = iW.loadoutPerkName,
-          PW = Ei(WW);
-        if ("loadoutUnlock" === OW) {
-          if (mW || !ii(WW, iW.loadoutPerkCost)) return null;
-          const OW = {
-            ...iW,
+      const oC = CC.loadoutPerks.find((CC => CC.loadoutPerkId === lC));
+      return oC ? function(CC, DC, lC) {
+        const oC = DC.loadoutPerkOwned,
+          aC = DC.loadoutPerkEquipped,
+          PC = DC.loadoutPerkName,
+          AC = aD(CC);
+        if ("loadoutUnlock" === lC) {
+          if (oC || !DD(CC, DC.loadoutPerkCost)) return null;
+          const lC = {
+            ...DC,
             loadoutPerkOwned: !0,
-            loadoutPerkEquipped: !PW
+            loadoutPerkEquipped: !AC
           };
           return {
-            board: wi(ti(WW, iW.loadoutPerkCost), OW),
-            notice: Zi(PW ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", NW)
+            board: vD(bD(CC, DC.loadoutPerkCost), lC),
+            notice: cD(AC ? "loadoutNoticeUnlockedNoRoom" : "loadoutNoticeUnlocked", PC)
           }
         }
-        if ("loadoutUpgrade" === OW || !mW || "loadoutEquip" === OW === EW || !EW && PW) return null;
+        if ("loadoutUpgrade" === lC || !oC || "loadoutEquip" === lC === aC || !aC && AC) return null;
         return {
-          board: wi(WW, {
-            ...iW,
-            loadoutPerkEquipped: !EW
+          board: vD(CC, {
+            ...DC,
+            loadoutPerkEquipped: !aC
           }),
-          notice: Zi(EW ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", NW)
+          notice: cD(aC ? "loadoutNoticeUnequipped" : "loadoutNoticeEquipped", PC)
         }
-      }(WW, mW, iW) : null
+      }(CC, oC, DC) : null
     }
 
-    function Pi(WW, iW, OW, mW) {
-      const EW = OW.loadoutOptionOwnedTier,
-        NW = OW.loadoutOptionName;
-      if ("loadoutEquip" === mW) return 0 === EW ? null : {
-        board: ci(WW, iW, OW.loadoutOptionId, null),
-        notice: Zi("loadoutNoticeEquipped", NW)
+    function AD(CC, DC, lC, oC) {
+      const aC = lC.loadoutOptionOwnedTier,
+        PC = lC.loadoutOptionName;
+      if ("loadoutEquip" === oC) return 0 === aC ? null : {
+        board: LD(CC, DC, lC.loadoutOptionId, null),
+        notice: cD("loadoutNoticeEquipped", PC)
       };
-      const PW = "loadoutUnlock" === mW;
-      if (PW && 0 !== EW || "loadoutUpgrade" === mW && (0 === EW || EW >= OW.loadoutOptionTiers.length) || "loadoutUnequip" === mW) return null;
-      const LW = OW.loadoutOptionTiers[EW].loadoutTierCost;
-      if (!ii(WW, LW)) return null;
-      const cW = {
-          ...OW,
-          loadoutOptionOwnedTier: EW + 1
+      const AC = "loadoutUnlock" === oC;
+      if (AC && 0 !== aC || "loadoutUpgrade" === oC && (0 === aC || aC >= lC.loadoutOptionTiers.length) || "loadoutUnequip" === oC) return null;
+      const KC = lC.loadoutOptionTiers[aC].loadoutTierCost;
+      if (!DD(CC, KC)) return null;
+      const LC = {
+          ...lC,
+          loadoutOptionOwnedTier: aC + 1
         },
-        wW = PW ? OW.loadoutOptionId : iW.loadoutSlotEquippedId;
+        vC = AC ? lC.loadoutOptionId : DC.loadoutSlotEquippedId;
       return {
-        board: ci(ti(WW, LW), iW, wW, cW),
-        notice: PW ? Zi("loadoutNoticeUnlocked", NW) : Zi("loadoutNoticeUpgraded", NW, EW + 1)
+        board: LD(bD(CC, KC), DC, vC, LC),
+        notice: AC ? cD("loadoutNoticeUnlocked", PC) : cD("loadoutNoticeUpgraded", PC, aC + 1)
       }
     }
 
-    function Li(WW, iW, OW, mW) {
-      const EW = OW.loadoutOptionOwnedTier > 0,
-        NW = OW.loadoutOptionName;
-      if ("loadoutEquip" === mW && EW) return {
-        board: ci(WW, iW, OW.loadoutOptionId, null),
-        notice: Zi("loadoutNoticeEquipped", NW)
+    function KD(CC, DC, lC, oC) {
+      const aC = lC.loadoutOptionOwnedTier > 0,
+        PC = lC.loadoutOptionName;
+      if ("loadoutEquip" === oC && aC) return {
+        board: LD(CC, DC, lC.loadoutOptionId, null),
+        notice: cD("loadoutNoticeEquipped", PC)
       };
-      const PW = OW.loadoutOptionTiers[0].loadoutTierCost;
-      return "loadoutUnlock" !== mW || EW || !ii(WW, PW) ? null : {
-        board: ci(ti(WW, PW), iW, OW.loadoutOptionId, {
-          ...OW,
+      const AC = lC.loadoutOptionTiers[0].loadoutTierCost;
+      return "loadoutUnlock" !== oC || aC || !DD(CC, AC) ? null : {
+        board: LD(bD(CC, AC), DC, lC.loadoutOptionId, {
+          ...lC,
           loadoutOptionOwnedTier: 1
         }),
-        notice: Zi("loadoutNoticeUnlocked", NW)
+        notice: cD("loadoutNoticeUnlocked", PC)
       }
     }
 
-    function ci(WW, iW, OW, mW) {
-      const EW = {
-        ...iW,
-        loadoutSlotEquippedId: OW,
-        loadoutSlotOptions: iW.loadoutSlotOptions.map((WW => null !== mW && WW.loadoutOptionId === mW.loadoutOptionId ? mW : WW))
+    function LD(CC, DC, lC, oC) {
+      const aC = {
+        ...DC,
+        loadoutSlotEquippedId: lC,
+        loadoutSlotOptions: DC.loadoutSlotOptions.map((CC => null !== oC && CC.loadoutOptionId === oC.loadoutOptionId ? oC : CC))
       };
       return {
-        ...WW,
-        loadoutSlots: WW.loadoutSlots.map((WW => WW === iW ? EW : WW))
+        ...CC,
+        loadoutSlots: CC.loadoutSlots.map((CC => CC === DC ? aC : CC))
       }
     }
 
-    function wi(WW, iW) {
+    function vD(CC, DC) {
       return {
-        ...WW,
-        loadoutPerks: WW.loadoutPerks.map((WW => WW.loadoutPerkId === iW.loadoutPerkId ? iW : WW))
+        ...CC,
+        loadoutPerks: CC.loadoutPerks.map((CC => CC.loadoutPerkId === DC.loadoutPerkId ? DC : CC))
       }
     }
 
-    function ti(WW, iW) {
+    function bD(CC, DC) {
       return {
-        ...WW,
-        loadoutCoins: WW.loadoutCoins - iW.loadoutCostCoins,
-        loadoutHeldParts: WW.loadoutHeldParts.map((WW => {
-          const OW = iW.loadoutCostParts.find((iW => iW.loadoutPartCurrency === WW.loadoutHeldPartCurrency));
-          return OW ? {
-            ...WW,
-            loadoutHeldPartAmount: WW.loadoutHeldPartAmount - OW.loadoutPartAmount
-          } : WW
+        ...CC,
+        loadoutCoins: CC.loadoutCoins - DC.loadoutCostCoins,
+        loadoutHeldParts: CC.loadoutHeldParts.map((CC => {
+          const lC = DC.loadoutCostParts.find((DC => DC.loadoutPartCurrency === CC.loadoutHeldPartCurrency));
+          return lC ? {
+            ...CC,
+            loadoutHeldPartAmount: CC.loadoutHeldPartAmount - lC.loadoutPartAmount
+          } : CC
         }))
       }
     }
 
-    function Zi(WW, iW) {
+    function cD(CC, DC) {
       return {
-        loadoutNoticeKey: WW,
+        loadoutNoticeKey: CC,
         loadoutNoticeRefused: !1,
-        loadoutNoticeName: iW,
+        loadoutNoticeName: DC,
         loadoutNoticeTier: arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0
       }
     }
-    const xi = "containmentLoadoutView";
-    class li extends Wi {
-      constructor(WW, iW, OW, mW) {
-        super(WW, iW, OW, mW, "loadout", Ni), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = WW => {
-          this.slot = WW, this.selectedId = Ai(this.board, WW), this.emit()
+    const hD = "containmentLoadoutView";
+    class kD extends CD {
+      constructor(CC, DC, lC, oC) {
+        super(CC, DC, lC, oC, "loadout", PD), this.slot = "loadoutPrimary", this.snapshot = this.buildSnapshot(), this.selectSlot = CC => {
+          this.slot = CC, this.selectedId = QD(this.board, CC), this.emit()
         }
       }
-      messageOpens(WW) {
-        return WW.loadoutMessageOpens
+      messageOpens(CC) {
+        return CC.loadoutMessageOpens
       }
-      messageNotice(WW) {
-        return WW.loadoutNotice
+      messageNotice(CC) {
+        return CC.loadoutNotice
       }
-      openingSelection(WW) {
-        return Ai(WW, this.slot)
+      openingSelection(CC) {
+        return QD(CC, this.slot)
       }
       buildSnapshot() {
         return {
@@ -1150,765 +1150,765 @@ export const modules = {
       }
     }
 
-    function Ai(WW, iW) {
-      if ("loadoutPerks" === iW) {
-        var OW;
-        const iW = WW.loadoutPerks;
-        return (null !== (OW = iW.find((WW => WW.loadoutPerkEquipped))) && void 0 !== OW ? OW : iW[0]).loadoutPerkId
+    function QD(CC, DC) {
+      if ("loadoutPerks" === DC) {
+        var lC;
+        const DC = CC.loadoutPerks;
+        return (null !== (lC = DC.find((CC => CC.loadoutPerkEquipped))) && void 0 !== lC ? lC : DC[0]).loadoutPerkId
       }
-      return mi(WW, iW).loadoutSlotEquippedId
+      return oD(CC, DC).loadoutSlotEquippedId
     }
-    const bi = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
-    var ji = OW(38030),
-      Ui = OW(1269);
-    const ki = {
-        loadoutPrimary: `${TW}:loadoutSlotPrimary`,
-        loadoutSecondary: `${TW}:loadoutSlotSecondary`,
-        loadoutOffensive: `${TW}:loadoutSlotOffensive`,
-        loadoutSelfHelp: `${TW}:loadoutSlotSelfHelp`,
-        loadoutArmour: `${TW}:loadoutSlotArmour`,
-        loadoutPerks: `${TW}:loadoutSlotPerks`
+    const rD = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAY0lEQVR4nGNgIAP8x4FRwP/sFt3/EYU6YBqGIwp1MBSDBUH4/3nW//83csD5DOgKfeKNsWIMhV+///qvbOT7/87cMjCG8TEUgiSLqlpRMEgMQ+HJvgy4aTAMEsPqc2KChyAAAFxNbnylK5O6AAAAAElFTkSuQmCC";
+    var yD = lC(38939),
+      iD = lC(1413);
+    const XD = {
+        loadoutPrimary: `${jC}:loadoutSlotPrimary`,
+        loadoutSecondary: `${jC}:loadoutSlotSecondary`,
+        loadoutOffensive: `${jC}:loadoutSlotOffensive`,
+        loadoutSelfHelp: `${jC}:loadoutSlotSelfHelp`,
+        loadoutArmour: `${jC}:loadoutSlotArmour`,
+        loadoutPerks: `${jC}:loadoutSlotPerks`
       },
-      si = {
+      RD = {
         section: "right",
-        Kl: "bottom",
+        yk: "bottom",
         act: "top"
       },
-      Mi = (0, mW.createContext)({
+      ED = (0, oC.createContext)({
         step: null,
         targetRef: () => {}
       });
 
-    function Ki() {
+    function xD() {
       const {
-        step: WW,
-        targetRef: iW
-      } = (0, mW.useContext)(Mi);
-      return (OW, mW) => (null === WW || void 0 === WW ? void 0 : WW.kind) === OW && WW.id === mW ? iW : void 0
+        step: CC,
+        targetRef: DC
+      } = (0, oC.useContext)(ED);
+      return (lC, oC) => (null === CC || void 0 === CC ? void 0 : CC.kind) === lC && CC.id === oC ? DC : void 0
     }
 
-    function Si(WW, iW) {
-      const OW = iW.loadoutTargetId;
-      if ("loadoutPerks" === iW.loadoutTargetSection) {
-        const iW = WW.loadoutPerks.find((WW => WW.loadoutPerkId === OW));
+    function nD(CC, DC) {
+      const lC = DC.loadoutTargetId;
+      if ("loadoutPerks" === DC.loadoutTargetSection) {
+        const DC = CC.loadoutPerks.find((CC => CC.loadoutPerkId === lC));
         return {
-          name: iW.loadoutPerkName,
-          owned: iW.loadoutPerkOwned,
-          equipped: iW.loadoutPerkEquipped
+          name: DC.loadoutPerkName,
+          owned: DC.loadoutPerkOwned,
+          equipped: DC.loadoutPerkEquipped
         }
       }
-      const mW = mi(WW, iW.loadoutTargetSection),
-        EW = mW.loadoutSlotOptions.find((WW => WW.loadoutOptionId === OW));
+      const oC = oD(CC, DC.loadoutTargetSection),
+        aC = oC.loadoutSlotOptions.find((CC => CC.loadoutOptionId === lC));
       return {
-        name: EW.loadoutOptionName,
-        owned: EW.loadoutOptionOwnedTier > 0,
-        equipped: mW.loadoutSlotEquippedId === OW
+        name: aC.loadoutOptionName,
+        owned: aC.loadoutOptionOwnedTier > 0,
+        equipped: oC.loadoutSlotEquippedId === lC
       }
     }
 
-    function Yi(WW, iW, OW, mW) {
-      const [EW, NW] = WW(`${TW}:${iW}`, {
-        [OW]: "\x01"
+    function wD(CC, DC, lC, oC) {
+      const [aC, PC] = CC(`${jC}:${DC}`, {
+        [lC]: "\x01"
       }).split("\x01");
-      return (0, yW.jsxs)(yW.Fragment, {
-        children: [EW, (0, yW.jsx)("span", {
+      return (0, uC.jsxs)(uC.Fragment, {
+        children: [aC, (0, uC.jsx)("span", {
           className: "LoadoutWalkthroughName",
-          children: mW
-        }), NW]
+          children: oC
+        }), PC]
       })
     }
 
-    function yi(WW) {
+    function uD(CC) {
       let {
-        view: iW,
-        onDismiss: OW,
-        children: EW
-      } = WW;
+        view: DC,
+        onDismiss: lC,
+        children: aC
+      } = CC;
       const {
-        t: NW
-      } = (0, ZW.B)(), PW = iW.loadout, LW = iW.open ? PW.loadoutWalkthrough.map((WW => ({
-        target: WW,
-        info: Si(PW, WW)
-      }))).find((WW => {
+        t: PC
+      } = (0, cC.E)(), AC = DC.loadout, KC = DC.open ? AC.loadoutWalkthrough.map((CC => ({
+        target: CC,
+        info: nD(AC, CC)
+      }))).find((CC => {
         let {
-          info: iW
-        } = WW;
-        return !iW.equipped
+          info: DC
+        } = CC;
+        return !DC.equipped
       })) : void 0;
-      let cW = null,
-        wW = null;
-      if (void 0 !== LW) {
+      let LC = null,
+        vC = null;
+      if (void 0 !== KC) {
         const {
-          target: WW,
-          info: OW
-        } = LW;
-        iW.slot !== WW.loadoutTargetSection ? (cW = {
+          target: CC,
+          info: lC
+        } = KC;
+        DC.slot !== CC.loadoutTargetSection ? (LC = {
           kind: "section",
-          id: WW.loadoutTargetSection
-        }, wW = Yi(NW, "loadoutWalkthroughSection", "section", NW(ki[WW.loadoutTargetSection]))) : iW.selectedId !== WW.loadoutTargetId ? (cW = {
-          kind: "Kl",
-          id: WW.loadoutTargetId
-        }, wW = Yi(NW, "loadoutWalkthroughPick", "name", OW.name)) : (cW = {
+          id: CC.loadoutTargetSection
+        }, vC = wD(PC, "loadoutWalkthroughSection", "section", PC(XD[CC.loadoutTargetSection]))) : DC.selectedId !== CC.loadoutTargetId ? (LC = {
+          kind: "yk",
+          id: CC.loadoutTargetId
+        }, vC = wD(PC, "loadoutWalkthroughPick", "name", lC.name)) : (LC = {
           kind: "act",
-          id: WW.loadoutTargetId
-        }, wW = Yi(NW, OW.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", OW.name))
+          id: CC.loadoutTargetId
+        }, vC = wD(PC, lC.owned ? "loadoutWalkthroughEquip" : "loadoutWalkthroughUnlock", "name", lC.name))
       }
-      const tW = null === cW ? null : function(WW) {
-          return `${WW.kind}:${WW.id}`
-        }(cW),
-        [xW, lW] = (0, mW.useState)(null),
-        AW = (0, mW.useCallback)((WW => {
-          lW((iW => null !== WW ? {
-            key: tW,
-            node: WW
-          } : (null === iW || void 0 === iW ? void 0 : iW.key) === tW ? null : iW))
-        }), [tW]),
-        bW = null !== tW && (null === xW || void 0 === xW ? void 0 : xW.key) === tW ? xW.node : null;
-      return (0, yW.jsxs)(Mi.Provider, {
+      const bC = null === LC ? null : function(CC) {
+          return `${CC.kind}:${CC.id}`
+        }(LC),
+        [hC, kC] = (0, oC.useState)(null),
+        QC = (0, oC.useCallback)((CC => {
+          kC((DC => null !== CC ? {
+            key: bC,
+            node: CC
+          } : (null === DC || void 0 === DC ? void 0 : DC.key) === bC ? null : DC))
+        }), [bC]),
+        rC = null !== bC && (null === hC || void 0 === hC ? void 0 : hC.key) === bC ? hC.node : null;
+      return (0, uC.jsxs)(ED.Provider, {
         value: {
-          step: cW,
-          targetRef: AW
+          step: LC,
+          targetRef: QC
         },
-        children: [EW, null !== cW && null !== bW && (0, yW.jsx)(Ti, {
-          target: bW,
-          placement: si[cW.kind],
-          onDismiss: OW,
-          children: wW
-        }, tW)]
+        children: [aC, null !== LC && null !== rC && (0, uC.jsx)(jD, {
+          target: rC,
+          placement: RD[LC.kind],
+          onDismiss: lC,
+          children: vC
+        }, bC)]
       })
     }
 
-    function Ti(WW) {
+    function jD(CC) {
       let {
-        target: iW,
-        placement: OW,
-        onDismiss: EW,
-        children: NW
-      } = WW;
+        target: DC,
+        placement: lC,
+        onDismiss: aC,
+        children: PC
+      } = CC;
       const {
-        t: PW
-      } = (0, ZW.B)(), LW = (0, mW.useRef)(iW);
-      return LW.current = iW, (0, Ui.r)("popup", LW, EW), (0, yW.jsxs)(ji.h, {
-        target: iW,
-        placement: OW,
+        t: AC
+      } = (0, cC.E)(), KC = (0, oC.useRef)(DC);
+      return KC.current = DC, (0, iD.r)("popup", KC, aC), (0, uC.jsxs)(yD.e, {
+        target: DC,
+        placement: lC,
         className: "LoadoutWalkthroughStep",
         spotlightMargin: 10,
-        children: [(0, yW.jsxs)("div", {
+        children: [(0, uC.jsxs)("div", {
           className: "LoadoutWalkthroughHeader",
-          children: [(0, yW.jsx)("img", {
+          children: [(0, uC.jsx)("img", {
             className: "LoadoutWalkthroughPortrait",
-            src: bi,
+            src: rD,
             alt: "",
             draggable: !1
-          }), (0, yW.jsx)("span", {
+          }), (0, uC.jsx)("span", {
             className: "LoadoutWalkthroughSpeaker",
-            children: PW(`${TW}:operatorName`)
-          }), (0, yW.jsx)(AW.l, {
-            onClick: EW,
-            ariaLabel: PW(`${TW}:loadoutWalkthroughClose`),
+            children: AC(`${jC}:operatorName`)
+          }), (0, uC.jsx)(QC.i, {
+            onClick: aC,
+            ariaLabel: AC(`${jC}:loadoutWalkthroughClose`),
             padIgnore: !0
           })]
-        }), (0, yW.jsx)("p", {
+        }), (0, uC.jsx)("p", {
           className: "LoadoutWalkthroughText",
-          children: NW
+          children: PC
         })]
       })
     }
-    const Ji = new Set(["loadoutStatReload", "loadoutStatResupply"]);
+    const SD = new Set(["loadoutStatReload", "loadoutStatResupply"]);
 
-    function Hi(WW) {
+    function BD(CC) {
       let {
-        cost: iW,
-        loadout: OW
-      } = WW;
+        cost: DC,
+        loadout: lC
+      } = CC;
       const {
-        t: mW
-      } = (0, ZW.B)();
-      return iW.loadoutCostCoins <= 0 && 0 === iW.loadoutCostParts.length ? (0, yW.jsx)("span", {
+        t: oC
+      } = (0, cC.E)();
+      return DC.loadoutCostCoins <= 0 && 0 === DC.loadoutCostParts.length ? (0, uC.jsx)("span", {
         className: "LoadoutCost",
-        children: mW(`${TW}:loadoutFree`)
-      }) : (0, yW.jsxs)("span", {
+        children: oC(`${jC}:loadoutFree`)
+      }) : (0, uC.jsxs)("span", {
         className: "LoadoutCost",
-        children: [iW.loadoutCostCoins > 0 && (0, yW.jsx)(uW, {
-          itemName: JW,
-          amount: iW.loadoutCostCoins,
-          BL: OW.loadoutCoins
-        }), iW.loadoutCostParts.map((WW => {
-          const iW = Oi(OW, WW.loadoutPartCurrency);
-          return (0, yW.jsx)(uW, {
-            itemName: iW.loadoutHeldPartItem,
-            amount: WW.loadoutPartAmount,
-            BL: iW.loadoutHeldPartAmount
-          }, WW.loadoutPartCurrency)
+        children: [DC.loadoutCostCoins > 0 && (0, uC.jsx)(UC, {
+          itemName: SC,
+          amount: DC.loadoutCostCoins,
+          eK: lC.loadoutCoins
+        }), DC.loadoutCostParts.map((CC => {
+          const DC = lD(lC, CC.loadoutPartCurrency);
+          return (0, uC.jsx)(UC, {
+            itemName: DC.loadoutHeldPartItem,
+            amount: CC.loadoutPartAmount,
+            eK: DC.loadoutHeldPartAmount
+          }, CC.loadoutPartCurrency)
         }))]
       })
     }
-    const ni = {
-      loadoutStatFireRate: `${TW}:loadoutUnitPerMinute`,
-      loadoutStatReload: `${TW}:loadoutUnitSeconds`,
-      loadoutStatResupply: `${TW}:loadoutUnitSeconds`
+    const sD = {
+      loadoutStatFireRate: `${jC}:loadoutUnitPerMinute`,
+      loadoutStatReload: `${jC}:loadoutUnitSeconds`,
+      loadoutStatResupply: `${jC}:loadoutUnitSeconds`
     };
 
-    function ui(WW) {
-      return "loadoutStatPotency" === WW.loadoutStatKind ? (0, QW.V)(WW.loadoutStatValue) : String(WW.loadoutStatValue)
+    function ZD(CC) {
+      return "loadoutStatPotency" === CC.loadoutStatKind ? (0, pC.P)(CC.loadoutStatValue) : String(CC.loadoutStatValue)
     }
 
-    function oi(WW) {
-      var iW;
+    function UD(CC) {
+      var DC;
       let {
-        option: OW
-      } = WW;
+        option: lC
+      } = CC;
       const {
-        t: mW
-      } = (0, ZW.B)(), EW = OW.loadoutOptionTiers, NW = null === (iW = EW[0]) || void 0 === iW ? void 0 : iW.loadoutTierStats.map((WW => WW.loadoutStatKind));
-      if (!NW || 0 === NW.length) return null;
-      const PW = OW.loadoutOptionOwnedTier,
-        LW = (WW, iW) => {
-          var OW;
-          return null === (OW = EW[WW]) || void 0 === OW ? void 0 : OW.loadoutTierStats.find((WW => WW.loadoutStatKind === iW))
+        t: oC
+      } = (0, cC.E)(), aC = lC.loadoutOptionTiers, PC = null === (DC = aC[0]) || void 0 === DC ? void 0 : DC.loadoutTierStats.map((CC => CC.loadoutStatKind));
+      if (!PC || 0 === PC.length) return null;
+      const AC = lC.loadoutOptionOwnedTier,
+        KC = (CC, DC) => {
+          var lC;
+          return null === (lC = aC[CC]) || void 0 === lC ? void 0 : lC.loadoutTierStats.find((CC => CC.loadoutStatKind === DC))
         };
-      return (0, yW.jsxs)("table", {
+      return (0, uC.jsxs)("table", {
         className: "LoadoutTierTable",
-        children: [(0, yW.jsx)("thead", {
-          children: (0, yW.jsxs)("tr", {
-            children: [(0, yW.jsx)("th", {}), EW.map(((WW, iW) => (0, yW.jsx)("th", {
-              className: wW()({
-                Current: iW + 1 === PW,
-                Next: iW === PW
+        children: [(0, uC.jsx)("thead", {
+          children: (0, uC.jsxs)("tr", {
+            children: [(0, uC.jsx)("th", {}), aC.map(((CC, DC) => (0, uC.jsx)("th", {
+              className: vC()({
+                Current: DC + 1 === AC,
+                Next: DC === AC
               }),
-              children: mW(`${TW}:loadoutTier`, {
-                tier: (0, QW.V)(iW + 1)
+              children: oC(`${jC}:loadoutTier`, {
+                tier: (0, pC.P)(DC + 1)
               })
-            }, iW)))]
+            }, DC)))]
           })
-        }), (0, yW.jsx)("tbody", {
-          children: NW.map((WW => {
-            const iW = ni[WW];
-            return (0, yW.jsxs)("tr", {
-              children: [(0, yW.jsxs)("th", {
+        }), (0, uC.jsx)("tbody", {
+          children: PC.map((CC => {
+            const DC = sD[CC];
+            return (0, uC.jsxs)("tr", {
+              children: [(0, uC.jsxs)("th", {
                 scope: "row",
-                children: [mW(`${TW}:${WW}`), iW && (0, yW.jsx)("span", {
+                children: [oC(`${jC}:${CC}`), DC && (0, uC.jsx)("span", {
                   className: "LoadoutStatUnit",
-                  children: mW(iW)
+                  children: oC(DC)
                 })]
-              }), EW.map(((iW, OW) => {
-                const mW = LW(OW, WW),
-                  EW = OW > 0 ? LW(OW - 1, WW) : void 0,
-                  NW = mW && EW ? mW.loadoutStatValue - EW.loadoutStatValue : 0,
-                  cW = Ji.has(WW) ? NW < 0 : NW > 0,
-                  tW = OW === PW;
-                return (0, yW.jsxs)("td", {
-                  className: wW()({
-                    Current: OW + 1 === PW,
-                    Next: tW,
-                    Gain: cW,
-                    Owned: OW < PW
+              }), aC.map(((DC, lC) => {
+                const oC = KC(lC, CC),
+                  aC = lC > 0 ? KC(lC - 1, CC) : void 0,
+                  PC = oC && aC ? oC.loadoutStatValue - aC.loadoutStatValue : 0,
+                  LC = SD.has(CC) ? PC < 0 : PC > 0,
+                  bC = lC === AC;
+                return (0, uC.jsxs)("td", {
+                  className: vC()({
+                    Current: lC + 1 === AC,
+                    Next: bC,
+                    Gain: LC,
+                    Owned: lC < AC
                   }),
-                  children: [tW && cW && (0, yW.jsx)("span", {
+                  children: [bC && LC && (0, uC.jsx)("span", {
                     className: "LoadoutGainArrow",
                     "aria-hidden": "true",
-                    children: NW < 0 ? "\u25bc" : "\u25b2"
-                  }), mW ? ui(mW) : "-"]
-                }, OW)
+                    children: PC < 0 ? "\u25bc" : "\u25b2"
+                  }), oC ? ZD(oC) : "-"]
+                }, lC)
               }))]
-            }, WW)
+            }, CC)
           }))
         })]
       })
     }
 
-    function di(WW) {
+    function TD(CC) {
       let {
-        view: iW,
-        controller: OW,
-        slot: mW,
-        option: EW
-      } = WW;
+        view: DC,
+        controller: lC,
+        slot: oC,
+        option: aC
+      } = CC;
       const {
-        t: NW
-      } = (0, ZW.B)(), PW = iW.loadout, LW = EW.loadoutOptionOwnedTier, cW = EW.loadoutOptionTiers.length, wW = mW.loadoutSlotEquippedId === EW.loadoutOptionId, tW = LW < cW ? EW.loadoutOptionTiers[LW].loadoutTierCost : null, xW = null !== tW && ii(PW, tW), lW = EW.loadoutOptionId, bW = Ki();
-      return (0, yW.jsxs)(yW.Fragment, {
-        children: [(0, yW.jsx)(vi, {
-          icon: EW.loadoutOptionIcon,
-          name: EW.loadoutOptionName,
-          status: 0 === LW ? NW(`${TW}:loadoutLocked`) : cW > 1 ? NW(`${TW}:loadoutTier`, {
-            tier: (0, QW.V)(LW)
+        t: PC
+      } = (0, cC.E)(), AC = DC.loadout, KC = aC.loadoutOptionOwnedTier, LC = aC.loadoutOptionTiers.length, vC = oC.loadoutSlotEquippedId === aC.loadoutOptionId, bC = KC < LC ? aC.loadoutOptionTiers[KC].loadoutTierCost : null, hC = null !== bC && DD(AC, bC), kC = aC.loadoutOptionId, rC = xD();
+      return (0, uC.jsxs)(uC.Fragment, {
+        children: [(0, uC.jsx)(MD, {
+          icon: aC.loadoutOptionIcon,
+          name: aC.loadoutOptionName,
+          status: 0 === KC ? PC(`${jC}:loadoutLocked`) : LC > 1 ? PC(`${jC}:loadoutTier`, {
+            tier: (0, pC.P)(KC)
           }) : null,
-          locked: 0 === LW,
-          equipped: wW
-        }), (0, yW.jsx)("p", {
+          locked: 0 === KC,
+          equipped: vC
+        }), (0, uC.jsx)("p", {
           className: "BoardDescription",
-          children: EW.loadoutOptionDescription
-        }), (0, yW.jsx)(oi, {
-          option: EW
-        }), (0, yW.jsxs)("div", {
-          ref: bW("act", lW),
+          children: aC.loadoutOptionDescription
+        }), (0, uC.jsx)(UD, {
+          option: aC
+        }), (0, uC.jsxs)("div", {
+          ref: rC("act", kC),
           className: "BoardActions",
-          children: [null !== tW && (0, yW.jsxs)("div", {
+          children: [null !== bC && (0, uC.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, yW.jsx)(Hi, {
-              cost: tW,
-              loadout: PW
-            }), (0, yW.jsx)(AW.n, {
-              disabled: !xW || iW.pending,
+            children: [(0, uC.jsx)(BD, {
+              cost: bC,
+              loadout: AC
+            }), (0, uC.jsx)(QC.k, {
+              disabled: !hC || DC.pending,
               onClick: () => {
-                OW.act(0 === LW ? "loadoutUnlock" : "loadoutUpgrade", lW)
+                lC.act(0 === KC ? "loadoutUnlock" : "loadoutUpgrade", kC)
               },
-              children: 0 === LW ? NW(`${TW}:loadoutUnlock`) : NW(`${TW}:loadoutUpgrade`, {
-                tier: (0, QW.V)(LW + 1)
+              children: 0 === KC ? PC(`${jC}:loadoutUnlock`) : PC(`${jC}:loadoutUpgrade`, {
+                tier: (0, pC.P)(KC + 1)
               })
             })]
-          }), null === tW && cW > 1 && (0, yW.jsx)("span", {
+          }), null === bC && LC > 1 && (0, uC.jsx)("span", {
             className: "BoardHint",
-            children: NW(`${TW}:loadoutMaxed`)
-          }), LW > 0 && !wW && (0, yW.jsx)(AW.f, {
-            disabled: iW.pending,
+            children: PC(`${jC}:loadoutMaxed`)
+          }), KC > 0 && !vC && (0, uC.jsx)(QC.f, {
+            disabled: DC.pending,
             onClick: () => {
-              OW.act("loadoutEquip", lW)
+              lC.act("loadoutEquip", kC)
             },
-            children: NW(`${TW}:loadoutEquip`)
+            children: PC(`${jC}:loadoutEquip`)
           })]
         })]
       })
     }
 
-    function ei(WW) {
+    function dD(CC) {
       let {
-        view: iW,
-        controller: OW,
-        perk: mW
-      } = WW;
+        view: DC,
+        controller: lC,
+        perk: oC
+      } = CC;
       const {
-        t: EW
-      } = (0, ZW.B)(), NW = iW.loadout, PW = Ei(NW), LW = mW.loadoutPerkId, cW = Ki();
-      return (0, yW.jsxs)(yW.Fragment, {
-        children: [(0, yW.jsx)(vi, {
-          icon: mW.loadoutPerkIcon,
-          name: mW.loadoutPerkName,
-          status: mW.loadoutPerkOwned ? null : EW(`${TW}:loadoutLocked`),
-          locked: !mW.loadoutPerkOwned,
-          equipped: mW.loadoutPerkEquipped
-        }), (0, yW.jsx)("p", {
+        t: aC
+      } = (0, cC.E)(), PC = DC.loadout, AC = aD(PC), KC = oC.loadoutPerkId, LC = xD();
+      return (0, uC.jsxs)(uC.Fragment, {
+        children: [(0, uC.jsx)(MD, {
+          icon: oC.loadoutPerkIcon,
+          name: oC.loadoutPerkName,
+          status: oC.loadoutPerkOwned ? null : aC(`${jC}:loadoutLocked`),
+          locked: !oC.loadoutPerkOwned,
+          equipped: oC.loadoutPerkEquipped
+        }), (0, uC.jsx)("p", {
           className: "BoardDescription",
-          children: mW.loadoutPerkDescription
-        }), (0, yW.jsxs)("div", {
-          ref: cW("act", LW),
+          children: oC.loadoutPerkDescription
+        }), (0, uC.jsxs)("div", {
+          ref: LC("act", KC),
           className: "BoardActions",
-          children: [!mW.loadoutPerkOwned && (0, yW.jsxs)("div", {
+          children: [!oC.loadoutPerkOwned && (0, uC.jsxs)("div", {
             className: "LoadoutBuy",
-            children: [(0, yW.jsx)(Hi, {
-              cost: mW.loadoutPerkCost,
-              loadout: NW
-            }), (0, yW.jsx)(AW.n, {
-              disabled: !ii(NW, mW.loadoutPerkCost) || iW.pending,
+            children: [(0, uC.jsx)(BD, {
+              cost: oC.loadoutPerkCost,
+              loadout: PC
+            }), (0, uC.jsx)(QC.k, {
+              disabled: !DD(PC, oC.loadoutPerkCost) || DC.pending,
               onClick: () => {
-                OW.act("loadoutUnlock", LW)
+                lC.act("loadoutUnlock", KC)
               },
-              children: EW(`${TW}:loadoutUnlock`)
+              children: aC(`${jC}:loadoutUnlock`)
             })]
-          }), mW.loadoutPerkOwned && !mW.loadoutPerkEquipped && (0, yW.jsx)(AW.f, {
-            disabled: PW || iW.pending,
+          }), oC.loadoutPerkOwned && !oC.loadoutPerkEquipped && (0, uC.jsx)(QC.f, {
+            disabled: AC || DC.pending,
             onClick: () => {
-              OW.act("loadoutEquip", LW)
+              lC.act("loadoutEquip", KC)
             },
-            children: EW(`${TW}:loadoutEquip`)
-          }), mW.loadoutPerkOwned && !mW.loadoutPerkEquipped && PW && (0, yW.jsx)("span", {
+            children: aC(`${jC}:loadoutEquip`)
+          }), oC.loadoutPerkOwned && !oC.loadoutPerkEquipped && AC && (0, uC.jsx)("span", {
             className: "BoardHint",
-            children: EW(`${TW}:loadoutSocketsFullHint`)
-          }), mW.loadoutPerkEquipped && (0, yW.jsx)(AW.Z, {
-            disabled: iW.pending,
+            children: aC(`${jC}:loadoutSocketsFullHint`)
+          }), oC.loadoutPerkEquipped && (0, uC.jsx)(QC.P, {
+            disabled: DC.pending,
             onClick: () => {
-              OW.act("loadoutUnequip", LW)
+              lC.act("loadoutUnequip", KC)
             },
-            children: EW(`${TW}:loadoutUnequip`)
+            children: aC(`${jC}:loadoutUnequip`)
           })]
         })]
       })
     }
 
-    function vi(WW) {
+    function MD(CC) {
       let {
-        icon: iW,
-        name: OW,
-        status: mW,
-        locked: EW,
-        equipped: NW
-      } = WW;
+        icon: DC,
+        name: lC,
+        status: oC,
+        locked: aC,
+        equipped: PC
+      } = CC;
       const {
-        t: PW
-      } = (0, ZW.B)();
-      return (0, yW.jsxs)(vW, {
-        icon: (0, yW.jsx)(HW, {
-          itemName: iW
+        t: AC
+      } = (0, cC.E)();
+      return (0, uC.jsxs)(IC, {
+        icon: (0, uC.jsx)(sC, {
+          itemName: DC
         }),
-        name: OW,
-        children: [null !== mW && (0, yW.jsx)("span", {
-          className: wW()("LoadoutStatusText", {
-            Locked: EW
+        name: lC,
+        children: [null !== oC && (0, uC.jsx)("span", {
+          className: vC()("LoadoutStatusText", {
+            Locked: aC
           }),
-          children: mW
-        }), NW && (0, yW.jsx)("span", {
+          children: oC
+        }), PC && (0, uC.jsx)("span", {
           className: "BoardBadge",
-          children: PW(`${TW}:loadoutEquippedBadge`)
+          children: AC(`${jC}:loadoutEquippedBadge`)
         })]
       })
     }
 
-    function gi(WW) {
+    function ID(CC) {
       let {
-        view: iW,
-        controller: OW
-      } = WW;
-      const mW = iW.loadout;
-      if ("loadoutPerks" === iW.slot) {
-        const WW = mW.loadoutPerks.find((WW => WW.loadoutPerkId === iW.selectedId));
-        return (0, yW.jsx)("section", {
+        view: DC,
+        controller: lC
+      } = CC;
+      const oC = DC.loadout;
+      if ("loadoutPerks" === DC.slot) {
+        const CC = oC.loadoutPerks.find((CC => CC.loadoutPerkId === DC.selectedId));
+        return (0, uC.jsx)("section", {
           className: "BoardDetail",
-          children: WW && (0, yW.jsx)(ei, {
-            view: iW,
-            controller: OW,
-            perk: WW
+          children: CC && (0, uC.jsx)(dD, {
+            view: DC,
+            controller: lC,
+            perk: CC
           })
         })
       }
-      const EW = mi(mW, iW.slot),
-        NW = EW.loadoutSlotOptions.find((WW => WW.loadoutOptionId === iW.selectedId));
-      return (0, yW.jsx)("section", {
+      const aC = oD(oC, DC.slot),
+        PC = aC.loadoutSlotOptions.find((CC => CC.loadoutOptionId === DC.selectedId));
+      return (0, uC.jsx)("section", {
         className: "BoardDetail",
-        children: NW && (0, yW.jsx)(di, {
-          view: iW,
-          controller: OW,
-          slot: EW,
-          option: NW
+        children: PC && (0, uC.jsx)(TD, {
+          view: DC,
+          controller: lC,
+          slot: aC,
+          option: PC
         })
       })
     }
 
-    function Di(WW) {
+    function eD(CC) {
       let {
-        owned: iW,
-        total: OW
-      } = WW;
-      return OW <= 1 ? null : (0, yW.jsx)("span", {
+        owned: DC,
+        total: lC
+      } = CC;
+      return lC <= 1 ? null : (0, uC.jsx)("span", {
         className: "LoadoutPips",
         children: Array.from({
-          length: OW
-        }, ((WW, OW) => (0, yW.jsx)("span", {
-          className: wW()("LoadoutPip", {
-            Filled: OW < iW
+          length: lC
+        }, ((CC, lC) => (0, uC.jsx)("span", {
+          className: vC()("LoadoutPip", {
+            Filled: lC < DC
           })
-        }, OW)))
+        }, lC)))
       })
     }
 
-    function Vi(WW) {
+    function qD(CC) {
       let {
-        view: iW,
-        controller: OW
-      } = WW;
+        view: DC,
+        controller: lC
+      } = CC;
       const {
-        t: mW
-      } = (0, ZW.B)(), EW = iW.loadout, NW = Ki();
-      return (0, yW.jsxs)("nav", {
+        t: oC
+      } = (0, cC.E)(), aC = DC.loadout, PC = xD();
+      return (0, uC.jsxs)("nav", {
         className: "LoadoutKit",
-        "aria-label": mW(`${TW}:loadoutKit`),
-        children: [EW.loadoutSlots.map((WW => {
-          const EW = WW.loadoutSlotOptions.find((iW => iW.loadoutOptionId === WW.loadoutSlotEquippedId));
-          return (0, yW.jsxs)("button", {
-            ref: NW("section", WW.loadoutSlotKind),
+        "aria-label": oC(`${jC}:loadoutKit`),
+        children: [aC.loadoutSlots.map((CC => {
+          const aC = CC.loadoutSlotOptions.find((DC => DC.loadoutOptionId === CC.loadoutSlotEquippedId));
+          return (0, uC.jsxs)("button", {
+            ref: PC("section", CC.loadoutSlotKind),
             type: "button",
-            className: wW()("LoadoutKitSlot", {
-              Selected: iW.slot === WW.loadoutSlotKind
+            className: vC()("LoadoutKitSlot", {
+              Selected: DC.slot === CC.loadoutSlotKind
             }),
             onClick: () => {
-              OW.selectSlot(WW.loadoutSlotKind)
+              lC.selectSlot(CC.loadoutSlotKind)
             },
-            children: [(0, yW.jsx)("span", {
+            children: [(0, uC.jsx)("span", {
               className: "LoadoutKitIcon",
-              children: EW && (0, yW.jsx)(HW, {
-                itemName: EW.loadoutOptionIcon
+              children: aC && (0, uC.jsx)(sC, {
+                itemName: aC.loadoutOptionIcon
               })
-            }), (0, yW.jsxs)("span", {
+            }), (0, uC.jsxs)("span", {
               className: "LoadoutKitText",
-              children: [(0, yW.jsxs)("span", {
+              children: [(0, uC.jsxs)("span", {
                 className: "LoadoutKitTop",
-                children: [(0, yW.jsx)("span", {
+                children: [(0, uC.jsx)("span", {
                   className: "LoadoutKitLabel",
-                  children: mW(ki[WW.loadoutSlotKind])
-                }), EW && (0, yW.jsx)(Di, {
-                  owned: EW.loadoutOptionOwnedTier,
-                  total: EW.loadoutOptionTiers.length
+                  children: oC(XD[CC.loadoutSlotKind])
+                }), aC && (0, uC.jsx)(eD, {
+                  owned: aC.loadoutOptionOwnedTier,
+                  total: aC.loadoutOptionTiers.length
                 })]
-              }), (0, yW.jsx)("span", {
+              }), (0, uC.jsx)("span", {
                 className: "LoadoutKitName",
-                children: null === EW || void 0 === EW ? void 0 : EW.loadoutOptionName
+                children: null === aC || void 0 === aC ? void 0 : aC.loadoutOptionName
               })]
             })]
-          }, WW.loadoutSlotKind)
-        })), (0, yW.jsx)(fi, {
-          view: iW,
-          controller: OW
+          }, CC.loadoutSlotKind)
+        })), (0, uC.jsx)(tD, {
+          view: DC,
+          controller: lC
         })]
       })
     }
 
-    function fi(WW) {
+    function tD(CC) {
       let {
-        view: iW,
-        controller: OW
-      } = WW;
+        view: DC,
+        controller: lC
+      } = CC;
       const {
-        t: mW
-      } = (0, ZW.B)(), EW = iW.loadout, NW = EW.loadoutPerks.filter((WW => WW.loadoutPerkEquipped)), PW = Ki();
-      return (0, yW.jsxs)("button", {
-        ref: PW("section", "loadoutPerks"),
+        t: oC
+      } = (0, cC.E)(), aC = DC.loadout, PC = aC.loadoutPerks.filter((CC => CC.loadoutPerkEquipped)), AC = xD();
+      return (0, uC.jsxs)("button", {
+        ref: AC("section", "loadoutPerks"),
         type: "button",
-        className: wW()("LoadoutKitSlot", "LoadoutPerks", {
-          Selected: "loadoutPerks" === iW.slot
+        className: vC()("LoadoutKitSlot", "LoadoutPerks", {
+          Selected: "loadoutPerks" === DC.slot
         }),
         onClick: () => {
-          OW.selectSlot("loadoutPerks")
+          lC.selectSlot("loadoutPerks")
         },
-        children: [(0, yW.jsxs)("span", {
+        children: [(0, uC.jsxs)("span", {
           className: "LoadoutKitTop",
-          children: [(0, yW.jsx)("span", {
+          children: [(0, uC.jsx)("span", {
             className: "LoadoutKitLabel",
-            children: mW(ki.loadoutPerks)
-          }), (0, yW.jsx)("span", {
+            children: oC(XD.loadoutPerks)
+          }), (0, uC.jsx)("span", {
             className: "LoadoutPerkCount",
-            children: mW(`${TW}:loadoutPerkCount`, {
-              equipped: String(NW.length),
-              max: String(EW.loadoutMaxPerks)
+            children: oC(`${jC}:loadoutPerkCount`, {
+              equipped: String(PC.length),
+              max: String(aC.loadoutMaxPerks)
             })
           })]
-        }), (0, yW.jsx)("span", {
+        }), (0, uC.jsx)("span", {
           className: "LoadoutSockets",
           children: Array.from({
-            length: EW.loadoutMaxPerks
-          }, ((WW, iW) => {
-            const OW = NW[iW];
-            return (0, yW.jsxs)("span", {
-              className: wW()("LoadoutSocket", {
-                Filled: OW,
-                Empty: !OW
+            length: aC.loadoutMaxPerks
+          }, ((CC, DC) => {
+            const lC = PC[DC];
+            return (0, uC.jsxs)("span", {
+              className: vC()("LoadoutSocket", {
+                Filled: lC,
+                Empty: !lC
               }),
-              children: [(0, yW.jsx)("span", {
+              children: [(0, uC.jsx)("span", {
                 className: "LoadoutSocketWell",
-                children: OW && (0, yW.jsx)(HW, {
-                  itemName: OW.loadoutPerkIcon
+                children: lC && (0, uC.jsx)(sC, {
+                  itemName: lC.loadoutPerkIcon
                 })
-              }), (0, yW.jsx)("span", {
+              }), (0, uC.jsx)("span", {
                 className: "LoadoutSocketName",
-                children: OW ? OW.loadoutPerkName : mW(`${TW}:loadoutPerkSocketEmpty`)
+                children: lC ? lC.loadoutPerkName : oC(`${jC}:loadoutPerkSocketEmpty`)
               })]
-            }, iW)
+            }, DC)
           }))
         })]
       })
     }
 
-    function Ci(WW) {
+    function FD(CC) {
       let {
-        icon: iW,
-        name: OW,
-        selected: mW,
-        equipped: EW,
-        locked: NW,
-        ownedTier: PW,
-        tiers: LW,
-        buttonRef: cW,
-        onSelect: wW
-      } = WW;
+        icon: DC,
+        name: lC,
+        selected: oC,
+        equipped: aC,
+        locked: PC,
+        ownedTier: AC,
+        tiers: KC,
+        buttonRef: LC,
+        onSelect: vC
+      } = CC;
       const {
-        t: tW
-      } = (0, ZW.B)();
-      return (0, yW.jsxs)(eW, {
-        icon: (0, yW.jsx)(HW, {
-          itemName: iW
+        t: bC
+      } = (0, cC.E)();
+      return (0, uC.jsxs)(MC, {
+        icon: (0, uC.jsx)(sC, {
+          itemName: DC
         }),
-        name: OW,
-        selected: mW,
-        locked: NW,
-        buttonRef: cW,
-        onSelect: wW,
-        children: [EW && (0, yW.jsx)("span", {
+        name: lC,
+        selected: oC,
+        locked: PC,
+        buttonRef: LC,
+        onSelect: vC,
+        children: [aC && (0, uC.jsx)("span", {
           className: "BoardBadge",
-          children: tW(`${TW}:loadoutEquippedBadge`)
-        }), NW && (0, yW.jsx)("span", {
+          children: bC(`${jC}:loadoutEquippedBadge`)
+        }), PC && (0, uC.jsx)("span", {
           className: "BoardBadge Muted",
-          children: tW(`${TW}:loadoutLocked`)
-        }), !NW && (0, yW.jsx)(Di, {
-          owned: PW,
-          total: LW
+          children: bC(`${jC}:loadoutLocked`)
+        }), !PC && (0, uC.jsx)(eD, {
+          owned: AC,
+          total: KC
         })]
       })
     }
 
-    function Xi(WW) {
+    function JD(CC) {
       let {
-        view: iW,
-        controller: OW
-      } = WW;
-      const mW = iW.loadout,
-        EW = Ki();
-      if ("loadoutPerks" === iW.slot) return (0, yW.jsx)("div", {
+        view: DC,
+        controller: lC
+      } = CC;
+      const oC = DC.loadout,
+        aC = xD();
+      if ("loadoutPerks" === DC.slot) return (0, uC.jsx)("div", {
         className: "BoardTiles",
-        children: mW.loadoutPerks.map((WW => (0, yW.jsx)(Ci, {
-          icon: WW.loadoutPerkIcon,
-          name: WW.loadoutPerkName,
-          selected: iW.selectedId === WW.loadoutPerkId,
-          equipped: WW.loadoutPerkEquipped,
-          locked: !WW.loadoutPerkOwned,
+        children: oC.loadoutPerks.map((CC => (0, uC.jsx)(FD, {
+          icon: CC.loadoutPerkIcon,
+          name: CC.loadoutPerkName,
+          selected: DC.selectedId === CC.loadoutPerkId,
+          equipped: CC.loadoutPerkEquipped,
+          locked: !CC.loadoutPerkOwned,
           ownedTier: 0,
           tiers: 0,
-          buttonRef: EW("Kl", WW.loadoutPerkId),
+          buttonRef: aC("yk", CC.loadoutPerkId),
           onSelect: () => {
-            OW.select(WW.loadoutPerkId)
+            lC.select(CC.loadoutPerkId)
           }
-        }, WW.loadoutPerkId)))
+        }, CC.loadoutPerkId)))
       });
-      const NW = mi(mW, iW.slot);
-      return (0, yW.jsx)("div", {
+      const PC = oD(oC, DC.slot);
+      return (0, uC.jsx)("div", {
         className: "BoardTiles",
-        children: NW.loadoutSlotOptions.map((WW => (0, yW.jsx)(Ci, {
-          icon: WW.loadoutOptionIcon,
-          name: WW.loadoutOptionName,
-          selected: iW.selectedId === WW.loadoutOptionId,
-          equipped: NW.loadoutSlotEquippedId === WW.loadoutOptionId,
-          locked: 0 === WW.loadoutOptionOwnedTier,
-          ownedTier: WW.loadoutOptionOwnedTier,
-          tiers: WW.loadoutOptionTiers.length,
-          buttonRef: EW("Kl", WW.loadoutOptionId),
+        children: PC.loadoutSlotOptions.map((CC => (0, uC.jsx)(FD, {
+          icon: CC.loadoutOptionIcon,
+          name: CC.loadoutOptionName,
+          selected: DC.selectedId === CC.loadoutOptionId,
+          equipped: PC.loadoutSlotEquippedId === CC.loadoutOptionId,
+          locked: 0 === CC.loadoutOptionOwnedTier,
+          ownedTier: CC.loadoutOptionOwnedTier,
+          tiers: CC.loadoutOptionTiers.length,
+          buttonRef: aC("yk", CC.loadoutOptionId),
           onSelect: () => {
-            OW.select(WW.loadoutOptionId)
+            lC.select(CC.loadoutOptionId)
           }
-        }, WW.loadoutOptionId)))
+        }, CC.loadoutOptionId)))
       })
     }
 
-    function Bi(WW) {
+    function OD(CC) {
       let {
-        loadout: iW
-      } = WW;
-      return (0, yW.jsx)(gW, {
-        coins: iW.loadoutCoins,
-        children: iW.loadoutHeldParts.filter((WW => WW.loadoutHeldPartAmount > 0)).map((WW => (0, yW.jsx)(uW, {
-          itemName: WW.loadoutHeldPartItem,
-          amount: WW.loadoutHeldPartAmount
-        }, WW.loadoutHeldPartCurrency)))
+        loadout: DC
+      } = CC;
+      return (0, uC.jsx)(eC, {
+        coins: DC.loadoutCoins,
+        children: DC.loadoutHeldParts.filter((CC => CC.loadoutHeldPartAmount > 0)).map((CC => (0, uC.jsx)(UC, {
+          itemName: CC.loadoutHeldPartItem,
+          amount: CC.loadoutHeldPartAmount
+        }, CC.loadoutHeldPartCurrency)))
       })
     }
 
-    function qi(WW) {
+    function VD(CC) {
       let {
-        controller: iW
-      } = WW;
-      const OW = (0, tW.g)(xi, iW.getSnapshot()),
+        controller: DC
+      } = CC;
+      const lC = (0, bC.k)(hD, DC.getSnapshot()),
         {
-          t: mW
-        } = (0, ZW.B)();
-      if (null === OW.loadout) return null;
-      const EW = OW.notice;
-      return (0, yW.jsx)(yi, {
-        view: OW,
-        onDismiss: iW.dismiss,
-        children: (0, yW.jsxs)(hW, {
-          open: OW.open,
-          onDismiss: iW.dismiss,
-          title: mW(`${TW}:loadoutTitle`),
+          t: oC
+        } = (0, cC.E)();
+      if (null === lC.loadout) return null;
+      const aC = lC.notice;
+      return (0, uC.jsx)(uD, {
+        view: lC,
+        onDismiss: DC.dismiss,
+        children: (0, uC.jsxs)(BC, {
+          open: lC.open,
+          onDismiss: DC.dismiss,
+          title: oC(`${jC}:loadoutTitle`),
           className: "ContainmentLoadoutPanel",
-          headerExtra: (0, yW.jsx)(Bi, {
-            loadout: OW.loadout
+          headerExtra: (0, uC.jsx)(OD, {
+            loadout: lC.loadout
           }),
-          statusRefused: null === EW || void 0 === EW ? void 0 : EW.loadoutNoticeRefused,
-          status: (0, yW.jsxs)(yW.Fragment, {
-            children: [(0, yW.jsx)("span", {
+          statusRefused: null === aC || void 0 === aC ? void 0 : aC.loadoutNoticeRefused,
+          status: (0, uC.jsxs)(uC.Fragment, {
+            children: [(0, uC.jsx)("span", {
               className: "LoadoutRadioBadge",
-              children: mW(`${TW}:loadoutRadioBadge`)
-            }), null !== EW && mW(`${TW}:${EW.loadoutNoticeKey}`, {
-              name: EW.loadoutNoticeName,
-              tier: (0, QW.V)(EW.loadoutNoticeTier),
-              max: String(OW.loadout.loadoutMaxPerks)
+              children: oC(`${jC}:loadoutRadioBadge`)
+            }), null !== aC && oC(`${jC}:${aC.loadoutNoticeKey}`, {
+              name: aC.loadoutNoticeName,
+              tier: (0, pC.P)(aC.loadoutNoticeTier),
+              max: String(lC.loadout.loadoutMaxPerks)
             })]
           }),
-          children: [(0, yW.jsx)(Vi, {
-            view: OW,
-            controller: iW
-          }), (0, yW.jsx)(Xi, {
-            view: OW,
-            controller: iW
-          }), (0, yW.jsx)(gi, {
-            view: OW,
-            controller: iW
+          children: [(0, uC.jsx)(qD, {
+            view: lC,
+            controller: DC
+          }), (0, uC.jsx)(JD, {
+            view: lC,
+            controller: DC
+          }), (0, uC.jsx)(ID, {
+            view: lC,
+            controller: DC
           })]
         })
       })
     }
 
-    function Ri(WW, iW, OW) {
-      const mW = WW.locatorEntries.find((WW => WW.locatorEntryId === OW));
-      if (!mW) return null;
-      const EW = mW.locatorEntryName;
-      if ("locatorDisarm" === iW) return mW.locatorEntryArmed ? {
-        board: Gi(WW, null),
-        notice: Ii("locatorNoticeDisarmed", EW)
+    function HD(CC, DC, lC) {
+      const oC = CC.locatorEntries.find((CC => CC.locatorEntryId === lC));
+      if (!oC) return null;
+      const aC = oC.locatorEntryName;
+      if ("locatorDisarm" === DC) return oC.locatorEntryArmed ? {
+        board: WD(CC, null),
+        notice: mD("locatorNoticeDisarmed", aC)
       } : null;
-      if ("locatorArm" === iW) return mW.locatorEntryOwned && !mW.locatorEntryArmed ? {
-        board: Gi(WW, OW),
-        notice: Ii("locatorNoticeArmed", EW)
+      if ("locatorArm" === DC) return oC.locatorEntryOwned && !oC.locatorEntryArmed ? {
+        board: WD(CC, lC),
+        notice: mD("locatorNoticeArmed", aC)
       } : null;
-      if (mW.locatorEntryOwned || WW.locatorCoins < mW.locatorEntryPrice) return null;
-      const NW = Gi({
-        ...WW,
-        locatorCoins: WW.locatorCoins - mW.locatorEntryPrice
-      }, OW);
+      if (oC.locatorEntryOwned || CC.locatorCoins < oC.locatorEntryPrice) return null;
+      const PC = WD({
+        ...CC,
+        locatorCoins: CC.locatorCoins - oC.locatorEntryPrice
+      }, lC);
       return {
         board: {
-          ...NW,
-          locatorEntries: NW.locatorEntries.map((WW => WW.locatorEntryId === OW ? {
-            ...WW,
+          ...PC,
+          locatorEntries: PC.locatorEntries.map((CC => CC.locatorEntryId === lC ? {
+            ...CC,
             locatorEntryOwned: !0
-          } : WW))
+          } : CC))
         },
-        notice: Ii("locatorNoticeBought", EW)
+        notice: mD("locatorNoticeBought", aC)
       }
     }
 
-    function Gi(WW, iW) {
+    function WD(CC, DC) {
       return {
-        ...WW,
-        locatorEntries: WW.locatorEntries.map((WW => {
-          const OW = WW.locatorEntryId === iW;
-          return WW.locatorEntryArmed === OW ? WW : {
-            ...WW,
-            locatorEntryArmed: OW
+        ...CC,
+        locatorEntries: CC.locatorEntries.map((CC => {
+          const lC = CC.locatorEntryId === DC;
+          return CC.locatorEntryArmed === lC ? CC : {
+            ...CC,
+            locatorEntryArmed: lC
           }
         }))
       }
     }
 
-    function Ii(WW, iW) {
+    function mD(CC, DC) {
       return {
-        locatorNoticeKey: WW,
+        locatorNoticeKey: CC,
         locatorNoticeRefused: !1,
-        locatorNoticeName: iW
+        locatorNoticeName: DC
       }
     }
-    const ai = "containmentLocatorView";
-    class ri extends Wi {
-      constructor(WW, iW, OW, mW) {
-        super(WW, iW, OW, mW, "locator", Ri), this.snapshot = this.buildSnapshot()
+    const fD = "containmentLocatorView";
+    class GD extends CD {
+      constructor(CC, DC, lC, oC) {
+        super(CC, DC, lC, oC, "locator", HD), this.snapshot = this.buildSnapshot()
       }
-      messageOpens(WW) {
-        return WW.locatorMessageOpens
+      messageOpens(CC) {
+        return CC.locatorMessageOpens
       }
-      messageNotice(WW) {
-        return WW.locatorNotice
+      messageNotice(CC) {
+        return CC.locatorNotice
       }
-      openingSelection(WW) {
-        var iW;
-        const OW = WW.locatorEntries;
-        return (null !== (iW = OW.find((WW => WW.locatorEntryArmed))) && void 0 !== iW ? iW : OW[0]).locatorEntryId
+      openingSelection(CC) {
+        var DC;
+        const lC = CC.locatorEntries;
+        return (null !== (DC = lC.find((CC => CC.locatorEntryArmed))) && void 0 !== DC ? DC : lC[0]).locatorEntryId
       }
       buildSnapshot() {
         return {
@@ -1920,245 +1920,245 @@ export const modules = {
         }
       }
     }
-    const zi = {
-        locatorContained: `${TW}:locatorFlavourContained`,
-        locatorEncountered: `${TW}:locatorFlavourEncountered`,
-        locatorUnseen: `${TW}:locatorFlavourUnseen`
+    const gD = {
+        locatorContained: `${jC}:locatorFlavourContained`,
+        locatorEncountered: `${jC}:locatorFlavourEncountered`,
+        locatorUnseen: `${jC}:locatorFlavourUnseen`
       },
-      Fi = {
+      zD = {
         codexAnyDifficulty: null,
-        codexNormalOnly: `${TW}:locatorAttunedNormal`,
-        codexHardOnly: `${TW}:locatorAttunedHard`
+        codexNormalOnly: `${jC}:locatorAttunedNormal`,
+        codexHardOnly: `${jC}:locatorAttunedHard`
       };
 
-    function Qi() {
-      return (0, yW.jsx)(yW.Fragment, {
+    function YD() {
+      return (0, uC.jsx)(uC.Fragment, {
         children: Array.from({
           length: 5
-        }, ((WW, iW) => (0, yW.jsx)("span", {
+        }, ((CC, DC) => (0, uC.jsx)("span", {
           className: "LocatorFly",
-          children: (0, yW.jsx)("img", {
+          children: (0, uC.jsx)("img", {
             src: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAICAYAAADwdn+XAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoBboMlb5LyUjD8YgNtHyJ6/d+Q/CILa1lz9YAbo4DCDLYxjQv3gt3AYQG90AdHkUQ/qhkjAb0BURkgcDmAQMo7sSXR7deyiGoIvDvIOsGasB+ACyBmTNACS0go3ibhumAAAAAElFTkSuQmCC",
             alt: "",
             draggable: !1
           })
-        }, iW)))
+        }, DC)))
       })
     }
 
-    function WO(WW) {
+    function ND(CC) {
       let {
-        entry: iW
-      } = WW;
+        entry: DC
+      } = CC;
       const {
-        t: OW
-      } = (0, ZW.B)();
-      return iW.locatorEntryArmed ? (0, yW.jsx)("span", {
+        t: lC
+      } = (0, cC.E)();
+      return DC.locatorEntryArmed ? (0, uC.jsx)("span", {
         className: "BoardBadge Armed",
-        children: OW(`${TW}:locatorArmedBadge`)
-      }) : iW.locatorEntryOwned ? (0, yW.jsx)("span", {
+        children: lC(`${jC}:locatorArmedBadge`)
+      }) : DC.locatorEntryOwned ? (0, uC.jsx)("span", {
         className: "BoardBadge",
-        children: OW(`${TW}:locatorOwnedBadge`)
+        children: lC(`${jC}:locatorOwnedBadge`)
       }) : null
     }
 
-    function iO(WW) {
+    function pD(CC) {
       let {
-        entry: iW,
-        coins: OW,
-        inTile: mW = !1
-      } = WW;
-      return (0, yW.jsx)(uW, {
-        itemName: JW,
-        amount: iW.locatorEntryPrice,
-        BL: OW,
-        inTile: mW
+        entry: DC,
+        coins: lC,
+        inTile: oC = !1
+      } = CC;
+      return (0, uC.jsx)(UC, {
+        itemName: SC,
+        amount: DC.locatorEntryPrice,
+        eK: lC,
+        inTile: oC
       })
     }
 
-    function OO(WW) {
+    function Cl(CC) {
       let {
-        view: iW,
-        controller: OW,
-        entry: mW
-      } = WW;
+        view: DC,
+        controller: lC,
+        entry: oC
+      } = CC;
       const {
-        t: EW
-      } = (0, ZW.B)(), NW = mW.locatorEntryId, PW = iW.locators.locatorEntries.find((WW => WW.locatorEntryArmed && WW !== mW));
-      return (0, yW.jsxs)("div", {
+        t: aC
+      } = (0, cC.E)(), PC = oC.locatorEntryId, AC = DC.locators.locatorEntries.find((CC => CC.locatorEntryArmed && CC !== oC));
+      return (0, uC.jsxs)("div", {
         className: "BoardActions",
-        children: [mW.locatorEntryArmed && (0, yW.jsx)(AW.Z, {
-          disabled: iW.pending,
+        children: [oC.locatorEntryArmed && (0, uC.jsx)(QC.P, {
+          disabled: DC.pending,
           onClick: () => {
-            OW.act("locatorDisarm", NW)
+            lC.act("locatorDisarm", PC)
           },
-          children: EW(`${TW}:locatorDisarm`)
-        }), mW.locatorEntryOwned && !mW.locatorEntryArmed && (0, yW.jsx)(AW.f, {
-          disabled: iW.pending,
+          children: aC(`${jC}:locatorDisarm`)
+        }), oC.locatorEntryOwned && !oC.locatorEntryArmed && (0, uC.jsx)(QC.f, {
+          disabled: DC.pending,
           onClick: () => {
-            OW.act("locatorArm", NW)
+            lC.act("locatorArm", PC)
           },
-          children: EW(`${TW}:locatorArm`)
-        }), !mW.locatorEntryOwned && (0, yW.jsxs)("div", {
+          children: aC(`${jC}:locatorArm`)
+        }), !oC.locatorEntryOwned && (0, uC.jsxs)("div", {
           className: "LocatorBuy",
-          children: [(0, yW.jsx)(iO, {
-            entry: mW,
-            coins: iW.locators.locatorCoins
-          }), (0, yW.jsx)(AW.n, {
-            disabled: iW.locators.locatorCoins < mW.locatorEntryPrice || iW.pending,
+          children: [(0, uC.jsx)(pD, {
+            entry: oC,
+            coins: DC.locators.locatorCoins
+          }), (0, uC.jsx)(QC.k, {
+            disabled: DC.locators.locatorCoins < oC.locatorEntryPrice || DC.pending,
             onClick: () => {
-              OW.act("locatorBuy", NW)
+              lC.act("locatorBuy", PC)
             },
-            children: EW(`${TW}:locatorBuy`)
+            children: aC(`${jC}:locatorBuy`)
           })]
-        }), PW && !mW.locatorEntryArmed && (0, yW.jsx)("span", {
+        }), AC && !oC.locatorEntryArmed && (0, uC.jsx)("span", {
           className: "BoardHint",
-          children: EW(`${TW}:locatorReplacesHint`, {
-            name: PW.locatorEntryName
+          children: aC(`${jC}:locatorReplacesHint`, {
+            name: AC.locatorEntryName
           })
         })]
       })
     }
 
-    function mO(WW) {
+    function Dl(CC) {
       let {
-        entry: iW
-      } = WW;
-      return "locatorUnseen" === iW.locatorEntryStanding ? (0, yW.jsx)(HW, {
+        entry: DC
+      } = CC;
+      return "locatorUnseen" === DC.locatorEntryStanding ? (0, uC.jsx)(sC, {
         itemName: "Compass"
-      }) : (0, yW.jsx)(nW, {
-        anomalyId: iW.locatorEntryId,
-        caught: "locatorContained" === iW.locatorEntryStanding
+      }) : (0, uC.jsx)(ZC, {
+        anomalyId: DC.locatorEntryId,
+        caught: "locatorContained" === DC.locatorEntryStanding
       })
     }
 
-    function EO(WW) {
+    function ll(CC) {
       let {
-        view: iW,
-        controller: OW,
-        entry: mW
-      } = WW;
+        view: DC,
+        controller: lC,
+        entry: oC
+      } = CC;
       const {
-        t: EW
-      } = (0, ZW.B)(), NW = Fi[mW.locatorEntryDifficulty];
-      return (0, yW.jsxs)("section", {
+        t: aC
+      } = (0, cC.E)(), PC = zD[oC.locatorEntryDifficulty];
+      return (0, uC.jsxs)("section", {
         className: "BoardDetail",
-        children: [(0, yW.jsxs)("div", {
-          className: wW()("LocatorLabel", {
-            Armed: mW.locatorEntryArmed
+        children: [(0, uC.jsxs)("div", {
+          className: vC()("LocatorLabel", {
+            Armed: oC.locatorEntryArmed
           }),
-          children: [(0, yW.jsx)(vW, {
-            icon: (0, yW.jsx)(mO, {
-              entry: mW
+          children: [(0, uC.jsx)(IC, {
+            icon: (0, uC.jsx)(Dl, {
+              entry: oC
             }),
-            name: EW(`${TW}:locatorName`, {
-              name: mW.locatorEntryName
+            name: aC(`${jC}:locatorName`, {
+              name: oC.locatorEntryName
             }),
-            children: (0, yW.jsx)(WO, {
-              entry: mW
+            children: (0, uC.jsx)(ND, {
+              entry: oC
             })
-          }), (0, yW.jsx)("p", {
+          }), (0, uC.jsx)("p", {
             className: "BoardDescription",
-            children: EW(mW.locatorEntryArmed ? `${TW}:locatorFlavourArmed` : zi[mW.locatorEntryStanding])
-          }), null !== NW && (0, yW.jsx)("p", {
+            children: aC(oC.locatorEntryArmed ? `${jC}:locatorFlavourArmed` : gD[oC.locatorEntryStanding])
+          }), null !== PC && (0, uC.jsx)("p", {
             className: "LocatorAttuned",
-            children: EW(NW)
-          }), (0, yW.jsx)("p", {
+            children: aC(PC)
+          }), (0, uC.jsx)("p", {
             className: "BoardDescription LocatorUsage",
-            children: EW(`${TW}:locatorUsage`)
+            children: aC(`${jC}:locatorUsage`)
           })]
-        }), (0, yW.jsx)(OO, {
-          view: iW,
-          controller: OW,
-          entry: mW
+        }), (0, uC.jsx)(Cl, {
+          view: DC,
+          controller: lC,
+          entry: oC
         })]
       })
     }
 
-    function NO(WW) {
+    function ol(CC) {
       let {
-        controller: iW
-      } = WW;
-      const OW = (0, tW.g)(ai, iW.getSnapshot()),
+        controller: DC
+      } = CC;
+      const lC = (0, bC.k)(fD, DC.getSnapshot()),
         {
-          t: mW
-        } = (0, ZW.B)(),
-        EW = OW.locators;
-      if (null === EW) return null;
-      const NW = EW.locatorEntries.find((WW => WW.locatorEntryId === OW.selectedId)),
-        PW = OW.notice;
-      return (0, yW.jsxs)(hW, {
-        open: OW.open,
-        onDismiss: iW.dismiss,
-        title: mW(`${TW}:locatorTitle`),
+          t: oC
+        } = (0, cC.E)(),
+        aC = lC.locators;
+      if (null === aC) return null;
+      const PC = aC.locatorEntries.find((CC => CC.locatorEntryId === lC.selectedId)),
+        AC = lC.notice;
+      return (0, uC.jsxs)(BC, {
+        open: lC.open,
+        onDismiss: DC.dismiss,
+        title: oC(`${jC}:locatorTitle`),
         className: "ContainmentLocatorPanel",
-        decor: (0, yW.jsx)(Qi, {}),
-        headerExtra: (0, yW.jsx)(gW, {
-          coins: EW.locatorCoins
+        decor: (0, uC.jsx)(YD, {}),
+        headerExtra: (0, uC.jsx)(eC, {
+          coins: aC.locatorCoins
         }),
-        statusRefused: null === PW || void 0 === PW ? void 0 : PW.locatorNoticeRefused,
-        status: (0, yW.jsxs)(yW.Fragment, {
-          children: [(0, yW.jsx)("span", {
+        statusRefused: null === AC || void 0 === AC ? void 0 : AC.locatorNoticeRefused,
+        status: (0, uC.jsxs)(uC.Fragment, {
+          children: [(0, uC.jsx)("span", {
             className: "LocatorKeeperBadge",
-            children: mW(`${TW}:locatorKeeperName`)
-          }), null !== PW && mW(`${TW}:${PW.locatorNoticeKey}`, {
-            name: PW.locatorNoticeName
+            children: oC(`${jC}:locatorKeeperName`)
+          }), null !== AC && oC(`${jC}:${AC.locatorNoticeKey}`, {
+            name: AC.locatorNoticeName
           })]
         }),
-        children: [(0, yW.jsx)("div", {
+        children: [(0, uC.jsx)("div", {
           className: "BoardTiles",
-          children: EW.locatorEntries.map((WW => (0, yW.jsxs)(eW, {
-            icon: (0, yW.jsx)(mO, {
-              entry: WW
+          children: aC.locatorEntries.map((CC => (0, uC.jsxs)(MC, {
+            icon: (0, uC.jsx)(Dl, {
+              entry: CC
             }),
-            name: WW.locatorEntryName,
-            selected: WW === NW,
+            name: CC.locatorEntryName,
+            selected: CC === PC,
             locked: !1,
-            className: wW()("LocatorTag", {
-              Armed: WW.locatorEntryArmed
+            className: vC()("LocatorTag", {
+              Armed: CC.locatorEntryArmed
             }),
             onSelect: () => {
-              iW.select(WW.locatorEntryId)
+              DC.select(CC.locatorEntryId)
             },
-            children: [(0, yW.jsx)(WO, {
-              entry: WW
-            }), !WW.locatorEntryOwned && (0, yW.jsx)(iO, {
-              entry: WW,
-              coins: EW.locatorCoins,
+            children: [(0, uC.jsx)(ND, {
+              entry: CC
+            }), !CC.locatorEntryOwned && (0, uC.jsx)(pD, {
+              entry: CC,
+              coins: aC.locatorCoins,
               inTile: !0
             })]
-          }, WW.locatorEntryId)))
-        }), (0, yW.jsx)(EO, {
-          view: OW,
-          controller: iW,
-          entry: NW
+          }, CC.locatorEntryId)))
+        }), (0, uC.jsx)(ll, {
+          view: lC,
+          controller: DC,
+          entry: PC
         })]
       })
     }
 
-    function PO(WW) {
+    function al(CC) {
       let {
-        loadout: iW,
-        codex: OW,
-        locator: mW
-      } = WW;
-      return (0, yW.jsxs)(yW.Fragment, {
-        children: [(0, yW.jsx)(qi, {
-          controller: iW
-        }), (0, yW.jsx)(FW, {
-          controller: OW
-        }), (0, yW.jsx)(NO, {
-          controller: mW
+        loadout: DC,
+        codex: lC,
+        locator: oC
+      } = CC;
+      return (0, uC.jsxs)(uC.Fragment, {
+        children: [(0, uC.jsx)(VD, {
+          controller: DC
+        }), (0, uC.jsx)(NC, {
+          controller: lC
+        }), (0, uC.jsx)(ol, {
+          controller: oC
         })]
       })
     }
-    var LO = OW(39775);
-    class cO {
-      constructor(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.sendCommand = WW, this.budget = void 0, this.awaitingReply = !1, this.replyTimer = null, this.listeners = new Set, this.budget = new LO.c({
+    var Pl = lC(40654);
+    class Al {
+      constructor(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
+        this.sendCommand = CC, this.budget = void 0, this.awaitingReply = !1, this.replyTimer = null, this.listeners = new Set, this.budget = new Pl.b({
           spacingMs: 0,
-          now: iW
+          now: DC
         }), this.budget.subscribe((() => {
           this.notify()
         }))
@@ -2166,17 +2166,17 @@ export const modules = {
       isPending() {
         return this.awaitingReply || this.budget.isPacing()
       }
-      send(WW, iW) {
+      send(CC, DC) {
         return !this.isPending() && (this.awaitingReply = !0, this.replyTimer = setTimeout((() => {
-          this.replyTimer = null, this.awaitingReply = !1, iW(), this.notify()
-        }), 8e3), this.budget.start(), this.sendCommand(WW), !0)
+          this.replyTimer = null, this.awaitingReply = !1, DC(), this.notify()
+        }), 8e3), this.budget.start(), this.sendCommand(CC), !0)
       }
       onReply() {
         this.awaitingReply = !1, this.clearReplyTimer()
       }
-      subscribe(WW) {
-        return this.listeners.add(WW), () => {
-          this.listeners.delete(WW)
+      subscribe(CC) {
+        return this.listeners.add(CC), () => {
+          this.listeners.delete(CC)
         }
       }
       dispose() {
@@ -2186,306 +2186,306 @@ export const modules = {
         null !== this.replyTimer && (clearTimeout(this.replyTimer), this.replyTimer = null)
       }
       notify() {
-        for (const WW of this.listeners) WW()
+        for (const CC of this.listeners) CC()
       }
     }
-    var wO = OW(39767);
-    const tO = new Map([
-      ["npc_general", bi],
-      ["npc_tentacle_guy", wO]
+    var Kl = lC(40645);
+    const Ll = new Map([
+      ["npc_general", rD],
+      ["npc_tentacle_guy", Kl]
     ]);
 
-    function ZO(WW) {
-      const iW = tO.get(WW);
-      if (void 0 === iW) return null;
-      const OW = document.createElement("img");
-      return OW.src = iW, OW.alt = "", OW.draggable = !1, OW.style.imageRendering = "pixelated", OW
+    function vl(CC) {
+      const DC = Ll.get(CC);
+      if (void 0 === DC) return null;
+      const lC = document.createElement("img");
+      return lC.src = DC, lC.alt = "", lC.draggable = !1, lC.style.imageRendering = "pixelated", lC
     }
-    const xO = function() {
-      let WW, iW = !1,
-        OW = null,
-        cW = null;
-      const wW = [],
-        tW = WW => {
-          for (const iW of wW) iW !== WW && iW.close();
-          (0, LW.H)()
+    const bl = function() {
+      let CC, DC = !1,
+        lC = null,
+        LC = null;
+      const vC = [],
+        bC = CC => {
+          for (const DC of vC) DC !== CC && DC.close();
+          (0, KC.x)()
         },
-        ZW = WW => {
-          WW && (0, LW.q)()
+        cC = CC => {
+          CC && (0, KC.l)()
         },
-        xW = new cO((iW => {
-          WW.sendCommand(iW)
+        hC = new Al((DC => {
+          CC.sendCommand(DC)
         })),
-        lW = new li((WW => {
-          PW.l.iZ(xi, WW, !0)
-        }), tW, ZW, xW),
-        AW = new pW((WW => {
-          PW.l.iZ(VW, WW, !0)
-        }), tW, ZW),
-        bW = new ri((WW => {
-          PW.l.iZ(ai, WW, !0)
-        }), tW, ZW, xW);
-      wW.push(lW, AW, bW);
+        kC = new kD((CC => {
+          AC.h.zb(hD, CC, !0)
+        }), bC, cC, hC),
+        QC = new FC((CC => {
+          AC.h.zb(tC, CC, !0)
+        }), bC, cC),
+        rC = new GD((CC => {
+          AC.h.zb(fD, CC, !0)
+        }), bC, cC, hC);
+      vC.push(kC, QC, rC);
       return {
-        onCreate: iW => {
-          WW = iW, OW = (0, LW.O)(null, {
-            content: (0, mW.createElement)(PO, {
-              loadout: lW,
-              codex: AW,
-              locator: bW
+        onCreate: DC => {
+          CC = DC, lC = (0, KC.I)(null, {
+            content: (0, oC.createElement)(al, {
+              loadout: kC,
+              codex: QC,
+              locator: rC
             }),
             onClose: () => {
-              for (const WW of wW) WW.close()
+              for (const CC of vC) CC.close()
             }
-          }), cW = (0, NW.f)(ZO)
+          }), LC = (0, PC.f)(vl)
         },
-        onReceivedMessageFromServer: (WW, iW) => {
-          "containmentLoadout" === WW ? lW.yZ(iW) : "containmentLoadoutClose" === WW ? lW.isOpen() && (lW.close(), (0, LW.m)()) : "containmentCodex" === WW ? AW.yZ(iW) : "containmentLocator" === WW && bW.yZ(iW)
+        onReceivedMessageFromServer: (CC, DC) => {
+          "containmentLoadout" === CC ? kC.nc(DC) : "containmentLoadoutClose" === CC ? kC.isOpen() && (kC.close(), (0, KC.k)()) : "containmentCodex" === CC ? QC.nc(DC) : "containmentLocator" === CC && rC.nc(DC)
         },
-        hZ: () => {
-          iW || EW.d.get("loadingOverlayVisible") || (iW = !0, WW.sendCommand("containmentEntered"))
+        jc: () => {
+          DC || aC.e.get("loadingOverlayVisible") || (DC = !0, CC.sendCommand("containmentEntered"))
         },
         onClose: () => {
-          var WW, iW;
-          null === (WW = OW) || void 0 === WW || WW(), OW = null, null === (iW = cW) || void 0 === iW || iW(), cW = null;
-          for (const OW of wW) OW.dispose();
-          xW.dispose()
+          var CC, DC;
+          null === (CC = lC) || void 0 === CC || CC(), lC = null, null === (DC = LC) || void 0 === DC || DC(), LC = null;
+          for (const lC of vC) lC.dispose();
+          hC.dispose()
         }
       }
     }
   },
-  38039: (WW, iW, OW) => {
-    OW.d(iW, {
-      C: () => gW,
-      G: () => DW,
-      I: () => eW,
-      M: () => VW,
-      d: () => cW,
-      h: () => HW,
-      i: () => LW,
-      m: () => dW,
-      o: () => JW,
-      s: () => SW,
-      u: () => oW,
-      w: () => uW,
-      x: () => TW,
-      y: () => vW
+  38943: (CC, DC, lC) => {
+    lC.d(DC, {
+      A: () => eC,
+      E: () => qC,
+      G: () => MC,
+      J: () => tC,
+      b: () => LC,
+      d: () => sC,
+      f: () => KC,
+      h: () => dC,
+      j: () => SC,
+      m: () => nC,
+      n: () => TC,
+      r: () => UC,
+      u: () => jC,
+      y: () => IC
     });
-    var mW = OW(39);
-    const EW = {
+    var oC = lC(46);
+    const aC = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      NW = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      PW = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      LW = NW.filter((WW => "docsButton" !== WW)),
-      cW = PW.filter((WW => "aiHelperButton" !== WW)),
-      wW = "codeEditorTutorials",
-      tW = {
+      PC = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      AC = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      KC = PC.filter((CC => "docsButton" !== CC)),
+      LC = AC.filter((CC => "aiHelperButton" !== CC)),
+      vC = "codeEditorTutorials",
+      bC = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      ZW = {
+      cC = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let xW = null,
-      lW = null;
-    const AW = new Set,
-      bW = new Set;
-    let jW = null;
-    const UW = new Set,
-      kW = new Set;
+    let hC = null,
+      kC = null;
+    const QC = new Set,
+      rC = new Set;
+    let yC = null;
+    const iC = new Set,
+      XC = new Set;
 
-    function sW() {
-      kW.forEach((WW => {
-        WW()
+    function RC() {
+      XC.forEach((CC => {
+        CC()
       }))
     }
 
-    function MW() {
-      if (!xW) {
-        const WW = mW.i.getItem(wW);
-        xW = {
+    function EC() {
+      if (!hC) {
+        const CC = oC.i.getItem(vC);
+        hC = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof WW && null !== WW ? WW : {}
+          ..."object" === typeof CC && null !== CC ? CC : {}
         }
       }
-      return xW
+      return hC
     }
 
-    function KW(WW) {
-      const iW = MW();
-      iW[WW] || (xW = {
-        ...iW,
-        [WW]: !0
-      }, mW.i.setItem(wW, xW))
+    function xC(CC) {
+      const DC = EC();
+      DC[CC] || (hC = {
+        ...DC,
+        [CC]: !0
+      }, oC.i.setItem(vC, hC))
     }
 
-    function SW(WW) {
-      return "docsOverview" === WW ? NW : "aiHelperOverview" === WW ? PW : lW ? EW[lW] : []
+    function nC(CC) {
+      return "docsOverview" === CC ? PC : "aiHelperOverview" === CC ? AC : kC ? aC[kC] : []
     }
 
-    function YW(WW) {
-      return ("worldCodeButton" !== WW || !MW().worldCodeIntroShown) && !UW.has(WW)
+    function wC(CC) {
+      return ("worldCodeButton" !== CC || !EC().worldCodeIntroShown) && !iC.has(CC)
     }
 
-    function yW(WW) {
-      var iW;
-      return (null === (iW = jW) || void 0 === iW ? void 0 : iW.name) === WW ? jW.stepsDone : AW
+    function uC(CC) {
+      var DC;
+      return (null === (DC = yC) || void 0 === DC ? void 0 : DC.name) === CC ? yC.stepsDone : QC
     }
 
-    function TW(WW, iW) {
-      if (! function(WW) {
-          return jW ? jW.name === WW : "welcome" === WW
-        }(WW) || !YW(iW) || yW(WW).has(iW)) return !1;
-      if (jW) return !0;
-      const OW = tW[iW];
-      return OW ? !MW()[OW] || bW.has(iW) : !MW()[ZW[WW]]
+    function jC(CC, DC) {
+      if (! function(CC) {
+          return yC ? yC.name === CC : "welcome" === CC
+        }(CC) || !wC(DC) || uC(CC).has(DC)) return !1;
+      if (yC) return !0;
+      const lC = bC[DC];
+      return lC ? !EC()[lC] || rC.has(DC) : !EC()[cC[CC]]
     }
 
-    function JW(WW) {
-      var iW;
-      return null !== (iW = SW(WW).find((iW => TW(WW, iW)))) && void 0 !== iW ? iW : null
+    function SC(CC) {
+      var DC;
+      return null !== (DC = nC(CC).find((DC => jC(CC, DC)))) && void 0 !== DC ? DC : null
     }
 
-    function hW(WW) {
-      var iW;
-      KW(ZW[WW]), (null === (iW = jW) || void 0 === iW ? void 0 : iW.name) === WW && (jW = null)
+    function BC(CC) {
+      var DC;
+      xC(cC[CC]), (null === (DC = yC) || void 0 === DC ? void 0 : DC.name) === CC && (yC = null)
     }
 
-    function HW(WW) {
-      const iW = (jW ? [jW.name] : ["welcome", "docsOverview"]).find((iW => JW(iW) === WW));
-      if (!iW) return;
-      yW(iW).add(WW);
-      const OW = tW[WW];
-      OW && (KW(OW), jW || bW.add(WW)), null === JW(iW) && hW(iW), sW()
+    function sC(CC) {
+      const DC = (yC ? [yC.name] : ["welcome", "docsOverview"]).find((DC => SC(DC) === CC));
+      if (!DC) return;
+      uC(DC).add(CC);
+      const lC = bC[CC];
+      lC && (xC(lC), yC || rC.add(CC)), null === SC(DC) && BC(DC), RC()
     }
 
-    function nW(WW, iW) {
-      const OW = SW(WW),
-        mW = yW(WW);
-      for (let EW = OW.indexOf(iW) - 1; EW >= 0; EW--)
-        if (mW.has(OW[EW]) && YW(OW[EW])) return OW[EW];
+    function ZC(CC, DC) {
+      const lC = nC(CC),
+        oC = uC(CC);
+      for (let aC = lC.indexOf(DC) - 1; aC >= 0; aC--)
+        if (oC.has(lC[aC]) && wC(lC[aC])) return lC[aC];
       return null
     }
 
-    function uW(WW, iW) {
-      return null !== nW(WW, iW)
+    function UC(CC, DC) {
+      return null !== ZC(CC, DC)
     }
 
-    function oW(WW, iW) {
-      const OW = nW(WW, iW);
-      OW && (yW(WW).delete(OW), sW())
+    function TC(CC, DC) {
+      const lC = ZC(CC, DC);
+      lC && (uC(CC).delete(lC), RC())
     }
 
-    function dW(WW) {
-      hW(WW), "welcome" === WW && SW("welcome").forEach((WW => {
-        const iW = tW[WW];
-        iW && KW(iW)
-      })), sW()
+    function dC(CC) {
+      BC(CC), "welcome" === CC && nC("welcome").forEach((CC => {
+        const DC = bC[CC];
+        DC && xC(DC)
+      })), RC()
     }
 
-    function eW(WW) {
-      jW = {
-        name: WW,
+    function MC(CC) {
+      yC = {
+        name: CC,
         stepsDone: new Set
-      }, sW()
+      }, RC()
     }
 
-    function vW() {
-      (jW || 0 !== AW.size || 0 !== bW.size) && (jW = null, AW.clear(), bW.clear(), sW())
+    function IC() {
+      (yC || 0 !== QC.size || 0 !== rC.size) && (yC = null, QC.clear(), rC.clear(), RC())
     }
 
-    function gW(WW, iW) {
-      const OW = iW ? WW : lW === WW ? null : lW;
-      OW !== lW && (lW = OW, sW())
+    function eC(CC, DC) {
+      const lC = DC ? CC : kC === CC ? null : kC;
+      lC !== kC && (kC = lC, RC())
     }
 
-    function DW(WW, iW) {
-      UW.has(WW) === iW && (iW ? UW.delete(WW) : UW.add(WW), sW())
+    function qC(CC, DC) {
+      iC.has(CC) === DC && (DC ? iC.delete(CC) : iC.add(CC), RC())
     }
 
-    function VW(WW) {
-      return kW.add(WW), () => {
-        kW.delete(WW)
+    function tC(CC) {
+      return XC.add(CC), () => {
+        XC.delete(CC)
       }
     }
   },
-  40559: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
+  41457: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/breach-zero-uncaught.c7d4410f99269ac1ee2f.webp"
   },
-  40568: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
+  41464: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/breach-zero.ef5aacecf502228cd20b.webp"
   },
-  40574: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
+  41469: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/brood-father-uncaught.ee678432c71b7061fae1.webp"
   },
-  40576: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/brood-father.e48391955a574c1155fa.webp"
+  41476: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/brood-father.e48391955a574c1155fa.webp"
   },
-  40580: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
+  41479: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/carousel-uncaught.a92757620f569f31d7d2.webp"
   },
-  40583: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
+  41488: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/carousel.5fc13db7958067d6e1a3.webp"
   },
-  40591: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
+  41494: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/deadlock-uncaught.feadbdbbf2d040dce5c0.webp"
   },
-  40598: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
+  41497: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/deadlock.2bcaeaa57376fd78ddcb.webp"
   },
-  40607: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
+  41506: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/doom-warlord-uncaught.b25b11d54326d386a901.webp"
   },
-  40616: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
+  41514: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/doom-warlord.d9ef07d4167ff931b0f0.webp"
   },
-  40619: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
+  41517: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/frost-revenant-uncaught.c0271636eeae988b1a40.webp"
   },
-  40626: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
+  41525: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/frost-revenant.fed6021646d7f0f81876.webp"
   },
-  40635: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
+  41534: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/hollow-choir-uncaught.7eaab76a15f82bd79558.webp"
   },
-  40640: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
+  41540: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/hollow-choir.05f9c51994aecece852a.webp"
   },
-  40648: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
+  41546: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/magma-warden-uncaught.5308736fbb8a503cdfc7.webp"
   },
-  40652: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
+  41551: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/magma-warden.cc4302a49a39ae962a31.webp"
   },
-  40661: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
+  41558: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/patient-zero-uncaught.1f9ec012a14c4dbdcc8f.webp"
   },
-  40665: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
+  41565: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/patient-zero.cc76984bb20e9f9ace76.webp"
   },
-  40667: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
+  41574: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/siege-engine-uncaught.88e0ad7fec37ba2b4a2e.webp"
   },
-  40673: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
+  41576: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/siege-engine.b2e2382e415f4ae470ac.webp"
   },
-  40682: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
+  41582: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/warp-stalker-uncaught.c3b1b82ecb18446b71b0.webp"
   },
-  40686: (WW, iW, OW) => {
-    WW.exports = OW.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
+  41586: (CC, DC, lC) => {
+    CC.exports = lC.p + "static/media/warp-stalker.851972c629601b668aa7.webp"
   },
-  39767: WW => {
-    WW.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  40645: CC => {
+    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

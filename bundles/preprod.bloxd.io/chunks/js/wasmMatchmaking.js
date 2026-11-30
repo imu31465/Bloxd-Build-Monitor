@@ -1,152 +1,152 @@
-export const id = 75;
-export const ids = [75, 186];
+export const id = 76;
+export const ids = [76, 185];
 export const modules = {
-  37868: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => jW,
-      h: () => UW,
-      l: () => xW,
-      o: () => ZW
+  38756: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => yC,
+      f: () => iC,
+      j: () => hC,
+      m: () => cC
     });
-    var mW = OW(35220),
-      EW = OW(3361),
-      NW = OW(3368),
-      PW = OW(9954),
-      LW = OW(1526),
-      cW = OW(62),
-      wW = OW(80),
-      tW = OW(1283);
+    var oC = lC(35823),
+      aC = lC(3597),
+      PC = lC(3603),
+      AC = lC(10116),
+      KC = lC(1692),
+      LC = lC(81),
+      vC = lC(100),
+      bC = lC(1431);
 
-    function ZW() {
-      var WW;
-      return (0, LW.g)(EW.g, (0, EW.F)()), (0, tW.jsx)(tW.Fragment, {
-        children: null === (WW = (0, EW.F)()) || void 0 === WW ? void 0 : WW.content
+    function cC() {
+      var CC;
+      return (0, KC.k)(aC.g, (0, aC.w)()), (0, bC.jsx)(bC.Fragment, {
+        children: null === (CC = (0, aC.w)()) || void 0 === CC ? void 0 : CC.content
       })
     }
 
-    function xW(WW) {
-      var iW;
+    function hC(CC) {
+      var DC;
       let {
-        show: OW
-      } = WW;
-      (0, LW.g)(EW.g, (0, EW.F)());
-      const wW = null === (iW = (0, EW.F)()) || void 0 === iW ? void 0 : iW.menu;
-      return (0, cW.useEffect)((() => {
-        var WW;
-        OW || (null === wW || void 0 === wW || null === (WW = wW.onClose) || void 0 === WW || WW.call(wW), (0, NW.s)())
-      }), [OW, wW]), (0, cW.useEffect)((() => OW ? (0, PW.e)(NW.C, NW.f) : void 0), [OW]), (0, tW.jsx)(mW.d, {
-        showing: OW,
+        show: lC
+      } = CC;
+      (0, KC.k)(aC.g, (0, aC.w)());
+      const vC = null === (DC = (0, aC.w)()) || void 0 === DC ? void 0 : DC.menu;
+      return (0, LC.useEffect)((() => {
+        var CC;
+        lC || (null === vC || void 0 === vC || null === (CC = vC.onClose) || void 0 === CC || CC.call(vC), (0, PC.q)())
+      }), [lC, vC]), (0, LC.useEffect)((() => lC ? (0, AC.g)(PC.B, PC.i) : void 0), [lC]), (0, bC.jsx)(oC.e, {
+        showing: lC,
         globallyUniqueKey: "clientGameMenu",
-        children: null === wW || void 0 === wW ? void 0 : wW.content
+        children: null === vC || void 0 === vC ? void 0 : vC.content
       })
     }
-    const lW = new Map,
-      AW = new Set;
+    const kC = new Map,
+      QC = new Set;
 
-    function bW(WW, iW) {
-      iW ? lW.set(WW, iW) : lW.delete(WW);
-      for (const OW of AW) OW()
+    function rC(CC, DC) {
+      DC ? kC.set(CC, DC) : kC.delete(CC);
+      for (const lC of QC) lC()
     }
 
-    function jW(WW) {
+    function yC(CC) {
       let {
-        placement: iW = "bottom"
-      } = WW;
-      const OW = (0, cW.useRef)(null);
-      return (0, cW.useLayoutEffect)((() => {
-        const WW = OW.current;
-        return bW(iW, WW), () => {
-          lW.get(iW) === WW && bW(iW, null)
+        placement: DC = "bottom"
+      } = CC;
+      const lC = (0, LC.useRef)(null);
+      return (0, LC.useLayoutEffect)((() => {
+        const CC = lC.current;
+        return rC(DC, CC), () => {
+          kC.get(DC) === CC && rC(DC, null)
         }
-      }), [iW]), (0, tW.jsx)("div", {
-        ref: OW,
-        id: `clientGameHud-${iW}`,
+      }), [DC]), (0, bC.jsx)("div", {
+        ref: lC,
+        id: `clientGameHud-${DC}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function UW(WW) {
+    function iC(CC) {
       let {
-        children: iW,
-        placement: OW = "bottom"
-      } = WW;
-      const [mW, EW] = (0, cW.useState)((() => {
-        var WW;
-        return null !== (WW = lW.get(OW)) && void 0 !== WW ? WW : null
+        children: DC,
+        placement: lC = "bottom"
+      } = CC;
+      const [oC, aC] = (0, LC.useState)((() => {
+        var CC;
+        return null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null
       }));
-      return (0, cW.useEffect)((() => {
-        const WW = () => {
-          var WW;
-          EW(null !== (WW = lW.get(OW)) && void 0 !== WW ? WW : null)
+      return (0, LC.useEffect)((() => {
+        const CC = () => {
+          var CC;
+          aC(null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null)
         };
-        return AW.add(WW), WW(), () => {
-          AW.delete(WW)
+        return QC.add(CC), CC(), () => {
+          QC.delete(CC)
         }
-      }), [OW]), mW ? (0, wW.createPortal)(iW, mW) : null
+      }), [lC]), oC ? (0, vC.createPortal)(DC, oC) : null
     }
   },
-  37896: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => bW,
-      f: () => SW
+  38774: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => rC,
+      c: () => nC
     });
-    OW(35198);
-    var mW = OW(62),
-      EW = OW(1526),
-      NW = OW(2037),
-      PW = OW(2075),
-      LW = OW(25),
-      cW = OW(3332),
-      wW = OW(37898),
-      tW = OW(37902),
-      ZW = OW(35177),
-      xW = OW(35190),
-      lW = OW(35209),
-      AW = OW(1283);
-    const bW = (0, mW.memo)((function() {
-      var WW;
+    lC(35784);
+    var oC = lC(81),
+      aC = lC(1692),
+      PC = lC(2215),
+      AC = lC(2256),
+      KC = lC(22),
+      LC = lC(3564),
+      vC = lC(38783),
+      bC = lC(38785),
+      cC = lC(35772),
+      hC = lC(35778),
+      kC = lC(35797),
+      QC = lC(1431);
+    const rC = (0, oC.memo)((function() {
+      var CC;
       const {
-        isTouchScreen: iW,
-        clientEscMenuOptions: OW,
-        scriptedCameraFacing: NW,
-        crosshairShownOverride: bW,
-        crosshairGameView: UW
-      } = (0, LW.p)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), kW = (0, cW.e)("gunshotOrigin"), sW = (0, mW.useRef)(null), MW = (0, mW.useRef)(!1), [KW, YW] = (0, mW.useState)(jW);
-      (0, EW.e)("cameraZoomSet", YW), (0, mW.useEffect)((() => {
-        YW(jW())
+        isTouchScreen: DC,
+        clientEscMenuOptions: lC,
+        scriptedCameraFacing: PC,
+        crosshairShownOverride: rC,
+        crosshairGameView: iC
+      } = (0, KC.n)(["isTouchScreen", "clientEscMenuOptions", "scriptedCameraFacing", "crosshairShownOverride", "crosshairGameView"]), XC = (0, LC.h)("gunshotOrigin"), RC = (0, oC.useRef)(null), EC = (0, oC.useRef)(!1), [xC, wC] = (0, oC.useState)(yC);
+      (0, aC.h)("cameraZoomSet", wC), (0, oC.useEffect)((() => {
+        wC(yC())
       }), []);
-      const yW = (0, PW.g)("heldItemAim"),
-        JW = yW.gun,
-        hW = (0, lW.g)(),
-        HW = (0, mW.useRef)(hW);
-      HW.current = hW;
-      const [nW, uW] = (0, mW.useState)(!1);
-      (0, mW.useEffect)((() => (0, tW.h)("crosshairAccuracy", SW)), []), (0, EW.e)("mouseState", (WW => {
+      const uC = (0, AC.g)("heldItemAim"),
+        SC = uC.gun,
+        BC = (0, kC.h)(),
+        sC = (0, oC.useRef)(BC);
+      sC.current = BC;
+      const [ZC, UC] = (0, oC.useState)(!1);
+      (0, oC.useEffect)((() => (0, bC.d)("crosshairAccuracy", nC)), []), (0, aC.h)("mouseState", (CC => {
         let {
-          isDown: iW
-        } = WW;
-        MW.current = iW, sW.current && (sW.current.style.transform = (0, xW.c)(iW, HW.current.growOnClick)), "shapes" === HW.current.style && uW(iW)
+          isDown: DC
+        } = CC;
+        EC.current = DC, RC.current && (RC.current.style.transform = (0, hC.d)(DC, sC.current.growOnClick)), "shapes" === sC.current.style && UC(DC)
       }));
-      const oW = (0, ZW.d)(iW, OW.touchActionButtons);
-      return (null !== (WW = (0, wW.d)(UW, bW)) && void 0 !== WW ? WW : (0, wW.i)(yW, KW > 1, oW, kW)) ? "movement" === NW || "cursor" === NW ? null : (0, AW.jsxs)(AW.Fragment, {
-        children: [JW && (0, AW.jsx)(TW, {
-          custom: hW.forGuns && "shapes" === hW.style ? hW : null,
-          touch: iW
-        }), !JW && (0, AW.jsx)(xW.b, {
-          settings: hW,
-          touch: iW,
-          pressRef: sW,
-          pressed: "shapes" === hW.style ? nW : MW.current
+      const TC = (0, cC.d)(DC, lC.touchActionButtons);
+      return (null !== (CC = (0, vC.e)(iC, rC)) && void 0 !== CC ? CC : (0, vC.j)(uC, xC > 1, TC, XC)) ? "movement" === PC || "cursor" === PC ? null : (0, QC.jsxs)(QC.Fragment, {
+        children: [SC && (0, QC.jsx)(jC, {
+          custom: BC.forGuns && "shapes" === BC.style ? BC : null,
+          touch: DC
+        }), !SC && (0, QC.jsx)(hC.c, {
+          settings: BC,
+          touch: DC,
+          pressRef: RC,
+          pressed: "shapes" === BC.style ? ZC : EC.current
         })]
       }) : null
     }));
 
-    function jW() {
-      return NW.gameBridge.lookup("cameraZoom", null)
+    function yC() {
+      return PC.gameBridge.lookup("cameraZoom", null)
     }
-    const UW = [{
+    const iC = [{
         current: null
       }, {
         current: null
@@ -155,359 +155,340 @@ export const modules = {
       }, {
         current: null
       }],
-      kW = {
+      XC = {
         current: null
       },
-      sW = {
+      RC = {
         current: null
       };
-    let MW = 0,
-      KW = 0;
+    let EC = 0,
+      xC = 0;
 
-    function SW(WW) {
-      KW = WW, UW[0].current || kW.current || sW.current ? yW(WW) : MW = WW
+    function nC(CC) {
+      xC = CC, iC[0].current || XC.current || RC.current ? uC(CC) : EC = CC
     }
 
-    function YW(WW) {
-      return ((0, wW.f)(WW) - (0, wW.f)(0)) * window.innerHeight / 100
+    function wC(CC) {
+      return ((0, vC.h)(CC) - (0, vC.h)(0)) * window.innerHeight / 100
     }
 
-    function yW(WW) {
-      var iW;
-      if (null === (iW = sW.current) || void 0 === iW || iW.call(sW, YW(WW)), UW[0].current) {
-        const iW = `${(0,wW.f)(WW)}vh`;
-        UW[0].current.style.transform = `translateX(calc(0px - ${iW}))`, UW[1].current.style.transform = `translateX(calc(0px + ${iW}))`, UW[2].current.style.transform = `translateY(calc(0px - ${iW}))`, UW[3].current.style.transform = `translateY(calc(0px + ${iW}))`
+    function uC(CC) {
+      var DC;
+      if (null === (DC = RC.current) || void 0 === DC || DC.call(RC, wC(CC)), iC[0].current) {
+        const DC = `${(0,vC.h)(CC)}vh`;
+        iC[0].current.style.transform = `translateX(calc(0px - ${DC}))`, iC[1].current.style.transform = `translateX(calc(0px + ${DC}))`, iC[2].current.style.transform = `translateY(calc(0px - ${DC}))`, iC[3].current.style.transform = `translateY(calc(0px + ${DC}))`
       }
-      kW.current && (kW.current.style.filter = `blur(${Math.round(WW/10)}px)`)
+      XC.current && (XC.current.style.filter = `blur(${Math.round(CC/10)}px)`)
     }
 
-    function TW(WW) {
+    function jC(CC) {
       let {
-        custom: iW,
-        touch: OW
-      } = WW;
-      const NW = (0, EW.g)("aimingOverlay", "none"),
-        PW = "1.2vh",
-        LW = "0.3vh";
-      (0, mW.useEffect)((() => {
-        MW && yW(MW)
+        custom: DC,
+        touch: lC
+      } = CC;
+      const PC = (0, aC.k)("aimingOverlay", "none"),
+        AC = "1.2vh",
+        KC = "0.3vh";
+      (0, oC.useEffect)((() => {
+        EC && uC(EC)
       }), []);
-      const cW = (0, mW.useRef)(null !== iW);
-      return (0, mW.useLayoutEffect)((() => {
-        var WW;
-        iW ? null === (WW = sW.current) || void 0 === WW || WW.call(sW, YW(KW)) : cW.current && yW(KW);
-        cW.current = null !== iW
-      }), [iW]), (0, AW.jsxs)(AW.Fragment, {
-        children: ["sniper" === NW && (0, AW.jsxs)("div", {
-          ref: kW,
+      const LC = (0, oC.useRef)(null !== DC);
+      return (0, oC.useLayoutEffect)((() => {
+        var CC;
+        DC ? null === (CC = RC.current) || void 0 === CC || CC.call(RC, wC(xC)) : LC.current && uC(xC);
+        LC.current = null !== DC
+      }), [DC]), (0, QC.jsxs)(QC.Fragment, {
+        children: ["sniper" === PC && (0, QC.jsxs)("div", {
+          ref: XC,
           className: "GunCrosshairOverlayWrapper",
-          children: [(0, AW.jsx)("div", {
+          children: [(0, QC.jsx)("div", {
             className: "GunCrosshairOverlay"
-          }), (0, AW.jsx)("div", {
+          }), (0, QC.jsx)("div", {
             className: "GunCrosshairOverlayLine1"
-          }), (0, AW.jsx)("div", {
+          }), (0, QC.jsx)("div", {
             className: "GunCrosshairOverlayLine2"
-          }), (0, AW.jsx)("div", {
+          }), (0, QC.jsx)("div", {
             className: "GunCrosshairOverlayDot"
           })]
-        }), (0, AW.jsxs)("div", {
+        }), (0, QC.jsxs)("div", {
           className: "GunCrosshairWrapper",
           style: {
-            opacity: "sniper" === NW ? 0 : 1
+            opacity: "sniper" === PC ? 0 : 1
           },
-          children: [iW && (0, AW.jsx)(xW.b, {
-            settings: iW,
-            touch: OW,
-            spreadRef: sW
-          }), !iW && (0, AW.jsxs)(AW.Fragment, {
-            children: [(0, AW.jsx)("div", {
+          children: [DC && (0, QC.jsx)(hC.c, {
+            settings: DC,
+            touch: lC,
+            spreadRef: RC
+          }), !DC && (0, QC.jsxs)(QC.Fragment, {
+            children: [(0, QC.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: PW,
-                height: LW,
+                width: AC,
+                height: KC,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: UW[0]
-            }), (0, AW.jsx)("div", {
+              ref: iC[0]
+            }), (0, QC.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: PW,
-                height: LW,
+                width: AC,
+                height: KC,
                 top: "49.85vh",
                 left: "calc(50vw - 0.6vh)"
               },
-              ref: UW[1]
-            }), (0, AW.jsx)("div", {
+              ref: iC[1]
+            }), (0, QC.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: LW,
-                height: PW,
+                width: KC,
+                height: AC,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: UW[2]
-            }), (0, AW.jsx)("div", {
+              ref: iC[2]
+            }), (0, QC.jsx)("div", {
               className: "GunCrosshair",
               style: {
-                width: LW,
-                height: PW,
+                width: KC,
+                height: AC,
                 top: "49.4vh",
                 left: "calc(50vw - 0.15vh)"
               },
-              ref: UW[3]
+              ref: iC[3]
             })]
           })]
         })]
       })
     }
   },
-  35220: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW
+  35778: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => rC,
+      d: () => QC
     });
-    var mW = OW(5243),
-      EW = OW(5251);
+    lC(35784);
+    var oC = lC(1214),
+      aC = lC.n(oC),
+      PC = lC(81),
+      AC = lC(35775);
 
-    function NW(WW) {
-      let {
-        children: iW,
-        showing: OW,
-        globallyUniqueKey: NW,
-        alwaysMountChildren: PW = !1,
-        doGameplayStartStopOnShow: LW = !0,
-        keepsMovement: cW = !1
-      } = WW;
-      return (0, EW.b)(!0, OW, NW, cW), (0, mW.b)(LW, OW), OW || PW ? iW : null
-    }
-  },
-  35190: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => bW,
-      c: () => AW
-    });
-    OW(35198);
-    var mW = OW(1089),
-      EW = OW.n(mW),
-      NW = OW(62),
-      PW = OW(35181);
-
-    function LW(WW, iW) {
-      return Math.max(1, Math.round(WW * iW))
+    function KC(CC, DC) {
+      return Math.max(1, Math.round(CC * DC))
     }
 
-    function cW(WW, iW) {
-      const OW = iW * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        mW = function(WW, iW) {
-          if (WW.lines) return LW(WW.lineThickness, iW) % 2;
-          if (WW.dot) return LW(WW.dotSize, iW) % 2;
-          return wW(WW, iW) % 2
-        }(WW, iW),
-        EW = tW(WW.lineThickness * OW, mW),
-        NW = LW(WW.lineLength, OW),
-        PW = Math.round(WW.gap * OW),
-        cW = WW.outline > 0 ? LW(WW.outline, OW) : 0,
-        xW = [];
-      if (WW.lines && (xW.push({
-          x: EW + PW,
+    function LC(CC, DC) {
+      const lC = DC * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        oC = function(CC, DC) {
+          if (CC.lines) return KC(CC.lineThickness, DC) % 2;
+          if (CC.dot) return KC(CC.dotSize, DC) % 2;
+          return vC(CC, DC) % 2
+        }(CC, DC),
+        aC = bC(CC.lineThickness * lC, oC),
+        PC = KC(CC.lineLength, lC),
+        AC = Math.round(CC.gap * lC),
+        LC = CC.outline > 0 ? KC(CC.outline, lC) : 0,
+        hC = [];
+      if (CC.lines && (hC.push({
+          x: aC + AC,
           y: 0,
-          w: NW,
-          h: EW,
+          w: PC,
+          h: aC,
           arm: "right"
-        }), xW.push({
-          x: -PW - NW,
+        }), hC.push({
+          x: -AC - PC,
           y: 0,
-          w: NW,
-          h: EW,
+          w: PC,
+          h: aC,
           arm: "left"
-        }), xW.push({
+        }), hC.push({
           x: 0,
-          y: EW + PW,
-          w: EW,
-          h: NW,
+          y: aC + AC,
+          w: aC,
+          h: PC,
           arm: "down"
-        }), WW.tStyle || xW.push({
+        }), CC.tStyle || hC.push({
           x: 0,
-          y: -PW - NW,
-          w: EW,
-          h: NW,
+          y: -AC - PC,
+          w: aC,
+          h: PC,
           arm: "up"
-        }), 0 === PW && xW.push({
+        }), 0 === AC && hC.push({
           x: 0,
           y: 0,
-          w: EW,
-          h: EW
-        })), WW.dot) {
-        const iW = tW(WW.dotSize * OW, mW),
-          NW = WW.lines && 0 === PW && WW.dotSize > WW.lineThickness ? Math.max(iW, EW + 2) : iW,
-          LW = (EW - NW) / 2;
-        xW.push({
-          x: LW,
-          y: LW,
-          w: NW,
-          h: NW
+          w: aC,
+          h: aC
+        })), CC.dot) {
+        const DC = bC(CC.dotSize * lC, oC),
+          PC = CC.lines && 0 === AC && CC.dotSize > CC.lineThickness ? Math.max(DC, aC + 2) : DC,
+          KC = (aC - PC) / 2;
+        hC.push({
+          x: KC,
+          y: KC,
+          w: PC,
+          h: PC
         })
       }
-      const lW = xW.map((WW => ({
-        ...WW,
-        x: WW.x - cW,
-        y: WW.y - cW,
-        w: WW.w + 2 * cW,
-        h: WW.h + 2 * cW
+      const kC = hC.map((CC => ({
+        ...CC,
+        x: CC.x - LC,
+        y: CC.y - LC,
+        w: CC.w + 2 * LC,
+        h: CC.h + 2 * LC
       })));
-      let AW = null,
-        bW = null;
-      if (WW.circle) {
-        const iW = LW(WW.circleThickness, OW),
-          NW = function(WW, iW) {
-            return WW + (WW % 2 === iW ? 0 : 1)
-          }(wW(WW, OW), mW),
-          PW = (EW - NW) / 2;
-        AW = ZW(PW, NW, iW), cW > 0 && (bW = ZW(PW - cW, NW + 2 * cW, iW + 2 * cW))
+      let QC = null,
+        rC = null;
+      if (CC.circle) {
+        const DC = KC(CC.circleThickness, lC),
+          PC = function(CC, DC) {
+            return CC + (CC % 2 === DC ? 0 : 1)
+          }(vC(CC, lC), oC),
+          AC = (aC - PC) / 2;
+        QC = cC(AC, PC, DC), LC > 0 && (rC = cC(AC - LC, PC + 2 * LC, DC + 2 * LC))
       }
       return {
-        cell: EW,
-        fills: xW,
-        outlines: cW > 0 ? lW : [],
-        ring: AW,
-        ringOutline: bW
+        cell: aC,
+        fills: hC,
+        outlines: LC > 0 ? kC : [],
+        ring: QC,
+        ringOutline: rC
       }
     }
 
-    function wW(WW, iW) {
-      return Math.round(WW.circleRadius * iW * 2 + LW(WW.circleThickness, iW))
+    function vC(CC, DC) {
+      return Math.round(CC.circleRadius * DC * 2 + KC(CC.circleThickness, DC))
     }
 
-    function tW(WW, iW) {
-      return Math.max(2 - iW, 2 * Math.round((WW - iW) / 2) + iW)
+    function bC(CC, DC) {
+      return Math.max(2 - DC, 2 * Math.round((CC - DC) / 2) + DC)
     }
 
-    function ZW(WW, iW, OW) {
-      const mW = 2 * OW >= iW - 1;
+    function cC(CC, DC, lC) {
+      const oC = 2 * lC >= DC - 1;
       return {
-        x: WW,
-        y: WW,
-        size: iW,
-        border: Math.min(OW, Math.floor(iW / 2)),
-        filled: mW
+        x: CC,
+        y: CC,
+        size: DC,
+        border: Math.min(lC, Math.floor(DC / 2)),
+        filled: oC
       }
     }
-    var xW = OW(1283);
-    const lW = 1.4;
+    var hC = lC(1431);
+    const kC = 1.4;
 
-    function AW(WW, iW) {
-      return WW && iW ? `scale(${lW})` : "scale(1)"
+    function QC(CC, DC) {
+      return CC && DC ? `scale(${kC})` : "scale(1)"
     }
 
-    function bW(WW) {
-      return "classic" === WW.settings.style ? (0, xW.jsx)(kW, {
-        ...WW
-      }) : (0, xW.jsx)(TW, {
-        ...WW
+    function rC(CC) {
+      return "classic" === CC.settings.style ? (0, hC.jsx)(XC, {
+        ...CC
+      }) : (0, hC.jsx)(jC, {
+        ...CC
       })
     }
-    const jW = .125;
+    const yC = .125;
 
-    function UW(WW, iW) {
-      const OW = {};
-      if (WW.color !== PW.g.color && (OW.color = (0, PW.m)(WW.color)), WW.opacity !== PW.g.opacity && (OW.opacity = WW.opacity / 100), WW.outline !== PW.g.outline || WW.outlineColor !== PW.g.outlineColor) {
-        const iW = WW.outline,
-          mW = (0, PW.m)(WW.outlineColor);
-        OW.textShadow = iW > 0 ? `-${iW}px 0 ${mW}, 0 ${iW}px ${mW}, ${iW}px 0 ${mW}, 0 -${iW}px ${mW}` : "none"
+    function iC(CC, DC) {
+      const lC = {};
+      if (CC.color !== AC.h.color && (lC.color = (0, AC.k)(CC.color)), CC.opacity !== AC.h.opacity && (lC.opacity = CC.opacity / 100), CC.outline !== AC.h.outline || CC.outlineColor !== AC.h.outlineColor) {
+        const DC = CC.outline,
+          oC = (0, AC.k)(CC.outlineColor);
+        lC.textShadow = DC > 0 ? `-${DC}px 0 ${oC}, 0 ${DC}px ${oC}, ${DC}px 0 ${oC}, 0 -${DC}px ${oC}` : "none"
       }
-      if (WW.size !== PW.g.size) {
-        const mW = WW.size / 100;
-        OW.fontSize = iW ? `calc(max(1.3rem, 18px) * ${mW})` : `calc(1.3rem * ${mW})`, OW.marginTop = `-${jW}em`, OW.transformOrigin = `50% calc(50% + ${jW}em)`
+      if (CC.size !== AC.h.size) {
+        const oC = CC.size / 100;
+        lC.fontSize = DC ? `calc(max(1.3rem, 18px) * ${oC})` : `calc(1.3rem * ${oC})`, lC.marginTop = `-${yC}em`, lC.transformOrigin = `50% calc(50% + ${yC}em)`
       }
-      return OW
+      return lC
     }
 
-    function kW(WW) {
+    function XC(CC) {
       let {
-        settings: iW,
-        touch: OW,
-        inPreview: mW,
-        inEditor: NW,
-        pressed: PW = !1,
-        pressRef: LW
-      } = WW;
-      return (0, xW.jsx)("div", {
-        className: EW()("Crosshair", {
-          Touch: OW,
-          CrosshairInPreview: mW,
-          CrosshairInEditor: NW || mW
+        settings: DC,
+        touch: lC,
+        inPreview: oC,
+        inEditor: PC,
+        pressed: AC = !1,
+        pressRef: KC
+      } = CC;
+      return (0, hC.jsx)("div", {
+        className: aC()("Crosshair", {
+          Touch: lC,
+          CrosshairInPreview: oC,
+          CrosshairInEditor: PC || oC
         }),
-        ref: LW,
+        ref: KC,
         style: {
-          transform: AW(PW, iW.growOnClick),
-          ...UW(iW, OW)
+          transform: QC(AC, DC.growOnClick),
+          ...iC(DC, lC)
         },
         children: "+"
       })
     }
 
-    function sW(WW, iW) {
-      return WW / iW + "px"
+    function RC(CC, DC) {
+      return CC / DC + "px"
     }
 
-    function MW(WW, iW, OW, mW) {
+    function EC(CC, DC, lC, oC) {
       return {
-        ...YW(WW, iW, OW),
-        width: sW(WW.w, OW),
-        height: sW(WW.h, OW),
-        background: mW
+        ...wC(CC, DC, lC),
+        width: RC(CC.w, lC),
+        height: RC(CC.h, lC),
+        background: oC
       }
     }
 
-    function KW(WW, iW, OW) {
+    function xC(CC, DC, lC) {
       return {
-        left: sW(WW.x, iW),
-        top: sW(WW.y, iW),
-        width: sW(WW.size, iW),
-        height: sW(WW.size, iW),
-        borderWidth: sW(WW.border, iW),
-        borderColor: OW,
-        background: WW.filled ? OW : void 0
+        left: RC(CC.x, DC),
+        top: RC(CC.y, DC),
+        width: RC(CC.size, DC),
+        height: RC(CC.size, DC),
+        borderWidth: RC(CC.border, DC),
+        borderColor: lC,
+        background: CC.filled ? lC : void 0
       }
     }
-    const SW = {
+    const nC = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function YW(WW, iW, OW) {
-      const [mW, EW] = WW.arm ? SW[WW.arm] : [0, 0], NW = Math.round(iW * OW);
+    function wC(CC, DC, lC) {
+      const [oC, aC] = CC.arm ? nC[CC.arm] : [0, 0], PC = Math.round(DC * lC);
       return {
-        left: sW(WW.x + mW * NW, OW),
-        top: sW(WW.y + EW * NW, OW)
+        left: RC(CC.x + oC * PC, lC),
+        top: RC(CC.y + aC * PC, lC)
       }
     }
 
-    function yW(WW) {
-      return WW.arm ? {
-        "data-arm": WW.arm,
-        "data-x": WW.x,
-        "data-y": WW.y
+    function uC(CC) {
+      return CC.arm ? {
+        "data-arm": CC.arm,
+        "data-x": CC.x,
+        "data-y": CC.y
       } : {}
     }
 
-    function TW(WW) {
+    function jC(CC) {
       let {
-        settings: iW,
-        inPreview: OW,
-        inEditor: mW,
-        pressed: LW = !1,
-        spread: wW,
-        spreadRef: tW
-      } = WW;
-      const ZW = (0, NW.useRef)(null),
+        settings: DC,
+        inPreview: lC,
+        inEditor: oC,
+        pressed: KC = !1,
+        spread: vC,
+        spreadRef: bC
+      } = CC;
+      const cC = (0, PC.useRef)(null),
         {
-          box: AW,
-          dpr: bW
-        } = function(WW) {
-          const [iW, OW] = (0, NW.useState)({
+          box: QC,
+          dpr: rC
+        } = function(CC) {
+          const [DC, lC] = (0, PC.useState)({
             box: {
               left: 0,
               top: 0,
@@ -516,200 +497,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, NW.useLayoutEffect)((() => {
-            const iW = WW.current;
-            if (!iW) return;
-            const mW = () => {
-              const WW = iW.getBoundingClientRect(),
-                mW = window.devicePixelRatio || 1;
-              OW((iW => iW.dpr === mW && iW.box.left === WW.left && iW.box.top === WW.top && iW.box.width === WW.width && iW.box.height === WW.height ? iW : {
+          return (0, PC.useLayoutEffect)((() => {
+            const DC = CC.current;
+            if (!DC) return;
+            const oC = () => {
+              const CC = DC.getBoundingClientRect(),
+                oC = window.devicePixelRatio || 1;
+              lC((DC => DC.dpr === oC && DC.box.left === CC.left && DC.box.top === CC.top && DC.box.width === CC.width && DC.box.height === CC.height ? DC : {
                 box: {
-                  left: WW.left,
-                  top: WW.top,
-                  width: WW.width,
-                  height: WW.height
+                  left: CC.left,
+                  top: CC.top,
+                  width: CC.width,
+                  height: CC.height
                 },
-                dpr: mW
+                dpr: oC
               }))
             };
-            mW();
-            const EW = new ResizeObserver(mW);
-            return EW.observe(iW), window.addEventListener("resize", mW), window.addEventListener("scroll", mW, !0), () => {
-              EW.disconnect(), window.removeEventListener("resize", mW), window.removeEventListener("scroll", mW, !0)
+            oC();
+            const aC = new ResizeObserver(oC);
+            return aC.observe(DC), window.addEventListener("resize", oC), window.addEventListener("scroll", oC, !0), () => {
+              aC.disconnect(), window.removeEventListener("resize", oC), window.removeEventListener("scroll", oC, !0)
             }
-          }), [WW]), iW
-        }(ZW),
-        jW = (0, NW.useRef)(bW);
-      jW.current = bW;
-      const UW = cW(iW, bW, LW && iW.growOnClick ? lW : 1),
-        kW = function(WW, iW, OW) {
-          const mW = Math.round((WW.left + WW.width / 2) * OW - iW / 2),
-            EW = Math.round((WW.top + WW.height / 2) * OW - iW / 2);
+          }), [CC]), DC
+        }(cC),
+        yC = (0, PC.useRef)(rC);
+      yC.current = rC;
+      const iC = LC(DC, rC, KC && DC.growOnClick ? kC : 1),
+        XC = function(CC, DC, lC) {
+          const oC = Math.round((CC.left + CC.width / 2) * lC - DC / 2),
+            aC = Math.round((CC.top + CC.height / 2) * lC - DC / 2);
           return {
-            x: mW / OW - WW.left,
-            y: EW / OW - WW.top
+            x: oC / lC - CC.left,
+            y: aC / lC - CC.top
           }
-        }(AW, UW.cell, bW),
-        sW = (0, PW.m)(iW.color),
-        SW = (0, PW.m)(iW.outlineColor),
-        TW = (0, NW.useRef)(0);
-      (0, NW.useLayoutEffect)((() => {
-        if (tW) return tW.current = WW => {
-          var iW;
-          TW.current = WW, null === (iW = ZW.current) || void 0 === iW || iW.querySelectorAll("[data-arm]").forEach((iW => {
-            Object.assign(iW.style, YW(function(WW) {
+        }(QC, iC.cell, rC),
+        RC = (0, AC.k)(DC.color),
+        nC = (0, AC.k)(DC.outlineColor),
+        jC = (0, PC.useRef)(0);
+      (0, PC.useLayoutEffect)((() => {
+        if (bC) return bC.current = CC => {
+          var DC;
+          jC.current = CC, null === (DC = cC.current) || void 0 === DC || DC.querySelectorAll("[data-arm]").forEach((DC => {
+            Object.assign(DC.style, wC(function(CC) {
               return {
-                x: Number(WW.dataset.x),
-                y: Number(WW.dataset.y),
-                arm: WW.dataset.arm
+                x: Number(CC.dataset.x),
+                y: Number(CC.dataset.y),
+                arm: CC.dataset.arm
               }
-            }(iW), WW, jW.current))
+            }(DC), CC, yC.current))
           }))
         }, () => {
-          tW.current = null
+          bC.current = null
         }
-      }), [tW]);
-      const JW = null !== wW && void 0 !== wW ? wW : TW.current;
-      return (0, xW.jsx)("div", {
-        ref: ZW,
-        className: EW()("CrosshairShapes", {
-          CrosshairInPreview: OW,
-          CrosshairInEditor: mW || OW,
-          CrosshairSpreads: void 0 !== tW
+      }), [bC]);
+      const SC = null !== vC && void 0 !== vC ? vC : jC.current;
+      return (0, hC.jsx)("div", {
+        ref: cC,
+        className: aC()("CrosshairShapes", {
+          CrosshairInPreview: lC,
+          CrosshairInEditor: oC || lC,
+          CrosshairSpreads: void 0 !== bC
         }),
-        children: (0, xW.jsx)("div", {
+        children: (0, hC.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: kW.x,
-            top: kW.y,
-            opacity: iW.opacity / 100
+            left: XC.x,
+            top: XC.y,
+            opacity: DC.opacity / 100
           },
-          children: (0, xW.jsxs)("div", {
+          children: (0, hC.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [UW.ringOutline && (0, xW.jsx)("div", {
+            children: [iC.ringOutline && (0, hC.jsx)("div", {
               className: "CrosshairRing",
-              style: KW(UW.ringOutline, bW, SW)
-            }), UW.outlines.map(((WW, iW) => (0, xW.jsx)("div", {
+              style: xC(iC.ringOutline, rC, nC)
+            }), iC.outlines.map(((CC, DC) => (0, hC.jsx)("div", {
               className: "CrosshairPart",
-              ...yW(WW),
-              style: MW(WW, JW, bW, SW)
-            }, `o${iW}`))), UW.ring && (0, xW.jsx)("div", {
+              ...uC(CC),
+              style: EC(CC, SC, rC, nC)
+            }, `o${DC}`))), iC.ring && (0, hC.jsx)("div", {
               className: "CrosshairRing",
-              style: KW(UW.ring, bW, sW)
-            }), UW.fills.map(((WW, iW) => (0, xW.jsx)("div", {
+              style: xC(iC.ring, rC, RC)
+            }), iC.fills.map(((CC, DC) => (0, hC.jsx)("div", {
               className: "CrosshairPart",
-              ...yW(WW),
-              style: MW(WW, JW, bW, sW)
-            }, `f${iW}`)))]
+              ...uC(CC),
+              style: EC(CC, SC, rC, RC)
+            }, `f${DC}`)))]
           })
         })
       })
     }
   },
-  35205: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => tW,
-      e: () => jW,
-      h: () => bW
+  35788: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => bC,
+      h: () => yC,
+      i: () => rC
     });
-    var mW = OW(35181);
-    const EW = "XH1-",
-      NW = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      PW = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      LW = ["color", "outlineColor"],
-      cW = 1 + 3 * LW.length + PW.length + 1,
-      wW = Math.ceil(8 * cW / Math.log2(62)),
-      tW = EW.length + wW;
+    var oC = lC(35775);
+    const aC = "XH1-",
+      PC = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      AC = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      KC = ["color", "outlineColor"],
+      LC = 1 + 3 * KC.length + AC.length + 1,
+      vC = Math.ceil(8 * LC / Math.log2(62)),
+      bC = aC.length + vC;
 
-    function ZW(WW) {
-      let iW = 90;
-      for (const OW of WW) iW = 31 * iW + OW & 255;
-      return iW
+    function cC(CC) {
+      let DC = 90;
+      for (const lC of CC) DC = 31 * DC + lC & 255;
+      return DC
     }
-    const xW = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      lW = BigInt(xW.length);
+    const hC = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      kC = BigInt(hC.length);
 
-    function AW(WW, iW) {
-      let OW = 0n;
-      for (const EW of WW) {
-        const WW = xW.indexOf(EW);
-        if (WW < 0) return null;
-        OW = OW * lW + BigInt(WW)
+    function QC(CC, DC) {
+      let lC = 0n;
+      for (const aC of CC) {
+        const CC = hC.indexOf(aC);
+        if (CC < 0) return null;
+        lC = lC * kC + BigInt(CC)
       }
-      if (OW >> BigInt(8 * iW) !== 0n) return null;
-      const mW = [];
-      for (let EW = 0; EW < iW; EW++) mW.unshift(Number(0xffn & OW)), OW >>= 8n;
-      return mW
+      if (lC >> BigInt(8 * DC) !== 0n) return null;
+      const oC = [];
+      for (let aC = 0; aC < DC; aC++) oC.unshift(Number(0xffn & lC)), lC >>= 8n;
+      return oC
     }
 
-    function bW(WW) {
-      let iW = "shapes" === WW.style ? 1 : 0;
-      NW.forEach(((OW, mW) => {
-        WW[OW] && (iW |= 1 << mW + 1)
+    function rC(CC) {
+      let DC = "shapes" === CC.style ? 1 : 0;
+      PC.forEach(((lC, oC) => {
+        CC[lC] && (DC |= 1 << oC + 1)
       }));
-      const OW = [iW];
-      for (const EW of LW) {
-        const iW = (0, mW.i)(EW, WW[EW]);
-        OW.push(iW >> 16 & 255, iW >> 8 & 255, 255 & iW)
+      const lC = [DC];
+      for (const aC of KC) {
+        const DC = (0, oC.j)(aC, CC[aC]);
+        lC.push(DC >> 16 & 255, DC >> 8 & 255, 255 & DC)
       }
-      for (const EW of PW) {
+      for (const aC of AC) {
         const {
-          min: iW,
-          step: NW
-        } = mW.e[EW];
-        OW.push(Math.round(((0, mW.i)(EW, WW[EW]) - iW) / NW))
+          min: DC,
+          step: PC
+        } = oC.e[aC];
+        lC.push(Math.round(((0, oC.j)(aC, CC[aC]) - DC) / PC))
       }
-      return OW.push(ZW(OW)), EW + function(WW, iW) {
-        let OW = 0n;
-        for (const EW of WW) OW = OW << 8n | BigInt(EW);
-        let mW = "";
-        for (let EW = 0; EW < iW; EW++) mW = xW[Number(OW % lW)] + mW, OW /= lW;
-        return mW
-      }(OW, wW)
+      return lC.push(cC(lC)), aC + function(CC, DC) {
+        let lC = 0n;
+        for (const aC of CC) lC = lC << 8n | BigInt(aC);
+        let oC = "";
+        for (let aC = 0; aC < DC; aC++) oC = hC[Number(lC % kC)] + oC, lC /= kC;
+        return oC
+      }(lC, vC)
     }
 
-    function jW(WW) {
-      for (const iW of WW.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${wW}})`, "gi"))) {
-        const WW = UW(AW(iW[1], cW));
-        if (WW) return WW
+    function yC(CC) {
+      for (const DC of CC.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${vC}})`, "gi"))) {
+        const CC = iC(QC(DC[1], LC));
+        if (CC) return CC
       }
       return null
     }
 
-    function UW(WW) {
-      if (!WW || WW.length !== cW || ZW(WW.slice(0, -1)) !== WW[WW.length - 1]) return null;
-      const iW = WW[0],
-        OW = {
-          ...mW.g,
-          style: 1 & iW ? "shapes" : "classic"
+    function iC(CC) {
+      if (!CC || CC.length !== LC || cC(CC.slice(0, -1)) !== CC[CC.length - 1]) return null;
+      const DC = CC[0],
+        lC = {
+          ...oC.h,
+          style: 1 & DC ? "shapes" : "classic"
         };
-      NW.forEach(((WW, mW) => {
-        OW[WW] = 0 !== (iW & 1 << mW + 1)
+      PC.forEach(((CC, oC) => {
+        lC[CC] = 0 !== (DC & 1 << oC + 1)
       }));
-      let EW = 1;
-      for (const mW of LW) OW[mW] = WW[EW] << 16 | WW[EW + 1] << 8 | WW[EW + 2], EW += 3;
-      for (const NW of PW) {
+      let aC = 1;
+      for (const oC of KC) lC[oC] = CC[aC] << 16 | CC[aC + 1] << 8 | CC[aC + 2], aC += 3;
+      for (const PC of AC) {
         const {
-          min: iW,
-          step: PW
-        } = mW.e[NW];
-        OW[NW] = (0, mW.i)(NW, iW + WW[EW] * PW), EW++
+          min: DC,
+          step: AC
+        } = oC.e[PC];
+        lC[PC] = (0, oC.j)(PC, DC + CC[aC] * AC), aC++
       }
-      return OW
+      return lC
     }
   },
-  35181: (WW, iW, OW) => {
-    OW.d(iW, {
-      A: () => PW,
-      e: () => mW,
-      g: () => EW,
-      i: () => NW,
-      m: () => wW,
-      q: () => cW,
-      t: () => tW,
-      w: () => LW
+  35775: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => oC,
+      h: () => aC,
+      j: () => PC,
+      k: () => vC,
+      n: () => LC,
+      r: () => bC,
+      u: () => KC,
+      v: () => AC
     });
-    const mW = {
+    const oC = {
         opacity: {
           min: 5,
           max: 100,
@@ -766,7 +747,7 @@ export const modules = {
           step: 1
         }
       },
-      EW = Object.freeze({
+      aC = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -787,533 +768,685 @@ export const modules = {
         forGuns: !1
       });
 
-    function NW(WW, iW) {
-      var OW;
+    function PC(CC, DC) {
+      var lC;
       const {
-        min: NW,
-        max: PW,
-        step: LW
-      } = mW[WW];
-      if (!Number.isFinite(iW)) return EW[WW];
-      const cW = (null !== (OW = String(LW).split(".")[1]) && void 0 !== OW ? OW : "").length,
-        wW = Number((Math.round(iW / LW) * LW).toFixed(cW));
-      return Math.min(PW, Math.max(NW, wW))
+        min: PC,
+        max: AC,
+        step: KC
+      } = oC[CC];
+      if (!Number.isFinite(DC)) return aC[CC];
+      const LC = (null !== (lC = String(KC).split(".")[1]) && void 0 !== lC ? lC : "").length,
+        vC = Number((Math.round(DC / KC) * KC).toFixed(LC));
+      return Math.min(AC, Math.max(PC, vC))
     }
 
-    function PW(WW, iW, OW) {
-      const mW = "number" === typeof OW ? NW(iW, OW) : OW;
+    function AC(CC, DC, lC) {
+      const oC = "number" === typeof lC ? PC(DC, lC) : lC;
       return {
-        ...WW,
-        [iW]: mW
+        ...CC,
+        [DC]: oC
       }
     }
 
-    function LW(WW, iW) {
-      let OW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(EW).every((mW => OW.includes(mW) || WW[mW] === iW[mW]))
+    function KC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(aC).every((oC => lC.includes(oC) || CC[oC] === DC[oC]))
     }
 
-    function cW(WW) {
-      return LW(WW, EW)
+    function LC(CC) {
+      return KC(CC, aC)
     }
 
-    function wW(WW) {
-      return `#${WW.toString(16).padStart(6,"0")}`
+    function vC(CC) {
+      return `#${CC.toString(16).padStart(6,"0")}`
     }
 
-    function tW(WW) {
-      const iW = /^#?([0-9a-f]{6})$/i.exec(WW.trim());
-      return iW ? parseInt(iW[1], 16) : null
+    function bC(CC) {
+      const DC = /^#?([0-9a-f]{6})$/i.exec(CC.trim());
+      return DC ? parseInt(DC[1], 16) : null
     }
   },
-  35209: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => ZW,
-      g: () => xW
+  35797: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => cC,
+      h: () => hC
     });
-    var mW = OW(62),
-      EW = OW(39),
-      NW = OW(35205),
-      PW = OW(35181);
-    const LW = "crosshairCode";
-    let cW = null;
-    const wW = new Set;
+    var oC = lC(81),
+      aC = lC(46),
+      PC = lC(35788),
+      AC = lC(35775);
+    const KC = "crosshairCode";
+    let LC = null;
+    const vC = new Set;
 
-    function tW() {
-      if (null === cW) {
-        var WW;
-        const iW = EW.i.getItem(LW);
-        cW = null !== (WW = "string" === typeof iW ? (0, NW.e)(iW) : null) && void 0 !== WW ? WW : PW.g
+    function bC() {
+      if (null === LC) {
+        var CC;
+        const DC = aC.i.getItem(KC);
+        LC = null !== (CC = "string" === typeof DC ? (0, PC.h)(DC) : null) && void 0 !== CC ? CC : AC.h
       }
-      return cW
+      return LC
     }
 
-    function ZW(WW) {
-      cW = WW, (0, PW.q)(WW) ? EW.i.removeItem(LW) : EW.i.setItem(LW, (0, NW.h)(WW));
-      for (const iW of wW) iW()
+    function cC(CC) {
+      LC = CC, (0, AC.n)(CC) ? aC.i.removeItem(KC) : aC.i.setItem(KC, (0, PC.i)(CC));
+      for (const DC of vC) DC()
     }
 
-    function xW() {
-      const [WW, iW] = (0, mW.useState)(tW);
-      return (0, mW.useEffect)((() => {
-        const WW = () => {
-          iW(tW())
+    function hC() {
+      const [CC, DC] = (0, oC.useState)(bC);
+      return (0, oC.useEffect)((() => {
+        const CC = () => {
+          DC(bC())
         };
-        return WW(), OW = WW, wW.add(OW), () => {
-          wW.delete(OW)
+        return CC(), lC = CC, vC.add(lC), () => {
+          vC.delete(lC)
         };
-        var OW
-      }), []), WW
+        var lC
+      }), []), CC
     }
   },
-  10198: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => EW,
-      f: () => PW
+  10352: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => aC,
+      g: () => AC
     });
-    var mW = OW(172);
-    class EW {
+    var oC = lC(216);
+    class aC {
       constructor() {
         this.marks = new Map, this.fromTap = !1
       }
-      mark(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(WW) || this.marks.set(WW, iW)
+      mark(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(CC) || this.marks.set(CC, DC)
       }
       marked() {
-        return mW.U.flatMap((WW => {
-          var iW;
-          const OW = null !== (iW = this.marks.get(WW)) && void 0 !== iW ? iW : NW.marks.get(WW);
-          return void 0 === OW ? [] : [
-            [WW, OW]
+        return oC.T.flatMap((CC => {
+          var DC;
+          const lC = null !== (DC = this.marks.get(CC)) && void 0 !== DC ? DC : PC.marks.get(CC);
+          return void 0 === lC ? [] : [
+            [CC, lC]
           ]
         }))
       }
     }
-    const NW = new EW;
+    const PC = new aC;
 
-    function PW(WW) {
-      NW.mark(WW)
+    function AC(CC) {
+      PC.mark(CC)
     }
   },
-  37898: (WW, iW, OW) => {
-    function mW(WW, iW, OW, mW) {
-      return !(OW && !WW.aimable) && (!iW || WW.gun && "head" !== mW)
+  38783: (CC, DC, lC) => {
+    function oC(CC, DC, lC, oC) {
+      return !(lC && !CC.aimable) && (!DC || CC.gun && "head" !== oC)
     }
 
-    function EW(WW) {
-      return Math.max(.1 * WW, 1)
+    function aC(CC) {
+      return Math.max(.1 * CC, 1)
     }
 
-    function NW(WW, iW) {
-      return !WW && iW
+    function PC(CC, DC) {
+      return !CC && DC
     }
-    OW.d(iW, {
-      d: () => NW,
-      f: () => EW,
-      i: () => mW
+    lC.d(DC, {
+      e: () => PC,
+      h: () => aC,
+      j: () => oC
     })
   },
-  37902: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => LW,
-      h: () => PW
+  38785: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => KC,
+      d: () => AC
     });
-    let mW = null;
-    const EW = {
+    let oC = null;
+    const aC = {
         crosshairAccuracy: [],
         turnDamageIndicators: [],
         turnSoundCues: []
       },
-      NW = {
-        crosshairAccuracy: WW => {
-          const iW = EW.crosshairAccuracy.at(-1);
-          iW ? iW.hook(WW) : mW = WW
+      PC = {
+        crosshairAccuracy: CC => {
+          const DC = aC.crosshairAccuracy.at(-1);
+          DC ? DC.hook(CC) : oC = CC
         },
-        turnDamageIndicators: WW => {
-          var iW;
-          null === (iW = EW.turnDamageIndicators.at(-1)) || void 0 === iW || iW.hook(WW)
+        turnDamageIndicators: CC => {
+          var DC;
+          null === (DC = aC.turnDamageIndicators.at(-1)) || void 0 === DC || DC.hook(CC)
         },
-        turnSoundCues: WW => {
-          var iW;
-          null === (iW = EW.turnSoundCues.at(-1)) || void 0 === iW || iW.hook(WW)
+        turnSoundCues: CC => {
+          var DC;
+          null === (DC = aC.turnSoundCues.at(-1)) || void 0 === DC || DC.hook(CC)
         }
       };
 
-    function PW(WW, iW) {
-      const OW = {
-          hook: iW
+    function AC(CC, DC) {
+      const lC = {
+          hook: DC
         },
-        PW = EW[WW];
-      if (PW.push(OW), "crosshairAccuracy" === WW && null !== mW) {
-        const WW = mW;
-        mW = null, NW.crosshairAccuracy(WW)
+        AC = aC[CC];
+      if (AC.push(lC), "crosshairAccuracy" === CC && null !== oC) {
+        const CC = oC;
+        oC = null, PC.crosshairAccuracy(CC)
       }
       return () => {
-        const WW = PW.indexOf(OW); - 1 !== WW && PW.splice(WW, 1)
+        const CC = AC.indexOf(lC); - 1 !== CC && AC.splice(CC, 1)
       }
     }
 
-    function LW() {
-      return NW
+    function KC() {
+      return PC
     }
   },
-  35177: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => NW,
-      d: () => EW
+  35772: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => PC,
+      d: () => aC
     });
-    var mW = OW(25);
+    var oC = lC(22);
 
-    function EW(WW, iW) {
-      return WW && !iW
+    function aC(CC, DC) {
+      return CC && !DC
     }
 
-    function NW() {
-      return EW(mW.d.get("isTouchScreen"), mW.d.get("clientEscMenuOptions").touchActionButtons)
+    function PC() {
+      return aC(oC.e.get("isTouchScreen"), oC.e.get("clientEscMenuOptions").touchActionButtons)
     }
   },
-  9954: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => NW,
-      e: () => EW
+  10116: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC,
+      g: () => aC
     });
-    let mW = null;
-    const EW = function(WW) {
-        const iW = {
-          cycle: WW,
+    let oC = null;
+    const aC = function(CC) {
+        const DC = {
+          cycle: CC,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return mW = iW, () => {
-          mW === iW && (mW = null)
+        return oC = DC, () => {
+          oC === DC && (oC = null)
         }
       },
-      NW = () => {
-        var WW;
-        return null !== (WW = mW) && void 0 !== WW && WW.canCycle() ? mW.cycle : null
+      PC = () => {
+        var CC;
+        return null !== (CC = oC) && void 0 !== CC && CC.canCycle() ? oC.cycle : null
       }
   },
-  37575: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => NW,
-      d: () => cW,
-      g: () => PW
+  38498: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => PC,
+      f: () => vC,
+      i: () => AC,
+      j: () => KC
     });
-    var mW = OW(643),
-      EW = OW(2365);
+    var oC = lC(702),
+      aC = lC(2551);
 
-    function NW(WW) {
-      return WW === (0, EW.h)().Av ? (0, EW.h)().Dv : WW
+    function PC(CC) {
+      return CC === (0, aC.e)().HV ? (0, aC.e)().GV : CC
     }
 
-    function PW(WW) {
-      return !(0, mW.K)(WW) && NW(WW) === (0, EW.h)().Dv
+    function AC(CC, DC) {
+      const lC = PC(DC);
+      return String(lC) === String(CC.GV) ? CC.GV : lC
     }
-    const LW = "gravity";
 
-    function cW() {
-      return (0, EW.h)().physics[LW][1]
+    function KC(CC) {
+      return !(0, oC.O)(CC) && PC(CC) === (0, aC.e)().GV
+    }
+    const LC = "gravity";
+
+    function vC() {
+      return (0, aC.e)().physics[LC][1]
     }
   },
-  37693: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      InGameUi: () => TW.b,
-      LobbyLeaderboard: () => JW.e,
-      loadCharacterCustomisationUI: () => hW,
-      loadCharacterPreview: () => HW,
-      matchmakeAndPlay: () => dW,
-      matchmakeForAhead: () => LW.g,
-      setUpGame: () => nW
+  38599: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      InGameUi: () => jC.c,
+      LobbyLeaderboard: () => UC.d,
+      loadCharacterCustomisationUI: () => TC,
+      loadCharacterPreview: () => dC,
+      loadGameAheadOfCode: () => ZC,
+      matchmakeAndPlay: () => qC,
+      matchmakeForAhead: () => KC.i,
+      setUpGame: () => MC
     });
-    var mW = OW(1239),
-      EW = OW(154),
-      NW = OW(25),
-      PW = OW(37700),
-      LW = OW(37705),
-      cW = OW(2061),
-      wW = OW(37730);
+    var oC = lC(1378),
+      aC = lC(191),
+      PC = lC(22),
+      AC = lC(38606),
+      KC = lC(38608),
+      LC = lC(2238),
+      vC = lC(38636);
 
-    function tW() {
-      return !1 !== cW.d.get("canCustomiseChar")
+    function bC() {
+      return !1 !== LC.d.get("canCustomiseChar")
     }
-    let ZW = !1;
-    var xW = OW(1351),
-      lW = OW(5371),
-      AW = OW(1244),
-      bW = OW(232),
-      jW = OW(4816),
-      UW = OW(5368),
-      kW = OW(10189);
+    let cC = !1;
+    var hC = lC(1541),
+      kC = lC(5733),
+      QC = lC(1386),
+      rC = lC(284),
+      yC = lC(5096),
+      iC = lC(5731),
+      XC = lC(10349);
 
-    function sW() {
-      return function(WW) {
-        var iW;
-        return !0 !== (null === WW || void 0 === WW ? void 0 : WW.saveData) && !/2g$/.test(null !== (iW = null === WW || void 0 === WW ? void 0 : WW.effectiveType) && void 0 !== iW ? iW : "")
+    function RC() {
+      return function(CC) {
+        var DC;
+        return !0 !== (null === CC || void 0 === CC ? void 0 : CC.saveData) && !/2g$/.test(null !== (DC = null === CC || void 0 === CC ? void 0 : CC.effectiveType) && void 0 !== DC ? DC : "")
       }(navigator.connection)
     }
 
-    function MW() {
+    function EC() {
       return {
-        joinStarted: UW.c,
-        language: AW.e.get().getCurrentLanguageCode()
+        joinStarted: iC.c,
+        language: QC.e.get().getCurrentLanguageCode()
       }
     }
 
-    function KW() {
-      return new Promise((WW => {
-        (0, lW.o)(WW)
+    function xC() {
+      return new Promise((CC => {
+        (0, kC.w)(CC)
       }))
     }
 
-    function SW() {
-      (0, UW.c)() || (0, kW.loadWasmPlayAhead)().catch((WW => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", WW)
+    function nC() {
+      (0, iC.c)() || (0, XC.loadWasmPlayAhead)().catch((CC => {
+        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", CC)
       }))
     }
-    var YW = OW(4653),
-      yW = OW(773);
-    var TW = OW(37743),
-      JW = OW(38161);
+    var wC = lC(4928),
+      uC = lC(885);
+    var jC = lC(38643),
+      SC = lC(341),
+      BC = lC(5315);
+    let sC = null;
 
-    function hW() {
-      return OW.e(251).then((() => OW(44895)))
+    function ZC(CC, DC) {
+      (sC ??= (0, BC.h)(SC.q).then((CC => !0 === CC), (() => !1)), sC).then((async lC => {
+        if (!lC || !DC()) return;
+        const oC = await (0, XC.loadWasmPlay)();
+        DC() && oC.loadGameAheadOfCode(CC, DC)
+      })).catch((() => {}))
+    }
+    var UC = lC(39065);
+
+    function TC() {
+      return lC.e(259).then((() => lC(54153)))
     }
 
-    function HW() {
-      return OW.e(610).then((() => OW(44898)))
+    function dC() {
+      return lC.e(615).then((() => lC(54157)))
     }
-    async function nW() {
+    async function MC() {
       return await async function() {
-        if ((0, lW.f)()) {
-          if (sW()) try {
-            await (0, lW.m)("wasm loads ahead");
-            const WW = await (0, kW.importClientLoad)();
-            await Promise.race([WW.startLoadAheadOfJoin(MW()), KW()]), await (0, lW.m)("wasm previews");
+        if ((0, kC.g)()) {
+          if (RC()) try {
+            await (0, kC.s)("wasm loads ahead");
+            const CC = await (0, XC.importClientLoad)();
+            await Promise.race([CC.startLoadAheadOfJoin(EC()), xC()]), await (0, kC.s)("wasm previews");
             const {
-              pagePreviews: iW
-            } = await Promise.all([OW.e(177), OW.e(91), OW.e(224), OW.e(158), OW.e(245), OW.e(244), OW.e(243), OW.e(222), OW.e(50), OW.e(161), OW.e(242), OW.e(72)]).then((() => OW(44911)));
-            iW().prefetch((0, lW.f)() ? lW.m : void 0)
-          } catch (WW) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", WW)
+              pagePreviews: DC
+            } = await Promise.all([lC.e(173), lC.e(92), lC.e(227), lC.e(246), lC.e(157), lC.e(154), lC.e(251), lC.e(250), lC.e(226), lC.e(51), lC.e(249), lC.e(73)]).then((() => lC(54161)));
+            DC().prefetch((0, kC.g)() ? kC.s : void 0)
+          } catch (CC) {
+            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", CC)
           }
-          await KW()
+          await xC()
         }
-      }(), (0, kW.loadWasmPreviews)()
+      }(), (0, XC.loadWasmPreviews)()
     }
-    ZW || (ZW = !0, document.addEventListener("keydown", (WW => {
-      (0, wW.b)(WW, tW)
-    }))), sW() && (0, jW.e)((() => {
-      (0, UW.c)() || (0, kW.importClientLoad)().then((async WW => {
-        if ((0, UW.c)()) return;
-        const iW = WW.startLoadAheadOfJoin(MW());
-        (0, bW.d)((() => {
-          (0, UW.c)() || WW.probeWebgl2AheadOfJoin()
-        })), await iW, (0, bW.d)(SW)
-      }), (WW => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", WW)
+    cC || (cC = !0, document.addEventListener("keydown", (CC => {
+      (0, vC.b)(CC, bC)
+    }))), RC() && (0, yC.g)((() => {
+      (0, iC.c)() || (0, XC.importClientLoad)().then((async CC => {
+        if ((0, iC.c)()) return;
+        const DC = CC.startLoadAheadOfJoin(EC());
+        (0, rC.e)((() => {
+          (0, iC.c)() || CC.probeWebgl2AheadOfJoin()
+        })), await DC, (0, rC.e)(nC)
+      }), (CC => {
+        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", CC)
       }))
     }));
-    const uW = NW.d.get("router");
-    null === uW ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function WW(iW) {
-      if ((0, yW.d)(iW.state.location.pathname)) return void(0, kW.loadWasmPlay)().catch((() => {}));
-      const OW = iW.subscribe((mW => {
-        (0, yW.d)(mW.location.pathname) && (OW(), (0, YW.c)().then((() => {
-          WW(iW)
+    const IC = PC.e.get("router");
+    null === IC ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function CC(DC) {
+      if ((0, uC.f)(DC.state.location.pathname)) return void(0, XC.loadWasmPlay)().catch((() => {}));
+      const lC = DC.subscribe((oC => {
+        (0, uC.f)(oC.location.pathname) && (lC(), (0, wC.f)().then((() => {
+          CC(DC)
         })))
       }))
-    }(uW), (0, PW.d)();
-    const oW = (0, LW.d)((async function(WW, iW) {
+    }(IC), (0, AC.b)();
+    const eC = (0, KC.e)((async function(CC, DC) {
       let {
-        place: OW,
-        userContext: NW,
-        direct: PW,
-        matchedAt: LW,
-        rematch: cW
-      } = WW;
-      const wW = PW ? 1 / 0 : LW;
-      let tW;
+        place: lC,
+        userContext: PC,
+        direct: AC,
+        matchedAt: KC,
+        rematch: LC
+      } = CC;
+      const vC = AC ? 1 / 0 : KC;
+      let bC;
       try {
-        tW = await (0, kW.loadWasmPlay)()
-      } catch (ZW) {
-        return console.error("The wasm client did not load:", ZW), (0, xW.r)({
+        bC = await (0, XC.loadWasmPlay)()
+      } catch (cC) {
+        return console.error("The wasm client did not load:", cC), (0, hC.r)({
           websocketUrl: null
-        }), mW.b.errorWithCode(String(ZW), EW.k.CONNECT_TO_GAME_SERVER, {
-          error: ZW,
-          severity: iW.aborted ? "low" : "medium",
-          uW: iW.aborted
+        }), oC.d.errorWithCode(String(cC), aC.k.CONNECT_TO_GAME_SERVER, {
+          error: cC,
+          severity: DC.aborted ? "low" : "medium",
+          NC: DC.aborted
         })
       }
-      return tW.playWasmGame({
-        userContext: NW,
-        place: OW,
-        matchedAt: wW,
-        rematch: cW
-      }, iW)
+      return bC.playWasmGame({
+        userContext: PC,
+        place: lC,
+        matchedAt: vC,
+        rematch: LC
+      }, DC)
     }));
 
-    function dW() {
-      return (0, kW.loadWasmPlay)().catch((() => {})), oW(...arguments)
+    function qC() {
+      return (0, XC.loadWasmPlay)().catch((() => {})), eC(...arguments)
     }
   },
-  10189: (WW, iW, OW) => {
-    OW.r(iW), OW.d(iW, {
-      importClientLoad: () => ZW,
-      loadWasmPlay: () => AW,
-      loadWasmPlayAhead: () => bW,
-      loadWasmPreviews: () => jW
+  10349: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      importClientLoad: () => cC,
+      loadWasmPlay: () => QC,
+      loadWasmPlayAhead: () => rC,
+      loadWasmPreviews: () => yC
     });
-    var mW = OW(4337),
-      EW = OW(3153),
-      NW = OW(2283),
-      PW = OW(5348),
-      LW = OW(4746),
-      cW = OW(5368),
-      wW = OW(10198);
-    let tW = null;
+    var oC = lC(4595),
+      aC = lC(3237),
+      PC = lC(2462),
+      AC = lC(5711),
+      KC = lC(5039),
+      LC = lC(5731),
+      vC = lC(10352);
+    let bC = null;
 
-    function ZW() {
-      return Promise.all([OW.e(91), OW.e(105), OW.e(240), OW.e(158), OW.e(244), OW.e(161), OW.e(255), OW.e(71)]).then((() => OW(42198)))
+    function cC() {
+      return Promise.all([lC.e(92), lC.e(106), lC.e(247), lC.e(246), lC.e(157), lC.e(154), lC.e(254), lC.e(72)]).then((() => lC(43183)))
     }
 
-    function xW() {
-      return Promise.all([OW.e(88), OW.e(91), OW.e(105), OW.e(240), OW.e(158), OW.e(244), OW.e(222), OW.e(161), OW.e(250), OW.e(242), OW.e(103), OW.e(246), OW.e(255), OW.e(76)]).then((() => OW(42371)))
+    function hC() {
+      return Promise.all([lC.e(89), lC.e(92), lC.e(106), lC.e(247), lC.e(246), lC.e(157), lC.e(154), lC.e(226), lC.e(182), lC.e(249), lC.e(104), lC.e(235), lC.e(254), lC.e(77)]).then((() => lC(43210)))
     }
 
-    function lW() {
-      Promise.all([OW.e(85), OW.e(89), OW.e(86), OW.e(87), OW.e(88), OW.e(105), OW.e(102), OW.e(306), OW.e(127), OW.e(280), OW.e(254), OW.e(246), OW.e(55)]).then((() => OW(42495))).catch((() => {}))
+    function kC() {
+      Promise.all([lC.e(86), lC.e(90), lC.e(87), lC.e(88), lC.e(89), lC.e(106), lC.e(103), lC.e(313), lC.e(216), lC.e(287), lC.e(252), lC.e(235), lC.e(56)]).then((() => lC(43341))).catch((() => {}))
     }
 
-    function AW() {
-      return PW.b.cancelDownloadForJoin(), (0, LW.c)(), (0, EW.c)(), (0, cW.g)(), (0, NW.h)(), lW(), ZW().then((WW => {
+    function QC() {
+      return AC.b.cancelDownloadForJoin(), (0, KC.e)(), (0, aC.i)(), (0, LC.g)(), (0, PC.k)(), kC(), cC().then((CC => {
         let {
-          startJoinLoad: iW
-        } = WW;
-        iW()
-      }), (() => {})), tW ??= xW().then((WW => ((0, wW.f)("phase_chunk"), WW.startWasmPlay(), (0, wW.f)("phase_start"), WW.followPageUiPack((WW => {
-        mW.d.showGamePack(WW)
-      })), WW)), (WW => {
-        throw tW = null, WW
-      })), tW
+          startJoinLoad: DC
+        } = CC;
+        DC()
+      }), (() => {})), bC ??= hC().then((CC => ((0, vC.g)("phase_chunk"), CC.startWasmPlay(), (0, vC.g)("phase_start"), CC.followPageUiPack((CC => {
+        oC.e.showGamePack(CC)
+      })), CC)), (CC => {
+        throw bC = null, CC
+      })), bC
     }
 
-    function bW() {
-      return lW(), OW.e(132).then((() => OW(42537))).catch((() => {})), xW().then((() => {
-        (0, wW.f)("phase_chunk")
+    function rC() {
+      return kC(), lC.e(127).then((() => lC(43390))).catch((() => {})), hC().then((() => {
+        (0, vC.g)("phase_chunk")
       }))
     }
 
-    function jW() {
-      return xW().then((WW => {
-        WW.startWasmPreviews(), WW.prefetchWasmPreviews()
+    function yC() {
+      return hC().then((CC => {
+        CC.startWasmPreviews(), CC.prefetchWasmPreviews()
       }))
     }
   },
-  37555: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => yW
+  38623: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => hC,
+      c: () => bC,
+      d: () => kC,
+      e: () => cC
     });
-    var mW = OW(37559),
-      EW = OW(182),
-      NW = OW(5615),
-      PW = OW(37563),
-      LW = OW(37569),
-      cW = OW(37626),
-      wW = OW(37575),
-      tW = OW(352),
-      ZW = OW.n(tW),
-      xW = OW(2365),
-      lW = OW(37618),
-      AW = OW(27),
-      bW = OW(25),
-      jW = OW(37583),
-      UW = OW(37588),
-      kW = OW(37590),
-      sW = OW(37597),
-      MW = OW(37609);
-    const KW = new Set(["note"]);
-    const SW = {
-      stop: () => SW,
-      fade: () => SW,
-      rate: () => SW,
+    var oC = lC(382),
+      aC = lC(741),
+      PC = lC(751),
+      AC = lC(46);
+    const KC = {
+        idStorageKey: "playSessionId",
+        lastActivityStorageKey: "playSessionLastActivityMs",
+        expiryMs: 3e5
+      },
+      LC = "playSessionGameNameWithVariation",
+      vC = "wasMatchmakePlayer";
+
+    function bC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m;
+      (0, PC.j)(CC, KC)
+    }
+
+    function cC() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m).setItem(vC, !0)
+    }
+
+    function hC() {
+      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m;
+      return (0, PC.c)(CC, KC)
+    }
+
+    function kC(CC) {
+      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AC.m;
+      const lC = (0, PC.c)(DC, KC),
+        bC = function(CC) {
+          const DC = CC.getItem(LC);
+          return "string" !== typeof DC ? null : DC
+        }(DC),
+        cC = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m).getItem(vC)
+        }(DC);
+      let hC;
+      return hC = null !== lC && null !== bC && (0, PC.g)(DC, KC) && function(CC, DC, lC) {
+          const aC = (0, oC._b)(CC),
+            PC = (0, oC._b)(DC),
+            AC = (0, oC.Vb)(CC),
+            KC = (0, oC.Vb)(DC);
+          return !(aC !== PC || !lC) || aC === PC && AC === KC
+        }(bC, CC, cC) ? lC : (0, aC.h)(), (0, PC.k)(DC, KC, hC), DC.setItem(LC, CC),
+        function() {
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m).removeItem(vC)
+        }(DC), hC
+    }
+  },
+  38617: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => xC,
+      g: () => nC
+    });
+    var oC = lC(1180),
+      aC = lC(235),
+      PC = lC(378),
+      AC = lC(710),
+      KC = lC(382),
+      LC = lC(1185),
+      vC = lC(728),
+      bC = lC(775),
+      cC = lC(5573),
+      hC = lC(125),
+      kC = lC(157),
+      QC = lC(2004),
+      rC = lC(141),
+      yC = lC(38623),
+      iC = lC(46),
+      XC = lC(748),
+      RC = lC(714),
+      EC = lC(38221);
+
+    function xC() {
+      var CC, DC;
+      return [...null !== (CC = navigator.languages) && void 0 !== CC ? CC : [null !== (DC = navigator.language) && void 0 !== DC ? DC : "none"], "en-Gb"]
+    }
+
+    function nC(CC, DC, lC, nC, wC) {
+      const uC = (0, oC.l)(DC) ? (0, oC.n)(DC) : null,
+        jC = CC.isLoggedIn() && void 0 !== (0, aC.d)(PC.l, kC.siteUsed) ? (0, RC.i)() : null,
+        SC = {
+          cookies: (0, QC.getAllCookiesForGameNameWithVariation)(DC),
+          isMobile: (0, hC.isMobile)(),
+          isUsingCustomGameTexturePack: null !== uC && wC(uC),
+          generalCookies: {
+            joinDiscord: !!iC.i.getItem("DiscordPressed"),
+            newGo: cC.e,
+            ...CC.getMetricsCookies(),
+            trafficCode: nC,
+            compliance: hC.compliance
+          },
+          browserInfo: {
+            ua: window.navigator.userAgent,
+            name: (0, hC.getBrowserName)(),
+            version: (0, hC.getBrowserVersion)(),
+            platform: navigator.platform,
+            platformType: (0, hC.getPlatformType)(),
+            deviceType: (0, rC.c)()
+          },
+          isLoggedIn: CC.isLoggedIn(),
+          lobbyName: lC,
+          languages: xC(),
+          version: AC.c,
+          siteUsed: kC.siteUsed,
+          subsiteUsed: kC.subsiteUsed,
+          playSessionId: (0, yC.d)(DC),
+          visitSessionId: (0, XC.getVisitSessionId)(),
+          clientReason: vC.y.reason,
+          budgetBasis: (0, EC.j)(),
+          ...null !== bC.t && {
+            diagClaim: bC.t.claimId
+          },
+          ...null !== jC && {
+            webGpuLoss: jC
+          }
+        };
+      return null !== uC && (0, KC.Sc)(uC) ? (SC.lobbyName = (0, oC.h)(uC, (0, oC.m)(DC), lC), {
+        roomName: `classic_${LC.d}`,
+        joinOptions: SC
+      }) : {
+        roomName: DC,
+        joinOptions: SC
+      }
+    }
+  },
+  38471: (CC, DC, lC) => {
+    lC.d(DC, {
+      e: () => jC
+    });
+    var oC = lC(38480),
+      aC = lC(226),
+      PC = lC(5990),
+      AC = lC(38488),
+      KC = lC(38491),
+      LC = lC(38541),
+      vC = lC(38498),
+      bC = lC(393),
+      cC = lC.n(bC),
+      hC = lC(2551),
+      kC = lC(38534),
+      QC = lC(29),
+      rC = lC(22),
+      yC = lC(38500),
+      iC = lC(38504),
+      XC = lC(38512),
+      RC = lC(38521),
+      EC = lC(38527),
+      xC = lC(38529);
+    const nC = new Set(["note"]);
+    const wC = {
+      stop: () => wC,
+      fade: () => wC,
+      rate: () => wC,
       stopsAtOnce: () => !1,
       isAlive: () => !1,
       getDurationMs: () => 0,
       getVolume: () => 0,
       getRelativeVolume: () => 0,
-      setRelativeVolume: () => SW,
-      setPannerAttr: () => SW,
-      setPosition: () => SW
+      setRelativeVolume: () => wC,
+      setPannerAttr: () => wC,
+      setPosition: () => wC
     };
-    class YW {
-      constructor(WW) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new cW.j, this._howl = (0, LW.countDecodesAs)(new NW.Howl({
-          src: [...(0, mW.u)(WW).src],
+    class uC {
+      constructor(CC) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new LC.j, this._howl = (0, KC.countDecodesAs)(new PC.Howl({
+          src: [...(0, oC.y)(CC).src],
           pool: 15
         }), "sound"), this._howl.once("loaderror", (() => {
           this._loadFailed = !0
         }))
       }
       play() {
-        let WW = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const iW = this._howl.play(PW.d);
-        WW && this._howl.loop(!0, iW);
-        let OW = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), iW);
-        const mW = {
+        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        const DC = this._howl.play(AC.c);
+        CC && this._howl.loop(!0, DC);
+        let lC = 1;
+        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), DC);
+        const oC = {
           stop: () => {
-            var WW;
-            return null === (WW = this.liveHowl()) || void 0 === WW || WW.stop(iW), mW
+            var CC;
+            return null === (CC = this.liveHowl()) || void 0 === CC || CC.stop(DC), oC
           },
-          fade: (WW, OW, EW) => {
-            var NW;
-            return null === (NW = this.liveHowl()) || void 0 === NW || NW.fade(WW, OW, EW, iW), mW
+          fade: (CC, lC, aC) => {
+            var PC;
+            return null === (PC = this.liveHowl()) || void 0 === PC || PC.fade(CC, lC, aC, DC), oC
           },
-          rate: WW => {
-            var OW;
-            return null === (OW = this.liveHowl()) || void 0 === OW || OW.rate(WW, iW), mW
+          rate: CC => {
+            var lC;
+            return null === (lC = this.liveHowl()) || void 0 === lC || lC.rate(CC, DC), oC
           },
-          stopsAtOnce: () => this._howl.playing(iW) && !this._howl._playLock,
+          stopsAtOnce: () => this._howl.playing(DC) && !this._howl._playLock,
           isAlive: () => {
-            const WW = this._howl._soundById(iW);
-            return !this._loadFailed && !!WW && !WW._ended
+            const CC = this._howl._soundById(DC);
+            return !this._loadFailed && !!CC && !CC._ended
           },
-          getDurationMs: () => this._howl._soundById(iW) ? 1e3 * this._howl.duration(iW) / this._howl.rate(iW) : 0,
-          getVolume: () => OW * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => OW,
-          setRelativeVolume: WW => {
-            var EW;
-            if (WW > 1) throw new Error("Volume should be <= 1");
-            return OW = bW.d.get("soundOnFromAd") ? WW : 0, null === (EW = this.liveHowl()) || void 0 === EW || EW.volume(Math.min(1, OW * this._volumeMultiplier.getTotalMultipliedVal()), iW), mW
+          getDurationMs: () => this._howl._soundById(DC) ? 1e3 * this._howl.duration(DC) / this._howl.rate(DC) : 0,
+          getVolume: () => lC * this._volumeMultiplier.getTotalMultipliedVal(),
+          getRelativeVolume: () => lC,
+          setRelativeVolume: CC => {
+            var aC;
+            if (CC > 1) throw new Error("Volume should be <= 1");
+            return lC = rC.e.get("soundOnFromAd") ? CC : 0, null === (aC = this.liveHowl()) || void 0 === aC || aC.volume(Math.min(1, lC * this._volumeMultiplier.getTotalMultipliedVal()), DC), oC
           },
-          setPannerAttr: WW => {
+          setPannerAttr: CC => {
             let {
-              coneInnerAngle: OW,
-              coneOuterAngle: EW = 360,
-              coneOuterGain: NW,
-              distanceModel: PW,
-              maxDistance: LW,
-              panningModel: cW,
-              refDistance: wW,
-              rolloffFactor: tW
-            } = WW;
+              coneInnerAngle: lC,
+              coneOuterAngle: aC = 360,
+              coneOuterGain: PC,
+              distanceModel: AC,
+              maxDistance: KC,
+              panningModel: LC,
+              refDistance: vC,
+              rolloffFactor: bC
+            } = CC;
             return this._setPannerAttr({
-              id: iW,
-              coneInnerAngle: OW,
-              coneOuterAngle: EW,
-              coneOuterGain: NW,
-              distanceModel: PW,
-              maxDistance: LW,
-              panningModel: cW,
-              refDistance: wW,
-              rolloffFactor: tW
-            }), mW
+              id: DC,
+              coneInnerAngle: lC,
+              coneOuterAngle: aC,
+              coneOuterGain: PC,
+              distanceModel: AC,
+              maxDistance: KC,
+              panningModel: LC,
+              refDistance: vC,
+              rolloffFactor: bC
+            }), oC
           },
-          setPosition: WW => {
-            var OW;
-            return null === (OW = this.liveHowl()) || void 0 === OW || OW.pos(WW[2], WW[1], WW[0], iW), mW
+          setPosition: CC => {
+            var lC;
+            return null === (lC = this.liveHowl()) || void 0 === lC || lC.pos(CC[2], CC[1], CC[0], DC), oC
           }
         };
-        return mW
+        return oC
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1322,198 +1455,198 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, PW.f)(this._howl, (() => {
+        (0, AC.g)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(WW) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", WW), this._howl.volume(WW)
+      setGlobalVolume(CC) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", CC), this._howl.volume(CC)
       }
-      _setPannerAttr(WW) {
+      _setPannerAttr(CC) {
         let {
-          id: iW,
-          coneInnerAngle: OW = 360,
-          coneOuterAngle: mW = 360,
-          coneOuterGain: EW = 0,
-          distanceModel: NW = "inverse",
-          maxDistance: PW = 1e3,
-          panningModel: LW = "HRTF",
-          refDistance: cW = lW.g,
-          rolloffFactor: wW = 1
-        } = WW;
-        const tW = this.liveHowl();
-        if (null === tW) return;
-        tW.pannerAttr({
-          coneOuterAngle: mW
-        }, iW);
-        const ZW = {
-          coneInnerAngle: OW,
-          coneOuterAngle: mW,
-          coneOuterGain: EW,
-          distanceModel: NW,
-          maxDistance: PW,
-          panningModel: LW,
-          refDistance: cW,
-          rolloffFactor: wW
+          id: DC,
+          coneInnerAngle: lC = 360,
+          coneOuterAngle: oC = 360,
+          coneOuterGain: aC = 0,
+          distanceModel: PC = "inverse",
+          maxDistance: AC = 1e3,
+          panningModel: KC = "HRTF",
+          refDistance: LC = kC.i,
+          rolloffFactor: vC = 1
+        } = CC;
+        const bC = this.liveHowl();
+        if (null === bC) return;
+        bC.pannerAttr({
+          coneOuterAngle: oC
+        }, DC);
+        const cC = {
+          coneInnerAngle: lC,
+          coneOuterAngle: oC,
+          coneOuterGain: aC,
+          distanceModel: PC,
+          maxDistance: AC,
+          panningModel: KC,
+          refDistance: LC,
+          rolloffFactor: vC
         };
-        tW.pannerAttr(ZW, iW)
+        bC.pannerAttr(cC, DC)
       }
     }
-    const yW = new class {
+    const jC = new class {
       constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new jW.c, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, AW.l.subscribe("appManagerUpdated|soundVolume", (WW => {
-          const iW = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const OW of iW) OW.setGlobalVolume(WW)
+        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new yC.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, QC.h.subscribe("appManagerUpdated|soundVolume", (CC => {
+          const DC = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
+          for (const lC of DC) lC.setGlobalVolume(CC)
         }))
       }
-      play(WW, iW) {
-        var OW;
-        let NW, PW = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (OW = (0, xW.h)()) || void 0 === OW ? void 0 : OW.Dv,
-          LW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : lW.f,
-          cW = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : lW.g,
-          tW = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var AW;
-        (0, xW.h)() ? NW = !!Array.isArray(PW) || (0, wW.b)(PW) !== (null === (AW = (0, xW.h)()) || void 0 === AW ? void 0 : AW.Dv): NW = !1;
-        const bW = (0, mW.n)(WW),
-          UW = this.loadSound(NW ? this.spatialSounds : this.stereoSounds, WW);
-        if (!NW) {
-          const WW = UW.play(tW);
-          return WW.setRelativeVolume(iW), WW
+      play(CC, DC) {
+        var lC;
+        let PC, AC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (lC = (0, hC.e)()) || void 0 === lC ? void 0 : lC.GV,
+          KC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : kC.f,
+          LC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kC.i,
+          bC = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+        var QC;
+        (0, hC.e)() ? PC = !!Array.isArray(AC) || (0, vC.c)(AC) !== (null === (QC = (0, hC.e)()) || void 0 === QC ? void 0 : QC.GV): PC = !1;
+        const rC = (0, oC.l)(CC),
+          iC = this.loadSound(PC ? this.spatialSounds : this.stereoSounds, CC);
+        if (!PC) {
+          const CC = iC.play(bC);
+          return CC.setRelativeVolume(DC), CC
         }
-        const kW = (0, xW.h)(),
-          sW = Array.isArray(PW) ? PW : kW.EY.Vk(PW),
-          YW = kW.EY.Vk(kW.Dv);
-        if (!sW || ZW().sqrDist(sW, YW) > LW * LW) return SW;
-        let yW;
-        if (!tW) {
+        const XC = (0, hC.e)(),
+          RC = Array.isArray(AC) ? AC : XC.iZ.ZE(AC),
+          EC = XC.iZ.ZE(XC.GV);
+        if (!RC || cC().sqrDist(RC, EC) > KC * KC) return wC;
+        let uC;
+        if (!bC) {
           if (!this.spatialVoices.admit({
-              group: KW.has(bW) ? null : (0, jW.f)(WW),
-              loudness: (0, jW.d)(iW, ZW().TP(sW, YW), cW),
+              group: nC.has(rC) ? null : (0, yC.m)(CC),
+              loudness: (0, yC.i)(DC, cC().rL(RC, EC), LC),
               startMs: performance.now(),
               getDurationMs: () => {
-                var WW, iW;
-                return null !== (WW = null === (iW = yW) || void 0 === iW ? void 0 : iW.getDurationMs()) && void 0 !== WW ? WW : 0
+                var CC, DC;
+                return null !== (CC = null === (DC = uC) || void 0 === DC ? void 0 : DC.getDurationMs()) && void 0 !== CC ? CC : 0
               },
               isAlive: () => {
-                var WW, iW;
-                return null !== (WW = null === (iW = yW) || void 0 === iW ? void 0 : iW.isAlive()) && void 0 !== WW && WW
+                var CC, DC;
+                return null !== (CC = null === (DC = uC) || void 0 === DC ? void 0 : DC.isAlive()) && void 0 !== CC && CC
               },
               canStop: () => {
-                var WW, iW;
-                return null !== (WW = null === (iW = yW) || void 0 === iW ? void 0 : iW.stopsAtOnce()) && void 0 !== WW && WW
+                var CC, DC;
+                return null !== (CC = null === (DC = uC) || void 0 === DC ? void 0 : DC.stopsAtOnce()) && void 0 !== CC && CC
               },
               stop: () => {
-                var WW;
-                null === (WW = yW) || void 0 === WW || WW.stop()
+                var CC;
+                null === (CC = uC) || void 0 === CC || CC.stop()
               }
-            })) return SW
+            })) return wC
         }
-        return yW = UW.play(tW), yW.setRelativeVolume(iW), yW.setPannerAttr({
-          refDistance: cW
-        }), yW.setPosition([sW[0], sW[1] + EW.f.ZU * EW.f.playerEyeToHeightRatio, sW[2]]), !tW && (0, MW.h)() && (0, MW.e)(bW, WW, sW[0] - YW[0], sW[2] - YW[2]), yW
+        return uC = iC.play(bC), uC.setRelativeVolume(DC), uC.setPannerAttr({
+          refDistance: LC
+        }), uC.setPosition([RC[0], RC[1] + aC.c.Xi * aC.c.playerEyeToHeightRatio, RC[2]]), !bC && (0, xC.i)() && (0, xC.f)(rC, CC, RC[0] - EC[0], RC[2] - EC[2]), uC
       }
-      preload(WW) {
-        const iW = (0, mW.s)(WW) ? [WW] : (0, mW.x)(WW);
-        if (0 === iW.length) throw new Error(`Invalid sound name ${WW} (no sound has it or starts with it)`);
-        for (const OW of iW) this.loadSound(this.stereoSounds, OW)
+      preload(CC) {
+        const DC = (0, oC.q)(CC) ? [CC] : (0, oC.B)(CC);
+        if (0 === DC.length) throw new Error(`Invalid sound name ${CC} (no sound has it or starts with it)`);
+        for (const lC of DC) this.loadSound(this.stereoSounds, lC)
       }
-      preloadAtIdle(WW) {
-        let iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sW.c;
-        const OW = WW.filter((WW => !this.idlePreloads.has(WW)));
-        for (const EW of OW) this.idlePreloads.add(EW);
-        const mW = this.idlePreloadGeneration;
-        (0, kW.c)(OW, {
-          ...iW,
-          uW: () => mW !== this.idlePreloadGeneration,
-          fetchFile: WW => {
-            this.idlePreloads.delete(WW);
+      preloadAtIdle(CC) {
+        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RC.b;
+        const lC = CC.filter((CC => !this.idlePreloads.has(CC)));
+        for (const aC of lC) this.idlePreloads.add(aC);
+        const oC = this.idlePreloadGeneration;
+        (0, XC.b)(lC, {
+          ...DC,
+          NC: () => oC !== this.idlePreloadGeneration,
+          fetchFile: CC => {
+            this.idlePreloads.delete(CC);
             try {
-              return this.preload(WW), Promise.resolve()
-            } catch (iW) {
-              return Promise.reject(iW)
+              return this.preload(CC), Promise.resolve()
+            } catch (DC) {
+              return Promise.reject(DC)
             }
           }
         })
       }
-      loadSound(WW, iW) {
-        const OW = WW[iW];
-        if (OW) return OW;
-        const EW = this.makeSound(WW, iW);
-        for (const PW of null !== (NW = (0, mW.t)(iW)) && void 0 !== NW ? NW : []) {
-          var NW;
-          WW[PW] || this.makeSound(WW, PW)
+      loadSound(CC, DC) {
+        const lC = CC[DC];
+        if (lC) return lC;
+        const aC = this.makeSound(CC, DC);
+        for (const AC of null !== (PC = (0, oC.u)(DC)) && void 0 !== PC ? PC : []) {
+          var PC;
+          CC[AC] || this.makeSound(CC, AC)
         }
-        return EW
+        return aC
       }
-      makeSound(WW, iW) {
-        (0, sW.e)(iW);
-        const OW = new YW(iW);
-        return OW.setGlobalVolume(bW.d.get("soundVolume")), WW[iW] = OW, OW
+      makeSound(CC, DC) {
+        (0, RC.d)(DC);
+        const lC = new uC(DC);
+        return lC.setGlobalVolume(rC.e.get("soundVolume")), CC[DC] = lC, lC
       }
       freeSoundsAfterGame() {
-        this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, EC.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const WW of [this.stereoSounds, this.spatialSounds])
-          for (const [iW, OW] of Object.entries(WW)) !UW.e.has((0, mW.n)(iW)) && OW.loaded() && (OW.unloadOnceIdle(), delete WW[iW])
+        for (const CC of [this.stereoSounds, this.spatialSounds])
+          for (const [DC, lC] of Object.entries(CC)) !iC.e.has((0, oC.l)(DC)) && lC.loaded() && (lC.unloadOnceIdle(), delete CC[DC])
       }
     }
   },
-  37369: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => SW,
-      h: () => hW,
-      k: () => HW,
-      o: () => nW
+  38076: (CC, DC, lC) => {
+    lC.d(DC, {
+      d: () => nC,
+      e: () => BC,
+      i: () => sC,
+      j: () => ZC
     });
-    var mW = OW(37371),
-      EW = OW(7912),
-      NW = OW(7998),
-      PW = OW(37373),
-      LW = OW(37375),
-      cW = OW(37380),
-      wW = OW(8308),
-      tW = OW(8437),
-      ZW = OW(37383),
-      xW = OW(8647),
-      lW = OW(7787),
-      AW = OW(8930),
-      bW = OW(37389),
-      jW = OW(37398),
-      UW = OW(8956),
-      kW = OW(37403),
-      sW = OW(37410),
-      MW = OW(344);
-    const KW = {
-        redTeam: NW.d,
-        blueTeam: jW.f,
-        greenTeam: sW.g,
-        yellowTeam: UW.f,
-        cyanTeam: cW.e,
-        whiteTeam: lW.faPlus,
-        pinkTeam: tW.h,
-        grayTeam: ZW.f,
-        blackTeam: bW.g,
-        orangeTeam: kW.g,
-        lilacTeam: PW.f,
-        purpleTeam: xW.f,
-        magentaTeam: LW.g,
-        brownTeam: mW.i,
-        limeTeam: EW.faBolt,
-        lightGrayTeam: wW.d,
-        lightBlueTeam: AW.f
+    var oC = lC(38082),
+      aC = lC(8179),
+      PC = lC(8267),
+      AC = lC(38084),
+      KC = lC(38088),
+      LC = lC(38095),
+      vC = lC(8593),
+      bC = lC(8700),
+      cC = lC(38102),
+      hC = lC(8897),
+      kC = lC(8034),
+      QC = lC(9141),
+      rC = lC(38105),
+      yC = lC(38110),
+      iC = lC(9167),
+      XC = lC(38115),
+      RC = lC(38119),
+      EC = lC(382);
+    const xC = {
+        redTeam: PC.f,
+        blueTeam: yC.e,
+        greenTeam: RC.c,
+        yellowTeam: iC.g,
+        cyanTeam: LC.g,
+        whiteTeam: kC.faPlus,
+        pinkTeam: bC.h,
+        grayTeam: cC.h,
+        blackTeam: rC.f,
+        orangeTeam: XC.f,
+        lilacTeam: AC.f,
+        purpleTeam: hC.d,
+        magentaTeam: KC.e,
+        brownTeam: oC.g,
+        limeTeam: aC.faBolt,
+        lightGrayTeam: vC.i,
+        lightBlueTeam: QC.f
       },
-      SW = Object.fromEntries(Object.values(KW).map((WW => [YW(WW), WW])));
+      nC = Object.fromEntries(Object.values(xC).map((CC => [wC(CC), CC])));
 
-    function YW(WW) {
-      return `team-${WW.iconName}`
+    function wC(CC) {
+      return `team-${CC.iconName}`
     }
-    const yW = new Map;
-    for (const [uW, oW] of Object.entries(KW)) {
-      const WW = YW(oW),
-        iW = MW.M[uW];
-      iW && yW.set(iW.toLowerCase(), {
-        icon: WW,
+    const uC = new Map;
+    for (const [UC, TC] of Object.entries(xC)) {
+      const CC = wC(TC),
+        DC = EC.I[UC];
+      DC && uC.set(DC.toLowerCase(), {
+        icon: CC,
         mainRGB: "transparent",
         chatTag: [],
         nameTag: {
@@ -1523,46 +1656,46 @@ export const modules = {
         visible: !0
       })
     }
-    let TW = !1;
-    const JW = new Set;
+    let jC = !1;
+    const SC = new Set;
 
-    function hW(WW) {
-      if (WW !== TW) {
-        TW = WW;
-        for (const WW of JW) WW()
+    function BC(CC) {
+      if (CC !== jC) {
+        jC = CC;
+        for (const CC of SC) CC()
       }
     }
 
-    function HW(WW) {
-      var iW;
-      return "string" === typeof WW && TW && null !== (iW = yW.get(WW.toLowerCase())) && void 0 !== iW ? iW : null
+    function sC(CC) {
+      var DC;
+      return "string" === typeof CC && jC && null !== (DC = uC.get(CC.toLowerCase())) && void 0 !== DC ? DC : null
     }
 
-    function nW(WW) {
-      return JW.add(WW), () => {
-        JW.delete(WW)
+    function ZC(CC) {
+      return SC.add(CC), () => {
+        SC.delete(CC)
       }
     }
   },
-  37423: (WW, iW, OW) => {
-    OW.d(iW, {
-      A: () => ZW,
-      B: () => bW,
-      D: () => jW,
-      F: () => UW,
-      G: () => sW,
-      d: () => EW,
-      g: () => lW,
-      k: () => PW,
-      m: () => AW,
-      o: () => kW,
-      s: () => xW,
-      t: () => MW,
-      u: () => NW,
-      x: () => tW
+  38126: (CC, DC, lC) => {
+    lC.d(DC, {
+      B: () => rC,
+      E: () => yC,
+      G: () => iC,
+      J: () => RC,
+      e: () => aC,
+      f: () => kC,
+      i: () => AC,
+      m: () => QC,
+      n: () => XC,
+      q: () => hC,
+      s: () => EC,
+      v: () => PC,
+      w: () => bC,
+      x: () => cC
     });
-    var mW = OW(2012);
-    const EW = [{
+    var oC = lC(2178);
+    const aC = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -1579,68 +1712,68 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function NW(WW) {
-      return (0, mW.r)(WW.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function PC(CC) {
+      return (0, oC.A)(CC.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function PW(WW, iW) {
+    function AC(CC, DC) {
       const {
-        numLines: OW,
-        charsPerLine: mW
-      } = EW[iW];
-      return KW(WW, OW, mW, !1)
+        numLines: lC,
+        charsPerLine: oC
+      } = aC[DC];
+      return xC(CC, lC, oC, !1)
     }
-    const LW = 7 / 8,
-      cW = .25,
-      wW = 8;
+    const KC = 7 / 8,
+      LC = .25,
+      vC = 8;
 
-    function tW(WW, iW) {
+    function bC(CC, DC) {
       return {
-        width: Math.min(WW, wW) - 2 * cW,
-        height: Math.min(iW, wW) - 2 * cW
+        width: Math.min(CC, vC) - 2 * LC,
+        height: Math.min(DC, vC) - 2 * LC
       }
     }
 
-    function ZW(WW, iW, OW) {
-      const mW = tW(WW, iW),
+    function cC(CC, DC, lC) {
+      const oC = bC(CC, DC),
         {
-          numLines: NW,
-          charsPerLine: PW
-        } = EW[OW];
+          numLines: PC,
+          charsPerLine: AC
+        } = aC[lC];
       return {
-        numLines: Math.max(1, Math.floor(NW / LW * mW.height)),
-        charsPerLine: Math.max(1, Math.floor(PW * mW.width))
+        numLines: Math.max(1, Math.floor(PC / KC * oC.height)),
+        charsPerLine: Math.max(1, Math.floor(AC * oC.width))
       }
     }
 
-    function xW(WW, iW, OW, mW) {
+    function hC(CC, DC, lC, oC) {
       const {
-        numLines: EW,
-        charsPerLine: NW
-      } = ZW(OW, mW, iW);
-      return KW(WW, EW, NW, !1)
+        numLines: aC,
+        charsPerLine: PC
+      } = cC(lC, oC, DC);
+      return xC(CC, aC, PC, !1)
     }
-    const lW = 32e3;
+    const kC = 32e3;
 
-    function AW(WW) {
-      return WW.slice(0, lW)
+    function QC(CC) {
+      return CC.slice(0, kC)
     }
-    const bW = 512e3,
-      jW = 64,
-      UW = bW;
+    const rC = 512e3,
+      yC = 64,
+      iC = rC;
 
-    function kW(WW, iW) {
-      const OW = Math.max(0, UW - iW),
-        mW = Math.min(bW, OW);
-      return WW.slice(0, mW)
+    function XC(CC, DC) {
+      const lC = Math.max(0, iC - DC),
+        oC = Math.min(rC, lC);
+      return CC.slice(0, oC)
     }
-    const sW = {
+    const RC = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      kt: {
+      RA: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -1652,120 +1785,120 @@ export const modules = {
       }
     };
 
-    function MW(WW, iW) {
+    function EC(CC, DC) {
       const {
-        numLines: OW,
-        charsPerLine: mW
-      } = sW[iW];
-      return KW(WW, OW, mW, !1)
+        numLines: lC,
+        charsPerLine: oC
+      } = RC[DC];
+      return xC(CC, lC, oC, !1)
     }
 
-    function KW(WW, iW, OW, mW, EW) {
-      (EW || mW) && (WW = WW.slice(0, null !== EW && void 0 !== EW ? EW : iW * OW));
-      const NW = WW.split("\n");
-      if (NW.length > iW && NW.splice(iW, NW.length - iW), !mW)
-        for (let PW = 0; PW < NW.length; PW++) {
-          const WW = NW[PW];
-          WW.length > OW && (NW[PW] = WW.substring(0, OW), NW.length < iW && NW.splice(PW + 1, 0, WW.substring(OW)))
+    function xC(CC, DC, lC, oC, aC) {
+      (aC || oC) && (CC = CC.slice(0, null !== aC && void 0 !== aC ? aC : DC * lC));
+      const PC = CC.split("\n");
+      if (PC.length > DC && PC.splice(DC, PC.length - DC), !oC)
+        for (let AC = 0; AC < PC.length; AC++) {
+          const CC = PC[AC];
+          CC.length > lC && (PC[AC] = CC.substring(0, lC), PC.length < DC && PC.splice(AC + 1, 0, CC.substring(lC)))
         }
-      return NW.join("\n")
+      return PC.join("\n")
     }
   },
-  37992: (WW, iW, OW) => {
-    function mW(WW, iW) {
-      var OW, mW, EW, NW, PW, LW, cW, wW;
-      return WW.name === iW.name && ((null === (OW = WW.attributes) || void 0 === OW || null === (mW = OW.customAttributes) || void 0 === mW ? void 0 : mW.stackKey) === (null === (EW = iW.attributes) || void 0 === EW || null === (NW = EW.customAttributes) || void 0 === NW ? void 0 : NW.stackKey) && (!0 !== (null === (PW = WW.attributes) || void 0 === PW || null === (LW = PW.customAttributes) || void 0 === LW ? void 0 : LW.unstackable) && !0 !== (null === (cW = iW.attributes) || void 0 === cW || null === (wW = cW.customAttributes) || void 0 === wW ? void 0 : wW.unstackable)))
+  38894: (CC, DC, lC) => {
+    function oC(CC, DC) {
+      var lC, oC, aC, PC, AC, KC, LC, vC;
+      return CC.name === DC.name && ((null === (lC = CC.attributes) || void 0 === lC || null === (oC = lC.customAttributes) || void 0 === oC ? void 0 : oC.stackKey) === (null === (aC = DC.attributes) || void 0 === aC || null === (PC = aC.customAttributes) || void 0 === PC ? void 0 : PC.stackKey) && (!0 !== (null === (AC = CC.attributes) || void 0 === AC || null === (KC = AC.customAttributes) || void 0 === KC ? void 0 : KC.unstackable) && !0 !== (null === (LC = DC.attributes) || void 0 === LC || null === (vC = LC.customAttributes) || void 0 === vC ? void 0 : vC.unstackable)))
     }
-    OW.d(iW, {
-      c: () => mW
+    lC.d(DC, {
+      c: () => oC
     })
   },
-  5807: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => EW,
-      f: () => NW
+  10813: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => aC,
+      e: () => PC
     });
-    var mW = OW(5766);
-    const EW = "Air",
-      NW = Object.freeze(new mW.h(EW, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
+    var oC = lC(10749);
+    const aC = "Air",
+      PC = Object.freeze(new oC.c(aC, 0, "", null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null, null))
   },
-  38097: (WW, iW, OW) => {
-    function mW(WW) {
-      return WW.includes("Leaf Bed")
+  38996: (CC, DC, lC) => {
+    function oC(CC) {
+      return CC.includes("Leaf Bed")
     }
 
-    function EW(WW) {
-      return / Bed(?: Head)?(?:\||$)/.test(WW) && !mW(WW)
+    function aC(CC) {
+      return / Bed(?: Head)?(?:\||$)/.test(CC) && !oC(CC)
     }
 
-    function NW(WW) {
-      return WW.includes(" Strongbed")
+    function PC(CC) {
+      return CC.includes(" Strongbed")
     }
 
-    function PW(WW) {
-      return mW(WW) || EW(WW) || NW(WW)
+    function AC(CC) {
+      return oC(CC) || aC(CC) || PC(CC)
     }
-    OW.d(iW, {
-      d: () => PW,
-      f: () => mW,
-      j: () => NW,
-      l: () => EW
+    lC.d(DC, {
+      c: () => AC,
+      f: () => oC,
+      g: () => PC,
+      k: () => aC
     })
   },
-  38088: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => wW
+  38991: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => vC
     });
-    var mW = OW(38097),
-      EW = OW(5725);
-    const NW = [],
-      PW = [],
-      LW = [],
-      cW = [];
-    for (const tW of Object.keys(EW.p))(0, mW.f)(tW) ? NW.push(tW) : (0, mW.l)(tW) && PW.push(tW), (0, mW.j)(tW) && LW.push(tW), (tW.includes(" Bed Head") || tW.includes(" Strongbed Head")) && cW.push(tW);
-    const wW = {
-      leafBeds: NW,
-      woolBeds: PW,
-      strongBeds: LW,
-      beds: [...NW, ...PW, ...LW],
-      bedHeads: cW,
+    var oC = lC(38996),
+      aC = lC(10709);
+    const PC = [],
+      AC = [],
+      KC = [],
+      LC = [];
+    for (const bC of Object.keys(aC.n))(0, oC.f)(bC) ? PC.push(bC) : (0, oC.k)(bC) && AC.push(bC), (0, oC.g)(bC) && KC.push(bC), (bC.includes(" Bed Head") || bC.includes(" Strongbed Head")) && LC.push(bC);
+    const vC = {
+      leafBeds: PC,
+      woolBeds: AC,
+      strongBeds: KC,
+      beds: [...PC, ...AC, ...KC],
+      bedHeads: LC,
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  7453: (WW, iW, OW) => {
-    OW.d(iW, {
-      d: () => PW,
-      f: () => EW,
-      g: () => cW,
-      k: () => NW,
-      m: () => wW,
-      p: () => mW,
-      s: () => LW
+  7668: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => AC,
+      d: () => aC,
+      g: () => LC,
+      i: () => PC,
+      j: () => vC,
+      k: () => oC,
+      l: () => KC
     });
-    let mW = function(WW) {
-        return WW[WW.DEFAULT = 0] = "DEFAULT", WW[WW.BOAT = 1] = "BOAT", WW[WW.GLIDER = 2] = "GLIDER", WW[WW.BALLOON = 3] = "BALLOON", WW[WW.SLEEPING = 4] = "SLEEPING", WW[WW.RIDING_MOB = 5] = "RIDING_MOB", WW[WW.CAR = 6] = "CAR", WW[WW.HOVERCRAFT = 7] = "HOVERCRAFT", WW
+    let oC = function(CC) {
+        return CC[CC.DEFAULT = 0] = "DEFAULT", CC[CC.BOAT = 1] = "BOAT", CC[CC.GLIDER = 2] = "GLIDER", CC[CC.BALLOON = 3] = "BALLOON", CC[CC.SLEEPING = 4] = "SLEEPING", CC[CC.RIDING_MOB = 5] = "RIDING_MOB", CC[CC.CAR = 6] = "CAR", CC[CC.HOVERCRAFT = 7] = "HOVERCRAFT", CC
       }({}),
-      EW = function(WW) {
-        return WW[WW.WOOD = 0] = "WOOD", WW[WW.OBSIDIAN = 1] = "OBSIDIAN", WW[WW.SPEED = 2] = "SPEED", WW
+      aC = function(CC) {
+        return CC[CC.WOOD = 0] = "WOOD", CC[CC.OBSIDIAN = 1] = "OBSIDIAN", CC[CC.SPEED = 2] = "SPEED", CC
       }({}),
-      NW = function(WW) {
-        return WW[WW.WOOD = 0] = "WOOD", WW[WW.IRON = 1] = "IRON", WW[WW.GOLD = 2] = "GOLD", WW[WW.DIAMOND = 3] = "DIAMOND", WW
+      PC = function(CC) {
+        return CC[CC.WOOD = 0] = "WOOD", CC[CC.IRON = 1] = "IRON", CC[CC.GOLD = 2] = "GOLD", CC[CC.DIAMOND = 3] = "DIAMOND", CC
       }({}),
-      PW = function(WW) {
-        return WW[WW.YELLOW = 0] = "YELLOW", WW[WW.WHITE = 1] = "WHITE", WW[WW.RED = 2] = "RED", WW[WW.PURPLE = 3] = "PURPLE", WW[WW.PINK = 4] = "PINK", WW[WW.ORANGE = 5] = "ORANGE", WW[WW.MAGENTA = 6] = "MAGENTA", WW[WW.LIME = 7] = "LIME", WW[WW.LIGHT_GRAY = 8] = "LIGHT_GRAY", WW[WW.LIGHT_BLUE = 9] = "LIGHT_BLUE", WW[WW.GREEN = 10] = "GREEN", WW[WW.GRAY = 11] = "GRAY", WW[WW.CYAN = 12] = "CYAN", WW[WW.BROWN = 13] = "BROWN", WW[WW.BLUE = 14] = "BLUE", WW[WW.BLACK = 15] = "BLACK", WW
+      AC = function(CC) {
+        return CC[CC.YELLOW = 0] = "YELLOW", CC[CC.WHITE = 1] = "WHITE", CC[CC.RED = 2] = "RED", CC[CC.PURPLE = 3] = "PURPLE", CC[CC.PINK = 4] = "PINK", CC[CC.ORANGE = 5] = "ORANGE", CC[CC.MAGENTA = 6] = "MAGENTA", CC[CC.LIME = 7] = "LIME", CC[CC.LIGHT_GRAY = 8] = "LIGHT_GRAY", CC[CC.LIGHT_BLUE = 9] = "LIGHT_BLUE", CC[CC.GREEN = 10] = "GREEN", CC[CC.GRAY = 11] = "GRAY", CC[CC.CYAN = 12] = "CYAN", CC[CC.BROWN = 13] = "BROWN", CC[CC.BLUE = 14] = "BLUE", CC[CC.BLACK = 15] = "BLACK", CC
       }({}),
-      LW = function(WW) {
-        return WW[WW.ROTATION_1 = 0] = "ROTATION_1", WW[WW.ROTATION_2 = 1] = "ROTATION_2", WW[WW.ROTATION_3 = 2] = "ROTATION_3", WW[WW.ROTATION_4 = 3] = "ROTATION_4", WW
+      KC = function(CC) {
+        return CC[CC.ROTATION_1 = 0] = "ROTATION_1", CC[CC.ROTATION_2 = 1] = "ROTATION_2", CC[CC.ROTATION_3 = 2] = "ROTATION_3", CC[CC.ROTATION_4 = 3] = "ROTATION_4", CC
       }({}),
-      cW = function(WW) {
-        return WW[WW.KART = 0] = "KART", WW[WW.OFF_ROADER = 1] = "OFF_ROADER", WW[WW.CAR = 2] = "CAR", WW[WW.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", WW[WW.ARMORED_CAR = 4] = "ARMORED_CAR", WW[WW.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", WW[WW.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", WW[WW.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", WW
+      LC = function(CC) {
+        return CC[CC.KART = 0] = "KART", CC[CC.OFF_ROADER = 1] = "OFF_ROADER", CC[CC.CAR = 2] = "CAR", CC[CC.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", CC[CC.ARMORED_CAR = 4] = "ARMORED_CAR", CC[CC.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", CC[CC.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", CC[CC.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", CC
       }({});
-    mW.DEFAULT, mW.BOAT, EW.SPEED, mW.GLIDER, NW.DIAMOND, mW.BALLOON, PW.BLACK, mW.SLEEPING, LW.ROTATION_4, mW.RIDING_MOB, mW.CAR, cW.MOONSTONE_MINING_DRILL, mW.HOVERCRAFT;
-    let wW = function(WW) {
-      return WW[WW.NORMAL = 0] = "NORMAL", WW[WW.GLIDING = 1] = "GLIDING", WW[WW.FLOATING = 2] = "FLOATING", WW
+    oC.DEFAULT, oC.BOAT, aC.SPEED, oC.GLIDER, PC.DIAMOND, oC.BALLOON, AC.BLACK, oC.SLEEPING, KC.ROTATION_4, oC.RIDING_MOB, oC.CAR, LC.MOONSTONE_MINING_DRILL, oC.HOVERCRAFT;
+    let vC = function(CC) {
+      return CC[CC.NORMAL = 0] = "NORMAL", CC[CC.GLIDING = 1] = "GLIDING", CC[CC.FLOATING = 2] = "FLOATING", CC
     }({})
   },
-  35198: () => {}
+  35784: () => {}
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

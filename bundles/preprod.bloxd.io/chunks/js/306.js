@@ -1,1388 +1,573 @@
 export const id = 306;
 export const ids = [306];
 export const modules = {
-  42094: (WW, iW, OW) => {
-    OW.d(iW, {
-      $d: () => Ii,
-      Ac: () => kW,
-      Ad: () => AW,
-      Ae: () => rO,
-      Af: () => FO,
-      Bb: () => pW,
-      Be: () => IO,
-      Bf: () => pO,
-      D: () => Ri,
-      Dc: () => sW,
-      Dd: () => LO,
-      De: () => vO,
-      Eb: () => EO,
-      Ef: () => fO,
-      Fd: () => cO,
-      Fe: () => DO,
-      Ff: () => KO,
-      Gd: () => SW,
-      H: () => qW,
-      Hc: () => ti,
-      Ib: () => mO,
-      Id: () => eW,
-      If: () => UO,
-      J: () => ai,
-      Jc: () => wW,
-      Je: () => gO,
-      Kc: () => Gi,
-      Ke: () => QO,
-      Kf: () => VO,
-      L: () => xW,
-      Le: () => eO,
-      M: () => Ei,
-      Mb: () => li,
-      Md: () => dW,
-      Nd: () => gW,
-      Nf: () => TO,
-      Oc: () => CW,
-      Oe: () => CO,
-      Of: () => SO,
-      P: () => hW,
-      Pd: () => vW,
-      Qb: () => Li,
-      Qc: () => RW,
-      Qe: () => dO,
-      Qf: () => aO,
-      Re: () => qO,
-      S: () => nW,
-      Se: () => BO,
-      Tb: () => EW,
-      Tc: () => ri,
-      Td: () => Ai,
-      Te: () => XO,
-      U: () => HW,
-      Uc: () => mi,
-      Ud: () => cW,
-      Uf: () => MO,
-      Ve: () => Lm,
-      Vf: () => GO,
-      W: () => qi,
-      Wd: () => tW,
-      We: () => JO,
-      Xb: () => UW,
-      Yc: () => Zi,
-      Yf: () => AO,
-      Z: () => lW,
-      Zb: () => ki,
-      Zc: () => JW,
-      Zd: () => ji,
-      Zf: () => jO,
-      _: () => BW,
-      _e: () => uO,
-      ad: () => wi,
-      ae: () => fW,
-      af: () => hO,
-      bc: () => rW,
-      be: () => xi,
-      bf: () => oO,
-      cb: () => cm,
-      cc: () => OO,
-      cd: () => ci,
-      ce: () => zi,
-      de: () => Xi,
-      df: () => nO,
-      e: () => NW,
-      eb: () => iO,
-      fd: () => Oi,
-      fe: () => Wi,
-      g: () => PW,
-      gc: () => uW,
-      gd: () => TW,
-      gf: () => HO,
-      hc: () => FW,
-      hf: () => Pm,
-      ib: () => aW,
-      if: () => im,
-      jd: () => MW,
-      je: () => QW,
-      k: () => YW,
-      kc: () => zW,
-      kd: () => mW,
-      ke: () => XW,
-      le: () => KW,
-      mb: () => Qi,
-      mf: () => mm,
-      n: () => DW,
-      nb: () => WO,
-      nc: () => ii,
-      nd: () => yW,
-      ne: () => ZW,
-      od: () => Pi,
-      oe: () => tO,
-      of: () => Wm,
-      pc: () => bi,
-      q: () => ZO,
-      qb: () => IW,
-      qe: () => Nm,
-      rb: () => Fi,
-      re: () => sO,
-      rf: () => Om,
-      sc: () => GW,
-      sd: () => jW,
-      sf: () => Em,
-      t: () => wO,
-      tb: () => VW,
-      tc: () => oW,
-      tf: () => zO,
-      ue: () => YO,
-      v: () => LW,
-      vb: () => NO,
-      ve: () => RO,
-      vf: () => yO,
-      wc: () => Ni,
-      wd: () => bW,
-      ye: () => bO,
-      z: () => Bi,
-      zb: () => PO,
-      zf: () => kO
+  43001: (CC, DC, lC) => {
+    lC.d(DC, {
+      b: () => wC,
+      d: () => xC,
+      h: () => RC,
+      l: () => EC,
+      m: () => XC,
+      o: () => iC
     });
-    const mW = -2147483648,
-      EW = 12,
-      NW = 12,
-      PW = 4095,
-      LW = {
-        Lifeform: 1,
-        Throwable: 2,
-        Mesh: 3,
-        Audio: 4,
-        Item: 5
-      },
-      cW = {
-        Alive: 1,
-        Crouching: 2,
-        OnGround: 4,
-        InFluid: 8,
-        Spectating: 16,
-        AttemptingBreak: 32,
-        Aiming: 64,
-        FirstPerson: 128,
-        Replay: 256,
-        Breaking: 512,
-        CursorAim: 1024,
-        FreeCam: 2048,
-        ZoomFirstPerson: 4096,
-        JumpHeld: 8192,
-        Flying: 16384,
-        CanFly: 32768,
-        PadSneakToggled: 65536,
-        DropAhead: 131072,
-        FreeCamMoves: 262144
-      },
-      wW = {
-        None: 0,
-        Entity: 1,
-        Open: 2,
-        Close: 3,
-        Milk: 4,
-        Shear: 5,
-        Tame: 6,
-        TameWith: 7,
-        Feed: 8,
-        Ride: 9
-      },
-      tW = {
-        Off: 0,
-        Key: 1,
-        Touch: 2
-      },
-      ZW = {
-        Alive: 16
-      },
-      xW = 32,
-      lW = {
-        Stored: 1,
-        Unloaded: 2,
-        ResetAll: 4
-      },
-      AW = {
-        opacity: 0,
-        zIndex: 1,
-        overlayColour: 2,
-        canAttack: 3,
-        canSee: 4,
-        interactable: 5,
-        interactionPrompt: 6,
-        showDamageAmounts: 7,
-        lockHeadToBody: 8,
-        killfeedColour: 9,
-        meshScaling: 10,
-        colorInLobbyLeaderboard: 11,
-        lobbyLeaderboardValues: 12,
-        lobbyLeaderboardTags: 13,
-        nameTagInfo: 14,
-        hasPriorityNametag: 15,
-        alwaysInInterest: 16,
-        multilineTextBox: 17,
-        ranks: 18,
-        nameColour: 19,
-        hideNameSeed: 20,
-        _leaderboardAround: 21,
-        _invincible: 22,
-        _isAlive: 23,
-        _invisibleEffect: 24,
-        _glowingEffect: 25,
-        _armourReductionSum: 26,
-        _protectionEnchantSum: 27,
-        _receivingDamageMultiplier: 28
-      },
-      bW = 4294967295,
-      jW = 0,
-      UW = 4294967295,
-      kW = 4,
-      sW = 123,
-      MW = -2147483648,
-      KW = {
-        Off: 0,
-        All: 1,
-        Filter: 2
-      },
-      SW = 51,
-      YW = 5,
-      yW = 4294967295,
-      TW = 4294967295,
-      JW = 128,
-      hW = ["Workbench", "Furnace", "Artisan Bench", "Potion Table", "Salvaging Table", "Enchanting Table"],
-      HW = 16,
-      nW = 255,
-      uW = {
-        Off: 0,
-        On: 1,
-        Keep: 2
-      },
-      oW = {
-        AltVeto: 1,
-        AltAction: 2,
-        Click: 3,
-        ChangeBlock: 4,
-        DropItem: 5,
-        Tick: 6,
-        Message: 7,
-        Create: 8,
-        Director: 11
-      },
-      dW = {
-        Hotbar: 256,
-        Drop: 257
-      },
-      eW = {
-        Down: 1,
-        Next: 2,
-        Stack: 4,
-        Repeat: 8
-      },
-      vW = {
-        Rate: 0,
-        Gyro: 1
-      },
-      gW = {
-        Active: 1,
-        JumpHeld: 2,
-        JumpPressed: 4,
-        Running: 8,
-        SprintHeld: 16,
-        SneakHeld: 32,
-        SneakHoldMode: 64,
-        Peek: 128,
-        EndToggle: 256
-      },
-      DW = {
-        Prevent: 0,
-        Allow: 1,
-        PreventPlacement: 2
-      },
-      VW = {
-        None: 0,
-        Pose: 1,
-        FaceMovement: 2,
-        FaceCamera: 3,
-        FaceCursor: 4
-      },
-      pW = {
-        LookPointed: 1,
-        Held: 2
-      },
-      fW = 3,
-      CW = {
-        Synced: 0,
-        ChestOpened: 1,
-        ChestClosed: 2,
-        ChestRefreshed: 3,
-        EnchantingTable: 4,
-        HotbarRequest: 5,
-        Scrolled: 6,
-        NumberKey: 7,
-        DropRequested: 8
-      },
-      XW = {
-        ToggleMenu: 0,
-        EditBoard: 1,
-        EditCodeBlock: 2,
-        ViewCodeBlock: 3,
-        EditCustomLobbyBlock: 4,
-        OpenIronChest: 5,
-        EditNameTag: 6,
-        EditBook: 7,
-        CantChangeBlock: 8,
-        MiddleBarStart: 9,
-        MiddleBarStop: 10,
-        AimingOverlay: 11,
-        BottomMessage: 12,
-        Hitmarker: 13,
-        ShotsLeft: 14,
-        Crosshair: 15,
-        ChargeStage: 16,
-        EmoteWheelClose: 17,
-        BlockMined: 18
-      },
-      BW = {
-        Alt: 1,
-        Up: 2,
-        HasPos: 4,
-        AttackOnly: 8
-      },
-      qW = {
-        Solid: 1,
-        Fluid: 2,
-        PlaceOver: 4
-      },
-      RW = {
-        Stackable: 1
-      },
-      GW = {
-        granule: 1,
-        wood: 2,
-        rock: 3,
-        cuttable: 4
-      },
-      IW = {
-        Detail: 1,
-        RoomForOne: 2
-      },
-      aW = {
-        HaveIngredients: 1,
-        Listed: 2
-      },
-      rW = {
-        HasOpts: 1
-      },
-      zW = {
-        Flat: 0,
-        Chevrons: 1,
-        FurnaceFire: 2,
-        FlatOpaque: 3,
-        FlatOnTop: 4
-      },
-      FW = {
-        Up: 1,
-        Down: 2
-      },
-      QW = {
-        TwoD: 1,
-        Loop: 2
-      },
-      Wi = {
-        StopAfter: 1
-      },
-      ii = {
-        Anchor: 1,
-        Visible: 2,
-        UvOffset: 4,
-        Visibility: 8,
-        Scale: 16
-      },
-      Oi = {
-        Pose: 1,
-        Visible: 2,
-        Clip: 4,
-        Perch: 8
-      },
-      mi = 255,
-      Ei = 65535,
-      Ni = 255,
-      Pi = 65535,
-      Li = ["standing", "sitting", "zombie", "gliding", "driving", "sleeping", "riding"],
-      ci = ["", "Sheared", "Saddled", "Antlers", "skyblockHeldBoss"],
-      wi = ["Box", "BloxdBlock", "Person", "Leaderboard", "ParticleEmitter"],
-      ti = {
-        Bytes: 16,
-        Hidden: 2147483648,
-        Max: 262144
-      },
-      Zi = 4294967295,
-      xi = 4294967295,
-      li = 255,
-      Ai = {
-        PresetNone: 65535,
-        HasBox: 1,
-        Anchored: 1,
-        MaxOpts: 4096,
-        MaxBurst: 2e3,
-        MaxPoints: 512,
-        PointBytes: 16,
-        MaxKey: 1073741823,
-        MaxLiveKeys: 256
-      },
-      bi = {
-        critical: 123
-      },
-      ji = 4294967295,
-      Ui = {
-        BYTES: 4,
-        hZ: (WW, iW) => WW.getUint32(iW + 0, !0)
-      },
-      ki = {
-        BYTES: 12,
-        serverId: (WW, iW) => WW.getInt32(iW + 0, !0),
-        index: (WW, iW) => WW.getUint32(iW + 4, !0),
-        kind: (WW, iW) => WW.getUint16(iW + 8, !0)
-      },
-      si = {
-        BYTES: 20,
-        pos: (WW, iW, OW) => WW.getInt32(iW + 0 + 4 * OW, !0),
-        actual: (WW, iW) => WW.getUint32(iW + 12, !0),
-        dataLen: (WW, iW) => WW.getUint32(iW + 16, !0)
-      },
-      Mi = {
-        BYTES: 20,
-        what: (WW, iW) => WW.getUint8(iW + 0),
-        value: (WW, iW) => WW.getInt16(iW + 2, !0),
-        pos: (WW, iW, OW) => WW.getInt32(iW + 4 + 4 * OW, !0),
-        block: (WW, iW) => WW.getUint32(iW + 16, !0)
-      },
-      Ki = {
-        BYTES: 4,
-        item: (WW, iW) => WW.getUint16(iW + 0, !0),
-        slot: (WW, iW) => WW.getUint8(iW + 2)
-      },
-      Si = {
-        BYTES: 16,
-        target: (WW, iW) => WW.getInt32(iW + 0, !0),
-        damage: (WW, iW) => WW.getFloat32(iW + 4, !0),
-        distance: (WW, iW) => WW.getFloat32(iW + 8, !0),
-        crit: (WW, iW) => WW.getUint8(iW + 12)
-      },
-      Yi = {
-        BYTES: 4,
-        slot: (WW, iW) => WW.getUint16(iW + 0, !0)
-      },
-      yi = {
-        BYTES: 20,
-        what: (WW, iW) => WW.getUint8(iW + 0),
-        value: (WW, iW) => WW.getInt16(iW + 2, !0),
-        pos: (WW, iW, OW) => WW.getInt32(iW + 4 + 4 * OW, !0),
-        block: (WW, iW) => WW.getUint32(iW + 16, !0)
-      },
-      Ti = {
-        BYTES: 12,
-        serverId: (WW, iW) => WW.getInt32(iW + 0, !0),
-        index: (WW, iW) => WW.getUint32(iW + 4, !0),
-        what: (WW, iW) => WW.getUint16(iW + 8, !0)
-      },
-      Ji = {
-        BYTES: 24,
-        cx: (WW, iW) => WW.getInt32(iW + 0, !0),
-        cy: (WW, iW) => WW.getInt32(iW + 4, !0),
-        cz: (WW, iW) => WW.getInt32(iW + 8, !0),
-        slot: (WW, iW) => WW.getUint32(iW + 12, !0),
-        generation: (WW, iW) => WW.getUint32(iW + 16, !0),
-        flags: (WW, iW) => WW.getUint32(iW + 20, !0)
-      },
-      Hi = {
-        BYTES: 44,
-        pos: (WW, iW, OW) => WW.getFloat64(iW + 0 + 8 * OW, !0),
-        sound: (WW, iW) => WW.getUint16(iW + 24, !0),
-        flags: (WW, iW) => WW.getUint16(iW + 26, !0),
-        handle: (WW, iW) => WW.getUint32(iW + 28, !0),
-        volume: (WW, iW) => WW.getFloat32(iW + 32, !0),
-        rate: (WW, iW) => WW.getFloat32(iW + 36, !0),
-        refDist: (WW, iW) => WW.getFloat32(iW + 40, !0)
-      },
-      ni = {
-        BYTES: 28,
-        pos: (WW, iW, OW) => WW.getFloat64(iW + 0 + 8 * OW, !0),
-        handle: (WW, iW) => WW.getUint32(iW + 24, !0)
-      },
-      ui = {
-        BYTES: 16,
-        handle: (WW, iW) => WW.getUint32(iW + 0, !0),
-        volume: (WW, iW) => WW.getFloat32(iW + 4, !0),
-        rate: (WW, iW) => WW.getFloat32(iW + 8, !0),
-        refDist: (WW, iW) => WW.getFloat32(iW + 12, !0)
-      },
-      oi = {
-        BYTES: 12,
-        handle: (WW, iW) => WW.getUint32(iW + 0, !0),
-        to: (WW, iW) => WW.getFloat32(iW + 4, !0),
-        ms: (WW, iW) => WW.getUint16(iW + 8, !0),
-        flags: (WW, iW) => WW.getUint16(iW + 10, !0)
-      },
-      di = {
-        BYTES: 4,
-        handle: (WW, iW) => WW.getUint32(iW + 0, !0)
-      },
-      ei = {
-        BYTES: 8,
-        reason: (WW, iW) => WW.getUint8(iW + 0),
-        code: (WW, iW) => WW.getUint8(iW + 1),
-        version: (WW, iW) => WW.getUint32(iW + 4, !0)
-      },
-      vi = {
-        BYTES: 4,
-        key: (WW, iW) => WW.getUint8(iW + 0),
-        tag: (WW, iW) => WW.getUint8(iW + 1)
-      },
-      gi = {
-        BYTES: 16,
-        save: (WW, iW) => WW.getUint32(iW + 0, !0),
-        index: (WW, iW) => WW.getUint32(iW + 4, !0),
-        ptr: (WW, iW) => WW.getUint32(iW + 8, !0),
-        len: (WW, iW) => WW.getUint32(iW + 12, !0)
-      },
-      Di = {
-        BYTES: 16,
-        save: (WW, iW) => WW.getUint32(iW + 0, !0),
-        kind: (WW, iW) => WW.getUint8(iW + 4),
-        parts: (WW, iW) => WW.getUint32(iW + 8, !0),
-        bytes: (WW, iW) => WW.getUint32(iW + 12, !0)
-      },
-      Vi = {
-        BYTES: 4,
-        totalTicks: (WW, iW) => WW.getUint32(iW + 0, !0)
-      },
-      fi = {
-        BYTES: 24,
-        what: (WW, iW) => WW.getUint8(iW + 0),
-        int: (WW, iW) => WW.getInt32(iW + 4, !0),
-        x: (WW, iW) => WW.getFloat64(iW + 8, !0),
-        y: (WW, iW) => WW.getFloat64(iW + 16, !0)
-      },
-      Ci = {
-        BYTES: 8,
-        what: (WW, iW) => WW.getUint8(iW + 0),
-        kind: (WW, iW) => WW.getUint8(iW + 1),
-        save: (WW, iW) => WW.getUint32(iW + 4, !0)
-      },
-      Xi = {
-        BYTES: 4,
-        tP: (WW, iW) => WW.getUint16(iW + 0, !0)
-      },
-      Bi = {
-        BYTES: 360,
-        eye: (WW, iW, OW) => WW.getFloat64(iW + 0 + 8 * OW, !0),
-        localPos: (WW, iW, OW) => WW.getFloat64(iW + 24 + 8 * OW, !0),
-        biW: (WW, iW, OW) => WW.getFloat64(iW + 48 + 8 * OW, !0),
-        viewProj: (WW, iW, OW) => WW.getFloat32(iW + 72 + 4 * OW, !0),
-        origin: (WW, iW, OW) => WW.getInt32(iW + 136 + 4 * OW, !0),
-        heading: (WW, iW) => WW.getFloat32(iW + 148, !0),
-        pitch: (WW, iW) => WW.getFloat32(iW + 152, !0),
-        tanHalfFovX: (WW, iW) => WW.getFloat32(iW + 156, !0),
-        tanHalfFovY: (WW, iW) => WW.getFloat32(iW + 160, !0),
-        viewportCss: (WW, iW, OW) => WW.getFloat32(iW + 164 + 4 * OW, !0),
-        localVel: (WW, iW, OW) => WW.getFloat32(iW + 172 + 4 * OW, !0),
-        actionDir: (WW, iW, OW) => WW.getFloat32(iW + 184 + 4 * OW, !0),
-        localId: (WW, iW) => WW.getInt32(iW + 196, !0),
-        playerFlags: (WW, iW) => WW.getUint32(iW + 200, !0),
-        targetBlock: (WW, iW, OW) => WW.getInt32(iW + 204 + 4 * OW, !0),
-        targetAdjacent: (WW, iW, OW) => WW.getInt32(iW + 216 + 4 * OW, !0),
-        targetBlockId: (WW, iW) => WW.getUint32(iW + 228, !0),
-        targetNormal: (WW, iW, OW) => WW.getInt8(iW + 232 + 1 * OW),
-        targetFlags: (WW, iW) => WW.getUint8(iW + 235),
-        pickedEntity: (WW, iW) => WW.getInt32(iW + 236, !0),
-        breakingPos: (WW, iW, OW) => WW.getInt32(iW + 240 + 4 * OW, !0),
-        breakingProgress: (WW, iW) => WW.getFloat32(iW + 252, !0),
-        nS: (WW, iW) => WW.getUint16(iW + 256, !0),
-        selectedSlot: (WW, iW) => WW.getUint8(iW + 258),
-        heldFlags: (WW, iW) => WW.getUint8(iW + 259),
-        heldAttrVersion: (WW, iW) => WW.getUint32(iW + 260, !0),
-        inventoryVersion: (WW, iW) => WW.getUint32(iW + 264, !0),
-        effectsVersion: (WW, iW) => WW.getUint32(iW + 268, !0),
-        entitiesVersion: (WW, iW) => WW.getUint32(iW + 272, !0),
-        entRenderPtr: (WW, iW) => WW.getUint32(iW + 276, !0),
-        entCapacity: (WW, iW) => WW.getUint32(iW + 280, !0),
-        frameMs: (WW, iW) => WW.getFloat32(iW + 284, !0),
-        fps: (WW, iW) => WW.getFloat32(iW + 288, !0),
-        entVisPtr: (WW, iW) => WW.getUint32(iW + 292, !0),
-        momentumFrac: (WW, iW) => WW.getFloat32(iW + 296, !0),
-        chunkSlotsPtr: (WW, iW) => WW.getUint32(iW + 300, !0),
-        chunkSlotsLen: (WW, iW) => WW.getUint32(iW + 304, !0),
-        walkThroughPtr: (WW, iW) => WW.getUint32(iW + 308, !0),
-        walkThroughLen: (WW, iW) => WW.getUint32(iW + 312, !0),
-        audioViewPtr: (WW, iW) => WW.getUint32(iW + 316, !0),
-        inventoryViewPtr: (WW, iW) => WW.getUint32(iW + 320, !0),
-        eventOverflowGen: (WW, iW) => WW.getUint32(iW + 324, !0),
-        eventOverflowMask: (WW, iW) => WW.getUint32(iW + 328, !0),
-        promptEntity: (WW, iW) => WW.getInt32(iW + 332, !0),
-        replayViewPtr: (WW, iW) => WW.getUint32(iW + 336, !0),
-        slotIcon: (WW, iW) => WW.getUint32(iW + 340, !0),
-        localDeaths: (WW, iW) => WW.getUint32(iW + 344, !0),
-        cameraFar: (WW, iW) => WW.getFloat32(iW + 348, !0),
-        gliderBoostFuel: (WW, iW) => WW.getUint32(iW + 352, !0),
-        interactLabel: (WW, iW) => WW.getUint16(iW + 356, !0),
-        interactIcon: (WW, iW) => WW.getUint16(iW + 358, !0)
-      },
-      qi = {
-        BYTES: 16,
-        voxelsPtr: (WW, iW) => WW.getUint32(iW + 0, !0),
-        version: (WW, iW) => WW.getUint32(iW + 4, !0),
-        generation: (WW, iW) => WW.getUint32(iW + 8, !0),
-        BL: (WW, iW) => WW.getUint32(iW + 12, !0)
-      },
-      Ri = {
-        BYTES: 56,
-        listener: (WW, iW, OW) => WW.getFloat64(iW + 0 + 8 * OW, !0),
-        forward: (WW, iW, OW) => WW.getFloat32(iW + 24 + 4 * OW, !0),
-        up: (WW, iW, OW) => WW.getFloat32(iW + 36 + 4 * OW, !0),
-        dropped: (WW, iW) => WW.getUint32(iW + 48, !0),
-        unfollowed: (WW, iW) => WW.getUint32(iW + 52, !0)
-      },
-      Gi = {
-        BYTES: 8,
-        item: (WW, iW) => WW.getUint16(iW + 0, !0),
-        amount: (WW, iW) => WW.getUint16(iW + 2, !0),
-        attrVersion: (WW, iW) => WW.getUint32(iW + 4, !0)
-      },
-      Ii = {
-        BYTES: 76,
-        version: (WW, iW) => WW.getUint32(iW + 0, !0),
-        state: (WW, iW) => WW.getUint8(iW + 4),
-        cameraMode: (WW, iW) => WW.getUint8(iW + 5),
-        hZ: (WW, iW) => WW.getUint32(iW + 8, !0),
-        totalTicks: (WW, iW) => WW.getUint32(iW + 12, !0),
-        speed: (WW, iW) => WW.getFloat32(iW + 16, !0),
-        markIn: (WW, iW) => WW.getUint32(iW + 20, !0),
-        markOut: (WW, iW) => WW.getUint32(iW + 24, !0),
-        editVersion: (WW, iW) => WW.getUint32(iW + 28, !0),
-        drops: (WW, iW, OW) => WW.getUint32(iW + 32 + 4 * OW, !0)
-      },
-      ai = {
-        BYTES: 6,
-        flags: (WW, iW) => WW.getUint8(iW + 0),
-        harvestType: (WW, iW) => WW.getUint8(iW + 1),
-        harvestLevel: (WW, iW) => WW.getUint8(iW + 2),
-        attachedTop: (WW, iW) => WW.getUint16(iW + 4, !0)
-      },
-      ri = {
-        BYTES: 3,
-        flags: (WW, iW) => WW.getUint8(iW + 0),
-        harvests: (WW, iW) => WW.getUint8(iW + 1),
-        level: (WW, iW) => WW.getUint8(iW + 2)
-      },
-      zi = {
-        BYTES: 12,
-        item: (WW, iW) => WW.getUint32(iW + 0, !0),
-        amount: (WW, iW) => WW.getFloat64(iW + 4, !0)
-      },
-      Fi = {
-        BYTES: 16,
-        recipes: (WW, iW) => WW.getUint32(iW + 0, !0),
-        ingredients: (WW, iW) => WW.getUint32(iW + 4, !0),
-        craftAllTimes: (WW, iW) => WW.getUint32(iW + 8, !0),
-        flags: (WW, iW) => WW.getUint32(iW + 12, !0)
-      },
-      Qi = {
-        BYTES: 10,
-        item: (WW, iW) => WW.getUint16(iW + 0, !0),
-        recipe: (WW, iW) => WW.getUint16(iW + 2, !0),
-        produces: (WW, iW) => WW.getUint16(iW + 4, !0),
-        requires: (WW, iW) => WW.getUint16(iW + 6, !0),
-        flags: (WW, iW) => WW.getUint8(iW + 8)
-      },
-      WO = {
-        BYTES: 4,
-        amount: (WW, iW) => WW.getUint16(iW + 0, !0),
-        items: (WW, iW) => WW.getUint16(iW + 2, !0)
-      },
-      iO = {
-        BYTES: 8,
-        amount: (WW, iW) => WW.getUint32(iW + 0, !0),
-        item: (WW, iW) => WW.getUint16(iW + 4, !0),
-        from: (WW, iW) => WW.getUint16(iW + 6, !0)
-      },
-      OO = {
-        BYTES: 16,
-        serverId: (WW, iW) => WW.getInt32(iW + 0, !0),
-        len: (WW, iW) => WW.getUint32(iW + 4, !0),
-        kind: (WW, iW) => WW.getUint16(iW + 8, !0),
-        variation: (WW, iW) => WW.getUint16(iW + 10, !0),
-        pose: (WW, iW) => WW.getUint8(iW + 12),
-        meta: (WW, iW) => WW.getUint8(iW + 13),
-        mesh: (WW, iW) => WW.getUint8(iW + 14),
-        flags: (WW, iW) => WW.getUint8(iW + 15)
-      },
-      mO = {
-        BYTES: 56,
-        terrainOpaque: (WW, iW) => WW.getUint32(iW + 0, !0),
-        terrainTransparent: (WW, iW) => WW.getUint32(iW + 4, !0),
-        terrainPack: (WW, iW) => WW.getUint32(iW + 8, !0),
-        earthSky: (WW, iW) => WW.getUint32(iW + 12, !0),
-        skyMeshes: (WW, iW) => WW.getUint32(iW + 16, !0),
-        regular: (WW, iW) => WW.getUint32(iW + 20, !0),
-        thin: (WW, iW) => WW.getUint32(iW + 24, !0),
-        line: (WW, iW) => WW.getUint32(iW + 28, !0),
-        text: (WW, iW) => WW.getUint32(iW + 32, !0),
-        particles: (WW, iW) => WW.getUint32(iW + 36, !0),
-        terrainParts: (WW, iW) => WW.getUint32(iW + 40, !0),
-        terrainCompiling: (WW, iW) => WW.getUint32(iW + 44, !0),
-        ringCopiesMax: (WW, iW) => WW.getUint32(iW + 48, !0),
-        ringBusyWrites: (WW, iW) => WW.getUint32(iW + 52, !0)
-      },
-      EO = {
-        BYTES: 16,
-        fov: (WW, iW) => WW.getFloat32(iW + 0, !0),
-        baseFov: (WW, iW) => WW.getFloat32(iW + 4, !0),
-        aspect: (WW, iW) => WW.getFloat32(iW + 8, !0),
-        bodyHeading: (WW, iW) => WW.getFloat32(iW + 12, !0)
-      },
-      NO = {
-        BYTES: 32,
-        eye: (WW, iW, OW) => WW.getFloat64(iW + 0 + 8 * OW, !0),
-        heading: (WW, iW) => WW.getFloat32(iW + 24, !0),
-        pitch: (WW, iW) => WW.getFloat32(iW + 28, !0)
-      },
-      PO = {
-        BYTES: 48,
-        feet: (WW, iW, OW) => WW.getFloat64(iW + 0 + 8 * OW, !0),
-        eyeHeight: (WW, iW) => WW.getFloat32(iW + 24, !0),
-        heading: (WW, iW) => WW.getFloat32(iW + 28, !0),
-        headingIsDrawn: (WW, iW) => WW.getUint32(iW + 32, !0),
-        pitch: (WW, iW) => WW.getFloat32(iW + 36, !0),
-        lookHeading: (WW, iW) => WW.getFloat32(iW + 40, !0)
-      },
-      LO = 32,
-      cO = 63,
-      wO = {
-        TickEnd: 32,
-        EntitySpawned: 33,
-        EntityDespawned: 34,
-        ChangeBlockFail: 39,
-        ChangeBlockFailEnd: 46,
-        InventoryEvent: 48,
-        HeldItemChanged: 49,
-        ShotDamage: 50,
-        EnchantOffer: 51,
-        UiEvent: 52,
-        EntityInfoChanged: 53,
-        ChunkSlot: 55,
-        PlaySound: 40,
-        SoundPos: 41,
-        SoundSet: 42,
-        SoundFade: 43,
-        SoundStop: 44,
-        SoundReset: 45,
-        ReplayFailed: 56,
-        ReplayOption: 57,
-        ReplayFilePart: 58,
-        ReplayFileReady: 59,
-        ReplayOpened: 60,
-        ReplayUiEvent: 61,
-        RecorderEvent: 62
-      };
-
-    function tO(WW, iW, OW, mW, EW) {
-      var NW, PW, LW, cW, wW, tW, ZW, xW, lW, AW, bW, jW, UW, kW, sW, MW, KW, SW, YW, yW, TW, JW, hW, HW, nW;
-      switch (WW) {
-        case 32:
-          return 4 === mW && (null === (NW = EW.tickEnd) || void 0 === NW || NW.call(EW, Ui.hZ(iW, OW)), !0);
-        case 33:
-          return 12 === mW && (null === (PW = EW.entitySpawned) || void 0 === PW || PW.call(EW, ki.serverId(iW, OW), ki.index(iW, OW), ki.kind(iW, OW)), !0);
-        case 34:
-          return 12 === mW && (null === (LW = EW.entityDespawned) || void 0 === LW || LW.call(EW, ki.serverId(iW, OW), ki.index(iW, OW), ki.kind(iW, OW)), !0);
-        case 39:
-          return !(mW < 20) && (null === (cW = EW.changeBlockFail) || void 0 === cW || cW.call(EW, si.pos(iW, OW, 0), si.pos(iW, OW, 1), si.pos(iW, OW, 2), si.actual(iW, OW), si.dataLen(iW, OW), OW + 20, mW - 20), !0);
-        case 46:
-          return 0 === mW && (null === (wW = EW.changeBlockFailEnd) || void 0 === wW || wW.call(EW), !0);
-        case 48:
-          return 20 === mW && (null === (tW = EW.inventoryEvent) || void 0 === tW || tW.call(EW, Mi.what(iW, OW), Mi.value(iW, OW), Mi.pos(iW, OW, 0), Mi.pos(iW, OW, 1), Mi.pos(iW, OW, 2), Mi.block(iW, OW)), !0);
-        case 49:
-          return 4 === mW && (null === (ZW = EW.heldItemChanged) || void 0 === ZW || ZW.call(EW, Ki.item(iW, OW), Ki.slot(iW, OW)), !0);
-        case 50:
-          return 16 === mW && (null === (xW = EW.shotDamage) || void 0 === xW || xW.call(EW, Si.target(iW, OW), Si.damage(iW, OW), Si.distance(iW, OW), Si.crit(iW, OW)), !0);
-        case 51:
-          return !(mW < 4) && (null === (lW = EW.enchantOffer) || void 0 === lW || lW.call(EW, Yi.slot(iW, OW), OW + 4, mW - 4), !0);
-        case 52:
-          return !(mW < 20) && (null === (AW = EW.uiEvent) || void 0 === AW || AW.call(EW, yi.what(iW, OW), yi.value(iW, OW), yi.pos(iW, OW, 0), yi.pos(iW, OW, 1), yi.pos(iW, OW, 2), yi.block(iW, OW), OW + 20, mW - 20), !0);
-        case 53:
-          return 12 === mW && (null === (bW = EW.entityInfoChanged) || void 0 === bW || bW.call(EW, Ti.serverId(iW, OW), Ti.index(iW, OW), Ti.what(iW, OW)), !0);
-        case 55:
-          return 24 === mW && (null === (jW = EW.chunkSlot) || void 0 === jW || jW.call(EW, Ji.cx(iW, OW), Ji.cy(iW, OW), Ji.cz(iW, OW), Ji.slot(iW, OW), Ji.generation(iW, OW), Ji.flags(iW, OW)), !0);
-        case 40:
-          return 44 === mW && (null === (UW = EW.playSound) || void 0 === UW || UW.call(EW, Hi.pos(iW, OW, 0), Hi.pos(iW, OW, 1), Hi.pos(iW, OW, 2), Hi.sound(iW, OW), Hi.flags(iW, OW), Hi.handle(iW, OW), Hi.volume(iW, OW), Hi.rate(iW, OW), Hi.refDist(iW, OW)), !0);
-        case 41:
-          return 28 === mW && (null === (kW = EW.soundPos) || void 0 === kW || kW.call(EW, ni.pos(iW, OW, 0), ni.pos(iW, OW, 1), ni.pos(iW, OW, 2), ni.handle(iW, OW)), !0);
-        case 42:
-          return 16 === mW && (null === (sW = EW.soundSet) || void 0 === sW || sW.call(EW, ui.handle(iW, OW), ui.volume(iW, OW), ui.rate(iW, OW), ui.refDist(iW, OW)), !0);
-        case 43:
-          return 12 === mW && (null === (MW = EW.soundFade) || void 0 === MW || MW.call(EW, oi.handle(iW, OW), oi.to(iW, OW), oi.ms(iW, OW), oi.flags(iW, OW)), !0);
-        case 44:
-          return 4 === mW && (null === (KW = EW.soundStop) || void 0 === KW || KW.call(EW, di.handle(iW, OW)), !0);
-        case 45:
-          return 0 === mW && (null === (SW = EW.soundReset) || void 0 === SW || SW.call(EW), !0);
-        case 56:
-          return 8 === mW && (null === (YW = EW.replayFailed) || void 0 === YW || YW.call(EW, ei.reason(iW, OW), ei.code(iW, OW), ei.version(iW, OW)), !0);
-        case 57:
-          return !(mW < 4) && (null === (yW = EW.replayOption) || void 0 === yW || yW.call(EW, vi.key(iW, OW), vi.tag(iW, OW), OW + 4, mW - 4), !0);
-        case 58:
-          return 16 === mW && (null === (TW = EW.replayFilePart) || void 0 === TW || TW.call(EW, gi.save(iW, OW), gi.index(iW, OW), gi.ptr(iW, OW), gi.len(iW, OW)), !0);
-        case 59:
-          return 16 === mW && (null === (JW = EW.replayFileReady) || void 0 === JW || JW.call(EW, Di.save(iW, OW), Di.kind(iW, OW), Di.parts(iW, OW), Di.bytes(iW, OW)), !0);
-        case 60:
-          return !(mW < 4) && (null === (hW = EW.replayOpened) || void 0 === hW || hW.call(EW, Vi.totalTicks(iW, OW), OW + 4, mW - 4), !0);
-        case 61:
-          return !(mW < 24) && (null === (HW = EW.replayUiEvent) || void 0 === HW || HW.call(EW, fi.what(iW, OW), fi.int(iW, OW), fi.x(iW, OW), fi.y(iW, OW), OW + 24, mW - 24), !0);
-        case 62:
-          return 8 === mW && (null === (nW = EW.recorderEvent) || void 0 === nW || nW.call(EW, Ci.what(iW, OW), Ci.kind(iW, OW), Ci.save(iW, OW)), !0);
-        default:
-          return !1
-      }
-    }
-    const ZO = {
-      SetChunkAddDistance: 2,
-      WatchEntityInfo: 66,
-      EventResync: 67,
-      WatchPromptPick: 68,
-      SetLocalDbId: 69,
-      SetAltVeto: 128,
-      EnchantOfferRequest: 130,
-      ClearPickupDelay: 131,
-      SyncOpMarker: 132,
-      SetHooks: 133,
-      SetPublicLobby: 144,
-      ClickCodeBlock: 145,
-      Send: 256,
-      Leave: 257,
-      SetPaused: 258,
-      ParticleBurst: 320,
-      ParticleStart: 321,
-      ParticleUpdate: 322,
-      ParticleStop: 323,
-      ParticleEmitPoints: 324,
-      ParticleStopAll: 325,
-      InstancePool: 384,
-      InstanceCommit: 385,
-      GameMeshCreate: 386,
-      GameMeshSet: 387,
-      GameMeshDispose: 388,
-      SetNametagOffset: 389,
-      SetFacingTolerance: 390,
-      SetGroundArrowStyle: 391,
-      InstancePoolDispose: 392,
-      MobModel: 393,
-      MobModelSet: 394,
-      MobModelDispose: 398,
-      CosmeticModel: 399,
-      ThirdPersonFor: 448,
-      FreecamMove: 450,
-      ScriptedRelease: 451,
-      SetZoom: 452,
-      SwapZoom: 453,
-      FreecamCmd: 454,
-      SecondCentres: 455,
-      SetCameraFar: 456,
-      HighlightCell: 457,
-      RecorderOption: 530,
-      RecorderFlyingText: 531,
-      RecorderPlayerKilled: 532,
-      RecorderKillfeed: 533,
-      Respawn: 576,
-      BindCustomButtonKeys: 577,
-      PressCustomButton: 578,
-      PadMove: 579
+    var oC = lC(42557),
+      aC = lC(42644),
+      PC = lC(39144),
+      AC = lC(42704),
+      KC = lC(43006),
+      LC = lC(42892),
+      vC = lC(42594),
+      bC = lC(42890),
+      cC = lC(39165),
+      hC = lC(42880),
+      kC = lC(42873),
+      QC = lC(42902),
+      rC = lC(39182);
+    const yC = {
+      effect: null,
+      subMesh: null
     };
-    let xO = new Uint8Array(0);
-
-    function lO(WW) {
-      return xO.buffer !== WW.buffer && (xO = new Uint8Array(WW.buffer)), xO
-    }
-
-    function AO(WW, iW, OW) {
-      const mW = WW.kZ(66, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint8(mW + 0, OW), !0
-    }
-
-    function bO(WW, iW, OW) {
-      const mW = WW.kZ(67, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint32(mW + 0, OW, !0), !0
-    }
-
-    function jO(WW, iW, OW) {
-      const mW = WW.kZ(68, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint8(mW + 0, OW), !0
-    }
-
-    function UO(WW, iW, OW, mW) {
-      const EW = WW.kZ(69, iW, 4 + mW.length);
-      if (EW < 0) return !1;
-      const NW = WW.view;
-      return NW.setUint8(EW + 0, OW), lO(NW).set(mW, NW.byteOffset + EW + 4), !0
-    }
-
-    function kO(WW, iW, OW, mW, EW) {
-      const NW = WW.kZ(128, iW, 4 + EW.length);
-      if (NW < 0) return !1;
-      const PW = WW.view;
-      return PW.setUint8(NW + 0, OW), PW.setUint16(NW + 2, mW, !0), lO(PW).set(EW, PW.byteOffset + NW + 4), !0
-    }
-
-    function sO(WW, iW, OW) {
-      const mW = WW.kZ(131, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setInt32(mW + 0, OW, !0), !0
-    }
-
-    function MO(WW, iW, OW) {
-      const mW = WW.kZ(132, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint32(mW + 0, OW, !0), !0
-    }
-
-    function KO(WW, iW, OW) {
-      const mW = WW.kZ(133, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint32(mW + 0, OW, !0), !0
-    }
-
-    function SO(WW, iW, OW) {
-      const mW = WW.kZ(144, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint8(mW + 0, OW), !0
-    }
-
-    function YO(WW, iW, OW, mW, EW) {
-      const NW = WW.kZ(145, iW, 12);
-      if (NW < 0) return !1;
-      const PW = WW.view;
-      return PW.setInt32(NW + 0, OW, !0), PW.setInt32(NW + 4, mW, !0), PW.setInt32(NW + 8, EW, !0), !0
-    }
-
-    function yO(WW, iW, OW, mW) {
-      const EW = WW.kZ(256, iW, 4 + mW.length);
-      if (EW < 0) return !1;
-      const NW = WW.view;
-      return NW.setUint16(EW + 0, OW, !0), lO(NW).set(mW, NW.byteOffset + EW + 4), !0
-    }
-
-    function TO(WW, iW, OW) {
-      const mW = WW.kZ(258, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint8(mW + 0, OW), !0
-    }
-
-    function JO(WW, iW, OW, mW, EW, NW, PW, LW, cW) {
-      const wW = WW.kZ(320, iW, 48 + cW.length);
-      if (wW < 0) return !1;
-      const tW = WW.view;
-      tW.setUint32(wW + 0, OW, !0), tW.setUint16(wW + 4, mW, !0), tW.setUint16(wW + 6, EW, !0), tW.setUint32(wW + 8, NW, !0);
-      for (let ZW = 0; ZW < 3; ZW++) tW.setFloat64(wW + 12 + 8 * ZW, PW[ZW], !0);
-      for (let ZW = 0; ZW < 3; ZW++) tW.setFloat32(wW + 36 + 4 * ZW, LW[ZW], !0);
-      return lO(tW).set(cW, tW.byteOffset + wW + 48), !0
-    }
-
-    function hO(WW, iW, OW, mW, EW, NW, PW, LW, cW) {
-      const wW = WW.kZ(321, iW, 48 + cW.length);
-      if (wW < 0) return !1;
-      const tW = WW.view;
-      tW.setUint32(wW + 0, OW, !0), tW.setInt32(wW + 4, mW, !0), tW.setUint16(wW + 8, EW, !0), tW.setUint16(wW + 10, NW, !0);
-      for (let ZW = 0; ZW < 3; ZW++) tW.setFloat64(wW + 12 + 8 * ZW, PW[ZW], !0);
-      for (let ZW = 0; ZW < 3; ZW++) tW.setFloat32(wW + 36 + 4 * ZW, LW[ZW], !0);
-      return lO(tW).set(cW, tW.byteOffset + wW + 48), !0
-    }
-
-    function HO(WW, iW, OW, mW, EW, NW, PW) {
-      const LW = WW.kZ(322, iW, 44 + PW.length);
-      if (LW < 0) return !1;
-      const cW = WW.view;
-      cW.setUint32(LW + 0, OW, !0), cW.setUint32(LW + 4, mW, !0);
-      for (let wW = 0; wW < 3; wW++) cW.setFloat64(LW + 8 + 8 * wW, EW[wW], !0);
-      for (let wW = 0; wW < 3; wW++) cW.setFloat32(LW + 32 + 4 * wW, NW[wW], !0);
-      return lO(cW).set(PW, cW.byteOffset + LW + 44), !0
-    }
-
-    function nO(WW, iW, OW) {
-      const mW = WW.kZ(323, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint32(mW + 0, OW, !0), !0
-    }
-
-    function uO(WW, iW, OW, mW, EW, NW) {
-      const PW = WW.kZ(324, iW, 32 + NW.length);
-      if (PW < 0) return !1;
-      const LW = WW.view;
-      LW.setUint32(PW + 0, OW, !0), LW.setUint32(PW + 4, mW, !0);
-      for (let cW = 0; cW < 3; cW++) LW.setFloat64(PW + 8 + 8 * cW, EW[cW], !0);
-      return lO(LW).set(NW, LW.byteOffset + PW + 32), !0
-    }
-
-    function oO(WW, iW) {
-      return !(WW.kZ(325, iW, 0) < 0)
-    }
-
-    function dO(WW, iW, OW, mW, EW, NW) {
-      const PW = WW.kZ(384, iW, 16);
-      if (PW < 0) return !1;
-      const LW = WW.view;
-      return LW.setUint32(PW + 0, OW, !0), LW.setUint32(PW + 4, mW, !0), LW.setFloat32(PW + 8, EW, !0), LW.setFloat32(PW + 12, NW, !0), !0
-    }
-
-    function eO(WW, iW, OW, mW, EW, NW, PW) {
-      const LW = WW.kZ(385, iW, 36 + PW.length);
-      if (LW < 0) return !1;
-      const cW = WW.view;
-      cW.setUint32(LW + 0, OW, !0), cW.setUint32(LW + 4, mW, !0);
-      for (let wW = 0; wW < 3; wW++) cW.setFloat64(LW + 8 + 8 * wW, EW[wW], !0);
-      return cW.setUint32(LW + 32, NW, !0), lO(cW).set(PW, cW.byteOffset + LW + 36), !0
-    }
-
-    function vO(WW, iW, OW, mW, EW, NW, PW, LW, cW) {
-      const wW = WW.kZ(386, iW, 56 + cW.length);
-      if (wW < 0) return !1;
-      const tW = WW.view;
-      tW.setUint32(wW + 0, OW, !0), tW.setUint8(wW + 4, mW);
-      for (let ZW = 0; ZW < 4; ZW++) tW.setFloat32(wW + 8 + 4 * ZW, EW[ZW], !0);
-      for (let ZW = 0; ZW < 3; ZW++) tW.setFloat64(wW + 24 + 8 * ZW, NW[ZW], !0);
-      return tW.setUint32(wW + 48, PW, !0), tW.setUint32(wW + 52, LW, !0), lO(tW).set(cW, tW.byteOffset + wW + 56), !0
-    }
-
-    function gO(WW, iW, OW, mW, EW, NW, PW, LW, cW) {
-      const wW = WW.kZ(387, iW, 56);
-      if (wW < 0) return !1;
-      const tW = WW.view;
-      tW.setUint32(wW + 0, OW, !0), tW.setUint16(wW + 4, mW, !0), tW.setUint8(wW + 6, EW);
-      for (let ZW = 0; ZW < 3; ZW++) tW.setFloat64(wW + 8 + 8 * ZW, NW[ZW], !0);
-      for (let ZW = 0; ZW < 2; ZW++) tW.setFloat32(wW + 32 + 4 * ZW, PW[ZW], !0);
-      tW.setFloat32(wW + 40, LW, !0);
-      for (let ZW = 0; ZW < 3; ZW++) tW.setFloat32(wW + 44 + 4 * ZW, cW[ZW], !0);
-      return !0
-    }
-
-    function DO(WW, iW, OW) {
-      const mW = WW.kZ(388, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint32(mW + 0, OW, !0), !0
-    }
-
-    function VO(WW, iW, OW, mW) {
-      const EW = WW.kZ(389, iW, 8);
-      if (EW < 0) return !1;
-      const NW = WW.view;
-      return NW.setInt32(EW + 0, OW, !0), NW.setFloat32(EW + 4, mW, !0), !0
-    }
-
-    function pO(WW, iW, OW, mW) {
-      const EW = WW.kZ(390, iW, 8);
-      if (EW < 0) return !1;
-      const NW = WW.view;
-      return NW.setInt32(EW + 0, OW, !0), NW.setFloat32(EW + 4, mW, !0), !0
-    }
-
-    function fO(WW, iW, OW, mW, EW, NW) {
-      const PW = WW.kZ(391, iW, 12);
-      if (PW < 0) return !1;
-      const LW = WW.view;
-      return LW.setFloat32(PW + 0, OW, !0), LW.setFloat32(PW + 4, mW, !0), LW.setUint8(PW + 8, EW), LW.setUint8(PW + 9, NW), !0
-    }
-
-    function CO(WW, iW, OW) {
-      const mW = WW.kZ(392, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint32(mW + 0, OW, !0), !0
-    }
-
-    function XO(WW, iW, OW, mW, EW) {
-      const NW = WW.kZ(393, iW, 12);
-      if (NW < 0) return !1;
-      const PW = WW.view;
-      return PW.setUint32(NW + 0, OW, !0), PW.setUint16(NW + 4, mW, !0), PW.setFloat32(NW + 8, EW, !0), !0
-    }
-
-    function BO(WW, iW, OW, mW, EW, NW, PW, LW, cW, wW, tW, ZW) {
-      const xW = WW.kZ(394, iW, 56 + ZW.length);
-      if (xW < 0) return !1;
-      const lW = WW.view;
-      lW.setUint32(xW + 0, OW, !0), lW.setUint16(xW + 4, mW, !0), lW.setUint8(xW + 6, EW), lW.setUint8(xW + 7, NW);
-      for (let AW = 0; AW < 3; AW++) lW.setFloat64(xW + 8 + 8 * AW, PW[AW], !0);
-      lW.setFloat32(xW + 32, LW, !0), lW.setInt32(xW + 36, cW, !0);
-      for (let AW = 0; AW < 3; AW++) lW.setFloat32(xW + 40 + 4 * AW, wW[AW], !0);
-      return lW.setFloat32(xW + 52, tW, !0), lO(lW).set(ZW, lW.byteOffset + xW + 56), !0
-    }
-
-    function qO(WW, iW, OW) {
-      const mW = WW.kZ(398, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setUint32(mW + 0, OW, !0), !0
-    }
-
-    function RO(WW, iW, OW, mW, EW) {
-      const NW = WW.kZ(399, iW, 12);
-      if (NW < 0) return !1;
-      const PW = WW.view;
-      return PW.setUint32(NW + 0, OW, !0), PW.setUint32(NW + 4, mW, !0), PW.setFloat32(NW + 8, EW, !0), !0
-    }
-
-    function GO(WW, iW, OW) {
-      const mW = WW.kZ(448, iW, 4);
-      if (mW < 0) return !1;
-      return WW.view.setFloat32(mW + 0, OW, !0), !0
-    }
-
-    function IO(WW, iW, OW, mW) {
-      const EW = WW.kZ(450, iW, 12);
-      if (EW < 0) return !1;
-      const NW = WW.view;
-      for (let PW = 0; PW < 2; PW++) NW.setFloat32(EW + 0 + 4 * PW, OW[PW], !0);
-      return NW.setUint8(EW + 8, mW), !0
-    }
-
-    function aO(WW, iW, OW, mW) {
-      const EW = WW.kZ(452, iW, 8);
-      if (EW < 0) return !1;
-      const NW = WW.view;
-      return NW.setFloat32(EW + 0, OW, !0), NW.setUint8(EW + 4, mW), !0
-    }
-
-    function rO(WW, iW, OW, mW, EW) {
-      const NW = WW.kZ(454, iW, 4);
-      if (NW < 0) return !1;
-      const PW = WW.view;
-      return PW.setUint8(NW + 0, OW), PW.setUint8(NW + 1, mW), PW.setUint8(NW + 2, EW), !0
-    }
-
-    function zO(WW, iW, OW, mW) {
-      const EW = WW.kZ(455, iW, 40);
-      if (EW < 0) return !1;
-      const NW = WW.view;
-      for (let PW = 0; PW < 9; PW++) NW.setInt32(EW + 0 + 4 * PW, OW[PW], !0);
-      return NW.setUint32(EW + 36, mW, !0), !0
-    }
-
-    function FO(WW, iW, OW, mW) {
-      const EW = WW.kZ(456, iW, 8);
-      if (EW < 0) return !1;
-      const NW = WW.view;
-      return NW.setFloat32(EW + 0, OW, !0), NW.setUint8(EW + 4, mW), !0
-    }
-
-    function QO(WW, iW, OW, mW, EW) {
-      const NW = WW.kZ(457, iW, 16);
-      if (NW < 0) return !1;
-      const PW = WW.view;
-      for (let LW = 0; LW < 3; LW++) PW.setInt32(NW + 0 + 4 * LW, OW[LW], !0);
-      for (let LW = 0; LW < 3; LW++) PW.setInt8(NW + 12 + 1 * LW, mW[LW]);
-      return PW.setUint8(NW + 15, EW), !0
-    }
-
-    function Wm(WW, iW, OW, mW) {
-      const EW = WW.kZ(530, iW, 4 + mW.length);
-      if (EW < 0) return !1;
-      const NW = WW.view;
-      return NW.setUint8(EW + 0, OW), lO(NW).set(mW, NW.byteOffset + EW + 4), !0
-    }
-
-    function im(WW, iW, OW, mW, EW, NW) {
-      const PW = WW.kZ(531, iW, 12 + NW.length);
-      if (PW < 0) return !1;
-      const LW = WW.view;
-      return LW.setFloat32(PW + 0, OW, !0), LW.setFloat32(PW + 4, mW, !0), LW.setUint32(PW + 8, EW, !0), lO(LW).set(NW, LW.byteOffset + PW + 12), !0
-    }
-
-    function Om(WW, iW, OW, mW, EW, NW) {
-      const PW = WW.kZ(532, iW, 12 + NW.length);
-      if (PW < 0) return !1;
-      const LW = WW.view;
-      return LW.setInt32(PW + 0, OW, !0), LW.setInt32(PW + 4, mW, !0), LW.setUint32(PW + 8, EW, !0), lO(LW).set(NW, LW.byteOffset + PW + 12), !0
-    }
-
-    function mm(WW, iW, OW, mW, EW) {
-      const NW = WW.kZ(533, iW, 8 + EW.length);
-      if (NW < 0) return !1;
-      const PW = WW.view;
-      return PW.setInt32(NW + 0, OW, !0), PW.setInt32(NW + 4, mW, !0), lO(PW).set(EW, PW.byteOffset + NW + 8), !0
-    }
-
-    function Em(WW, iW) {
-      return !(WW.kZ(576, iW, 0) < 0)
-    }
-
-    function Nm(WW, iW, OW, mW, EW, NW) {
-      const PW = WW.kZ(577, iW, 36 + NW.length);
-      if (PW < 0) return !1;
-      const LW = WW.view;
-      LW.setUint8(PW + 0, OW);
-      for (let cW = 0; cW < 16; cW++) LW.setUint8(PW + 4 + 1 * cW, mW[cW]);
-      for (let cW = 0; cW < 16; cW++) LW.setUint8(PW + 20 + 1 * cW, EW[cW]);
-      return lO(LW).set(NW, LW.byteOffset + PW + 36), !0
-    }
-
-    function Pm(WW, iW, OW, mW) {
-      const EW = WW.kZ(578, iW, 4 + mW.length);
-      if (EW < 0) return !1;
-      const NW = WW.view;
-      return NW.setUint8(EW + 0, OW), lO(NW).set(mW, NW.byteOffset + EW + 4), !0
-    }
-
-    function Lm(WW, iW, OW, mW, EW, NW, PW, LW) {
-      const cW = WW.kZ(579, iW, 36);
-      if (cW < 0) return !1;
-      const wW = WW.view;
-      return wW.setFloat64(cW + 0, OW, !0), wW.setFloat64(cW + 8, mW, !0), wW.setFloat64(cW + 16, EW, !0), wW.setFloat64(cW + 24, NW, !0), wW.setUint16(cW + 32, PW, !0), wW.setUint8(cW + 34, LW), !0
-    }
-    class cm {
-      constructor(WW, iW) {
-        this.core = WW, this.afterCall = iW
+    class iC extends bC.b {
+      constructor(CC, DC, lC) {
+        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+        super(CC, DC, !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4]), this._textures = {}, this._internalTextures = {}, this._textureArrays = {}, this._externalTextures = {}, this._floats = {}, this._ints = {}, this._uints = {}, this._floatsArrays = {}, this._colors3 = {}, this._colors3Arrays = {}, this._colors4 = {}, this._colors4Arrays = {}, this._vectors2 = {}, this._vectors3 = {}, this._vectors4 = {}, this._quaternions = {}, this._quaternionsArrays = {}, this._matrices = {}, this._matrixArrays = {}, this._matrices3x3 = {}, this._matrices2x2 = {}, this._vectors2Arrays = {}, this._vectors3Arrays = {}, this._vectors4Arrays = {}, this._uniformBuffers = {}, this._textureSamplers = {}, this._storageBuffers = {}, this._cachedWorldViewMatrix = new PC.d, this._cachedWorldViewProjectionMatrix = new PC.d, this._multiview = !1, this._vertexPullingMetadata = null, this._materialHelperNeedsPreviousMatrices = !1, this._shaderPath = lC, this._options = {
+          needAlphaBlending: !1,
+          needAlphaTesting: !1,
+          attributes: ["position", "normal", "uv"],
+          uniforms: ["worldViewProjection"],
+          uniformBuffers: [],
+          samplers: [],
+          externalTextures: [],
+          samplerObjects: [],
+          storageBuffers: [],
+          defines: [],
+          useClipPlane: !1,
+          ...oC
+        }
       }
-      canModify(WW, iW, OW) {
-        const mW = this.core.bPW(WW, iW, OW);
-        return this.afterCall(), mW
+      get shaderPath() {
+        return this._shaderPath
       }
-      terrainBlocked(WW, iW, OW, mW, EW) {
-        const NW = this.core.wLW(WW, iW, OW, mW, EW);
-        return this.afterCall(), NW
+      set shaderPath(CC) {
+        this._shaderPath = CC
       }
-      xH(WW, iW, OW, mW) {
-        const EW = this.core.Jl(WW, iW, OW, mW);
-        return this.afterCall(), EW
+      get options() {
+        return this._options
       }
-      blockData(WW, iW, OW) {
-        const mW = this.core.lPW(WW, iW, OW);
-        return this.afterCall(), mW
+      get isMultiview() {
+        return this._multiview
       }
-      cameraSweep(WW, iW, OW, mW, EW, NW, PW) {
-        const LW = this.core.jNW(WW, iW, OW, mW, EW, NW, PW);
-        return this.afterCall(), LW
+      getClassName() {
+        return "ShaderMaterial"
       }
-      hasServerTarget(WW) {
-        const iW = this.core.nPW(WW);
-        return this.afterCall(), iW
+      needAlphaBlending() {
+        return this.alpha < 1 || this._options.needAlphaBlending
       }
-      entityInteractable(WW) {
-        const iW = this.core.YPW(WW);
-        return this.afterCall(), iW
+      needAlphaTesting() {
+        return this._options.needAlphaTesting
       }
-      entityCrouching(WW) {
-        const iW = this.core.SPW(WW);
-        return this.afterCall(), iW
+      _checkUniform(CC) {
+        -1 === this._options.uniforms.indexOf(CC) && this._options.uniforms.push(CC)
       }
-      entityDrawn(WW) {
-        const iW = this.core.KNW(WW);
-        return this.afterCall(), iW
+      setTexture(CC, DC) {
+        return -1 === this._options.samplers.indexOf(CC) && this._options.samplers.push(CC), this._textures[CC] = DC, this
       }
-      predictServerPosition(WW, iW, OW, mW) {
-        const EW = this.core.XPW(WW, iW, OW, mW);
-        return this.afterCall(), EW
+      setInternalTexture(CC, DC) {
+        return -1 === this._options.samplers.indexOf(CC) && this._options.samplers.push(CC), this._internalTextures[CC] = DC, this
       }
-      setOtherEntitySetting(WW, iW, OW) {
-        const mW = this.core.MNW(WW, iW, OW);
-        return this.afterCall(), mW
+      removeTexture(CC) {
+        delete this._textures[CC]
       }
-      entityInfoBatch(WW) {
-        const iW = this.core.yNW(WW);
-        return this.afterCall(), iW
+      setTextureArray(CC, DC) {
+        return -1 === this._options.samplers.indexOf(CC) && this._options.samplers.push(CC), this._checkUniform(CC), this._textureArrays[CC] = DC, this
       }
-      entityName(WW) {
-        const iW = this.core.yPW(WW);
-        return this.afterCall(), iW
+      setExternalTexture(CC, DC) {
+        return -1 === this._options.externalTextures.indexOf(CC) && this._options.externalTextures.push(CC), this._externalTextures[CC] = DC, this
       }
-      hasEffect(WW, iW) {
-        const OW = this.core.HPW(WW, iW);
-        return this.afterCall(), OW
+      setFloat(CC, DC) {
+        return this._checkUniform(CC), this._floats[CC] = DC, this
       }
-      scratchPtr() {
-        const WW = this.core.xNW();
-        return this.afterCall(), WW
+      setInt(CC, DC) {
+        return this._checkUniform(CC), this._ints[CC] = DC, this
       }
-      invSwap(WW, iW) {
-        const OW = this.core.DPW(WW, iW);
-        return this.afterCall(), OW
+      setUInt(CC, DC) {
+        return this._checkUniform(CC), this._uints[CC] = DC, this
       }
-      invMove(WW, iW, OW) {
-        const mW = this.core.dPW(WW, iW, OW);
-        return this.afterCall(), mW
+      setFloats(CC, DC) {
+        return this._checkUniform(CC), this._floatsArrays[CC] = DC, this
       }
-      invQuickMove(WW, iW, OW, mW) {
-        const EW = this.core.ePW(WW, iW, OW, mW);
-        return this.afterCall(), EW
+      setColor3(CC, DC) {
+        return this._checkUniform(CC), this._colors3[CC] = DC, this
       }
-      invRemove(WW, iW, OW) {
-        const mW = this.core.vPW(WW, iW, OW);
-        return this.afterCall(), mW
+      setColor3Array(CC, DC) {
+        return this._checkUniform(CC), this._colors3Arrays[CC] = DC.reduce(((CC, DC) => (CC.push(DC.r, DC.g, DC.b), CC)), []), this
       }
-      invEnchant(WW, iW, OW, mW, EW) {
-        const NW = this.core.oPW(WW, iW, OW, mW, EW);
-        return this.afterCall(), NW
+      setColor4(CC, DC) {
+        return this._checkUniform(CC), this._colors4[CC] = DC, this
       }
-      craft(WW, iW, OW) {
-        const mW = this.core.craft(WW, iW, OW);
-        return this.afterCall(), mW
+      setColor4Array(CC, DC) {
+        return this._checkUniform(CC), this._colors4Arrays[CC] = DC.reduce(((CC, DC) => (CC.push(DC.r, DC.g, DC.b, DC.a), CC)), []), this
       }
-      salvage(WW, iW, OW) {
-        const mW = this.core.salvage(WW, iW, OW);
-        return this.afterCall(), mW
+      setVector2(CC, DC) {
+        return this._checkUniform(CC), this._vectors2[CC] = DC, this
       }
-      selectSlot(WW) {
-        const iW = this.core.IPW(WW);
-        return this.afterCall(), iW
+      setVector3(CC, DC) {
+        return this._checkUniform(CC), this._vectors3[CC] = DC, this
       }
-      closeChest() {
-        const WW = this.core.jPW();
-        return this.afterCall(), WW
+      setVector4(CC, DC) {
+        return this._checkUniform(CC), this._vectors4[CC] = DC, this
       }
-      itemAttributesBatch(WW) {
-        const iW = this.core.YNW(WW);
-        return this.afterCall(), iW
+      setQuaternion(CC, DC) {
+        return this._checkUniform(CC), this._quaternions[CC] = DC, this
       }
-      itemNames() {
-        const WW = this.core.vJ();
-        return this.afterCall(), WW
+      setQuaternionArray(CC, DC) {
+        return this._checkUniform(CC), this._quaternionsArrays[CC] = DC.reduce(((CC, DC) => (DC.toArray(CC, CC.length), CC)), []), this
       }
-      blockProps() {
-        const WW = this.core.APW();
-        return this.afterCall(), WW
+      setMatrix(CC, DC) {
+        return this._checkUniform(CC), this._matrices[CC] = DC, this
       }
-      itemProps() {
-        const WW = this.core.VPW();
-        return this.afterCall(), WW
+      setMatrices(CC, DC) {
+        this._checkUniform(CC);
+        const lC = new Float32Array(16 * DC.length);
+        for (let oC = 0; oC < DC.length; oC++) {
+          DC[oC].copyToArray(lC, 16 * oC)
+        }
+        return this._matrixArrays[CC] = lC, this
       }
-      salvageRecipe(WW) {
-        const iW = this.core.JNW(WW);
-        return this.afterCall(), iW
+      setMatrix3x3(CC, DC) {
+        return this._checkUniform(CC), this._matrices3x3[CC] = DC, this
       }
-      craftingView(WW, iW, OW) {
-        const mW = this.core.SNW(WW, iW, OW);
-        return this.afterCall(), mW
+      setMatrix2x2(CC, DC) {
+        return this._checkUniform(CC), this._matrices2x2[CC] = DC, this
       }
-      directorView() {
-        const WW = this.core.ANW();
-        return this.afterCall(), WW
+      setArray2(CC, DC) {
+        return this._checkUniform(CC), this._vectors2Arrays[CC] = DC, this
       }
-      directorDefaultPose() {
-        const WW = this.core.UNW();
-        return this.afterCall(), WW
+      setArray3(CC, DC) {
+        return this._checkUniform(CC), this._vectors3Arrays[CC] = DC, this
       }
-      directorEntity(WW) {
-        const iW = this.core.bNW(WW);
-        return this.afterCall(), iW
+      setArray4(CC, DC) {
+        return this._checkUniform(CC), this._vectors4Arrays[CC] = DC, this
       }
-      directorPose(WW, iW, OW, mW, EW, NW) {
-        const PW = this.core.kNW(WW, iW, OW, mW, EW, NW);
-        return this.afterCall(), PW
+      setUniformBuffer(CC, DC) {
+        return -1 === this._options.uniformBuffers.indexOf(CC) && this._options.uniformBuffers.push(CC), this._uniformBuffers[CC] = DC, this
       }
-      passTimings(WW) {
-        const iW = this.core.CPW(WW);
-        return this.afterCall(), iW
+      setTextureSampler(CC, DC) {
+        return -1 === this._options.samplerObjects.indexOf(CC) && this._options.samplerObjects.push(CC), this._textureSamplers[CC] = DC, this
       }
-      drawCensus() {
-        const WW = this.core.MPW();
-        return this.afterCall(), WW
+      setStorageBuffer(CC, DC) {
+        return -1 === this._options.storageBuffers.indexOf(CC) && this._options.storageBuffers.push(CC), this._storageBuffers[CC] = DC, this
       }
+      setDefine(CC, DC) {
+        const lC = CC.trimEnd() + " ",
+          oC = this.options.defines.findIndex((DC => DC === CC || DC.startsWith(lC)));
+        return oC >= 0 && this.options.defines.splice(oC, 1), ("boolean" !== typeof DC || DC) && this.options.defines.push(lC + DC), this
+      }
+      isReadyForSubMesh(CC, DC, lC) {
+        return this.isReady(CC, lC, DC)
+      }
+      isReady(CC, DC, lC) {
+        const oC = lC && this._storeEffectOnSubMeshes;
+        if (this.isFrozen) {
+          const CC = oC ? lC._drawWrapper : this._drawWrapper;
+          if (CC.effect && CC._wasPreviouslyReady && CC._wasPreviouslyUsingInstances === DC) return !0
+        }
+        const PC = this.YV(),
+          KC = PC.eQ(),
+          vC = [],
+          bC = [];
+        let cC = null,
+          rC = this._shaderPath,
+          iC = this._options.uniforms,
+          XC = this._options.uniformBuffers,
+          RC = this._options.samplers;
+        KC.getCaps().multiview && PC.activeCamera && PC.activeCamera.outputRenderTarget && PC.activeCamera.outputRenderTarget.getViewCount() > 1 && (this._multiview = !0, vC.push("#define MULTIVIEW"), -1 !== iC.indexOf("viewProjection") && -1 === iC.indexOf("viewProjectionR") && iC.push("viewProjectionR"));
+        for (let aC = 0; aC < this._options.defines.length; aC++) {
+          const CC = 0 === this._options.defines[aC].indexOf("#define") ? this._options.defines[aC] : `#define ${this._options.defines[aC]}`;
+          vC.push(CC)
+        }
+        for (let aC = 0; aC < this._options.attributes.length; aC++) bC.push(this._options.attributes[aC]);
+        if (CC && CC.isVerticesDataPresent(AC.l.ColorKind) && (-1 === bC.indexOf(AC.l.ColorKind) && bC.push(AC.l.ColorKind), vC.push("#define VERTEXCOLOR")), DC && (vC.push("#define INSTANCES"), (0, kC.vb)(bC, this._materialHelperNeedsPreviousMatrices), CC?.hasThinInstances && (vC.push("#define THIN_INSTANCES"), CC && CC.isVerticesDataPresent(AC.l.ColorInstanceKind) && (bC.push(AC.l.ColorInstanceKind), vC.push("#define INSTANCESCOLOR")))), CC && CC.useBones && CC.computeBonesUsingShaders && CC.skeleton) {
+          bC.push(AC.l.MatricesIndicesKind), bC.push(AC.l.MatricesWeightsKind), CC.numBoneInfluencers > 4 && (bC.push(AC.l.MatricesIndicesExtraKind), bC.push(AC.l.MatricesWeightsExtraKind));
+          const DC = CC.skeleton;
+          vC.push("#define NUM_BONE_INFLUENCERS " + CC.numBoneInfluencers), cC = new LC.b, cC.addCPUSkinningFallback(0, CC), DC.isUsingTextureForMatrices ? (vC.push("#define BONETEXTURE"), -1 === iC.indexOf("boneTextureInfo") && iC.push("boneTextureInfo"), -1 === this._options.samplers.indexOf("boneSampler") && this._options.samplers.push("boneSampler")) : (vC.push("#define BonesPerMesh " + (DC.bones.length + 1)), -1 === iC.indexOf("mBones") && iC.push("mBones"))
+        } else vC.push("#define NUM_BONE_INFLUENCERS 0");
+        let EC = 0;
+        const xC = CC ? CC.morphTargetManager : null;
+        if (xC) {
+          const DC = -1 !== vC.indexOf("#define UV1"),
+            lC = -1 !== vC.indexOf("#define UV2"),
+            oC = -1 !== vC.indexOf("#define TANGENT"),
+            aC = -1 !== vC.indexOf("#define NORMAL"),
+            PC = -1 !== vC.indexOf("#define VERTEXCOLOR");
+          EC = (0, kC.S)(xC, vC, bC, CC, !0, aC, oC, DC, lC, PC), xC.isUsingTextureForTargets && (-1 === iC.indexOf("morphTargetTextureIndices") && iC.push("morphTargetTextureIndices"), -1 === this._options.samplers.indexOf("morphTargets") && this._options.samplers.push("morphTargets")), EC > 0 && (iC = iC.slice(), iC.push("morphTargetInfluences"), iC.push("morphTargetCount"), iC.push("morphTargetTextureInfo"), iC.push("morphTargetTextureIndices"))
+        } else vC.push("#define NUM_MORPH_INFLUENCERS 0");
+        if (CC) {
+          const lC = CC.bakedVertexAnimationManager;
+          lC && lC.isEnabled && (vC.push("#define BAKED_VERTEX_ANIMATION_TEXTURE"), -1 === iC.indexOf("bakedVertexAnimationSettings") && iC.push("bakedVertexAnimationSettings"), -1 === iC.indexOf("bakedVertexAnimationTextureSizeInverted") && iC.push("bakedVertexAnimationTextureSizeInverted"), -1 === iC.indexOf("bakedVertexAnimationTime") && iC.push("bakedVertexAnimationTime"), -1 === this._options.samplers.indexOf("bakedVertexAnimationTexture") && this._options.samplers.push("bakedVertexAnimationTexture"), DC && bC.push("bakedVertexAnimationSettingsInstanced"))
+        }
+        for (const aC in this._textures)
+          if (!this._textures[aC].isReady()) return !1;
+        for (const aC in this._internalTextures)
+          if (!this._internalTextures[aC].isReady) return !1;
+        CC && this.needAlphaTestingForMesh(CC) && vC.push("#define ALPHATEST"), !1 !== this._options.useClipPlane && ((0, hC.b)(iC), (0, hC.f)(this, PC, vC)), PC.fogEnabled && CC?.applyFog && PC.fogMode !== aC.e.FOGMODE_NONE && (vC.push("#define FOG"), -1 === iC.indexOf("view") && iC.push("view"), -1 === iC.indexOf("vFogInfos") && iC.push("vFogInfos"), -1 === iC.indexOf("vFogColor") && iC.push("vFogColor")), this._useLogarithmicDepth && (vC.push("#define LOGARITHMICDEPTH"), -1 === iC.indexOf("logarithmicDepthConstant") && iC.push("logarithmicDepthConstant"));
+        const nC = lC ? lC.getRenderingMesh() : CC;
+        if (nC && this.useVertexPulling) {
+          const CC = nC.geometry;
+          CC && (this._vertexPullingMetadata = (0, QC.h)(CC), this._vertexPullingMetadata && this._vertexPullingMetadata.forEach(((CC, DC) => {
+            iC.push(`vp_${DC}_info`)
+          }))), vC.push("#define USE_VERTEX_PULLING");
+          const DC = nC.geometry?.getIndexBuffer();
+          DC && !nC.isUnIndexed && (vC.push("#define VERTEX_PULLING_USE_INDEX_BUFFER"), DC.is32Bits && vC.push("#define VERTEX_PULLING_INDEX_BUFFER_32BITS"))
+        }
+        this.customShaderNameResolve && (iC = iC.slice(), XC = XC.slice(), RC = RC.slice(), rC = this.customShaderNameResolve(this.name, iC, XC, RC, vC, bC));
+        const wC = oC ? lC._getDrawWrapper(void 0, !0) : this._drawWrapper,
+          uC = wC?.effect ?? null,
+          jC = wC?.defines ?? null,
+          SC = vC.join("\n");
+        let BC = uC;
+        return jC !== SC && (BC = KC.createEffect(rC, {
+          attributes: bC,
+          uniformsNames: iC,
+          uniformBuffersNames: XC,
+          samplers: RC,
+          defines: SC,
+          fallbacks: cC,
+          onCompiled: this.onCompiled,
+          onError: this.onError,
+          indexParameters: {
+            maxSimultaneousMorphTargets: EC
+          },
+          shaderLanguage: this._options.shaderLanguage,
+          extraInitializationsAsync: this._options.extraInitializationsAsync
+        }, KC), oC ? lC.setEffect(BC, SC, this._materialContext) : wC && wC.setEffect(BC, SC), this._onEffectCreatedObservable && (yC.effect = BC, yC.subMesh = lC ?? CC?.PU[0] ?? null, this._onEffectCreatedObservable.notifyObservers(yC))), wC._wasPreviouslyUsingInstances = !!DC, !!BC?.isReady() && (uC !== BC && PC.resetCachedMaterial(), wC._wasPreviouslyReady = !0, !0)
+      }
+      bindOnlyWorldMatrix(CC, DC) {
+        const lC = DC ?? this.getEffect();
+        if (!lC) return;
+        const oC = this._options.uniforms; - 1 !== oC.indexOf("world") && lC.setMatrix("world", CC);
+        const aC = this.YV(); - 1 !== oC.indexOf("worldView") && (CC.multiplyToRef(aC.getViewMatrix(), this._cachedWorldViewMatrix), lC.setMatrix("worldView", this._cachedWorldViewMatrix)), -1 !== oC.indexOf("worldViewProjection") && (CC.multiplyToRef(aC.getTransformMatrix(), this._cachedWorldViewProjectionMatrix), lC.setMatrix("worldViewProjection", this._cachedWorldViewProjectionMatrix)), -1 !== oC.indexOf("view") && lC.setMatrix("view", aC.getViewMatrix())
+      }
+      bindForSubMesh(CC, DC, lC) {
+        this.bind(CC, DC, lC._drawWrapperOverride?.effect, lC)
+      }
+      bind(CC, DC, lC, oC) {
+        const aC = oC && this._storeEffectOnSubMeshes,
+          PC = lC ?? (aC ? oC.effect : this.getEffect());
+        if (!PC) return;
+        const AC = this.YV();
+        this._activeEffect = PC, this.bindOnlyWorldMatrix(CC, lC);
+        const KC = this._options.uniformBuffers;
+        let LC = !1;
+        if (PC && KC && KC.length > 0 && AC.eQ().supportsUniformBuffers)
+          for (let bC = 0; bC < KC.length; ++bC) {
+            switch (KC[bC]) {
+              case "Mesh":
+                DC && (DC.getMeshUniformBuffer().bindToEffect(PC, "Mesh"), DC.transferToEffect(CC));
+                break;
+              case "Scene":
+                (0, kC.z)(PC, AC.getSceneUniformBuffer()), AC.finalizeSceneUbo(), LC = !0
+            }
+          }
+        const vC = DC && aC ? this._mustRebind(AC, PC, oC, DC.visibility) : AC.getCachedMaterial() !== this;
+        if (PC && vC) {
+          let CC;
+          for (CC in LC || -1 === this._options.uniforms.indexOf("view") || PC.setMatrix("view", AC.getViewMatrix()), LC || -1 === this._options.uniforms.indexOf("projection") || PC.setMatrix("projection", AC.getProjectionMatrix()), LC || -1 === this._options.uniforms.indexOf("viewProjection") || (PC.setMatrix("viewProjection", AC.getTransformMatrix()), this._multiview && PC.setMatrix("viewProjectionR", AC._transformMatrixR)), AC.activeCamera && -1 !== this._options.uniforms.indexOf("cameraPosition") && PC.setVector3("cameraPosition", AC.activeCamera.globalPosition), (0, kC.f)(DC, PC), (0, hC.c)(PC, this, AC), this._vertexPullingMetadata && (0, QC.d)(PC, this._vertexPullingMetadata), this._useLogarithmicDepth && (0, kC.u)(aC ? oC.materialDefines : PC.defines, PC, AC), DC && (0, kC.i)(AC, DC, PC), this._textures) PC.setTexture(CC, this._textures[CC]);
+          for (CC in this._internalTextures) PC._bindTexture(CC, this._internalTextures[CC]);
+          for (CC in this._textureArrays) PC.setTextureArray(CC, this._textureArrays[CC]);
+          for (CC in this._ints) PC.setInt(CC, this._ints[CC]);
+          for (CC in this._uints) PC.setUInt(CC, this._uints[CC]);
+          for (CC in this._floats) PC.setFloat(CC, this._floats[CC]);
+          for (CC in this._floatsArrays) PC.setArray(CC, this._floatsArrays[CC]);
+          for (CC in this._colors3) PC.setColor3(CC, this._colors3[CC]);
+          for (CC in this._colors3Arrays) PC.setArray3(CC, this._colors3Arrays[CC]);
+          for (CC in this._colors4) {
+            const DC = this._colors4[CC];
+            PC.setFloat4(CC, DC.r, DC.g, DC.b, DC.a)
+          }
+          for (CC in this._colors4Arrays) PC.setArray4(CC, this._colors4Arrays[CC]);
+          for (CC in this._vectors2) PC.setVector2(CC, this._vectors2[CC]);
+          for (CC in this._vectors3) PC.setVector3(CC, this._vectors3[CC]);
+          for (CC in this._vectors4) PC.setVector4(CC, this._vectors4[CC]);
+          for (CC in this._quaternions) PC.setQuaternion(CC, this._quaternions[CC]);
+          for (CC in this._matrices) PC.setMatrix(CC, this._matrices[CC]);
+          for (CC in this._matrixArrays) PC.setMatrices(CC, this._matrixArrays[CC]);
+          for (CC in this._matrices3x3) PC.setMatrix3x3(CC, this._matrices3x3[CC]);
+          for (CC in this._matrices2x2) PC.setMatrix2x2(CC, this._matrices2x2[CC]);
+          for (CC in this._vectors2Arrays) PC.setArray2(CC, this._vectors2Arrays[CC]);
+          for (CC in this._vectors3Arrays) PC.setArray3(CC, this._vectors3Arrays[CC]);
+          for (CC in this._vectors4Arrays) PC.setArray4(CC, this._vectors4Arrays[CC]);
+          for (CC in this._quaternionsArrays) PC.setArray4(CC, this._quaternionsArrays[CC]);
+          for (CC in this._uniformBuffers) {
+            const DC = this._uniformBuffers[CC].getBuffer();
+            DC && PC.bindUniformBuffer(DC, CC)
+          }
+          const lC = AC.eQ(),
+            KC = lC.setExternalTexture;
+          if (KC)
+            for (CC in this._externalTextures) KC.call(lC, CC, this._externalTextures[CC]);
+          const vC = lC.setTextureSampler;
+          if (vC)
+            for (CC in this._textureSamplers) vC.call(lC, CC, this._textureSamplers[CC]);
+          const bC = lC.setStorageBuffer;
+          if (bC)
+            for (CC in this._storageBuffers) bC.call(lC, CC, this._storageBuffers[CC])
+        }
+        if (PC && DC && (vC || !this.isFrozen)) {
+          (0, kC.v)(DC, PC), DC.morphTargetManager && DC.morphTargetManager.isUsingTextureForTargets && DC.morphTargetManager._bind(PC);
+          const CC = DC.bakedVertexAnimationManager;
+          if (CC && CC.isEnabled) {
+            const CC = aC ? oC._drawWrapper : this._drawWrapper;
+            DC.bakedVertexAnimationManager?.bind(PC, !!CC._wasPreviouslyUsingInstances)
+          }
+        }
+        this._afterBind(DC, PC, oC)
+      }
+      getActiveTextures() {
+        const CC = super.getActiveTextures();
+        for (const DC in this._textures) CC.push(this._textures[DC]);
+        for (const DC in this._textureArrays) {
+          const lC = this._textureArrays[DC];
+          for (let DC = 0; DC < lC.length; DC++) CC.push(lC[DC])
+        }
+        return CC
+      }
+      hasTexture(CC) {
+        if (super.hasTexture(CC)) return !0;
+        for (const lC in this._textures)
+          if (this._textures[lC] === CC) return !0;
+        const DC = CC.getInternalTexture();
+        for (const lC in this._internalTextures)
+          if (this._internalTextures[lC] === DC) return !0;
+        for (const lC in this._textureArrays) {
+          const DC = this._textureArrays[lC];
+          for (let lC = 0; lC < DC.length; lC++)
+            if (DC[lC] === CC) return !0
+        }
+        return !1
+      }
+      clone(CC) {
+        const DC = oC.e.Clone((() => new iC(CC, this.YV(), this._shaderPath, this._options, this._storeEffectOnSubMeshes)), this);
+        DC.name = CC, DC.id = CC, "object" === typeof DC._shaderPath && (DC._shaderPath = {
+          ...DC._shaderPath
+        }), this._options = {
+          ...this._options
+        };
+        const lC = Object.keys(this._options);
+        for (const oC of lC) {
+          const CC = this._options[oC];
+          Array.isArray(CC) && (this._options[oC] = CC.slice(0))
+        }
+        this.stencil.copyTo(DC.stencil);
+        for (const oC in this._textures) DC.setTexture(oC, this._textures[oC]);
+        for (const oC in this._internalTextures) DC.setInternalTexture(oC, this._internalTextures[oC]);
+        for (const oC in this._textureArrays) DC.setTextureArray(oC, this._textureArrays[oC]);
+        for (const oC in this._externalTextures) DC.setExternalTexture(oC, this._externalTextures[oC]);
+        for (const oC in this._ints) DC.setInt(oC, this._ints[oC]);
+        for (const oC in this._uints) DC.setUInt(oC, this._uints[oC]);
+        for (const oC in this._floats) DC.setFloat(oC, this._floats[oC]);
+        for (const oC in this._floatsArrays) DC.setFloats(oC, this._floatsArrays[oC]);
+        for (const oC in this._colors3) DC.setColor3(oC, this._colors3[oC]);
+        for (const oC in this._colors3Arrays) DC._colors3Arrays[oC] = this._colors3Arrays[oC];
+        for (const oC in this._colors4) DC.setColor4(oC, this._colors4[oC]);
+        for (const oC in this._colors4Arrays) DC._colors4Arrays[oC] = this._colors4Arrays[oC];
+        for (const oC in this._vectors2) DC.setVector2(oC, this._vectors2[oC]);
+        for (const oC in this._vectors3) DC.setVector3(oC, this._vectors3[oC]);
+        for (const oC in this._vectors4) DC.setVector4(oC, this._vectors4[oC]);
+        for (const oC in this._quaternions) DC.setQuaternion(oC, this._quaternions[oC]);
+        for (const oC in this._quaternionsArrays) DC._quaternionsArrays[oC] = this._quaternionsArrays[oC];
+        for (const oC in this._matrices) DC.setMatrix(oC, this._matrices[oC]);
+        for (const oC in this._matrixArrays) DC._matrixArrays[oC] = this._matrixArrays[oC].slice();
+        for (const oC in this._matrices3x3) DC.setMatrix3x3(oC, this._matrices3x3[oC]);
+        for (const oC in this._matrices2x2) DC.setMatrix2x2(oC, this._matrices2x2[oC]);
+        for (const oC in this._vectors2Arrays) DC.setArray2(oC, this._vectors2Arrays[oC]);
+        for (const oC in this._vectors3Arrays) DC.setArray3(oC, this._vectors3Arrays[oC]);
+        for (const oC in this._vectors4Arrays) DC.setArray4(oC, this._vectors4Arrays[oC]);
+        for (const oC in this._uniformBuffers) DC.setUniformBuffer(oC, this._uniformBuffers[oC]);
+        for (const oC in this._textureSamplers) DC.setTextureSampler(oC, this._textureSamplers[oC]);
+        for (const oC in this._storageBuffers) DC.setStorageBuffer(oC, this._storageBuffers[oC]);
+        return DC
+      }
+      dispose(CC, DC, lC) {
+        if (DC) {
+          let CC;
+          for (CC in this._textures) this._textures[CC].dispose();
+          for (CC in this._internalTextures) this._internalTextures[CC].dispose();
+          for (CC in this._textureArrays) {
+            const DC = this._textureArrays[CC];
+            for (let CC = 0; CC < DC.length; CC++) DC[CC].dispose()
+          }
+        }
+        this._textures = {}, this._internalTextures = {}, super.dispose(CC, DC, lC)
+      }
+      serialize() {
+        const CC = oC.e.Serialize(this);
+        let DC;
+        for (DC in CC.customType = "BABYLON.ShaderMaterial", CC.uniqueId = this.uniqueId, CC.options = this._options, CC.shaderPath = this._shaderPath, CC.storeEffectOnSubMeshes = this._storeEffectOnSubMeshes, CC.stencil = this.stencil.serialize(), CC.textures = {}, this._textures) CC.textures[DC] = this._textures[DC].serialize();
+        for (DC in CC.textureArrays = {}, this._textureArrays) {
+          CC.textureArrays[DC] = [];
+          const lC = this._textureArrays[DC];
+          for (let oC = 0; oC < lC.length; oC++) CC.textureArrays[DC].push(lC[oC].serialize())
+        }
+        for (DC in CC.ints = {}, this._ints) CC.ints[DC] = this._ints[DC];
+        for (DC in CC.uints = {}, this._uints) CC.uints[DC] = this._uints[DC];
+        for (DC in CC.floats = {}, this._floats) CC.floats[DC] = this._floats[DC];
+        for (DC in CC.floatsArrays = {}, this._floatsArrays) CC.floatsArrays[DC] = this._floatsArrays[DC];
+        for (DC in CC.colors3 = {}, this._colors3) {
+          const lC = this._colors3[DC];
+          CC.colors3[DC] = [lC.r, lC.g, lC.b]
+        }
+        for (DC in CC.colors3Arrays = {}, this._colors3Arrays) CC.colors3Arrays[DC] = this._colors3Arrays[DC];
+        for (DC in CC.colors4 = {}, this._colors4) {
+          const lC = this._colors4[DC];
+          CC.colors4[DC] = [lC.r, lC.g, lC.b, lC.a]
+        }
+        for (DC in CC.colors4Arrays = {}, this._colors4Arrays) CC.colors4Arrays[DC] = this._colors4Arrays[DC];
+        for (DC in CC.vectors2 = {}, this._vectors2) {
+          const lC = this._vectors2[DC];
+          CC.vectors2[DC] = [lC.x, lC.y]
+        }
+        for (DC in CC.vectors3 = {}, this._vectors3) {
+          const lC = this._vectors3[DC];
+          CC.vectors3[DC] = [lC.x, lC.y, lC.z]
+        }
+        for (DC in CC.vectors4 = {}, this._vectors4) {
+          const lC = this._vectors4[DC];
+          CC.vectors4[DC] = [lC.x, lC.y, lC.z, lC.w]
+        }
+        for (DC in CC.quaternions = {}, this._quaternions) CC.quaternions[DC] = this._quaternions[DC].OaC();
+        for (DC in CC.matrices = {}, this._matrices) CC.matrices[DC] = this._matrices[DC].OaC();
+        for (DC in CC.matrixArray = {}, this._matrixArrays) CC.matrixArray[DC] = this._matrixArrays[DC];
+        for (DC in CC.matrices3x3 = {}, this._matrices3x3) CC.matrices3x3[DC] = this._matrices3x3[DC];
+        for (DC in CC.matrices2x2 = {}, this._matrices2x2) CC.matrices2x2[DC] = this._matrices2x2[DC];
+        for (DC in CC.vectors2Arrays = {}, this._vectors2Arrays) CC.vectors2Arrays[DC] = this._vectors2Arrays[DC];
+        for (DC in CC.vectors3Arrays = {}, this._vectors3Arrays) CC.vectors3Arrays[DC] = this._vectors3Arrays[DC];
+        for (DC in CC.vectors4Arrays = {}, this._vectors4Arrays) CC.vectors4Arrays[DC] = this._vectors4Arrays[DC];
+        for (DC in CC.quaternionsArrays = {}, this._quaternionsArrays) CC.quaternionsArrays[DC] = this._quaternionsArrays[DC];
+        return CC
+      }
+    }
+
+    function XC(CC, DC, lC) {
+      const aC = oC.e.Parse((() => new iC(CC.name, DC, CC.shaderPath, CC.options, CC.storeEffectOnSubMeshes)), CC, DC, lC);
+      let AC;
+      for (AC in CC.stencil && aC.stencil.parse(CC.stencil, DC, lC), CC.textures) aC.setTexture(AC, KC.c.Parse(CC.textures[AC], DC, lC));
+      for (AC in CC.textureArrays) {
+        const oC = CC.textureArrays[AC],
+          PC = [];
+        for (let CC = 0; CC < oC.length; CC++) PC.push(KC.c.Parse(oC[CC], DC, lC));
+        aC.setTextureArray(AC, PC)
+      }
+      for (AC in CC.ints) aC.setInt(AC, CC.ints[AC]);
+      for (AC in CC.uints) aC.setUInt(AC, CC.uints[AC]);
+      for (AC in CC.floats) aC.setFloat(AC, CC.floats[AC]);
+      for (AC in CC.floatsArrays) aC.setFloats(AC, CC.floatsArrays[AC]);
+      for (AC in CC.colors3) {
+        const DC = CC.colors3[AC];
+        aC.setColor3(AC, {
+          r: DC[0],
+          g: DC[1],
+          b: DC[2]
+        })
+      }
+      for (AC in CC.colors3Arrays) {
+        const DC = CC.colors3Arrays[AC].reduce(((CC, DC, lC) => (lC % 3 === 0 ? CC.push([DC]) : CC[CC.length - 1].push(DC), CC)), []).map((CC => ({
+          r: CC[0],
+          g: CC[1],
+          b: CC[2]
+        })));
+        aC.setColor3Array(AC, DC)
+      }
+      for (AC in CC.colors4) {
+        const DC = CC.colors4[AC];
+        aC.setColor4(AC, {
+          r: DC[0],
+          g: DC[1],
+          b: DC[2],
+          a: DC[3]
+        })
+      }
+      for (AC in CC.colors4Arrays) {
+        const DC = CC.colors4Arrays[AC].reduce(((CC, DC, lC) => (lC % 4 === 0 ? CC.push([DC]) : CC[CC.length - 1].push(DC), CC)), []).map((CC => ({
+          r: CC[0],
+          g: CC[1],
+          b: CC[2],
+          a: CC[3]
+        })));
+        aC.setColor4Array(AC, DC)
+      }
+      for (AC in CC.vectors2) {
+        const DC = CC.vectors2[AC];
+        aC.setVector2(AC, {
+          x: DC[0],
+          y: DC[1]
+        })
+      }
+      for (AC in CC.vectors3) {
+        const DC = CC.vectors3[AC];
+        aC.setVector3(AC, {
+          x: DC[0],
+          y: DC[1],
+          z: DC[2]
+        })
+      }
+      for (AC in CC.vectors4) {
+        const DC = CC.vectors4[AC];
+        aC.setVector4(AC, {
+          x: DC[0],
+          y: DC[1],
+          z: DC[2],
+          w: DC[3]
+        })
+      }
+      for (AC in CC.quaternions) aC.setQuaternion(AC, PC.e.FromArray(CC.quaternions[AC]));
+      for (AC in CC.matrices) aC.setMatrix(AC, PC.d.FromArray(CC.matrices[AC]));
+      const LC = aC;
+      for (AC in CC.matrixArray) LC._matrixArrays[AC] = new Float32Array(CC.matrixArray[AC]);
+      for (AC in CC.matrices3x3) aC.setMatrix3x3(AC, CC.matrices3x3[AC]);
+      for (AC in CC.matrices2x2) aC.setMatrix2x2(AC, CC.matrices2x2[AC]);
+      for (AC in CC.vectors2Arrays) aC.setArray2(AC, CC.vectors2Arrays[AC]);
+      for (AC in CC.vectors3Arrays) aC.setArray3(AC, CC.vectors3Arrays[AC]);
+      for (AC in CC.vectors4Arrays) aC.setArray4(AC, CC.vectors4Arrays[AC]);
+      for (AC in CC.quaternionsArrays) aC.setArray4(AC, CC.quaternionsArrays[AC]);
+      return aC
+    }
+    async function RC(CC, DC, lC) {
+      let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
+      return await new Promise(((aC, PC) => {
+        const AC = new vC.e;
+        AC.addEventListener("readystatechange", (() => {
+          if (4 == AC.readyState)
+            if (200 == AC.status) {
+              const DC = XC(JSON.parse(AC.responseText), lC || cC.b.LastCreatedScene, oC);
+              CC && (DC.name = CC), aC(DC)
+            } else PC("Unable to load the ShaderMaterial")
+        })), AC.open("GET", DC), AC.send()
+      }))
+    }
+    async function EC(CC, DC) {
+      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "";
+      const oC = this?.SnippetUrl ?? iC.SnippetUrl;
+      return await new Promise(((aC, PC) => {
+        const AC = new vC.e;
+        AC.addEventListener("readystatechange", (() => {
+          if (4 == AC.readyState)
+            if (200 == AC.status) {
+              const oC = JSON.parse(JSON.parse(AC.responseText).jsonPayload),
+                PC = XC(JSON.parse(oC.shaderMaterial), DC || cC.b.LastCreatedScene, lC);
+              PC.snippetId = CC, aC(PC)
+            } else PC("Unable to load the snippet " + CC)
+        })), AC.open("GET", oC + "/" + CC.replace(/#/g, "/")), AC.send()
+      }))
+    }
+    iC.SnippetUrl = "https://snippet.babylonjs.com";
+    const xC = EC;
+    let nC = !1;
+
+    function wC() {
+      nC || (nC = !0, iC.Parse = XC, iC.ParseFromFileAsync = RC, iC.ParseFromSnippetAsync = EC, iC.CreateFromSnippetAsync = xC, (0, rC.f)("BABYLON.ShaderMaterial", iC))
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);

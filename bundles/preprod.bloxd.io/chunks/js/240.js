@@ -1,620 +1,330 @@
 export const id = 240;
 export const ids = [240];
 export const modules = {
-  37727: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => PW,
-      c: () => EW,
-      d: () => NW
+  37967: (CC, DC, lC) => {
+    lC.r(DC), lC.d(DC, {
+      WasmTextureWorker: () => XC
     });
-    var mW = OW(1755);
-    class EW extends Error {
-      constructor(WW) {
-        super("The game server didn't answer in time"), this.leg = WW, this.name = "SeatRequestTimedOut"
-      }
-    }
-    const NW = new class {
-      constructor() {
-        this.count = 0, this.answers = 0, this.waiting = new Set
-      }
-      get answered() {
-        return this.answers
-      }
-      answer() {
-        this.answers++
-      }
-      add() {
-        this.count++;
-        for (const WW of this.waiting) WW()
-      }
-      remove() {
-        this.count--
-      }
-      whenSlow(WW) {
-        return this.count > 0 || WW.aborted ? Promise.resolve(!WW.aborted) : new Promise((iW => {
-          const OW = () => {
-            this.waiting.delete(OW), iW(!WW.aborted)
-          };
-          this.waiting.add(OW), WW.addEventListener("abort", OW, {
-            once: !0
-          })
-        }))
-      }
-    };
-    class PW {
-      constructor(WW) {
-        this.timeout = void 0, this.slow = void 0, this.countedSlow = !1, this.timeout = new mW.d(45e3, WW), this.slow = new mW.d(8e3, (() => {
-          this.countedSlow = !0, NW.add()
-        }))
-      }
-      restart() {
-        NW.answer(), this.uncountSlow(), this.timeout.restart(), this.slow.restart()
-      }
-      stop() {
-        this.timeout.stop(), this.slow.stop(), this.uncountSlow()
-      }
-      answered() {
-        this.stop(), NW.answer()
-      }
-      socketOpened() {
-        this.slow.stop(), this.uncountSlow(), NW.answer()
-      }
-      uncountSlow() {
-        this.countedSlow && (this.countedSlow = !1, NW.remove())
-      }
-    }
-  },
-  37260: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => mW,
-      d: () => EW,
-      h: () => NW,
-      j: () => PW
-    });
-    const mW = 1024,
-      EW = 1024 * mW;
+    var oC = lC(684),
+      aC = lC(4643),
+      PC = lC(37970),
+      AC = lC.n(PC);
 
-    function NW(WW) {
-      return 2 ** Math.floor(Math.log2(Math.max(1, WW / EW)))
+    function KC() {
+      return AC()('(()=>{var CC={d:(DC,lC)=>{for(var oC in lC)CC.o(lC,oC)&&!CC.o(DC,oC)&&Object.defineProperty(DC,oC,{enumerable:!0,get:lC[oC]})},o:(CC,DC)=>Object.prototype.hasOwnProperty.call(CC,DC),r:CC=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(CC,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(CC,"__esModule",{value:!0})}},DC={};CC.r(DC),CC.d(DC,{GC:()=>lC,SL:()=>oC,default:()=>UC,initSync:()=>ZC,ac:()=>aC});class lC{__destroy_into_raw(){const CC=this.__wbg_ptr;return this.__wbg_ptr=0,AC.unregister(this),CC}free(){const CC=this.__destroy_into_raw();SC.WFlb(CC,0)}ID(CC){const DC=function(CC,DC){const lC=DC(1*CC.length,1)>>>0;return QC().set(CC,lC/1),BC=CC.length,lC}(CC,SC.axEF),lC=BC;return SC.GxIg(this.__wbg_ptr,DC,lC)>>>0}io(){const CC=SC.IlmY(this.__wbg_ptr);var DC=KC(CC[0],CC[1]).slice();return SC.J7Vs(CC[0],4*CC[1],4),DC}So(){let CC,DC;try{const lC=SC.khJa(this.__wbg_ptr);return CC=lC[0],DC=lC[1],bC(lC[0],lC[1])}finally{SC.J7Vs(CC,DC,1)}}To(){return SC.JkAV(this.__wbg_ptr)>>>0}do(){return SC.ij8W(this.__wbg_ptr)>>>0}th(){let CC,DC;try{const lC=SC.meyu(this.__wbg_ptr);return CC=lC[0],DC=lC[1],bC(lC[0],lC[1])}finally{SC.J7Vs(CC,DC,1)}}dk(){const CC=SC.TglU(this.__wbg_ptr);var DC=KC(CC[0],CC[1]).slice();return SC.J7Vs(CC[0],4*CC[1],4),DC}cr(){const CC=SC.k2GI(this.__wbg_ptr);var DC,lC,oC=(DC=CC[0],lC=CC[1],DC>>>=0,vC().subarray(DC/8,DC/8+lC)).slice();return SC.J7Vs(CC[0],8*CC[1],8),oC}oy(){return SC.RiyX(this.__wbg_ptr)>>>0}wy(CC){const DC=SC.pjiJ(this.__wbg_ptr,CC);if(DC[1])throw RC(DC[0])}uy(){SC.mmz0(this.__wbg_ptr)}Ty(){SC.QAjZ(this.__wbg_ptr)}ny(){const CC=SC.FGRc(this.__wbg_ptr);if(CC[1])throw RC(CC[0])}Iy(){return SC.HImp(this.__wbg_ptr)>>>0}sy(){const CC=SC.T06A(this.__wbg_ptr);if(CC[1])throw RC(CC[0])}ey(CC,DC){const lC=SC.jPUE(this.__wbg_ptr,CC,DC);if(lC[1])throw RC(lC[0])}qy(CC){let DC,lC;try{const PC=SC.pBNE(this.__wbg_ptr,CC);var oC=PC[0],aC=PC[1];if(PC[3])throw oC=0,aC=0,RC(PC[2]);return DC=oC,lC=aC,bC(oC,aC)}finally{SC.J7Vs(DC,lC,1)}}ty(CC){return SC.oerF(this.__wbg_ptr,CC)>>>0}Fy(CC){return SC.QYv3(this.__wbg_ptr,CC)>>>0}iy(){const CC=SC.OFFW(this.__wbg_ptr);var DC=KC(CC[0],CC[1]).slice();return SC.J7Vs(CC[0],4*CC[1],4),DC}Jy(){return 0!==SC.suRw(this.__wbg_ptr)}constructor(CC,DC,lC,oC,aC,PC){const KC=XC(CC,SC.axEF,SC.DIF9),LC=BC,bC=iC(DC,SC.axEF),cC=BC,hC=function(CC,DC){const lC=DC(8*CC.length,8)>>>0;return vC().set(CC,lC/8),BC=CC.length,lC}(lC,SC.axEF),kC=BC,QC=iC(oC,SC.axEF),rC=BC,yC=iC(aC,SC.axEF),EC=BC,xC=SC.PB0z(KC,LC,bC,cC,hC,kC,QC,rC,yC,EC,PC);if(xC[2])throw RC(xC[1]);return this.__wbg_ptr=xC[0],AC.register(this,this.__wbg_ptr,this),this}Oy(){let CC,DC;try{const lC=SC.NOhE(this.__wbg_ptr);return CC=lC[0],DC=lC[1],bC(lC[0],lC[1])}finally{SC.J7Vs(CC,DC,1)}}Vy(CC,DC){const lC=XC(CC,SC.axEF,SC.DIF9),oC=BC,aC=iC(DC,SC.axEF),PC=BC,AC=SC.i81J(this.__wbg_ptr,lC,oC,aC,PC);if(AC[1])throw RC(AC[0])}Hy(){return SC.VTxf(this.__wbg_ptr)>>>0}Wy(){return SC.Mdpf(this.__wbg_ptr)>>>0}My(){return SC.Aj53(this.__wbg_ptr)>>>0}xy(){return SC.U9rY(this.__wbg_ptr)>>>0}warnings(){let CC,DC;try{const lC=SC.Q7dB(this.__wbg_ptr);return CC=lC[0],DC=lC[1],bC(lC[0],lC[1])}finally{SC.J7Vs(CC,DC,1)}}}function oC(CC,DC){const lC=XC(CC,SC.axEF,SC.DIF9),oC=BC,aC=SC.UIra(lC,oC,DC);if(aC[1])throw RC(aC[0])}function aC(){SC.iLiH()}function PC(){return{__proto__:null,DGKz:{__proto__:null,MaL8:function(CC,DC){return function(CC){yC===rC.length&&rC.push(rC.length+1);const DC=yC;return yC=rC[DC],rC[DC]=CC,DC}(Error(bC(CC,DC)))},nVxW:function(CC,DC){throw new Error(bC(CC,DC))},b1X0:function(CC,DC){console.error(bC(CC,DC))}}}}Symbol.dispose&&(lC.prototype[Symbol.dispose]=lC.prototype.free);const AC="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((CC=>SC.WFlb(CC,1)));function KC(CC,DC){return CC>>>=0,hC().subarray(CC/4,CC/4+DC)}let LC=null;function vC(){return null!==LC&&0!==LC.byteLength||(LC=new Float64Array(SC.memory.buffer)),LC}function bC(CC,DC){return function(CC,DC){nC+=DC,nC>=xC&&(EC=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),EC.decode(),nC=DC);return EC.decode(QC().subarray(CC,CC+DC))}(CC>>>0,DC)}let cC=null;function hC(){return null!==cC&&0!==cC.byteLength||(cC=new Uint32Array(SC.memory.buffer)),cC}let kC=null;function QC(){return null!==kC&&0!==kC.byteLength||(kC=new Uint8Array(SC.memory.buffer)),kC}let rC=new Array(1024).fill(void 0);rC.push(void 0,null,!0,!1);let yC=rC.length;function iC(CC,DC){const lC=DC(4*CC.length,4)>>>0;return hC().set(CC,lC/4),BC=CC.length,lC}function XC(CC,DC,lC){if(void 0===lC){const lC=wC.encode(CC),oC=DC(lC.length,1)>>>0;return QC().subarray(oC,oC+lC.length).set(lC),BC=lC.length,oC}let oC=CC.length,aC=DC(oC,1)>>>0;const PC=QC();let AC=0;for(;AC<oC;AC++){const DC=CC.charCodeAt(AC);if(DC>127)break;PC[aC+AC]=DC}if(AC!==oC){0!==AC&&(CC=CC.slice(AC)),aC=lC(aC,oC,oC=AC+3*CC.length,1)>>>0;const DC=QC().subarray(aC+AC,aC+oC);AC+=wC.encodeInto(CC,DC).written,aC=lC(aC,oC,AC,1)>>>0}return BC=AC,aC}function RC(CC){const DC=function(CC){return rC[CC]}(CC);return function(CC){CC<1028||(rC[CC]=yC,yC=CC)}(CC),DC}let EC=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});EC.decode();const xC=2146435072;let nC=0;const wC=new TextEncoder;"encodeInto"in wC||(wC.encodeInto=function(CC,DC){const lC=wC.encode(CC);return DC.set(lC),{read:CC.length,written:lC.length}});let uC,jC,SC,BC=0;function sC(CC,DC){return jC=CC,SC=CC.exports,uC=DC,LC=null,cC=null,kC=null,SC.mlZ6(),SC}function ZC(CC){if(void 0!==SC)return SC;void 0!==CC&&(Object.getPrototypeOf(CC)===Object.prototype?({module:CC}=CC):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const DC=PC();CC instanceof WebAssembly.Module||(CC=new WebAssembly.Module(CC));return sC(new WebAssembly.Instance(CC,DC),CC)}async function UC(CC){if(void 0!==SC)return SC;void 0!==CC&&(Object.getPrototypeOf(CC)===Object.prototype?({module_or_path:CC}=CC):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const DC=PC();("string"===typeof CC||"function"===typeof Request&&CC instanceof Request||"function"===typeof URL&&CC instanceof URL)&&(CC=fetch(CC));const{instance:lC,module:oC}=await async function(CC,DC){if("function"===typeof Response&&CC instanceof Response){if(!CC.ok)throw new Error(`failed to fetch Wasm: ${CC.status} ${CC.statusText} fetching \'${CC.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(CC,DC)}catch(lC){if(!function(CC){switch(CC){case"basic":case"cors":case"default":return!0}return!1}(CC.type)||"application/wasm"===CC.headers.get("Content-Type"))throw lC;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",lC)}const oC=await CC.arrayBuffer();return await WebAssembly.instantiate(oC,DC)}{const lC=await WebAssembly.instantiate(CC,DC);return lC instanceof WebAssembly.Instance?{instance:lC,module:CC}:lC}}(await CC,DC);return sC(lC,oC)}let TC=null,dC=null;function MC(CC){if(null!==dC)throw dC;if(null===TC)try{const{memory:lC}=ZC({module:CC});TC={wasm:DC,memory:lC}}catch(lC){throw dC=function(CC,DC){return new Error(`${CC}: ${DC instanceof Error?`${DC.name}: ${DC.message}`:String(DC)}`,{cause:DC})}("instantiate",lC),dC}return TC}function IC(CC){return CC instanceof Error?CC.message:String(CC)}const eC=0,qC=1,tC=2,FC=3,JC=4;Error;function OC(CC){return`the texture module didn\'t load (${IC(CC)})`}function VC(CC){return""===CC?[]:CC.split("\\0")}const HC=self;let WC=null,mC=null,fC=eC,GC=0;function gC(CC){const DC=performance.now();var lC,oC;(CC!==fC||DC-GC>=1e3)&&(fC=CC,GC=DC,HC.postMessage({type:"progress",stage:CC,wasmBytes:null!==(lC=null===(oC=mC)||void 0===oC?void 0:oC.buffer.byteLength)&&void 0!==lC?lC:0}))}const{FileReaderSync:zC}=self;function YC(CC){return(new zC).readAsDataURL(new Blob([CC],{type:"image/png"}))}function NC(CC,DC){HC.postMessage({type:"sheet",sheet:CC,pixels:DC},[DC.buffer])}function pC(CC){let DC;gC(qC);try{DC=MC(CC.module)}catch(AC){return void HC.postMessage({type:"failed",reason:OC(AC),moduleLoad:!0})}mC=DC.memory,gC(tC);const{assets:lC,layerCap:oC,warnings:aC,generator:PC}=function(CC,DC,lC,oC,aC,PC,AC){var KC;const{wasm:LC,memory:vC}=CC,{strings:bC,blocks:cC,numbers:hC,index:kC,armour:QC}=DC,rC=new LC.GC(bC,cC,hC,kC,QC,lC),yC=oC.sources.map((CC=>(null===PC||void 0===PC||PC(tC),rC.ID(CC)))),iC=new Uint32Array(2*oC.sourceOfName.length);for(const[BC,sC]of oC.sourceOfName.entries())iC[2*BC]=BC,iC[2*BC+1]=yC[sC];rC.Vy(oC.names,iC),null===PC||void 0===PC||PC(FC),rC.ey(aC,null!==(KC=null===AC||void 0===AC?void 0:AC.layers)&&void 0!==KC?KC:0),null===PC||void 0===PC||PC(JC);const XC={};for(const[BC,sC]of VC(rC.Oy()).entries())null===PC||void 0===PC||PC(JC),XC[sC]=rC.qy(BC);const RC={},EC=rC.io(),xC=new Map;for(const[BC,sC]of VC(rC.So()).entries()){const CC=EC[BC];xC.has(CC)||(null===PC||void 0===PC||PC(JC),xC.set(CC,rC.qy(CC))),RC[sC]=xC.get(CC)}rC.uy();const nC=Array.from(rC.iy()),wC=[],uC=[],jC=(CC,DC)=>new Uint8ClampedArray(vC.buffer,CC,DC).slice();if(AC){for(let CC=0;CC<nC.length;CC++)null===PC||void 0===PC||PC(JC),rC.wy(CC),rC.ny(),wC.push(AC.dataUrl(new Uint8Array(vC.buffer,rC.My(),rC.Wy()))),AC.onSheet(CC,jC(rC.xy(),rC.Hy()));rC.Ty()}const SC=rC.Iy();for(let BC=SC;BC<SC+rC.do();BC++)null===PC||void 0===PC||PC(JC),wC.push(rC.qy(BC)),uC.push(jC(rC.Fy(BC),rC.ty(BC)));return{assets:{rotatedBlockTextures:XC,animatedBlockTextures:RC,blockAtlasArr:wC,blockAtlasPixels:uC,armourAtlas:rC.qy(rC.To()),imagesPerAtlas:nC,blockAtlasWidth:rC.oy()},layerCap:rC.Jy()?aC:0,warnings:rC.warnings(),generator:rC}}(DC,CC.inputs,CC.isDefaultPack,{sources:CC.sources,names:CC.names,sourceOfName:CC.sourceOfName},CC.maxLayerWidth,gC,CC.sheetLayers>0?{layers:CC.sheetLayers,onSheet:NC,dataUrl:YC}:void 0);WC=PC,HC.postMessage({type:"required",assets:lC,layerCap:oC,warnings:aC},lC.blockAtlasPixels.map((CC=>CC.buffer)))}self.onmessageerror=()=>{HC.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=CC=>{let{data:DC}=CC;try{"required"===DC.type?pC(DC):function(){if(!WC)throw new Error("No required assets to follow");const{colours:CC,warnings:DC}=function(CC){return CC.sy(),{colours:{blocks:CC.th(),counts:CC.dk(),values:CC.cr()},warnings:CC.warnings()}}(WC);HC.postMessage({type:"optional",...CC,warnings:DC},[CC.counts.buffer,CC.values.buffer])}()}catch(lC){const CC=IC(lC),DC=lC instanceof WebAssembly.RuntimeError?`wasm trapped (${CC})`:CC;HC.postMessage({type:"failed",reason:DC,stack:lC instanceof Error?lC.stack:void 0})}}})();', "Worker", void 0, lC.p + "generation.worker.da2c1594.worker.js")
+    }
+    var LC = lC(37975),
+      vC = lC(4676),
+      bC = lC(4696),
+      cC = lC(4688),
+      hC = lC(4650);
+
+    function kC(CC) {
+      return "" === CC ? [] : CC.split("\0")
     }
 
-    function PW(WW) {
-      return (WW / EW).toFixed(1)
-    }
-  },
-  37717: (WW, iW, OW) => {
-    OW.d(iW, {
-      e: () => NW,
-      h: () => cW,
-      j: () => LW,
-      l: () => PW,
-      n: () => wW,
-      o: () => tW,
-      r: () => xW
-    });
-    var mW = OW(182);
-    const EW = 32 * OW(37260).d,
-      NW = 6144,
-      PW = 4608,
-      LW = 512,
-      cW = function() {
-        const WW = xW(mW.f.maxChunkHorizAddDistance + 1, mW.f.maxChunkVertAddDistance + 1);
-        let iW = WW;
-        for (; ZW(iW) < WW;) iW++;
-        return iW
-      }();
-
-    function wW(WW) {
-      return Math.floor(EW * WW / NW)
+    function QC(CC) {
+      if ("" !== CC)
+        for (const DC of CC.split("\n")) console.error(DC)
     }
 
-    function tW(WW) {
-      const iW = ZW(WW);
-      let OW = mW.f.maxChunkHorizAddDistance,
-        EW = mW.f.maxChunkVertAddDistance;
-      if (xW(OW + 1, EW + 1) <= iW) return null;
-      for (; xW(OW + 1, EW + 1) > iW && (OW > 0 || EW > 0);) OW > EW ? OW-- : EW--;
-      return {
-        horizontal: OW,
-        vertical: EW
-      }
-    }
-
-    function ZW(WW) {
-      return WW - Math.floor(WW / 6)
-    }
-
-    function xW(WW, iW) {
-      const OW = Math.max(WW, iW);
-      let mW = 0;
-      for (let EW = -OW; EW <= OW; EW++)
-        for (let NW = -OW; NW <= OW; NW++)
-          for (let PW = -OW; PW <= OW; PW++) lW(WW, iW, EW, NW, PW) && mW++;
-      return mW
-    }
-
-    function lW(WW, iW, OW, mW, EW) {
-      const NW = OW * OW + EW * EW;
-      return WW === iW ? NW + mW * mW <= WW * WW : WW > iW ? Math.abs(mW) <= iW && NW + mW * mW <= WW * WW : NW <= WW * WW && NW + mW * mW <= iW * iW
-    }
-  },
-  37711: (WW, iW, OW) => {
-    OW.d(iW, {
-      c: () => yW,
-      d: () => XW,
-      g: () => CW,
-      i: () => fW,
-      m: () => dW,
-      p: () => pW,
-      q: () => DW
-    });
-    var mW = OW(182),
-      EW = OW(100),
-      NW = OW(136),
-      PW = OW(274),
-      LW = OW(5067),
-      cW = OW(673),
-      wW = OW(696),
-      tW = OW(5072),
-      ZW = OW(5089),
-      xW = OW(37717),
-      lW = OW(37724);
-    const AW = 1048576,
-      bW = 1024 * AW,
-      jW = 400 * AW,
-      UW = 147456,
-      kW = .5,
-      sW = 2048,
-      MW = 1.5 * bW,
-      KW = 768 * AW;
-
-    function SW(WW) {
-      const {
-        os: iW,
-        deviceMemory: OW
-      } = WW;
-      if ("ios" === iW) switch ((0, PW.h)(WW)) {
-        case "ipad_m":
-          return {
-            footprintBytes: YW(xW.e), basis: "ipad-m", namesLimit: !1
-          };
-        case "ipad":
-          return {
-            footprintBytes: KW, basis: "ipad", namesLimit: !0
-          };
-        case "iphone_6gb":
-          return {
-            footprintBytes: MW, basis: "iphone-6gb", namesLimit: !0
-          };
-        case "iphone":
-          return {
-            footprintBytes: KW, basis: "iphone", namesLimit: !0
-          }
-      }
-      return "number" === typeof OW && Number.isFinite(OW) && OW > 0 ? {
-        footprintBytes: OW * bW * kW,
-        basis: `memory-${OW}`,
-        namesLimit: !0
-      } : "android" === iW ? {
-        footprintBytes: KW,
-        basis: "android",
-        namesLimit: !0
-      } : {
-        footprintBytes: YW(xW.l),
-        basis: "unreported",
-        namesLimit: !1
-      }
-    }
-
-    function YW(WW) {
-      return jW + WW * UW
-    }
-
-    function yW() {
-      let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uW(),
-        iW = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : NW.siteUsed;
-      if ("android" !== WW.os || "mobileAndroid" === iW) return !0;
-      const {
-        footprintBytes: OW,
-        basis: mW
-      } = SW(WW);
-      return "android" === mW || OW > 2 * bW
-    }
-
-    function TW(WW) {
-      const iW = Math.min(WW, YW(xW.e));
-      return jW + Math.max(0, iW - jW) / 2
-    }
-
-    function JW(WW, iW, OW) {
-      var EW, NW, PW, LW;
-      let cW = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-        {
-          footprintBytes: wW,
-          basis: lW,
-          namesLimit: AW
-        } = SW(WW);
-      OW && (wW = TW(wW), lW += "+killed", AW = !0), null !== iW && YW(iW) < wW && (wW = YW(iW), lW += "+learned", AW = !0), lW += (0, ZW.B)(null !== (EW = WW.x32) && void 0 !== EW ? EW : null) + (0, tW.j)(null !== (NW = WW.lowRam) && void 0 !== NW ? NW : null), "fix" === WW.x32 && YW(sW) < wW && (wW = YW(sW), AW = !0), cW && (wW = TW(wW), lW += "+refused", AW = !0);
-      const bW = function(WW) {
-          const iW = Math.floor((WW - jW) / UW);
-          return Math.min(xW.e, Math.max(xW.j, iW))
-        }(wW),
-        kW = AW && bW < xW.e ? Math.min(bW, xW.h) : bW,
-        MW = (0, xW.o)(kW);
-      return {
-        footprintBytes: wW,
-        shedFootprintBytes: AW ? Math.max(wW, YW(kW)) : null,
-        chunkCap: kW,
-        maxHorizDistance: null !== (PW = null === MW || void 0 === MW ? void 0 : MW.horizontal) && void 0 !== PW ? PW : mW.f.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (LW = null === MW || void 0 === MW ? void 0 : MW.vertical) && void 0 !== LW ? LW : mW.f.maxChunkVertAddDistance,
-        basis: lW
-      }
-    }
-    let hW = null,
-      HW = null,
-      nW = null;
-
-    function uW() {
-      var WW, iW;
-      return hW ??= {
-        os: (0, EW.getOperatingSystem)(),
-        deviceMemory: navigator.deviceMemory,
-        ...(0, PW.j)()
-      }, {
-        ...hW,
-        x32: null !== (WW = (0, ZW.y)()) && void 0 !== WW ? WW : void 0,
-        lowRam: null !== (iW = (0, tW.h)()) && void 0 !== iW ? iW : void 0
-      }
-    }
-
-    function oW() {
-      return JW(uW(), (0, LW.e)(), (0, cW.K)("wasm").length > 0, DW())
-    }
-
-    function dW() {
-      return nW ??= (0, lW.o)(JW(uW(), null, !1, DW()).chunkCap), nW
-    }
-    const eW = "wasmMemoryRecord",
-      vW = {
-        halvedAt: null,
-        reloadSpent: !1
-      };
-
-    function gW() {
-      let WW = null;
-      try {
-        var iW;
-        WW = JSON.parse(null !== (iW = (0, wW.p)((0, wW.y)(), eW)) && void 0 !== iW ? iW : "null")
-      } catch {
-        return vW
-      }
-      if ("object" !== typeof WW || null === WW) return vW;
-      const {
-        halvedAt: OW,
-        reloadSpent: mW
-      } = WW;
-      return {
-        halvedAt: "number" === typeof OW && Number.isFinite(OW) ? OW : null,
-        reloadSpent: !0 === mW
-      }
-    }
-
-    function DW() {
-      return null !== gW().halvedAt
-    }
-
-    function VW(WW) {
-      const iW = (0, wW.y)(),
-        OW = JSON.stringify(WW);
-      try {
-        null === iW || void 0 === iW || iW.setItem(eW, OW)
-      } catch {
-        return !1
-      }
-      return (0, wW.p)(iW, eW) === OW
-    }
-
-    function pW() {
-      let WW = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        iW = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const OW = gW();
-      return null === OW.halvedAt ? VW({
-        halvedAt: WW,
-        reloadSpent: iW
-      }) ? (nW = null, HW = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : OW.reloadSpent ? "spent" : VW({
-        ...OW,
-        reloadSpent: !0
-      }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
-    }
-
-    function fW() {
-      return HW ??= oW(), HW
-    }
-
-    function CW() {
-      var WW;
-      return (null !== (WW = HW) && void 0 !== WW ? WW : oW()).basis
-    }
-
-    function XW(WW, iW) {
-      return WW.setChunkCap(iW.chunkCap)
-    }
-  },
-  37724: (WW, iW, OW) => {
-    OW.d(iW, {
-      b: () => JW,
-      f: () => KW,
-      h: () => ZW,
-      k: () => SW,
-      o: () => kW,
-      p: () => yW,
-      u: () => TW,
-      w: () => xW
-    });
-    var mW = OW(37260),
-      EW = OW(37717);
-    const NW = 64 * mW.b,
-      PW = 40 * mW.d,
-      LW = 36 * mW.d,
-      cW = 20 * mW.d,
-      wW = 2 * mW.d,
-      tW = 5 * mW.d;
-
-    function ZW(WW) {
-      return "footprint" !== WW && "gcPressure" !== WW
-    }
-
-    function xW(WW) {
-      return ZW(WW) ? "wasm memory was refused" : "gcPressure" === WW ? "the page's full GCs ran high" : "the tab's footprint reached its budget"
-    }
-    const lW = 2 * mW.d,
-      AW = 4 * mW.d,
-      bW = 35 * mW.d + lW + AW,
-      jW = 6.5 * mW.d,
-      UW = 132.5 * mW.b;
-
-    function kW(WW) {
-      const iW = jW + (0, EW.n)(WW) + WW * UW;
-      return Math.ceil((2 * bW + iW) / NW) * NW
-    }
-    kW(EW.e), mW.d, mW.d, mW.d;
-    const sW = {
-        targetBytes: PW,
-        leastBytes: cW
-      },
-      MW = {
-        targetBytes: LW,
-        leastBytes: cW
-      };
-
-    function KW(WW) {
-      return {
-        targetBytes: WW,
-        leastBytes: 0
-      }
-    }
-
-    function SW(WW) {
-      return WW >= EW.e ? sW : MW
-    }
-    const YW = 2 * NW;
-
-    function yW(WW, iW, OW) {
-      return WW + iW + YW > OW
-    }
-    const TW = {
-      now: () => performance.now(),
-      requestIdle: "function" === typeof requestIdleCallback ? WW => {
-        requestIdleCallback(WW)
-      } : null
-    };
-    class JW {
-      constructor(WW, iW, OW) {
-        let mW = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : TW;
-        this.memory = WW, this.readPeakStoredChunks = iW, this.onError = OW, this.clock = mW, this.pendingSince = null, this.stepsRefused = !1, this.stepsHeldUntil = null, this.shedding = null, this.sheds = 0, this.gcSheds = 0, this.shedCap = null, this.stopped = !1, this.statsAt = -1 / 0, this.main = null, this.peakStoredChunks = 0, this.workers = new Map, this.replacedRefusals = {
-          reserves: 0,
-          allocations: 0
-        }, this.joinReserveTaken = null, this.ceilingBytes = null, this.ballastCheckAt = -1 / 0, this.ballastPeakBytes = 0, this.distanceInUse = null, this.footprint = null, this.gcPressure = null
-      }
-      setShed(WW, iW, OW) {
-        this.shedding = {
-          shed: WW,
-          wZ: iW,
-          readDistanceInUse: OW
+    function rC(CC, DC) {
+      return async function(CC, DC) {
+        const lC = Object.keys(CC),
+          oC = [],
+          aC = new Map,
+          PC = new Uint32Array(lC.length);
+        for (const [AC, KC] of lC.entries()) {
+          const {
+            url: DC
+          } = CC[KC];
+          aC.has(DC) || (aC.set(DC, oC.length), oC.push(DC)), PC[AC] = aC.get(DC)
         }
-      }
-      shedDistanceInUse() {
-        return this.distanceInUse
-      }
-      setFootprint(WW) {
-        this.footprint = WW
-      }
-      setGcPressure(WW) {
-        this.gcPressure = {
-          highEpisode: WW,
-          shedEpisode: null,
-          nextAt: null
-        }
-      }
-      setCeiling(WW) {
-        this.ceilingBytes = WW, this.call((() => {
-          this.memory.setCeiling(WW)
-        }), void 0)
-      }
-      ceilingMayRefuse(WW, iW) {
-        var OW;
-        return yW(this.memory.memoryBytes(), WW, null !== (OW = this.ceilingBytes) && void 0 !== OW ? OW : iW)
-      }
-      reserveAtJoin(WW) {
-        let {
-          targetBytes: iW,
-          leastBytes: OW
-        } = WW;
-        const mW = this.memory.memoryBytes(),
-          EW = mW + OW,
-          NW = Math.max(iW + (this.ballastOn() ? tW : 0), EW),
-          PW = this.call((() => this.memory.reserveUpFront(NW) ? "target" : NW > EW && this.memory.reserveUpFront(EW) ? "least" : "none"), "none");
-        if (this.stopped) return !1;
-        if ("target" !== PW) {
-          const WW = "least" === PW ? `took ${EW} bytes instead` : "frames grow it in steps";
-          console.warn(`[bloxd-wasm-client] wasm memory: the join's reserve to ${NW} bytes was refused at ${mW} bytes; ${WW}`)
-        }
-        return this.joinReserveTaken = PW, this.takePressure(), this.takeBallast(this.clock.now()), this.refreshStats(), "target" !== PW && this.shedFor("joinReserve"), "none" !== PW
-      }
-      afterFrame() {
-        if (this.stopped) return;
-        const WW = this.clock.now(),
-          iW = null !== this.stepsHeldUntil && WW >= this.stepsHeldUntil;
-        if (iW && (this.stepsHeldUntil = null), this.takePressure() && null === this.stepsHeldUntil && !this.stepsRefused && this.shedFor("allocation"), this.stopped) return;
-        if (null === this.stepsHeldUntil && WW >= this.ballastCheckAt && (this.takeBallast(WW), this.stopped)) return;
-        const OW = this.stepsRefused || null !== this.stepsHeldUntil ? "none" : this.call((() => this.memory.lowWater()), "none"),
-          mW = iW && "now" === OW ? "none" : OW,
-          {
-            requestIdle: EW
-          } = this.clock;
-        "now" === mW || null !== this.pendingSince && WW - this.pendingSince >= 500 ? this.step() : "idle" === mW && null === this.pendingSince && (null === EW ? this.step() : (this.pendingSince = WW, EW((() => {
-          null !== this.pendingSince && this.step()
-        })))), WW - this.statsAt >= 1e3 && (this.statsAt = WW, this.refreshStats(), this.checkFootprint(), this.checkGcPressure(WW))
-      }
-      refreshStats() {
-        this.call((() => {
-          var WW, iW;
-          (this.main = this.memory.stats(), this.peakStoredChunks = this.readPeakStoredChunks(), this.sheds > 0 && null !== this.shedding) && (this.distanceInUse = null !== (iW = this.shedding.readDistanceInUse()) && void 0 !== iW ? iW : this.distanceInUse);
-          null === (WW = this.footprint) || void 0 === WW || WW.read(this.memory.memoryBytes() + this.workersMemoryBytes())
-        }), void 0)
-      }
-      stop() {
-        this.stopped = !0, this.pendingSince = null
-      }
-      noteMeshWorker(WW, iW) {
-        this.noteWorker(`Mesh${WW}`, iW)
-      }
-      meshWorkerGone(WW) {
-        this.workerGone(`Mesh${WW}`)
-      }
-      noteWorldgen(WW) {
-        this.noteWorker("Worldgen", WW)
-      }
-      worldgenGone() {
-        this.workerGone("Worldgen")
-      }
-      noteWorker(WW, iW) {
-        const OW = this.workers.get(WW);
-        null !== OW && void 0 !== OW && OW.gone && (this.replacedRefusals.reserves += OW.stats.reservesRefused, this.replacedRefusals.allocations += OW.stats.allocationsRefused), this.workers.set(WW, {
-          stats: iW,
-          gone: !1
-        })
-      }
-      workerGone(WW) {
-        const iW = this.workers.get(WW);
-        iW && (iW.gone = !0)
-      }
-      details() {
-        var WW, iW;
-        const OW = this.memory.memoryBytes(),
-          EW = {
-            wasmMemoryNow: `${(0,mW.j)(OW)} MiB`,
-            wasmMemoryMiB: String(Math.floor(OW / mW.d))
-          };
-        null !== this.joinReserveTaken && (EW.wasmMemoryJoinReserve = this.joinReserveTaken), this.sheds > 0 && (EW.wasmMemoryShed = `${this.sheds}, chunk cap ${this.shedCap}`);
-        const NW = this.main;
-        if (NW) {
-          EW.wasmMemoryMain = hW(NW);
-          const WW = Math.max(0, NW.peakLiveBytes - this.ballastPeakBytes),
-            iW = 0 === this.peakStoredChunks ? "-" : (WW / this.peakStoredChunks / mW.b).toFixed(1);
-          EW.wasmMemoryChunks = `peak stored ${this.peakStoredChunks}, peak live per stored chunk ${iW} KiB`
-        }
-        for (const [mW, {
-            stats: LW,
-            gone: cW
-          }] of this.workers) EW[`wasmMemory${mW}`] = hW(LW) + (cW ? " (gone)" : "");
-        const PW = null !== (WW = null === (iW = this.footprint) || void 0 === iW ? void 0 : iW.describe()) && void 0 !== WW ? WW : null;
-        return null !== PW && (EW.wasmMemoryFootprint = PW), EW
-      }
-      pageKillSnapshot() {
-        var WW, iW, OW, EW, NW;
-        let PW = (null !== (WW = null === (iW = this.main) || void 0 === iW ? void 0 : iW.reservesRefused) && void 0 !== WW ? WW : 0) + this.replacedRefusals.reserves,
-          LW = (null !== (OW = null === (EW = this.main) || void 0 === EW ? void 0 : EW.allocationsRefused) && void 0 !== OW ? OW : 0) + this.replacedRefusals.allocations;
-        for (const {
-            stats: mW
-          }
-          of this.workers.values()) PW += mW.reservesRefused, LW += mW.allocationsRefused;
         return {
-          wasmMainMiB: Number((0, mW.j)(this.memory.memoryBytes())),
-          wasmWorkersMiB: Number((0, mW.j)(this.workersMemoryBytes())),
-          peakStoredChunks: this.peakStoredChunks,
-          refusedReserves: PW,
-          refusedAllocations: LW,
-          sheds: this.sheds,
-          ...null === (NW = this.footprint) || void 0 === NW ? void 0 : NW.snapshot()
+          sources: await DC(oC),
+          names: lC.join("\0"),
+          sourceOfName: PC
         }
-      }
-      workersMemoryBytes() {
-        let WW = 0;
-        for (const {
-            stats: iW,
-            gone: OW
+      }(CC, (async CC => {
+        const lC = await async function(CC, DC) {
+          const lC = new AbortController,
+            oC = () => {
+              lC.abort()
+            };
+          DC.addEventListener("abort", oC);
+          try {
+            const DC = await Promise.all(CC.map((async CC => {
+              try {
+                const DC = await fetch(CC, {
+                  signal: lC.signal
+                });
+                if (!DC.ok) throw new Error(`HTTP ${DC.status}`);
+                return [CC, await DC.blob()]
+              } catch (DC) {
+                throw lC.abort(), new bC.n(bC.k.Fetch, `fetching ${CC} failed: ${(0,cC.e)(DC)}`)
+              }
+            })));
+            return new Map(DC)
+          } finally {
+            DC.removeEventListener("abort", oC)
           }
-          of this.workers.values()) WW += OW ? 0 : iW.memoryBytes;
-        return WW
+        }(CC.filter((CC => !CC.startsWith("data:"))), DC);
+        return Promise.all(CC.map((CC => {
+          var DC;
+          return (0, hC.e)(null !== (DC = lC.get(CC)) && void 0 !== DC ? DC : CC)
+        })))
+      }))
+    }
+
+    function yC(CC, DC) {
+      const lC = bC.n.from(CC, DC ? bC.k.Optional : bC.k.Error);
+      return lC.code !== bC.k.Fetch && lC.code !== bC.k.Error && (0, vC.e)(lC.message), lC
+    }
+
+    function iC(CC) {
+      return CC.message ? new Error(`the texture worker failed: ${CC.message}`) : new bC.n(bC.k.Load, "the texture worker failed to start")
+    }
+    class XC {
+      constructor(CC) {
+        this.worker = CC, this.failure = void 0, this.abandonStep = null, CC.addEventListener("error", (CC => {
+          CC.preventDefault(), this.failure ??= iC(CC)
+        }))
       }
-      checkFootprint() {
-        null === this.footprint || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil || this.footprint.takeShed() && this.shedFor("footprint")
-      }
-      checkGcPressure(WW) {
-        const iW = this.gcPressure;
-        if (null === iW) return;
-        if (null !== iW.nextAt || "undefined" !== typeof document && document.hidden || (iW.nextAt = WW + 6e4), null === iW.nextAt || WW < iW.nextAt) return;
-        if (this.stopped || null === this.shedding || this.stepsRefused || null !== this.stepsHeldUntil) return;
-        const OW = iW.highEpisode();
-        null !== OW && OW !== iW.shedEpisode && (iW.shedEpisode = OW, iW.nextAt = WW + 3e4, this.shedFor("gcPressure"))
-      }
-      step() {
-        this.pendingSince = null, this.call((() => this.memory.reserveAhead(wW)), !0) || (null === this.shedding ? this.stopSteps("a step ahead was refused (the ceiling, or the browser)") : this.shedFor("step"))
-      }
-      ballastOn() {
-        return null !== this.shedding
-      }
-      takeBallast(WW) {
-        if (!this.ballastOn() || null === this.joinReserveTaken) return;
-        this.ballastCheckAt = WW + 1e3;
-        const iW = this.call((() => this.memory.takeBallast()), 0);
-        this.ballastPeakBytes = Math.max(this.ballastPeakBytes, iW)
-      }
-      takePressure() {
-        return this.ballastOn() && this.call((() => this.memory.takePressure()), !1)
-      }
-      stopSteps(WW) {
-        this.stepsRefused = !0, console.warn(`[bloxd-wasm-client] wasm memory: ${WW}: frames grow on demand from here`)
-      }
-      shedFor(WW) {
-        const {
-          shedding: iW
-        } = this;
-        if (null === iW) return;
-        this.pendingSince = null;
-        const OW = this.call((() => iW.shed(WW)), null);
-        if (this.stopped) return;
-        if (null === OW) return void(ZW(WW) && this.stopSteps("nothing is left to shed"));
-        this.sheds++, this.shedCap = OW, this.stepsHeldUntil = this.clock.now() + 5e3, this.refreshStats();
-        const mW = "gcPressure" === WW ? ++this.gcSheds : this.sheds - this.gcSheds;
-        iW.wZ(WW, mW, this.details())
-      }
-      call(WW, iW) {
-        if (this.stopped) return iW;
+      static async generateRequired(CC, DC, lC, PC) {
+        let AC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : bC.b,
+          vC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const hC = (0, LC.k)();
+        if (null !== hC) throw yC(new bC.n(bC.k.Load, hC), !1);
+        let kC;
+        const iC = new AbortController;
         try {
-          return WW()
-        } catch (OW) {
-          return this.stop(), this.onError(OW), iW
+          kC = new XC(function() {
+            try {
+              return new KC
+            } catch (CC) {
+              throw new bC.n(bC.k.Load, `the texture worker failed to start: ${(0,cC.e)(CC)}`)
+            }
+          }());
+          const hC = (0, LC.e)().catch((CC => {
+              throw new bC.n(bC.k.Load, function(CC) {
+                return `the texture module didn't load (${(0,cC.e)(CC)})`
+              }(CC))
+            })),
+            yC = (async () => {
+              const PC = function(CC, DC, lC) {
+                const oC = [],
+                  aC = new Map,
+                  PC = CC => {
+                    let DC = aC.get(CC);
+                    return void 0 === DC && (DC = oC.length, oC.push(CC), aC.set(CC, DC)), DC
+                  },
+                  AC = [],
+                  KC = [],
+                  LC = new Map,
+                  vC = (CC, DC) => {
+                    const lC = "object" === typeof CC && null !== CC && "animTextures" in CC ? CC.animTextures : void 0;
+                    if (!Array.isArray(lC) || !lC.every((CC => "string" === typeof CC))) throw new Error(`Block ${DC} has textureInfo the encoding doesn't cover`);
+                    AC.push(lC.length, ...lC.map(PC))
+                  };
+                let bC = 0;
+                for (const kC in CC) {
+                  const DC = CC[kC];
+                  AC.push(PC(kC));
+                  const lC = (DC.transTex ? 1 : 0) | (DC.Bk ? 2 : 0) | (DC.particlesIgnoreBlack ? 4 : 0),
+                    oC = "string" === typeof DC.itemTexture ? PC(DC.itemTexture) : 4294967295,
+                    aC = `${lC},${oC}`,
+                    cC = DC.textureInfo,
+                    hC = LC.get(cC);
+                  if ((null === hC || void 0 === hC ? void 0 : hC.fields) !== aC)
+                    if (LC.set(cC, {
+                        entry: bC++,
+                        fields: aC
+                      }), AC.push(1, lC, oC), "string" === typeof cC) AC.push(1, PC(cC));
+                    else if (Array.isArray(cC)) {
+                    AC.push(3, cC.length);
+                    for (const CC of cC) "string" === typeof CC ? AC.push(0, PC(CC)) : "number" === typeof CC ? (AC.push(2, KC.length), KC.push(CC)) : (AC.push(1), vC(CC, kC))
+                  } else cC ? (AC.push(2), vC(cC, kC)) : AC.push(0);
+                  else AC.push(0, hC.entry), bC++
+                }
+                const cC = [];
+                for (const kC in DC) cC.push(PC(kC), DC[kC]);
+                const hC = new Uint32Array(lC.map(PC));
+                return {
+                  strings: oC.join("\0"),
+                  blocks: new Uint32Array(AC),
+                  numbers: new Float64Array(KC),
+                  index: new Uint32Array(cC),
+                  armour: hC
+                }
+              }(CC, DC, oC.f.map(aC.h));
+              return {
+                inputs: PC,
+                sources: await rC(lC, iC.signal)
+              }
+            })(),
+            [RC, {
+              inputs: EC,
+              sources: xC
+            }] = await Promise.all([hC, yC]),
+            nC = [EC.blocks.buffer, EC.numbers.buffer, EC.index.buffer, EC.armour.buffer, xC.sourceOfName.buffer];
+          for (const CC of xC.sources) nC.push(CC.buffer);
+          const wC = [],
+            {
+              assets: uC,
+              layerCap: jC,
+              warnings: SC
+            } = await kC.request({
+              type: "required",
+              module: RC,
+              inputs: EC,
+              isDefaultPack: PC,
+              maxLayerWidth: AC,
+              sheetLayers: vC,
+              ...xC
+            }, nC, ((CC, DC) => {
+              wC[CC] = DC
+            }));
+          return vC > 0 && (uC.blockAtlasPixels = function(CC, DC) {
+            const lC = [];
+            for (let oC = 0; oC < DC; oC++) {
+              const aC = CC[oC];
+              if (void 0 === aC) throw new Error(`the texture worker's sheet ${oC} of ${DC} didn't arrive`);
+              lC.push(aC)
+            }
+            return lC
+          }(wC, uC.imagesPerAtlas.length)), QC(SC), {
+            assets: uC,
+            layerCap: jC,
+            worker: kC
+          }
+        } catch (EC) {
+          var RC;
+          throw iC.abort(), null === (RC = kC) || void 0 === RC || RC.terminate(), yC(EC, !1)
         }
+      }
+      async generateOptional() {
+        let CC;
+        try {
+          CC = await this.request({
+            type: "optional"
+          }, [])
+        } catch (DC) {
+          throw yC(DC, !0)
+        } finally {
+          this.terminate()
+        }
+        return QC(CC.warnings),
+          function(CC) {
+            let {
+              blocks: DC,
+              counts: lC,
+              values: oC
+            } = CC;
+            const aC = {};
+            let PC = 0;
+            for (const [AC, KC] of kC(DC).entries()) {
+              const CC = [];
+              for (let DC = 0; DC < lC[AC]; DC++, PC += 3) CC.push([oC[PC], oC[PC + 1], oC[PC + 2]]);
+              aC[KC] = CC
+            }
+            return aC
+          }(CC)
+      }
+      terminate() {
+        var CC;
+        this.worker.terminate(), null === (CC = this.abandonStep) || void 0 === CC || CC.call(this)
+      }
+      request(CC, DC, lC) {
+        return new Promise(((oC, aC) => {
+          if (void 0 !== this.failure) return void aC(this.failure);
+          let PC = bC.q.None,
+            AC = 0,
+            KC = null;
+          const LC = () => {
+            var CC;
+            null === (CC = KC) || void 0 === CC || CC.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
+          };
+          this.abandonStep = () => {
+            LC(), aC(new Error("the texture worker was terminated"))
+          }, this.worker.onmessage = DC => {
+            let {
+              data: vC
+            } = DC;
+            var cC;
+            if ("progress" === vC.type) return PC = vC.stage, AC = vC.wasmBytes, void(null === (cC = KC) || void 0 === cC || cC.restart(PC === bC.q.Generating ? bC.e : bC.i));
+            "sheet" === vC.type && lC ? lC(vC.sheet, vC.pixels) : (LC(), "failed" === vC.type ? aC(vC.moduleLoad ? new bC.n(bC.k.Load, vC.reason) : function(CC, DC) {
+              let {
+                reason: lC,
+                stack: oC
+              } = CC;
+              const aC = new Error(RC(lC, DC));
+              void 0 !== oC && (aC.stack = oC);
+              return aC
+            }(vC, AC)) : vC.type !== CC.type ? aC(new Error(`the texture worker answered ${vC.type} to ${CC.type}`)) : oC(vC))
+          }, this.worker.onerror = CC => {
+            LC(), aC(iC(CC))
+          }, this.worker.onmessageerror = () => {
+            LC(), aC(new Error("the texture worker's answer couldn't be read"))
+          };
+          try {
+            this.worker.postMessage(CC, DC), KC = (0, bC.s)((() => {
+              LC();
+              const DC = new bC.n("required" === CC.type ? `${bC.k.Stalled}${PC}` : bC.k.Optional, RC("the texture worker stopped responding", AC));
+              aC(DC)
+            }))
+          } catch (vC) {
+            LC(), aC(vC)
+          }
+        }))
       }
     }
 
-    function hW(WW) {
-      const iW = (WW, iW) => `${WW}/${(0,mW.j)(iW)}`;
-      return `memory ${(0,mW.j)(WW.memoryBytes)} live ${(0,mW.j)(WW.liveBytes)} peak ${(0,mW.j)(WW.peakLiveBytes)} unused ${(0,mW.j)(WW.unusedBytes)} ceiling ${(0,mW.j)(WW.ceilingBytes)} MiB; grows upFront ${iW(WW.grows.upFront,WW.grownBytes.upFront)} ahead ${iW(WW.grows.ahead,WW.grownBytes.ahead)} inFrame ${iW(WW.grows.onDemandInFrame,WW.grownBytes.onDemandInFrame)} other ${iW(WW.grows.onDemand,WW.grownBytes.onDemand)}; refused reserves ${WW.reservesRefused} allocations ${WW.allocationsRefused}`
+    function RC(CC, DC) {
+      return DC > 0 ? `${CC}, its module's memory ${Math.round(DC/2**20)} MiB` : CC
+    }
+  },
+  37981: (CC, DC, lC) => {
+    lC.d(DC, {
+      c: () => oC,
+      f: () => aC,
+      i: () => PC,
+      l: () => AC
+    });
+    const oC = 1024,
+      aC = 1024 * oC;
+
+    function PC(CC) {
+      return 2 ** Math.floor(Math.log2(Math.max(1, CC / aC)))
+    }
+
+    function AC(CC) {
+      return (CC / aC).toFixed(1)
+    }
+  },
+  37970: CC => {
+    CC.exports = function(CC, DC, lC, oC) {
+      var aC = self || window;
+      try {
+        try {
+          var PC;
+          try {
+            PC = new aC.Blob([CC])
+          } catch (vC) {
+            (PC = new(aC.BlobBuilder || aC.WebKitBlobBuilder || aC.MozBlobBuilder || aC.MSBlobBuilder)).append(CC), PC = PC.getBlob()
+          }
+          var AC = aC.URL || aC.webkitURL,
+            KC = AC.createObjectURL(PC),
+            LC = new aC[DC](KC, lC);
+          return AC.revokeObjectURL(KC), LC
+        } catch (vC) {
+          return new aC[DC]("data:application/javascript,".concat(encodeURIComponent(CC)), lC)
+        }
+      } catch (vC) {
+        if (!oC) throw Error("Inline worker is not supported");
+        return new aC[DC](oC, lC)
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const WW in modules) Object.freeze(modules[WW]);
+for (const CC in modules) Object.freeze(modules[CC]);
