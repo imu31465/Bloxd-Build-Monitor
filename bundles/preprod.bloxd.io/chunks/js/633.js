@@ -1,105 +1,82 @@
 export const id = 633;
 export const ids = [633];
 export const modules = {
-  54654: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      _IESTextureLoader: () => KC
+  54907: (FF, jF, pF) => {
+    pF.d(jF, {
+      collectImportedWorldCodePluginNames: () => zF
     });
-    var oC = lC(39177);
+    var HF = pF(3546),
+      oF = pF(39161),
+      vF = pF(54815),
+      WF = pF.n(vF);
 
-    function aC(CC) {
-      return CC.split(" ").filter((CC => "" !== CC)).map((CC => parseFloat(CC)))
+    function tF(FF) {
+      return WF().isImportDeclaration(FF) && WF().isStringLiteral(FF.moduleSpecifier) && function(FF) {
+        const jF = FF.importClause;
+        if (!jF) return !0;
+        if (jF.isTypeOnly) return !1;
+        const pF = jF.namedBindings;
+        return !(pF && !WF().isNamespaceImport(pF)) || !!jF.name || pF.elements.some((FF => !FF.isTypeOnly))
+      }(FF) || WF().isExportDeclaration(FF) && FF.moduleSpecifier && WF().isStringLiteral(FF.moduleSpecifier) && function(FF) {
+        return !FF.isTypeOnly && (!FF.exportClause || !WF().isNamedExports(FF.exportClause) || 0 === FF.exportClause.elements.length || FF.exportClause.elements.some((FF => !FF.isTypeOnly)))
+      }(FF) ? FF.moduleSpecifier.text : WF().isImportEqualsDeclaration(FF) && !FF.isTypeOnly && WF().isExternalModuleReference(FF.moduleReference) && FF.moduleReference.expression && WF().isStringLiteral(FF.moduleReference.expression) ? FF.moduleReference.expression.text : WF().isCallExpression(FF) && WF().isIdentifier(FF.expression) && "require" === FF.expression.text && 1 === FF.arguments.length && WF().isStringLiteral(FF.arguments[0]) ? FF.arguments[0].text : void 0
     }
 
-    function PC(CC, DC, lC) {
-      for (; lC.length !== DC;) {
-        const DC = aC(CC.lines[CC.index++]);
-        lC.push(...DC)
-      }
+    function KF(FF, jF, pF) {
+      if (!jF.startsWith("./") && !jF.startsWith("../")) return;
+      const oF = ((FF.includes("/") ? FF.slice(0, FF.lastIndexOf("/") + 1) : "") + jF).split("/"),
+        vF = [];
+      for (const HF of oF)
+        if ("" !== HF && "." !== HF)
+          if (".." !== HF) vF.push(HF);
+          else {
+            if (0 === vF.length) return;
+            vF.pop()
+          } const WF = vF.join("/");
+      for (const tF of [WF, `${WF}.ts`, `${WF}.js`])
+        if (tF in pF && !(0, HF.p)(tF)) return tF
     }
 
-    function AC(CC, DC, lC) {
-      let aC = 0,
-        PC = 0,
-        AC = 0,
-        KC = 0,
-        LC = 0,
-        vC = 0;
-      for (let oC = 0; oC < CC.numberOfHorizontalAngles - 1; oC++)
-        if (lC < CC.horizontalAngles[oC + 1] || oC === CC.numberOfHorizontalAngles - 2) {
-          PC = oC, AC = CC.horizontalAngles[oC], KC = CC.horizontalAngles[oC + 1];
-          break
-        } for (let oC = 0; oC < CC.numberOfVerticalAngles - 1; oC++)
-        if (DC < CC.verticalAngles[oC + 1] || oC === CC.numberOfVerticalAngles - 2) {
-          aC = oC, LC = CC.verticalAngles[oC], vC = CC.verticalAngles[oC + 1];
-          break
-        } const bC = KC - AC,
-        cC = vC - LC;
-      if (0 === cC) return 0;
-      const hC = 0 === bC ? 0 : (lC - AC) / bC,
-        kC = (DC - LC) / cC,
-        QC = 0 === bC ? PC : PC + 1,
-        rC = (0, oC.Lerp)(CC.candelaValues[PC][aC], CC.candelaValues[QC][aC], hC),
-        yC = (0, oC.Lerp)(CC.candelaValues[PC][aC + 1], CC.candelaValues[QC][aC + 1], hC);
-      return (0, oC.Lerp)(rC, yC, kC)
+    function zF(FF) {
+      const jF = new Set,
+        pF = (0, oF.b)(FF);
+      if (!pF) return [];
+      const HF = [pF],
+        vF = new Set;
+      for (; HF.length > 0;) {
+        const pF = HF.pop();
+        if (!pF || vF.has(pF)) continue;
+        vF.add(pF);
+        const zF = WF().createSourceFile(pF, FF[pF], WF().ScriptTarget.Latest, !1),
+          CF = zF => {
+            const qF = tF(zF),
+              gF = qF ? (0, oF.r)(qF) : null;
+            if (gF) jF.add(gF);
+            else if (qF) {
+              const jF = KF(pF, qF, FF);
+              jF && !vF.has(jF) && HF.push(jF)
+            }
+            WF().forEachChild(zF, CF)
+          };
+        CF(zF)
+      }
+      return [...jF].sort()
     }
-    class KC {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData() {
-        throw ".ies not supported in Cube."
-      }
-      loadData(CC, DC, lC) {
-        const oC = function(CC) {
-          const DC = {
-              lines: new TextDecoder("utf-8").decode(CC).split("\n"),
-              index: 0
-            },
-            lC = {
-              version: DC.lines[0],
-              candelaValues: [],
-              horizontalAngles: [],
-              verticalAngles: [],
-              numberOfHorizontalAngles: 0,
-              numberOfVerticalAngles: 0
-            };
-          for (DC.index = 1; DC.lines.length > 0 && !DC.lines[DC.index].includes("TILT=");) DC.index++;
-          DC.lines[DC.index].includes("INCLUDE"), DC.index++;
-          const oC = aC(DC.lines[DC.index++]);
-          lC.numberOfLights = oC[0], lC.lumensPerLamp = oC[1], lC.numberOfVerticalAngles = oC[3], lC.numberOfHorizontalAngles = oC[4], lC.photometricType = oC[5], lC.unitsType = oC[6], lC.width = oC[7], lC.length = oC[8], lC.height = oC[9], DC.index++;
-          for (let aC = 0; aC < lC.numberOfHorizontalAngles; aC++) lC.candelaValues[aC] = [];
-          PC(DC, lC.numberOfVerticalAngles, lC.verticalAngles), PC(DC, lC.numberOfHorizontalAngles, lC.horizontalAngles);
-          for (let aC = 0; aC < lC.numberOfHorizontalAngles; aC++) PC(DC, lC.numberOfVerticalAngles, lC.candelaValues[aC]);
-          let KC = -1;
-          for (let aC = 0; aC < lC.numberOfHorizontalAngles; aC++)
-            for (let CC = 0; CC < lC.numberOfVerticalAngles; CC++) KC = Math.max(KC, lC.candelaValues[aC][CC]);
-          if (KC > 0)
-            for (let aC = 0; aC < lC.numberOfHorizontalAngles; aC++)
-              for (let CC = 0; CC < lC.numberOfVerticalAngles; CC++) lC.candelaValues[aC][CC] /= KC;
-          const LC = 180,
-            vC = 360,
-            bC = new Float32Array(64800),
-            cC = lC.horizontalAngles[0],
-            hC = lC.horizontalAngles[lC.numberOfHorizontalAngles - 1];
-          for (let aC = 0; aC < 64800; aC++) {
-            let CC = aC % vC;
-            const DC = Math.floor(aC / vC);
-            hC - cC !== 0 && (CC < cC || CC >= hC) && (CC %= 2 * hC, CC > hC && (CC = 2 * hC - CC)), bC[DC + CC * LC] = AC(lC, DC, CC)
-          }
-          return {
-            width: 180,
-            height: 1,
-            data: bC
-          }
-        }(new Uint8Array(CC.buffer, CC.byteOffset, CC.byteLength));
-        lC(oC.width, oC.height, !!DC.useMipMaps, !1, (() => {
-          const CC = DC.eQ();
-          DC.type = 1, DC.format = 6, DC._gammaSpace = !1, CC._uploadDataToTextureDirectly(DC, oC.data)
-        }))
-      }
+  },
+  54849: FF => {
+    function jF(FF) {
+      var jF = new Error("Cannot find module '" + FF + "'");
+      throw jF.code = "MODULE_NOT_FOUND", jF
     }
-  }
+    jF.keys = () => [], jF.resolve = jF, jF.id = 54849, FF.exports = jF
+  },
+  54840: () => {},
+  54827: () => {},
+  54851: () => {},
+  54831: () => {},
+  54829: () => {},
+  54821: () => {},
+  54842: () => {}
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

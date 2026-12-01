@@ -1,384 +1,384 @@
-export const id = 79;
-export const ids = [79];
+export const id = 82;
+export const ids = [82];
 export const modules = {
-  65085: (CC, DC, lC) => {
-    CC.exports = lC.p + "static/media/bloxd_wasm_replay_bg.998c7a7698d02369886f.wasm"
+  65742: (FF, jF, pF) => {
+    FF.exports = pF.p + "static/media/bloxd_wasm_replay_bg.31a30ca40a88a17ad49b.wasm"
   },
-  7854: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
+  7963: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => WF
     });
-    var oC = lC(2571);
-    const aC = {
-      bloxd_wasm: () => "57affc645eb6053e64287e9ca4266565d4c6cab41eda46e2c12704568e4f925f",
-      bloxd_wasm_client: () => "63e687a46fcfbebea5ec1a240956dc4beff5b2fa2856b469e8e5f379fd59b927",
-      bloxd_wasm_workers: () => "2c28f77a3735be9879fc0b8828b642440da2cfb598522a965aae7537d6592810",
-      bloxd_wasm_models: () => "7c5724e7c948fa73d91ccfe6cf1dbbe2febe5c9a9e2975221303ac6ced98f0d2",
-      bloxd_wasm_webgpu: () => "9434e63f3e1e1f4481f43f8b131d78a077f9112aa318e0bb8ca2f3fc3559af61",
-      bloxd_wasm_webgl: () => "654a653724856e91e1772969e53cf3b9a127767659ed83aaac450586d1e51c8d",
-      bloxd_wasm_webgl1: () => "8c67b3cbf53c57cccde40b3879d6ef8661126fb21ad96204ecd6da977263e398",
-      bloxd_wasm_replay: () => "fb259fcfcf4d82a96a1f9ae5ed875131c0db07a21a2658895890b1dc84daab3c",
-      bloxd_wasm_recorder: () => "3d7629f83c1aee3287684263fcabea5cfff9ee892d97e0fce8d13617935f2b8b",
-      bloxd_wasm_anim: () => "18e11094c7065d580b3ba6ef75f50eedad610a419fb1120745625381f2b611c7",
-      bloxd_wasm_textures: () => "3aaefb0d8067bbd6895e0bf4a615f554ec8f1484641edc1e013ec6c29b274c75",
-      bloxd_wasm_shader_pack: () => "973e5c3dc18716af02b1836f182449240b2dc944b40fa73549b69662760c196e"
+    var HF = pF(2533);
+    const oF = {
+      bloxd_wasm: () => "4ef99a1ea7c443af7eb69887bc22fa1c23920e4fa0f1d714f8b328de0db1b19f",
+      bloxd_wasm_client: () => "e0bc2802fed16e5adba07f845c1addd2cb04d3200872330953c5d61d476b1495",
+      bloxd_wasm_workers: () => "60b6b2e21352988af43eb645316c514bf518a1029a27f3d24e5c868b23459acc",
+      bloxd_wasm_models: () => "ad5776236beb718ac3b9b09ec4fc233bb99d1ae15dc5ff42f4a8f651bec4664e",
+      bloxd_wasm_webgpu: () => "0b3797c7a18b48539cd7be2dfff6eae2ec670117bcd2d874a650b17f05a2aa21",
+      bloxd_wasm_webgl: () => "80ea3729d43beec0091990fec794209ea26b16ce06a1ef9774641e8a42d096d1",
+      bloxd_wasm_webgl1: () => "e51efee239cd3c12d07f2eadc0dc84cb65ceb46a8121cf4f56cc2482dc0d1424",
+      bloxd_wasm_replay: () => "892d9f2661aecd10794b0acfc35d8379324aa150db020c743de5c60762998c00",
+      bloxd_wasm_recorder: () => "1de89bee09e062a370a08e1ba9153d66282dffccc2094b62f31c5ebec4cd051b",
+      bloxd_wasm_anim: () => "37e13531a4d11468dc8c8fe9fa8dc65a211907244ad6898f705e33bbee1c7499",
+      bloxd_wasm_textures: () => "d8591e5ab599e7343ec3b4cde5eb403ebb5ae64ffd9444a5543a9ec2fa12cb15",
+      bloxd_wasm_shader_pack: () => "15780da8382838323f048e2150c1e8bfcfa1e0724c01ac6232a54d6c16de7c1f"
     };
-    var PC = lC(5801);
+    var vF = pF(5933);
 
-    function AC(CC) {
-      const DC = Object.prototype.hasOwnProperty.call(aC, CC) ? aC[CC]() : void 0;
-      if (void 0 !== DC) return {
-        sha256: DC,
-        onMismatch: PC.z
+    function WF(FF) {
+      const jF = Object.prototype.hasOwnProperty.call(oF, FF) ? oF[FF]() : void 0;
+      if (void 0 !== jF) return {
+        sha256: jF,
+        onMismatch: vF.y
       };
-      throw new oC.j(`${CC} has no release digest, so this build refuses it`)
+      throw new HF.f(`${FF} has no release digest, so this build refuses it`)
     }
   },
-  65082: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      BloxdReplayWasmError: () => MC,
-      loadReplayModule: () => OC,
-      markReplayTrapped: () => WC,
-      replayMemoryBytes: () => HC,
-      unloadReplayModule: () => VC
+  65734: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      BloxdReplayWasmError: () => fF,
+      loadReplayModule: () => AF,
+      markReplayTrapped: () => GF,
+      replayMemoryBytes: () => eF,
+      unloadReplayModule: () => UF
     });
-    var oC = {};
-    lC.r(oC), lC.d(oC, {
-      yKC: () => aC,
-      eLC: () => UC,
-      SL: () => PC,
-      default: () => ZC,
-      initSync: () => sC,
-      ac: () => AC,
-      DAC: () => KC,
-      iKC: () => LC
+    var HF = {};
+    pF.r(HF), pF.d(HF, {
+      ntF: () => oF,
+      cKF: () => TF,
+      aq: () => vF,
+      default: () => MF,
+      initSync: () => IF,
+      Vq: () => WF,
+      MWF: () => tF,
+      BtF: () => KF
     });
-    class aC {
+    class oF {
       __destroy_into_raw() {
-        const CC = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, bC.unregister(this), CC
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, CF.unregister(this), FF
       }
       free() {
-        const CC = this.__destroy_into_raw();
-        jC.QMJY(CC, 0)
+        const FF = this.__destroy_into_raw();
+        XF.ynUm(FF, 0)
       }
-      RKC(CC, DC, lC, oC, aC, PC) {
-        jC.qpi9(this.__wbg_ptr, CC, DC, lC, oC, aC, PC)
+      UtF(FF, jF, pF, HF, oF, vF) {
+        XF.xvhP(this.__wbg_ptr, FF, jF, pF, HF, oF, vF)
       }
       close() {
-        jC.UEJE(this.__wbg_ptr)
+        XF.vozF(this.__wbg_ptr)
       }
-      crop(CC, DC) {
-        jC.cCMT(this.__wbg_ptr, CC, DC)
+      crop(FF, jF) {
+        XF.uMWr(this.__wbg_ptr, FF, jF)
       }
-      nKC(CC, DC) {
-        jC.jJQB(this.__wbg_ptr, CC, DC)
+      StF(FF, jF) {
+        XF.jGkd(this.__wbg_ptr, FF, jF)
       }
-      uKC() {
-        return jC.gOva(this.__wbg_ptr) >>> 0
+      ctF() {
+        return XF.JYSi(this.__wbg_ptr) >>> 0
       }
-      wKC() {
-        return jC.UrGE(this.__wbg_ptr) >>> 0
+      wtF() {
+        return XF.k4QH(this.__wbg_ptr) >>> 0
       }
-      jKC() {
-        return jC.ooIM(this.__wbg_ptr) >>> 0
+      utF() {
+        return XF.XalH(this.__wbg_ptr) >>> 0
       }
-      SKC() {
-        return jC.SCS9(this.__wbg_ptr) >>> 0
+      rtF() {
+        return XF.YN2d(this.__wbg_ptr) >>> 0
       }
-      xKC(CC, DC) {
-        jC.xeM6(this.__wbg_ptr, CC, DC)
+      GtF(FF, jF) {
+        XF.jdDw(this.__wbg_ptr, FF, jF)
       }
       constructor() {
-        const CC = jC.X5qa();
-        return this.__wbg_ptr = CC, bC.register(this, this.__wbg_ptr, this), this
+        const FF = XF.A6OM();
+        return this.__wbg_ptr = FF, CF.register(this, this.__wbg_ptr, this), this
       }
       open() {
-        jC.Abo1(this.__wbg_ptr)
+        XF.YSRU(this.__wbg_ptr)
       }
-      hKC() {
-        return jC.XddF(this.__wbg_ptr) >>> 0
+      atF() {
+        return XF.snH5(this.__wbg_ptr) >>> 0
       }
       pause() {
-        jC.JhiA(this.__wbg_ptr)
+        XF.UT6c(this.__wbg_ptr)
       }
       play() {
-        jC.VGvl(this.__wbg_ptr)
+        XF.NLFY(this.__wbg_ptr)
       }
       save() {
-        return jC.OitH(this.__wbg_ptr) >>> 0
+        return XF.E5un(this.__wbg_ptr) >>> 0
       }
-      BKC() {
-        jC.KOS8(this.__wbg_ptr)
+      ktF() {
+        XF.EgA7(this.__wbg_ptr)
       }
-      seek(CC, DC) {
-        jC.jnKt(this.__wbg_ptr, CC, DC)
+      seek(FF, jF) {
+        XF.JdkC(this.__wbg_ptr, FF, jF)
       }
-      ZKC(CC) {
-        jC.B6YE(this.__wbg_ptr, CC)
+      NtF(FF) {
+        XF.P9n3(this.__wbg_ptr, FF)
       }
-      EKC(CC, DC) {
-        const lC = function(CC, DC) {
-            const lC = DC(8 * CC.length, 8) >>> 0;
+      etF(FF, jF) {
+        const pF = function(FF, jF) {
+            const pF = jF(8 * FF.length, 8) >>> 0;
             return function() {
-              null !== hC && 0 !== hC.byteLength || (hC = new Float64Array(jC.memory.buffer));
-              return hC
-            }().set(CC, lC / 8), SC = CC.length, lC
-          }(DC, jC.pKUP),
-          oC = SC;
-        jC.n6vC(this.__wbg_ptr, CC, lC, oC)
+              null !== gF && 0 !== gF.byteLength || (gF = new Float64Array(XF.memory.buffer));
+              return gF
+            }().set(FF, pF / 8), QF = FF.length, pF
+          }(jF, XF.nxjf),
+          HF = QF;
+        XF.A75S(this.__wbg_ptr, FF, pF, HF)
       }
-      XKC(CC, DC) {
-        jC.ZL3T(this.__wbg_ptr, CC, DC)
+      AtF(FF, jF) {
+        XF.jYfy(this.__wbg_ptr, FF, jF)
       }
-      sKC(CC) {
-        jC.R3j9(this.__wbg_ptr, CC)
+      PtF(FF) {
+        XF.Y3fK(this.__wbg_ptr, FF)
       }
-      stage(CC) {
-        return jC.RlQP(this.__wbg_ptr, CC) >>> 0
+      stage(FF) {
+        return XF.lNFZ(this.__wbg_ptr, FF) >>> 0
       }
-      step(CC, DC) {
-        return jC.qqzu(this.__wbg_ptr, CC, DC) >>> 0
+      step(FF, jF) {
+        return XF.ZA9a(this.__wbg_ptr, FF, jF) >>> 0
       }
     }
 
-    function PC(CC, DC) {
-      const lC = function(CC, DC, lC) {
-          if (void 0 === lC) {
-            const lC = nC.encode(CC),
-              oC = DC(lC.length, 1) >>> 0;
-            return rC().subarray(oC, oC + lC.length).set(lC), SC = lC.length, oC
+    function vF(FF, jF) {
+      const pF = function(FF, jF, pF) {
+          if (void 0 === pF) {
+            const pF = bF.encode(FF),
+              HF = jF(pF.length, 1) >>> 0;
+            return sF().subarray(HF, HF + pF.length).set(pF), QF = pF.length, HF
           }
-          let oC = CC.length,
-            aC = DC(oC, 1) >>> 0;
-          const PC = rC();
-          let AC = 0;
-          for (; AC < oC; AC++) {
-            const DC = CC.charCodeAt(AC);
-            if (DC > 127) break;
-            PC[aC + AC] = DC
+          let HF = FF.length,
+            oF = jF(HF, 1) >>> 0;
+          const vF = sF();
+          let WF = 0;
+          for (; WF < HF; WF++) {
+            const jF = FF.charCodeAt(WF);
+            if (jF > 127) break;
+            vF[oF + WF] = jF
           }
-          if (AC !== oC) {
-            0 !== AC && (CC = CC.slice(AC)), aC = lC(aC, oC, oC = AC + 3 * CC.length, 1) >>> 0;
-            const DC = rC().subarray(aC + AC, aC + oC);
-            AC += nC.encodeInto(CC, DC).written, aC = lC(aC, oC, AC, 1) >>> 0
+          if (WF !== HF) {
+            0 !== WF && (FF = FF.slice(WF)), oF = pF(oF, HF, HF = WF + 3 * FF.length, 1) >>> 0;
+            const jF = sF().subarray(oF + WF, oF + HF);
+            WF += bF.encodeInto(FF, jF).written, oF = pF(oF, HF, WF, 1) >>> 0
           }
-          return SC = AC, aC
-        }(CC, jC.pKUP, jC.kbWa),
-        oC = SC,
-        aC = jC.DFLE(lC, oC, DC);
-      if (aC[1]) throw XC(aC[0])
+          return QF = WF, oF
+        }(FF, XF.nxjf, XF.saBJ),
+        HF = QF,
+        oF = XF.oudN(pF, HF, jF);
+      if (oF[1]) throw JF(oF[0])
     }
 
-    function AC() {
-      jC.mOwk()
+    function WF() {
+      XF.oSBf()
     }
 
-    function KC() {
-      return jC.sfFr() >>> 0
+    function tF() {
+      return XF.gOcg() >>> 0
     }
 
-    function LC() {
-      return XC(jC.bHOb())
+    function KF() {
+      return JF(XF.jwBN())
     }
 
-    function vC() {
+    function zF() {
       return {
         __proto__: null,
-        kQgT: {
+        aiVO: {
           __proto__: null,
-          StGz: function(CC, DC) {
-            return cC(Error(kC(CC, DC)))
+          wlM6: function(FF, jF) {
+            return qF(Error(iF(FF, jF)))
           },
-          t5mH: function() {
-            return cC(jC.memory)
+          yXjV: function() {
+            return qF(XF.memory)
           },
-          owvL: function(CC, DC) {
-            throw new Error(kC(CC, DC))
+          GfTt: function(FF, jF) {
+            throw new Error(iF(FF, jF))
           },
-          iAH6: function(CC, DC) {
-            console.error(kC(CC, DC))
+          dMfq: function(FF, jF) {
+            console.error(iF(FF, jF))
           },
-          Fe9I: function() {
+          WcjK: function() {
             return performance.now()
           }
         }
       }
     }
-    Symbol.dispose && (aC.prototype[Symbol.dispose] = aC.prototype.free);
-    const bC = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (oF.prototype[Symbol.dispose] = oF.prototype.free);
+    const CF = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((CC => jC?.__wbg_replaymodule_free(CC, 1)));
+    } : new FinalizationRegistry((FF => XF?.__wbg_replaymodule_free(FF, 1)));
 
-    function cC(CC) {
-      iC === yC.length && yC.push(yC.length + 1);
-      const DC = iC;
-      return iC = yC[DC], yC[DC] = CC, DC
+    function qF(FF) {
+      yF === ZF.length && ZF.push(ZF.length + 1);
+      const jF = yF;
+      return yF = ZF[jF], ZF[jF] = FF, jF
     }
-    let hC = null;
+    let gF = null;
 
-    function kC(CC, DC) {
-      return function(CC, DC) {
-        xC += DC, xC >= EC && (RC = new TextDecoder("utf-8", {
+    function iF(FF, jF) {
+      return function(FF, jF) {
+        hF += jF, hF >= DF && (RF = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), RC.decode(), xC = DC);
-        return RC.decode(rC().subarray(CC, CC + DC))
-      }(CC >>> 0, DC)
+        }), RF.decode(), hF = jF);
+        return RF.decode(sF().subarray(FF, FF + jF))
+      }(FF >>> 0, jF)
     }
-    let QC = null;
+    let lF = null;
 
-    function rC() {
-      return null !== QC && 0 !== QC.byteLength || (QC = new Uint8Array(jC.memory.buffer)), QC
+    function sF() {
+      return null !== lF && 0 !== lF.byteLength || (lF = new Uint8Array(XF.memory.buffer)), lF
     }
-    let yC = new Array(1024).fill(void 0);
-    yC.push(void 0, null, !0, !1);
-    let iC = yC.length;
+    let ZF = new Array(1024).fill(void 0);
+    ZF.push(void 0, null, !0, !1);
+    let yF = ZF.length;
 
-    function XC(CC) {
-      const DC = function(CC) {
-        return yC[CC]
-      }(CC);
-      return function(CC) {
-        CC < 1028 || (yC[CC] = iC, iC = CC)
-      }(CC), DC
+    function JF(FF) {
+      const jF = function(FF) {
+        return ZF[FF]
+      }(FF);
+      return function(FF) {
+        FF < 1028 || (ZF[FF] = yF, yF = FF)
+      }(FF), jF
     }
-    let RC = new TextDecoder("utf-8", {
+    let RF = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    RC.decode();
-    const EC = 2146435072;
-    let xC = 0;
-    const nC = new TextEncoder;
-    "encodeInto" in nC || (nC.encodeInto = function(CC, DC) {
-      const lC = nC.encode(CC);
-      return DC.set(lC), {
-        read: CC.length,
-        written: lC.length
+    RF.decode();
+    const DF = 2146435072;
+    let hF = 0;
+    const bF = new TextEncoder;
+    "encodeInto" in bF || (bF.encodeInto = function(FF, jF) {
+      const pF = bF.encode(FF);
+      return jF.set(pF), {
+        read: FF.length,
+        written: pF.length
       }
     });
-    let wC, uC, jC, SC = 0;
+    let OF, YF, XF, QF = 0;
 
-    function BC(CC, DC) {
-      return uC = CC, jC = CC.exports, wC = DC, hC = null, QC = null, jC.cmXs(), jC
+    function mF(FF, jF) {
+      return YF = FF, XF = FF.exports, OF = jF, gF = null, lF = null, XF.RdTH(), XF
     }
 
-    function sC(CC) {
-      if (void 0 !== jC) return jC;
-      void 0 !== CC && (Object.getPrototypeOf(CC) === Object.prototype ? ({
-        module: CC
-      } = CC) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const DC = vC();
-      CC instanceof WebAssembly.Module || (CC = new WebAssembly.Module(CC));
-      return BC(new WebAssembly.Instance(CC, DC), CC)
+    function IF(FF) {
+      if (void 0 !== XF) return XF;
+      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
+        module: FF
+      } = FF) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const jF = zF();
+      FF instanceof WebAssembly.Module || (FF = new WebAssembly.Module(FF));
+      return mF(new WebAssembly.Instance(FF, jF), FF)
     }
-    async function ZC(CC) {
-      if (void 0 !== jC) return jC;
-      void 0 !== CC && (Object.getPrototypeOf(CC) === Object.prototype ? ({
-        module_or_path: CC
-      } = CC) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const DC = vC();
-      ("string" === typeof CC || "function" === typeof Request && CC instanceof Request || "function" === typeof URL && CC instanceof URL) && (CC = fetch(CC));
+    async function MF(FF) {
+      if (void 0 !== XF) return XF;
+      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
+        module_or_path: FF
+      } = FF) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const jF = zF();
+      ("string" === typeof FF || "function" === typeof Request && FF instanceof Request || "function" === typeof URL && FF instanceof URL) && (FF = fetch(FF));
       const {
-        instance: lC,
-        module: oC
-      } = await async function(CC, DC) {
-        if ("function" === typeof Response && CC instanceof Response) {
-          if (!CC.ok) throw new Error(`failed to fetch Wasm: ${CC.status} ${CC.statusText} fetching '${CC.url}'`);
+        instance: pF,
+        module: HF
+      } = await async function(FF, jF) {
+        if ("function" === typeof Response && FF instanceof Response) {
+          if (!FF.ok) throw new Error(`failed to fetch Wasm: ${FF.status} ${FF.statusText} fetching '${FF.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(CC, DC)
-          } catch (lC) {
-            if (! function(CC) {
-                switch (CC) {
+            return await WebAssembly.instantiateStreaming(FF, jF)
+          } catch (pF) {
+            if (! function(FF) {
+                switch (FF) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(CC.type) || "application/wasm" === CC.headers.get("Content-Type")) throw lC;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", lC)
+              }(FF.type) || "application/wasm" === FF.headers.get("Content-Type")) throw pF;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", pF)
           }
-          const oC = await CC.arrayBuffer();
-          return await WebAssembly.instantiate(oC, DC)
+          const HF = await FF.arrayBuffer();
+          return await WebAssembly.instantiate(HF, jF)
         } {
-          const lC = await WebAssembly.instantiate(CC, DC);
-          return lC instanceof WebAssembly.Instance ? {
-            instance: lC,
-            module: CC
-          } : lC
+          const pF = await WebAssembly.instantiate(FF, jF);
+          return pF instanceof WebAssembly.Instance ? {
+            instance: pF,
+            module: FF
+          } : pF
         }
-      }(await CC, DC);
-      return BC(lC, oC)
+      }(await FF, jF);
+      return mF(pF, HF)
     }
 
-    function UC() {
-      jC = void 0, uC = void 0, hC = null, QC = null, yC = new Array(1024).fill(void 0), yC.push(void 0, null, !0, !1), iC = yC.length
+    function TF() {
+      XF = void 0, YF = void 0, gF = null, lF = null, ZF = new Array(1024).fill(void 0), ZF.push(void 0, null, !0, !1), yF = ZF.length
     }
-    var TC = lC(2571),
-      dC = lC(7854);
-    class MC extends Error {
+    var LF = pF(2533),
+      xF = pF(7963);
+    class fF extends Error {
       stage;
-      constructor(CC, DC) {
-        super((0, TC.K)(CC, DC), {
-          cause: DC
-        }), this.name = "BloxdReplayWasmError", this.stage = CC
+      constructor(FF, jF) {
+        super((0, LF.E)(FF, jF), {
+          cause: jF
+        }), this.name = "BloxdReplayWasmError", this.stage = FF
       }
     }
-    let IC = null,
-      eC = null,
-      qC = Promise.resolve(),
-      tC = 0,
-      FC = null,
-      JC = null;
+    let aF = null,
+      VF = null,
+      EF = Promise.resolve(),
+      dF = 0,
+      nF = null,
+      BF = null;
 
-    function OC() {
-      if (JC) return Promise.reject(JC);
-      if (eC) return eC;
-      const CC = tC,
-        DC = qC,
-        aC = (async () => {
-          let aC;
-          await DC, IC ??= (0, TC.O)(new lC.U(lC(65085)), (0, dC.c)("bloxd_wasm_replay"));
+    function AF() {
+      if (BF) return Promise.reject(BF);
+      if (VF) return VF;
+      const FF = dF,
+        jF = EF,
+        oF = (async () => {
+          let oF;
+          await jF, aF ??= (0, LF.H)(new pF.U(pF(65742)), (0, xF.e)("bloxd_wasm_replay"));
           try {
-            aC = await IC
-          } catch (PC) {
-            throw IC = null, new MC((0, TC.U)(PC), PC)
+            oF = await aF
+          } catch (vF) {
+            throw aF = null, new fF((0, LF.M)(vF), vF)
           }
-          if (CC !== tC) throw new MC("instantiate", new Error("unloaded while loading"));
+          if (FF !== dF) throw new fF("instantiate", new Error("unloaded while loading"));
           try {
-            await ZC({
-              module_or_path: aC
+            await MF({
+              module_or_path: oF
             })
-          } catch (PC) {
-            throw UC(), new MC("instantiate", PC)
+          } catch (vF) {
+            throw TF(), new fF("instantiate", vF)
           }
-          if (CC !== tC) throw UC(), new MC("instantiate", new Error("unloaded while loading"));
-          return FC = LC(), oC
+          if (FF !== dF) throw TF(), new fF("instantiate", new Error("unloaded while loading"));
+          return nF = KF(), HF
         })();
-      return eC = aC, qC = aC.catch((() => {})), aC.catch((() => {
-        eC === aC && (eC = null)
-      })), aC
+      return VF = oF, EF = oF.catch((() => {})), oF.catch((() => {
+        VF === oF && (VF = null)
+      })), oF
     }
 
-    function VC() {
-      JC || mC()
+    function UF() {
+      BF || SF()
     }
 
-    function HC() {
-      return FC?.buffer.byteLength ?? 0
+    function eF() {
+      return nF?.buffer.byteLength ?? 0
     }
 
-    function WC(CC) {
-      return JC || (JC = new MC("call", CC), mC()), JC
+    function GF(FF) {
+      return BF || (BF = new fF("call", FF), SF()), BF
     }
 
-    function mC() {
-      tC++, UC(), eC = null, FC = null
+    function SF() {
+      dF++, TF(), VF = null, nF = null
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

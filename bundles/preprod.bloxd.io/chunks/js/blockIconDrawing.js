@@ -1,212 +1,212 @@
 export const id = 2;
 export const ids = [2];
 export const modules = {
-  38545: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      drawBlockIcon: () => RC,
-      drawBlockIconUrl: () => EC,
-      getDrawnBlockIcon: () => XC,
-      resetBlockIconDrawingForTests: () => rC
+  38799: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      drawBlockIcon: () => RF,
+      drawBlockIconUrl: () => DF,
+      getDrawnBlockIcon: () => JF,
+      resetBlockIconDrawingForTests: () => sF
     });
-    var oC = lC(38551);
-    const aC = {
+    var HF = pF(38805);
+    const oF = {
         boxes: [
           [0, 0, 0, 1, 1, 1]
         ],
         cropFaces: !1
       },
-      PC = {
+      vF = {
         boxes: [
           [0, 0, 0, 1, .5, 1]
         ],
         cropFaces: !1
       },
-      AC = {
+      WF = {
         boxes: [
           [0, 0, 0, 1, .5, 1],
           [0, .5, 0, .5, 1, 1]
         ],
         cropFaces: !0
       };
-    const KC = 1e-6;
+    const tF = 1e-6;
 
-    function LC(CC, DC, lC, oC) {
+    function KF(FF, jF, pF, HF) {
       let {
-        origin: aC,
-        across: PC,
-        down: AC,
-        texture: LC,
-        rect: [vC, bC, cC, hC],
-        shade: kC
-      } = oC;
-      const QC = PC.x * AC.y - PC.y * AC.x;
-      if (Math.abs(QC) < 1e-9) return;
-      const rC = [aC.x, aC.x + PC.x, aC.x + AC.x, aC.x + PC.x + AC.x],
-        yC = [aC.y, aC.y + PC.y, aC.y + AC.y, aC.y + PC.y + AC.y],
-        iC = Math.max(0, Math.floor(Math.min(...rC))),
-        XC = Math.min(lC - 1, Math.ceil(Math.max(...rC))),
-        RC = Math.max(0, Math.floor(Math.min(...yC))),
-        EC = Math.min(lC - 1, Math.ceil(Math.max(...yC)));
-      for (let xC = RC; xC <= EC; xC++)
-        for (let oC = iC; oC <= XC; oC++) {
-          const rC = oC + .5 - aC.x,
-            yC = xC + .5 - aC.y,
-            iC = (rC * AC.y - yC * AC.x) / QC,
-            XC = (PC.x * yC - PC.y * rC) / QC;
-          if (iC < -KC || iC > 1 + KC || XC < -KC || XC > 1 + KC) continue;
-          const RC = xC * lC + oC;
-          DC[RC] = 1;
-          const EC = vC + Math.min(Math.max(iC, 0), 1) * (cC - vC),
-            nC = bC + Math.min(Math.max(XC, 0), 1) * (hC - bC),
-            wC = Math.min(LC.width - 1, Math.floor(EC * LC.width)),
-            uC = 4 * (Math.min(LC.height - 1, Math.floor(nC * LC.height)) * LC.width + wC),
-            jC = LC.pixels[uC + 3] / 255;
-          if (0 === jC) continue;
-          const SC = 4 * RC,
-            BC = CC[SC + 3] / 255 * (1 - jC),
-            sC = jC + BC;
-          for (let DC = 0; DC < 3; DC++) CC[SC + DC] = (LC.pixels[uC + DC] * kC * jC + CC[SC + DC] * BC) / sC;
-          CC[SC + 3] = 255 * sC
+        origin: oF,
+        across: vF,
+        down: WF,
+        texture: KF,
+        rect: [zF, CF, qF, gF],
+        shade: iF
+      } = HF;
+      const lF = vF.x * WF.y - vF.y * WF.x;
+      if (Math.abs(lF) < 1e-9) return;
+      const sF = [oF.x, oF.x + vF.x, oF.x + WF.x, oF.x + vF.x + WF.x],
+        ZF = [oF.y, oF.y + vF.y, oF.y + WF.y, oF.y + vF.y + WF.y],
+        yF = Math.max(0, Math.floor(Math.min(...sF))),
+        JF = Math.min(pF - 1, Math.ceil(Math.max(...sF))),
+        RF = Math.max(0, Math.floor(Math.min(...ZF))),
+        DF = Math.min(pF - 1, Math.ceil(Math.max(...ZF)));
+      for (let hF = RF; hF <= DF; hF++)
+        for (let HF = yF; HF <= JF; HF++) {
+          const sF = HF + .5 - oF.x,
+            ZF = hF + .5 - oF.y,
+            yF = (sF * WF.y - ZF * WF.x) / lF,
+            JF = (vF.x * ZF - vF.y * sF) / lF;
+          if (yF < -tF || yF > 1 + tF || JF < -tF || JF > 1 + tF) continue;
+          const RF = hF * pF + HF;
+          jF[RF] = 1;
+          const DF = zF + Math.min(Math.max(yF, 0), 1) * (qF - zF),
+            bF = CF + Math.min(Math.max(JF, 0), 1) * (gF - CF),
+            OF = Math.min(KF.width - 1, Math.floor(DF * KF.width)),
+            YF = 4 * (Math.min(KF.height - 1, Math.floor(bF * KF.height)) * KF.width + OF),
+            XF = KF.pixels[YF + 3] / 255;
+          if (0 === XF) continue;
+          const QF = 4 * RF,
+            mF = FF[QF + 3] / 255 * (1 - XF),
+            IF = XF + mF;
+          for (let jF = 0; jF < 3; jF++) FF[QF + jF] = (KF.pixels[YF + jF] * iF * XF + FF[QF + jF] * mF) / IF;
+          FF[QF + 3] = 255 * IF
         }
     }
-    var vC = lC(38560),
-      bC = lC(35672);
-    const cC = new Map,
-      hC = new Map,
-      kC = new Map,
-      QC = new Map;
+    var zF = pF(38809),
+      CF = pF(35888);
+    const qF = new Map,
+      gF = new Map,
+      iF = new Map,
+      lF = new Map;
 
-    function rC() {
-      cC.clear(), hC.clear(), kC.clear(), QC.clear()
+    function sF() {
+      qF.clear(), gF.clear(), iF.clear(), lF.clear()
     }
 
-    function yC(CC, DC, lC) {
-      return `${DC}|${lC}|${CC}`
+    function ZF(FF, jF, pF) {
+      return `${jF}|${pF}|${FF}`
     }
 
-    function iC(CC, DC, lC) {
-      let oC = CC.get(DC);
-      return void 0 === oC && (oC = lC().catch((lC => {
-        throw CC.delete(DC), lC
-      })), CC.set(DC, oC)), oC
+    function yF(FF, jF, pF) {
+      let HF = FF.get(jF);
+      return void 0 === HF && (HF = pF().catch((pF => {
+        throw FF.delete(jF), pF
+      })), FF.set(jF, HF)), HF
     }
 
-    function XC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      return hC.get(yC(CC, DC, lC))
+    function JF(FF, jF) {
+      let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return gF.get(ZF(FF, jF, pF))
     }
 
-    function RC(CC, DC, lC, oC) {
-      const aC = yC(CC, DC, lC);
-      return iC(cC, aC, (async () => {
-        const PC = await xC(oC(CC), DC, lC);
-        return hC.set(aC, PC), PC
+    function RF(FF, jF, pF, HF) {
+      const oF = ZF(FF, jF, pF);
+      return yF(qF, oF, (async () => {
+        const vF = await hF(HF(FF), jF, pF);
+        return gF.set(oF, vF), vF
       }))
     }
 
-    function EC(CC, DC, lC, oC) {
-      return iC(kC, yC(CC, DC, lC), (async () => {
-        const aC = oC(CC),
-          PC = await (0, vC.c)(aC, DC, lC);
-        if (null !== PC) return PC;
-        const AC = await xC(aC, DC, lC);
-        return (0, bC.p)("encodeMs", (() => AC.toDataURL()))
+    function DF(FF, jF, pF, HF) {
+      return yF(iF, ZF(FF, jF, pF), (async () => {
+        const oF = HF(FF),
+          vF = await (0, zF.e)(oF, jF, pF);
+        if (null !== vF) return vF;
+        const WF = await hF(oF, jF, pF);
+        return (0, CF.t)("encodeMs", (() => WF.toDataURL()))
       }))
     }
-    async function xC(CC, DC, lC) {
+    async function hF(FF, jF, pF) {
       let {
-        top: KC,
-        left: vC,
-        right: cC,
-        itemType: hC
-      } = CC;
-      const [kC, QC, rC] = await Promise.all([nC(KC), nC(vC), nC(cC)]);
-      return (0, bC.j)(!1), (0, bC.p)("rasterMs", (() => {
-        const CC = function(CC, DC, lC, aC) {
-            const PC = (0, oC.i)(lC, aC),
-              AC = PC * oC.d.across,
-              KC = PC * oC.d.down,
-              vC = PC * oC.d.up,
-              bC = Math.max(...DC.boxes.map((CC => CC[4]))),
-              cC = lC / 2,
-              hC = KC + (lC - KC - KC - bC * vC) / 2,
-              kC = (CC, DC, lC) => ({
-                x: cC + (CC - lC) * AC,
-                y: hC - KC + (CC + lC) * KC + (bC - DC) * vC
+        top: tF,
+        left: zF,
+        right: qF,
+        itemType: gF
+      } = FF;
+      const [iF, lF, sF] = await Promise.all([bF(tF), bF(zF), bF(qF)]);
+      return (0, CF.o)(!1), (0, CF.t)("rasterMs", (() => {
+        const FF = function(FF, jF, pF, oF) {
+            const vF = (0, HF.h)(pF, oF),
+              WF = vF * HF.c.across,
+              tF = vF * HF.c.down,
+              zF = vF * HF.c.up,
+              CF = Math.max(...jF.boxes.map((FF => FF[4]))),
+              qF = pF / 2,
+              gF = tF + (pF - tF - tF - CF * zF) / 2,
+              iF = (FF, jF, pF) => ({
+                x: qF + (FF - pF) * WF,
+                y: gF - tF + (FF + pF) * tF + (CF - jF) * zF
               }),
-              QC = (CC, lC, oC, aC, PC, AC) => ({
-                origin: CC,
+              lF = (FF, pF, HF, oF, vF, WF) => ({
+                origin: FF,
                 across: {
-                  x: lC.x - CC.x,
-                  y: lC.y - CC.y
+                  x: pF.x - FF.x,
+                  y: pF.y - FF.y
                 },
                 down: {
-                  x: oC.x - CC.x,
-                  y: oC.y - CC.y
+                  x: HF.x - FF.x,
+                  y: HF.y - FF.y
                 },
-                texture: aC,
-                rect: DC.cropFaces ? PC : [0, 0, 1, 1],
-                shade: AC
+                texture: oF,
+                rect: jF.cropFaces ? vF : [0, 0, 1, 1],
+                shade: WF
               }),
-              rC = new Uint8ClampedArray(lC * lC * 4),
-              yC = new Uint8Array(lC * lC),
-              iC = oC.e;
-            for (const [oC, XC, RC, EC, xC, nC] of DC.boxes) {
-              const DC = QC(kC(EC, xC, nC), kC(EC, xC, RC), kC(EC, XC, nC), CC.right, [1 - nC, 1 - xC, 1 - RC, 1 - XC], iC.right),
-                aC = QC(kC(oC, xC, nC), kC(EC, xC, nC), kC(oC, XC, nC), CC.left, [oC, 1 - xC, EC, 1 - XC], iC.left),
-                PC = QC(kC(oC, xC, RC), kC(EC, xC, RC), kC(oC, xC, nC), CC.top, [oC, RC, EC, nC], iC.top);
-              for (const CC of [DC, aC, PC]) LC(rC, yC, lC, CC)
+              sF = new Uint8ClampedArray(pF * pF * 4),
+              ZF = new Uint8Array(pF * pF),
+              yF = HF.g;
+            for (const [HF, JF, RF, DF, hF, bF] of jF.boxes) {
+              const jF = lF(iF(DF, hF, bF), iF(DF, hF, RF), iF(DF, JF, bF), FF.right, [1 - bF, 1 - hF, 1 - RF, 1 - JF], yF.right),
+                oF = lF(iF(HF, hF, bF), iF(DF, hF, bF), iF(HF, JF, bF), FF.left, [HF, 1 - hF, DF, 1 - JF], yF.left),
+                vF = lF(iF(HF, hF, RF), iF(DF, hF, RF), iF(HF, hF, bF), FF.top, [HF, RF, DF, bF], yF.top);
+              for (const FF of [jF, oF, vF]) KF(sF, ZF, pF, FF)
             }
-            return (0, oC.l)(rC, lC, aC, (CC => 1 === yC[CC])), rC
+            return (0, HF.i)(sF, pF, oF, (FF => 1 === ZF[FF])), sF
           }({
-            top: kC,
-            left: QC,
-            right: rC
-          }, function(CC) {
-            return "SlabBlock" === CC ? PC : "StairsBlock" === CC ? AC : aC
-          }(hC), DC, lC),
-          KC = document.createElement("canvas");
-        KC.width = DC, KC.height = DC;
-        const vC = KC.getContext("2d", {
+            top: iF,
+            left: lF,
+            right: sF
+          }, function(FF) {
+            return "SlabBlock" === FF ? vF : "StairsBlock" === FF ? WF : oF
+          }(gF), jF, pF),
+          tF = document.createElement("canvas");
+        tF.width = jF, tF.height = jF;
+        const zF = tF.getContext("2d", {
           willReadFrequently: !0
         });
-        if (!vC) throw new Error("Failed to get 2D context");
-        return vC.putImageData(new ImageData(CC, DC, DC), 0, 0), KC
+        if (!zF) throw new Error("Failed to get 2D context");
+        return zF.putImageData(new ImageData(FF, jF, jF), 0, 0), tF
       }))
     }
 
-    function nC(CC) {
-      return iC(QC, CC, (async () => {
-        const DC = await (0, vC.h)(CC);
-        return (0, bC.p)("textureMs", (() => {
-          const CC = document.createElement("canvas");
-          CC.width = DC.width, CC.height = DC.height;
-          const lC = CC.getContext("2d", {
+    function bF(FF) {
+      return yF(lF, FF, (async () => {
+        const jF = await (0, zF.p)(FF);
+        return (0, CF.t)("textureMs", (() => {
+          const FF = document.createElement("canvas");
+          FF.width = jF.width, FF.height = jF.height;
+          const pF = FF.getContext("2d", {
             willReadFrequently: !0
           });
-          if (!lC) throw new Error("Failed to get 2D context");
-          return lC.drawImage(DC, 0, 0), {
-            width: DC.width,
-            height: DC.height,
-            pixels: lC.getImageData(0, 0, DC.width, DC.height).data
+          if (!pF) throw new Error("Failed to get 2D context");
+          return pF.drawImage(jF, 0, 0), {
+            width: jF.width,
+            height: jF.height,
+            pixels: pF.getImageData(0, 0, jF.width, jF.height).data
           }
         }))
       }))
     }
   },
-  35672: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => QC,
-      c: () => kC,
-      g: () => bC,
-      h: () => cC,
-      j: () => LC,
-      l: () => vC,
-      p: () => KC
+  35888: (FF, jF, pF) => {
+    pF.d(jF, {
+      b: () => lF,
+      d: () => iF,
+      g: () => CF,
+      k: () => qF,
+      o: () => KF,
+      q: () => zF,
+      t: () => tF
     });
-    var oC = lC(4101),
-      aC = lC(29);
-    const PC = {
+    var HF = pF(4155),
+      oF = pF(23);
+    const vF = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -219,367 +219,367 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function AC() {
-      return (0, oC.s)("frame")
+    function WF() {
+      return (0, HF.r)("frame")
     }
 
-    function KC(CC, DC) {
-      if (!AC()) return DC();
-      const lC = performance.now();
+    function tF(FF, jF) {
+      if (!WF()) return jF();
+      const pF = performance.now();
       try {
-        return DC()
+        return jF()
       } finally {
-        const DC = performance.now() - lC;
-        PC[CC] += DC, PC.maxMs = Math.max(PC.maxMs, DC)
+        const jF = performance.now() - pF;
+        vF[FF] += jF, vF.maxMs = Math.max(vF.maxMs, jF)
       }
     }
 
-    function LC(CC) {
-      AC() && (CC ? PC.modelPageDraws++ : PC.pageDraws++)
+    function KF(FF) {
+      WF() && (FF ? vF.modelPageDraws++ : vF.pageDraws++)
     }
 
-    function vC() {
-      AC() && PC.workerDraws++
+    function zF() {
+      WF() && vF.workerDraws++
     }
 
-    function bC() {
-      AC() && PC.workerAskedMs < 0 && (PC.workerAskedMs = performance.now())
+    function CF() {
+      WF() && vF.workerAskedMs < 0 && (vF.workerAskedMs = performance.now())
     }
 
-    function cC() {
-      AC() && PC.workerStartedMs < 0 && (PC.workerStartedMs = performance.now())
+    function qF() {
+      WF() && vF.workerStartedMs < 0 && (vF.workerStartedMs = performance.now())
     }
-    let hC = null;
+    let gF = null;
 
-    function kC() {
-      return hC
+    function iF() {
+      return gF
     }
 
-    function QC() {
+    function lF() {
       return {
-        ...PC
+        ...vF
       }
     }
-    aC.h.subscribe("gameJoined", (() => {
-      AC() && (PC.maxMs = 0, hC = {
-        atJoin: QC(),
+    oF.l.subscribe("gameJoined", (() => {
+      WF() && (vF.maxMs = 0, gF = {
+        atJoin: lF(),
         joinedMs: performance.now()
       })
     }))
   },
-  38560: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => sC,
-      d: () => ZC,
-      e: () => nC,
-      h: () => EC,
-      i: () => wC
+  38809: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => IF,
+      i: () => MF,
+      m: () => bF,
+      p: () => DF,
+      t: () => OF
     });
-    var oC = lC(305),
-      aC = lC(125);
-    const PC = new(lC(38175).e)(new URL(lC.p + lC.u(3), lC.b), {
+    var HF = pF(271),
+      oF = pF(84);
+    const vF = new(pF(38446).e)(new URL(pF.p + pF.u(3), pF.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var AC = lC(1907),
-      KC = lC(2471),
-      LC = lC(35672);
-    const vC = 1e4,
-      bC = 3e4;
-    let cC = null,
-      hC = null,
-      kC = null,
-      QC = !1,
-      rC = 0;
-    const yC = new Map;
-    let iC = null;
-    const XC = new Map,
-      RC = new Map;
+    var WF = pF(1897),
+      tF = pF(2426),
+      KF = pF(35888);
+    const zF = 1e4,
+      CF = 3e4;
+    let qF = null,
+      gF = null,
+      iF = null,
+      lF = !1,
+      sF = 0;
+    const ZF = new Map;
+    let yF = null;
+    const JF = new Map,
+      RF = new Map;
 
-    function EC(CC) {
-      const DC = new Promise(((DC, lC) => {
-        const oC = new Image;
-        oC.crossOrigin = "anonymous", oC.fetchPriority = "high", oC.onload = () => {
-          DC(oC)
-        }, oC.onerror = () => {
-          lC(new Error(`A block icon's texture did not load: ${CC.slice(0,100)}`))
-        }, oC.src = CC
+    function DF(FF) {
+      const jF = new Promise(((jF, pF) => {
+        const HF = new Image;
+        HF.crossOrigin = "anonymous", HF.fetchPriority = "high", HF.onload = () => {
+          jF(HF)
+        }, HF.onerror = () => {
+          pF(new Error(`A block icon's texture did not load: ${FF.slice(0,100)}`))
+        }, HF.src = FF
       }));
-      return (0, KC.g)(DC)
+      return (0, tF.e)(jF)
     }
 
-    function xC(CC) {
-      var DC, lC;
-      QC || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${CC}`), QC = !0, null === (DC = cC) || void 0 === DC || DC.terminate(), cC = null, hC = null, XC.clear(), RC.clear();
-      for (const oC of yC.values()) oC(null);
-      yC.clear(), null === (lC = iC) || void 0 === lC || lC()
+    function hF(FF) {
+      var jF, pF;
+      lF || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${FF}`), lF = !0, null === (jF = qF) || void 0 === jF || jF.terminate(), qF = null, gF = null, JF.clear(), RF.clear();
+      for (const HF of ZF.values()) HF(null);
+      ZF.clear(), null === (pF = yF) || void 0 === pF || pF()
     }
 
-    function nC() {
-      return null !== hC
+    function bF() {
+      return null !== gF
     }
 
-    function wC() {
-      return (0, LC.g)(), kC ??= async function() {
+    function OF() {
+      return (0, KF.g)(), iF ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === oC.e.ios_icon_worker_v1 && (0, aC.isWebKit)()) return;
+        if ("page" === HF.d.ios_icon_worker_v1 && (0, oF.isWebKit)()) return;
         try {
-          cC = await async function() {
-            return await PC.ready(), PC.start()
+          qF = await async function() {
+            return await vF.ready(), vF.start()
           }()
-        } catch (KC) {
-          return void xC(`did not start (${String(KC)})`)
+        } catch (tF) {
+          return void hF(`did not start (${String(tF)})`)
         }
-        let CC = () => {};
-        const DC = new Promise((DC => {
-          CC = DC
+        let FF = () => {};
+        const jF = new Promise((jF => {
+          FF = jF
         }));
-        cC.onmessage = DC => {
+        qF.onmessage = jF => {
           let {
-            data: lC
-          } = DC;
-          if ("started" === lC.type) hC = cC, (0, LC.h)(), CC();
-          else if ("failed" === lC.type) xC(`failed a draw (${lC.message})`);
+            data: pF
+          } = jF;
+          if ("started" === pF.type) gF = qF, (0, KF.k)(), FF();
+          else if ("failed" === pF.type) hF(`failed a draw (${pF.message})`);
           else {
-            var oC;
-            const CC = yC.get(lC.id);
-            CC && ((0, LC.l)(), CC(lC.url), yC.delete(lC.id)), null === (oC = iC) || void 0 === oC || oC()
+            var HF;
+            const FF = ZF.get(pF.id);
+            FF && ((0, KF.q)(), FF(pF.url), ZF.delete(pF.id)), null === (HF = yF) || void 0 === HF || HF()
           }
-        }, cC.onerror = DC => {
-          DC.preventDefault(), xC(`stopped (${DC.message||"its script did not load or run"})`), CC()
+        }, qF.onerror = jF => {
+          jF.preventDefault(), hF(`stopped (${jF.message||"its script did not load or run"})`), FF()
         };
-        const lC = `did not start in ${bC/1e3} s`;
-        await (0, AC.j)(DC, bC, lC).catch((() => {
-          xC(lC)
+        const pF = `did not start in ${CF/1e3} s`;
+        await (0, WF.f)(jF, CF, pF).catch((() => {
+          hF(pF)
         }))
-      }(), kC
+      }(), iF
     }
 
-    function uC() {
-      if (null !== iC || 0 === yC.size) return;
-      const CC = new Promise((CC => {
-          iC = CC
+    function YF() {
+      if (null !== yF || 0 === ZF.size) return;
+      const FF = new Promise((FF => {
+          yF = FF
         })),
-        DC = `did not answer in ${vC/1e3} s`;
-      (0, AC.j)(CC, vC, DC).then((() => {
-        iC = null, uC()
+        jF = `did not answer in ${zF/1e3} s`;
+      (0, WF.f)(FF, zF, jF).then((() => {
+        yF = null, YF()
       }), (() => {
-        iC = null, xC(DC)
+        yF = null, hF(jF)
       }))
     }
 
-    function jC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      CC.postMessage(DC, lC)
+    function XF(FF, jF) {
+      let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      FF.postMessage(jF, pF)
     }
 
-    function SC(CC, DC, lC, oC) {
-      let aC = DC.get(lC);
-      return void 0 === aC && (aC = oC().then((async DC => {
+    function QF(FF, jF, pF, HF) {
+      let oF = jF.get(pF);
+      return void 0 === oF && (oF = HF().then((async jF => {
         let {
-          image: lC,
-          request: oC
-        } = DC;
+          image: pF,
+          request: HF
+        } = jF;
         try {
-          const DC = await createImageBitmap(lC);
-          jC(CC, oC(DC), [DC])
-        } catch (aC) {
-          xC(`could not take an image (${String(aC)})`)
+          const jF = await createImageBitmap(pF);
+          XF(FF, HF(jF), [jF])
+        } catch (oF) {
+          hF(`could not take an image (${String(oF)})`)
         }
-      })), aC.catch((() => {
-        DC.get(lC) === aC && DC.delete(lC)
-      })), DC.set(lC, aC)), aC
+      })), oF.catch((() => {
+        jF.get(pF) === oF && jF.delete(pF)
+      })), jF.set(pF, oF)), oF
     }
-    async function BC(CC, DC) {
-      wC();
-      const lC = hC;
-      if (null === lC) return null;
-      if (await CC(lC), hC !== lC) return null;
-      const oC = ++rC;
-      return new Promise((CC => {
-        yC.set(oC, CC), jC(lC, DC(oC)), uC()
+    async function mF(FF, jF) {
+      OF();
+      const pF = gF;
+      if (null === pF) return null;
+      if (await FF(pF), gF !== pF) return null;
+      const HF = ++sF;
+      return new Promise((FF => {
+        ZF.set(HF, FF), XF(pF, jF(HF)), YF()
       }))
     }
 
-    function sC(CC, DC, lC) {
-      return BC((DC => Promise.all([CC.top, CC.left, CC.right].map((CC => function(CC, DC) {
-        return SC(CC, XC, DC, (async () => ({
-          image: await EC(DC),
-          request: CC => ({
+    function IF(FF, jF, pF) {
+      return mF((jF => Promise.all([FF.top, FF.left, FF.right].map((FF => function(FF, jF) {
+        return QF(FF, JF, jF, (async () => ({
+          image: await DF(jF),
+          request: FF => ({
             type: "texture",
-            url: DC,
-            bitmap: CC
+            url: jF,
+            bitmap: FF
           })
         })))
-      }(DC, CC))))), (oC => ({
+      }(jF, FF))))), (HF => ({
         type: "draw",
-        id: oC,
-        ...CC,
-        size: DC,
-        outlineWidth: lC
+        id: HF,
+        ...FF,
+        size: jF,
+        outlineWidth: pF
       })))
     }
 
-    function ZC(CC, DC, lC, oC) {
-      return BC((lC => function(CC, DC, lC) {
-        return SC(CC, RC, DC, (async () => {
+    function MF(FF, jF, pF, HF) {
+      return mF((pF => function(FF, jF, pF) {
+        return QF(FF, RF, jF, (async () => {
           const {
-            texture: CC,
-            ...oC
-          } = await lC();
+            texture: FF,
+            ...HF
+          } = await pF();
           return {
-            image: await EC(CC),
-            request: CC => ({
+            image: await DF(FF),
+            request: FF => ({
               type: "model",
-              name: DC,
-              bitmap: CC,
-              geometry: oC
+              name: jF,
+              bitmap: FF,
+              geometry: HF
             })
           }
         }))
-      }(lC, CC, DC)), (DC => ({
+      }(pF, FF, jF)), (jF => ({
         type: "drawModel",
-        id: DC,
-        name: CC,
-        size: lC,
-        outlineWidth: oC
+        id: jF,
+        name: FF,
+        size: pF,
+        outlineWidth: HF
       })))
     }
   },
-  38551: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => oC,
-      e: () => LC,
-      i: () => AC,
-      l: () => hC,
-      p: () => vC
+  38805: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => HF,
+      g: () => KF,
+      h: () => WF,
+      i: () => gF,
+      l: () => zF
     });
-    const oC = {
+    const HF = {
         across: Math.SQRT1_2,
         down: Math.SQRT1_2 / 2,
         up: Math.sqrt(3) / 2
       },
-      aC = .6,
-      PC = {
-        width: 2 * oC.across,
-        height: 2 * oC.down + oC.up
+      oF = .6,
+      vF = {
+        width: 2 * HF.across,
+        height: 2 * HF.down + HF.up
       };
 
-    function AC(CC, DC) {
-      const lC = DC > 0 ? DC + 1 : 0,
-        AC = CC * aC - DC / oC.across;
-      return Math.max(0, Math.min(AC, (CC - 2 * lC) / PC.height))
+    function WF(FF, jF) {
+      const pF = jF > 0 ? jF + 1 : 0,
+        WF = FF * oF - jF / HF.across;
+      return Math.max(0, Math.min(WF, (FF - 2 * pF) / vF.height))
     }
-    const KC = [15, 15, 15],
-      LC = {
+    const tF = [15, 15, 15],
+      KF = {
         top: 1,
         left: .85,
         right: .7
       };
 
-    function vC(CC, DC, lC, oC) {
+    function zF(FF, jF, pF, HF) {
       const {
-        vertices: aC,
-        uvs: KC,
-        indices: LC,
-        shades: vC
-      } = CC, bC = function(CC, DC) {
-        const lC = AC(CC, DC),
-          oC = PC.width * lC,
-          aC = PC.height * lC;
+        vertices: oF,
+        uvs: tF,
+        indices: KF,
+        shades: zF
+      } = FF, CF = function(FF, jF) {
+        const pF = WF(FF, jF),
+          HF = vF.width * pF,
+          oF = vF.height * pF;
         return {
-          left: (CC - oC) / 2,
-          top: (CC - aC) / 2,
-          width: oC,
-          height: aC
+          left: (FF - HF) / 2,
+          top: (FF - oF) / 2,
+          width: HF,
+          height: oF
         }
-      }(lC, oC), cC = new Float32Array(aC.length);
-      for (let PC = 0; PC < aC.length; PC += 3) cC[PC] = bC.left + aC[PC] * bC.width, cC[PC + 1] = bC.top + aC[PC + 1] * bC.height, cC[PC + 2] = aC[PC + 2];
-      const kC = new Float32Array(lC * lC).fill(-1 / 0),
-        QC = new Uint8ClampedArray(lC * lC * 4),
-        rC = 255 * CC.alphaCutoff;
-      for (let PC = 0; PC < LC.length; PC += 3) {
-        const [CC, oC, aC] = [LC[PC], LC[PC + 1], LC[PC + 2]], [AC, bC, hC] = [3 * CC, 3 * oC, 3 * aC], [yC, iC, XC, RC, EC, xC] = [cC[AC], cC[AC + 1], cC[bC], cC[bC + 1], cC[hC], cC[hC + 1]], nC = (XC - yC) * (xC - iC) - (EC - yC) * (RC - iC);
-        if (Math.abs(nC) < 1e-9) continue;
-        const wC = vC[PC / 3],
-          [uC, jC, SC, BC, sC, ZC] = [KC[2 * CC], KC[2 * CC + 1], KC[2 * oC], KC[2 * oC + 1], KC[2 * aC], KC[2 * aC + 1]],
-          UC = Math.max(0, Math.floor(Math.min(yC, XC, EC))),
-          TC = Math.min(lC - 1, Math.ceil(Math.max(yC, XC, EC))),
-          dC = Math.max(0, Math.floor(Math.min(iC, RC, xC))),
-          MC = Math.min(lC - 1, Math.ceil(Math.max(iC, RC, xC)));
-        for (let PC = dC; PC <= MC; PC++)
-          for (let CC = UC; CC <= TC; CC++) {
-            const [oC, aC] = [CC + .5, PC + .5], KC = ((oC - yC) * (xC - iC) - (EC - yC) * (aC - iC)) / nC, LC = ((XC - yC) * (aC - iC) - (oC - yC) * (RC - iC)) / nC, vC = 1 - KC - LC;
-            if (vC < 0 || KC < 0 || LC < 0) continue;
-            const UC = vC * cC[AC + 2] + KC * cC[bC + 2] + LC * cC[hC + 2],
-              TC = PC * lC + CC;
-            if (UC <= kC[TC]) continue;
-            const dC = Math.max(0, Math.min(DC.width - 1, Math.floor((vC * uC + KC * SC + LC * sC) * DC.width))),
-              MC = 4 * (Math.max(0, Math.min(DC.height - 1, Math.floor((vC * jC + KC * BC + LC * ZC) * DC.height))) * DC.width + dC);
-            DC.pixels[MC + 3] < rC || (kC[TC] = UC, QC[4 * TC] = DC.pixels[MC] * wC, QC[4 * TC + 1] = DC.pixels[MC + 1] * wC, QC[4 * TC + 2] = DC.pixels[MC + 2] * wC, QC[4 * TC + 3] = 255)
+      }(pF, HF), qF = new Float32Array(oF.length);
+      for (let vF = 0; vF < oF.length; vF += 3) qF[vF] = CF.left + oF[vF] * CF.width, qF[vF + 1] = CF.top + oF[vF + 1] * CF.height, qF[vF + 2] = oF[vF + 2];
+      const iF = new Float32Array(pF * pF).fill(-1 / 0),
+        lF = new Uint8ClampedArray(pF * pF * 4),
+        sF = 255 * FF.alphaCutoff;
+      for (let vF = 0; vF < KF.length; vF += 3) {
+        const [FF, HF, oF] = [KF[vF], KF[vF + 1], KF[vF + 2]], [WF, CF, gF] = [3 * FF, 3 * HF, 3 * oF], [ZF, yF, JF, RF, DF, hF] = [qF[WF], qF[WF + 1], qF[CF], qF[CF + 1], qF[gF], qF[gF + 1]], bF = (JF - ZF) * (hF - yF) - (DF - ZF) * (RF - yF);
+        if (Math.abs(bF) < 1e-9) continue;
+        const OF = zF[vF / 3],
+          [YF, XF, QF, mF, IF, MF] = [tF[2 * FF], tF[2 * FF + 1], tF[2 * HF], tF[2 * HF + 1], tF[2 * oF], tF[2 * oF + 1]],
+          TF = Math.max(0, Math.floor(Math.min(ZF, JF, DF))),
+          LF = Math.min(pF - 1, Math.ceil(Math.max(ZF, JF, DF))),
+          xF = Math.max(0, Math.floor(Math.min(yF, RF, hF))),
+          fF = Math.min(pF - 1, Math.ceil(Math.max(yF, RF, hF)));
+        for (let vF = xF; vF <= fF; vF++)
+          for (let FF = TF; FF <= LF; FF++) {
+            const [HF, oF] = [FF + .5, vF + .5], tF = ((HF - ZF) * (hF - yF) - (DF - ZF) * (oF - yF)) / bF, KF = ((JF - ZF) * (oF - yF) - (HF - ZF) * (RF - yF)) / bF, zF = 1 - tF - KF;
+            if (zF < 0 || tF < 0 || KF < 0) continue;
+            const TF = zF * qF[WF + 2] + tF * qF[CF + 2] + KF * qF[gF + 2],
+              LF = vF * pF + FF;
+            if (TF <= iF[LF]) continue;
+            const xF = Math.max(0, Math.min(jF.width - 1, Math.floor((zF * YF + tF * QF + KF * IF) * jF.width))),
+              fF = 4 * (Math.max(0, Math.min(jF.height - 1, Math.floor((zF * XF + tF * mF + KF * MF) * jF.height))) * jF.width + xF);
+            jF.pixels[fF + 3] < sF || (iF[LF] = TF, lF[4 * LF] = jF.pixels[fF] * OF, lF[4 * LF + 1] = jF.pixels[fF + 1] * OF, lF[4 * LF + 2] = jF.pixels[fF + 2] * OF, lF[4 * LF + 3] = 255)
           }
       }
-      return hC(QC, lC, oC), QC
+      return gF(lF, pF, HF), lF
     }
-    let bC = NaN,
-      cC = new Int32Array(0);
+    let CF = NaN,
+      qF = new Int32Array(0);
 
-    function hC(CC, DC, lC) {
-      let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DC => 0 !== CC[4 * DC + 3];
-      const aC = new Uint8Array(DC * DC);
-      for (let KC = 0; KC < DC * DC; KC++) aC[KC] = oC(KC) ? 1 : 0;
-      const PC = (CC, lC) => CC >= 0 && lC >= 0 && CC < DC && lC < DC && 0 === aC[lC * DC + CC],
-        AC = new Float32Array(DC * DC).fill(1 / 0),
-        LC = function(CC) {
-          if (CC !== bC) {
-            const DC = Math.ceil(CC + 1),
-              lC = [];
-            for (let oC = -DC; oC <= DC; oC++)
-              for (let aC = -DC; aC <= DC; aC++) {
-                const DC = aC * aC + oC * oC;
-                DC > 0 && DC < (CC + 1) ** 2 && lC.push(aC, oC, DC)
+    function gF(FF, jF, pF) {
+      let HF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : jF => 0 !== FF[4 * jF + 3];
+      const oF = new Uint8Array(jF * jF);
+      for (let tF = 0; tF < jF * jF; tF++) oF[tF] = HF(tF) ? 1 : 0;
+      const vF = (FF, pF) => FF >= 0 && pF >= 0 && FF < jF && pF < jF && 0 === oF[pF * jF + FF],
+        WF = new Float32Array(jF * jF).fill(1 / 0),
+        KF = function(FF) {
+          if (FF !== CF) {
+            const jF = Math.ceil(FF + 1),
+              pF = [];
+            for (let HF = -jF; HF <= jF; HF++)
+              for (let oF = -jF; oF <= jF; oF++) {
+                const jF = oF * oF + HF * HF;
+                jF > 0 && jF < (FF + 1) ** 2 && pF.push(oF, HF, jF)
               }
-            bC = CC, cC = Int32Array.from(lC)
+            CF = FF, qF = Int32Array.from(pF)
           }
-          return cC
-        }(lC);
-      for (let KC = 0; KC < DC; KC++)
-        for (let CC = 0; CC < DC; CC++) {
-          if (1 === aC[KC * DC + CC] && (PC(CC - 1, KC) || PC(CC + 1, KC) || PC(CC, KC - 1) || PC(CC, KC + 1)))
-            for (let lC = 0; lC < LC.length; lC += 3) {
-              const oC = CC + LC[lC],
-                aC = KC + LC[lC + 1];
-              if (oC >= 0 && aC >= 0 && oC < DC && aC < DC) {
-                const CC = aC * DC + oC;
-                AC[CC] = Math.min(AC[CC], LC[lC + 2])
+          return qF
+        }(pF);
+      for (let tF = 0; tF < jF; tF++)
+        for (let FF = 0; FF < jF; FF++) {
+          if (1 === oF[tF * jF + FF] && (vF(FF - 1, tF) || vF(FF + 1, tF) || vF(FF, tF - 1) || vF(FF, tF + 1)))
+            for (let pF = 0; pF < KF.length; pF += 3) {
+              const HF = FF + KF[pF],
+                oF = tF + KF[pF + 1];
+              if (HF >= 0 && oF >= 0 && HF < jF && oF < jF) {
+                const FF = oF * jF + HF;
+                WF[FF] = Math.min(WF[FF], KF[pF + 2])
               }
             }
         }
-      for (let vC = 0; vC < DC * DC; vC++) 1 !== aC[vC] && AC[vC] !== 1 / 0 && (CC.set(KC, 4 * vC), CC[4 * vC + 3] = Math.round(255 * Math.min(1, lC + 1 - Math.sqrt(AC[vC]))))
+      for (let zF = 0; zF < jF * jF; zF++) 1 !== oF[zF] && WF[zF] !== 1 / 0 && (FF.set(tF, 4 * zF), FF[4 * zF + 3] = Math.round(255 * Math.min(1, pF + 1 - Math.sqrt(WF[zF]))))
     }
   },
-  38175: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => aC
+  38446: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => oF
     });
-    const oC = {
-      wait: function(CC) {
-        return new Promise((DC => {
-          setTimeout(DC, CC)
+    const HF = {
+      wait: function(FF) {
+        return new Promise((jF => {
+          setTimeout(jF, FF)
         }))
       },
       stallMs: 2e4
     };
-    class aC {
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : oC;
-        this.url = CC, this.options = DC, this.timing = lC, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = CC
+    class oF {
+      constructor(FF) {
+        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : HF;
+        this.url = FF, this.options = jF, this.timing = pF, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = FF
       }
       ready() {
         if (null === this.fetched) {
-          const CC = new AbortController;
-          this.fetchAbort = CC, this.fetched = this.fetchWithRetries(CC.signal).then((DC => (this.fetchAbort === CC && (this.fetchAbort = null), DC)))
+          const FF = new AbortController;
+          this.fetchAbort = FF, this.fetched = this.fetchWithRetries(FF.signal).then((jF => (this.fetchAbort === FF && (this.fetchAbort = null), jF)))
         }
         return this.fetched
       }
@@ -595,51 +595,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(CC) {
-        for (let DC = 0;; DC++) {
-          const lC = new URL(this.url);
-          if (DC > 0 && lC.searchParams.set("cache-bust", `${Date.now()}-${DC}`), await this.fetchWhole(lC, CC)) return this.scriptUrl = lC, !0;
-          if (DC >= 3 || CC.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** DC), CC.aborted) return !1
+      async fetchWithRetries(FF) {
+        for (let jF = 0;; jF++) {
+          const pF = new URL(this.url);
+          if (jF > 0 && pF.searchParams.set("cache-bust", `${Date.now()}-${jF}`), await this.fetchWhole(pF, FF)) return this.scriptUrl = pF, !0;
+          if (jF >= 3 || FF.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** jF), FF.aborted) return !1
         }
       }
-      async fetchWhole(CC, DC) {
-        const lC = new AbortController;
-        let oC;
-        const aC = () => {
-            clearTimeout(oC), oC = setTimeout((() => {
-              lC.abort()
+      async fetchWhole(FF, jF) {
+        const pF = new AbortController;
+        let HF;
+        const oF = () => {
+            clearTimeout(HF), HF = setTimeout((() => {
+              pF.abort()
             }), this.timing.stallMs)
           },
-          PC = () => {
-            lC.abort()
+          vF = () => {
+            pF.abort()
           };
-        DC.addEventListener("abort", PC, {
+        jF.addEventListener("abort", vF, {
           once: !0
-        }), aC();
+        }), oF();
         try {
-          var AC;
-          const DC = await fetch(CC, {
-            signal: lC.signal
+          var WF;
+          const jF = await fetch(FF, {
+            signal: pF.signal
           });
-          if (!DC.ok) return !1;
-          const oC = null === (AC = DC.body) || void 0 === AC ? void 0 : AC.getReader();
-          if (!oC) return !1;
+          if (!jF.ok) return !1;
+          const HF = null === (WF = jF.body) || void 0 === WF ? void 0 : WF.getReader();
+          if (!HF) return !1;
           for (;;) {
             const {
-              done: CC
-            } = await oC.read();
-            if (CC) return !0;
-            aC()
+              done: FF
+            } = await HF.read();
+            if (FF) return !0;
+            oF()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(oC), DC.removeEventListener("abort", PC)
+          clearTimeout(HF), jF.removeEventListener("abort", vF)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

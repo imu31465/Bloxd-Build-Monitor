@@ -1,80 +1,80 @@
-export const id = 49;
-export const ids = [49];
+export const id = 51;
+export const ids = [51];
 export const modules = {
-  5823: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      startMemoryDebug: () => kC
+  5981: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      startMemoryDebug: () => iF
     });
-    var oC = lC(2567),
-      aC = lC(4101);
-    const PC = 6e4,
-      AC = 5,
-      KC = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
-    const LC = 900,
-      vC = 30;
-    var bC = lC(732);
-    const cC = [];
-    let hC = 0;
+    var HF = pF(2530),
+      oF = pF(4155);
+    const vF = 6e4,
+      WF = 5,
+      tF = ["wasmMainMiB", "wasmWorkersMiB", "jsHeapMiB", "gpuMiB", "footprintMiB", "footprintBudgetMiB", "decodedAudioMiB", "storedChunks", "knownChunks", "liveParticleSystems", "renderDistance", "sheds", "gcFull60s", "gcHighS", "canvasMP", "msaa"];
+    const KF = 900,
+      zF = 30;
+    var CF = pF(697);
+    const qF = [];
+    let gF = 0;
 
-    function kC() {
-      (0, aC.v)() && (0, aC.B)(rC), QC(), setInterval(QC, PC)
+    function iF() {
+      (0, oF.u)() && (0, oF.C)(sF), lF(), setInterval(lF, vF)
     }
 
-    function QC() {
-      var CC;
+    function lF() {
+      var FF;
       const {
-        client: DC,
-        playedS: lC,
-        snapshot: PC
-      } = (0, bC.n)(), kC = null !== (CC = PC.wasmMainMiB) && void 0 !== CC ? CC : function() {
+        client: jF,
+        playedS: pF,
+        snapshot: vF
+      } = (0, CF.n)(), iF = null !== (FF = vF.wasmMainMiB) && void 0 !== FF ? FF : function() {
         try {
-          return (0, bC.O)((0, oC.v)().buffer.byteLength)
+          return (0, CF.N)((0, HF.t)().buffer.byteLength)
         } catch {
           return null
         }
-      }(), QC = {
-        client: DC,
-        playedS: lC,
+      }(), lF = {
+        client: jF,
+        playedS: pF,
         hidden: document.hidden,
         snapshot: {
-          ...PC,
-          wasmMainMiB: kC
+          ...vF,
+          wasmMainMiB: iF
         }
-      }, yC = function(CC) {
+      }, ZF = function(FF) {
         let {
-          client: DC,
-          playedS: lC,
-          hidden: oC,
-          snapshot: aC
-        } = CC;
-        const PC = [`client=${null!==DC&&void 0!==DC?DC:"none"}`];
-        null !== lC && PC.push(`playedS=${lC}`);
-        const AC = aC.pageAgeS;
-        "number" === typeof AC && PC.push(`pageAgeS=${AC}`), PC.push("hidden=" + (oC ? 1 : 0));
-        for (const LC of KC) {
-          const CC = aC[LC];
-          "number" === typeof CC && Number.isFinite(CC) && PC.push(`${LC}=${CC}`)
+          client: jF,
+          playedS: pF,
+          hidden: HF,
+          snapshot: oF
+        } = FF;
+        const vF = [`client=${null!==jF&&void 0!==jF?jF:"none"}`];
+        null !== pF && vF.push(`playedS=${pF}`);
+        const WF = oF.pageAgeS;
+        "number" === typeof WF && vF.push(`pageAgeS=${WF}`), vF.push("hidden=" + (HF ? 1 : 0));
+        for (const KF of tF) {
+          const FF = oF[KF];
+          "number" === typeof FF && Number.isFinite(FF) && vF.push(`${KF}=${FF}`)
         }
-        return PC.join(" ")
-      }(QC);
-      if (!(0, aC.v)()) return void(0, aC.m)("memory", yC);
-      cC.push(yC);
-      const iC = hC < vC && function(CC) {
+        return vF.join(" ")
+      }(lF);
+      if (!(0, oF.u)()) return void(0, oF.m)("memory", ZF);
+      qF.push(ZF);
+      const yF = gF < zF && function(FF) {
         let {
-          client: DC,
-          playedS: lC,
-          hidden: oC,
-          snapshot: aC
-        } = CC;
-        return "home" === DC && !0 === aC.afterJoin && !oC && null !== lC && lC < LC
-      }(QC);
-      iC && hC++, (iC || cC.length >= AC) && rC()
+          client: jF,
+          playedS: pF,
+          hidden: HF,
+          snapshot: oF
+        } = FF;
+        return "home" === jF && !0 === oF.afterJoin && !HF && null !== pF && pF < KF
+      }(lF);
+      yF && gF++, (yF || qF.length >= WF) && sF()
     }
 
-    function rC() {
-      for (const CC of cC.splice(0))(0, aC.m)("memory", CC)
+    function sF() {
+      for (const FF of qF.splice(0))(0, oF.m)("memory", FF)
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,19 +1,15 @@
 # WASM module: `bloxd_wasm_replay_bg`
 
-> environment **preprod.bloxd.io** · build `u1vbvt.471173eb` · analyzed 2026-12-01T00:53:10+09:00
-> source: https://preprod.bloxd.io/static/media/bloxd_wasm_replay_bg.998c7a7698d02369886f.wasm
-> 357,434 bytes (349.1 KB) · sha256 `fb259fcfcf4d82a9…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **preprod.bloxd.io** · build `pvr3rl.a3e107be` · analyzed 2026-12-02T00:22:27+09:00
+> source: https://preprod.bloxd.io/static/media/bloxd_wasm_replay_bg.31a30ca40a88a17ad49b.wasm
+> 357,523 bytes (349.1 KB) · sha256 `892d9f2661aecd10…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 354,552 → 357,434 bytes (+2,882)
-- defined functions 359 → 362
-- code bytes 345,177 → 347,996
-- data bytes 7,266 → 7,314
-- name-section module id `16eed9e410fff670.1124` → `0d734f924080d214.1133`
+- size 357,434 → 357,523 bytes (+89)
+- code bytes 347,996 → 348,085
+- name-section module id `0d734f924080d214.1133` → `d07883d23fd21d99.1133` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/34 names kept (identifier names are randomly assigned per build; compare signatures instead)
-- new embedded strings: `timeFractionlerpModeprepostt3_t2pointPrecomputespreGradientp`
-- removed embedded strings: `timeFractionlerpModeprepostt3_t2pointPrecomputespreGradientp`
 
 ## Overview
 
@@ -21,13 +17,13 @@
 |---|---|
 | Functions defined / imported | 362 / 5 |
 | Exports / imports | 34 / 5 |
-| Code bytes (function bodies) | 347,996 (339.8 KB) |
-| Total local variables | 2,904 |
-| Instructions (scanable bodies) | 169,907 |
+| Code bytes (function bodies) | 348,085 (339.9 KB) |
+| Total local variables | 2,906 |
+| Instructions (scanable bodies) | 169,952 |
 | Data segments / bytes | 38 / 7,314 |
 | Element segments / entries | 1 / 40 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `0d734f924080d214.1133` |
+| name-section module id | `d07883d23fd21d99.1133` |
 | Sections | 12 |
 
 ## Sections
@@ -43,7 +39,7 @@
 | 7 | export | 272 | 34 |
 | 9 | element | 86 | 1 |
 | 12 | datacount | 1 | — |
-| 10 | code | 348,639 | 362 |
+| 10 | code | 348,728 | 362 |
 | 11 | data | 7,628 | 38 |
 | 0 | custom:name | 29 | — |
 
@@ -57,11 +53,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `kQgT.Fe9I` | func | `() -> (f64)` |
-| 1 | `kQgT.iAH6` | func | `(i32 i32) -> ()` |
-| 2 | `kQgT.owvL` | func | `(i32 i32) -> ()` |
-| 3 | `kQgT.StGz` | func | `(i32 i32) -> (i32)` |
-| 4 | `kQgT.t5mH` | func | `() -> (i32)` |
+| 0 | `aiVO.WcjK` | func | `() -> (f64)` |
+| 1 | `aiVO.dMfq` | func | `(i32 i32) -> ()` |
+| 2 | `aiVO.GfTt` | func | `(i32 i32) -> ()` |
+| 3 | `aiVO.wlM6` | func | `(i32 i32) -> (i32)` |
+| 4 | `aiVO.yXjV` | func | `() -> (i32)` |
 
 ## Exports
 
@@ -69,40 +65,40 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `sfFr` | func | 365 | `() -> (i32)` |
-| `ZL3T` | func | 252 | `(i32 i32 i32) -> ()` |
-| `xeM6` | func | 180 | `(i32 i32 i32) -> ()` |
+| `saBJ` | func | 326 | `(i32 i32 i32 i32) -> (i32)` |
+| `UT6c` | func | 204 | `(i32) -> ()` |
+| `JdkC` | func | 247 | `(i32 i32 i32) -> ()` |
+| `xvhP` | func | 225 | `(i32 f64 f64 f64 f64 f64 f64) -> ()` |
+| `vozF` | func | 254 | `(i32) -> ()` |
+| `lNFZ` | func | 242 | `(i32 i32) -> (i32)` |
+| `A75S` | func | 164 | `(i32 i32 i32 i32) -> ()` |
+| `jwBN` | func | 362 | `() -> (i32)` |
+| `gOcg` | func | 365 | `() -> (i32)` |
+| `ZA9a` | func | 233 | `(i32 i32 f32) -> (i32)` |
+| `snH5` | func | 307 | `(i32) -> (i32)` |
+| `XalH` | func | 236 | `(i32) -> (i32)` |
+| `YSRU` | func | 255 | `(i32) -> ()` |
+| `NLFY` | func | 256 | `(i32) -> ()` |
+| `uMWr` | func | 250 | `(i32 i32 i32) -> ()` |
+| `RdTH` | func | 364 | `() -> ()` |
+| `jdDw` | func | 180 | `(i32 i32 i32) -> ()` |
+| `oudN` | func | 329 | `(i32 i32 i32) -> (i32 i32)` |
+| `j3Cu` | global | 2 | `` |
+| `P9n3` | func | 198 | `(i32 i32) -> ()` |
+| `JYSi` | func | 281 | `(i32) -> (i32)` |
 | `memory` | memory | 0 | `` |
-| `B6YE` | func | 198 | `(i32 i32) -> ()` |
-| `UrGE` | func | 283 | `(i32) -> (i32)` |
-| `gOva` | func | 281 | `(i32) -> (i32)` |
-| `bHOb` | func | 362 | `() -> (i32)` |
-| `jJQB` | func | 179 | `(i32 i32 i32) -> ()` |
-| `Abo1` | func | 255 | `(i32) -> ()` |
-| `OitH` | func | 251 | `(i32) -> (i32)` |
-| `UEJE` | func | 254 | `(i32) -> ()` |
-| `cmXs` | func | 364 | `() -> ()` |
-| `QMJY` | func | 228 | `(i32 i32) -> ()` |
-| `DFLE` | func | 329 | `(i32 i32 i32) -> (i32 i32)` |
-| `XddF` | func | 307 | `(i32) -> (i32)` |
-| `SCS9` | func | 239 | `(i32) -> (i32)` |
-| `X5qa` | func | 221 | `() -> (i32)` |
-| `xapk` | global | 1 | `` |
-| `n9BU` | global | 2 | `` |
-| `ooIM` | func | 236 | `(i32) -> (i32)` |
-| `n6vC` | func | 164 | `(i32 i32 i32 i32) -> ()` |
-| `RlQP` | func | 242 | `(i32 i32) -> (i32)` |
-| `qpi9` | func | 225 | `(i32 f64 f64 f64 f64 f64 f64) -> ()` |
-| `pKUP` | func | 324 | `(i32 i32) -> (i32)` |
-| `jnKt` | func | 247 | `(i32 i32 i32) -> ()` |
-| `JhiA` | func | 204 | `(i32) -> ()` |
-| `mOwk` | func | 364 | `() -> ()` |
-| `KOS8` | func | 205 | `(i32) -> ()` |
-| `cCMT` | func | 250 | `(i32 i32 i32) -> ()` |
-| `qqzu` | func | 233 | `(i32 i32 f32) -> (i32)` |
-| `kbWa` | func | 326 | `(i32 i32 i32 i32) -> (i32)` |
-| `R3j9` | func | 183 | `(i32 f32) -> ()` |
-| `VGvl` | func | 256 | `(i32) -> ()` |
+| `oSBf` | func | 364 | `() -> ()` |
+| `YN2d` | func | 239 | `(i32) -> (i32)` |
+| `jYfy` | func | 252 | `(i32 i32 i32) -> ()` |
+| `xUDj` | global | 1 | `` |
+| `EgA7` | func | 205 | `(i32) -> ()` |
+| `jGkd` | func | 179 | `(i32 i32 i32) -> ()` |
+| `nxjf` | func | 324 | `(i32 i32) -> (i32)` |
+| `E5un` | func | 251 | `(i32) -> (i32)` |
+| `A6OM` | func | 221 | `() -> (i32)` |
+| `k4QH` | func | 283 | `(i32) -> (i32)` |
+| `ynUm` | func | 228 | `(i32 i32) -> ()` |
+| `Y3fK` | func | 183 | `(i32 f32) -> ()` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -114,7 +110,7 @@
 
 ## Functions
 
-- 362 bodies · 347,996 code bytes · avg 961 B
+- 362 bodies · 348,085 code bytes · avg 961 B
 - instruction scan: 362 bodies fully decoded, 0 degraded (unknown/extension opcodes)
 
 | Body size | Functions |
@@ -135,8 +131,8 @@ Largest functions:
 
 | # | type | locals | body bytes | instructions | dominant opcodes |
 |---:|---|---:|---:|---:|---|
-| 0 | `(i32 i32 i32) -> ()` | 104 | 15,484 | 7,191 | local.get×2109, i32.const×842, i32.load×490, local.set×426, local.tee×377 |
-| 1 | `(i32 i32) -> ()` | 51 | 20,500 | 9,919 | local.get×3108, i32.const×1093, local.set×560, local.tee×550, i32.load×542 |
+| 0 | `(i32 i32 i32) -> ()` | 104 | 15,483 | 7,189 | local.get×2109, i32.const×841, i32.load×490, local.set×426, local.tee×376 |
+| 1 | `(i32 i32) -> ()` | 51 | 20,542 | 9,940 | local.get×3112, i32.const×1100, local.set×563, local.tee×551, i32.load×542 |
 | 2 | `(i32 i32 i32 i32 i32 i32 i32 i32) -> ()` | 44 | 11,405 | 5,887 | local.get×1677, i32.const×838, local.set×454, i32.add×301, local.tee×289 |
 | 3 | `(i32 i32 i32) -> ()` | 40 | 6,280 | 3,229 | local.get×940, i32.const×396, local.set×220, local.tee×198, i32.add×167 |
 | 4 | `(i32 i32 i32 i32 i32) -> ()` | 30 | 4,829 | 2,568 | local.get×900, local.tee×285, i32.const×246, i32.add×156, select×143 |
@@ -162,7 +158,7 @@ Largest functions:
 | 31 | `(i32 f32 i32 i32) -> ()` | 35 | 6,161 | 2,759 | local.get×841, local.tee×281, f64.mul×242, f64.const×144, i32.const×131 |
 | 32 | `(i32 f64) -> ()` | 40 | 5,406 | 2,461 | local.get×614, i32.const×285, local.set×154, local.tee×135, i32.add×117 |
 | 108 | `(i32 i32 i32 i32 i32 i64 i32 i64 i32 f32 i32) -> ()` | 10 | 3,056 | 1,494 | local.get×305, i32.const×144, local.set×129, end×117, block×91 |
-| 228 | `(i32 i32 f32) -> (i32)` | 24 | 3,695 | 1,724 | local.get×516, i32.const×216, local.tee×96, i32.add×77, local.set×76 |
+| 228 | `(i32 i32 f32) -> (i32)` | 24 | 3,717 | 1,737 | local.get×518, i32.const×220, local.tee×97, i32.add×76, local.set×76 |
 | 245 | `(i32 i32 i32) -> ()` | 22 | 3,512 | 1,577 | local.get×492, i32.const×184, i64.store×106, i64.const×95, local.tee×83 |
 | 250 | `(i32) -> ()` | 42 | 3,030 | 1,405 | local.get×433, i32.const×195, i32.add×86, local.tee×70, local.set×67 |
 
@@ -197,30 +193,30 @@ attempted to take ownership of Rust value while it was borrowed
 
 | opcode | count |
 |---|---:|
-| `local.get` | 50,285 |
-| `i32.const` | 20,105 |
+| `local.get` | 50,300 |
+| `i32.const` | 20,114 |
 | `local.tee` | 10,513 |
-| `local.set` | 8,481 |
-| `i32.add` | 8,058 |
+| `local.set` | 8,487 |
+| `i32.add` | 8,057 |
 | `i32.load` | 7,971 |
-| `end` | 7,085 |
-| `br_if` | 5,318 |
+| `end` | 7,086 |
+| `br_if` | 5,321 |
 | `i32.store` | 4,422 |
-| `block` | 3,368 |
+| `block` | 3,367 |
 | `call` | 2,985 |
 | `i32.sub` | 2,684 |
-| `br` | 2,598 |
-| `if` | 2,595 |
+| `br` | 2,599 |
+| `if` | 2,597 |
 | `select` | 2,592 |
 | `i64.store` | 2,530 |
-| `i64.const` | 2,414 |
+| `i64.const` | 2,412 |
 | `i64.load` | 2,381 |
-| `i32.eq` | 1,403 |
-| `i32.load8_u` | 1,299 |
-| `i32.ne` | 1,262 |
-| `i32.gt_u` | 1,252 |
+| `i32.eq` | 1,404 |
+| `i32.load8_u` | 1,303 |
+| `i32.ne` | 1,263 |
+| `i32.gt_u` | 1,261 |
 | `i32.shl` | 1,213 |
-| `i32.store8` | 1,181 |
+| `i32.store8` | 1,183 |
 | `i32.eqz` | 1,168 |
 
 ## Custom sections

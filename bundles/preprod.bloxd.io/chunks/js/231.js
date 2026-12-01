@@ -1,1659 +1,1352 @@
 export const id = 231;
-export const ids = [231];
+export const ids = [230, 231];
 export const modules = {
-  38463: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      GiftOpening: () => PD
+  35847: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      CAPPED_COUNTS_VISIT_CAP: () => vF,
+      reportCappedWasmFailure: () => KF,
+      reportUncappedWasmFailure: () => tF,
+      reportWasmCrash: () => oF,
+      reportWasmFailure: () => WF
     });
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(1312),
-      KC = lC(22),
-      LC = lC(1727),
-      vC = lC(35897),
-      bC = lC(5584),
-      cC = lC(1700),
-      hC = lC(1581),
-      kC = lC(3511),
-      QC = lC(3894),
-      rC = lC(3468),
-      yC = lC(1228),
-      iC = lC(4576),
-      XC = lC(1431);
-    const RC = {
-      festive: "\ud83c\udf84 \u26c4 \ud83c\udf81",
-      sweater: "\u2744"
-    };
+    var HF = pF(2038);
 
-    function EC(CC) {
-      let {
-        wrap: DC,
-        className: lC,
-        rootRef: oC,
-        bodyRef: aC,
-        lidRef: AC,
-        seamRef: KC
-      } = CC;
-      const LC = RC[DC];
-      return (0, XC.jsxs)("div", {
-        className: PC()("GiftBox", `GiftBoxWrap_${DC}`, lC),
-        ref: oC,
-        children: [(0, XC.jsx)("div", {
-          className: "GiftBoxPlinth"
-        }), (0, XC.jsxs)("div", {
-          className: "GiftBoxBody",
-          ref: aC,
-          children: [(0, XC.jsxs)("div", {
-            className: "GiftBoxCube",
-            children: [(0, XC.jsxs)("div", {
-              className: "GiftBoxFace GiftBoxFront",
-              children: [LC && (0, XC.jsx)("span", {
-                className: "GiftBoxPrint",
-                children: LC
-              }), "blocks" === DC && (0, XC.jsxs)("svg", {
-                className: "GiftBoxCracks",
-                viewBox: "0 0 100 80",
-                "aria-hidden": !0,
-                children: [(0, XC.jsx)("polyline", {
-                  points: "50,0 44,18 56,30 47,48 58,62 52,80"
-                }), (0, XC.jsx)("polyline", {
-                  points: "44,18 24,26 14,44"
-                }), (0, XC.jsx)("polyline", {
-                  points: "56,30 78,36 90,58"
-                })]
-              })]
-            }), (0, XC.jsx)("div", {
-              className: "GiftBoxFace GiftBoxSide"
-            }), (0, XC.jsxs)("div", {
-              className: "GiftBoxLid",
-              ref: AC,
-              children: [(0, XC.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidFront"
-              }), (0, XC.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidSide"
-              }), (0, XC.jsx)("div", {
-                className: "GiftBoxFace GiftBoxLidTop"
-              }), (0, XC.jsxs)("div", {
-                className: "GiftBoxBow",
-                children: [(0, XC.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowLeft"
-                }), (0, XC.jsx)("div", {
-                  className: "GiftBoxBowLoop GiftBoxBowRight"
-                }), (0, XC.jsx)("div", {
-                  className: "GiftBoxBowKnot"
-                })]
-              })]
-            })]
-          }), (0, XC.jsx)("div", {
-            className: "GiftBoxSeam",
-            ref: KC
-          })]
-        })]
-      })
+    function oF(FF) {
+      (0, HF.reportClientError)("wasm_load", FF.message, FF.code)
     }
-    var xC = lC(5346),
-      nC = lC(4456),
-      wC = lC(3355);
+    const vF = HF.MAX_ERRORS_PER_VISIT - 4;
 
-    function uC(CC, DC) {
-      const [lC] = DC.cosmeticPacks;
-      return void 0 !== lC ? (0, wC.m)(lC) : DC.superDays > 0 ? CC("paymentHistory:superRankDays", {
-        count: DC.superDays
-      }) : DC.hyperDays > 0 ? CC("paymentHistory:hyperRankDays", {
-        count: DC.hyperDays
-      }) : CC("paymentHistory:premiumCurrency", {
-        count: DC.premiumCurrency
+    function WF(FF, jF, pF, oF) {
+      (0, HF.reportClientError)(FF, jF, pF, !1, HF.MAX_ERRORS_PER_VISIT, {
+        context: oF
       })
     }
 
-    function jC(CC) {
-      var DC, lC;
-      const {
-        t: oC
-      } = (0, AC.E)(), aC = nC.m.find((DC => DC.id === CC.message));
-      return {
-        message: void 0 === aC ? null : oC(aC.key, {
-          name: CC.recipientName,
-          level: null !== (DC = CC.senderLevel) && void 0 !== DC ? DC : 1,
-          tier: null !== (lC = CC.tierLabel) && void 0 !== lC ? lC : ""
-        }),
-        level: null === CC.senderLevel || "levelFlex" === (null === aC || void 0 === aC ? void 0 : aC.kind) ? null : oC("giftOpening:gifterLevel", {
-          level: CC.senderLevel
-        })
+    function tF(FF, jF, pF, oF) {
+      (0, HF.reportClientError)(FF, jF, pF, !1, 1 / 0, {
+        context: oF
+      })
+    }
+
+    function KF(FF, jF, pF, oF) {
+      (0, HF.reportClientError)(FF, jF, pF, !1, vF, {
+        context: oF
+      })
+    }
+  },
+  38242: (FF, jF, pF) => {
+    pF.d(jF, {
+      b: () => OF,
+      d: () => QF,
+      f: () => mF,
+      g: () => YF
+    });
+    var HF = pF(38257),
+      oF = pF(2530),
+      vF = pF(38277),
+      WF = pF(2533),
+      tF = pF(35847),
+      KF = pF(2055),
+      zF = pF(4256),
+      CF = pF(4777),
+      qF = pF(4769),
+      gF = pF(38247),
+      iF = pF(2038),
+      lF = pF(38251),
+      sF = pF(38253),
+      ZF = pF(2528);
+    let yF = !1;
+    const JF = 40;
+    var RF = pF(317),
+      DF = pF(5174);
+    const hF = "bloxdWasmFailureReported";
+
+    function bF() {
+      return "undefined" === typeof WebAssembly
+    }
+
+    function OF() {
+      return (0, HF.f)()
+    }
+
+    function YF() {
+      if (bF()) return "this browser has no WebAssembly";
+      const FF = (0, oF.p)();
+      return "compile" === FF || "instantiate" === FF ? `the core wasm didn't load here (${(0,oF.j)()})` : null
+    }
+    async function XF(FF) {
+      return await (0, RF.n)(), await (0, vF.i)(vF.e, void 0, FF)
+    }
+
+    function QF() {
+      bF() || (0, DF.e)((() => {
+        XF()
+      }))
+    }
+
+    function mF() {
+      if (bF()) return async () => ((0, zF.l)("unsupported", 0), IF("unsupported", "This browser has no WebAssembly"), !1);
+      const FF = {
+        reloadFailedDownload: !0
+      };
+      return XF(FF), async () => {
+        var jF;
+        const pF = performance.now();
+        await XF(FF);
+        const HF = (performance.now() - pF) / 1e3;
+        if ((0, oF.S)()) return (0, zF.l)("ready", HF), yF || (yF = !0, (0, oF.Y)((() => {
+          if ("call" !== (0, oF.p)()) return;
+          const FF = (0, oF.n)(),
+            jF = (0, gF.m)(FF, oF.E, oF.kb),
+            pF = (0, oF.t)().buffer.byteLength,
+            HF = (0, gF.g)(jF.kind, jF.refusedBytes),
+            vF = HF ? "alloc_failed" : jF.kind,
+            WF = (0, lF.h)(pF),
+            tF = HF ? `_r${Math.floor(Math.log2(jF.refusedBytes))}` : "",
+            KF = (0, ZF.d)();
+          null === KF && console.warn("A JS client wasm call turned wasm off without naming its site: call markWasmFailedAt, not markBloxdWasmFailed");
+          const zF = new Error((0, sF.e)(FF, pF, jF));
+          if (FF instanceof Error && void 0 !== FF.stack) {
+            const jF = FF.stack.split("\n"),
+              pF = jF.length > JF ? [...jF.slice(0, JF / 2), ...jF.slice(-JF / 2)] : jF;
+            zF.stack = pF.join("\n")
+          }(0, iF.reportClientError)("wasm_load", zF, `wasm_call_${vF}_${null!==KF&&void 0!==KF?KF:"unnamed"}_m${WF}${tF}`)
+        }))), (0, WF.U)(vF.e.url()) && (0, KF.c)((() => {
+          (0, tF.reportCappedWasmFailure)("wasm_load", CF.c.message, CF.c.code)
+        })), !0;
+        const RF = qF.b[null !== (jF = (0, oF.p)()) && void 0 !== jF ? jF : "call"];
+        return (0, zF.l)(RF, HF), IF(RF, (0, oF.j)()), !1
       }
     }
 
-    function SC(CC) {
-      let {
-        gift: DC,
-        shown: lC
-      } = CC;
-      const {
-        t: oC
-      } = (0, AC.E)(), {
-        message: aC,
-        level: KC
-      } = jC(DC);
-      return (0, XC.jsxs)("div", {
-        className: PC()("GiftOpeningCard", {
-          GiftOpeningCardShown: lC
-        }),
-        children: [(0, XC.jsx)("div", {
-          className: "GiftOpeningItem SmallTextBold",
-          children: uC(oC, DC.items)
-        }), null !== aC && (0, XC.jsx)("div", {
-          className: "GiftOpeningCardMessage SmallTextLight",
-          children: aC
-        }), (0, XC.jsxs)("div", {
-          className: "GiftOpeningFrom SmallTextLight",
-          children: [DC.senderName, null !== KC && ` \xb7 ${KC}`]
-        })]
-      })
+    function IF(FF, jF) {
+      (0, qF.i)(hF, `Bloxd wasm ${FF}, so the game can't start: ${jF}`, jF, FF)
+    }
+  },
+  38253: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => tF,
+      g: () => zF,
+      k: () => WF,
+      l: () => qF
+    });
+    var HF = pF(38247),
+      oF = pF(4);
+    const vF = /wasm-function\[\d+\]|wasm:\/\/|\[wasm code\]/;
+
+    function WF(FF) {
+      if (FF instanceof WebAssembly.RuntimeError) return !0;
+      const jF = FF instanceof Error ? FF.stack : void 0;
+      return "string" === typeof jF && vF.test(jF)
     }
 
-    function BC(CC) {
-      let {
-        gift: DC
-      } = CC;
-      const {
-        message: lC,
-        level: oC
-      } = jC(DC);
-      return (0, XC.jsxs)(XC.Fragment, {
-        children: [null !== lC && (0, XC.jsx)("div", {
-          className: "GiftOpeningIntroMessage SmallTextLight",
-          children: `"${lC}"`
-        }), null !== oC && (0, XC.jsx)("div", {
-          className: "GiftOpeningIntroLevel SmallTextBold",
-          children: oC
-        })]
-      })
+    function tF(FF, jF, pF) {
+      var oF;
+      const WF = FF instanceof Error ? FF.name : "thrown",
+        tF = (FF instanceof Error && null !== (oF = FF.stack) && void 0 !== oF ? oF : "").split("\n").filter((FF => vF.test(FF))).slice(0, 8).map((FF => FF.trim())),
+        KF = null === jF ? "wasm memory unknown" : `wasm memory ${Math.round(jF/2**20)} MB`,
+        zF = null === pF.panic ? "" : `, panic: ${(0,HF.j)(pF.panic)}`,
+        CF = `${WF}: ${FF instanceof Error?FF.message:String(FF)}`;
+      return `${(0,HF.q)(pF.kind,pF.refusedBytes)} ${CF} (${KF})${zF}${tF.length>0?` | ${tF.join(" < ")}`:""}`
     }
+    const KF = /on a detached ArrayBuffer|access detached ArrayBuffer|has been detached from the view/;
 
-    function sC(CC) {
-      let {
-        gift: DC,
-        preview: lC,
-        analyticsValue: oC,
-        onReplay: aC,
-        onClose: PC
-      } = CC;
-      const {
-        t: vC
-      } = (0, AC.E)(), {
-        gameState: bC
-      } = (0, KC.n)(["gameState"]), kC = !lC && DC.items.cosmeticPacks.length > 0 && !(0, KC.f)(bC);
-      return (0, XC.jsxs)("div", {
-        className: "GiftOpeningButtons",
-        children: [lC && (0, XC.jsxs)(cC.f, {
-          className: "GiftOpeningButton",
-          touchPressOn: "pointerup",
-          onClick: aC,
-          children: [(0, XC.jsx)(hC.b, {
-            name: "rotate-right"
-          }), " ", vC("giftOpening:replay")]
-        }), kC && (0, XC.jsx)(cC.f, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !0,
-          touchPressOn: "pointerup",
-          onClick: () => {
-            (0, LC.reportAnalyticsClick)({
-              id: "gift.open_customise",
-              value: oC
-            }), (0, wC.s)(), PC()
-          },
-          children: vC("general:customize")
-        }), (0, XC.jsx)(cC.f, {
-          className: "GiftOpeningButton",
-          padDefaultFocus: !kC,
-          touchPressOn: "pointerup",
-          onClick: PC,
-          children: vC(lC ? "giftOpening:back" : "giftOpening:done")
-        })]
-      })
-    }
-    var ZC = lC(38471);
-    const UC = {
-        1: "harp_pling",
-        2: "exp_levelup",
-        3: "trumpetFlare"
-      },
-      TC = {
-        wobble: "chestClose",
-        pop: "chestOpen",
-        sparkle: "exp_collect"
-      },
-      dC = {
-        wobble: .55,
-        pop: .8,
-        sparkle: .4,
-        sting: .7
+    function zF(FF) {
+      var jF;
+      let pF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ArrayBuffer.prototype;
+      if (!(FF instanceof Error) || !KF.test(FF.message)) return {};
+      if (!("detached" in pF)) return {
+        arrayBufferDetached: "absent"
       };
-
-    function MC(CC, DC) {
-      return "sting" === CC ? UC[DC] : TC[CC]
+      return {
+        arrayBufferDetached: (0, oF.P)(null === (jF = (0, oF.H)(pF, "detached")) || void 0 === jF ? void 0 : jF.get, /^function (get )?detached\(\) \{\s*\[native code\]\s*\}$/) ? "native" : "script"
+      }
     }
+    const CF = 500;
 
-    function IC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+    function qF(FF) {
+      let jF = "[object Object]";
       try {
-        ZC.e.play(MC(CC, DC), dC[CC]).rate(Math.pow(2, 2 * lC / 12))
-      } catch (oC) {
-        console.warn("[gift-opening] a sound failed to play", oC)
+        jF = String(FF)
+      } catch {}
+      if ("[object Object]" !== jF) return jF;
+      try {
+        var pF, HF;
+        return null !== (pF = null === (HF = JSON.stringify(FF)) || void 0 === HF ? void 0 : HF.slice(0, CF)) && void 0 !== pF ? pF : jF
+      } catch {
+        return jF
       }
     }
-    const eC = "cubic-bezier(0.22, 1, 0.36, 1)";
-    class qC {
-      constructor(CC, DC) {
-        this.parts = CC, this.options = DC, this.phase = "arrive", this.timers = [], this.animations = [], this.opened = !1, this.popped = !1
+  },
+  38294: (FF, jF, pF) => {
+    FF.exports = pF.p + "static/media/bloxd_wasm_bg.6bf9cec4e2184b7506bb.wasm"
+  },
+  38270: (FF, jF, pF) => {
+    FF.exports = pF.p + "static/media/bloxd_wasm_textures_bg.857244675ac349962c69.wasm"
+  },
+  38283: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      OF: () => HF,
+      EnvelopeKind: () => oF,
+      ip: () => vF,
+      PhysicsEngine: () => WF,
+      MH: () => tF,
+      LH: () => KF,
+      Do: () => zF,
+      Lo: () => CF,
+      qt: () => qF,
+      LC: () => gF,
+      EC: () => iF,
+      AC: () => lF,
+      pq: () => sF,
+      aq: () => ZF,
+      default: () => Oj,
+      initSync: () => bj,
+      Vq: () => yF,
+      Eq: () => JF,
+      dq: () => RF,
+      nq: () => DF,
+      Bq: () => hF,
+      Aq: () => bF,
+      Uq: () => OF,
+      eq: () => YF,
+      Gq: () => XF,
+      Sq: () => QF,
+      wq: () => mF,
+      cq: () => IF,
+      uq: () => MF,
+      rq: () => TF,
+      kq: () => LF
+    });
+    class HF {
+      __destroy_into_raw() {
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, fF.unregister(this), FF
       }
-      setPhase(CC) {
-        this.phase = CC, this.options.onPhase(CC)
+      free() {
+        const FF = this.__destroy_into_raw();
+        Rj.D5kF(FF, 0)
       }
-      at(CC, DC) {
-        this.timers.push(setTimeout(DC, CC))
+      Pq() {
+        const FF = Rj.PHNw(this.__wbg_ptr);
+        if (FF[2]) throw gj(FF[1]);
+        return FF[0] >>> 0
       }
-      animate(CC, DC, lC) {
-        this.animations.push(CC.animate(DC, {
-          fill: "forwards",
-          ...lC
-        }))
+      Nq() {
+        return Rj.MX5r(this.__wbg_ptr) >>> 0
       }
-      markOpened() {
-        this.opened || (this.opened = !0, this.options.onOpened())
+      constructor() {
+        const FF = Rj.JKSM();
+        return this.__wbg_ptr = FF, fF.register(this, this.__wbg_ptr, this), this
       }
-      arrive() {
-        const {
-          timeline: CC,
-          reducedMotion: DC
-        } = this.options, lC = DC ? [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }] : [{
-          transform: "translateY(-140%) scale(0.9)",
-          opacity: 0,
-          easing: "cubic-bezier(0.55, 0, 1, 0.45)"
-        }, {
-          transform: "translateY(0) scale(1.14, 0.86)",
-          opacity: 1,
-          offset: .68
-        }, {
-          transform: "scale(0.95, 1.07)",
-          offset: .84
-        }, {
-          transform: "none"
-        }];
-        this.animate(this.parts.body, lC, {
-          duration: DC ? 200 : CC.arriveMs,
-          fill: "none"
-        }), this.at(DC ? 200 : CC.arriveMs, (() => {
-          this.setPhase("wait")
-        }))
+      Fg() {
+        return Rj.jXE1(this.__wbg_ptr) >>> 0
       }
-      tap() {
-        switch (this.phase) {
-          case "wait":
-            return void(this.options.reducedMotion ? this.openQuietly() : this.charge());
-          case "charge":
-            return this.clearTimers(), this.cancelAnimations(), void this.burst(this.options.timeline.burstAt);
-          case "reveal":
-          case "card":
-            return void this.skip()
-        }
+      jg(FF) {
+        const jF = Rj.TE3f(this.__wbg_ptr, FF);
+        if (jF[2]) throw gj(jF[1]);
+        return jF[0] >>> 0
       }
-      openQuietly() {
-        this.setPhase("reveal"), this.markOpened(), this.animate(this.parts.body, [{
-          opacity: 1
-        }, {
-          opacity: 0
-        }], {
-          duration: 300
-        }), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "scale(0.95)"
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 300
-        }), IC("sting", this.options.tier), this.at(300, (() => {
-          this.setPhase("done")
-        }))
-      }
-      charge() {
-        const {
-          timeline: CC,
-          tier: DC,
-          fx: lC
-        } = this.options;
-        this.setPhase("charge");
-        const oC = CC.wobbles,
-          aC = CC.burstAt,
-          PC = (CC.chargeMs - 80) / oC.length,
-          AC = [{
-            transform: "none",
-            offset: 0
-          }, {
-            transform: "scale(1.06, 0.92)",
-            offset: 80 / aC
-          }];
-        oC.forEach(((CC, lC) => {
-          const oC = 80 + lC * PC;
-          AC.push({
-            transform: `rotate(${CC}deg) translateX(${.3*CC}px)`,
-            offset: (oC + .3 * PC) / aC
-          }), AC.push({
-            transform: `rotate(${-CC}deg) translateX(${.3*-CC}px)`,
-            offset: (oC + .75 * PC) / aC
-          }), this.at(oC, (() => {
-            IC("wobble", DC, lC)
-          }))
-        })), AC.push({
-          transform: "rotate(0deg)",
-          offset: CC.chargeMs / aC
-        }), AC.push({
-          transform: "scale(1.12, 0.84)",
-          offset: (CC.chargeMs + 40) / aC
-        }), AC.push({
-          transform: "scale(1.12, 0.84)",
-          offset: 1
-        }), this.animate(this.parts.body, AC, {
-          duration: aC
-        });
-        const KC = [{
-          opacity: 0,
-          transform: "translate(-50%, -50%) scale(0.6)"
-        }];
-        oC.forEach(((CC, DC) => {
-          const lC = (DC + 1) / (oC.length + .5);
-          KC.push({
-            opacity: lC,
-            transform: `translate(-50%, -50%) scale(${.7+.5*lC})`,
-            offset: (80 + (DC + 1) * PC) / aC
-          })
-        })), KC.push({
-          opacity: 1,
-          transform: "translate(-50%, -50%) scale(1.3)"
-        }), this.animate(this.parts.seam, KC, {
-          duration: aC,
-          easing: "linear"
-        });
-        const LC = this.parts.box.querySelector(".GiftBoxCracks");
-        LC && this.animate(LC, [{
-          opacity: 0
-        }, {
-          opacity: 1
-        }], {
-          duration: aC,
-          easing: "steps(3, end)"
-        });
-        const {
-          x: vC,
-          y: bC
-        } = this.boxCentre();
-        null === lC || void 0 === lC || lC.charge(vC, bC, CC.chargeMs), this.at(aC, (() => {
-          this.burst(aC)
-        }))
-      }
-      boxCentre() {
-        const CC = this.parts.box.getBoundingClientRect();
-        return {
-          x: CC.left + CC.width / 2,
-          y: CC.top + .45 * CC.height,
-          floorY: CC.bottom
-        }
-      }
-      burst(CC) {
-        const {
-          timeline: DC,
-          tier: lC,
-          fx: oC
-        } = this.options;
-        if (this.popped) return;
-        this.popped = !0, this.markOpened();
-        const aC = DC => Math.max(0, DC - CC),
-          PC = {
-            duration: 620,
-            easing: eC
-          };
-        this.animate(this.parts.lid, [{
-          transform: "translateY(-0.36em)"
-        }, {
-          transform: "translate(0.35em, -2.2em) rotateZ(26deg) rotateX(24deg)",
-          offset: .55
-        }, {
-          transform: "translate(0.6em, -3.2em) rotateZ(40deg) rotateX(40deg)"
-        }], PC);
-        for (const vC of this.parts.lid.querySelectorAll(":scope > *")) this.animate(vC, [{
-          opacity: 1
-        }, {
-          opacity: 1,
-          offset: .55
-        }, {
-          opacity: 0
-        }], PC);
-        if (this.animate(this.parts.body, [{
-            transform: "scale(1.12, 0.84)"
-          }, {
-            transform: "scale(0.94, 1.1)",
-            offset: .35
-          }, {
-            transform: "none"
-          }], {
-            duration: 260,
-            easing: "cubic-bezier(0.34, 1.56, 0.64, 1)"
-          }), this.animate(this.parts.seam, [{
-            opacity: 1,
-            transform: "translate(-50%, -50%) scale(1.3)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3)"
-          }], {
-            duration: 380,
-            easing: eC
-          }), DC.flashAlpha > 0 && this.animate(this.parts.flash, [{
-            opacity: 0
-          }, {
-            opacity: DC.flashAlpha,
-            offset: .2
-          }, {
-            opacity: 0
-          }], {
-            duration: 320,
-            easing: "ease-out"
-          }), this.animate(this.parts.ring, [{
-            opacity: .9,
-            transform: "translate(-50%, -50%) scale(0.2)"
-          }, {
-            opacity: 0,
-            transform: "translate(-50%, -50%) scale(3.6)"
-          }], {
-            duration: 520,
-            easing: eC
-          }), this.animate(this.parts.beam, [{
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(0)"
-          }, {
-            opacity: 1,
-            transform: "translateX(-50%) scaleY(1)",
-            offset: .25
-          }, {
-            opacity: 0,
-            transform: "translateX(-50%) scaleY(1) scaleX(0.3)"
-          }], {
-            duration: 900,
-            easing: eC
-          }), DC.kickPx > 0) {
-          const CC = DC.kickPx;
-          this.animate(this.parts.shake, [{
-            transform: "none"
-          }, {
-            transform: `translate(${CC}px, ${-CC}px)`
-          }, {
-            transform: `translate(${.7*-CC}px, ${.5*CC}px)`
-          }, {
-            transform: `translate(${.4*CC}px, ${.3*CC}px)`
-          }, {
-            transform: "none"
-          }], {
-            duration: 300,
-            easing: "linear",
-            fill: "none"
-          })
-        }
-        IC("pop", lC), IC("sparkle", lC, 2);
-        const {
-          x: AC,
-          y: KC,
-          floorY: LC
-        } = this.boxCentre();
-        null === oC || void 0 === oC || oC.burst(AC, KC, DC.burstParticles, LC), this.at(aC(DC.revealAt), (() => {
-          this.reveal()
-        })), this.at(aC(DC.cardAt), (() => {
-          this.setPhase("card")
-        })), this.at(aC(DC.buttonsAt), (() => {
-          this.setPhase("done")
-        }))
-      }
-      reveal() {
-        const {
-          timeline: CC,
-          tier: DC,
-          fx: lC
-        } = this.options;
-        this.setPhase("reveal"), this.animate(this.parts.character, [{
-          opacity: 0,
-          transform: "translateY(30%) scale(0.5)"
-        }, {
-          opacity: 1,
-          transform: "translateY(-4%) scale(1.08)",
-          offset: .6
-        }, {
-          opacity: 1,
-          transform: "none"
-        }], {
-          duration: 520,
-          easing: eC
-        }), this.animate(this.parts.body, [{
-          opacity: 1,
-          transform: "none"
-        }, {
-          opacity: 0,
-          transform: "translateY(25%) scale(0.85)"
-        }], {
-          duration: 420,
-          delay: 120,
-          easing: "ease-in"
-        }), IC("sting", DC), null === lC || void 0 === lC || lC.linger(this.boxCentre().x, CC.buttonsAt - CC.revealAt + 1500, CC.rain)
-      }
-      skip() {
-        var CC;
-        (this.clearTimers(), this.cancelAnimations(), this.popped) || (null === (CC = this.options.fx) || void 0 === CC || CC.clear());
-        this.markOpened(), this.parts.body.style.opacity = "0", this.parts.character.style.opacity = "1", this.parts.character.style.transform = "none", this.setPhase("done")
-      }
-      cancelAnimations() {
-        for (const CC of this.animations) CC.cancel();
-        this.animations = []
-      }
-      clearTimers() {
-        for (const CC of this.timers) clearTimeout(CC);
-        this.timers = []
-      }
-      dispose() {
-        this.clearTimers(), this.cancelAnimations(), this.parts.body.style.removeProperty("opacity"), this.parts.character.style.removeProperty("opacity"), this.parts.character.style.removeProperty("transform")
+      Hg(FF) {
+        const jF = Rj.to5X(this.__wbg_ptr, FF);
+        if (jF[2]) throw gj(jF[1]);
+        return jF[0] >>> 0
       }
     }
-    const tC = {
-      2: 500,
-      3: 1200
-    };
-    const FC = {
-      1: {
-        arriveMs: 450,
-        wobbles: [5, 9],
-        chargeMs: 500,
-        hitStopMs: 80,
-        revealAt: 700,
-        cardAt: 1050,
-        buttonsAt: 2400,
-        burstParticles: 50,
-        flashAlpha: .25,
-        kickPx: 0,
-        rain: !1
-      },
-      2: {
-        arriveMs: 450,
-        wobbles: [4, 7, 11],
-        chargeMs: 720,
-        hitStopMs: 100,
-        revealAt: 950,
-        cardAt: 1300,
-        buttonsAt: 3e3,
-        burstParticles: 90,
-        flashAlpha: .35,
-        kickPx: 0,
-        rain: !1
-      },
-      3: {
-        arriveMs: 450,
-        wobbles: [4, 8, 13],
-        chargeMs: 780,
-        hitStopMs: 140,
-        revealAt: 1050,
-        cardAt: 1450,
-        buttonsAt: 3400,
-        burstParticles: 140,
-        flashAlpha: .4,
-        kickPx: 4,
-        rain: !0
+    Symbol.dispose && (HF.prototype[Symbol.dispose] = HF.prototype.free);
+    const oF = Object.freeze({
+      Js: 0,
+      0: "Js",
+      Error: 1,
+      1: "Error",
+      LeaveRoom: 2,
+      2: "LeaveRoom",
+      RoomState: 3,
+      3: "RoomState",
+      RoomStatePatch: 4,
+      4: "RoomStatePatch",
+      RoomDataNone: 5,
+      5: "RoomDataNone",
+      RoomDataBin: 6,
+      6: "RoomDataBin",
+      RoomDataBytes: 7,
+      7: "RoomDataBytes",
+      Ignored: 8,
+      8: "Ignored",
+      StringType: 16,
+      16: "StringType"
+    });
+    class vF {
+      __destroy_into_raw() {
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, aF.unregister(this), FF
       }
-    };
+      free() {
+        const FF = this.__destroy_into_raw();
+        Rj.azpb(FF, 0)
+      }
+      Wg(FF, jF) {
+        const pF = Rj.FlF8(this.__wbg_ptr, FF, jF);
+        if (pF[2]) throw gj(pF[1]);
+        return pF[0] >>> 0
+      }
+      tg(FF) {
+        const jF = Rj.ay5B(this.__wbg_ptr, FF);
+        if (jF[2]) throw gj(jF[1]);
+        return jF[0] >>> 0
+      }
+      Kg() {
+        Rj.W4qB(this.__wbg_ptr)
+      }
+      static zg() {
+        return Rj.HP1D() >>> 0
+      }
+      Cg() {
+        return Rj.TrwG(this.__wbg_ptr) >>> 0
+      }
+      qg() {
+        const FF = Rj.D2wM(this.__wbg_ptr);
+        return 0 === FF[0] ? void 0 : FF[1]
+      }
+      gg() {
+        return Rj.WW8N(this.__wbg_ptr) >>> 0
+      }
+      ig() {
+        return Rj.WUs5(this.__wbg_ptr) >>> 0
+      }
+      static vg() {
+        return Rj.GKr7() >>> 0
+      }
+      constructor() {
+        const FF = Rj.b7DB();
+        return this.__wbg_ptr = FF, aF.register(this, this.__wbg_ptr, this), this
+      }
+      lg() {
+        return Rj.mDtp(this.__wbg_ptr) >>> 0
+      }
+      sg() {
+        return Rj.sAyF(this.__wbg_ptr) >>> 0
+      }
+      Zg() {
+        return Rj.t8gS(this.__wbg_ptr) >>> 0
+      }
+      og(FF) {
+        return Rj.LM9F(this.__wbg_ptr, FF) >>> 0
+      }
+      reserve(FF, jF) {
+        const pF = Rj.EZdR(this.__wbg_ptr, FF, jF);
+        if (pF[1]) throw gj(pF[0])
+      }
+      Rg(FF, jF) {
+        const pF = Kj(FF, Rj.NtkZ),
+          HF = Dj;
+        Rj.kugl(this.__wbg_ptr, pF, HF, jF)
+      }
+      text() {
+        let FF, jF;
+        try {
+          const pF = Rj.HfPy(this.__wbg_ptr);
+          return FF = pF[0], jF = pF[1], kF(pF[0], pF[1])
+        } finally {
+          Rj.i0Re(FF, jF, 1)
+        }
+      }
+    }
+    Symbol.dispose && (vF.prototype[Symbol.dispose] = vF.prototype.free);
+    class WF {
+      __destroy_into_raw() {
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, VF.unregister(this), FF
+      }
+      free() {
+        const FF = this.__destroy_into_raw();
+        Rj.fvsz(FF, 0)
+      }
+      hg(FF, jF) {
+        eF(jF, HF);
+        const pF = Rj.c6SQ(this.__wbg_ptr, FF, jF.__wbg_ptr);
+        if (pF[2]) throw gj(pF[1]);
+        return pF[0] >>> 0
+      }
+      bg() {
+        const FF = Rj.ZUdp(this.__wbg_ptr);
+        if (FF[1]) throw gj(FF[0])
+      }
+      Qg(FF, jF, pF, HF, oF, vF, WF, KF, zF, CF, qF) {
+        eF(FF, tF);
+        const gF = Rj.CnFZ(this.__wbg_ptr, FF.__wbg_ptr, jF, pF, HF, oF, vF, WF, KF, zF, CF, qF);
+        if (gF[2]) throw gj(gF[1]);
+        return gF[0]
+      }
+      mg() {
+        const FF = Rj.SOnb(this.__wbg_ptr);
+        var jF = GF(FF[0], FF[1]).slice();
+        return Rj.i0Re(FF[0], 8 * FF[1], 8), jF
+      }
+      Ig() {
+        return Rj.UeGj(this.__wbg_ptr) >>> 0
+      }
+      Mg() {
+        return Rj.Chd6(this.__wbg_ptr) >>> 0
+      }
+      Tg() {
+        return Rj.uRHX(this.__wbg_ptr) >>> 0
+      }
+      constructor(FF, jF, pF, HF, oF, vF, WF, tF) {
+        const KF = Rj.dw5s(FF, jF, pF, HF, oF, vF, WF, tF);
+        if (KF[2]) throw gj(KF[1]);
+        return this.__wbg_ptr = KF[0], VF.register(this, this.__wbg_ptr, this), this
+      }
+      fg(FF) {
+        eF(FF, HF);
+        const jF = Rj.nopl(this.__wbg_ptr, FF.__wbg_ptr);
+        if (jF[2]) throw gj(jF[1]);
+        return jF[0] >>> 0
+      }
+      ag(FF) {
+        const jF = Rj.rHMG(this.__wbg_ptr, FF);
+        if (jF[1]) throw gj(jF[0])
+      }
+      Vg() {
+        return Rj.vsfc(this.__wbg_ptr) >>> 0
+      }
+      resume(FF, jF) {
+        eF(FF, tF), eF(jF, HF);
+        const pF = Rj.OhQE(this.__wbg_ptr, FF.__wbg_ptr, jF.__wbg_ptr);
+        if (pF[2]) throw gj(pF[1]);
+        return pF[0] >>> 0
+      }
+      Ug(FF) {
+        const jF = Rj.Kf1i(this.__wbg_ptr, FF);
+        if (jF[1]) throw gj(jF[0])
+      }
+      Sg(FF, jF) {
+        eF(jF, HF);
+        const pF = Rj.oOpE(this.__wbg_ptr, FF, jF.__wbg_ptr);
+        if (pF[1]) throw gj(pF[0])
+      }
+      ug(FF) {
+        const jF = Cj(FF, Rj.NtkZ),
+          pF = Dj,
+          HF = Rj.MzQD(this.__wbg_ptr, jF, pF);
+        if (HF[1]) throw gj(HF[0])
+      }
+      Yg(FF, jF, pF, HF, oF, vF) {
+        const WF = Rj.Brgt(this.__wbg_ptr, FF, jF, pF, HF, oF, vF);
+        if (WF[1]) throw gj(WF[0])
+      }
+      Xg(FF, jF, pF, HF) {
+        const oF = Kj(FF, Rj.NtkZ),
+          vF = Dj,
+          WF = Cj(jF, Rj.NtkZ),
+          tF = Dj,
+          KF = Cj(pF, Rj.NtkZ),
+          zF = Dj,
+          CF = Cj(HF, Rj.NtkZ),
+          qF = Dj,
+          gF = Rj.EBNC(this.__wbg_ptr, oF, vF, WF, tF, KF, zF, CF, qF);
+        if (gF[1]) throw gj(gF[0])
+      }
+      kg(FF, jF) {
+        eF(jF, HF);
+        const pF = Rj.LT0x(this.__wbg_ptr, FF, jF.__wbg_ptr);
+        if (pF[1]) throw gj(pF[0])
+      }
+      xg(FF, jF, pF) {
+        const HF = Rj.oES8(this.__wbg_ptr, FF, jF, pF);
+        if (HF[1]) throw gj(HF[0])
+      }
+      Ng(FF, jF, pF, HF, oF, vF, WF, KF, zF, CF) {
+        eF(FF, tF);
+        return Rj.anvG(this.__wbg_ptr, FF.__wbg_ptr, jF, pF, HF, oF, vF, WF, KF, zF, CF)
+      }
+    }
+    Symbol.dispose && (WF.prototype[Symbol.dispose] = WF.prototype.free);
+    class tF {
+      static __wrap(FF) {
+        const jF = Object.create(tF.prototype);
+        return jF.__wbg_ptr = FF, EF.register(jF, jF.__wbg_ptr, jF), jF
+      }
+      __destroy_into_raw() {
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, EF.unregister(this), FF
+      }
+      free() {
+        const FF = this.__destroy_into_raw();
+        Rj.FCbA(FF, 0)
+      }
+      ji(FF) {
+        const jF = Rj.v4k0(this.__wbg_ptr, FF);
+        if (jF[2]) throw gj(jF[1]);
+        return jF[0] >>> 0
+      }
+      Hi(FF, jF, pF) {
+        return Rj.S2Mb(this.__wbg_ptr, FF, jF, pF)
+      }
+      oi(FF, jF, pF) {
+        return Rj.r9fR(this.__wbg_ptr, FF, jF, pF) >>> 0
+      }
+      Wi(FF, jF, pF, HF) {
+        return 0 !== Rj.np02(this.__wbg_ptr, FF, jF, pF, HF)
+      }
+      Ki() {
+        Rj.C3qb(this.__wbg_ptr)
+      }
+      zi(FF) {
+        const jF = Rj.JR9T(this.__wbg_ptr, FF);
+        if (jF[3]) throw gj(jF[2]);
+        var pF = wF(jF[0], jF[1]).slice();
+        return Rj.i0Re(jF[0], 1 * jF[1], 1), pF
+      }
+      evict(FF, jF) {
+        return Rj.qJv4(this.__wbg_ptr, FF, jF) >>> 0
+      }
+      Ci() {
+        Rj.Zf5y(this.__wbg_ptr)
+      }
+      qi(FF, jF, pF) {
+        Rj.r1Gd(this.__wbg_ptr, FF, jF, pF)
+      }
+      gi(FF) {
+        const jF = Rj.ocTR(this.__wbg_ptr, FF);
+        if (jF[1]) throw gj(jF[0])
+      }
+      ii() {
+        return Rj.mb2j(this.__wbg_ptr) >>> 0
+      }
+      li() {
+        return Rj.lkxB(this.__wbg_ptr) >>> 0
+      }
+      si(FF, jF, pF) {
+        Rj.wvWC(this.__wbg_ptr, FF, jF, pF)
+      }
+      Zi(FF, jF, pF) {
+        Rj.nX0B(this.__wbg_ptr, FF, jF, pF)
+      }
+      yi() {
+        return Rj.s7QL(this.__wbg_ptr) >>> 0
+      }
+      Ji() {
+        return Rj.CkGW(this.__wbg_ptr) >>> 0
+      }
+      constructor() {
+        const FF = Rj.bz1X();
+        return this.__wbg_ptr = FF, EF.register(this, this.__wbg_ptr, this), this
+      }
+      static Ri() {
+        const FF = Rj.p9jt();
+        return tF.__wrap(FF)
+      }
+      Di() {
+        return Rj.qTPi(this.__wbg_ptr) >>> 0
+      }
+      bi() {
+        return Rj.HZC8(this.__wbg_ptr) >>> 0
+      }
+      Oi(FF, jF, pF, HF) {
+        const oF = Rj.llKd(this.__wbg_ptr, FF, jF, pF, HF);
+        if (oF[1]) throw gj(oF[0])
+      }
+      Yi() {
+        return Rj.Ee1W(this.__wbg_ptr) >>> 0
+      }
+      Xi() {
+        return Rj.Ta9b(this.__wbg_ptr) >>> 0
+      }
+      Qi(FF, jF, pF, HF) {
+        Rj.ZVHF(this.__wbg_ptr, FF, jF, pF, HF)
+      }
+      mi(FF) {
+        Rj.FqQj(this.__wbg_ptr, FF)
+      }
+      Mi(FF) {
+        const jF = zj(FF, Rj.NtkZ),
+          pF = Dj;
+        Rj.G41I(this.__wbg_ptr, jF, pF)
+      }
+      Li(FF, jF, pF, HF, oF) {
+        const vF = zj(jF, Rj.NtkZ),
+          WF = Dj,
+          tF = Kj(pF, Rj.NtkZ),
+          KF = Dj,
+          zF = Cj(HF, Rj.NtkZ),
+          CF = Dj,
+          qF = Rj.lKV2(this.__wbg_ptr, FF, vF, WF, tF, KF, zF, CF, oF);
+        if (qF[1]) throw gj(qF[0])
+      }
+      Ti(FF, jF, pF, HF) {
+        const oF = zj(FF, Rj.NtkZ),
+          vF = Dj,
+          WF = Kj(jF, Rj.NtkZ),
+          tF = Dj,
+          KF = Cj(pF, Rj.NtkZ),
+          zF = Dj,
+          CF = zj(HF, Rj.NtkZ),
+          qF = Dj,
+          gF = Rj.Za3t(this.__wbg_ptr, oF, vF, WF, tF, KF, zF, CF, qF);
+        if (gF[1]) throw gj(gF[0])
+      }
+      Ei(FF) {
+        const jF = zj(FF, Rj.NtkZ),
+          pF = Dj,
+          HF = Rj.l49A(this.__wbg_ptr, jF, pF);
+        if (HF[1]) throw gj(HF[0])
+      }
+      ni() {
+        return Rj.V77x(this.__wbg_ptr) >>> 0
+      }
+      Bi(FF) {
+        const jF = Rj.OE63(this.__wbg_ptr, FF);
+        if (jF[2]) throw gj(jF[1]);
+        return jF[0] >>> 0
+      }
+      steer() {
+        return Rj.hyJ3(this.__wbg_ptr) >>> 0
+      }
+      Ai() {
+        const FF = Rj.aEuF(this.__wbg_ptr);
+        var jF = GF(FF[0], FF[1]).slice();
+        return Rj.i0Re(FF[0], 8 * FF[1], 8), jF
+      }
+      Ui() {
+        return Rj.Zcpv(this.__wbg_ptr) >>> 0
+      }
+      ng() {
+        const FF = Rj.oMHb(this.__wbg_ptr);
+        var jF, pF, HF = (jF = FF[0], pF = FF[1], jF >>>= 0, (null !== rF && 0 !== rF.byteLength || (rF = new Int32Array(Rj.memory.buffer)), rF).subarray(jF / 4, jF / 4 + pF)).slice();
+        return Rj.i0Re(FF[0], 4 * FF[1], 4), HF
+      }
+    }
+    Symbol.dispose && (tF.prototype[Symbol.dispose] = tF.prototype.free);
+    class KF {
+      __destroy_into_raw() {
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, dF.unregister(this), FF
+      }
+      free() {
+        const FF = this.__destroy_into_raw();
+        Rj.Rb9K(FF, 0)
+      }
+      Dq(FF) {
+        const jF = Kj(FF, Rj.NtkZ),
+          pF = Dj,
+          HF = Rj.d0Wf(this.__wbg_ptr, jF, pF);
+        if (HF[1]) throw gj(HF[0])
+      }
+      Gi() {
+        return Rj.wTzN(this.__wbg_ptr) >>> 0
+      }
+      Si() {
+        return Rj.qSZU(this.__wbg_ptr) >>> 0
+      }
+      constructor() {
+        const FF = Rj.rexe();
+        return this.__wbg_ptr = FF, dF.register(this, this.__wbg_ptr, this), this
+      }
+      run(FF, jF) {
+        eF(FF, tF);
+        const pF = Rj.Ns4k(this.__wbg_ptr, FF.__wbg_ptr, jF);
+        if (pF[2]) throw gj(pF[1]);
+        return pF[0] >>> 0
+      }
+      ui(FF) {
+        const jF = Kj(FF, Rj.NtkZ),
+          pF = Dj;
+        Rj.JPyP(this.__wbg_ptr, jF, pF)
+      }
+      ri(FF) {
+        const jF = Kj(FF, Rj.NtkZ),
+          pF = Dj;
+        Rj.Hn2R(this.__wbg_ptr, jF, pF)
+      }
+    }
+    Symbol.dispose && (KF.prototype[Symbol.dispose] = KF.prototype.free);
+    class zF {
+      __destroy_into_raw() {
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, nF.unregister(this), FF
+      }
+      free() {
+        const FF = this.__destroy_into_raw();
+        Rj.etBt(FF, 0)
+      }
+      Pi(FF, jF) {
+        const pF = zj(FF, Rj.NtkZ),
+          HF = Dj;
+        return Rj.BI1z(this.__wbg_ptr, pF, HF, jF) >>> 0
+      }
+      Ni(FF, jF, pF) {
+        eF(FF, tF);
+        const HF = zj(pF, Rj.NtkZ),
+          oF = Dj,
+          vF = Rj.llsy(this.__wbg_ptr, FF.__wbg_ptr, jF, HF, oF);
+        if (vF[2]) throw gj(vF[1]);
+        return vF[0] >>> 0
+      }
+      ki(FF) {
+        return Rj.Mq3w(this.__wbg_ptr, FF) >>> 0
+      }
+      constructor() {
+        const FF = Rj.Tw0v();
+        return this.__wbg_ptr = FF, nF.register(this, this.__wbg_ptr, this), this
+      }
+      scan(FF, jF) {
+        eF(FF, tF);
+        const pF = Rj.sb0J(this.__wbg_ptr, FF.__wbg_ptr, jF);
+        if (pF[2]) throw gj(pF[1]);
+        return pF[0] >>> 0
+      }
+      pl(FF) {
+        const jF = zj(FF, Rj.NtkZ),
+          pF = Dj;
+        Rj.JgPS(this.__wbg_ptr, jF, pF)
+      }
+      jl() {
+        return Rj.JFqD(this.__wbg_ptr) >>> 0
+      }
+      Fl() {
+        return Rj.j7Zi(this.__wbg_ptr) >>> 0
+      }
+    }
+    Symbol.dispose && (zF.prototype[Symbol.dispose] = zF.prototype.free);
+    class CF {
+      __destroy_into_raw() {
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, BF.unregister(this), FF
+      }
+      free() {
+        const FF = this.__destroy_into_raw();
+        Rj.qEdx(FF, 0)
+      }
+      ol(FF) {
+        const jF = Rj.DNmE(this.__wbg_ptr, FF);
+        if (jF[2]) throw gj(jF[1]);
+        return jF[0] >>> 0
+      }
+      compute(FF, jF, pF, HF) {
+        var oF = Wj(HF) ? 0 : qj(HF, Rj.NtkZ, Rj.wCWt),
+          vF = Dj;
+        const WF = Rj.wVBN(this.__wbg_ptr, FF, Wj(jF) ? Number.MAX_SAFE_INTEGER : jF | 0, pF, oF, vF);
+        if (WF[2]) throw gj(WF[1]);
+        return WF[0] >>> 0
+      }
+      Wl(FF) {
+        const jF = qj(FF, Rj.NtkZ, Rj.wCWt),
+          pF = Dj;
+        Rj.aJwV(this.__wbg_ptr, jF, pF)
+      }
+      tl() {
+        return Rj.OyPl(this.__wbg_ptr)
+      }
+      Kl(FF) {
+        return Rj.k54e(this.__wbg_ptr, FF) >>> 0
+      }
+      zl() {
+        return Rj.DlGM(this.__wbg_ptr) >>> 0
+      }
+      Cl() {
+        return Rj.HVR3(this.__wbg_ptr) >>> 0
+      }
+      ql(FF, jF) {
+        const pF = Rj.sHYo(this.__wbg_ptr, FF, jF);
+        if (pF[1]) throw gj(pF[0])
+      }
+      gl() {
+        return Rj.m7HG(this.__wbg_ptr) >>> 0
+      }
+      il() {
+        return Rj.TDPJ(this.__wbg_ptr) >>> 0
+      }
+      ll() {
+        return Rj.PuDz(this.__wbg_ptr) >>> 0
+      }
+      vl(FF, jF, pF) {
+        const HF = Kj(FF, Rj.NtkZ),
+          oF = Dj,
+          vF = Kj(jF, Rj.NtkZ),
+          WF = Dj,
+          tF = Rj.ViBE(this.__wbg_ptr, HF, oF, vF, WF, pF);
+        if (tF[1]) throw gj(tF[0])
+      }
+      Zl() {
+        return Rj.vTxP(this.__wbg_ptr) >>> 0
+      }
+      mesh(FF, jF, pF, HF, oF) {
+        const vF = Rj.SmpX(this.__wbg_ptr, FF, jF, pF, HF, oF);
+        if (vF[2]) throw gj(vF[1]);
+        return vF[0] >>> 0
+      }
+      constructor(FF, jF, pF, HF, oF, vF, WF, tF, KF, zF, CF, qF, gF, iF, lF, sF, ZF, yF, JF, RF, DF) {
+        const hF = tj(FF, Rj.NtkZ),
+          bF = Dj,
+          OF = Cj(jF, Rj.NtkZ),
+          YF = Dj,
+          XF = Kj(pF, Rj.NtkZ),
+          QF = Dj,
+          mF = zj(HF, Rj.NtkZ),
+          IF = Dj,
+          MF = zj(oF, Rj.NtkZ),
+          TF = Dj,
+          LF = Kj(vF, Rj.NtkZ),
+          xF = Dj,
+          fF = Kj(WF, Rj.NtkZ),
+          aF = Dj,
+          VF = Cj(tF, Rj.NtkZ),
+          EF = Dj,
+          dF = Cj(KF, Rj.NtkZ),
+          nF = Dj,
+          AF = zj(zF, Rj.NtkZ),
+          UF = Dj;
+        var eF = Wj(CF) ? 0 : tj(CF, Rj.NtkZ),
+          GF = Dj;
+        const SF = Kj(qF, Rj.NtkZ),
+          wF = Dj,
+          cF = zj(gF, Rj.NtkZ),
+          uF = Dj;
+        var rF = Wj(iF) ? 0 : zj(iF, Rj.NtkZ),
+          kF = Dj,
+          PF = Wj(lF) ? 0 : zj(lF, Rj.NtkZ),
+          NF = Dj;
+        const Fj = Cj(sF, Rj.NtkZ),
+          jj = Dj,
+          pj = Rj.PMkC(hF, bF, OF, YF, XF, QF, mF, IF, MF, TF, LF, xF, fF, aF, VF, EF, dF, nF, AF, UF, eF, GF, SF, wF, cF, uF, rF, kF, PF, NF, Fj, jj, ZF, yF, JF, RF, DF);
+        if (pj[2]) throw gj(pj[1]);
+        return this.__wbg_ptr = pj[0], BF.register(this, this.__wbg_ptr, this), this
+      }
+      sl(FF, jF) {
+        const pF = Kj(FF, Rj.NtkZ),
+          HF = Dj,
+          oF = Rj.tFbr(this.__wbg_ptr, pF, HF, jF);
+        if (oF[3]) throw gj(oF[2]);
+        var vF = wF(oF[0], oF[1]).slice();
+        return Rj.i0Re(oF[0], 1 * oF[1], 1), vF
+      }
+      yl(FF) {
+        Rj.Jkw0(this.__wbg_ptr, Wj(FF) ? 16777215 : FF)
+      }
+      Jl(FF) {
+        return Rj.XII1(this.__wbg_ptr, FF) >>> 0
+      }
+      Dl() {
+        return Rj.gVgZ(this.__wbg_ptr) >>> 0
+      }
+      Rl() {
+        const FF = Rj.xtbY(this.__wbg_ptr);
+        if (FF[2]) throw gj(FF[1]);
+        return 0 !== FF[0]
+      }
+      hl() {
+        return Rj.yNc0(this.__wbg_ptr) >>> 0
+      }
+      bl() {
+        return Rj.NiuS(this.__wbg_ptr) >>> 0
+      }
+    }
+    Symbol.dispose && (CF.prototype[Symbol.dispose] = CF.prototype.free);
+    class qF {
+      __destroy_into_raw() {
+        const FF = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, AF.unregister(this), FF
+      }
+      free() {
+        const FF = this.__destroy_into_raw();
+        Rj.lo7b(FF, 0)
+      }
+      compute(FF, jF, pF, HF) {
+        var oF = Wj(HF) ? 0 : qj(HF, Rj.NtkZ, Rj.wCWt),
+          vF = Dj;
+        const WF = Rj.IPXM(this.__wbg_ptr, FF, Wj(jF) ? Number.MAX_SAFE_INTEGER : jF | 0, pF, oF, vF);
+        if (WF[2]) throw gj(WF[1]);
+        return WF[0] >>> 0
+      }
+      Wl(FF) {
+        const jF = qj(FF, Rj.NtkZ, Rj.wCWt),
+          pF = Dj;
+        Rj.b0Pd(this.__wbg_ptr, jF, pF)
+      }
+      il() {
+        return Rj.e0g6(this.__wbg_ptr) >>> 0
+      }
+      ll() {
+        return Rj.fQL9(this.__wbg_ptr) >>> 0
+      }
+      Ol(FF) {
+        const jF = Rj.ri6r(this.__wbg_ptr, FF);
+        if (jF[2]) throw gj(jF[1]);
+        return jF[0] >>> 0
+      }
+      constructor(FF, jF, pF, HF, oF, vF) {
+        const WF = tj(FF, Rj.NtkZ),
+          tF = Dj,
+          KF = Cj(jF, Rj.NtkZ),
+          zF = Dj,
+          CF = Kj(pF, Rj.NtkZ),
+          qF = Dj,
+          gF = zj(HF, Rj.NtkZ),
+          iF = Dj,
+          lF = Rj.TZ7s(WF, tF, KF, zF, CF, qF, gF, iF, oF, vF);
+        if (lF[2]) throw gj(lF[1]);
+        return this.__wbg_ptr = lF[0], AF.register(this, this.__wbg_ptr, this), this
+      }
+      Dl() {
+        return Rj.zeUN(this.__wbg_ptr) >>> 0
+      }
+      Rl() {
+        const FF = Rj.OEsq(this.__wbg_ptr);
+        if (FF[2]) throw gj(FF[1]);
+        return 0 !== FF[0]
+      }
+      hl() {
+        return Rj.vWb4(this.__wbg_ptr) >>> 0
+      }
+    }
 
-    function JC(CC) {
-      const DC = FC[CC];
+    function gF() {
+      const FF = Rj.tBNE();
+      var jF = SF(FF[0], FF[1]).slice();
+      return Rj.i0Re(FF[0], 4 * FF[1], 4), jF
+    }
+
+    function iF(FF, jF) {
+      let pF, HF;
+      try {
+        const oF = tj(FF, Rj.NtkZ),
+          vF = Dj,
+          WF = qj(jF, Rj.NtkZ, Rj.wCWt),
+          tF = Dj,
+          KF = Rj.jtls(oF, vF, WF, tF);
+        return pF = KF[0], HF = KF[1], kF(KF[0], KF[1])
+      } finally {
+        Rj.i0Re(pF, HF, 1)
+      }
+    }
+
+    function lF() {
+      const FF = Rj.sgy0();
+      var jF = SF(FF[0], FF[1]).slice();
+      return Rj.i0Re(FF[0], 4 * FF[1], 4), jF
+    }
+
+    function sF(FF) {
+      return 0 !== Rj.o7Ju(FF)
+    }
+
+    function ZF(FF, jF) {
+      const pF = qj(FF, Rj.NtkZ, Rj.wCWt),
+        HF = Dj,
+        oF = Rj.Z74T(pF, HF, jF);
+      if (oF[1]) throw gj(oF[0])
+    }
+
+    function yF() {
+      Rj.ITdn()
+    }
+
+    function JF() {
+      return Rj.ua15() >>> 0
+    }
+
+    function RF(FF) {
+      return 0 !== Rj.hMIN(FF)
+    }
+
+    function DF(FF) {
+      return 0 !== Rj.MGIK(FF)
+    }
+
+    function hF(FF) {
+      Rj.XUvx(FF)
+    }
+
+    function bF() {
+      return Rj.CKJF() >>> 0
+    }
+
+    function OF() {
+      return Rj.Hilk() >>> 0
+    }
+
+    function YF() {
+      return 0 !== Rj.pqpv()
+    }
+
+    function XF() {
+      const FF = Rj.VeGJ();
+      var jF = SF(FF[0], FF[1]).slice();
+      return Rj.i0Re(FF[0], 4 * FF[1], 4), jF
+    }
+
+    function QF() {
+      const FF = Rj.t2LO();
+      var jF = SF(FF[0], FF[1]).slice();
+      return Rj.i0Re(FF[0], 4 * FF[1], 4), jF
+    }
+
+    function mF() {
+      const FF = Rj.vrYc();
+      var jF = SF(FF[0], FF[1]).slice();
+      return Rj.i0Re(FF[0], 4 * FF[1], 4), jF
+    }
+
+    function IF() {
+      return Rj.ybUD() >>> 0
+    }
+
+    function MF() {
+      Rj.J2Ma()
+    }
+
+    function TF() {
+      let FF, jF;
+      try {
+        const pF = Rj.aTXE();
+        return FF = pF[0], jF = pF[1], kF(pF[0], pF[1])
+      } finally {
+        Rj.i0Re(FF, jF, 1)
+      }
+    }
+
+    function LF(FF) {
+      Rj.p0VS(UF(FF))
+    }
+
+    function xF() {
       return {
-        ...DC,
-        burstAt: DC.chargeMs + DC.hitStopMs
-      }
-    }
-    const OC = {
-      1: "#5ab8ff",
-      2: "#b673ff",
-      3: "#ffc83d"
-    };
-
-    function VC(CC, DC, lC) {
-      const oC = document.createElement("canvas"),
-        aC = Math.ceil(CC * DC);
-      oC.width = aC, oC.height = aC;
-      const PC = oC.getContext("2d");
-      return PC && lC(PC, aC), {
-        image: oC
-      }
-    }
-
-    function HC(CC, DC) {
-      return VC(16, DC, ((DC, lC) => {
-        DC.fillStyle = CC, DC.fillRect(.3 * lC, 0, .4 * lC, lC)
-      }))
-    }
-
-    function WC(CC, DC, lC) {
-      return VC(14, lC, ((lC, oC) => {
-        lC.fillStyle = DC, lC.fillRect(0, 0, oC, oC), lC.fillStyle = CC, lC.fillRect(0, 0, oC, .35 * oC)
-      }))
-    }
-
-    function mC(CC, DC) {
-      return VC(18, DC, ((DC, lC) => {
-        DC.fillStyle = CC, DC.beginPath(), DC.moveTo(lC / 2, 0), DC.lineTo(.85 * lC, .55 * lC), DC.lineTo(lC / 2, lC), DC.lineTo(.2 * lC, .45 * lC), DC.closePath(), DC.fill(), DC.fillStyle = "rgba(255,255,255,0.55)", DC.beginPath(), DC.moveTo(lC / 2, 0), DC.lineTo(.6 * lC, .5 * lC), DC.lineTo(.2 * lC, .45 * lC), DC.closePath(), DC.fill()
-      }))
-    }
-
-    function fC(CC, DC) {
-      return VC(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 20, DC, ((DC, lC) => {
-        const oC = lC / 2;
-        DC.fillStyle = CC, DC.beginPath();
-        for (let CC = 0; CC < 10; CC++) {
-          const lC = CC % 2 === 0 ? oC : .45 * oC,
-            aC = -Math.PI / 2 + CC * Math.PI / 5;
-          DC.lineTo(oC + Math.cos(aC) * lC, oC + Math.sin(aC) * lC)
-        }
-        DC.closePath(), DC.fill()
-      }))
-    }
-
-    function GC(CC, DC) {
-      return VC(arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 24, DC, ((DC, lC) => {
-        const oC = DC.createRadialGradient(lC / 2, lC / 2, 0, lC / 2, lC / 2, lC / 2);
-        oC.addColorStop(0, "rgba(255,255,255,1)"), oC.addColorStop(.25, CC), oC.addColorStop(1, "rgba(0,0,0,0)"), DC.fillStyle = oC, DC.fillRect(0, 0, lC, lC)
-      }))
-    }
-    const gC = {
-      classic: CC => [HC("#e63946", CC), HC("#ffffff", CC), HC("#ffd166", CC), HC("#2a9d8f", CC), fC("#ffd166", CC, 14)],
-      blocks: CC => [WC("#6abe30", "#8a5a33", CC), WC("#8a5a33", "#6d4426", CC), WC("#9da3a6", "#7b8083", CC), WC("#7ff3f0", "#3fb7c0", CC)],
-      gems: CC => [mC("#b673ff", CC), mC("#ff7ad9", CC), mC("#6fe0ff", CC), mC("#ffffff", CC)],
-      stars: CC => [fC("#fff6b0", CC), fC("#ffffff", CC, 14), fC("#9fd0ff", CC, 12), GC("#9fd0ff", CC, 16)],
-      legend: CC => [HC("#ffc83d", CC), HC("#ff5d8f", CC), HC("#5ab8ff", CC), HC("#7cf29a", CC), fC("#ffc83d", CC), fC("#fff4c2", CC, 14)],
-      sweater: CC => [GC("#ffffff", CC, 18), GC("#dff3ff", CC, 12), fC("#ffffff", CC, 12)],
-      festive: CC => ["\ud83c\udf84", "\u26c4", "\ud83c\udf81", "\u2744\ufe0f", "\u2b50"].map((DC => function(CC, DC) {
-        return VC(26, DC, ((DC, lC) => {
-          DC.font = `${Math.round(.8*lC)}px sans-serif`, DC.textAlign = "center", DC.textBaseline = "middle", DC.fillText(CC, lC / 2, lC / 2 + .05 * lC)
-        }))
-      }(DC, CC)))
-    };
-    const zC = {
-      classic: {
-        gravity: 1e3,
-        speed: [380, 760],
-        lifeMs: [1e3, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !0
-      },
-      blocks: {
-        gravity: 1500,
-        speed: [320, 700],
-        lifeMs: [1100, 1500],
-        drag: .6,
-        bounce: !0,
-        flutter: !1
-      },
-      gems: {
-        gravity: 900,
-        speed: [420, 820],
-        lifeMs: [800, 1200],
-        drag: .3,
-        bounce: !1,
-        flutter: !1
-      },
-      stars: {
-        gravity: 350,
-        speed: [260, 560],
-        lifeMs: [1100, 1600],
-        drag: .25,
-        bounce: !1,
-        flutter: !1
-      },
-      legend: {
-        gravity: 800,
-        speed: [420, 860],
-        lifeMs: [1100, 1600],
-        drag: .3,
-        bounce: !1,
-        flutter: !0
-      },
-      sweater: {
-        gravity: 260,
-        speed: [200, 480],
-        lifeMs: [1600, 2200],
-        drag: .2,
-        bounce: !1,
-        flutter: !1
-      },
-      festive: {
-        gravity: 900,
-        speed: [360, 700],
-        lifeMs: [1100, 1500],
-        drag: .35,
-        bounce: !1,
-        flutter: !1
-      }
-    };
-
-    function YC(CC) {
-      let [DC, lC] = CC;
-      return DC + Math.random() * (lC - DC)
-    }
-
-    function NC(CC) {
-      return CC[Math.floor(Math.random() * CC.length)]
-    }
-    class pC {
-      constructor(CC, DC) {
-        var lC, oC, aC;
-        this.canvas = CC, this.options = DC, this.context = void 0, this.sprites = void 0, this.particles = [], this.scale = void 0, this.frame = 0, this.lastAt = 0, this.embersUntil = 0, this.embersX = 0, this.rainUntil = 0, this.spawnCarry = 0, this.stopped = !1, this.frameMs = [], this.jc = CC => {
-          const DC = Math.min(CC - this.lastAt, 50);
-          this.lastAt = CC, this.spawnLingering(DC), this.step(DC), this.draw();
-          const lC = CC < this.embersUntil || CC < this.rainUntil;
-          this.frame = this.particles.length > 0 || lC ? requestAnimationFrame(this.jc) : 0, 0 === this.frame && (this.canvas.style.visibility = "hidden")
-        }, this.context = CC.getContext("2d"), this.scale = Math.min(window.devicePixelRatio || 1, DC.phone ? 1.5 : 2), this.sprites = (lC = DC.wrap, oC = OC[DC.tier], aC = this.scale, {
-          burst: gC[lC](aC),
-          spark: GC(oC, aC),
-          rain: [fC("#ffc83d", aC, 16), HC("#ffc83d", aC), HC("#fff1b8", aC)]
-        }), this.resize()
-      }
-      resize() {
-        const {
-          clientWidth: CC,
-          clientHeight: DC
-        } = this.canvas;
-        this.canvas.width = Math.round(CC * this.scale), this.canvas.height = Math.round(DC * this.scale)
-      }
-      count(CC) {
-        return Math.round(this.options.phone ? CC / 2 : CC)
-      }
-      add(CC) {
-        this.particles.push({
-          motion: "fall",
-          qJ: 0,
-          vy: 0,
-          gravity: 0,
-          drag: 0,
-          rotation: Math.random() * Math.PI * 2,
-          spin: 0,
-          flutterSpeed: 0,
-          fromX: CC.x,
-          fromY: CC.y,
-          toX: CC.x,
-          toY: CC.y,
-          floorY: 1 / 0,
-          additive: !1,
-          ...CC,
-          flutter: Math.random() * Math.PI * 2,
-          ageMs: 0
-        }), this.wake()
-      }
-      charge(CC, DC, lC) {
-        for (let oC = 0; oC < this.count(18 + 8 * this.options.tier); oC++) {
-          const oC = Math.random() * Math.PI * 2,
-            aC = YC([120, 240]);
-          this.add({
-            sprite: this.sprites.spark,
-            motion: "converge",
-            x: CC,
-            y: DC,
-            fromX: CC + Math.cos(oC) * aC,
-            fromY: DC + Math.sin(oC) * aC,
-            size: YC([.5, 1]),
-            lifeMs: lC * YC([.55, 1]),
-            additive: !0
-          })
-        }
-      }
-      burst(CC, DC, lC, oC) {
-        const aC = zC[this.options.wrap];
-        for (let PC = 0; PC < this.count(lC); PC++) {
-          const lC = -Math.PI / 2 + (Math.random() - .5) * Math.PI * 1.5,
-            PC = YC(aC.speed);
-          this.add({
-            sprite: NC(this.sprites.burst),
-            x: CC + 30 * (Math.random() - .5),
-            y: DC,
-            qJ: Math.cos(lC) * PC,
-            vy: Math.sin(lC) * PC,
-            gravity: aC.gravity,
-            drag: aC.drag,
-            spin: 14 * (Math.random() - .5),
-            flutterSpeed: aC.flutter ? YC([8, 16]) : 0,
-            size: YC([.7, 1.15]),
-            lifeMs: YC(aC.lifeMs),
-            floorY: aC.bounce ? oC : 1 / 0
-          })
-        }
-        for (let PC = 0; PC < this.count(16 + 8 * this.options.tier); PC++) {
-          const lC = Math.random() * Math.PI * 2,
-            oC = YC([300, 900]);
-          this.add({
-            sprite: this.sprites.spark,
-            x: CC,
-            y: DC,
-            qJ: Math.cos(lC) * oC,
-            vy: Math.sin(lC) * oC,
-            gravity: 200,
-            drag: .05,
-            size: YC([.4, .9]),
-            lifeMs: YC([350, 700]),
-            additive: !0
-          })
-        }
-      }
-      linger(CC, DC, lC) {
-        const oC = performance.now();
-        this.embersX = CC, this.embersUntil = oC + DC, this.rainUntil = lC ? oC + Math.min(DC, 1800) : 0, this.wake()
-      }
-      spawnLingering(CC) {
-        const {
-          clientWidth: DC,
-          clientHeight: lC
-        } = this.canvas, oC = performance.now(), aC = (oC < this.embersUntil ? this.count(14) : 0) + (oC < this.rainUntil ? this.count(50) : 0);
-        for (this.spawnCarry += aC * CC / 1e3; this.spawnCarry >= 1;) this.spawnCarry--, oC < this.rainUntil && Math.random() < .75 ? this.add({
-          sprite: NC(this.sprites.rain),
-          x: Math.random() * DC,
-          y: -20,
-          qJ: 60 * (Math.random() - .5),
-          vy: YC([160, 320]),
-          gravity: 500,
-          drag: .2,
-          spin: 8 * (Math.random() - .5),
-          flutterSpeed: YC([6, 12]),
-          size: YC([.6, 1]),
-          lifeMs: 2200
-        }) : this.add({
-          sprite: this.sprites.spark,
-          motion: "float",
-          x: this.embersX + (Math.random() - .5) * Math.min(DC, 420),
-          y: lC * YC([.55, .8]),
-          qJ: 20 * (Math.random() - .5),
-          vy: -YC([30, 70]),
-          drag: .6,
-          size: YC([.3, .6]),
-          lifeMs: YC([1200, 2e3]),
-          additive: !0
-        })
-      }
-      clear() {
-        var CC;
-        this.particles.length = 0, this.embersUntil = 0, this.rainUntil = 0, null === (CC = this.context) || void 0 === CC || CC.clearRect(0, 0, this.canvas.width, this.canvas.height)
-      }
-      stop() {
-        this.stopped = !0, cancelAnimationFrame(this.frame), this.frame = 0, this.clear(), this.canvas.style.visibility = "hidden"
-      }
-      wake() {
-        0 !== this.frame || this.stopped || (this.lastAt = performance.now(), this.frame = requestAnimationFrame(this.jc), this.canvas.style.visibility = "visible")
-      }
-      step(CC) {
-        const DC = CC / 1e3;
-        let lC = 0;
-        for (const oC of this.particles)
-          if (oC.ageMs += CC, !(oC.ageMs >= oC.lifeMs)) {
-            if ("converge" === oC.motion) {
-              const CC = oC.ageMs / oC.lifeMs,
-                DC = CC * CC * CC;
-              oC.x = oC.fromX + (oC.toX - oC.fromX) * DC, oC.y = oC.fromY + (oC.toY - oC.fromY) * DC
-            } else {
-              const CC = Math.pow(1 - oC.drag, DC);
-              oC.qJ *= CC, oC.vy = oC.vy * CC + oC.gravity * DC, oC.x += oC.qJ * DC, oC.y += oC.vy * DC, oC.y > oC.floorY && oC.vy > 0 && (oC.y = oC.floorY, oC.vy *= -.35, oC.qJ *= .6, oC.floorY = 1 / 0)
-            }
-            oC.rotation += oC.spin * DC, oC.flutter += oC.flutterSpeed * DC, this.particles[lC++] = oC
-          } this.particles.length = lC
-      }
-      draw() {
-        const CC = this.context;
-        if (CC) {
-          CC.setTransform(1, 0, 0, 1, 0, 0), CC.clearRect(0, 0, this.canvas.width, this.canvas.height);
-          for (const DC of this.particles) {
-            const lC = DC.ageMs / DC.lifeMs,
-              oC = "converge" === DC.motion ? .35 + .65 * lC : Math.min(1, 4 * (1 - lC)),
-              aC = DC.size,
-              PC = Math.cos(DC.rotation) * aC,
-              AC = Math.sin(DC.rotation) * aC,
-              KC = 0 === DC.flutterSpeed ? 1 : Math.cos(DC.flutter);
-            CC.globalAlpha = oC, CC.globalCompositeOperation = DC.additive ? "lighter" : "source-over", CC.setTransform(PC * KC, AC * KC, -AC, PC, DC.x * this.scale, DC.y * this.scale);
-            const {
-              image: LC
-            } = DC.sprite;
-            CC.drawImage(LC, -LC.width / 2, -LC.height / 2)
+        __proto__: null,
+        uk4R: {
+          __proto__: null,
+          gVf7: function(FF, jF) {
+            return UF(Error(kF(FF, jF)))
+          },
+          peAF: function(FF, jF) {
+            throw new Error(kF(FF, jF))
+          },
+          W2JS: function(FF) {
+            Hj(FF).call()
+          },
+          U7xq: function(FF, jF) {
+            console.error(kF(FF, jF))
+          },
+          GhN5: function() {
+            return performance.now()
+          },
+          BdE9: function(FF) {
+            gj(FF)
           }
-          CC.globalAlpha = 1, CC.globalCompositeOperation = "source-over"
         }
       }
     }
-    var CD = lC(3298),
-      DD = lC(1803),
-      lD = lC(1811),
-      oD = lC(3268);
-    const aD = 5e3;
+    Symbol.dispose && (qF.prototype[Symbol.dispose] = qF.prototype.free);
+    const fF = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((FF => Rj.D5kF(FF, 1))),
+      aF = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((FF => Rj.azpb(FF, 1))),
+      VF = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((FF => Rj.fvsz(FF, 1))),
+      EF = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((FF => Rj.FCbA(FF, 1))),
+      dF = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((FF => Rj.Rb9K(FF, 1))),
+      nF = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((FF => Rj.etBt(FF, 1))),
+      BF = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((FF => Rj.qEdx(FF, 1))),
+      AF = "undefined" === typeof FinalizationRegistry ? {
+        register: () => {},
+        unregister: () => {}
+      } : new FinalizationRegistry((FF => Rj.lo7b(FF, 1)));
 
-    function PD(CC) {
-      let {
-        request: DC
-      } = CC;
+    function UF(FF) {
+      vj === oj.length && oj.push(oj.length + 1);
+      const jF = vj;
+      return vj = oj[jF], oj[jF] = FF, jF
+    }
+
+    function eF(FF, jF) {
+      if (!(FF instanceof jF)) throw new Error(`expected instance of ${jF.name}`)
+    }
+
+    function GF(FF, jF) {
+      return FF >>>= 0, uF().subarray(FF / 8, FF / 8 + jF)
+    }
+
+    function SF(FF, jF) {
+      return FF >>>= 0, Fj().subarray(FF / 4, FF / 4 + jF)
+    }
+
+    function wF(FF, jF) {
+      return FF >>>= 0, pj().subarray(FF / 1, FF / 1 + jF)
+    }
+    let cF = null;
+
+    function uF() {
+      return null !== cF && 0 !== cF.byteLength || (cF = new Float64Array(Rj.memory.buffer)), cF
+    }
+    let rF = null;
+
+    function kF(FF, jF) {
+      return function(FF, jF) {
+        sj += jF, sj >= lj && (ij = new TextDecoder("utf-8", {
+          ignoreBOM: !0,
+          fatal: !0
+        }), ij.decode(), sj = jF);
+        return ij.decode(pj().subarray(FF, FF + jF))
+      }(FF >>> 0, jF)
+    }
+    let PF = null;
+    let NF = null;
+
+    function Fj() {
+      return null !== NF && 0 !== NF.byteLength || (NF = new Uint32Array(Rj.memory.buffer)), NF
+    }
+    let jj = null;
+
+    function pj() {
+      return null !== jj && 0 !== jj.byteLength || (jj = new Uint8Array(Rj.memory.buffer)), jj
+    }
+
+    function Hj(FF) {
+      return oj[FF]
+    }
+    let oj = new Array(1024).fill(void 0);
+    oj.push(void 0, null, !0, !1);
+    let vj = oj.length;
+
+    function Wj(FF) {
+      return void 0 === FF || null === FF
+    }
+
+    function tj(FF, jF) {
+      const pF = jF(2 * FF.length, 2) >>> 0;
+      return (null !== PF && 0 !== PF.byteLength || (PF = new Uint16Array(Rj.memory.buffer)), PF).set(FF, pF / 2), Dj = FF.length, pF
+    }
+
+    function Kj(FF, jF) {
+      const pF = jF(4 * FF.length, 4) >>> 0;
+      return Fj().set(FF, pF / 4), Dj = FF.length, pF
+    }
+
+    function zj(FF, jF) {
+      const pF = jF(1 * FF.length, 1) >>> 0;
+      return pj().set(FF, pF / 1), Dj = FF.length, pF
+    }
+
+    function Cj(FF, jF) {
+      const pF = jF(8 * FF.length, 8) >>> 0;
+      return uF().set(FF, pF / 8), Dj = FF.length, pF
+    }
+
+    function qj(FF, jF, pF) {
+      if (void 0 === pF) {
+        const pF = Zj.encode(FF),
+          HF = jF(pF.length, 1) >>> 0;
+        return pj().subarray(HF, HF + pF.length).set(pF), Dj = pF.length, HF
+      }
+      let HF = FF.length,
+        oF = jF(HF, 1) >>> 0;
+      const vF = pj();
+      let WF = 0;
+      for (; WF < HF; WF++) {
+        const jF = FF.charCodeAt(WF);
+        if (jF > 127) break;
+        vF[oF + WF] = jF
+      }
+      if (WF !== HF) {
+        0 !== WF && (FF = FF.slice(WF)), oF = pF(oF, HF, HF = WF + 3 * FF.length, 1) >>> 0;
+        const jF = pj().subarray(oF + WF, oF + HF);
+        WF += Zj.encodeInto(FF, jF).written, oF = pF(oF, HF, WF, 1) >>> 0
+      }
+      return Dj = WF, oF
+    }
+
+    function gj(FF) {
+      const jF = Hj(FF);
+      return function(FF) {
+        FF < 1028 || (oj[FF] = vj, vj = FF)
+      }(FF), jF
+    }
+    let ij = new TextDecoder("utf-8", {
+      ignoreBOM: !0,
+      fatal: !0
+    });
+    ij.decode();
+    const lj = 2146435072;
+    let sj = 0;
+    const Zj = new TextEncoder;
+    "encodeInto" in Zj || (Zj.encodeInto = function(FF, jF) {
+      const pF = Zj.encode(FF);
+      return jF.set(pF), {
+        read: FF.length,
+        written: pF.length
+      }
+    });
+    let yj, Jj, Rj, Dj = 0;
+
+    function hj(FF, jF) {
+      return Jj = FF, Rj = FF.exports, yj = jF, cF = null, rF = null, PF = null, NF = null, jj = null, Rj.WGeW(), Rj
+    }
+
+    function bj(FF) {
+      if (void 0 !== Rj) return Rj;
+      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
+        module: FF
+      } = FF) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const jF = xF();
+      FF instanceof WebAssembly.Module || (FF = new WebAssembly.Module(FF));
+      return hj(new WebAssembly.Instance(FF, jF), FF)
+    }
+    async function Oj(FF) {
+      if (void 0 !== Rj) return Rj;
+      void 0 !== FF && (Object.getPrototypeOf(FF) === Object.prototype ? ({
+        module_or_path: FF
+      } = FF) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const jF = xF();
+      ("string" === typeof FF || "function" === typeof Request && FF instanceof Request || "function" === typeof URL && FF instanceof URL) && (FF = fetch(FF));
       const {
-        t: lC
-      } = (0, AC.E)(), {
-        userContext: aC
-      } = (0, yC.b)(), {
-        gift: RC,
-        preview: wC
-      } = DC, {
-        isTouchScreen: uC
-      } = (0, KC.n)(["isTouchScreen"]), jC = function(CC) {
-        var DC;
-        const lC = nC.p.find((DC => DC.id === CC));
-        return null !== (DC = null === lC || void 0 === lC ? void 0 : lC.id) && void 0 !== DC ? DC : "classic"
-      }(RC.wrap), UC = (TC = RC.gems) >= tC[3] ? 3 : TC >= tC[2] ? 2 : 1;
-      var TC;
-      const dC = `${jC}:t${UC}`,
-        [IC] = (0, oC.useState)((() => function(CC, DC) {
-          const [lC] = CC.cosmeticPacks;
-          let oC = null;
-          if ((0, CD.g)(CC) ? oC = "rank" : void 0 === lC && CC.premiumCurrency > 0 && (oC = "gems"), void 0 === lC) return {
-            cosmetics: DC,
-            badge: oC
-          };
-          const aC = (0, DD.g)(lC),
-            PC = void 0 === aC ? void 0 : lD.d[aC];
-          if (void 0 !== PC) return {
-            cosmetics: PC.cosmetics,
-            badge: oC
-          };
-          const AC = {
-              ...DC
-            },
-            KC = new Set;
-          for (const LC of (0, oD.i)(lC)) {
-            const [CC, DC] = LC.split("|");
-            KC.has(CC) || (KC.add(CC), AC[CC] = DC)
+        instance: pF,
+        module: HF
+      } = await async function(FF, jF) {
+        if ("function" === typeof Response && FF instanceof Response) {
+          if (!FF.ok) throw new Error(`failed to fetch Wasm: ${FF.status} ${FF.statusText} fetching '${FF.url}'`);
+          if ("function" === typeof WebAssembly.instantiateStreaming) try {
+            return await WebAssembly.instantiateStreaming(FF, jF)
+          } catch (pF) {
+            if (! function(FF) {
+                switch (FF) {
+                  case "basic":
+                  case "cors":
+                  case "default":
+                    return !0
+                }
+                return !1
+              }(FF.type) || "application/wasm" === FF.headers.get("Content-Type")) throw pF;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", pF)
           }
-          return {
-            cosmetics: AC,
-            badge: oC
-          }
-        }(RC.items, {
-          ...aC.getPlayerCosmetics()
-        }))),
-        [eC, FC] = (0, oC.useState)("arrive"),
-        [VC, HC] = (0, oC.useState)(0),
-        [WC, mC] = (0, oC.useState)(!1),
-        [fC, GC] = (0, oC.useState)(!1),
-        [gC, zC] = (0, oC.useState)(!1),
-        YC = (0, oC.useRef)(null),
-        NC = (0, oC.useRef)(null),
-        PD = {
-          box: (0, oC.useRef)(null),
-          body: (0, oC.useRef)(null),
-          lid: (0, oC.useRef)(null),
-          seam: (0, oC.useRef)(null),
-          character: (0, oC.useRef)(null),
-          ring: (0, oC.useRef)(null),
-          beam: (0, oC.useRef)(null),
-          flash: (0, oC.useRef)(null),
-          shake: (0, oC.useRef)(null),
-          canvas: (0, oC.useRef)(null)
-        };
-      (0, iC.f)("paused"), (0, oC.useEffect)((() => {
-        const CC = setTimeout((() => {
-          zC(!0)
-        }), aD);
-        return () => {
-          clearTimeout(CC)
+          const HF = await FF.arrayBuffer();
+          return await WebAssembly.instantiate(HF, jF)
+        } {
+          const pF = await WebAssembly.instantiate(FF, jF);
+          return pF instanceof WebAssembly.Instance ? {
+            instance: pF,
+            module: FF
+          } : pF
         }
-      }), []), (0, oC.useEffect)((() => {
-        const CC = window.matchMedia("(prefers-reduced-motion: reduce)").matches,
-          lC = PD.canvas.current,
-          oC = lC && !CC ? new pC(lC, {
-            wrap: jC,
-            tier: UC,
-            phone: uC
-          }) : null,
-          aC = () => {
-            null === oC || void 0 === oC || oC.resize()
-          };
-        window.addEventListener("resize", aC),
-          function(CC) {
-            for (const DC of ["wobble", "pop", "sparkle", "sting"]) ZC.e.preload(MC(DC, CC))
-          }(UC), FC("arrive");
-        const PC = new qC({
-          box: PD.box.current,
-          body: PD.body.current,
-          lid: PD.lid.current,
-          seam: PD.seam.current,
-          character: PD.character.current,
-          ring: PD.ring.current,
-          beam: PD.beam.current,
-          flash: PD.flash.current,
-          shake: PD.shake.current
-        }, {
-          tier: UC,
-          timeline: JC(UC),
-          reducedMotion: CC,
-          fx: oC,
-          onPhase: FC,
-          onOpened: () => {
-            var CC;
-            wC || ((0, LC.reportAnalyticsClick)({
-              id: "gift.open_anim",
-              value: dC
-            }), null === (CC = DC.onOpened) || void 0 === CC || CC.call(DC))
-          }
-        });
-        return NC.current = PC, PC.arrive(), () => {
-          window.removeEventListener("resize", aC), PC.dispose(), oC && (! function(CC) {
-            if (CC.frameMs.length < 10) return;
-            const DC = [...CC.frameMs].sort(((CC, DC) => CC - DC)),
-              lC = {
-                frames: DC.length,
-                medianFps: Math.round(1e3 / Math.max(DC[Math.floor(DC.length / 2)], 1)),
-                p95FrameMs: Math.round(DC[Math.floor(.95 * DC.length)])
-              };
-            window.giftOpeningFrames = lC, console.info("[gift-opening] frames", lC)
-          }(oC), oC.stop())
-        }
-      }), [VC]);
-      const AD = () => {
-          (0, xC.b)(DC)
-        },
-        KD = () => {
-          var CC;
-          wC || (0, LC.reportAnalyticsClick)({
-            id: "gift.open_skip",
-            value: `${dC}:${eC}`
-          }), null === (CC = NC.current) || void 0 === CC || CC.skip()
-        },
-        LD = WC || fC || gC,
-        vD = "arrive" === eC || "wait" === eC || "charge" === eC,
-        bD = "charge" === eC || "reveal" === eC || "card" === eC || "wait" === eC && LD,
-        cD = {
-          "--gift-tier": OC[UC]
-        };
-      return (0, XC.jsx)(bC.e, {
-        className: "GiftOpeningScreen",
-        close: "done" === eC ? AD : bD ? KD : () => {},
-        togglePointerLock: !0,
-        forcePointerUnlock: !0,
-        globallyUniqueKey: "giftOpening",
-        closeOnPressBackground: !1,
-        children: (0, XC.jsxs)("div", {
-          className: PC()("GiftOpening", `GiftOpeningTier${UC}`, `GiftOpeningPhase_${eC}`, {
-            GiftOpeningDrawn: WC
-          }),
-          style: cD,
-          ref: PD.shake,
-          children: [(0, XC.jsx)("div", {
-            className: "GiftOpeningBackdrop"
-          }), (0, XC.jsx)("div", {
-            className: "GiftOpeningRays"
-          }), (0, XC.jsxs)("div", {
-            className: "GiftOpeningStage",
-            children: [(0, XC.jsx)("div", {
-              className: "GiftOpeningBeam",
-              ref: PD.beam
-            }), (0, XC.jsxs)("div", {
-              className: "GiftOpeningCharacter",
-              ref: PD.character,
-              children: [(0, XC.jsx)(oC.Suspense, {
-                fallback: null,
-                children: (0, XC.jsx)(QC.e, {
-                  ref: YC,
-                  framing: "store",
-                  owner: "other",
-                  turntableFromYaw: vD ? null : vC.e.store.yaw,
-                  onNoWebGl: () => {
-                    GC(!0)
-                  },
-                  onReady: () => {
-                    var CC, DC;
-                    null === (CC = YC.current) || void 0 === CC || CC.resetCamera(), null === (DC = YC.current) || void 0 === DC || DC.setAllCosmetics(IC.cosmetics)
-                  },
-                  onDrawn: () => {
-                    mC(!0)
-                  }
-                })
-              }), (fC || !vD && !WC) && (0, XC.jsx)("div", {
-                className: "GiftOpeningHead",
-                children: (0, XC.jsx)(rC.c, {
-                  cosmetics: IC.cosmetics
-                })
-              }), IC.badge && (0, XC.jsx)("div", {
-                className: "GiftOpeningBadge",
-                children: "gems" === IC.badge ? (0, XC.jsx)(kC.e, {}) : (0, XC.jsx)(hC.b, {
-                  name: "bolt"
-                })
-              })]
-            }), (0, XC.jsx)(EC, {
-              wrap: jC,
-              className: PC()("GiftOpeningBox", {
-                GiftOpeningBoxIdle: "wait" === eC
-              }),
-              rootRef: PD.box,
-              bodyRef: PD.body,
-              lidRef: PD.lid,
-              seamRef: PD.seam
-            }), (0, XC.jsx)("div", {
-              className: "GiftOpeningRing",
-              ref: PD.ring
-            })]
-          }), (0, XC.jsx)("canvas", {
-            className: "GiftOpeningFx",
-            ref: PD.canvas
-          }), (0, XC.jsx)("div", {
-            className: "GiftOpeningFlash",
-            ref: PD.flash
-          }), vD && (0, XC.jsxs)("div", {
-            className: "GiftOpeningTitle",
-            children: [(0, XC.jsx)("div", {
-              className: "SmallTextBold",
-              children: lC("giftOpening:sentYou", {
-                name: RC.senderName
-              })
-            }), (0, XC.jsx)(BC, {
-              gift: RC
-            })]
-          }), "wait" === eC && LD && (0, XC.jsx)("div", {
-            className: "GiftOpeningHint SmallTextBold",
-            children: lC("giftOpening:tapToOpen")
-          }), (0, XC.jsx)(SC, {
-            gift: RC,
-            shown: "card" === eC || "done" === eC
-          }), "done" !== eC && (0, XC.jsx)("button", {
-            type: "button",
-            className: "GiftOpeningTap",
-            "data-pad-default-focus": !0,
-            "aria-label": lC("giftOpening:tapToOpen"),
-            onClick: () => {
-              var CC;
-              ("wait" !== eC || LD) && (null === (CC = NC.current) || void 0 === CC || CC.tap())
-            }
-          }), bD && (0, XC.jsxs)(cC.h, {
-            className: "GiftOpeningSkip",
-            onClick: KD,
-            children: [lC("giftOpening:skip"), " ", (0, XC.jsx)(hC.b, {
-              name: "arrow-right"
-            })]
-          }), "done" === eC && (0, XC.jsx)(sC, {
-            gift: RC,
-            preview: wC,
-            analyticsValue: dC,
-            onReplay: () => {
-              HC(VC + 1)
-            },
-            onClose: AD
-          })]
-        })
+      }(await FF, jF);
+      return hj(pF, HF)
+    }
+  },
+  38277: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => WF,
+      i: () => tF,
+      k: () => KF
+    });
+    var HF = pF(38283),
+      oF = pF(2530),
+      vF = pF(38291);
+    const WF = {
+      name: oF.c,
+      url: () => new pF.U(pF(38294)),
+      init: HF.default,
+      bindings: HF
+    };
+
+    function tF() {
+      let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : WF,
+        jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WF,
+        pF = arguments.length > 2 ? arguments[2] : void 0;
+      return (0, vF.r)(FF, jF, pF)
+    }
+
+    function KF(FF) {
+      return (0, oF.J)((() => FF), HF, WF)
+    }
+  },
+  38265: (FF, jF, pF) => {
+    function HF(FF, jF) {
+      return new Error(`${FF}: ${jF instanceof Error?`${jF.name}: ${jF.message}`:String(jF)}`, {
+        cause: jF
       })
     }
+    pF.d(jF, {
+      d: () => HF
+    })
   },
-  35903: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => KC,
-      d: () => aC,
-      h: () => cC
+  38257: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => WF,
+      f: () => KF
     });
-    var oC = lC(1811);
+    var HF = pF(2533),
+      oF = pF(7963),
+      vF = pF(38265);
 
-    function aC(CC) {
-      var DC;
-      return {
-        ...KC.store,
-        yaw: KC.store.yaw + (null !== (DC = oC.d[CC].previewYaw) && void 0 !== DC ? DC : 0)
-      }
+    function WF() {
+      return new URL(new pF.U(pF(38270)).href, globalThis.location?.href).href
     }
-    const PC = {
-        yaw: .61 * Math.PI,
-        pitch: Math.PI / 2.05,
-        radius: 30,
-        target: [0, 0, 0]
-      },
-      AC = {
-        ...PC,
-        radius: 33,
-        target: [0, 3.9, 0]
-      },
-      KC = {
-        player: PC,
-        store: AC,
-        showcase: {
-          ...AC,
-          target: [0, 1.9, 0]
-        }
+    let tF = null;
+
+    function KF() {
+      return tF ??= (async () => (0, HF.H)(new URL(WF()), (0, oF.e)("bloxd_wasm_textures")))().catch((FF => {
+        throw (0, vF.d)((0, HF.M)(FF), FF)
+      })), tF
+    }
+  },
+  38247: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => HF,
+      g: () => vF,
+      j: () => KF,
+      m: () => WF,
+      q: () => oF
+    });
+    const HF = /^alloc_failed (\d+) bytes$/;
+
+    function oF(FF, jF) {
+      return vF(FF, jF) ? `trap=alloc_failed ${jF} bytes` : `trap=${FF}`
+    }
+
+    function vF(FF, jF) {
+      return "unreachable" === FF && jF > 0
+    }
+
+    function WF(FF, jF, pF) {
+      const HF = function(FF) {
+        return FF instanceof WebAssembly.RuntimeError ? /unreachable/i.test(FF.message) ? "unreachable" : /out of bounds/i.test(FF.message) ? "out_of_bounds" : "runtime_error" : (FF instanceof RangeError || FF instanceof Error && "InternalError" === FF.name) && /call stack|recursion/i.test(FF.message) ? "stack_overflow" : "js_error"
+      }(FF);
+      if ("unreachable" !== HF) return {
+        kind: HF,
+        panic: null,
+        refusedBytes: 0
       };
+      const oF = jF(),
+        vF = pF();
+      return {
+        kind: HF,
+        panic: vF > 0 ? null : oF,
+        refusedBytes: vF
+      }
+    }
+    const tF = 300;
 
-    function LC(CC, DC) {
-      CC instanceof Promise ? CC.then(DC).catch((CC => {
-        console.error("Couldn't open the preview", CC)
-      })) : DC(CC)
-    }
-    class vC {
-      constructor(CC) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, LC(CC, (CC => {
-          this.closed ? CC.close() : (this.opened = CC, null !== this.size && CC.resize(this.size.width, this.size.height), null !== this.view && CC.show(this.view))
-        }))
-      }
-      show(CC) {
-        var DC;
-        this.view = CC, null === (DC = this.opened) || void 0 === DC || DC.show(CC)
-      }
-      resize(CC, DC) {
-        var lC;
-        this.size = {
-          width: CC,
-          height: DC
-        }, null === (lC = this.opened) || void 0 === lC || lC.resize(CC, DC)
-      }
-      close() {
-        var CC;
-        this.closed = !0, null === (CC = this.opened) || void 0 === CC || CC.close(), this.opened = null
-      }
-    }
-    class bC {
-      constructor(CC) {
-        this.ready = void 0, this.opened = null, this.size = null, this.closed = !1, this.ready = Promise.resolve(CC).then((CC => CC.ready)), LC(CC, (CC => {
-          this.closed ? CC.close() : (this.opened = CC, null !== this.size && CC.resize(...this.size))
-        }))
-      }
-      get dev() {
-        return this.opened.dev
-      }
-      isReady() {
-        var CC, DC;
-        return null !== (CC = null === (DC = this.opened) || void 0 === DC ? void 0 : DC.isReady()) && void 0 !== CC && CC
-      }
-      setCosmetic(CC, DC) {
-        var lC;
-        null === (lC = this.opened) || void 0 === lC || lC.setCosmetic(CC, DC)
-      }
-      setNametag(CC) {
-        var DC;
-        null === (DC = this.opened) || void 0 === DC || DC.setNametag(CC)
-      }
-      playEmote(CC) {
-        var DC;
-        null === (DC = this.opened) || void 0 === DC || DC.playEmote(CC)
-      }
-      setOrbit(CC) {
-        var DC;
-        null === (DC = this.opened) || void 0 === DC || DC.setOrbit(CC)
-      }
-      resetCamera() {
-        var CC;
-        null === (CC = this.opened) || void 0 === CC || CC.resetCamera()
-      }
-      async untilDrawn(CC) {
-        var DC;
-        await this.ready, await (null === (DC = this.opened) || void 0 === DC ? void 0 : DC.untilDrawn(CC))
-      }
-      resize() {
-        for (var CC, DC = arguments.length, lC = new Array(DC), oC = 0; oC < DC; oC++) lC[oC] = arguments[oC];
-        this.size = lC, null === (CC = this.opened) || void 0 === CC || CC.resize(...lC)
-      }
-      close() {
-        var CC;
-        this.closed = !0, null === (CC = this.opened) || void 0 === CC || CC.close(), this.opened = null
-      }
-    }
-    const cC = new class {
-      constructor() {
-        this.host = null, this.makeDefault = null
-      }
-      setHost(CC) {
-        this.host = CC
-      }
-      setDefaultHost(CC) {
-        this.makeDefault = CC
-      }
-      current() {
-        if (null === this.host) {
-          if (null === this.makeDefault) throw new Error("no preview host");
-          this.host = this.makeDefault()
-        }
-        return this.host
-      }
-      openMob(CC) {
-        return new vC(this.current().openMob(CC))
-      }
-      openPet(CC) {
-        return new vC(this.current().openPet(CC))
-      }
-      openMobLineup(CC) {
-        return new vC(this.current().openMobLineup(CC))
-      }
-      sharesCharacter() {
-        return !0 === this.current().sharesCharacter
-      }
-      openCharacter(CC, DC) {
-        return new bC(this.current().openCharacter(CC, DC))
-      }
-    }
-  },
-  35897: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => oC.c,
-      g: () => oC.d,
-      i: () => oC.h
-    });
-    var oC = lC(35903);
-    class aC {
-      constructor(CC) {
-        this.load = CC, this.loaded = null, this.loading = null
-      }
-      run(CC) {
-        return null !== this.loaded ? CC(this.loaded) : (this.loading ??= this.load().then((CC => (this.loaded = CC, CC)), (CC => {
-          throw this.loading = null, CC
-        })), this.loading.then(CC))
-      }
-    }
-    class PC {
-      constructor() {
-        this.sharesCharacter = !0, this.mobScene = new aC((() => Promise.all([lC.e(86), lC.e(272), lC.e(271), lC.e(296), lC.e(114), lC.e(297), lC.e(90), lC.e(87), lC.e(294), lC.e(88), lC.e(89), lC.e(304), lC.e(298), lC.e(303), lC.e(301), lC.e(293), lC.e(316), lC.e(268), lC.e(285), lC.e(299), lC.e(302), lC.e(92), lC.e(261), lC.e(113), lC.e(274), lC.e(213), lC.e(265), lC.e(137), lC.e(91), lC.e(181)]).then((() => lC(43420))))), this.characterScene = new aC((() => Promise.all([lC.e(86), lC.e(272), lC.e(271), lC.e(296), lC.e(114), lC.e(297), lC.e(90), lC.e(87), lC.e(294), lC.e(88), lC.e(89), lC.e(304), lC.e(298), lC.e(303), lC.e(301), lC.e(293), lC.e(316), lC.e(173), lC.e(268), lC.e(285), lC.e(299), lC.e(302), lC.e(92), lC.e(227), lC.e(261), lC.e(113), lC.e(274), lC.e(213), lC.e(265), lC.e(137), lC.e(91), lC.e(286), lC.e(180)]).then((() => lC(43520)))))
-      }
-      openMob(CC) {
-        return this.mobScene.run((DC => DC.openMobPreview(CC)))
-      }
-      openPet(CC) {
-        return this.mobScene.run((DC => DC.openPetPreview(CC)))
-      }
-      openMobLineup(CC) {
-        return this.mobScene.run((DC => DC.openMobLineupPreview(CC)))
-      }
-      openCharacter(CC, DC) {
-        return this.characterScene.run((lC => lC.openCharacterPreview(CC, DC)))
-      }
-    }
-    oC.h.setDefaultHost((() => new PC))
-  },
-  38498: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC,
-      f: () => vC,
-      i: () => AC,
-      j: () => KC
-    });
-    var oC = lC(702),
-      aC = lC(2551);
-
-    function PC(CC) {
-      return CC === (0, aC.e)().HV ? (0, aC.e)().GV : CC
-    }
-
-    function AC(CC, DC) {
-      const lC = PC(DC);
-      return String(lC) === String(CC.GV) ? CC.GV : lC
-    }
-
-    function KC(CC) {
-      return !(0, oC.O)(CC) && PC(CC) === (0, aC.e)().GV
-    }
-    const LC = "gravity";
-
-    function vC() {
-      return (0, aC.e)().physics[LC][1]
-    }
-  },
-  38471: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => jC
-    });
-    var oC = lC(38480),
-      aC = lC(226),
-      PC = lC(5990),
-      AC = lC(38488),
-      KC = lC(38491),
-      LC = lC(38541),
-      vC = lC(38498),
-      bC = lC(393),
-      cC = lC.n(bC),
-      hC = lC(2551),
-      kC = lC(38534),
-      QC = lC(29),
-      rC = lC(22),
-      yC = lC(38500),
-      iC = lC(38504),
-      XC = lC(38512),
-      RC = lC(38521),
-      EC = lC(38527),
-      xC = lC(38529);
-    const nC = new Set(["note"]);
-    const wC = {
-      stop: () => wC,
-      fade: () => wC,
-      rate: () => wC,
-      stopsAtOnce: () => !1,
-      isAlive: () => !1,
-      getDurationMs: () => 0,
-      getVolume: () => 0,
-      getRelativeVolume: () => 0,
-      setRelativeVolume: () => wC,
-      setPannerAttr: () => wC,
-      setPosition: () => wC
-    };
-    class uC {
-      constructor(CC) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._loadFailed = !1, this._unloaded = !1, this._volumeMultiplier = new LC.j, this._howl = (0, KC.countDecodesAs)(new PC.Howl({
-          src: [...(0, oC.y)(CC).src],
-          pool: 15
-        }), "sound"), this._howl.once("loaderror", (() => {
-          this._loadFailed = !0
-        }))
-      }
-      play() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        const DC = this._howl.play(AC.c);
-        CC && this._howl.loop(!0, DC);
-        let lC = 1;
-        this._howl.volume(this._volumeMultiplier.getTotalMultipliedVal(), DC);
-        const oC = {
-          stop: () => {
-            var CC;
-            return null === (CC = this.liveHowl()) || void 0 === CC || CC.stop(DC), oC
-          },
-          fade: (CC, lC, aC) => {
-            var PC;
-            return null === (PC = this.liveHowl()) || void 0 === PC || PC.fade(CC, lC, aC, DC), oC
-          },
-          rate: CC => {
-            var lC;
-            return null === (lC = this.liveHowl()) || void 0 === lC || lC.rate(CC, DC), oC
-          },
-          stopsAtOnce: () => this._howl.playing(DC) && !this._howl._playLock,
-          isAlive: () => {
-            const CC = this._howl._soundById(DC);
-            return !this._loadFailed && !!CC && !CC._ended
-          },
-          getDurationMs: () => this._howl._soundById(DC) ? 1e3 * this._howl.duration(DC) / this._howl.rate(DC) : 0,
-          getVolume: () => lC * this._volumeMultiplier.getTotalMultipliedVal(),
-          getRelativeVolume: () => lC,
-          setRelativeVolume: CC => {
-            var aC;
-            if (CC > 1) throw new Error("Volume should be <= 1");
-            return lC = rC.e.get("soundOnFromAd") ? CC : 0, null === (aC = this.liveHowl()) || void 0 === aC || aC.volume(Math.min(1, lC * this._volumeMultiplier.getTotalMultipliedVal()), DC), oC
-          },
-          setPannerAttr: CC => {
-            let {
-              coneInnerAngle: lC,
-              coneOuterAngle: aC = 360,
-              coneOuterGain: PC,
-              distanceModel: AC,
-              maxDistance: KC,
-              panningModel: LC,
-              refDistance: vC,
-              rolloffFactor: bC
-            } = CC;
-            return this._setPannerAttr({
-              id: DC,
-              coneInnerAngle: lC,
-              coneOuterAngle: aC,
-              coneOuterGain: PC,
-              distanceModel: AC,
-              maxDistance: KC,
-              panningModel: LC,
-              refDistance: vC,
-              rolloffFactor: bC
-            }), oC
-          },
-          setPosition: CC => {
-            var lC;
-            return null === (lC = this.liveHowl()) || void 0 === lC || lC.pos(CC[2], CC[1], CC[0], DC), oC
-          }
-        };
-        return oC
-      }
-      liveHowl() {
-        return this._unloaded ? null : this._howl
-      }
-      loaded() {
-        return "loaded" === this._howl.state()
-      }
-      unloadOnceIdle() {
-        (0, AC.g)(this._howl, (() => {
-          this._unloaded = !0
-        }))
-      }
-      setGlobalVolume(CC) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", CC), this._howl.volume(CC)
-      }
-      _setPannerAttr(CC) {
-        let {
-          id: DC,
-          coneInnerAngle: lC = 360,
-          coneOuterAngle: oC = 360,
-          coneOuterGain: aC = 0,
-          distanceModel: PC = "inverse",
-          maxDistance: AC = 1e3,
-          panningModel: KC = "HRTF",
-          refDistance: LC = kC.i,
-          rolloffFactor: vC = 1
-        } = CC;
-        const bC = this.liveHowl();
-        if (null === bC) return;
-        bC.pannerAttr({
-          coneOuterAngle: oC
-        }, DC);
-        const cC = {
-          coneInnerAngle: lC,
-          coneOuterAngle: oC,
-          coneOuterGain: aC,
-          distanceModel: PC,
-          maxDistance: AC,
-          panningModel: KC,
-          refDistance: LC,
-          rolloffFactor: vC
-        };
-        bC.pannerAttr(cC, DC)
-      }
-    }
-    const jC = new class {
-      constructor() {
-        this.stereoSounds = {}, this.spatialSounds = {}, this.spatialVoices = new yC.e, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, QC.h.subscribe("appManagerUpdated|soundVolume", (CC => {
-          const DC = Object.values(this.stereoSounds).concat(Object.values(this.spatialSounds));
-          for (const lC of DC) lC.setGlobalVolume(CC)
-        }))
-      }
-      play(CC, DC) {
-        var lC;
-        let PC, AC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null === (lC = (0, hC.e)()) || void 0 === lC ? void 0 : lC.GV,
-          KC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : kC.f,
-          LC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : kC.i,
-          bC = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-        var QC;
-        (0, hC.e)() ? PC = !!Array.isArray(AC) || (0, vC.c)(AC) !== (null === (QC = (0, hC.e)()) || void 0 === QC ? void 0 : QC.GV): PC = !1;
-        const rC = (0, oC.l)(CC),
-          iC = this.loadSound(PC ? this.spatialSounds : this.stereoSounds, CC);
-        if (!PC) {
-          const CC = iC.play(bC);
-          return CC.setRelativeVolume(DC), CC
-        }
-        const XC = (0, hC.e)(),
-          RC = Array.isArray(AC) ? AC : XC.iZ.ZE(AC),
-          EC = XC.iZ.ZE(XC.GV);
-        if (!RC || cC().sqrDist(RC, EC) > KC * KC) return wC;
-        let uC;
-        if (!bC) {
-          if (!this.spatialVoices.admit({
-              group: nC.has(rC) ? null : (0, yC.m)(CC),
-              loudness: (0, yC.i)(DC, cC().rL(RC, EC), LC),
-              startMs: performance.now(),
-              getDurationMs: () => {
-                var CC, DC;
-                return null !== (CC = null === (DC = uC) || void 0 === DC ? void 0 : DC.getDurationMs()) && void 0 !== CC ? CC : 0
-              },
-              isAlive: () => {
-                var CC, DC;
-                return null !== (CC = null === (DC = uC) || void 0 === DC ? void 0 : DC.isAlive()) && void 0 !== CC && CC
-              },
-              canStop: () => {
-                var CC, DC;
-                return null !== (CC = null === (DC = uC) || void 0 === DC ? void 0 : DC.stopsAtOnce()) && void 0 !== CC && CC
-              },
-              stop: () => {
-                var CC;
-                null === (CC = uC) || void 0 === CC || CC.stop()
-              }
-            })) return wC
-        }
-        return uC = iC.play(bC), uC.setRelativeVolume(DC), uC.setPannerAttr({
-          refDistance: LC
-        }), uC.setPosition([RC[0], RC[1] + aC.c.Xi * aC.c.playerEyeToHeightRatio, RC[2]]), !bC && (0, xC.i)() && (0, xC.f)(rC, CC, RC[0] - EC[0], RC[2] - EC[2]), uC
-      }
-      preload(CC) {
-        const DC = (0, oC.q)(CC) ? [CC] : (0, oC.B)(CC);
-        if (0 === DC.length) throw new Error(`Invalid sound name ${CC} (no sound has it or starts with it)`);
-        for (const lC of DC) this.loadSound(this.stereoSounds, lC)
-      }
-      preloadAtIdle(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : RC.b;
-        const lC = CC.filter((CC => !this.idlePreloads.has(CC)));
-        for (const aC of lC) this.idlePreloads.add(aC);
-        const oC = this.idlePreloadGeneration;
-        (0, XC.b)(lC, {
-          ...DC,
-          NC: () => oC !== this.idlePreloadGeneration,
-          fetchFile: CC => {
-            this.idlePreloads.delete(CC);
-            try {
-              return this.preload(CC), Promise.resolve()
-            } catch (DC) {
-              return Promise.reject(DC)
-            }
-          }
-        })
-      }
-      loadSound(CC, DC) {
-        const lC = CC[DC];
-        if (lC) return lC;
-        const aC = this.makeSound(CC, DC);
-        for (const AC of null !== (PC = (0, oC.u)(DC)) && void 0 !== PC ? PC : []) {
-          var PC;
-          CC[AC] || this.makeSound(CC, AC)
-        }
-        return aC
-      }
-      makeSound(CC, DC) {
-        (0, RC.d)(DC);
-        const lC = new uC(DC);
-        return lC.setGlobalVolume(rC.e.get("soundVolume")), CC[DC] = lC, lC
-      }
-      freeSoundsAfterGame() {
-        (0, EC.e)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
-      }
-      freeSounds() {
-        for (const CC of [this.stereoSounds, this.spatialSounds])
-          for (const [DC, lC] of Object.entries(CC)) !iC.e.has((0, oC.l)(DC)) && lC.loaded() && (lC.unloadOnceIdle(), delete CC[DC])
-      }
+    function KF(FF) {
+      return FF.replace(/\s*\n\s*/g, " / ").slice(0, tF)
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

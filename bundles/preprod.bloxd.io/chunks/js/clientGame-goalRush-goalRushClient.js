@@ -1,73 +1,73 @@
-export const id = 19;
-export const ids = [19];
+export const id = 20;
+export const ids = [20];
 export const modules = {
-  41639: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      default: () => aC
+  41952: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      default: () => oF
     });
-    const oC = .4,
-      aC = function(CC, DC, lC, aC) {
-        let PC, {
-            localPlayerId: AC
-          } = aC,
-          KC = !1,
-          LC = null,
-          vC = null,
-          bC = null,
-          cC = 1,
-          hC = null,
-          kC = 0,
-          QC = 0;
+    const HF = .4,
+      oF = function(FF, jF, pF, oF) {
+        let vF, {
+            localPlayerId: WF
+          } = oF,
+          tF = !1,
+          KF = null,
+          zF = null,
+          CF = null,
+          qF = 1,
+          gF = null,
+          iF = 0,
+          lF = 0;
 
-        function rC() {
-          if (hC) {
-            const CC = hC;
-            CC.fade(CC.getVolume(), 0, 500), setTimeout((() => {
-              CC.stop()
-            }), 500), hC = null
+        function sF() {
+          if (gF) {
+            const FF = gF;
+            FF.fade(FF.getVolume(), 0, 500), setTimeout((() => {
+              FF.stop()
+            }), 500), gF = null
           }
-          QC = 0
+          lF = 0
         }
 
-        function yC(CC) {
-          var DC;
-          if (!LC || KC || null === vC) return void(hC && rC());
-          const lC = Date.now();
-          if (!hC || lC - kC > 54e3) {
-            if (hC) {
-              const CC = hC;
-              CC.fade(CC.getVolume(), 0, 2e3), setTimeout((() => {
-                CC.stop()
+        function ZF(FF) {
+          var jF;
+          if (!KF || tF || null === zF) return void(gF && sF());
+          const pF = Date.now();
+          if (!gF || pF - iF > 54e3) {
+            if (gF) {
+              const FF = gF;
+              FF.fade(FF.getVolume(), 0, 2e3), setTimeout((() => {
+                FF.stop()
               }), 2e3)
             }
-            hC = PC.playSound(AC, "crowdAmbience", oC, 1), kC = lC, QC = oC
+            gF = vF.playSound(WF, "crowdAmbience", HF, 1), iF = pF, lF = HF
           }
-          const aC = function() {
-              if (null === vC || null === bC || !LC) return 0;
-              const CC = PC.getPositionView(LC);
-              if (!CC) return 0;
-              const DC = Math.abs(CC[2] - vC),
-                lC = Math.abs(CC[2] - bC),
-                oC = Math.min(DC, lC);
-              return Math.max(0, 1 - oC / cC)
+          const oF = function() {
+              if (null === zF || null === CF || !KF) return 0;
+              const FF = vF.getPositionView(KF);
+              if (!FF) return 0;
+              const jF = Math.abs(FF[2] - zF),
+                pF = Math.abs(FF[2] - CF),
+                HF = Math.min(jF, pF);
+              return Math.max(0, 1 - HF / qF)
             }(),
-            yC = CC / 1e3;
-          QC += (oC + .6 * aC - QC) * Math.min(1, 2 * yC), null === (DC = hC) || void 0 === DC || DC.setRelativeVolume(QC)
+            ZF = FF / 1e3;
+          lF += (HF + .6 * oF - lF) * Math.min(1, 2 * ZF), null === (jF = gF) || void 0 === jF || jF.setRelativeVolume(lF)
         }
         return {
-          onCreate: CC => {
-            PC = CC
+          onCreate: FF => {
+            vF = FF
           },
-          onReceivedMessageFromServer: (CC, DC) => {
-            var lC;
-            "ballState" === CC ? (LC = null !== (lC = DC.eId) && void 0 !== lC ? lC : null, LC || rC()) : "frozen" === CC ? KC = DC.frozen : "pitchInfo" === CC && (vC = DC.goalZRed, bC = DC.goalZBlue, cC = Math.abs(bC - vC) / 2)
+          onReceivedMessageFromServer: (FF, jF) => {
+            var pF;
+            "ballState" === FF ? (KF = null !== (pF = jF.eId) && void 0 !== pF ? pF : null, KF || sF()) : "frozen" === FF ? tF = jF.frozen : "pitchInfo" === FF && (zF = jF.goalZRed, CF = jF.goalZBlue, qF = Math.abs(CF - zF) / 2)
           },
-          jc: CC => {
-            yC(CC)
+          Mq: FF => {
+            ZF(FF)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

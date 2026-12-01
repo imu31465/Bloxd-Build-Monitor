@@ -1,289 +1,427 @@
 export const id = 634;
 export const ids = [634];
 export const modules = {
-  54663: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      _BasisTextureLoader: () => XC
+  54867: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      default: () => bF
     });
-    var oC, aC = lC(42651),
-      PC = lC(40814),
-      AC = lC(43006),
-      KC = lC(42360);
+    var HF = pF(51),
+      oF = pF(6014),
+      vF = pF(1920),
+      WF = pF(1233),
+      tF = pF.n(WF),
+      KF = pF(1665),
+      zF = pF(1314),
+      CF = pF(5996),
+      qF = pF(6004),
+      gF = pF(6012),
+      iF = pF(1429);
 
-    function LC() {
-      const CC = 0,
-        DC = 1,
-        lC = 2,
-        oC = 3,
-        aC = 6,
-        PC = 8,
-        AC = 9,
-        KC = 10,
-        LC = 14;
-      let vC = null;
-
-      function bC(CC, DC, lC, oC, aC) {
-        const PC = CC.getImageTranscodedSizeInBytes(DC, lC, oC);
-        let AC = new Uint8Array(PC);
-        if (!CC.transcodeImage(AC, DC, lC, oC, 1, 0)) return null;
-        if (aC) {
-          AC = function(CC, DC, lC, oC) {
-            const aC = new Uint16Array(4),
-              PC = new Uint16Array(lC * oC),
-              AC = lC / 4,
-              KC = oC / 4;
-            for (let LC = 0; LC < KC; LC++)
-              for (let oC = 0; oC < AC; oC++) {
-                const KC = DC + 8 * (LC * AC + oC);
-                aC[0] = CC[KC] | CC[KC + 1] << 8, aC[1] = CC[KC + 2] | CC[KC + 3] << 8, aC[2] = (2 * (31 & aC[0]) + 1 * (31 & aC[1])) / 3 | (2 * (2016 & aC[0]) + 1 * (2016 & aC[1])) / 3 & 2016 | (2 * (63488 & aC[0]) + 1 * (63488 & aC[1])) / 3 & 63488, aC[3] = (2 * (31 & aC[1]) + 1 * (31 & aC[0])) / 3 | (2 * (2016 & aC[1]) + 1 * (2016 & aC[0])) / 3 & 2016 | (2 * (63488 & aC[1]) + 1 * (63488 & aC[0])) / 3 & 63488;
-                for (let DC = 0; DC < 4; DC++) {
-                  const AC = CC[KC + 4 + DC];
-                  let vC = (4 * LC + DC) * lC + 4 * oC;
-                  PC[vC++] = aC[3 & AC], PC[vC++] = aC[AC >> 2 & 3], PC[vC++] = aC[AC >> 4 & 3], PC[vC] = aC[AC >> 6 & 3]
-                }
-              }
-            return PC
-          }(AC, 0, CC.getImageWidth(DC, lC) + 3 & -4, CC.getImageHeight(DC, lC) + 3 & -4)
-        }
-        return AC
-      }
-      onmessage = cC => {
-        if ("init" === cC.data.action) {
-          if (cC.data.url) try {
-            importScripts(cC.data.url)
-          } catch (hC) {
-            postMessage({
-              action: "error",
-              error: hC
-            })
-          }
-          vC || (vC = BASIS({
-            wasmBinary: cC.data.wasmBinary
-          })), null !== vC && vC.then((CC => {
-            BASIS = CC, CC.initializeBasis(), postMessage({
-              action: "init"
-            })
-          }))
-        } else if ("transcode" === cC.data.action) {
-          const vC = cC.data.config,
-            hC = cC.data.imageData,
-            kC = new BASIS.BasisFile(hC),
-            QC = function(CC) {
-              const DC = CC.getHasAlpha(),
-                lC = CC.getNumImages(),
-                oC = [];
-              for (let aC = 0; aC < lC; aC++) {
-                const DC = {
-                    levels: []
-                  },
-                  lC = CC.getNumLevels(aC);
-                for (let oC = 0; oC < lC; oC++) {
-                  const lC = {
-                    width: CC.getImageWidth(aC, oC),
-                    height: CC.getImageHeight(aC, oC)
-                  };
-                  DC.levels.push(lC)
-                }
-                oC.push(DC)
-              }
-              return {
-                hasAlpha: DC,
-                images: oC
-              }
-            }(kC);
-          let rC = cC.data.ignoreSupportedFormats ? null : function(vC, bC) {
-              let cC = null;
-              vC.supportedCompressionFormats && (cC = vC.supportedCompressionFormats.astc ? KC : vC.supportedCompressionFormats.bc7 ? aC : vC.supportedCompressionFormats.s3tc ? bC.hasAlpha ? oC : lC : vC.supportedCompressionFormats.pvrtc ? bC.hasAlpha ? AC : PC : vC.supportedCompressionFormats.etc2 ? DC : vC.supportedCompressionFormats.etc1 ? CC : LC);
-              return cC
-            }(cC.data.config, QC),
-            yC = !1;
-          null === rC && (yC = !0, rC = QC.hasAlpha ? oC : lC);
-          let iC = !0;
-          kC.startTranscoding() || (iC = !1);
-          const XC = [];
-          for (let CC = 0; CC < QC.images.length && iC; CC++) {
-            const DC = QC.images[CC];
-            if (void 0 === vC.loadSingleImage || vC.loadSingleImage === CC) {
-              let lC = DC.levels.length;
-              !1 === vC.loadMipmapLevels && (lC = 1);
-              for (let oC = 0; oC < lC; oC++) {
-                const lC = DC.levels[oC],
-                  aC = bC(kC, CC, oC, rC, yC);
-                if (!aC) {
-                  iC = !1;
-                  break
-                }
-                lC.transcodedPixels = aC, XC.push(lC.transcodedPixels.buffer)
-              }
-            }
-          }
-          kC.close(), kC.delete(), yC && (rC = -1), iC ? postMessage({
-            action: "transcode",
-            success: iC,
-            id: cC.data.id,
-            fileInfo: QC,
-            format: rC
-          }, XC) : postMessage({
-            action: "transcode",
-            success: iC,
-            id: cC.data.id
-          })
-        }
-      }
-    }! function(CC) {
-      CC[CC.cTFETC1 = 0] = "cTFETC1", CC[CC.cTFETC2 = 1] = "cTFETC2", CC[CC.cTFBC1 = 2] = "cTFBC1", CC[CC.cTFBC3 = 3] = "cTFBC3", CC[CC.cTFBC4 = 4] = "cTFBC4", CC[CC.cTFBC5 = 5] = "cTFBC5", CC[CC.cTFBC7 = 6] = "cTFBC7", CC[CC.cTFPVRTC1_4_RGB = 8] = "cTFPVRTC1_4_RGB", CC[CC.cTFPVRTC1_4_RGBA = 9] = "cTFPVRTC1_4_RGBA", CC[CC.cTFASTC_4x4 = 10] = "cTFASTC_4x4", CC[CC.cTFATC_RGB = 11] = "cTFATC_RGB", CC[CC.cTFATC_RGBA_INTERPOLATED_ALPHA = 12] = "cTFATC_RGBA_INTERPOLATED_ALPHA", CC[CC.cTFRGBA32 = 13] = "cTFRGBA32", CC[CC.cTFRGB565 = 14] = "cTFRGB565", CC[CC.cTFBGR565 = 15] = "cTFBGR565", CC[CC.cTFRGBA4444 = 16] = "cTFRGBA4444", CC[CC.cTFFXT1_RGB = 17] = "cTFFXT1_RGB", CC[CC.cTFPVRTC2_4_RGB = 18] = "cTFPVRTC2_4_RGB", CC[CC.cTFPVRTC2_4_RGBA = 19] = "cTFPVRTC2_4_RGBA", CC[CC.cTFETC2_EAC_R11 = 20] = "cTFETC2_EAC_R11", CC[CC.cTFETC2_EAC_RG11 = 21] = "cTFETC2_EAC_RG11"
-    }(oC || (oC = {}));
-    const vC = {
-      JSModuleURL: `${aC.j._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.js`,
-      WasmModuleURL: `${aC.j._DefaultCdnUrl}/basisTranscoder/1/basis_transcoder.wasm`
-    };
-    let bC = null,
-      cC = null,
-      hC = 0;
-    const kC = async () => (bC || (bC = new Promise(((CC, DC) => {
-      cC ? CC(cC) : aC.j.LoadFileAsync(aC.j.GetBabylonScriptURL(vC.WasmModuleURL)).then((lC => {
-        if ("function" !== typeof URL) return DC("Basis transcoder requires an environment with a URL constructor");
-        const oC = URL.createObjectURL(new Blob([`(${LC})()`], {
-          type: "application/javascript"
-        }));
-        cC = new Worker(oC), async function(CC, DC, lC) {
-          return await new Promise(((oC, PC) => {
-            const AC = DC => {
-              "init" === DC.data.action ? (CC.removeEventListener("message", AC), oC(CC)) : "error" === DC.data.action && PC(DC.data.error || "error initializing worker")
-            };
-            CC.addEventListener("message", AC), CC.postMessage({
-              action: "init",
-              url: lC ? aC.j.GetBabylonScriptURL(lC) : void 0,
-              wasmBinary: DC
-            }, [DC])
-          }))
-        }(cC, lC, vC.JSModuleURL).then(CC, DC)
-      })).catch(DC)
-    }))), await bC), QC = async (CC, DC) => {
-      const lC = CC instanceof ArrayBuffer ? new Uint8Array(CC) : CC;
-      return await new Promise(((CC, oC) => {
-        kC().then((() => {
-          const aC = hC++,
-            PC = DC => {
-              "transcode" === DC.data.action && DC.data.id === aC && (cC.removeEventListener("message", PC), DC.data.success ? CC(DC.data) : oC("Transcode is not supported on this device"))
-            };
-          cC.addEventListener("message", PC);
-          const AC = new Uint8Array(lC.byteLength);
-          AC.set(new Uint8Array(lC.buffer, lC.byteOffset, lC.byteLength)), cC.postMessage({
-            action: "transcode",
-            id: aC,
-            imageData: AC,
-            config: DC,
-            ignoreSupportedFormats: false
-          }, [AC.buffer])
-        }), (CC => {
-          oC(CC)
-        }))
-      }))
-    }, rC = (CC, DC) => {
-      let lC = DC._gl?.TEXTURE_2D;
-      CC.isCube && (lC = DC._gl?.TEXTURE_CUBE_MAP), DC._bindTextureDirectly(lC, CC, !0)
-    }, yC = (CC, DC) => {
-      const lC = CC.eQ();
-      for (let aC = 0; aC < DC.fileInfo.images.length; aC++) {
-        const LC = DC.fileInfo.images[aC].levels[0];
-        if (CC._invertVScale = CC.invertY, -1 === DC.format || DC.format === oC.cTFRGB565)
-          if (CC.type = 10, CC.format = 4, !lC._features.basisNeedsPOT || Math.log2(LC.width) % 1 === 0 && Math.log2(LC.height) % 1 === 0) CC._invertVScale = !CC.invertY, CC.width = LC.width + 3 & -4, CC.height = LC.height + 3 & -4, CC.samplingMode = 2, rC(CC, lC), lC._uploadDataToTextureDirectly(CC, new Uint16Array(LC.transcodedPixels.buffer), aC, 0, 4, !0);
-          else {
-            const DC = new KC.c(lC, 2);
-            CC._invertVScale = CC.invertY, DC.type = 10, DC.format = 4, DC.width = LC.width + 3 & -4, DC.height = LC.height + 3 & -4, rC(DC, lC), lC._uploadDataToTextureDirectly(DC, new Uint16Array(LC.transcodedPixels.buffer), aC, 0, 4, !0), lC._rescaleTexture(DC, CC, lC.scenes[0], lC._getInternalFormat(4), (() => {
-              lC._releaseTexture(DC), rC(CC, lC)
-            }))
-          }
-        else {
-          CC.width = LC.width, CC.height = LC.height, CC.generateMipMaps = DC.fileInfo.images[aC].levels.length > 1;
-          const oC = iC.GetInternalFormatFromBasisFormat(DC.format, lC);
-          CC.format = oC, rC(CC, lC);
-          const KC = DC.fileInfo.images[aC].levels;
-          for (let DC = 0; DC < KC.length; DC++) {
-            const PC = KC[DC];
-            lC._uploadCompressedDataToTextureDirectly(CC, oC, PC.width, PC.height, PC.transcodedPixels, aC, DC)
-          }!lC._features.basisNeedsPOT || Math.log2(CC.width) % 1 === 0 && Math.log2(CC.height) % 1 === 0 || (PC.c.Warn("Loaded .basis texture width and height are not a power of two. Texture wrapping will be set to Texture.CLAMP_ADDRESSMODE as other modes are not supported with non power of two dimensions in webGL 1."), CC._cachedWrapU = AC.c.CLAMP_ADDRESSMODE, CC._cachedWrapV = AC.c.CLAMP_ADDRESSMODE)
-        }
-      }
-    }, iC = {
-      JSModuleURL: vC.JSModuleURL,
-      WasmModuleURL: vC.WasmModuleURL,
-      GetInternalFormatFromBasisFormat: (CC, DC) => {
-        let lC;
-        switch (CC) {
-          case oC.cTFETC1:
-            lC = 36196;
-            break;
-          case oC.cTFBC1:
-            lC = 33776;
-            break;
-          case oC.cTFBC4:
-            lC = 33779;
-            break;
-          case oC.cTFASTC_4x4:
-            lC = 37808;
-            break;
-          case oC.cTFETC2:
-            lC = 37496;
-            break;
-          case oC.cTFBC7:
-            lC = 36492
-        }
-        if (void 0 === lC) throw "The chosen Basis transcoder format is not currently supported";
-        return lC
-      },
-      TranscodeAsync: QC,
-      LoadTextureFromTranscodeResult: yC
-    };
-    class XC {
-      constructor() {
-        this.supportCascades = !1
-      }
-      loadCubeData(CC, DC, lC, oC, PC) {
-        if (Array.isArray(CC)) return;
-        const AC = DC.eQ().getCaps(),
-          KC = {
-            supportedCompressionFormats: {
-              etc1: !!AC.etc1,
-              s3tc: !!AC.s3tc,
-              pvrtc: !!AC.pvrtc,
-              etc2: !!AC.etc2,
-              astc: !!AC.astc,
-              bc7: !!AC.bptc
-            }
-          };
-        QC(CC, KC).then((CC => {
-          const lC = CC.fileInfo.images[0].levels.length > 1 && DC.generateMipMaps;
-          yC(DC, CC), DC.eQ()._setCubeMapTextureParams(DC, lC), DC.isReady = !0, DC.onLoadedObservable.notifyObservers(DC), DC.onLoadedObservable.clear(), oC && oC()
-        })).catch((CC => {
-          aC.j.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), DC.isReady = !0, PC && PC(CC)
-        }))
-      }
-      loadData(CC, DC, lC) {
-        const oC = DC.eQ().getCaps(),
-          PC = {
-            supportedCompressionFormats: {
-              etc1: !!oC.etc1,
-              s3tc: !!oC.s3tc,
-              pvrtc: !!oC.pvrtc,
-              etc2: !!oC.etc2,
-              astc: !!oC.astc,
-              bc7: !!oC.bptc
-            }
-          };
-        QC(CC, PC).then((CC => {
-          const oC = CC.fileInfo.images[0].levels[0],
-            aC = CC.fileInfo.images[0].levels.length > 1 && DC.generateMipMaps;
-          lC(oC.width, oC.height, aC, -1 !== CC.format, (() => {
-            yC(DC, CC)
-          }))
-        })).catch((CC => {
-          aC.j.Warn("Failed to transcode Basis file, transcoding may not be supported on this device"), aC.j.Warn(`Failed to transcode Basis file: ${CC}`), lC(0, 0, !1, !1, (() => {}), !0)
-        }))
-      }
+    function lF(FF) {
+      return FF.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
     }
+    CF.e.registerLanguage("javascript", qF.e), CF.e.registerLanguage("typescript", gF.d);
+
+    function sF(FF, jF) {
+      const pF = lF(FF).replace(/"/g, "&quot;");
+      return `<button type="button" class="DocsCopyButton ${jF}" title="${pF}" aria-label="${pF}"><svg class="DocsCopyIcon" viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5"/><path d="M10.5 3.5V1.5H1.5v9h2"/></svg><svg class="DocsCopiedIcon" viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8.5l3.5 3.5 7.5-7.5"/></svg></button>`
+    }
+
+    function ZF(FF, jF) {
+      const pF = [],
+        HF = FF.toLowerCase(),
+        oF = jF.toLowerCase();
+      let vF = 0;
+      for (; vF < FF.length;) {
+        const WF = HF.indexOf(oF, vF);
+        if (-1 === WF) {
+          pF.push(FF.slice(vF));
+          break
+        }
+        WF > vF && pF.push(FF.slice(vF, WF)), pF.push((0, iF.jsx)("mark", {
+          className: "DocsHighlight",
+          children: FF.slice(WF, WF + jF.length)
+        }, WF)), vF = WF + jF.length
+      }
+      return pF
+    }
+    var yF = pF(1550),
+      JF = pF(1587),
+      RF = pF(39224),
+      DF = pF(39233);
+    const hF = {
+        clientOptions: {
+          tabStep: "docsClientOptionsTab",
+          tabText: "codeEditor:tutorialClientOptionsTab",
+          pageStep: "docsClientOptions",
+          pageText: "codeEditor:tutorialClientOptions"
+        },
+        apiReference: {
+          tabStep: "docsApiReferenceTab",
+          tabText: "codeEditor:tutorialApiReferenceTab",
+          pageStep: "docsApiReference",
+          pageText: "codeEditor:tutorialApiReference"
+        },
+        callbacks: {
+          tabStep: "docsCallbacksTab",
+          tabText: "codeEditor:tutorialCallbacksTab",
+          pageStep: "docsCallbacks",
+          pageText: "codeEditor:tutorialCallbacks"
+        }
+      },
+      bF = (0, HF.memo)((function(FF) {
+        var jF, pF, WF, qF, gF, bF, OF;
+        let {
+          popOutDocs: YF,
+          hideDocs: XF,
+          tutorialEnabled: QF
+        } = FF;
+        const [mF, IF] = (0, HF.useState)(oF.d[0].id), MF = (0, HF.useRef)(null), TF = (0, HF.useRef)(null), [LF, xF] = (0, HF.useState)(""), [fF, aF] = (0, HF.useState)(0), [VF, EF] = (0, HF.useState)(null), [dF, nF] = (0, HF.useState)(!1), [BF, AF] = (0, HF.useState)(160), UF = (0, HF.useRef)(!1), eF = (0, HF.useRef)(null), GF = (0, RF.o)("docsOverview"), [SF, wF] = (0, HF.useState)(0), cF = Object.values(hF).some((FF => (null === FF || void 0 === FF ? void 0 : FF.tabStep) === GF));
+        (0, HF.useEffect)((() => {
+          cF && LF.length > 0 && (xF(""), wF((FF => FF + 1)))
+        }), [cF, LF]);
+        const uF = LF.length > 0,
+          rF = (0, HF.useMemo)((() => function(FF) {
+            if (!FF) return [];
+            const jF = FF.toLowerCase(),
+              pF = [];
+            for (const HF of oF.d) {
+              const FF = HF.content.toLowerCase();
+              let oF = 0,
+                vF = -1,
+                WF = 0,
+                tF = FF.indexOf(jF, WF);
+              for (; - 1 !== tF;) - 1 === vF && (vF = tF), oF++, WF = tF + jF.length, tF = FF.indexOf(jF, WF);
+              if (0 === oF) continue;
+              const KF = Math.max(0, vF - 40),
+                zF = Math.min(HF.content.length, vF + jF.length + 40),
+                CF = (KF > 0 ? "..." : "") + HF.content.slice(KF, zF).replace(/\n/g, " ") + (zF < HF.content.length ? "..." : "");
+              pF.push({
+                doc: HF,
+                matchCount: oF,
+                snippet: CF
+              })
+            }
+            return pF.sort(((FF, jF) => jF.matchCount - FF.matchCount)), pF
+          }(LF)), [LF]),
+          kF = uF ? null !== (jF = null !== (pF = null === (WF = rF.find((FF => FF.doc.id === mF))) || void 0 === WF ? void 0 : WF.doc) && void 0 !== pF ? pF : null === (qF = rF[0]) || void 0 === qF ? void 0 : qF.doc) && void 0 !== jF ? jF : null : null !== (gF = oF.d.find((FF => FF.id === mF))) && void 0 !== gF ? gF : oF.d[0],
+          {
+            t: PF
+          } = (0, zF.C)(),
+          NF = PF("codeEditor:copySnippet"),
+          Fj = (0, HF.useMemo)((() => kF ? function(FF, jF, pF, HF) {
+            let oF = jF;
+            oF = oF.replace(/\r\n/g, "\n");
+            const vF = [];
+            oF = oF.replace(/```(\w*)\n([\s\S]*?)```/g, ((FF, jF, HF) => {
+              const oF = vF.length;
+              let WF = lF(HF);
+              try {
+                WF = CF.e.highlight(HF.trimEnd(), {
+                  language: jF
+                }).value
+              } catch (tF) {
+                console.warn("Could not highlight documentation code block", tF)
+              }
+              return vF.push(`<div class="DocsCodeBlockRow"><pre class="DocsCodeBlock" data-lang="${jF}"><code>${WF}</code></pre>${sF(pF,"DocsCopyBlock")}</div>`), `\0PLACEHOLDER_${oF}\0`
+            })), oF = oF.replace(/(`{1,2})([^\n]+?)\1(?!`)/g, ((jF, HF, oF) => {
+              const WF = vF.length,
+                tF = 2 === HF.length ? oF.replace(/^ (.*) $/, "$1") : oF;
+              let KF = lF(tF);
+              try {
+                "apiReference" !== FF && "callbacks" !== FF || (KF = CF.e.highlight(tF.trimEnd().replaceAll("\\|", "|"), {
+                  language: "typescript"
+                }).value)
+              } catch (zF) {
+                console.warn("Could not highlight documentation snippet", zF)
+              }
+              return vF.push(`<span class="DocsInlineCodeRow"><code class="DocsInlineCode">${KF}</code>${sF(pF,"DocsCopyInline")}</span>`), `\0PLACEHOLDER_${WF}\0`
+            })), oF = lF(oF), oF = oF.replace(/^#### (.+)$/gm, '<h4 class="DocsH4">$1</h4>'), oF = oF.replace(/^### (.+)$/gm, '<h3 class="DocsH3">$1</h3>'), oF = oF.replace(/^## (.+)$/gm, '<h2 class="DocsH2">$1</h2>'), oF = oF.replace(/^# (.+)$/gm, '<h1 class="DocsH1">$1</h1>'), oF = oF.replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>"), oF = oF.replace(/\[([^\]]+)\]\(([^)]+)\)/g, ((FF, jF, pF) => pF.startsWith("#") ? `<a class="DocsAnchor" data-id="${pF}">${jF}</a>` : `<a href="${pF}" target="_blank" rel="noopener noreferrer">${jF}</a>`)), oF = oF.replace(/^(\|.+\|)\n(\|[\s:\-|]+\|)\n((?:\|.+\|\s*\r?\n?)*)/gm, ((FF, jF, pF, HF) => `<table class="DocsTable"><thead><tr>${jF.split("|").slice(1,-1).map((FF=>`<th>${FF.trim()}</th>`)).join("")}</tr></thead><tbody>${HF.trim().split("\n").map((FF=>`<tr>${FF.split("|").slice(1,-1).map((FF=>`<td>${FF.trim()}</td>`)).join("")}</tr>`)).join("")}</tbody></table>`)), oF = oF.replace(/(?:^[ \t]*([*-])[ \t]+.+(?:\n|$))+/gm, ((FF, jF) => function(FF, jF) {
+              const pF = "*" === jF,
+                HF = [];
+              for (const tF of FF.split("\n")) {
+                const FF = tF.match(/^([ \t]*)(?:[*-])[ \t]+(.+)$/);
+                FF && HF.push({
+                  indent: FF[1].replace(/\t/g, "  ").length,
+                  content: FF[2]
+                })
+              }
+              let oF = "";
+              const vF = [],
+                WF = pF ? "ol" : "ul";
+              for (const {
+                  indent: tF,
+                  content: KF
+                }
+                of HF) {
+                for (; vF.length > 0 && tF < vF[vF.length - 1];) oF += `</${WF}></li>`, vF.pop();
+                (0 === vF.length || tF > vF[vF.length - 1]) && (vF.length > 0 && (oF = oF.replace(/<\/li>$/, "")), oF += `<${WF} class="DocsList">`, vF.push(tF)), oF += `<li class="DocsListItem">${KF}</li>`
+              }
+              for (; vF.length > 0;) oF += `</${WF}>`, vF.pop(), vF.length > 0 && (oF += "</li>");
+              return oF
+            }(FF, jF))), oF = oF.replace(/\n{2,}/g, "\n<br/>\n");
+            for (let WF = 0; WF < vF.length; WF++) oF = oF.replace(`\0PLACEHOLDER_${WF}\0`, vF[WF]);
+            if (HF) {
+              const FF = lF(HF).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"),
+                jF = new RegExp(FF, "gi");
+              oF = oF.replace(/([^<>]+)(?=<|$)/g, (FF => FF.replace(jF, (FF => `<mark class="DocsHighlight">${FF}</mark>`))))
+            }
+            return oF
+          }(kF.id, kF.content, NF, uF ? LF : void 0) : ""), [kF, NF, uF, LF]);
+        (0, HF.useEffect)((() => {
+          const FF = TF.current;
+          if (!FF) return;
+          const jF = FF => {
+            var jF, pF, HF, oF, vF;
+            const WF = null === (jF = (pF = FF.target).closest) || void 0 === jF ? void 0 : jF.call(pF, ".DocsCopyButton");
+            if (!WF) return;
+            FF.preventDefault(), FF.stopPropagation();
+            const tF = null !== (HF = null === (oF = WF.parentElement) || void 0 === oF || null === (vF = oF.querySelector("code")) || void 0 === vF ? void 0 : vF.textContent) && void 0 !== HF ? HF : "";
+            navigator.clipboard.writeText(tF.trimEnd()).then((() => {
+              WF.classList.add("Copied"), setTimeout((() => {
+                WF.classList.remove("Copied")
+              }), 1500)
+            })).catch((FF => {
+              console.warn("Could not copy documentation code", FF)
+            }))
+          };
+          return FF.addEventListener("click", jF, !0), () => {
+            FF.removeEventListener("click", jF, !0)
+          }
+        }), []);
+        const [jj, pj] = (0, HF.useState)(0);
+        (0, HF.useEffect)((() => {
+          if (!uF || !TF.current) return void pj(0);
+          const FF = TF.current.querySelectorAll(".DocsHighlight").length;
+          pj(FF)
+        }), [uF, Fj]), (0, HF.useEffect)((() => {
+          if (null === VF || !TF.current) return;
+          EF(null);
+          const FF = TF.current.querySelectorAll(".DocsHighlight");
+          if (0 === FF.length) return;
+          const jF = Math.min(VF, FF.length - 1);
+          aF(jF), FF.forEach((FF => {
+            FF.classList.remove("DocsHighlightActive")
+          })), FF[jF].classList.add("DocsHighlightActive"), FF[jF].scrollIntoView({
+            block: "center",
+            behavior: "smooth"
+          })
+        }), [VF, Fj]);
+        const Hj = (0, HF.useCallback)((FF => {
+            if (!TF.current) return;
+            const jF = TF.current.querySelectorAll(".DocsHighlight");
+            if (0 === jF.length) return;
+            const pF = (fF + FF + jF.length) % jF.length;
+            aF(pF), EF(pF)
+          }), [fF]),
+          oj = (0, HF.useCallback)((FF => {
+            var jF;
+            const pF = null === (jF = hF[FF]) || void 0 === jF ? void 0 : jF.tabStep;
+            pF && pF === GF && (0, DF.e)(pF), FF !== mF ? (nF(!0), IF(FF), aF(0), TF.current && (TF.current.scrollTop = 0), uF && EF(0)) : nF(!dF)
+          }), [uF, mF, dF, GF]),
+          vj = (0, HF.useCallback)((FF => {
+            var jF;
+            const pF = Array.from((null === (jF = TF.current) || void 0 === jF ? void 0 : jF.querySelectorAll(".DocsH2, .DocsH3")) || []).find((jF => {
+              var pF;
+              return null === (pF = jF.textContent) || void 0 === pF ? void 0 : pF.includes(FF)
+            }));
+            pF && pF.scrollIntoView({
+              block: "start",
+              behavior: "smooth"
+            })
+          }), [TF]),
+          Wj = (0, HF.useCallback)((FF => {
+            var jF, pF;
+            const HF = null !== (jF = null === (pF = MF.current) || void 0 === pF ? void 0 : pF.clientWidth) && void 0 !== jF ? jF : window.innerWidth,
+              oF = Math.max(120, HF - 200);
+            return Math.min(Math.max(FF, 120), oF)
+          }), []),
+          tj = (0, HF.useCallback)((() => {
+            var FF;
+            UF.current && (UF.current = !1, null === (FF = MF.current) || void 0 === FF || FF.classList.remove("DocsSidebarResizing"))
+          }), []),
+          Kj = (0, HF.useCallback)((FF => {
+            var jF;
+            FF.preventDefault(), UF.current = !0, null === (jF = MF.current) || void 0 === jF || jF.classList.add("DocsSidebarResizing")
+          }), []);
+        (0, HF.useEffect)((() => {
+          const FF = MF.current,
+            jF = FF => {
+              if (!UF.current || !MF.current) return;
+              const jF = MF.current.getBoundingClientRect().left;
+              AF(Wj(FF.clientX - jF))
+            };
+          return window.addEventListener("mousemove", jF), window.addEventListener("mouseup", tj), () => {
+            window.removeEventListener("mousemove", jF), window.removeEventListener("mouseup", tj), null === FF || void 0 === FF || FF.classList.remove("DocsSidebarResizing")
+          }
+        }), [Wj, tj]);
+        const zj = (0, HF.useCallback)((FF => {
+          if (FF) {
+            const [jF, pF] = FF.slice(1).split("-");
+            pF && (eF.current = {
+              docId: jF,
+              subsection: pF
+            }), jF && oj(jF)
+          }
+        }), [oj]);
+        (0, HF.useEffect)((() => {
+          const FF = eF.current;
+          FF && mF === FF.docId && (setTimeout((() => {
+            vj(FF.subsection)
+          }), 0), eF.current = null)
+        })), (0, HF.useEffect)((() => {
+          if (!TF.current) return;
+          TF.current.querySelectorAll("a.DocsAnchor").forEach((FF => {
+            FF.addEventListener("click", (jF => {
+              jF.preventDefault(), zj(FF.dataset.id)
+            }))
+          }))
+        }), [mF, zj]);
+        const Cj = Object.values(hF).find((FF => (null === FF || void 0 === FF ? void 0 : FF.pageStep) === GF));
+        return (0, iF.jsx)(RF.l, {
+          tutorial: "docsOverview",
+          step: null !== (bF = null === Cj || void 0 === Cj ? void 0 : Cj.pageStep) && void 0 !== bF ? bF : "docsPanel",
+          text: PF(null !== (OF = null === Cj || void 0 === Cj ? void 0 : Cj.pageText) && void 0 !== OF ? OF : "codeEditor:tutorialDocsPanel"),
+          enabled: QF,
+          placement: "left",
+          onPrevious: Cj ? void 0 : XF,
+          children: (0, iF.jsxs)("div", {
+            className: "DocsPanel",
+            ref: MF,
+            children: [(0, iF.jsx)("div", {
+              className: "DocsPanelHeader",
+              "data-panel-drag": !0,
+              children: (0, iF.jsx)("span", {
+                className: "DocsPanelTitle",
+                children: PF("general:docs")
+              })
+            }), (0, iF.jsxs)("div", {
+              className: "DocsPanelBody",
+              children: [(0, iF.jsxs)("div", {
+                className: "DocsSidebar",
+                style: {
+                  width: BF,
+                  minWidth: BF,
+                  maxWidth: BF
+                },
+                children: [(0, iF.jsx)(vF.e, {
+                  className: "DocsSearch",
+                  placeholderText: "\ud83d\udd0e Search docs...",
+                  onValueChange: FF => {
+                    xF(FF), aF(0), EF(0)
+                  }
+                }, SF), (0, iF.jsx)("div", {
+                  className: "DocsNavList",
+                  children: uF ? rF.map((FF => (0, iF.jsxs)("div", {
+                    className: tF()("DocsNavItem", "SearchResult", {
+                      Active: FF.doc.id === (null === kF || void 0 === kF ? void 0 : kF.id)
+                    }),
+                    "data-pad-focusable": !0,
+                    onClick: () => {
+                      oj(FF.doc.id)
+                    },
+                    children: [(0, iF.jsxs)("div", {
+                      className: "SearchResultTitle",
+                      children: [FF.doc.title, (0, iF.jsx)("span", {
+                        className: "SearchResultCount",
+                        children: FF.matchCount
+                      })]
+                    }), (0, iF.jsx)("div", {
+                      className: "SearchResultSnippet",
+                      children: ZF(FF.snippet, LF)
+                    })]
+                  }, FF.doc.id))) : oF.d.map((FF => {
+                    const jF = (0, iF.jsxs)("div", {
+                        className: tF()("DocsNavItem", {
+                          Active: FF.id === (null === kF || void 0 === kF ? void 0 : kF.id)
+                        }),
+                        "data-pad-focusable": !0,
+                        onClick: () => {
+                          oj(FF.id)
+                        },
+                        children: [(0, iF.jsx)("span", {
+                          className: "DocsNavItemTitle",
+                          children: FF.title
+                        }), FF.subsections && FF.id === (null === kF || void 0 === kF ? void 0 : kF.id) && dF && (0, iF.jsx)("span", {
+                          className: "DocsNavItemSubsectionArrow",
+                          children: (0, iF.jsx)(yF.e, {
+                            name: "angle-down"
+                          })
+                        }), FF.subsections && (FF.id !== (null === kF || void 0 === kF ? void 0 : kF.id) || !dF) && (0, iF.jsx)("span", {
+                          className: "DocsNavItemSubsectionArrow",
+                          children: (0, iF.jsx)(yF.e, {
+                            name: "angle-up"
+                          })
+                        })]
+                      }),
+                      pF = hF[FF.id];
+                    return (0, iF.jsxs)(HF.Fragment, {
+                      children: [pF && (0, iF.jsx)(RF.l, {
+                        tutorial: "docsOverview",
+                        step: pF.tabStep,
+                        text: PF(pF.tabText),
+                        enabled: QF,
+                        placement: "left",
+                        waitForClick: !0,
+                        children: jF
+                      }), !pF && jF, dF && FF.subsections && FF.id === (null === kF || void 0 === kF ? void 0 : kF.id) && FF.subsections.map((FF => (0, iF.jsx)("div", {
+                        className: "DocsNavItem DocsSubsection",
+                        "data-pad-focusable": !0,
+                        onClick: () => {
+                          vj(FF)
+                        },
+                        children: FF
+                      }, FF)))]
+                    }, FF.id)
+                  }))
+                }), (0, iF.jsx)("div", {
+                  className: "DocsSidebarButtonContainer",
+                  children: (0, iF.jsx)(JF.f, {
+                    tooltipInner: PF("codeEditor:popOutDocsTooltip"),
+                    placement: "top",
+                    children: (0, iF.jsx)(KF.f, {
+                      className: "DocsSidebarButton",
+                      onClick: YF,
+                      children: PF("codeEditor:popOutDocs")
+                    })
+                  })
+                })]
+              }), (0, iF.jsx)("div", {
+                className: "DocsSidebarResizeHandle",
+                onMouseDown: Kj
+              }), (0, iF.jsxs)("div", {
+                className: "DocsContentWrapper",
+                children: [uF && jj > 0 && (0, iF.jsxs)("div", {
+                  className: "DocsMatchNav",
+                  children: [(0, iF.jsxs)("span", {
+                    className: "DocsMatchNavLabel",
+                    children: [fF + 1, " / ", jj]
+                  }), (0, iF.jsx)("button", {
+                    className: "DocsMatchNavButton",
+                    onClick: () => {
+                      Hj(-1)
+                    },
+                    children: "\u25b2"
+                  }), (0, iF.jsx)("button", {
+                    className: "DocsMatchNavButton",
+                    onClick: () => {
+                      Hj(1)
+                    },
+                    children: "\u25bc"
+                  })]
+                }), (0, iF.jsx)("div", {
+                  className: "DocsContent",
+                  ref: TF,
+                  dangerouslySetInnerHTML: {
+                    __html: Fj
+                  }
+                })]
+              })]
+            })]
+          })
+        })
+      }))
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

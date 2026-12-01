@@ -1,209 +1,284 @@
 export const id = 282;
 export const ids = [282];
 export const modules = {
-  54173: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      PostMatchPodium: () => XC
+  65714: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      DEVTOOLS_SHADERS: () => vF,
+      registerDevtoolsShader: () => WF
     });
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(35897),
-      KC = lC(54180),
-      LC = lC(54183),
-      vC = lC(2256),
-      bC = lC(2186),
-      cC = lC(1312),
-      hC = lC(38764),
-      kC = lC(1431);
-    const QC = [1, 0, 2],
-      rC = [.26, .17, .1],
-      yC = [.78, .7, .7];
-
-    function iC(CC) {
-      return AC.i.openMobLineup(CC)
-    }
-    const XC = (0, oC.memo)((function(CC) {
-      let {
-        view: DC
-      } = CC;
-      const lC = (0, vC.g)("players"),
-        aC = (0, oC.useRef)(null),
-        PC = QC.filter((CC => CC < DC.podium.length)),
-        AC = (0, oC.useMemo)((() => PC.map((CC => {
-          const oC = DC.podium[CC];
-          return {
-            cosmetics: (0, hC.p)(oC, lC.byId),
-            size: yC[CC],
-            qB: null,
-            animation: KC.j,
-            lift: rC[CC]
-          }
-        }))), [DC.Pc]),
-        bC = (0, oC.useMemo)((() => ({
-          figures: AC,
-          shown: AC.map((() => !0))
-        })), [AC]);
-      return (0, LC.c)(aC, iC, bC), (0, kC.jsxs)("div", {
-        className: "PostMatchPodium",
-        style: {
-          "--columns": PC.length
-        },
-        children: [(0, kC.jsx)("div", {
-          className: "PostMatchPodiumFigures MobPreview",
-          ref: aC
-        }), (0, kC.jsx)("div", {
-          className: "PostMatchPodiumSteps",
-          children: PC.map((CC => (0, kC.jsx)(RC, {
-            view: DC,
-            row: DC.podium[CC],
-            place: CC
-          }, CC)))
-        })]
-      })
-    }));
-
-    function RC(CC) {
-      var DC;
-      let {
-        view: lC,
-        row: oC,
-        place: aC
-      } = CC;
-      const {
-        t: AC
-      } = (0, cC.E)(), KC = (0, hC.k)(lC, oC);
-      return (0, kC.jsx)("div", {
-        className: PC()("PostMatchPodiumStep", `Place-${aC+1}`, {
-          IsLocal: oC.isLocal
-        }),
-        style: {
-          "--stepHeight": .151 + rC[aC],
-          "--teamColour": null !== (DC = oC.colour) && void 0 !== DC ? DC : void 0
-        },
-        children: (0, kC.jsxs)("div", {
-          className: "PostMatchPodiumBlock",
-          children: [(0, kC.jsx)("span", {
-            className: "PostMatchPodiumPlace FullyFancyText",
-            children: aC + 1
-          }), (0, kC.jsx)("span", {
-            className: "PostMatchPodiumName SmallTextBold",
-            children: oC.name
-          }), (oC.isMvp || oC.isSvp) && (0, kC.jsx)("span", {
-            className: PC()("PostMatchTag", oC.isMvp ? "Tag-mvp" : "Tag-svp"),
-            children: AC(oC.isMvp ? "postMatch:mvp" : "postMatch:svp")
-          }), null !== KC && (0, kC.jsxs)("span", {
-            className: "PostMatchPodiumStat SmallTextBold",
-            children: [(0, kC.jsx)("b", {
-              children: KC.value
-            }), " ", (0, kC.jsx)(bC.b, {
-              text: KC.label
-            })]
-          })]
-        })
-      })
-    }
-  },
-  54183: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC
-    });
-    var oC = lC(81),
-      aC = lC(4038);
-
-    function PC(CC, DC, lC) {
-      const PC = (0, oC.useRef)(null),
-        {
-          width: AC,
-          height: KC
-        } = (0, aC.e)(CC);
-      (0, oC.useEffect)((() => {
-        const lC = DC(CC.current);
-        return PC.current = lC, () => {
-          lC.close(), PC.current = null
+    var HF = pF(42669),
+      oF = pF(39526);
+    const vF = {
+      devtoolsNormal: function(FF) {
+        return {
+          vertex: `\n\t\t\t${(0,oF.e)(FF,"position","vec3")}\n\t\t\t${(0,oF.e)(FF,"normal","vec3")}\n\t\t\t${(0,oF.yb)(FF,"worldViewProjection","mat4")}\n\t\t\t${(0,oF.yb)(FF,"world","mat4")}\n\t\t\t${(0,oF.Db)(FF,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,oF.Eb)(FF,`\n\t\t\t\t${(0,oF.g)(FF)} = ${(0,oF.Ab)(FF,"worldViewProjection")} * ${(0,oF.i)(FF,"vec4",(0,oF.Fb)(FF,"position"),"1.0")};\n\t\t\t\t${(0,oF.Hb)(FF,"vNormal")} = normalize((${(0,oF.Ab)(FF,"world")} * ${(0,oF.i)(FF,"vec4",(0,oF.Fb)(FF,"normal"),"0.0")}).xyz);\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,oF.Db)(FF,"vNormal","vec3","mediump")}\n\n\t\t\t${(0,oF.M)(FF,`\n\t\t\t\t\n\t\t\t\t${(0,oF.y)(FF,"vec3","normalColor",`abs(${(0,oF.N)(FF,"vNormal")})`)}\n\t\t\t\t${(0,oF.F)(FF)} = ${(0,oF.i)(FF,"vec4","normalColor","1.0")};\n\t\t\t`)}\n\t\t`
         }
-      }), [CC, DC]), (0, oC.useEffect)((() => {
-        AC <= 0 || KC <= 0 || PC.current.resize(AC, KC)
-      }), [AC, KC]), (0, oC.useEffect)((() => {
-        PC.current.show(lC)
-      }), [lC])
-    }
-  },
-  54180: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => hC,
-      g: () => cC,
-      j: () => LC
-    });
-    var oC = lC(39204),
-      aC = lC(40763);
-
-    function PC(CC, DC) {
-      let [lC, oC, aC] = CC;
-      return [0, .5, 1].map((CC => ({
-        timeFraction: CC,
-        rotation: {
-          uP: "catmull-rom-spline",
-          point: [lC, oC, aC + (.5 === CC ? DC : 0)]
+      },
+      devtoolsWhite: function(FF) {
+        return {
+          vertex: `\n\t\t\t${(0,oF.e)(FF,"position","vec3")}\n\t\t\t${(0,oF.yb)(FF,"worldViewProjection","mat4")}\n\n\t\t\t${(0,oF.Eb)(FF,`\n\t\t\t\t${(0,oF.g)(FF)} = ${(0,oF.Ab)(FF,"worldViewProjection")} * ${(0,oF.i)(FF,"vec4",(0,oF.Fb)(FF,"position"),"1.0")};\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,oF.M)(FF,`\n\t\t\t\t${(0,oF.F)(FF)} = ${(0,oF.i)(FF,"vec4","1.0","1.0","1.0","1.0")};\n\t\t\t`)}\n\t\t`
         }
-      })))
-    }
-
-    function AC(CC, DC, lC) {
-      return {
-        RP: 3200,
-        loop: !0,
-        xP: {
-          Root: {
-            timeline: [0, .5, 1].map((CC => ({
-              timeFraction: CC,
-              position: {
-                uP: "catmull-rom-spline",
-                point: [0, .5 === CC ? .18 : 0, 0]
-              }
-            })))
-          },
-          HeadMesh: {
-            timeline: [0, .25, .75, 1].map((CC => ({
-              timeFraction: CC,
-              rotation: {
-                uP: "catmull-rom-spline",
-                point: [0, .25 === CC ? .12 : .75 === CC ? -.12 : 0, 0]
-              }
-            })))
-          },
-          ArmLeftMesh: {
-            timeline: PC(CC, lC)
-          },
-          ArmRightMesh: {
-            timeline: PC(DC, -lC)
-          }
+      },
+      devtoolsDepth: function(FF) {
+        return {
+          vertex: `\n\t\t\t${(0,oF.e)(FF,"position","vec3")}\n\t\t\t${(0,oF.yb)(FF,"worldViewProjection","mat4")}\n\t\t\t${(0,oF.yb)(FF,"world","mat4")}\n\t\t\t${(0,oF.yb)(FF,"cameraPosition","vec3")}\n\t\t\t${(0,oF.Db)(FF,"vDepth","float","mediump")}\n\n\t\t\t${(0,oF.Eb)(FF,`\n\t\t\t\t${(0,oF.g)(FF)} = ${(0,oF.Ab)(FF,"worldViewProjection")} * ${(0,oF.i)(FF,"vec4",(0,oF.Fb)(FF,"position"),"1.0")};\n\t\t\t\t${(0,oF.y)(FF,"vec3","worldPosition",`(${(0,oF.Ab)(FF,"world")} * ${(0,oF.i)(FF,"vec4",(0,oF.Fb)(FF,"position"),"1.0")}).xyz`)}\n\t\t\t\t${(0,oF.Hb)(FF,"vDepth")} = distance(worldPosition, ${(0,oF.Ab)(FF,"cameraPosition")});\n\t\t\t`)}\n\t\t`,
+          fragment: `\n\t\t\t${(0,oF.Db)(FF,"vDepth","float","mediump")}\n\t\t\t${(0,oF.yb)(FF,"maxDepth","float")}\n\t\t\t${(0,oF.yb)(FF,"minDepth","float")}\n\n\t\t\t${(0,oF.M)(FF,`\n\t\t\t\t\n\t\t\t\t${(0,oF.y)(FF,"float","normalizedDepth",`clamp((${(0,oF.N)(FF,"vDepth")} - ${(0,oF.Ab)(FF,"minDepth")}) / (${(0,oF.Ab)(FF,"maxDepth")} - ${(0,oF.Ab)(FF,"minDepth")}), 0.0, 1.0)`)}\n\t\t\t\t${(0,oF.y)(FF,"float","gray","1.0 - normalizedDepth")}\n\t\t\t\t${(0,oF.F)(FF)} = ${(0,oF.i)(FF,"vec4","gray","gray","gray","1.0")};\n\t\t\t`)}\n\t\t`
         }
       }
+    };
+
+    function WF(FF, jF) {
+      const {
+        vertex: pF,
+        fragment: oF
+      } = vF[FF](jF), WF = HF.c.GetShadersStore(jF);
+      WF[`${FF}VertexShader`] = pF, WF[`${FF}FragmentShader`] = oF
     }
-    const KC = AC([0, 0, 0], [0, 0, 0], .07),
-      LC = (0, aC.b)((0, oC.g)(KC), "mobIdle"),
-      vC = AC([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      bC = AC([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      cC = (0, aC.b)((0, oC.g)(vC), "gunReady"),
-      hC = (0, aC.b)((0, oC.g)(bC), "gunAimed")
   },
-  40763: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => aC,
-      e: () => PC
+  39526: (FF, jF, pF) => {
+    pF.d(jF, {
+      $: () => BF,
+      A: () => LF,
+      Ab: () => MF,
+      Db: () => ZF,
+      E: () => vF,
+      Eb: () => RF,
+      F: () => aF,
+      Fb: () => QF,
+      Hb: () => mF,
+      I: () => fF,
+      M: () => DF,
+      N: () => IF,
+      R: () => TF,
+      U: () => dF,
+      V: () => oF,
+      X: () => xF,
+      c: () => HF,
+      cb: () => UF,
+      e: () => sF,
+      eb: () => OF,
+      f: () => XF,
+      g: () => JF,
+      gb: () => bF,
+      i: () => KF,
+      ib: () => AF,
+      k: () => VF,
+      m: () => EF,
+      mb: () => eF,
+      o: () => gF,
+      ob: () => nF,
+      q: () => iF,
+      rb: () => hF,
+      u: () => qF,
+      ub: () => zF,
+      y: () => CF,
+      yb: () => yF,
+      z: () => YF
     });
-    const oC = new WeakMap;
+    const HF = {
+      GLSL: 0,
+      WGSL: 1
+    };
 
-    function aC(CC, DC) {
-      return oC.set(CC, DC), CC
+    function oF(FF) {
+      return FF === HF.WGSL
     }
 
-    function PC(CC) {
-      var DC;
-      return null !== (DC = oC.get(CC)) && void 0 !== DC ? DC : null
+    function vF(FF, jF, pF) {
+      return oF(FF) ? pF : jF
     }
+    const WF = new Map([
+      ["int", "i32"],
+      ["float", "f32"],
+      ["vec2", "vec2f"],
+      ["vec3", "vec3f"],
+      ["vec4", "vec4f"],
+      ["mat2", "mat2x2f"],
+      ["mat3", "mat3x3f"],
+      ["mat4", "mat4x4f"]
+    ]);
+
+    function tF(FF, jF) {
+      if (!oF(FF)) return jF;
+      const pF = WF.get(jF);
+      if (!pF) throw new Error(`No WGSL name for shader type "${jF}"`);
+      return pF
+    }
+
+    function KF(FF, jF) {
+      for (var pF = arguments.length, HF = new Array(pF > 2 ? pF - 2 : 0), oF = 2; oF < pF; oF++) HF[oF - 2] = arguments[oF];
+      return `${tF(FF,jF)}(${HF.join(", ")})`
+    }
+
+    function zF(FF, jF) {
+      return KF(FF, "int", jF)
+    }
+
+    function CF(FF, jF, pF, HF, vF) {
+      return oF(FF) ? `var ${pF}: ${tF(FF,jF)} = ${HF};` : `${lF(FF,vF)}${jF} ${pF} = ${HF};`
+    }
+
+    function qF(FF, jF, pF) {
+      return oF(FF) ? `var ${pF}: ${tF(FF,jF)};` : `${jF} ${pF};`
+    }
+
+    function gF(FF, jF, pF, HF) {
+      return oF(FF) ? `const ${pF}: ${tF(FF,jF)} = ${HF};` : `const ${jF} ${pF} = ${HF};`
+    }
+
+    function iF(FF, jF, pF, HF, vF) {
+      if (oF(FF)) {
+        return `fn ${pF}(${HF.map((jF=>`${jF.name}: ${tF(FF,jF.type)}`)).join(", ")}) -> ${tF(FF,jF)} {${vF}}`
+      }
+      return `${jF} ${pF}(${HF.map((FF=>`${FF.type} ${FF.name}`)).join(", ")}) {${vF}}`
+    }
+
+    function lF(FF, jF) {
+      return !jF || oF(FF) ? "" : `${jF} `
+    }
+
+    function sF(FF, jF, pF, HF) {
+      return oF(FF) ? `attribute ${jF}: ${tF(FF,pF)};` : `attribute ${lF(FF,HF)}${pF} ${jF};`
+    }
+
+    function ZF(FF, jF, pF, HF) {
+      return oF(FF) ? `varying ${jF}: ${tF(FF,pF)};` : `varying ${lF(FF,HF)}${pF} ${jF};`
+    }
+
+    function yF(FF, jF, pF) {
+      return oF(FF) ? `uniform ${jF}: ${tF(FF,pF)};` : `uniform ${pF} ${jF};`
+    }
+
+    function JF(FF) {
+      return oF(FF) ? "vertexOutputs.position" : "gl_Position"
+    }
+
+    function RF(FF, jF) {
+      return oF(FF) ? `@vertex\nfn main(input: VertexInputs) -> FragmentInputs {${jF}}` : `void main() {${jF}}`
+    }
+
+    function DF(FF, jF) {
+      return oF(FF) ? `@fragment\nfn main(input: FragmentInputs) -> FragmentOutputs {${jF}}` : `void main() {${jF}}`
+    }
+
+    function hF(FF, jF, pF) {
+      if (oF(FF)) {
+        return [`var ${jF}Sampler: sampler;`, `var ${jF}: ${"2dArray"===pF?"texture_2d_array<f32>":"texture_2d<f32>"};`].join("\n")
+      }
+      return `uniform highp ${"2dArray"===pF?"sampler2DArray":"sampler2D"} ${jF};`
+    }
+
+    function bF(FF, jF, pF) {
+      return oF(FF) ? `textureSample(${jF}, ${jF}Sampler, ${pF})` : `texture2D(${jF}, ${pF})`
+    }
+
+    function OF(FF, jF, pF, HF, vF) {
+      if (oF(FF)) {
+        return `${vF?"textureSampleLevel":"textureSample"}(${jF}, ${jF}Sampler, ${pF}, ${zF(FF,`round(${HF})`)}${vF?`, ${vF}`:""})`
+      }
+      const WF = KF(FF, "vec3", pF, HF);
+      return vF ? `textureLod(${jF}, ${WF}, ${vF})` : `texture(${jF}, ${WF})`
+    }
+
+    function YF(FF) {
+      return oF(FF) ? "!baseColor\\=\\w+\\(diffuseSampler,diffuseSamplerSampler,fragmentInputs\\.vDiffuseUV\\+uvOffset\\);" : "!baseColor\\=\\w+\\(diffuseSampler,vDiffuseUV\\+uvOffset\\);"
+    }
+
+    function XF(FF) {
+      return oF(FF) ? {
+        "!varying vMainUV1: vec2f;": "centroid varying vMainUV1: vec2f;"
+      } : {
+        "!varying vec2 vMainUV1;": "#ifdef WEBGL2\ncentroid varying vec2 vMainUV1;\n#else\nvarying vec2 vMainUV1;\n#endif"
+      }
+    }
+
+    function QF(FF, jF) {
+      return oF(FF) ? `vertexInputs.${jF}` : jF
+    }
+
+    function mF(FF, jF) {
+      return oF(FF) ? `vertexOutputs.${jF}` : jF
+    }
+
+    function IF(FF, jF) {
+      return oF(FF) ? `fragmentInputs.${jF}` : jF
+    }
+
+    function MF(FF, jF) {
+      return oF(FF) ? `uniforms.${jF}` : jF
+    }
+
+    function TF(FF, jF, pF) {
+      return oF(FF) ? `frame.${jF}` : pF
+    }
+
+    function LF(FF) {
+      return oF(FF) ? "scene.vEyePosition" : "vEyePosition"
+    }
+
+    function xF(FF) {
+      return oF(FF) ? "mesh.visibility" : "visibility"
+    }
+
+    function fF(FF) {
+      return oF(FF) ? "fragmentInputs.position" : "gl_FragCoord"
+    }
+
+    function aF(FF) {
+      return oF(FF) ? "fragmentOutputs.color" : "gl_FragColor"
+    }
+
+    function VF(FF, jF) {
+      return oF(FF) ? `dpdx(${jF})` : `dFdx(${jF})`
+    }
+
+    function EF(FF, jF) {
+      return oF(FF) ? `dpdy(${jF})` : `dFdy(${jF})`
+    }
+
+    function dF(FF, jF) {
+      return oF(FF) ? `inverseSqrt(${jF})` : `inversesqrt(${jF})`
+    }
+
+    function nF(FF, jF, pF, HF) {
+      return oF(FF) ? `select(${HF}, ${pF}, ${jF})` : `((${jF}) ? (${pF}) : (${HF}))`
+    }
+
+    function BF(FF, jF, pF) {
+      return oF(FF) ? `((${jF}) - (${pF}) * floor((${jF}) / (${pF})))` : `mod(${jF}, ${pF})`
+    }
+
+    function AF(FF, jF, pF) {
+      return oF(FF) ? `${jF} = vec4f(${pF}, ${jF}.a);` : `${jF}.rgb = ${pF};`
+    }
+
+    function UF(FF, jF, pF) {
+      return oF(FF) ? `${jF} = vec4f(${jF}.rgb * (${pF}), ${jF}.a);` : `${jF}.rgb *= ${pF};`
+    }
+
+    function eF(FF, jF, pF) {
+      return oF(FF) ? `${jF} = vec4f(${pF}, ${jF}.w);` : `${jF}.xyz = ${pF};`
+    }
+  },
+  42669: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => HF
+    });
+    class HF {
+      static GetShadersRepository() {
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? HF.ShadersRepository : HF.ShadersRepositoryWGSL
+      }
+      static GetShadersStore() {
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? HF.ShadersStore : HF.ShadersStoreWGSL
+      }
+      static GetIncludesShadersStore() {
+        return 0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0) ? HF.IncludesShadersStore : HF.IncludesShadersStoreWGSL
+      }
+    }
+    HF.ShadersRepository = "src/Shaders/", HF.ShadersStore = {}, HF.IncludesShadersStore = {}, HF.ShadersRepositoryWGSL = "src/ShadersWGSL/", HF.ShadersStoreWGSL = {}, HF.IncludesShadersStoreWGSL = {}
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,102 +1,102 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var CC = __webpack_require__.u,
-        DC = __webpack_require__.e,
-        lC = {},
-        oC = {};
-      __webpack_require__.u = function(DC) {
-        return CC(DC) + (lC.hasOwnProperty(DC) ? "?" + lC[DC] : "")
-      }, __webpack_require__.e = function(aC) {
-        return DC(aC).catch((function(DC) {
-          var PC = oC.hasOwnProperty(aC) ? oC[aC] : 4;
-          if (PC < 1) {
-            var AC = CC(aC);
-            if (DC.message = "Loading chunk " + aC + " failed after 4 retries.\n(" + AC + ")", DC.request = AC, lC[aC] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete oC[aC]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === DC.code) {
-              var KC = __webpack_require__.miniCssF(aC);
-              DC.message = DC.message.replace("Loading chunk", "Loading CSS chunk").replace(AC, KC), DC.request = KC
+      var FF = __webpack_require__.u,
+        jF = __webpack_require__.e,
+        pF = {},
+        HF = {};
+      __webpack_require__.u = function(jF) {
+        return FF(jF) + (pF.hasOwnProperty(jF) ? "?" + pF[jF] : "")
+      }, __webpack_require__.e = function(oF) {
+        return jF(oF).catch((function(jF) {
+          var vF = HF.hasOwnProperty(oF) ? HF[oF] : 4;
+          if (vF < 1) {
+            var WF = FF(oF);
+            if (jF.message = "Loading chunk " + oF + " failed after 4 retries.\n(" + WF + ")", jF.request = WF, pF[oF] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete HF[oF]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === jF.code) {
+              var tF = __webpack_require__.miniCssF(oF);
+              jF.message = jF.message.replace("Loading chunk", "Loading CSS chunk").replace(WF, tF), jF.request = tF
             }
-            throw DC
+            throw jF
           }
-          return new Promise((function(CC) {
-            var DC = 4 - PC + 1;
+          return new Promise((function(FF) {
+            var jF = 4 - vF + 1;
             setTimeout((function() {
-              var DC = "cache-bust=" + Date.now();
-              lC[aC] = DC, oC[aC] = PC - 1, CC(__webpack_require__.e(aC))
-            }), function(CC) {
-              return 500 * Math.pow(2, CC)
-            }(DC))
+              var jF = "cache-bust=" + Date.now();
+              pF[oF] = jF, HF[oF] = vF - 1, FF(__webpack_require__.e(oF))
+            }), function(FF) {
+              return 500 * Math.pow(2, FF)
+            }(jF))
           }))
         }))
       }
     }
   })();
-  const CC = {
-      draw(CC, DC, lC, oC) {
-        const aC = new OffscreenCanvas(lC, oC),
-          PC = aC.getContext("2d", {
+  const FF = {
+      draw(FF, jF, pF, HF) {
+        const oF = new OffscreenCanvas(pF, HF),
+          vF = oF.getContext("2d", {
             willReadFrequently: !0
           });
-        return PC ? (PC.drawImage(CC, DC.x, 0, DC.width, CC.height, 0, 0, lC, oC), {
-          pixels: PC.getImageData(0, 0, lC, oC).data,
+        return vF ? (vF.drawImage(FF, jF.x, 0, jF.width, FF.height, 0, 0, pF, HF), {
+          pixels: vF.getImageData(0, 0, pF, HF).data,
           encode: async () => {
-            const CC = await aC.convertToBlob({
+            const FF = await oF.convertToBlob({
               type: "image/webp",
               quality: .85
             });
-            return new Promise(((DC, lC) => {
-              const oC = new FileReader;
-              oC.onload = () => {
-                DC(oC.result)
-              }, oC.onerror = () => {
-                var CC;
-                lC(null !== (CC = oC.error) && void 0 !== CC ? CC : new Error("the picture did not encode"))
-              }, oC.readAsDataURL(CC)
+            return new Promise(((jF, pF) => {
+              const HF = new FileReader;
+              HF.onload = () => {
+                jF(HF.result)
+              }, HF.onerror = () => {
+                var FF;
+                pF(null !== (FF = HF.error) && void 0 !== FF ? FF : new Error("the picture did not encode"))
+              }, HF.readAsDataURL(FF)
             }))
           }
         }) : null
       }
     },
-    DC = globalThis.WorkerGlobalScope;
-  void 0 !== DC && globalThis instanceof DC && function(CC, DC) {
-    let lC = Promise.resolve();
-    CC.onmessage = oC => {
+    jF = globalThis.WorkerGlobalScope;
+  void 0 !== jF && globalThis instanceof jF && function(FF, jF) {
+    let pF = Promise.resolve();
+    FF.onmessage = HF => {
       let {
-        data: aC
-      } = oC;
-      lC = lC.then((async () => {
+        data: oF
+      } = HF;
+      pF = pF.then((async () => {
         const {
-          id: lC,
-          bitmap: oC,
-          crop: PC,
-          width: AC,
-          height: KC
-        } = aC;
+          id: pF,
+          bitmap: HF,
+          crop: vF,
+          width: WF,
+          height: tF
+        } = oF;
         try {
-          const aC = DC.draw(oC, PC, AC, KC),
-            LC = null !== aC && function(CC) {
-              for (let DC = 3; DC < CC.length; DC += 4)
-                if (0 !== CC[DC]) return !0;
+          const oF = jF.draw(HF, vF, WF, tF),
+            KF = null !== oF && function(FF) {
+              for (let jF = 3; jF < FF.length; jF += 4)
+                if (0 !== FF[jF]) return !0;
               return !1
-            }(aC.pixels) ? await aC.encode() : null;
-          CC.postMessage({
+            }(oF.pixels) ? await oF.encode() : null;
+          FF.postMessage({
             type: "pictured",
-            id: lC,
-            url: LC
+            id: pF,
+            url: KF
           })
-        } catch (LC) {
-          CC.postMessage({
+        } catch (KF) {
+          FF.postMessage({
             type: "failed",
-            message: String(LC)
+            message: String(KF)
           })
         } finally {
-          oC.close()
+          HF.close()
         }
       }))
-    }, CC.postMessage({
+    }, FF.postMessage({
       type: "started"
     })
-  }(globalThis, CC)
+  }(globalThis, FF)
 })();

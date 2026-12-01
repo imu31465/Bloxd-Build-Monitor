@@ -1,242 +1,247 @@
-export const id = 18;
-export const ids = [18];
+export const id = 19;
+export const ids = [19, 33];
 export const modules = {
-  38756: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => yC,
-      f: () => iC,
-      j: () => hC,
-      m: () => cC
+  38984: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => ZF,
+      h: () => yF,
+      j: () => gF,
+      k: () => qF
     });
-    var oC = lC(35823),
-      aC = lC(3597),
-      PC = lC(3603),
-      AC = lC(10116),
-      KC = lC(1692),
-      LC = lC(81),
-      vC = lC(100),
-      bC = lC(1431);
+    var HF = pF(36028),
+      oF = pF(3581),
+      vF = pF(3590),
+      WF = pF(10248),
+      tF = pF(1659),
+      KF = pF(51),
+      zF = pF(68),
+      CF = pF(1429);
 
-    function cC() {
-      var CC;
-      return (0, KC.k)(aC.g, (0, aC.w)()), (0, bC.jsx)(bC.Fragment, {
-        children: null === (CC = (0, aC.w)()) || void 0 === CC ? void 0 : CC.content
+    function qF() {
+      var FF;
+      return (0, tF.j)(oF.g, (0, oF.B)()), (0, CF.jsx)(CF.Fragment, {
+        children: null === (FF = (0, oF.B)()) || void 0 === FF ? void 0 : FF.content
       })
     }
 
-    function hC(CC) {
-      var DC;
+    function gF(FF) {
+      var jF;
       let {
-        show: lC
-      } = CC;
-      (0, KC.k)(aC.g, (0, aC.w)());
-      const vC = null === (DC = (0, aC.w)()) || void 0 === DC ? void 0 : DC.menu;
-      return (0, LC.useEffect)((() => {
-        var CC;
-        lC || (null === vC || void 0 === vC || null === (CC = vC.onClose) || void 0 === CC || CC.call(vC), (0, PC.q)())
-      }), [lC, vC]), (0, LC.useEffect)((() => lC ? (0, AC.g)(PC.B, PC.i) : void 0), [lC]), (0, bC.jsx)(oC.e, {
-        showing: lC,
+        show: pF
+      } = FF;
+      (0, tF.j)(oF.g, (0, oF.B)());
+      const zF = null === (jF = (0, oF.B)()) || void 0 === jF ? void 0 : jF.menu;
+      return (0, KF.useEffect)((() => {
+        var FF;
+        pF || (null === zF || void 0 === zF || null === (FF = zF.onClose) || void 0 === FF || FF.call(zF), (0, vF.o)())
+      }), [pF, zF]), (0, KF.useEffect)((() => pF ? (0, WF.g)(vF.u, vF.f) : void 0), [pF]), (0, CF.jsx)(HF.b, {
+        showing: pF,
         globallyUniqueKey: "clientGameMenu",
-        children: null === vC || void 0 === vC ? void 0 : vC.content
+        children: null === zF || void 0 === zF ? void 0 : zF.content
       })
     }
-    const kC = new Map,
-      QC = new Set;
+    const iF = new Map,
+      lF = new Set;
 
-    function rC(CC, DC) {
-      DC ? kC.set(CC, DC) : kC.delete(CC);
-      for (const lC of QC) lC()
+    function sF(FF, jF) {
+      jF ? iF.set(FF, jF) : iF.delete(FF);
+      for (const pF of lF) pF()
     }
 
-    function yC(CC) {
+    function ZF(FF) {
       let {
-        placement: DC = "bottom"
-      } = CC;
-      const lC = (0, LC.useRef)(null);
-      return (0, LC.useLayoutEffect)((() => {
-        const CC = lC.current;
-        return rC(DC, CC), () => {
-          kC.get(DC) === CC && rC(DC, null)
+        placement: jF = "bottom"
+      } = FF;
+      const pF = (0, KF.useRef)(null);
+      return (0, KF.useLayoutEffect)((() => {
+        const FF = pF.current;
+        return sF(jF, FF), () => {
+          iF.get(jF) === FF && sF(jF, null)
         }
-      }), [DC]), (0, bC.jsx)("div", {
-        ref: lC,
-        id: `clientGameHud-${DC}`,
+      }), [jF]), (0, CF.jsx)("div", {
+        ref: pF,
+        id: `clientGameHud-${jF}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function iC(CC) {
+    function yF(FF) {
       let {
-        children: DC,
-        placement: lC = "bottom"
-      } = CC;
-      const [oC, aC] = (0, LC.useState)((() => {
-        var CC;
-        return null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null
+        children: jF,
+        placement: pF = "bottom"
+      } = FF;
+      const [HF, oF] = (0, KF.useState)((() => {
+        var FF;
+        return null !== (FF = iF.get(pF)) && void 0 !== FF ? FF : null
       }));
-      return (0, LC.useEffect)((() => {
-        const CC = () => {
-          var CC;
-          aC(null !== (CC = kC.get(lC)) && void 0 !== CC ? CC : null)
+      return (0, KF.useEffect)((() => {
+        const FF = () => {
+          var FF;
+          oF(null !== (FF = iF.get(pF)) && void 0 !== FF ? FF : null)
         };
-        return QC.add(CC), CC(), () => {
-          QC.delete(CC)
+        return lF.add(FF), FF(), () => {
+          lF.delete(FF)
         }
-      }), [lC]), oC ? (0, vC.createPortal)(DC, oC) : null
+      }), [pF]), HF ? (0, zF.createPortal)(jF, HF) : null
     }
   },
-  35823: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => PC
+  36028: (FF, jF, pF) => {
+    pF.d(jF, {
+      b: () => vF
     });
-    var oC = lC(5590),
-      aC = lC(5593);
+    var HF = pF(5696),
+      oF = pF(5701);
 
-    function PC(CC) {
+    function vF(FF) {
       let {
-        children: DC,
-        showing: lC,
-        globallyUniqueKey: PC,
-        alwaysMountChildren: AC = !1,
-        doGameplayStartStopOnShow: KC = !0,
-        keepsMovement: LC = !1
-      } = CC;
-      return (0, aC.c)(!0, lC, PC, LC), (0, oC.c)(KC, lC), lC || AC ? DC : null
+        children: jF,
+        showing: pF,
+        globallyUniqueKey: vF,
+        alwaysMountChildren: WF = !1,
+        doGameplayStartStopOnShow: tF = !0,
+        keepsMovement: KF = !1
+      } = FF;
+      return (0, oF.b)(!0, pF, vF, KF), (0, HF.d)(tF, pF), pF || WF ? jF : null
     }
   },
-  35967: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => KC,
-      g: () => LC,
-      j: () => vC,
-      k: () => bC,
-      o: () => QC
+  36217: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => KF,
+      f: () => zF,
+      i: () => CF,
+      j: () => qF,
+      m: () => sF
     });
-    var oC = lC(81),
-      aC = lC(4542),
-      PC = lC(3691),
-      AC = lC(29);
-    const KC = 8,
-      LC = "InGameHeaderContainer",
-      vC = "TopRightElements";
+    var HF = pF(51),
+      oF = pF(4608),
+      vF = pF(2355),
+      WF = pF(3681),
+      tF = pF(23);
+    const KF = 8,
+      zF = "InGameHeaderContainer",
+      CF = "TopRightElements";
 
-    function bC(CC) {
-      const [DC] = (0, aC.b)(), [lC, PC] = (0, oC.useState)(!1);
-      return (0, oC.useLayoutEffect)((() => {
-        if (!CC) return;
-        const DC = document.querySelector(`.${LC}`),
-          lC = document.querySelector(`.${vC}`),
-          oC = () => {
-            const oC = CC.getBoundingClientRect(),
-              aC = DC ? DC.getBoundingClientRect().right : 0,
-              AC = lC ? lC.getBoundingClientRect().left : window.innerWidth,
-              LC = oC.left < aC + KC,
-              vC = oC.right > AC - KC;
-            PC(LC || vC)
+    function qF(FF) {
+      const [jF] = (0, oF.c)(), [pF, WF] = (0, HF.useState)(!1);
+      return (0, HF.useLayoutEffect)((() => {
+        if (!FF) return;
+        const jF = document.querySelector(`.${zF}`),
+          pF = document.querySelector(`.${CF}`),
+          HF = () => {
+            const HF = FF.getBoundingClientRect(),
+              oF = jF ? jF.getBoundingClientRect().right : 0,
+              vF = pF ? pF.getBoundingClientRect().left : window.innerWidth,
+              tF = HF.left < oF + KF,
+              zF = HF.right > vF - KF;
+            WF(tF || zF)
           };
-        oC();
-        const aC = new ResizeObserver(oC);
-        return aC.observe(CC), DC && aC.observe(DC), lC && aC.observe(lC), () => {
-          aC.disconnect()
+        HF();
+        const oF = new ResizeObserver(HF);
+        return oF.observe(FF), jF && oF.observe(jF), pF && oF.observe(pF), () => {
+          oF.disconnect()
         }
-      }), [CC, DC]), lC
+      }), [FF, jF]), (0, vF.g)(FF, {
+        placement: pF
+      }), pF
     }
-    const cC = `.InGameUi .${LC}`,
-      hC = [cC, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      kC = 1e3;
+    const gF = `.InGameUi .${zF}`,
+      iF = [gF, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      lF = 1e3;
 
-    function QC(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CC,
-        lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      const [aC, LC] = (0, oC.useState)(null);
-      return (0, oC.useLayoutEffect)((() => {
-        if (!CC) return;
-        const oC = new ResizeObserver((() => {
-          vC()
+    function sF(FF) {
+      let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FF,
+        pF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const [oF, zF] = (0, HF.useState)(null);
+      return (0, HF.useLayoutEffect)((() => {
+        if (!FF) return;
+        const HF = new ResizeObserver((() => {
+          vF()
         }));
-        oC.observe(CC), DC && DC !== CC && oC.observe(DC);
-        let aC = [];
+        HF.observe(FF), jF && jF !== FF && HF.observe(jF);
+        let oF = [];
 
-        function vC() {
-          var PC, AC, vC;
-          const bC = CC.getBoundingClientRect(),
-            kC = function() {
-              const CC = hC.map((CC => document.querySelector(CC))).filter((CC => null !== CC));
-              for (const DC of CC) aC.includes(DC) || oC.observe(DC);
-              for (const DC of aC) CC.includes(DC) || oC.unobserve(DC);
-              return aC = CC, CC
+        function vF() {
+          var vF, WF, tF;
+          const CF = FF.getBoundingClientRect(),
+            qF = function() {
+              const FF = iF.map((FF => document.querySelector(FF))).filter((FF => null !== FF));
+              for (const jF of FF) oF.includes(jF) || HF.observe(jF);
+              for (const jF of oF) FF.includes(jF) || HF.unobserve(jF);
+              return oF = FF, FF
             }(),
-            QC = kC.filter((CC => {
-              const DC = CC.getBoundingClientRect();
-              return DC.width > 0 && DC.height > 0 && bC.left < DC.right + KC && bC.right > DC.left - KC
+            lF = qF.filter((FF => {
+              const jF = FF.getBoundingClientRect();
+              return jF.width > 0 && jF.height > 0 && CF.left < jF.right + KF && CF.right > jF.left - KF
             }));
-          if (0 === QC.length && !lC) return void LC(null);
-          const rC = kC.find((CC => CC.matches(cC))),
-            yC = Math.max(null !== (PC = null === rC || void 0 === rC ? void 0 : rC.getBoundingClientRect().bottom) && void 0 !== PC ? PC : 0, ...QC.map((CC => CC.getBoundingClientRect().bottom))),
-            iC = null !== (AC = null === DC || void 0 === DC || null === (vC = DC.offsetParent) || void 0 === vC ? void 0 : vC.getBoundingClientRect().top) && void 0 !== AC ? AC : 0;
-          LC(Math.ceil(yC + KC / 2) - Math.round(iC))
+          if (0 === lF.length && !pF) return void zF(null);
+          const sF = qF.find((FF => FF.matches(gF))),
+            ZF = Math.max(null !== (vF = null === sF || void 0 === sF ? void 0 : sF.getBoundingClientRect().bottom) && void 0 !== vF ? vF : 0, ...lF.map((FF => FF.getBoundingClientRect().bottom))),
+            yF = null !== (WF = null === jF || void 0 === jF || null === (tF = jF.offsetParent) || void 0 === tF ? void 0 : tF.getBoundingClientRect().top) && void 0 !== WF ? WF : 0;
+          zF(Math.ceil(ZF + KF / 2) - Math.round(yF))
         }
-        const bC = setInterval(vC, kC);
-        vC(), window.addEventListener("resize", vC);
-        const QC = (0, AC.j)(PC.f, vC);
+        const CF = setInterval(vF, lF);
+        vF(), window.addEventListener("resize", vF);
+        const qF = (0, tF.p)(WF.c, vF);
         return () => {
-          oC.disconnect(), clearInterval(bC), window.removeEventListener("resize", vC), QC()
+          HF.disconnect(), clearInterval(CF), window.removeEventListener("resize", vF), qF()
         }
-      }), [CC, DC, lC]), aC
+      }), [FF, jF, pF]), (0, vF.g)(FF, {
+        placement: oF
+      }), oF
     }
   },
-  38770: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC,
-      e: () => aC,
-      i: () => PC
+  39019: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => WF,
+      e: () => oF,
+      h: () => vF
     });
-    var oC = lC(81);
+    var HF = pF(51);
 
-    function aC(CC) {
-      return KC(CC, LC)
+    function oF(FF) {
+      return tF(FF, KF)
     }
 
-    function PC(CC) {
-      return KC(CC, vC)
+    function vF(FF) {
+      return tF(FF, zF)
     }
 
-    function AC(CC) {
-      return `${Math.floor(CC/60)}:${String(CC%60).padStart(2,"0")}`
+    function WF(FF) {
+      return `${Math.floor(FF/60)}:${String(FF%60).padStart(2,"0")}`
     }
 
-    function KC(CC, DC) {
-      const [, lC] = (0, oC.useState)(null);
-      return (0, oC.useEffect)((() => {
-        if (0 === CC) return;
-        const oC = window.setInterval((() => {
-          const oC = DC(CC);
-          lC((DC => (null === DC || void 0 === DC ? void 0 : DC.endsAt) === CC && DC.value === oC ? DC : {
-            endsAt: CC,
-            value: oC
+    function tF(FF, jF) {
+      const [, pF] = (0, HF.useState)(null);
+      return (0, HF.useEffect)((() => {
+        if (0 === FF) return;
+        const HF = window.setInterval((() => {
+          const HF = jF(FF);
+          pF((jF => (null === jF || void 0 === jF ? void 0 : jF.endsAt) === FF && jF.value === HF ? jF : {
+            endsAt: FF,
+            value: HF
           }))
         }), 250);
         return () => {
-          window.clearInterval(oC)
+          window.clearInterval(HF)
         }
-      }), [CC, DC]), DC(CC)
+      }), [FF, jF]), jF(FF)
     }
 
-    function LC(CC) {
-      return (CC - performance.now()) / 1e3
+    function KF(FF) {
+      return (FF - performance.now()) / 1e3
     }
 
-    function vC(CC) {
-      return Math.max(0, Math.ceil(LC(CC)))
+    function zF(FF) {
+      return Math.max(0, Math.ceil(KF(FF)))
     }
   },
-  38808: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => aC
+  39047: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => oF
     });
-    const oC = [{
+    const HF = [{
       maxDist: 30,
       timeBetweenSoftChecks: 1e3,
       softUpdateDist: 2,
@@ -253,148 +258,148 @@ export const modules = {
       hardUpdateDist: 100
     }];
 
-    function aC(CC, DC, lC) {
-      const aC = Math.abs(CC - DC),
-        PC = Date.now() - lC;
-      for (const AC of oC)
-        if (CC < AC.maxDist) return aC >= AC.hardUpdateDist || PC > AC.timeBetweenSoftChecks && aC >= AC.softUpdateDist;
+    function oF(FF, jF, pF) {
+      const oF = Math.abs(FF - jF),
+        vF = Date.now() - pF;
+      for (const WF of HF)
+        if (FF < WF.maxDist) return oF >= WF.hardUpdateDist || vF > WF.timeBetweenSoftChecks && oF >= WF.softUpdateDist;
       return !1
     }
   },
-  10116: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC,
-      g: () => aC
+  10248: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => vF,
+      g: () => oF
     });
-    let oC = null;
-    const aC = function(CC) {
-        const DC = {
-          cycle: CC,
+    let HF = null;
+    const oF = function(FF) {
+        const jF = {
+          cycle: FF,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return oC = DC, () => {
-          oC === DC && (oC = null)
+        return HF = jF, () => {
+          HF === jF && (HF = null)
         }
       },
-      PC = () => {
-        var CC;
-        return null !== (CC = oC) && void 0 !== CC && CC.canCycle() ? oC.cycle : null
+      vF = () => {
+        var FF;
+        return null !== (FF = HF) && void 0 !== FF && FF.canCycle() ? HF.cycle : null
       }
   },
-  40619: (CC, DC, lC) => {
-    function oC(CC, DC, lC) {
-      var oC;
+  40889: (FF, jF, pF) => {
+    function HF(FF, jF, pF) {
+      var HF;
       const {
-        width: aC,
-        height: PC
-      } = lC, AC = null !== (oC = CC.text) && void 0 !== oC ? oC : CC, KC = (AC.x / 100 - .5) * aC, LC = (AC.y / 100 - .5) * PC, vC = aC / 2 - DC.x;
-      if (null !== CC.text && Math.abs(KC) <= vC && LC >= DC.top - PC / 2 && LC <= PC / 2 - DC.bottom) return {
-        x: AC.x,
-        y: AC.y
+        width: oF,
+        height: vF
+      } = pF, WF = null !== (HF = FF.text) && void 0 !== HF ? HF : FF, tF = (WF.x / 100 - .5) * oF, KF = (WF.y / 100 - .5) * vF, zF = oF / 2 - jF.x;
+      if (null !== FF.text && Math.abs(tF) <= zF && KF >= jF.top - vF / 2 && KF <= vF / 2 - jF.bottom) return {
+        x: WF.x,
+        y: WF.y
       };
-      const bC = Math.min(0 === KC ? 1 / 0 : vC / Math.abs(KC), LC > 0 ? (PC / 2 - DC.bottom) / LC : LC < 0 ? (DC.top - PC / 2) / LC : 1 / 0);
-      return !Number.isFinite(bC) || bC < 0 ? {
+      const CF = Math.min(0 === tF ? 1 / 0 : zF / Math.abs(tF), KF > 0 ? (vF / 2 - jF.bottom) / KF : KF < 0 ? (jF.top - vF / 2) / KF : 1 / 0);
+      return !Number.isFinite(CF) || CF < 0 ? {
         x: 50,
         y: 50
       } : {
-        x: 50 + KC * bC / aC * 100,
-        y: 50 + LC * bC / PC * 100
+        x: 50 + tF * CF / oF * 100,
+        y: 50 + KF * CF / vF * 100
       }
     }
-    lC.d(DC, {
-      e: () => oC
+    pF.d(jF, {
+      d: () => HF
     })
   },
-  41628: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => aC
+  41695: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => oF
     });
-    const oC = 1e3;
+    const HF = 1e3;
 
-    function aC(CC, DC) {
-      const lC = performance.now() + CC;
-      return 0 !== DC && Math.abs(lC - DC) < oC ? DC : lC
+    function oF(FF, jF) {
+      const pF = performance.now() + FF;
+      return 0 !== jF && Math.abs(pF - jF) < HF ? jF : pF
     }
   },
-  41632: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => LC
+  41949: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => KF
     });
-    var oC = lC(38808),
-      aC = lC(1312),
-      PC = lC(1386),
-      AC = lC(40568),
-      KC = lC(40619);
-    class LC {
-      constructor(CC, DC) {
-        var lC;
-        this.classes = CC, this.distanceKey = DC, this.markers = new Map, this.refs = new Map, this.viewport = {
+    var HF = pF(39047),
+      oF = pF(1314),
+      vF = pF(1389),
+      WF = pF(40825),
+      tF = pF(40889);
+    class KF {
+      constructor(FF, jF) {
+        var pF;
+        this.classes = FF, this.distanceKey = jF, this.markers = new Map, this.refs = new Map, this.viewport = {
           width: window.innerWidth,
           height: window.innerHeight
-        }, this.render = null, this.uQ = !1, this.aE = () => {
+        }, this.render = null, this.xl = !1, this.RJ = () => {
           this.viewport = {
             width: window.innerWidth,
             height: window.innerHeight
           }
-        }, window.addEventListener("resize", this.aE), null === (lC = window.visualViewport) || void 0 === lC || lC.addEventListener("resize", this.aE)
+        }, window.addEventListener("resize", this.RJ), null === (pF = window.visualViewport) || void 0 === pF || pF.addEventListener("resize", this.RJ)
       }
-      bindMarker(CC) {
-        const DC = this.refs.get(CC);
-        if (DC) return DC;
-        const lC = DC => {
-          var oC;
-          null === (oC = this.markers.get(CC)) || void 0 === oC || oC.stopObserving(), this.markers.delete(CC), DC && !this.uQ ? (this.markers.set(CC, this.mount(DC)), this.refs.set(CC, lC)) : this.refs.delete(CC)
+      bindMarker(FF) {
+        const jF = this.refs.get(FF);
+        if (jF) return jF;
+        const pF = jF => {
+          var HF;
+          null === (HF = this.markers.get(FF)) || void 0 === HF || HF.stopObserving(), this.markers.delete(FF), jF && !this.xl ? (this.markers.set(FF, this.mount(jF)), this.refs.set(FF, pF)) : this.refs.delete(FF)
         };
-        return this.refs.set(CC, lC), lC
+        return this.refs.set(FF, pF), pF
       }
       hasMarkers() {
         return this.markers.size > 0
       }
-      setRender(CC) {
-        this.render = CC
+      setRender(FF) {
+        this.render = FF
       }
-      update(CC, DC, lC, oC, aC) {
-        const PC = this.markers.get(CC);
-        PC && (PC.target ??= [0, 0, 0], PC.target[0] = DC, PC.target[1] = lC, PC.target[2] = oC, this.place(PC), this.TD(PC, aC && Math.hypot(DC - aC[0], lC - aC[1], oC - aC[2])))
+      update(FF, jF, pF, HF, oF) {
+        const vF = this.markers.get(FF);
+        vF && (vF.target ??= [0, 0, 0], vF.target[0] = jF, vF.target[1] = pF, vF.target[2] = HF, this.place(vF), this.Wv(vF, oF && Math.hypot(jF - oF[0], pF - oF[1], HF - oF[2])))
       }
       dispose() {
-        var CC;
-        this.uQ = !0, window.removeEventListener("resize", this.aE), null === (CC = window.visualViewport) || void 0 === CC || CC.removeEventListener("resize", this.aE);
-        for (const DC of this.markers.values()) DC.stopObserving();
+        var FF;
+        this.xl = !0, window.removeEventListener("resize", this.RJ), null === (FF = window.visualViewport) || void 0 === FF || FF.removeEventListener("resize", this.RJ);
+        for (const jF of this.markers.values()) jF.stopObserving();
         this.markers.clear(), this.refs.clear(), this.render = null
       }
-      place(CC) {
+      place(FF) {
         const {
-          render: DC,
-          viewport: lC
+          render: jF,
+          viewport: pF
         } = this;
-        if (!DC || !CC.target) return;
-        const oC = (50 - DC.screenBandPct.y) / 100 * lC.height,
-          aC = {
-            x: CC.halfSize.width + 8,
-            top: CC.halfSize.height + 8,
-            bottom: CC.halfSize.height + CC.labelsBelow + oC
+        if (!jF || !FF.target) return;
+        const HF = (50 - jF.screenBandPct.y) / 100 * pF.height,
+          oF = {
+            x: FF.halfSize.width + 8,
+            top: FF.halfSize.height + 8,
+            bottom: FF.halfSize.height + FF.labelsBelow + HF
           },
-          PC = DC.projectWorldPosToViewport(CC.target),
-          LC = null !== PC && void 0 !== PC ? PC : DC.projectWorldPosToScreenPos(CC.target),
-          vC = (0, KC.e)({
-            x: LC.x,
-            y: LC.y,
-            text: PC
-          }, aC, lC);
-        (0, AC.e)(CC.root, Math.round(100 * vC.x) / 100, Math.round(100 * vC.y) / 100)
+          vF = jF.projectWorldPosToViewport(FF.target),
+          KF = null !== vF && void 0 !== vF ? vF : jF.projectWorldPosToScreenPos(FF.target),
+          zF = (0, tF.d)({
+            x: KF.x,
+            y: KF.y,
+            text: vF
+          }, oF, pF);
+        (0, WF.e)(FF.root, Math.round(100 * zF.x) / 100, Math.round(100 * zF.y) / 100)
       }
-      TD(CC, DC) {
-        if (null === DC) return void(null !== CC.metres && (CC.metres = null, CC.distance.textContent = ""));
-        const lC = Date.now();
-        (null === CC.metres || (0, oC.c)(DC, CC.metres, CC.metresShownAt)) && (CC.metres = Math.round(DC), CC.metresShownAt = lC, CC.distance.textContent = (0, aC.A)(PC.e.get().getCurrentLanguageCode(), this.distanceKey, {
-          distance: String(CC.metres)
+      Wv(FF, jF) {
+        if (null === jF) return void(null !== FF.metres && (FF.metres = null, FF.distance.textContent = ""));
+        const pF = Date.now();
+        (null === FF.metres || (0, HF.d)(jF, FF.metres, FF.metresShownAt)) && (FF.metres = Math.round(jF), FF.metresShownAt = pF, FF.distance.textContent = (0, oF.v)(vF.h.get().getCurrentLanguageCode(), this.distanceKey, {
+          distance: String(FF.metres)
         }))
       }
-      mount(CC) {
-        const DC = {
-            root: CC,
-            distance: CC.querySelector(`.${this.classes.distance}`),
+      mount(FF) {
+        const jF = {
+            root: FF,
+            distance: FF.querySelector(`.${this.classes.distance}`),
             halfSize: {
               width: 0,
               height: 0
@@ -405,36 +410,36 @@ export const modules = {
             metresShownAt: 0,
             stopObserving: () => {}
           },
-          lC = CC.querySelector(`.${this.classes.labels}`),
-          oC = new ResizeObserver((() => {
-            DC.halfSize = {
-              width: Math.max(CC.offsetWidth, lC.offsetWidth) / 2,
-              height: CC.offsetHeight / 2
-            }, DC.labelsBelow = lC.offsetTop + lC.offsetHeight - CC.offsetHeight, this.place(DC)
+          pF = FF.querySelector(`.${this.classes.labels}`),
+          HF = new ResizeObserver((() => {
+            jF.halfSize = {
+              width: Math.max(FF.offsetWidth, pF.offsetWidth) / 2,
+              height: FF.offsetHeight / 2
+            }, jF.labelsBelow = pF.offsetTop + pF.offsetHeight - FF.offsetHeight, this.place(jF)
           }));
-        return oC.observe(CC, {
+        return HF.observe(FF, {
           box: "border-box"
-        }), oC.observe(lC, {
+        }), HF.observe(pF, {
           box: "border-box"
-        }), DC.stopObserving = () => {
-          oC.disconnect()
-        }, DC
+        }), jF.stopObserving = () => {
+          HF.disconnect()
+        }, jF
       }
     }
   },
-  41602: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      default: () => vD
+  41934: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      default: () => Cj
     });
-    const oC = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back"];
-    var aC = lC(81),
-      PC = lC(3597),
-      AC = lC(41611),
-      KC = lC(39094),
-      LC = lC(38783),
-      vC = lC(2004),
-      bC = lC(29);
-    const cC = {
+    const HF = ["skin", "head", "body", "legs", "shoes", "eyebrows", "eyes", "hat", "back", "hands"];
+    var oF = pF(51),
+      vF = pF(3581),
+      WF = pF(41939),
+      tF = pF(39362),
+      KF = pF(39029),
+      zF = pF(2007),
+      CF = pF(23);
+    const qF = {
       M1911: "pistol",
       Deagle: "pistol",
       "Block-19": "pistol",
@@ -460,187 +465,188 @@ export const modules = {
       "Splash Instant Healing Potion": "throwable",
       Snowdash: "throwable"
     };
-    const hC = 32;
+    const gF = 32;
 
-    function kC(CC, DC, lC, oC) {
+    function iF(FF, jF, pF, HF) {
       return {
         tag: "line",
         attrs: {
-          x1: CC,
-          y1: DC,
-          x2: lC,
-          y2: oC,
+          x1: FF,
+          y1: jF,
+          x2: pF,
+          y2: HF,
           "stroke-width": arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 2
         }
       }
     }
 
-    function QC(CC) {
+    function lF(FF) {
       return {
         tag: "circle",
         attrs: {
-          cx: hC,
-          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : hC,
-          r: CC,
+          cx: gF,
+          cy: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gF,
+          r: FF,
           class: "Fill"
         }
       }
     }
 
-    function rC(CC, DC) {
+    function sF(FF, jF) {
       return {
         tag: "path",
         attrs: {
-          d: CC,
-          "stroke-width": DC
+          d: FF,
+          "stroke-width": jF
         }
       }
     }
 
-    function yC(CC, DC, lC) {
+    function ZF(FF, jF, pF) {
       return {
         tag: "circle",
         attrs: {
-          cx: hC,
-          cy: hC,
-          r: CC,
-          "stroke-width": DC,
-          class: lC
+          cx: gF,
+          cy: gF,
+          r: FF,
+          "stroke-width": jF,
+          class: pF
         }
       }
     }
 
-    function iC(CC, DC, lC) {
+    function yF(FF, jF, pF) {
       return {
         tag: "text",
         attrs: {
-          x: CC,
-          y: DC,
+          x: FF,
+          y: jF,
           class: "Fill Label"
         },
-        text: lC
+        text: pF
       }
     }
-    const XC = {
-      pistol: CC => [kC(hC, hC - CC - 5, hC, hC - CC), kC(hC - CC - 5, hC, hC - CC, hC), kC(hC + CC, hC, hC + CC + 5, hC), QC(1.4)],
-      rifle: CC => [kC(hC, hC - CC - 8, hC, hC - CC), kC(hC, hC + CC, hC, hC + CC + 8), kC(hC - CC - 8, hC, hC - CC, hC), kC(hC + CC, hC, hC + CC + 8, hC), QC(1)],
-      smg: CC => {
-        const DC = Math.PI / 2,
-          lC = [];
-        for (let AC = 0; AC < 4; AC++) lC.push((aC = AC * DC + .35, PC = (AC + 1) * DC - .35, rC(`M${hC+(oC=6+CC)*Math.cos(aC)} ${hC+oC*Math.sin(aC)} A${oC} ${oC} 0 0 1 ${hC+oC*Math.cos(PC)} ${hC+oC*Math.sin(PC)}`, 2)));
-        var oC, aC, PC;
-        return [...lC, QC(1.4)]
+    const JF = {
+      pistol: FF => [iF(gF, gF - FF - 5, gF, gF - FF), iF(gF - FF - 5, gF, gF - FF, gF), iF(gF + FF, gF, gF + FF + 5, gF), lF(1.4)],
+      rifle: FF => [iF(gF, gF - FF - 8, gF, gF - FF), iF(gF, gF + FF, gF, gF + FF + 8), iF(gF - FF - 8, gF, gF - FF, gF), iF(gF + FF, gF, gF + FF + 8, gF), lF(1)],
+      smg: FF => {
+        const jF = Math.PI / 2,
+          pF = [];
+        for (let WF = 0; WF < 4; WF++) pF.push((oF = WF * jF + .35, vF = (WF + 1) * jF - .35, sF(`M${gF+(HF=6+FF)*Math.cos(oF)} ${gF+HF*Math.sin(oF)} A${HF} ${HF} 0 0 1 ${gF+HF*Math.cos(vF)} ${gF+HF*Math.sin(vF)}`, 2)));
+        var HF, oF, vF;
+        return [...pF, lF(1.4)]
       },
-      shotgun: CC => [yC(CC, 3, "Ring Outline"), yC(CC, 1.5, "Ring")],
-      marksman: CC => [rC(`M${26-CC/2} ${39+CC/2} L32 33 L${38+CC/2} ${39+CC/2}`, 2), kC(14 - CC, hC, 24 - CC, hC, 1.5), kC(40 + CC, hC, 50 + CC, hC, 1.5), kC(14 - CC, 30, 14 - CC, 34, 1.5), kC(50 + CC, 30, 50 + CC, 34, 1.5)],
-      machineGun: CC => {
-        const DC = 10 + CC,
-          lC = [];
-        for (const [oC, aC] of [
+      shotgun: FF => [ZF(FF, 3, "Ring Outline"), ZF(FF, 1.5, "Ring")],
+      marksman: FF => [sF(`M${26-FF/2} ${39+FF/2} L32 33 L${38+FF/2} ${39+FF/2}`, 2), iF(14 - FF, gF, 24 - FF, gF, 1.5), iF(40 + FF, gF, 50 + FF, gF, 1.5), iF(14 - FF, 30, 14 - FF, 34, 1.5), iF(50 + FF, 30, 50 + FF, 34, 1.5)],
+      machineGun: FF => {
+        const jF = 10 + FF,
+          pF = [];
+        for (const [HF, oF] of [
             [-1, -1],
             [1, -1],
             [-1, 1],
             [1, 1]
-          ]) lC.push(rC(`M${hC+oC*DC} ${hC+aC*(DC-5)} L${hC+oC*DC} ${hC+aC*DC} L${hC+oC*(DC-5)} ${hC+aC*DC}`, 2));
-        return [...lC, kC(hC, 28, hC, 36, 1.5), kC(28, hC, 36, hC, 1.5)]
+          ]) pF.push(sF(`M${gF+HF*jF} ${gF+oF*(jF-5)} L${gF+HF*jF} ${gF+oF*jF} L${gF+HF*(jF-5)} ${gF+oF*jF}`, 2));
+        return [...pF, iF(gF, 28, gF, 36, 1.5), iF(28, gF, 36, gF, 1.5)]
       },
-      launcher: () => [kC(14, 30, 50, 30, 1.5), kC(hC, 24, hC, 52, 1.5), kC(28, 38, 36, 38, 1.5), kC(29, 44, 35, 44, 1.5), kC(30, 50, 34, 50, 1.5), iC(38, 40, "100"), iC(37, 46, "200"), QC(1.4, 30)],
-      melee: () => [rC("M32 26 L38 32 L32 38 L26 32 Z", 1.5), QC(1.2)],
-      throwable: () => [QC(1.6)]
+      launcher: () => [iF(14, 30, 50, 30, 1.5), iF(gF, 24, gF, 52, 1.5), iF(28, 38, 36, 38, 1.5), iF(29, 44, 35, 44, 1.5), iF(30, 50, 34, 50, 1.5), yF(38, 40, "100"), yF(37, 46, "200"), lF(1.4, 30)],
+      melee: () => [sF("M32 26 L38 32 L32 38 L26 32 Z", 1.5), lF(1.2)],
+      throwable: () => [lF(1.6)]
     };
 
-    function RC(CC) {
+    function RF(FF) {
       let {
-        tag: DC,
-        attrs: lC,
-        text: oC
-      } = CC, aC = `<${DC}`;
-      for (const [PC, AC] of Object.entries(lC)) aC += ` ${PC}="${AC}"`;
-      return void 0 === oC ? `${aC}/>` : `${aC}>${oC}</${DC}>`
+        tag: jF,
+        attrs: pF,
+        text: HF
+      } = FF, oF = `<${jF}`;
+      for (const [vF, WF] of Object.entries(pF)) oF += ` ${vF}="${WF}"`;
+      return void 0 === HF ? `${oF}/>` : `${oF}>${HF}</${jF}>`
     }
-    class EC {
-      constructor(CC, DC) {
-        this.api = CC, this.localPlayerId = DC, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = CC => {
-          this.element = CC, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, CC && !this.enabled && (CC.style.display = "none")
+    class DF {
+      constructor(FF, jF) {
+        this.api = FF, this.localPlayerId = jF, this.element = null, this.drawnFamily = null, this.shapes = [], this.drawnGap = 0, this.coneDrawn = !1, this.drawnVisible = null, this.drawnPressed = null, this.shownRadius = 0, this.ownsCrosshair = !1, this.enabled = !0, this.sniperOverlay = !1, this.mouseDown = !1, this.gapPerVh = 0, this.tokens = void 0, this.bindElement = FF => {
+          this.element = FF, this.drawnFamily = null, this.drawnVisible = null, this.drawnPressed = null, FF && !this.enabled && (FF.style.display = "none")
         }, this.measure = () => {
-          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, vC.getRemInPx)()))
-        }, this.tokens = [bC.h.subscribe("aimingOverlay", (CC => {
-          this.sniperOverlay = "sniper" === CC
-        })), bC.h.subscribe("mouseState", (CC => {
+          this.gapPerVh = window.innerHeight / 100 * (64 / (4 * (0, zF.getRemInPx)()))
+        }, this.tokens = [CF.l.subscribe("aimingOverlay", (FF => {
+          this.sniperOverlay = "sniper" === FF
+        })), CF.l.subscribe("mouseState", (FF => {
           let {
-            isDown: DC
-          } = CC;
-          this.mouseDown = DC
+            isDown: jF
+          } = FF;
+          this.mouseDown = jF
         }))], window.addEventListener("resize", this.measure), this.measure()
       }
-      fn(CC) {
-        CC !== this.enabled && (this.enabled = CC, this.drawnVisible = null, CC || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
+      gR(FF) {
+        FF !== this.enabled && (this.enabled = FF, this.drawnVisible = null, FF || (this.setOwnsCrosshair(!1), this.element && (this.element.style.display = "none")))
       }
-      frame(CC, DC) {
-        var lC, oC;
+      frame(FF, jF) {
+        var pF, HF;
         if (!this.enabled) return;
         const {
-          api: aC
-        } = this, PC = aC.isAlive(this.localPlayerId) && null !== (lC = null === (oC = aC.joC(this.localPlayerId)) || void 0 === oC ? void 0 : oC.name) && void 0 !== lC ? lC : null, AC = (KC = PC) && cC[KC] || null;
-        var KC;
-        if (this.setOwnsCrosshair(null !== AC), !this.element) return;
-        const LC = aC.getHeldGunInaccuracy(),
-          vC = null !== LC,
-          bC = null !== AC && !this.sniperOverlay && aC.isCrosshairShown();
-        if (bC !== this.drawnVisible && (this.drawnVisible = bC, this.element.style.display = bC ? "block" : "none"), !bC) return;
-        const hC = vC ? function(CC) {
-            return "launcher" === CC || "melee" === CC || "throwable" === CC ? "none" : "shotgun" === CC ? "cone" : "offset"
-          }(AC) : "none",
-          kC = null !== LC && void 0 !== LC ? LC : 0;
-        "cone" === hC ? this.drawCone(AC, this.coneRadiusVh(kC, DC) * this.gapPerVh, CC) : (this.coneDrawn = !1, this.draw(AC, "none" === hC ? 2 : this.offsetGap(kC)));
-        const QC = !vC && this.mouseDown;
-        QC !== this.drawnPressed && (this.drawnPressed = QC, this.element.classList.toggle("Pressed", QC))
+          api: oF
+        } = this, vF = oF.isAlive(this.localPlayerId) && null !== (pF = null === (HF = oF.cHF(this.localPlayerId)) || void 0 === HF ? void 0 : HF.name) && void 0 !== pF ? pF : null, WF = (tF = vF) && qF[tF] || null;
+        var tF;
+        if (this.setOwnsCrosshair(null !== WF), !this.element) return;
+        const KF = oF.getHeldGunInaccuracy(),
+          zF = null !== KF,
+          CF = null !== WF && !this.sniperOverlay && oF.isCrosshairShown();
+        if (CF !== this.drawnVisible && (this.drawnVisible = CF, this.element.style.display = CF ? "block" : "none"), !CF) return;
+        const gF = zF ? function(FF) {
+            return "launcher" === FF || "melee" === FF || "throwable" === FF ? "none" : "shotgun" === FF ? "cone" : "offset"
+          }(WF) : "none",
+          iF = null !== KF && void 0 !== KF ? KF : 0;
+        "cone" === gF ? this.drawCone(WF, this.coneRadiusVh(iF, jF) * this.gapPerVh, FF) : (this.coneDrawn = !1, this.draw(WF, "none" === gF ? 2 : this.offsetGap(iF)));
+        const lF = !zF && this.mouseDown;
+        lF !== this.drawnPressed && (this.drawnPressed = lF, this.element.classList.toggle("Pressed", lF))
       }
       dispose() {
-        for (const CC of this.tokens) bC.h.unsubscribe(CC);
+        for (const FF of this.tokens) CF.l.unsubscribe(FF);
         window.removeEventListener("resize", this.measure), this.setOwnsCrosshair(!1)
       }
-      draw(CC, DC) {
-        var lC, oC;
-        CC !== this.drawnFamily ? (this.drawnFamily = CC, this.drawnGap = DC, this.element.innerHTML = function(CC, DC) {
-          return `<svg viewBox="0 0 64 64">${XC[CC](DC).map(RC).join("")}</svg>`
-        }(CC, DC), this.shapes = Array.from(null !== (lC = null === (oC = this.element.firstElementChild) || void 0 === oC ? void 0 : oC.children) && void 0 !== lC ? lC : [])) : DC !== this.drawnGap && (this.drawnGap = DC, function(CC, DC, lC) {
-          const oC = XC[DC](lC);
-          for (let aC = 0; aC < oC.length; aC++)
-            for (const [DC, lC] of Object.entries(oC[aC].attrs)) {
-              const oC = String(lC);
-              CC[aC].getAttribute(DC) !== oC && CC[aC].setAttribute(DC, oC)
+      draw(FF, jF) {
+        var pF, HF;
+        FF !== this.drawnFamily ? (this.drawnFamily = FF, this.drawnGap = jF, this.element.innerHTML = function(FF, jF) {
+          return `<svg viewBox="0 0 64 64">${JF[FF](jF).map(RF).join("")}</svg>`
+        }(FF, jF), this.shapes = Array.from(null !== (pF = null === (HF = this.element.firstElementChild) || void 0 === HF ? void 0 : HF.children) && void 0 !== pF ? pF : [])) : jF !== this.drawnGap && (this.drawnGap = jF, function(FF, jF, pF) {
+          const HF = JF[jF](pF);
+          for (let oF = 0; oF < HF.length; oF++)
+            for (const [jF, pF] of Object.entries(HF[oF].attrs)) {
+              const HF = String(pF);
+              FF[oF].getAttribute(jF) !== HF && FF[oF].setAttribute(jF, HF)
             }
-        }(this.shapes, CC, DC))
+        }(this.shapes, FF, jF))
       }
-      drawCone(CC, DC, lC) {
-        CC === this.drawnFamily && this.coneDrawn ? this.shownRadius += (DC - this.shownRadius) * (1 - Math.exp(-lC / 80)) : this.shownRadius = DC, this.coneDrawn = !0, this.draw(CC, Math.round(4 * this.shownRadius) / 4)
+      drawCone(FF, jF, pF) {
+        FF === this.drawnFamily && this.coneDrawn ? this.shownRadius += (jF - this.shownRadius) * (1 - Math.exp(-pF / 80)) : this.shownRadius = jF, this.coneDrawn = !0, this.draw(FF, Math.round(4 * this.shownRadius) / 4)
       }
-      coneRadiusVh(CC, DC) {
-        if (!(DC > 0)) return 1;
-        const lC = CC * KC.l / 2;
-        return Math.max(50 * Math.tan(lC) / DC, 1)
+      coneRadiusVh(FF, jF) {
+        if (!(jF > 0)) return 1;
+        const pF = FF * tF.g / 2;
+        return Math.max(50 * Math.tan(pF) / jF, 1)
       }
-      offsetGap(CC) {
-        const DC = 2 + ((0, LC.h)(CC) - 1) * this.gapPerVh;
-        return Math.min(24, Math.round(2 * DC) / 2)
+      offsetGap(FF) {
+        const jF = 2 + ((0, KF.h)(FF) - 1) * this.gapPerVh;
+        return Math.min(24, Math.round(2 * jF) / 2)
       }
-      setOwnsCrosshair(CC) {
-        CC !== this.ownsCrosshair && (this.ownsCrosshair = CC, document.body.classList.toggle("FrontlineCustomCrosshair", CC))
+      setOwnsCrosshair(FF) {
+        FF !== this.ownsCrosshair && (this.ownsCrosshair = FF, document.body.classList.toggle("FrontlineCustomCrosshair", FF))
       }
     }
-    var xC = lC(1214),
-      nC = lC.n(xC),
-      wC = lC(38756),
-      uC = lC(35967),
-      jC = lC(1312),
-      SC = lC(1692),
-      BC = lC(38770),
-      sC = lC(41620),
-      ZC = lC(41628);
-    const UC = "frontlineHudChanged",
-      TC = "frontlineScoreboardChanged";
-    class dC {
+    var hF = pF(1233),
+      bF = pF.n(hF),
+      OF = pF(38984),
+      YF = pF(36217),
+      XF = pF(2355),
+      QF = pF(1314),
+      mF = pF(1659),
+      IF = pF(39019),
+      MF = pF(41943),
+      TF = pF(41695);
+    const LF = "frontlineHudChanged",
+      xF = "frontlineScoreboardChanged";
+    class fF {
       constructor() {
         this.wire = ["none"], this.scoreboard = {
           wire: ["none"],
@@ -653,85 +659,85 @@ export const modules = {
       getScoreboard() {
         return this.scoreboard
       }
-      nc(CC) {
-        this.wire = CC, bC.h.zb(UC, CC, !0)
+      Qq(FF) {
+        this.wire = FF, CF.l.Hq(LF, FF, !0)
       }
-      receiveScoreboard(CC) {
-        const DC = "scoreboard" === CC[0] ? (0, ZC.c)(CC[5], this.scoreboard.endsAt) : 0;
+      receiveScoreboard(FF) {
+        const jF = "scoreboard" === FF[0] ? (0, TF.c)(FF[5], this.scoreboard.endsAt) : 0;
         this.scoreboard = {
-          wire: CC,
-          endsAt: DC
-        }, bC.h.zb(TC, this.scoreboard, !0)
+          wire: FF,
+          endsAt: jF
+        }, CF.l.Hq(xF, this.scoreboard, !0)
       }
     }
-    var MC = lC(1431);
-    const IC = {
+    var aF = pF(1429);
+    const VF = {
       Red: "frontlineHud:teamRed",
       Blue: "frontlineHud:teamBlue"
     };
 
-    function eC(CC) {
+    function EF(FF) {
       let {
-        className: DC,
-        point: lC
-      } = CC;
-      const [oC, aC, PC, AC, KC, LC] = lC;
-      return (0, MC.jsxs)("div", {
-        className: nC()(DC, `Owner-${aC||"None"}`, `Leader-${AC||"None"}`, {
-          Contested: KC,
-          Here: LC
+        className: jF,
+        point: pF
+      } = FF;
+      const [HF, oF, vF, WF, tF, KF] = pF;
+      return (0, aF.jsxs)("div", {
+        className: bF()(jF, `Owner-${oF||"None"}`, `Leader-${WF||"None"}`, {
+          Contested: tF,
+          Here: KF
         }),
-        children: [(0, MC.jsx)("span", {
+        children: [(0, aF.jsx)("span", {
           className: "FrontlinePointLetter",
-          children: oC
-        }), (0, MC.jsx)("i", {
+          children: HF
+        }), (0, aF.jsx)("i", {
           className: "FrontlinePointFill",
           style: {
-            width: `${PC}%`
+            width: `${vF}%`
           }
         })]
       })
     }
-    const qC = (0, aC.memo)((function(CC) {
+    const dF = (0, oF.memo)((function(FF) {
         let {
-          points: DC,
-          markers: lC
-        } = CC;
+          points: jF,
+          markers: pF
+        } = FF;
         const {
-          t: oC
-        } = (0, jC.E)();
-        return DC ? (0, MC.jsx)("div", {
+          t: HF
+        } = (0, QF.C)();
+        return jF ? (0, aF.jsx)("div", {
           className: "FrontlinePointMarkers",
-          children: DC.map((CC => {
-            const [DC, , , , , , , aC] = CC;
-            return (0, MC.jsxs)("div", {
-              ref: lC.points.bindMarker(DC),
+          children: jF.map((FF => {
+            const [jF, , , , , , , oF] = FF;
+            return (0, aF.jsxs)("div", {
+              ref: pF.points.bindMarker(jF),
               className: "FrontlinePointMarker",
-              children: [(0, MC.jsx)(eC, {
+              children: [(0, aF.jsx)(EF, {
                 className: "FrontlinePointMarkerTile",
-                point: CC
-              }), (0, MC.jsxs)("div", {
+                point: FF
+              }), (0, aF.jsxs)("div", {
                 className: "FrontlinePointMarkerLabels",
-                children: [aC && (0, MC.jsx)("span", {
-                  className: nC()("FrontlinePointMarkerHomeTurf", `Team-${aC}`),
-                  children: oC("frontlineHud:homeTurf", {
-                    team: oC(IC[aC])
+                children: [oF && (0, aF.jsx)("span", {
+                  className: bF()("FrontlinePointMarkerHomeTurf", `Team-${oF}`),
+                  children: HF("frontlineHud:homeTurf", {
+                    team: HF(VF[oF])
                   })
-                }), (0, MC.jsx)("span", {
+                }), (0, aF.jsx)("span", {
                   className: "FrontlinePointMarkerDistance"
                 })]
               })]
-            }, DC)
+            }, jF)
           }))
         }) : null
       })),
-      tC = {
+      nF = {
         capturing: "frontlineHud:capturing",
         contesting: "frontlineHud:contesting",
         defending: "frontlineHud:defending",
         captured: "frontlineHud:captured"
       },
-      FC = {
+      BF = {
         captured: "frontlineHud:capturedTag",
         lost: "frontlineHud:lostTag",
         milestone: "frontlineHud:milestoneTag",
@@ -739,252 +745,255 @@ export const modules = {
         reinforcements: "frontlineHud:reinforcementsTag"
       };
 
-    function JC(CC) {
+    function AF(FF) {
       let {
-        hud: DC,
-        crosshair: lC,
-        damage: oC,
-        markers: aC
-      } = CC;
-      const PC = (0, SC.k)(UC, DC.getWire()),
-        AC = (0, SC.k)(TC, DC.getScoreboard());
-      return (0, MC.jsxs)(MC.Fragment, {
-        children: [(0, MC.jsx)(sC.c, {
-          controller: oC
-        }), (0, MC.jsx)(qC, {
-          points: "scoreboard" === AC.wire[0] ? AC.wire[6] : null,
-          markers: aC
-        }), (0, MC.jsx)(VC, {
-          view: AC
-        }), (0, MC.jsx)("div", {
+        hud: jF,
+        crosshair: pF,
+        damage: HF,
+        markers: oF
+      } = FF;
+      const vF = (0, mF.j)(LF, jF.getWire()),
+        WF = (0, mF.j)(xF, jF.getScoreboard());
+      return (0, aF.jsxs)(aF.Fragment, {
+        children: [(0, aF.jsx)(MF.d, {
+          controller: HF
+        }), (0, aF.jsx)(dF, {
+          points: "scoreboard" === WF.wire[0] ? WF.wire[6] : null,
+          markers: oF
+        }), (0, aF.jsx)(eF, {
+          view: WF
+        }), (0, aF.jsx)("div", {
           className: "FrontlineReticle",
-          ref: lC.bindElement
-        }), (0, MC.jsx)(wC.f, {
-          children: (0, MC.jsx)(OC, {
-            wire: PC
+          ref: pF.bindElement
+        }), (0, aF.jsx)(OF.h, {
+          children: (0, aF.jsx)(UF, {
+            wire: vF
           })
         })]
       })
     }
-    const OC = (0, aC.memo)((function(CC) {
+    const UF = (0, oF.memo)((function(FF) {
         let {
-          wire: DC
-        } = CC;
+          wire: jF
+        } = FF;
         const {
-          t: lC
-        } = (0, jC.E)();
-        if ("capture" === DC[0]) {
-          const [, CC, oC, aC, PC, AC, KC] = DC, LC = Math.round(aC / 100 * 24);
-          return (0, MC.jsxs)("div", {
-            className: nC()("FrontlinePlate", `Status-${oC}`, `Leader-${PC||"None"}`),
-            children: [(0, MC.jsx)(fC, {}), (0, MC.jsxs)("div", {
+          t: pF
+        } = (0, QF.C)();
+        if ("capture" === jF[0]) {
+          const [, FF, HF, oF, vF, WF, tF] = jF, KF = Math.round(oF / 100 * 24);
+          return (0, aF.jsxs)("div", {
+            className: bF()("FrontlinePlate", `Status-${HF}`, `Leader-${vF||"None"}`),
+            children: [(0, aF.jsx)(cF, {}), (0, aF.jsxs)("div", {
               className: "FrontlinePlateRow",
-              children: [(0, MC.jsx)("span", {
+              children: [(0, aF.jsx)("span", {
                 className: "FrontlineObjective",
-                children: CC
-              }), (0, MC.jsxs)("div", {
+                children: FF
+              }), (0, aF.jsxs)("div", {
                 className: "FrontlinePlateMiddle",
-                children: [(0, MC.jsx)("div", {
+                children: [(0, aF.jsx)("div", {
                   className: "FrontlinePlateMeta",
-                  children: lC("frontlineHud:objective", {
-                    point: CC,
-                    friendly: AC,
-                    enemy: KC
+                  children: pF("frontlineHud:objective", {
+                    point: FF,
+                    friendly: WF,
+                    enemy: tF
                   })
-                }), (0, MC.jsx)("div", {
+                }), (0, aF.jsx)("div", {
                   className: "FrontlinePlateStatus",
-                  children: lC(tC[oC])
+                  children: pF(nF[HF])
                 })]
-              }), (0, MC.jsxs)("span", {
+              }), (0, aF.jsxs)("span", {
                 className: "FrontlinePercent",
-                children: [String(aC).padStart(3, "0"), (0, MC.jsx)("small", {
+                children: [String(oF).padStart(3, "0"), (0, aF.jsx)("small", {
                   children: "%"
                 })]
               })]
-            }), (0, MC.jsx)(WC, {
+            }), (0, aF.jsx)(SF, {
               segments: 24,
-              lit: LC
+              lit: KF
             })]
           })
         }
-        if ("alert" === DC[0]) {
-          const [, CC, oC, aC] = DC;
-          return (0, MC.jsxs)("div", {
-            className: nC()("FrontlinePlate", "FrontlineAlert", `Tone-${aC}`),
-            children: [(0, MC.jsx)(fC, {}), (0, MC.jsx)("div", {
+        if ("alert" === jF[0]) {
+          const [, FF, HF, oF] = jF;
+          return (0, aF.jsxs)("div", {
+            className: bF()("FrontlinePlate", "FrontlineAlert", `Tone-${oF}`),
+            children: [(0, aF.jsx)(cF, {}), (0, aF.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: lC(FC[CC])
-            }), (0, MC.jsx)("div", {
+              children: pF(BF[FF])
+            }), (0, aF.jsx)("div", {
               className: "FrontlinePlateStatus",
-              children: oC
+              children: HF
             })]
           })
         }
         return null
       })),
-      VC = (0, aC.memo)((function(CC) {
+      eF = (0, oF.memo)((function(FF) {
         let {
-          view: DC
-        } = CC;
+          view: jF
+        } = FF;
         const {
-          t: lC
-        } = (0, jC.E)(), oC = (0, aC.useRef)(null), PC = function(CC, DC) {
-          const [lC, oC] = (0, aC.useState)(!1);
-          return (0, aC.useLayoutEffect)((() => {
-            const DC = CC.current;
-            if (!DC) return;
-            const lC = document.querySelector(`.${uC.g}`),
-              aC = document.querySelector(`.${uC.j}`),
-              PC = () => {
-                var CC;
-                const PC = DC.querySelector(".FrontlineTeamTrack"),
-                  AC = (0, vC.getRemInPx)(),
-                  KC = DC.getBoundingClientRect().width - 2 * (null !== (CC = null === PC || void 0 === PC ? void 0 : PC.getBoundingClientRect().width) && void 0 !== CC ? CC : 0),
-                  LC = window.innerWidth / 2,
-                  bC = lC ? lC.getBoundingClientRect().right : 0,
-                  cC = aC ? aC.getBoundingClientRect().left : window.innerWidth,
-                  hC = Math.min(LC - bC, cC - LC) - uC.e - KC / 2,
-                  kC = hC < 6 * AC,
-                  QC = kC ? (window.innerWidth - KC) / 2 - uC.e : hC;
-                DC.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(QC,14*AC)))}px`), oC(kC)
+          t: pF
+        } = (0, QF.C)(), HF = (0, oF.useRef)(null), vF = function(FF, jF) {
+          const [pF, HF] = (0, oF.useState)(!1);
+          return (0, oF.useLayoutEffect)((() => {
+            const jF = FF.current;
+            if (!jF) return;
+            const pF = document.querySelector(`.${YF.f}`),
+              oF = document.querySelector(`.${YF.i}`),
+              vF = () => {
+                var FF;
+                const vF = jF.querySelector(".FrontlineTeamTrack"),
+                  WF = (0, zF.getRemInPx)(),
+                  tF = jF.getBoundingClientRect().width - 2 * (null !== (FF = null === vF || void 0 === vF ? void 0 : vF.getBoundingClientRect().width) && void 0 !== FF ? FF : 0),
+                  KF = window.innerWidth / 2,
+                  CF = pF ? pF.getBoundingClientRect().right : 0,
+                  qF = oF ? oF.getBoundingClientRect().left : window.innerWidth,
+                  gF = Math.min(KF - CF, qF - KF) - YF.d - tF / 2,
+                  iF = gF < 6 * WF,
+                  lF = iF ? (window.innerWidth - tF) / 2 - YF.d : gF;
+                jF.style.setProperty("--frontlineTrackWidth", `${Math.max(0,Math.floor(Math.min(lF,14*WF)))}px`), HF(iF)
               };
-            PC();
-            const AC = new ResizeObserver(PC);
-            for (const CC of [DC, lC, aC]) CC && AC.observe(CC);
-            return window.addEventListener("resize", PC), () => {
-              AC.disconnect(), window.removeEventListener("resize", PC)
+            vF();
+            const WF = new ResizeObserver(vF);
+            for (const FF of [jF, pF, oF]) FF && WF.observe(FF);
+            return window.addEventListener("resize", vF), () => {
+              WF.disconnect(), window.removeEventListener("resize", vF)
             }
-          }), [CC, DC]), lC
-        }(oC, "scoreboard" === DC.wire[0]);
-        if ("scoreboard" !== DC.wire[0]) return null;
-        const [, AC, KC, LC, bC, , cC] = DC.wire, hC = "Red" === AC ? "Blue" : "Red";
-        return (0, MC.jsxs)("div", {
-          className: nC()("FrontlineScoreboardContainer", {
-            Below: PC
+          }), [FF, jF]), pF
+        }(HF, "scoreboard" === jF.wire[0]), [WF, tF] = (0, oF.useState)(null);
+        if ((0, XF.g)(WF, {
+            placement: vF
+          }), "scoreboard" !== jF.wire[0]) return null;
+        const [, KF, CF, qF, gF, , iF] = jF.wire, lF = "Red" === KF ? "Blue" : "Red";
+        return (0, aF.jsxs)("div", {
+          ref: tF,
+          className: bF()("FrontlineScoreboardContainer", {
+            Below: vF
           }),
-          children: [(0, MC.jsxs)("div", {
-            ref: oC,
+          children: [(0, aF.jsxs)("div", {
+            ref: HF,
             className: "FrontlineScoreboard",
-            children: [(0, MC.jsx)(fC, {}), (0, MC.jsx)(HC, {
-              team: AC,
-              tickets: KC,
-              goal: bC,
+            children: [(0, aF.jsx)(cF, {}), (0, aF.jsx)(GF, {
+              team: KF,
+              tickets: CF,
+              goal: gF,
               side: "Friendly"
-            }), (0, MC.jsx)("div", {
+            }), (0, aF.jsx)("div", {
               className: "FrontlinePoints",
-              children: cC.map((CC => (0, MC.jsx)(eC, {
+              children: iF.map((FF => (0, aF.jsx)(EF, {
                 className: "FrontlinePoint",
-                point: CC
-              }, CC[0])))
-            }), (0, MC.jsx)(HC, {
-              team: hC,
-              tickets: LC,
-              goal: bC,
+                point: FF
+              }, FF[0])))
+            }), (0, aF.jsx)(GF, {
+              team: lF,
+              tickets: qF,
+              goal: gF,
               side: "Enemy"
             })]
-          }), (0, MC.jsxs)("div", {
+          }), (0, aF.jsxs)("div", {
             className: "FrontlineClockTab",
-            children: [(0, MC.jsx)(mC, {
-              endsAt: DC.endsAt
-            }), (0, MC.jsx)("div", {
+            children: [(0, aF.jsx)(wF, {
+              endsAt: jF.endsAt
+            }), (0, aF.jsx)("div", {
               className: "FrontlinePlateMeta",
-              children: lC("frontlineHud:ticketGoal", {
-                goal: bC
+              children: pF("frontlineHud:ticketGoal", {
+                goal: gF
               })
             })]
           })]
         })
       }));
 
-    function HC(CC) {
+    function GF(FF) {
       let {
-        team: DC,
-        tickets: lC,
-        goal: oC,
-        side: aC
-      } = CC;
+        team: jF,
+        tickets: pF,
+        goal: HF,
+        side: oF
+      } = FF;
       const {
-        t: PC
-      } = (0, jC.E)(), AC = String(lC).padStart(3, "0"), KC = AC.search(/[1-9]/), LC = -1 === KC ? AC : AC.slice(0, KC), vC = Math.min(20, Math.floor(lC / oC * 20));
-      return (0, MC.jsxs)("div", {
-        className: nC()("FrontlineTeamScore", aC, `Team-${DC}`),
-        children: [(0, MC.jsxs)("div", {
+        t: vF
+      } = (0, QF.C)(), WF = String(pF).padStart(3, "0"), tF = WF.search(/[1-9]/), KF = -1 === tF ? WF : WF.slice(0, tF), zF = Math.min(20, Math.floor(pF / HF * 20));
+      return (0, aF.jsxs)("div", {
+        className: bF()("FrontlineTeamScore", oF, `Team-${jF}`),
+        children: [(0, aF.jsxs)("div", {
           className: "FrontlineTickets",
-          children: [(0, MC.jsx)("span", {
+          children: [(0, aF.jsx)("span", {
             className: "Lead",
-            children: LC
-          }), -1 !== KC && AC.slice(KC)]
-        }), (0, MC.jsxs)("div", {
+            children: KF
+          }), -1 !== tF && WF.slice(tF)]
+        }), (0, aF.jsxs)("div", {
           className: "FrontlineTeamTrack",
-          children: [(0, MC.jsx)("div", {
+          children: [(0, aF.jsx)("div", {
             className: "FrontlinePlateMeta",
-            children: PC(IC[DC])
-          }), (0, MC.jsx)(WC, {
+            children: vF(VF[jF])
+          }), (0, aF.jsx)(SF, {
             segments: 20,
-            lit: vC
+            lit: zF
           })]
         })]
       })
     }
 
-    function WC(CC) {
+    function SF(FF) {
       let {
-        segments: DC,
-        lit: lC
-      } = CC;
-      return (0, MC.jsx)("div", {
+        segments: jF,
+        lit: pF
+      } = FF;
+      return (0, aF.jsx)("div", {
         className: "FrontlineBar",
         children: Array.from({
-          length: DC
-        }, ((CC, DC) => (0, MC.jsx)("i", {
-          className: nC()({
-            Lit: DC < lC
+          length: jF
+        }, ((FF, jF) => (0, aF.jsx)("i", {
+          className: bF()({
+            Lit: jF < pF
           })
-        }, DC)))
+        }, jF)))
       })
     }
 
-    function mC(CC) {
+    function wF(FF) {
       let {
-        endsAt: DC
-      } = CC;
-      const lC = (0, BC.i)(DC);
-      return (0, MC.jsx)("div", {
-        className: nC()("FrontlineClock", {
-          Urgent: lC <= 60
+        endsAt: jF
+      } = FF;
+      const pF = (0, IF.h)(jF);
+      return (0, aF.jsx)("div", {
+        className: bF()("FrontlineClock", {
+          Urgent: pF <= 60
         }),
-        children: (0, BC.d)(lC)
+        children: (0, IF.c)(pF)
       })
     }
 
-    function fC() {
-      return (0, MC.jsxs)(MC.Fragment, {
-        children: [(0, MC.jsx)("i", {
+    function cF() {
+      return (0, aF.jsxs)(aF.Fragment, {
+        children: [(0, aF.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, MC.jsx)("i", {
+        }), (0, aF.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
         })]
       })
     }
-    var GC = lC(41632);
-    class gC {
-      constructor(CC) {
-        this.hud = CC, this.points = new GC.b({
+    var uF = pF(41949);
+    class rF {
+      constructor(FF) {
+        this.hud = FF, this.points = new uF.e({
           labels: "FrontlinePointMarkerLabels",
           distance: "FrontlinePointMarkerDistance"
         }, "frontlineHud:markerDistance")
       }
-      frame(CC, DC) {
-        this.points.setRender(CC);
-        const lC = this.hud.getScoreboard().wire;
-        if ("scoreboard" === lC[0] && this.points.hasMarkers())
-          for (const [oC, , , , , , aC] of lC[6]) aC && this.points.update(oC, aC[0], aC[1] + 2.5, aC[2], DC)
+      frame(FF, jF) {
+        this.points.setRender(FF);
+        const pF = this.hud.getScoreboard().wire;
+        if ("scoreboard" === pF[0] && this.points.hasMarkers())
+          for (const [HF, , , , , , oF] of pF[6]) oF && this.points.update(HF, oF[0], oF[1] + 2.5, oF[2], jF)
       }
     }
-    var zC = lC(7645),
-      YC = lC(3907);
-    const NC = "frontlineRoundEndChanged";
-    class pC {
+    var kF = pF(7730),
+      PF = pF(3873);
+    const NF = "frontlineRoundEndChanged";
+    class Fj {
       constructor() {
         this.view = {
           wire: ["none"],
@@ -995,351 +1004,351 @@ export const modules = {
       getView() {
         return this.view
       }
-      nc(CC) {
-        const DC = "roundEnd" === CC[0] ? performance.now() + CC[5] : 0;
+      Qq(FF) {
+        const jF = "roundEnd" === FF[0] ? performance.now() + FF[5] : 0;
         this.view = {
-          wire: CC,
+          wire: FF,
           key: this.view.key + 1,
-          endsAt: DC
-        }, bC.h.zb(NC, this.view, !0)
+          endsAt: jF
+        }, CF.l.Hq(NF, this.view, !0)
       }
     }
-    var CD = lC(3353);
-    const DD = (0, aC.lazy)((() => (0, YC.e)(Promise.all([lC.e(274), lC.e(232)]).then((() => lC(54636))), (CC => CC.FrontlineMvpLineup)))),
-      lD = [4800, 4e3, 3200],
-      oD = [1, 0, 2],
-      aD = {
+    var jj = pF(3290);
+    const pj = (0, oF.lazy)((() => (0, PF.c)(Promise.all([pF.e(280), pF.e(241)]).then((() => pF(55162))), (FF => FF.FrontlineMvpLineup)))),
+      Hj = [4800, 4e3, 3200],
+      oj = [1, 0, 2],
+      vj = {
         victory: "frontlineRoundEnd:victory",
         defeat: "frontlineRoundEnd:defeat",
         draw: "frontlineRoundEnd:draw"
       },
-      PD = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
+      Wj = ["frontlineRoundEnd:mvp", "frontlineRoundEnd:second", "frontlineRoundEnd:third"];
 
-    function AD(CC) {
+    function tj(FF) {
       let {
-        controller: DC
-      } = CC;
-      const lC = (0, SC.k)(NC, DC.getView()),
-        oC = (0, BC.e)(lC.endsAt);
-      return "roundEnd" !== lC.wire[0] || 1e3 * oC < -2e3 ? null : (0, MC.jsx)(KD, {
-        wire: lC.wire,
-        secondsLeft: Math.max(0, Math.ceil(oC))
-      }, lC.key)
+        controller: jF
+      } = FF;
+      const pF = (0, mF.j)(NF, jF.getView()),
+        HF = (0, IF.e)(pF.endsAt);
+      return "roundEnd" !== pF.wire[0] || 1e3 * HF < -2e3 ? null : (0, aF.jsx)(Kj, {
+        wire: pF.wire,
+        secondsLeft: Math.max(0, Math.ceil(HF))
+      }, pF.key)
     }
-    const KD = (0, aC.memo)((function(CC) {
+    const Kj = (0, oF.memo)((function(FF) {
       let {
-        wire: DC,
-        secondsLeft: lC
-      } = CC;
+        wire: jF,
+        secondsLeft: pF
+      } = FF;
       const {
-        t: PC
-      } = (0, jC.E)();
-      (0, aC.useEffect)((() => (0, CD.g)()), []);
-      const [, AC, KC, LC, vC, , bC, cC] = DC, hC = (0, aC.useMemo)((() => oD.filter((CC => CC < cC.length))), [cC]), kC = (0, aC.useMemo)((() => hC.map((CC => {
-        const [, , , , , DC, lC] = cC[CC];
+        t: vF
+      } = (0, QF.C)();
+      (0, oF.useEffect)((() => (0, jj.f)()), []);
+      const [, WF, tF, KF, zF, , CF, qF] = jF, gF = (0, oF.useMemo)((() => oj.filter((FF => FF < qF.length))), [qF]), iF = (0, oF.useMemo)((() => gF.map((FF => {
+        const [, , , , , jF, pF] = qF[FF];
         return {
-          cosmetics: oC.map(((CC, lC) => [CC, DC[lC]])),
-          size: 0 === CC ? 1.15 : .85,
+          cosmetics: HF.map(((FF, pF) => [FF, jF[pF]])),
+          size: 0 === FF ? 1.15 : .85,
           heldGun: {
-            name: lC,
-            aimed: 0 === CC
+            name: pF,
+            aimed: 0 === FF
           },
-          showAfterMs: lD[CC]
+          showAfterMs: Hj[FF]
         }
-      }))), [cC, hC]);
-      return (0, MC.jsxs)("div", {
-        className: nC()("FrontlineRoundEnd", `Result-${AC}`),
+      }))), [qF, gF]);
+      return (0, aF.jsxs)("div", {
+        className: bF()("FrontlineRoundEnd", `Result-${WF}`),
         style: {
           "--titleRiseMs": "2600ms"
         },
-        children: [(0, MC.jsx)("div", {
+        children: [(0, aF.jsx)("div", {
           className: "FrontlineRoundEndVeil"
-        }), (0, MC.jsxs)("div", {
+        }), (0, aF.jsxs)("div", {
           className: "FrontlineRoundEndTitle",
-          children: [(0, MC.jsxs)("div", {
+          children: [(0, aF.jsxs)("div", {
             className: "FrontlineRoundEndResult",
-            children: [(0, MC.jsx)("i", {
+            children: [(0, aF.jsx)("i", {
               className: "FrontlineBracket TopLeft"
-            }), (0, MC.jsx)("i", {
+            }), (0, aF.jsx)("i", {
               className: "FrontlineBracket BottomRight"
-            }), (QC = PC(aD[AC]), /\p{Script=Arabic}/u.test(QC) ? [QC] : (0, zC.b)(QC)).map(((CC, DC) => (0, MC.jsx)("span", {
+            }), (lF = vF(vj[WF]), /\p{Script=Arabic}/u.test(lF) ? [lF] : (0, kF.e)(lF)).map(((FF, jF) => (0, aF.jsx)("span", {
               style: {
-                "--letter": DC
+                "--letter": jF
               },
-              children: CC
-            }, DC)))]
-          }), (0, MC.jsxs)("div", {
+              children: FF
+            }, jF)))]
+          }), (0, aF.jsxs)("div", {
             className: "FrontlineRoundEndScore",
-            children: [KC && "victory" === AC && (0, MC.jsx)("span", {
+            children: [tF && "victory" === WF && (0, aF.jsx)("span", {
               className: "FrontlineRoundEndComeback",
-              children: PC("frontlineRoundEnd:comeback")
-            }), (0, MC.jsxs)("span", {
+              children: vF("frontlineRoundEnd:comeback")
+            }), (0, aF.jsxs)("span", {
               className: "FrontlineRoundEndTickets",
-              children: [(0, MC.jsx)("b", {
+              children: [(0, aF.jsx)("b", {
                 className: "Friendly",
-                children: LC
-              }), " \u2013 ", (0, MC.jsx)("b", {
+                children: KF
+              }), " \u2013 ", (0, aF.jsx)("b", {
                 className: "Enemy",
-                children: vC
+                children: zF
               })]
             })]
           })]
-        }), hC.length > 0 && (0, MC.jsxs)("div", {
+        }), gF.length > 0 && (0, aF.jsxs)("div", {
           className: "FrontlineRoundEndMvps",
           style: {
-            "--columns": hC.length
+            "--columns": gF.length
           },
-          children: [(0, MC.jsx)(aC.Suspense, {
+          children: [(0, aF.jsx)(oF.Suspense, {
             fallback: null,
-            children: (0, MC.jsx)(DD, {
+            children: (0, aF.jsx)(pj, {
               className: "FrontlineRoundEndLineup",
-              players: kC
+              players: iF
             })
-          }), hC.map((CC => (0, MC.jsx)(LD, {
-            mvp: cC[CC],
-            place: CC
-          }, CC)))]
-        }), (0, MC.jsx)("div", {
+          }), gF.map((FF => (0, aF.jsx)(zj, {
+            mvp: qF[FF],
+            place: FF
+          }, FF)))]
+        }), (0, aF.jsx)("div", {
           className: "FrontlineRoundEndNext",
-          children: PC("frontlineRoundEnd:nextFront", {
-            map: bC,
-            seconds: String(lC)
+          children: vF("frontlineRoundEnd:nextFront", {
+            map: CF,
+            seconds: String(pF)
           })
         })]
       });
-      var QC
+      var lF
     }));
 
-    function LD(CC) {
+    function zj(FF) {
       let {
-        mvp: DC,
-        place: lC
-      } = CC;
+        mvp: jF,
+        place: pF
+      } = FF;
       const {
-        t: oC
-      } = (0, jC.E)(), [aC, PC, AC, KC, LC] = DC, [vC, bC] = oC(function(CC, DC) {
-        return 1 === DC && "damage" !== CC ? `frontlineRoundEnd:${CC}One` : `frontlineRoundEnd:${CC}`
-      }(AC, KC), {
+        t: HF
+      } = (0, QF.C)(), [oF, vF, WF, tF, KF] = jF, [zF, CF] = HF(function(FF, jF) {
+        return 1 === jF && "damage" !== FF ? `frontlineRoundEnd:${FF}One` : `frontlineRoundEnd:${FF}`
+      }(WF, tF), {
         name: "\0",
-        count: KC.toLocaleString()
+        count: tF.toLocaleString()
       }).split("\0");
-      return (0, MC.jsxs)("div", {
-        className: nC()("FrontlineMvpCard", `Place-${lC+1}`, `Team-${PC}`),
+      return (0, aF.jsxs)("div", {
+        className: bF()("FrontlineMvpCard", `Place-${pF+1}`, `Team-${vF}`),
         style: {
-          "--revealMs": `${lD[lC]}ms`
+          "--revealMs": `${Hj[pF]}ms`
         },
-        children: [(0, MC.jsx)("i", {
+        children: [(0, aF.jsx)("i", {
           className: "FrontlineBracket TopRight"
-        }), (0, MC.jsx)("i", {
+        }), (0, aF.jsx)("i", {
           className: "FrontlineBracket BottomLeft"
-        }), (0, MC.jsx)("div", {
+        }), (0, aF.jsx)("div", {
           className: "FrontlineMvpPlace",
-          children: oC(PD[lC])
-        }), (0, MC.jsxs)("div", {
+          children: HF(Wj[pF])
+        }), (0, aF.jsxs)("div", {
           className: "FrontlineMvpLine",
-          children: [vC, (0, MC.jsx)("span", {
+          children: [zF, (0, aF.jsx)("span", {
             className: "FrontlineMvpName",
-            children: aC
-          }), bC]
-        }), (0, MC.jsx)("div", {
+            children: oF
+          }), CF]
+        }), (0, aF.jsx)("div", {
           className: "FrontlineMvpKit",
-          children: LC
+          children: KF
         })]
       })
     }
-    const vD = function(CC, DC, lC, oC) {
+    const Cj = function(FF, jF, pF, HF) {
       let {
-        localPlayerId: KC
-      } = oC;
-      const LC = new dC,
-        vC = new pC;
-      let bC = null,
-        cC = null,
-        hC = null,
-        kC = null,
-        QC = null,
-        rC = [!1, !1];
-      const yC = () => {
-        var CC, DC;
-        const [lC, oC] = rC;
-        null === (CC = cC) || void 0 === CC || CC.fn(!lC), null === (DC = hC) || void 0 === DC || DC.fn(!oC)
+        localPlayerId: tF
+      } = HF;
+      const KF = new fF,
+        zF = new Fj;
+      let CF = null,
+        qF = null,
+        gF = null,
+        iF = null,
+        lF = null,
+        sF = [!1, !1];
+      const ZF = () => {
+        var FF, jF;
+        const [pF, HF] = sF;
+        null === (FF = qF) || void 0 === FF || FF.gR(!pF), null === (jF = gF) || void 0 === jF || jF.gR(!HF)
       };
       return {
-        onCreate: CC => {
-          bC = CC, cC = new EC(CC, KC), hC = new AC.c(CC, KC), kC = new gC(LC), yC(), QC = (0, PC.I)((0, aC.createElement)(aC.Fragment, null, (0, aC.createElement)(JC, {
-            hud: LC,
-            crosshair: cC,
-            damage: hC,
-            markers: kC
-          }), (0, aC.createElement)(AD, {
-            controller: vC
+        onCreate: FF => {
+          CF = FF, qF = new DF(FF, tF), gF = new WF.e(FF, tF), iF = new rF(KF), ZF(), lF = (0, vF.P)((0, oF.createElement)(oF.Fragment, null, (0, oF.createElement)(AF, {
+            hud: KF,
+            crosshair: qF,
+            damage: gF,
+            markers: iF
+          }), (0, oF.createElement)(tj, {
+            controller: zF
           })))
         },
         onClose: () => {
-          var CC, DC, lC, oC;
-          null === (CC = QC) || void 0 === CC || CC(), null === (DC = cC) || void 0 === DC || DC.dispose(), cC = null, null === (lC = hC) || void 0 === lC || lC.dispose(), hC = null, null === (oC = kC) || void 0 === oC || oC.points.dispose(), kC = null, bC = null
+          var FF, jF, pF, HF;
+          null === (FF = lF) || void 0 === FF || FF(), null === (jF = qF) || void 0 === jF || jF.dispose(), qF = null, null === (pF = gF) || void 0 === pF || pF.dispose(), gF = null, null === (HF = iF) || void 0 === HF || HF.points.dispose(), iF = null, CF = null
         },
-        onAfterRender: (CC, DC) => {
-          var lC, oC, aC, PC, AC;
-          null === (lC = cC) || void 0 === lC || lC.frame(CC, DC.tanHalfFovY), null === (oC = hC) || void 0 === oC || oC.frame(DC.cameraHeading), null === (aC = kC) || void 0 === aC || aC.frame(DC, null !== (PC = null === (AC = bC) || void 0 === AC ? void 0 : AC.getPositionView(KC)) && void 0 !== PC ? PC : null)
+        onAfterRender: (FF, jF) => {
+          var pF, HF, oF, vF, WF;
+          null === (pF = qF) || void 0 === pF || pF.frame(FF, jF.tanHalfFovY), null === (HF = gF) || void 0 === HF || HF.frame(jF.cameraHeading), null === (oF = iF) || void 0 === oF || oF.frame(jF, null !== (vF = null === (WF = CF) || void 0 === WF ? void 0 : WF.getPositionView(tF)) && void 0 !== vF ? vF : null)
         },
-        onReceivedMessageFromServer: (CC, DC) => {
-          "frontlineHud" === CC ? LC.nc(DC) : "frontlineScoreboard" === CC ? LC.receiveScoreboard(DC) : "frontlineRoundEnd" === CC ? vC.nc(DC) : "frontlinePrefs" === CC && (rC = DC, yC())
+        onReceivedMessageFromServer: (FF, jF) => {
+          "frontlineHud" === FF ? KF.Qq(jF) : "frontlineScoreboard" === FF ? KF.receiveScoreboard(jF) : "frontlineRoundEnd" === FF ? zF.Qq(jF) : "frontlinePrefs" === FF && (sF = jF, ZF())
         }
       }
     }
   },
-  41620: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC
+  41943: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => vF
     });
-    var oC = lC(81),
-      aC = lC(1431);
-    const PC = (0, oC.memo)((function(CC) {
+    var HF = pF(51),
+      oF = pF(1429);
+    const vF = (0, HF.memo)((function(FF) {
       let {
-        controller: DC
-      } = CC;
-      return (0, aC.jsxs)("div", {
+        controller: jF
+      } = FF;
+      return (0, oF.jsxs)("div", {
         className: "DamageFeedback",
-        ref: DC.bindElement,
-        children: [(0, aC.jsx)("div", {
+        ref: jF.bindElement,
+        children: [(0, oF.jsx)("div", {
           className: "DamageFeedbackLow",
-          children: (0, aC.jsx)("div", {
+          children: (0, oF.jsx)("div", {
             className: "DamageFeedbackShade"
           })
-        }), (0, aC.jsx)("div", {
+        }), (0, oF.jsx)("div", {
           className: "DamageFeedbackArcs"
         })]
       })
     }))
   },
-  41611: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => KC
+  41939: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => tF
     });
-    var oC = lC(29);
-    const aC = "DamageFeedbackArcsShown",
-      PC = .45,
-      AC = .2;
-    class KC {
-      constructor(CC, DC) {
+    var HF = pF(23);
+    const oF = "DamageFeedbackArcsShown",
+      vF = .45,
+      WF = .2;
+    class tF {
+      constructor(FF, jF) {
         let {
-          arcs: lC = !0,
-          edgeGlow: aC = !0,
-          lowHealthShade: PC = !0,
-          enabled: AC = !0
+          arcs: pF = !0,
+          edgeGlow: oF = !0,
+          lowHealthShade: vF = !0,
+          enabled: WF = !0
         } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.api = CC, this.localPlayerId = DC, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
+        this.api = FF, this.localPlayerId = jF, this.root = null, this.lowLayer = null, this.arcLayer = null, this.arcs = [], this.flashes = [], this.lastHealthPool = null, this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, this.maxHealth = null, this.ka = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.bindElement = CC => {
-          var DC, lC;
-          this.clearHits(), this.root = CC, this.lowLayer = null !== (DC = null === CC || void 0 === CC ? void 0 : CC.querySelector(".DamageFeedbackLow")) && void 0 !== DC ? DC : null, this.arcLayer = null !== (lC = null === CC || void 0 === CC ? void 0 : CC.querySelector(".DamageFeedbackArcs")) && void 0 !== lC ? lC : null, this.showRoot(), this.drawLow()
+        }, this.maxHealth = null, this.fo = 1, this.dead = !1, this.enabled = void 0, this.parts = void 0, this.cameraHeading = 0, this.token = void 0, this.readHealth = NaN, this.readShield = NaN, this.readMaxHealth = NaN, this.bindElement = FF => {
+          var jF, pF;
+          this.clearHits(), this.root = FF, this.lowLayer = null !== (jF = null === FF || void 0 === FF ? void 0 : FF.querySelector(".DamageFeedbackLow")) && void 0 !== jF ? jF : null, this.arcLayer = null !== (pF = null === FF || void 0 === FF ? void 0 : FF.querySelector(".DamageFeedbackArcs")) && void 0 !== pF ? pF : null, this.showRoot(), this.drawLow()
         }, this.parts = {
-          arcs: lC,
-          edgeGlow: aC,
-          lowHealthShade: PC
-        }, this.enabled = AC, this.token = oC.h.subscribe("damagedByOtherPlayer", (CC => {
+          arcs: pF,
+          edgeGlow: oF,
+          lowHealthShade: vF
+        }, this.enabled = WF, this.token = HF.l.subscribe("damagedByOtherPlayer", (FF => {
           let {
-            direction: DC,
-            ca: lC
-          } = CC;
-          this.onHurt(DC, lC)
+            direction: jF,
+            Mo: pF
+          } = FF;
+          this.onHurt(jF, pF)
         })), this.syncHealth(), this.showCustomDamage()
       }
-      fn(CC) {
-        CC !== this.enabled && (this.enabled = CC, this.showCustomDamage(), CC || this.clearHits(), this.showRoot())
+      gR(FF) {
+        FF !== this.enabled && (this.enabled = FF, this.showCustomDamage(), FF || this.clearHits(), this.showRoot())
       }
-      frame(CC) {
-        this.syncHealth(), this.cameraHeading = CC;
-        for (const DC of this.arcs) this.drawArcAngle(DC)
+      frame(FF) {
+        this.syncHealth(), this.cameraHeading = FF;
+        for (const jF of this.arcs) this.drawArcAngle(jF)
       }
       dispose() {
-        oC.h.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(aC)
+        HF.l.unsubscribe(this.token), this.clearHits(), document.body.classList.remove(oF)
       }
       showCustomDamage() {
-        document.body.classList.toggle(aC, this.enabled && this.parts.arcs)
+        document.body.classList.toggle(oF, this.enabled && this.parts.arcs)
       }
       showRoot() {
         this.root && (this.root.style.display = this.enabled ? "" : "none")
       }
       syncHealth() {
-        const CC = this.api.getClientOption(this.localPlayerId, "_health"),
-          DC = this.api.getClientOption(this.localPlayerId, "_shield"),
-          lC = this.api.getClientOption(this.localPlayerId, "_totalMaxHealth");
-        if (Object.is(CC, this.readHealth) && Object.is(DC, this.readShield) && Object.is(lC, this.readMaxHealth)) return;
-        if (this.readHealth = CC, this.readShield = DC, this.readMaxHealth = lC, null === CC || void 0 === CC || !lC) return this.lastHealthPool = null, this.maxHealth = null, this.ka = 1, this.dead = !1, void this.drawLow();
-        const oC = CC + (null !== DC && void 0 !== DC ? DC : 0);
-        if (null !== this.lastHealthPool && oC < this.lastHealthPool) {
-          const CC = performance.now(),
-            DC = (this.lastHealthPool - oC) / lC;
-          this.lastDrop = CC - this.lastDrop.at < 300 ? {
-            frac: this.lastDrop.frac + DC,
+        const FF = this.api.getClientOption(this.localPlayerId, "_health"),
+          jF = this.api.getClientOption(this.localPlayerId, "_shield"),
+          pF = this.api.getClientOption(this.localPlayerId, "_totalMaxHealth");
+        if (Object.is(FF, this.readHealth) && Object.is(jF, this.readShield) && Object.is(pF, this.readMaxHealth)) return;
+        if (this.readHealth = FF, this.readShield = jF, this.readMaxHealth = pF, null === FF || void 0 === FF || !pF) return this.lastHealthPool = null, this.maxHealth = null, this.fo = 1, this.dead = !1, void this.drawLow();
+        const HF = FF + (null !== jF && void 0 !== jF ? jF : 0);
+        if (null !== this.lastHealthPool && HF < this.lastHealthPool) {
+          const FF = performance.now(),
+            jF = (this.lastHealthPool - HF) / pF;
+          this.lastDrop = FF - this.lastDrop.at < 300 ? {
+            frac: this.lastDrop.frac + jF,
             at: this.lastDrop.at
           } : {
-            frac: DC,
-            at: CC
+            frac: jF,
+            at: FF
           }
         }
-        this.dead = CC <= 0, this.dead && this.clearHits(), this.lastHealthPool = oC, this.maxHealth = lC, this.ka = CC > 0 ? CC / lC : 1, this.drawLow()
+        this.dead = FF <= 0, this.dead && this.clearHits(), this.lastHealthPool = HF, this.maxHealth = pF, this.fo = FF > 0 ? FF / pF : 1, this.drawLow()
       }
-      onHurt(CC, DC) {
+      onHurt(FF, jF) {
         if (this.syncHealth(), this.dead || !this.enabled) return;
-        const lC = Math.min(1, this.takeDamageFrac(DC) / .3);
-        null !== CC && this.parts.arcs && this.showArc(CC, lC), this.parts.edgeGlow && this.flashEdge(null === CC ? null : CC - this.cameraHeading, .4 + .6 * lC)
+        const pF = Math.min(1, this.takeDamageFrac(jF) / .3);
+        null !== FF && this.parts.arcs && this.showArc(FF, pF), this.parts.edgeGlow && this.flashEdge(null === FF ? null : FF - this.cameraHeading, .4 + .6 * pF)
       }
-      takeDamageFrac(CC) {
-        if (void 0 !== CC && this.maxHealth) return CC / this.maxHealth;
+      takeDamageFrac(FF) {
+        if (void 0 !== FF && this.maxHealth) return FF / this.maxHealth;
         if (performance.now() - this.lastDrop.at >= 300) return .12;
         const {
-          frac: DC
+          frac: jF
         } = this.lastDrop;
         return this.lastDrop = {
           frac: 0,
           at: -1 / 0
-        }, DC
+        }, jF
       }
       drawLow() {
         if (!this.lowLayer || !this.parts.lowHealthShade) return;
-        const CC = vC((PC - this.ka) / .25),
-          DC = vC((AC - this.ka) / .15000000000000002),
-          lC = this.ka < PC;
-        this.lowLayer.classList.toggle("Active", lC), this.lowLayer.classList.toggle("Critical", this.ka < AC), this.lowLayer.style.opacity = String(lC ? .55 + .3 * CC + .15 * DC : 0)
+        const FF = zF((vF - this.fo) / .25),
+          jF = zF((WF - this.fo) / .15000000000000002),
+          pF = this.fo < vF;
+        this.lowLayer.classList.toggle("Active", pF), this.lowLayer.classList.toggle("Critical", this.fo < WF), this.lowLayer.style.opacity = String(pF ? .55 + .3 * FF + .15 * jF : 0)
       }
-      showArc(CC, DC) {
-        var lC, oC;
+      showArc(FF, jF) {
+        var pF, HF;
         if (!this.arcLayer) return;
-        let aC = this.arcs.find((DC => LC(DC.direction, CC) < .6));
-        if (!aC) {
-          const DC = document.createElement("div");
-          DC.className = "DamageFeedbackArc", DC.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(DC), aC = {
-            element: DC,
-            direction: CC,
+        let oF = this.arcs.find((jF => KF(jF.direction, FF) < .6));
+        if (!oF) {
+          const jF = document.createElement("div");
+          jF.className = "DamageFeedbackArc", jF.appendChild(document.createElement("div")).className = "DamageFeedbackArcBand", this.arcLayer.appendChild(jF), oF = {
+            element: jF,
+            direction: FF,
             drawnAngle: null,
             fade: null,
             pop: null
-          }, this.arcs.push(aC)
+          }, this.arcs.push(oF)
         }
-        aC.direction = CC, this.drawArcAngle(aC);
-        const PC = aC.fade ? Number(getComputedStyle(aC.element).opacity) : 0;
-        null === (lC = aC.fade) || void 0 === lC || lC.cancel(), null === (oC = aC.pop) || void 0 === oC || oC.cancel(), aC.element.style.opacity = "1";
-        const AC = aC.element.animate([{
-          opacity: PC
+        oF.direction = FF, this.drawArcAngle(oF);
+        const vF = oF.fade ? Number(getComputedStyle(oF.element).opacity) : 0;
+        null === (pF = oF.fade) || void 0 === pF || pF.cancel(), null === (HF = oF.pop) || void 0 === HF || HF.cancel(), oF.element.style.opacity = "1";
+        const WF = oF.element.animate([{
+          opacity: vF
         }, {
           opacity: 1
         }], 144);
-        aC.fade = AC, aC.pop = aC.element.animate([{
-          scale: 1.1 + (1.16 - 1.1) * DC
+        oF.fade = WF, oF.pop = oF.element.animate([{
+          scale: 1.1 + (1.16 - 1.1) * jF
         }, {
           scale: 1
         }], {
           duration: 160,
           easing: "cubic-bezier(0.2, 0.7, 0.3, 1)"
         });
-        const KC = aC;
-        AC.onfinish = () => {
-          if (KC.fade !== AC) return;
-          const CC = KC.element.animate([{
+        const tF = oF;
+        WF.onfinish = () => {
+          if (tF.fade !== WF) return;
+          const FF = tF.element.animate([{
             opacity: 1
           }, {
             opacity: 0
@@ -1349,168 +1358,168 @@ export const modules = {
             easing: "cubic-bezier(0.4, 0, 0.7, 1)",
             fill: "forwards"
           });
-          CC.startTime = AC.startTime, KC.fade = CC, CC.onfinish = () => {
-            KC.fade === CC && (KC.element.remove(), bC(this.arcs, KC))
+          FF.startTime = WF.startTime, tF.fade = FF, FF.onfinish = () => {
+            tF.fade === FF && (tF.element.remove(), CF(this.arcs, tF))
           }
         }
       }
-      drawArcAngle(CC) {
-        const DC = CC.direction - this.cameraHeading;
-        (null === CC.drawnAngle || Math.abs(DC - CC.drawnAngle) > .005) && (CC.drawnAngle = DC, CC.element.style.rotate = `${DC}rad`)
+      drawArcAngle(FF) {
+        const jF = FF.direction - this.cameraHeading;
+        (null === FF.drawnAngle || Math.abs(jF - FF.drawnAngle) > .005) && (FF.drawnAngle = jF, FF.element.style.rotate = `${jF}rad`)
       }
-      flashEdge(CC, DC) {
-        var lC, oC, aC;
+      flashEdge(FF, jF) {
+        var pF, HF, oF;
         if (!this.root) return;
-        let PC = this.flashes.find((DC => null === DC.angle || null === CC ? DC.angle === CC : LC(DC.angle, CC) < .5));
-        if (!PC) {
-          const DC = document.createElement("div");
-          DC.className = "DamageFeedbackFlash";
-          const lC = DC.appendChild(document.createElement("div"));
-          lC.className = "DamageFeedbackFlashGlow", this.root.insertBefore(DC, this.arcLayer), PC = {
-            element: DC,
-            glow: lC,
-            angle: CC,
+        let vF = this.flashes.find((jF => null === jF.angle || null === FF ? jF.angle === FF : KF(jF.angle, FF) < .5));
+        if (!vF) {
+          const jF = document.createElement("div");
+          jF.className = "DamageFeedbackFlash";
+          const pF = jF.appendChild(document.createElement("div"));
+          pF.className = "DamageFeedbackFlashGlow", this.root.insertBefore(jF, this.arcLayer), vF = {
+            element: jF,
+            glow: pF,
+            angle: FF,
             level: 0,
             animation: null
-          }, this.flashes.push(PC)
+          }, this.flashes.push(vF)
         }
-        const AC = null === (lC = PC.animation) || void 0 === lC || null === (oC = lC.effect) || void 0 === oC ? void 0 : oC.getComputedTiming().progress,
-          KC = null === AC || void 0 === AC ? 0 : PC.level * (1 - AC);
-        PC.level = Math.min(1, Math.max(DC, KC + .6 * DC)), PC.angle = CC;
+        const WF = null === (pF = vF.animation) || void 0 === pF || null === (HF = pF.effect) || void 0 === HF ? void 0 : HF.getComputedTiming().progress,
+          tF = null === WF || void 0 === WF ? 0 : vF.level * (1 - WF);
+        vF.level = Math.min(1, Math.max(jF, tF + .6 * jF)), vF.angle = FF;
         const {
-          x: vC,
-          y: cC,
-          rx: hC,
-          ry: kC
-        } = function(CC, DC) {
-          const lC = window.innerWidth,
-            oC = window.innerHeight;
-          if (null === CC) return {
-            x: lC / 2,
-            y: oC / 2,
+          x: zF,
+          y: qF,
+          rx: gF,
+          ry: iF
+        } = function(FF, jF) {
+          const pF = window.innerWidth,
+            HF = window.innerHeight;
+          if (null === FF) return {
+            x: pF / 2,
+            y: HF / 2,
             rx: 0,
             ry: 0
           };
-          const aC = Math.sin(CC),
-            PC = -Math.cos(CC),
-            AC = lC / 2 / Math.max(1e-6, Math.abs(aC)),
-            KC = oC / 2 / Math.max(1e-6, Math.abs(PC)),
-            LC = Math.min(AC, KC),
-            vC = Math.round(lC / 2 + aC * LC),
-            bC = Math.round(oC / 2 + PC * LC),
-            cC = oC / 100 * (.85 + .25 * DC),
-            hC = AC <= KC,
-            kC = Math.round((hC ? 30 : 74) * cC),
-            QC = Math.round((hC ? 58 : 26) * cC);
+          const oF = Math.sin(FF),
+            vF = -Math.cos(FF),
+            WF = pF / 2 / Math.max(1e-6, Math.abs(oF)),
+            tF = HF / 2 / Math.max(1e-6, Math.abs(vF)),
+            KF = Math.min(WF, tF),
+            zF = Math.round(pF / 2 + oF * KF),
+            CF = Math.round(HF / 2 + vF * KF),
+            qF = HF / 100 * (.85 + .25 * jF),
+            gF = WF <= tF,
+            iF = Math.round((gF ? 30 : 74) * qF),
+            lF = Math.round((gF ? 58 : 26) * qF);
           return {
-            x: vC,
-            y: bC,
-            rx: kC,
-            ry: QC
+            x: zF,
+            y: CF,
+            rx: iF,
+            ry: lF
           }
-        }(CC, PC.level), {
-          style: QC
-        } = PC.glow;
-        PC.glow.classList.toggle("Everywhere", null === CC), QC.setProperty("--glowX", `${vC}px`), QC.setProperty("--glowY", `${cC}px`), QC.setProperty("--glowRx", `${hC}px`), QC.setProperty("--glowRy", `${kC}px`), PC.element.style.transformOrigin = `${vC}px ${cC}px`, null === (aC = PC.animation) || void 0 === aC || aC.cancel();
-        const rC = PC.element.animate([{
+        }(FF, vF.level), {
+          style: lF
+        } = vF.glow;
+        vF.glow.classList.toggle("Everywhere", null === FF), lF.setProperty("--glowX", `${zF}px`), lF.setProperty("--glowY", `${qF}px`), lF.setProperty("--glowRx", `${gF}px`), lF.setProperty("--glowRy", `${iF}px`), vF.element.style.transformOrigin = `${zF}px ${qF}px`, null === (oF = vF.animation) || void 0 === oF || oF.cancel();
+        const sF = vF.element.animate([{
           opacity: 0,
           scale: .82,
           easing: "cubic-bezier(0.2, 0.8, 0.3, 1)"
         }, {
-          opacity: PC.level,
+          opacity: vF.level,
           scale: 1,
           offset: .12,
           easing: "linear"
         }, {
-          opacity: .8 * PC.level,
+          opacity: .8 * vF.level,
           offset: .38,
           easing: "cubic-bezier(0.4, 0, 0.7, 1)"
         }, {
           opacity: 0,
           scale: .92
         }], {
-          duration: 520 + 180 * PC.level
+          duration: 520 + 180 * vF.level
         });
-        PC.animation = rC;
-        const yC = PC;
-        rC.onfinish = () => {
-          yC.animation === rC && (yC.element.remove(), bC(this.flashes, yC))
+        vF.animation = sF;
+        const ZF = vF;
+        sF.onfinish = () => {
+          ZF.animation === sF && (ZF.element.remove(), CF(this.flashes, ZF))
         }
       }
       clearHits() {
-        for (const oC of this.arcs) {
-          var CC, DC;
-          null === (CC = oC.fade) || void 0 === CC || CC.cancel(), oC.fade = null, null === (DC = oC.pop) || void 0 === DC || DC.cancel(), oC.element.remove()
+        for (const HF of this.arcs) {
+          var FF, jF;
+          null === (FF = HF.fade) || void 0 === FF || FF.cancel(), HF.fade = null, null === (jF = HF.pop) || void 0 === jF || jF.cancel(), HF.element.remove()
         }
         this.arcs.length = 0;
-        for (const oC of this.flashes) {
-          var lC;
-          null === (lC = oC.animation) || void 0 === lC || lC.cancel(), oC.element.remove()
+        for (const HF of this.flashes) {
+          var pF;
+          null === (pF = HF.animation) || void 0 === pF || pF.cancel(), HF.element.remove()
         }
         this.flashes.length = 0
       }
     }
 
-    function LC(CC, DC) {
-      return Math.abs(Math.atan2(Math.sin(CC - DC), Math.cos(CC - DC)))
+    function KF(FF, jF) {
+      return Math.abs(Math.atan2(Math.sin(FF - jF), Math.cos(FF - jF)))
     }
 
-    function vC(CC) {
-      return Math.max(0, Math.min(1, CC))
+    function zF(FF) {
+      return Math.max(0, Math.min(1, FF))
     }
 
-    function bC(CC, DC) {
-      const lC = CC.indexOf(DC); - 1 !== lC && CC.splice(lC, 1)
+    function CF(FF, jF) {
+      const pF = FF.indexOf(jF); - 1 !== pF && FF.splice(pF, 1)
     }
   },
-  7645: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => aC
+  7730: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => oF
     });
-    const oC = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
+    const HF = "function" === typeof Intl.Segmenter ? new Intl.Segmenter(void 0, {
       granularity: "grapheme"
     }) : null;
 
-    function aC(CC) {
-      return null === oC ? Array.from(CC) : Array.from(oC.segment(CC), (CC => {
+    function oF(FF) {
+      return null === HF ? Array.from(FF) : Array.from(HF.segment(FF), (FF => {
         let {
-          segment: DC
-        } = CC;
-        return DC
+          segment: jF
+        } = FF;
+        return jF
       }))
     }
   },
-  40568: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => AC,
-      f: () => PC
+  40825: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => WF,
+      h: () => vF
     });
-    const oC = new WeakMap;
+    const HF = new WeakMap;
 
-    function aC(CC) {
-      let DC = oC.get(CC);
-      return DC || (DC = {
-        hidden: CC.hidden,
+    function oF(FF) {
+      let jF = HF.get(FF);
+      return jF || (jF = {
+        hidden: FF.hidden,
         x: NaN,
         y: NaN
-      }, oC.set(CC, DC)), DC
+      }, HF.set(FF, jF)), jF
     }
 
-    function PC(CC, DC) {
-      const lC = aC(CC);
-      lC.hidden !== DC && (lC.hidden = DC, CC.hidden = DC)
+    function vF(FF, jF) {
+      const pF = oF(FF);
+      pF.hidden !== jF && (pF.hidden = jF, FF.hidden = jF)
     }
 
-    function AC(CC, DC, lC) {
-      const oC = aC(CC);
-      oC.x === DC && oC.y === lC || (oC.x = DC, oC.y = lC, CC.style.translate = `${DC}vw ${lC}vh`)
+    function WF(FF, jF, pF) {
+      const HF = oF(FF);
+      HF.x === jF && HF.y === pF || (HF.x = jF, HF.y = pF, FF.style.translate = `${jF}vw ${pF}vh`)
     }
   },
-  39121: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => oC
+  39390: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => HF
     });
-    const oC = {
+    const HF = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -1672,4 +1681,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

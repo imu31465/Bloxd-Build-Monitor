@@ -1,29 +1,77 @@
 export const id = 684;
 export const ids = [684];
 export const modules = {
-  65160: (CC, DC, lC) => {
-    function oC(CC, DC) {
-      for (const lC of CC._frameGraph._tasks)
-        if (lC?._config && lC._colorAttachment && (lC._config.rt === DC.scRT || lC._config.rst === DC.scRT)) return lC
+  55937: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => WF
+    });
+    var HF = pF(42669);
+    const oF = "clipPlaneFragment",
+      vF = "#if defined(CLIPPLANE) || defined(CLIPPLANE2) || defined(CLIPPLANE3) || defined(CLIPPLANE4) || defined(CLIPPLANE5) || defined(CLIPPLANE6)\nif (false) {}\n#endif\n#ifdef CLIPPLANE\nelse if (fragmentInputs.fClipDistance>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE2\nelse if (fragmentInputs.fClipDistance2>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE3\nelse if (fragmentInputs.fClipDistance3>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE4\nelse if (fragmentInputs.fClipDistance4>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE5\nelse if (fragmentInputs.fClipDistance5>0.0)\n{discard;}\n#endif\n#ifdef CLIPPLANE6\nelse if (fragmentInputs.fClipDistance6>0.0)\n{discard;}\n#endif\n";
+    HF.c.IncludesShadersStoreWGSL[oF] || (HF.c.IncludesShadersStoreWGSL[oF] = vF);
+    const WF = {
+      name: oF,
+      shader: vF
     }
-
-    function aC(CC, DC) {
-      const lC = CC._renderingContexts[CC._renderingContexts.length - 1];
-      if (!lC?._frameGraph) return;
-      const aC = oC(DC, CC);
-      if (!aC) return;
-      if (1 === CC.msaaSamples) return void(aC._config.clr = !1);
-      const PC = aC.enabled;
-      aC._config.clr = !0, aC.enabled = !1, DC._beforeRender.unshift((() => {
-        const DC = oC(lC, CC),
-          AC = DC?._config.rst === CC.scRT && DC._config.rt._colorView;
-        aC.enabled = !!AC && PC, aC._config.clr = !AC, AC && (aC._colorAttachment.view = AC)
-      }))
+  },
+  55926: (FF, jF, pF) => {
+    pF.d(jF, {
+      b: () => WF
+    });
+    var HF = pF(42669);
+    const oF = "clipPlaneFragmentDeclaration",
+      vF = "#ifdef CLIPPLANE\nvarying fClipDistance: f32;\n#endif\n#ifdef CLIPPLANE2\nvarying fClipDistance2: f32;\n#endif\n#ifdef CLIPPLANE3\nvarying fClipDistance3: f32;\n#endif\n#ifdef CLIPPLANE4\nvarying fClipDistance4: f32;\n#endif\n#ifdef CLIPPLANE5\nvarying fClipDistance5: f32;\n#endif\n#ifdef CLIPPLANE6\nvarying fClipDistance6: f32;\n#endif\n";
+    HF.c.IncludesShadersStoreWGSL[oF] || (HF.c.IncludesShadersStoreWGSL[oF] = vF);
+    const WF = {
+      name: oF,
+      shader: vF
     }
-    lC.r(DC), lC.d(DC, {
-      configureSwapchainOverlayScene: () => aC
-    })
+  },
+  55972: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => WF
+    });
+    var HF = pF(42669);
+    const oF = "fogFragment",
+      vF = "#ifdef FOG\nvar fog: f32=CalcFogFactor();\n#ifdef PBR\nfog=toLinearSpace(fog);\n#endif\ncolor= vec4f(mix(uniforms.vFogColor,color.rgb,fog),color.a);\n#endif\n";
+    HF.c.IncludesShadersStoreWGSL[oF] || (HF.c.IncludesShadersStoreWGSL[oF] = vF);
+    const WF = {
+      name: oF,
+      shader: vF
+    }
+  },
+  55935: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => WF
+    });
+    var HF = pF(42669);
+    const oF = "fogFragmentDeclaration",
+      vF = "#ifdef FOG\n#define FOGMODE_NONE 0.\n#define FOGMODE_EXP 1.\n#define FOGMODE_EXP2 2.\n#define FOGMODE_LINEAR 3.\nconst E=2.71828;uniform vFogInfos: vec4f;uniform vFogColor: vec3f;varying vFogDistance: vec3f;fn CalcFogFactor()->f32\n{var fogCoeff: f32=1.0;var fogStart: f32=uniforms.vFogInfos.y;var fogEnd: f32=uniforms.vFogInfos.z;var fogDensity: f32=uniforms.vFogInfos.w;var fogDistance: f32=length(fragmentInputs.vFogDistance);if (FOGMODE_LINEAR==uniforms.vFogInfos.x)\n{fogCoeff=(fogEnd-fogDistance)/(fogEnd-fogStart);}\nelse if (FOGMODE_EXP==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDensity);}\nelse if (FOGMODE_EXP2==uniforms.vFogInfos.x)\n{fogCoeff=1.0/pow(E,fogDistance*fogDistance*fogDensity*fogDensity);}\nreturn clamp(fogCoeff,0.0,1.0);}\n#endif\n";
+    HF.c.IncludesShadersStoreWGSL[oF] || (HF.c.IncludesShadersStoreWGSL[oF] = vF);
+    const WF = {
+      name: oF,
+      shader: vF
+    }
+  },
+  55996: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      colorPixelShaderWGSL: () => qF
+    });
+    var HF = pF(42669),
+      oF = pF(55926),
+      vF = pF(55935),
+      WF = pF(55937),
+      tF = pF(55972);
+    const KF = "colorPixelShader",
+      zF = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\n#define VERTEXCOLOR\nvarying vColor: vec4f;\n#else\nuniform color: vec4f;\n#endif\n#include<clipPlaneFragmentDeclaration>\n#include<fogFragmentDeclaration>\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {\n#define CUSTOM_FRAGMENT_MAIN_BEGIN\n#include<clipPlaneFragment>\n#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nfragmentOutputs.color=input.vColor;\n#else\nfragmentOutputs.color=uniforms.color;\n#endif\n#include<fogFragment>(color,fragmentOutputs.color)\n#define CUSTOM_FRAGMENT_MAIN_END\n}";
+    HF.c.ShadersStoreWGSL[KF] || (HF.c.ShadersStoreWGSL[KF] = zF);
+    const CF = [oF.b, vF.c, WF.e, tF.e];
+    for (const gF of CF) HF.c.IncludesShadersStoreWGSL[gF.name] || (HF.c.IncludesShadersStoreWGSL[gF.name] = gF.shader);
+    const qF = {
+      name: KF,
+      shader: zF
+    }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

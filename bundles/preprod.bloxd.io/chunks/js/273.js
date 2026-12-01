@@ -1,307 +1,232 @@
 export const id = 273;
 export const ids = [273];
 export const modules = {
-  39165: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => aC
+  39416: (FF, jF, pF) => {
+    pF.d(jF, {
+      b: () => vF,
+      e: () => HF,
+      g: () => oF
     });
-    var oC = lC(39174);
-    class aC {
-      static get LastCreatedEngine() {
-        return 0 === this.Instances.length ? null : this.Instances[this.Instances.length - 1]
-      }
-      static get LastCreatedScene() {
-        return this._LastCreatedScene
-      }
-    }
-    aC.Instances = [], aC.OnEnginesDisposedObservable = new oC.c, aC._LastCreatedScene = null, aC.UseFallbackTexture = !0, aC.FallbackTexture = ""
+    const HF = 1 / 2.2,
+      oF = 2.2;
+    Math.sqrt(5);
+    let vF = .001
   },
-  40806: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC
-    });
-    var oC = lC(40814);
-    const aC = (CC, DC, lC) => CC ? CC.getClassName && "Mesh" === CC.getClassName() ? null : !CC.getClassName || "SubMesh" !== CC.getClassName() && "PhysicsBody" !== CC.getClassName() ? CC.clone ? CC.clone() : Array.isArray(CC) ? CC.slice() : lC && "object" === typeof CC ? {
-      ...CC
-    } : null : CC.clone(DC) : null;
-    class PC {
-      static DeepCopy(CC, DC, lC, PC) {
-        let AC = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        const KC = function(CC) {
-          const DC = [];
-          do {
-            const lC = Object.getOwnPropertyNames(CC);
-            for (const CC of lC) - 1 === DC.indexOf(CC) && DC.push(CC)
-          } while (CC = Object.getPrototypeOf(CC));
-          return DC
-        }(CC);
-        for (const vC of KC) {
-          if ("_" === vC[0] && (!PC || -1 === PC.indexOf(vC))) continue;
-          if (vC.endsWith("Observable")) continue;
-          if (lC && -1 !== lC.indexOf(vC)) continue;
-          const KC = CC[vC],
-            bC = typeof KC;
-          if ("function" !== bC) try {
-            if ("object" === bC)
-              if (KC instanceof Uint8Array) DC[vC] = Uint8Array.from(KC);
-              else if (KC instanceof Array) {
-              if (DC[vC] = [], KC.length > 0)
-                if ("object" == typeof KC[0])
-                  for (let CC = 0; CC < KC.length; CC++) {
-                    const lC = aC(KC[CC], DC, AC); - 1 === DC[vC].indexOf(lC) && DC[vC].push(lC)
-                  } else DC[vC] = KC.slice(0)
-            } else DC[vC] = aC(KC, DC, AC);
-            else DC[vC] = KC
-          } catch (LC) {
-            oC.c.Warn(LC.message)
-          }
-        }
-      }
+  39433: (FF, jF, pF) => {
+    function HF(FF) {
+      return parseInt(FF.toString().replace(/\W/g, ""))
     }
-  },
-  40003: (CC, DC, lC) => {
-    function oC() {
-      return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, (CC => {
-        const DC = 16 * Math.random() | 0;
-        return ("x" === CC ? DC : 3 & DC | 8).toString(16)
-      }))
+
+    function oF(FF, jF) {
+      let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1401298e-51;
+      return Math.abs(FF - jF) <= pF
     }
-    lC.d(DC, {
-      e: () => oC
+
+    function vF(FF, jF, pF) {
+      let HF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1401298e-51;
+      return FF < jF - HF || FF > pF + HF
+    }
+
+    function WF(FF, jF) {
+      return FF === jF ? FF : Math.random() * (jF - FF) + FF
+    }
+
+    function tF(FF, jF, pF) {
+      return FF + (jF - FF) * pF
+    }
+
+    function KF(FF, jF, pF) {
+      let HF = ZF(jF - FF, 360);
+      return HF > 180 && (HF -= 360), FF + HF * gF(pF)
+    }
+
+    function zF(FF, jF, pF) {
+      let HF;
+      return HF = FF != jF ? gF((pF - FF) / (jF - FF)) : 0, HF
+    }
+
+    function CF(FF, jF, pF, HF, oF) {
+      const vF = oF * oF,
+        WF = oF * vF;
+      return FF * (2 * WF - 3 * vF + 1) + pF * (-2 * WF + 3 * vF) + jF * (WF - 2 * vF + oF) + HF * (WF - vF)
+    }
+
+    function qF(FF, jF, pF, HF, oF) {
+      const vF = oF * oF;
+      return 6 * (vF - oF) * FF + (3 * vF - 4 * oF + 1) * jF + 6 * (-vF + oF) * pF + (3 * vF - 2 * oF) * HF
+    }
+
+    function gF(FF) {
+      let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      return Math.min(pF, Math.max(jF, FF))
+    }
+
+    function iF(FF) {
+      return FF -= 2 * Math.PI * Math.floor((FF + Math.PI) / (2 * Math.PI))
+    }
+
+    function lF(FF) {
+      const jF = FF.toString(16);
+      return FF <= 15 ? ("0" + jF).toUpperCase() : jF.toUpperCase()
+    }
+
+    function sF(FF) {
+      if (Math.log2) return Math.floor(Math.log2(FF));
+      if (FF < 0) return NaN;
+      if (0 === FF) return -1 / 0;
+      let jF = 0;
+      if (FF < 1) {
+        for (; FF < 1;) jF++, FF *= 2;
+        jF = -jF
+      } else if (FF > 1)
+        for (; FF > 1;) jF++, FF = Math.floor(FF / 2);
+      return jF
+    }
+
+    function ZF(FF, jF) {
+      return FF - Math.floor(FF / jF) * jF
+    }
+
+    function yF(FF, jF, pF) {
+      return (FF - jF) / (pF - jF)
+    }
+
+    function JF(FF, jF, pF) {
+      return FF * (pF - jF) + jF
+    }
+
+    function RF(FF, jF) {
+      let pF = ZF(jF - FF, 360);
+      return pF > 180 && (pF -= 360), pF
+    }
+
+    function DF(FF, jF) {
+      const pF = ZF(FF, 2 * jF);
+      return jF - Math.abs(pF - jF)
+    }
+
+    function hF(FF, jF, pF) {
+      let HF = gF(pF);
+      return HF = -2 * HF * HF * HF + 3 * HF * HF, jF * HF + FF * (1 - HF)
+    }
+
+    function bF(FF, jF, pF) {
+      let HF;
+      return HF = Math.abs(jF - FF) <= pF ? jF : FF + Math.sign(jF - FF) * pF, HF
+    }
+
+    function OF(FF, jF, pF) {
+      const HF = RF(FF, jF);
+      let oF;
+      return oF = -pF < HF && HF < pF ? jF : bF(FF, jF = FF + HF, pF), oF
+    }
+
+    function YF(FF, jF, pF) {
+      return (FF - jF) / (pF - jF)
+    }
+
+    function XF(FF, jF, pF) {
+      return (pF - jF) * FF + jF
+    }
+
+    function QF(FF, jF) {
+      const pF = FF % jF;
+      return 0 === pF ? jF : QF(jF, pF)
+    }
+    pF.r(jF), pF.d(jF, {
+      Clamp: () => gF,
+      DeltaAngle: () => RF,
+      Denormalize: () => JF,
+      ExtractAsInt: () => HF,
+      Hermite: () => CF,
+      Hermite1stDerivative: () => qF,
+      HighestCommonFactor: () => QF,
+      ILog2: () => sF,
+      InverseLerp: () => zF,
+      Lerp: () => tF,
+      LerpAngle: () => KF,
+      MoveTowards: () => bF,
+      MoveTowardsAngle: () => OF,
+      Normalize: () => yF,
+      NormalizeRadians: () => iF,
+      OutsideRange: () => vF,
+      PercentToRange: () => XF,
+      PingPong: () => DF,
+      RandomRange: () => WF,
+      RangeToPercent: () => YF,
+      Repeat: () => ZF,
+      SmoothStep: () => hF,
+      ToHex: () => lF,
+      WithinEpsilon: () => oF
     })
   },
-  40814: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => oC
+  39408: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      Matrix: () => HF.e,
+      Quaternion: () => HF.f,
+      RegisterMathVector: () => HF.i,
+      TmpVectors: () => HF.m,
+      Vector2: () => HF.o,
+      wl: () => HF.q,
+      Vector4: () => HF.r
     });
-    class oC {
-      static _CheckLimit(CC, DC) {
-        let lC = oC._LogLimitOutputs[CC];
-        return lC ? lC.current++ : (lC = {
-          limit: DC,
-          current: 1
-        }, oC._LogLimitOutputs[CC] = lC), lC.current <= lC.limit
-      }
-      static _GenerateLimitMessage(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        const lC = oC._LogLimitOutputs[CC];
-        if (!lC || !oC.MessageLimitReached) return;
-        const aC = this._Levels[DC];
-        lC.current === lC.limit && oC[aC.name](oC.MessageLimitReached.replace(/%LIMIT%/g, "" + lC.limit).replace(/%TYPE%/g, aC.name ?? ""))
-      }
-      static _AddLogEntry(CC) {
-        oC._LogCache = CC + oC._LogCache, oC.OnNewCacheEntry && oC.OnNewCacheEntry(CC)
-      }
-      static _FormatMessage(CC) {
-        const DC = CC => CC < 10 ? "0" + CC : "" + CC,
-          lC = new Date;
-        return "[" + DC(lC.getHours()) + ":" + DC(lC.getMinutes()) + ":" + DC(lC.getSeconds()) + "]: " + CC
-      }
-      static _LogDisabled(CC, DC) {}
-      static _LogEnabled() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1,
-          DC = arguments.length > 1 ? arguments[1] : void 0,
-          lC = arguments.length > 2 ? arguments[2] : void 0;
-        const aC = Array.isArray(DC) ? DC[0] : DC;
-        if (void 0 !== lC && !oC._CheckLimit(aC, lC)) return;
-        const PC = oC._FormatMessage(aC),
-          AC = this._Levels[CC],
-          KC = Array.isArray(DC) ? DC.slice(1) : [];
-        AC.logFunc && AC.logFunc("BJS - " + PC, ...KC);
-        const LC = `<div style='color:${AC.color}'>${PC}</div><br>`;
-        oC._AddLogEntry(LC), oC._GenerateLimitMessage(aC, CC)
-      }
-      static get LogCache() {
-        return oC._LogCache
-      }
-      static ClearLogCache() {
-        oC._LogCache = "", oC._LogLimitOutputs = {}, oC.errorsCount = 0
-      }
-      static set LogLevels(CC) {
-        oC.Log = oC._LogDisabled, oC.Warn = oC._LogDisabled, oC.Error = oC._LogDisabled;
-        const DC = [oC.MessageLogLevel, oC.WarningLogLevel, oC.ErrorLogLevel];
-        for (const lC of DC)
-          if ((CC & lC) === lC) {
-            const CC = this._Levels[lC];
-            oC[CC.name] = oC._LogEnabled.bind(oC, lC)
-          }
-      }
-    }
-    oC.NoneLogLevel = 0, oC.MessageLogLevel = 1, oC.WarningLogLevel = 2, oC.ErrorLogLevel = 4, oC.AllLogLevel = 7, oC.MessageLimitReached = "Too many %TYPE%s (%LIMIT%), no more %TYPE%s will be reported for this message.", oC._LogCache = "", oC._LogLimitOutputs = {}, oC._Levels = [{}, {
-      color: "white",
-      logFunc: console.log,
-      name: "Log"
-    }, {
-      color: "orange",
-      logFunc: console.warn,
-      name: "Warn"
-    }, {}, {
-      color: "red",
-      logFunc: console.error,
-      name: "Error"
-    }], oC.errorsCount = 0, oC.Log = oC._LogEnabled.bind(oC, oC.MessageLogLevel), oC.Warn = oC._LogEnabled.bind(oC, oC.WarningLogLevel), oC.Error = oC._LogEnabled.bind(oC, oC.ErrorLogLevel)
+    var HF = pF(39410);
+    (0, HF.i)()
   },
-  39174: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
+  39420: (FF, jF, pF) => {
+    function HF(FF, jF) {
+      const pF = [];
+      for (let HF = 0; HF < FF; ++HF) pF.push(jF());
+      return pF
+    }
+
+    function oF(FF, jF) {
+      return HF(FF, jF)
+    }
+    pF.d(jF, {
+      d: () => HF,
+      f: () => oF,
+      j: () => WF
     });
-    const oC = "undefined" !== typeof WeakRef;
-    class aC {
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          lC = arguments.length > 2 ? arguments[2] : void 0,
-          oC = arguments.length > 3 ? arguments[3] : void 0;
-        this.initialize(CC, DC, lC, oC)
-      }
-      initialize(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          lC = arguments.length > 2 ? arguments[2] : void 0,
-          oC = arguments.length > 3 ? arguments[3] : void 0;
-        return this.mask = CC, this.skipNextObservers = DC, this.target = lC, this.currentTarget = oC, this
-      }
-    }
-    class PC {
-      constructor(CC, DC) {
-        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        this.callback = CC, this.mask = DC, this.scope = lC, this._willBeUnregistered = !1, this.unregisterOnNextCall = !1, this._remove = null
-      }
-      remove() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this._remove && this._remove(CC)
-      }
-    }
-    class AC {
-      static FromPromise(CC, DC) {
-        const lC = new AC;
-        return CC.then((CC => {
-          lC.notifyObservers(CC)
-        })).catch((CC => {
-          if (!DC) throw CC;
-          DC.notifyObservers(CC)
-        })), lC
-      }
-      get observers() {
-        return this._observers
-      }
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        this.notifyIfTriggered = DC, this._observers = new Array, this._numObserversMarkedAsDeleted = 0, this._hasNotified = !1, this._eventState = new aC(0), CC && (this._onObserverAdded = CC)
-      }
-      add(CC) {
-        let DC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          lC = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-        if (!CC) return null;
-        const aC = new PC(CC, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1, arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null);
-        aC.unregisterOnNextCall = lC, DC ? this._observers.unshift(aC) : this._observers.push(aC), this._onObserverAdded && this._onObserverAdded(aC), this._hasNotified && this.notifyIfTriggered && this.notifyObserver(aC, this._lastNotifiedValue);
-        const AC = oC ? new WeakRef(this) : {
-          deref: () => this
+    const vF = ["push", "splice", "pop", "shift", "unshift"];
+
+    function WF(FF, jF) {
+      const pF = vF.map((pF => function(FF, jF, pF) {
+        const HF = FF[jF];
+        if ("function" !== typeof HF) return null;
+        const oF = function() {
+          const HF = FF.length,
+            vF = oF.previous.apply(FF, arguments);
+          return pF(jF, HF), vF
         };
-        return aC._remove = function() {
-          let CC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-          const DC = AC.deref();
-          DC && (CC ? DC.remove(aC) : DC._remove(aC))
-        }, aC
-      }
-      addOnce(CC) {
-        return this.add(CC, void 0, void 0, void 0, !0)
-      }
-      remove(CC) {
-        if (!CC) return !1;
-        CC._remove = null;
-        return -1 !== this._observers.indexOf(CC) && (this._deferUnregister(CC), !0)
-      }
-      removeCallback(CC, DC) {
-        for (let lC = 0; lC < this._observers.length; lC++) {
-          const oC = this._observers[lC];
-          if (!oC._willBeUnregistered && (oC.callback === CC && (!DC || DC === oC.scope))) return this._deferUnregister(oC), !0
+        return HF.next = oF, oF.previous = HF, FF[jF] = oF, () => {
+          const pF = oF.previous;
+          if (!pF) return;
+          const HF = oF.next;
+          HF ? (pF.next = HF, HF.previous = pF) : (pF.next = void 0, FF[jF] = pF), oF.next = void 0, oF.previous = void 0
         }
-        return !1
-      }
-      _deferUnregister(CC) {
-        CC._willBeUnregistered || (this._numObserversMarkedAsDeleted++, CC.unregisterOnNextCall = !1, CC._willBeUnregistered = !0, setTimeout((() => {
-          this._remove(CC)
-        }), 0))
-      }
-      _remove(CC) {
-        let DC = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        if (!CC) return !1;
-        const lC = this._observers.indexOf(CC);
-        return -1 !== lC && (DC && this._numObserversMarkedAsDeleted--, this._observers.splice(lC, 1), !0)
-      }
-      makeObserverTopPriority(CC) {
-        this._remove(CC, !1), this._observers.unshift(CC)
-      }
-      makeObserverBottomPriority(CC) {
-        this._remove(CC, !1), this._observers.push(CC)
-      }
-      notifyObservers(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          lC = arguments.length > 2 ? arguments[2] : void 0,
-          oC = arguments.length > 3 ? arguments[3] : void 0,
-          aC = arguments.length > 4 ? arguments[4] : void 0;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = CC), !this._observers.length) return !0;
-        const PC = this._eventState;
-        PC.mask = DC, PC.target = lC, PC.currentTarget = oC, PC.skipNextObservers = !1, PC.lastReturnValue = CC, PC.userInfo = aC;
-        for (const AC of this._observers)
-          if (!AC._willBeUnregistered && (AC.mask & DC && (AC.unregisterOnNextCall && this._deferUnregister(AC), AC.scope ? PC.lastReturnValue = AC.callback.apply(AC.scope, [CC, PC]) : PC.lastReturnValue = AC.callback(CC, PC)), PC.skipNextObservers)) return !1;
-        return !0
-      }
-      notifyObserver(CC, DC) {
-        let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-        if (this.notifyIfTriggered && (this._hasNotified = !0, this._lastNotifiedValue = DC), CC._willBeUnregistered) return;
-        const oC = this._eventState;
-        oC.mask = lC, oC.skipNextObservers = !1, CC.unregisterOnNextCall && this._deferUnregister(CC), CC.callback(DC, oC)
-      }
-      hasObservers() {
-        return this._observers.length - this._numObserversMarkedAsDeleted > 0
-      }
-      clear() {
-        for (; this._observers.length;) {
-          const CC = this._observers.pop();
-          CC && (CC._remove = null)
-        }
-        this._onObserverAdded = null, this._numObserversMarkedAsDeleted = 0, this.cleanLastNotifiedState()
-      }
-      cleanLastNotifiedState() {
-        this._hasNotified = !1, this._lastNotifiedValue = void 0
-      }
-      clone() {
-        const CC = new AC;
-        return CC._observers = this._observers.slice(0), CC
-      }
-      hasSpecificMask() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : -1;
-        for (const DC of this._observers)
-          if (DC.mask & CC || DC.mask === CC) return !0;
-        return !1
+      }(FF, pF, jF)));
+      return () => {
+        for (const FF of pF) FF?.()
       }
     }
   },
-  65022: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      AsyncLoop: () => oC.d,
-      RegisterTools: () => oC.h,
-      Tools: () => oC.j,
-      className: () => oC.k
+  39443: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => vF,
+      d: () => oF
     });
-    var oC = lC(42651);
-    (0, oC.h)()
-  },
-  39182: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => PC,
-      f: () => aC
-    });
-    const oC = {};
+    const HF = {};
 
-    function aC(CC, DC) {
-      oC[CC] = DC
+    function oF(FF, jF) {
+      HF[FF] = jF
     }
 
-    function PC(CC) {
-      return oC[CC]
+    function vF(FF) {
+      return HF[FF]
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

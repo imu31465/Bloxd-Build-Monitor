@@ -1,48 +1,68 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  7750: (CC, DC, lC) => {
-    lC.d(DC, {
-      WorldCodeAiChatGptNotice: () => bC,
-      WorldCodeAiDeepSeekNotice: () => vC,
-      b: () => AC,
-      e: () => LC,
-      h: () => KC
+  7850: (FF, jF, pF) => {
+    pF.d(jF, {
+      WorldCodeAiChatGptNotice: () => iF,
+      WorldCodeAiDeepSeekNotice: () => gF,
+      WorldCodeAiMistralNotice: () => qF,
+      d: () => WF,
+      e: () => CF,
+      i: () => zF,
+      m: () => KF,
+      n: () => tF
     });
-    var oC = lC(1312),
-      aC = lC(7759),
-      PC = lC(1431);
-    const AC = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
-      KC = "https://openai.com/policies/terms-of-use/",
-      LC = "https://openai.com/policies/privacy-policy/";
+    var HF = pF(1314),
+      oF = pF(7856),
+      vF = pF(1429);
+    const WF = "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      tF = "https://openai.com/policies/terms-of-use/",
+      KF = "https://openai.com/policies/privacy-policy/",
+      zF = "https://openai.com/enterprise-privacy/",
+      CF = "https://legal.mistral.ai/terms/privacy-policy";
 
-    function vC() {
+    function qF() {
       const {
-        t: CC
-      } = (0, oC.E)();
-      return (0, PC.jsxs)(PC.Fragment, {
-        children: [CC("superBotXd:deepSeekNotice"), " ", (0, PC.jsx)(aC.c, {
-          href: AC,
-          children: CC("superBotXd:deepSeekPrivacyPolicy")
+        t: FF
+      } = (0, HF.C)();
+      return (0, vF.jsxs)(vF.Fragment, {
+        children: [FF("aiHelperSafetyCheck:notice"), " ", (0, vF.jsx)(oF.d, {
+          href: zF,
+          children: FF("aiHelperSafetyCheck:openAiPrivacy")
+        }), " ", (0, vF.jsx)(oF.d, {
+          href: CF,
+          children: FF("aiHelperSafetyCheck:privacyPolicy")
         })]
       })
     }
 
-    function bC() {
+    function gF() {
       const {
-        t: CC
-      } = (0, oC.E)();
-      return (0, PC.jsxs)(PC.Fragment, {
-        children: [CC("aiHelperChatGpt:notice"), " ", (0, PC.jsx)(aC.c, {
-          href: KC,
-          children: CC("aiHelperChatGpt:terms")
-        }), " ", (0, PC.jsx)(aC.c, {
-          href: LC,
-          children: CC("aiHelperChatGpt:privacyPolicy")
+        t: FF
+      } = (0, HF.C)();
+      return (0, vF.jsxs)(vF.Fragment, {
+        children: [FF("superBotXd:deepSeekNotice"), " ", (0, vF.jsx)(oF.d, {
+          href: WF,
+          children: FF("superBotXd:deepSeekPrivacyPolicy")
+        })]
+      })
+    }
+
+    function iF() {
+      const {
+        t: FF
+      } = (0, HF.C)();
+      return (0, vF.jsxs)(vF.Fragment, {
+        children: [FF("aiHelperChatGpt:notice"), " ", (0, vF.jsx)(oF.d, {
+          href: tF,
+          children: FF("aiHelperChatGpt:terms")
+        }), " ", (0, vF.jsx)(oF.d, {
+          href: KF,
+          children: FF("aiHelperChatGpt:privacyPolicy")
         })]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

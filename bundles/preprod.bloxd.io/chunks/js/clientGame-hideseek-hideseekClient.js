@@ -1,11 +1,11 @@
-export const id = 21;
-export const ids = [21];
+export const id = 22;
+export const ids = [22];
 export const modules = {
-  41689: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      default: () => oC
+  41999: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      default: () => HF
     });
-    const oC = () => ({
+    const HF = () => ({
       plugins: {
         cosmeticCompanions: null
       }
@@ -13,4 +13,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

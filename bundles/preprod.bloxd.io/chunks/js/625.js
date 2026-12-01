@@ -1,112 +1,222 @@
 export const id = 625;
 export const ids = [625];
 export const modules = {
-  54354: (CC, DC, lC) => {
-    lC.d(DC, {
-      ensureLocalBloxdTypes: () => iC
+  54652: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      CharacterPreview: () => lF
     });
-    var oC = lC(5894),
-      aC = lC(54258),
-      PC = lC(54250),
-      AC = lC(38897),
-      KC = lC(38913),
-      LC = lC(38928);
-    const vC = JSON.stringify({
-      name: "@bloxd",
-      types: "index.d.ts"
-    }, null, "\t") + "\n";
-
-    function bC(CC) {
-      return CC.replace(/^\//, "")
-    }
-
-    function cC(CC) {
-      return bC((0, KC.t)(CC.name, "")).replace(/\/$/, "")
-    }
-
-    function hC(CC) {
-      return CC.typesVfsPath.slice(CC.typesVfsPath.lastIndexOf("/") + 1)
-    }
-
-    function kC(CC) {
-      return JSON.stringify({
-        name: CC.specifier,
-        types: hC(CC)
-      }, null, "\t") + "\n"
-    }
-    async function QC(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-      const lC = [];
-      for await (const [oC, aC] of CC.entries()) {
-        const CC = DC ? `${DC}/${oC}` : oC;
-        "directory" !== aC.kind ? lC.push(CC) : lC.push(...await QC(aC, CC))
-      }
-      return lC
-    }
-    async function rC(CC, DC, lC) {
-      const oC = cC(DC),
-        aC = await (0, LC.j)(CC, oC);
-      if (!aC) return;
-      const PC = new Set([hC(DC), "package.json"]);
-      if (lC)
-        for (const LC of Object.keys(DC.files)) PC.add(LC);
-      const AC = await QC(aC),
-        KC = new Set;
-      for (const cC of AC) {
-        if (PC.has(cC)) continue;
-        await (0, LC.z)(CC, `${oC}/${cC}`);
-        const DC = cC.split("/");
-        for (let CC = 1; CC < DC.length; CC++) KC.add(DC.slice(0, CC).join("/"))
-      }
-      const vC = [...KC].sort(((CC, DC) => DC.split("/").length - CC.split("/").length));
-      for (const cC of vC) try {
-        await (0, LC.z)(CC, `${oC}/${cC}`)
-      } catch (bC) {
-        if (bC instanceof DOMException && "InvalidModificationError" === bC.name) continue;
-        throw bC
-      }
-    }
-
-    function yC(CC) {
-      const DC = {
-        "@bloxd": ["./node_modules/@bloxd/index.d.ts"]
-      };
-      for (const oC of Object.values(AC.g)) DC[oC.specifier] = [`.${oC.typesVfsPath}`];
-      const lC = [];
-      for (const oC of CC)
-        for (const CC of Object.keys(oC.files)) lC.push(bC((0, KC.t)(oC.name, CC)));
-      return JSON.stringify({
-        compilerOptions: {
-          allowJs: !0,
-          checkJs: !1,
-          strict: !1,
-          module: "ESNext",
-          moduleResolution: "bundler",
-          target: "ES2015",
-          noEmit: !0,
-          noLib: !0,
-          skipLibCheck: !0,
-          baseUrl: ".",
-          paths: DC
-        },
-        include: ["./**/*.ts", "./**/*.js", "./**/*.d.ts"],
-        files: ["node_modules/@bloxd/globals.d.ts", "node_modules/@bloxd/lib.d.ts", ...lC]
-      }, null, "\t") + "\n"
-    }
-    async function iC(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-      const lC = new Set(DC.map((CC => CC.name))),
-        hC = Object.values(AC.g).flatMap((DC => {
-          const oC = bC(DC.typesVfsPath),
-            aC = `${cC(DC)}/package.json`;
-          return [...lC.has(DC.name) ? Object.entries(DC.files).map((lC => {
-            let [oC, aC] = lC;
-            return (0, LC.H)(CC, bC((0, KC.t)(DC.name, oC)), aC)
-          })) : [], (0, LC.H)(CC, oC, DC.types), (0, LC.H)(CC, aC, kC(DC))]
-        }));
-      await Promise.all([(0, LC.H)(CC, "node_modules/@bloxd/index.d.ts", oC.default), (0, LC.H)(CC, "node_modules/@bloxd/globals.d.ts", PC.b), (0, LC.H)(CC, "node_modules/@bloxd/lib.d.ts", aC.b), (0, LC.H)(CC, "node_modules/@bloxd/package.json", vC), (0, LC.H)(CC, "tsconfig.json", yC(DC)), ...hC]), await Promise.all(Object.values(AC.g).map((DC => rC(CC, DC, lC.has(DC.name)))))
-    }
+    var HF = pF(51),
+      oF = pF(4049),
+      vF = pF(1371),
+      WF = pF(3761),
+      tF = pF(36104),
+      KF = pF(5225),
+      zF = pF(4612),
+      CF = pF(1429);
+    let qF = null;
+    const gF = [],
+      iF = .6 * Math.PI,
+      lF = (0, HF.memo)((0, HF.forwardRef)((function(FF, jF) {
+        let {
+          onReady: pF,
+          onDrawn: lF,
+          onSetupFailed: sF,
+          owner: ZF = "other",
+          framing: yF = "player",
+          forcedCosmetics: JF,
+          dC: RF,
+          emotePlaySeq: DF,
+          turntableFromYaw: hF = null,
+          nametag: bF
+        } = FF;
+        const OF = (0, HF.useRef)(null),
+          {
+            width: YF,
+            height: XF
+          } = (0, oF.d)(OF),
+          QF = (0, HF.useRef)({
+            width: YF,
+            height: XF
+          });
+        QF.current = {
+          width: YF,
+          height: XF
+        };
+        const mF = (0, HF.useRef)(null),
+          IF = (0, HF.useRef)({}),
+          MF = (0, HF.useRef)({}),
+          [TF, LF] = (0, HF.useState)(!1),
+          xF = (0, HF.useRef)(pF);
+        xF.current = pF;
+        const fF = (0, HF.useRef)(lF);
+        fF.current = lF;
+        const aF = (0, HF.useRef)(sF);
+        aF.current = sF;
+        const VF = (0, HF.useRef)(null),
+          EF = (0, HF.useRef)(!1),
+          dF = (0, HF.useRef)(bF);
+        dF.current = bF;
+        const nF = (0, HF.useRef)(!0),
+          BF = (0, HF.useRef)(!1),
+          AF = (0, HF.useCallback)((() => {
+            const FF = mF.current;
+            if (!FF || !fF.current || EF.current || !BF.current) return;
+            const jF = {};
+            VF.current = jF, queueMicrotask((() => {
+              if (VF.current !== jF) return;
+              const pF = Promise.all(vF.r.map((jF => FF.untilDrawn(jF)))).then((() => !0), (FF => (console.error("Failed to draw the character preview", FF), !1))),
+                HF = new Promise((FF => {
+                  setTimeout((() => {
+                    FF(!1)
+                  }), 1e4)
+                }));
+              Promise.race([pF, HF]).then((pF => {
+                const HF = fF.current;
+                mF.current === FF && VF.current === jF && !EF.current && HF && (EF.current = !0, HF(pF))
+              }))
+            }))
+          }), []);
+        return (0, HF.useImperativeHandle)(jF, (() => {
+          const FF = (FF, jF) => {
+            var pF;
+            (IF.current[FF] = jF, null !== JF && void 0 !== JF && JF[FF]) || (null === (pF = mF.current) || void 0 === pF || pF.setCosmetic(FF, jF), AF())
+          };
+          return {
+            updateCosmetic: FF,
+            setAllCosmetics(jF) {
+              for (const HF of vF.r) {
+                var pF;
+                FF(HF, null !== (pF = jF[HF]) && void 0 !== pF ? pF : (0, WF.b)(HF))
+              }
+            },
+            isReady() {
+              var FF, jF;
+              return null !== (FF = null === (jF = mF.current) || void 0 === jF ? void 0 : jF.isReady()) && void 0 !== FF && FF
+            },
+            resetCamera() {
+              var FF;
+              null === (FF = mF.current) || void 0 === FF || FF.resetCamera()
+            },
+            setOrbit(FF) {
+              var jF;
+              null === (jF = mF.current) || void 0 === jF || jF.setOrbit(FF)
+            },
+            turnCamera(FF) {
+              var jF;
+              const pF = tF.b[yF];
+              null === (jF = mF.current) || void 0 === jF || jF.setOrbit({
+                ...pF,
+                yaw: pF.yaw + FF
+              })
+            },
+            async ensureReadyForCapture(FF) {
+              var jF;
+              await (null === (jF = mF.current) || void 0 === jF ? void 0 : jF.untilDrawn(FF))
+            },
+            getDevTools() {
+              var FF;
+              return null !== (FF = mF.current) && void 0 !== FF && FF.isReady() ? mF.current.dev : null
+            },
+            setNametagShown(FF) {
+              var jF, pF;
+              nF.current = FF, null === (jF = mF.current) || void 0 === jF || jF.setNametag(FF && null !== (pF = dF.current) && void 0 !== pF ? pF : null)
+            }
+          }
+        }), [JF, yF, AF]), (0, HF.useEffect)((() => {
+          const FF = KF.c.register(ZF);
+          let jF = !0;
+          const pF = FF => {
+            const pF = mF.current,
+              HF = tF.f.openCharacter(OF.current, yF);
+            if (mF.current = HF, qF = HF, pF) {
+              pF.close();
+              const {
+                width: FF,
+                height: jF
+              } = QF.current;
+              FF > 0 && jF > 0 && HF.resize(FF, jF)
+            }
+            MF.current = {}, LF(!1), HF.ready.then((() => {
+              if (jF && mF.current === HF)
+                if (LF(!0), FF) {
+                  HF.resetCamera();
+                  for (const FF of vF.r) {
+                    var pF;
+                    HF.setCosmetic(FF, null !== (pF = IF.current[FF]) && void 0 !== pF ? pF : (0, WF.b)(FF))
+                  }
+                } else xF.current()
+            })).catch((FF => {
+              var pF;
+              (console.error("Failed to set up the character preview", FF), jF && mF.current === HF) && (null === (pF = aF.current) || void 0 === pF || pF.call(aF))
+            }))
+          };
+          pF(!1);
+          const HF = {
+            reopen: () => {
+              pF(!0)
+            }
+          };
+          return gF.push(HF), () => {
+            jF = !1, FF();
+            const pF = mF.current;
+            qF === pF && (pF.resetCamera(), qF = null), pF.close(), mF.current = null;
+            const oF = gF.indexOf(HF);
+            if (gF.splice(oF, 1), oF === gF.length && oF > 0) {
+              const FF = gF[oF - 1];
+              queueMicrotask((() => {
+                gF.at(-1) === FF && null === qF && tF.f.sharesCharacter() && FF.reopen()
+              }))
+            }
+          }
+        }), []), (0, HF.useEffect)((() => {
+          YF <= 0 || XF <= 0 || mF.current.resize(YF, XF)
+        }), [YF, XF]), (0, HF.useEffect)((() => {
+          if (!TF) return;
+          const FF = MF.current;
+          for (const jF of vF.r) {
+            const pF = null === JF || void 0 === JF ? void 0 : JF[jF],
+              HF = FF[jF];
+            pF && pF !== HF ? mF.current.setCosmetic(jF, pF) : !pF && HF && IF.current[jF] && mF.current.setCosmetic(jF, IF.current[jF])
+          }
+          MF.current = {
+            ...JF
+          }, BF.current = !0, AF()
+        }), [JF, TF, AF]), (0, HF.useEffect)((() => {
+          TF && mF.current.playEmote(null !== RF && void 0 !== RF ? RF : null)
+        }), [RF, DF, TF]), (0, HF.useEffect)((() => {
+          TF && nF.current && mF.current.setNametag(null !== bF && void 0 !== bF ? bF : null)
+        }), [bF, TF]), (0, HF.useEffect)((() => {
+          if (!TF || null === hF) return;
+          const FF = mF.current,
+            {
+              pitch: jF,
+              radius: pF
+            } = tF.b[yF];
+          if ((0, zF.b)()) return FF.setOrbit({
+            yaw: hF + iF,
+            pitch: jF,
+            radius: pF
+          }), () => {
+            qF === FF && FF.resetCamera()
+          };
+          const HF = performance.now();
+          let oF = 0;
+          const vF = WF => {
+            mF.current === FF && (FF.setOrbit({
+              yaw: hF + (WF - HF) / 6e3 * 2 * Math.PI,
+              pitch: jF,
+              radius: pF
+            }), oF = requestAnimationFrame(vF))
+          };
+          return oF = requestAnimationFrame(vF), () => {
+            cancelAnimationFrame(oF), qF === FF && FF.resetCamera()
+          }
+        }), [TF, hF]), (0, CF.jsx)("div", {
+          className: "CharCustomisationPreview",
+          ref: OF
+        })
+      })))
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

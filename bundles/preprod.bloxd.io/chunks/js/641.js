@@ -1,409 +1,472 @@
 export const id = 641;
-export const ids = [641];
+export const ids = [640, 641];
 export const modules = {
-  54857: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
+  55189: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      _DDSTextureLoader: () => vF
     });
-    var oC = lC(42376);
-    const aC = "bakedVertexAnimation",
-      PC = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\n{\n#ifdef INSTANCES\n#define BVASNAME bakedVertexAnimationSettingsInstanced\n#else\n#define BVASNAME bakedVertexAnimationSettings\n#endif\nfloat VATStartFrame=BVASNAME.x;float VATEndFrame=BVASNAME.y;float VATOffsetFrame=BVASNAME.z;float VATSpeed=BVASNAME.w;float totalFrames=VATEndFrame-VATStartFrame+1.0;float time=bakedVertexAnimationTime*VATSpeed/totalFrames;float frameCorrection=time<1.0 ? 0.0 : 1.0;float numOfFrames=totalFrames-frameCorrection;float VATFrameNum=fract(time)*numOfFrames;VATFrameNum=mod(VATFrameNum+VATOffsetFrame,numOfFrames);VATFrameNum=floor(VATFrameNum);VATFrameNum+=VATStartFrame+frameCorrection;mat4 VATInfluence;VATInfluence=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[0],VATFrameNum)*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[1],VATFrameNum)*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[2],VATFrameNum)*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndices[3],VATFrameNum)*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[0],VATFrameNum)*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[1],VATFrameNum)*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[2],VATFrameNum)*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\nVATInfluence+=readMatrixFromRawSamplerVAT(bakedVertexAnimationTexture,matricesIndicesExtra[3],VATFrameNum)*matricesWeightsExtra[3];\n#endif\nfinalWorld=finalWorld*VATInfluence;}\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
+    var HF = pF(42805),
+      oF = pF(55166);
+    class vF {
+      constructor() {
+        this.supportCascades = !0
+      }
+      loadCubeData(FF, jF, pF, vF) {
+        const WF = jF.Gl();
+        let tF, KF = !1,
+          zF = 1e3;
+        if (Array.isArray(FF))
+          for (let HF = 0; HF < FF.length; HF++) {
+            const pF = FF[HF];
+            tF = oF.DDSTools.GetDDSInfo(pF), jF.width = tF.width, jF.height = tF.height, KF = (tF.isRGB || tF.isLuminance || tF.mipmapCount > 1) && jF.generateMipMaps, WF._unpackFlipY(tF.isCompressed), oF.DDSTools.UploadDDSLevels(WF, jF, pF, tF, KF, 6, -1, HF), tF.isFourCC || 1 !== tF.mipmapCount ? zF = tF.mipmapCount - 1 : WF.generateMipMapsForCubemap(jF)
+          } else {
+            const vF = FF;
+            tF = oF.DDSTools.GetDDSInfo(vF), jF.width = tF.width, jF.height = tF.height, pF && (tF.sphericalPolynomial = new HF.f), KF = (tF.isRGB || tF.isLuminance || tF.mipmapCount > 1) && jF.generateMipMaps, WF._unpackFlipY(tF.isCompressed), oF.DDSTools.UploadDDSLevels(WF, jF, vF, tF, KF, 6), tF.isFourCC || 1 !== tF.mipmapCount ? zF = tF.mipmapCount - 1 : WF.generateMipMapsForCubemap(jF, !1)
+          }
+        WF._setCubeMapTextureParams(jF, KF, zF), jF.isReady = !0, jF.onLoadedObservable.notifyObservers(jF), jF.onLoadedObservable.clear(), vF && vF({
+          isDDS: !0,
+          width: jF.width,
+          info: tF,
+          data: FF,
+          texture: jF
+        })
+      }
+      loadData(FF, jF, pF) {
+        const HF = oF.DDSTools.GetDDSInfo(FF),
+          vF = (HF.isRGB || HF.isLuminance || HF.mipmapCount > 1) && jF.generateMipMaps && Math.max(HF.width, HF.height) >> HF.mipmapCount - 1 === 1;
+        pF(HF.width, HF.height, vF, HF.isFourCC, (() => {
+          oF.DDSTools.UploadDDSLevels(jF.Gl(), jF, FF, HF, vF, 1)
+        }))
+      }
     }
   },
-  54778: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC
+  55172: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => zF
     });
-    var oC = lC(42376);
-    const aC = "bakedVertexAnimationDeclaration",
-      PC = "#ifdef BAKED_VERTEX_ANIMATION_TEXTURE\nuniform float bakedVertexAnimationTime;\n#if !defined(WEBGL2) && !defined(WEBGPU)\nuniform vec2 bakedVertexAnimationTextureSizeInverted;\n#endif\nuniform vec4 bakedVertexAnimationSettings;uniform sampler2D bakedVertexAnimationTexture;\n#ifdef INSTANCES\nattribute vec4 bakedVertexAnimationSettingsInstanced;\n#endif\n#define inline\nmat4 readMatrixFromRawSamplerVAT(sampler2D smp,float index,float frame)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4;int frameUV=int(frame);vec4 m0=texelFetch(smp,ivec2(offset+0,frameUV),0);vec4 m1=texelFetch(smp,ivec2(offset+1,frameUV),0);vec4 m2=texelFetch(smp,ivec2(offset+2,frameUV),0);vec4 m3=texelFetch(smp,ivec2(offset+3,frameUV),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float frameUV=(frame+0.5)*bakedVertexAnimationTextureSizeInverted.y;float dx=bakedVertexAnimationTextureSizeInverted.x;vec4 m0=texture2D(smp,vec2(dx*(offset+0.5),frameUV));vec4 m1=texture2D(smp,vec2(dx*(offset+1.5),frameUV));vec4 m2=texture2D(smp,vec2(dx*(offset+2.5),frameUV));vec4 m3=texture2D(smp,vec2(dx*(offset+3.5),frameUV));return mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
+    var HF = pF(39410),
+      oF = pF(39433),
+      vF = pF(42805),
+      WF = pF(39416),
+      tF = pF(39509);
+    class KF {
+      constructor(FF, jF, pF, HF) {
+        this.name = FF, this.worldAxisForNormal = jF, this.worldAxisForFileX = pF, this.worldAxisForFileY = HF
+      }
     }
+    class zF {
+      static _NearestPow2Floor(FF) {
+        return FF <= 1 ? 1 : 1 << Math.floor(Math.log2(FF))
+      }
+      static ConvertCubeMapTextureToSphericalPolynomial(FF) {
+        if (!FF.isCube) return null;
+        FF.TE()?.Gl().flushFramebuffer();
+        const jF = FF.getSize().width,
+          pF = FF._sphericalPolynomialTargetSize,
+          HF = pF > 0 ? this._NearestPow2Floor(pF) : 0,
+          oF = !FF.noMipmap && !0 === FF._texture?.generateMipMaps,
+          vF = HF > 0 && HF < jF && oF,
+          WF = vF ? Math.max(0, Math.round(Math.log2(jF / HF))) : 0,
+          tF = vF ? Math.max(1, Math.floor(jF / Math.pow(2, WF))) : jF,
+          KF = FF.readPixels(0, WF, void 0, !1),
+          zF = FF.readPixels(1, WF, void 0, !1);
+        let CF, qF;
+        FF.isRenderTarget ? (CF = FF.readPixels(3, WF, void 0, !1), qF = FF.readPixels(2, WF, void 0, !1)) : (CF = FF.readPixels(2, WF, void 0, !1), qF = FF.readPixels(3, WF, void 0, !1));
+        const gF = FF.readPixels(4, WF, void 0, !1),
+          iF = FF.readPixels(5, WF, void 0, !1),
+          lF = FF.gammaSpace,
+          sF = HF > 0 && HF < jF && !vF;
+        return new Promise((FF => {
+          Promise.all([zF, KF, CF, qF, gF, iF]).then((pF => {
+            let [oF, vF, WF, KF, zF, CF] = pF, qF = tF;
+            if (sF) {
+              const FF = 4;
+              oF = this._DownsampleFace(oF, jF, HF, FF), vF = this._DownsampleFace(vF, jF, HF, FF), WF = this._DownsampleFace(WF, jF, HF, FF), KF = this._DownsampleFace(KF, jF, HF, FF), zF = this._DownsampleFace(zF, jF, HF, FF), CF = this._DownsampleFace(CF, jF, HF, FF), qF = HF
+            }
+            const gF = {
+              size: qF,
+              right: vF,
+              left: oF,
+              up: WF,
+              down: KF,
+              front: zF,
+              back: CF,
+              format: 5,
+              type: oF instanceof Float32Array ? 1 : 0,
+              gammaSpace: lF
+            };
+            FF(this.ConvertCubeMapToSphericalPolynomial(gF))
+          }))
+        }))
+      }
+      static _AreaElement(FF, jF) {
+        return Math.atan2(FF * jF, Math.sqrt(FF * FF + jF * jF + 1))
+      }
+      static _DownsampleFace(FF, jF, pF, HF) {
+        const oF = FF instanceof Float32Array ? FF : Float32Array.from(FF),
+          vF = pF * pF * HF,
+          WF = new Float32Array(vF),
+          tF = jF / pF,
+          KF = 1 / (tF * tF);
+        for (let CF = 0; CF < pF; CF++) {
+          const FF = Math.floor(CF * tF),
+            vF = Math.floor((CF + 1) * tF);
+          for (let zF = 0; zF < pF; zF++) {
+            const qF = Math.floor(zF * tF),
+              gF = Math.floor((zF + 1) * tF),
+              iF = (CF * pF + zF) * HF;
+            for (let pF = 0; pF < HF; pF++) {
+              let tF = 0;
+              for (let WF = FF; WF < vF; WF++)
+                for (let FF = qF; FF < gF; FF++) tF += oF[(WF * jF + FF) * HF + pF];
+              WF[iF + pF] = tF * KF
+            }
+          }
+        }
+        if (FF instanceof Float32Array) return WF;
+        const zF = new(0, FF.constructor)(vF);
+        for (let CF = 0; CF < vF; CF++) zF[CF] = WF[CF] + .5 | 0;
+        return zF
+      }
+      static ConvertCubeMapToSphericalPolynomial(FF) {
+        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const pF = jF > 0 ? this._NearestPow2Floor(jF) : 0;
+        if (pF > 0 && FF.size > pF) {
+          const jF = 5 === FF.format ? 4 : 3,
+            HF = ["right", "left", "up", "down", "front", "back"],
+            oF = {};
+          for (const vF of HF) oF[vF] = this._DownsampleFace(FF[vF], FF.size, pF, jF);
+          FF = {
+            ...FF,
+            ...oF,
+            size: pF
+          }
+        }
+        const HF = new vF.c;
+        let KF = 0;
+        const zF = 2 / FF.size,
+          CF = zF,
+          qF = .5 * zF,
+          gF = qF - 1;
+        for (let vF = 0; vF < 6; vF++) {
+          const jF = this._FileFaces[vF],
+            pF = FF[jF.name];
+          let iF = gF;
+          const lF = 5 === FF.format ? 4 : 3;
+          for (let vF = 0; vF < FF.size; vF++) {
+            let sF = gF;
+            for (let CF = 0; CF < FF.size; CF++) {
+              const gF = jF.worldAxisForFileX.scale(sF).add(jF.worldAxisForFileY.scale(iF)).add(jF.worldAxisForNormal);
+              gF.normalize();
+              const ZF = this._AreaElement(sF - qF, iF - qF) - this._AreaElement(sF - qF, iF + qF) - this._AreaElement(sF + qF, iF - qF) + this._AreaElement(sF + qF, iF + qF);
+              let yF = pF[vF * FF.size * lF + CF * lF + 0],
+                JF = pF[vF * FF.size * lF + CF * lF + 1],
+                RF = pF[vF * FF.size * lF + CF * lF + 2];
+              isNaN(yF) && (yF = 0), isNaN(JF) && (JF = 0), isNaN(RF) && (RF = 0), 0 === FF.type && (yF /= 255, JF /= 255, RF /= 255), FF.gammaSpace && (yF = Math.pow((0, oF.Clamp)(yF), WF.g), JF = Math.pow((0, oF.Clamp)(JF), WF.g), RF = Math.pow((0, oF.Clamp)(RF), WF.g));
+              const DF = this.MAX_HDRI_VALUE;
+              if (this.PRESERVE_CLAMPED_COLORS) {
+                const FF = Math.max(yF, JF, RF);
+                if (FF > DF) {
+                  const jF = DF / FF;
+                  yF *= jF, JF *= jF, RF *= jF
+                }
+              } else yF = (0, oF.Clamp)(yF, 0, DF), JF = (0, oF.Clamp)(JF, 0, DF), RF = (0, oF.Clamp)(RF, 0, DF);
+              const hF = new tF.e(yF, JF, RF);
+              HF.addLight(gF, hF, ZF), KF += ZF, sF += zF
+            }
+            iF += CF
+          }
+        }
+        const iF = 6 * (4 * Math.PI) / 6 / KF;
+        return HF.scaleInPlace(iF), HF.convertIncidentRadianceToIrradiance(), HF.convertIrradianceToLambertianRadiance(), vF.f.FromHarmonics(HF)
+      }
+    }
+    zF._FileFaces = [new KF("right", new HF.q(1, 0, 0), new HF.q(0, 0, -1), new HF.q(0, -1, 0)), new KF("left", new HF.q(-1, 0, 0), new HF.q(0, 0, 1), new HF.q(0, -1, 0)), new KF("up", new HF.q(0, 1, 0), new HF.q(1, 0, 0), new HF.q(0, 0, 1)), new KF("down", new HF.q(0, -1, 0), new HF.q(1, 0, 0), new HF.q(0, 0, -1)), new KF("front", new HF.q(0, 0, 1), new HF.q(1, 0, 0), new HF.q(0, -1, 0)), new KF("back", new HF.q(0, 0, -1), new HF.q(-1, 0, 0), new HF.q(0, -1, 0))], zF.MAX_HDRI_VALUE = 4096, zF.PRESERVE_CLAMPED_COLORS = !1
   },
-  54772: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
+  55166: (FF, jF, pF) => {
+    pF.d(jF, {
+      DDSTools: () => lF
     });
-    var oC = lC(42376);
-    const aC = "bonesDeclaration",
-      PC = "#if NUM_BONE_INFLUENCERS>0\nattribute vec4 matricesIndices;attribute vec4 matricesWeights;\n#if NUM_BONE_INFLUENCERS>4\nattribute vec4 matricesIndicesExtra;attribute vec4 matricesWeightsExtra;\n#endif\n#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#ifdef BONETEXTURE\nuniform highp sampler2D boneSampler;uniform vec2 boneTextureInfo;\n#else\nuniform mat4 mBones[BonesPerMesh];\n#endif\n#ifdef BONES_VELOCITY_ENABLED\nuniform mat4 mPreviousBones[BonesPerMesh];\n#endif\n#ifdef BONETEXTURE\n#define inline\nmat4 readMatrixFromRawSampler(sampler2D smp,float index)\n{\n#if defined(WEBGL2) || defined(WEBGPU)\nint offset=int(index)*4; \nint textureWidth=int(boneTextureInfo.x);int y=int(offset)/textureWidth;int x=int(offset) % textureWidth;vec4 m0=texelFetch(smp,ivec2(x+0,y),0);vec4 m1=texelFetch(smp,ivec2(x+1,y),0);vec4 m2=texelFetch(smp,ivec2(x+2,y),0);vec4 m3=texelFetch(smp,ivec2(x+3,y),0);return mat4(m0,m1,m2,m3);\n#else\nfloat offset=index*4.0;float y=floor(offset/boneTextureInfo.x);float x=offset-y*boneTextureInfo.x;float dy=1.0/boneTextureInfo.y;float dx=1.0/boneTextureInfo.x;vec4 m0=texture2D(smp,vec2(dx*(x+0.5),dy*(y+0.5)));vec4 m1=texture2D(smp,vec2(dx*(x+1.5),dy*(y+0.5)));vec4 m2=texture2D(smp,vec2(dx*(x+2.5),dy*(y+0.5)));vec4 m3=texture2D(smp,vec2(dx*(x+3.5),dy*(y+0.5))); \nreturn mat4(m0,m1,m2,m3);\n#endif\n}\n#endif\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
+    var HF = pF(39433),
+      oF = pF(41093),
+      vF = pF(55172),
+      WF = pF(42882);
+    const tF = 131072,
+      KF = 131072;
+
+    function zF(FF) {
+      return FF.charCodeAt(0) + (FF.charCodeAt(1) << 8) + (FF.charCodeAt(2) << 16) + (FF.charCodeAt(3) << 24)
     }
-  },
-  54850: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "bonesVertex",
-      PC = "#ifndef BAKED_VERTEX_ANIMATION_TEXTURE\n#if NUM_BONE_INFLUENCERS>0\nmat4 influence;\n#ifdef BONETEXTURE\ninfluence=readMatrixFromRawSampler(boneSampler,matricesIndices[0])*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[1])*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[2])*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndices[3])*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[0])*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[1])*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[2])*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=readMatrixFromRawSampler(boneSampler,matricesIndicesExtra[3])*matricesWeightsExtra[3];\n#endif\n#else\ninfluence=mBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\ninfluence+=mBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif\n#if NUM_BONE_INFLUENCERS>2\ninfluence+=mBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif\n#if NUM_BONE_INFLUENCERS>3\ninfluence+=mBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\ninfluence+=mBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif\n#if NUM_BONE_INFLUENCERS>5\ninfluence+=mBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif\n#if NUM_BONE_INFLUENCERS>6\ninfluence+=mBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif\n#if NUM_BONE_INFLUENCERS>7\ninfluence+=mBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\n#endif\nfinalWorld=finalWorld*influence;\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
+    const CF = zF("DXT1"),
+      qF = zF("DXT3"),
+      gF = zF("DXT5"),
+      iF = zF("DX10");
+    class lF {
+      static GetDDSInfo(FF) {
+        const jF = new Int32Array(FF.buffer, FF.byteOffset, 31),
+          pF = new Int32Array(FF.buffer, FF.byteOffset, 35);
+        let HF = 1;
+        jF[2] & tF && (HF = Math.max(1, jF[7]));
+        const oF = jF[21],
+          vF = oF === iF ? pF[32] : 0;
+        let WF = 0;
+        switch (oF) {
+          case 113:
+            WF = 2;
+            break;
+          case 116:
+            WF = 1;
+            break;
+          case iF:
+            if (10 === vF) {
+              WF = 2;
+              break
+            }
+            if (2 === vF) {
+              WF = 1;
+              break
+            }
+        }
+        return {
+          width: jF[4],
+          height: jF[3],
+          mipmapCount: HF,
+          isFourCC: 4 === (4 & jF[20]),
+          isRGB: 64 === (64 & jF[20]),
+          isLuminance: (jF[20] & KF) === KF,
+          isCube: 512 === (512 & jF[28]),
+          isCompressed: oF === CF || oF === qF || oF === gF,
+          dxgiFormat: vF,
+          textureType: WF
+        }
+      }
+      static _GetHalfFloatAsFloatRGBAArrayBuffer(FF, jF, pF, HF, oF, vF) {
+        const tF = new Float32Array(HF),
+          KF = new Uint16Array(oF, pF);
+        let zF = 0;
+        for (let CF = 0; CF < jF; CF++)
+          for (let jF = 0; jF < FF; jF++) {
+            const pF = 4 * (jF + CF * FF);
+            tF[zF] = (0, WF.c)(KF[pF]), tF[zF + 1] = (0, WF.c)(KF[pF + 1]), tF[zF + 2] = (0, WF.c)(KF[pF + 2]), lF.StoreLODInAlphaChannel ? tF[zF + 3] = vF : tF[zF + 3] = (0, WF.c)(KF[pF + 3]), zF += 4
+          }
+        return tF
+      }
+      static _GetHalfFloatRGBAArrayBuffer(FF, jF, pF, HF, oF, vF) {
+        if (lF.StoreLODInAlphaChannel) {
+          const tF = new Uint16Array(HF),
+            KF = new Uint16Array(oF, pF);
+          let zF = 0;
+          for (let pF = 0; pF < jF; pF++)
+            for (let jF = 0; jF < FF; jF++) {
+              const HF = 4 * (jF + pF * FF);
+              tF[zF] = KF[HF], tF[zF + 1] = KF[HF + 1], tF[zF + 2] = KF[HF + 2], tF[zF + 3] = (0, WF.k)(vF), zF += 4
+            }
+          return tF
+        }
+        return new Uint16Array(oF, pF, HF)
+      }
+      static _GetFloatRGBAArrayBuffer(FF, jF, pF, HF, oF, vF) {
+        if (lF.StoreLODInAlphaChannel) {
+          const WF = new Float32Array(HF),
+            tF = new Float32Array(oF, pF);
+          let KF = 0;
+          for (let pF = 0; pF < jF; pF++)
+            for (let jF = 0; jF < FF; jF++) {
+              const HF = 4 * (jF + pF * FF);
+              WF[KF] = tF[HF], WF[KF + 1] = tF[HF + 1], WF[KF + 2] = tF[HF + 2], WF[KF + 3] = vF, KF += 4
+            }
+          return WF
+        }
+        return new Float32Array(oF, pF, HF)
+      }
+      static _GetFloatAsHalfFloatRGBAArrayBuffer(FF, jF, pF, HF, oF, vF) {
+        const tF = new Uint16Array(HF),
+          KF = new Float32Array(oF, pF);
+        let zF = 0;
+        for (let CF = 0; CF < jF; CF++)
+          for (let jF = 0; jF < FF; jF++) tF[zF] = (0, WF.k)(KF[zF]), tF[zF + 1] = (0, WF.k)(KF[zF + 1]), tF[zF + 2] = (0, WF.k)(KF[zF + 2]), lF.StoreLODInAlphaChannel ? tF[zF + 3] = (0, WF.k)(vF) : tF[zF + 3] = (0, WF.k)(KF[zF + 3]), zF += 4;
+        return tF
+      }
+      static _GetFloatAsUIntRGBAArrayBuffer(FF, jF, pF, oF, vF, WF) {
+        const tF = new Uint8Array(oF),
+          KF = new Float32Array(vF, pF);
+        let zF = 0;
+        for (let CF = 0; CF < jF; CF++)
+          for (let jF = 0; jF < FF; jF++) {
+            const pF = 4 * (jF + CF * FF);
+            tF[zF] = 255 * (0, HF.Clamp)(KF[pF]), tF[zF + 1] = 255 * (0, HF.Clamp)(KF[pF + 1]), tF[zF + 2] = 255 * (0, HF.Clamp)(KF[pF + 2]), lF.StoreLODInAlphaChannel ? tF[zF + 3] = WF : tF[zF + 3] = 255 * (0, HF.Clamp)(KF[pF + 3]), zF += 4
+          }
+        return tF
+      }
+      static _GetHalfFloatAsUIntRGBAArrayBuffer(FF, jF, pF, oF, vF, tF) {
+        const KF = new Uint8Array(oF),
+          zF = new Uint16Array(vF, pF);
+        let CF = 0;
+        for (let qF = 0; qF < jF; qF++)
+          for (let jF = 0; jF < FF; jF++) {
+            const pF = 4 * (jF + qF * FF);
+            KF[CF] = 255 * (0, HF.Clamp)((0, WF.c)(zF[pF])), KF[CF + 1] = 255 * (0, HF.Clamp)((0, WF.c)(zF[pF + 1])), KF[CF + 2] = 255 * (0, HF.Clamp)((0, WF.c)(zF[pF + 2])), lF.StoreLODInAlphaChannel ? KF[CF + 3] = tF : KF[CF + 3] = 255 * (0, HF.Clamp)((0, WF.c)(zF[pF + 3])), CF += 4
+          }
+        return KF
+      }
+      static _GetRGBAArrayBuffer(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
+        const zF = new Uint8Array(HF),
+          CF = new Uint8Array(oF, pF);
+        let qF = 0;
+        for (let gF = 0; gF < jF; gF++)
+          for (let jF = 0; jF < FF; jF++) {
+            const pF = 4 * (jF + gF * FF);
+            zF[qF] = CF[pF + vF], zF[qF + 1] = CF[pF + WF], zF[qF + 2] = CF[pF + tF], zF[qF + 3] = CF[pF + KF], qF += 4
+          }
+        return zF
+      }
+      static _ExtractLongWordOrder(FF) {
+        return 0 === FF || 255 === FF || -16777216 === FF ? 0 : 1 + lF._ExtractLongWordOrder(FF >> 8)
+      }
+      static _GetRGBArrayBuffer(FF, jF, pF, HF, oF, vF, WF, tF) {
+        const KF = new Uint8Array(HF),
+          zF = new Uint8Array(oF, pF);
+        let CF = 0;
+        for (let qF = 0; qF < jF; qF++)
+          for (let jF = 0; jF < FF; jF++) {
+            const pF = 3 * (jF + qF * FF);
+            KF[CF] = zF[pF + vF], KF[CF + 1] = zF[pF + WF], KF[CF + 2] = zF[pF + tF], CF += 3
+          }
+        return KF
+      }
+      static _GetLuminanceArrayBuffer(FF, jF, pF, HF, oF) {
+        const vF = new Uint8Array(HF),
+          WF = new Uint8Array(oF, pF);
+        let tF = 0;
+        for (let KF = 0; KF < jF; KF++)
+          for (let jF = 0; jF < FF; jF++) {
+            const pF = jF + KF * FF;
+            vF[tF] = WF[pF], tF++
+          }
+        return vF
+      }
+      static UploadDDSLevels(FF, jF, pF, HF, WF, KF) {
+        let zF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : -1,
+          sF = arguments.length > 7 ? arguments[7] : void 0,
+          ZF = !(arguments.length > 8 && void 0 !== arguments[8]) || arguments[8],
+          yF = null;
+        HF.sphericalPolynomial && (yF = []);
+        const JF = !!FF.getCaps().s3tc;
+        jF.generateMipMaps = WF;
+        const RF = new Int32Array(pF.buffer, pF.byteOffset, 31);
+        let DF, hF, bF, OF, YF, XF, QF, mF = 0,
+          IF = 0,
+          MF = 1;
+        if (542327876 !== RF[0]) return void oF.e.Error("Invalid magic number in DDS header");
+        if (!HF.isFourCC && !HF.isRGB && !HF.isLuminance) return void oF.e.Error("Unsupported format, must contain a FourCC, RGB or LUMINANCE code");
+        if (HF.isCompressed && !JF) return void oF.e.Error("Compressed textures are not supported on this platform.");
+        let TF = RF[22];
+        OF = RF[1] + 4;
+        let LF = !1;
+        if (HF.isFourCC) switch (DF = RF[21], DF) {
+          case CF:
+            MF = 8, IF = 33777;
+            break;
+          case qF:
+            MF = 16, IF = 33778;
+            break;
+          case gF:
+            MF = 16, IF = 33779;
+            break;
+          case 113:
+            LF = !0, TF = 64;
+            break;
+          case 116:
+            LF = !0, TF = 128;
+            break;
+          case iF: {
+            OF += 20;
+            let FF = !1;
+            switch (HF.dxgiFormat) {
+              case 10:
+                LF = !0, TF = 64, FF = !0;
+                break;
+              case 2:
+                LF = !0, TF = 128, FF = !0;
+                break;
+              case 88:
+                HF.isRGB = !0, HF.isFourCC = !1, TF = 32, FF = !0
+            }
+            if (FF) break
+          }
+          default:
+            return void oF.e.Error(["Unsupported FourCC code:", (xF = DF, String.fromCharCode(255 & xF, xF >> 8 & 255, xF >> 16 & 255, xF >> 24 & 255))])
+        }
+        var xF;
+        const fF = lF._ExtractLongWordOrder(RF[23]),
+          aF = lF._ExtractLongWordOrder(RF[24]),
+          VF = lF._ExtractLongWordOrder(RF[25]),
+          EF = lF._ExtractLongWordOrder(RF[26]);
+        LF && (IF = FF._getRGBABufferInternalSizedFormat(HF.textureType)), XF = 1, RF[2] & tF && !1 !== WF && (XF = Math.max(1, RF[7]));
+        const dF = sF || 0,
+          nF = FF.getCaps();
+        for (let oF = dF; oF < KF; oF++) {
+          for (hF = RF[4], bF = RF[3], QF = 0; QF < XF; ++QF) {
+            if (-1 === zF || zF === QF) {
+              const vF = -1 === zF ? QF : 0;
+              if (!HF.isCompressed && HF.isFourCC) {
+                jF.format = 5, mF = hF * bF * 4;
+                let HF = null;
+                if (FF._badOS || FF._badDesktopOS || !nF.textureHalfFloat && !nF.textureFloat) 128 === TF ? (HF = lF._GetFloatAsUIntRGBAArrayBuffer(hF, bF, pF.byteOffset + OF, mF, pF.buffer, vF), yF && 0 == vF && yF.push(lF._GetFloatRGBAArrayBuffer(hF, bF, pF.byteOffset + OF, mF, pF.buffer, vF))) : 64 === TF && (HF = lF._GetHalfFloatAsUIntRGBAArrayBuffer(hF, bF, pF.byteOffset + OF, mF, pF.buffer, vF), yF && 0 == vF && yF.push(lF._GetHalfFloatAsFloatRGBAArrayBuffer(hF, bF, pF.byteOffset + OF, mF, pF.buffer, vF))), jF.type = 0;
+                else {
+                  const FF = nF.textureFloat && (ZF && nF.textureFloatLinearFiltering || !ZF),
+                    oF = nF.textureHalfFloat && (ZF && nF.textureHalfFloatLinearFiltering || !ZF),
+                    WF = (128 === TF || 64 === TF && !oF) && FF ? 1 : (64 === TF || 128 === TF && !FF) && oF ? 2 : 0;
+                  let tF, KF = null;
+                  if (128 === TF) switch (WF) {
+                    case 1:
+                      tF = lF._GetFloatRGBAArrayBuffer, KF = null;
+                      break;
+                    case 2:
+                      tF = lF._GetFloatAsHalfFloatRGBAArrayBuffer, KF = lF._GetFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      tF = lF._GetFloatAsUIntRGBAArrayBuffer, KF = lF._GetFloatRGBAArrayBuffer
+                  } else switch (WF) {
+                    case 1:
+                      tF = lF._GetHalfFloatAsFloatRGBAArrayBuffer, KF = null;
+                      break;
+                    case 2:
+                      tF = lF._GetHalfFloatRGBAArrayBuffer, KF = lF._GetHalfFloatAsFloatRGBAArrayBuffer;
+                      break;
+                    case 0:
+                      tF = lF._GetHalfFloatAsUIntRGBAArrayBuffer, KF = lF._GetHalfFloatAsFloatRGBAArrayBuffer
+                  }
+                  jF.type = WF, HF = tF(hF, bF, pF.byteOffset + OF, mF, pF.buffer, vF), yF && 0 == vF && yF.push(KF ? KF(hF, bF, pF.byteOffset + OF, mF, pF.buffer, vF) : HF)
+                }
+                HF && FF._uploadDataToTextureDirectly(jF, HF, oF, vF)
+              } else if (HF.isRGB) jF.type = 0, 24 === TF ? (jF.format = 4, mF = hF * bF * 3, YF = lF._GetRGBArrayBuffer(hF, bF, pF.byteOffset + OF, mF, pF.buffer, fF, aF, VF), FF._uploadDataToTextureDirectly(jF, YF, oF, vF)) : (jF.format = 5, mF = hF * bF * 4, YF = lF._GetRGBAArrayBuffer(hF, bF, pF.byteOffset + OF, mF, pF.buffer, fF, aF, VF, EF), FF._uploadDataToTextureDirectly(jF, YF, oF, vF));
+              else if (HF.isLuminance) {
+                const HF = FF._getUnpackAlignement(),
+                  WF = hF;
+                mF = Math.floor((hF + HF - 1) / HF) * HF * (bF - 1) + WF, YF = lF._GetLuminanceArrayBuffer(hF, bF, pF.byteOffset + OF, mF, pF.buffer), jF.format = 1, jF.type = 0, FF._uploadDataToTextureDirectly(jF, YF, oF, vF)
+              } else mF = Math.max(4, hF) / 4 * Math.max(4, bF) / 4 * MF, YF = new Uint8Array(pF.buffer, pF.byteOffset + OF, mF), jF.type = 0, FF._uploadCompressedDataToTextureDirectly(jF, IF, hF, bF, YF, oF, vF)
+            }
+            OF += TF ? hF * bF * (TF / 8) : mF, hF *= .5, bF *= .5, hF = Math.max(1, hF), bF = Math.max(1, bF)
+          }
+          if (void 0 !== sF) break
+        }
+        yF && yF.length > 0 ? HF.sphericalPolynomial = vF.c.ConvertCubeMapToSphericalPolynomial({
+          size: RF[4],
+          right: yF[0],
+          left: yF[1],
+          up: yF[2],
+          down: yF[3],
+          front: yF[4],
+          back: yF[5],
+          format: 5,
+          type: 1,
+          gammaSpace: !1
+        }) : HF.sphericalPolynomial = void 0
+      }
     }
-  },
-  54879: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "clipPlaneVertex",
-      PC = "#ifdef CLIPPLANE\nfClipDistance=dot(worldPos,vClipPlane);\n#endif\n#ifdef CLIPPLANE2\nfClipDistance2=dot(worldPos,vClipPlane2);\n#endif\n#ifdef CLIPPLANE3\nfClipDistance3=dot(worldPos,vClipPlane3);\n#endif\n#ifdef CLIPPLANE4\nfClipDistance4=dot(worldPos,vClipPlane4);\n#endif\n#ifdef CLIPPLANE5\nfClipDistance5=dot(worldPos,vClipPlane5);\n#endif\n#ifdef CLIPPLANE6\nfClipDistance6=dot(worldPos,vClipPlane6);\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54801: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "clipPlaneVertexDeclaration",
-      PC = "#ifdef CLIPPLANE\nuniform vec4 vClipPlane;varying float fClipDistance;\n#endif\n#ifdef CLIPPLANE2\nuniform vec4 vClipPlane2;varying float fClipDistance2;\n#endif\n#ifdef CLIPPLANE3\nuniform vec4 vClipPlane3;varying float fClipDistance3;\n#endif\n#ifdef CLIPPLANE4\nuniform vec4 vClipPlane4;varying float fClipDistance4;\n#endif\n#ifdef CLIPPLANE5\nuniform vec4 vClipPlane5;varying float fClipDistance5;\n#endif\n#ifdef CLIPPLANE6\nuniform vec4 vClipPlane6;varying float fClipDistance6;\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54748: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "decalVertexDeclaration",
-      PC = "#ifdef DECAL\nuniform vec4 vDecalInfos;uniform mat4 decalMatrix;\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54884: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "fogVertex",
-      PC = "#ifdef FOG\nvFogDistance=(view*worldPos).xyz;\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54805: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "fogVertexDeclaration",
-      PC = "#ifdef FOG\nvarying vec3 vFogDistance;\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54769: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "helperFunctions",
-      PC = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54781: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "instancesDeclaration",
-      PC = "#ifdef INSTANCES\nattribute vec4 world0;attribute vec4 world1;attribute vec4 world2;attribute vec4 world3;\n#ifdef INSTANCESCOLOR\nattribute vec4 instanceColor;\n#endif\n#if defined(THIN_INSTANCES) && !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nattribute vec4 previousWorld0;attribute vec4 previousWorld1;attribute vec4 previousWorld2;attribute vec4 previousWorld3;\n#ifdef THIN_INSTANCES\nuniform mat4 previousWorld;\n#endif\n#endif\n#else\n#if !defined(WORLD_UBO)\nuniform mat4 world;\n#endif\n#if defined(VELOCITY) || defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nuniform mat4 previousWorld;\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54841: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "instancesVertex",
-      PC = "#ifdef INSTANCES\nmat4 finalWorld=mat4(world0,world1,world2,world3);\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=mat4(previousWorld0,previousWorld1,\npreviousWorld2,previousWorld3);\n#endif\n#ifdef THIN_INSTANCES\nfinalWorld=world*finalWorld;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nfinalPreviousWorld=previousWorld*finalPreviousWorld;\n#endif\n#endif\n#else\nmat4 finalWorld=world;\n#if defined(PREPASS_VELOCITY) || defined(VELOCITY) || defined(PREPASS_VELOCITY_LINEAR) || defined(VELOCITY_LINEAR)\nmat4 finalPreviousWorld=previousWorld;\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54812: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "lightVxFragmentDeclaration",
-      PC = "#ifdef LIGHT{X}\nuniform vec4 vLightData{X};uniform vec4 vLightDiffuse{X};\n#ifdef SPECULARTERM\nuniform vec4 vLightSpecular{X};\n#else\nvec4 vLightSpecular{X}=vec4(0.);\n#endif\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform mat4 lightMatrix{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromLight{X}[SHADOWCSMNUM_CASCADES{X}];varying float vDepthMetric{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromCamera{X};\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vec4 vPositionFromLight{X};varying float vDepthMetric{X};uniform mat4 lightMatrix{X};\n#endif\nuniform vec4 shadowsInfo{X};uniform vec2 depthValues{X};\n#endif\n#ifdef SPOTLIGHT{X}\nuniform vec4 vLightDirection{X};uniform vec4 vLightFalloff{X};\n#elif defined(POINTLIGHT{X})\nuniform vec4 vLightFalloff{X};\n#elif defined(HEMILIGHT{X})\nuniform vec3 vLightGround{X};\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nuniform vec4 vLightWidth{X};uniform vec4 vLightHeight{X};\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54817: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "lightVxUboDeclaration",
-      PC = "#ifdef LIGHT{X}\nuniform Light{X}\n{vec4 vLightData;vec4 vLightDiffuse;vec4 vLightSpecular;\n#ifdef SPOTLIGHT{X}\nvec4 vLightDirection;vec4 vLightFalloff;\n#elif defined(POINTLIGHT{X})\nvec4 vLightFalloff;\n#elif defined(HEMILIGHT{X})\nvec3 vLightGround;\n#elif defined(CLUSTLIGHT{X})\nvec2 vSliceData;vec2 vSliceRanges[CLUSTLIGHT_SLICES];\n#endif\n#if defined(AREALIGHT{X}) && defined(AREALIGHTUSED) && defined(AREALIGHTSUPPORTED)\nvec4 vLightWidth;vec4 vLightHeight;\n#endif\nvec4 shadowsInfo;vec2 depthValues;} light{X};\n#ifdef SHADOW{X}\n#ifdef SHADOWCSM{X}\nuniform mat4 lightMatrix{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromLight{X}[SHADOWCSMNUM_CASCADES{X}];varying float vDepthMetric{X}[SHADOWCSMNUM_CASCADES{X}];varying vec4 vPositionFromCamera{X};\n#elif defined(SHADOWCUBE{X})\n#else\nvarying vec4 vPositionFromLight{X};varying float vDepthMetric{X};uniform mat4 lightMatrix{X};\n#endif\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54832: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "logDepthDeclaration",
-      PC = "#ifdef LOGARITHMICDEPTH\nuniform float logarithmicDepthConstant;varying float vFragmentDepth;\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54899: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "logDepthVertex",
-      PC = "#ifdef LOGARITHMICDEPTH\nvFragmentDepth=1.0+gl_Position.w;gl_Position.z=log2(max(0.000001,vFragmentDepth))*logarithmicDepthConstant;\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54792: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "mainUVVaryingDeclaration",
-      PC = "#ifdef MAINUV{X}\nvarying vec2 vMainUV{X};\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54753: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "meshUboDeclaration",
-      PC = "#ifdef WEBGL2\nuniform mat4 world;uniform float visibility;\n#else\nlayout(std140,column_major) uniform;uniform Mesh\n{mat4 world;float visibility;};\n#endif\n#define WORLD_UBO\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54838: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "morphTargetsVertex",
-      PC = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\n#if {X}==0\nfor (int i=0; i<NUM_MORPH_INFLUENCERS; i++) {if (float(i)>=morphTargetCount) break;vertexID=float(gl_VertexID)*morphTargetTextureInfo.x;\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(readVector3FromRawSampler(i,vertexID)-position)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASPOSITIONS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(readVector3FromRawSampler(i,vertexID) -normal)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASNORMALS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(readVector3FromRawSampler(i,vertexID).xy-uv)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUVS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(readVector3FromRawSampler(i,vertexID) -tangent.xyz)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASTANGENTS\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(readVector3FromRawSampler(i,vertexID).xy-uv2)*morphTargetInfluences[i];\n#endif\n#ifdef MORPHTARGETTEXTURE_HASUV2S\nvertexID+=1.0;\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(readVector4FromRawSampler(i,vertexID)-color)*morphTargetInfluences[i];\n#endif\n}\n#endif\n#else\n#ifdef MORPHTARGETS_POSITION\npositionUpdated+=(position{X}-position)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_NORMAL\nnormalUpdated+=(normal{X}-normal)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_TANGENT\ntangentUpdated.xyz+=(tangent{X}-tangent.xyz)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV\nuvUpdated+=(uv_{X}-uv)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_UV2\nuv2Updated+=(uv2_{X}-uv2)*morphTargetInfluences[{X}];\n#endif\n#ifdef MORPHTARGETS_COLOR\ncolorUpdated+=(color{X}-color)*morphTargetInfluences[{X}];\n#endif\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54823: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "morphTargetsVertexDeclaration",
-      PC = "#ifdef MORPHTARGETS\n#ifndef MORPHTARGETS_TEXTURE\n#ifdef MORPHTARGETS_POSITION\nattribute vec3 position{X};\n#endif\n#ifdef MORPHTARGETS_NORMAL\nattribute vec3 normal{X};\n#endif\n#ifdef MORPHTARGETS_TANGENT\nattribute vec3 tangent{X};\n#endif\n#ifdef MORPHTARGETS_UV\nattribute vec2 uv_{X};\n#endif\n#ifdef MORPHTARGETS_UV2\nattribute vec2 uv2_{X};\n#endif\n#ifdef MORPHTARGETS_COLOR\nattribute vec4 color{X};\n#endif\n#elif {X}==0\nuniform float morphTargetCount;\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54836: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "morphTargetsVertexGlobal",
-      PC = "#ifdef MORPHTARGETS\n#ifdef MORPHTARGETS_TEXTURE\nfloat vertexID;\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54821: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "morphTargetsVertexGlobalDeclaration",
-      PC = "#ifdef MORPHTARGETS\nuniform float morphTargetInfluences[NUM_MORPH_INFLUENCERS];\n#ifdef MORPHTARGETS_TEXTURE \nuniform float morphTargetTextureIndices[NUM_MORPH_INFLUENCERS];uniform vec3 morphTargetTextureInfo;uniform highp sampler2DArray morphTargets;vec3 readVector3FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0).xyz;\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV).xyz;\n#endif\n}\nvec4 readVector4FromRawSampler(int targetIndex,float vertexIndex)\n{ \n#if defined(WEBGL2) || defined(WEBGPU)\nint textureWidth=int(morphTargetTextureInfo.y);int y=int(vertexIndex)/textureWidth;int x=int(vertexIndex) % textureWidth;return texelFetch(morphTargets,ivec3(x,y,int(morphTargetTextureIndices[targetIndex])),0);\n#else\nfloat y=floor(vertexIndex/morphTargetTextureInfo.y);float x=vertexIndex-y*morphTargetTextureInfo.y;vec3 textureUV=vec3((x+0.5)/morphTargetTextureInfo.y,(y+0.5)/morphTargetTextureInfo.z,morphTargetTextureIndices[targetIndex]);return texture(morphTargets,textureUV);\n#endif\n}\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54859: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "prePassVertex",
-      PC = "#ifdef PREPASS_DEPTH\nvViewPos=(view*worldPos).rgb;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvNormViewDepth=((view*worldPos).z-cameraInfo.x)/(cameraInfo.y-cameraInfo.x);\n#endif\n#ifdef PREPASS_LOCAL_POSITION\nvPosition=positionUpdated.xyz;\n#endif\n#if (defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)) && defined(BONES_VELOCITY_ENABLED)\nvCurrentPosition=viewProjection*worldPos;\n#if NUM_BONE_INFLUENCERS>0\nmat4 previousInfluence;previousInfluence=mPreviousBones[int(matricesIndices[0])]*matricesWeights[0];\n#if NUM_BONE_INFLUENCERS>1\npreviousInfluence+=mPreviousBones[int(matricesIndices[1])]*matricesWeights[1];\n#endif \n#if NUM_BONE_INFLUENCERS>2\npreviousInfluence+=mPreviousBones[int(matricesIndices[2])]*matricesWeights[2];\n#endif \n#if NUM_BONE_INFLUENCERS>3\npreviousInfluence+=mPreviousBones[int(matricesIndices[3])]*matricesWeights[3];\n#endif\n#if NUM_BONE_INFLUENCERS>4\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[0])]*matricesWeightsExtra[0];\n#endif \n#if NUM_BONE_INFLUENCERS>5\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[1])]*matricesWeightsExtra[1];\n#endif \n#if NUM_BONE_INFLUENCERS>6\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[2])]*matricesWeightsExtra[2];\n#endif \n#if NUM_BONE_INFLUENCERS>7\npreviousInfluence+=mPreviousBones[int(matricesIndicesExtra[3])]*matricesWeightsExtra[3];\n#endif\nvPreviousPosition=previousViewProjection*finalPreviousWorld*previousInfluence*vec4(positionUpdated,1.0);\n#else\nvPreviousPosition=previousViewProjection*finalPreviousWorld*vec4(positionUpdated,1.0);\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54787: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "prePassVertexDeclaration",
-      PC = "#ifdef PREPASS\n#ifdef PREPASS_LOCAL_POSITION\nvarying vec3 vPosition;\n#endif\n#ifdef PREPASS_DEPTH\nvarying vec3 vViewPos;\n#endif\n#ifdef PREPASS_NORMALIZED_VIEW_DEPTH\nvarying float vNormViewDepth;\n#endif\n#if defined(PREPASS_VELOCITY) || defined(PREPASS_VELOCITY_LINEAR)\nuniform mat4 previousViewProjection;varying vec4 vCurrentPosition;varying vec4 vPreviousPosition;\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54796: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "samplerVertexDeclaration",
-      PC = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nvarying vec2 v_VARYINGNAME_UV;\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54868: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "samplerVertexImplementation",
-      PC = "#if defined(_DEFINENAME_) && _DEFINENAME_DIRECTUV==0\nif (v_INFONAME_==0.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uvUpdated,1.0,0.0));}\n#ifdef UV2\nelse if (v_INFONAME_==1.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv2Updated,1.0,0.0));}\n#endif\n#ifdef UV3\nelse if (v_INFONAME_==2.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv3,1.0,0.0));}\n#endif\n#ifdef UV4\nelse if (v_INFONAME_==3.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv4,1.0,0.0));}\n#endif\n#ifdef UV5\nelse if (v_INFONAME_==4.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv5,1.0,0.0));}\n#endif\n#ifdef UV6\nelse if (v_INFONAME_==5.)\n{v_VARYINGNAME_UV=vec2(_MATRIXNAME_Matrix*vec4(uv6,1.0,0.0));}\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54750: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "sceneUboDeclaration",
-      PC = "layout(std140,column_major) uniform;uniform Scene {mat4 viewProjection;\n#ifdef MULTIVIEW\nmat4 viewProjectionR;\n#endif \nmat4 view;mat4 projection;vec4 vEyePosition;mat4 inverseProjection;};\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54889: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "shadowsVertex",
-      PC = "#ifdef SHADOWS\n#if defined(SHADOWCSM{X})\nvPositionFromCamera{X}=view*worldPos;for (int i=0; i<SHADOWCSMNUM_CASCADES{X}; i++) {vPositionFromLight{X}[i]=lightMatrix{X}[i]*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvDepthMetric{X}[i]=(-vPositionFromLight{X}[i].z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvDepthMetric{X}[i]=(vPositionFromLight{X}[i].z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n}\n#elif defined(SHADOW{X}) && !defined(SHADOWCUBE{X})\nvPositionFromLight{X}=lightMatrix{X}*worldPos;\n#ifdef USE_REVERSE_DEPTHBUFFER\nvDepthMetric{X}=(-vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#else\nvDepthMetric{X}=(vPositionFromLight{X}.z+light{X}.depthValues.x)/light{X}.depthValues.y;\n#endif\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54760: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "uvAttributeDeclaration",
-      PC = "#ifdef UV{X}\nattribute vec2 uv{X};\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54863: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "uvVariableDeclaration",
-      PC = "#if !defined(UV{X}) && defined(MAINUV{X})\nvec2 uv{X}=vec2(0.,0.);\n#endif\n#ifdef MAINUV{X}\nvMainUV{X}=uv{X};\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
-  },
-  54893: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => AC
-    });
-    var oC = lC(42376);
-    const aC = "vertexColorMixing",
-      PC = "#if defined(VERTEXCOLOR) || defined(INSTANCESCOLOR) && defined(INSTANCES)\nvColor=vec4(1.0);\n#ifdef VERTEXCOLOR\n#ifdef VERTEXALPHA\nvColor*=colorUpdated;\n#else\nvColor.rgb*=colorUpdated.rgb;\n#endif\n#endif\n#ifdef INSTANCESCOLOR\nvColor*=instanceColor;\n#endif\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
-    }
+    lF.StoreLODInAlphaChannel = !1
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

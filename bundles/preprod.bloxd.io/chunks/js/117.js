@@ -1,307 +1,217 @@
 export const id = 117;
-export const ids = [117];
+export const ids = [116, 117];
 export const modules = {
-  6051: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => hC
+  38736: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      countDecodesAs: () => qF,
+      decodedAudio: () => gF
     });
-    var oC = lC(1214),
-      aC = lC.n(oC),
-      PC = lC(1581),
-      AC = lC(1572),
-      KC = lC(5039),
-      LC = lC(157),
-      vC = lC(5103),
-      bC = lC(5075),
-      cC = lC(1431);
+    var HF = pF(4316),
+      oF = pF(6131);
+    const vF = oF.Howler,
+      WF = new Map;
+    let tF = 0;
+    const KF = {
+        song: 0,
+        sound: 0
+      },
+      zF = new WeakMap,
+      CF = new WeakSet;
 
-    function hC(CC) {
-      let {
-        game: DC
-      } = CC;
-      const lC = (0, LC.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        oC = (0, vC.h)(DC, lC),
-        hC = (0, KC.h)(oC),
-        kC = void 0 !== hC.blurhash;
-      return (0, cC.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [hC.isLoading && !kC && (0, cC.jsx)(AC.e, {
-          loaderType: "Secondary"
-        }), !hC.failed && (null !== hC.src || kC) && (0, cC.jsx)("div", {
-          className: aC()("SchematicImage", bC.j, {
-            SchematicImageFadeIn: hC.fadeIn && !kC
-          }),
-          style: (0, bC.i)(hC),
-          children: (0, cC.jsx)(bC.e, {
-            image: hC
-          })
-        }), hC.failed && (0, cC.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, cC.jsx)(PC.b, {
-            name: "face-dizzy"
-          })
-        })]
-      })
+    function qF(FF, jF) {
+      return zF.set(FF, jF), FF
     }
-  },
-  6035: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      default: () => jC
-    });
-    lC(6044);
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(368),
-      KC = lC(1194),
-      LC = lC(1355),
-      vC = lC(1312),
-      bC = lC(1228),
-      cC = lC(1750),
-      hC = lC(6051),
-      kC = lC(1700),
-      QC = lC(6056),
-      rC = lC(1572),
-      yC = lC(1763),
-      iC = lC(5677),
-      XC = lC(1581),
-      RC = lC(1177),
-      EC = lC(3720),
-      xC = lC(6060),
-      nC = lC(1790),
-      wC = lC(1431);
 
-    function uC() {
-      const {
-        t: CC
-      } = (0, vC.E)(), DC = (0, yC.useNavigatePreserveSearch)(), lC = (0, EC.p)(), aC = (0, oC.useMemo)((() => [...RC.b].sort(((DC, oC) => {
-        var aC, PC;
-        const AC = (null !== (aC = (0, EC.e)(oC, lC)) && void 0 !== aC ? aC : 0) - (null !== (PC = (0, EC.e)(DC, lC)) && void 0 !== PC ? PC : 0);
-        return 0 !== AC ? AC : (0, nC.p)(DC, CC).localeCompare((0, nC.p)(oC, CC))
-      }))), [lC, CC]);
-      return (0, wC.jsxs)(wC.Fragment, {
-        children: [(0, wC.jsx)("div", {
-          className: "StudioPageHeader",
-          children: (0, wC.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: CC("studio:firstPartyGames")
-          })
-        }), (0, wC.jsx)(QC.c, {
-          className: "StudioTable AnimFadeIn",
-          columns: [{
-            key: "game",
-            header: CC("general:game")
-          }, {
-            key: "ccu",
-            header: CC("studio:metricCcu")
-          }],
-          rows: aC,
-          getRowKey: CC => CC,
-          renderRow: oC => {
-            var aC;
-            return (0, wC.jsxs)("tr", {
-              onClick: () => {
-                DC((0, nC.r)((0, KC.f)(oC, !0)))
-              },
-              children: [(0, wC.jsx)("td", {
-                children: (0, wC.jsx)(xC.f, {
-                  thumbnail: (0, wC.jsx)(xC.b, {
-                    game: oC
-                  }),
-                  name: (0, nC.p)(oC, CC)
-                })
-              }), (0, wC.jsx)("td", {
-                children: (0, LC.I)(null !== (aC = (0, EC.e)(oC, lC)) && void 0 !== aC ? aC : 0)
-              })]
-            })
+    function gF() {
+      return {
+        bytes: tF,
+        songsDecoded: KF.song,
+        soundsDecoded: KF.sound
+      }
+    }
+
+    function iF(FF) {
+      if (CF.has(FF)) return;
+      CF.add(FF);
+      const jF = 1 === FF.decodeAudioData.length,
+        pF = FF.decodeAudioData.bind(FF);
+      FF.decodeAudioData = (FF, HF, oF) => {
+        const CF = FF => {
+          const jF = vF._howls.filter((FF => "loaded" !== FF._state));
+          try {
+            null === HF || void 0 === HF || HF(FF)
+          } finally {
+            const pF = jF.find((FF => "loaded" === FF._state));
+            void 0 !== pF && "string" === typeof pF._src && function(FF, jF, pF) {
+              var HF;
+              tF += pF - (null !== (HF = WF.get(jF)) && void 0 !== HF ? HF : 0), WF.set(jF, pF);
+              const oF = zF.get(FF);
+              void 0 !== oF && KF[oF]++
+            }(pF, pF._src, FF.length * FF.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
           }
-        })]
-      })
+          return FF
+        };
+        if (!jF) return pF(FF, CF, oF);
+        const qF = pF(FF).then(CF);
+        return qF.catch((FF => {
+          null === oF || void 0 === oF || oF(FF)
+        })), qF
+      }
+    }(0, HF.c)(gF);
+    const lF = oF.Howl.prototype,
+      sF = lF.init;
+    lF.init = function(FF) {
+      return oF.Howler.volume(), vF.ctx && iF(vF.ctx), sF.call(this, FF)
+    };
+    const ZF = lF.unload;
+    lF.unload = function() {
+      const FF = this._src,
+        jF = ZF.call(this);
+      if ("string" !== typeof FF) return jF;
+      const pF = WF.get(FF);
+      return void 0 !== pF && function(FF) {
+        return !vF._howls.some((jF => jF._src === FF || "string" === typeof jF._src && FF.indexOf(jF._src) >= 0))
+      }(FF) && (WF.delete(FF), tF -= pF), jF
+    }
+  },
+  6131: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      Howl: () => oF.Howl,
+      Howler: () => oF.Howler,
+      musicOutput: () => RF,
+      readyAudioContext: () => DF,
+      whenAudioOutput: () => sF
+    });
+    var HF, oF = pF(6140),
+      vF = pF(5023),
+      WF = pF(5835);
+    const tF = oF.Howler;
+
+    function KF() {
+      var FF, jF;
+      if (tF.ctx || !tF.usingWebAudio || "undefined" === typeof AudioContext || !(0, WF.f)()) return;
+      const pF = navigator.audioSession;
+      let HF;
+      "auto" === (null === pF || void 0 === pF ? void 0 : pF.type) && (pF.type = "ambient");
+      try {
+        HF = new AudioContext({
+          sampleRate: 44100
+        })
+      } catch {
+        return
+      }
+      const oF = HF.createGain();
+      oF.gain.setValueAtTime(tF._muted ? 0 : null !== (FF = tF._volume) && void 0 !== FF ? FF : 1, HF.currentTime), oF.connect(HF.destination), tF.ctx = HF, tF.masterGain = oF, null === (jF = tF._setup) || void 0 === jF || jF.call(tF)
+    }
+    tF._mobileUnloaded = !0;
+    const zF = tF.volume.bind(oF.Howler);
+    tF.volume = function() {
+      return KF(), zF(...arguments)
+    };
+    const CF = tF.mute.bind(oF.Howler);
+    tF.mute = FF => (KF(), CF(FF));
+    const qF = oF.Howl.prototype,
+      gF = qF.init;
+    qF.init = function(FF) {
+      return KF(), gF.call(this, FF)
+    };
+    let iF = [];
+    const lF = tF._setup;
+
+    function sF(FF) {
+      tF.ctx && tF.masterGain ? FF() : iF.push(FF)
     }
 
-    function jC() {
-      const {
-        t: CC
-      } = (0, vC.E)(), DC = (0, yC.useNavigatePreserveSearch)(), {
-        userContext: lC,
-        isUserContextUpdating: aC
-      } = (0, bC.b)(), {
-        isCreating: RC,
-        create: EC
-      } = (0, iC.h)(), [jC, SC] = (0, oC.useState)(null), [BC, sC] = (0, oC.useState)(null), [ZC, UC] = (0, oC.useState)(!1);
-      (0, oC.useEffect)((() => {
-        aC || (UC(!1), cC.e.getPublishedGamePreviews(lC, {
-          searchQuery: null,
-          pageNumber: 1,
-          pageSize: 50,
-          onlyFavouriteGames: !1,
-          onlyOwnedGames: !0,
-          onlyApprovedGames: !1,
-          schematicIdsToExclude: [],
-          gameCategories: [],
-          upAndComing: !1
-        }).then((CC => {
-          SC({
-            ...CC,
-            results: (0, AC.cb)(CC.results)
-          })
-        })).catch((CC => {
-          console.error("Failed to get owned published games", CC), UC(!0)
-        })), cC.e.getOwnedUnpublishedGames(lC).then((CC => {
-          sC(CC)
-        })).catch((CC => {
-          console.error("Failed to get owned unpublished games", CC), UC(!0)
-        })))
-      }), [aC, lC]);
-      const TC = null !== jC && null !== BC ? [...jC.results, ...BC] : [],
-        dC = !ZC && (null === jC || null === BC),
-        MC = !dC && !ZC && 0 === TC.length,
-        IC = !aC && lC.playerHasRank("developer");
-      return (0, wC.jsxs)("div", {
-        className: "StudioPage StudioGameList",
-        children: [(0, wC.jsxs)("div", {
-          className: "StudioPageHeader",
-          children: [(0, wC.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: CC("studio:myGames")
-          }), (0, wC.jsxs)(kC.k, {
-            onClick: EC,
-            loading: RC,
-            children: [(0, wC.jsx)(XC.b, {
-              name: "plus"
-            }), " ", CC("homePage:createCustomGame")]
-          })]
-        }), dC && (0, wC.jsx)("div", {
-          className: "StudioPageLoader AnimFadeIn",
-          children: (0, wC.jsx)(rC.e, {})
-        }), ZC && (0, wC.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: CC("studio:failedToLoadGames")
-        }), MC && (0, wC.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: CC("studio:noGamesYet")
-        }), !dC && !ZC && !MC && (0, wC.jsx)(QC.c, {
-          className: "StudioTable AnimFadeIn",
-          columns: [{
-            key: "game",
-            header: CC("general:game")
-          }, {
-            key: "status",
-            header: CC("general:status")
-          }, {
-            key: "ccu",
-            header: CC("studio:metricCcu")
-          }, {
-            key: "favourites",
-            header: CC("general:favourites")
-          }],
-          rows: TC,
-          getRowKey: CC => CC.schematicId,
-          renderRow: lC => {
-            const oC = function(CC) {
-              return (0, nC.f)(CC.gamePublished, "takenDown" in CC && CC.takenDown)
-            }(lC);
-            return (0, wC.jsxs)("tr", {
-              onClick: () => {
-                var CC;
-                CC = lC.schematicId, DC((0, nC.r)((0, KC.d)(CC)))
-              },
-              children: [(0, wC.jsx)("td", {
-                children: (0, wC.jsx)(xC.f, {
-                  thumbnail: (0, wC.jsx)(hC.d, {
-                    game: lC
-                  }),
-                  name: lC.name
-                })
-              }), (0, wC.jsx)("td", {
-                children: (0, wC.jsx)("span", {
-                  className: PC()("StudioGameListStatusChip", {
-                    StudioGameListStatusChipPublished: "published" === oC,
-                    StudioGameListStatusChipTakenDown: "takenDown" === oC
-                  }),
-                  children: (0, nC.e)(CC, oC)
-                })
-              }), (0, wC.jsx)("td", {
-                children: (0, LC.I)(lC.ccu)
-              }), (0, wC.jsx)("td", {
-                children: (0, LC.I)(lC.favourites)
-              })]
-            })
+    function ZF() {
+      for (; tF._html5AudioPool.length < tF.html5PoolSize;) {
+        const FF = new Audio;
+        FF._unlocked = !0, tF._releaseHtml5Audio(FF)
+      }
+      for (const jF of tF._howls)
+        if (!jF._webAudio)
+          for (const pF of jF._getSoundIds()) {
+            var FF;
+            const HF = null === (FF = jF._soundById(pF)) || void 0 === FF ? void 0 : FF._node;
+            HF && !HF._unlocked && (HF._unlocked = !0, HF.load())
           }
-        }), IC && (0, wC.jsx)(uC, {})]
-      })
     }
-  },
-  6060: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC,
-      f: () => PC
+    tF._setup = function() {
+      if (null === lF || void 0 === lF || lF.call(this), tF.ctx && tF.masterGain && iF.length > 0) {
+        const jF = iF;
+        iF = [];
+        for (const pF of jF) try {
+          pF()
+        } catch (FF) {
+          console.error("Audio output waiter failed", FF)
+        }
+      }
+    }, (0, WF.f)() && (tF._unlockAudio = () => {
+      const FF = tF.ctx;
+      if (tF._audioUnlocked || !FF) return;
+      tF.autoUnlock = !1;
+      const jF = FF.createBuffer(1, 1, 22050);
+      tF._scratchBuffer = jF;
+      const pF = new AbortController;
+      let HF = "afterPaint";
+      const oF = () => {
+          var HF;
+          if (tF._audioUnlocked) return;
+          null === (HF = tF._autoResume) || void 0 === HF || HF.call(tF);
+          const oF = FF.createBufferSource();
+          oF.buffer = jF, oF.connect(FF.destination), oF.start(0), FF.resume().catch((() => {})), oF.onended = () => {
+            oF.disconnect(0), tF._audioUnlocked = !0, pF.abort();
+            for (const FF of tF._howls) FF._emit("unlock")
+          }
+        },
+        KF = () => {
+          ZF(), oF()
+        },
+        zF = jF => {
+          if (ZF(), "inTap" === HF) {
+            if ("running" === FF.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), oF()
+          } else "afterPaint" === HF && (HF = "queued", (0, vF.b)(jF.timeStamp, (() => {
+            HF = "inTap", oF()
+          })))
+        };
+      for (const vF of ["touchstart", "touchend"]) document.addEventListener(vF, KF, {
+        capture: !0,
+        signal: pF.signal
+      });
+      for (const vF of WF.c) document.addEventListener(vF, zF, {
+        capture: !0,
+        signal: pF.signal
+      })
     });
-    var oC = lC(1790),
-      aC = lC(1431);
+    let yF = 0;
+    const JF = null === (HF = tF._autoSuspend) || void 0 === HF ? void 0 : HF.bind(oF.Howler);
 
-    function PC(CC) {
-      let {
-        thumbnail: DC,
-        name: lC
-      } = CC;
-      return (0, aC.jsxs)("div", {
-        className: "StudioTableGameCell",
-        children: [(0, aC.jsx)("div", {
-          className: "StudioTableThumbnail",
-          children: DC
-        }), (0, aC.jsx)("span", {
-          className: "StudioTableGameName",
-          children: lC
-        })]
-      })
+    function RF() {
+      DF();
+      const {
+        ctx: FF,
+        masterGain: jF
+      } = tF;
+      return FF && jF ? {
+        ctx: FF,
+        destination: jF,
+        holdAwake: FF => {
+          var jF, pF;
+          (yF += FF ? 1 : -1, FF) ? null === (jF = tF._autoResume) || void 0 === jF || jF.call(tF): null === (pF = tF._autoSuspend) || void 0 === pF || pF.call(tF)
+        },
+        wake: () => {
+          var jF;
+          "running" !== FF.state && (null === (jF = tF._autoResume) || void 0 === jF || jF.call(tF), FF.resume().catch((() => {})))
+        }
+      } : null
     }
 
-    function AC(CC) {
-      let {
-        game: DC
-      } = CC;
-      return (0, aC.jsx)("img", {
-        className: "StudioTableThumbnailImage",
-        src: (0, oC.m)(DC),
-        alt: ""
-      })
+    function DF() {
+      var FF;
+      (tF.volume(), tF.ctx && tF.autoUnlock) && (null === (FF = tF._unlockAudio) || void 0 === FF || FF.call(tF))
     }
-  },
-  6056: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => KC
-    });
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(1431);
-
-    function KC(CC) {
-      let {
-        columns: DC,
-        rows: lC,
-        getRowKey: aC,
-        renderRow: KC,
-        className: LC
-      } = CC;
-      return (0, AC.jsxs)("table", {
-        className: PC()("Table", LC),
-        children: [(0, AC.jsx)("thead", {
-          children: (0, AC.jsx)("tr", {
-            children: DC.map((CC => (0, AC.jsx)("th", {
-              children: CC.header
-            }, CC.key)))
-          })
-        }), (0, AC.jsx)("tbody", {
-          children: lC.map(((CC, DC) => (0, AC.jsx)(oC.Fragment, {
-            children: KC(CC, DC)
-          }, aC(CC))))
-        })]
-      })
-    }
-  },
-  6044: () => {}
+    JF && (tF._autoSuspend = () => yF > 0 ? oF.Howler : JF())
+  }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

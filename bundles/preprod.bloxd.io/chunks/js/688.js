@@ -1,19 +1,35 @@
 export const id = 688;
 export const ids = [688];
 export const modules = {
-  65216: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      lod3DPixelShader: () => AC
+  65747: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      WorldCodeAiOutOfUsage: () => tF
     });
-    var oC = lC(42376);
-    const aC = "lod3DPixelShader",
-      PC = "precision highp float;precision highp sampler3D;const float GammaEncodePowerApprox=1.0/2.2;varying vec2 vUV;uniform sampler3D textureSampler;uniform float lod;uniform float slice;uniform int gamma;void main(void)\n{ivec3 textureCoordinates=ivec3(vUV*vec2(textureSize(textureSampler,0).xy),int(slice));gl_FragColor=texelFetch(textureSampler,textureCoordinates,int(lod));if (gamma==0) {gl_FragColor.rgb=pow(gl_FragColor.rgb,vec3(GammaEncodePowerApprox));}}\n";
-    oC.d.ShadersStore[aC] || (oC.d.ShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
+    var HF = pF(1314),
+      oF = pF(1665),
+      vF = pF(2301),
+      WF = pF(1429);
+
+    function tF(FF) {
+      let {
+        onGetHyperRank: jF
+      } = FF;
+      const {
+        t: pF
+      } = (0, HF.C)();
+      return (0, WF.jsxs)("div", {
+        className: "WorldCodeAiOutOfUsage",
+        children: [(0, WF.jsx)("p", {
+          className: "WorldCodeAiOutOfUsageText",
+          children: `You don't have any Super Bot.xd usage left - use Bot.xd or get ${pF("homePage:hyperRank")} for more usage!`
+        }), (0, WF.jsxs)(oF.q, {
+          className: "WorldCodeAiOutOfUsageButton",
+          onClick: jF,
+          children: [(0, WF.jsx)(vF.e, {}), " ", pF("homePage:getHyperRank")]
+        })]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,2240 +1,1512 @@
 export const id = 302;
 export const ids = [302];
 export const modules = {
-  43429: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => JC
+  42878: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => gF,
+      e: () => qF,
+      f: () => KF,
+      h: () => iF,
+      l: () => zF,
+      o: () => tF,
+      s: () => CF
     });
-    var oC = lC(42530),
-      aC = lC(42534),
-      PC = lC(39174),
-      AC = lC(39144),
-      KC = lC(39177),
-      LC = lC(42763),
-      vC = lC(42942),
-      bC = lC(42724),
-      cC = lC(42430),
-      hC = lC(39147);
-    class kC {
-      constructor() {
-        this._zoomStopsAnimation = !1, this._idleRotationSpeed = .05, this._idleRotationWaitTime = 2e3, this._idleRotationSpinupTime = 2e3, this.targetAlpha = null, this._attachedCamera = null, this._isPointerDown = !1, this._lastFrameTime = null, this._lastInteractionTime = -1 / 0, this._cameraRotationSpeed = 0, this._lastFrameRadius = 0
-      }
-      get name() {
-        return "AutoRotation"
-      }
-      set zoomStopsAnimation(CC) {
-        this._zoomStopsAnimation = CC
-      }
-      get zoomStopsAnimation() {
-        return this._zoomStopsAnimation
-      }
-      set idleRotationSpeed(CC) {
-        this._idleRotationSpeed = CC
-      }
-      get idleRotationSpeed() {
-        return this._idleRotationSpeed
-      }
-      set idleRotationWaitTime(CC) {
-        this._idleRotationWaitTime = CC
-      }
-      get idleRotationWaitTime() {
-        return this._idleRotationWaitTime
-      }
-      set idleRotationSpinupTime(CC) {
-        this._idleRotationSpinupTime = CC
-      }
-      get idleRotationSpinupTime() {
-        return this._idleRotationSpinupTime
-      }
-      get rotationInProgress() {
-        return Math.abs(this._cameraRotationSpeed) > 0
-      }
-      get attachedNode() {
-        return this._attachedCamera
-      }
-      init() {}
-      attach(CC) {
-        this._attachedCamera = CC;
-        const DC = this._attachedCamera.YV();
-        this._onPrePointerObservableObserver = DC.onPrePointerObservable.add((CC => {
-          CC.type !== bC.c.POINTERDOWN ? CC.type === bC.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onAfterCheckInputsObserver = CC.onAfterCheckInputsObservable.add((() => {
-          if (this._reachTargetAlpha()) return;
-          const CC = cC.c.Now;
-          let DC = 0;
-          null != this._lastFrameTime && (DC = CC - this._lastFrameTime), this._lastFrameTime = CC, this._applyUserInteraction();
-          const lC = CC - this._lastInteractionTime - this._idleRotationWaitTime,
-            oC = Math.max(Math.min(lC / this._idleRotationSpinupTime, 1), 0);
-          this._cameraRotationSpeed = this._idleRotationSpeed * oC, this._attachedCamera && (this._attachedCamera.alpha -= this._cameraRotationSpeed * (DC / 1e3))
-        }))
-      }
-      detach() {
-        if (!this._attachedCamera) return;
-        const CC = this._attachedCamera.YV();
-        this._onPrePointerObservableObserver && CC.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._attachedCamera = null, this._lastFrameTime = null
-      }
-      resetLastInteractionTime(CC) {
-        this._lastInteractionTime = CC ?? cC.c.Now
-      }
-      _reachTargetAlpha() {
-        return !(!this._attachedCamera || null === this.targetAlpha) && Math.abs(this._attachedCamera.alpha - this.targetAlpha) < hC.c
-      }
-      _userIsZooming() {
-        return !!this._attachedCamera && 0 !== this._attachedCamera.inertialRadiusOffset
-      }
-      _shouldAnimationStopForInteraction() {
-        if (!this._attachedCamera) return !1;
-        let CC = !1;
-        return this._lastFrameRadius === this._attachedCamera.radius && 0 !== this._attachedCamera.inertialRadiusOffset && (CC = !0), this._lastFrameRadius = this._attachedCamera.radius, this._zoomStopsAnimation ? CC : this._userIsZooming()
-      }
-      _applyUserInteraction() {
-        this._userIsMoving() && !this._shouldAnimationStopForInteraction() && (this._lastInteractionTime = cC.c.Now)
-      }
-      _userIsMoving() {
-        return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
-      }
-    }
-    lC(43431);
-    class QC {
-      constructor() {
-        this._easingMode = QC.EASINGMODE_EASEIN
-      }
-      setEasingMode(CC) {
-        const DC = Math.min(Math.max(CC, 0), 2);
-        this._easingMode = DC
-      }
-      getEasingMode() {
-        return this._easingMode
-      }
-      easeInCore(CC) {
-        throw new Error("You must implement this method")
-      }
-      ease(CC) {
-        switch (this._easingMode) {
-          case QC.EASINGMODE_EASEIN:
-            return this.easeInCore(CC);
-          case QC.EASINGMODE_EASEOUT:
-            return 1 - this.easeInCore(1 - CC)
+    var HF = pF(41093),
+      oF = pF(42882);
+
+    function vF(FF, jF, pF, HF) {
+      switch (jF) {
+        case 5120: {
+          let jF = FF.getInt8(pF);
+          return HF && (jF = Math.max(jF / 127, -1)), jF
         }
-        return CC >= .5 ? .5 * (1 - this.easeInCore(2 * (1 - CC))) + .5 : .5 * this.easeInCore(2 * CC)
-      }
-    }
-    QC.EASINGMODE_EASEIN = 0, QC.EASINGMODE_EASEOUT = 1, QC.EASINGMODE_EASEINOUT = 2;
-    var rC = lC(43433);
-    class yC {
-      constructor() {
-        this.transitionDuration = 450, this.lowerRadiusTransitionRange = 2, this.upperRadiusTransitionRange = -2, this._autoTransitionRange = !1, this._attachedCamera = null, this._radiusIsAnimating = !1, this._radiusBounceTransition = null, this._animatables = new Array
-      }
-      get name() {
-        return "Bouncing"
-      }
-      get autoTransitionRange() {
-        return this._autoTransitionRange
-      }
-      set autoTransitionRange(CC) {
-        if (this._autoTransitionRange === CC) return;
-        this._autoTransitionRange = CC;
-        const DC = this._attachedCamera;
-        DC && (CC ? this._onMeshTargetChangedObserver = DC.onMeshTargetChangedObservable.add((CC => {
-          if (CC && (CC.computeWorldMatrix(!0), CC.cW)) {
-            const DC = CC.cW().diagonalLength;
-            this.lowerRadiusTransitionRange = .05 * DC, this.upperRadiusTransitionRange = .05 * DC
-          }
-        })) : this._onMeshTargetChangedObserver && DC.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver))
-      }
-      get attachedNode() {
-        return this._attachedCamera
-      }
-      init() {}
-      attach(CC) {
-        this._attachedCamera = CC, this._onAfterCheckInputsObserver = CC.onAfterCheckInputsObservable.add((() => {
-          this._attachedCamera && (this._isRadiusAtLimit(this._attachedCamera.lowerRadiusLimit) && this._applyBoundRadiusAnimation(this.lowerRadiusTransitionRange), this._isRadiusAtLimit(this._attachedCamera.upperRadiusLimit) && this._applyBoundRadiusAnimation(this.upperRadiusTransitionRange))
-        }))
-      }
-      detach() {
-        this._attachedCamera && (this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null)
-      }
-      _isRadiusAtLimit(CC) {
-        return !!this._attachedCamera && (this._attachedCamera.radius === CC && !this._radiusIsAnimating)
-      }
-      _applyBoundRadiusAnimation(CC) {
-        if (!this._attachedCamera) return;
-        this._radiusBounceTransition || (yC.EasingFunction.setEasingMode(yC.EasingMode), this._radiusBounceTransition = rC.c.CreateAnimation("radius", rC.c.ANIMATIONTYPE_FLOAT, 60, yC.EasingFunction)), this._cachedWheelPrecision = this._attachedCamera.wheelPrecision, this._attachedCamera.wheelPrecision = 1 / 0, this._attachedCamera.inertialRadiusOffset = 0, this.stopAllAnimations(), this._radiusIsAnimating = !0;
-        const DC = rC.c.TransitionTo("radius", this._attachedCamera.radius + CC, this._attachedCamera, this._attachedCamera.YV(), 60, this._radiusBounceTransition, this.transitionDuration, (() => this._clearAnimationLocks()));
-        DC && this._animatables.push(DC)
-      }
-      _clearAnimationLocks() {
-        this._radiusIsAnimating = !1, this._attachedCamera && (this._attachedCamera.wheelPrecision = this._cachedWheelPrecision)
-      }
-      stopAllAnimations() {
-        for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0].onAnimationEnd = null, this._animatables[0].stop(), this._animatables.shift()
-      }
-    }
-    yC.EasingFunction = new class extends QC {
-      constructor() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1;
-        super(), this.amplitude = CC
-      }
-      easeInCore(CC) {
-        const DC = Math.max(0, this.amplitude);
-        return Math.pow(CC, 3) - CC * DC * Math.sin(3.141592653589793 * CC)
-      }
-    }(.3), yC.EasingMode = QC.EASINGMODE_EASEOUT;
-    class iC {
-      constructor() {
-        this.onTargetFramingAnimationEndObservable = new PC.c, this._mode = iC.FitFrustumSidesMode, this._radiusScale = 1, this._positionScale = .5, this._defaultElevation = .3, this._elevationReturnTime = 1500, this._elevationReturnWaitTime = 1e3, this._zoomStopsAnimation = !1, this._framingTime = 1500, this.autoCorrectCameraLimitsAndSensibility = !0, this._attachedCamera = null, this._isPointerDown = !1, this._lastInteractionTime = -1 / 0, this._animatables = new Array, this._betaIsAnimating = !1
-      }
-      get name() {
-        return "Framing"
-      }
-      set mode(CC) {
-        this._mode = CC
-      }
-      get mode() {
-        return this._mode
-      }
-      set radiusScale(CC) {
-        this._radiusScale = CC
-      }
-      get radiusScale() {
-        return this._radiusScale
-      }
-      set positionScale(CC) {
-        this._positionScale = CC
-      }
-      get positionScale() {
-        return this._positionScale
-      }
-      set defaultElevation(CC) {
-        this._defaultElevation = CC
-      }
-      get defaultElevation() {
-        return this._defaultElevation
-      }
-      set elevationReturnTime(CC) {
-        this._elevationReturnTime = CC
-      }
-      get elevationReturnTime() {
-        return this._elevationReturnTime
-      }
-      set elevationReturnWaitTime(CC) {
-        this._elevationReturnWaitTime = CC
-      }
-      get elevationReturnWaitTime() {
-        return this._elevationReturnWaitTime
-      }
-      set zoomStopsAnimation(CC) {
-        this._zoomStopsAnimation = CC
-      }
-      get zoomStopsAnimation() {
-        return this._zoomStopsAnimation
-      }
-      set framingTime(CC) {
-        this._framingTime = CC
-      }
-      get framingTime() {
-        return this._framingTime
-      }
-      get attachedNode() {
-        return this._attachedCamera
-      }
-      init() {}
-      attach(CC) {
-        this._attachedCamera = CC;
-        const DC = this._attachedCamera.YV();
-        iC.EasingFunction.setEasingMode(iC.EasingMode), this._onPrePointerObservableObserver = DC.onPrePointerObservable.add((CC => {
-          CC.type !== bC.c.POINTERDOWN ? CC.type === bC.c.POINTERUP && (this._isPointerDown = !1) : this._isPointerDown = !0
-        })), this._onMeshTargetChangedObserver = CC.onMeshTargetChangedObservable.add((CC => {
-          CC && CC.cW && this.zoomOnMesh(CC, void 0, (() => {
-            this.onTargetFramingAnimationEndObservable.notifyObservers()
-          }))
-        })), this._onAfterCheckInputsObserver = CC.onAfterCheckInputsObservable.add((() => {
-          this._applyUserInteraction(), this._maintainCameraAboveGround()
-        }))
-      }
-      detach() {
-        if (!this._attachedCamera) return;
-        const CC = this._attachedCamera.YV();
-        this._onPrePointerObservableObserver && CC.onPrePointerObservable.remove(this._onPrePointerObservableObserver), this._onAfterCheckInputsObserver && this._attachedCamera.onAfterCheckInputsObservable.remove(this._onAfterCheckInputsObserver), this._onMeshTargetChangedObserver && this._attachedCamera.onMeshTargetChangedObservable.remove(this._onMeshTargetChangedObserver), this._attachedCamera = null
-      }
-      zoomOnMesh(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        CC.computeWorldMatrix(!0);
-        const oC = CC.cW().boundingBox;
-        this.zoomOnBoundingInfo(oC.minimumWorld, oC.maximumWorld, DC, lC)
-      }
-      zoomOnMeshHierarchy(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        CC.computeWorldMatrix(!0);
-        const oC = CC.getHierarchyBoundingVectors(!0);
-        this.zoomOnBoundingInfo(oC.min, oC.max, DC, lC)
-      }
-      zoomOnMeshesHierarchy(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const oC = new AC.k(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE),
-          aC = new AC.k(-Number.MAX_VALUE, -Number.MAX_VALUE, -Number.MAX_VALUE);
-        for (let PC = 0; PC < CC.length; PC++) {
-          const DC = CC[PC].getHierarchyBoundingVectors(!0);
-          AC.k.CheckExtends(DC.min, oC, aC), AC.k.CheckExtends(DC.max, oC, aC)
+        case 5121: {
+          let jF = FF.getUint8(pF);
+          return HF && (jF /= 255), jF
         }
-        this.zoomOnBoundingInfo(oC, aC, DC, lC)
-      }
-      zoomOnBoundingInfo(CC, DC) {
-        let lC, oC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-          aC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        if (!this._attachedCamera) return !1;
-        const PC = CC.y,
-          KC = PC + (DC.y - PC) * this._positionScale,
-          LC = DC.subtract(CC).scale(.5);
-        if (!isFinite(KC)) return !1;
-        if (oC) lC = new AC.k(0, KC, 0);
-        else {
-          const DC = CC.add(LC);
-          lC = new AC.k(DC.x, KC, DC.z)
+        case 5122: {
+          let jF = FF.getInt16(pF, !0);
+          return HF && (jF = Math.max(jF / 32767, -1)), jF
         }
-        this._vectorTransition || (this._vectorTransition = rC.c.CreateAnimation("target", rC.c.ANIMATIONTYPE_VECTOR3, 60, iC.EasingFunction)), this._betaIsAnimating = !0;
-        let vC = rC.c.TransitionTo("target", lC, this._attachedCamera, this._attachedCamera.YV(), 60, this._vectorTransition, this._framingTime);
-        vC && this._animatables.push(vC);
-        let bC = 0;
-        if (this._mode === iC.FitFrustumSidesMode) {
-          const lC = this._calculateLowerRadiusFromModelBoundingSphere(CC, DC);
-          this.autoCorrectCameraLimitsAndSensibility && (this._attachedCamera.lowerRadiusLimit = LC.length() + this._attachedCamera.minZ), bC = lC
-        } else this._mode === iC.IgnoreBoundsSizeMode && (bC = this._calculateLowerRadiusFromModelBoundingSphere(CC, DC), this.autoCorrectCameraLimitsAndSensibility && null === this._attachedCamera.lowerRadiusLimit && (this._attachedCamera.lowerRadiusLimit = this._attachedCamera.minZ));
-        if (this.autoCorrectCameraLimitsAndSensibility) {
-          const lC = DC.subtract(CC).length();
-          this._attachedCamera.panningSensibility = 5e3 / lC, this._attachedCamera.wheelPrecision = 100 / bC
+        case 5123: {
+          let jF = FF.getUint16(pF, !0);
+          return HF && (jF /= 65535), jF
         }
-        return this._radiusTransition || (this._radiusTransition = rC.c.CreateAnimation("radius", rC.c.ANIMATIONTYPE_FLOAT, 60, iC.EasingFunction)), vC = rC.c.TransitionTo("radius", bC, this._attachedCamera, this._attachedCamera.YV(), 60, this._radiusTransition, this._framingTime, (() => {
-          this.stopAllAnimations(), aC && aC(), this._attachedCamera && this._attachedCamera.useInputToRestoreState && this._attachedCamera.storeState()
-        })), vC && this._animatables.push(vC), !0
-      }
-      _calculateLowerRadiusFromModelBoundingSphere(CC, DC) {
-        const lC = this._attachedCamera;
-        if (!lC) return 0;
-        let oC = lC._calculateLowerRadiusFromModelBoundingSphere(CC, DC, this._radiusScale);
-        return lC.lowerRadiusLimit && this._mode === iC.IgnoreBoundsSizeMode && (oC = oC < lC.lowerRadiusLimit ? lC.lowerRadiusLimit : oC), lC.upperRadiusLimit && (oC = oC > lC.upperRadiusLimit ? lC.upperRadiusLimit : oC), oC
-      }
-      _maintainCameraAboveGround() {
-        if (this._elevationReturnTime < 0) return;
-        const CC = cC.c.Now - this._lastInteractionTime,
-          DC = .5 * Math.PI - this._defaultElevation,
-          lC = .5 * Math.PI;
-        if (this._attachedCamera && !this._betaIsAnimating && this._attachedCamera.beta > lC && CC >= this._elevationReturnWaitTime) {
-          this._betaIsAnimating = !0, this.stopAllAnimations(), this._betaTransition || (this._betaTransition = rC.c.CreateAnimation("beta", rC.c.ANIMATIONTYPE_FLOAT, 60, iC.EasingFunction));
-          const CC = rC.c.TransitionTo("beta", DC, this._attachedCamera, this._attachedCamera.YV(), 60, this._betaTransition, this._elevationReturnTime, (() => {
-            this._clearAnimationLocks(), this.stopAllAnimations()
-          }));
-          CC && this._animatables.push(CC)
-        }
-      }
-      _clearAnimationLocks() {
-        this._betaIsAnimating = !1
-      }
-      _applyUserInteraction() {
-        this.isUserIsMoving && (this._lastInteractionTime = cC.c.Now, this.stopAllAnimations(), this._clearAnimationLocks())
-      }
-      stopAllAnimations() {
-        for (this._attachedCamera && (this._attachedCamera.animations = []); this._animatables.length;) this._animatables[0] && (this._animatables[0].onAnimationEnd = null, this._animatables[0].stop()), this._animatables.shift()
-      }
-      get isUserIsMoving() {
-        return !!this._attachedCamera && (0 !== this._attachedCamera.inertialAlphaOffset || 0 !== this._attachedCamera.inertialBetaOffset || 0 !== this._attachedCamera.inertialRadiusOffset || 0 !== this._attachedCamera.inertialPanningX || 0 !== this._attachedCamera.inertialPanningY || this._isPointerDown)
-      }
-    }
-    iC.EasingFunction = new class extends QC {
-      constructor() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 2;
-        super(), this.exponent = CC
-      }
-      easeInCore(CC) {
-        return this.exponent <= 0 ? CC : (Math.exp(this.exponent * CC) - 1) / (Math.exp(this.exponent) - 1)
-      }
-    }, iC.EasingMode = QC.EASINGMODE_EASEINOUT, iC.IgnoreBoundsSizeMode = 0, iC.FitFrustumSidesMode = 1;
-    var XC = lC(42756),
-      RC = lC(42752),
-      EC = lC(42781),
-      xC = lC(42651);
-    let nC = (() => {
-        var CC;
-        let DC, lC = [],
-          PC = [];
-        return CC = class {
-          constructor() {
-            this._currentMousePointerIdDown = -1, this.buttons = (0, oC.k)(this, lC, [0, 1, 2]), this._pointerInput = (0, oC.k)(this, PC)
-          }
-          attachControl(CC) {
-            CC = xC.j.BackCompatCameraNoPreventDefault(arguments);
-            const DC = this.camera.eQ(),
-              lC = DC.getInputElement();
-            let oC = 0,
-              aC = null;
-            this._pointA = null, this._pointB = null, this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._pointerInput = PC => {
-              const AC = PC.event,
-                KC = "touch" === AC.pointerType;
-              if (PC.type !== bC.c.POINTERMOVE && -1 === this.buttons.indexOf(AC.button)) return;
-              const LC = AC.target;
-              if (this._altKey = AC.altKey, this._ctrlKey = AC.ctrlKey, this._metaKey = AC.metaKey, this._shiftKey = AC.shiftKey, this._buttonsPressed = AC.buttons, DC.isPointerLock) {
-                const CC = AC.movementX,
-                  DC = AC.movementY;
-                this.onTouch(null, CC, DC), this._pointA = null, this._pointB = null
-              } else {
-                if (PC.type !== bC.c.POINTERDOWN && PC.type !== bC.c.POINTERDOUBLETAP && KC && this._pointA?.pointerId !== AC.pointerId && this._pointB?.pointerId !== AC.pointerId) return;
-                if (PC.type !== bC.c.POINTERDOWN || -1 !== this._currentMousePointerIdDown && !KC)
-                  if (PC.type === bC.c.POINTERDOUBLETAP) this.onDoubleTap(AC.pointerType, AC);
-                  else if (PC.type !== bC.c.POINTERUP || this._currentMousePointerIdDown !== AC.pointerId && !KC) {
-                  if (PC.type === bC.c.POINTERMOVE)
-                    if (CC || AC.preventDefault(), this._pointA && null === this._pointB) {
-                      const CC = AC.clientX - this._pointA.x,
-                        DC = AC.clientY - this._pointA.y;
-                      this._pointA.x = AC.clientX, this._pointA.y = AC.clientY, this.onTouch(this._pointA, CC, DC)
-                    } else if (this._pointA && this._pointB) {
-                    const CC = this._pointA.pointerId === AC.pointerId ? this._pointA : this._pointB;
-                    CC.x = AC.clientX, CC.y = AC.clientY;
-                    const DC = this._pointA.x - this._pointB.x,
-                      lC = this._pointA.y - this._pointB.y,
-                      KC = DC * DC + lC * lC,
-                      LC = {
-                        x: (this._pointA.x + this._pointB.x) / 2,
-                        y: (this._pointA.y + this._pointB.y) / 2,
-                        pointerId: AC.pointerId,
-                        type: PC.type
-                      };
-                    this.onMultiTouch(this._pointA, this._pointB, oC, KC, aC, LC), aC = LC, oC = KC
-                  }
-                } else {
-                  try {
-                    LC?.releasePointerCapture(AC.pointerId)
-                  } catch (vC) {}
-                  KC || (this._pointB = null), DC._badOS ? this._pointA = this._pointB = null : this._pointB && this._pointA && this._pointA.pointerId == AC.pointerId ? (this._pointA = this._pointB, this._pointB = null) : this._pointA && this._pointB && this._pointB.pointerId == AC.pointerId ? this._pointB = null : this._pointA = this._pointB = null, (0 !== oC || aC) && (this.onMultiTouch(this._pointA, this._pointB, oC, 0, aC, null), oC = 0, aC = null), this._currentMousePointerIdDown = -1, this.onButtonUp(AC), CC || AC.preventDefault()
-                } else {
-                  try {
-                    LC?.setPointerCapture(AC.pointerId)
-                  } catch (vC) {}
-                  if (null === this._pointA) this._pointA = {
-                    x: AC.clientX,
-                    y: AC.clientY,
-                    pointerId: AC.pointerId,
-                    type: AC.pointerType,
-                    button: AC.button
-                  };
-                  else {
-                    if (null !== this._pointB) return;
-                    this._pointB = {
-                      x: AC.clientX,
-                      y: AC.clientY,
-                      pointerId: AC.pointerId,
-                      type: AC.pointerType,
-                      button: AC.button
-                    }
-                  } - 1 !== this._currentMousePointerIdDown || KC || (this._currentMousePointerIdDown = AC.pointerId), this.onButtonDown(AC), CC || (AC.preventDefault(), lC && lC.focus())
-                }
-              }
-            }, this._observer = this.camera.YV()._inputManager._addCameraPointerObserver(this._pointerInput, bC.c.POINTERDOWN | bC.c.POINTERUP | bC.c.POINTERMOVE | bC.c.POINTERDOUBLETAP), this._onLostFocus = () => {
-              this._pointA = this._pointB = null, oC = 0, aC = null, this.onLostFocus()
-            }, this._contextMenuBind = CC => this.onContextMenu(CC), lC && lC.addEventListener("contextmenu", this._contextMenuBind, !1);
-            const PC = this.camera.YV().eQ().getHostWindow();
-            PC && xC.j.RegisterTopRootEvents(PC, [{
-              name: "blur",
-              handler: this._onLostFocus
-            }])
-          }
-          detachControl() {
-            if (this._onLostFocus) {
-              const CC = this.camera.YV().eQ().getHostWindow();
-              CC && xC.j.UnregisterTopRootEvents(CC, [{
-                name: "blur",
-                handler: this._onLostFocus
-              }])
-            }
-            if (this._observer) {
-              if (this.camera.YV()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._contextMenuBind) {
-                const CC = this.camera.YV().eQ().getInputElement();
-                CC && CC.removeEventListener("contextmenu", this._contextMenuBind)
-              }
-              this._onLostFocus = null
-            }
-            this._altKey = !1, this._ctrlKey = !1, this._metaKey = !1, this._shiftKey = !1, this._buttonsPressed = 0, this._currentMousePointerIdDown = -1
-          }
-          getClassName() {
-            return "BaseCameraPointersInput"
-          }
-          getSimpleName() {
-            return "pointers"
-          }
-          onDoubleTap(CC, DC) {}
-          onTouch(CC, DC, lC) {}
-          onMultiTouch(CC, DC, lC, oC, aC, PC) {}
-          onContextMenu(CC) {
-            CC.preventDefault()
-          }
-          onButtonDown(CC) {}
-          onButtonUp(CC) {}
-          onLostFocus() {}
-        }, (() => {
-          const AC = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-          DC = [(0, aC.J)()], (0, oC.g)(null, null, DC, {
-            kind: "field",
-            name: "buttons",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "buttons" in CC,
-              get: CC => CC.buttons,
-              set: (CC, DC) => {
-                CC.buttons = DC
-              }
-            },
-            metadata: AC
-          }, lC, PC), AC && Object.defineProperty(CC, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: AC
-          })
-        })(), CC
-      })(),
-      wC = (() => {
-        var CC;
-        let DC, lC, PC, AC = nC,
-          KC = [],
-          LC = [],
-          vC = [],
-          bC = [],
-          cC = [],
-          hC = [];
-        return CC = class extends AC {
-          constructor() {
-            super(...arguments), this.pinchZoom = (0, oC.k)(this, KC, !0), this.multiTouchPanning = ((0, oC.k)(this, LC), (0, oC.k)(this, vC, !0)), this.multiTouchPanAndZoom = ((0, oC.k)(this, bC), (0, oC.k)(this, cC, !0)), this._isPinching = ((0, oC.k)(this, hC), !1), this._twoFingerActivityCount = 0, this._shouldStartPinchZoom = !1
-          }
-          _computePinchZoom(CC, DC) {}
-          _computeMultiTouchPanning(CC, DC) {}
-          onMultiTouch(CC, DC, lC, oC, aC, PC) {
-            0 === lC && null === aC || 0 === oC && null === PC || (this.multiTouchPanAndZoom ? (this._computePinchZoom(lC, oC), this._computeMultiTouchPanning(aC, PC)) : this.multiTouchPanning && this.pinchZoom ? (this._twoFingerActivityCount++, this._isPinching || this._shouldStartPinchZoom ? (this._computePinchZoom(lC, oC), this._isPinching = !0) : this._computeMultiTouchPanning(aC, PC)) : this.multiTouchPanning ? this._computeMultiTouchPanning(aC, PC) : this.pinchZoom && this._computePinchZoom(lC, oC))
-          }
-          onButtonUp(CC) {
-            this._twoFingerActivityCount = 0, this._isPinching = !1
-          }
-          onLostFocus() {
-            this._twoFingerActivityCount = 0, this._isPinching = !1
-          }
-        }, (() => {
-          const kC = "function" === typeof Symbol && Symbol.metadata ? Object.create(AC[Symbol.metadata] ?? null) : void 0;
-          DC = [(0, aC.J)()], lC = [(0, aC.J)()], PC = [(0, aC.J)()], (0, oC.g)(null, null, DC, {
-            kind: "field",
-            name: "pinchZoom",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "pinchZoom" in CC,
-              get: CC => CC.pinchZoom,
-              set: (CC, DC) => {
-                CC.pinchZoom = DC
-              }
-            },
-            metadata: kC
-          }, KC, LC), (0, oC.g)(null, null, lC, {
-            kind: "field",
-            name: "multiTouchPanning",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "multiTouchPanning" in CC,
-              get: CC => CC.multiTouchPanning,
-              set: (CC, DC) => {
-                CC.multiTouchPanning = DC
-              }
-            },
-            metadata: kC
-          }, vC, bC), (0, oC.g)(null, null, PC, {
-            kind: "field",
-            name: "multiTouchPanAndZoom",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "multiTouchPanAndZoom" in CC,
-              get: CC => CC.multiTouchPanAndZoom,
-              set: (CC, DC) => {
-                CC.multiTouchPanAndZoom = DC
-              }
-            },
-            metadata: kC
-          }, cC, hC), kC && Object.defineProperty(CC, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: kC
-          })
-        })(), CC
-      })(),
-      uC = (() => {
-        var CC;
-        let DC, lC, PC, AC, KC, LC, vC, bC = wC,
-          cC = [],
-          hC = [],
-          kC = [],
-          QC = [],
-          rC = [],
-          yC = [],
-          iC = [],
-          XC = [],
-          RC = [],
-          EC = [],
-          xC = [],
-          nC = [],
-          uC = [],
-          jC = [];
-        return CC = class extends bC {
-          constructor() {
-            super(...arguments), this.buttons = (0, oC.k)(this, cC, [0, 1, 2]), this.angularSensibilityX = ((0, oC.k)(this, hC), (0, oC.k)(this, kC, 1e3)), this.angularSensibilityY = ((0, oC.k)(this, QC), (0, oC.k)(this, rC, 1e3)), this.pinchPrecision = ((0, oC.k)(this, yC), (0, oC.k)(this, iC, 12)), this.pinchDeltaPercentage = ((0, oC.k)(this, XC), (0, oC.k)(this, RC, 0)), this.useNaturalPinchZoom = ((0, oC.k)(this, EC), (0, oC.k)(this, xC, !1)), this.panningSensibility = ((0, oC.k)(this, nC), (0, oC.k)(this, uC, 1e3)), this.pinchInwards = ((0, oC.k)(this, jC), !0), this._activeEntry = null, this._pointerLockConditions = {
-              button: 0,
-              modifiers: {}
-            }, this._pointerModifiers = {
-              ctrl: !1,
-              alt: !1,
-              shift: !1
-            }, this._pointerConditions = {
-              modifiers: this._pointerModifiers
-            }
-          }
-          getClassName() {
-            return "ArcRotateCameraPointersInput"
-          }
-          _computeMultiTouchPanning(CC, DC) {
-            if (CC && DC) {
-              const lC = DC.x - CC.x,
-                oC = DC.y - CC.y,
-                aC = this.camera.movement.input.getEntry("pointer", "pan"),
-                PC = aC?.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-              0 !== PC && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -lC * PC, this.camera.movement.panAccumulatedPixels.y += oC * PC)
-            }
-          }
-          _computePinchZoom(DC, lC) {
-            const oC = this.camera.radius || CC.MinimumRadiusForPinch;
-            if (this.useNaturalPinchZoom) this.camera.radius = oC * Math.sqrt(DC) / Math.sqrt(lC);
-            else if (this.pinchDeltaPercentage) {
-              const CC = .001 * (lC - DC) * oC * this.pinchDeltaPercentage;
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += CC
-            } else {
-              const CC = (lC - DC) / (this.pinchPrecision * (this.pinchInwards ? 1 : -1) * (this.angularSensibilityX + this.angularSensibilityY) / 2);
-              this.camera.movement.activeInput = !0, this.camera.movement.zoomAccumulatedPixels += CC
-            }
-          }
-          onTouch(CC, DC, lC) {
-            const oC = this._activeEntry ?? (this.camera.eQ().isPointerLock ? this.camera.movement.input.resolveInteraction("pointer", this._pointerLockConditions) : null);
-            if (oC)
-              if ("pan" === oC.interaction) {
-                const CC = oC.sensitivity ?? (0 !== this.panningSensibility ? 1 / this.panningSensibility : 0);
-                0 !== CC && (this.camera.movement.activeInput = !0, this.camera.movement.panAccumulatedPixels.x += -DC * CC, this.camera.movement.panAccumulatedPixels.y += lC * CC)
-              } else if ("rotate" === oC.interaction) {
-              const CC = oC.B3 ?? oC.sensitivity ?? 1 / this.angularSensibilityX,
-                aC = oC.I3 ?? oC.sensitivity ?? 1 / this.angularSensibilityY;
-              this.camera.movement.activeInput = !0, this.camera.movement.rotationAccumulatedPixels.x += -DC * CC, this.camera.movement.rotationAccumulatedPixels.y += -lC * aC
-            }
-          }
-          onDoubleTap() {
-            this.camera.useInputToRestoreState && this.camera.restoreState()
-          }
-          onMultiTouch(CC, DC, lC, oC, aC, PC) {
-            this._shouldStartPinchZoom = this._twoFingerActivityCount < 20 && Math.abs(Math.sqrt(oC) - Math.sqrt(lC)) > this.camera.pinchToPanMaxDistance, super.onMultiTouch(CC, DC, lC, oC, aC, PC)
-          }
-          onButtonDown(CC) {
-            this._pointerConditions.button = CC.button, this._pointerModifiers.ctrl = CC.ctrlKey, this._pointerModifiers.alt = CC.altKey, this._pointerModifiers.shift = CC.shiftKey, this._activeEntry = this.camera.movement.input.resolveInteraction("pointer", this._pointerConditions), super.onButtonDown(CC)
-          }
-          onButtonUp(CC) {
-            this._activeEntry = null, super.onButtonUp(CC)
-          }
-          onLostFocus() {
-            this._activeEntry = null, super.onLostFocus()
-          }
-        }, (() => {
-          const wC = "function" === typeof Symbol && Symbol.metadata ? Object.create(bC[Symbol.metadata] ?? null) : void 0;
-          DC = [(0, aC.J)()], lC = [(0, aC.J)()], PC = [(0, aC.J)()], AC = [(0, aC.J)()], KC = [(0, aC.J)()], LC = [(0, aC.J)()], vC = [(0, aC.J)()], (0, oC.g)(null, null, DC, {
-            kind: "field",
-            name: "buttons",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "buttons" in CC,
-              get: CC => CC.buttons,
-              set: (CC, DC) => {
-                CC.buttons = DC
-              }
-            },
-            metadata: wC
-          }, cC, hC), (0, oC.g)(null, null, lC, {
-            kind: "field",
-            name: "angularSensibilityX",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "angularSensibilityX" in CC,
-              get: CC => CC.angularSensibilityX,
-              set: (CC, DC) => {
-                CC.angularSensibilityX = DC
-              }
-            },
-            metadata: wC
-          }, kC, QC), (0, oC.g)(null, null, PC, {
-            kind: "field",
-            name: "angularSensibilityY",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "angularSensibilityY" in CC,
-              get: CC => CC.angularSensibilityY,
-              set: (CC, DC) => {
-                CC.angularSensibilityY = DC
-              }
-            },
-            metadata: wC
-          }, rC, yC), (0, oC.g)(null, null, AC, {
-            kind: "field",
-            name: "pinchPrecision",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "pinchPrecision" in CC,
-              get: CC => CC.pinchPrecision,
-              set: (CC, DC) => {
-                CC.pinchPrecision = DC
-              }
-            },
-            metadata: wC
-          }, iC, XC), (0, oC.g)(null, null, KC, {
-            kind: "field",
-            name: "pinchDeltaPercentage",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "pinchDeltaPercentage" in CC,
-              get: CC => CC.pinchDeltaPercentage,
-              set: (CC, DC) => {
-                CC.pinchDeltaPercentage = DC
-              }
-            },
-            metadata: wC
-          }, RC, EC), (0, oC.g)(null, null, LC, {
-            kind: "field",
-            name: "useNaturalPinchZoom",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "useNaturalPinchZoom" in CC,
-              get: CC => CC.useNaturalPinchZoom,
-              set: (CC, DC) => {
-                CC.useNaturalPinchZoom = DC
-              }
-            },
-            metadata: wC
-          }, xC, nC), (0, oC.g)(null, null, vC, {
-            kind: "field",
-            name: "panningSensibility",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "panningSensibility" in CC,
-              get: CC => CC.panningSensibility,
-              set: (CC, DC) => {
-                CC.panningSensibility = DC
-              }
-            },
-            metadata: wC
-          }, uC, jC), wC && Object.defineProperty(CC, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: wC
-          })
-        })(), CC.MinimumRadiusForPinch = .001, CC
-      })();
-    EC.b.ArcRotateCameraPointersInput = uC;
-    var jC = lC(42726);
-    let SC = (() => {
-      var CC;
-      let DC, lC, PC, KC, LC, vC, bC, cC, hC, kC, QC, rC = [],
-        yC = [],
-        iC = [],
-        XC = [],
-        RC = [],
-        EC = [],
-        nC = [],
-        wC = [],
-        uC = [],
-        SC = [],
-        BC = [],
-        sC = [],
-        ZC = [],
-        UC = [],
-        TC = [],
-        dC = [],
-        MC = [],
-        IC = [],
-        eC = [],
-        qC = [],
-        tC = [];
-      return CC = class {
-        constructor() {
-          this.camera = (0, oC.k)(this, rC), this.keysUp = (0, oC.k)(this, yC, [38]), this.keysDown = ((0, oC.k)(this, iC), (0, oC.k)(this, XC, [40])), this.keysLeft = ((0, oC.k)(this, RC), (0, oC.k)(this, EC, [37])), this.keysRight = ((0, oC.k)(this, nC), (0, oC.k)(this, wC, [39])), this.keysReset = ((0, oC.k)(this, uC), (0, oC.k)(this, SC, [220])), this.keysZoomIn = ((0, oC.k)(this, BC), (0, oC.k)(this, sC, [187, 107])), this.keysZoomOut = ((0, oC.k)(this, ZC), (0, oC.k)(this, UC, [189, 109])), this.panningSensibility = ((0, oC.k)(this, TC), (0, oC.k)(this, dC, 50)), this.zoomingSensibility = ((0, oC.k)(this, MC), (0, oC.k)(this, IC, 25)), this.angularSpeed = ((0, oC.k)(this, eC), (0, oC.k)(this, qC, .01)), this._useAltToZoom = ((0, oC.k)(this, tC), !0), this._keys = new Array, this._keyboardModifiers = {
-            ctrl: !1,
-            alt: !1
-          }, this._keyboardConditions = {
-            modifiers: this._keyboardModifiers
-          }, this._rotateDirection = new AC.i, this._panDirection = new AC.i
-        }
-        get useAltToZoom() {
-          return this._useAltToZoom
-        }
-        set useAltToZoom(CC) {
-          this._useAltToZoom = CC, this._applyUseAltToZoomToInputMap()
-        }
-        _applyUseAltToZoomToInputMap() {
-          if (!this.camera?.movement) return;
-          const CC = this.camera.movement.input,
-            DC = CC.getEntry("keyboard", "zoom", {
-              modifiers: {
-                alt: !0
-              }
-            });
-          !this._useAltToZoom && DC ? CC.inputMap.splice(CC.inputMap.indexOf(DC), 1) : this._useAltToZoom && !DC && CC.addEntry({
-            source: "keyboard",
-            modifiers: {
-              alt: !0
-            },
-            interaction: "zoom"
-          })
-        }
-        attachControl(CC) {
-          CC = xC.j.BackCompatCameraNoPreventDefault(arguments), this._onCanvasBlurObserver || (this._scene = this.camera.YV(), this._engine = this._scene.eQ(), this._applyUseAltToZoomToInputMap(), this._onCanvasBlurObserver = this._engine.onCanvasBlurObservable.add((() => {
-            this._keys.length = 0
-          })), this._onKeyboardObserver = this._scene.onKeyboardObservable.add((DC => {
-            const lC = DC.event;
-            if (!lC.metaKey)
-              if (DC.type === jC.b.KEYDOWN) {
-                if (this._ctrlPressed = lC.ctrlKey, this._altPressed = lC.altKey, -1 !== this.keysUp.indexOf(lC.keyCode) || -1 !== this.keysDown.indexOf(lC.keyCode) || -1 !== this.keysLeft.indexOf(lC.keyCode) || -1 !== this.keysRight.indexOf(lC.keyCode) || -1 !== this.keysReset.indexOf(lC.keyCode) || -1 !== this.keysZoomIn.indexOf(lC.keyCode) || -1 !== this.keysZoomOut.indexOf(lC.keyCode)) {
-                  -1 === this._keys.indexOf(lC.keyCode) && this._keys.push(lC.keyCode), lC.preventDefault && (CC || lC.preventDefault())
-                }
-              } else if (-1 !== this.keysUp.indexOf(lC.keyCode) || -1 !== this.keysDown.indexOf(lC.keyCode) || -1 !== this.keysLeft.indexOf(lC.keyCode) || -1 !== this.keysRight.indexOf(lC.keyCode) || -1 !== this.keysReset.indexOf(lC.keyCode) || -1 !== this.keysZoomIn.indexOf(lC.keyCode) || -1 !== this.keysZoomOut.indexOf(lC.keyCode)) {
-              const DC = this._keys.indexOf(lC.keyCode);
-              DC >= 0 && this._keys.splice(DC, 1), lC.preventDefault && (CC || lC.preventDefault())
-            }
-          })))
-        }
-        detachControl() {
-          this._scene && (this._onKeyboardObserver && this._scene.onKeyboardObservable.remove(this._onKeyboardObserver), this._onCanvasBlurObserver && this._engine.onCanvasBlurObservable.remove(this._onCanvasBlurObserver), this._onKeyboardObserver = null, this._onCanvasBlurObserver = null), this._keys.length = 0
-        }
-        checkInputs() {
-          if (this._onKeyboardObserver) {
-            const CC = this.camera,
-              DC = CC.movement.input;
-            this._keyboardModifiers.ctrl = this._ctrlPressed, this._keyboardModifiers.alt = this._altPressed;
-            const lC = this._rotateDirection.set(0, 0),
-              oC = this._panDirection.set(0, 0);
-            let aC = 0,
-              PC = 0;
-            for (let AC = 0; AC < this._keys.length; AC++) {
-              const KC = this._keys[AC];
-              if (this._keyboardConditions.key = KC, -1 === this.keysReset.indexOf(KC)) {
-                const CC = DC.resolveInteraction("keyboard", this._keyboardConditions);
-                if (CC)
-                  if ("pan" === CC.interaction) PC = Math.max(PC, CC.sensitivity ?? 1 / this.panningSensibility), -1 !== this.keysLeft.indexOf(KC) ? oC.x -= 1 : -1 !== this.keysRight.indexOf(KC) ? oC.x += 1 : -1 !== this.keysUp.indexOf(KC) ? oC.y += 1 : -1 !== this.keysDown.indexOf(KC) && (oC.y -= 1);
-                  else if ("zoom" === CC.interaction) {
-                  const lC = CC.sensitivity ?? 1 / this.zoomingSensibility; - 1 !== this.keysUp.indexOf(KC) || -1 !== this.keysZoomIn.indexOf(KC) ? DC.handlers.zoom(lC) : -1 === this.keysDown.indexOf(KC) && -1 === this.keysZoomOut.indexOf(KC) || DC.handlers.zoom(-lC)
-                } else "rotate" === CC.interaction && (aC = Math.max(aC, CC.sensitivity ?? this.angularSpeed), -1 !== this.keysLeft.indexOf(KC) ? lC.x -= 1 : -1 !== this.keysRight.indexOf(KC) ? lC.x += 1 : -1 !== this.keysUp.indexOf(KC) ? lC.y -= 1 : -1 !== this.keysDown.indexOf(KC) && (lC.y += 1))
-              } - 1 !== this.keysReset.indexOf(KC) && CC.useInputToRestoreState && CC.restoreState()
-            }
-            0 === lC.x && 0 === lC.y || (lC.normalize().scaleInPlace(aC), DC.handlers.rotate(lC.x, lC.y)), 0 === oC.x && 0 === oC.y || (oC.normalize().scaleInPlace(PC), DC.handlers.pan(oC.x, oC.y))
-          }
-        }
-        getClassName() {
-          return "ArcRotateCameraKeyboardMoveInput"
-        }
-        getSimpleName() {
-          return "keyboard"
-        }
-      }, (() => {
-        const AC = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        DC = [(0, aC.J)()], lC = [(0, aC.J)()], PC = [(0, aC.J)()], KC = [(0, aC.J)()], LC = [(0, aC.J)()], vC = [(0, aC.J)()], bC = [(0, aC.J)()], cC = [(0, aC.J)()], hC = [(0, aC.J)()], kC = [(0, aC.J)()], QC = [(0, aC.J)()], (0, oC.g)(CC, null, QC, {
-          kind: "getter",
-          name: "useAltToZoom",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "useAltToZoom" in CC,
-            get: CC => CC.useAltToZoom
-          },
-          metadata: AC
-        }, null, rC), (0, oC.g)(null, null, DC, {
-          kind: "field",
-          name: "keysUp",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "keysUp" in CC,
-            get: CC => CC.keysUp,
-            set: (CC, DC) => {
-              CC.keysUp = DC
-            }
-          },
-          metadata: AC
-        }, yC, iC), (0, oC.g)(null, null, lC, {
-          kind: "field",
-          name: "keysDown",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "keysDown" in CC,
-            get: CC => CC.keysDown,
-            set: (CC, DC) => {
-              CC.keysDown = DC
-            }
-          },
-          metadata: AC
-        }, XC, RC), (0, oC.g)(null, null, PC, {
-          kind: "field",
-          name: "keysLeft",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "keysLeft" in CC,
-            get: CC => CC.keysLeft,
-            set: (CC, DC) => {
-              CC.keysLeft = DC
-            }
-          },
-          metadata: AC
-        }, EC, nC), (0, oC.g)(null, null, KC, {
-          kind: "field",
-          name: "keysRight",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "keysRight" in CC,
-            get: CC => CC.keysRight,
-            set: (CC, DC) => {
-              CC.keysRight = DC
-            }
-          },
-          metadata: AC
-        }, wC, uC), (0, oC.g)(null, null, LC, {
-          kind: "field",
-          name: "keysReset",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "keysReset" in CC,
-            get: CC => CC.keysReset,
-            set: (CC, DC) => {
-              CC.keysReset = DC
-            }
-          },
-          metadata: AC
-        }, SC, BC), (0, oC.g)(null, null, vC, {
-          kind: "field",
-          name: "keysZoomIn",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "keysZoomIn" in CC,
-            get: CC => CC.keysZoomIn,
-            set: (CC, DC) => {
-              CC.keysZoomIn = DC
-            }
-          },
-          metadata: AC
-        }, sC, ZC), (0, oC.g)(null, null, bC, {
-          kind: "field",
-          name: "keysZoomOut",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "keysZoomOut" in CC,
-            get: CC => CC.keysZoomOut,
-            set: (CC, DC) => {
-              CC.keysZoomOut = DC
-            }
-          },
-          metadata: AC
-        }, UC, TC), (0, oC.g)(null, null, cC, {
-          kind: "field",
-          name: "panningSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "panningSensibility" in CC,
-            get: CC => CC.panningSensibility,
-            set: (CC, DC) => {
-              CC.panningSensibility = DC
-            }
-          },
-          metadata: AC
-        }, dC, MC), (0, oC.g)(null, null, hC, {
-          kind: "field",
-          name: "zoomingSensibility",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "zoomingSensibility" in CC,
-            get: CC => CC.zoomingSensibility,
-            set: (CC, DC) => {
-              CC.zoomingSensibility = DC
-            }
-          },
-          metadata: AC
-        }, IC, eC), (0, oC.g)(null, null, kC, {
-          kind: "field",
-          name: "angularSpeed",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "angularSpeed" in CC,
-            get: CC => CC.angularSpeed,
-            set: (CC, DC) => {
-              CC.angularSpeed = DC
-            }
-          },
-          metadata: AC
-        }, qC, tC), AC && Object.defineProperty(CC, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: AC
-        })
-      })(), CC
-    })();
-    EC.b.ArcRotateCameraKeyboardMoveInput = SC;
-    var BC = lC(39854),
-      sC = lC(42730);
-    let ZC = (() => {
-      var CC;
-      let DC, lC, PC, LC = [],
-        vC = [],
-        cC = [],
-        kC = [],
-        QC = [],
-        rC = [];
-      return CC = class {
-        constructor() {
-          this.wheelPrecision = (0, oC.k)(this, LC, 3), this.zoomToMouseLocation = ((0, oC.k)(this, vC), (0, oC.k)(this, cC, !1)), this.wheelDeltaPercentage = ((0, oC.k)(this, kC), (0, oC.k)(this, QC, 0)), this.customComputeDeltaFromMouseWheel = ((0, oC.k)(this, rC), null), this._viewOffset = new AC.k(0, 0, 0), this._globalOffset = new AC.k(0, 0, 0), this._inertialPanning = AC.k.Zero(), this._zoomToMouseRadiusOffset = 0
-        }
-        _computeDeltaFromMouseWheelLegacyEvent(CC, DC) {
-          let lC;
-          const oC = .01 * CC * this.wheelDeltaPercentage * DC;
-          return lC = CC > 0 ? oC / (1 + this.wheelDeltaPercentage) : oC * (1 + this.wheelDeltaPercentage), lC
-        }
-        attachControl(CC) {
-          CC = xC.j.BackCompatCameraNoPreventDefault(arguments), this._wheel = DC => {
-            if (DC.type !== bC.c.POINTERWHEEL) return;
-            const lC = DC.event;
-            let oC;
-            const aC = lC.deltaMode === sC.d.DOM_DELTA_LINE ? 40 : 1,
-              PC = -lC.deltaY * aC;
-            if (this.customComputeDeltaFromMouseWheel) oC = this.customComputeDeltaFromMouseWheel(PC, this, lC);
-            else if (this.wheelDeltaPercentage) {
-              if (oC = this._computeDeltaFromMouseWheelLegacyEvent(PC, this.camera.radius), oC > 0) {
-                const CC = this.zoomToMouseLocation ? this._zoomToMouseRadiusOffset : this.camera.inertialRadiusOffset;
-                let DC = this.camera.radius,
-                  lC = CC + oC;
-                for (let oC = 0; oC < 20 && !(DC <= lC) && !(Math.abs(lC * this.camera.inertia) < .001); oC++) DC -= lC, lC *= this.camera.inertia;
-                DC = (0, KC.Clamp)(DC, 0, Number.MAX_VALUE), oC = this._computeDeltaFromMouseWheelLegacyEvent(PC, DC)
-              }
-            } else {
-              const CC = this.camera.movement.input.getEntry("wheel", "zoom");
-              oC = PC * (CC?.sensitivity ?? 1 / (40 * this.wheelPrecision))
-            }
-            oC && (this.zoomToMouseLocation ? (this._hitPlane || this._updateHitPlane(), this._zoomToMouse(oC)) : this.camera.movement.zoomAccumulatedPixels += oC), lC.preventDefault && (CC || lC.preventDefault())
-          }, this._observer = this.camera.YV()._inputManager._addCameraPointerObserver(this._wheel, bC.c.POINTERWHEEL), this.zoomToMouseLocation && this._inertialPanning.pCC(0)
-        }
-        detachControl() {
-          this._observer && (this.camera.YV()._inputManager._removeCameraPointerObserver(this._observer), this._observer = null, this._wheel = null)
-        }
-        checkInputs() {
-          if (!this.zoomToMouseLocation) return;
-          const CC = this.camera;
-          if (Math.abs(this._zoomToMouseRadiusOffset) + this._inertialPanning.lengthSquared() + Math.abs(CC.inertialAlphaOffset) + Math.abs(CC.inertialBetaOffset) + Math.abs(CC.inertialRadiusOffset)) {
-            this._updateHitPlane(), CC.target.addInPlace(this._inertialPanning), CC.radius -= this._zoomToMouseRadiusOffset;
-            const DC = CC.movement.getFrameIndependentDecay(CC.inertia);
-            this._inertialPanning.scaleInPlace(DC), this._zoomToMouseRadiusOffset *= DC, this._zeroIfClose(this._inertialPanning), Math.abs(this._zoomToMouseRadiusOffset) < hC.c && (this._zoomToMouseRadiusOffset = 0)
-          }
-        }
-        getClassName() {
-          return "ArcRotateCameraMouseWheelInput"
-        }
-        getSimpleName() {
-          return "mousewheel"
-        }
-        _updateHitPlane() {
-          const CC = this.camera,
-            DC = CC.target.subtract(CC.position);
-          this._hitPlane = BC.c.FromPositionAndNormal(CC.target, DC)
-        }
-        _getPosition() {
-          const CC = this.camera,
-            DC = CC.YV(),
-            lC = DC.createPickingRay(DC.pointerX, DC.pointerY, AC.d.Identity(), CC, !1);
-          0 === CC.targetScreenOffset.x && 0 === CC.targetScreenOffset.y || (this._viewOffset.set(CC.targetScreenOffset.x, CC.targetScreenOffset.y, 0), CC.getViewMatrix().invertToRef(CC._cameraTransformMatrix), this._globalOffset = AC.k.TransformNormal(this._viewOffset, CC._cameraTransformMatrix), lC.origin.addInPlace(this._globalOffset));
-          let oC = 0;
-          return this._hitPlane && (oC = lC.intersectsPlane(this._hitPlane) ?? 0), lC.origin.addInPlace(lC.direction.scaleInPlace(oC))
-        }
-        _zoomToMouse(CC) {
-          const DC = this.camera,
-            lC = 1 - DC.inertia,
-            oC = DC.movement.getFrameIndependentInputScale(DC.inertia);
-          if (DC.lowerRadiusLimit) {
-            const aC = DC.lowerRadiusLimit ?? 0;
-            DC.radius - (this._zoomToMouseRadiusOffset + CC * oC) / lC < aC && (CC = ((DC.radius - aC) * lC - this._zoomToMouseRadiusOffset) / oC)
-          }
-          if (DC.upperRadiusLimit) {
-            const aC = DC.upperRadiusLimit ?? 0;
-            DC.radius - (this._zoomToMouseRadiusOffset + CC * oC) / lC > aC && (CC = ((DC.radius - aC) * lC - this._zoomToMouseRadiusOffset) / oC)
-          }
-          const aC = CC / lC / DC.radius,
-            PC = this._getPosition(),
-            KC = AC.g.tQ[6];
-          PC.subtractToRef(DC.target, KC), KC.scaleInPlace(aC), KC.scaleInPlace(lC), KC.scaleInPlace(oC), this._inertialPanning.addInPlace(KC), this._zoomToMouseRadiusOffset += CC * oC
-        }
-        _zeroIfClose(CC) {
-          Math.abs(CC.x) < hC.c && (CC.x = 0), Math.abs(CC.y) < hC.c && (CC.y = 0), Math.abs(CC.z) < hC.c && (CC.z = 0)
-        }
-      }, (() => {
-        const AC = "function" === typeof Symbol && Symbol.metadata ? Object.create(null) : void 0;
-        DC = [(0, aC.J)()], lC = [(0, aC.J)()], PC = [(0, aC.J)()], (0, oC.g)(null, null, DC, {
-          kind: "field",
-          name: "wheelPrecision",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "wheelPrecision" in CC,
-            get: CC => CC.wheelPrecision,
-            set: (CC, DC) => {
-              CC.wheelPrecision = DC
-            }
-          },
-          metadata: AC
-        }, LC, vC), (0, oC.g)(null, null, lC, {
-          kind: "field",
-          name: "zoomToMouseLocation",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "zoomToMouseLocation" in CC,
-            get: CC => CC.zoomToMouseLocation,
-            set: (CC, DC) => {
-              CC.zoomToMouseLocation = DC
-            }
-          },
-          metadata: AC
-        }, cC, kC), (0, oC.g)(null, null, PC, {
-          kind: "field",
-          name: "wheelDeltaPercentage",
-          static: !1,
-          private: !1,
-          access: {
-            has: CC => "wheelDeltaPercentage" in CC,
-            get: CC => CC.wheelDeltaPercentage,
-            set: (CC, DC) => {
-              CC.wheelDeltaPercentage = DC
-            }
-          },
-          metadata: AC
-        }, QC, rC), AC && Object.defineProperty(CC, Symbol.metadata, {
-          enumerable: !0,
-          configurable: !0,
-          writable: !0,
-          value: AC
-        })
-      })(), CC
-    })();
-    EC.b.ArcRotateCameraMouseWheelInput = ZC;
-    var UC, TC, dC = lC(42405);
-    class MC extends EC.d {
-      constructor(CC) {
-        super(CC)
-      }
-      addMouseWheel() {
-        return this.add(new ZC), this
-      }
-      addPointers() {
-        return this.add(new uC), this
-      }
-      addKeyboard() {
-        return this.add(new SC), this
-      }
-    }(UC = MC.prototype).addVRDeviceOrientation ?? (UC.addVRDeviceOrientation = (0, dC.i)("ArcRotateCameraInputsManager", "addVRDeviceOrientation")), (TC = MC.prototype).addGamepad ?? (TC.addGamepad = (0, dC.i)("ArcRotateCameraInputsManager", "addGamepad"));
-    var IC = lC(39182),
-      eC = lC(42774),
-      qC = lC(42778);
-    class tC extends eC.d {
-      constructor(CC, DC, lC) {
-        super(CC, DC, lC), this.input = new qC.e({
-          pan: (CC, DC) => {
-            this.panAccumulatedPixels.x += CC, this.panAccumulatedPixels.y += DC
-          },
-          rotate: (CC, DC) => {
-            this.rotationAccumulatedPixels.x += CC, this.rotationAccumulatedPixels.y += DC
-          },
-          zoom: CC => {
-            this.zoomAccumulatedPixels += CC
-          }
-        }, (() => this._createDefaultInputMap()))
-      }
-      _createDefaultInputMap() {
-        return [{
-          source: "pointer",
-          button: 0,
-          modifiers: {
-            ctrl: !0
-          },
-          interaction: "pan"
-        }, {
-          source: "pointer",
-          button: 0,
-          interaction: "rotate"
-        }, {
-          source: "pointer",
-          button: 2,
-          interaction: "pan"
-        }, {
-          source: "wheel",
-          interaction: "zoom"
-        }, {
-          source: "keyboard",
-          key: [187, 107, 189, 109],
-          interaction: "zoom"
-        }, {
-          source: "keyboard",
-          modifiers: {
-            ctrl: !0
-          },
-          interaction: "pan"
-        }, {
-          source: "keyboard",
-          modifiers: {
-            alt: !0
-          },
-          interaction: "zoom"
-        }, {
-          source: "keyboard",
-          interaction: "rotate"
-        }]
+        case 5131:
+          return (0, oF.c)(FF.getUint16(pF, !0));
+        case 5124:
+          return FF.getInt32(pF, !0);
+        case 5125:
+          return FF.getUint32(pF, !0);
+        case 5126:
+          return FF.getFloat32(pF, !0);
+        default:
+          throw new Error(`Invalid component type ${jF}`)
       }
     }
 
-    function FC(CC, DC) {
-      return isNaN(CC) ? DC : CC
+    function WF(FF, jF, pF, HF, vF) {
+      switch (jF) {
+        case 5120:
+          HF && (vF = Math.round(127 * vF)), FF.setInt8(pF, vF);
+          break;
+        case 5121:
+          HF && (vF = Math.round(255 * vF)), FF.setUint8(pF, vF);
+          break;
+        case 5122:
+          HF && (vF = Math.round(32767 * vF)), FF.setInt16(pF, vF, !0);
+          break;
+        case 5123:
+          HF && (vF = Math.round(65535 * vF)), FF.setUint16(pF, vF, !0);
+          break;
+        case 5131:
+          FF.setUint16(pF, (0, oF.k)(vF), !0);
+          break;
+        case 5124:
+          FF.setInt32(pF, vF, !0);
+          break;
+        case 5125:
+          FF.setUint32(pF, vF, !0);
+          break;
+        case 5126:
+          FF.setFloat32(pF, vF, !0);
+          break;
+        default:
+          throw new Error(`Invalid component type ${jF}`)
+      }
     }
-    let JC = (() => {
-        var CC;
-        let DC, lC, LC, bC, cC, QC, rC, EC, nC, wC, uC, jC, SC, BC, sC, ZC, UC, TC, dC, IC, eC, qC, JC, OC, VC, HC, WC, mC, fC = RC.f,
-          GC = [],
-          gC = [],
-          zC = [],
-          YC = [],
-          NC = [],
-          pC = [],
-          CD = [],
-          DD = [],
-          lD = [],
-          oD = [],
-          aD = [],
-          PD = [],
-          AD = [],
-          KD = [],
-          LD = [],
-          vD = [],
-          bD = [],
-          cD = [],
-          hD = [],
-          kD = [],
-          QD = [],
-          rD = [],
-          yD = [],
-          iD = [],
-          XD = [],
-          RD = [],
-          ED = [],
-          xD = [],
-          nD = [],
-          wD = [],
-          uD = [],
-          jD = [],
-          SD = [],
-          BD = [],
-          sD = [],
-          ZD = [],
-          UD = [],
-          TD = [],
-          dD = [],
-          MD = [],
-          ID = [],
-          eD = [],
-          qD = [],
-          tD = [],
-          FD = [],
-          JD = [],
-          OD = [];
-        return CC = class extends fC {
-          get target() {
-            return this.Sc
+
+    function tF(FF) {
+      switch (FF) {
+        case 5120:
+        case 5121:
+          return 1;
+        case 5122:
+        case 5123:
+        case 5131:
+          return 2;
+        case 5124:
+        case 5125:
+        case 5126:
+          return 4;
+        default:
+          throw new Error(`Invalid type '${FF}'`)
+      }
+    }
+
+    function KF(FF, jF, pF, HF, oF, KF, zF, CF) {
+      const qF = new Array(HF),
+        gF = new Array(HF);
+      if (FF instanceof Array) {
+        let oF = jF / 4;
+        const vF = pF / 4;
+        for (let jF = 0; jF < KF; jF += HF) {
+          for (let jF = 0; jF < HF; jF++) qF[jF] = gF[jF] = FF[oF + jF];
+          CF(gF, jF);
+          for (let jF = 0; jF < HF; jF++) qF[jF] !== gF[jF] && (FF[oF + jF] = gF[jF]);
+          oF += vF
+        }
+      } else {
+        const iF = ArrayBuffer.isView(FF) ? new DataView(FF.buffer, FF.byteOffset, FF.byteLength) : new DataView(FF),
+          lF = tF(oF);
+        for (let FF = 0; FF < KF; FF += HF) {
+          for (let FF = 0, pF = jF; FF < HF; FF++, pF += lF) qF[FF] = gF[FF] = vF(iF, oF, pF, zF);
+          CF(gF, FF);
+          for (let FF = 0, pF = jF; FF < HF; FF++, pF += lF) qF[FF] !== gF[FF] && WF(iF, oF, pF, zF, gF[FF]);
+          jF += pF
+        }
+      }
+    }
+
+    function zF(FF, jF, pF, oF, vF, WF, zF, CF) {
+      const qF = jF * tF(pF),
+        gF = zF * jF;
+      if (5126 !== pF || vF !== qF) {
+        const HF = new Float32Array(gF);
+        return KF(FF, oF, vF, jF, pF, gF, WF, ((FF, pF) => {
+          for (let oF = 0; oF < jF; oF++) HF[pF + oF] = FF[oF]
+        })), HF
+      }
+      if (!(FF instanceof Array || FF instanceof Float32Array) || 0 !== oF || FF.length !== gF) {
+        if (FF instanceof Array) {
+          const jF = oF / 4;
+          return FF.slice(jF, jF + gF)
+        }
+        if (ArrayBuffer.isView(FF)) {
+          const jF = FF.byteOffset + oF;
+          return 0 !== (3 & jF) && (HF.e.Warn("Float array must be aligned to 4-bytes border"), CF = !0), CF ? new Float32Array(FF.buffer.slice(jF, jF + gF * Float32Array.BYTES_PER_ELEMENT)) : new Float32Array(FF.buffer, jF, gF)
+        }
+        return new Float32Array(FF, oF, gF)
+      }
+      return CF ? FF.slice() : FF
+    }
+
+    function CF(FF, jF, pF, oF, vF, WF, zF) {
+      const CF = tF(pF),
+        qF = function(FF) {
+          switch (FF) {
+            case 5120:
+              return Int8Array;
+            case 5121:
+              return Uint8Array;
+            case 5122:
+              return Int16Array;
+            case 5123:
+            case 5131:
+              return Uint16Array;
+            case 5124:
+              return Int32Array;
+            case 5125:
+              return Uint32Array;
+            case 5126:
+              return Float32Array;
+            default:
+              throw new Error(`Invalid component type '${FF}'`)
           }
-          set target(CC) {
-            this.setTarget(CC)
+        }(pF),
+        gF = WF * jF;
+      if (Array.isArray(FF)) {
+        if (0 !== (3 & oF) || 0 !== (3 & vF)) throw new Error("byteOffset and byteStride must be a multiple of 4 for number[] data.");
+        const HF = oF / 4,
+          tF = vF / 4;
+        if (HF + (WF - 1) * tF + jF > FF.length) throw new Error("Last accessed index is out of bounds.");
+        if (tF < jF) throw new Error("Data stride cannot be smaller than the component size.");
+        if (tF !== jF) {
+          const HF = new qF(gF);
+          return KF(FF, oF, vF, jF, pF, gF, !1, ((FF, pF) => {
+            for (let oF = 0; oF < jF; oF++) HF[pF + oF] = FF[oF]
+          })), HF
+        }
+        return new qF(FF.slice(HF, HF + gF))
+      }
+      let iF, lF = oF;
+      ArrayBuffer.isView(FF) ? (iF = FF.buffer, lF += FF.byteOffset) : iF = FF;
+      if (lF + (WF - 1) * vF + jF * CF > iF.byteLength) throw new Error("Last accessed byte is out of bounds.");
+      const sF = jF * CF;
+      if (vF < sF) throw new Error("Byte stride cannot be smaller than the component's byte size.");
+      if (vF !== sF) {
+        const FF = new qF(gF),
+          pF = new Uint8Array(iF, lF),
+          HF = new Uint8Array(FF.buffer),
+          oF = jF * CF;
+        for (let jF = 0, tF = 0, KF = 0; jF < WF; jF++, tF += vF, KF += oF) HF.set(pF.subarray(tF, tF + oF), KF);
+        return FF
+      }
+      return 1 !== CF && 0 !== (lF & CF - 1) && (HF.e.Warn("Array must be aligned to border of element size. Data will be copied."), zF = !0), zF ? new qF(iF.slice(lF, lF + gF * CF)) : new qF(iF, lF, gF)
+    }
+
+    function qF(FF, jF, pF, oF, vF, WF, zF, CF) {
+      const qF = jF * tF(pF),
+        gF = zF * jF;
+      if (CF.length !== gF) throw new Error("Output length is not valid");
+      if (5126 === pF && vF === qF)
+        if (FF instanceof Array) {
+          const jF = oF / 4;
+          CF.set(FF, jF)
+        } else if (ArrayBuffer.isView(FF)) {
+        const jF = FF.byteOffset + oF;
+        if (0 !== (3 & jF)) return HF.e.Warn("Float array must be aligned to 4-bytes border"), void CF.set(new Float32Array(FF.buffer.slice(jF, jF + gF * Float32Array.BYTES_PER_ELEMENT)));
+        const pF = new Float32Array(FF.buffer, jF, gF);
+        CF.set(pF)
+      } else {
+        const jF = new Float32Array(FF, oF, gF);
+        CF.set(jF)
+      } else KF(FF, oF, vF, jF, pF, gF, WF, ((FF, pF) => {
+        for (let HF = 0; HF < jF; HF++) CF[pF + HF] = FF[HF]
+      }))
+    }
+
+    function gF(FF, jF) {
+      let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        HF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+      if (Array.isArray(FF)) {
+        for (let oF = 0; oF < jF; oF++)
+          if (FF[pF + oF] - HF > 65535) return !0;
+        return !1
+      }
+      return 4 === FF.BYTES_PER_ELEMENT
+    }
+
+    function iF(FF) {
+      const jF = FF.buffer;
+      if (jF instanceof ArrayBuffer) return FF;
+      const pF = new ArrayBuffer(FF.byteLength);
+      return new Uint8Array(pF).set(new Uint8Array(jF, FF.byteOffset, FF.byteLength)), pF
+    }
+  },
+  42699: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => YF,
+      g: () => bF,
+      k: () => OF,
+      h: () => LF,
+      n: () => xF
+    });
+    class HF {
+      constructor() {
+        this.children = []
+      }
+      isValid(FF) {
+        return !0
+      }
+      process(FF, jF, pF) {
+        let HF = "";
+        if (this.line) {
+          let pF = this.line;
+          const oF = jF.processor;
+          if (oF) {
+            oF.lineProcessor && (pF = oF.lineProcessor(pF, jF.isFragment, jF.processingContext));
+            const HF = jF.processor?.attributeKeywordName ?? "attribute",
+              vF = jF.isFragment && jF.processor?.varyingFragmentKeywordName ? jF.processor?.varyingFragmentKeywordName : !jF.isFragment && jF.processor?.varyingVertexKeywordName ? jF.processor?.varyingVertexKeywordName : "varying";
+            if (!jF.isFragment && oF.attributeProcessor && this.line.startsWith(HF)) pF = oF.attributeProcessor(this.line, FF, jF.processingContext);
+            else if (oF.varyingProcessor && (oF.varyingCheck?.(this.line, jF.isFragment) || !oF.varyingCheck && this.line.startsWith(vF))) pF = oF.varyingProcessor(this.line, jF.isFragment, FF, jF.processingContext);
+            else if (oF.uniformProcessor && oF.uniformRegexp && oF.uniformRegexp.test(this.line)) jF.lookForClosingBracketForUniformBuffer || (pF = oF.uniformProcessor(this.line, jF.isFragment, FF, jF.processingContext));
+            else if (oF.uniformBufferProcessor && oF.uniformBufferRegexp && oF.uniformBufferRegexp.test(this.line)) jF.lookForClosingBracketForUniformBuffer || (pF = oF.uniformBufferProcessor(this.line, jF.isFragment, jF.processingContext), jF.lookForClosingBracketForUniformBuffer = !0);
+            else if (oF.textureProcessor && oF.textureRegexp && oF.textureRegexp.test(this.line)) pF = oF.textureProcessor(this.line, jF.isFragment, FF, jF.processingContext);
+            else if ((oF.uniformProcessor || oF.uniformBufferProcessor) && this.line.startsWith("uniform") && !jF.lookForClosingBracketForUniformBuffer) {
+              /uniform\s+(?:(?:highp)?|(?:lowp)?)\s*(\S+)\s+(\S+)\s*;/.test(this.line) ? oF.uniformProcessor && (pF = oF.uniformProcessor(this.line, jF.isFragment, FF, jF.processingContext)) : oF.uniformBufferProcessor && (pF = oF.uniformBufferProcessor(this.line, jF.isFragment, jF.processingContext), jF.lookForClosingBracketForUniformBuffer = !0)
+            }
+            jF.lookForClosingBracketForUniformBuffer && -1 !== this.line.indexOf("}") && (jF.lookForClosingBracketForUniformBuffer = !1, oF.endOfUniformBufferProcessor && (pF = oF.endOfUniformBufferProcessor(this.line, jF.isFragment, jF.processingContext)))
           }
-          get targetHost() {
-            return this._targetHost
+          HF += pF + "\n"
+        }
+        for (const oF of this.children) HF += oF.process(FF, jF, pF);
+        return this.additionalDefineKey && (FF[this.additionalDefineKey] = this.additionalDefineValue || "true", pF[this.additionalDefineKey] = FF[this.additionalDefineKey]), HF
+      }
+    }
+    class oF {
+      constructor() {
+        this._lines = []
+      }
+      get currentLine() {
+        return this._lines[this.lineIndex]
+      }
+      get canRead() {
+        return this.lineIndex < this._lines.length - 1
+      }
+      set lines(FF) {
+        this._lines.length = 0;
+        for (const jF of FF) {
+          if (!jF || "\r" === jF) continue;
+          if ("#" === jF[0]) {
+            this._lines.push(jF);
+            continue
           }
-          set targetHost(CC) {
-            CC && this.setTarget(CC)
+          const FF = jF.trim();
+          if (!FF) continue;
+          if (FF.startsWith("//")) {
+            this._lines.push(jF);
+            continue
           }
-          getTarget() {
-            return this.target
+          const pF = FF.indexOf(";");
+          if (-1 === pF) this._lines.push(FF);
+          else if (pF === FF.length - 1) FF.length > 1 && this._lines.push(FF);
+          else {
+            const FF = jF.split(";");
+            for (let jF = 0; jF < FF.length; jF++) {
+              let pF = FF[jF];
+              pF && (pF = pF.trim(), pF && this._lines.push(pF + (jF !== FF.length - 1 ? ";" : "")))
+            }
           }
-          get position() {
-            return this._position
-          }
-          set position(CC) {
-            this.setPosition(CC)
-          }
-          set upVector(CC) {
-            this._upToYMatrix || (this._yToUpMatrix = new AC.d, this._upToYMatrix = new AC.d, this._upVector = AC.k.Zero()), CC.normalize(), this._upVector.mF(CC), this.setMatUp()
-          }
-          get upVector() {
-            return this._upVector
-          }
-          setMatUp() {
-            AC.d.RotationAlignToRef(AC.k.UpReadOnly, this._upVector, this._yToUpMatrix), AC.d.RotationAlignToRef(this._upVector, AC.k.UpReadOnly, this._upToYMatrix)
-          }
-          get inertialAlphaOffset() {
-            if (0 !== this._inertialAlphaOffset) return this._inertialAlphaOffset;
-            if (0 !== this.movement.rotationAccumulatedPixels.x) return this.movement.rotationAccumulatedPixels.x;
-            const CC = this.movement.rotationDeltaCurrentFrame.x;
-            return Math.abs(CC) < this._rotationEpsilon ? 0 : CC
-          }
-          set inertialAlphaOffset(CC) {
-            this._inertialAlphaOffset = CC, 0 === CC && this.movement.resetRotationVelocity()
-          }
-          get inertialBetaOffset() {
-            if (0 !== this._inertialBetaOffset) return this._inertialBetaOffset;
-            if (0 !== this.movement.rotationAccumulatedPixels.y) return this.movement.rotationAccumulatedPixels.y;
-            const CC = this.movement.rotationDeltaCurrentFrame.y;
-            return Math.abs(CC) < this._rotationEpsilon ? 0 : CC
-          }
-          set inertialBetaOffset(CC) {
-            this._inertialBetaOffset = CC, 0 === CC && this.movement.resetRotationVelocity()
-          }
-          get inertialRadiusOffset() {
-            if (0 !== this._inertialRadiusOffset) return this._inertialRadiusOffset;
-            if (0 !== this.movement.zoomAccumulatedPixels) return this.movement.zoomAccumulatedPixels;
-            const CC = this.movement.zoomDeltaCurrentFrame;
-            return Math.abs(CC) < this._rotationEpsilon ? 0 : CC
-          }
-          set inertialRadiusOffset(CC) {
-            this._inertialRadiusOffset = CC, 0 === CC && this.movement.resetZoomVelocity()
-          }
-          get panningInertia() {
-            return this._panningInertia
-          }
-          set panningInertia(CC) {
-            this._panningInertia = CC, this.movement && (this.movement.panInertia = CC)
-          }
-          get inertia() {
-            return this._inertia
-          }
-          set inertia(CC) {
-            this._inertia = CC, this.movement && (this.movement.rotationInertia = CC, this.movement.zoomInertia = CC)
-          }
-          get angularSensibilityX() {
-            const CC = this.inputs.attached.pointers;
-            return CC ? CC.angularSensibilityX : 0
-          }
-          set angularSensibilityX(CC) {
-            const DC = this.inputs.attached.pointers;
-            DC && (DC.angularSensibilityX = CC)
-          }
-          get angularSensibilityY() {
-            const CC = this.inputs.attached.pointers;
-            return CC ? CC.angularSensibilityY : 0
-          }
-          set angularSensibilityY(CC) {
-            const DC = this.inputs.attached.pointers;
-            DC && (DC.angularSensibilityY = CC)
-          }
-          get pinchPrecision() {
-            const CC = this.inputs.attached.pointers;
-            return CC ? CC.pinchPrecision : 0
-          }
-          set pinchPrecision(CC) {
-            const DC = this.inputs.attached.pointers;
-            DC && (DC.pinchPrecision = CC)
-          }
-          get pinchDeltaPercentage() {
-            const CC = this.inputs.attached.pointers;
-            return CC ? CC.pinchDeltaPercentage : 0
-          }
-          set pinchDeltaPercentage(CC) {
-            const DC = this.inputs.attached.pointers;
-            DC && (DC.pinchDeltaPercentage = CC)
-          }
-          get useNaturalPinchZoom() {
-            const CC = this.inputs.attached.pointers;
-            return !!CC && CC.useNaturalPinchZoom
-          }
-          set useNaturalPinchZoom(CC) {
-            const DC = this.inputs.attached.pointers;
-            DC && (DC.useNaturalPinchZoom = CC)
-          }
-          get panningSensibility() {
-            const CC = this.inputs.attached.pointers;
-            return CC ? CC.panningSensibility : 0
-          }
-          set panningSensibility(CC) {
-            const DC = this.inputs.attached.pointers;
-            DC && (DC.panningSensibility = CC)
-          }
-          get keysUp() {
-            const CC = this.inputs.attached.keyboard;
-            return CC ? CC.keysUp : []
-          }
-          set keysUp(CC) {
-            const DC = this.inputs.attached.keyboard;
-            DC && (DC.keysUp = CC)
-          }
-          get keysDown() {
-            const CC = this.inputs.attached.keyboard;
-            return CC ? CC.keysDown : []
-          }
-          set keysDown(CC) {
-            const DC = this.inputs.attached.keyboard;
-            DC && (DC.keysDown = CC)
-          }
-          get keysLeft() {
-            const CC = this.inputs.attached.keyboard;
-            return CC ? CC.keysLeft : []
-          }
-          set keysLeft(CC) {
-            const DC = this.inputs.attached.keyboard;
-            DC && (DC.keysLeft = CC)
-          }
-          get keysRight() {
-            const CC = this.inputs.attached.keyboard;
-            return CC ? CC.keysRight : []
-          }
-          set keysRight(CC) {
-            const DC = this.inputs.attached.keyboard;
-            DC && (DC.keysRight = CC)
-          }
-          get wheelPrecision() {
-            const CC = this.inputs.attached.mousewheel;
-            return CC ? CC.wheelPrecision : 0
-          }
-          set wheelPrecision(CC) {
-            const DC = this.inputs.attached.mousewheel;
-            DC && (DC.wheelPrecision = CC)
-          }
-          get zoomToMouseLocation() {
-            const CC = this.inputs.attached.mousewheel;
-            return !!CC && CC.zoomToMouseLocation
-          }
-          set zoomToMouseLocation(CC) {
-            const DC = this.inputs.attached.mousewheel;
-            DC && (DC.zoomToMouseLocation = CC)
-          }
-          get wheelDeltaPercentage() {
-            const CC = this.inputs.attached.mousewheel;
-            return CC ? CC.wheelDeltaPercentage : 0
-          }
-          set wheelDeltaPercentage(CC) {
-            const DC = this.inputs.attached.mousewheel;
-            DC && (DC.wheelDeltaPercentage = CC)
-          }
-          get _useCtrlForPanning() {
-            return this._useCtrlForPanningInternal
-          }
-          set _useCtrlForPanning(CC) {
-            this._useCtrlForPanningInternal = CC;
-            const DC = this.movement.input,
-              lC = DC.getEntry("keyboard", "pan", {
-                modifiers: {
-                  ctrl: !0
-                }
-              });
-            !CC && lC ? DC.inputMap.splice(DC.inputMap.indexOf(lC), 1) : CC && !lC && DC.addEntry({
-              source: "keyboard",
-              modifiers: {
-                ctrl: !0
-              },
-              interaction: "pan"
-            });
-            const oC = DC.getEntry("pointer", "pan", {
-              modifiers: {
-                ctrl: !0
+        }
+      }
+    }
+    class vF extends HF {
+      process(FF, jF, pF) {
+        for (let HF = 0; HF < this.children.length; HF++) {
+          const oF = this.children[HF];
+          if (oF.isValid(FF)) return oF.process(FF, jF, pF)
+        }
+        return ""
+      }
+    }
+    class WF extends HF {
+      isValid(FF) {
+        return this.testExpression.isTrue(FF)
+      }
+    }
+    class tF {
+      isTrue(FF) {
+        return !0
+      }
+      static postfixToInfix(FF) {
+        const jF = [];
+        for (const pF of FF)
+          if (void 0 === tF._OperatorPriority[pF]) jF.push(pF);
+          else {
+            const FF = jF[jF.length - 1],
+              HF = jF[jF.length - 2];
+            jF.length -= 2, jF.push(`(${HF}${pF}${FF})`)
+          } return jF[jF.length - 1]
+      }
+      static infixToPostfix(FF) {
+        const jF = tF._InfixToPostfixCache.get(FF);
+        if (jF) return jF.accessTime = Date.now(), jF.result;
+        if (!FF.includes("&&") && !FF.includes("||") && !FF.includes(")") && !FF.includes("(")) return [FF];
+        const pF = [];
+        let HF = -1;
+        const oF = () => {
+            CF = CF.trim(), "" !== CF && (pF.push(CF), CF = "")
+          },
+          vF = FF => {
+            HF < tF._Stack.length - 1 && (tF._Stack[++HF] = FF)
+          },
+          WF = () => tF._Stack[HF],
+          KF = () => -1 === HF ? "!!INVALID EXPRESSION!!" : tF._Stack[HF--];
+        let zF = 0,
+          CF = "";
+        for (; zF < FF.length;) {
+          const jF = FF.charAt(zF),
+            qF = zF < FF.length - 1 ? FF.substring(zF, 2 + zF) : "";
+          if ("(" === jF) CF = "", vF(jF);
+          else if (")" === jF) {
+            for (oF(); - 1 !== HF && "(" !== WF();) pF.push(KF());
+            KF()
+          } else if (tF._OperatorPriority[qF] > 1) {
+            for (oF(); - 1 !== HF && tF._OperatorPriority[WF()] >= tF._OperatorPriority[qF];) pF.push(KF());
+            vF(qF), zF++
+          } else CF += jF;
+          zF++
+        }
+        for (oF(); - 1 !== HF;) "(" === WF() ? KF() : pF.push(KF());
+        return tF._InfixToPostfixCache.size >= tF.InfixToPostfixCacheLimitSize && tF.ClearCache(), tF._InfixToPostfixCache.set(FF, {
+          result: pF,
+          accessTime: Date.now()
+        }), pF
+      }
+      static ClearCache() {
+        const FF = Array.from(tF._InfixToPostfixCache.entries()).sort(((FF, jF) => FF[1].accessTime - jF[1].accessTime));
+        for (let jF = 0; jF < tF.InfixToPostfixCacheCleanupSize; jF++) tF._InfixToPostfixCache.delete(FF[jF][0])
+      }
+    }
+    tF.InfixToPostfixCacheLimitSize = 5e4, tF.InfixToPostfixCacheCleanupSize = 25e3, tF._InfixToPostfixCache = new Map, tF._OperatorPriority = {
+      ")": 0,
+      "(": 1,
+      "||": 2,
+      "&&": 3
+    }, tF._Stack = ["", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", "", ""];
+    class KF extends tF {
+      constructor(FF) {
+        let jF = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        super(), this.define = FF, this.not = jF
+      }
+      isTrue(FF) {
+        let jF = void 0 !== FF[this.define];
+        return this.not && (jF = !jF), jF
+      }
+    }
+    class zF extends tF {
+      isTrue(FF) {
+        return this.leftOperand.isTrue(FF) || this.rightOperand.isTrue(FF)
+      }
+    }
+    class CF extends tF {
+      isTrue(FF) {
+        return this.leftOperand.isTrue(FF) && this.rightOperand.isTrue(FF)
+      }
+    }
+    class qF extends tF {
+      constructor(FF, jF, pF) {
+        super(), this.define = FF, this.operand = jF, this.testValue = pF
+      }
+      toString() {
+        return `${this.define} ${this.operand} ${this.testValue}`
+      }
+      isTrue(FF) {
+        let jF = !1;
+        const pF = parseInt(void 0 != FF[this.define] ? FF[this.define] : this.define),
+          HF = parseInt(void 0 != FF[this.testValue] ? FF[this.testValue] : this.testValue);
+        if (isNaN(pF) || isNaN(HF)) return !1;
+        switch (this.operand) {
+          case ">":
+            jF = pF > HF;
+            break;
+          case "<":
+            jF = pF < HF;
+            break;
+          case "<=":
+            jF = pF <= HF;
+            break;
+          case ">=":
+            jF = pF >= HF;
+            break;
+          case "==":
+            jF = pF === HF;
+            break;
+          case "!=":
+            jF = pF !== HF
+        }
+        return jF
+      }
+    }
+    var gF = pF(42697),
+      iF = pF(42691);
+    const lF = /defined\s*?\((.+?)\)/g,
+      sF = /defined\s*?\[(.+?)\]/g,
+      ZF = /#include\s?<(.+)>(\((.*)\))*(\[(.*)\])*/g,
+      yF = /__decl__/,
+      JF = /light\{X\}.(\w*)/g,
+      RF = /\{X\}/g,
+      DF = [],
+      hF = /(#ifdef)|(#else)|(#elif)|(#endif)|(#ifndef)|(#if)/;
+
+    function bF(FF) {
+      FF.processor && FF.processor.initializeShaders && FF.processor.initializeShaders(FF.processingContext)
+    }
+
+    function OF(FF, jF, pF, HF) {
+      jF.processor?.preProcessShaderCode && (FF = jF.processor.preProcessShaderCode(FF, jF.isFragment)), LF(FF, jF, (FF => {
+        jF.processCodeAfterIncludes && (FF = jF.processCodeAfterIncludes(jF.isFragment ? "fragment" : "vertex", FF, jF.defines));
+        const oF = function(FF, jF, pF) {
+          let HF = function(FF, jF) {
+            if (jF.processor?.noPrecision) return FF;
+            const pF = jF.shouldUseHighPrecisionShader; - 1 === FF.indexOf("precision highp float") ? FF = pF ? "precision highp float;\n" + FF : "precision mediump float;\n" + FF : pF || (FF = FF.replace("precision highp float", "precision mediump float"));
+            return FF
+          }(FF, jF);
+          if (!jF.processor) return HF;
+          if (0 === jF.processor.shaderLanguage && -1 !== HF.indexOf("#version 3") && (HF = HF.replace("#version 300 es", ""), !jF.processor.parseGLES3)) return HF;
+          const oF = jF.defines,
+            vF = TF(jF, pF);
+          jF.processor.preProcessor && (HF = jF.processor.preProcessor(HF, oF, vF, jF.isFragment, jF.processingContext));
+          const WF = {};
+          HF = MF(HF, vF, jF, WF), jF.processor.postProcessor && (HF = jF.processor.postProcessor(HF, oF, jF.isFragment, jF.processingContext, pF ? {
+            drawBuffersExtensionDisabled: !pF.getCaps().drawBuffersExtension
+          } : {}, vF, WF));
+          pF?._features.needShaderCodeInlining && (HF = pF.inlineShaderCode(HF));
+          return HF
+        }(FF, jF, HF);
+        pF(oF, FF)
+      }))
+    }
+
+    function YF(FF, jF, pF) {
+      return pF.processor && pF.processor.finalizeShaders ? pF.processor.finalizeShaders(FF, jF, pF.processingContext) : {
+        vertexCode: FF,
+        fragmentCode: jF
+      }
+    }
+
+    function XF(FF) {
+      const jF = /defined\((.+)\)/.exec(FF);
+      if (jF && jF.length) return new KF(jF[1].trim(), "!" === FF[0]);
+      const pF = ["==", "!=", ">=", "<=", "<", ">"];
+      let HF = "",
+        oF = 0;
+      for (HF of pF)
+        if (oF = FF.indexOf(HF), oF > -1) break;
+      if (-1 === oF) return new KF(FF);
+      const vF = FF.substring(0, oF).trim(),
+        WF = FF.substring(oF + HF.length).trim();
+      return new qF(vF, HF, WF)
+    }
+
+    function QF(FF, jF) {
+      const pF = new WF,
+        HF = FF.substring(0, jF);
+      let oF = FF.substring(jF);
+      return oF = oF.substring(0, (oF.indexOf("//") + 1 || oF.length + 1) - 1).trim(), pF.testExpression = "#ifdef" === HF ? new KF(oF) : "#ifndef" === HF ? new KF(oF, !0) : function(FF) {
+        FF = FF.replace(lF, "defined[$1]");
+        const jF = tF.infixToPostfix(FF),
+          pF = [];
+        for (const oF of jF)
+          if ("||" !== oF && "&&" !== oF) pF.push(oF);
+          else if (pF.length >= 2) {
+          let FF = pF[pF.length - 1],
+            jF = pF[pF.length - 2];
+          pF.length -= 2;
+          const HF = "&&" == oF ? new CF : new zF;
+          "string" === typeof FF && (FF = FF.replace(sF, "defined($1)")), "string" === typeof jF && (jF = jF.replace(sF, "defined($1)")), HF.leftOperand = "string" === typeof jF ? XF(jF) : jF, HF.rightOperand = "string" === typeof FF ? XF(FF) : FF, pF.push(HF)
+        }
+        let HF = pF[pF.length - 1];
+        return "string" === typeof HF && (HF = HF.replace(sF, "defined($1)")), "string" === typeof HF ? XF(HF) : HF
+      }(oF), pF
+    }
+
+    function mF(FF, jF, pF, oF) {
+      let vF;
+      for (; IF(FF, pF, oF);) {
+        vF = FF.currentLine;
+        const WF = vF.substring(0, 5).toLowerCase();
+        if ("#else" === WF) {
+          const pF = new HF;
+          return jF.children.push(pF), void IF(FF, pF, oF)
+        }
+        if ("#elif" === WF) {
+          const FF = QF(vF, 5);
+          jF.children.push(FF), pF = FF
+        }
+      }
+    }
+
+    function IF(FF, jF, pF) {
+      for (; FF.canRead;) {
+        FF.lineIndex++;
+        const oF = FF.currentLine;
+        if (oF.indexOf("#") >= 0) {
+          const HF = hF.exec(oF);
+          if (HF && HF.length) {
+            switch (HF[0]) {
+              case "#ifdef": {
+                const HF = new vF;
+                jF.children.push(HF);
+                const WF = QF(oF, 6);
+                HF.children.push(WF), mF(FF, HF, WF, pF);
+                break
               }
-            });
-            !CC && oC ? DC.inputMap.splice(DC.inputMap.indexOf(oC), 1) : CC && !oC && DC.addEntry({
-              source: "pointer",
-              button: 0,
-              modifiers: {
-                ctrl: !0
-              },
-              interaction: "pan"
+              case "#else":
+              case "#elif":
+                return !0;
+              case "#endif":
+                return !1;
+              case "#ifndef": {
+                const HF = new vF;
+                jF.children.push(HF);
+                const WF = QF(oF, 7);
+                HF.children.push(WF), mF(FF, HF, WF, pF);
+                break
+              }
+              case "#if": {
+                const HF = new vF,
+                  WF = QF(oF, 3);
+                jF.children.push(HF), HF.children.push(WF), mF(FF, HF, WF, pF);
+                break
+              }
+            }
+            continue
+          }
+        }
+        const WF = new HF;
+        if (WF.line = oF, jF.children.push(WF), "#" === oF[0] && "d" === oF[1]) {
+          const FF = oF.replace(";", "").split(" ");
+          WF.additionalDefineKey = FF[1], 3 === FF.length && (WF.additionalDefineValue = FF[2])
+        }
+      }
+      return !1
+    }
+
+    function MF(FF, jF, pF, vF) {
+      const WF = new HF,
+        tF = new oF;
+      return tF.lineIndex = -1, tF.lines = FF.split("\n"), IF(tF, WF, vF), WF.process(jF, pF, vF)
+    }
+
+    function TF(FF, jF) {
+      const pF = FF.defines,
+        HF = {};
+      for (const oF of pF) {
+        const FF = oF.replace("#define", "").replace(";", "").trim().split(" ");
+        HF[FF[0]] = FF.length > 1 ? FF[1] : ""
+      }
+      return 0 === FF.processor?.shaderLanguage && (HF.GL_ES = "true"), HF.__VERSION__ = FF.version, HF[FF.platformName] = "true", (0, iF.k)(HF, jF?.isNDCHalfZRange, jF?.yvF, jF?.useExactSrgbConversions), HF
+    }
+
+    function LF(FF, jF, pF) {
+      let HF;
+      for (DF.length = 0; null !== (HF = ZF.exec(FF));) DF.push(HF);
+      let oF = [FF],
+        vF = !1;
+      for (const tF of DF) {
+        let FF = tF[1];
+        if (-1 !== FF.indexOf("__decl__") && (FF = FF.replace(yF, ""), jF.supportsUniformBuffers && (FF = FF.replace("Vertex", "Ubo").replace("Fragment", "Ubo")), FF += "Declaration"), !jF.includesShadersStore[FF]) {
+          const HF = jF.shadersRepository + "ShadersInclude/" + FF + ".fx";
+          return void xF.loadFile(HF, (HF => {
+            jF.includesShadersStore[FF] = HF, LF(oF.join(""), jF, pF)
+          }))
+        } {
+          let pF = jF.includesShadersStore[FF];
+          if (tF[2]) {
+            const FF = tF[3].split(",");
+            for (let jF = 0; jF < FF.length; jF += 2) {
+              const HF = new RegExp(FF[jF], "g"),
+                oF = FF[jF + 1];
+              pF = pF.replace(HF, oF)
+            }
+          }
+          if (tF[4]) {
+            const FF = tF[5];
+            if (-1 !== FF.indexOf("..")) {
+              const HF = FF.split(".."),
+                oF = parseInt(HF[0]);
+              let vF = parseInt(HF[1]),
+                WF = pF.slice(0);
+              pF = "", isNaN(vF) && (vF = jF.indexParameters[HF[1]]);
+              for (let FF = oF; FF < vF; FF++) jF.supportsUniformBuffers || (WF = WF.replace(JF, ((FF, jF) => jF + "{X}"))), pF += WF.replace(RF, FF.toString()) + "\n"
+            } else jF.supportsUniformBuffers || (pF = pF.replace(JF, ((FF, jF) => jF + "{X}"))), pF = pF.replace(RF, FF)
+          }
+          const HF = [];
+          for (const FF of oF) {
+            const jF = FF.split(tF[0]);
+            for (let FF = 0; FF < jF.length - 1; FF++) HF.push(jF[FF]), HF.push(pF);
+            HF.push(jF[jF.length - 1])
+          }
+          oF = HF, vF = vF || pF.indexOf("#include<") >= 0 || pF.indexOf("#include <") >= 0
+        }
+      }
+      DF.length = 0;
+      const WF = oF.join("");
+      vF ? LF(WF.toString(), jF, pF) : pF(WF)
+    }
+    const xF = {
+      loadFile: (FF, jF, pF, HF, oF, vF) => {
+        throw (0, gF.l)("FileTools")
+      }
+    }
+  },
+  42691: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => oF,
+      h: () => vF,
+      k: () => tF,
+      l: () => WF,
+      o: () => KF
+    });
+    var HF = pF(42697);
+    const oF = {};
+
+    function vF(FF, jF) {
+      return (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "") + (jF ? jF + "\n" : "") + FF
+    }
+
+    function WF(FF, jF, pF, vF, WF, tF, KF) {
+      const zF = KF || oF.loadFile;
+      if (!zF) throw (0, HF.l)("FileTools");
+      return zF(FF, jF, pF, vF, WF, tF)
+    }
+
+    function tF(FF, jF, pF, HF) {
+      if (FF) return jF ? FF.IS_NDC_HALF_ZRANGE = "" : delete FF.IS_NDC_HALF_ZRANGE, pF ? FF.USE_REVERSE_DEPTHBUFFER = "" : delete FF.USE_REVERSE_DEPTHBUFFER, void(HF ? FF.USE_EXACT_SRGB_CONVERSIONS = "" : delete FF.USE_EXACT_SRGB_CONVERSIONS);
+      {
+        let FF = "";
+        return jF && (FF += "#define IS_NDC_HALF_ZRANGE"), pF && (FF && (FF += "\n"), FF += "#define USE_REVERSE_DEPTHBUFFER"), HF && (FF && (FF += "\n"), FF += "#define USE_EXACT_SRGB_CONVERSIONS"), FF
+      }
+    }
+
+    function KF(FF, jF) {
+      let pF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
+        HF = arguments.length > 3 ? arguments[3] : void 0;
+      switch (FF) {
+        case 3: {
+          const FF = new Int8Array(jF);
+          return HF && FF.set(new Int8Array(HF)), FF
+        }
+        case 0: {
+          const FF = new Uint8Array(jF);
+          return HF && FF.set(new Uint8Array(HF)), FF
+        }
+        case 4: {
+          const FF = "number" !== typeof jF ? new Int16Array(jF) : new Int16Array(pF ? jF / 2 : jF);
+          return HF && FF.set(new Int16Array(HF)), FF
+        }
+        case 5:
+        case 8:
+        case 9:
+        case 10:
+        case 2: {
+          const FF = "number" !== typeof jF ? new Uint16Array(jF) : new Uint16Array(pF ? jF / 2 : jF);
+          return HF && FF.set(new Uint16Array(HF)), FF
+        }
+        case 6: {
+          const FF = "number" !== typeof jF ? new Int32Array(jF) : new Int32Array(pF ? jF / 4 : jF);
+          return HF && FF.set(new Int32Array(HF)), FF
+        }
+        case 7:
+        case 11:
+        case 12:
+        case 13:
+        case 14:
+        case 15: {
+          const FF = "number" !== typeof jF ? new Uint32Array(jF) : new Uint32Array(pF ? jF / 4 : jF);
+          return HF && FF.set(new Uint32Array(HF)), FF
+        }
+        case 1: {
+          const FF = "number" !== typeof jF ? new Float32Array(jF) : new Float32Array(pF ? jF / 4 : jF);
+          return HF && FF.set(new Float32Array(HF)), FF
+        }
+      }
+      const oF = new Uint8Array(jF);
+      return HF && oF.set(new Uint8Array(HF)), oF
+    }
+  },
+  42697: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => zF,
+      h: () => CF,
+      k: () => KF,
+      l: () => oF
+    });
+    const HF = {};
+
+    function oF(FF) {
+      if (!(arguments.length > 1 && void 0 !== arguments[1] && arguments[1]) || !HF[FF]) return HF[FF] = !0, `${FF} needs to be imported before as it contains a side-effect required by your code.`
+    }
+    const vF = {};
+    let WF = !1,
+      tF = 0;
+
+    function KF(FF, jF) {
+      let pF = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      const HF = function() {
+        if ((pF || WF) && 0 === tF) {
+          const pF = `${FF}.${jF}`;
+          vF[pF] || (vF[pF] = !0, console.warn(`[Babylon.js] ${pF}() requires a side-effect import. See: https://doc.babylonjs.com/setup/treeshaking`))
+        }
+      };
+      return HF.__isSideEffectStub = !0, HF
+    }
+
+    function zF(FF) {
+      return !!FF && !FF.__isSideEffectStub
+    }
+
+    function CF(FF, jF) {
+      return {
+        get() {},
+        set(FF) {
+          Object.defineProperty(this, jF, {
+            value: FF,
+            writable: !0,
+            configurable: !0,
+            enumerable: !0
+          })
+        },
+        configurable: !0,
+        enumerable: !0
+      }
+    }
+  },
+  42680: (FF, jF, pF) => {
+    function HF() {
+      return "undefined" !== typeof window
+    }
+
+    function oF() {
+      return "undefined" !== typeof navigator
+    }
+
+    function vF() {
+      return "undefined" !== typeof document
+    }
+
+    function WF(FF) {
+      let jF = "",
+        pF = FF.firstChild;
+      for (; pF;) 3 === pF.nodeType && (jF += pF.textContent), pF = pF.nextSibling;
+      return jF
+    }
+    pF.d(jF, {
+      d: () => WF,
+      g: () => vF,
+      j: () => oF,
+      l: () => HF
+    })
+  },
+  42867: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => HF,
+      g: () => oF,
+      i: () => vF
+    });
+    class HF extends Error {}
+    HF._setPrototypeOf = Object.setPrototypeOf || ((FF, jF) => (FF.__proto__ = jF, FF));
+    const oF = {
+      MeshInvalidPositionsError: 0,
+      UnsupportedTextureError: 1e3,
+      GLTFLoaderUnexpectedMagicError: 2e3,
+      SceneLoaderError: 3e3,
+      LoadFileError: 4e3,
+      RequestFileError: 4001,
+      ReadFileError: 4002
+    };
+    class vF extends HF {
+      constructor(FF, jF, pF) {
+        super(FF), this.errorCode = jF, this.innerError = pF, this.name = "RuntimeError", HF._setPrototypeOf(this, vF.prototype)
+      }
+    }
+  },
+  42853: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => TF,
+      f: () => RF,
+      j: () => QF,
+      m: () => IF,
+      q: () => YF,
+      u: () => bF,
+      y: () => OF,
+      B: () => VF,
+      E: () => XF,
+      H: () => DF
+    });
+    var HF = pF(42860),
+      oF = pF(42680),
+      vF = pF(39429);
+    class WF {}
+    WF.FilesToLoad = {};
+    var tF = pF(42867),
+      KF = pF(42869),
+      zF = pF(39427),
+      CF = pF(42691),
+      qF = pF(42699),
+      gF = pF(41093),
+      iF = pF(42701),
+      lF = pF(42878);
+    const sF = new RegExp(/^data:([^,]+\/[^,]+)?;base64,/i);
+    class ZF extends tF.i {
+      constructor(FF, jF) {
+        super(FF, tF.g.LoadFileError), this.name = "LoadFileError", tF.d._setPrototypeOf(this, ZF.prototype), jF instanceof HF.e ? this.request = jF : this.file = jF
+      }
+    }
+    class yF extends tF.i {
+      constructor(FF, jF) {
+        super(FF, tF.g.RequestFileError), this.request = jF, this.name = "RequestFileError", tF.d._setPrototypeOf(this, yF.prototype)
+      }
+    }
+    class JF extends tF.i {
+      constructor(FF, jF) {
+        super(FF, tF.g.ReadFileError), this.file = jF, this.name = "ReadFileError", tF.d._setPrototypeOf(this, JF.prototype)
+      }
+    }
+    const RF = {
+        DefaultRetryStrategy: class {
+          static ExponentialBackoff() {
+            let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 3,
+              jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 500;
+            return (pF, HF, oF) => 0 !== HF.status || oF >= FF || -1 !== pF.indexOf("file:") ? -1 : Math.pow(2, oF) * jF
+          }
+        }.ExponentialBackoff(),
+        BaseUrl: "",
+        CorsBehavior: "anonymous",
+        PreprocessUrl: FF => FF,
+        ScriptBaseUrl: "",
+        ScriptPreprocessUrl: FF => FF,
+        CleanUrl: FF => FF = FF.replace(/#/gm, "%23")
+      },
+      DF = (FF, jF) => {
+        if ((!FF || 0 !== FF.indexOf("data:")) && RF.CorsBehavior)
+          if ("string" === typeof RF.CorsBehavior || RF.CorsBehavior instanceof String) jF.crossOrigin = RF.CorsBehavior;
+          else {
+            const pF = RF.CorsBehavior(FF);
+            pF && (jF.crossOrigin = pF)
+          }
+      },
+      hF = {
+        getRequiredSize: null
+      },
+      bF = function(FF, jF, pF, oF) {
+        let vF, tF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "",
+          CF = arguments.length > 5 ? arguments[5] : void 0,
+          qF = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : zF.e.LastCreatedEngine;
+        if ("undefined" === typeof HTMLImageElement && !qF?._features.forceBitmapOverHTMLImageElement) return pF("LoadImage is only supported in web or BabylonNative environments."), null;
+        if (qF?._features.forceBitmapOverHTMLImageElement && "string" !== typeof FF && "undefined" !== typeof Blob) {
+          let HF;
+          if (FF instanceof Blob) HF = FF;
+          else {
+            const jF = FF instanceof ArrayBuffer ? FF : (0, lF.h)(FF);
+            HF = new Blob([jF], {
+              type: tF
             })
           }
-          get _panningMouseButton() {
-            return this._panningMouseButtonInternal
+          return qF.createImageBitmap(HF, {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none",
+            ...CF
+          }).then(jF).catch((jF => {
+            pF && pF("Error while trying to load image: " + FF, jF)
+          })), null
+        }
+        let gF = !1;
+        if (FF instanceof ArrayBuffer || ArrayBuffer.isView(FF))
+          if ("undefined" !== typeof Blob && "undefined" !== typeof URL) {
+            let jF;
+            jF = FF instanceof ArrayBuffer ? FF : (0, lF.h)(FF), vF = URL.createObjectURL(new Blob([jF], {
+              type: tF
+            })), gF = !0
+          } else vF = `data:${tF};base64,` + (0, KF.k)(FF);
+        else FF instanceof Blob ? (vF = URL.createObjectURL(FF), gF = !0) : (vF = RF.CleanUrl(FF), vF = RF.PreprocessUrl(vF));
+        const iF = jF => {
+          if (pF) {
+            const HF = vF || FF.toString();
+            pF(`Error while trying to load image: ${0===HF.indexOf("http")||HF.length<=128?HF:HF.slice(0,128)+"..."}`, jF)
           }
-          set _panningMouseButton(CC) {
-            this._panningMouseButtonInternal = CC;
-            const DC = this.movement.input.getEntry("pointer", "pan", {
-              modifiers: {}
-            });
-            DC && (DC.button = CC)
+        };
+        if (qF?._features.forceBitmapOverHTMLImageElement) return YF(vF, (HF => {
+          qF.createImageBitmap(new Blob([HF], {
+            type: tF
+          }), {
+            premultiplyAlpha: "none",
+            colorSpaceConversion: "none",
+            ...CF
+          }).then((FF => {
+            jF(FF), gF && URL.revokeObjectURL(vF)
+          })).catch((jF => {
+            pF && pF("Error while trying to load image: " + FF, jF)
+          }))
+        }), void 0, oF || void 0, !0, ((FF, jF) => {
+          iF(jF)
+        })), null;
+        const sF = new Image;
+        if (hF.getRequiredSize) {
+          const jF = hF.getRequiredSize(FF);
+          jF.width && (sF.width = jF.width), jF.height && (sF.height = jF.height)
+        }
+        DF(vF, sF);
+        const ZF = [],
+          yF = () => {
+            for (const FF of ZF) FF.target.removeEventListener(FF.name, FF.handler);
+            ZF.length = 0
+          };
+        ZF.push({
+          target: sF,
+          name: "load",
+          handler: () => {
+            yF(), jF(sF), gF && sF.src && URL.revokeObjectURL(sF.src)
           }
-          get isInterpolating() {
-            return this._isInterpolating
+        }), ZF.push({
+          target: sF,
+          name: "error",
+          handler: FF => {
+            yF(), iF(FF), gF && sF.src && URL.revokeObjectURL(sF.src)
           }
-          get bouncingBehavior() {
-            return this._bouncingBehavior
+        }), ZF.push({
+          target: document,
+          name: "securitypolicyviolation",
+          handler: FF => {
+            if (FF.blockedURI !== sF.src || "qq" === FF.disposition) return;
+            yF();
+            const jF = new Error(`CSP violation of policy ${FF.effectiveDirective} ${FF.blockedURI}. Current policy is ${FF.originalPolicy}`);
+            zF.e.UseFallbackTexture = !1, iF(jF), gF && sF.src && URL.revokeObjectURL(sF.src), sF.src = ""
           }
-          get useBouncingBehavior() {
-            return null != this._bouncingBehavior
-          }
-          set useBouncingBehavior(CC) {
-            CC !== this.useBouncingBehavior && (CC ? (this._bouncingBehavior = new yC, this.addBehavior(this._bouncingBehavior)) : this._bouncingBehavior && (this.removeBehavior(this._bouncingBehavior), this._bouncingBehavior = null))
-          }
-          get framingBehavior() {
-            return this._framingBehavior
-          }
-          get useFramingBehavior() {
-            return null != this._framingBehavior
-          }
-          set useFramingBehavior(CC) {
-            CC !== this.useFramingBehavior && (CC ? (this._framingBehavior = new iC, this.addBehavior(this._framingBehavior)) : this._framingBehavior && (this.removeBehavior(this._framingBehavior), this._framingBehavior = null))
-          }
-          get autoRotationBehavior() {
-            return this._autoRotationBehavior
-          }
-          get useAutoRotationBehavior() {
-            return null != this._autoRotationBehavior
-          }
-          set useAutoRotationBehavior(CC) {
-            CC !== this.useAutoRotationBehavior && (CC ? (this._autoRotationBehavior = new kC, this.addBehavior(this._autoRotationBehavior)) : this._autoRotationBehavior && (this.removeBehavior(this._autoRotationBehavior), this._autoRotationBehavior = null))
-          }
-          constructor(CC, DC, lC, aC, KC, LC) {
-            var vC;
-            let bC = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6];
-            super(CC, AC.k.Zero(), LC, bC), vC = this, this.alpha = ((0, oC.k)(this, GC), (0, oC.k)(this, gC, void 0)), this.beta = ((0, oC.k)(this, zC), (0, oC.k)(this, YC, void 0)), this.radius = ((0, oC.k)(this, NC), (0, oC.k)(this, pC, void 0)), this.overrideCloneAlphaBetaRadius = ((0, oC.k)(this, CD), (0, oC.k)(this, DD, void 0)), this.Sc = ((0, oC.k)(this, lD), (0, oC.k)(this, oD, void 0)), this._targetHost = ((0, oC.k)(this, aD), (0, oC.k)(this, PD, void 0)), this._upToYMatrix = (0, oC.k)(this, AD), this._inertialAlphaOffset = 0, this._inertialBetaOffset = 0, this._inertialRadiusOffset = 0, this.lowerAlphaLimit = (0, oC.k)(this, KD, null), this.upperAlphaLimit = ((0, oC.k)(this, LD), (0, oC.k)(this, vD, null)), this.lowerBetaLimit = ((0, oC.k)(this, bD), (0, oC.k)(this, cD, .01)), this.upperBetaLimit = ((0, oC.k)(this, hD), (0, oC.k)(this, kD, Math.PI - .01)), this.lowerRadiusLimit = ((0, oC.k)(this, QD), (0, oC.k)(this, rD, null)), this.upperRadiusLimit = ((0, oC.k)(this, yD), (0, oC.k)(this, iD, null)), this.lowerTargetYLimit = ((0, oC.k)(this, XD), (0, oC.k)(this, RD, -1 / 0)), this.inertialPanningX = ((0, oC.k)(this, ED), (0, oC.k)(this, xD, 0)), this.inertialPanningY = ((0, oC.k)(this, nD), (0, oC.k)(this, wD, 0)), this.pinchToPanMaxDistance = ((0, oC.k)(this, uD), (0, oC.k)(this, jD, 20)), this.panningDistanceLimit = ((0, oC.k)(this, SD), (0, oC.k)(this, BD, null)), this.panningOriginTarget = ((0, oC.k)(this, sD), (0, oC.k)(this, ZD, AC.k.Zero())), this._panningInertia = ((0, oC.k)(this, UD), .9), this._inertia = .9, this.zoomOnFactor = (0, oC.k)(this, TD, 1), this.targetScreenOffset = ((0, oC.k)(this, dD), (0, oC.k)(this, MD, AC.i.Zero())), this.allowUpsideDown = ((0, oC.k)(this, ID), (0, oC.k)(this, eD, !0)), this.useInputToRestoreState = ((0, oC.k)(this, qD), (0, oC.k)(this, tD, !0)), this.restoreStateInterpolationFactor = ((0, oC.k)(this, FD), (0, oC.k)(this, JD, 0)), this._currentInterpolationFactor = ((0, oC.k)(this, OD), 0), this._viewMatrix = new AC.d, this._useCtrlForPanningInternal = !0, this._panningMouseButtonInternal = 2, this.panningAxis = new AC.k(1, 1, 0), this._transformedDirection = new AC.k, this.mapPanning = !1, this._isInterpolating = !1, this.onMeshTargetChangedObservable = new PC.c, this.checkCollisions = !1, this.collisionRadius = new AC.k(.5, .5, .5), this._previousPosition = AC.k.Zero(), this._collisionVelocity = AC.k.Zero(), this._newPosition = AC.k.Zero(), this._computationVector = AC.k.Zero(), this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget = new AC.k(NaN, NaN, NaN), this._goalTargetScreenOffset = new AC.i(NaN, NaN), this._onCollisionPositionChange = function(CC, DC) {
-              let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-              lC ? (vC.setPosition(DC), vC.Mh && vC.Mh(lC)) : vC._previousPosition.mF(vC._position);
-              const oC = Math.cos(vC.alpha),
-                aC = Math.sin(vC.alpha),
-                PC = Math.cos(vC.beta);
-              let AC = Math.sin(vC.beta);
-              0 === AC && (AC = 1e-4);
-              const KC = vC._getTargetPosition();
-              vC._computationVector.ZDC(vC.radius * oC * AC, vC.radius * PC, vC.radius * aC * AC), KC.addToRef(vC._computationVector, vC._newPosition), vC._position.mF(vC._newPosition);
-              let LC = vC.upVector;
-              vC.allowUpsideDown && vC.beta < 0 && (LC = LC.clone(), LC = LC.gr()), vC._computeViewMatrix(vC._position, KC, LC), vC._viewMatrix.addAtIndex(12, vC.targetScreenOffset.x), vC._viewMatrix.addAtIndex(13, vC.targetScreenOffset.y), vC._collisionTriggered = !1
-            }, this.Sc = AC.k.Zero(), KC && this.setTarget(KC), this.alpha = DC, this.beta = lC, this.radius = aC, this.getViewMatrix(), this.inputs = new MC(this), this.inputs.addKeyboard().addMouseWheel().addPointers(), this.movement = new tC(this.YV(), this._position), this.movement.rotationInertia = this._inertia, this.movement.zoomInertia = this._inertia, this.movement.panInertia = this._panningInertia
-          }
-          _initCache() {
-            super._initCache(), this._cache.Sc = new AC.k(Number.MAX_VALUE, Number.MAX_VALUE, Number.MAX_VALUE), this._cache.alpha = void 0, this._cache.beta = void 0, this._cache.radius = void 0, this._cache.targetScreenOffset = AC.i.Zero()
-          }
-          _updateCache(CC) {
-            CC || super._updateCache(), this._cache.Sc.mF(this._getTargetPosition()), this._cache.alpha = this.alpha, this._cache.beta = this.beta, this._cache.radius = this.radius, this._cache.targetScreenOffset.mF(this.targetScreenOffset)
-          }
-          _getTargetPosition() {
-            if (this._targetHost && this._targetHost.getAbsolutePosition) {
-              const CC = this._targetHost.getAbsolutePosition();
-              this._targetBoundingCenter ? CC.addToRef(this._targetBoundingCenter, this.Sc) : this.Sc.mF(CC)
-            }
-            const CC = this._getLockedTargetPosition();
-            return CC || this.Sc
-          }
-          storeState() {
-            return this._storedAlpha = this.alpha, this._storedBeta = this.beta, this._storedRadius = this.radius, this._storedTarget = this._getTargetPosition().clone(), this._storedTargetScreenOffset = this.targetScreenOffset.clone(), super.storeState()
-          }
-          _restoreStateValues() {
-            return this.hasStateStored() && this.restoreStateInterpolationFactor > hC.c && this.restoreStateInterpolationFactor < 1 ? (this.interpolateTo(this._storedAlpha, this._storedBeta, this._storedRadius, this._storedTarget, this._storedTargetScreenOffset, this.restoreStateInterpolationFactor), !0) : !!super._restoreStateValues() && (this.setTarget(this._storedTarget.clone()), this.alpha = this._storedAlpha, this.beta = this._storedBeta, this.radius = this._storedRadius, this.targetScreenOffset = this._storedTargetScreenOffset.clone(), this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, !0)
-          }
-          stopInterpolation() {
-            this._goalAlpha = NaN, this._goalBeta = NaN, this._goalRadius = NaN, this._goalTarget.set(NaN, NaN, NaN), this._goalTargetScreenOffset.set(NaN, NaN)
-          }
-          interpolateTo() {
-            let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.alpha,
-              DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.beta,
-              lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.radius,
-              oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.target,
-              aC = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : this.targetScreenOffset,
-              PC = arguments.length > 5 ? arguments[5] : void 0;
-            this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0, null != PC ? this._currentInterpolationFactor = PC : 0 !== this.restoreStateInterpolationFactor ? this._currentInterpolationFactor = this.restoreStateInterpolationFactor : this._currentInterpolationFactor = .1, this._goalAlpha = FC(CC, this._goalAlpha), this._goalBeta = FC(DC, this._goalBeta), this._goalRadius = FC(lC, this._goalRadius), this._goalTarget.set(FC(oC.x, this._goalTarget.x), FC(oC.y, this._goalTarget.y), FC(oC.z, this._goalTarget.z)), this._goalTargetScreenOffset.set(FC(aC.x, this._goalTargetScreenOffset.x), FC(aC.y, this._goalTargetScreenOffset.y)), this._goalAlpha = (0, KC.Clamp)(this._goalAlpha, this.lowerAlphaLimit ?? -1 / 0, this.upperAlphaLimit ?? 1 / 0), this._goalBeta = (0, KC.Clamp)(this._goalBeta, this.lowerBetaLimit ?? -1 / 0, this.upperBetaLimit ?? 1 / 0), this._goalRadius = (0, KC.Clamp)(this._goalRadius, this.lowerRadiusLimit ?? -1 / 0, this.upperRadiusLimit ?? 1 / 0), this._goalTarget.y = (0, KC.Clamp)(this._goalTarget.y, this.lowerTargetYLimit ?? -1 / 0, 1 / 0), this._isInterpolating = !0
-          }
-          _isSynchronizedViewMatrix() {
-            return !!super._isSynchronizedViewMatrix() && (this._cache.Sc.equals(this._getTargetPosition()) && this._cache.alpha === this.alpha && this._cache.beta === this.beta && this._cache.radius === this.radius && this._cache.targetScreenOffset.equals(this.targetScreenOffset))
-          }
-          attachControl(CC, DC) {
-            let lC = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2],
-              oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 2;
-            const aC = arguments;
-            DC = xC.j.BackCompatCameraNoPreventDefault(aC), this._useCtrlForPanning = lC, this._panningMouseButton = oC, "boolean" === typeof aC[0] && (aC.length > 1 && (this._useCtrlForPanning = aC[1]), aC.length > 2 && (this._panningMouseButton = aC[2])), this.inputs.attachElement(DC), this._reset = () => {
-              this.inertialAlphaOffset = 0, this.inertialBetaOffset = 0, this.inertialRadiusOffset = 0, this.inertialPanningX = 0, this.inertialPanningY = 0
-            }
-          }
-          detachControl() {
-            this.inputs.detachElement(), this._reset && this._reset()
-          }
-          _applyRotationAndZoomDelta(CC, DC, lC) {
-            const oC = this.invertRotation ? -1 : 1;
-            let aC = CC * this._calculateHandednessMultiplier();
-            this.beta < 0 && (aC *= -1), this.alpha += aC * oC, this.beta += DC * oC, this.radius -= lC
-          }
-          _applyPanDelta(CC, DC) {
-            const lC = AC.g.tQ[0].ZDC(CC, DC, DC);
-            if (this._viewMatrix.invertToRef(this._cameraTransformMatrix), lC.multiplyInPlace(this.panningAxis), AC.k.TransformNormalToRef(lC, this._cameraTransformMatrix, this._transformedDirection), this.mapPanning) {
-              const CC = this.upVector,
-                DC = AC.k.CrossToRef(this._transformedDirection, CC, this._transformedDirection);
-              AC.k.CrossToRef(CC, DC, this._transformedDirection)
-            } else this.panningAxis.y || (this._transformedDirection.y = 0);
-            if (!this._targetHost)
-              if (null !== this.panningDistanceLimit) {
-                this._transformedDirection.addInPlace(this.Sc);
-                AC.k.DistanceSquared(this._transformedDirection, this.panningOriginTarget) <= this.panningDistanceLimit * this.panningDistanceLimit && this.Sc.mF(this._transformedDirection)
-              } else {
-                if (this.parent) {
-                  const CC = AC.g.Matrix[0];
-                  this.parent.getWorldMatrix().getRotationMatrixToRef(CC), CC.transposeToRef(CC), AC.k.TransformCoordinatesToRef(this._transformedDirection, CC, this._transformedDirection)
+        }), (() => {
+          for (const FF of ZF) FF.target.addEventListener(FF.name, FF.handler)
+        })();
+        const JF = "blob:" === vF.substring(0, 5),
+          bF = "data:" === vF.substring(0, 5),
+          OF = () => {
+            JF || bF || !HF.e.IsCustomRequestAvailable ? sF.src = vF : YF(vF, ((FF, jF, pF) => {
+              const HF = new Blob([FF], {
+                  type: !tF && pF ? pF : tF
+                }),
+                oF = URL.createObjectURL(HF);
+              gF = !0, sF.src = oF
+            }), void 0, oF || void 0, !0, ((FF, jF) => {
+              iF(jF)
+            }))
+          },
+          XF = () => {
+            oF && oF.loadImage(vF, sF)
+          };
+        if (!JF && !bF && oF && oF.enableTexturesOffline) oF.open(XF, OF);
+        else {
+          if (-1 !== vF.indexOf("file:")) {
+            const FF = decodeURIComponent(vF.substring(5).toLowerCase());
+            if (WF.FilesToLoad[FF] && "undefined" !== typeof URL) {
+              try {
+                let jF;
+                try {
+                  jF = URL.createObjectURL(WF.FilesToLoad[FF])
+                } catch (QF) {
+                  jF = URL.createObjectURL(WF.FilesToLoad[FF])
                 }
-                this.Sc.addInPlace(this._transformedDirection)
+                sF.src = jF, gF = !0
+              } catch (mF) {
+                sF.src = ""
               }
-          }
-          _checkInputs() {
-            if (this._collisionTriggered) return;
-            this.inputs.checkInputs();
-            let CC = !1;
-            this.movement.computeCurrentFrameDeltas();
-            const DC = this.movement.rotationDeltaCurrentFrame,
-              lC = this.movement.zoomDeltaCurrentFrame,
-              oC = this.movement.panDeltaCurrentFrame;
-            if (0 === DC.x && 0 === DC.y && 0 === lC && 0 === oC.x && 0 === oC.y || (CC = !0, 0 === DC.x && 0 === DC.y && 0 === lC || this._applyRotationAndZoomDelta(DC.x, DC.y, lC), 0 === oC.x && 0 === oC.y || this._applyPanDelta(oC.x, oC.y)), 0 === this._inertialAlphaOffset && 0 === this._inertialBetaOffset && 0 === this._inertialRadiusOffset || (this._applyRotationAndZoomDelta(this._inertialAlphaOffset, this._inertialBetaOffset, this._inertialRadiusOffset), this._inertialAlphaOffset *= this.inertia, this._inertialBetaOffset *= this.inertia, this._inertialRadiusOffset *= this.inertia, Math.abs(this._inertialAlphaOffset) < this._rotationEpsilon && (this._inertialAlphaOffset = 0), Math.abs(this._inertialBetaOffset) < this._rotationEpsilon && (this._inertialBetaOffset = 0), Math.abs(this._inertialRadiusOffset) < this._rotationEpsilon && (this._inertialRadiusOffset = 0), CC = !0), 0 !== this.inertialPanningX || 0 !== this.inertialPanningY) {
-              this._applyPanDelta(this.inertialPanningX, this.inertialPanningY), this.inertialPanningX *= this.panningInertia, this.inertialPanningY *= this.panningInertia;
-              const DC = this._panningEpsilon;
-              Math.abs(this.inertialPanningX) < DC && (this.inertialPanningX = 0), Math.abs(this.inertialPanningY) < DC && (this.inertialPanningY = 0), CC = !0
+              return sF
             }
-            if (CC) this.stopInterpolation();
-            else if (this._isInterpolating) {
-              let CC = !1;
-              const DC = this._scene.eQ().getDeltaTime() / 1e3,
-                lC = 1 - Math.pow(2, -DC / this._currentInterpolationFactor),
-                oC = FC(this._goalRadius, this.radius);
-              if (!isNaN(this._goalTarget.x) || !isNaN(this._goalTarget.y) || !isNaN(this._goalTarget.z)) {
-                const DC = AC.g.tQ[0].set(FC(this._goalTarget.x, this.Sc.x), FC(this._goalTarget.y, this.Sc.y), FC(this._goalTarget.z, this.Sc.z));
-                AC.k.LerpToRef(this.target, DC, lC, this.Sc), 10 * AC.k.Distance(this.target, DC) / oC < hC.c ? (this._goalTarget.set(NaN, NaN, NaN), this.target.mF(DC), this.setTarget(this.target, !1, !0, !0)) : CC = !0
-              }
-              if (!isNaN(this._goalAlpha) || !isNaN(this._goalBeta)) {
-                const DC = AC.e.RotationAlphaBetaGammaToRef(FC(this._goalAlpha, this.alpha), FC(this._goalBeta, this.beta), 0, AC.g.Quaternion[0]),
-                  oC = AC.e.RotationAlphaBetaGammaToRef(this.alpha, this.beta, 0, AC.g.Quaternion[1]),
-                  aC = AC.e.SlerpToRef(oC, DC, lC, AC.g.Quaternion[2]);
-                aC.normalize();
-                const PC = aC.toAlphaBetaGammaToRef(AC.g.tQ[0]);
-                if (this.alpha = PC.x, this.beta = PC.y, aC.isApprox(DC, hC.c / 5)) {
-                  this._goalAlpha = NaN, this._goalBeta = NaN;
-                  const CC = DC.toAlphaBetaGammaToRef(AC.g.tQ[0]);
-                  this.alpha = CC.x, this.beta = CC.y
-                } else CC = !0
-              }
-              if (isNaN(this._goalRadius) || (this.radius += (oC - this.radius) * lC, Math.abs(oC / this.radius - 1) < hC.c ? (this._goalRadius = NaN, this.radius = oC) : CC = !0), !isNaN(this._goalTargetScreenOffset.x) || !isNaN(this._goalTargetScreenOffset.y)) {
-                const DC = AC.g.Vector2[0].set(FC(this._goalTargetScreenOffset.x, this.targetScreenOffset.x), FC(this._goalTargetScreenOffset.y, this.targetScreenOffset.y));
-                AC.i.LerpToRef(this.targetScreenOffset, DC, lC, this.targetScreenOffset), AC.i.Distance(this.targetScreenOffset, DC) < hC.c ? (this._goalTargetScreenOffset.set(NaN, NaN), this.targetScreenOffset.mF(DC)) : CC = !0
-              }
-              this._isInterpolating = CC
-            }
-            this._checkLimits(), super._checkInputs()
           }
-          _checkLimits() {
-            null === this.lowerBetaLimit || void 0 === this.lowerBetaLimit ? this.allowUpsideDown && this.beta > Math.PI && (this.beta = this.beta - 2 * Math.PI) : this.beta < this.lowerBetaLimit && (this.beta = this.lowerBetaLimit), null === this.upperBetaLimit || void 0 === this.upperBetaLimit ? this.allowUpsideDown && this.beta < -Math.PI && (this.beta = this.beta + 2 * Math.PI) : this.beta > this.upperBetaLimit && (this.beta = this.upperBetaLimit), null !== this.lowerAlphaLimit && this.alpha < this.lowerAlphaLimit && (this.alpha = this.lowerAlphaLimit), null !== this.upperAlphaLimit && this.alpha > this.upperAlphaLimit && (this.alpha = this.upperAlphaLimit), null !== this.lowerRadiusLimit && this.radius < this.lowerRadiusLimit && (this.radius = this.lowerRadiusLimit, this.inertialRadiusOffset = 0), null !== this.upperRadiusLimit && this.radius > this.upperRadiusLimit && (this.radius = this.upperRadiusLimit, this.inertialRadiusOffset = 0), this.target.y = Math.max(this.target.y, this.lowerTargetYLimit)
+          OF()
+        }
+        return sF
+      },
+      OF = (FF, jF, pF, HF, oF) => {
+        const WF = new FileReader,
+          tF = {
+            onCompleteObservable: new vF.d,
+            abort: () => WF.abort()
+          };
+        return WF.onloadend = () => tF.onCompleteObservable.notifyObservers(tF), oF && (WF.onerror = () => {
+          oF(new JF(`Unable to read ${FF.name}`, FF))
+        }), WF.onload = FF => {
+          jF(FF.target.result)
+        }, pF && (WF.onprogress = pF), HF ? WF.readAsArrayBuffer(FF) : WF.readAsText(FF), tF
+      },
+      YF = (FF, jF, pF, HF, oF, KF, zF) => {
+        if (FF.name) return OF(FF, jF, pF, oF, KF ? FF => {
+          KF(void 0, FF)
+        } : void 0);
+        const CF = FF;
+        if (-1 !== CF.indexOf("file:")) {
+          let FF = decodeURIComponent(CF.substring(5).toLowerCase());
+          0 === FF.indexOf("./") && (FF = FF.substring(2));
+          const HF = WF.FilesToLoad[FF];
+          if (HF) return OF(HF, jF, pF, oF, KF ? FF => KF(void 0, new ZF(FF.message, FF.file)) : void 0)
+        }
+        const {
+          match: qF,
+          type: lF
+        } = MF(CF);
+        if (qF) {
+          const FF = {
+            onCompleteObservable: new vF.d,
+            abort: () => () => {}
+          };
+          try {
+            const FF = oF ? TF(CF) : LF(CF);
+            jF(FF, void 0, lF)
+          } catch (tF) {
+            KF ? KF(void 0, tF) : gF.e.Error(tF.message || "Failed to parse the Data URL")
           }
-          rebuildAnglesAndRadius() {
-            this._position.subtractToRef(this._getTargetPosition(), this._computationVector), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || AC.k.TransformCoordinatesToRef(this._computationVector, this._upToYMatrix, this._computationVector), this.radius = this._computationVector.length(), 0 === this.radius && (this.radius = 1e-4);
-            const CC = this.alpha;
-            var DC, lC;
-            this.alpha = function(CC) {
-              let DC = Math.PI / 2;
-              return 0 === CC.x && 0 === CC.z || (DC = Math.acos(CC.x / Math.sqrt(Math.pow(CC.x, 2) + Math.pow(CC.z, 2)))), CC.z < 0 && (DC = 2 * Math.PI - DC), DC
-            }(this._computationVector), this.beta = (DC = this._computationVector.y, lC = this.radius, Math.acos(DC / lC));
-            const oC = Math.round((CC - this.alpha) / (2 * Math.PI));
-            this.alpha += 2 * oC * Math.PI, this._checkLimits()
-          }
-          setPosition(CC) {
-            this._position.equals(CC) || (this._position.mF(CC), this.rebuildAnglesAndRadius())
-          }
-          setTarget(CC) {
-            let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-              lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-              oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (oC = this.overrideCloneAlphaBetaRadius ?? oC, CC.computeWorldMatrix) DC && CC.cW ? this._targetBoundingCenter = CC.cW().boundingBox.centerWorld.clone() : this._targetBoundingCenter = null, CC.computeWorldMatrix(), this._targetHost = CC, this.Sc = this._getTargetPosition(), this.onMeshTargetChangedObservable.notifyObservers(this._targetHost);
-            else {
-              const DC = CC,
-                oC = this._getTargetPosition();
-              if (oC && !lC && oC.equals(DC)) return;
-              this._targetHost = null, this.Sc = DC, this._targetBoundingCenter = null, this.onMeshTargetChangedObservable.notifyObservers(null)
-            }
-            oC || this.rebuildAnglesAndRadius()
-          }
-          _getViewMatrix() {
-            const CC = Math.cos(this.alpha),
-              DC = Math.sin(this.alpha),
-              lC = Math.cos(this.beta);
-            let oC = Math.sin(this.beta);
-            0 === oC && (oC = 1e-4), 0 === this.radius && (this.radius = 1e-4);
-            const aC = this._getTargetPosition();
-            if (this._computationVector.ZDC(this.radius * CC * oC, this.radius * lC, this.radius * DC * oC), 0 === this._upVector.x && 1 === this._upVector.y && 0 === this._upVector.z || AC.k.TransformCoordinatesToRef(this._computationVector, this._yToUpMatrix, this._computationVector), aC.addToRef(this._computationVector, this._newPosition), this.YV().collisionsEnabled && this.checkCollisions) {
-              const CC = this.YV().collisionCoordinator;
-              this._collider || (this._collider = CC.createCollider()), this._collider._radius = this.collisionRadius, this._newPosition.subtractToRef(this._position, this._collisionVelocity), this._collisionTriggered = !0, CC.getNewPosition(this._position, this._collisionVelocity, this._collider, 3, null, this._onCollisionPositionChange, this.uniqueId)
-            } else {
-              this._position.mF(this._newPosition);
-              let CC = this.upVector;
-              this.allowUpsideDown && oC < 0 && (CC = CC.gr()), this._computeViewMatrix(this._position, aC, CC), this._viewMatrix.addAtIndex(12, this.targetScreenOffset.x), this._viewMatrix.addAtIndex(13, this.targetScreenOffset.y)
-            }
-            return this._currentTarget.mF(aC), this._viewMatrix
-          }
-          zoomOn(CC) {
-            let DC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            CC = CC || this.YV().meshes;
-            const lC = vC.b.MinMax(CC);
-            let oC = this._calculateLowerRadiusFromModelBoundingSphere(lC.min, lC.max);
-            if (oC = Math.max(Math.min(oC, this.upperRadiusLimit || Number.MAX_VALUE), this.lowerRadiusLimit || 0), this.radius = oC * this.zoomOnFactor, this.mode === XC.d.ORTHOGRAPHIC_CAMERA) {
-              const CC = this.YV().eQ().getAspectRatio(this),
-                DC = oC * this.zoomOnFactor / 2;
-              this.orthoLeft = -DC * CC, this.orthoRight = DC * CC, this.orthoBottom = -DC, this.orthoTop = DC
-            }
-            this.focusOn({
-              min: lC.min,
-              max: lC.max,
-              distance: oC
-            }, DC)
-          }
-          focusOn(CC) {
-            let DC, lC, oC = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            if (void 0 === CC.min) {
-              const oC = CC || this.YV().meshes;
-              DC = vC.b.MinMax(oC), lC = AC.k.Distance(DC.min, DC.max)
-            } else {
-              DC = CC, lC = CC.distance
-            }
-            this.Sc = vC.b.Center(DC), oC || (this.maxZ = 2 * lC)
-          }
-          createRigCamera(DC, lC) {
-            let oC = 0;
-            switch (this.cameraRigMode) {
-              case XC.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case XC.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case XC.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case XC.d.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case XC.d.RIG_MODE_VR:
-                oC = this._cameraRigParams.stereoHalfAngle * (0 === lC ? 1 : -1);
-                break;
-              case XC.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                oC = this._cameraRigParams.stereoHalfAngle * (0 === lC ? -1 : 1)
-            }
-            const aC = new CC(DC, this.alpha + oC, this.beta, this.radius, this.Sc, this.YV());
-            return aC._cameraRigParams = {}, aC.isRigCamera = !0, aC.rigParent = this, aC.upVector = this.upVector, aC.mode = this.mode, aC.orthoLeft = this.orthoLeft, aC.orthoRight = this.orthoRight, aC.orthoBottom = this.orthoBottom, aC.orthoTop = this.orthoTop, aC
-          }
-          _updateRigCameras() {
-            const CC = this._rigCameras[0],
-              DC = this._rigCameras[1];
-            switch (CC.beta = DC.beta = this.beta, this.cameraRigMode) {
-              case XC.d.RIG_MODE_STEREOSCOPIC_ANAGLYPH:
-              case XC.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_PARALLEL:
-              case XC.d.RIG_MODE_STEREOSCOPIC_OVERUNDER:
-              case XC.d.RIG_MODE_STEREOSCOPIC_INTERLACED:
-              case XC.d.RIG_MODE_VR:
-                CC.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle, DC.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle;
-                break;
-              case XC.d.RIG_MODE_STEREOSCOPIC_SIDEBYSIDE_CROSSEYED:
-                CC.alpha = this.alpha + this._cameraRigParams.stereoHalfAngle, DC.alpha = this.alpha - this._cameraRigParams.stereoHalfAngle
-            }
-            super._updateRigCameras()
-          }
-          _calculateLowerRadiusFromModelBoundingSphere(CC, DC) {
-            let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-            const oC = AC.k.Distance(CC, DC),
-              aC = this.YV().eQ().getAspectRatio(this),
-              PC = Math.tan(this.fov / 2),
-              KC = PC * aC,
-              LC = .5 * oC * lC,
-              vC = LC * Math.sqrt(1 + 1 / (KC * KC)),
-              bC = LC * Math.sqrt(1 + 1 / (PC * PC));
-            return Math.max(vC, bC)
-          }
-          dispose() {
-            this.inputs.clear(), super.dispose()
-          }
-          getClassName() {
-            return "ArcRotateCamera"
-          }
-        }, (() => {
-          const PC = "function" === typeof Symbol && Symbol.metadata ? Object.create(fC[Symbol.metadata] ?? null) : void 0;
-          DC = [(0, aC.J)()], lC = [(0, aC.J)()], LC = [(0, aC.J)()], bC = [(0, aC.J)()], cC = [(0, aC.F)("target")], QC = [(0, aC.x)("targetHost")], rC = [(0, aC.J)()], EC = [(0, aC.J)()], nC = [(0, aC.J)()], wC = [(0, aC.J)()], uC = [(0, aC.J)()], jC = [(0, aC.J)()], SC = [(0, aC.J)()], BC = [(0, aC.J)()], sC = [(0, aC.J)()], ZC = [(0, aC.J)()], UC = [(0, aC.J)()], TC = [(0, aC.J)()], dC = [(0, aC.J)()], IC = [(0, aC.J)()], eC = [(0, aC.F)()], qC = [(0, aC.J)()], JC = [(0, aC.J)()], OC = [(0, aC.J)()], VC = [(0, aC.B)()], HC = [(0, aC.J)()], WC = [(0, aC.J)()], mC = [(0, aC.J)()], (0, oC.g)(CC, null, rC, {
-            kind: "getter",
-            name: "inertialAlphaOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "inertialAlphaOffset" in CC,
-              get: CC => CC.inertialAlphaOffset
+          return iF.e.SetImmediate((() => {
+            FF.onCompleteObservable.notifyObservers(FF)
+          })), FF
+        }
+        return XF(CF, ((FF, pF) => {
+          jF(FF, pF?.responseURL, pF?.getResponseHeader("content-type"))
+        }), pF, HF, oF, KF ? FF => {
+          KF(FF.request, new ZF(FF.message, FF.request))
+        } : void 0, zF)
+      },
+      XF = (FF, jF, pF, WF, tF, KF, CF) => {
+        null !== WF && (WF ?? (WF = zF.e.LastCreatedScene?.offlineProvider)), FF = RF.CleanUrl(FF), FF = RF.PreprocessUrl(FF);
+        const qF = RF.BaseUrl + FF;
+        let iF = !1;
+        const lF = {
+            onCompleteObservable: new vF.d,
+            abort: () => iF = !0
+          },
+          sF = () => {
+            let FF, vF = new HF.e,
+              WF = null;
+            const zF = () => {
+              vF && (pF && vF.removeEventListener("progress", pF), FF && vF.removeEventListener("readystatechange", FF), vF.removeEventListener("loadend", sF))
+            };
+            let sF = () => {
+              zF(), lF.onCompleteObservable.notifyObservers(lF), lF.onCompleteObservable.clear(), pF = void 0, FF = null, sF = null, KF = void 0, CF = void 0, jF = void 0
+            };
+            lF.abort = () => {
+              iF = !0, sF && sF(), vF && vF.readyState !== (XMLHttpRequest.DONE || 4) && vF.abort(), null !== WF && (clearTimeout(WF), WF = null), vF = null
+            };
+            const ZF = FF => {
+                const jF = FF.message || "Unknown error";
+                KF && vF ? KF(new yF(jF, vF)) : gF.e.Error(jF)
+              },
+              JF = gF => {
+                if (vF) {
+                  if (vF.open("GET", qF), CF) try {
+                    CF(vF)
+                  } catch (lF) {
+                    return void ZF(lF)
+                  }
+                  tF && (vF.responseType = "arraybuffer"), pF && vF.addEventListener("progress", pF), sF && vF.addEventListener("loadend", sF), FF = () => {
+                    if (!iF && vF && vF.readyState === (XMLHttpRequest.DONE || 4)) {
+                      if (FF && vF.removeEventListener("readystatechange", FF), vF.status >= 200 && vF.status < 300 || 0 === vF.status && (!(0, oF.l)() || mF())) {
+                        const FF = tF ? vF.response : vF.responseText;
+                        if (null !== FF) {
+                          try {
+                            jF && jF(FF, vF)
+                          } catch (lF) {
+                            ZF(lF)
+                          }
+                          return
+                        }
+                      }
+                      const pF = RF.DefaultRetryStrategy;
+                      if (pF) {
+                        const FF = pF(qF, vF, gF);
+                        if (-1 !== FF) return zF(), vF = new HF.e, void(WF = setTimeout((() => JF(gF + 1)), FF))
+                      }
+                      const CF = new yF("Error status: " + vF.status + " " + vF.statusText + " - Unable to load " + qF, vF);
+                      KF && KF(CF)
+                    }
+                  }, vF.addEventListener("readystatechange", FF), vF.send()
+                }
+              };
+            JF(0)
+          };
+        if (WF && WF.enableSceneOffline && !FF.startsWith("blob:")) {
+          const HF = FF => {
+              FF && FF.status > 400 ? KF && KF(FF) : sF()
             },
-            metadata: PC
-          }, null, GC), (0, oC.g)(CC, null, EC, {
-            kind: "getter",
-            name: "inertialBetaOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "inertialBetaOffset" in CC,
-              get: CC => CC.inertialBetaOffset
-            },
-            metadata: PC
-          }, null, GC), (0, oC.g)(CC, null, nC, {
-            kind: "getter",
-            name: "inertialRadiusOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "inertialRadiusOffset" in CC,
-              get: CC => CC.inertialRadiusOffset
-            },
-            metadata: PC
-          }, null, GC), (0, oC.g)(CC, null, qC, {
-            kind: "getter",
-            name: "panningInertia",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "panningInertia" in CC,
-              get: CC => CC.panningInertia
-            },
-            metadata: PC
-          }, null, GC), (0, oC.g)(CC, null, JC, {
-            kind: "getter",
-            name: "zoomToMouseLocation",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "zoomToMouseLocation" in CC,
-              get: CC => CC.zoomToMouseLocation
-            },
-            metadata: PC
-          }, null, GC), (0, oC.g)(null, null, DC, {
-            kind: "field",
-            name: "alpha",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "alpha" in CC,
-              get: CC => CC.alpha,
-              set: (CC, DC) => {
-                CC.alpha = DC
-              }
-            },
-            metadata: PC
-          }, gC, zC), (0, oC.g)(null, null, lC, {
-            kind: "field",
-            name: "beta",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "beta" in CC,
-              get: CC => CC.beta,
-              set: (CC, DC) => {
-                CC.beta = DC
-              }
-            },
-            metadata: PC
-          }, YC, NC), (0, oC.g)(null, null, LC, {
-            kind: "field",
-            name: "radius",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "radius" in CC,
-              get: CC => CC.radius,
-              set: (CC, DC) => {
-                CC.radius = DC
-              }
-            },
-            metadata: PC
-          }, pC, CD), (0, oC.g)(null, null, bC, {
-            kind: "field",
-            name: "overrideCloneAlphaBetaRadius",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "overrideCloneAlphaBetaRadius" in CC,
-              get: CC => CC.overrideCloneAlphaBetaRadius,
-              set: (CC, DC) => {
-                CC.overrideCloneAlphaBetaRadius = DC
-              }
-            },
-            metadata: PC
-          }, DD, lD), (0, oC.g)(null, null, cC, {
-            kind: "field",
-            name: "Sc",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "Sc" in CC,
-              get: CC => CC.Sc,
-              set: (CC, DC) => {
-                CC.Sc = DC
-              }
-            },
-            metadata: PC
-          }, oD, aD), (0, oC.g)(null, null, QC, {
-            kind: "field",
-            name: "_targetHost",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "_targetHost" in CC,
-              get: CC => CC._targetHost,
-              set: (CC, DC) => {
-                CC._targetHost = DC
-              }
-            },
-            metadata: PC
-          }, PD, AD), (0, oC.g)(null, null, wC, {
-            kind: "field",
-            name: "lowerAlphaLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "lowerAlphaLimit" in CC,
-              get: CC => CC.lowerAlphaLimit,
-              set: (CC, DC) => {
-                CC.lowerAlphaLimit = DC
-              }
-            },
-            metadata: PC
-          }, KD, LD), (0, oC.g)(null, null, uC, {
-            kind: "field",
-            name: "upperAlphaLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "upperAlphaLimit" in CC,
-              get: CC => CC.upperAlphaLimit,
-              set: (CC, DC) => {
-                CC.upperAlphaLimit = DC
-              }
-            },
-            metadata: PC
-          }, vD, bD), (0, oC.g)(null, null, jC, {
-            kind: "field",
-            name: "lowerBetaLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "lowerBetaLimit" in CC,
-              get: CC => CC.lowerBetaLimit,
-              set: (CC, DC) => {
-                CC.lowerBetaLimit = DC
-              }
-            },
-            metadata: PC
-          }, cD, hD), (0, oC.g)(null, null, SC, {
-            kind: "field",
-            name: "upperBetaLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "upperBetaLimit" in CC,
-              get: CC => CC.upperBetaLimit,
-              set: (CC, DC) => {
-                CC.upperBetaLimit = DC
-              }
-            },
-            metadata: PC
-          }, kD, QD), (0, oC.g)(null, null, BC, {
-            kind: "field",
-            name: "lowerRadiusLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "lowerRadiusLimit" in CC,
-              get: CC => CC.lowerRadiusLimit,
-              set: (CC, DC) => {
-                CC.lowerRadiusLimit = DC
-              }
-            },
-            metadata: PC
-          }, rD, yD), (0, oC.g)(null, null, sC, {
-            kind: "field",
-            name: "upperRadiusLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "upperRadiusLimit" in CC,
-              get: CC => CC.upperRadiusLimit,
-              set: (CC, DC) => {
-                CC.upperRadiusLimit = DC
-              }
-            },
-            metadata: PC
-          }, iD, XD), (0, oC.g)(null, null, ZC, {
-            kind: "field",
-            name: "lowerTargetYLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "lowerTargetYLimit" in CC,
-              get: CC => CC.lowerTargetYLimit,
-              set: (CC, DC) => {
-                CC.lowerTargetYLimit = DC
-              }
-            },
-            metadata: PC
-          }, RD, ED), (0, oC.g)(null, null, UC, {
-            kind: "field",
-            name: "inertialPanningX",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "inertialPanningX" in CC,
-              get: CC => CC.inertialPanningX,
-              set: (CC, DC) => {
-                CC.inertialPanningX = DC
-              }
-            },
-            metadata: PC
-          }, xD, nD), (0, oC.g)(null, null, TC, {
-            kind: "field",
-            name: "inertialPanningY",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "inertialPanningY" in CC,
-              get: CC => CC.inertialPanningY,
-              set: (CC, DC) => {
-                CC.inertialPanningY = DC
-              }
-            },
-            metadata: PC
-          }, wD, uD), (0, oC.g)(null, null, dC, {
-            kind: "field",
-            name: "pinchToPanMaxDistance",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "pinchToPanMaxDistance" in CC,
-              get: CC => CC.pinchToPanMaxDistance,
-              set: (CC, DC) => {
-                CC.pinchToPanMaxDistance = DC
-              }
-            },
-            metadata: PC
-          }, jD, SD), (0, oC.g)(null, null, IC, {
-            kind: "field",
-            name: "panningDistanceLimit",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "panningDistanceLimit" in CC,
-              get: CC => CC.panningDistanceLimit,
-              set: (CC, DC) => {
-                CC.panningDistanceLimit = DC
-              }
-            },
-            metadata: PC
-          }, BD, sD), (0, oC.g)(null, null, eC, {
-            kind: "field",
-            name: "panningOriginTarget",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "panningOriginTarget" in CC,
-              get: CC => CC.panningOriginTarget,
-              set: (CC, DC) => {
-                CC.panningOriginTarget = DC
-              }
-            },
-            metadata: PC
-          }, ZD, UD), (0, oC.g)(null, null, OC, {
-            kind: "field",
-            name: "zoomOnFactor",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "zoomOnFactor" in CC,
-              get: CC => CC.zoomOnFactor,
-              set: (CC, DC) => {
-                CC.zoomOnFactor = DC
-              }
-            },
-            metadata: PC
-          }, TD, dD), (0, oC.g)(null, null, VC, {
-            kind: "field",
-            name: "targetScreenOffset",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "targetScreenOffset" in CC,
-              get: CC => CC.targetScreenOffset,
-              set: (CC, DC) => {
-                CC.targetScreenOffset = DC
-              }
-            },
-            metadata: PC
-          }, MD, ID), (0, oC.g)(null, null, HC, {
-            kind: "field",
-            name: "allowUpsideDown",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "allowUpsideDown" in CC,
-              get: CC => CC.allowUpsideDown,
-              set: (CC, DC) => {
-                CC.allowUpsideDown = DC
-              }
-            },
-            metadata: PC
-          }, eD, qD), (0, oC.g)(null, null, WC, {
-            kind: "field",
-            name: "useInputToRestoreState",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "useInputToRestoreState" in CC,
-              get: CC => CC.useInputToRestoreState,
-              set: (CC, DC) => {
-                CC.useInputToRestoreState = DC
-              }
-            },
-            metadata: PC
-          }, tD, FD), (0, oC.g)(null, null, mC, {
-            kind: "field",
-            name: "restoreStateInterpolationFactor",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "restoreStateInterpolationFactor" in CC,
-              get: CC => CC.restoreStateInterpolationFactor,
-              set: (CC, DC) => {
-                CC.restoreStateInterpolationFactor = DC
-              }
-            },
-            metadata: PC
-          }, JD, OD), PC && Object.defineProperty(CC, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: PC
-          })
-        })(), CC
-      })(),
-      OC = !1;
-    OC || (OC = !0, LC.c.AddNodeConstructor("ArcRotateCamera", ((CC, DC) => () => new JC(CC, 0, 0, 1, AC.k.Zero(), DC))), (0, IC.f)("BABYLON.ArcRotateCamera", JC))
-  },
-  42788: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => oC.d
-    });
-    var oC = lC(42796);
-    (0, oC.h)()
-  },
-  42796: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => bC,
-      h: () => hC
-    });
-    var oC = lC(42530),
-      aC = lC(42534),
-      PC = lC(39144),
-      AC = lC(39268),
-      KC = lC(42801),
-      LC = lC(42763),
-      vC = lC(39182);
-    let bC = (() => {
-        var CC;
-        let DC, lC, LC = KC.e,
-          vC = [],
-          bC = [],
-          cC = [],
-          hC = [];
-        return CC = class extends LC {
-          constructor(CC, DC, lC, aC) {
-            super(CC, lC, aC), this.groundColor = (0, oC.k)(this, vC, new AC.e(0, 0, 0)), this.direction = ((0, oC.k)(this, bC), (0, oC.k)(this, cC, void 0)), (0, oC.k)(this, hC), this.direction = DC || PC.k.Up()
-          }
-          _buildUniformLayout() {
-            this._uniformBuffer.addUniform("vLightData", 4), this._uniformBuffer.addUniform("vLightDiffuse", 4), this._uniformBuffer.addUniform("vLightSpecular", 4), this._uniformBuffer.addUniform("vLightGround", 3), this._uniformBuffer.addUniform("shadowsInfo", 3), this._uniformBuffer.addUniform("depthValues", 2), this._uniformBuffer.create()
-          }
-          getClassName() {
-            return "HemisphericLight"
-          }
-          setDirectionToTarget(CC) {
-            return this.direction = PC.k.Normalize(CC.subtract(PC.k.Zero())), this.direction
-          }
-          getShadowGenerator() {
-            return null
-          }
-          transferToEffect(CC, DC) {
-            const lC = PC.k.Normalize(this.direction);
-            return this._uniformBuffer.updateFloat4("vLightData", lC.x, lC.y, lC.z, 0, DC), this._uniformBuffer.updateColor3("vLightGround", this.groundColor.scale(this.intensity), DC), this
-          }
-          transferToNodeMaterialEffect(CC, DC) {
-            const lC = PC.k.Normalize(this.direction);
-            return CC.setFloat3(DC, lC.x, lC.y, lC.z), this
-          }
-          computeWorldMatrix() {
-            return this._worldMatrix || (this._worldMatrix = PC.d.Identity()), this._worldMatrix
-          }
-          getTypeID() {
-            return KC.e.LIGHTTYPEID_HEMISPHERICLIGHT
-          }
-          prepareLightSpecificDefines(CC, DC) {
-            CC["HEMILIGHT" + DC] = !0
-          }
-        }, (() => {
-          const PC = "function" === typeof Symbol && Symbol.metadata ? Object.create(LC[Symbol.metadata] ?? null) : void 0;
-          DC = [(0, aC.l)()], lC = [(0, aC.F)()], (0, oC.g)(null, null, DC, {
-            kind: "field",
-            name: "groundColor",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "groundColor" in CC,
-              get: CC => CC.groundColor,
-              set: (CC, DC) => {
-                CC.groundColor = DC
-              }
-            },
-            metadata: PC
-          }, vC, bC), (0, oC.g)(null, null, lC, {
-            kind: "field",
-            name: "direction",
-            static: !1,
-            private: !1,
-            access: {
-              has: CC => "direction" in CC,
-              get: CC => CC.direction,
-              set: (CC, DC) => {
-                CC.direction = DC
-              }
-            },
-            metadata: PC
-          }, cC, hC), PC && Object.defineProperty(CC, Symbol.metadata, {
-            enumerable: !0,
-            configurable: !0,
-            writable: !0,
-            value: PC
-          })
-        })(), CC
-      })(),
-      cC = !1;
+            oF = () => {
+              WF && WF.loadFile(RF.BaseUrl + FF, (FF => {
+                !iF && jF && jF(FF), lF.onCompleteObservable.notifyObservers(lF)
+              }), pF ? FF => {
+                !iF && pF && pF(FF)
+              } : void 0, HF, tF)
+            };
+          WF.open(oF, HF)
+        } else sF();
+        return lF
+      },
+      QF = FF => {
+        const {
+          match: jF,
+          type: pF
+        } = MF(FF);
+        if (jF) return pF || void 0;
+        const HF = FF.lastIndexOf(".");
+        switch (FF.substring(HF + 1).toLowerCase()) {
+          case "glb":
+            return "model/gltf-binary";
+          case "bin":
+            return "application/octet-stream";
+          case "hV":
+            return "model/gltf+json";
+          case "jpg":
+          case "jpeg":
+            return "image/jpeg";
+          case "png":
+            return "image/png";
+          case "webp":
+            return "image/webp";
+          case "ktx":
+            return "image/ktx";
+          case "ktx2":
+            return "image/ktx2";
+          case "avif":
+            return "image/avif";
+          default:
+            return
+        }
+      },
+      mF = () => "undefined" !== typeof location && "file:" === location.protocol,
+      IF = FF => sF.test(FF),
+      MF = FF => {
+        const jF = sF.exec(FF);
+        if (null === jF || 0 === jF.length) return {
+          match: !1,
+          type: ""
+        };
+        return {
+          match: !0,
+          type: jF[0].replace("data:", "").replace(";base64,", "")
+        }
+      };
 
-    function hC() {
-      cC || (cC = !0, LC.c.AddNodeConstructor("Light_Type_3", ((CC, DC) => () => new bC(CC, PC.k.Zero(), DC))), (0, vC.f)("BABYLON.HemisphericLight", bC))
+    function TF(FF) {
+      return (0, KF.e)(FF.split(",")[1])
     }
+    const LF = FF => (0, KF.h)(FF.split(",")[1]);
+    let xF;
+    const fF = (FF, jF, pF, HF, oF, vF, WF, tF, KF, zF) => {
+      xF = {
+        DecodeBase64UrlToBinary: FF,
+        DecodeBase64UrlToString: jF,
+        DefaultRetryStrategy: pF.DefaultRetryStrategy,
+        BaseUrl: pF.BaseUrl,
+        CorsBehavior: pF.CorsBehavior,
+        PreprocessUrl: pF.PreprocessUrl,
+        IsBase64DataUrl: HF,
+        IsFileURL: oF,
+        LoadFile: vF,
+        LoadImage: WF,
+        ReadFile: tF,
+        RequestFile: KF,
+        SetCorsBehavior: zF
+      }, Object.defineProperty(xF, "DefaultRetryStrategy", {
+        get: function() {
+          return pF.DefaultRetryStrategy
+        },
+        set: function(FF) {
+          pF.DefaultRetryStrategy = FF
+        }
+      }), Object.defineProperty(xF, "BaseUrl", {
+        get: function() {
+          return pF.BaseUrl
+        },
+        set: function(FF) {
+          pF.BaseUrl = FF
+        }
+      }), Object.defineProperty(xF, "PreprocessUrl", {
+        get: function() {
+          return pF.PreprocessUrl
+        },
+        set: function(FF) {
+          pF.PreprocessUrl = FF
+        }
+      }), Object.defineProperty(xF, "CorsBehavior", {
+        get: function() {
+          return pF.CorsBehavior
+        },
+        set: function(FF) {
+          pF.CorsBehavior = FF
+        }
+      })
+    };
+    let aF = !1;
+
+    function VF() {
+      aF || (aF = !0, fF(TF, LF, RF, IF, mF, YF, bF, OF, XF, DF), CF.d.loadFile = YF, CF.d.loadImage = bF, qF.n.loadFile = YF)
+    }
+  },
+  42882: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => tF,
+      g: () => vF,
+      k: () => WF
+    });
+    let HF = null;
+
+    function oF() {
+      if (HF) return HF;
+      const FF = new ArrayBuffer(4),
+        jF = new Float32Array(FF),
+        pF = new Uint32Array(FF),
+        oF = new Uint32Array(512),
+        vF = new Uint32Array(512);
+      for (let HF = 0; HF < 256; ++HF) {
+        const FF = HF - 127;
+        FF < -24 ? (oF[HF] = 0, oF[256 | HF] = 32768, vF[HF] = 24, vF[256 | HF] = 24) : FF < -14 ? (oF[HF] = 1024 >> -FF - 14, oF[256 | HF] = 1024 >> -FF - 14 | 32768, vF[HF] = -FF - 1, vF[256 | HF] = -FF - 1) : FF <= 15 ? (oF[HF] = FF + 15 << 10, oF[256 | HF] = FF + 15 << 10 | 32768, vF[HF] = 13, vF[256 | HF] = 13) : FF < 128 ? (oF[HF] = 31744, oF[256 | HF] = 64512, vF[HF] = 24, vF[256 | HF] = 24) : (oF[HF] = 31744, oF[256 | HF] = 64512, vF[HF] = 13, vF[256 | HF] = 13)
+      }
+      const WF = new Uint32Array(2048),
+        tF = new Uint32Array(64),
+        KF = new Uint32Array(64);
+      for (let HF = 1; HF < 1024; ++HF) {
+        let FF = HF << 13,
+          jF = 0;
+        for (; 0 === (8388608 & FF);) FF <<= 1, jF -= 8388608;
+        FF &= -8388609, jF += 947912704, WF[HF] = FF | jF
+      }
+      for (let HF = 1024; HF < 2048; ++HF) WF[HF] = 939524096 + (HF - 1024 << 13);
+      for (let HF = 1; HF < 31; ++HF) tF[HF] = HF << 23;
+      tF[31] = 1199570944, tF[32] = 2147483648;
+      for (let HF = 33; HF < 63; ++HF) tF[HF] = 2147483648 + (HF - 32 << 23);
+      tF[63] = 3347054592;
+      for (let HF = 1; HF < 64; ++HF) 32 !== HF && (KF[HF] = 1024);
+      return HF = {
+        floatView: jF,
+        uint32View: pF,
+        baseTable: oF,
+        shiftTable: vF,
+        mantissaTable: WF,
+        exponentTable: tF,
+        offsetTable: KF
+      }, HF
+    }
+    const vF = 65504;
+
+    function WF(FF) {
+      const jF = oF();
+      jF.floatView[0] = FF;
+      const pF = jF.uint32View[0],
+        HF = pF >> 23 & 511;
+      return jF.baseTable[HF] + ((8388607 & pF) >> jF.shiftTable[HF])
+    }
+
+    function tF(FF) {
+      const jF = oF();
+      return jF.uint32View[0] = jF.mantissaTable[jF.offsetTable[FF >> 10] + (1023 & FF)] + jF.exponentTable[FF >> 10], jF.floatView[0]
+    }
+  },
+  42869: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => vF,
+      h: () => oF,
+      k: () => HF
+    });
+    const HF = FF => {
+        const jF = ArrayBuffer.isView(FF) ? new Uint8Array(FF.buffer, FF.byteOffset, FF.byteLength) : new Uint8Array(FF);
+        return "function" === typeof jF.toBase64 ? jF.toBase64() : function(FF) {
+          const jF = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=";
+          let pF, HF, oF, vF, WF, tF, KF, zF = "",
+            CF = 0;
+          for (; CF < FF.length;) pF = FF[CF++], HF = CF < FF.length ? FF[CF++] : Number.NaN, oF = CF < FF.length ? FF[CF++] : Number.NaN, vF = pF >> 2, WF = (3 & pF) << 4 | HF >> 4, tF = (15 & HF) << 2 | oF >> 6, KF = 63 & oF, isNaN(HF) ? tF = KF = 64 : isNaN(oF) && (KF = 64), zF += jF.charAt(vF) + jF.charAt(WF) + jF.charAt(tF) + jF.charAt(KF);
+          return zF
+        }(jF)
+      },
+      oF = FF => atob(FF),
+      vF = FF => "function" === typeof Uint8Array.fromBase64 ? Uint8Array.fromBase64(FF).buffer : function(FF) {
+        const jF = oF(FF),
+          pF = jF.length,
+          HF = new Uint8Array(new ArrayBuffer(pF));
+        for (let oF = 0; oF < pF; oF++) HF[oF] = jF.charCodeAt(oF);
+        return HF.buffer
+      }(FF)
+  },
+  42701: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => oF,
+      f: () => WF
+    });
+    let HF = [];
+    class oF {
+      static SetImmediate(FF) {
+        0 === HF.length && setTimeout((() => {
+          const FF = HF;
+          HF = [];
+          for (const jF of FF) jF()
+        }), 1), HF.push(FF)
+      }
+    }
+
+    function vF(FF, jF, pF) {
+      try {
+        if (FF()) return jF(), !0
+      } catch (HF) {
+        return pF?.(HF), !0
+      }
+      return !1
+    }
+    const WF = function(FF, jF, pF) {
+      let HF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 16,
+        oF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 3e4,
+        WF = arguments.length > 6 ? arguments[6] : void 0;
+      if ((!(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5]) && vF(FF, jF, pF)) return null;
+      const tF = setInterval((() => {
+        vF(FF, jF, pF) ? clearInterval(tF) : (oF -= HF, oF < 0 && (clearInterval(tF), pF?.(new Error("Operation timed out after maximum retries. " + (WF || "")), !0)))
+      }), HF);
+      return () => clearInterval(tF)
+    }
+  },
+  42860: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => HF
+    });
+    class HF {
+      constructor() {
+        this._xhr = "undefined" !== typeof _native && _native.XMLHttpRequest ? new _native.XMLHttpRequest : new XMLHttpRequest, this._requestURL = ""
+      }
+      static get IsCustomRequestAvailable() {
+        return Object.keys(HF.CustomRequestHeaders).length > 0 || HF.CustomRequestModifiers.length > 0
+      }
+      static _CleanUrl(FF) {
+        return FF = (FF = FF.replace("file:http:", "http:")).replace("file:https:", "https:")
+      }
+      static _ShouldSkipRequestModifications(FF) {
+        return HF.SkipRequestModificationForBabylonCDN && (FF.includes("preview.babylonjs.com") || FF.includes("cdn.babylonjs.com"))
+      }
+      static _CollectCustomizations(FF) {
+        const jF = {
+          ...arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}
+        };
+        if (HF._ShouldSkipRequestModifications(FF)) return {
+          url: FF,
+          headers: jF
+        };
+        for (const oF in HF.CustomRequestHeaders) {
+          const FF = HF.CustomRequestHeaders[oF];
+          FF && (jF[oF] = FF)
+        }
+        const pF = {
+          setRequestHeader: (FF, pF) => {
+            jF[FF] = pF
+          }
+        };
+        for (const oF of HF.CustomRequestModifiers) {
+          if (HF._ShouldSkipRequestModifications(FF)) break;
+          const jF = oF(pF, FF);
+          "string" === typeof jF && (FF = jF)
+        }
+        return {
+          url: FF,
+          headers: jF
+        }
+      }
+      static async FetchAsync(FF) {
+        let jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const pF = jF.method ?? "GET";
+        if ("undefined" !== typeof fetch) {
+          const {
+            url: oF,
+            headers: vF
+          } = HF._CollectCustomizations(HF._CleanUrl(FF), jF.headers ?? {});
+          return await fetch(oF, {
+            method: pF,
+            headers: vF,
+            body: jF.body ?? void 0
+          })
+        }
+        return await new Promise(((oF, vF) => {
+          const WF = new HF;
+          WF.responseType = "arraybuffer", WF.addEventListener("readystatechange", (() => {
+            if (4 === WF.readyState)
+              if (WF.status >= 200 && WF.status < 300) {
+                const FF = "undefined" !== typeof Headers ? new Headers : void 0,
+                  jF = WF.getResponseHeader("Content-Type");
+                jF && FF && FF.set("Content-Type", jF), "undefined" !== typeof Response ? oF(new Response(WF.response, {
+                  status: WF.status,
+                  statusText: WF.statusText,
+                  headers: FF
+                })) : oF({
+                  ok: !0,
+                  status: WF.status,
+                  statusText: WF.statusText,
+                  headers: {
+                    get: FF => WF.getResponseHeader(FF)
+                  },
+                  arrayBuffer: async () => await Promise.resolve(WF.response)
+                })
+              } else vF(new Error(`HTTP ${WF.status} loading '${WF.requestURL}': ${WF.statusText}`))
+          })), WF.open(pF, FF, jF.headers), WF.send(jF.body ?? null)
+        }))
+      }
+      get requestURL() {
+        return this._requestURL
+      }
+      get onprogress() {
+        return this._xhr.onprogress
+      }
+      set onprogress(FF) {
+        this._xhr.onprogress = FF
+      }
+      get readyState() {
+        return this._xhr.readyState
+      }
+      get status() {
+        return this._xhr.status
+      }
+      get statusText() {
+        return this._xhr.statusText
+      }
+      get response() {
+        return this._xhr.response
+      }
+      get responseURL() {
+        return this._xhr.responseURL
+      }
+      get responseText() {
+        return this._xhr.responseText
+      }
+      get responseType() {
+        return this._xhr.responseType
+      }
+      set responseType(FF) {
+        this._xhr.responseType = FF
+      }
+      get timeout() {
+        return this._xhr.timeout
+      }
+      set timeout(FF) {
+        this._xhr.timeout = FF
+      }
+      addEventListener(FF, jF, pF) {
+        this._xhr.addEventListener(FF, jF, pF)
+      }
+      removeEventListener(FF, jF, pF) {
+        this._xhr.removeEventListener(FF, jF, pF)
+      }
+      abort() {
+        this._xhr.abort()
+      }
+      send(FF) {
+        this._xhr.send(FF)
+      }
+      open(FF, jF, pF) {
+        const {
+          url: oF,
+          headers: vF
+        } = HF._CollectCustomizations(jF, pF);
+        this._requestURL = HF._CleanUrl(oF), this._xhr.open(FF, this._requestURL, !0);
+        for (const HF in vF) this._xhr.setRequestHeader(HF, vF[HF])
+      }
+      setRequestHeader(FF, jF) {
+        this._xhr.setRequestHeader(FF, jF)
+      }
+      getResponseHeader(FF) {
+        return this._xhr.getResponseHeader(FF)
+      }
+    }
+    HF.CustomRequestHeaders = {}, HF.CustomRequestModifiers = new Array, HF.SkipRequestModificationForBabylonCDN = !0
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

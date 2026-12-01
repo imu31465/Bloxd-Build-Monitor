@@ -1,55 +1,70 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  8e3: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      AdsenseForGamesSdkAdaptor: () => PC
+  8066: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      GameDistributionSdkAdaptor: () => vF
     });
-    var oC = lC(1532),
-      aC = lC(1290);
-    class PC extends oC.c {
-      constructor() {
-        super(), this.name = "adsense"
+    var HF = pF(1516),
+      oF = pF(1291);
+    class vF extends HF.c {
+      constructor(FF) {
+        super(), this.setOnEndCb = FF, this.name = "gamedistribution"
       }
       static async setup() {
-        return window.adsbygoogle = window.adsbygoogle || [], window.adBreak = window.adConfig = function(CC) {
-          window.adsbygoogle.push(CC)
-        }, window.adConfig({
-          preloadAdBreaks: "on",
-          sound: "on",
-          onReady: () => {
-            console.log("adsense for games ready")
+        let FF;
+        let jF;
+        return window.GD_OPTIONS = {
+          gameId: "b35b336d21654aa5a378480d13ed7225",
+          onEvent: pF => {
+            const HF = () => {
+              jF && (window.adCompleteSoResume(), jF = !1), FF && (FF(), FF = null)
+            };
+            switch (pF.name) {
+              case "SDK_GAME_START":
+                console.log("Gamedis SDK_GAME_START"), jF = !1, FF ? (FF(), FF = null, window.adCompleteSoResume()) : console.error("onEndCb is not defined during SDK_GAME_START for gamedis sdk. Probably means error happened before.");
+                break;
+              case "SDK_GAME_PAUSE":
+                console.log("Gamedis SDK_GAME_PAUSE"), window.adStartSoPause(null, {
+                  preventMovement: !0
+                }), jF = !0;
+                break;
+              case "SDK_ERROR":
+                console.error("Gamedis SDK_ERROR fired"), HF();
+                break;
+              case "SDK_GDPR_TRACKING":
+              case "SDK_GDPR_TARGETING":
+              default:
+                break;
+              case "AD_ERROR":
+                console.error("Gamedis AD_ERROR fired"), HF();
+                break;
+              case "AD_IS_ALREADY_RUNNING":
+                console.error("Gamedis AD_IS_ALREADY_RUNNING fired"), HF();
+                break;
+              case "DISPLAYAD_ERROR":
+                console.error("Gamedis DISPLAYAD_ERROR fired"), console.error(pF)
+            }
           }
-        }), await (0, aC.b)("https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js", {
-          "data-ad-client": "ca-pub-5991928098122027",
-          "data-ad-frequency-hint": "120s",
-          type: "text/javascript"
-        }), console.log("Loaded adsense for games"), new PC
+        }, await (0, oF.e)("https://html5.api.gamedistribution.com/main.min.js", {
+          id: "gamedistribution-jssdk"
+        }), new vF((jF => {
+          FF = jF
+        }))
       }
-      playVideoAd(CC, DC) {
-        console.log("playPreroll requested");
-        let lC = !1;
-        const oC = setTimeout((() => {
-          console.log("Calling onEnd from timeout - window.adBreak did not respond after 3 seconds"), lC = !0, CC()
-        }), 3e3);
-        window.adBreak({
-          type: "video_start" === DC ? "start" : "next",
-          name: DC,
-          beforeAd: () => {
-            console.log("beforeAd called"), clearTimeout(oC), window.adStartSoPause(null, {
-              preventMovement: !0
-            })
-          },
-          afterAd: () => {
-            console.log("afterAd called"), window.adCompleteSoResume()
-          },
-          adBreakDone: DC => {
-            console.log("adBreakDone called", DC), clearTimeout(oC), lC || (console.log("Haven't called onEnd yet, calling it from adBreakDone."), CC())
-          }
-        })
+      playVideoAd(FF, jF) {
+        this.setOnEndCb(FF), console.log("Requesting gamedis preroll"), window.gdsdk.showAd()
+      }
+      willRequestBanner() {
+        return void 0 !== window.gdsdk.AdType.Display
+      }
+      renderBanner(FF) {
+        console.log("Getting new gamedis banners"), this.willRequestBanner() ? (console.log("requesting gamedis banner into", document.getElementById(FF.divId)), console.log("Params to window.gdsdk.showAd", window.gdsdk.AdType.Display, FF.divId), window.gdsdk.showAd(window.gdsdk.AdType.Display, {
+          containerId: FF.divId
+        }).then((() => console.info("showAd(window.gdsdk.AdType.Display) resolved."))).catch((FF => console.info(FF)))) : console.error("window.gdsdk.AdType.Display is undefined")
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,19 +1,19 @@
 export const id = 687;
 export const ids = [687];
 export const modules = {
-  65200: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      postprocessVertexShaderWGSL: () => AC
+  65710: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      postprocessVertexShader: () => WF
     });
-    var oC = lC(42376);
-    const aC = "postprocessVertexShader",
-      PC = "attribute position: vec2<f32>;uniform scale: vec2<f32>;varying vUV: vec2<f32>;const madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\n@vertex\nfn main(input : VertexInputs)->FragmentInputs {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvertexOutputs.vUV=(vertexInputs.position*madd+madd)*uniforms.scale;vertexOutputs.position=vec4(vertexInputs.position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}\n";
-    oC.d.ShadersStoreWGSL[aC] || (oC.d.ShadersStoreWGSL[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
+    var HF = pF(42669);
+    const oF = "postprocessVertexShader",
+      vF = "attribute vec2 position;uniform vec2 scale;varying vec2 vUV;const vec2 madd=vec2(0.5,0.5);\n#define CUSTOM_VERTEX_DEFINITIONS\nvoid main(void) {\n#define CUSTOM_VERTEX_MAIN_BEGIN\nvUV=(position*madd+madd)*scale;gl_Position=vec4(position,0.0,1.0);\n#define CUSTOM_VERTEX_MAIN_END\n}";
+    HF.c.ShadersStore[oF] || (HF.c.ShadersStore[oF] = vF);
+    const WF = {
+      name: oF,
+      shader: vF
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

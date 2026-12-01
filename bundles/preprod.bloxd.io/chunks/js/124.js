@@ -1,803 +1,1996 @@
 export const id = 124;
 export const ids = [124];
 export const modules = {
-  6162: (CC, DC, lC) => {
-    function oC(CC) {
-      return oC = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(CC) {
-        return typeof CC
-      } : function(CC) {
-        return CC && "function" == typeof Symbol && CC.constructor === Symbol && CC !== Symbol.prototype ? "symbol" : typeof CC
-      }, oC(CC)
-    }
-    Object.defineProperty(DC, "__esModule", {
-      value: !0
-    }), DC.default = void 0;
-    var aC = cC(lC(1214)),
-      PC = function(CC, DC) {
-        if (!DC && CC && CC.__esModule) return CC;
-        if (null === CC || "object" !== oC(CC) && "function" !== typeof CC) return {
-          default: CC
-        };
-        var lC = bC(DC);
-        if (lC && lC.has(CC)) return lC.get(CC);
-        var aC = {},
-          PC = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var AC in CC)
-          if ("default" !== AC && Object.prototype.hasOwnProperty.call(CC, AC)) {
-            var KC = PC ? Object.getOwnPropertyDescriptor(CC, AC) : null;
-            KC && (KC.get || KC.set) ? Object.defineProperty(aC, AC, KC) : aC[AC] = CC[AC]
-          } aC.default = CC, lC && lC.set(CC, aC);
-        return aC
-      }(lC(81)),
-      AC = cC(lC(6128)),
-      KC = cC(lC(6164)),
-      LC = lC(6170),
-      vC = lC(1431);
+  6203: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => qF,
+      d: () => CF,
+      f: () => gF
+    });
+    pF(6207);
+    var HF = pF(1314),
+      oF = pF(1233),
+      vF = pF.n(oF),
+      WF = pF(1587),
+      tF = (pF(51), pF(5463)),
+      KF = pF(1550),
+      zF = pF(1429);
 
-    function bC(CC) {
-      if ("function" !== typeof WeakMap) return null;
-      var DC = new WeakMap,
-        lC = new WeakMap;
-      return (bC = function(CC) {
-        return CC ? lC : DC
-      })(CC)
+    function CF(FF) {
+      let {
+        children: jF,
+        label: pF,
+        className: oF,
+        circleInfoText: tF,
+        disabled: CF,
+        onLabelClick: qF
+      } = FF;
+      const {
+        t: gF
+      } = (0, HF.C)(), iF = (0, zF.jsxs)("div", {
+        className: vF()("Label", {
+          ClickableLabel: void 0 !== qF
+        }),
+        onClick: qF,
+        children: [gF(pF), tF && (0, zF.jsx)(KF.e, {
+          name: "circle-info"
+        })]
+      });
+      return (0, zF.jsxs)("div", {
+        className: vF()("LabeledInput", {
+          [oF]: oF,
+          DisabledLabelInput: CF
+        }),
+        children: [tF && (0, zF.jsx)(WF.f, {
+          tooltipInner: (0, zF.jsx)("div", {
+            className: "LabeledInputTooltip",
+            children: gF(tF)
+          }),
+          children: iF
+        }), !tF && iF, jF]
+      })
     }
 
-    function cC(CC) {
-      return CC && CC.__esModule ? CC : {
-        default: CC
-      }
-    }
-
-    function hC(CC, DC) {
-      var lC = "undefined" !== typeof Symbol && CC[Symbol.iterator] || CC["@@iterator"];
-      if (!lC) {
-        if (Array.isArray(CC) || (lC = function(CC, DC) {
-            if (!CC) return;
-            if ("string" === typeof CC) return kC(CC, DC);
-            var lC = Object.prototype.toString.call(CC).slice(8, -1);
-            "Object" === lC && CC.constructor && (lC = CC.constructor.name);
-            if ("Map" === lC || "Set" === lC) return Array.from(CC);
-            if ("Arguments" === lC || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(lC)) return kC(CC, DC)
-          }(CC)) || DC && CC && "number" === typeof CC.length) {
-          lC && (CC = lC);
-          var oC = 0,
-            aC = function() {};
-          return {
-            s: aC,
-            n: function() {
-              return oC >= CC.length ? {
-                done: !0
-              } : {
-                done: !1,
-                value: CC[oC++]
-              }
-            },
-            e: function(CC) {
-              throw CC
-            },
-            f: aC
-          }
-        }
-        throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
-      }
-      var PC, AC = !0,
-        KC = !1;
-      return {
-        s: function() {
-          lC = lC.call(CC)
+    function qF(FF) {
+      let {
+        checked: jF,
+        setChecked: pF,
+        disabled: HF = !1
+      } = FF;
+      return (0, zF.jsx)("div", {
+        className: "OtherInput ClickableOtherInput",
+        "data-pad-focusable": !0,
+        "aria-disabled": HF || void 0,
+        onClick: FF => {
+          HF || pF(!jF)
         },
-        n: function() {
-          var CC = lC.next();
-          return AC = CC.done, CC
-        },
-        e: function(CC) {
-          KC = !0, PC = CC
-        },
-        f: function() {
-          try {
-            AC || null == lC.return || lC.return()
-          } finally {
-            if (KC) throw PC
-          }
-        }
-      }
-    }
-
-    function kC(CC, DC) {
-      (null == DC || DC > CC.length) && (DC = CC.length);
-      for (var lC = 0, oC = new Array(DC); lC < DC; lC++) oC[lC] = CC[lC];
-      return oC
-    }
-
-    function QC(CC, DC) {
-      for (var lC = 0; lC < DC.length; lC++) {
-        var oC = DC[lC];
-        oC.enumerable = oC.enumerable || !1, oC.configurable = !0, "value" in oC && (oC.writable = !0), Object.defineProperty(CC, oC.key, oC)
-      }
-    }
-
-    function rC(CC, DC) {
-      return rC = Object.setPrototypeOf || function(CC, DC) {
-        return CC.__proto__ = DC, CC
-      }, rC(CC, DC)
-    }
-
-    function yC(CC) {
-      var DC = function() {
-        if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
-        if (Reflect.construct.sham) return !1;
-        if ("function" === typeof Proxy) return !0;
-        try {
-          return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-        } catch (CC) {
-          return !1
-        }
-      }();
-      return function() {
-        var lC, aC = XC(CC);
-        if (DC) {
-          var PC = XC(this).constructor;
-          lC = Reflect.construct(aC, arguments, PC)
-        } else lC = aC.apply(this, arguments);
-        return function(CC, DC) {
-          if (DC && ("object" === oC(DC) || "function" === typeof DC)) return DC;
-          if (void 0 !== DC) throw new TypeError("Derived constructors may only return object or undefined");
-          return iC(CC)
-        }(this, lC)
-      }
-    }
-
-    function iC(CC) {
-      if (void 0 === CC) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return CC
-    }
-
-    function XC(CC) {
-      return XC = Object.setPrototypeOf ? Object.getPrototypeOf : function(CC) {
-        return CC.__proto__ || Object.getPrototypeOf(CC)
-      }, XC(CC)
-    }
-
-    function RC(CC, DC, lC) {
-      return DC in CC ? Object.defineProperty(CC, DC, {
-        value: lC,
-        enumerable: !0,
-        configurable: !0,
-        writable: !0
-      }) : CC[DC] = lC, CC
-    }
-    var EC = {
-        orientation: {
-          horizontal: {
-            dimension: "width",
-            direction: "left",
-            reverseDirection: "right",
-            coordinate: "x"
+        children: (0, zF.jsx)(tF.e, {
+          checked: jF,
+          onChange: FF => {
+            pF(FF.target.checked)
           },
-          vertical: {
-            dimension: "height",
-            direction: "top",
-            reverseDirection: "bottom",
-            coordinate: "y"
-          }
-        }
-      },
-      xC = function(CC) {
-        ! function(CC, DC) {
-          if ("function" !== typeof DC && null !== DC) throw new TypeError("Super expression must either be null or a function");
-          Object.defineProperty(CC, "prototype", {
-            value: Object.create(DC && DC.prototype, {
-              constructor: {
-                value: CC,
-                writable: !0,
-                configurable: !0
-              }
-            }),
-            writable: !1
-          }), DC && rC(CC, DC)
-        }(AC, CC);
-        var DC, lC, oC, PC = yC(AC);
-
-        function AC(CC, DC) {
-          var lC;
-          return function(CC, DC) {
-            if (!(CC instanceof DC)) throw new TypeError("Cannot call a class as a function")
-          }(this, AC), RC(iC(lC = PC.call(this, CC, DC)), "handleFormat", (function(CC) {
-            var DC = lC.props.format;
-            return DC ? DC(CC) : CC
-          })), RC(iC(lC), "handleUpdate", (function() {
-            if (lC.slider) {
-              var CC = lC.props.orientation,
-                DC = (0, LC.capitalize)(EC.orientation[CC].dimension),
-                oC = lC.slider["offset".concat(DC)],
-                aC = lC.handle["offset".concat(DC)];
-              lC.setState({
-                limit: oC - aC,
-                grab: aC / 2
-              })
-            }
-          })), RC(iC(lC), "handleStart", (function(CC) {
-            var DC = lC.props.onChangeStart;
-            document.addEventListener("mousemove", lC.handleDrag), document.addEventListener("mouseup", lC.handleEnd), lC.setState({
-              active: !0
-            }, (function() {
-              DC && DC(CC)
-            }))
-          })), RC(iC(lC), "handleDrag", (function(CC) {
-            CC.stopPropagation();
-            var DC = lC.props.onChange,
-              oC = CC.target,
-              aC = oC.className,
-              PC = oC.classList,
-              AC = oC.dataset;
-            if (DC && "rangeslider__labels" !== aC) {
-              var KC = lC.position(CC);
-              PC && PC.contains("rangeslider__label-item") && AC.value && (KC = parseFloat(AC.value)), DC && DC(KC, CC)
-            }
-          })), RC(iC(lC), "handleEnd", (function(CC) {
-            var DC = lC.props.onChangeComplete;
-            lC.setState({
-              active: !1
-            }, (function() {
-              DC && DC(CC)
-            })), document.removeEventListener("mousemove", lC.handleDrag), document.removeEventListener("mouseup", lC.handleEnd)
-          })), RC(iC(lC), "handleKeyDown", (function(CC) {
-            CC.preventDefault();
-            var DC, oC = CC.keyCode,
-              aC = lC.props,
-              PC = aC.value,
-              AC = aC.min,
-              KC = aC.max,
-              LC = aC.step,
-              vC = aC.onChange;
-            switch (oC) {
-              case 38:
-              case 39:
-                DC = PC + LC > KC ? KC : PC + LC, vC && vC(DC, CC);
-                break;
-              case 37:
-              case 40:
-                DC = PC - LC < AC ? AC : PC - LC, vC && vC(DC, CC)
-            }
-          })), RC(iC(lC), "getPositionFromValue", (function(CC) {
-            var DC = lC.state.limit,
-              oC = lC.props,
-              aC = oC.min,
-              PC = (CC - aC) / (oC.max - aC);
-            return Math.round(PC * DC)
-          })), RC(iC(lC), "getValueFromPosition", (function(CC) {
-            var DC = lC.state.limit,
-              oC = lC.props,
-              aC = oC.orientation,
-              PC = oC.min,
-              AC = oC.max,
-              KC = oC.step,
-              vC = (0, LC.clamp)(CC, 0, DC) / (DC || 1),
-              bC = KC * Math.round(vC * (AC - PC) / KC),
-              cC = "horizontal" === aC ? bC + PC : AC - bC;
-            return (0, LC.clamp)(cC, PC, AC)
-          })), RC(iC(lC), "position", (function(CC) {
-            var DC = lC.state.grab,
-              oC = lC.props,
-              aC = oC.orientation,
-              PC = oC.reverse,
-              AC = lC.slider,
-              KC = EC.orientation[aC].coordinate,
-              vC = PC ? EC.orientation[aC].reverseDirection : EC.orientation[aC].direction,
-              bC = "client".concat((0, LC.capitalize)(KC)),
-              cC = CC.touches ? CC.touches[0][bC] : CC[bC],
-              hC = AC.getBoundingClientRect()[vC],
-              kC = PC ? hC - cC - DC : cC - hC - DC;
-            return lC.getValueFromPosition(kC)
-          })), RC(iC(lC), "coordinates", (function(CC) {
-            var DC = lC.state,
-              oC = DC.limit,
-              aC = DC.grab,
-              PC = lC.props.orientation,
-              AC = lC.getValueFromPosition(CC),
-              KC = lC.getPositionFromValue(AC),
-              LC = "horizontal" === PC ? KC + aC : KC;
-            return {
-              fill: "horizontal" === PC ? LC : oC - LC,
-              handle: LC,
-              label: LC
-            }
-          })), RC(iC(lC), "renderLabels", (function(CC) {
-            return (0, vC.jsx)("ul", {
-              ref: function(CC) {
-                lC.labels = CC
-              },
-              className: (0, aC.default)("rangeslider__labels"),
-              children: CC
-            })
-          })), lC.state = {
-            active: !1,
-            limit: 0,
-            grab: 0
-          }, lC
-        }
-        return DC = AC, (lC = [{
-          key: "componentDidMount",
-          value: function() {
-            this.handleUpdate(), new KC.default(this.handleUpdate).observe(this.slider)
-          }
-        }, {
-          key: "render",
-          value: function() {
-            var CC = this,
-              DC = this.props,
-              lC = DC.value,
-              oC = DC.orientation,
-              PC = DC.className,
-              AC = DC.tooltip,
-              KC = DC.reverse,
-              LC = DC.labels,
-              bC = DC.min,
-              cC = DC.max,
-              kC = DC.handleLabel,
-              QC = this.state.active,
-              rC = EC.orientation[oC].dimension,
-              yC = KC ? EC.orientation[oC].reverseDirection : EC.orientation[oC].direction,
-              iC = this.getPositionFromValue(lC),
-              XC = this.coordinates(iC),
-              xC = RC({}, rC, "".concat(XC.fill, "px")),
-              nC = RC({}, yC, "".concat(XC.handle, "px")),
-              wC = AC && QC,
-              uC = [],
-              jC = Object.keys(LC);
-            if (jC.length > 0) {
-              var SC, BC = hC(jC = jC.sort((function(CC, DC) {
-                return KC ? CC - DC : DC - CC
-              })));
-              try {
-                for (BC.s(); !(SC = BC.n()).done;) {
-                  var sC = SC.value,
-                    ZC = this.getPositionFromValue(sC),
-                    UC = this.coordinates(ZC),
-                    TC = RC({}, yC, "".concat(UC.label, "px"));
-                  uC.push((0, vC.jsx)("li", {
-                    className: (0, aC.default)("rangeslider__label-item"),
-                    "data-value": sC,
-                    onMouseDown: this.handleDrag,
-                    onTouchStart: this.handleStart,
-                    onTouchEnd: this.handleEnd,
-                    style: TC,
-                    children: this.props.labels[sC]
-                  }, sC))
-                }
-              } catch (dC) {
-                BC.e(dC)
-              } finally {
-                BC.f()
-              }
-            }
-            return (0, vC.jsxs)("div", {
-              ref: function(DC) {
-                CC.slider = DC
-              },
-              className: (0, aC.default)("rangeslider", "rangeslider-".concat(oC), {
-                "rangeslider-reverse": KC
-              }, PC),
-              onMouseDown: this.handleDrag,
-              onMouseUp: this.handleEnd,
-              onTouchStart: this.handleStart,
-              onTouchEnd: this.handleEnd,
-              "aria-valuemin": bC,
-              "aria-valuemax": cC,
-              "aria-valuenow": lC,
-              "aria-orientation": oC,
-              children: [(0, vC.jsx)("div", {
-                className: "rangeslider__fill",
-                style: xC
-              }), (0, vC.jsxs)("div", {
-                ref: function(DC) {
-                  CC.handle = DC
-                },
-                className: "rangeslider__handle",
-                onMouseDown: this.handleStart,
-                onTouchMove: this.handleDrag,
-                onTouchEnd: this.handleEnd,
-                onKeyDown: this.handleKeyDown,
-                style: nC,
-                tabIndex: 0,
-                children: [wC && (0, vC.jsx)("div", {
-                  ref: function(DC) {
-                    CC.tooltip = DC
-                  },
-                  className: "rangeslider__handle-tooltip",
-                  children: (0, vC.jsx)("span", {
-                    children: this.handleFormat(lC)
-                  })
-                }), (0, vC.jsx)("div", {
-                  className: "rangeslider__handle-label",
-                  children: kC
-                })]
-              }), LC && this.renderLabels(uC)]
-            })
-          }
-        }]) && QC(DC.prototype, lC), oC && QC(DC, oC), Object.defineProperty(DC, "prototype", {
-          writable: !1
-        }), AC
-      }(PC.Component);
-    RC(xC, "propTypes", {
-      min: AC.default.number,
-      max: AC.default.number,
-      step: AC.default.number,
-      value: AC.default.number,
-      orientation: AC.default.string,
-      tooltip: AC.default.bool,
-      reverse: AC.default.bool,
-      labels: AC.default.object,
-      handleLabel: AC.default.string,
-      format: AC.default.func,
-      onChangeStart: AC.default.func,
-      onChange: AC.default.func,
-      onChangeComplete: AC.default.func
-    }), RC(xC, "defaultProps", {
-      min: 0,
-      max: 100,
-      step: 1,
-      value: 0,
-      orientation: "horizontal",
-      tooltip: !0,
-      reverse: !1,
-      labels: {},
-      handleLabel: ""
-    });
-    var nC = xC;
-    DC.default = nC
-  },
-  6160: (CC, DC, lC) => {
-    var oC;
-    DC.b = void 0;
-    var aC = ((oC = lC(6162)) && oC.__esModule ? oC : {
-      default: oC
-    }).default;
-    DC.b = aC
-  },
-  6170: (CC, DC) => {
-    Object.defineProperty(DC, "__esModule", {
-      value: !0
-    }), DC.capitalize = function(CC) {
-      return CC.charAt(0).toUpperCase() + CC.substr(1)
-    }, DC.clamp = function(CC, DC, lC) {
-      return Math.min(Math.max(CC, DC), lC)
-    }
-  },
-  6131: (CC, DC, lC) => {
-    var oC = lC(6135);
-
-    function aC() {}
-
-    function PC() {}
-    PC.resetWarningCache = aC, CC.exports = function() {
-      function CC(CC, DC, lC, aC, PC, AC) {
-        if (AC !== oC) {
-          var KC = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw KC.name = "Invariant Violation", KC
-        }
-      }
-
-      function DC() {
-        return CC
-      }
-      CC.isRequired = CC;
-      var lC = {
-        array: CC,
-        bigint: CC,
-        bool: CC,
-        func: CC,
-        number: CC,
-        object: CC,
-        string: CC,
-        symbol: CC,
-        any: CC,
-        arrayOf: DC,
-        element: CC,
-        elementType: CC,
-        instanceOf: DC,
-        node: CC,
-        objectOf: DC,
-        oneOf: DC,
-        oneOfType: DC,
-        shape: DC,
-        exact: DC,
-        checkPropTypes: PC,
-        resetWarningCache: aC
-      };
-      return lC.PropTypes = lC, lC
-    }
-  },
-  6128: (CC, DC, lC) => {
-    CC.exports = lC(6131)()
-  },
-  6135: CC => {
-    CC.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
-  },
-  6164: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      default: () => uC
-    });
-    var oC = function() {
-        if ("undefined" !== typeof Map) return Map;
-
-        function CC(CC, DC) {
-          var lC = -1;
-          return CC.some((function(CC, oC) {
-            return CC[0] === DC && (lC = oC, !0)
-          })), lC
-        }
-        return function() {
-          function DC() {
-            this.__entries__ = []
-          }
-          return Object.defineProperty(DC.prototype, "size", {
-            get: function() {
-              return this.__entries__.length
-            },
-            enumerable: !0,
-            configurable: !0
-          }), DC.prototype.get = function(DC) {
-            var lC = CC(this.__entries__, DC),
-              oC = this.__entries__[lC];
-            return oC && oC[1]
-          }, DC.prototype.set = function(DC, lC) {
-            var oC = CC(this.__entries__, DC);
-            ~oC ? this.__entries__[oC][1] = lC : this.__entries__.push([DC, lC])
-          }, DC.prototype.delete = function(DC) {
-            var lC = this.__entries__,
-              oC = CC(lC, DC);
-            ~oC && lC.splice(oC, 1)
-          }, DC.prototype.has = function(DC) {
-            return !!~CC(this.__entries__, DC)
-          }, DC.prototype.clear = function() {
-            this.__entries__.splice(0)
-          }, DC.prototype.forEach = function(CC, DC) {
-            void 0 === DC && (DC = null);
-            for (var lC = 0, oC = this.__entries__; lC < oC.length; lC++) {
-              var aC = oC[lC];
-              CC.call(DC, aC[1], aC[0])
-            }
-          }, DC
-        }()
-      }(),
-      aC = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      PC = "undefined" !== typeof lC.g && lC.g.Math === Math ? lC.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      AC = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(PC) : function(CC) {
-        return setTimeout((function() {
-          return CC(Date.now())
-        }), 1e3 / 60)
-      };
-    var KC = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      LC = "undefined" !== typeof MutationObserver,
-      vC = function() {
-        function CC() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(CC, DC) {
-            var lC = !1,
-              oC = !1,
-              aC = 0;
-
-            function PC() {
-              lC && (lC = !1, CC()), oC && LC()
-            }
-
-            function KC() {
-              AC(PC)
-            }
-
-            function LC() {
-              var CC = Date.now();
-              if (lC) {
-                if (CC - aC < 2) return;
-                oC = !0
-              } else lC = !0, oC = !1, setTimeout(KC, DC);
-              aC = CC
-            }
-            return LC
-          }(this.refresh.bind(this), 20)
-        }
-        return CC.prototype.addObserver = function(CC) {
-          ~this.observers_.indexOf(CC) || this.observers_.push(CC), this.connected_ || this.connect_()
-        }, CC.prototype.removeObserver = function(CC) {
-          var DC = this.observers_,
-            lC = DC.indexOf(CC);
-          ~lC && DC.splice(lC, 1), !DC.length && this.connected_ && this.disconnect_()
-        }, CC.prototype.refresh = function() {
-          this.updateObservers_() && this.refresh()
-        }, CC.prototype.updateObservers_ = function() {
-          var CC = this.observers_.filter((function(CC) {
-            return CC.gatherActive(), CC.hasActive()
-          }));
-          return CC.forEach((function(CC) {
-            return CC.broadcastActive()
-          })), CC.length > 0
-        }, CC.prototype.connect_ = function() {
-          aC && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), LC ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
-            attributes: !0,
-            childList: !0,
-            characterData: !0,
-            subtree: !0
-          })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, CC.prototype.disconnect_ = function() {
-          aC && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, CC.prototype.onTransitionEnd_ = function(CC) {
-          var DC = CC.propertyName,
-            lC = void 0 === DC ? "" : DC;
-          KC.some((function(CC) {
-            return !!~lC.indexOf(CC)
-          })) && this.refresh()
-        }, CC.getInstance = function() {
-          return this.instance_ || (this.instance_ = new CC), this.instance_
-        }, CC.instance_ = null, CC
-      }(),
-      bC = function(CC, DC) {
-        for (var lC = 0, oC = Object.keys(DC); lC < oC.length; lC++) {
-          var aC = oC[lC];
-          Object.defineProperty(CC, aC, {
-            value: DC[aC],
-            enumerable: !1,
-            writable: !1,
-            configurable: !0
-          })
-        }
-        return CC
-      },
-      cC = function(CC) {
-        return CC && CC.ownerDocument && CC.ownerDocument.defaultView || PC
-      },
-      hC = XC(0, 0, 0, 0);
-
-    function kC(CC) {
-      return parseFloat(CC) || 0
-    }
-
-    function QC(CC) {
-      for (var DC = [], lC = 1; lC < arguments.length; lC++) DC[lC - 1] = arguments[lC];
-      return DC.reduce((function(DC, lC) {
-        return DC + kC(CC["border-" + lC + "-width"])
-      }), 0)
-    }
-
-    function rC(CC) {
-      var DC = CC.clientWidth,
-        lC = CC.clientHeight;
-      if (!DC && !lC) return hC;
-      var oC = cC(CC).getComputedStyle(CC),
-        aC = function(CC) {
-          for (var DC = {}, lC = 0, oC = ["top", "right", "bottom", "left"]; lC < oC.length; lC++) {
-            var aC = oC[lC],
-              PC = CC["padding-" + aC];
-            DC[aC] = kC(PC)
-          }
-          return DC
-        }(oC),
-        PC = aC.left + aC.right,
-        AC = aC.top + aC.bottom,
-        KC = kC(oC.width),
-        LC = kC(oC.height);
-      if ("border-box" === oC.boxSizing && (Math.round(KC + PC) !== DC && (KC -= QC(oC, "left", "right") + PC), Math.round(LC + AC) !== lC && (LC -= QC(oC, "top", "bottom") + AC)), ! function(CC) {
-          return CC === cC(CC).document.documentElement
-        }(CC)) {
-        var vC = Math.round(KC + PC) - DC,
-          bC = Math.round(LC + AC) - lC;
-        1 !== Math.abs(vC) && (KC -= vC), 1 !== Math.abs(bC) && (LC -= bC)
-      }
-      return XC(aC.left, aC.top, KC, LC)
-    }
-    var yC = "undefined" !== typeof SVGGraphicsElement ? function(CC) {
-      return CC instanceof cC(CC).SVGGraphicsElement
-    } : function(CC) {
-      return CC instanceof cC(CC).SVGElement && "function" === typeof CC.getBBox
-    };
-
-    function iC(CC) {
-      return aC ? yC(CC) ? function(CC) {
-        var DC = CC.getBBox();
-        return XC(0, 0, DC.width, DC.height)
-      }(CC) : rC(CC) : hC
-    }
-
-    function XC(CC, DC, lC, oC) {
-      return {
-        x: CC,
-        y: DC,
-        width: lC,
-        height: oC
-      }
-    }
-    var RC = function() {
-        function CC(CC) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = XC(0, 0, 0, 0), this.target = CC
-        }
-        return CC.prototype.isActive = function() {
-          var CC = iC(this.target);
-          return this.contentRect_ = CC, CC.width !== this.broadcastWidth || CC.height !== this.broadcastHeight
-        }, CC.prototype.broadcastRect = function() {
-          var CC = this.contentRect_;
-          return this.broadcastWidth = CC.width, this.broadcastHeight = CC.height, CC
-        }, CC
-      }(),
-      EC = function(CC, DC) {
-        var lC = function(CC) {
-          var DC = CC.x,
-            lC = CC.y,
-            oC = CC.width,
-            aC = CC.height,
-            PC = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-            AC = Object.create(PC.prototype);
-          return bC(AC, {
-            x: DC,
-            y: lC,
-            width: oC,
-            height: aC,
-            top: lC,
-            right: DC + oC,
-            bottom: aC + lC,
-            left: DC
-          }), AC
-        }(DC);
-        bC(this, {
-          target: CC,
-          contentRect: lC
+          disabled: HF
         })
+      })
+    }
+
+    function gF(FF) {
+      let {
+        checked: jF,
+        setChecked: pF,
+        disabled: HF
+      } = FF;
+      return (0, zF.jsx)("div", {
+        className: vF()("SwitchContainer", {
+          SwitchContainerDisabled: HF
+        }),
+        onClick: () => {
+          HF || pF(!jF)
+        },
+        children: (0, zF.jsx)(tF.e, {
+          className: "SwitchCheckbox",
+          checked: jF,
+          onChange: FF => {
+            pF(FF.target.checked)
+          },
+          disabled: !!HF
+        })
+      })
+    }
+  },
+  6209: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => zF
+    });
+    var HF = pF(1233),
+      oF = pF.n(HF),
+      vF = pF(5785),
+      WF = pF(1314),
+      tF = pF(1429);
+    const KF = [...vF.i, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+
+    function zF(FF) {
+      const {
+        disabled: jF,
+        hideWrapper: pF
+      } = FF, {
+        t: HF
+      } = (0, WF.C)(), zF = FF.advancedMode ? KF.map((jF => [jF, FF.callbacks[jF]])) : vF.i.map((jF => [jF, FF.callbacks[jF]])), qF = (0, tF.jsx)("div", {
+        className: oF()("PluginsGrid", {
+          SectionBody: !pF
+        }),
+        children: zF.map((FF => {
+          let [pF, HF] = FF;
+          return (0, tF.jsx)(CF, {
+            plugin: pF,
+            callbacks: HF,
+            disabled: jF
+          }, pF)
+        }))
+      });
+      return pF ? qF : (0, tF.jsxs)("div", {
+        className: "BloxdForm",
+        children: [(0, tF.jsx)("div", {
+          className: "SectionTitle",
+          children: HF("worldBuilder:pluginsSection")
+        }), qF]
+      })
+    }
+
+    function CF(FF) {
+      let {
+        plugin: jF,
+        callbacks: {
+          isEnabled: pF,
+          gR: HF
+        },
+        disabled: vF
+      } = FF;
+      const {
+        t: KF
+      } = (0, WF.C)(), zF = pF();
+      return (0, tF.jsxs)("div", {
+        className: oF()("PluginCard", {
+          PluginCardEnabled: zF,
+          PluginCardDisabledForm: vF
+        }),
+        "data-pad-focusable": !0,
+        "aria-disabled": vF || void 0,
+        onClick: () => {
+          vF || HF(!zF)
+        },
+        children: [(0, tF.jsx)("div", {
+          className: "PluginCardIcon",
+          children: (0, tF.jsx)("img", {
+            src: `/textures/games/classic/customGames/${jF}.png`,
+            alt: jF
+          })
+        }), (0, tF.jsxs)("div", {
+          className: "PluginCardBody",
+          children: [(0, tF.jsx)("div", {
+            className: "PluginCardTitle",
+            children: KF(qF[jF])
+          }), (0, tF.jsx)("div", {
+            className: "PluginCardDescription",
+            children: KF(gF[jF])
+          })]
+        }), (0, tF.jsx)("span", {
+          className: "PluginCardToggleLabel",
+          children: KF(zF ? "general:on" : "general:off")
+        })]
+      })
+    }
+    const qF = {
+        fallDamage: "classic:enableFallDamage",
+        tpRequests: "classic:enableTpRequests",
+        spawnProtection: "classic:enableSpawnProtection",
+        spawnReset: "classic:enableSpawnReset",
+        smpMarketplace: "classic:enableSmpMarketplace",
+        survivalGuns: "classic:enableSurvivalGuns",
+        dayNight: "classic:enableDayNight"
       },
-      xC = function() {
-        function CC(CC, DC, lC) {
-          if (this.activeObservations_ = [], this.observations_ = new oC, "function" !== typeof CC) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = CC, this.controller_ = DC, this.callbackCtx_ = lC
-        }
-        return CC.prototype.observe = function(CC) {
-          if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-          if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(CC instanceof cC(CC).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var DC = this.observations_;
-            DC.has(CC) || (DC.set(CC, new RC(CC)), this.controller_.addObserver(this), this.controller_.refresh())
-          }
-        }, CC.prototype.unobserve = function(CC) {
-          if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-          if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(CC instanceof cC(CC).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var DC = this.observations_;
-            DC.has(CC) && (DC.delete(CC), DC.size || this.controller_.removeObserver(this))
-          }
-        }, CC.prototype.disconnect = function() {
-          this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, CC.prototype.gatherActive = function() {
-          var CC = this;
-          this.clearActive(), this.observations_.forEach((function(DC) {
-            DC.isActive() && CC.activeObservations_.push(DC)
-          }))
-        }, CC.prototype.broadcastActive = function() {
-          if (this.hasActive()) {
-            var CC = this.callbackCtx_,
-              DC = this.activeObservations_.map((function(CC) {
-                return new EC(CC.target, CC.broadcastRect())
-              }));
-            this.callback_.call(CC, DC, CC), this.clearActive()
-          }
-        }, CC.prototype.clearActive = function() {
-          this.activeObservations_.splice(0)
-        }, CC.prototype.hasActive = function() {
-          return this.activeObservations_.length > 0
-        }, CC
-      }(),
-      nC = "undefined" !== typeof WeakMap ? new WeakMap : new oC,
-      wC = function CC(DC) {
-        if (!(this instanceof CC)) throw new TypeError("Cannot call a class as a function.");
-        if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var lC = vC.getInstance(),
-          oC = new xC(DC, lC, this);
-        nC.set(this, oC)
-      };
-    ["observe", "unobserve", "disconnect"].forEach((function(CC) {
-      wC.prototype[CC] = function() {
-        var DC;
-        return (DC = nC.get(this))[CC].apply(DC, arguments)
+      gF = {
+        fallDamage: "classic:enableFallDamageDescription",
+        tpRequests: "classic:enableTpRequestsDescription",
+        spawnProtection: "classic:enableSpawnProtectionDescription",
+        spawnReset: "classic:enableSpawnResetDescription",
+        smpMarketplace: "classic:enableSmpMarketplaceDescription",
+        survivalGuns: "classic:enableSurvivalGunsDescription",
+        dayNight: "classic:enableDayNightDescription"
       }
-    }));
-    const uC = "undefined" !== typeof PC.ResizeObserver ? PC.ResizeObserver : wC
-  }
+  },
+  6229: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => zF
+    });
+    var HF = pF(1233),
+      oF = pF.n(HF),
+      vF = pF(1314),
+      WF = pF(1550),
+      tF = pF(1429);
+
+    function KF(FF) {
+      let {
+        textKey: jF,
+        allowed: pF
+      } = FF;
+      const {
+        t: HF
+      } = (0, vF.C)();
+      return (0, tF.jsxs)("li", {
+        className: oF()("PolicyListItem", pF ? "Allowed" : "NotAllowed"),
+        children: [(0, tF.jsx)(WF.e, {
+          name: pF ? "check" : "x"
+        }), (0, tF.jsx)("span", {
+          children: HF(jF)
+        })]
+      })
+    }
+
+    function zF(FF) {
+      let {
+        allowed: jF,
+        notAllowed: pF
+      } = FF;
+      return (0, tF.jsxs)("ul", {
+        className: "PolicyList",
+        children: [jF.map((FF => (0, tF.jsx)(KF, {
+          textKey: FF,
+          allowed: !0
+        }, FF))), pF.map((FF => (0, tF.jsx)(KF, {
+          textKey: FF,
+          allowed: !1
+        }, FF)))]
+      })
+    }
+  },
+  6221: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => DF,
+      g: () => hF
+    });
+    var HF = pF(51),
+      oF = pF(1233),
+      vF = pF.n(oF),
+      WF = pF(68),
+      tF = pF(3128),
+      KF = pF(1314),
+      zF = pF(6203),
+      CF = pF(1550),
+      qF = pF(1579),
+      gF = pF(1665),
+      iF = pF(5738),
+      lF = pF(6229),
+      sF = pF(1429);
+
+    function ZF(FF) {
+      return (0, WF.createPortal)((0, sF.jsx)(qF.b, {
+        ...FF
+      }), document.body)
+    }
+    const yF = tF.B.map((FF => `worldBuilder:publishingPolicy_${FF}`)),
+      JF = Object.keys(tF.C).map((FF => `worldBuilder:publishingPolicy_${FF}`));
+
+    function RF(FF) {
+      let {
+        onScrolledToEnd: jF
+      } = FF;
+      const pF = (0, HF.useRef)(null),
+        {
+          after: oF
+        } = (0, iF.d)(pF, "y");
+      return (0, HF.useEffect)((() => {
+        oF || null === jF || void 0 === jF || jF()
+      }), [oF, jF]), (0, sF.jsx)("div", {
+        ref: pF,
+        className: vF()("PublishingPolicyRows", {
+          PublishingPolicyRowsMoreBelow: oF
+        }),
+        tabIndex: 0,
+        "data-pad-focusable": !0,
+        children: (0, sF.jsx)(lF.d, {
+          allowed: yF,
+          notAllowed: JF
+        })
+      })
+    }
+
+    function DF(FF) {
+      let {
+        onAnswer: jF
+      } = FF;
+      const [pF, oF] = (0, HF.useState)(!1), [vF, WF] = (0, HF.useState)(!1), tF = (0, HF.useCallback)((() => {
+        WF(!0)
+      }), []);
+      return (0, sF.jsx)(ZF, {
+        close: () => {
+          jF(!1)
+        },
+        disableExitButton: !0,
+        body: (0, sF.jsxs)(qF.f, {
+          className: "PublishingPolicyPopup",
+          title: "worldBuilder:publishingPolicy",
+          padStartsOn: "content",
+          confirm: {
+            text: "worldBuilder:publishAsGame",
+            disabled: !pF,
+            onClick: () => {
+              jF(!0)
+            }
+          },
+          cancel: {
+            text: "general:cancel",
+            onClick: () => {
+              jF(!1)
+            }
+          },
+          children: [(0, sF.jsx)(RF, {
+            onScrolledToEnd: tF
+          }), (0, sF.jsx)(zF.d, {
+            className: "PublishingPolicyAgree",
+            label: vF ? "worldBuilder:agreeToPublishingPolicy" : "worldBuilder:scrollToAgreeToPublishingPolicy",
+            disabled: !vF,
+            onLabelClick: () => {
+              oF(!pF)
+            },
+            children: (0, sF.jsx)(zF.c, {
+              checked: pF,
+              setChecked: oF,
+              disabled: !vF
+            })
+          })]
+        })
+      })
+    }
+
+    function hF() {
+      const {
+        t: FF
+      } = (0, KF.C)(), [jF, pF] = (0, HF.useState)(!1);
+      return (0, sF.jsxs)(sF.Fragment, {
+        children: [(0, sF.jsxs)(gF.O, {
+          className: "PublishingPolicyLink",
+          onClick: () => {
+            pF(!0)
+          },
+          children: [(0, sF.jsx)(CF.e, {
+            name: "shield-halved"
+          }), " ", FF("worldBuilder:publishingPolicy")]
+        }), jF && (0, sF.jsx)(ZF, {
+          close: () => {
+            pF(!1)
+          },
+          body: (0, sF.jsx)(qF.f, {
+            className: "PublishingPolicyPopup",
+            title: "worldBuilder:publishingPolicy",
+            children: (0, sF.jsx)(RF, {})
+          })
+        })]
+      })
+    }
+  },
+  6197: (FF, jF, pF) => {
+    pF.d(jF, {
+      f: () => qj,
+      b: () => Cj,
+      d: () => zj,
+      h: () => gj
+    });
+    var HF = pF(51),
+      oF = pF(1571),
+      vF = pF(1665),
+      WF = pF(1920),
+      tF = pF(1314),
+      KF = pF(1545),
+      zF = pF(1587),
+      CF = pF(1550),
+      qF = pF(1348),
+      gF = pF(1233),
+      iF = pF.n(gF),
+      lF = pF(344),
+      sF = pF(5785),
+      ZF = pF(1371),
+      yF = pF(6203),
+      JF = pF(4638),
+      RF = pF(6209),
+      DF = pF(1429);
+
+    function hF(FF) {
+      let {
+        icon: jF,
+        title: pF,
+        disabled: HF,
+        children: oF
+      } = FF;
+      return (0, DF.jsxs)("div", {
+        className: iF()("ManageCard", {
+          ManageCardDisabled: HF
+        }),
+        children: [(0, DF.jsxs)("div", {
+          className: "ManageCardHead",
+          children: [(0, DF.jsx)("div", {
+            className: "ManageCardIcon",
+            children: (0, DF.jsx)(CF.e, {
+              name: jF
+            })
+          }), (0, DF.jsx)("div", {
+            children: (0, DF.jsx)("h2", {
+              className: "ManageCardTitle",
+              children: pF
+            })
+          })]
+        }), (0, DF.jsxs)("div", {
+          className: "ManageCardBody",
+          children: [oF, HF && (0, DF.jsx)("div", {
+            className: "ManageCardDisabledOverlay"
+          })]
+        })]
+      })
+    }
+
+    function bF(FF) {
+      let {
+        label: jF,
+        caption: pF,
+        children: HF
+      } = FF;
+      return (0, DF.jsxs)("div", {
+        className: "ManageStackedField",
+        children: [(0, DF.jsx)("div", {
+          className: "ManageStackedFieldLabel",
+          children: jF
+        }), HF, pF && (0, DF.jsx)("div", {
+          className: "ManageStackedFieldCaption",
+          children: pF
+        })]
+      })
+    }
+
+    function OF(FF) {
+      let {
+        label: jF,
+        caption: pF,
+        disabled: HF,
+        children: oF
+      } = FF;
+      return (0, DF.jsxs)("div", {
+        className: iF()("ManageField", {
+          ManageFieldDisabled: HF
+        }),
+        children: [(0, DF.jsxs)("div", {
+          className: "ManageFieldText",
+          children: [(0, DF.jsx)("div", {
+            className: "ManageFieldLabel",
+            children: jF
+          }), (0, DF.jsx)("div", {
+            className: "ManageFieldCaption",
+            children: pF
+          })]
+        }), (0, DF.jsx)("div", {
+          className: "ManageFieldControl",
+          children: oF
+        })]
+      })
+    }
+
+    function YF(FF) {
+      var jF, pF;
+      let {
+        schematicData: HF,
+        updateSchematicData: oF,
+        publishFormEnabled: vF,
+        formEnabled: WF
+      } = FF;
+      const {
+        t: KF
+      } = (0, tF.C)(), zF = !vF, CF = {
+        tpRequests: {
+          isEnabled: () => !HF.disableTpRequests,
+          gR: FF => oF("disableTpRequests", !FF)
+        },
+        spawnProtection: {
+          isEnabled: () => !HF.disableSpawnProtection,
+          gR: FF => oF("disableSpawnProtection", !FF)
+        },
+        spawnReset: {
+          isEnabled: () => !!HF.enableSpawnReset,
+          gR: FF => oF("enableSpawnReset", FF)
+        },
+        smpMarketplace: {
+          isEnabled: () => !!HF.enableSmpMarketplace,
+          gR: FF => oF("enableSmpMarketplace", FF)
+        },
+        survivalGuns: {
+          isEnabled: () => !!HF.enableSurvivalGuns,
+          gR: FF => oF("enableSurvivalGuns", FF)
+        },
+        fallDamage: {
+          isEnabled: () => !HF.disableFallDamage,
+          gR: FF => oF("disableFallDamage", !FF)
+        },
+        dayNight: {
+          isEnabled: () => !!HF.enableDayNight,
+          gR: FF => oF("enableDayNight", FF)
+        }
+      };
+      return (0, DF.jsxs)(DF.Fragment, {
+        children: [!1 === HF.schematicContainsSpawnBlock && (0, DF.jsx)("div", {
+          className: "ManageWarningBanner",
+          children: KF("worldBuilder:mustContainSpawnBlock")
+        }), (0, DF.jsxs)("div", {
+          className: "ManageSettingsGrid",
+          children: [(0, DF.jsxs)(hF, {
+            icon: "globe",
+            title: KF("worldBuilder:worldRulesSection"),
+            disabled: !WF,
+            children: [(0, DF.jsx)(OF, {
+              label: KF("classic:defaultGamemode"),
+              caption: KF("classic:defaultGamemodeDescription"),
+              disabled: zF,
+              children: (0, DF.jsx)(JF.e, {
+                controlClassName: "ManageDropdown",
+                options: sF.B.map((FF => ({
+                  value: FF,
+                  label: lF.w[FF]
+                }))),
+                value: HF.defaultGamemode,
+                onChange: FF => oF("defaultGamemode", FF.value)
+              })
+            }), (0, DF.jsx)(OF, {
+              label: KF("classic:voidDeathHeight"),
+              caption: KF("classic:voidDeathHeightDescription"),
+              disabled: zF,
+              children: (0, DF.jsxs)("div", {
+                className: "ManageNumberField",
+                children: [(0, DF.jsx)("input", {
+                  type: "number",
+                  max: ZF.C,
+                  value: null !== (jF = HF.voidDeathHeight) && void 0 !== jF ? jF : "",
+                  onChange: FF => {
+                    const jF = parseInt(FF.target.value);
+                    oF("voidDeathHeight", jF)
+                  }
+                }), (0, DF.jsx)("span", {
+                  className: "ManageFieldUnit",
+                  children: KF("worldBuilder:blocksUnit")
+                })]
+              })
+            }), (0, DF.jsx)(OF, {
+              label: KF("classic:worldBorder"),
+              caption: KF("classic:worldBorderDescription"),
+              disabled: zF,
+              children: (0, DF.jsxs)("div", {
+                className: "ManageNumberField",
+                children: [(0, DF.jsx)("input", {
+                  type: "number",
+                  min: ZF.M,
+                  max: ZF.F,
+                  placeholder: KF("worldBuilder:noWorldBorderLimit"),
+                  value: null !== (pF = HF.worldBorder) && void 0 !== pF ? pF : "",
+                  onChange: FF => {
+                    const jF = parseInt(FF.target.value);
+                    oF("worldBorder", isNaN(jF) ? null : jF)
+                  }
+                }), (0, DF.jsx)("span", {
+                  className: "ManageFieldUnit",
+                  children: KF("worldBuilder:blocksUnit")
+                })]
+              })
+            }), (0, DF.jsx)(OF, {
+              label: KF("classic:disableMobs"),
+              caption: KF("classic:disableMobsDescription"),
+              disabled: zF,
+              children: (0, DF.jsx)(yF.f, {
+                checked: HF.disableMobs,
+                setChecked: FF => oF("disableMobs", FF),
+                disabled: zF
+              })
+            })]
+          }), (0, DF.jsxs)(hF, {
+            icon: "user-group",
+            title: KF("worldBuilder:playerAndLobbySection"),
+            disabled: !WF,
+            children: [(0, DF.jsx)(OF, {
+              label: KF("classic:disableKeepInventory"),
+              caption: KF("classic:disableKeepInventoryDescription"),
+              disabled: zF,
+              children: (0, DF.jsx)(yF.f, {
+                checked: HF.disableKeepInventory,
+                setChecked: FF => oF("disableKeepInventory", FF),
+                disabled: zF
+              })
+            }), (0, DF.jsx)(OF, {
+              label: KF("classic:persistInventory"),
+              caption: KF("classic:persistInventoryDescription"),
+              disabled: zF,
+              children: (0, DF.jsx)(JF.e, {
+                controlClassName: "ManageDropdown",
+                options: sF.l.map((FF => ({
+                  value: FF,
+                  label: lF.h[FF]
+                }))),
+                value: HF.persistInventory,
+                onChange: FF => oF("persistInventory", FF.value)
+              })
+            }), (0, DF.jsx)(OF, {
+              label: KF("classic:persistWorld"),
+              caption: KF("classic:persistWorldDescription"),
+              disabled: zF,
+              children: (0, DF.jsx)(yF.f, {
+                checked: HF.persistWorld,
+                setChecked: FF => oF("persistWorld", FF),
+                disabled: zF
+              })
+            }), (0, DF.jsx)(OF, {
+              label: KF("classic:disableLobbySpawn"),
+              caption: KF("classic:disableLobbySpawnDescription"),
+              disabled: zF,
+              children: (0, DF.jsx)(yF.f, {
+                checked: HF.disableLobbySpawn,
+                setChecked: FF => oF("disableLobbySpawn", FF),
+                disabled: zF
+              })
+            }), (0, DF.jsx)(OF, {
+              label: KF("classic:hideLobbyCode"),
+              caption: KF("classic:hideLobbyCodeDescription"),
+              disabled: zF,
+              children: (0, DF.jsx)(yF.f, {
+                checked: HF.hideLobbyCode,
+                setChecked: FF => oF("hideLobbyCode", FF),
+                disabled: zF
+              })
+            })]
+          })]
+        }), (0, DF.jsx)(hF, {
+          icon: "layer-group",
+          title: KF("worldBuilder:pluginsSection"),
+          disabled: !WF,
+          children: (0, DF.jsx)(RF.e, {
+            callbacks: CF,
+            disabled: zF,
+            advancedMode: !0,
+            hideWrapper: !0
+          })
+        })]
+      })
+    }
+    var XF = pF(6216),
+      QF = pF(1796),
+      mF = pF(1712),
+      IF = pF(5120),
+      MF = pF(1247),
+      TF = pF(6171),
+      LF = pF(6240),
+      xF = pF(1668),
+      fF = pF(6231),
+      aF = pF(6229);
+    const VF = 50,
+      EF = .3;
+    async function dF(FF) {
+      const jF = await
+      function(FF) {
+        return new Promise(((jF, pF) => {
+          const HF = new FileReader;
+          HF.onload = () => jF(HF.result), HF.onerror = pF, HF.readAsDataURL(FF)
+        }))
+      }(FF), pF = await
+      function(FF) {
+        return new Promise(((jF, pF) => {
+          const HF = new Image;
+          HF.onload = () => jF(HF), HF.onerror = () => pF(new Error("Failed to load image")), HF.src = FF
+        }))
+      }(jF);
+      if (pF.naturalHeight > pF.naturalWidth) throw new nF;
+      const HF = 1024 * VF,
+        {
+          dataUrl: oF,
+          finalQuality: vF
+        } = function(FF, jF) {
+          const pF = document.createElement("canvas");
+          pF.width = FF.naturalWidth, pF.height = FF.naturalHeight, pF.getContext("2d").drawImage(FF, 0, 0);
+          let HF = .92,
+            oF = pF.toDataURL("image/jpeg", HF);
+          for (; .75 * oF.length > jF && HF > .05;) HF -= .05, oF = pF.toDataURL("image/jpeg", HF);
+          return {
+            dataUrl: oF,
+            finalQuality: HF
+          }
+        }(pF, HF);
+      if (Math.ceil(.75 * oF.length) > HF) throw new BF;
+      return {
+        base64Jpg: oF,
+        heavilyCompressed: vF < EF
+      }
+    }
+    class nF extends Error {}
+    class BF extends Error {}
+
+    function AF(FF) {
+      var jF;
+      let {
+        schematicId: pF,
+        hasReadUploadPolicy: oF,
+        onPolicyValidationError: KF,
+        onThumbnailReady: zF
+      } = FF;
+      const {
+        t: gF
+      } = (0, tF.C)(), [lF, sF] = (0, HF.useState)(null), [ZF, yF] = (0, HF.useState)(""), [JF, RF] = (0, HF.useState)(""), [hF, bF] = (0, HF.useState)(!0), [OF, YF] = (0, HF.useState)(!1), XF = (0, HF.useRef)(!1), [QF, mF] = (0, HF.useState)(null), [IF, MF] = (0, HF.useState)(!1), [TF, xF] = (0, HF.useState)(!1), fF = (0, HF.useRef)(0), {
+        getRootProps: aF,
+        getInputProps: VF,
+        isDragActive: EF
+      } = (0, LF.d)({
+        accept: {
+          "image/*": [".png", ".jpg", ".jpeg", ".webp", ".gif", ".bmp"]
+        },
+        multiple: !1,
+        onDrop: async FF => {
+          if (0 === FF.length) return;
+          const jF = FF[0],
+            pF = ++fF.current;
+          mF(null), MF(!1), sF(null), yF(jF.name);
+          try {
+            const FF = await dF(jF);
+            if (pF !== fF.current) return;
+            sF(FF), MF(FF.heavilyCompressed)
+          } catch (HF) {
+            if (pF !== fF.current) return;
+            mF(gF(HF instanceof nF ? "thumbnail:portraitImagesNotAllowed" : HF instanceof BF ? "thumbnail:couldNotCompressImage" : "thumbnail:failedToUploadImage"))
+          }
+        },
+        useFsAccessApi: !1
+      }), AF = ZF.length <= 30 ? ZF : `${ZF.slice(0,27)}...`, UF = null !== (jF = null === lF || void 0 === lF ? void 0 : lF.base64Jpg) && void 0 !== jF ? jF : null, eF = JF.trim(), GF = eF.length >= qF.l && eF.length <= qF.j, SF = TF && !lF && !QF, wF = TF && !GF;
+      return (0, DF.jsxs)("div", {
+        className: "ThumbnailUploadContainer",
+        children: [(0, DF.jsxs)("div", {
+          ...aF({
+            className: iF()("ThumbnailUploadDropzone", {
+              ActiveDrag: EF,
+              ValidationError: SF
+            })
+          }),
+          children: [(0, DF.jsx)("input", {
+            ...VF()
+          }), !EF && UF ? (0, DF.jsxs)(DF.Fragment, {
+            children: [(0, DF.jsxs)("div", {
+              className: "ThumbnailAspectPreviews",
+              children: [(0, DF.jsxs)("div", {
+                className: "ThumbnailAspectPreview",
+                children: [(0, DF.jsx)("div", {
+                  className: "ThumbnailAspectLabel",
+                  children: "1:1"
+                }), (0, DF.jsx)("div", {
+                  className: "ThumbnailAspectFrame Square",
+                  children: (0, DF.jsx)("img", {
+                    src: UF,
+                    alt: "1:1 preview"
+                  })
+                })]
+              }), (0, DF.jsxs)("div", {
+                className: "ThumbnailAspectPreview",
+                children: [(0, DF.jsx)("div", {
+                  className: "ThumbnailAspectLabel",
+                  children: "16:9"
+                }), (0, DF.jsx)("div", {
+                  className: "ThumbnailAspectFrame Wide",
+                  children: (0, DF.jsx)("img", {
+                    src: UF,
+                    alt: "16:9 preview"
+                  })
+                })]
+              })]
+            }), (0, DF.jsxs)("div", {
+              children: [(0, DF.jsx)("div", {
+                className: "ThumbnailUploadInstructions Active",
+                children: AF
+              }), (0, DF.jsx)("div", {
+                className: "ThumbnailUploadInstructions Preview",
+                children: gF("thumbnail:preview")
+              })]
+            })]
+          }) : (0, DF.jsxs)(DF.Fragment, {
+            children: [(0, DF.jsx)("div", {
+              className: "ThumbnailUploadIcon",
+              children: (0, DF.jsx)(CF.e, {
+                name: "image"
+              })
+            }), (0, DF.jsx)("div", {
+              className: "ThumbnailUploadInstructions",
+              children: gF("thumbnail:dragImageHere")
+            })]
+          })]
+        }), SF && (0, DF.jsx)("div", {
+          className: "ThumbnailUploadError",
+          children: gF("thumbnail:imageRequired")
+        }), (0, DF.jsx)(WF.e, {
+          className: iF()("ThumbnailUploadNameInput", {
+            ValidationError: wF
+          }),
+          placeholderText: gF("thumbnail:thumbnailName"),
+          defaultValue: JF,
+          onValueChange: FF => {
+            RF(FF)
+          },
+          maxLength: qF.j
+        }), wF && (0, DF.jsx)("div", {
+          className: "ThumbnailUploadError",
+          children: gF("thumbnail:nameRequired", {
+            min: qF.l,
+            max: qF.j
+          })
+        }), (0, DF.jsxs)("label", {
+          className: "ThumbnailUploadCheckbox",
+          children: [(0, DF.jsx)("input", {
+            type: "checkbox",
+            checked: hF,
+            onChange: FF => {
+              bF(FF.target.checked)
+            }
+          }), gF("thumbnail:setAsThumbnailOnceApproved")]
+        }), IF && (0, DF.jsx)("div", {
+          className: "ThumbnailUploadWarning",
+          children: gF("thumbnail:heavyCompressionWarning")
+        }), QF && (0, DF.jsx)("div", {
+          className: "ThumbnailUploadError",
+          children: QF
+        }), (0, DF.jsx)(vF.l, {
+          disabled: OF,
+          className: "ThumbnailUploadButton",
+          onClick: async () => {
+            if (xF(!0), !XF.current && lF && GF && oF) {
+              XF.current = !0, YF(!0), mF(null);
+              try {
+                await zF(lF.base64Jpg, eF, hF ? pF : null)
+              } catch (FF) {
+                mF(FF.errorMessageForUser ? gF(FF.errorMessageForUser, FF.errorMessageTranslationParams) : gF("thumbnail:failedToUploadImage"))
+              } finally {
+                XF.current = !1, YF(!1)
+              }
+            } else oF || KF()
+          },
+          children: gF(OF ? "thumbnail:processing" : "thumbnail:uploadThumbnail")
+        })]
+      })
+    }
+    const UF = 2e3;
+
+    function eF(FF) {
+      let {
+        schematicId: jF,
+        ownedThumbnailCount: pF,
+        onClose: oF,
+        onThumbnailReady: vF
+      } = FF;
+      const {
+        t: WF
+      } = (0, tF.C)(), {
+        userContext: zF
+      } = (0, MF.c)(), [gF, lF] = (0, HF.useState)(!1), [sF, ZF] = (0, HF.useState)(!1), [yF, JF] = (0, HF.useState)(!1), RF = (0, HF.useRef)(), {
+        loading: hF,
+        eligibility: bF
+      } = (0, fF.d)(), OF = (0, fF.g)();
+      (0, HF.useEffect)((() => () => {
+        clearTimeout(RF.current)
+      }), []);
+      const YF = [];
+      zF.isLoggedIn() || YF.push(WF("thumbnail:mustBeLoggedInToUpload")), pF >= qF.Y && YF.push(WF("thumbnail:thumbnailLimitReachedPleaseDelete", {
+        max: qF.Y
+      }));
+      const XF = null === bF || void 0 === bF ? void 0 : bF.thumbnailUploadWait;
+      if (XF && YF.push(OF("accountAge" === XF.reason ? "thumbnail:accountTooNewUntil" : "thumbnail:uploadCooldownUntil", XF.until)), !gF && YF.length > 0) return (0, DF.jsxs)("div", {
+        className: "ThumbnailUploaderInner",
+        children: [(0, DF.jsx)("h1", {
+          className: "SchematicPopupTitle",
+          children: WF("thumbnail:cannotUploadThumbnail")
+        }), YF.map((FF => (0, DF.jsxs)("div", {
+          className: "CannotUploadThumbnailItem",
+          children: [(0, DF.jsx)(CF.e, {
+            name: "triangle-exclamation"
+          }), (0, DF.jsx)("span", {
+            children: FF
+          })]
+        }, FF)))]
+      });
+      if (hF) return (0, DF.jsx)("div", {
+        className: "ThumbnailUploaderInner",
+        children: (0, DF.jsx)(KF.b, {})
+      });
+      return (0, DF.jsxs)("div", {
+        className: iF()("ThumbnailUploaderInner", {
+          ThumbnailUploaderSuccess: gF
+        }),
+        children: [gF && (0, DF.jsxs)("div", {
+          className: "ThumbnailUploadSuccessOverlay",
+          children: [(0, DF.jsxs)("div", {
+            className: "ThumbnailUploadSuccessIcon FullyFancyText AnimFadeInScaleUp",
+            children: [(0, DF.jsx)(CF.e, {
+              name: "check"
+            }), (0, DF.jsx)(xF.d, {})]
+          }), (0, DF.jsx)("div", {
+            className: "ThumbnailUploadSuccessText AnimFadeInScaleUp",
+            children: WF("thumbnail:thumbnailUploaded")
+          })]
+        }), (0, DF.jsx)("h1", {
+          className: "SchematicPopupTitle",
+          children: WF("thumbnail:uploadThumbnail")
+        }), (0, DF.jsxs)("div", {
+          className: "ThumbnailUploaderBody",
+          children: [(0, DF.jsxs)("div", {
+            className: "ThumbnailUploaderLeft",
+            children: [(0, DF.jsx)("h3", {
+              className: "SchematicPopupSubtitle",
+              children: WF("thumbnail:chooseImage", {
+                maxSizeKb: VF
+              })
+            }), (0, DF.jsx)(AF, {
+              schematicId: jF,
+              hasReadUploadPolicy: sF,
+              onPolicyValidationError: () => {
+                JF(!0)
+              },
+              onThumbnailReady: async (FF, jF, pF) => {
+                await vF(FF, jF, pF), lF(!0), RF.current = setTimeout(oF, UF)
+              }
+            })]
+          }), (0, DF.jsxs)("div", {
+            className: "ThumbnailUploadPolicy",
+            children: [(0, DF.jsx)("h3", {
+              className: "ThumbnailUploadPolicyTitle",
+              children: WF("thumbnail:uploadPolicy")
+            }), (0, DF.jsx)(aF.d, {
+              allowed: ["thumbnail:policyFollowGuidelines", "thumbnail:policyInGameAssets", "thumbnail:policyLimitText"],
+              notAllowed: ["thumbnail:policyCopyrightContent", "thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags", "thumbnail:policyMustReflectGame"]
+            }), (0, DF.jsxs)("label", {
+              className: iF()("ThumbnailUploadCheckbox Policy", {
+                ValidationError: yF && !sF
+              }),
+              children: [(0, DF.jsx)("input", {
+                type: "checkbox",
+                checked: sF,
+                onChange: FF => {
+                  ZF(FF.target.checked)
+                }
+              }), WF("thumbnail:agreeToUploadPolicy")]
+            }), yF && !sF && (0, DF.jsx)("div", {
+              className: "ThumbnailPolicyError",
+              children: WF("thumbnail:policyRequired")
+            })]
+          })]
+        })]
+      })
+    }
+
+    function GF(FF) {
+      let {
+        imageUrl: jF,
+        thumbnailName: pF,
+        onClose: HF
+      } = FF;
+      const {
+        t: oF
+      } = (0, tF.C)();
+      return (0, DF.jsxs)("div", {
+        className: "ThumbnailDeleteConfirm",
+        children: [(0, DF.jsx)("div", {
+          className: "ThumbnailDeleteConfirmTitle",
+          children: oF("thumbnail:deleteThumbnail")
+        }), (0, DF.jsxs)("div", {
+          className: "ThumbnailDeleteConfirmImageContainer",
+          children: [null !== jF && (0, DF.jsx)("img", {
+            className: "ThumbnailDeleteConfirmImage",
+            src: jF,
+            alt: pF
+          }), (0, DF.jsx)("div", {
+            className: "ThumbnailGridItemLabel",
+            children: pF
+          })]
+        }), (0, DF.jsx)("div", {
+          className: "ThumbnailDeleteConfirmSubtitle",
+          children: oF("thumbnail:deleteThumbnailConfirmation")
+        }), (0, DF.jsxs)("div", {
+          className: "ThumbnailDeleteConfirmButtons",
+          children: [(0, DF.jsxs)(vF.H, {
+            className: "ThumbnailDeleteConfirmButton",
+            onClick: () => HF(!0),
+            children: [(0, DF.jsx)(CF.e, {
+              name: "trash-can"
+            }), " ", oF("general:delete")]
+          }), (0, DF.jsx)(vF.g, {
+            className: "ThumbnailDeleteConfirmButton",
+            onClick: () => HF(!1),
+            children: oF("general:cancel")
+          })]
+        })]
+      })
+    }
+    var SF = pF(192);
+    const wF = ["thumbnail:policyFollowGuidelines"],
+      cF = {
+        "custom-game-bad-thumbnail": {
+          policyRows: ["thumbnail:rejectionBreaksUploadPolicy"],
+          example: null,
+          fix: "thumbnail:rejectionBadThumbnailFix"
+        },
+        "thumbnail-random-irrelevant-content": {
+          policyRows: ["thumbnail:policyMustReflectGame"],
+          example: "thumbnail:rejectionIrrelevantExample",
+          fix: "thumbnail:rejectionIrrelevantFix"
+        },
+        "thumbnail-copyright-content": {
+          policyRows: ["thumbnail:policyCopyrightContent"],
+          example: "thumbnail:rejectionCopyrightExample",
+          fix: "thumbnail:rejectionCopyrightFix"
+        },
+        "thumbnail-unauthorized-bloxd-branding": {
+          policyRows: ["thumbnail:policyOutOfGameAssets", "thumbnail:policyBloxdTags"],
+          example: "thumbnail:rejectionUnauthorisedBrandingExample",
+          fix: "thumbnail:rejectionUnauthorisedBrandingFix"
+        },
+        "thumbnail-sexual-content": {
+          policyRows: wF,
+          example: "thumbnail:rejectionSexualExample",
+          fix: "thumbnail:rejectionSexualFix"
+        },
+        "thumbnail-substances-content": {
+          policyRows: wF,
+          example: "thumbnail:rejectionSubstancesExample",
+          fix: "thumbnail:rejectionSubstancesFix"
+        },
+        "thumbnail-violent-gore-content": {
+          policyRows: wF,
+          example: "thumbnail:rejectionViolenceExample",
+          fix: "thumbnail:rejectionViolenceFix"
+        }
+      };
+
+    function uF(FF) {
+      let {
+        rejectedThumbnails: jF,
+        isAcknowledging: pF,
+        onAcknowledge: HF
+      } = FF;
+      const {
+        t: oF
+      } = (0, tF.C)();
+      return (0, DF.jsxs)("div", {
+        className: "ManageWarningBanner ThumbnailRejectionNotice",
+        children: [(0, DF.jsx)("div", {
+          className: "ThumbnailRejectionNoticeTitle",
+          children: oF("thumbnail:rejectedByModerators")
+        }), jF.map((FF => (0, DF.jsx)(rF, {
+          rejected: FF
+        }, FF.thumbnail.id))), (0, DF.jsx)(vF.l, {
+          className: "ThumbnailRejectionNoticeButton",
+          onClick: HF,
+          disabled: pF,
+          children: pF ? (0, DF.jsx)(KF.b, {}) : oF("thumbnail:gotIt")
+        })]
+      })
+    }
+
+    function rF(FF) {
+      var jF;
+      let {
+        rejected: {
+          thumbnail: pF,
+          rejection: HF
+        }
+      } = FF;
+      const {
+        t: oF
+      } = (0, tF.C)(), vF = null !== (jF = (0, SF.b)(cF, HF.policyId)) && void 0 !== jF ? jF : cF["custom-game-bad-thumbnail"], WF = new Date(HF.at).toLocaleDateString();
+      return (0, DF.jsxs)("div", {
+        className: "RejectedThumbnail",
+        children: [(0, DF.jsxs)("div", {
+          className: "RejectedThumbnailImage",
+          children: [null !== pF.preview && (0, DF.jsx)("img", {
+            src: pF.preview,
+            alt: pF.name
+          }), null === pF.preview && (0, DF.jsx)(CF.e, {
+            name: "image-slash"
+          })]
+        }), (0, DF.jsxs)("div", {
+          className: "RejectedThumbnailDetails",
+          children: [(0, DF.jsx)("div", {
+            className: "RejectedThumbnailName",
+            children: pF.name
+          }), (0, DF.jsx)("div", {
+            children: null !== HF.gameName ? oF("thumbnail:rejectedGameAndDate", {
+              game: HF.gameName,
+              date: WF
+            }) : WF
+          }), null !== HF.reason && (0, DF.jsx)("div", {
+            children: oF("creatorModeration:moderatorNote", {
+              reason: HF.reason
+            })
+          }), vF.policyRows.length > 0 && (0, DF.jsx)("ul", {
+            className: "RejectedThumbnailPolicyRows",
+            children: vF.policyRows.map((FF => (0, DF.jsxs)("li", {
+              children: [(0, DF.jsx)(CF.e, {
+                name: "x"
+              }), (0, DF.jsx)("span", {
+                children: oF(FF)
+              })]
+            }, FF)))
+          }), (0, DF.jsxs)("div", {
+            children: [null !== vF.example && null === HF.reason && `${oF(vF.example)} `, oF(vF.fix)]
+          })]
+        })]
+      })
+    }
+    var kF = pF(1324);
+
+    function PF(FF) {
+      return null !== FF.preview ? FF.preview : FF.approved ? `${kF.clientSideServerUrls.s3Url}/${(0,QF.f)(FF.id)}` : null
+    }
+
+    function NF(FF) {
+      return null !== FF.pendingKey ? {
+        pendingKey: FF.pendingKey
+      } : {
+        thumbnailId: FF.id
+      }
+    }
+
+    function Fj(FF) {
+      var jF, pF;
+      let {
+        schematicData: WF,
+        updateSchematicData: zF,
+        publishFormEnabled: qF,
+        onClose: gF
+      } = FF;
+      const {
+        t: lF
+      } = (0, tF.C)(), {
+        userContext: sF,
+        isUserContextUpdating: ZF
+      } = (0, MF.c)(), yF = (0, IF.b)(), [JF, RF] = (0, HF.useState)([]), [hF, bF] = (0, HF.useState)([]), [OF, YF] = (0, HF.useState)(!0), [XF, QF] = (0, HF.useState)(!1), [LF, xF] = (0, HF.useState)(null !== (jF = WF.customThumbnailId) && void 0 !== jF ? jF : null), [fF, aF] = (0, HF.useState)(null), VF = (0, HF.useRef)(null !== (pF = WF.customThumbnailId) && void 0 !== pF ? pF : null), EF = (0, HF.useRef)(0), dF = (0, HF.useRef)(null), nF = (0, HF.useRef)(null), BF = (0, HF.useRef)(null), AF = (0, HF.useRef)(!1);
+
+      function UF(FF, jF) {
+        BF.current && (clearTimeout(BF.current), BF.current = null), aF(FF), null !== FF && jF && (BF.current = setTimeout((() => {
+          aF(null), BF.current = null
+        }), 5e3))
+      }(0, HF.useEffect)((() => () => {
+        clearTimeout(nF.current), clearTimeout(BF.current)
+      }), []);
+      const SF = (0, HF.useCallback)((() => {
+        YF(!0), mF.e.getOwnedThumbnails(sF).then((FF => {
+          const jF = [],
+            pF = [];
+          for (const HF of FF.thumbnails) HF.rejection ? jF.push({
+            thumbnail: HF,
+            rejection: HF.rejection
+          }) : pF.push(HF);
+          jF.sort(((FF, jF) => jF.rejection.at - FF.rejection.at)), pF.sort(((FF, jF) => {
+            const pF = FF.approved ? 1 : 0,
+              HF = (jF.approved ? 1 : 0) - pF;
+            return 0 !== HF ? HF : jF.lastUpdatedAt - FF.lastUpdatedAt
+          })), bF(jF), RF(pF)
+        })).catch((FF => {
+          console.error("Failed to fetch thumbnails:", FF)
+        })).finally((() => {
+          YF(!1)
+        }))
+      }), [sF]);
+      async function wF(FF, jF, pF) {
+        return mF.e.uploadSchematicThumbnail(sF, FF, jF, pF).then((() => {
+          UF({
+            text: lF("thumbnail:uploadedAwaitingModeration"),
+            type: "success"
+          }, !0), SF()
+        }))
+      }
+
+      function cF() {
+        EF.current = Date.now(), nF.current = null;
+        const FF = dF.current;
+        dF.current = null, UF({
+          text: lF("thumbnail:settingThumbnail"),
+          type: "info"
+        }, !1), mF.e.setSchematicThumbnail(sF, WF.schematicId, FF).then((() => {
+          yF.current && (UF({
+            text: lF("thumbnail:thumbnailUpdated"),
+            type: "success"
+          }, !0), VF.current = FF, zF("customThumbnailId", FF), zF("customThumbnailBlurhash", void 0), zF("customThumbnailVariants", void 0))
+        })).catch((FF => {
+          yF.current && (UF({
+            text: FF.errorMessageForUser ? lF(FF.errorMessageForUser, FF.errorMessageTranslationParams) : lF("thumbnail:failedToSetThumbnail"),
+            type: "error"
+          }, !0), xF(VF.current))
+        }))
+      }
+
+      function rF(FF) {
+        xF(FF), dF.current = FF;
+        const jF = Date.now() - EF.current;
+        jF >= 1e3 ? cF() : (UF({
+          text: lF("thumbnail:settingThumbnail"),
+          type: "info"
+        }, !1), nF.current || (nF.current = setTimeout((() => {
+          cF()
+        }), 1e3 - jF)))
+      }
+      return (0, HF.useEffect)((() => {
+        !1 === ZF && SF()
+      }), [ZF, SF]), (0, DF.jsxs)("div", {
+        className: "BloxdForm ThumbnailSection",
+        children: [(0, DF.jsxs)("div", {
+          className: "SectionTitle",
+          children: [lF("thumbnail:gameThumbnail"), fF && (0, DF.jsx)("span", {
+            className: iF()("ThumbnailActionMsg", `ThumbnailActionMsg--${fF.type}`),
+            children: fF.text
+          })]
+        }), (0, DF.jsxs)("div", {
+          className: "SectionBody",
+          children: [hF.length > 0 && (0, DF.jsx)(uF, {
+            rejectedThumbnails: hF,
+            isAcknowledging: XF,
+            onAcknowledge: async function() {
+              QF(!0);
+              const FF = await Promise.allSettled(hF.map((FF => {
+                let {
+                  thumbnail: jF
+                } = FF;
+                return mF.e.deleteSchematicThumbnail(sF, NF(jF))
+              })));
+              if (!yF.current) return;
+              QF(!1);
+              const jF = FF.filter((FF => "rejected" === FF.status));
+              jF.length > 0 && (console.error("Failed to acknowledge some thumbnail rejections:", jF), UF({
+                text: lF("thumbnail:failedToHideRejections"),
+                type: "error"
+              }, !0)), SF()
+            }
+          }), (0, DF.jsxs)("div", {
+            className: "ThumbnailGrid",
+            children: [(0, DF.jsxs)("div", {
+              className: iF()("ThumbnailGridItem ThumbnailGridItemDefault", {
+                ThumbnailGridItemSelected: null === LF
+              }),
+              onClick: () => rF(null),
+              children: [(0, DF.jsx)(TF.c, {
+                game: {
+                  schematicId: WF.schematicId,
+                  imageBlurhash: WF.imageBlurhash
+                }
+              }), (0, DF.jsx)("div", {
+                className: "ThumbnailGridItemLabel ThumbnailDefaultLabel",
+                children: lF("general:default")
+              })]
+            }), OF && (0, DF.jsx)(KF.b, {}), JF.map((FF => {
+              var jF;
+              const pF = PF(FF);
+              return (0, DF.jsxs)("div", {
+                className: iF()("ThumbnailGridItem", {
+                  ThumbnailGridItemSelected: FF.approved && LF === FF.id,
+                  ThumbnailGridItemPending: !FF.approved
+                }),
+                onClick: () => {
+                  FF.approved && rF(FF.id)
+                },
+                children: [null !== pF && (0, DF.jsx)("img", {
+                  src: pF,
+                  alt: FF.name
+                }), (0, DF.jsx)(vF.H, {
+                  className: "ThumbnailDeleteButton",
+                  onClick: jF => async function(FF, jF) {
+                    FF.stopPropagation();
+                    const pF = await oF.NotificationProvider.showCustomPopup({
+                        body: FF => (0, DF.jsx)(GF, {
+                          imageUrl: PF(jF),
+                          thumbnailName: jF.name,
+                          onClose: jF => {
+                            jF && (AF.current = !0), FF()
+                          }
+                        }),
+                        middleScreenPopupClassName: "ThumbnailDeleteConfirmPopup",
+                        onClose: gF
+                      }).getResult(),
+                      HF = AF.current;
+                    AF.current = !1, HF && !0 === pF && (yF.current && UF({
+                      text: lF("thumbnail:deletingThumbnail"),
+                      type: "info"
+                    }, !1), mF.e.deleteSchematicThumbnail(sF, NF(jF)).then((() => {
+                      yF.current && (UF({
+                        text: lF("thumbnail:thumbnailDeleted"),
+                        type: "success"
+                      }, !0), null !== jF.id && VF.current === jF.id && rF(null), SF())
+                    })).catch((FF => {
+                      yF.current && UF({
+                        text: FF.errorMessageForUser ? lF(FF.errorMessageForUser, FF.errorMessageTranslationParams) : lF("thumbnail:failedToDeleteThumbnail"),
+                        type: "error"
+                      }, !0)
+                    })))
+                  }(jF, FF),
+                  children: (0, DF.jsx)(CF.e, {
+                    name: "trash-can"
+                  })
+                }), FF.approved && (0, DF.jsx)("div", {
+                  className: "ThumbnailGridItemLabel",
+                  children: FF.name
+                }), !FF.approved && (0, DF.jsx)("div", {
+                  className: "ThumbnailUnapprovedIcon",
+                  children: (0, DF.jsx)(CF.e, {
+                    name: "hourglass-clock"
+                  })
+                }), !FF.approved && (0, DF.jsxs)("div", {
+                  className: "ThumbnailGridItemLabel ThumbnailPendingLabel",
+                  children: [FF.name, (0, DF.jsx)("br", {}), lF("thumbnail:pendingApproval")]
+                })]
+              }, null !== (jF = FF.id) && void 0 !== jF ? jF : FF.pendingKey)
+            })), (0, DF.jsxs)("div", {
+              className: iF()("ThumbnailGridItem ThumbnailUploadTile", {
+                ThumbnailUploadTileDisabled: !qF
+              }),
+              onClick: () => {
+                qF && function(FF) {
+                  let {
+                    schematicId: jF,
+                    ownedThumbnailCount: pF,
+                    onThumbnailReady: HF,
+                    onClose: vF
+                  } = FF;
+                  oF.NotificationProvider.showCustomPopup({
+                    body: FF => (0, DF.jsx)(eF, {
+                      schematicId: jF,
+                      ownedThumbnailCount: pF,
+                      onClose: FF,
+                      onThumbnailReady: HF
+                    }),
+                    middleScreenPopupClassName: "SchematicThumbnailPopup",
+                    onClose: vF,
+                    unlockPointerKey: "schematicThumbnailUploaderPopup"
+                  })
+                }({
+                  schematicId: WF.schematicId,
+                  ownedThumbnailCount: JF.length,
+                  onThumbnailReady: wF,
+                  onClose: gF
+                })
+              },
+              children: [(0, DF.jsx)(CF.e, {
+                name: "plus"
+              }), (0, DF.jsx)("div", {
+                className: "ThumbnailGridItemLabel",
+                children: lF("thumbnail:uploadThumbnail")
+              })]
+            })]
+          })]
+        })]
+      })
+    }
+    var jj = pF(2443),
+      pj = pF(6262),
+      Hj = pF(6270),
+      oj = pF(6306);
+
+    function vj(FF) {
+      let {
+        schematicData: jF,
+        setTexturePack: pF,
+        initializeTexturePack: oF,
+        publishFormEnabled: vF
+      } = FF;
+      const {
+        t: WF
+      } = (0, tF.C)(), [KF, zF] = (0, HF.useState)(null), [CF, qF] = (0, HF.useState)(null), [gF, lF] = (0, HF.useState)(!1), sF = (0, IF.b)(), ZF = vF && !gF, yF = jF.customTexturePackKey;
+
+      function JF(FF) {
+        var jF;
+        zF(FF.metaData.id), qF(null !== (jF = FF.metaData.fromFolderName) && void 0 !== jF ? jF : null), (FF.metaData.id !== jj.r.CUSTOM || FF.metaData.fromFolderName) && pF(FF)
+      }
+      return (0, HF.useEffect)((() => {
+        yF && (lF(!0), (0, pj.e)(yF).then((FF => {
+          var jF;
+          sF.current && (FF ? (zF(FF.metaData.id), qF(null !== (jF = FF.metaData.fromFolderName) && void 0 !== jF ? jF : null), oF(FF)) : console.error(`No texture pack at ${yF}`))
+        })).catch((FF => {
+          console.error("Error fetching texture pack: ", FF)
+        })).finally((() => {
+          lF(!1)
+        })))
+      }), [yF, oF, sF]), (0, DF.jsxs)("div", {
+        className: "BloxdForm TexturePackSection",
+        children: [(0, DF.jsx)("div", {
+          className: "SectionTitle",
+          children: WF("customTexturePack:customTexturePack")
+        }), (0, DF.jsxs)("div", {
+          className: "TexturePackList",
+          children: [(0, DF.jsx)("div", {
+            className: iF()("TexturePack", {
+              Selected: null === KF && !gF,
+              Disabled: !ZF
+            }),
+            onClick: () => {
+              ZF && (zF(null), pF(null), qF(null))
+            },
+            children: (0, DF.jsx)("div", {
+              className: "TexturePackName",
+              children: "No Override"
+            })
+          }), Object.values(jj.r).map((FF => (0, DF.jsx)(Hj.h, {
+            id: FF,
+            isSelected: FF === KF,
+            setSelected: JF,
+            disabled: !ZF
+          }, FF)))]
+        }), KF === jj.r.CUSTOM && (0, DF.jsx)(oj.c, {
+          folderName: CF,
+          onTexturePackUpdated: JF,
+          disabled: !ZF,
+          maxFileSizeMb: 25,
+          packOwner: "customGame"
+        })]
+      })
+    }
+    var Wj = pF(6333);
+
+    function tj(FF) {
+      var jF;
+      let {
+        gameCategory: pF,
+        setGameCategory: HF,
+        disabled: oF
+      } = FF;
+      const WF = null !== (jF = (0, lF.hb)(pF)) && void 0 !== jF ? jF : "other";
+      return (0, DF.jsxs)("div", {
+        className: "GameCategoryPicker",
+        children: [(0, DF.jsx)(yF.d, {
+          label: "worldBuilder:gameCategoryGroup",
+          className: "GameCategoryGroup",
+          disabled: oF,
+          children: (0, DF.jsx)(JF.e, {
+            options: lF.ab.map((FF => ({
+              value: FF,
+              label: lF._[FF]
+            }))),
+            value: WF,
+            onChange: FF => {
+              FF.value !== WF && HF(lF.W[FF.value][0])
+            }
+          })
+        }), (0, DF.jsx)(yF.d, {
+          label: "worldBuilder:gameCategory",
+          className: "GameCategory",
+          disabled: oF,
+          children: (0, DF.jsx)("div", {
+            className: "GameCategoryOptions",
+            children: lF.W[WF].map((FF => (0, DF.jsx)(vF.O, {
+              active: FF === pF,
+              onClick: () => {
+                HF(FF)
+              },
+              children: (0, lF.fb)(FF)
+            }, FF)))
+          })
+        })]
+      })
+    }
+    var Kj = pF(6221);
+
+    function zj(FF) {
+      let {
+        editor: jF,
+        onClose: pF
+      } = FF;
+      const {
+        t: HF
+      } = (0, tF.C)(), {
+        schematicData: oF,
+        updateSchematicData: vF,
+        publishFormEnabled: KF,
+        formEnabled: zF
+      } = jF;
+      return (0, DF.jsxs)(DF.Fragment, {
+        children: [(0, DF.jsxs)(hF, {
+          icon: "pen-to-square",
+          title: HF("worldBuilder:basicsSection"),
+          disabled: !zF,
+          children: [(0, DF.jsx)(bF, {
+            label: HF("general:name"),
+            caption: HF("worldBuilder:schematicNameTagsHint"),
+            children: (0, DF.jsx)(WF.e, {
+              className: "SchematicPageName",
+              defaultValue: oF.name,
+              onValueChange: FF => vF("name", FF),
+              placeholderText: HF("worldBuilder:schematicNamePlaceholder"),
+              maxLength: qF.tb
+            })
+          }), (0, DF.jsx)(bF, {
+            label: HF("general:description"),
+            children: (0, DF.jsx)(WF.e, {
+              className: "SchematicPageDescription",
+              useTextarea: !0,
+              defaultValue: oF.description,
+              onValueChange: FF => vF("description", FF),
+              placeholderText: HF("worldBuilder:schematicDescriptionPlaceholder"),
+              maxLength: qF.sb
+            })
+          }), (0, DF.jsx)(tj, {
+            gameCategory: oF.gameCategory,
+            setGameCategory: FF => vF("gameCategory", FF),
+            disabled: !KF
+          }), !0 === oF.gamePublished && (0, DF.jsx)(Fj, {
+            schematicData: oF,
+            updateSchematicData: vF,
+            publishFormEnabled: KF,
+            onClose: function() {
+              null === pF || void 0 === pF || pF()
+            }
+          }), (0, DF.jsx)(Kj.g, {})]
+        }), (0, DF.jsx)(YF, {
+          schematicData: oF,
+          updateSchematicData: vF,
+          publishFormEnabled: KF,
+          formEnabled: zF
+        }), !0 === oF.gamePublished && (0, DF.jsx)(hF, {
+          icon: "palette",
+          title: HF("worldBuilder:texturePackSection"),
+          disabled: !zF,
+          children: (0, DF.jsx)(vj, {
+            schematicData: oF,
+            setTexturePack: jF.setTexturePack,
+            initializeTexturePack: jF.initializeTexturePack,
+            publishFormEnabled: KF
+          })
+        })]
+      })
+    }
+
+    function Cj(FF) {
+      let {
+        editor: jF
+      } = FF;
+      const {
+        t: pF
+      } = (0, tF.C)(), {
+        schematicData: HF,
+        formEnabled: oF,
+        hasUnsavedChanges: WF,
+        publishSuspendedUntil: qF
+      } = jF, gF = (0, fF.k)(), iF = !0 === HF.gamePublished ? qF : null, lF = oF && WF && null === iF;
+      return (0, DF.jsxs)("footer", {
+        className: "SchematicPageFooter",
+        children: [null !== iF && (0, DF.jsx)("div", {
+          className: "SchematicPageFooterNotice",
+          children: gF(iF)
+        }), oF && WF && null === iF && (0, DF.jsxs)("div", {
+          className: "SchematicPageFooterStatus",
+          children: [(0, DF.jsx)("span", {
+            className: "SchematicPageFooterStatusDot"
+          }), pF("worldBuilder:unsavedChanges")]
+        }), (0, DF.jsx)(zF.f, {
+          tooltipInner: (0, DF.jsx)("div", {
+            className: "SaveButtonTooltip",
+            children: pF(oF && !WF ? "worldBuilder:saveChangesNoneDescription" : "worldBuilder:saveChangesDescription")
+          }),
+          children: (0, DF.jsxs)(vF.f, {
+            className: "SaveChangesButton",
+            onClick: () => jF.saveSchematic(HF.gamePublished),
+            disabled: !lF,
+            children: [(0, DF.jsxs)("span", {
+              className: oF ? "" : "SaveChangesButtonBodyHidden",
+              children: [(0, DF.jsx)(CF.e, {
+                name: "wrench"
+              }), " ", pF("worldBuilder:saveChanges")]
+            }), !oF && (0, DF.jsx)(KF.b, {})]
+          })
+        })]
+      })
+    }
+
+    function qj(FF) {
+      let {
+        schematic: jF,
+        onSchematicUpdate: pF,
+        onClose: oF,
+        inSourceWorld: WF,
+        presetGameCategory: KF
+      } = FF;
+      const {
+        t: zF
+      } = (0, tF.C)();
+
+      function CF() {
+        null === oF || void 0 === oF || oF()
+      }
+      const qF = (0, Wj.d)(jF, {
+        onNavigateAway: CF,
+        inSourceWorld: WF,
+        presetGameCategory: KF
+      });
+      return (0, HF.useEffect)((() => {
+        null === pF || void 0 === pF || pF(qF.schematicData)
+      }), [qF.schematicData, pF]), (0, DF.jsxs)("div", {
+        className: "SchematicPage SchematicPagePopupVariant",
+        children: [(0, DF.jsxs)("div", {
+          className: "SchematicPageBody",
+          children: [(0, DF.jsx)(vF.c, {
+            onClick: CF,
+            children: zF("worldBuilder:back")
+          }), (0, DF.jsx)(hF, {
+            icon: "rocket-launch",
+            title: zF("worldBuilder:actionsSection"),
+            disabled: !qF.formEnabled,
+            children: (0, DF.jsx)(XF.b, {
+              editor: qF
+            })
+          }), (0, DF.jsx)(zj, {
+            editor: qF,
+            onClose: CF
+          })]
+        }), (0, DF.jsx)(Cj, {
+          editor: qF
+        })]
+      })
+    }
+
+    function gj(FF) {
+      let {
+        schematic: jF,
+        onSchematicUpdate: pF,
+        onClose: HF,
+        inSourceWorld: vF,
+        presetGameCategory: WF
+      } = FF;
+      oF.NotificationProvider.showCustomPopup({
+        body: FF => (0, DF.jsx)(qj, {
+          schematic: jF,
+          onSchematicUpdate: pF,
+          onClose: FF,
+          inSourceWorld: vF,
+          presetGameCategory: WF
+        }),
+        middleScreenPopupClassName: "SchematicPopup",
+        onClose: HF,
+        unlockPointerKey: "schematicPagePopup"
+      })
+    }
+  },
+  6216: (FF, jF, pF) => {
+    pF.d(jF, {
+      b: () => iF
+    });
+    var HF = pF(1233),
+      oF = pF.n(HF),
+      vF = pF(1314),
+      WF = pF(1550),
+      tF = pF(1665),
+      KF = pF(1587),
+      zF = pF(1545),
+      CF = pF(6221),
+      qF = pF(6231),
+      gF = pF(1429);
+
+    function iF(FF) {
+      let {
+        editor: jF,
+        className: pF,
+        publishRefusal: HF = null
+      } = FF;
+      const {
+        t: iF
+      } = (0, vF.C)(), {
+        schematicData: lF,
+        formEnabled: sF,
+        publishFormEnabled: ZF,
+        publishSuspendedUntil: yF
+      } = jF, JF = !sF || !ZF, RF = (0, qF.k)();
+      return (0, gF.jsxs)("div", {
+        className: oF()("PublishButtonContainer", pF),
+        children: [jF.canEditSourceWorld && (0, gF.jsxs)(tF.f, {
+          onClick: jF.editSourceWorld,
+          disabled: JF,
+          children: [(0, gF.jsx)(WF.e, {
+            name: "edit"
+          }), " ", iF("worldBuilder:editSourceWorld")]
+        }), !lF.gamePublished && (0, gF.jsx)(KF.f, {
+          tooltipInner: (0, gF.jsx)("div", {
+            className: "PublishButtonTooltip",
+            children: null !== HF && void 0 !== HF ? HF : iF("worldBuilder:publishAsGameDescription")
+          }),
+          children: (0, gF.jsxs)(tF.l, {
+            onClick: () => jF.saveSchematic(!0),
+            disabled: JF || null !== HF || null !== yF,
+            children: [(0, gF.jsx)(WF.e, {
+              name: "rocket-launch"
+            }), " ", iF("worldBuilder:publishAsGame"), " ", (0, gF.jsx)(WF.e, {
+              name: "info-circle"
+            })]
+          })
+        }), !0 === lF.gamePublished && (0, gF.jsxs)(gF.Fragment, {
+          children: [(0, gF.jsx)(KF.f, {
+            tooltipInner: (0, gF.jsx)("div", {
+              className: "PublishButtonTooltip",
+              children: iF("worldBuilder:unpublishAsGameDescription")
+            }),
+            children: (0, gF.jsxs)(tF.H, {
+              onClick: jF.unpublishSchematic,
+              disabled: JF,
+              children: [(0, gF.jsx)(WF.e, {
+                name: "rocket-launch"
+              }), " ", iF("worldBuilder:unpublishAsGame"), " ", (0, gF.jsx)(WF.e, {
+                name: "info-circle"
+              })]
+            })
+          }), (0, gF.jsxs)(tF.f, {
+            onClick: jF.playGame,
+            disabled: JF,
+            children: [(0, gF.jsx)(WF.e, {
+              name: "joystick"
+            }), " ", iF("general:playGame")]
+          })]
+        }), !sF && (0, gF.jsx)(zF.b, {
+          loaderType: "Secondary"
+        }), !lF.gamePublished && null !== yF && (0, gF.jsx)("div", {
+          className: "PublishSuspendedNotice",
+          children: RF(yF)
+        }), jF.askingPublishingPolicy && (0, gF.jsx)(CF.e, {
+          onAnswer: jF.answerPublishingPolicy
+        })]
+      })
+    }
+  },
+  6262: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => WF,
+      i: () => vF
+    });
+    var HF = pF(1324),
+      oF = pF(1712);
+    async function vF(FF, jF) {
+      try {
+        return await oF.e.getGame(FF, jF, !0)
+      } catch (pF) {
+        if ((0, oF.g)(pF)) throw pF;
+        return console.error("Failed to get game, asking again", pF), await oF.e.getGame(FF, jF, !0)
+      }
+    }
+    async function WF(FF) {
+      const jF = await fetch(`${HF.clientSideServerUrls.s3Url}/${FF}`, {
+        headers: {
+          Accept: "application/json"
+        }
+      });
+      if (404 === jF.status || 403 === jF.status) return null;
+      if (!jF.ok) throw new Error(`Failed to download the texture pack (${jF.status})`);
+      return await jF.json()
+    }
+  },
+  6231: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => tF,
+      g: () => KF,
+      k: () => zF
+    });
+    var HF = pF(51),
+      oF = pF(1712),
+      vF = pF(1314),
+      WF = pF(1247);
+
+    function tF() {
+      let FF = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      const {
+        userContext: jF
+      } = (0, WF.c)(), [pF, vF] = (0, HF.useState)((() => ({
+        loading: FF && jF.isLoggedIn(),
+        eligibility: null
+      })));
+      if ((0, HF.useEffect)((() => {
+          if (!FF || !jF.isLoggedIn()) return void vF({
+            loading: !1,
+            eligibility: null
+          });
+          let pF = !1;
+          return oF.e.getCreatorEligibility(jF).then((FF => {
+            pF || vF({
+              loading: !1,
+              eligibility: FF
+            })
+          })).catch((FF => {
+            console.warn("Failed to load creator eligibility", FF), pF || vF({
+              loading: !1,
+              eligibility: null
+            })
+          })), () => {
+            pF = !0
+          }
+        }), [jF, FF]), null === pF.eligibility) return pF;
+      const tF = Date.now(),
+        {
+          thumbnailUploadWait: KF,
+          publishSuspendedUntil: zF
+        } = pF.eligibility;
+      return {
+        loading: pF.loading,
+        eligibility: {
+          thumbnailUploadWait: null !== KF && KF.until > tF ? KF : null,
+          publishSuspendedUntil: null !== zF && zF > tF ? zF : null
+        }
+      }
+    }
+
+    function KF() {
+      const {
+        t: FF,
+        selectedLanguage: jF
+      } = (0, vF.C)();
+      return (pF, HF) => FF(pF, {
+        date: (0, vF.g)(jF.code, pF, HF, {
+          dateStyle: "medium",
+          timeStyle: "short"
+        })
+      })
+    }
+
+    function zF() {
+      const {
+        t: FF,
+        selectedLanguage: jF
+      } = (0, vF.C)();
+      return pF => {
+        const HF = "worldBuilder:publishSuspended";
+        return FF(HF, {
+          date: (0, vF.g)(jF.code, HF, pF, {
+            dateStyle: "medium",
+            timeStyle: "short",
+            timeZone: "UTC"
+          })
+        })
+      }
+    }
+  },
+  6333: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => RF
+    });
+    var HF = pF(51),
+      oF = pF(1537),
+      vF = pF(1200),
+      WF = pF(147),
+      tF = pF(3128),
+      KF = pF(1764),
+      zF = pF(20),
+      CF = pF(2223),
+      qF = pF(1712),
+      gF = pF(5744),
+      iF = pF(1571),
+      lF = pF(2150),
+      sF = pF(1247),
+      ZF = pF(1730),
+      yF = pF(6231);
+
+    function JF(FF, jF) {
+      return {
+        schematicId: FF.schematicId,
+        name: FF.name,
+        description: FF.description,
+        gamePublished: jF,
+        gameCategory: FF.gameCategory,
+        defaultGamemode: FF.defaultGamemode,
+        voidDeathHeight: FF.voidDeathHeight,
+        disableKeepInventory: FF.disableKeepInventory,
+        disableTpRequests: FF.disableTpRequests,
+        disableLobbySpawn: FF.disableLobbySpawn,
+        disableMobs: FF.disableMobs,
+        disableSpawnProtection: FF.disableSpawnProtection,
+        disableFallDamage: FF.disableFallDamage,
+        worldBorder: FF.worldBorder,
+        hideLobbyCode: FF.hideLobbyCode,
+        enableSmpMarketplace: FF.enableSmpMarketplace,
+        enableSurvivalGuns: FF.enableSurvivalGuns,
+        enableSpawnReset: FF.enableSpawnReset,
+        enableDayNight: FF.enableDayNight,
+        persistWorld: FF.persistWorld,
+        persistInventory: FF.persistInventory
+      }
+    }
+
+    function RF(FF) {
+      var jF, pF;
+      let {
+        onNavigateAway: RF,
+        inSourceWorld: DF = !1,
+        canManage: hF = !0,
+        presetGameCategory: bF = null
+      } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      const {
+        userContext: OF
+      } = (0, sF.c)(), YF = (0, ZF.useNavigatePreserveSearch)(), [XF, QF] = (0, HF.useState)({
+        ...FF,
+        gameCategory: null !== bF && void 0 !== bF ? bF : FF.gameCategory
+      }), [mF, IF] = (0, HF.useState)("Enter"), [MF, TF] = (0, HF.useState)(void 0), [LF, xF] = (0, HF.useState)(!1), fF = (0, HF.useRef)(JF(FF, FF.gamePublished)), aF = (0, HF.useRef)(void 0), VF = "Enter" === mF, EF = null !== (jF = null === (pF = (0, yF.d)(hF).eligibility) || void 0 === pF ? void 0 : pF.publishSuspendedUntil) && void 0 !== jF ? jF : null, dF = OF.playerHasRank("developer") || OF.playerHasRank("admin") || "Enter" === mF && !1 !== XF.schematicContainsSpawnBlock, nF = void 0 !== MF && MF !== aF.current || JSON.stringify(JF(XF, XF.gamePublished)) !== JSON.stringify(fF.current);
+
+      function BF(FF, jF) {
+        QF((pF => ({
+          ...pF,
+          [FF]: jF
+        })))
+      }
+      const AF = (0, HF.useCallback)((FF => {
+        aF.current = FF, TF(FF)
+      }), []);
+
+      function UF() {
+        return (0, KF.z)((0, vF.t)(XF.schematicId), XF)
+      }
+
+      function eF(FF, jF) {
+        IF("Loading");
+        const pF = JF(XF, FF),
+          HF = MF !== aF.current ? MF : void 0;
+        qF.e.updateSchematic(OF, pF, HF, jF).then((jF => {
+          let {
+            customTexturePackKey: HF
+          } = jF;
+          IF("Success"), BF("customTexturePackKey", HF), fF.current = pF, aF.current = void 0, TF(void 0), !FF || XF.gamePublished || RF || lF.k.showGamePublished(XF.name, UF()), setTimeout((() => {
+            BF("gamePublished", FF), IF("Enter")
+          }), 1e3)
+        })).catch((FF => {
+          if (FF instanceof WF.e && FF.errorMessageForUser === tF.E && void 0 === jF) return IF("Enter"), void xF(!0);
+          var pF;
+          (console.error("Failed to save schematic:", FF), IF("Error"), FF instanceof WF.e && FF.errorMessageForUser) && iF.NotificationProvider.showAlertPopup({
+            title: "worldBuilder:changesNotSaved",
+            subtitle: FF.errorMessageForUser,
+            textOpts: {
+              subtitle: null !== (pF = FF.errorMessageTranslationParams) && void 0 !== pF ? pF : void 0
+            },
+            confirmText: "general:ok"
+          });
+          setTimeout((() => {
+            IF("Enter")
+          }), 1e3)
+        }))
+      }
+      return {
+        schematicData: XF,
+        updateSchematicData: BF,
+        setTexturePack: TF,
+        initializeTexturePack: AF,
+        updateState: mF,
+        formEnabled: VF,
+        publishFormEnabled: dF,
+        hasUnsavedChanges: nF,
+        publishSuspendedUntil: EF,
+        canEditSourceWorld: !DF,
+        saveSchematic: eF,
+        unpublishSchematic: function() {
+          iF.NotificationProvider.showPromptPopup({
+            icon: "rocket-launch",
+            title: "worldBuilder:unpublishAsGameConfirmTitle",
+            subtitle: "worldBuilder:unpublishAsGameConfirmSubtitle",
+            confirmText: "worldBuilder:unpublishAsGame",
+            cancelText: "general:cancel",
+            destructive: !0,
+            unlockPointerKey: "unpublishGamePrompt"
+          }).getResult().then((FF => {
+            !0 === FF && eF(!1)
+          }))
+        },
+        askingPublishingPolicy: LF,
+        answerPublishingPolicy: function(FF) {
+          xF(!1), FF && eF(!0, tF.H)
+        },
+        editSourceWorld: function() {
+          IF("Loading"), gF.c.getSourceWorld(XF.schematicId).then((FF => {
+            CF.gameBridge.send("leaveGame", {
+              reloadPath: "/"
+            }), (0, zF.n)("other"), YF((0, oF.c)("classic", FF)), null === RF || void 0 === RF || RF()
+          })).catch((FF => {
+            console.error("Failed to get source world:", FF), IF("Error"), setTimeout((() => {
+              IF("Enter")
+            }), 1e3)
+          }))
+        },
+        playGame: function() {
+          CF.gameBridge.send("leaveGame", {
+            reloadPath: "/"
+          }), YF(UF()), null === RF || void 0 === RF || RF()
+        }
+      }
+    }
+  },
+  6207: () => {}
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

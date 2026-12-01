@@ -1,240 +1,240 @@
-export const id = 55;
-export const ids = [55];
+export const id = 57;
+export const ids = [57];
 export const modules = {
-  55451: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      MAX_LAYER_WIDTH: () => bC,
-      PackTextures: () => RC,
-      deviceMaxLayerWidth: () => cC,
-      layerWidthFor: () => QC,
-      packFileUrl: () => rC,
-      packFilesOf: () => XC,
-      packTerrainSources: () => yC,
-      webgl1GridColumns: () => hC,
-      webgl1LayerWidth: () => kC
+  56029: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      MAX_LAYER_WIDTH: () => CF,
+      PackTextures: () => RF,
+      deviceMaxLayerWidth: () => qF,
+      layerWidthFor: () => lF,
+      packFileUrl: () => sF,
+      packFilesOf: () => JF,
+      packTerrainSources: () => ZF,
+      webgl1GridColumns: () => gF,
+      webgl1LayerWidth: () => iF
     });
-    var oC = lC(5414),
-      aC = lC(4172),
-      PC = lC(38195),
-      AC = lC(38363),
-      KC = lC(55457),
-      LC = lC(38360),
-      vC = lC(55462);
-    const bC = {
+    var HF = pF(5506),
+      oF = pF(4231),
+      vF = pF(38465),
+      WF = pF(38652),
+      tF = pF(56032),
+      KF = pF(38645),
+      zF = pF(56041);
+    const CF = {
       webgpu: 128,
       webgl: 128,
       webgl1: 64
     };
 
-    function cC(CC) {
-      return (0, aC.c)() || (0, oC.n)() ? Math.min(bC[CC], 64) : bC[CC]
+    function qF(FF) {
+      return (0, oF.e)() || (0, HF.k)() ? Math.min(CF[FF], 64) : CF[FF]
     }
 
-    function hC(CC) {
-      const DC = Math.ceil(Math.log2(Math.max(1, CC)));
-      return 2 ** Math.ceil(DC / 2)
+    function gF(FF) {
+      const jF = Math.ceil(Math.log2(Math.max(1, FF)));
+      return 2 ** Math.ceil(jF / 2)
     }
 
-    function kC(CC, DC, lC) {
-      const oC = null !== lC && lC > 0 ? lC : PC.b.limits.MAX_TEXTURE_SIZE;
-      return QC(Math.max(1, Math.floor(oC / hC(DC))), CC)
+    function iF(FF, jF, pF) {
+      const HF = null !== pF && pF > 0 ? pF : vF.e.limits.MAX_TEXTURE_SIZE;
+      return lF(Math.max(1, Math.floor(HF / gF(jF))), FF)
     }
 
-    function QC(CC, DC) {
-      let lC = 1;
-      for (; 2 * lC <= Math.min(CC, DC);) lC *= 2;
-      return lC
+    function lF(FF, jF) {
+      let pF = 1;
+      for (; 2 * pF <= Math.min(FF, jF);) pF *= 2;
+      return pF
     }
 
-    function rC(CC, DC) {
-      return "string" !== typeof CC || "" === CC ? null : "player" === DC || (0, KC.e)(CC) ? CC : null
+    function sF(FF, jF) {
+      return "string" !== typeof FF || "" === FF ? null : "player" === jF || (0, tF.c)(FF) ? FF : null
     }
-    async function yC(CC, DC, oC) {
-      const aC = await lC.e(239).then((() => lC(36008))),
+    async function ZF(FF, jF, HF) {
+      const oF = await pF.e(249).then((() => pF(36255))),
         {
-          sheetLayout: PC,
-          sheetWidth: KC
-        } = CC;
-      if (KC > DC) throw new Error(`the pack's atlas is ${KC} px wide, not within ${DC} px`);
-      if (!(PC.length === aC.imagesPerAtlas.length && PC.every(((CC, DC) => CC === aC.imagesPerAtlas[DC])))) {
-        const CC = `the pack's atlas is sheets of ${PC.join(", ")} layers, the built atlas's ${aC.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
-        if (PC.length < aC.imagesPerAtlas.length) throw new Error(CC);
-        console.warn(CC)
+          sheetLayout: vF,
+          sheetWidth: tF
+        } = FF;
+      if (tF > jF) throw new Error(`the pack's atlas is ${tF} px wide, not within ${jF} px`);
+      if (!(vF.length === oF.imagesPerAtlas.length && vF.every(((FF, jF) => FF === oF.imagesPerAtlas[jF])))) {
+        const FF = `the pack's atlas is sheets of ${vF.join(", ")} layers, the built atlas's ${oF.imagesPerAtlas.join(", ")}: run npm run buildAtlas`;
+        if (vF.length < oF.imagesPerAtlas.length) throw new Error(FF);
+        console.warn(FF)
       }
       return {
         atlasSheets: [],
-        heldUntil: CC.heldUntil,
-        texture: DC => {
-          var lC, PC, KC;
-          return null !== (lC = null !== (PC = null !== (KC = rC(CC.terrain.texture(DC), oC)) && void 0 !== KC ? KC : aC.animatedBlockTextures[DC]) && void 0 !== PC ? PC : aC.rotatedBlockTextures[DC]) && void 0 !== lC ? lC : function(CC, DC, lC) {
-            var oC, aC;
-            const PC = null !== (oC = AC.d[CC]) && void 0 !== oC ? oC : null;
-            return null === PC ? null : null !== (aC = rC(DC.texture(CC), lC)) && void 0 !== aC ? aC : PC
-          }(DC, CC, oC)
+        heldUntil: FF.heldUntil,
+        texture: jF => {
+          var pF, vF, tF;
+          return null !== (pF = null !== (vF = null !== (tF = sF(FF.terrain.texture(jF), HF)) && void 0 !== tF ? tF : oF.animatedBlockTextures[jF]) && void 0 !== vF ? vF : oF.rotatedBlockTextures[jF]) && void 0 !== pF ? pF : function(FF, jF, pF) {
+            var HF, oF;
+            const vF = null !== (HF = WF.e[FF]) && void 0 !== HF ? HF : null;
+            return null === vF ? null : null !== (oF = sF(jF.texture(FF), pF)) && void 0 !== oF ? oF : vF
+          }(jF, FF, HF)
         },
-        decoded: DC => {
-          const lC = (0, LC.h)(DC);
-          return null === lC ? null : (async DC => {
-            const lC = CC.sheetPixels.at(DC);
-            if (lC) {
-              CC.sheetPixels[DC] = null;
-              const oC = KC > 0 ? lC.byteLength / (4 * KC) : 0;
+        decoded: jF => {
+          const pF = (0, KF.g)(jF);
+          return null === pF ? null : (async jF => {
+            const pF = FF.sheetPixels.at(jF);
+            if (pF) {
+              FF.sheetPixels[jF] = null;
+              const HF = tF > 0 ? pF.byteLength / (4 * tF) : 0;
               return {
-                width: KC,
-                height: oC,
-                pixels: new Uint8Array(lC.buffer, lC.byteOffset, lC.byteLength)
+                width: tF,
+                height: HF,
+                pixels: new Uint8Array(pF.buffer, pF.byteOffset, pF.byteLength)
               }
             }
-            const aC = CC.terrain.atlasSheets.at(DC);
-            if (void 0 === aC) throw new Error(`the pack has no atlas sheet ${DC}`);
-            const PC = rC(aC, oC);
-            if (null === PC) throw new Error(`the pack's atlas sheet ${DC} isn't a pack file`);
-            return (0, LC.l)(PC)
-          })(lC)
+            const oF = FF.terrain.atlasSheets.at(jF);
+            if (void 0 === oF) throw new Error(`the pack has no atlas sheet ${jF}`);
+            const vF = sF(oF, HF);
+            if (null === vF) throw new Error(`the pack's atlas sheet ${jF} isn't a pack file`);
+            return (0, KF.m)(vF)
+          })(pF)
         }
       }
     }
-    const iC = new WeakMap;
+    const yF = new WeakMap;
 
-    function XC(CC, DC) {
-      if (null === CC) return null;
-      let lC = iC.get(CC);
-      void 0 === lC && (lC = {}, iC.set(CC, lC));
-      const oC = lC[DC];
-      if (void 0 !== oC) return oC;
+    function JF(FF, jF) {
+      if (null === FF) return null;
+      let pF = yF.get(FF);
+      void 0 === pF && (pF = {}, yF.set(FF, pF));
+      const HF = pF[jF];
+      if (void 0 !== HF) return HF;
       const {
-        armourAtlasUrl: aC,
-        texture: PC,
-        model: AC
-      } = CC, KC = {
-        armourAtlasUrl: () => rC(aC, DC),
-        textureUrl: CC => rC(PC(CC), DC),
-        modelUrl: CC => rC(AC(CC), DC)
+        armourAtlasUrl: oF,
+        texture: vF,
+        model: WF
+      } = FF, tF = {
+        armourAtlasUrl: () => sF(oF, jF),
+        textureUrl: FF => sF(vF(FF), jF),
+        modelUrl: FF => sF(WF(FF), jF)
       };
-      return lC[DC] = KC, KC
+      return pF[jF] = tF, tF
     }
-    class RC {
-      constructor(CC) {
-        this.host = CC, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
+    class RF {
+      constructor(FF) {
+        this.host = FF, this.assets = null, this.owner = "player", this.latest = 0, this.swapping = 0, this.ended = !1, this.maxWidth = null
       }
       maxLayerWidth() {
-        return this.maxWidth ??= (async (CC, DC, oC) => {
+        return this.maxWidth ??= (async (FF, jF, HF) => {
           const {
-            backend: aC
-          } = this.host, PC = cC(aC);
-          if ("webgl1" !== aC) return PC;
-          const [AC, KC] = await Promise.all([lC.e(239).then((() => lC(36008))), null !== (CC = null === (DC = (oC = this.host).maxTextureSize) || void 0 === DC ? void 0 : DC.call(oC)) && void 0 !== CC ? CC : null]);
-          return kC(PC, AC.imagesPerAtlas.length * Math.max(0, ...AC.imagesPerAtlas), KC)
-        })().catch((CC => {
-          throw this.maxWidth = null, CC
+            backend: oF
+          } = this.host, vF = qF(oF);
+          if ("webgl1" !== oF) return vF;
+          const [WF, tF] = await Promise.all([pF.e(249).then((() => pF(36255))), null !== (FF = null === (jF = (HF = this.host).maxTextureSize) || void 0 === jF ? void 0 : jF.call(HF)) && void 0 !== FF ? FF : null]);
+          return iF(vF, WF.imagesPerAtlas.length * Math.max(0, ...WF.imagesPerAtlas), tF)
+        })().catch((FF => {
+          throw this.maxWidth = null, FF
         })), this.maxWidth
       }
       files() {
-        return XC(this.assets, this.owner)
+        return JF(this.assets, this.owner)
       }
       start() {
-        let CC = null;
-        const DC = this.host.feed.subscribe((DC => {
-          const lC = ++this.latest,
-            oC = null !== DC.gameSource ? "game" : null !== CC && null !== CC.gameSource ? "join" : "page";
-          CC = DC, this.host.settling(), this.assetsFor(DC).then((CC => this.apply(lC, CC, DC, oC).catch((CC => {
-            this.host.warn("the texture pack landed, but reloading what it overrides failed", CC)
-          }))), (CC => {
-            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", CC), this.settled(lC, DC, null, {
-              error: CC,
-              source: oC
+        let FF = null;
+        const jF = this.host.feed.subscribe((jF => {
+          const pF = ++this.latest,
+            HF = null !== jF.gameSource ? "game" : null !== FF && null !== FF.gameSource ? "join" : "page";
+          FF = jF, this.host.settling(), this.assetsFor(jF).then((FF => this.apply(pF, FF, jF, HF).catch((FF => {
+            this.host.warn("the texture pack landed, but reloading what it overrides failed", FF)
+          }))), (FF => {
+            this.host.warn("the texture pack's atlas couldn't be generated: the textures in stay", FF), this.settled(pF, jF, null, {
+              error: FF,
+              source: HF
             })
           }))
         }));
         return () => {
-          DC(), this.latest++, this.ended = !0
+          jF(), this.latest++, this.ended = !0
         }
       }
-      async apply(CC, DC, lC, oC) {
+      async apply(FF, jF, pF, HF) {
         const {
-          host: aC
+          host: oF
         } = this;
-        if (CC !== this.latest || aC.stopped()) return;
-        const PC = (0, KC.k)(lC);
-        if (this.texturesIn(DC, PC) && 0 === this.swapping) return void this.settled(CC, lC, XC(DC, PC));
-        let AC;
+        if (FF !== this.latest || oF.stopped()) return;
+        const vF = (0, tF.k)(pF);
+        if (this.texturesIn(jF, vF) && 0 === this.swapping) return void this.settled(FF, pF, JF(jF, vF));
+        let WF;
         this.swapping++;
-        let vC = null;
+        let zF = null;
         try {
-          AC = await aC.terrain.swap((CC => {
-            var DC;
-            aC.warn(`texture pack texture ${null!==(DC=CC.name)&&void 0!==DC?DC:"(all)"} failed`, CC.error), null !== CC.name && null === (0, LC.h)(CC.name) || (vC = CC.error)
-          }), (async () => aC.sourcesOf ? aC.sourcesOf(DC) : null === DC ? (0, LC.i)() : yC(DC, await this.maxLayerWidth(), PC)), {
-            wholeAtlas: null !== DC,
-            wanted: () => CC === this.latest
+          WF = await oF.terrain.swap((FF => {
+            var jF;
+            oF.warn(`texture pack texture ${null!==(jF=FF.name)&&void 0!==jF?jF:"(all)"} failed`, FF.error), null !== FF.name && null === (0, KF.g)(FF.name) || (zF = FF.error)
+          }), (async () => oF.sourcesOf ? oF.sourcesOf(jF) : null === jF ? (0, KF.j)() : ZF(jF, await this.maxLayerWidth(), vF)), {
+            wholeAtlas: null !== jF,
+            wanted: () => FF === this.latest
           })
-        } catch (bC) {
-          return aC.warn("the texture pack's swap failed: the textures in stay", bC), void this.settled(CC, lC, null, {
-            error: bC,
-            source: oC
+        } catch (CF) {
+          return oF.warn("the texture pack's swap failed: the textures in stay", CF), void this.settled(FF, pF, null, {
+            error: CF,
+            source: HF
           })
         } finally {
           this.swapping--
         }
-        if (!0 !== AC || this.ended) this.settled(CC, lC, null, {
-          error: vC,
-          source: oC
+        if (!0 !== WF || this.ended) this.settled(FF, pF, null, {
+          error: zF,
+          source: HF
         });
         else {
-          aC.landed(), this.assets = DC, this.owner = PC;
+          oF.landed(), this.assets = jF, this.owner = vF;
           try {
-            aC.packSwapped()
+            oF.packSwapped()
           } finally {
-            this.settled(CC, lC, this.files())
+            this.settled(FF, pF, this.files())
           }
         }
       }
-      async assetsFor(CC) {
-        var DC;
-        return (null !== (DC = this.host.assetsOf) && void 0 !== DC ? DC : vC.m)(CC, await this.maxLayerWidth())
+      async assetsFor(FF) {
+        var jF;
+        return (null !== (jF = this.host.assetsOf) && void 0 !== jF ? jF : zF.k)(FF, await this.maxLayerWidth())
       }
-      texturesIn(CC, DC) {
-        return CC === this.assets && (null === CC || DC === this.owner)
+      texturesIn(FF, jF) {
+        return FF === this.assets && (null === FF || jF === this.owner)
       }
-      settled(CC, DC, lC) {
-        let oC = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-        CC !== this.latest || this.ended || this.host.stopped() || this.host.settled(DC, lC, oC)
+      settled(FF, jF, pF) {
+        let HF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+        FF !== this.latest || this.ended || this.host.stopped() || this.host.settled(jF, pF, HF)
       }
     }
   },
-  55471: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      followPagePackFiles: () => PC
+  56049: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      followPagePackFiles: () => vF
     });
-    var oC = lC(55451),
-      aC = lC(55462);
+    var HF = pF(56029),
+      oF = pF(56041);
 
-    function PC(CC, DC, lC, PC, AC) {
-      let KC, LC = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : CC => (0, aC.m)(CC, (0, oC.deviceMaxLayerWidth)(lC)),
-        vC = 0,
-        bC = null;
-      const cC = () => {
-          if (null === bC || null !== bC.gameSource && !DC.showsPage()) return;
-          const lC = null === bC.gameSource ? bC : CC.playerState();
-          if (lC.pack === KC) return;
-          KC = lC.pack;
-          const aC = ++vC;
-          LC(lC).then((CC => {
-            aC === vC && PC((0, oC.packFilesOf)(CC, "player"))
-          }), (CC => {
-            aC === vC && (KC = void 0), AC("the texture pack's files couldn't be had for the previews: the files in stay", CC)
+    function vF(FF, jF, pF, vF, WF) {
+      let tF, KF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : FF => (0, oF.k)(FF, (0, HF.deviceMaxLayerWidth)(pF)),
+        zF = 0,
+        CF = null;
+      const qF = () => {
+          if (null === CF || null !== CF.gameSource && !jF.showsPage()) return;
+          const pF = null === CF.gameSource ? CF : FF.playerState();
+          if (pF.pack === tF) return;
+          tF = pF.pack;
+          const oF = ++zF;
+          KF(pF).then((FF => {
+            oF === zF && vF((0, HF.packFilesOf)(FF, "player"))
+          }), (FF => {
+            oF === zF && (tF = void 0), WF("the texture pack's files couldn't be had for the previews: the files in stay", FF)
           }))
         },
-        hC = CC.subscribe((CC => {
-          bC = CC, cC()
+        gF = FF.subscribe((FF => {
+          CF = FF, qF()
         })),
-        kC = CC.onPlayerPackChange(cC),
-        QC = DC.onPageShown(cC);
+        iF = FF.onPlayerPackChange(qF),
+        lF = jF.onPageShown(qF);
       return () => {
-        hC(), kC(), QC(), vC++
+        gF(), iF(), lF(), zF++
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

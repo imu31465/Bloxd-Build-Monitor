@@ -1,9 +1,156 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  52480: CC => {
-    CC.exports = JSON.parse('{"texture":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAMAAAACCAYAAACddGYaAAAAAXNSR0IArs4c6QAAAARzQklUCAgICHwIZIgAAAAdSURBVAiZYzi+peH/rLqY/z+/3v/PAGMc39LwHwDpAxJzISLv6wAAAABJRU5ErkJggg==","alphaCutoff":0,"vertices":[0.33843,0.44812,0.5765,0.33843,0.44812,0.5765,0.33843,0.44812,0.5765,0.33843,0.54979,0.4515,0.33843,0.54979,0.4515,0.33843,0.54979,0.4515,0.61541,0.57263,1.0358,0.61541,0.57263,1.0358,0.61541,0.57263,1.0358,0.61541,0.67429,0.9108,0.61541,0.67429,0.9108,0.61541,0.67429,0.9108,0.66157,0.55188,0.9593,0.66157,0.55188,0.9593,0.66157,0.55188,0.9593,0.66157,0.65354,0.8343,0.66157,0.65354,0.8343,0.66157,0.65354,0.8343,0.38459,0.52904,0.375,0.38459,0.52904,0.375,0.38459,0.52904,0.375,0.38459,0.42737,0.5,0.38459,0.42737,0.5,0.38459,0.42737,0.5,0.61541,0.57263,1.0358,0.61541,0.57263,1.0358,0.61541,0.57263,1.0358,0.61541,0.97925,0.5358,0.61541,0.97925,0.5358,0.61541,0.97925,0.5358,0.66157,0.59338,1.1124,0.66157,0.59338,1.1124,0.66157,0.59338,1.1124,0.66157,1,0.6124,0.66157,1,0.6124,0.66157,1,0.6124,0.70774,0.57263,1.0358,0.70774,0.57263,1.0358,0.70774,0.57263,1.0358,0.70774,0.97925,0.5358,0.70774,0.97925,0.5358,0.70774,0.97925,0.5358,0.66157,0.9585,0.4593,0.66157,0.9585,0.4593,0.66157,0.9585,0.4593,0.66157,0.55188,0.9593,0.66157,0.55188,0.9593,0.66157,0.55188,0.9593,0.38459,0.42737,0.5,0.38459,0.42737,0.5,0.38459,0.42737,0.5,0.33843,0.40662,0.4235,0.33843,0.40662,0.4235,0.33843,0.40662,0.4235,0.33843,0.44812,0.5765,0.33843,0.44812,0.5765,0.33843,0.44812,0.5765,0.29226,0.42737,0.5,0.29226,0.42737,0.5,0.29226,0.42737,0.5,0.33843,0.49895,0.514,0.33843,0.49895,0.514,0.33843,0.49895,0.514,0.29226,0.4782,0.4375,0.29226,0.4782,0.4375,0.29226,0.4782,0.4375,0.33843,0.45745,0.361,0.33843,0.45745,0.361,0.33843,0.45745,0.361,0.38459,0.4782,0.4375,0.38459,0.4782,0.4375,0.38459,0.4782,0.4375,0.29226,0.4782,0.4375,0.29226,0.4782,0.4375,0.29226,0.4782,0.4375,0.29226,0.57987,0.3125,0.29226,0.57987,0.3125,0.29226,0.57987,0.3125,0.33843,0.49895,0.514,0.33843,0.49895,0.514,0.33843,0.49895,0.514,0.33843,0.60062,0.389,0.33843,0.60062,0.389,0.33843,0.60062,0.389,0.38459,0.4782,0.4375,0.38459,0.4782,0.4375,0.38459,0.4782,0.4375,0.38459,0.57987,0.3125,0.38459,0.57987,0.3125,0.38459,0.57987,0.3125,0.33843,0.55912,0.2359,0.33843,0.55912,0.2359,0.33843,0.55912,0.2359,0.33843,0.45745,0.361,0.33843,0.45745,0.361,0.33843,0.45745,0.361,0.33843,0.54979,0.4515,0.33843,0.54979,0.4515,0.33843,0.54979,0.4515,0.33843,0.85475,0.0765,0.33843,0.85475,0.0765,0.33843,0.85475,0.0765,0.61541,0.67429,0.9108,0.61541,0.67429,0.9108,0.61541,0.67429,0.9108,0.61541,0.97925,0.5358,0.61541,0.97925,0.5358,0.61541,0.97925,0.5358,0.66157,0.65354,0.8343,0.66157,0.65354,0.8343,0.66157,0.65354,0.8343,0.66157,0.9585,0.4593,0.66157,0.9585,0.4593,0.66157,0.9585,0.4593,0.38459,0.834,0,0.38459,0.834,0,0.38459,0.834,0,0.38459,0.52904,0.375,0.38459,0.52904,0.375,0.38459,0.52904,0.375,0.29226,0.57987,0.3125,0.29226,0.57987,0.3125,0.29226,0.57987,0.3125,0.29226,0.6815,0.1875,0.29226,0.6815,0.1875,0.29226,0.6815,0.1875,0.33843,0.60062,0.389,0.33843,0.60062,0.389,0.33843,0.60062,0.389,0.33843,0.70226,0.2641,0.33843,0.70226,0.2641,0.33843,0.70226,0.2641,0.38459,0.57987,0.3125,0.38459,0.57987,0.3125,0.38459,0.57987,0.3125,0.38459,0.6815,0.1875,0.38459,0.6815,0.1875,0.38459,0.6815,0.1875,0.33843,0.66075,0.111,0.33843,0.66075,0.111,0.33843,0.66075,0.111,0.33843,0.55912,0.2359,0.33843,0.55912,0.2359,0.33843,0.55912,0.2359,0.38459,0.6815,0.1875,0.38459,0.6815,0.1875,0.38459,0.6815,0.1875,0.33843,0.66075,0.111,0.33843,0.66075,0.111,0.33843,0.66075,0.111,0.33843,0.70226,0.2641,0.33843,0.70226,0.2641,0.33843,0.70226,0.2641,0.29226,0.6815,0.1875,0.29226,0.6815,0.1875,0.29226,0.6815,0.1875,0.29226,0.834,0,0.29226,0.834,0,0.29226,0.834,0,0.33843,0.81325,-0.0765,0.33843,0.81325,-0.0765,0.33843,0.81325,-0.0765,0.38459,0.834,0,0.38459,0.834,0,0.38459,0.834,0,0.33843,0.85475,0.0765,0.33843,0.85475,0.0765,0.33843,0.85475,0.0765,0.29226,0.02075,1,0.29226,0.02075,1,0.29226,0.02075,1,0.33843,0,0.9235,0.33843,0,0.9235,0.33843,0,0.9235,0.29226,0.17324,0.8125,0.29226,0.17324,0.8125,0.29226,0.17324,0.8125,0.33843,0.15249,0.7359,0.33843,0.15249,0.7359,0.33843,0.15249,0.7359,0.33843,0.19399,0.889,0.33843,0.19399,0.889,0.33843,0.19399,0.889,0.38459,0.17324,0.8125,0.38459,0.17324,0.8125,0.38459,0.17324,0.8125,0.38459,0.02075,1,0.38459,0.02075,1,0.38459,0.02075,1,0.33843,0.0415,1.0765,0.33843,0.0415,1.0765,0.33843,0.0415,1.0765,0.38459,0.07158,0.9375,0.38459,0.07158,0.9375,0.38459,0.07158,0.9375,0.33843,0.09233,1.014,0.33843,0.09233,1.014,0.33843,0.09233,1.014,0.33843,0.0415,1.0765,0.33843,0.0415,1.0765,0.33843,0.0415,1.0765,0.70774,0.166,1.5358,0.70774,0.166,1.5358,0.38459,0.02075,1,0.38459,0.02075,1,0.38459,0.02075,1,0.66157,0.18675,1.6124,0.66157,0.18675,1.6124,0.66157,0.23758,1.5499,0.66157,0.23758,1.5499,0.70774,0.21683,1.4733,0.70774,0.21683,1.4733,0.70774,0.166,1.5358,0.70774,0.166,1.5358,0.70774,0.166,1.5358,0.33843,0,0.9235,0.33843,0,0.9235,0.33843,0,0.9235,0.66157,0.18675,1.6124,0.66157,0.18675,1.6124,0.66157,0.18675,1.6124,0.29226,0.02075,1,0.29226,0.02075,1,0.29226,0.02075,1,0.29226,0.07158,0.9375,0.29226,0.07158,0.9375,0.29226,0.07158,0.9375,0.33843,0.05083,0.861,0.33843,0.05083,0.861,0.33843,0.05083,0.861,0.70774,0.21683,1.4733,0.70774,0.21683,1.4733,0.70774,0.21683,1.4733,0.66157,0.23758,1.5499,0.66157,0.23758,1.5499,0.66157,0.23758,1.5499,0.33843,0.09233,1.014,0.33843,0.09233,1.014,0.33843,0.09233,1.014,0.33843,0.44812,0.5765,0.33843,0.44812,0.5765,0.33843,0.44812,0.5765,0.61541,0.21683,1.4733,0.61541,0.21683,1.4733,0.61541,0.21683,1.4733,0.61541,0.57263,1.0358,0.61541,0.57263,1.0358,0.61541,0.57263,1.0358,0.66157,0.19608,1.3968,0.66157,0.19608,1.3968,0.66157,0.19608,1.3968,0.66157,0.55188,0.9593,0.66157,0.55188,0.9593,0.66157,0.55188,0.9593,0.38459,0.42737,0.5,0.38459,0.42737,0.5,0.38459,0.42737,0.5,0.38459,0.07158,0.9375,0.38459,0.07158,0.9375,0.38459,0.07158,0.9375,0.61541,0.21683,1.4733,0.61541,0.21683,1.4733,0.61541,0.21683,1.4733,0.66157,0.19608,1.3968,0.66157,0.19608,1.3968,0.66157,0.19608,1.3968,0.61541,0.57263,1.0358,0.61541,0.57263,1.0358,0.61541,0.57263,1.0358,0.66157,0.55188,0.9593,0.66157,0.55188,0.9593,0.66157,0.55188,0.9593,0.66157,0.59338,1.1124,0.66157,0.59338,1.1124,0.66157,0.59338,1.1124,0.70774,0.57263,1.0358,0.70774,0.57263,1.0358,0.70774,0.57263,1.0358,0.70774,0.21683,1.4733,0.70774,0.21683,1.4733,0.70774,0.21683,1.4733,0.66157,0.23758,1.5499,0.66157,0.23758,1.5499,0.66157,0.23758,1.5499,0.29226,0.17324,0.8125,0.29226,0.17324,0.8125,0.29226,0.17324,0.8125,0.29226,0.27488,0.6875,0.29226,0.27488,0.6875,0.29226,0.27488,0.6875,0.33843,0.19399,0.889,0.33843,0.19399,0.889,0.33843,0.19399,0.889,0.33843,0.29563,0.7641,0.33843,0.29563,0.7641,0.33843,0.29563,0.7641,0.38459,0.17324,0.8125,0.38459,0.17324,0.8125,0.38459,0.17324,0.8125,0.38459,0.27488,0.6875,0.38459,0.27488,0.6875,0.38459,0.27488,0.6875,0.33843,0.25413,0.611,0.33843,0.25413,0.611,0.33843,0.25413,0.611,0.33843,0.15249,0.7359,0.33843,0.15249,0.7359,0.33843,0.15249,0.7359,0.29226,0.27488,0.6875,0.29226,0.27488,0.6875,0.29226,0.27488,0.6875,0.29226,0.37655,0.5625,0.29226,0.37655,0.5625,0.29226,0.37655,0.5625,0.33843,0.29563,0.7641,0.33843,0.29563,0.7641,0.33843,0.29563,0.7641,0.33843,0.3973,0.639,0.33843,0.3973,0.639,0.33843,0.3973,0.639,0.38459,0.27488,0.6875,0.38459,0.27488,0.6875,0.38459,0.27488,0.6875,0.38459,0.37655,0.5625,0.38459,0.37655,0.5625,0.38459,0.37655,0.5625,0.33843,0.35579,0.486,0.33843,0.35579,0.486,0.33843,0.35579,0.486,0.33843,0.25413,0.611,0.33843,0.25413,0.611,0.33843,0.25413,0.611,0.29226,0.37655,0.5625,0.29226,0.37655,0.5625,0.29226,0.37655,0.5625,0.29226,0.42737,0.5,0.29226,0.42737,0.5,0.29226,0.42737,0.5,0.33843,0.3973,0.639,0.33843,0.3973,0.639,0.33843,0.3973,0.639,0.33843,0.44812,0.5765,0.33843,0.44812,0.5765,0.33843,0.44812,0.5765,0.38459,0.37655,0.5625,0.38459,0.37655,0.5625,0.38459,0.37655,0.5625,0.38459,0.42737,0.5,0.38459,0.42737,0.5,0.38459,0.42737,0.5,0.33843,0.40662,0.4235,0.33843,0.40662,0.4235,0.33843,0.40662,0.4235,0.33843,0.35579,0.486,0.33843,0.35579,0.486,0.33843,0.35579,0.486],"uvs":[0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.833333,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.500102,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.166667,0.25,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.500102,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.833333,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75,0.166667,0.75],"indices":[2,5,6,5,11,6,14,8,16,8,9,16,1,7,23,7,12,23,26,29,30,29,35,30,38,32,40,32,33,40,25,31,47,31,36,47,50,53,54,53,59,54,62,56,64,56,57,64,49,55,71,55,60,71,74,77,78,77,83,78,86,80,88,80,81,88,73,79,95,79,84,95,98,100,102,100,107,102,110,104,112,104,105,112,97,103,119,103,108,119,122,125,126,125,131,126,134,128,136,128,129,136,121,127,143,127,132,143,146,149,150,149,155,150,152,153,157,145,151,162,162,151,167,152,157,166,186,172,191,172,168,191,169,175,190,175,180,190,181,184,189,184,188,189,201,205,207,205,198,207,199,195,206,206,195,209,214,217,218,217,223,218,220,221,225,213,219,230,230,219,235,220,225,234,238,241,242,241,247,242,250,244,252,244,245,252,237,243,259,243,248,259,278,264,283,264,260,283,261,267,282,267,272,282,273,276,281,276,280,281,286,289,290,289,295,290,298,292,300,292,293,300,285,291,307,291,296,307,310,313,314,313,319,314,322,316,324,316,317,324,309,315,331,315,320,331,334,337,338,337,343,338,346,340,348,340,341,348,333,339,355,339,344,355],"shades":[0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,1,1,0.85,0.85,0.7,0.7,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,1,1,0.85,0.7,0.7,0.85,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,1,1,0.85,0.7,0.7,0.85,0.85,0.85,0.7,0.7,1,1,1,1,0.85,0.85,0.7,0.7,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1,0.85,0.85,0.7,0.7,1,1]}')
+  43667: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      BloxdInformation: () => iF
+    });
+    var HF = pF(1314),
+      oF = pF(51),
+      vF = pF(84),
+      WF = pF(1665),
+      tF = pF(121),
+      KF = pF(1550),
+      zF = pF(1429);
+    const CF = (0, oF.lazy)((() => Promise.all([pF.e(141), pF.e(727)]).then((() => pF(7841))))),
+      qF = (0, oF.lazy)((() => pF.e(144).then((() => pF(7864)))));
+
+    function gF() {
+      return (0, zF.jsxs)("div", {
+        className: "LegalText",
+        children: [(0, zF.jsx)("div", {
+          className: "BloxdInformationHeader FullyFancyText",
+          children: "Security Exploit Bounty Program"
+        }), (0, zF.jsx)("p", {
+          children: "We have a program for reporting security exploits. Find an important security flaw in Bloxd? Report it through the process below. Please include steps to reproduce the exploit, including any relevant code if the exploit requires it. You will receive the reward if we verify and fix the exploit."
+        }), (0, zF.jsx)("h3", {
+          children: "1. How to Report"
+        }), (0, zF.jsxs)("p", {
+          children: ["Please follow the instructions on", " ", (0, zF.jsx)("a", {
+            href: "https://forms.gle/wUL8WiH3LbGiJBzF7",
+            target: "_blank",
+            rel: "noreferrer",
+            children: "this form"
+          }), " ", "to report the exploit."]
+        }), (0, zF.jsx)("h3", {
+          children: "2. Frequently Asked Questions"
+        }), (0, zF.jsx)("p", {
+          children: (0, zF.jsx)("b", {
+            children: "Q: When can I expect a response?"
+          })
+        }), (0, zF.jsx)("p", {
+          children: "A: If you've left any contact details, you will typically receive a response within two to four weeks, but we will try to respond as soon as possible."
+        }), (0, zF.jsx)("p", {
+          children: (0, zF.jsx)("b", {
+            children: "Q: Can I remain anonymous?"
+          })
+        }), (0, zF.jsx)("p", {
+          children: "A: Yes, but we will be unable to contact you for rewards if you do not leave any contact details."
+        }), (0, zF.jsx)("p", {
+          children: (0, zF.jsx)("b", {
+            children: "Q: What if multiple people report the same exploit, complete with repro steps?"
+          })
+        }), (0, zF.jsx)("p", {
+          children: "A: Typically, only the first reporter will receive the reward."
+        }), (0, zF.jsx)("p", {
+          children: (0, zF.jsx)("b", {
+            children: "Q: What is out of scope?"
+          })
+        }), (0, zF.jsxs)("p", {
+          children: ["A:", (0, zF.jsxs)("ul", {
+            children: [(0, zF.jsx)("li", {
+              children: "Social engineering / phishing"
+            }), (0, zF.jsx)("li", {
+              children: "DDoS attacks. If an attack requires a large number of computers to hit our servers with packets, it is out of scope. However, if a single computer/script can execute the attack, it is in scope of this programme."
+            }), (0, zF.jsx)("li", {
+              children: "Use of stolen credentials"
+            }), (0, zF.jsx)("li", {
+              children: "Data that is already public or user-supplied (e.g. usernames, chat, etc)"
+            }), (0, zF.jsx)("li", {
+              children: "Non-security related bugs - please report in #report-a-bug in our discord"
+            })]
+          })]
+        }), (0, zF.jsx)("p", {
+          children: (0, zF.jsx)("b", {
+            children: "Q: I'm banned in Bloxd, am I still eligible to submit exploits through this program?"
+          })
+        }), (0, zF.jsx)("p", {
+          children: "A: Yes, as long as you follow the rules laid out with respect to the exploit you are reporting. I.e. don't abuse or share the exploit, etc."
+        })]
+      })
+    }
+
+    function iF() {
+      const {
+        t: FF
+      } = (0, HF.C)(), [jF, pF] = (0, oF.useState)("partnersAndCredits"), iF = {
+        partnersAndCredits: {
+          title: vF.featureFlags.usePartnerLinks ? FF("homePage:partnersAndCredits") : FF("homePage:credits"),
+          content: (0, zF.jsxs)(zF.Fragment, {
+            children: [(0, zF.jsx)("div", {
+              className: "BloxdInformationHeader FullyFancyText",
+              children: vF.featureFlags.usePartnerLinks ? FF("homePage:partnersAndCredits") : FF("homePage:credits")
+            }), vF.featureFlags.usePartnerLinks && "\n\t\t\t\t\tPartners:\n\n\t\t\t\t\tcrazygames.com - https://www.crazygames.com/c/io\n\t\t\t\t\tnow.gg - https://now.gg/\n\t\t\t\t\tminijuegos.com - https://www.minijuegos.com/\n\t\t\t\t\tkevin.games - https://kevin.games/\n\t\t\t\t\tsilvergames.com - https://www.silvergames.com/\n\t\t\t\t\tplay123.com - https://play123.com/\n\n\t\t\t\t\t", "\n\t\t\t\t\t\tCool sites:\n\n\t\t\t\t\t\tBloxd Youtube Videos - https://www.youtube.com/ (duh)\n\n\t\t\t\t\t", '\n\t\t\t\t\tCredits:\n\n\t\t\t\t\tMusic:\n\t\t\t\t\tSignificant amount of music by Adigold on envato elements. Titles by Adigold:\n\t\t\t\t\tA Place to be Free\n\t\t\t\t\tButterfly Effect\n\t\t\t\t\tDreamless Sleep\n\t\t\t\t\tFrozen Pulse\n\t\t\t\t\tFrozen Skies\n\t\t\t\t\tHealing Thoughts\n\t\t\t\t\tHere Forever\n\t\t\t\t\tJust a Little Hope\n\t\t\t\t\tJust Like Heaven\n\t\t\t\t\tMemories Remain\n\t\t\t\t\tPlace to be\n\t\t\t\t\tThe Riverside\n\t\t\t\t\tThe Wonder\n\t\t\t\t\tVetrar\n\t\t\t\t\tFurther titles:\n\t\t\t\t\thighway-1-retro-gaming-version: Accessible on lonepeakmusic\'s bandcamp\n\t\t\t\t\theroic-demise-updated-version: Accessible on opengameart\n\t\t\t\t\thappy-arcade-tune: Accessible on opengameart\n\t\t\t\t\ttown-theme-rpg: Accessible on opengameart\n\t\t\t\t\t5-chiptunes-action: Accessible on opengameart\n\t\t\t\t\tslow-motion: Accessible on bensound - royalty free music section\n\t\t\t\t\tI Have Often Told You Stories (guitar instrumental) by Ivan Chew (c) copyright 2013 Licensed under a Creative Commons Attribution (3.0) license. Accessible on ccmixter under "ramblinglibrarian"\n\t\t\t\t\tReverie (small theme) by _ghost (c) copyright 2010 Licensed under a Creative Commons Attribution (3.0) license. Ft: Pitx. Accessible on ccmixter under "_ghost"\n\t\t\t\t\tSilence Await by Analog By Nature (c) copyright 2008 Licensed under a Creative Commons Attribution (3.0) license. Ft: oldDog. Accessible on ccmixter under "cdk"\n\t\t\t\t\tEthereal Space by Snowflake (c) copyright 2011 Licensed under a Creative Commons Attribution (3.0) license. Ft: Zep Hurme. Accessible on ccmixter under "snowflake"\n\t\t\t\t\tbuild-up-scenes-battle-ship: By Hot_Dope. Accessible on pixabay\n\t\t\t\t\tRaise The Sails: By SergePavkinMusic. Accessible on pixabay\n\t\t\t\t\tThe Epic Adventure: By The_Mountain. Accessible on pixabay\n\t\t\t\t\tCorsairs: By StudioKolomna. Accessible on uppbeat\n\t\t\t\t\tI am the Sea - Epic Pirate Battle Music. Supported by #TheROOMnoCopyRMusic\n\t\t\t\t\tPirates by Mojo Productions\n\t\t\t\t\tSneaky Jazz by Mojo Productions\n\t\t\t\t\tThe Sneaky by Mojo Productions\n\t\t\t\t\tThe Sneaky Jazz by Mojo Productions\n\t\t\t\t\tSpooky Scary Skeletons - 3mp1r3 Orchestral Cover (Instrumental): By 3MP-The-Rook (c) copyright 2021 Licensed under a Creative Commons Attribution (3.0) license. Accessible on newgrounds\n\n\n\t\t\t\t\tSkybox:\n\t\t\t\t\tspace-skyboxes-0. By StumpyStrust. Accessible on opengameart\n\t\t\t\t\tinterstellar-skybox. By Jockum Skoglund (hipshot). Accessible on opengameart\n\t\t\t\t\tgloomy-skybox. By Spiney. Accessible on opengameart\n\n\n\t\t\t\t\tMap builds:\n\t\t\t\t\tjar9 - Medieval Castle\n\t\t\t\t\tjar9 - Iron Man\'s Mansion\n\t\t\t\t\tjar9 - Hawaiian pineapple resort\n\t\t\t\t\tNot_Tred - Pyrage and The Century\n\t\t\t\t\tBubblesAndSuch - Hide and Seek Office map\n\t\t\t\t\tWeark - Dinosaur Murder Mystery map\n\t\t\t\t\tMavers - Jungle Theme Skywars map\n\t\t\t\t\tPigiama-Party-Crew - Skywars Castle map\n\t\t\t\t\tPigiama-Party-Crew - Skywars frozen map\n\t\t\t\t\tPartyFinger - Skywars Mushroom map\n\t\t\t\t\tSadClown - Skywars Simple Lego map\n\t\t\t\t\tP2H - Hide and Seek Western map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Double Trouble pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Stowaway Seas pirates map (made for bloxd)\n\t\t\t\t\tjanuaryboy - Woesome Waters pirates map (made for bloxd)\n\t\t\t\t\tLadyHaley - Capture the Flag\n\n\n\t\t\t\t\tHome Screen Builds:\n\t\t\t\t\taxchitectmc (arch): valley town\n\t\t\t\t\tbush_man_ (B0ZO): Reactor Island / Elver\n\t\t\t\t\titz_parkour_queen (!Kat)\n\t\t\t\t\tthe_ccccc_83959 (the_ccccc)\n\t\t\t\t\tsnapshot0378 (AspectOfEntity)\n\t\t\t\t\tbanshee_61108 (Banshee)\n\t\t\t\t\tcreativeartisan856888 (L16_F51620)\n\t\t\t\t\tblazingcharlie (BlazingCharlie)\n\t\t\t\t\tkentaki65501 (\ud835\ude10\ud835\ude15\ud835\ude10\ud835\ude1b\ud835\ude10\ud835\ude08\ud835\ude13"\ud835\ude12")\n\n\n\t\t\t\t\tCharacter model:\n\t\t\t\t\tkenney bundle accessible on itch\n\n\n\t\t\t\t\tTextures:\n\t\t\t\t\tDronyazka\n\t\t\t\t\t1qayesy\n\t\t\t\t\tBlocd\n\t\t\t\t\tJanuaryBoy\n\t\t\t\t\tvinivieira\n\t\t\t\t\thttps://doughnutdev.itch.io/\n\t\t\t\t\tDigs - digs-simple-pack\n\t\t\t\t\thttps://dafluffypotato.itch.io/pixel-country-flags\n\n\n\t\t\t\t\tPet Paintings:\n\t\t\t\t\tJanuaryBoy\n\n\n\t\t\t\t\tSounds:\n\t\t\t\t\tgamemasteraudio\n\t\t\t\t\tSn0wShepherd - snowsong-total-sound-and-music-resource-pack\n\t\t\t\t\tFrawzy - enhanced-audio pack - accessible on curseforge\n\t\t\t\t\tOreCruncher (and sub contributors) - accessible on github via the OreCruncher/DynamicSurroundings repo\n\t\t\t\t\tWistanSound - pig, cow & sheep sounds pack\n\t\t\t\t\tKenney - rpg-audio pack - accessible on kenney.nl\n\n\n\t\t\t\t\tTranslations:\n\t\t\t\t\tArabic: GoldWaterMelon, MemeYou, faresaliahmed1234, Bloxd Builder, Toast123, Exinvity, Bruhbro, Coffee\n\t\t\t\t\tGerman: random, 1qayesy, LordDarknessYT, BRELJIS, Black_White, FJGaming, Tabby bee, Cougaran, SUPERJERRY, DigitalDragon\n\t\t\t\t\tSpanish: locomoco330, perky.11, mash_the_idiot, kilmepls, cisaa, Patata, MrT3, Sameiflovi, Monty Mole, MisterCasino\n\t\t\t\t\tFrench: .frenchgamer., ImBoop, Bloxd Builder, Elforeve, JaClol, lews123, LeVraiZouzou, Kontroleuh, kilmepls, _LightningStrike_, the_ccccc, ga\xeb, M.K, BearsBoi\n\t\t\t\t\tHindi: F22 Raptor, ObiloxYT, MucknDuck, SHUSH XD, __DUCK__\n\t\t\t\t\tIndonesian: zash, bool bola, kevin143, fedortam, Image\'s_MxD, THESECONDONE, Mozzy\n\t\t\t\t\tItalian: Star_mario, NAME VIOLTION4, Trespasser, Gabriel, Cougaran\n\t\t\t\t\tJapanese: tomoru1741, httpsnet, namu_namu, aaa_second, another_sky, pockymouse, Interactive\n\t\t\t\t\tDutch: brickswizard, Ryobagyatt-bloxd, MONKE, Thijssiee, Zethal_\n\t\t\t\t\tPortuguese: Da59Gigas, kilmepls, coding.cannoli\n\t\t\t\t\tPortuguese (Brazil): vinivieira, Muffinscott, pompom, kilmepls, noselastic, icyrlq, tokachiri\n\t\t\t\t\tRussian: Ryno2024, FOG_Batman17_WM, Bush, imlaggingbad, NahBro, Riddle, timofeycacti\n\t\t\t\t\tTamil: heheboi420, Tridentify\n\t\t\t\t\tTurkish: 1qayesy, iharqv, FOG_Batman17_WM, aryosta\n\t\t\t\t\tVietnamese: andye_da_Grass, that_asian_guy, ckn, Bready, Appa\n\t\t\t\t\tChinese (Simplified): AQLI, KHROTU, G2Lighter, Always yxZ, Baklava, Ender_, \u03c4Sean\ud83c\udde8\ud83c\uddf3\u03c4, ACreativeGoddess\n\t\t\t\t\tChinese (Traditional): AQLI, hkxd123, Jas_Mine_, Axolotl_Fox, happygamer, immortal, Idolized, Huh?\n\t\t\t\t\tUkrainian: xnutella, Ryno2024, shadow cat, Riddle\n\t\t\t\t\tPolish: PKcomander, ashxlek, tokachiri, LSVJ, 3ndii1337\n\t\t\t\t\tKorean: bobuk, Interactive\n\n\n\t\t\t\t\tMisc:\n\t\t\t\t\tMonogram font - https://datagoblin.itch.io/monogram\n\t\t\t\t\tTreasure Chests - DanSevenStar.xyz - treasure-chest-pixel-art-animation - accessible on opengameart\n\t\t\t\t\tTouch scroll icon created by Those Icons - accessible on Flaticon in the free-icons category under the "scroll" name\n\t\t\t\t\tThis product makes use of GeoLite2 data created by MaxMind, available from https://www.maxmind.com\n\t\t\t\t\t']
+          })
+        },
+        bloxdIngameRules: {
+          title: FF("homePage:bloxdIngameRules"),
+          content: (0, zF.jsxs)(zF.Fragment, {
+            children: [(0, zF.jsx)("div", {
+              className: "BloxdInformationHeader FullyFancyText",
+              children: FF("homePage:bloxdIngameRules")
+            }), "\n\t\t\t\t\t1. Be respectful of others.\n\n\t\t\t\t\t2. Don't harass or bully other players.\n\n\t\t\t\t\t3. Discriminatory jokes and hate speech (attacks on an individual or group based on their race, ethnicity, national origin, sex, gender, sexual orientation, religious affiliation, or disabilities) is not allowed.\n\n\t\t\t\t\t4. Cursing is not allowed, avoiding the swear filter is not allowed.\n\n\t\t\t\t\t5. Spamming is not allowed in any form.\n\n\t\t\t\t\t6. Don't post links.\n\n\t\t\t\t\t7. Don't do anything NSFW related or sexually suggestive.\n\n\t\t\t\t\t8. Online dating is not allowed.\n\n\t\t\t\t\t9. Don't use any offensive/inappropriate names.\n\n\t\t\t\t\t10. Don't impersonate staff or developers. This can include players if the player is clearly trying to impersonate you.\n\n\t\t\t\t\t11. No Hacking/Cheating/Autoclicking. Some clicking techniques such as drag clicking can be detected as autoclicking. Be careful using these techniques, if you are banned for autoclicking, you will not be unbanned.\n\n\t\t\t\t\t12. Creating, sharing, or using bloxd userscripts, extensions or other modifications is not allowed.\n\n\t\t\t\t\t13. Don't create boards/signs with inappropriate text.\n\n\t\t\t\t\t14. Don't create worlds lobbies for inappropriate purposes.\n\n\t\t\t\t\t15. Don't evade mutes or bans using alt accounts. Doing so will result in more action against your main account.\n\n\t\t\t\t\t16. Don't exploit duplication bugs. If you discover a serverside way to duplicate items, e.g.: the duped items stay when you leave and rejoin, then please carefully follow all the instructions in our Security Exploit Bounty Program.\n\n\t\t\t\t\t17. Don't trade ingame items for gift purchases (e.g. superrank).\n\t\t\t\t\t\n\t\t\t\t\t18. Advocating for or encouraging any of the above rule breaking is not allowed.\n\t\t\t\t"]
+          })
+        },
+        privacyPolicy: {
+          title: FF("homePage:privacyPolicy"),
+          content: (0, zF.jsx)(oF.Suspense, {
+            fallback: null,
+            children: (0, zF.jsx)(CF, {})
+          })
+        },
+        termsOfService: {
+          title: FF("homePage:termsOfService"),
+          content: (0, zF.jsx)(oF.Suspense, {
+            fallback: null,
+            children: (0, zF.jsx)(qF, {})
+          })
+        },
+        securityExploitBounties: {
+          title: FF("homePage:securityExploitBounties"),
+          content: (0, zF.jsx)(gF, {})
+        }
+      };
+      return (0, zF.jsxs)("div", {
+        className: "BloxdInformation",
+        children: [(0, zF.jsxs)("div", {
+          className: "BloxdInformationSectionList",
+          children: [Object.keys(iF).map((HF => (0, zF.jsx)(WF.O, {
+            active: jF === HF,
+            onClick: () => {
+              pF(HF)
+            },
+            children: FF(iF[HF].title)
+          }, HF))), vF.featureFlags.usePartnerLinks && (0, zF.jsx)(zF.Fragment, {
+            children: (0, zF.jsxs)(WF.O, {
+              onClick: () => {
+                window.open("https://www.crazygames.com/c/io")
+              },
+              children: [(0, zF.jsx)(KF.e, {
+                name: "arrow-up-right-from-square"
+              }), " Crazy Games"]
+            })
+          })]
+        }), (0, zF.jsx)("div", {
+          className: "BloxdInformationContentWrapper",
+          children: iF[jF].content
+        }), (0, zF.jsxs)("div", {
+          className: "BloxdInformationText",
+          children: ["SiteUsed: ", tF.siteUsed, " | SubSiteUsed: ", tF.subsiteUsed]
+        })]
+      })
+    }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

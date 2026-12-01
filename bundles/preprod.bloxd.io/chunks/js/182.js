@@ -1,790 +1,857 @@
 export const id = 182;
 export const ids = [182];
 export const modules = {
-  41185: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => PC,
-      d: () => AC
+  38984: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => ZF,
+      h: () => yF,
+      j: () => gF,
+      k: () => qF
     });
-    var oC = lC(29);
-    let aC = !1;
+    var HF = pF(36028),
+      oF = pF(3581),
+      vF = pF(3590),
+      WF = pF(10248),
+      tF = pF(1659),
+      KF = pF(51),
+      zF = pF(68),
+      CF = pF(1429);
 
-    function PC() {
-      return aC
+    function qF() {
+      var FF;
+      return (0, tF.j)(oF.g, (0, oF.B)()), (0, CF.jsx)(CF.Fragment, {
+        children: null === (FF = (0, oF.B)()) || void 0 === FF ? void 0 : FF.content
+      })
     }
 
-    function AC(CC) {
-      aC !== CC && (aC = CC, oC.h.zb("replayViewer|videoExportChanged"))
+    function gF(FF) {
+      var jF;
+      let {
+        show: pF
+      } = FF;
+      (0, tF.j)(oF.g, (0, oF.B)());
+      const zF = null === (jF = (0, oF.B)()) || void 0 === jF ? void 0 : jF.menu;
+      return (0, KF.useEffect)((() => {
+        var FF;
+        pF || (null === zF || void 0 === zF || null === (FF = zF.onClose) || void 0 === FF || FF.call(zF), (0, vF.o)())
+      }), [pF, zF]), (0, KF.useEffect)((() => pF ? (0, WF.g)(vF.u, vF.f) : void 0), [pF]), (0, CF.jsx)(HF.b, {
+        showing: pF,
+        globallyUniqueKey: "clientGameMenu",
+        children: null === zF || void 0 === zF ? void 0 : zF.content
+      })
+    }
+    const iF = new Map,
+      lF = new Set;
+
+    function sF(FF, jF) {
+      jF ? iF.set(FF, jF) : iF.delete(FF);
+      for (const pF of lF) pF()
+    }
+
+    function ZF(FF) {
+      let {
+        placement: jF = "bottom"
+      } = FF;
+      const pF = (0, KF.useRef)(null);
+      return (0, KF.useLayoutEffect)((() => {
+        const FF = pF.current;
+        return sF(jF, FF), () => {
+          iF.get(jF) === FF && sF(jF, null)
+        }
+      }), [jF]), (0, CF.jsx)("div", {
+        ref: pF,
+        id: `clientGameHud-${jF}`,
+        style: {
+          display: "contents"
+        }
+      })
+    }
+
+    function yF(FF) {
+      let {
+        children: jF,
+        placement: pF = "bottom"
+      } = FF;
+      const [HF, oF] = (0, KF.useState)((() => {
+        var FF;
+        return null !== (FF = iF.get(pF)) && void 0 !== FF ? FF : null
+      }));
+      return (0, KF.useEffect)((() => {
+        const FF = () => {
+          var FF;
+          oF(null !== (FF = iF.get(pF)) && void 0 !== FF ? FF : null)
+        };
+        return lF.add(FF), FF(), () => {
+          lF.delete(FF)
+        }
+      }), [pF]), HF ? (0, zF.createPortal)(jF, HF) : null
     }
   },
-  38441: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => bC,
-      g: () => KC,
-      i: () => vC,
-      k: () => LC,
-      l: () => RC
+  10248: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => vF,
+      g: () => oF
     });
-    var oC = lC(710),
-      aC = lC(2022),
-      PC = lC(5932);
-    class AC {
-      constructor(CC, DC) {
-        this.width = CC, this.mc = DC, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(CC * DC)
-      }
-      push(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const lC = this.data,
-          oC = this.next * this.width;
-        for (let aC = 0; aC < this.width; aC++) lC[oC + aC] = CC[DC + aC];
-        this.next = (this.next + 1) % this.mc, this.size = Math.min(this.size + 1, this.mc)
-      }
-      rows() {
-        let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const lC = [],
-          oC = (this.next - this.size + this.mc) % this.mc;
-        for (let aC = 0; aC < this.size; aC++) {
-          const PC = (oC + aC) % this.mc * this.width;
-          this.data[PC + CC] >= DC && lC.push(Array.from(this.data.subarray(PC, PC + this.width)))
+    let HF = null;
+    const oF = function(FF) {
+        const jF = {
+          cycle: FF,
+          canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
+        };
+        return HF = jF, () => {
+          HF === jF && (HF = null)
         }
-        return lC
+      },
+      vF = () => {
+        var FF;
+        return null !== (FF = HF) && void 0 !== FF && FF.canCycle() ? HF.cycle : null
       }
-      lines() {
-        return this.rows().map((CC => CC.join(",")))
-      }
-    }
-    const KC = 10,
-      LC = {
-        idle: 0,
-        pb: 1,
-        RV: 2,
-        sV: 3,
-        Uy: 4
-      },
-      vC = {
-        none: 0,
-        skipped: 1,
-        paced: 2,
-        drawn: 3
-      },
-      bC = {
-        lockGained: 1,
-        lockLost: 2,
-        lockError: 3,
-        visible: 4,
-        hidden: 5,
-        focus: 6,
-        blur: 7,
-        jsClient: 8,
-        wasmClient: 9,
-        droppedCopies: 10,
-        stepsLost: 11,
-        cameraSetsLost: 12
-      },
-      cC = 12e3,
-      hC = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit"],
-      kC = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      QC = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      rC = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      yC = ["nowMs", "change", "count"];
+  },
+  41037: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => WF
+    });
+    var HF = pF(41031),
+      oF = pF(1429);
+    const vF = 1.5;
 
-    function iC(CC) {
-      return "js" === CC ? bC.jsClient : bC.wasmClient
-    }
-    class XC {
-      constructor() {
-        this.steps = new AC(KC, cC), this.events = new AC(kC.length, cC), this.frames = new AC(QC.length, cC), this.cameraSets = new AC(PC.d, 256), this.changes = new AC(yC.length, 256)
-      }
-    }
-    const RC = new class {
-      constructor() {
-        this.rings = null, this.sample = new Float64Array(kC.length), this.startedClient = null, this.startedAtMs = 0
-      }
-      get client() {
-        return this.startedClient
-      }
-      start(CC, DC) {
-        this.startedClient = CC, this.startedAtMs = performance.now(), null !== this.rings ? this.change(iC(CC)) : DC && this.allocate()
-      }
-      lockGained() {
-        this.allocate(), this.change(bC.lockGained)
-      }
-      allocate() {
-        null === this.rings && (this.rings = new XC, null !== this.startedClient && this.changeAt(this.startedAtMs, iC(this.startedClient), 1))
-      }
-      step(CC, DC) {
-        var lC;
-        CC[DC + 6] !== LC.Uy && (null === (lC = this.rings) || void 0 === lC || lC.steps.push(CC, DC))
-      }
-      cameraSet(CC, DC) {
-        var lC;
-        null === (lC = this.rings) || void 0 === lC || lC.cameraSets.push(CC, DC)
-      }
-      mouseMove(CC, DC) {
-        const lC = this.rings;
-        if (null === lC) return;
-        const oC = this.sample;
-        oC[0] = CC.timeStamp, oC[1] = performance.now(), oC[2] = CC.movementX, oC[3] = CC.movementY, oC[4] = DC ? 1 : 0, lC.events.push(oC)
-      }
-      frame(CC, DC, lC, oC) {
-        const aC = this.rings;
-        if (null === aC || oC === vC.none) return;
-        const PC = this.sample;
-        PC[0] = performance.now(), PC[1] = CC, PC[2] = DC, PC[3] = lC, PC[4] = oC, aC.frames.push(PC)
-      }
-      change(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), CC, DC)
-      }
-      changeAt(CC, DC, lC) {
-        const oC = this.rings;
-        if (null === oC) return;
-        const aC = this.sample;
-        aC[0] = CC, aC[1] = DC, aC[2] = lC, oC.changes.push(aC)
-      }
-      dumpText() {
-        var CC, DC;
-        const lC = this.rings;
-        return [`look records (${this.startedClient}): ${hC.join(",")}`, ...null !== (CC = null === lC || void 0 === lC ? void 0 : lC.steps.lines()) && void 0 !== CC ? CC : [], `mousemove events: ${kC.join(",")}`, ...null !== (DC = null === lC || void 0 === lC ? void 0 : lC.events.lines()) && void 0 !== DC ? DC : []].join("\n")
-      }
-      toJson(CC, DC) {
-        var lC;
-        const aC = CC - 6e4,
-          PC = this.rings,
-          AC = function(CC, DC) {
-            var lC;
-            let oC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const PC = null !== (lC = null === CC || void 0 === CC ? void 0 : CC.rows(oC, aC)) && void 0 !== lC ? lC : [];
-            return {
-              columns: DC,
-              fromMs: 0 === PC.length ? null : PC[0][oC],
-              rows: PC
-            }
-          };
-        return {
-          version: oC.c,
-          client: null !== (lC = this.startedClient) && void 0 !== lC ? lC : "not started",
-          savedAt: (new Date).toISOString(),
-          savedAtMs: CC,
-          keptMs: 6e4,
-          page: window.location.href,
-          userAgent: navigator.userAgent,
-          devicePixelRatio: window.devicePixelRatio,
-          screen: {
-            width: window.screen.width,
-            height: window.screen.height
+    function WF(FF) {
+      let {
+        zoom: jF,
+        zoomInLabel: pF,
+        zoomOutLabel: WF
+      } = FF;
+      return (0, oF.jsxs)("div", {
+        className: "ClientGameMapZoomControls",
+        children: [(0, oF.jsx)("button", {
+          type: "button",
+          "aria-label": pF,
+          disabled: jF.view.zoom >= HF.e,
+          onClick: () => {
+            jF.zoomBy(vF)
           },
-          ki: null !== document.pointerLockElement,
-          visibility: document.visibilityState,
-          ...DC,
-          outcomes: LC,
-          frameKinds: vC,
-          changes: bC,
-          lookSteps: AC(null === PC || void 0 === PC ? void 0 : PC.steps, hC),
-          mouseMoves: AC(null === PC || void 0 === PC ? void 0 : PC.events, kC, 1),
-          frames: AC(null === PC || void 0 === PC ? void 0 : PC.frames, QC),
-          cameraSets: AC(null === PC || void 0 === PC ? void 0 : PC.cameraSets, rC),
-          pageChanges: AC(null === PC || void 0 === PC ? void 0 : PC.changes, yC)
-        }
-      }
-      save(CC) {
-        const DC = JSON.stringify(this.toJson(performance.now(), CC));
-        (0, aC.d)(new Blob([DC], {
-          type: "application/json"
-        }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
-      }
-    }
-  },
-  38432: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      LOOK_DEBUG_HEADER: () => bC,
-      endLookDebugTake: () => iC,
-      noteLookDroppedCopy: () => XC,
-      saveLookCapture: () => RC,
-      startLookDebug: () => yC
-    });
-    var oC = lC(5932),
-      aC = lC(4101),
-      PC = lC(2178);
-    const AC = new Map(Object.entries(oC.h).map((CC => {
-      let [DC, lC] = CC;
-      return [lC, DC]
-    })));
-
-    function KC(CC) {
-      return (0, PC.H)(CC).toFixed(1)
-    }
-
-    function LC(CC, DC) {
-      return `camera set by ${AC.get(CC[DC+1])}: heading ${`${KC(CC[DC+2])} -> ${KC(CC[DC+4])}`} deg, pitch ${`${KC(CC[DC+3])} -> ${KC(CC[DC+5])}`} deg, at ${CC[DC].toFixed(1)} ms`
-    }
-    var vC = lC(38441);
-    const bC = 2;
-
-    function cC(CC) {
-      return Number.isFinite(CC) ? String(Math.round(10 * CC) / 10) : String(CC)
-    }
-
-    function hC(CC) {
-      return Number.isFinite(CC) ? CC.toFixed(1) : String(CC)
-    }
-    class kC {
-      constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.RV = 0, this.pastLimit = 0, this.lockSkips = 0, this.Uy = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
-      }
-      moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.RV > 0 || this.dropped > 0 || this.cameraSets > 0
-      }
-      hasEvent() {
-        return this.RV > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
-      }
-    }
-    class QC {
-      constructor() {
-        var CC = this;
-        this.topicOn = (0, aC.s)("look"), this.remote = (0, aC.v)(), this.tally = new kC, this.takes = null, this.started = !1, this.record = function(DC) {
-          let lC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (vC.l.step(DC, lC), !CC.topicOn) return;
-          const oC = DC[lC],
-            aC = DC[lC + 1],
-            PC = DC[lC + 2],
-            AC = DC[lC + 3],
-            KC = DC[lC + 4],
-            LC = DC[lC + 5],
-            bC = DC[lC + 6],
-            kC = DC[lC + 7],
-            QC = DC[lC + 8],
-            rC = DC[lC + 9],
-            yC = CC.tally;
-          switch (yC.frames++, bC) {
-            case vC.k.idle:
-              return void yC.idle++;
-            case vC.k.Uy:
-              return void yC.Uy++;
-            case vC.k.sV:
-              return yC.lockSkips++, void(0 === PC && 0 === AC || CC.outlier(`lock skip dropped raw (${cC(PC)}, ${cC(AC)}) at ${hC(oC)} ms`))
-          }
-          yC.looked++, Number.isFinite(aC) && (yC.dtMin = Math.min(yC.dtMin, aC), yC.dtMax = Math.max(yC.dtMax, aC), yC.dtSum += aC, aC > 0 && (yC.peakRate = Math.max(yC.peakRate, Math.hypot(KC, LC) / aC))), yC.raw[0] += PC, yC.raw[1] += AC, yC.turned[0] += KC, yC.turned[1] += LC;
-          const iC = Math.abs(PC) > rC || Math.abs(AC) > rC,
-            XC = `raw (${cC(PC)}, ${cC(AC)}) over ${hC(aC)} ms, limit ${cC(rC)}, filter v (${kC.toFixed(3)}, ${QC.toFixed(3)}) px/ms, at ${hC(oC)} ms`;
-          bC === vC.k.RV ? (yC.RV++, CC.outlier(`spike put right: ${XC} -> turned (${cC(KC)}, ${cC(LC)})`)) : iC ? (yC.pastLimit++, CC.outlier(`kept past limit: ${XC}`)) : aC > 50 && (yC.longFrames++, CC.remote || CC.outlier(`long frame: ${XC}, turned in full`))
-        }, this.onMouseMove = CC => {
-          const DC = null !== document.pointerLockElement;
-          if (vC.l.mouseMove(CC, DC), !this.topicOn) return;
-          const lC = this.tally,
-            {
-              movementX: oC,
-              movementY: aC
-            } = CC;
-          lC.events++;
-          const PC = Math.max(Math.abs(oC), Math.abs(aC));
-          lC.eventMax = Math.max(lC.eventMax, PC), PC >= 200 && (lC.bigEvents++, this.eventOutlier(`big mousemove (${oC}, ${aC}) at ${hC(CC.timeStamp)} ms, lock ${DC?"eK":"free"}`))
-        }, this.onLockChange = () => {
-          const CC = document.pointerLockElement;
-          CC ? vC.l.lockGained() : vC.l.change(vC.c.lockLost), this.topicOn && (0, aC.m)("look", `pointer lock ${CC?`gained (${CC.tagName.toLowerCase()})`:"lost"} at ${hC(performance.now())} ms`)
-        }, this.onLockError = () => {
-          vC.l.change(vC.c.lockError), this.topicOn && (0, aC.m)("look", `pointer lock request failed at ${hC(performance.now())} ms`)
-        }, this.onVisibility = () => {
-          vC.l.change("hidden" === document.visibilityState ? vC.c.hidden : vC.c.visible), this.topicOn && (0, aC.m)("look", `page ${document.visibilityState} at ${hC(performance.now())} ms`)
-        }, this.onFocus = () => {
-          vC.l.change(vC.c.focus)
-        }, this.onBlur = () => {
-          vC.l.change(vC.c.blur)
-        }, this.flush = () => {
-          if (this.takeRecords(), !this.topicOn) return;
-          const CC = this.tally;
-          if (this.tally = new kC, !CC.moved() || this.remote && !CC.hasEvent()) return;
-          const DC = CC.looked > 0 ? CC.dtSum / CC.looked : NaN,
-            lC = [`${CC.frames} frames (${CC.looked} looked, ${CC.idle} idle${"wasm"===vC.l.client?`, ${CC.Uy} carried`:""})`, `dt avg ${hC(DC)} min ${hC(CC.dtMin)} max ${hC(CC.dtMax)}, ${CC.longFrames} long`, `${CC.events} mousemoves (max ${cC(CC.eventMax)} px, ${CC.bigEvents} big)`, `raw (${cC(CC.raw[0])}, ${cC(CC.raw[1])}) turned (${cC(CC.turned[0])}, ${cC(CC.turned[1])})`, `peak ${CC.peakRate.toFixed(2)} px/ms`, `put right ${CC.RV}, past limit ${CC.pastLimit}, lock skips ${CC.lockSkips}`, "lock " + (document.pointerLockElement ? "eK" : "free")];
-          CC.dropped > 0 && lC.push(`${CC.dropped} doubled spike copies dropped`), CC.cameraSets > 0 && lC.push(`${CC.cameraSets} camera sets`), CC.cameraSetsLost > 0 && lC.push(`${CC.cameraSetsLost} camera set records lost`), CC.lost > 0 && lC.push(`${CC.lost} records lost`), CC.suppressed > 0 && lC.push(`${CC.suppressed} outlier lines not shown`), (0, aC.m)("look", `1s: ${lC.join("; ")}`)
-        }
-      }
-      start(CC, DC) {
-        if (vC.l.start(CC, null !== document.pointerLockElement), this.takes = DC, this.topicOn) {
-          const {
-            screen: DC
-          } = window;
-          (0, aC.m)("look", `start: ${CC} client, dpr ${window.devicePixelRatio}, screen ${DC.width}x${DC.height}, pointer lock ${document.pointerLockElement?"eK":"free"}`)
-        }
-        this.started || (this.started = !0, window.addEventListener("mousemove", this.onMouseMove, {
-          capture: !0,
-          passive: !0
-        }), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn && !this.remote && (0, aC.j)("look", (() => vC.l.dumpText())))
-      }
-      outlier(CC) {
-        const DC = this.tally;
-        DC.outliers >= 20 ? DC.suppressed++ : (DC.outliers++, (0, aC.m)("look", CC))
-      }
-      eventOutlier(CC) {
-        const DC = this.tally;
-        DC.eventLines >= 10 ? DC.suppressed++ : (DC.eventLines++, (0, aC.m)("look", CC))
-      }
-      takeRecords() {
-        if (null === this.takes) return;
-        const CC = this.takes.look();
-        if (CC.length >= bC) {
-          this.counted(vC.c.stepsLost, CC[0]), this.counted(vC.c.droppedCopies, CC[1]);
-          for (let DC = bC; DC + vC.g <= CC.length; DC += vC.g) this.record(CC, DC)
-        }
-        const DC = this.takes.cameraSets();
-        if (DC.length >= oC.b) {
-          this.counted(vC.c.cameraSetsLost, DC[0]);
-          for (let CC = oC.b; CC + oC.d <= DC.length; CC += oC.d) vC.l.cameraSet(DC, CC), this.topicOn && (this.tally.cameraSets++, this.outlier(LC(DC, CC)))
-        }
-      }
-      droppedCopy() {
-        this.counted(vC.c.droppedCopies, 1)
-      }
-      counted(CC, DC) {
-        if (0 === DC) return;
-        if (vC.l.change(CC, DC), !this.topicOn) return;
-        const lC = this.tally;
-        CC === vC.c.droppedCopies ? lC.dropped += DC : CC === vC.c.stepsLost ? lC.lost += DC : lC.cameraSetsLost += DC
-      }
-      endTake() {
-        this.takeRecords(), this.takes = null
-      }
-    }
-    let rC = null;
-
-    function yC(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return rC ??= new QC, rC.start(CC, DC), rC.record
-    }
-
-    function iC() {
-      var CC;
-      null === (CC = rC) || void 0 === CC || CC.endTake()
-    }
-
-    function XC() {
-      var CC;
-      null === (CC = rC) || void 0 === CC || CC.droppedCopy()
-    }
-    async function RC(CC) {
-      var DC;
-      null === (DC = rC) || void 0 === DC || DC.takeRecords();
-      const {
-        clientHintsRead: oC,
-        debugDeviceLines: aC
-      } = await lC.e(35).then((() => lC(35686)));
-      await oC, vC.l.save({
-        ...CC,
-        device: aC()
+          children: "+"
+        }), (0, oF.jsx)("button", {
+          type: "button",
+          "aria-label": WF,
+          disabled: jF.view.zoom <= 1,
+          onClick: () => {
+            jF.zoomBy(1 / vF)
+          },
+          children: "\u2212"
+        })]
       })
     }
   },
-  41146: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => KC
-    });
-    var oC = lC(29),
-      aC = lC(1438),
-      PC = lC(2636);
-    const AC = "Reconnecting";
-    class KC {
-      constructor(CC) {
-        this.hooks = CC, this.graceMs = 0, this.sessionBased = !1, this.controller = void 0, this.frozen = !1, this.stopped = !1, this.listening = !1, this.ended = !1, this.retryNow = () => {
-          "visible" === document.visibilityState && this.controller.retryNow()
-        }, this.onPageHide = CC => {
-          CC.persisted || this.leave()
-        }, this.controller = new PC.i((DC => CC.reconnect(DC)), {
-          isSessionLive: () => !this.ended && CC.isLive(),
-          onPhaseChanged: CC => {
-            this.onPhaseChanged(CC)
-          },
-          onReconnected: DC => {
-            CC.onReconnected(DC)
-          },
-          onGaveUp: DC => {
-            !this.ended && CC.isLive() && CC.onGaveUp(this.sessionBased, DC)
-          }
-        })
-      }
-      onInitialInfo(CC, DC) {
-        this.graceMs = CC, this.sessionBased = DC
-      }
-      canHoldSeat() {
-        return this.graceMs > 0 && !this.ended
-      }
-      isResuming() {
-        return "connected" !== this.controller.phase
-      }
-      onConnectionLost(CC) {
-        this.ended || this.controller.onConnectionLost(CC, this.graceMs)
-      }
-      onResuming() {
-        this.ended || this.controller.onResuming()
-      }
-      onResumed() {
-        this.controller.stop()
-      }
-      leave() {
-        const CC = this.isResuming() && !this.controller.awaitingResumeOnRoom,
-          DC = this.controller.heldToken;
-        this.end(), CC && "" !== DC && this.hooks.releaseSeat(DC)
-      }
-      end() {
-        this.ended = !0, this.controller.stop()
-      }
-      onPhaseChanged(CC) {
-        const DC = (0, PC.q)(CC);
-        DC !== this.stopped && (this.stopped = DC, this.hooks.freeze(DC));
-        const lC = "frozen" === CC || "resuming" === CC && this.frozen;
-        lC && !this.frozen ? (0, aC.w)(AC, {
-          overridesPause: !0
-        }) : !lC && this.frozen && (0, aC.t)(AC), this.frozen = lC, this.setListening("connected" !== CC), oC.h.zb(PC.p, lC ? "frozen" : CC)
-      }
-      setListening(CC) {
-        CC !== this.listening && (this.listening = CC, CC ? (window.addEventListener("online", this.retryNow), document.addEventListener("visibilitychange", this.retryNow), window.addEventListener("pagehide", this.onPageHide)) : (window.removeEventListener("online", this.retryNow), document.removeEventListener("visibilitychange", this.retryNow), window.removeEventListener("pagehide", this.onPageHide)))
+  40889: (FF, jF, pF) => {
+    function HF(FF, jF, pF) {
+      var HF;
+      const {
+        width: oF,
+        height: vF
+      } = pF, WF = null !== (HF = FF.text) && void 0 !== HF ? HF : FF, tF = (WF.x / 100 - .5) * oF, KF = (WF.y / 100 - .5) * vF, zF = oF / 2 - jF.x;
+      if (null !== FF.text && Math.abs(tF) <= zF && KF >= jF.top - vF / 2 && KF <= vF / 2 - jF.bottom) return {
+        x: WF.x,
+        y: WF.y
+      };
+      const CF = Math.min(0 === tF ? 1 / 0 : zF / Math.abs(tF), KF > 0 ? (vF / 2 - jF.bottom) / KF : KF < 0 ? (jF.top - vF / 2) / KF : 1 / 0);
+      return !Number.isFinite(CF) || CF < 0 ? {
+        x: 50,
+        y: 50
+      } : {
+        x: 50 + tF * CF / oF * 100,
+        y: 50 + KF * CF / vF * 100
       }
     }
+    pF.d(jF, {
+      d: () => HF
+    })
   },
-  41153: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => aC
+  40921: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => WF
     });
-    var oC = lC(39776);
-    class aC {
-      constructor(CC) {
-        let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now;
-        this.onSilent = CC, this.now = DC, this.lastHeardAt = void 0, this.resumedAt = void 0, this.lastCheckAt = void 0, this.wasVisible = "visible" === document.visibilityState, this.interval = void 0, this.check = () => {
-          var CC;
-          const DC = this.now(),
-            lC = DC - this.lastCheckAt <= 2e3;
-          this.lastCheckAt = DC;
-          const aC = "visible" === document.visibilityState;
-          !aC || lC && this.wasVisible || (this.resumedAt = DC), this.wasVisible = aC, aC && null !== (CC = oC.b.serverSilenceExcused) && void 0 !== CC && CC.call(oC.b) ? this.lastHeardAt = DC : aC && DC - this.lastHeardAt > 12e3 && DC - this.resumedAt > 2e3 && this.onSilent()
-        }, this.lastHeardAt = DC(), this.resumedAt = this.lastHeardAt, this.lastCheckAt = this.lastHeardAt, this.interval = setInterval(this.check, 1e3), document.addEventListener("visibilitychange", this.check), window.addEventListener("online", this.check)
+    const HF = 4,
+      oF = 12e3,
+      vF = 1e3;
+    class WF {
+      constructor() {
+        let {
+          limit: FF = HF,
+          windowMs: jF = oF,
+          spacingMs: pF = vF,
+          now: WF = Date.now
+        } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        this.sent = [], this.lastSentAt = -1 / 0, this.timer = null, this.listeners = new Set, this.priority = new Set, this.limit = void 0, this.windowMs = void 0, this.spacingMs = void 0, this.now = void 0, this.limit = FF, this.windowMs = jF, this.spacingMs = pF, this.now = WF
       }
-      heard() {
-        this.lastHeardAt = this.now()
+      isPacing() {
+        return !this.canSendPriority() || this.isPriorityWaiting()
+      }
+      canSendPriority() {
+        return this.prune(), this.sent.length < this.limit && this.now() - this.lastSentAt >= this.spacingMs
+      }
+      tryStart() {
+        for (const FF of this.priority) FF.flush();
+        return !this.isPacing() && (this.start(), !0)
+      }
+      start() {
+        this.prune();
+        const FF = this.now();
+        this.sent.push(FF), this.lastSentAt = FF, this.schedule(), this.notify()
+      }
+      addPriority(FF) {
+        return this.priority.add(FF), () => {
+          this.priority.delete(FF)
+        }
+      }
+      subscribe(FF) {
+        return this.listeners.add(FF), () => {
+          this.listeners.delete(FF)
+        }
       }
       dispose() {
-        clearInterval(this.interval), document.removeEventListener("visibilitychange", this.check), window.removeEventListener("online", this.check)
+        this.clearTimer(), this.sent = [], this.listeners.clear(), this.priority.clear()
+      }
+      isPriorityWaiting() {
+        for (const FF of this.priority)
+          if (FF.waiting()) return !0;
+        return !1
+      }
+      prune() {
+        const FF = this.now() - this.windowMs;
+        for (; this.sent.length > 0 && this.sent[0] <= FF;) this.sent.shift()
+      }
+      schedule() {
+        this.clearTimer();
+        const FF = this.now(),
+          jF = this.lastSentAt + this.spacingMs,
+          pF = Math.min(jF > FF ? jF : 1 / 0, this.sent.length > 0 ? this.sent[0] + this.windowMs : 1 / 0);
+        pF !== 1 / 0 && (this.timer = setTimeout((() => {
+          this.timer = null, this.prune(), this.schedule(), this.notify()
+        }), Math.max(0, pF - FF)))
+      }
+      notify() {
+        for (const FF of this.listeners) FF()
+      }
+      clearTimer() {
+        null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
     }
   },
-  41170: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => hC,
-      g: () => kC
+  41031: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => oF,
+      g: () => HF,
+      j: () => KF,
+      k: () => CF,
+      l: () => gF,
+      n: () => qF
     });
-    var oC = lC(1974),
-      aC = lC(226),
-      PC = lC(1941),
-      AC = lC(2071),
-      KC = lC(1321),
-      LC = lC(157),
-      vC = lC(1237);
-    async function bC(CC, DC) {
-      const {
-        "3PSIDMCPP": lC
-      } = await (0, vC.postJsonWithMetricsCookiesAndJsonResponse)(`${KC.clientSideServerUrls.indexUrl}/index/app-attestation`, DC, {
-        retries: 0
-      }, CC.getMetricsCookies());
-      CC.setAppAttestedAuthJwt(lC)
+    const HF = {
+        zoom: 1,
+        x: 0,
+        y: 0
+      },
+      oF = 12,
+      vF = {
+        x0: 0,
+        y0: 0,
+        x1: 1,
+        y1: 1
+      },
+      WF = .45;
+
+    function tF(FF, jF, pF) {
+      return Math.min(pF, Math.max(jF, FF))
     }
-    async function cC(CC) {
-      if ("mobileAndroid" === LC.siteUsed && await async function(CC) {
-          try {
-            return await bC(CC, {
-              trafficCode: await CC.getTrafficCode()
-            }), !0
-          } catch (DC) {
-            return console.log("The traffic code didn't attest the app; asking it for a token:", DC), !1
-          }
-        }(CC)) return !0;
-      try {
-        const {
-          token: DC
-        } = await (0, AC.b)();
-        return await bC(CC, {
-          appCheckToken: DC
-        }), !0
-      } catch (DC) {
-        return DC instanceof oC.e && "failed" === DC.code ? (console.warn("The app couldn't get an App Check token:", DC), CC.markAppAttestationTried()) : console.error("Failed to attest the app:", DC), !1
+
+    function KF(FF, jF, pF) {
+      const HF = Math.min(1, pF * jF / FF),
+        oF = Math.min(1, FF / (pF * jF));
+      return {
+        x0: (1 - HF) / 2,
+        y0: (1 - oF) / 2,
+        x1: (1 + HF) / 2,
+        y1: (1 + oF) / 2
       }
     }
-    async function hC(CC, DC) {
-      return function(CC) {
-        return "object" === typeof CC && null !== CC && CC.code === aC.b.VpnIp.code
-      }(DC) && function(CC) {
-        return PC.d.supports("appCheck") && CC.isLoggedIn() && !CC.hasTriedAppAttestation()
-      }(CC) && await cC(CC)
+
+    function zF(FF, jF, pF, HF) {
+      const oF = jF * (HF - pF);
+      if (oF <= 1) return .5 - jF * (pF + HF) / 2;
+      const vF = WF * Math.min(1, oF - 1);
+      return tF(FF, 1 - jF * HF - vF, vF - jF * pF)
     }
-    async function kC(CC, DC) {
-      try {
-        return await DC()
-      } catch (lC) {
-        if (!await hC(CC, lC)) throw lC
+
+    function CF(FF, jF) {
+      const pF = tF(FF.zoom, 1, oF);
+      return {
+        zoom: pF,
+        x: zF(FF.x, pF, jF.x0, jF.x1),
+        y: zF(FF.y, pF, jF.y0, jF.y1)
       }
-      return DC()
+    }
+
+    function qF(FF, jF, pF, HF) {
+      let WF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : vF;
+      const KF = tF(FF.zoom * jF, 1, oF),
+        zF = KF / FF.zoom;
+      return CF({
+        zoom: KF,
+        x: pF - (pF - FF.x) * zF,
+        y: HF - (HF - FF.y) * zF
+      }, WF)
+    }
+
+    function gF(FF, jF, pF) {
+      let HF = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : vF;
+      return CF({
+        zoom: FF.zoom,
+        x: FF.x + jF,
+        y: FF.y + pF
+      }, HF)
     }
   },
-  41161: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => hC,
-      d: () => bC
+  40928: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => WF
     });
-    var oC = lC(226),
-      aC = lC(2096),
-      PC = lC(1331),
-      AC = lC(10335);
-    const KC = [250, 500, 1e3, 2e3, 1250],
-      LC = 406;
+    var HF = pF(51),
+      oF = pF(40893),
+      vF = pF(1429);
 
-    function vC(CC) {
-      if ("object" !== typeof CC || null === CC) return !1;
-      const {
-        code: DC,
-        message: lC
-      } = CC, aC = oC.b.duplicateLobbyNameError;
-      return (DC === aC.code || DC === LC) && (lC === aC.text || lC === aC.text + oC.h)
-    }
-    async function bC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aC.b;
-      for (let aC = 0;; aC++) {
-        let AC;
-        (0, PC.s)(DC);
-        try {
-          return await CC()
-        } catch (oC) {
-          if (AC = KC[aC], void 0 === AC || !vC(oC)) throw oC
-        }
-        await lC(AC, DC)
-      }
-    }
-    const cC = new Set([oC.b.duplicateLobbyNameError.code, oC.b.lobbyCantBeCreated.code, oC.b.roomDisposedEarlyError.code, oC.b.roomDisposedLateError.code, oC.b.serverRoomLimitReached.code]);
-
-    function hC(CC) {
-      if (vC(CC)) return !0;
-      const DC = (0, AC.g)(CC);
-      return "number" === typeof DC && cC.has(DC)
-    }
-  },
-  10321: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => vC,
-      d: () => LC
-    });
-    var oC = lC(382);
-
-    function aC(CC) {
-      if (!CC.startsWith("{")) return CC;
-      let DC;
-      try {
-        DC = JSON.parse(CC)
-      } catch {
-        return CC
-      }
-      return function(CC) {
-        if (null === (0, oC.Ge)(CC)) return !1;
-        const {
-          params: DC
-        } = CC;
-        return void 0 === DC || "object" === typeof DC && null !== DC && Object.values(DC).every((CC => "string" === typeof CC))
-      }(DC) ? DC : CC
-    }
-    var PC = lC(1312),
-      AC = lC(1386);
-
-    function KC(CC) {
-      return (0, PC.A)(AC.e.get().getCurrentLanguageCode(), CC.translationKey, CC.params)
-    }
-
-    function LC(CC) {
-      const DC = aC(CC);
-      return "string" === typeof DC ? DC : KC(DC)
-    }
-
-    function vC(CC) {
-      const DC = aC(CC);
-      return "string" === typeof DC ? DC : KC({
-        translationKey: "moderation:kicked",
-        params: {
-          reason: KC(DC)
-        }
+    function WF(FF) {
+      let {
+        icon: jF
+      } = FF;
+      const pF = (0, HF.useCallback)((FF => {
+        null === FF || void 0 === FF || FF.replaceChildren((0, oF.d)(jF))
+      }), [jF]);
+      return (0, vF.jsx)("span", {
+        className: "SkyblockMapIconSlot",
+        ref: pF
       })
     }
   },
-  38623: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => hC,
-      c: () => bC,
-      d: () => kC,
-      e: () => cC
+  40893: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => OF,
+      f: () => bF
     });
-    var oC = lC(382),
-      aC = lC(741),
-      PC = lC(751),
-      AC = lC(46);
-    const KC = {
-        idStorageKey: "playSessionId",
-        lastActivityStorageKey: "playSessionLastActivityMs",
-        expiryMs: 3e5
-      },
-      LC = "playSessionGameNameWithVariation",
-      vC = "wasMatchmakePlayer";
+    const HF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgoAD8h2L8Cqz6T4IxLsVwyZwTb+CYAZ9imCI5Gx+cisEK73/7jYLRFcKtxqcIwzPE+BymgXwAABikVOyJwpyoAAAAAElFTkSuQmCC",
+      oF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIAP8x4FRwH8w+OqOim+LYyiGSLzQR8G/DipgKgy2Vvqfc+INmEZm4zQRphCniTA3wRXeFseuECQIwlfbmMEYxsfqc2KChyAAANDbei83hMJpAAAAAElFTkSuQmCC",
+      vF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH8QePfuFQq+dO44hmKwxOMHN1Hw4b3bMRW6unv/zznxBkwjs3GaCFOI00SYm2AKQWysCkGCILxm6TwwhvGx+pyY4CEIAG45h2BiJfmeAAAAAElFTkSuQmCC";
+    var WF = pF(40897);
+    const tF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIAP8J0bs//M750GCKPg5Qgyh8OT2Vf870vxR8MntqzAVysnL/wcBmCIQAIlhVQjCMIUwPobCjAC7/+XZSSgYJIZVoZGWKlwRiI1NISwosGHSAAAPvV+9cOwRMQAAAABJRU5ErkJggg==";
+    var KF = pF(40901);
+    var zF = pF(40909);
+    var CF = pF(40914);
+    const qF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADwAAAA8CAYAAAA6/NlyAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAf0lEQVR4nO3VsQkEIRCG0ek/MbwWbMXk4u1kOBi4bWANhA0U3oM/9zOZCAAAAAAm8lf/Nza+1+NiNym4BKfgEjxOCR6Th7ZPX9rsI2I3Q/AluAnugvOU4Fw8M6vnKnaTgkvwEFyC8/TgtniWZovdpOAS3AR3we2UYAAAAIDYxQ2IeNNWBgNQ/AAAAABJRU5ErkJggg==";
+    pF(51);
+    const gF = pF.p + "static/media/quest_search.b4f00072d5f134fdf189ecb8a48edc99.svg";
+    const iF = pF.p + "static/media/quest_talk.7d2326c7bdb6bc060cc0cde294f4fa89.svg",
+      lF = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANklEQVR4nGNgIBP8R8NYwX8QuH7nGRwzYFEMVwQzDcSetXgHdsXEKIIrJkYRusn4FVHdRJwAALfWRnO5uwepAAAAAElFTkSuQmCC";
+    var sF = pF(19968),
+      ZF = pF(22048),
+      yF = pF(24420),
+      JF = pF(26007),
+      RF = pF(27674);
+    const DF = {
+      ashen_fort: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIAP8R6PR2RCBzRu2/kemQbirvQ/GRlUIwyAFIJyUkIFbobyUHhjjVAiSgCmM1p9HWCFI0YKYD/gVgjDMapAibAphQYENkwYAeH1pEdiBhHAAAAAASUVORK5CYII=",
+      auction: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+kApf/vw4qEFT8H6SoJsr8/5quIMKKg62VwIrxmfx/apEbWBKkCOQMbArhimB8YhThBUQpIggAQqYxE90Y9BMAAAAASUVORK5CYII=",
+      bank: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8w+OoOwbfFcSr+/+ugAhi/X8zz/0gVD1aFCNNui6Ow0RWDBWGmIbPJVwhzFwgjs7G6EwcmDQAAuONyKxIgH/AAAAAASUVORK5CYII=",
+      carrot: sF,
+      castle: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgoAD8R8I4wf+pRW7/n2nrgzEDDsX/YQrxmfr/yIHdYAkQDWNP6uvDUAxXAMIgBSCcm5mJqRAkAVIUbK0ExgQV1kSZgzEuhXDPYMGkAQC0sV3YpEV43gAAAABJRU5ErkJggg==",
+      cinderfall: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATUlEQVR4nGNgoAD8h2K84P//N/5gjE/x/78dLHCFIDYuxWDJxqys/362tjgVwhXBFOJS/P+yCROKImNNbbAYhkJ000AKQRir9TgwaQAA9pxTDDdv+r4AAAAASUVORK5CYII=",
+      combat_1: ZF,
+      cow: tF,
+      craft: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPklEQVR4nGNgIAH8JxIz/L+2JA2Mp6VZYGUzwBSCBPFhBphCYq0GKy7w0kARwCGGIgjHhBTiNxHdLTjECAMAZEReU1MzQpcAAAAASUVORK5CYII=",
+      dungeons: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQUlEQVR4nGNgIBP8R8NYwf++KbPhOKewHKtiuAJ5KT0wBinEphis6L+1AVwhiA0Sw6oQpgiGKVdIjBvBinFg0gAAOOVdfOFyr7kAAAAASUVORK5CYII=",
+      emberwatch: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATElEQVR4nGNgoAD8h2L8Cv6/8f//t4PlPy4N/48c2A2WACm6bMIEZk/q68NQDFYIwyAFIJybmYnbVJCJ+BTBFRIyjSSFcJ8TE0Q4AQDqiVfWwMcDkgAAAABJRU5ErkJggg==",
+      enemy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIBP8R8NYwf///W3/n3r4wjEDFsUYikB4s4o2hmKwhDY3L1wRiI1ToQgLK1whiI1TIQjnCYqBMUgRNoVgxSAJmCIQjdfnxAQPXgAAraZYPXKBMfkAAAAASUVORK5CYII=",
+      farm: pF(27689),
+      farming_1: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgoAD8h2K84P+nbP//87SU8Cr+D1J0w1H///9LXjgV/4cpQsbYFIMlPjw+hILxKqyJMv8fbK1EuUKwYhyYNAAAbaVgzAUMTa8AAAAASUVORK5CYII=",
+      fishing: HF,
+      fishing_1: HF,
+      forest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwf+c/TZgbN+jA8YMWBRjKAJhg3JlDMUoikAKQFgxWgi7qcQogiuuiTL/H2ythFcRSQrBiolRhBMAAJ9tQRoOB1rEAAAAAElFTkSuQmCC",
+      guardian_gold: oF,
+      guardian_iron: vF,
+      hub: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgoAL4T5SirGUf/uNTDJa0r78GxjpRK7Aq/v8p2x8s8eHxIThGVwhWdMNR//88LSWwgv+XvLArhJlwcnMXfhNBgjVR5nCFIDY2hXCPYMGkAQDGNGSEX91FFwAAAABJRU5ErkJggg==",
+      island: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgoAD8h2K84L//OlcwxqcYrECvyQKOGXAohkn870pxgLMxFC17FgfGOfut4Ni7Xwe74u60ADDO8rIC03jdCVIEwkT5nBhFOAEAI1k9HXZqyYAAAAAASUVORK5CYII=",
+      melon: yF,
+      mines: JF,
+      mining_1: JF,
+      npc: WF,
+      npc_beaver_lumberjack: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASUlEQVR4nGNgIAP8h2JcfDD4XxQVCMYwBSB2nJsbhmKwhJKyMlwDiI1TYUVyMFgBCIPYeBX+/3zt/6vbJ6moEBljUwhWjAOTBgAZSmJ9XCb2zAAAAABJRU5ErkJggg==",
+      npc_chef: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAW0lEQVR4nGNgIBP8R8NYwf+v33/B8f1nH7AqRlEEU3gfi+L/RVGB/y/feQlXAGKDxLAqlJDX//9pfycYg9g4FYIUxLm5gfHJvgz8Cl9vaQFjkEIQxuohHJg0AACncHuimGgHPgAAAABJRU5ErkJggg==",
+      npc_cow: tF,
+      npc_draugr_warper: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAb0lEQVR4nGNgIBIwIrH/41PDCFPU+/IzVlXF4rxgdSwwgUV33oFpXh42MP35yy+sVv///x9is8GxR2D6gpUcRAEjxGYmZF2nvv/BygYBuNUwk0BASoKHIe38M+wKQZLIAMa/iOZGsDuxehtVDWEAAHwCHXf9ctZjAAAAAElFTkSuQmCC",
+      npc_dwarf_blue_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf//51lRMAMWxf/TM0r+/z/AjoLTM0owFENMeSCBirGY+l+r/SpY8OGmBjBGFkNR6DD9FVwRDIPEyFYIVowDkwYAEBZzAwnUgyIAAAAASUVORK5CYII=",
+      npc_dwarf_braided_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8R8NYwX9deRUUzIBFMYYiXIr/h5rqYMUYCr9+/wUWjLE2AGNkMRSF6Q6mcEUwDBLDUIiuCNlkDA/hwKQBAPnYUUW1+JaKAAAAAElFTkSuQmCC",
+      npc_dwarf_child: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX8lZeX/6hoaYAxiY1P8f1trHlbMgKb4/5qGDKwYQ+HX77/+q0jKwxWA2CAxDIVEW32gqwRDEUgMq4dwYNIAAP19arcJQ+nsAAAAAElFTkSuQmCC",
+      npc_dwarf_forked_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwX91DQ0UzIBFMVhick4EXBGMja74f1tKAFaMofDr91//VSTlwSaBMIgNEsOqEN2NWBWCTFFSVkbBIDGsHsKBSQMAnGRas5Ev2yIAAAAASUVORK5CYII=",
+      npc_dwarf_ginger_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIBP8R8NYwf//B9hRMAMWxf//n2f9//+BBCo+z4qh+P/dFd0YGKvCr99//WfQ8/z/dNMUMAaxwWLoCt/umPn/ZaMLCgaJYSgEmfK4wgEFg03G5iEcmDQAAGl2d4woNRHRAAAAAElFTkSuQmCC",
+      npc_dwarf_grey_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQklEQVR4nGNgIBP8R8NYwX8vUxsUzIBFMYYiXIr/O+mbYcUYCr9+//VfRVIebhKIDRLDUJiSkoIVk60QrBgHJg0AAIrsWQuZyZ2qAAAAAElFTkSuQmCC",
+      npc_dwarf_hair_buns: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVklEQVR4nGNgIBP8R8NYwX8tRXkUzIBF8X81OZn/ilKSYBqZzYCmGCw4JTsarhDGxlD49fsvsOC8omQwRhZDUbisLBOuCIZBYhgK0RUhm4zhIRyYNAAAK2NaB/Me8/sAAAAASUVORK5CYII=",
+      npc_dwarf_purple_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAR0lEQVR4nGNgIBP8R8NYwX8bw8D/LqYRYAxiY1P8/+TEQqyYAU3x/z2tWVgxhsKv33+BBZFNgomhKIS5DR2TrRCsGAcmDQAAxtNi2UvD/ZAAAAAASUVORK5CYII=",
+      npc_dwarf_red_hair: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXUlEQVR4nGNgIBP8R8NYwf//DyT+/3cqhOAHElgV/y8urv///zwrCi4ursdQDJEEmYiMz7NiKpxiZvXfUEnr/7npBWAMYoPEsCqEKQLhDdUR/5uNTchXCFaMA5MGAHoVbT+3iic1AAAAAElFTkSuQmCC",
+      npc_dwarf_short_beard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAATklEQVR4nGNgIBP8R8NYwX91DQ0UzIBF8f9trXlYMQOa4v9rGjKwYgyFX7//AgsimwQTQ1F4oKsEw40gMQyFIFOUlJVRMDY3ghXjwKQBAAoPYHs6ybo9AAAAAElFTkSuQmCC",
+      npc_farmer_gill: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWUlEQVR4nGNgIBP8R8NYwf+bW0v+b53gD8cMOBT/X2cfgYIZsChEMQmfqf/PXrr1X0Je///rLS1gDGKDxLAq/LS/E67wZF/G/2XrdmFXCFOETyFYMQ5MGgAAx9NujhmsqqEAAAAASUVORK5CYII=",
+      npc_fire_mage: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUElEQVR4nGNgIBP8R8NYwf8jtqZwvNJMH6tiFEX4FP//v5EDK8ZQ+PX7r/8WQuz/1+YFgjGIDRLDULi9LAKuCIZBYhgKJ+nJYcVYPYQDkwYAY/ZlGR1JAIkAAAAASUVORK5CYII=",
+      npc_forge_mother: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8x4FRwP+vzy+AJSKd7MEYWQxF4avbJ8EYphDGx1D49fsvTBOhYigKfS0s/l9dPAsFg8SwKpyYkAVXBGLjVPj/POv//x+0Ifg8K1aFYMXEBA9BAACWKnGnkFHGrQAAAABJRU5ErkJggg==",
+      npc_goblin_goggles: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNkQAX/0fiMGAyQIhMPGxRVZ3YcgathwqUIBKBi/2Gq//tMzWDw4HBkwAZ2/NjPsCV7Btzq/1+//2LQ1dFkSMgoBQssmNHNcPnKdQZuTjawgXCFTd0zsJpYV5oBVsgCEzj+7wRWhTAA8wwcPNt2A4zRAUrw4DAMWQ1hAADlHCXxWLGl2AAAAABJRU5ErkJggg==",
+      npc_goblin_mad_scientist: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAV0lEQVR4nGNgIBP8R8NYwX/PzoT/qpZGYAxiY1P8//8DCayYAU3x/7OXboEFkRXAxFAUfv3+67+SsvL//+dZwRjEBolhKIQpQMcYCkGOx4axeggHJg0AAFKzbFf/ov6kAAAAAElFTkSuQmCC",
+      npc_gold_guardian: oF,
+      npc_gold_watermelon_stag: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAWElEQVR4nGNgIAP8R6KR2Sjg/5sH4f9hNDKbAZ9ifIoYQIKfV6nAFSKxURVt8jH7f1+R9//ZVH8wBrFBYuiKwZIgiS27w8AYxAaJ4TQVWSEuN4IVo2HSAQCFHFiN1+WGFAAAAABJRU5ErkJggg==",
+      npc_head_8_0: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdElEQVR4nGNgIBIwIrH/41PDCFO06sIzMMNbQ5Jh643ncFVhBlJgdXCFSnJqDBJiMgwvXj1BMe7eo1tghSzIgrPqMlAU+eXUwNlMyBINs7gYZJTkwBjERgYoCud0iGBlYygEgStrdoAxVq/DPIQhi6mGMAAAMzccpadovTMAAAAASUVORK5CYII=",
+      npc_human_archer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAc0lEQVR4nGNkQID/DNgBI5wAKTqwtAOrKofoCrA6FmTBvinLUBQV5UTB2SgKf//5i8N2BoTVX7//YuC2VmfwZOYCC2z/+43h69GbDNycbGB1cIWHXBywmmS35wBYIRNOu9AA3I1ffnzFqxBmNdh6ItQQBgAsaRzpv2C9aQAAAABJRU5ErkJggg==",
+      npc_human_desert_guard: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAfklEQVR4nGNkQID/DNgBI5wAKfpxdztWVRzKnmB1LDCBdReZGUSEhVAUvXn7Ds6GKwSB23MnoigUDIiFs5lgDH9PB4Zll+7DJUBskBiKQ0FunBoXy/D9xw8UEzk5OBiyFy1GdSPHpTMM+rw8KApvfv6CaTUhALMabD0RaggDACCpH2oXfV//AAAAAElFTkSuQmCC",
+      npc_human_sentry: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYUlEQVR4nGNgIBIwIrH/41PDCFOkqamJVdX169fB6liQBXNMTVAUTTl9BkPj/6/ff4Gs/j81LhaMkcVQrO4JC2Xg5OBA0f39xw+GklWrUa2edvYcTh+DABNeWSRAdPAQDQAzViKkGPwLjwAAAABJRU5ErkJggg==",
+      npc_iron_guardian: vF,
+      npc_jackal_priest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAdklEQVR4nGNgQID/UIyVzwQT1NTUZBAWFoYrALFBYjDFjDCF/zdyMGADjP4/wBQLTODVVXkGh8UwCyDgQOw/BgaGmyhWg8GZcxexsjEUmhjpM3z79g2MQWxkALcaBP79/cvAwc4OZyO8gGYiPoDQghqGuNQQBgAoCCX1U3QMRQAAAABJRU5ErkJggg==",
+      npc_minotaur: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAaklEQVR4nGNgIAP8R6KR2Sjg/9fnF8AKMgJ8wBhZDEXhq9snwRimEMbHUPj1+6//DBYBCBMtAiBi6ApBkhMTsv5fXTwLjEHsODc37Ar/n2eFKwSxcSp8sGHO//8ftMEYxMamEKwYByYNAABmXHNFjN9ucgAAAABJRU5ErkJggg==",
+      npc_minotaur_elder: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAg0lEQVR4nGNgIBIwIrH/41PDBFP09fkFMKMuJxWMQQAq9h9ZIcPXLz8ZXt0+CTcGxAaJwQBcIbeMIYOYqjlcAsQGiaG78X9ZajxDvJ01iuMWHjrK0DV7IVgd3EQQ2LMX4k50NgiwIHPy8mczMCiqgdlaOrcYyqdFYVgN9x0WgKyGMAAArq0oYNR0jFIAAAAASUVORK5CYII=",
+      npc_minotaur_warrior: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAjUlEQVR4nGNkQAX/0fiMGAyQooWVjiiq4tv3o6th+P/q9sn//z9oo+BXt0/+h9nCgmLE/VuoFvMgmHCF3DKGDIycvxmq3XzA/G137jHwcediKuwLDme4ungWXCKKgYFh3fLtDAcvQ/hMyDbt2XsBKxtF4Y8/vxn8A4wYuHmZwBjEBolhDR5Un2BVQxgAAJW+Nj/Gsfy4AAAAAElFTkSuQmCC",
+      npc_monster_hunter_lorenzo: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIAP8x4FRwH9NLa3/ru5eYBoZM6AphkvsrU0BY5wKv37/9d/awAauEMQGiWEoPNmaDVcEw7PigjAVIlsHw3gVIrsRm0KwYmKChyAAAIfVZAdaM2LxAAAAAElFTkSuQmCC",
+      npc_npc_pig_head: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4/3Lyjv9fe3bCJMHsl5N3YCj+/3/HfQjecAWOX2JVuOHKfwZ1U7giEBunQpB1yBinwkJta7giEBurwrOXbv3/+v0XCgaJYfU5DkwaAADzDIUDTIstKgAAAABJRU5ErkJggg==",
+      npc_painter_spencer: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR42mNgIBIwovH/45JHVvj/XZc7w+/vfxme3GViYGBgYDBetAuuBqbw/+MKB6xWynYcYGBgYGCEK/z6/ReDsoYpg5OsMAMDAwPDvsdvGe7eOM3AzcmGqjDFyZPh26+fKKZ9+/mDYcPpYwwMDAyMTMT6Gq4Q3TR8wfOfyCDEDwAFFSX0ZxYXtAAAAABJRU5ErkJggg==",
+      npc_pig: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAARklEQVR4nGNgIAP8x4FRwP/3x87A8ds9R+CYAU0xiiQMP1y0FlOhu7YJhkKQGFYTQSYgY5xWg0yAKYKxyXYjWDExwUMQAABoKIoUBfmEPAAAAABJRU5ErkJggg==",
+      npc_pig_napoleon: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgoAD8h2K84L++ofF/V3dvvIr/gxRtszH9//X7LzCbAYvi///Ps/6Xk5dHwSAxdMX//2+48p9B3RRMw9gvJ+/ArvBrz04UjFNhobY1XBGIjU0hWDEOTBoAAIrnYG/Xae9eAAAAAElFTkSuQmCC",
+      npc_pig_worker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYElEQVR4nGNgIAP8R8NYwf/YhDQ4dnb1xKnhP0gSHesbGmMo/v9/w5X/DOqmYBrGfjl5B3aFhdrW/7/27ARjEBunQpAEOsZQGGLn+L8oKvD/1++/wBjEBolh9RAOTBoAAGcEbivle0KRAAAAAElFTkSuQmCC",
+      npc_piggy_banker: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXElEQVR4nGNgIBP8R8NYwX9Xd+//2jq6cMyAQ/F/OXn5//8fSPz/f54VzGbAohAsgQ2jK/7/f8OV/wzqpmAaxn45eQd2hV97dqJgnAoLta3hikBsbArBinFg0gAAgophxWZsQvAAAAAASUVORK5CYII=",
+      npc_portal_mage: KF,
+      npc_rabbit_aristocrat: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAXklEQVR4nGNgIAP8h2JcfDD4P3fB+v/3csphkmB2S/tUDMX/+yYuIE7h3AXrwYqRMU4TlZSV4YpAbJwKYe4EYRC7prYLU6GLocX/ODe3/1+//wJjEBskhtXnODBpAAD3lm2BX81XrwAAAABJRU5ErkJggg==",
+      npc_smuglyn: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAASklEQVR42mNgIAP8x4FRFWlqamLF6IrBgj1hoSgYq8Kv33/9txBi/z81LhaMQWyQGIbC5VmZcEUwDBLDUIiuCIRB1pOtkOjgIQgAhutlSTAZTWcAAAAASUVORK5CYII=",
+      npc_tentacle_boy: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAiElEQVR4nGNkQID/DNgBI5wAKXJw8Wb48vkjhqozJ4+A1bHABKI0arEad+akBdzY/ybmNgw/f/3CqpCdjQ1sKthEM4scHM5DsZ7hf23T3v9fv//6z8srAmaj80FqmGC6JMSkUExB54Ot1ubgYSgoXQkWuHXrKpiG8UFyMAA3HkbjEIMoRqMxxABOskezGUlSqQAAAABJRU5ErkJggg==",
+      npc_tentacle_girl: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAgklEQVR4nGNgwA3+QzEYMOGQ/H9viS7Dp4N+MDEGFmRFO8PqGYTFRBjevnrDwMCwjuHN4/twSRZsikD07U1BUKnLKArBQExYAIxh7OvX78DlUNzoMbEWKxtDYb11MFY2htXPPr5nOH7mApiW4hdECxAkX/fbJIGDYqV3MYwND0eiAQAf4TQGGrZ+tQAAAABJRU5ErkJggg==",
+      npc_tentacle_guy: zF,
+      npc_tentacle_guy_fisherman: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVElEQVR4nGNgIBP8R8NYwX9XD7//JuY2cMyARTFcUtfQDIxxKf4fHFaFgRPjWzAVVpXP/K+krAymYWycCrMzeuEKQWycCmE0jI1NIVgxEo3MJg0AAIJsWIj/ilEbAAAAAElFTkSuQmCC",
+      npc_wolf_in_suit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8h2JcfDD47+0X/N/a1gEmCWY7u3piKAYrRMfOuBQqKSvDFYHYOBV+/f4LbCUIg9g4FYIUgEwCYbxu/P/5GtxEEBubQrBiHJg0AAB07Vx5G7sqWQAAAABJRU5ErkJggg==",
+      npc_wolf_security: CF,
+      player: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQElEQVR4nGNgoAD8h2K84D8M4FP8/9HLz3CFIDYuxUQpBEugK8SmGCy4cttpmASYjVUhkiJ8YhAJbO7GGT64AACb2mXTEt92cwAAAABJRU5ErkJggg==",
+      portal: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAU0lEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOL7zz9wfPLcDdwKQZL901eAMUixrowDpkKQbphJMFPxKoSZCMI4FYIkQBiZjdXnxAQPQQAAOtFywhRvXJwAAAAASUVORK5CYII=",
+      portal_orange: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAVUlEQVR4nGNgIAP8x4FRwP9YmzYwtlOJAWMYG10xWOLzJAs4/tSkglshSPJjldT/D4UCYMW6Mg6YCkG6YSbBTMWrEGQiDONUCJIAYWQ2Vp8TEzwEAQAA6GVEbqZ9DwAAAABJRU5ErkJggg==",
+      quest: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAMElEQVR4nGNgoAD8h2K84P//Xwf+/35tSFDxf+or/P3a8P/nVSrEuZMoRVQ3EScAAIINMAfVJxmxAAAAAElFTkSuQmCC",
+      quest_search: gF,
+      quest_talk: iF,
+      scorched_flats: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAUUlEQVR4nGNgIBP8R8NYwf8HT+6jYAYsisES/vIicEUg9t4TuzAUY5gGUoRNIVwxSBJGY1W0wF0LjKuMFcAYxsewGiYJchtMAzaFYMU4MGkAADMzb36mUd86AAAAAElFTkSuQmCC",
+      scorp_pit: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgoAD8R8I4wf//l6rA+MUCG5yK/z/T1kc27T8uxeiCWBXCrUQ2cUOCHHYTQRIgU2BuxKYQxUSYApwmIgmi08QDAPP+Ttl2n8EbAAAAAElFTkSuQmCC",
+      shooting_gallery: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIBP8x4IxwP9n2vpw/P+SFxijK4ZIIoGaKHP8CkE0WNH///83q2jjVwhj41WIDLAphCsGScIwLl+DFRMKGoIAAPFdcuGHeG5wAAAAAElFTkSuQmCC",
+      smelt: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAP0lEQVR4nGNgIBH8J4DB4P+8efPwYgaoYjCnoKAAK56HTSG6lXgV/n5t+P9zhQphhSBFeBUS4xmwYmKChygAADFjjqm4UTd5AAAAAElFTkSuQmCC",
+      talk: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAANElEQVR4nGNgIBH8x4Ph4D8+wICkGC6Ai2Yg2cRdx67hxBjuhGnA5xkUk3FJYphKSBFBAACXuoGa4rCq3AAAAABJRU5ErkJggg==",
+      tower_of_doom: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAPUlEQVR4nGNgIAP8J0bsf1VBG0gQBduaucHYmAr/X/L6/9/aAKdCBpjiqKAkMMaliPoKwYrQFeJUjAOTBgBhWEzjnMiaVwAAAABJRU5ErkJggg==",
+      unknown: lF,
+      watermelon: RF
+    };
 
-    function bC() {
-      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m;
-      (0, PC.j)(CC, KC)
+    function hF(FF, jF) {
+      const pF = document.createElement("img");
+      return pF.className = jF, pF.src = FF, pF.alt = "", pF.draggable = !1, pF
     }
 
-    function cC() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m).setItem(vC, !0)
+    function bF(FF) {
+      return Object.hasOwn(DF, FF) || FF.startsWith("npc_")
     }
 
-    function hC() {
-      let CC = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m;
-      return (0, PC.c)(CC, KC)
-    }
-
-    function kC(CC) {
-      let DC = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AC.m;
-      const lC = (0, PC.c)(DC, KC),
-        bC = function(CC) {
-          const DC = CC.getItem(LC);
-          return "string" !== typeof DC ? null : DC
-        }(DC),
-        cC = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m).getItem(vC)
-        }(DC);
-      let hC;
-      return hC = null !== lC && null !== bC && (0, PC.g)(DC, KC) && function(CC, DC, lC) {
-          const aC = (0, oC._b)(CC),
-            PC = (0, oC._b)(DC),
-            AC = (0, oC.Vb)(CC),
-            KC = (0, oC.Vb)(DC);
-          return !(aC !== PC || !lC) || aC === PC && AC === KC
-        }(bC, CC, cC) ? lC : (0, aC.h)(), (0, PC.k)(DC, KC, hC), DC.setItem(LC, CC),
-        function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AC.m).removeItem(vC)
-        }(DC), hC
+    function OF(FF) {
+      var jF;
+      const pF = null !== (jF = DF[FF]) && void 0 !== jF ? jF : FF.startsWith("npc_") ? WF : lF;
+      if ("portal" !== FF) return hF(pF, "SkyblockMapIcon");
+      const HF = document.createElement("span");
+      HF.className = "SkyblockMapIcon Portal";
+      const oF = document.createElement("span");
+      return oF.className = "SkyblockMapIconTint", oF.style.maskImage = oF.style.webkitMaskImage = `url("${qF}")`, HF.append(hF(pF, "SkyblockMapIconLayer"), oF, hF(qF, "SkyblockMapIconLayer SkyblockMapIconShade")), HF
     }
   },
-  38617: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => xC,
-      g: () => nC
+  41048: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => vF
     });
-    var oC = lC(1180),
-      aC = lC(235),
-      PC = lC(378),
-      AC = lC(710),
-      KC = lC(382),
-      LC = lC(1185),
-      vC = lC(728),
-      bC = lC(775),
-      cC = lC(5573),
-      hC = lC(125),
-      kC = lC(157),
-      QC = lC(2004),
-      rC = lC(141),
-      yC = lC(38623),
-      iC = lC(46),
-      XC = lC(748),
-      RC = lC(714),
-      EC = lC(38221);
+    var HF = pF(4032),
+      oF = pF(1314);
 
-    function xC() {
-      var CC, DC;
-      return [...null !== (CC = navigator.languages) && void 0 !== CC ? CC : [null !== (DC = navigator.language) && void 0 !== DC ? DC : "none"], "en-Gb"]
-    }
-
-    function nC(CC, DC, lC, nC, wC) {
-      const uC = (0, oC.l)(DC) ? (0, oC.n)(DC) : null,
-        jC = CC.isLoggedIn() && void 0 !== (0, aC.d)(PC.l, kC.siteUsed) ? (0, RC.i)() : null,
-        SC = {
-          cookies: (0, QC.getAllCookiesForGameNameWithVariation)(DC),
-          isMobile: (0, hC.isMobile)(),
-          isUsingCustomGameTexturePack: null !== uC && wC(uC),
-          generalCookies: {
-            joinDiscord: !!iC.i.getItem("DiscordPressed"),
-            newGo: cC.e,
-            ...CC.getMetricsCookies(),
-            trafficCode: nC,
-            compliance: hC.compliance
-          },
-          browserInfo: {
-            ua: window.navigator.userAgent,
-            name: (0, hC.getBrowserName)(),
-            version: (0, hC.getBrowserVersion)(),
-            platform: navigator.platform,
-            platformType: (0, hC.getPlatformType)(),
-            deviceType: (0, rC.c)()
-          },
-          isLoggedIn: CC.isLoggedIn(),
-          lobbyName: lC,
-          languages: xC(),
-          version: AC.c,
-          siteUsed: kC.siteUsed,
-          subsiteUsed: kC.subsiteUsed,
-          playSessionId: (0, yC.d)(DC),
-          visitSessionId: (0, XC.getVisitSessionId)(),
-          clientReason: vC.y.reason,
-          budgetBasis: (0, EC.j)(),
-          ...null !== bC.t && {
-            diagClaim: bC.t.claimId
-          },
-          ...null !== jC && {
-            webGpuLoss: jC
-          }
-        };
-      return null !== uC && (0, KC.Sc)(uC) ? (SC.lobbyName = (0, oC.h)(uC, (0, oC.m)(DC), lC), {
-        roomName: `classic_${LC.d}`,
-        joinOptions: SC
-      }) : {
-        roomName: DC,
-        joinOptions: SC
-      }
+    function vF(FF, jF, pF) {
+      const {
+        t: vF
+      } = (0, oF.C)();
+      (0, HF.e)(15e3, pF);
+      const WF = Math.ceil((jF - Date.now()) / 6e4);
+      return WF <= 0 ? vF(FF.rotatesSoon) : WF < 60 ? vF(FF.rotatesMinutes, {
+        minutes: String(WF)
+      }) : vF(FF.rotatesHours, {
+        hours: String(Math.floor(WF / 60)),
+        minutes: String(WF % 60)
+      })
     }
   },
-  41178: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => kC,
-      g: () => hC
+  41055: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => oF
     });
-    const oC = "ue:",
-      aC = ["keydown", "keyup", "mousedown", "mouseup", "pointerdown", "pointerup", "touchstart", "touchend"],
-      PC = "[A-Za-z0-9]{1,24}",
-      AC = 15,
-      KC = new RegExp(`^${PC}$`);
-    new RegExp(`^${oC}(${[...aC,"other"].join("|")}):(?:n|k(${PC})|b(0|[1-9][0-9]?)):([01])([01])$`);
+    var HF = pF(38723);
 
-    function LC(CC, DC, lC, PC, LC) {
-      const vC = "string" === typeof CC && aC.includes(CC) ? CC : "other";
-      let bC = "n";
-      return "string" === typeof DC ? bC = KC.test(DC) ? `k${DC}` : "n" : "number" === typeof lC && Number.isInteger(lC) && lC >= 0 && lC <= AC && (bC = `b${lC}`), `${oC}${vC}:${bC}:${PC?1:0}${LC?1:0}`
+    function oF(FF, jF) {
+      FF.playSound(jF, (0, HF.f)("rpgHandleSmallLeather"), 1, 1), FF.playSound(jF, "chestOpen", .6, 1)
     }
-    var vC = lC(1920),
-      bC = lC(2011);
-    let cC = null;
+  },
+  41029: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => tF
+    });
+    var HF = pF(51),
+      oF = pF(41031);
+    const vF = 4,
+      WF = .0015;
 
-    function hC(CC) {
-      const DC = CC instanceof Element && CC !== document.body && CC !== document.documentElement && !(0, vC.r)(CC) && !CC.closest("#root");
-      return {
-        editable: (0, bC.b)(CC),
-        outsideView: DC
-      }
-    }
-
-    function kC(CC) {
-      return cC ??= function(CC) {
-        try {
-          const {
-            editable: DC,
-            outsideView: lC
-          } = hC(CC.target), oC = CC;
-          return LC(CC.type, oC.code, oC.button, DC, lC)
-        } catch {
-          return LC(null, null, null, !1, !1)
+    function tF(FF, jF, pF, tF) {
+      const [KF, zF] = (0, HF.useState)(oF.g);
+      (0, HF.useEffect)((() => {
+        zF(oF.g)
+      }), [pF]), (0, HF.useEffect)((() => {
+        const pF = FF.current;
+        if (!jF || !pF) return;
+        const HF = () => (0, oF.j)(pF.clientWidth, pF.clientHeight, tF),
+          KF = FF => {
+            const jF = pF.getBoundingClientRect();
+            return {
+              x: (FF.clientX - jF.left) / jF.width,
+              y: (FF.clientY - jF.top) / jF.height
+            }
+          },
+          CF = new Map;
+        let qF = {
+            x: 0,
+            y: 0
+          },
+          gF = !1,
+          iF = 0;
+        const lF = FF => {
+            FF.preventDefault();
+            const jF = FF.deltaMode === WheelEvent.DOM_DELTA_LINE ? 16 * FF.deltaY : FF.deltaY,
+              pF = KF(FF);
+            zF((FF => (0, oF.n)(FF, Math.exp(-jF * WF), pF.x, pF.y, HF())))
+          },
+          sF = FF => {
+            "mouse" === FF.pointerType && 0 !== FF.button || (CF.set(FF.pointerId, KF(FF)), 1 === CF.size && (qF = {
+              x: FF.clientX,
+              y: FF.clientY
+            }, gF = !1), iF = 0)
+          },
+          ZF = FF => {
+            const jF = CF.get(FF.pointerId);
+            if (!jF) return;
+            const WF = KF(FF);
+            if (CF.set(FF.pointerId, WF), 2 === CF.size) {
+              const [FF, jF] = [...CF.values()], pF = Math.hypot(FF.x - jF.x, FF.y - jF.y);
+              if (iF > 0) {
+                const vF = pF / iF;
+                zF((pF => (0, oF.n)(pF, vF, (FF.x + jF.x) / 2, (FF.y + jF.y) / 2, HF())))
+              }
+              return iF = pF, void(gF = !0)
+            }!gF && Math.hypot(FF.clientX - qF.x, FF.clientY - qF.y) < vF || (gF || (gF = !0, pF.setPointerCapture(FF.pointerId)), zF((FF => (0, oF.l)(FF, WF.x - jF.x, WF.y - jF.y, HF()))))
+          },
+          yF = FF => {
+            CF.delete(FF.pointerId), iF = 0
+          },
+          JF = FF => {
+            gF && (FF.stopPropagation(), FF.preventDefault(), gF = !1)
+          },
+          RF = new ResizeObserver((() => {
+            zF((FF => (0, oF.k)(FF, HF())))
+          }));
+        return RF.observe(pF), pF.addEventListener("wheel", lF, {
+          passive: !1
+        }), pF.addEventListener("pointerdown", sF), pF.addEventListener("pointermove", ZF), pF.addEventListener("pointerup", yF), pF.addEventListener("pointercancel", yF), pF.addEventListener("click", JF, !0), () => {
+          RF.disconnect(), pF.removeEventListener("wheel", lF), pF.removeEventListener("pointerdown", sF), pF.removeEventListener("pointermove", ZF), pF.removeEventListener("pointerup", yF), pF.removeEventListener("pointercancel", yF), pF.removeEventListener("click", JF, !0)
         }
-      }(CC), cC
+      }), [FF, jF, pF, tF]);
+      return {
+        view: KF,
+        zoomBy: jF => {
+          const pF = FF.current;
+          pF && zF((FF => (0, oF.n)(FF, jF, .5, .5, (0, oF.j)(pF.clientWidth, pF.clientHeight, tF))))
+        }
+      }
     }
+  },
+  36088: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => oF,
+      h: () => WF
+    });
+    const HF = [{
+      threshold: 10n ** 180n,
+      suffix: "NoQig"
+    }, {
+      threshold: 10n ** 177n,
+      suffix: "OcQig"
+    }, {
+      threshold: 10n ** 174n,
+      suffix: "SpQig"
+    }, {
+      threshold: 10n ** 171n,
+      suffix: "SQig"
+    }, {
+      threshold: 10n ** 168n,
+      suffix: "QiQig"
+    }, {
+      threshold: 10n ** 165n,
+      suffix: "QaQig"
+    }, {
+      threshold: 10n ** 162n,
+      suffix: "TQig"
+    }, {
+      threshold: 10n ** 159n,
+      suffix: "DQig"
+    }, {
+      threshold: 10n ** 156n,
+      suffix: "UQig"
+    }, {
+      threshold: 10n ** 153n,
+      suffix: "Qig"
+    }, {
+      threshold: 10n ** 150n,
+      suffix: "NoQag"
+    }, {
+      threshold: 10n ** 147n,
+      suffix: "OcQag"
+    }, {
+      threshold: 10n ** 144n,
+      suffix: "SpQag"
+    }, {
+      threshold: 10n ** 141n,
+      suffix: "SQag"
+    }, {
+      threshold: 10n ** 138n,
+      suffix: "QiQag"
+    }, {
+      threshold: 10n ** 135n,
+      suffix: "QaQag"
+    }, {
+      threshold: 10n ** 132n,
+      suffix: "TQag"
+    }, {
+      threshold: 10n ** 129n,
+      suffix: "DQag"
+    }, {
+      threshold: 10n ** 126n,
+      suffix: "UQag"
+    }, {
+      threshold: 10n ** 123n,
+      suffix: "Qag"
+    }, {
+      threshold: 10n ** 120n,
+      suffix: "NoTg"
+    }, {
+      threshold: 10n ** 117n,
+      suffix: "OcTg"
+    }, {
+      threshold: 10n ** 114n,
+      suffix: "SpTg"
+    }, {
+      threshold: 10n ** 111n,
+      suffix: "STg"
+    }, {
+      threshold: 10n ** 108n,
+      suffix: "QiTg"
+    }, {
+      threshold: 10n ** 105n,
+      suffix: "QaTg"
+    }, {
+      threshold: 10n ** 102n,
+      suffix: "TTg"
+    }, {
+      threshold: 10n ** 99n,
+      suffix: "DTg"
+    }, {
+      threshold: 10n ** 96n,
+      suffix: "UTg"
+    }, {
+      threshold: 10n ** 93n,
+      suffix: "Tg"
+    }, {
+      threshold: 10n ** 90n,
+      suffix: "NoVg"
+    }, {
+      threshold: 10n ** 87n,
+      suffix: "OcVg"
+    }, {
+      threshold: 10n ** 84n,
+      suffix: "SpVg"
+    }, {
+      threshold: 10n ** 81n,
+      suffix: "SVg"
+    }, {
+      threshold: 10n ** 78n,
+      suffix: "QiVg"
+    }, {
+      threshold: 10n ** 75n,
+      suffix: "QaVg"
+    }, {
+      threshold: 10n ** 72n,
+      suffix: "TVg"
+    }, {
+      threshold: 10n ** 69n,
+      suffix: "DVg"
+    }, {
+      threshold: 10n ** 66n,
+      suffix: "UVg"
+    }, {
+      threshold: 10n ** 63n,
+      suffix: "Vg"
+    }, {
+      threshold: 10n ** 60n,
+      suffix: "NoD"
+    }, {
+      threshold: 10n ** 57n,
+      suffix: "OcD"
+    }, {
+      threshold: 10n ** 54n,
+      suffix: "SpD"
+    }, {
+      threshold: 10n ** 51n,
+      suffix: "SD"
+    }, {
+      threshold: 10n ** 48n,
+      suffix: "QiD"
+    }, {
+      threshold: 10n ** 45n,
+      suffix: "QaD"
+    }, {
+      threshold: 10n ** 42n,
+      suffix: "TD"
+    }, {
+      threshold: 10n ** 39n,
+      suffix: "DD"
+    }, {
+      threshold: 10n ** 36n,
+      suffix: "UD"
+    }, {
+      threshold: 10n ** 33n,
+      suffix: "D"
+    }, {
+      threshold: 10n ** 30n,
+      suffix: "No"
+    }, {
+      threshold: 10n ** 27n,
+      suffix: "Oc"
+    }, {
+      threshold: 10n ** 24n,
+      suffix: "Sep"
+    }, {
+      threshold: 10n ** 21n,
+      suffix: "S"
+    }, {
+      threshold: 10n ** 18n,
+      suffix: "Qi"
+    }, {
+      threshold: 10n ** 15n,
+      suffix: "Qa"
+    }, {
+      threshold: 10n ** 12n,
+      suffix: "T"
+    }, {
+      threshold: 10n ** 9n,
+      suffix: "B"
+    }, {
+      threshold: 10n ** 6n,
+      suffix: "M"
+    }, {
+      threshold: 1000n,
+      suffix: "K"
+    }];
+
+    function oF(FF) {
+      let jF, pF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof FF) {
+        if (!Number.isFinite(FF)) return "0";
+        if (Math.abs(FF) < 100) {
+          const jF = FF < 0 ? "-" : "",
+            pF = Math.abs(FF);
+          return pF >= 10 ? `${jF}${pF.toFixed(1).replace(/\.0$/,"")}` : `${jF}${pF.toFixed(2).replace(/\.?0+$/,"")}`
+        }
+        jF = BigInt(Math.floor(FF))
+      } else jF = FF;
+      const oF = jF < 0n ? -jF : jF,
+        vF = jF < 0n ? "-" : "",
+        WF = oF.toString();
+      if (WF.length <= pF) return `${vF}${WF}`;
+      const tF = 3 * Math.floor((WF.length - 1) / 3);
+      if (tF < 3) return `${vF}${WF}`;
+      if (tF > 3 * HF.length) {
+        const FF = WF[0],
+          jF = WF.slice(1, 3).replace(/0+$/, "");
+        return `${vF}${jF?`${FF}.${jF}`:FF}e${WF.length-1}`
+      }
+      const {
+        threshold: KF,
+        suffix: zF
+      } = HF[HF.length - tF / 3], CF = oF / KF, qF = Number(1000n * (oF % KF) / KF), gF = Number(CF) + qF / 1e3;
+      let iF;
+      return iF = gF >= 100 ? Math.floor(gF).toString() : gF >= 10 ? gF.toFixed(1).replace(/\.0$/, "") : gF.toFixed(2).replace(/\.?0+$/, ""), `${vF}${iF}${zF}`
+    }
+    const vF = HF.map((FF => {
+      let {
+        threshold: jF,
+        suffix: pF
+      } = FF;
+      return {
+        threshold: Number(jF),
+        suffix: pF
+      }
+    })).filter((FF => {
+      let {
+        threshold: jF
+      } = FF;
+      return Number.isFinite(jF)
+    }));
+
+    function WF(FF) {
+      const jF = Math.abs(FF),
+        pF = FF < 0 ? "-" : "";
+      for (const {
+          threshold: HF,
+          suffix: oF
+        }
+        of vF)
+        if (jF >= HF) {
+          const FF = jF / HF;
+          if (FF >= 1e3) return `${pF}${jF.toExponential(2).replace("e+","e")}`;
+          let vF;
+          return vF = FF >= 100 ? Math.floor(FF).toString() : FF >= 10 ? FF.toFixed(1).replace(/\.0$/, "") : FF.toFixed(2).replace(/\.?0+$/, ""), `${pF}${vF}${oF}`
+        } return `${pF}${jF}`
+    }
+  },
+  19968: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAFT2lUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4KPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iWE1QIENvcmUgNS41LjAiPgogPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4KICA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIgogICAgeG1sbnM6ZGM9Imh0dHA6Ly9wdXJsLm9yZy9kYy9lbGVtZW50cy8xLjEvIgogICAgeG1sbnM6ZXhpZj0iaHR0cDovL25zLmFkb2JlLmNvbS9leGlmLzEuMC8iCiAgICB4bWxuczp0aWZmPSJodHRwOi8vbnMuYWRvYmUuY29tL3RpZmYvMS4wLyIKICAgIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIKICAgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIKICAgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIgogICAgeG1sbnM6c3RFdnQ9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZUV2ZW50IyIKICAgZXhpZjpQaXhlbFhEaW1lbnNpb249IjEwIgogICBleGlmOlBpeGVsWURpbWVuc2lvbj0iMTAiCiAgIGV4aWY6Q29sb3JTcGFjZT0iMSIKICAgdGlmZjpJbWFnZVdpZHRoPSIxMCIKICAgdGlmZjpJbWFnZUxlbmd0aD0iMTAiCiAgIHRpZmY6UmVzb2x1dGlvblVuaXQ9IjIiCiAgIHRpZmY6WFJlc29sdXRpb249IjcyLzEiCiAgIHRpZmY6WVJlc29sdXRpb249IjcyLzEiCiAgIHBob3Rvc2hvcDpDb2xvck1vZGU9IjMiCiAgIHBob3Rvc2hvcDpJQ0NQcm9maWxlPSJzUkdCIElFQzYxOTY2LTIuMSIKICAgeG1wOk1vZGlmeURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiCiAgIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMDktMTFUMDY6MDg6MTMtMDQ6MDAiPgogICA8ZGM6dGl0bGU+CiAgICA8cmRmOkFsdD4KICAgICA8cmRmOmxpIHhtbDpsYW5nPSJ4LWRlZmF1bHQiPlBsYW5rczwvcmRmOmxpPgogICAgPC9yZGY6QWx0PgogICA8L2RjOnRpdGxlPgogICA8eG1wTU06SGlzdG9yeT4KICAgIDxyZGY6U2VxPgogICAgIDxyZGY6bGkKICAgICAgc3RFdnQ6YWN0aW9uPSJwcm9kdWNlZCIKICAgICAgc3RFdnQ6c29mdHdhcmVBZ2VudD0iQWZmaW5pdHkgRGVzaWduZXIgMS4xMC42IgogICAgICBzdEV2dDp3aGVuPSIyMDI1LTA5LTExVDA2OjA4OjEzLTA0OjAwIi8+CiAgICA8L3JkZjpTZXE+CiAgIDwveG1wTU06SGlzdG9yeT4KICA8L3JkZjpEZXNjcmlwdGlvbj4KIDwvcmRmOlJERj4KPC94OnhtcG1ldGE+Cjw/eHBhY2tldCBlbmQ9InIiPz5RDOytAAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kbtLA0EQhz9PxTcRtLAQDKJWKlEhaGOR4AvUIp7gq0kul0RI4nEXkWAr2AoKoo2vQv8CbQVrQVAUQay1VbTRcM7lAhExs8zOt7/dGXZnQVGTWsqq8EEqnTFDYwHv3PyCt+qVGuqoRaEtrFnG1MyoSkn7vKfMibc9Tq3S5/61uqhuaVBWLTysGWZGeFx4ci1jOLwj3KwlwlHhM+FuUy4ofOfoEZdfHI67/O2wqYaCoDQKe+O/OPKLtYSZEpaX05FKrmqF+zgvqdfTszMS28VbsQgxRgAvE4wQxE8fQzL76aGfXllRIt+Xz59mRXI1mQ2ymCwTJ0GGblFXpbouMSa6LiNJ1un/375asYF+t3p9ACqfbfu9E6q2Ibdl219Htp07hvInuEwX81cOYfBD9K2i1nEAng04vypqkV242ISWRyNshvNSubgSi8HbKTTMQ9MN1C66PSvsc/IA6rp81TXs7UOXnPcs/QAlUWfIbV2y+QAAAAlwSFlzAAALEwAACxMBAJqcGAAAAG9JREFUGJVjYKAQ/IdiOGDEpqh6jiYDAwMDQ2vKdbgaJnzG5nSqwEzHUPj/1WJThpZPDxg+vv2N212vFpv+/9/H+f9yFi/MjXB3wtz4/38fJwMDAwPDlTssDLrTPmO4nwXGuHIHwsSmCMVELGLkAQBi0iUZsdoC/wAAAABJRU5ErkJggg=="
+  },
+  22048: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAABgWlDQ1BzUkdCIElFQzYxOTY2LTIuMQAAKJF1kc8rRFEUxz9miMYIsbCweGlYDflREymLmRgKizHKYPPmmTejZsbrvZFkq2wVJTZ+LfgL2CprpYiUbFkTG/ScZ6Zmkjm3c8/nfu89p3vPBVc0rWWsym7IZHNmJBxUZmKzSvUzNbTSyCAeVbOMiamRKGXt444KJ950OrXKn/vXahcSlgYVNcJDmmHmhEeFx1dyhsPbws1aSl0QPhX2m3JB4VtHj+f5xeFknr8cNqORELgahJVkCcdLWEuZGWF5Ob5Melkr3Md5iTeRnZ6S2CbeikWEMEEUxhgmRIAeBmQO0EkvXbKiTH73b/4kS5KryWywiskiSVLk8Iu6LNUTEnXREzLSrDr9/9tXS+/rzVf3BqHqybbf2qF6C743bfvz0La/j8D9CBfZYv7SAfS/i75Z1Hz7UL8OZ5dFLb4D5xvQ8mCopvorucVdug6vJ1AXg6Zr8Mzle1bY5/geomvyVVewuwcdcr5+/gejEmgBy3n7uAAAAGRJREFUGJWVkDEOgCAMRZ+Eu5iQeBtu6MpRnNkYuUZhULQwKP7lN+n7bVOY1HJ5+eJsq8q+AiA5ARCDALAdpxsdk5yIQYhBcL5rPWCDmka4j73oBscJzptug9UpDWsIfrxn9kQqJZUnE6phAjUAAAAASUVORK5CYII="
+  },
+  24420: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGtJREFUGJVjYKAC+A/FDAwMDAxMuBR9fr6D4esduAasCv9/fr6D4cX7yyiC6Ar/f36+g4GBgYFBQlAXp0K4InTTGBgYGBjRrYOZxPTVg4FbBUUNROHXO6iYgYHhv3eYEHafImMXfz6siggCADC+M1RlDaxOAAAAAElFTkSuQmCC"
+  },
+  26007: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAE9JREFUGJVjYCASMKLx/+OSR1b4/z9PMqqqL3OxGcbwHxl3MXj9/8+T/B+LLQgNNVHm/6E24FT4f2qRG9xUXAqRFTHgUoiuCNnNWD1COQAAFWcvZJ927BwAAAAASUVORK5CYII="
+  },
+  27674: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAH1JREFUGJVjYKAC+A/FDAwMDAxMuBSdyDdkWLzBGKYBq8L/J+wNGR4se4IiiK7w/wl7QwYGBgYGBS0ZnArhih5cQzUNWeH/E/mGcAUKWjIMtwuZGGIDzjIwMDAwwgkGBob/UIfDQWzAWQbvMCHGraveYXoCGbv482HxJxEAAJssJtLET2YfAAAAAElFTkSuQmCC"
+  },
+  27689: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAItJREFUGJVjYKAA/Ifh3nJb/Arv7E79X+Mp+p+BgeH/1EYX7Ir299n8v7M79f/+PhuYyQwMDAwMTOgqZXU1GR5fvs4gq6vJcGd3KswpDCzoCmGKHl++zrB3901UybBACwYGBob/NZ6icLfBMFSOgRHJbQwMDAwMjkVHGMICLRiRDVq1/gTCE+gmkA0A4Aw5D/wQUU0AAAAASUVORK5CYII="
+  },
+  40897: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAASElEQVR4nGNgIAP8x4FRwP9sF+X/XVEGKDjbRRlDMVjww44uFHyyKw5TIUjC2n4BXBGIjVMh0SaSpHBBkC0Y41IIVkxM8BAEAGLKe3rsiWx2AAAAAElFTkSuQmCC"
+  },
+  40901: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  },
+  40909: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAYElEQVR4nGNgIBIwovH/45JnRFaUGN+Comr+whq4GiZ0RVycnGAMAlAxsC0sMN2fvn9DodEBzEQGdUV5hvNnV4JpGJuPkwtTIQh4umZhZWMonDqjGCsbHcCCBkQjs0kDAPeaHpfX1eroAAAAAElFTkSuQmCC"
+  },
+  40914: FF => {
+    FF.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAT0lEQVR4nGNgIAP8h2JcfDD4X2lg/D9RRhQmCWbnq6piKAYrRMf52BSCTHAU54QrArGRbEA18ev3X3CFIDZOq2GmwkzDqxAdY/U5DkwaAACgalVtqFSm5wAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

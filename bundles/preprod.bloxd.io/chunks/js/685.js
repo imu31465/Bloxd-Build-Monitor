@@ -1,79 +1,68 @@
 export const id = 685;
 export const ids = [685];
 export const modules = {
-  65168: (CC, DC, lC) => {
-    lC.d(DC, {
-      createShadowTask: () => PC
+  55990: (FF, jF, pF) => {
+    function HF(FF) {
+      return Math.floor(FF / 8)
+    }
+
+    function oF(FF) {
+      return 1 << FF % 8
+    }
+    pF.d(jF, {
+      OptimizeIndices: () => WF
     });
-    var oC = null;
-
-    function aC(CC) {
-      return oC?.get(CC)
+    class vF {
+      constructor(FF) {
+        this.size = FF, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+      }
+      get(FF) {
+        if (FF >= this.size) throw new RangeError("Bit index out of range");
+        const jF = HF(FF),
+          pF = oF(FF);
+        return 0 !== (this._byteArray[jF] & pF)
+      }
+      set(FF, jF) {
+        if (FF >= this.size) throw new RangeError("Bit index out of range");
+        const pF = HF(FF),
+          vF = oF(FF);
+        jF ? this._byteArray[pF] |= vF : this._byteArray[pF] &= ~vF
+      }
     }
 
-    function PC(CC, DC) {
-      const lC = new Set;
-      0;
-      const oC = {
-        name: "Bc",
-        engine: CC,
-        mr: DC,
-        _passes: [],
-        async _preload() {
-          const CC = [];
-          for (const lC of DC.lights) {
-            const DC = lC.shadowGenerator,
-              oC = DC ? aC(DC) : null;
-            DC?._preloadShadowTask && oC && CC.push(AC(DC, oC))
-          }
-          await Promise.all(CC)
-        },
-        record() {
-          oC._passes.length = 0;
-          for (const oC of DC.lights) {
-            const PC = oC.shadowGenerator,
-              AC = PC ? aC(PC) : null;
-            if (PC?._ensureShadowTaskState && AC && !PC._preloadPending) {
-              lC.add(PC);
-              const oC = PC._ensureShadowTaskState(CC, DC, AC),
-                aC = DC._renderableVersion;
-              oC._task.record(), oC._recordedVersion = aC
-            }
-          }
-        },
-        execute() {
-          let oC = 0;
-          for (const PC of DC.lights) {
-            const AC = PC.shadowGenerator,
-              KC = AC ? aC(AC) : null;
-            if (AC?._ensureShadowTaskState && AC._renderShadowMap && KC && !AC._preloadPending) {
-              lC.add(AC);
-              const aC = AC._shadowTaskState ?? null,
-                PC = AC._ensureShadowTaskState(CC, DC, KC);
-              if (PC !== aC || PC._recordedVersion !== DC._renderableVersion) {
-                const CC = DC._renderableVersion;
-                PC._task.record(), PC._recordedVersion = CC
-              }
-              oC += AC._renderShadowMap(CC, PC)
-            }
-          }
-          return oC
-        },
-        dispose() {
-          oC._passes.length = 0;
-          for (const CC of lC) {
-            const DC = CC._shadowTaskState;
-            DC && (DC._task.dispose(), CC._shadowTaskState = void 0)
-          }
-          lC.clear()
+    function WF(FF) {
+      const jF = [],
+        pF = FF.length / 3;
+      for (let vF = 0; vF < pF; vF++) jF.push([FF[3 * vF], FF[3 * vF + 1], FF[3 * vF + 2]]);
+      const HF = new Map;
+      for (let vF = 0; vF < jF.length; vF++) {
+        const FF = jF[vF];
+        for (const jF of FF) {
+          let FF = HF.get(jF);
+          FF || HF.set(jF, FF = []), FF.push(vF)
         }
-      };
-      return oC
-    }
-    async function AC(CC, DC) {
-      CC._preloadPending = DC, await (CC._preloadShadowTask?.(DC)), CC._preloadPending === DC && (CC._preloadPending = void 0)
+      }
+      const oF = new vF(pF),
+        WF = [],
+        tF = FF => {
+          const pF = [FF];
+          for (; pF.length > 0;) {
+            const FF = pF.pop();
+            if (!oF.get(FF)) {
+              oF.set(FF, !0), WF.push(jF[FF]);
+              for (const vF of jF[FF]) {
+                const FF = HF.get(vF);
+                if (!FF) return;
+                for (const jF of FF) oF.get(jF) || pF.push(jF)
+              }
+            }
+          }
+        };
+      for (let vF = 0; vF < pF; vF++) oF.get(vF) || tF(vF);
+      let KF = 0;
+      for (const vF of WF) FF[KF++] = vF[0], FF[KF++] = vF[1], FF[KF++] = vF[2]
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

@@ -1,35 +1,776 @@
 export const id = 649;
 export const ids = [649];
 export const modules = {
-  54769: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => AC
+  55252: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      ReadExrDataAsync: () => qj,
+      _ExrTextureLoader: () => Cj
     });
-    var oC = lC(42376);
-    const aC = "helperFunctions",
-      PC = "const float PI=3.1415926535897932384626433832795;const float TWO_PI=6.283185307179586;const float HALF_PI=1.5707963267948966;const float RECIPROCAL_PI=0.3183098861837907;const float RECIPROCAL_PI2=0.15915494309189535;const float RECIPROCAL_PI4=0.07957747154594767;const float HALF_MIN=5.96046448e-08; \nconst float LinearEncodePowerApprox=2.2;const float GammaEncodePowerApprox=1.0/LinearEncodePowerApprox;const vec3 LuminanceEncodeApprox=vec3(0.2126,0.7152,0.0722);const float Epsilon=0.0000001;\n#define saturate(x) clamp(x,0.0,1.0)\n#define absEps(x) abs(x)+Epsilon\n#define maxEps(x) max(x,Epsilon)\n#define saturateEps(x) clamp(x,Epsilon,1.0)\nmat3 transposeMat3(mat3 inMatrix) {vec3 i0=inMatrix[0];vec3 i1=inMatrix[1];vec3 i2=inMatrix[2];mat3 outMatrix=mat3(\nvec3(i0.x,i1.x,i2.x),\nvec3(i0.y,i1.y,i2.y),\nvec3(i0.z,i1.z,i2.z)\n);return outMatrix;}\nmat3 inverseMat3(mat3 inMatrix) {float a00=inMatrix[0][0],a01=inMatrix[0][1],a02=inMatrix[0][2];float a10=inMatrix[1][0],a11=inMatrix[1][1],a12=inMatrix[1][2];float a20=inMatrix[2][0],a21=inMatrix[2][1],a22=inMatrix[2][2];float b01=a22*a11-a12*a21;float b11=-a22*a10+a12*a20;float b21=a21*a10-a11*a20;float det=a00*b01+a01*b11+a02*b21;return mat3(b01,(-a22*a01+a02*a21),(a12*a01-a02*a11),\nb11,(a22*a00-a02*a20),(-a12*a00+a02*a10),\nb21,(-a21*a00+a01*a20),(a11*a00-a01*a10))/det;}\n#if USE_EXACT_SRGB_CONVERSIONS\nvec3 toLinearSpaceExact(vec3 color)\n{vec3 nearZeroSection=0.0773993808*color;vec3 remainingSection=pow(0.947867299*(color+vec3(0.055)),vec3(2.4));\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.04045)));\n#else\nreturn\nvec3(\ncolor.r<=0.04045 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.04045 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.04045 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\nvec3 toGammaSpaceExact(vec3 color)\n{vec3 nearZeroSection=12.92*color;vec3 remainingSection=1.055*pow(color,vec3(0.41666))-vec3(0.055);\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nreturn mix(remainingSection,nearZeroSection,lessThanEqual(color,vec3(0.0031308)));\n#else\nreturn\nvec3(\ncolor.r<=0.0031308 ? nearZeroSection.r : remainingSection.r,\ncolor.g<=0.0031308 ? nearZeroSection.g : remainingSection.g,\ncolor.b<=0.0031308 ? nearZeroSection.b : remainingSection.b);\n#endif\n}\n#endif\nfloat toLinearSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=0.0773993808*color;float remainingSection=pow(0.947867299*(color+0.055),2.4);return color<=0.04045 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,LinearEncodePowerApprox);\n#endif\n}\nvec3 toLinearSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toLinearSpaceExact(color);\n#else\nreturn pow(color,vec3(LinearEncodePowerApprox));\n#endif\n}\nvec4 toLinearSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toLinearSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(LinearEncodePowerApprox)),color.a);\n#endif\n}\nfloat toGammaSpace(float color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nfloat nearZeroSection=12.92*color;float remainingSection=1.055*pow(color,0.41666)-0.055;return color<=0.0031308 ? nearZeroSection : remainingSection;\n#else\nreturn pow(color,GammaEncodePowerApprox);\n#endif\n}\nvec3 toGammaSpace(vec3 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn toGammaSpaceExact(color);\n#else\nreturn pow(color,vec3(GammaEncodePowerApprox));\n#endif\n}\nvec4 toGammaSpace(vec4 color)\n{\n#if USE_EXACT_SRGB_CONVERSIONS\nreturn vec4(toGammaSpaceExact(color.rgb),color.a);\n#else\nreturn vec4(pow(color.rgb,vec3(GammaEncodePowerApprox)),color.a);\n#endif\n}\nfloat square(float value)\n{return value*value;}\nvec3 square(vec3 value)\n{return value*value;}\nfloat pow5(float value) {float sq=value*value;return sq*sq*value;}\nvec3 double_refract(vec3 I,vec3 N,float eta) {vec3 Tfront=refract(I,N,1.0/eta);vec3 Nback=normalize(reflect(N,Tfront));return refract(Tfront,-Nback,eta);}\nfloat getLuminanceUnclamped(vec3 color)\n{return dot(color,LuminanceEncodeApprox);}\nfloat getLuminance(vec3 color)\n{return saturate(getLuminanceUnclamped(color));}\nfloat getRand(vec2 seed) {return fract(sin(dot(seed.xy ,vec2(12.9898,78.233)))*43758.5453);}\nfloat dither(vec2 seed,float varianceAmount) {float rand=getRand(seed);float normVariance=varianceAmount/255.0;float dither=mix(-normVariance,normVariance,rand);return dither;}\nconst float rgbdMaxRange=255.;vec4 toRGBD(vec3 color) {float maxRGB=maxEps(max(color.r,max(color.g,color.b)));float D =max(rgbdMaxRange/maxRGB,1.);D =saturate(floor(D)/255.);vec3 rgb=color.rgb*D;rgb=toGammaSpace(rgb);return vec4(saturate(rgb),D);}\nvec3 fromRGBD(vec4 rgbd) {rgbd.rgb=toLinearSpace(rgbd.rgb);return rgbd.rgb/rgbd.a;}\nvec3 parallaxCorrectNormal( vec3 vertexPos,vec3 origVec,vec3 cubeSize,vec3 cubePos ) {vec3 invOrigVec=vec3(1.)/origVec;vec3 halfSize=cubeSize*0.5;vec3 intersecAtMaxPlane=(cubePos+halfSize-vertexPos)*invOrigVec;vec3 intersecAtMinPlane=(cubePos-halfSize-vertexPos)*invOrigVec;vec3 largestIntersec=max(intersecAtMaxPlane,intersecAtMinPlane);float distance=min(min(largestIntersec.x,largestIntersec.y),largestIntersec.z);vec3 intersectPositionWS=vertexPos+origVec*distance;return intersectPositionWS-cubePos;}\nvec3 equirectangularToCubemapDirection(vec2 uv) {float longitude=uv.x*TWO_PI-PI;float latitude=HALF_PI-uv.y*PI;vec3 direction;direction.x=cos(latitude)*sin(longitude);direction.y=sin(latitude);direction.z=cos(latitude)*cos(longitude);return direction;}\nfloat sqrtClamped(float value) {return sqrt(max(value,0.));}\nfloat avg(vec3 value) {return dot(value,vec3(0.333333333));}\n#if defined(WEBGL2) || defined(WEBGPU) || defined(NATIVE)\nprecision highp int;uint extractBits(uint value,int offset,int width) {return (value>>offset) & ((1u<<width)-1u);}\nint onlyBitPosition(uint value) {return (floatBitsToInt(float(value))>>23)-0x7f;}\nvec3 singleScatterToMultiScatterAlbedo(vec3 rho_ss) {vec3 s=sqrt(max(vec3(1.0)-rho_ss,vec3(0.0)));return (vec3(1.0)-s)*(vec3(1.0)-vec3(0.139)*s)/(vec3(1.0)+vec3(1.17)*s);}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return 1.0-s*s;}\nvec3 multiScatterToSingleScatterAlbedo(vec3 rho_ms,float aniso) {vec3 s=4.09712+4.20863*rho_ms-sqrt(9.59217+41.6808*rho_ms+17.7126*rho_ms*rho_ms);return (1.0-s*s)/maxEps(1.0-aniso*s*s);}\nfloat min3(vec3 v) {return min(v.x,min(v.y,v.z));}\nfloat max3(vec3 v) {return max(v.x,max(v.y,v.z));}\nfloat uint2float(uint i) {return uintBitsToFloat(0x3F800000u | (i>>9u))-1.0;}\nvec2 plasticSequence(const uint rstate) {return vec2(uint2float(rstate*3242174889u),\nuint2float(rstate*2447445414u));}\n#endif\n";
-    oC.d.IncludesShadersStore[aC] || (oC.d.IncludesShadersStore[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
+    var HF = pF(41093),
+      oF = pF(39433),
+      vF = pF(42882);
+    const WF = 4,
+      tF = 4,
+      KF = 1,
+      zF = 2,
+      CF = 8,
+      qF = 65536,
+      gF = qF >> 3,
+      iF = 14,
+      lF = 65537,
+      sF = 1 << iF,
+      ZF = sF - 1,
+      yF = 59,
+      JF = 63,
+      RF = 2 + JF - yF;
+    var DF, hF;
+
+    function bF(FF, jF) {
+      const pF = new Uint8Array(FF);
+      let HF = 0;
+      for (; 0 != pF[jF.value + HF];) HF += 1;
+      const oF = (new TextDecoder).decode(pF.slice(jF.value, jF.value + HF));
+      return jF.value = jF.value + HF + 1, oF
     }
-  },
-  65207: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      rgbdEncodePixelShader: () => LC
-    });
-    var oC = lC(42376),
-      aC = lC(54769);
-    const PC = "rgbdEncodePixelShader",
-      AC = "varying vec2 vUV;uniform sampler2D textureSampler;\n#include<helperFunctions>\n#define CUSTOM_FRAGMENT_DEFINITIONS\nvoid main(void) \n{gl_FragColor=toRGBD(texture2D(textureSampler,vUV).rgb);}";
-    oC.d.ShadersStore[PC] || (oC.d.ShadersStore[PC] = AC);
-    const KC = [aC.e];
-    for (const vC of KC) oC.d.IncludesShadersStore[vC.name] || (oC.d.IncludesShadersStore[vC.name] = vC.shader);
-    const LC = {
-      name: PC,
-      shader: AC
+
+    function OF(FF, jF) {
+      const pF = FF.getInt32(jF.value, !0);
+      return jF.value += WF, pF
+    }
+
+    function YF(FF, jF) {
+      const pF = FF.getUint32(jF.value, !0);
+      return jF.value += WF, pF
+    }
+
+    function XF(FF, jF) {
+      const pF = FF.getUint8(jF.value);
+      return jF.value += KF, pF
+    }
+
+    function QF(FF, jF) {
+      const pF = FF.getUint16(jF.value, !0);
+      return jF.value += zF, pF
+    }
+
+    function mF(FF, jF) {
+      const pF = FF[jF.value];
+      return jF.value += KF, pF
+    }
+
+    function IF(FF, jF) {
+      let pF;
+      return pF = "getBigInt64" in DataView.prototype ? Number(FF.getBigInt64(jF.value, !0)) : FF.getUint32(jF.value + 4, !0) + Number(FF.getUint32(jF.value, !0) << 32), jF.value += CF, pF
+    }
+
+    function MF(FF, jF) {
+      const pF = FF.getFloat32(jF.value, !0);
+      return jF.value += tF, pF
+    }
+
+    function TF(FF, jF) {
+      return (0, vF.c)(QF(FF, jF))
+    }
+
+    function LF(FF, jF) {
+      return (0, vF.k)((0, oF.Clamp)(MF(FF, jF), -vF.g, vF.g))
+    }
+
+    function xF(FF, jF, pF, HF) {
+      switch (pF) {
+        case "string":
+        case "stringvector":
+        case "iccProfile":
+          return function(FF, jF, pF) {
+            const HF = (new TextDecoder).decode(new Uint8Array(FF).slice(jF.value, jF.value + pF));
+            return jF.value = jF.value + pF, HF
+          }(FF.buffer, jF, HF);
+        case "chlist":
+          return function(FF, jF, pF) {
+            const HF = jF.value,
+              oF = [];
+            for (; jF.value < HF + pF - 1;) {
+              const pF = bF(FF.buffer, jF),
+                HF = OF(FF, jF),
+                vF = XF(FF, jF);
+              jF.value += 3;
+              const WF = OF(FF, jF),
+                tF = OF(FF, jF);
+              oF.push({
+                name: pF,
+                pixelType: HF,
+                pLinear: vF,
+                xSampling: WF,
+                ySampling: tF
+              })
+            }
+            return jF.value += 1, oF
+          }(FF, jF, HF);
+        case "chromaticities":
+          return function(FF, jF) {
+            return {
+              redX: MF(FF, jF),
+              redY: MF(FF, jF),
+              greenX: MF(FF, jF),
+              greenY: MF(FF, jF),
+              blueX: MF(FF, jF),
+              blueY: MF(FF, jF),
+              whiteX: MF(FF, jF),
+              whiteY: MF(FF, jF)
+            }
+          }(FF, jF);
+        case "compression":
+          return function(FF, jF) {
+            return XF(FF, jF)
+          }(FF, jF);
+        case "box2i":
+          return function(FF, jF) {
+            return {
+              xMin: OF(FF, jF),
+              yMin: OF(FF, jF),
+              xMax: OF(FF, jF),
+              yMax: OF(FF, jF)
+            }
+          }(FF, jF);
+        case "lineOrder":
+          return function(FF, jF) {
+            const pF = XF(FF, jF);
+            return hF[pF]
+          }(FF, jF);
+        case "float":
+          return MF(FF, jF);
+        case "v2f":
+          return function(FF, jF) {
+            return [MF(FF, jF), MF(FF, jF)]
+          }(FF, jF);
+        case "v3f":
+          return function(FF, jF) {
+            return [MF(FF, jF), MF(FF, jF), MF(FF, jF)]
+          }(FF, jF);
+        case "int":
+          return OF(FF, jF);
+        case "rational":
+          return function(FF, jF) {
+            return [OF(FF, jF), YF(FF, jF)]
+          }(FF, jF);
+        case "timecode":
+          return function(FF, jF) {
+            return [YF(FF, jF), YF(FF, jF)]
+          }(FF, jF);
+        case "preview":
+          return jF.value += HF, "skipped";
+        default:
+          return void(jF.value += HF)
+      }
+    }
+
+    function fF(FF) {
+      for (let jF = 1; jF < FF.length; jF++) {
+        const pF = FF[jF - 1] + FF[jF] - 128;
+        FF[jF] = pF
+      }
+    }
+
+    function aF(FF, jF) {
+      let pF = 0,
+        HF = Math.floor((FF.length + 1) / 2),
+        oF = 0;
+      const vF = FF.length - 1;
+      for (; !(oF > vF) && (jF[oF++] = FF[pF++], !(oF > vF));) jF[oF++] = FF[HF++]
+    }! function(FF) {
+      FF[FF.NO_COMPRESSION = 0] = "NO_COMPRESSION", FF[FF.RLE_COMPRESSION = 1] = "RLE_COMPRESSION", FF[FF.ZIPS_COMPRESSION = 2] = "ZIPS_COMPRESSION", FF[FF.ZIP_COMPRESSION = 3] = "ZIP_COMPRESSION", FF[FF.PIZ_COMPRESSION = 4] = "PIZ_COMPRESSION", FF[FF.PXR24_COMPRESSION = 5] = "PXR24_COMPRESSION"
+    }(DF || (DF = {})),
+    function(FF) {
+      FF[FF.INCREASING_Y = 0] = "INCREASING_Y", FF[FF.DECREASING_Y = 1] = "DECREASING_Y"
+    }(hF || (hF = {}));
+    const VF = 20000630;
+
+    function EF(FF, jF) {
+      if (FF.getUint32(0, !0) != VF) throw new Error("Incorrect OpenEXR format");
+      const pF = FF.getUint8(4),
+        oF = FF.getUint8(5),
+        vF = {
+          singleTile: !!(2 & oF),
+          longName: !!(4 & oF),
+          deepFormat: !!(8 & oF),
+          multiPart: !!(16 & oF)
+        };
+      jF.value = 8;
+      const WF = {};
+      let tF = !0;
+      for (; tF;) {
+        const pF = bF(FF.buffer, jF);
+        if (pF) {
+          const oF = bF(FF.buffer, jF),
+            vF = xF(FF, jF, oF, YF(FF, jF));
+          void 0 === vF ? HF.e.Warn(`Unknown header attribute type ${oF}'.`) : WF[pF] = vF
+        } else tF = !1
+      }
+      if (0 != (-5 & oF)) throw new Error("Unsupported file format");
+      return {
+        version: pF,
+        spec: vF,
+        ...WF
+      }
+    }
+    const dF = 32768,
+      nF = 65535;
+
+    function BF(FF, jF, pF, HF, oF) {
+      for (; pF < FF;) jF = jF << 8 | mF(HF, oF), pF += 8;
+      return {
+        l: jF >> (pF -= FF) & (1 << FF) - 1,
+        c: jF,
+        lc: pF
+      }
+    }
+
+    function AF(FF, jF, pF, HF) {
+      return {
+        c: FF = FF << 8 | mF(pF, HF),
+        lc: jF += 8
+      }
+    }
+
+    function UF(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
+      if (FF == jF) {
+        if (HF < 8) {
+          const FF = AF(pF, HF, oF, vF);
+          pF = FF.c, HF = FF.lc
+        }
+        let FF = pF >> (HF -= 8);
+        if (FF = new Uint8Array([FF])[0], tF.value + FF > KF) return null;
+        const jF = WF[tF.value - 1];
+        for (; FF-- > 0;) WF[tF.value++] = jF
+      } else {
+        if (!(tF.value < KF)) return null;
+        WF[tF.value++] = FF
+      }
+      return {
+        c: pF,
+        lc: HF
+      }
+    }
+    const eF = new Array(59);
+
+    function GF(FF, jF, pF, HF, oF, vF) {
+      const WF = jF;
+      let tF = 0,
+        KF = 0;
+      for (; HF <= oF; HF++) {
+        if (WF.value - jF.value > pF) return;
+        let zF = BF(6, tF, KF, FF, WF);
+        const CF = zF.l;
+        if (tF = zF.c, KF = zF.lc, vF[HF] = CF, CF == JF) {
+          if (WF.value - jF.value > pF) throw new Error("Error in HufUnpackEncTable");
+          zF = BF(8, tF, KF, FF, WF);
+          let CF = zF.l + RF;
+          if (tF = zF.c, KF = zF.lc, HF + CF > oF + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; CF--;) vF[HF++] = 0;
+          HF--
+        } else if (CF >= yF) {
+          let FF = CF - yF + 2;
+          if (HF + FF > oF + 1) throw new Error("Error in HufUnpackEncTable");
+          for (; FF--;) vF[HF++] = 0;
+          HF--
+        }
+      }! function(FF) {
+        for (let pF = 0; pF <= 58; ++pF) eF[pF] = 0;
+        for (let pF = 0; pF < lF; ++pF) eF[FF[pF]] += 1;
+        let jF = 0;
+        for (let pF = 58; pF > 0; --pF) {
+          const FF = jF + eF[pF] >> 1;
+          eF[pF] = jF, jF = FF
+        }
+        for (let pF = 0; pF < lF; ++pF) {
+          const jF = FF[pF];
+          jF > 0 && (FF[pF] = jF | eF[jF]++ << 6)
+        }
+      }(vF)
+    }
+
+    function SF(FF) {
+      return 63 & FF
+    }
+
+    function wF(FF) {
+      return FF >> 6
+    }
+
+    function cF(FF, jF, pF, HF, oF, vF) {
+      const WF = pF.value,
+        tF = YF(jF, pF),
+        KF = YF(jF, pF);
+      pF.value += 4;
+      const zF = YF(jF, pF);
+      if (pF.value += 4, tF < 0 || tF >= lF || KF < 0 || KF >= lF) throw new Error("Wrong HUF_ENCSIZE");
+      const CF = new Array(lF),
+        qF = new Array(sF);
+      ! function(FF) {
+        for (let jF = 0; jF < sF; jF++) FF[jF] = {}, FF[jF].len = 0, FF[jF].lit = 0, FF[jF].p = null
+      }(qF);
+      if (GF(FF, pF, HF - (pF.value - WF), tF, KF, CF), zF > 8 * (HF - (pF.value - WF))) throw new Error("Wrong hufUncompress");
+      ! function(FF, jF, pF, HF) {
+        for (; jF <= pF; jF++) {
+          const pF = wF(FF[jF]),
+            oF = SF(FF[jF]);
+          if (pF >> oF) throw new Error("Invalid table entry");
+          if (oF > iF) {
+            const FF = HF[pF >> oF - iF];
+            if (FF.len) throw new Error("Invalid table entry");
+            if (FF.lit++, FF.p) {
+              const jF = FF.p;
+              FF.p = new Array(FF.lit);
+              for (let pF = 0; pF < FF.lit - 1; ++pF) FF.p[pF] = jF[pF]
+            } else FF.p = new Array(1);
+            FF.p[FF.lit - 1] = jF
+          } else if (oF) {
+            let FF = 0;
+            for (let vF = 1 << iF - oF; vF > 0; vF--) {
+              const vF = HF[(pF << iF - oF) + FF];
+              if (vF.len || vF.p) throw new Error("Invalid table entry");
+              vF.len = oF, vF.lit = jF, FF++
+            }
+          }
+        }
+      }(CF, tF, KF, qF),
+      function(FF, jF, pF, HF, oF, vF, WF, tF, KF) {
+        let zF = 0,
+          CF = 0;
+        const qF = WF,
+          gF = Math.trunc(HF.value + (oF + 7) / 8);
+        for (; HF.value < gF;) {
+          let oF = AF(zF, CF, pF, HF);
+          for (zF = oF.c, CF = oF.lc; CF >= iF;) {
+            const WF = jF[zF >> CF - iF & ZF];
+            if (WF.len) {
+              CF -= WF.len;
+              const FF = UF(WF.lit, vF, zF, CF, pF, HF, tF, KF, qF);
+              FF && (zF = FF.c, CF = FF.lc)
+            } else {
+              if (!WF.p) throw new Error("hufDecode issues");
+              let jF;
+              for (jF = 0; jF < WF.lit; jF++) {
+                const iF = SF(FF[WF.p[jF]]);
+                for (; CF < iF && HF.value < gF;) oF = AF(zF, CF, pF, HF), zF = oF.c, CF = oF.lc;
+                if (CF >= iF && wF(FF[WF.p[jF]]) == (zF >> CF - iF & (1 << iF) - 1)) {
+                  CF -= iF;
+                  const FF = UF(WF.p[jF], vF, zF, CF, pF, HF, tF, KF, qF);
+                  FF && (zF = FF.c, CF = FF.lc);
+                  break
+                }
+              }
+              if (jF == WF.lit) throw new Error("HufDecode issues")
+            }
+          }
+        }
+        const lF = 8 - oF & 7;
+        for (zF >>= lF, CF -= lF; CF > 0;) {
+          const FF = jF[zF << iF - CF & ZF];
+          if (!FF.len) throw new Error("HufDecode issues");
+          {
+            CF -= FF.len;
+            const jF = UF(FF.lit, vF, zF, CF, pF, HF, tF, KF, qF);
+            jF && (zF = jF.c, CF = jF.lc)
+          }
+        }
+      }(CF, qF, FF, pF, zF, KF, vF, oF, {
+        value: 0
+      })
+    }
+
+    function uF(FF) {
+      return 65535 & FF
+    }
+
+    function rF(FF) {
+      const jF = uF(FF);
+      return jF > 32767 ? jF - 65536 : jF
+    }
+
+    function kF(FF, jF) {
+      const pF = rF(FF),
+        HF = rF(jF),
+        oF = pF + (1 & HF) + (HF >> 1);
+      return {
+        a: oF,
+        b: oF - HF
+      }
+    }
+
+    function PF(FF, jF) {
+      const pF = uF(FF),
+        HF = uF(jF),
+        oF = pF - (HF >> 1) & nF;
+      return {
+        a: HF + oF - dF & nF,
+        b: oF
+      }
+    }
+
+    function NF(FF, jF, pF, HF, oF, vF, WF) {
+      const tF = WF < 16384,
+        KF = pF > oF ? oF : pF;
+      let zF, CF, qF = 1;
+      for (; qF <= KF;) qF <<= 1;
+      for (qF >>= 1, zF = qF, qF >>= 1; qF >= 1;) {
+        CF = 0;
+        const WF = CF + vF * (oF - zF),
+          KF = vF * qF,
+          gF = vF * zF,
+          iF = HF * qF,
+          lF = HF * zF;
+        let sF, ZF, yF, JF;
+        for (; CF <= WF; CF += gF) {
+          let oF = CF;
+          const vF = CF + HF * (pF - zF);
+          for (; oF <= vF; oF += lF) {
+            const pF = oF + iF,
+              HF = oF + KF,
+              vF = HF + iF;
+            if (tF) {
+              let WF = kF(FF[oF + jF], FF[HF + jF]);
+              sF = WF.a, yF = WF.b, WF = kF(FF[pF + jF], FF[vF + jF]), ZF = WF.a, JF = WF.b, WF = kF(sF, ZF), FF[oF + jF] = WF.a, FF[pF + jF] = WF.b, WF = kF(yF, JF), FF[HF + jF] = WF.a, FF[vF + jF] = WF.b
+            } else {
+              let WF = PF(FF[oF + jF], FF[HF + jF]);
+              sF = WF.a, yF = WF.b, WF = PF(FF[pF + jF], FF[vF + jF]), ZF = WF.a, JF = WF.b, WF = PF(sF, ZF), FF[oF + jF] = WF.a, FF[pF + jF] = WF.b, WF = PF(yF, JF), FF[HF + jF] = WF.a, FF[vF + jF] = WF.b
+            }
+          }
+          if (pF & qF) {
+            const pF = oF + KF;
+            let HF;
+            HF = tF ? kF(FF[oF + jF], FF[pF + jF]) : PF(FF[oF + jF], FF[pF + jF]), sF = HF.a, FF[pF + jF] = HF.b, FF[oF + jF] = sF
+          }
+        }
+        if (oF & qF) {
+          let oF = CF;
+          const vF = CF + HF * (pF - zF);
+          for (; oF <= vF; oF += lF) {
+            const pF = oF + iF;
+            let HF;
+            HF = tF ? kF(FF[oF + jF], FF[pF + jF]) : PF(FF[oF + jF], FF[pF + jF]), sF = HF.a, FF[pF + jF] = HF.b, FF[oF + jF] = sF
+          }
+        }
+        zF = qF, qF >>= 1
+      }
+      return CF
+    }
+
+    function Fj(FF) {
+      return new DataView(FF.array.buffer, FF.offset.value, FF.size)
+    }
+
+    function jj(FF) {
+      const jF = FF.viewer.buffer.slice(FF.offset.value, FF.offset.value + FF.size),
+        pF = new Uint8Array(function(FF) {
+          let jF = FF.byteLength;
+          const pF = [];
+          let HF = 0;
+          const oF = new DataView(FF);
+          for (; jF > 0;) {
+            const FF = oF.getInt8(HF++);
+            if (FF < 0) {
+              const vF = -FF;
+              jF -= vF + 1;
+              for (let FF = 0; FF < vF; FF++) pF.push(oF.getUint8(HF++))
+            } else {
+              const vF = FF;
+              jF -= 2;
+              const WF = oF.getUint8(HF++);
+              for (let FF = 0; FF < vF + 1; FF++) pF.push(WF)
+            }
+          }
+          return pF
+        }(jF)),
+        HF = new Uint8Array(pF.length);
+      return fF(pF), aF(pF, HF), new DataView(HF.buffer)
+    }
+
+    function pj(FF) {
+      const jF = FF.array.slice(FF.offset.value, FF.offset.value + FF.size),
+        pF = fflate.unzlibSync(jF),
+        HF = new Uint8Array(pF.length);
+      return fF(pF), aF(pF, HF), new DataView(HF.buffer)
+    }
+
+    function Hj(FF) {
+      const jF = FF.array.slice(FF.offset.value, FF.offset.value + FF.size),
+        pF = fflate.unzlibSync(jF),
+        HF = FF.lines * FF.channels * FF.width,
+        oF = 1 == FF.type ? new Uint16Array(HF) : new Uint32Array(HF);
+      let vF = 0,
+        WF = 0;
+      const tF = new Array(4);
+      for (let KF = 0; KF < FF.lines; KF++)
+        for (let jF = 0; jF < FF.channels; jF++) {
+          let jF = 0;
+          switch (FF.type) {
+            case 1:
+              tF[0] = vF, tF[1] = tF[0] + FF.width, vF = tF[1] + FF.width;
+              for (let HF = 0; HF < FF.width; ++HF) {
+                jF += pF[tF[0]++] << 8 | pF[tF[1]++], oF[WF] = jF, WF++
+              }
+              break;
+            case 2:
+              tF[0] = vF, tF[1] = tF[0] + FF.width, tF[2] = tF[1] + FF.width, vF = tF[2] + FF.width;
+              for (let HF = 0; HF < FF.width; ++HF) {
+                jF += pF[tF[0]++] << 24 | pF[tF[1]++] << 16 | pF[tF[2]++] << 8, oF[WF] = jF, WF++
+              }
+          }
+        }
+      return new DataView(oF.buffer)
+    }
+
+    function oj(FF) {
+      const jF = FF.viewer,
+        pF = {
+          value: FF.offset.value
+        },
+        HF = new Uint16Array(FF.width * FF.scanlineBlockSize * (FF.channels * FF.type)),
+        oF = new Uint8Array(gF);
+      let vF = 0;
+      const WF = new Array(FF.channels);
+      for (let zF = 0; zF < FF.channels; zF++) WF[zF] = {}, WF[zF].start = vF, WF[zF].end = WF[zF].start, WF[zF].nx = FF.width, WF[zF].ny = FF.lines, WF[zF].size = FF.type, vF += WF[zF].nx * WF[zF].ny * WF[zF].size;
+      const tF = QF(jF, pF),
+        KF = QF(jF, pF);
+      if (KF >= gF) throw new Error("Wrong PIZ_COMPRESSION BITMAP_SIZE");
+      if (tF <= KF)
+        for (let zF = 0; zF < KF - tF + 1; zF++) oF[zF + tF] = XF(jF, pF);
+      const CF = new Uint16Array(qF),
+        iF = function(FF, jF) {
+          let pF = 0;
+          for (let oF = 0; oF < qF; ++oF)(0 == oF || FF[oF >> 3] & 1 << (7 & oF)) && (jF[pF++] = oF);
+          const HF = pF - 1;
+          for (; pF < qF;) jF[pF++] = 0;
+          return HF
+        }(oF, CF),
+        lF = YF(jF, pF);
+      cF(FF.array, jF, pF, lF, HF, vF);
+      for (let zF = 0; zF < FF.channels; ++zF) {
+        const FF = WF[zF];
+        for (let jF = 0; jF < WF[zF].size; ++jF) NF(HF, FF.start + jF, FF.nx, FF.size, FF.ny, FF.nx * FF.size, iF)
+      }! function(FF, jF, pF) {
+        for (let HF = 0; HF < pF; ++HF) jF[HF] = FF[jF[HF]]
+      }(CF, HF, vF);
+      let sF = 0;
+      const ZF = new Uint8Array(HF.buffer.byteLength);
+      for (let qF = 0; qF < FF.lines; qF++)
+        for (let jF = 0; jF < FF.channels; jF++) {
+          const FF = WF[jF],
+            pF = FF.nx * FF.size,
+            oF = new Uint8Array(HF.buffer, FF.end * zF, pF * zF);
+          ZF.set(oF, sF), sF += pF * zF, FF.end += pF
+        }
+      return new DataView(ZF.buffer)
+    }
+    var vj, Wj = pF(42910);
+    ! function(FF) {
+      FF[FF.Float = 0] = "Float", FF[FF.HalfFloat = 1] = "HalfFloat"
+    }(vj || (vj = {}));
+    class tj {}
+    async function Kj(FF, jF, pF, HF) {
+      const oF = {
+        size: 0,
+        viewer: jF,
+        array: new Uint8Array(jF.buffer),
+        offset: pF,
+        width: FF.dataWindow.xMax - FF.dataWindow.xMin + 1,
+        height: FF.dataWindow.yMax - FF.dataWindow.yMin + 1,
+        channels: FF.channels.length,
+        channelLineOffsets: {},
+        scanOrder: () => 0,
+        bytesPerLine: 0,
+        outLineWidth: 0,
+        lines: 0,
+        scanlineBlockSize: 0,
+        inputSize: null,
+        type: 0,
+        uncompress: null,
+        getter: () => 0,
+        format: 5,
+        outputChannels: 0,
+        decodeChannels: {},
+        blockCount: null,
+        byteArray: null,
+        linearSpace: !1,
+        textureType: 0
+      };
+      switch (FF.compression) {
+        case DF.NO_COMPRESSION:
+          oF.lines = 1, oF.uncompress = Fj;
+          break;
+        case DF.RLE_COMPRESSION:
+          oF.lines = 1, oF.uncompress = jj;
+          break;
+        case DF.ZIPS_COMPRESSION:
+          oF.lines = 1, oF.uncompress = pj, await Wj.l.LoadScriptAsync(tj.FFLATEUrl);
+          break;
+        case DF.ZIP_COMPRESSION:
+          oF.lines = 16, oF.uncompress = pj, await Wj.l.LoadScriptAsync(tj.FFLATEUrl);
+          break;
+        case DF.PIZ_COMPRESSION:
+          oF.lines = 32, oF.uncompress = oj;
+          break;
+        case DF.PXR24_COMPRESSION:
+          oF.lines = 16, oF.uncompress = Hj, await Wj.l.LoadScriptAsync(tj.FFLATEUrl);
+          break;
+        default:
+          throw new Error(DF[FF.compression] + " is unsupported")
+      }
+      oF.scanlineBlockSize = oF.lines;
+      const vF = {};
+      for (const tF of FF.channels) switch (tF.name) {
+        case "R":
+        case "G":
+        case "B":
+        case "A":
+        case "Y":
+          vF[tF.name] = !0, oF.type = tF.pixelType
+      }
+      let WF = !1;
+      if (vF.R && vF.G && vF.B && vF.A) oF.outputChannels = 4, oF.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (vF.R && vF.G && vF.B) WF = !0, oF.outputChannels = 4, oF.decodeChannels = {
+        R: 0,
+        G: 1,
+        B: 2,
+        A: 3
+      };
+      else if (vF.R && vF.G) oF.outputChannels = 2, oF.decodeChannels = {
+        R: 0,
+        G: 1
+      };
+      else if (vF.R) oF.outputChannels = 1, oF.decodeChannels = {
+        R: 0
+      };
+      else {
+        if (!vF.Y) throw new Error("EXRLoader.parse: file contains unsupported data channels.");
+        oF.outputChannels = 1, oF.decodeChannels = {
+          Y: 0
+        }
+      }
+      if (1 === oF.type) switch (HF) {
+        case vj.Float:
+          oF.getter = TF, oF.inputSize = zF;
+          break;
+        case vj.HalfFloat:
+          oF.getter = QF, oF.inputSize = zF
+      } else {
+        if (2 !== oF.type) throw new Error("Unsupported pixelType " + oF.type + " for " + FF.compression);
+        switch (HF) {
+          case vj.Float:
+            oF.getter = MF, oF.inputSize = tF;
+            break;
+          case vj.HalfFloat:
+            oF.getter = LF, oF.inputSize = tF
+        }
+      }
+      oF.blockCount = oF.height / oF.scanlineBlockSize;
+      for (let tF = 0; tF < oF.blockCount; tF++) IF(jF, pF);
+      const KF = oF.width * oF.height * oF.outputChannels;
+      switch (HF) {
+        case vj.Float:
+          oF.byteArray = new Float32Array(KF), oF.textureType = 1, WF && oF.byteArray.fill(1, 0, KF);
+          break;
+        case vj.HalfFloat:
+          oF.byteArray = new Uint16Array(KF), oF.textureType = 2, WF && oF.byteArray.fill(15360, 0, KF);
+          break;
+        default:
+          throw new Error("Unsupported type: " + HF)
+      }
+      let CF = 0;
+      for (const tF of FF.channels) void 0 !== oF.decodeChannels[tF.name] && (oF.channelLineOffsets[tF.name] = CF * oF.width), CF += 2 * tF.pixelType;
+      return oF.bytesPerLine = oF.width * CF, oF.outLineWidth = oF.width * oF.outputChannels, "INCREASING_Y" === FF.lineOrder ? oF.scanOrder = FF => FF : oF.scanOrder = FF => oF.height - 1 - FF, 4 == oF.outputChannels ? (oF.format = 5, oF.linearSpace = !0) : (oF.format = 6, oF.linearSpace = !1), oF
+    }
+
+    function zj(FF, jF, pF, HF) {
+      const oF = {
+        value: 0
+      };
+      for (let vF = 0; vF < FF.height / FF.scanlineBlockSize; vF++) {
+        const WF = OF(pF, HF) - jF.dataWindow.yMin;
+        FF.size = YF(pF, HF), FF.lines = WF + FF.scanlineBlockSize > FF.height ? FF.height - WF : FF.scanlineBlockSize;
+        const tF = FF.size < FF.lines * FF.bytesPerLine && FF.uncompress ? FF.uncompress(FF) : Fj(FF);
+        HF.value += FF.size;
+        for (let pF = 0; pF < FF.scanlineBlockSize; pF++) {
+          const HF = vF * FF.scanlineBlockSize,
+            WF = pF + FF.scanOrder(HF);
+          if (WF >= FF.height) continue;
+          const KF = pF * FF.bytesPerLine,
+            zF = (FF.height - 1 - WF) * FF.outLineWidth;
+          for (let pF = 0; pF < FF.channels; pF++) {
+            const HF = jF.channels[pF].name,
+              vF = FF.channelLineOffsets[HF],
+              WF = FF.decodeChannels[HF];
+            if (void 0 !== WF) {
+              oF.value = KF + vF;
+              for (let jF = 0; jF < FF.width; jF++) {
+                const pF = zF + jF * FF.outputChannels + WF;
+                FF.byteArray && (FF.byteArray[pF] = FF.getter(tF, oF))
+              }
+            }
+          }
+        }
+      }
+    }
+    tj.DefaultOutputType = vj.HalfFloat, tj.FFLATEUrl = "https://unpkg.com/fflate@0.8.2";
+    class Cj {
+      constructor() {
+        this.supportCascades = !1
+      }
+      loadCubeData(FF, jF, pF, HF, oF) {
+        throw ".exr not supported in Cube."
+      }
+      loadData(FF, jF, pF) {
+        const oF = new DataView(FF.buffer),
+          vF = {
+            value: 0
+          },
+          WF = EF(oF, vF);
+        Kj(WF, oF, vF, tj.DefaultOutputType).then((FF => {
+          zj(FF, WF, oF, vF);
+          const HF = WF.dataWindow.xMax - WF.dataWindow.xMin + 1,
+            tF = WF.dataWindow.yMax - WF.dataWindow.yMin + 1;
+          pF(HF, tF, jF.generateMipMaps, !1, (() => {
+            const pF = jF.Gl();
+            jF.format = WF.format, jF.type = FF.textureType, jF.invertY = !1, jF._gammaSpace = !WF.linearSpace, FF.byteArray && pF._uploadDataToTextureDirectly(jF, FF.byteArray, 0, 0, void 0, !0)
+          }))
+        })).catch((FF => {
+          HF.e.Error("Failed to load EXR texture: ", FF)
+        }))
+      }
+    }
+    async function qj(FF) {
+      const jF = new DataView(FF),
+        pF = {
+          value: 0
+        },
+        oF = EF(jF, pF);
+      try {
+        const FF = await Kj(oF, jF, pF, vj.Float);
+        return zj(FF, oF, jF, pF), FF.byteArray ? {
+          width: oF.dataWindow.xMax - oF.dataWindow.xMin + 1,
+          height: oF.dataWindow.yMax - oF.dataWindow.yMin + 1,
+          data: new Float32Array(FF.byteArray)
+        } : (HF.e.Error("Failed to decode EXR data: No byte array available."), {
+          width: 0,
+          height: 0,
+          data: null
+        })
+      } catch (vF) {
+        HF.e.Error("Failed to load EXR data: ", vF)
+      }
+      return {
+        width: 0,
+        height: 0,
+        data: null
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

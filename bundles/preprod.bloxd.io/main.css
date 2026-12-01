@@ -129,7 +129,9 @@
 }
 
 .HomePage .HomePageInner.HomePageInnerClassic .HomePageInnerRight {
-  --home-inner-padding-left: 0.5rem
+  --home-inner-padding-left: max(var(--notchLeft), 1rem);
+  --home-inner-padding-right: 0px;
+  background-color: transparent
 }
 
 .HomePage .HomePageAdContainer {
@@ -149,6 +151,21 @@
   .HomePage .HomePageAdContainer .AdBanner {
     transform: translateZ(0)
   }
+}
+
+.HomePage.HomePageClassic .HomePageBackgroundContainer {
+  -ms-interpolation-mode: nearest-neighbor;
+  background-image: linear-gradient(rgba(0, 0, 0, .4), rgba(0, 0, 0, .4)), url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAQ0lEQVR4nGOws7P7D8Kmpqb/NTU1wTQymwGbAhANwwzIOmAYxQRkCXNzczBGtgrFBGQFKFZgsxtuAi67YY5HMQGbAgCIxWSBYHJzHAAAAABJRU5ErkJggg==);
+  background-position: 50%;
+  background-size: auto, 8rem;
+  image-rendering: optimizeSpeed;
+  image-rendering: -o-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: optimize-contrast
+}
+
+.HomePage.HomePageClassic .HomePageAdContainer {
+  right: calc(max(5rem, 44px) + 4rem + var(--notchRight))
 }
 
 .HomePage.HalloweenTheme .HomePageInner .HomePageInnerRight {
@@ -311,8 +328,15 @@
   font-size: min(3.4rem, 10vw)
 }
 
+.HomeHeader .HomeHeaderInner .HomeHeaderTop.HomeHeaderTopPortrait.HomeHeaderTopClassic .HomeHeaderAccount,
+.HomeHeader .HomeHeaderInner .HomeHeaderTop.HomeHeaderTopPortrait.HomeHeaderTopClassic .HomeHeaderRightContainer {
+  flex: 0 0 auto
+}
+
 .HomeHeader .HomeHeaderInner .HomeHeaderTop.HomeHeaderTopPortrait.HomeHeaderTopClassic .TitleContainer {
-  font-size: min(3.4rem, (100vw - 9.75rem - max(5rem, 44px))/5.3)
+  flex: 1 1;
+  font-size: min(3.4rem, (100vw - 21.5rem - max(5rem, 44px))/5.3);
+  min-width: 0
 }
 
 .HomeHeader .HomeHeaderInner .HomeHeaderTop.HomeHeaderTopPortrait.HomeHeaderTopWithStore .TitleContainer {
@@ -320,11 +344,17 @@
 }
 
 .HomeHeader .HomeHeaderInner .HomeHeaderTop.HomeHeaderTopPortrait.HomeHeaderTopWithStore.HomeHeaderTopClassic .TitleContainer {
-  font-size: min(3.4rem, (100vw - 13.75rem - max(5rem, 44px))/5.3)
+  font-size: min(3.4rem, (100vw - 25.5rem - max(5rem, 44px))/5.3)
 }
 
 .HomeHeader .HomeHeaderInner .HomeHeaderTop.HomeHeaderTopPortrait.HomeHeaderTopWithStore .HomeHeaderRightContainer .HomeHeaderRight {
   padding: 0 .25rem
+}
+
+@media(min-width:850px) {
+  .HomeHeader .HomeHeaderInner .HomeHeaderTop.HomeHeaderTopClassic:not(.HomeHeaderTopPortrait, .HomeHeaderTopWithStore) .HomeHeaderRightContainer {
+    min-width: max-content
+  }
 }
 
 .HomeHeader .HomeHeaderInner .HomeHeaderTop.HomeHeaderTopWithStore:not(.HomeHeaderTopPortrait) .HomeHeaderStoreButton .HomeHeaderStoreDealChip {
@@ -495,6 +525,10 @@
 .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .MinimalAccountButton .HomeHeaderLoginBadge {
   background-color: #ffb914;
   right: -.25rem
+}
+
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .MinimalAccountButton.MinimalAccountButtonGlyph {
+  background-color: rgba(57, 73, 128, .45)
 }
 
 .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderAccount .LoginButtonContainer .LoginButton {
@@ -814,6 +848,23 @@
     inset: min(0px, (100% - 44px)/2) max(var(--home-link-gap, .5rem)/-2, min(0px, (100% - 44px)/2));
     position: absolute
   }
+}
+
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderRightContainer .HomeLinkButtons:not(.HomeLinkButtonsIconOnly) {
+  --home-link-gap: 0.5rem;
+  flex-shrink: 1
+}
+
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderRightContainer .HomeLinkButtons:not(.HomeLinkButtonsIconOnly) .HomeLinkButton {
+  flex: 0 1 auto;
+  min-width: 0
+}
+
+.HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderRightContainer .HomeLinkButtons:not(.HomeLinkButtonsIconOnly) .HomeLinkButton .HomeLinkButtonLabel {
+  min-width: 0;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
 }
 
 .HomeHeader .HomeHeaderInner .HomeHeaderTop .HomeHeaderRightContainer .HomeHeaderRight {
@@ -3557,6 +3608,13 @@ a {
   vertical-align: middle
 }
 
+.HyperRankLogo {
+  display: inline-block;
+  height: 1em;
+  vertical-align: -.125em;
+  width: auto
+}
+
 .LoginButtonContainer {
   align-items: stretch;
   display: flex;
@@ -4649,6 +4707,10 @@ a {
   width: 15px
 }
 
+.Dot.GoldDot {
+  background-color: #ffb914
+}
+
 .NotificationBellContainer {
   align-items: center;
   display: flex;
@@ -5492,13 +5554,6 @@ a {
   transform: translateX(-50%);
   transition: opacity .4s, bottom .4s;
   transition-delay: .2s
-}
-
-.HyperRankLogo {
-  display: inline-block;
-  height: 1em;
-  vertical-align: -.125em;
-  width: auto
 }
 
 .CosmeticPackGrantedIcon {
@@ -6727,10 +6782,6 @@ a {
   position: absolute
 }
 
-.JingleBellsPackBackground.PackBackgroundSimple .JingleBellsPackBackgroundInner .JingleBell {
-  animation: none
-}
-
 .JingleBellsPackBackground .JingleBellsPackBackgroundInner {
   inset: 0;
   pointer-events: none;
@@ -6841,31 +6892,9 @@ a {
 }
 
 .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBell {
-  animation: jingleBellSwing 1.4s ease-in-out infinite alternate;
   aspect-ratio: 20/24;
   background: url("data:image/svg+xml;utf8,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 20 24%27><defs><linearGradient id=%27g%27 x1=%270%27 y1=%270%27 x2=%271%27 y2=%270%27><stop offset=%270%27 stop-color=%27%23b8860b%27/><stop offset=%270.35%27 stop-color=%27%23fff1a8%27/><stop offset=%270.6%27 stop-color=%27%23f2c14e%27/><stop offset=%271%27 stop-color=%27%23b8860b%27/></linearGradient></defs><circle cx=%2710%27 cy=%272.6%27 r=%271.8%27 fill=%27none%27 stroke=%27%238a5a00%27 stroke-width=%271%27/><path fill=%27url%28%23g%29%27 stroke=%27%238a5a00%27 stroke-width=%270.8%27 d=%27M10 4C5 4 4.2 9 4.2 13C4.2 16 2 17 2 19H18C18 17 15.8 16 15.8 13C15.8 9 15 4 10 4Z%27/><rect x=%271.6%27 y=%2718.6%27 width=%2716.8%27 height=%272%27 rx=%271%27 fill=%27%23f2c14e%27 stroke=%27%238a5a00%27 stroke-width=%270.6%27/><circle cx=%2710%27 cy=%2721.8%27 r=%271.8%27 fill=%27%238a5a00%27/></svg>") 50%/contain no-repeat;
-  filter: drop-shadow(0 .08em .05em rgba(0, 0, 0, .35));
-  transform-origin: 50% 0
-}
-
-.JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleGarland .JingleSwag .JingleBell.JingleBellReverse {
-  animation-direction: alternate-reverse
-}
-
-@keyframes jingleBellSwing {
-  0% {
-    transform: rotate(-14deg)
-  }
-
-  to {
-    transform: rotate(14deg)
-  }
-}
-
-@media(prefers-reduced-motion:reduce) {
-  .JingleBellsPackBackground .JingleBellsPackBackgroundInner .JingleBell {
-    animation: none
-  }
+  filter: drop-shadow(0 .08em .05em rgba(0, 0, 0, .35))
 }
 
 .SnowflakesPackBackground {
@@ -12214,24 +12243,37 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   }
 }
 
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmount {
-  color: #fff;
-  font-size: 1.4rem;
-  font-weight: 900;
+.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow {
+  align-items: baseline;
+  display: flex;
+  gap: .4rem;
+  justify-content: center;
   text-shadow: -1px -1px 0 #1a1f2e, -1px 0 0 #1a1f2e, -1px 1px 0 #1a1f2e, 0 -1px 0 #1a1f2e, 0 0 0 #1a1f2e, 0 1px 0 #1a1f2e, 1px -1px 0 #1a1f2e, 1px 0 0 #1a1f2e, 1px 1px 0 #1a1f2e
 }
 
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmount .svg-inline--fa,
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmount.svg-inline--fa {
+.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .svg-inline--fa,
+.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow.svg-inline--fa {
   paint-order: stroke fill
 }
 
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmount .svg-inline--fa path:only-of-type,
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmount.svg-inline--fa path:only-of-type {
+.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .svg-inline--fa path:only-of-type,
+.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow.svg-inline--fa path:only-of-type {
   stroke: #1a1f2e;
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
+}
+
+.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .PremiumCurrencyBundleAmount {
+  color: #fff;
+  font-size: 1.4rem;
+  font-weight: 900
+}
+
+.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleAmountRow .PremiumCurrencyBundleUsualAmount {
+  color: #cfcfcf;
+  font-size: 1rem;
+  font-weight: 800
 }
 
 .PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundlePile {
@@ -12261,15 +12303,12 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   text-shadow: none
 }
 
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleDiscount {
-  background-color: #1dd06d;
-  color: #1a1f2e;
-  font-size: .8rem;
-  font-weight: 800;
-  padding: .1rem .6rem;
+.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundlePile .PremiumCurrencyBundleHeldBonus {
+  font-size: .6rem;
+  left: .3rem;
+  max-width: 100%;
   position: absolute;
-  text-shadow: none;
-  top: 0
+  top: .3rem
 }
 
 .PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleBuy {
@@ -12356,10 +12395,6 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   }
 }
 
-.PremiumCurrencyBundles .PremiumCurrencyBundle .PremiumCurrencyBundleBuy .PremiumCurrencyBundleUsualPrice {
-  font-weight: 600
-}
-
 .PremiumCurrencyBundles .PremiumCurrencyBundle.PremiumCurrencyBundleHighlight {
   animation: loginResumeHighlight .8s ease-in-out 3
 }
@@ -12398,17 +12433,145 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 }
 
 .BundlesLoadFailed {
-  align-items: center
-}
-
-.BundlesLoadFailed,
-.GiftChoices {
+  align-items: center;
   display: flex;
   flex-direction: column;
   gap: 1rem
 }
 
+.SeasonPassTicket {
+  display: flex;
+  filter: drop-shadow(.12em 0 0 #0f0f0f) drop-shadow(-.12em 0 0 #0f0f0f) drop-shadow(0 .12em 0 #0f0f0f) drop-shadow(0 -.12em 0 #0f0f0f) drop-shadow(.25em .4em 0 rgba(26, 31, 46, .6));
+  font-weight: 900;
+  height: 5em;
+  line-height: 1;
+  position: relative;
+  rotate: var(--ticketTilt);
+  text-transform: uppercase
+}
+
+.SeasonPassTicket .SeasonPassTicketStub {
+  align-items: center;
+  background: linear-gradient(to top, rgba(26, 31, 46, .6) .4em, transparent .4em), var(--ticketStub);
+  border-right: .2em dashed #0f0f0f;
+  clip-path: polygon(.4em 0, 100% 0, 100% 100%, .4em 100%, .4em calc(100% - .4em), 0 calc(100% - .4em), 0 .4em, .4em .4em);
+  color: #fff;
+  display: flex;
+  flex: none;
+  font-size: 1em;
+  justify-content: center;
+  width: 3.3em
+}
+
+.SeasonPassTicket .SeasonPassTicketStub .HyperRankLogo {
+  height: 2.5em
+}
+
+.SeasonPassTicket .SeasonPassTicketStub svg {
+  filter: drop-shadow(0 .06em 0 #0f0f0f);
+  font-size: 2em
+}
+
+.SeasonPassTicket .SeasonPassTicketBody {
+  align-items: center;
+  background: var(--ticketFill);
+  box-shadow: inset 0 .3em 0 var(--ticketLight), inset 0 -.4em 0 rgba(26, 31, 46, .6);
+  clip-path: polygon(0 0, calc(100% - .4em) 0, calc(100% - .4em) .4em, 100% .4em, 100% calc(50% - .6em), calc(100% - .4em) calc(50% - .6em), calc(100% - .4em) calc(50% + .6em), 100% calc(50% + .6em), 100% calc(100% - .4em), calc(100% - .4em) calc(100% - .4em), calc(100% - .4em) 100%, 0 100%);
+  color: #fff;
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  gap: .15em;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  text-shadow: -1px -1px 0 #0f0f0f, -1px 0 0 #0f0f0f, -1px 1px 0 #0f0f0f, 0 -1px 0 #0f0f0f, 0 0 0 #0f0f0f, 0 1px 0 #0f0f0f, 1px -1px 0 #0f0f0f, 1px 0 0 #0f0f0f, 1px 1px 0 #0f0f0f
+}
+
+.SeasonPassTicket .SeasonPassTicketBody .svg-inline--fa,
+.SeasonPassTicket .SeasonPassTicketBody.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.SeasonPassTicket .SeasonPassTicketBody .svg-inline--fa path:only-of-type,
+.SeasonPassTicket .SeasonPassTicketBody.svg-inline--fa path:only-of-type {
+  stroke: #0f0f0f;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.SeasonPassTicket .SeasonPassTicketBody:after {
+  background: linear-gradient(105deg, transparent 38%, var(--ticketShine) 44% 50%, transparent 56%);
+  content: "";
+  inset: 0;
+  position: absolute
+}
+
+.SeasonPassTicket .SeasonPassTicketBody .SeasonPassTicketPass {
+  color: var(--ticketPassInk);
+  font-size: .75em;
+  letter-spacing: .3em;
+  padding-left: .3em
+}
+
+.SeasonPassTicket .SeasonPassTicketBody .SeasonPassTicketName {
+  font-size: 1.85em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact {
+  height: 4.5em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketStub {
+  width: 3em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketStub .HyperRankLogo {
+  height: 2.2em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketStub svg {
+  font-size: 1.8em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketBody {
+  padding: 0 .7em
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketBody .SeasonPassTicketPass {
+  font-size: 1.25em;
+  letter-spacing: .08em;
+  padding-left: 0;
+  white-space: nowrap
+}
+
+.SeasonPassTicket.SeasonPassTicket-compact .SeasonPassTicketBody .SeasonPassTicketName {
+  font-size: 2em
+}
+
+.SeasonPassTicket.SeasonPassTicket-hyper {
+  --ticketTilt: -5deg;
+  --ticketStub: linear-gradient(#fff, #cee3ff);
+  --ticketFill: linear-gradient(135deg, #4f94f1, #2e80ee 45%, #463bd9);
+  --ticketLight: rgba(133, 186, 255, .6);
+  --ticketShine: rgba(133, 186, 255, .5);
+  --ticketPassInk: #3fd2f2
+}
+
+.SeasonPassTicket.SeasonPassTicket-free {
+  --ticketTilt: -3deg;
+  --ticketStub: linear-gradient(#1dd06d, #07940e);
+  --ticketFill: linear-gradient(135deg, #36e785, #1dd06d);
+  --ticketLight: hsla(99, 58%, 71%, .6);
+  --ticketShine: hsla(99, 58%, 71%, .5);
+  --ticketPassInk: #fff
+}
+
 .GiftChoices {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
   text-align: left
 }
 
@@ -12931,6 +13094,12 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   cursor: default
 }
 
+.SegmentedToggle .SegmentedToggleOption:disabled:not(.SegmentedToggleOptionSelected) {
+  background: none;
+  color: #a4a4a4;
+  cursor: default
+}
+
 .GiftWrapLook_classic {
   --gift-paper: repeating-linear-gradient(45deg, #e63946 0 0.1em, #fff4f0 0.1em 0.2em);
   --gift-ribbon: #ffd166;
@@ -13325,6 +13494,11 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   color: #fff
 }
 
+.PackPerkChips.PackPerkChips-uncommon .PackPerkChipTop {
+  background-color: rgba(54, 231, 133, .15);
+  border-color: #36e785
+}
+
 .PackPerkChips.PackPerkChips-rare .PackPerkChipTop {
   background-color: rgba(133, 186, 255, .15);
   border-color: #85baff
@@ -13456,6 +13630,10 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   vector-effect: non-scaling-stroke;
   stroke-width: 2px;
   stroke-linejoin: round
+}
+
+.StoreTierLabel.StoreTierLabelUncommon {
+  color: #36e785
 }
 
 .StoreTierLabel.StoreTierLabelRare {
@@ -13684,16 +13862,55 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 
 .ClassicSocialStrip {
   --classic-strip-width: max(5rem, 44px);
-  background-color: #22283b;
-  box-sizing: border-box;
-  display: flex;
+  --classic-strip-inset-top: max(var(--notchTop), 1rem);
+  --classic-strip-inset-right: max(var(--notchRight), 1rem);
+  --classic-strip-inset-bottom: max(var(--notchBottom), 1rem);
   flex: 0 0 auto;
-  padding-left: var(--notchLeft);
-  width: calc(var(--classic-strip-width) + var(--notchLeft))
+  padding: var(--classic-strip-inset-top) var(--classic-strip-inset-right) var(--classic-strip-inset-bottom) 1rem;
+  position: relative;
+  width: var(--classic-strip-width);
+  z-index: 15
 }
 
-.ClassicSocialStrip.ClassicSocialStripHidden .ClassicSocialStripButton {
+.ClassicSocialStrip .ClassicSocialStripBackdrop {
+  inset: 0;
+  position: fixed
+}
+
+.ClassicSocialStrip .ClassicSocialStripBox {
+  background-color: rgba(57, 73, 128, .45);
+  border-radius: 0;
+  bottom: var(--classic-strip-inset-bottom);
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  max-width: calc(100vw - 2rem - var(--notchLeft) - var(--notchRight));
+  overflow: hidden;
+  position: absolute;
+  right: var(--classic-strip-inset-right);
+  top: var(--classic-strip-inset-top);
+  transition: width .3s, background-color .3s;
+  width: var(--classic-strip-width)
+}
+
+.ClassicSocialStrip.ClassicSocialStripExpanded .ClassicSocialStripBox {
+  background-color: rgba(48, 58, 89, .9);
+  width: 30rem
+}
+
+.ClassicSocialStrip.ClassicSocialStripHidden .ClassicSocialStripBox {
   visibility: hidden
+}
+
+.ClassicSocialStrip .ClassicSocialStripSectionValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2
+}
+
+.ClassicSocialStrip .ClassicSocialStripSectionLabel {
+  color: #cfcfcf;
+  font-size: .8rem
 }
 
 .ClassicSocialStrip .ClassicSocialStripButton {
@@ -13715,27 +13932,15 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   min-height: 0;
   min-width: 0;
   overflow: hidden;
-  padding: 0;
-  padding: max(var(--notchTop), 1rem) 0 max(var(--notchBottom), 1rem);
+  padding: .6rem 0 0;
   text-align: inherit;
   text-shadow: inherit;
   text-transform: inherit;
   transition: background-color .2s
 }
 
-@media(hover:hover) {
-  .ClassicSocialStrip .ClassicSocialStripButton:hover {
-    background-color: rgba(57, 73, 128, .4)
-  }
-}
-
-.ClassicSocialStrip .ClassicSocialStripButton.pad-focused {
-  background-color: rgba(57, 73, 128, .4)
-}
-
 .ClassicSocialStrip .ClassicSocialStripButton[data-pressing] {
   background-color: rgba(57, 73, 128, .6);
-  color: #ffb914;
   transition: none
 }
 
@@ -13743,37 +13948,16 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   outline-offset: -2px
 }
 
-.ClassicSocialStrip .ClassicSocialStripButton .ClassicSocialStripIcon {
-  color: #cfcfcf;
+.ClassicSocialStrip .ClassicSocialStripButton .ClassicSocialStripSection {
+  align-items: center;
+  display: flex;
   flex: 0 0 auto;
-  font-size: 1.6rem
+  flex-direction: column;
+  width: 100%
 }
 
-.ClassicSocialStrip .ClassicSocialStripButton .SocialCountBadge {
-  flex: 0 0 auto
-}
-
-.ClassicSocialStrip .ClassicSocialStripButton .SocialCountBadge.ClassicSocialStripPartyCount {
-  background-color: #9b39d5;
-  color: #fff;
-  text-shadow: -1px -1px 0 #303a59, -1px 0 0 #303a59, -1px 1px 0 #303a59, 0 -1px 0 #303a59, 0 0 0 #303a59, 0 1px 0 #303a59, 1px -1px 0 #303a59, 1px 0 0 #303a59, 1px 1px 0 #303a59
-}
-
-.ClassicSocialStrip .ClassicSocialStripButton .SocialCountBadge.ClassicSocialStripPartyCount .svg-inline--fa,
-.ClassicSocialStrip .ClassicSocialStripButton .SocialCountBadge.ClassicSocialStripPartyCount.svg-inline--fa {
-  paint-order: stroke fill
-}
-
-.ClassicSocialStrip .ClassicSocialStripButton .SocialCountBadge.ClassicSocialStripPartyCount .svg-inline--fa path:only-of-type,
-.ClassicSocialStrip .ClassicSocialStripButton .SocialCountBadge.ClassicSocialStripPartyCount.svg-inline--fa path:only-of-type {
-  stroke: #303a59;
-  vector-effect: non-scaling-stroke;
-  stroke-width: 2px;
-  stroke-linejoin: round
-}
-
-.ClassicSocialStrip .ClassicSocialStripButton .SocialCountBadge.ClassicSocialStripNetworkCount {
-  background-color: #4f94f1
+.ClassicSocialStrip .ClassicSocialStripButton .ClassicSocialStripSection.ClassicSocialStripNetwork .ClassicSocialStripSectionValue {
+  color: #36e785
 }
 
 .ClassicSocialStrip .ClassicSocialStripButton .ClassicSocialStripFaces {
@@ -13796,8 +13980,283 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
   width: 100%
 }
 
-.ClassicSocialStrip .ClassicSocialStripButton .ClassicSocialStripFace .LogoLoader {
-  font-size: .5em
+.ClassicSocialStrip .ClassicSocialStripButton .ClassicSocialStripDivider {
+  background-color: hsla(0, 0%, 64%, .4);
+  flex: 0 0 auto;
+  height: .2rem;
+  width: 80%
+}
+
+.ClassicSocialStrip .ClassicSocialStripButton .ClassicSocialStripAdd {
+  align-items: center;
+  display: flex;
+  flex: 0 0 3.5rem;
+  font-size: 1.2rem;
+  justify-content: center
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  max-width: 100%;
+  min-height: 0;
+  width: 30rem
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripOpenMenu {
+  align-items: center;
+  background: none;
+  background-color: rgba(57, 73, 128, .6);
+  border: none;
+  box-sizing: content-box;
+  box-sizing: border-box;
+  color: inherit;
+  cursor: pointer;
+  display: flex;
+  flex: 0 0 auto;
+  font: inherit;
+  font-size: 1.3rem;
+  font-weight: 700;
+  gap: .6rem;
+  height: 3.5rem;
+  letter-spacing: inherit;
+  line-height: inherit;
+  margin: 0;
+  padding: 0 1rem;
+  text-align: inherit;
+  text-shadow: inherit;
+  text-transform: inherit
+}
+
+@media(pointer:coarse) {
+  .ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripOpenMenu {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+@media(hover:hover) {
+  .ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripOpenMenu:hover {
+    background-color: #394980
+  }
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripOpenMenu.pad-focused {
+  background-color: #394980
+}
+
+@media(hover:none) {
+  .ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripOpenMenu:active {
+    background-color: #394980
+  }
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripOpenMenu:focus-visible {
+  outline-offset: -2px
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripOpenMenu .ClassicSocialStripOpenMenuLabel {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow-x: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripOpenMenu .ClassicSocialStripOpenMenuView {
+  color: #cfcfcf;
+  flex: 0 0 auto;
+  font-size: 1rem
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripPanelBody {
+  display: flex;
+  flex: 1 1;
+  flex-direction: column;
+  gap: 1rem;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding: .8rem 1rem;
+  scrollbar-color: #3c4b68 #303a59;
+  scrollbar-width: thin
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripPanelBody::-webkit-scrollbar {
+  height: 6px;
+  width: 6px
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripPanelBody::-webkit-scrollbar-track {
+  background-color: #303a59
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripPanelBody::-webkit-scrollbar-thumb {
+  background-color: #3c4b68;
+  border-radius: 0
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripHiddenLocationWarning {
+  align-items: center;
+  background-color: rgba(255, 185, 20, .3);
+  display: flex;
+  flex: 0 0 auto;
+  gap: .6rem;
+  padding: .5rem .8rem
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripHiddenLocationWarning .svg-inline--fa {
+  color: #fcd373
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripLoading {
+  align-items: center;
+  display: flex;
+  flex: 1 1 auto;
+  font-size: 2rem;
+  justify-content: center
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripPanelSection {
+  display: flex;
+  flex: 0 0 auto;
+  flex-direction: column;
+  gap: .5rem
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripPanelSection .ClassicSocialStripPanelTitle {
+  align-items: baseline;
+  display: flex;
+  gap: .4rem
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripPanelSection.ClassicSocialStripPanelNetwork .ClassicSocialStripSectionValue {
+  color: #36e785
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripPanelSection .FriendRequestButton {
+  font-size: .9rem
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripPanelSection .JoinFriendButton {
+  font-size: 1.1rem
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripEmpty {
+  color: #a4a4a4
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend {
+  align-items: center;
+  background-color: rgba(57, 73, 128, .6);
+  display: flex;
+  flex: 0 0 auto;
+  font-size: 1.2rem;
+  padding: .8rem 1rem;
+  position: relative
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .AddFriendBodyOverlay {
+  align-items: center;
+  background-color: rgba(0, 0, 0, .75);
+  display: flex;
+  height: 100%;
+  justify-content: center;
+  left: 0;
+  opacity: 1;
+  position: absolute;
+  text-align: center;
+  top: 0;
+  transition: opacity .2s;
+  width: 100%;
+  z-index: 3
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .AddFriendBodyOverlay.AddFriendBodyOverlayEnter {
+  opacity: 0;
+  pointer-events: none
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .AddFriendBodyOverlay.AddFriendBodyOverlayLoading {
+  font-size: 2rem
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .AddFriendBodyOverlay.AddFriendBodyOverlaySuccess {
+  color: #1dd06d;
+  font-size: 2rem
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .AddFriendBodyOverlay.AddFriendBodyOverlayBecameFriends,
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .AddFriendBodyOverlay.AddFriendBodyOverlayError {
+  background-color: rgba(0, 0, 0, .92);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.15;
+  padding: 0 .5rem
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .AddFriendBodyOverlay.AddFriendBodyOverlayBecameFriends {
+  color: #1dd06d
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .AddFriendBodyOverlay.AddFriendBodyOverlayError {
+  color: #ff8a80
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .PlayerSearch {
+  align-items: stretch;
+  display: flex;
+  flex-grow: 1;
+  min-width: 0
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .PlayerSearch .PlayerSearchInput {
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 0;
+  box-shadow: none;
+  flex: 1 1 auto;
+  font-size: 1.2rem;
+  min-width: 0
+}
+
+@media(pointer:coarse) {
+  .ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .PlayerSearch .PlayerSearchInput {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .PlayerSearch .PlayerSearchInputButton {
+  align-items: center;
+  border-bottom-left-radius: 0;
+  border-top-left-radius: 0;
+  box-shadow: none;
+  display: flex;
+  flex: 0 1 auto;
+  height: 2.4rem;
+  justify-content: center;
+  min-width: 0
+}
+
+@media(pointer:coarse) {
+  .ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .PlayerSearch .PlayerSearchInputButton {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
+}
+
+.ClassicSocialStrip .ClassicSocialStripPanel .ClassicSocialStripAddFriend .PlayerSearch .PlayerSearchInputButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .4rem;
+  overflow-x: hidden;
+  padding: 0 .8rem;
+  text-overflow: ellipsis;
+  white-space: nowrap
 }
 
 .Dropdown-control {
@@ -13973,6 +14432,51 @@ html[data-app-covered] .WholeAppWrapper .PremiumCurrencyBundles .PremiumCurrency
 
 .Dropdown-placeholder {
   width: 5rem
+}
+
+.BloxdDropdownControl.BloxdDropdownCompact {
+  color: #cfcfcf;
+  cursor: pointer;
+  font-size: .75rem;
+  overflow: visible;
+  padding: .15rem 1.5rem .15rem .5rem
+}
+
+@media(pointer:coarse) {
+  .BloxdDropdownControl.BloxdDropdownCompact:before {
+    content: "";
+    inset: min(0px, (100% - 44px)/2) max(.5rem/-2, min(0px, (100% - 44px)/2));
+    position: absolute
+  }
+}
+
+.BloxdDropdownControl.BloxdDropdownCompact .Dropdown-placeholder {
+  width: auto
+}
+
+.BloxdDropdownControl.BloxdDropdownCompact .Dropdown-arrow {
+  right: .5rem
+}
+
+.BloxdDropdownMenu.BloxdDropdownCompactMenu {
+  font-size: .75rem;
+  min-width: 100%;
+  right: 0;
+  width: max-content
+}
+
+.BloxdDropdownMenu.BloxdDropdownCompactMenu .Dropdown-option {
+  align-items: center;
+  display: flex;
+  padding: .3rem .5rem
+}
+
+@media(pointer:coarse) {
+  .BloxdDropdownMenu.BloxdDropdownCompactMenu .Dropdown-option {
+    box-sizing: border-box;
+    min-height: 44px;
+    min-width: 44px
+  }
 }
 
 .BloxdDropdownWrapper {
@@ -16736,27 +17240,125 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 }
 
 .SeasonPassRewardTile.SeasonPassRewardTile-large {
-  gap: .5rem;
-  min-width: 0;
-  padding: .6rem
+  --tileRing: 0 0 0 0 transparent;
+  --tileFrame: inset 0 0.25rem 0 hsla(0, 0%, 95%, .1), inset 0 -0.3rem 0 rgba(26, 31, 46, .6);
+  box-shadow: var(--tileRing), var(--tileFrame), .2rem .25rem 0 rgba(0, 0, 0, .32);
+  justify-content: flex-start;
+  min-width: 0
 }
 
 .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardIcon {
-  font-size: 3.75rem
+  container-type: size;
+  align-self: stretch;
+  background: radial-gradient(circle closest-side, #394980, transparent);
+  box-sizing: border-box;
+  flex: 1 1;
+  font-size: 3.75rem;
+  min-height: 0;
+  overflow: hidden;
+  padding: .4rem
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardIcon .SeasonPassRewardIconPreview {
+  height: min(100cqw, 100cqh);
+  width: min(100cqw, 100cqh)
 }
 
 .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardTileName {
+  align-items: center;
+  align-self: stretch;
+  background-color: rgba(26, 31, 46, .6);
+  border-top: 1px solid #0f0f0f;
+  box-sizing: border-box;
+  display: flex;
+  flex: none;
+  font-size: .85rem;
+  height: 3.1rem;
+  justify-content: center;
+  line-height: 1.2;
+  padding: 0 .4rem .3rem;
+  text-align: center
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardTileName .SeasonPassRewardTileNameText {
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
   display: -webkit-box;
-  font-size: .9rem;
-  max-width: 100%;
   overflow-x: hidden;
   overflow-y: hidden;
-  text-align: center;
   text-overflow: ellipsis;
   white-space: nowrap;
   white-space: normal
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-hyper {
+  --tileFrame: inset 0 0.4rem 0 hsla(0, 0%, 95%, .1);
+  background: linear-gradient(165deg, #545efa, #222a9f 55%, #1a1f2e);
+  border: 2px solid #b6830e
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-hyper .SeasonPassRewardIcon {
+  background: radial-gradient(circle closest-side, #2e80ee, transparent)
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-hyper .SeasonPassRewardTileName {
+  border-top: 2px solid #b6830e
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-claimed .SeasonPassRewardTileName {
+  background-color: #0f651b
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-claimable {
+  --tileRing: 0 0 0 3px #ffb914, 0 0 1.4rem 0.25rem rgba(255, 185, 20, .55)
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-claimable.SeasonPassRewardTile-hyper {
+  border-color: #ffb914
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-claimable .SeasonPassRewardIcon {
+  background: radial-gradient(circle closest-side, #b6830e, transparent)
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-claimable .SeasonPassRewardTileName {
+  align-items: flex-start;
+  padding-top: .2rem
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-claimable .SeasonPassRewardTileName .SeasonPassRewardTileNameText {
+  -webkit-line-clamp: 1
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-needsHyper {
+  border-color: #ffb914
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-locked {
+  --tileFrame: inset 0 -0.3rem 0 rgba(26, 31, 46, .6);
+  background: #2b3249
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-locked .SeasonPassRewardIcon {
+  background: none
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-locked .SeasonPassRewardIcon>* {
+  filter: saturate(.6) brightness(.65)
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-locked .SeasonPassRewardTileName {
+  color: #a4a4a4
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-locked.SeasonPassRewardTile-hyper {
+  --tileFrame: 0 0 0 0 transparent;
+  background: linear-gradient(165deg, #1f2672, #1a1f2e);
+  border-color: #70561c
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-gameArt .SeasonPassRewardIcon {
+  background: linear-gradient(rgba(26, 31, 46, .6), rgba(26, 31, 46, .6)), var(--tileGameArt) center/cover
 }
 
 .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardTilePreview {
@@ -16795,7 +17397,7 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 }
 
 .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardTileClaim {
-  bottom: -1rem;
+  bottom: -1.2rem;
   font-size: .95rem;
   left: 0;
   margin: 0 auto;
@@ -16807,15 +17409,26 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
 }
 
 .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardTileHyperMark {
-  font-size: .9rem;
-  right: .4rem;
-  top: .3rem
+  align-items: center;
+  background-color: #ffb914;
+  border: 1px solid #0f0f0f;
+  box-shadow: inset 0 -.2rem 0 #b6830e;
+  color: #1a1f2e;
+  display: flex;
+  font-size: .85rem;
+  height: 1.6rem;
+  justify-content: center;
+  left: -.6rem;
+  top: -.6rem;
+  width: 1.6rem;
+  z-index: 1
 }
 
 .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardTileStateMark {
   align-items: center;
   background-color: #1dd06d;
   border: 1px solid #0f0f0f;
+  box-shadow: inset 0 -.2rem 0 #07940e;
   color: #fff;
   display: flex;
   font-size: 1rem;
@@ -16828,13 +17441,8 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   z-index: 1
 }
 
-.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-claimed>:not(.SeasonPassRewardTileStateMark) {
-  opacity: .55
-}
-
 .SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardTilePadlock {
-  background-color: #1a1f2e;
-  color: #ffb914;
+  box-shadow: inset 0 -.2rem 0 #b6830e;
   font-size: .95rem;
   height: 1.85rem;
   right: -.6rem;
@@ -16842,32 +17450,10 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   width: 1.85rem
 }
 
-.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-claimable {
-  background-color: #394980
-}
-
-.SeasonPassRewardTile.SeasonPassRewardTile-large.SeasonPassRewardTile-needsHyper {
-  border: 1px solid #0f0f0f;
-  outline: 3px solid #ffb914;
-  outline-offset: 1px
-}
-
 .SeasonPassRewardTile .SeasonPassRewardIcon {
   align-items: center;
   display: flex;
   justify-content: center
-}
-
-.SeasonPassRewardTile .SeasonPassRewardIcon.SeasonPassRewardIcon-xpBoost {
-  color: #85baff
-}
-
-.SeasonPassRewardTile .SeasonPassRewardIcon.SeasonPassRewardIcon-cosmetic {
-  color: #fcd373
-}
-
-.SeasonPassRewardTile .SeasonPassRewardIcon.SeasonPassRewardIcon-gameCurrency {
-  color: #ffb914
 }
 
 .SeasonPassRewardTile .SeasonPassRewardIcon .SeasonPassRewardIconPreview {
@@ -16892,9 +17478,26 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   top: .15rem
 }
 
-.SeasonPassRewardTile.SeasonPassRewardTile-claimed .SeasonPassRewardIcon,
-.SeasonPassRewardTile.SeasonPassRewardTile-empty .SeasonPassRewardIcon {
+.SeasonPassRewardTile.SeasonPassRewardTile-empty .SeasonPassRewardIcon,
+.SeasonPassRewardTile.SeasonPassRewardTile-owned .SeasonPassRewardIcon,
+.SeasonPassRewardTile.SeasonPassRewardTile-small.SeasonPassRewardTile-claimed .SeasonPassRewardIcon {
   filter: grayscale(.6) brightness(.6)
+}
+
+.SeasonPassRewardTile .SeasonPassRewardTileOwnedGems {
+  font-size: .6rem;
+  left: 50%;
+  pointer-events: none;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  white-space: nowrap;
+  z-index: 1
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-large .SeasonPassRewardTileOwnedGems {
+  font-size: 1.4rem;
+  top: calc(50% - 1.55rem)
 }
 
 .SeasonPassRewardTile .SeasonPassRewardTilePadlock {
@@ -16921,11 +17524,11 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   width: 1.1rem
 }
 
-.SeasonPassRewardTile.SeasonPassRewardTile-needsHyper {
+.SeasonPassRewardTile.SeasonPassRewardTile-small.SeasonPassRewardTile-needsHyper {
   border: 2px solid #fcd373
 }
 
-.SeasonPassRewardTile.SeasonPassRewardTile-claimable {
+.SeasonPassRewardTile.SeasonPassRewardTile-small.SeasonPassRewardTile-claimable {
   outline: 3px solid #ffb914;
   outline-offset: 1px
 }
@@ -16954,6 +17557,32 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   cursor: default
 }
 
+.SeasonPassRewardIcon.SeasonPassRewardIcon-xpBoost {
+  color: #85baff
+}
+
+.SeasonPassRewardIcon .SeasonPassRewardIconMultiplier {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  font-size: .85em;
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap
+}
+
+.SeasonPassRewardIcon .SeasonPassRewardIconMultiplier .SeasonPassRewardIconMultiplierXp {
+  font-size: .5em
+}
+
+.SeasonPassRewardIcon.SeasonPassRewardIcon-cosmetic {
+  color: #fcd373
+}
+
+.SeasonPassRewardIcon.SeasonPassRewardIcon-gameCurrency {
+  color: #ffb914
+}
+
 .SeasonPassRewardIcon .SeasonPassRewardIconEffect {
   border-radius: 0;
   display: block;
@@ -16976,6 +17605,109 @@ html[data-app-covered] .WholeAppWrapper .ProgressiveImagePlaceholder.Progressive
   object-fit: contain;
   position: absolute;
   width: 100%
+}
+
+.SeasonPassRewardTile .SeasonPassRewardTileConfetti {
+  font-size: 4rem;
+  inset: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 1
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-small .SeasonPassRewardTileConfetti {
+  font-size: 2.5rem
+}
+
+.SeasonPassRewardTile .SeasonPassRewardTileClaimFlash {
+  animation: SeasonPassRewardTileClaimFlash .65s ease-out;
+  background-color: hsla(42, 96%, 72%, .35);
+  border: 3px solid #fcd373;
+  border-radius: inherit;
+  box-shadow: 0 0 1rem .3rem rgba(255, 185, 20, .7);
+  box-sizing: border-box;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  position: absolute;
+  z-index: 1
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .SeasonPassRewardTile .SeasonPassRewardTileClaimFlash {
+    animation-name: SeasonPassRewardTileClaimFade
+  }
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-justClaimed .SeasonPassRewardIcon {
+  animation: SeasonPassRewardTilePop .6s ease-out
+}
+
+.SeasonPassRewardTile.SeasonPassRewardTile-justClaimed .SeasonPassRewardTileStateMark {
+  animation: SeasonPassRewardTileMarkPop .45s ease-out .2s backwards
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+  .SeasonPassRewardTile.SeasonPassRewardTile-justClaimed .SeasonPassRewardIcon,
+  .SeasonPassRewardTile.SeasonPassRewardTile-justClaimed .SeasonPassRewardTileStateMark {
+    animation: none
+  }
+}
+
+@keyframes SeasonPassRewardTileClaimFlash {
+  0% {
+    opacity: 1;
+    transform: scale(1)
+  }
+
+  to {
+    opacity: 0;
+    transform: scale(1.5)
+  }
+}
+
+@keyframes SeasonPassRewardTileClaimFade {
+  0% {
+    opacity: 1
+  }
+
+  to {
+    opacity: 0
+  }
+}
+
+@keyframes SeasonPassRewardTilePop {
+  0% {
+    transform: scale(1)
+  }
+
+  35% {
+    filter: brightness(1.7);
+    transform: scale(1.3)
+  }
+
+  70% {
+    transform: scale(.95)
+  }
+
+  to {
+    transform: scale(1)
+  }
+}
+
+@keyframes SeasonPassRewardTileMarkPop {
+  0% {
+    transform: scale(0)
+  }
+
+  60% {
+    transform: scale(1.4)
+  }
+
+  to {
+    transform: scale(1)
+  }
 }
 
 .PromptGenericPopup.BrowserTipPopup {
@@ -19909,8 +20641,8 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   letter-spacing: inherit;
   line-height: inherit;
   margin: 0 0 .75rem;
-  min-height: calc(6.6rem + 2px);
-  padding: .75rem;
+  min-height: calc(5.2rem + 2px);
+  padding: .4rem .75rem;
   position: relative;
   text-align: inherit;
   text-shadow: inherit;
@@ -19953,9 +20685,10 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   display: flex;
   flex: none;
   height: 4.4rem;
+  max-width: 11rem;
+  min-width: 7.5rem;
   padding: 3px;
-  position: relative;
-  width: 7.5rem
+  position: relative
 }
 
 .SeasonPassStrip .SeasonPassStripSeason .SeasonPassStripSeasonInner {
@@ -20050,8 +20783,12 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 
 .SeasonPassStrip .SeasonPassStripRewards .SeasonPassStripWindow {
   display: block;
-  height: 5.6rem;
+  height: 4.4rem;
   overflow: hidden
+}
+
+.SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp .SeasonPassStripWindow {
+  height: 5.6rem
 }
 
 .SeasonPassStrip .SeasonPassStripRewards .SeasonPassStripRow {
@@ -20132,14 +20869,6 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   filter: brightness(.6)
 }
 
-.SeasonPassStrip .SeasonPassStripRewards .SeasonPassStripReward .SeasonPassRewardIcon.SeasonPassRewardIcon-xpBoost {
-  color: #85baff
-}
-
-.SeasonPassStrip .SeasonPassStripRewards .SeasonPassStripReward .SeasonPassRewardIcon.SeasonPassRewardIcon-cosmetic {
-  color: #fcd373
-}
-
 .SeasonPassStrip .SeasonPassStripRewards .SeasonPassStripReward .SeasonPassRewardIcon .SeasonPassRewardIconPreview {
   height: 1.6em;
   object-fit: contain;
@@ -20176,6 +20905,10 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 @container seasonPassTrack (min-width: 19.8rem) {
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp {
     --chip-room: 5rem
+  }
+
+  .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp .SeasonPassStripWindow {
+    height: 4.4rem
   }
 
   .SeasonPassStrip .SeasonPassStripRewards.SeasonPassStripRewardsXp .SeasonPassStripXp {
@@ -20353,11 +21086,13 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
 @media(max-width:480px) {
   .SeasonPassStrip {
     gap: .5rem;
-    padding: .5rem
+    min-height: calc(6.4rem + 2px);
+    padding: .4rem .5rem
   }
 
   .SeasonPassStrip .SeasonPassStripSeason {
-    width: 6.25rem
+    max-width: 9rem;
+    min-width: 6.25rem
   }
 }
 
@@ -20383,10 +21118,11 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   box-sizing: border-box;
   display: flex;
   flex-wrap: wrap;
-  gap: .5rem 1.5rem;
+  gap: 0;
   justify-content: center;
   min-width: 0;
-  padding: 0 .5rem;
+  padding: 0 .4rem;
+  row-gap: .5rem;
   width: 100%
 }
 
@@ -20394,11 +21130,35 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   padding-bottom: 4.4rem
 }
 
+.ClassicHomeActionBar .ClassicHomeActionBarCcu {
+  align-items: center;
+  background-color: rgba(57, 73, 128, .45);
+  box-sizing: border-box;
+  display: flex;
+  flex: 0 0 auto;
+  font-size: 1.4rem;
+  height: 3.5rem;
+  justify-content: center;
+  margin-right: 1rem;
+  padding: 0 .7rem
+}
+
+.ClassicHomeActionBar .ClassicHomeActionBarCcu .ClassicHomeActionBarCcuInner {
+  align-items: center;
+  display: flex;
+  gap: .3rem
+}
+
 .ClassicHomeActionBar .ClassicHomeActionBarShop {
-  align-items: stretch;
+  align-items: center;
+  background-color: rgba(57, 73, 128, .45);
+  box-sizing: border-box;
   display: flex;
   gap: .5rem;
+  height: 3.5rem;
+  justify-content: center;
   min-width: 0;
+  padding: 0 .5rem;
   position: relative
 }
 
@@ -20469,15 +21229,24 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   display: flex;
   flex: 0 1 auto;
   font-size: 1.2rem;
-  gap: .5rem;
   height: 2.4rem;
   justify-content: center;
   min-width: 0;
-  overflow-x: hidden;
-  padding: 0 .8rem;
   position: relative;
-  text-overflow: ellipsis;
-  white-space: nowrap
+  text-shadow: -1px -1px 0 #26345d, -1px 0 0 #26345d, -1px 1px 0 #26345d, 0 -1px 0 #26345d, 0 0 0 #26345d, 0 1px 0 #26345d, 1px -1px 0 #26345d, 1px 0 0 #26345d, 1px 1px 0 #26345d
+}
+
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton .svg-inline--fa,
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton .svg-inline--fa path:only-of-type,
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton.svg-inline--fa path:only-of-type {
+  stroke: #26345d;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
 }
 
 @media(pointer:coarse) {
@@ -20488,25 +21257,19 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   }
 }
 
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .5rem;
+  justify-content: center;
+  padding: 0 .5rem
+}
+
 .ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton .RankButtonLabel {
   min-width: 0;
   overflow-x: hidden;
   text-overflow: ellipsis;
   white-space: nowrap
-}
-
-@media(orientation:portrait)and (max-width:430px) {
-  .ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton .RankButtonLabel {
-    clip: rect(0, 0, 0, 0);
-    border: 0;
-    height: 1px;
-    margin: -1px;
-    overflow: hidden;
-    padding: 0;
-    position: absolute;
-    white-space: nowrap;
-    width: 1px
-  }
 }
 
 .ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarButton .ClassicHomeActionBarShopDot {
@@ -20528,6 +21291,41 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   overflow: visible
 }
 
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton:before {
+  content: none
+}
+
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton .ClassicHomeActionBarShopShimmer {
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  position: absolute
+}
+
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton .ClassicHomeActionBarShopShimmer:before {
+  animation: rainbowShimmer 6s linear infinite;
+  background: linear-gradient(90deg, #ff6b9d, #ffa64d, gold, #7dd87d, #6bb5ff, #c084fc, #ff6b9d) 0 0/22.22222% 100%;
+  bottom: 0;
+  content: "";
+  left: -800%;
+  pointer-events: none;
+  position: absolute;
+  top: 0;
+  width: 900%
+}
+
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton .ButtonBody {
+  overflow: visible;
+  position: static
+}
+
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton .ButtonBody>.ClassicHomeActionBarShopLabel,
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton .ButtonBody>.ClassicHomeActionBarShopLines,
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton .ButtonBody>svg {
+  position: relative;
+  z-index: 2
+}
+
 .ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton .ClassicHomeActionBarShopLabel {
   min-width: 0;
   overflow-x: hidden;
@@ -20544,8 +21342,22 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   inset: -.3rem
 }
 
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton .ClassicHomeActionBarDealTag,
 .ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton .DailyDropBubble {
   -webkit-text-fill-color: currentColor
+}
+
+.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarShopButton .ClassicHomeActionBarDealTag {
+  bottom: calc(100% - .35rem);
+  pointer-events: none;
+  position: absolute;
+  right: 0;
+  z-index: 2
+}
+
+.ClassicHomeActionBar .ClassicHomeActionBarShop.ClassicHomeActionBarShopDeal {
+  height: auto;
+  min-height: 3.5rem
 }
 
 .ClassicHomeActionBar .ClassicHomeActionBarShop.ClassicHomeActionBarShopDeal .ClassicHomeActionBarButton,
@@ -20571,31 +21383,65 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   min-width: 0
 }
 
-.ClassicHomeActionBar .ClassicHomeActionBarShop .ClassicHomeActionBarDealTag {
-  bottom: calc(100% - .6rem);
-  pointer-events: none;
-  position: absolute;
-  right: 0;
-  z-index: 2
-}
-
 .ClassicHomeActionBar .PartyBar.PartyBarRow {
+  align-items: center;
+  background-color: rgba(57, 73, 128, .45);
+  box-sizing: border-box;
   flex: 0 1 auto;
+  flex-direction: row;
+  height: 3.5rem;
+  max-width: 100%;
+  min-width: 0;
+  padding: 0 .5rem;
   width: auto
 }
 
 .ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate {
+  align-items: center;
   flex-direction: row
+}
+
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .PartyCodeEntryRow {
+  gap: 0
 }
 
 .ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .PartyCodeEntryRow .PartyCodeEntry {
   flex: 0 1 auto;
-  width: 11rem
+  width: 9rem
 }
 
-.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .CreatePartyButton {
-  padding: 0 .8rem;
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .CreatePartyButton,
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .JoinPartyButton {
+  box-shadow: none;
+  font-size: 1.2rem;
+  padding: 0;
+  text-shadow: -1px -1px 0 #26345d, -1px 0 0 #26345d, -1px 1px 0 #26345d, 0 -1px 0 #26345d, 0 0 0 #26345d, 0 1px 0 #26345d, 1px -1px 0 #26345d, 1px 0 0 #26345d, 1px 1px 0 #26345d;
   width: auto
+}
+
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .CreatePartyButton .svg-inline--fa,
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .CreatePartyButton.svg-inline--fa,
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .JoinPartyButton .svg-inline--fa,
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .JoinPartyButton.svg-inline--fa {
+  paint-order: stroke fill
+}
+
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .CreatePartyButton .svg-inline--fa path:only-of-type,
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .CreatePartyButton.svg-inline--fa path:only-of-type,
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .JoinPartyButton .svg-inline--fa path:only-of-type,
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .JoinPartyButton.svg-inline--fa path:only-of-type {
+  stroke: #26345d;
+  vector-effect: non-scaling-stroke;
+  stroke-width: 2px;
+  stroke-linejoin: round
+}
+
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .CreatePartyButton .ButtonBody,
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate .JoinPartyButton .ButtonBody {
+  align-items: center;
+  display: flex;
+  gap: .4rem;
+  padding: 0 .5rem
 }
 
 .ClassicHomeActionBar .PartyBar.PartyBarRow .PartyBarOverlay.PartyBarOverlayError {
@@ -20603,8 +21449,23 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   line-height: 1
 }
 
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation {
+  align-items: center;
+  flex-direction: row;
+  gap: 1rem;
+  height: 100%;
+  min-width: 0
+}
+
 .ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation .PartyInformationHeader {
-  gap: .8rem
+  align-items: center;
+  flex-shrink: 0;
+  gap: 1rem
+}
+
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation .PartyInformationHeader .CopyPartyCode,
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation .PartyInformationHeader .PartyInformationIcon {
+  font-size: 1.4rem
 }
 
 @media(pointer:coarse) {
@@ -20615,9 +21476,19 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   }
 }
 
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation .PartyInformationHeader .PartyInformationDivider {
+  align-self: stretch;
+  background-color: hsla(0, 0%, 64%, .4);
+  margin: .45rem 0;
+  width: .2rem
+}
+
 .ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation .PartyInformationHeader .LeavePartyButton {
+  box-shadow: none;
+  flex-shrink: 0;
+  font-size: 1.2rem;
   margin-left: 0;
-  padding: 0 .8rem
+  padding: 0
 }
 
 @media(pointer:coarse) {
@@ -20628,37 +21499,62 @@ html[data-app-covered] .WholeAppWrapper .YoutubeHomepageSection .YoutubeTile.You
   }
 }
 
-.ClassicSameNetworkCard {
-  background-color: #223940;
-  border-left: .2rem solid #1dd06d;
-  border-radius: 0;
-  box-sizing: border-box;
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation .PartyInformationHeader .LeavePartyButton .ButtonBody {
+  align-items: center;
   display: flex;
-  flex-direction: column;
-  gap: .5rem;
-  margin-bottom: 1rem;
-  padding: .6rem 0;
-  width: 100%
+  gap: .4rem;
+  padding: 0 .4rem
 }
 
-.ClassicSameNetworkCard .SocialSectionTitle {
-  color: #36e785;
-  padding: 0 .5rem
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation .PartyInformationMembers {
+  align-items: center;
+  flex-direction: row;
+  gap: .8rem;
+  max-height: none;
+  max-width: 30rem;
+  min-width: 0;
+  overflow-x: auto;
+  overflow-y: hidden
 }
 
-.ClassicSameNetworkCard .SocialSectionTitleLabel .svg-inline--fa {
-  margin-right: .3rem
+.ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation .PartyInformationMembers .ProfilePreview {
+  background-color: hsla(0, 0%, 6%, .1);
+  flex-grow: 0
 }
 
-.ClassicSameNetworkCard .PlayerRows {
-  box-sizing: border-box;
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
-  padding: 0 .5rem
+.ClassicHomeActionBar.ClassicHomeActionBarInParty .PartyBar.PartyBarRow {
+  background-color: rgba(173, 80, 227, .45);
+  margin-left: 1rem
 }
 
-.ClassicSameNetworkCard .PlayerRows .ProfilePreview {
-  background-color: rgba(57, 73, 128, .35)
+@media(orientation:portrait) {
+
+  .ClassicHomeActionBar .ClassicHomeActionBarCcu,
+  .ClassicHomeActionBar.ClassicHomeActionBarInParty .PartyBar.PartyBarRow {
+    margin-left: 0;
+    margin-right: 0
+  }
+
+  .ClassicHomeActionBar .ClassicHomeActionBarShop,
+  .ClassicHomeActionBar .PartyBar.PartyBarRow,
+  .ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation,
+  .ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 3.5rem;
+    row-gap: .5rem
+  }
+
+  .ClassicHomeActionBar .ClassicHomeActionBarShop,
+  .ClassicHomeActionBar .PartyBar.PartyBarRow {
+    padding: .25rem .5rem
+  }
+
+  .ClassicHomeActionBar .PartyBar.PartyBarRow .PartyInformation,
+  .ClassicHomeActionBar .PartyBar.PartyBarRow .PartyJoinCreate {
+    justify-content: center;
+    min-height: 0
+  }
 }
 
 .LegalPage {

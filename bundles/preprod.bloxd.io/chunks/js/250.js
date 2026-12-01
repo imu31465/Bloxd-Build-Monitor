@@ -1,1109 +1,330 @@
 export const id = 250;
 export const ids = [250];
 export const modules = {
-  38148: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => KC,
-      e: () => AC
+  38227: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      WasmTextureWorker: () => JF
     });
-    var oC = lC(4747);
-    let aC = null,
-      PC = null;
+    var HF = pF(640),
+      oF = pF(4726),
+      vF = pF(38235),
+      WF = pF.n(vF);
 
-    function AC() {
-      return PC ??= lC.e(248).then((() => lC(38025))).then((CC => {
-        let {
-          ITEM_SPRITES: DC,
-          ITEM_SPRITES_WITHOUT_FILE: lC,
-          ITEM_FILES_WITHOUT_SPRITE: PC
-        } = CC;
-        aC = function(CC, DC, lC) {
-          const aC = new Set,
-            PC = (0, oC.x)(DC);
-          let AC = 0;
-          for (const [oC, KC] of CC.entries()) oC === PC[AC] ? AC++ : aC.add(KC);
-          if ("" !== lC)
-            for (const KC of lC.split(oC.r)) aC.add(KC);
-          return aC
-        }(DC.split(oC.r), lC, PC)
-      }), (CC => {
-        throw PC = null, CC
-      })), PC
+    function tF() {
+      return WF()('(()=>{var FF={d:(jF,pF)=>{for(var HF in pF)FF.o(pF,HF)&&!FF.o(jF,HF)&&Object.defineProperty(jF,HF,{enumerable:!0,get:pF[HF]})},o:(FF,jF)=>Object.prototype.hasOwnProperty.call(FF,jF),r:FF=>{"undefined"!==typeof Symbol&&Symbol.toStringTag&&Object.defineProperty(FF,Symbol.toStringTag,{value:"Module"}),Object.defineProperty(FF,"__esModule",{value:!0})}},jF={};FF.r(jF),FF.d(jF,{op:()=>pF,aq:()=>HF,default:()=>TF,initSync:()=>MF,Vq:()=>oF});class pF{__destroy_into_raw(){const FF=this.__wbg_ptr;return this.__wbg_ptr=0,WF.unregister(this),FF}free(){const FF=this.__destroy_into_raw();QF.KAxE(FF,0)}io(FF){const jF=function(FF,jF){const pF=jF(1*FF.length,1)>>>0;return lF().set(FF,pF/1),mF=FF.length,pF}(FF,QF.dv22),pF=mF;return QF.B1e4(this.__wbg_ptr,jF,pF)>>>0}To(){const FF=QF.sih3(this.__wbg_ptr);var jF=tF(FF[0],FF[1]).slice();return QF.xJid(FF[0],4*FF[1],4),jF}do(){let FF,jF;try{const pF=QF.gZ2D(this.__wbg_ptr);return FF=pF[0],jF=pF[1],CF(pF[0],pF[1])}finally{QF.xJid(FF,jF,1)}}So(){return QF.N1bZ(this.__wbg_ptr)>>>0}It(){return QF.RdyF(this.__wbg_ptr)>>>0}At(){let FF,jF;try{const pF=QF.c5C5(this.__wbg_ptr);return FF=pF[0],jF=pF[1],CF(pF[0],pF[1])}finally{QF.xJid(FF,jF,1)}}GC(){const FF=QF.vhng(this.__wbg_ptr);var jF=tF(FF[0],FF[1]).slice();return QF.xJid(FF[0],4*FF[1],4),jF}dg(){const FF=QF.eDsp(this.__wbg_ptr);var jF,pF,HF=(jF=FF[0],pF=FF[1],jF>>>=0,zF().subarray(jF/8,jF/8+pF)).slice();return QF.xJid(FF[0],8*FF[1],8),HF}di(){return QF.wMUO(this.__wbg_ptr)>>>0}cs(FF){const jF=QF.UOsF(this.__wbg_ptr,FF);if(jF[1])throw RF(jF[0])}us(){QF.A8Ei(this.__wbg_ptr)}XZ(){QF.VNoP(this.__wbg_ptr)}As(){const FF=QF.HIsP(this.__wbg_ptr);if(FF[1])throw RF(FF[0])}dZ(){return QF.S3cH(this.__wbg_ptr)>>>0}ks(){const FF=QF.Lu3U(this.__wbg_ptr);if(FF[1])throw RF(FF[0])}nZ(FF,jF){const pF=QF.ZgZE(this.__wbg_ptr,FF,jF);if(pF[1])throw RF(pF[0])}BZ(FF){let jF,pF;try{const vF=QF.NSPo(this.__wbg_ptr,FF);var HF=vF[0],oF=vF[1];if(vF[3])throw HF=0,oF=0,RF(vF[2]);return jF=HF,pF=oF,CF(HF,oF)}finally{QF.xJid(jF,pF,1)}}AZ(FF){return QF.QWJM(this.__wbg_ptr,FF)>>>0}UZ(FF){return QF.ZDlC(this.__wbg_ptr,FF)>>>0}ps(){const FF=QF.e5OZ(this.__wbg_ptr);var jF=tF(FF[0],FF[1]).slice();return QF.xJid(FF[0],4*FF[1],4),jF}eZ(){return 0!==QF.CvrE(this.__wbg_ptr)}constructor(FF,jF,pF,HF,oF,vF){const tF=JF(FF,QF.dv22,QF.V7we),KF=mF,CF=yF(jF,QF.dv22),qF=mF,gF=function(FF,jF){const pF=jF(8*FF.length,8)>>>0;return zF().set(FF,pF/8),mF=FF.length,pF}(pF,QF.dv22),iF=mF,lF=yF(HF,QF.dv22),sF=mF,ZF=yF(oF,QF.dv22),DF=mF,hF=QF.JHo7(tF,KF,CF,qF,gF,iF,lF,sF,ZF,DF,vF);if(hF[2])throw RF(hF[1]);return this.__wbg_ptr=hF[0],WF.register(this,this.__wbg_ptr,this),this}GZ(){let FF,jF;try{const pF=QF.s1rZ(this.__wbg_ptr);return FF=pF[0],jF=pF[1],CF(pF[0],pF[1])}finally{QF.xJid(FF,jF,1)}}SZ(FF,jF){const pF=JF(FF,QF.dv22,QF.V7we),HF=mF,oF=yF(jF,QF.dv22),vF=mF,WF=QF.pYzm(this.__wbg_ptr,pF,HF,oF,vF);if(WF[1])throw RF(WF[0])}wZ(){return QF.qgmk(this.__wbg_ptr)>>>0}cZ(){return QF.Ux0S(this.__wbg_ptr)>>>0}EZ(){return QF.LHFg(this.__wbg_ptr)>>>0}vs(){return QF.KiXf(this.__wbg_ptr)>>>0}warnings(){let FF,jF;try{const pF=QF.qEDT(this.__wbg_ptr);return FF=pF[0],jF=pF[1],CF(pF[0],pF[1])}finally{QF.xJid(FF,jF,1)}}}function HF(FF,jF){const pF=JF(FF,QF.dv22,QF.V7we),HF=mF,oF=QF.neOg(pF,HF,jF);if(oF[1])throw RF(oF[0])}function oF(){QF.tnso()}function vF(){return{__proto__:null,vpmp:{__proto__:null,bpG8:function(FF,jF){return function(FF){ZF===sF.length&&sF.push(sF.length+1);const jF=ZF;return ZF=sF[jF],sF[jF]=FF,jF}(Error(CF(FF,jF)))},DPhg:function(FF,jF){throw new Error(CF(FF,jF))},kRaB:function(FF,jF){console.error(CF(FF,jF))}}}}Symbol.dispose&&(pF.prototype[Symbol.dispose]=pF.prototype.free);const WF="undefined"===typeof FinalizationRegistry?{register:()=>{},unregister:()=>{}}:new FinalizationRegistry((FF=>QF.KAxE(FF,1)));function tF(FF,jF){return FF>>>=0,gF().subarray(FF/4,FF/4+jF)}let KF=null;function zF(){return null!==KF&&0!==KF.byteLength||(KF=new Float64Array(QF.memory.buffer)),KF}function CF(FF,jF){return function(FF,jF){bF+=jF,bF>=hF&&(DF=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0}),DF.decode(),bF=jF);return DF.decode(lF().subarray(FF,FF+jF))}(FF>>>0,jF)}let qF=null;function gF(){return null!==qF&&0!==qF.byteLength||(qF=new Uint32Array(QF.memory.buffer)),qF}let iF=null;function lF(){return null!==iF&&0!==iF.byteLength||(iF=new Uint8Array(QF.memory.buffer)),iF}let sF=new Array(1024).fill(void 0);sF.push(void 0,null,!0,!1);let ZF=sF.length;function yF(FF,jF){const pF=jF(4*FF.length,4)>>>0;return gF().set(FF,pF/4),mF=FF.length,pF}function JF(FF,jF,pF){if(void 0===pF){const pF=OF.encode(FF),HF=jF(pF.length,1)>>>0;return lF().subarray(HF,HF+pF.length).set(pF),mF=pF.length,HF}let HF=FF.length,oF=jF(HF,1)>>>0;const vF=lF();let WF=0;for(;WF<HF;WF++){const jF=FF.charCodeAt(WF);if(jF>127)break;vF[oF+WF]=jF}if(WF!==HF){0!==WF&&(FF=FF.slice(WF)),oF=pF(oF,HF,HF=WF+3*FF.length,1)>>>0;const jF=lF().subarray(oF+WF,oF+HF);WF+=OF.encodeInto(FF,jF).written,oF=pF(oF,HF,WF,1)>>>0}return mF=WF,oF}function RF(FF){const jF=function(FF){return sF[FF]}(FF);return function(FF){FF<1028||(sF[FF]=ZF,ZF=FF)}(FF),jF}let DF=new TextDecoder("utf-8",{ignoreBOM:!0,fatal:!0});DF.decode();const hF=2146435072;let bF=0;const OF=new TextEncoder;"encodeInto"in OF||(OF.encodeInto=function(FF,jF){const pF=OF.encode(FF);return jF.set(pF),{read:FF.length,written:pF.length}});let YF,XF,QF,mF=0;function IF(FF,jF){return XF=FF,QF=FF.exports,YF=jF,KF=null,qF=null,iF=null,QF.nD5n(),QF}function MF(FF){if(void 0!==QF)return QF;void 0!==FF&&(Object.getPrototypeOf(FF)===Object.prototype?({module:FF}=FF):console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));const jF=vF();FF instanceof WebAssembly.Module||(FF=new WebAssembly.Module(FF));return IF(new WebAssembly.Instance(FF,jF),FF)}async function TF(FF){if(void 0!==QF)return QF;void 0!==FF&&(Object.getPrototypeOf(FF)===Object.prototype?({module_or_path:FF}=FF):console.warn("using deprecated parameters for the initialization function; pass a single object instead"));const jF=vF();("string"===typeof FF||"function"===typeof Request&&FF instanceof Request||"function"===typeof URL&&FF instanceof URL)&&(FF=fetch(FF));const{instance:pF,module:HF}=await async function(FF,jF){if("function"===typeof Response&&FF instanceof Response){if(!FF.ok)throw new Error(`failed to fetch Wasm: ${FF.status} ${FF.statusText} fetching \'${FF.url}\'`);if("function"===typeof WebAssembly.instantiateStreaming)try{return await WebAssembly.instantiateStreaming(FF,jF)}catch(pF){if(!function(FF){switch(FF){case"basic":case"cors":case"default":return!0}return!1}(FF.type)||"application/wasm"===FF.headers.get("Content-Type"))throw pF;console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\\n",pF)}const HF=await FF.arrayBuffer();return await WebAssembly.instantiate(HF,jF)}{const pF=await WebAssembly.instantiate(FF,jF);return pF instanceof WebAssembly.Instance?{instance:pF,module:FF}:pF}}(await FF,jF);return IF(pF,HF)}let LF=null,xF=null;function fF(FF){if(null!==xF)throw xF;if(null===LF)try{const{memory:pF}=MF({module:FF});LF={wasm:jF,memory:pF}}catch(pF){throw xF=function(FF,jF){return new Error(`${FF}: ${jF instanceof Error?`${jF.name}: ${jF.message}`:String(jF)}`,{cause:jF})}("instantiate",pF),xF}return LF}function aF(FF){return FF instanceof Error?FF.message:String(FF)}const VF=0,EF=1,dF=2,nF=3,BF=4;Error;function AF(FF){return`the texture module didn\'t load (${aF(FF)})`}function UF(FF){return""===FF?[]:FF.split("\\0")}const eF=self;let GF=null,SF=null,wF=VF,cF=0;function uF(FF){const jF=performance.now();var pF,HF;(FF!==wF||jF-cF>=1e3)&&(wF=FF,cF=jF,eF.postMessage({type:"progress",stage:FF,wasmBytes:null!==(pF=null===(HF=SF)||void 0===HF?void 0:HF.buffer.byteLength)&&void 0!==pF?pF:0}))}const{FileReaderSync:rF}=self;function kF(FF){return(new rF).readAsDataURL(new Blob([FF],{type:"image/png"}))}function PF(FF,jF){eF.postMessage({type:"sheet",sheet:FF,pixels:jF},[jF.buffer])}function NF(FF){let jF;uF(EF);try{jF=fF(FF.module)}catch(WF){return void eF.postMessage({type:"failed",reason:AF(WF),moduleLoad:!0})}SF=jF.memory,uF(dF);const{assets:pF,layerCap:HF,warnings:oF,generator:vF}=function(FF,jF,pF,HF,oF,vF,WF){var tF;const{wasm:KF,memory:zF}=FF,{strings:CF,blocks:qF,numbers:gF,index:iF,armour:lF}=jF,sF=new KF.op(CF,qF,gF,iF,lF,pF),ZF=HF.sources.map((FF=>(null===vF||void 0===vF||vF(dF),sF.io(FF)))),yF=new Uint32Array(2*HF.sourceOfName.length);for(const[mF,IF]of HF.sourceOfName.entries())yF[2*mF]=mF,yF[2*mF+1]=ZF[IF];sF.SZ(HF.names,yF),null===vF||void 0===vF||vF(nF),sF.nZ(oF,null!==(tF=null===WF||void 0===WF?void 0:WF.layers)&&void 0!==tF?tF:0),null===vF||void 0===vF||vF(BF);const JF={};for(const[mF,IF]of UF(sF.GZ()).entries())null===vF||void 0===vF||vF(BF),JF[IF]=sF.BZ(mF);const RF={},DF=sF.To(),hF=new Map;for(const[mF,IF]of UF(sF.do()).entries()){const FF=DF[mF];hF.has(FF)||(null===vF||void 0===vF||vF(BF),hF.set(FF,sF.BZ(FF))),RF[IF]=hF.get(FF)}sF.us();const bF=Array.from(sF.ps()),OF=[],YF=[],XF=(FF,jF)=>new Uint8ClampedArray(zF.buffer,FF,jF).slice();if(WF){for(let FF=0;FF<bF.length;FF++)null===vF||void 0===vF||vF(BF),sF.cs(FF),sF.As(),OF.push(WF.dataUrl(new Uint8Array(zF.buffer,sF.EZ(),sF.cZ()))),WF.onSheet(FF,XF(sF.vs(),sF.wZ()));sF.XZ()}const QF=sF.dZ();for(let mF=QF;mF<QF+sF.It();mF++)null===vF||void 0===vF||vF(BF),OF.push(sF.BZ(mF)),YF.push(XF(sF.UZ(mF),sF.AZ(mF)));return{assets:{rotatedBlockTextures:JF,animatedBlockTextures:RF,blockAtlasArr:OF,blockAtlasPixels:YF,armourAtlas:sF.BZ(sF.So()),imagesPerAtlas:bF,blockAtlasWidth:sF.di()},layerCap:sF.eZ()?oF:0,warnings:sF.warnings(),generator:sF}}(jF,FF.inputs,FF.isDefaultPack,{sources:FF.sources,names:FF.names,sourceOfName:FF.sourceOfName},FF.maxLayerWidth,uF,FF.sheetLayers>0?{layers:FF.sheetLayers,onSheet:PF,dataUrl:kF}:void 0);GF=vF,eF.postMessage({type:"required",assets:pF,layerCap:HF,warnings:oF},pF.blockAtlasPixels.map((FF=>FF.buffer)))}self.onmessageerror=()=>{eF.postMessage({type:"failed",reason:"the request couldn\'t be deserialised"})},self.onmessage=FF=>{let{data:jF}=FF;try{"required"===jF.type?NF(jF):function(){if(!GF)throw new Error("No required assets to follow");const{colours:FF,warnings:jF}=function(FF){return FF.ks(),{colours:{blocks:FF.At(),counts:FF.GC(),values:FF.dg()},warnings:FF.warnings()}}(GF);eF.postMessage({type:"optional",...FF,warnings:jF},[FF.counts.buffer,FF.values.buffer])}()}catch(pF){const FF=aF(pF),jF=pF instanceof WebAssembly.RuntimeError?`wasm trapped (${FF})`:FF;eF.postMessage({type:"failed",reason:jF,stack:pF instanceof Error?pF.stack:void 0})}}})();', "Worker", void 0, pF.p + "generation.worker.ef43b7fc.worker.js")
+    }
+    var KF = pF(38242),
+      zF = pF(4769),
+      CF = pF(4792),
+      qF = pF(4785),
+      gF = pF(4735);
+
+    function iF(FF) {
+      return "" === FF ? [] : FF.split("\0")
     }
 
-    function KC(CC) {
-      var DC, lC;
-      return null !== (DC = null === (lC = aC) || void 0 === lC ? void 0 : lC.has(CC)) && void 0 !== DC && DC
-    }
-  },
-  38135: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => bC,
-      i: () => LC,
-      j: () => KC,
-      n: () => vC
-    });
-    var oC = lC(2223);
-    let aC = null,
-      PC = 0;
-    const AC = new Set;
-
-    function KC() {
-      return aC
+    function lF(FF) {
+      if ("" !== FF)
+        for (const jF of FF.split("\n")) console.error(jF)
     }
 
-    function LC() {
-      return PC
-    }
-
-    function vC(CC) {
-      aC = CC, PC++, (0, oC.d)();
-      for (const DC of AC) DC()
-    }
-
-    function bC(CC) {
-      AC.add(CC)
-    }
-  },
-  38142: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => AC,
-      i: () => KC
-    });
-    var oC = lC(38148);
-    let aC = null,
-      PC = null;
-
-    function AC() {
-      return aC ??= lC.e(75).then((() => lC(43540))).catch((CC => {
-        throw aC = null, CC
-      })), aC
-    }
-
-    function KC() {
-      return PC ??= Promise.all([AC(), (0, oC.e)()]).then((CC => {
-        let [DC] = CC;
-        return DC
-      }), (CC => {
-        throw PC = null, CC
-      })), PC
-    }
-  },
-  38072: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => nC
-    });
-    var oC = lC(5516),
-      aC = lC(1404),
-      PC = lC(682),
-      AC = lC(2336),
-      KC = lC(38076),
-      LC = lC(38064);
-    const vC = 10,
-      bC = 3,
-      cC = 3,
-      hC = [{
-        healthFraction: .25,
-        colour: "#ff0000"
-      }, {
-        healthFraction: .5,
-        colour: "#ffaa00"
-      }, {
-        healthFraction: 1,
-        colour: "#00ff00"
-      }],
-      kC = 64,
-      QC = 69,
-      rC = {
-        icon: AC.b,
-        mainRGB: "transparent",
-        chatTag: [],
-        nameTag: {
-          iconRGB: "#f38ab6",
-          iconShadowRGB: "black"
-        },
-        visible: !0
-      };
-
-    function yC(CC) {
-      return "object" !== typeof CC || null === CC || Array.isArray(CC) ? void 0 : CC
-    }
-    const iC = new Set(oC.e);
-
-    function XC(CC, DC) {
-      return "string" === typeof CC ? (0, LC.l)(CC, DC) : DC
-    }
-
-    function RC(CC) {
-      return XC(CC.width, bC)
-    }
-
-    function EC(CC, DC) {
-      var lC;
-      const oC = null !== (lC = CC.applyTo) && void 0 !== lC ? lC : "both";
-      return "both" === oC || oC === DC
-    }
-
-    function xC(CC) {
-      const DC = RC(CC);
-      return "glow" === CC.style ? DC * cC : Math.ceil(DC / 2) + 1
-    }
-
-    function nC(CC, DC, lC) {
-      var oC, AC;
-      const bC = null !== (oC = yC(CC.info)) && void 0 !== oC ? oC : {},
-        nC = "string" === typeof CC.name ? CC.name : "",
-        wC = bC.subtitle;
-      if (Array.isArray(bC.content) && 0 === bC.content.length && !(Array.isArray(wC) && wC.length > 0)) return null;
-      const uC = "number" === typeof CC.hideNameSeed ? CC.hideNameSeed : null,
-        jC = "" === nC || !0 === CC.mesh ? nC : (0, aC.d)(nC, !lC.canSeeRealPlayerNames, uC);
-      if (!jC && !bC.content) return null;
-      const SC = "string" === typeof CC.colour ? CC.colour : "default",
-        BC = Object.hasOwn(PC.l, SC) ? PC.l[SC] : void 0,
-        sC = bC.content ? (0, LC.g)(bC.content, LC.c.DEFAULT_FONT_SIZE, lC, BC) : [{
-          kind: "text",
-          text: jC,
-          size: LC.c.DEFAULT_FONT_SIZE,
-          colour: BC
-        }],
-        ZC = [],
-        UC = "boolean" === typeof CC.player ? CC.player : Array.isArray(CC.ranks),
-        TC = UC ? (0, KC.i)(bC.backgroundColor) : null;
-      TC && ZC.push({
-        kind: "rank",
-        rank: TC
-      });
-      for (const aC of Array.isArray(CC.ranks) ? CC.ranks : []) {
-        const CC = (0, LC.p)(aC);
-        null !== CC && void 0 !== CC && CC.nameTag && CC.visible && ZC.push({
-          kind: "rank",
-          rank: CC
-        })
-      }
-      ZC.push(...sC), UC && "" !== nC && lC.isFriend(nC) && ZC.push({
-        kind: "rank",
-        rank: rC
-      }), "number" === typeof CC.rL && ZC.push({
-        kind: "text",
-        text: ` ${CC.rL}m`,
-        size: LC.c.DEFAULT_FONT_SIZE,
-        colour: "#cef3ff"
-      });
-      const dC = wC ? (0, LC.g)(wC, LC.c.DEFAULT_SUBTITLE_FONT_SIZE, lC) : null,
-        MC = "string" === typeof bC.backgroundColor ? bC.backgroundColor : "#22283b",
-        IC = "string" === typeof bC.subtitleBackgroundColor ? bC.subtitleBackgroundColor : "#1a1e2d",
-        eC = yC(bC.healthbar),
-        qC = yC(bC.border),
-        tC = Array.isArray(CC.effects) ? CC.effects.filter((CC => "string" === typeof CC && iC.has(CC))) : [],
-        FC = "number" === typeof CC.health ? Math.max(0, Math.min(1, CC.health)) : null,
-        JC = (0, LC.e)(ZC, DC, lC),
-        OC = (0, LC.e)(null !== dC && void 0 !== dC ? dC : [], DC, lC),
-        VC = {
-          width: LC.c.EFFECT_ICON_SIZE * tC.length,
-          height: tC.length > 0 ? LC.c.EFFECT_ICON_SIZE : 0
-        },
-        HC = qC && EC(qC, "nametag") ? xC(qC) : 0,
-        WC = XC(null === eC || void 0 === eC ? void 0 : eC.height, vC),
-        mC = qC && EC(qC, "healthbar") ? xC(qC) : 0,
-        fC = "never" === (null !== (AC = null === eC || void 0 === eC ? void 0 : eC.display) && void 0 !== AC ? AC : "onDamage") ? 0 : WC + mC,
-        GC = Math.max(VC.height, HC),
-        gC = Math.max(LC.c.VERTICAL_PADDING, fC, HC);
-      let zC = Math.max(JC.width, OC.width, VC.width);
-      if (qC) {
-        const CC = xC(qC) + LC.c.HORIZONTAL_PADDING / 2;
-        zC = Math.max(zC, Math.max(JC.width, OC.width) + LC.c.HORIZONTAL_PADDING + 2 * CC)
-      }
-      const YC = JC.height + OC.height + GC + gC,
-        NC = JC.width + LC.c.HORIZONTAL_PADDING,
-        pC = OC.width + LC.c.HORIZONTAL_PADDING,
-        CD = Math.max(NC, pC),
-        DD = (zC - CD) / 2,
-        lD = Math.max(VC.height, HC);
-      return {
-        width: zC,
-        height: YC,
-        draw: CC => {
-          const DC = [];
-          if (CC.fillStyle = MC, CC.fillRect(DD, lD, CD, JC.height), (0, LC.k)(ZC, (zC - NC) / 2 + LC.c.HORIZONTAL_PADDING / 2, lD, JC.height, CC, lC, DC), dC) {
-            const oC = lD + JC.height;
-            CC.fillStyle = IC, CC.fillRect(DD, oC, CD, OC.height), (0, LC.k)(dC, (zC - pC) / 2 + LC.c.HORIZONTAL_PADDING / 2, oC, OC.height, CC, lC, DC)
-          }
-          let oC = null;
-          if (null !== FC) {
-            const DC = YC - WC - mC;
-            null !== eC && void 0 !== eC && eC.backgroundColour && (CC.fillStyle = eC.backgroundColour, CC.fillRect(DD, DC, CD, WC)), CC.fillStyle = function(CC, DC) {
-              const lC = null === CC || void 0 === CC ? void 0 : CC.foregroundColour;
-              if ("string" === typeof lC) return lC;
-              const oC = [...Array.isArray(lC) && lC.length > 0 ? lC : hC].sort(((CC, DC) => CC.healthFraction - DC.healthFraction)),
-                aC = oC.find((CC => DC <= CC.healthFraction));
-              return (null !== aC && void 0 !== aC ? aC : oC[oC.length - 1]).colour
-            }(eC, FC), CC.fillRect(DD, DC, Math.round(CD * FC), WC), oC = {
-              x: DD,
-              y: DC,
-              width: CD,
-              height: WC
-            }
-          }
-          if (qC) {
-            const DC = [];
-            EC(qC, "nametag") && DC.push({
-              x: DD,
-              y: lD,
-              width: CD,
-              height: JC.height + (dC ? OC.height : 0)
-            }), oC && EC(qC, "healthbar") && DC.push(oC), DC.length > 0 && function(CC, DC, lC) {
-              const oC = RC(DC),
-                aC = oC / 2,
-                PC = CC => CC.width > 0 && CC.height > 0,
-                AC = lC.map((CC => ({
-                  x: CC.x + aC,
-                  y: CC.y + aC,
-                  width: CC.width - oC,
-                  height: CC.height - oC
-                }))).filter(PC);
-              if (0 === AC.length) return;
-              const KC = DC => {
-                const lC = DC.filter(PC);
-                if (0 !== lC.length) {
-                  CC.beginPath();
-                  for (const DC of lC) CC.rect(DC.x, DC.y, DC.width, DC.height);
-                  CC.stroke()
-                }
-              };
-              if (CC.save(), CC.strokeStyle = DC.colour, CC.lineWidth = oC, CC.lineJoin = "round", "glow" === DC.style) CC.shadowColor = DC.colour, CC.shadowBlur = oC * cC, KC(AC), KC(AC);
-              else if ("double" === DC.style) {
-                KC(AC);
-                const CC = oC + 2;
-                KC(AC.map((DC => ({
-                  x: DC.x + CC,
-                  y: DC.y + CC,
-                  width: DC.width - 2 * CC,
-                  height: DC.height - 2 * CC
-                }))))
-              } else KC(AC);
-              CC.restore()
-            }(CC, qC, DC)
-          }(0, LC.i)(DC, CC);
-          for (let aC = 0; aC < tC.length; aC++) {
-            const DC = lC.effectImage(tC[aC]);
-            DC && (CC.imageSmoothingEnabled = !1, CC.drawImage(DC, 5 + QC * aC, 5, kC, kC))
-          }
-        }
-      }
-    }
-  },
-  38064: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => PC,
-      e: () => XC,
-      g: () => kC,
-      i: () => xC,
-      j: () => EC,
-      k: () => RC,
-      l: () => vC,
-      p: () => cC
-    });
-    var oC = lC(682),
-      aC = lC(368);
-    const PC = {
-        DEFAULT_FONT_SIZE: 47,
-        DEFAULT_SUBTITLE_FONT_SIZE: 30,
-        HORIZONTAL_PADDING: 30,
-        VERTICAL_PADDING: 22,
-        TEXT_SHADOW_WIDTH: 2,
-        LINE_SPACING: 8,
-        EFFECT_ICON_SIZE: 70
-      },
-      AC = 41;
-
-    function KC(CC) {
-      return `bolder ${CC}px 'Jetbrains Mono'`
-    }
-
-    function LC(CC) {
-      return "object" === typeof CC && null !== CC
-    }
-
-    function vC(CC, DC) {
-      const lC = "number" === typeof CC ? CC : "string" === typeof CC ? Number(CC.replace("px", "")) : NaN;
-      return Number.isFinite(lC) && lC > 0 ? lC : DC
-    }
-
-    function bC(CC) {
-      return LC(CC) ? CC : void 0
-    }
-
-    function cC(CC) {
-      const DC = "number" === typeof CC ? oC.p[CC] : CC;
-      return "string" === typeof DC && Object.hasOwn(oC.e, DC) ? oC.e[DC] : void 0
-    }
-
-    function hC(CC, DC) {
-      return "string" === typeof CC ? CC : LC(CC) ? "string" === typeof CC.translationKey ? DC.translate(CC.translationKey, CC.params).map((CC => "string" === typeof CC ? CC : CC.icon)).join("") : "string" === typeof CC.entityName ? DC.shownPlayerName(CC.entityName) : "" : void 0 === CC || null === CC ? "" : String(CC)
-    }
-
-    function kC(CC, DC, lC, oC) {
-      if (!Array.isArray(CC)) return [];
-      const AC = [];
-      for (const QC of CC) {
-        var KC, cC;
-        if (LC(QC) && "chatTag" in QC) {
-          AC.push({
-            kind: "rank",
-            rank: QC
-          });
-          continue
-        }
-        if (LC(QC) && "icon" in QC && !("mainRGB" in QC)) {
-          var kC;
-          AC.push({
-            kind: "icon",
-            icon: String(QC.icon),
-            size: vC(null === (kC = bC(QC.style)) || void 0 === kC ? void 0 : kC.fontSize, PC.DEFAULT_FONT_SIZE)
-          });
-          continue
-        }
-        if (LC(QC) && (0, aC.vb)(QC)) {
-          AC.push({
-            kind: "text",
-            text: "",
-            size: DC,
-            colour: oC
-          });
-          continue
-        }
-        let CC, rC;
-        LC(QC) && (0, aC.ub)(QC) ? (CC = lC.keyBindingText(String(QC.action)), rC = bC(QC.style)) : LC(QC) && "str" in QC ? (CC = QC.str, rC = bC(QC.style)) : CC = QC;
-        const yC = vC(null === (KC = rC) || void 0 === KC ? void 0 : KC.fontSize, DC),
-          iC = null !== (cC = (0, aC.Zb)(rC)) && void 0 !== cC ? cC : oC;
-        if (LC(CC) && "string" === typeof CC.translationKey) {
-          const DC = lC.translate(CC.translationKey, CC.params);
-          if (DC.some((CC => "string" !== typeof CC))) {
-            for (const CC of DC) AC.push("string" === typeof CC ? {
-              kind: "text",
-              text: CC,
-              size: yC,
-              colour: iC
-            } : {
-              kind: "icon",
-              icon: CC.icon,
-              size: yC
-            });
-            continue
-          }
-        }
-        AC.push({
-          kind: "text",
-          text: hC(CC, lC),
-          size: yC,
-          colour: iC
-        })
-      }
-      return AC
-    }
-
-    function QC(CC) {
-      return void 0 !== CC && "rank" !== CC.kind
-    }
-
-    function rC(CC, DC) {
-      const lC = QC(CC),
-        oC = QC(DC);
-      return void 0 === CC && !oC || !lC && void 0 === DC ? 0 : lC !== oC ? .5 * PC.HORIZONTAL_PADDING : 0
-    }
-
-    function yC(CC) {
-      return "rank" === CC.kind ? PC.DEFAULT_FONT_SIZE : CC.size
-    }
-
-    function iC(CC, DC, lC) {
-      return "icon" === CC.kind ? CC.size : "rank" === CC.kind ? function(CC, DC) {
-        const lC = DC.rankIcon(CC.rank.icon);
-        return lC ? AC * (lC.width / lC.height) : AC
-      }(CC, lC) + PC.HORIZONTAL_PADDING : (lC.glyphsShown(CC.text), DC.font = KC(CC.size), DC.measureText(CC.text).width)
-    }
-
-    function XC(CC, DC, lC) {
-      if (0 === CC.length) return {
-        width: 0,
-        height: 0,
-        sizes: []
-      };
-      let oC = 0;
-      for (const PC of CC) oC = Math.max(oC, yC(PC));
-      const aC = [];
-      let AC = rC(void 0, CC[0]);
-      for (let PC = 0; PC < CC.length; PC++) {
-        const oC = AC;
-        AC += iC(CC[PC], DC, lC), AC += rC(CC[PC], CC[PC + 1]), aC.push({
-          x: oC,
-          width: AC - oC
-        })
-      }
-      return {
-        width: AC,
-        height: oC + PC.VERTICAL_PADDING,
-        sizes: aC
-      }
-    }
-
-    function RC(CC, DC, lC, oC, aC, PC, AC) {
-      DC += rC(void 0, CC[0]);
-      for (let KC = 0; KC < CC.length; KC++) {
-        const LC = EC(CC[KC], DC, lC, oC, aC, PC, AC);
-        DC += 0 === LC ? 0 : LC + rC(CC[KC], CC[KC + 1])
-      }
-    }
-
-    function EC(CC, DC, lC, oC, aC, LC, vC, bC) {
-      var cC;
-      if ("icon" === CC.kind) {
-        const oC = LC.iconImage(CC.icon);
-        return oC && vC.push({
-          image: oC,
-          x: DC,
-          y: lC + PC.VERTICAL_PADDING / 2,
-          size: CC.size
-        }), CC.size
-      }
-      if ("rank" === CC.kind) {
-        const KC = null !== bC && void 0 !== bC ? bC : iC(CC, aC, LC);
-        return function(CC, DC, lC, oC, aC, KC, LC) {
-          var vC, bC;
+    function sF(FF, jF) {
+      return async function(FF, jF) {
+        const pF = Object.keys(FF),
+          HF = [],
+          oF = new Map,
+          vF = new Uint32Array(pF.length);
+        for (const [WF, tF] of pF.entries()) {
           const {
-            rank: cC
-          } = CC;
-          KC.fillStyle = cC.mainRGB, KC.fillRect(DC, lC, oC, aC);
-          const hC = LC.rankIcon(cC.icon);
-          if (!hC) return;
-          const kC = AC / hC.height,
-            QC = DC + (oC - hC.width * kC) / 2,
-            rC = lC + (aC - AC) / 2,
-            yC = new Path2D(hC.path),
-            iC = PC.TEXT_SHADOW_WIDTH,
-            XC = (null === (vC = cC.nameTag) || void 0 === vC ? void 0 : vC.iconShadowRGB) || "black";
-          for (const PC of [-1, 1])
-            for (const CC of [-1, 1]) nC(KC, yC, QC + iC * PC, rC + iC * CC, kC, XC);
-          nC(KC, yC, QC, rC, kC, (null === (bC = cC.nameTag) || void 0 === bC ? void 0 : bC.iconRGB) || "white")
-        }(CC, DC, lC, KC, oC, aC, LC), KC
-      }
-      if (0 === CC.text.length) return 0;
-      const hC = KC(CC.size);
-      aC.font = hC;
-      const kC = null !== bC && void 0 !== bC ? bC : aC.measureText(CC.text).width;
-      return function(CC, DC, lC, oC, aC, AC) {
-        const KC = PC.TEXT_SHADOW_WIDTH;
-        AC.font = oC, AC.fillStyle = "black";
-        for (const PC of [-1, 1])
-          for (const oC of [-1, 1]) AC.fillText(CC, DC + KC * PC, lC + KC * oC);
-        AC.fillStyle = aC, AC.fillText(CC, DC, lC)
-      }(CC.text, DC, lC + oC - PC.VERTICAL_PADDING + 5, hC, null !== (cC = CC.colour) && void 0 !== cC ? cC : "white", aC), kC
-    }
-
-    function xC(CC, DC) {
-      for (const {
-          image: lC,
-          x: oC,
-          y: aC,
-          size: PC
+            url: jF
+          } = FF[tF];
+          oF.has(jF) || (oF.set(jF, HF.length), HF.push(jF)), vF[WF] = oF.get(jF)
         }
-        of CC) DC.imageSmoothingEnabled = !1, DC.drawImage(lC, oC, aC, PC, PC)
-    }
-
-    function nC(CC, DC, lC, oC, aC, PC) {
-      CC.save(), CC.translate(lC, oC), CC.scale(aC, aC), CC.fillStyle = PC, CC.fill(DC), CC.restore()
-    }
-  },
-  38131: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => gC,
-      f: () => DD,
-      i: () => HC,
-      k: () => mC,
-      o: () => fC,
-      p: () => GC,
-      s: () => aD,
-      u: () => WC,
-      y: () => OC
-    });
-    var oC = lC(5516),
-      aC = lC(5546),
-      PC = lC(35846),
-      AC = lC(4738),
-      KC = lC(4731),
-      LC = lC(1596),
-      vC = lC(38051),
-      bC = lC(125),
-      cC = lC(1396),
-      hC = lC(38076),
-      kC = lC(38135),
-      QC = lC(38142),
-      rC = lC(9562),
-      yC = lC(8998),
-      iC = lC(9152),
-      XC = lC(9271),
-      RC = lC(9428),
-      EC = lC(9442);
-    const xC = {
-      youtube: rC.g,
-      "person-military-pointing": yC.e,
-      sparkle: iC.g,
-      user: XC.d,
-      wrench: RC.d,
-      zap: EC.d,
-      ...hC.d
-    };
-
-    function nC(CC) {
-      const [DC, lC, , , oC] = CC.icon;
-      return {
-        width: DC,
-        height: lC,
-        path: "string" === typeof oC ? oC : oC.join(" ")
-      }
-    }
-    const wC = new Map(Object.entries(xC).map((CC => {
-      let [DC, lC] = CC;
-      return [DC, nC(lC)]
-    })));
-    let uC = !1;
-    const jC = new Set;
-    var SC = lC(38156);
-    const BC = "Jetbrains Mono",
-      sC = "U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2190-2193,U+2212,U+2215,U+2248,U+26A1,U+2713,U+FEFF,U+FFFD",
-      ZC = "U+0100-0130,U+0132-0151,U+0154-017F,U+018F-0190,U+0192,U+019B,U+01A0-01A1,U+01AF-01B0,U+01CD-01CE,U+01D0,U+01D2,U+01D4,U+01D6,U+01D8,U+01DA,U+01DC,U+01E6-01E7,U+01EA-01EB,U+01F4-01F5,U+01FC-01FF,U+0218-021B,U+0232-0233,U+0237,U+0259,U+02B9-02BA,U+02C7,U+02C9,U+02D8-02D9,U+02DB,U+02DD,U+02F3,U+02F7,U+0300-0303,U+0306-0307,U+0309-030C,U+030F,U+0312,U+031B,U+0323,U+0325-0328,U+0336-0338,U+0374-0375,U+037E,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03CF,U+03D5-03D7,U+0401-040C,U+040E-044F,U+0451-045C,U+045E-045F,U+0490-0493,U+049A-049B,U+04A2-04A3,U+04AE-04B1,U+04B6-04B7,U+04BA-04BB,U+04D8-04D9,U+04DC-04DF,U+04E4-04E9,U+04F4-04F5,U+0AEA,U+1E80-1E85,U+1E9E,U+1EA0-1EF9,U+2070,U+2074-207A,U+207C,U+2080-2089,U+20AB,U+20AE,U+20B4,U+20BD,U+20BF,U+2102,U+210D,U+2113,U+2115-2116,U+2119-211A,U+211D,U+2124,U+212E,U+2140,U+218A-218B,U+2194-2199,U+219D-219E,U+21A0,U+21A2-21A3,U+21A5-21A7,U+21A9-21AA,U+21AD,U+21BE,U+21C9,U+21D0-21D4,U+21DB,U+21DE-21DF,U+21E5,U+21E7-21E8,U+21EA,U+2200-220C,U+220E-2211,U+2213,U+2218-221A,U+221E,U+2223-2225,U+2227-222B,U+2234-2239,U+223C,U+223E,U+2243,U+2245,U+2247,U+2249,U+224B,U+224D,U+2254,U+2257,U+225F-2265,U+226A-2273,U+227A-227C,U+2282-2289,U+228E-2299,U+229B-22A5,U+22B4,U+22B8,U+22BB-22BD,U+22C2-22C4,U+22C6,U+22C8-22CA,U+22CE,U+22D0,U+22E2,U+22EE-22F1,U+2302-2305,U+2308-230B,U+2318,U+231C-231F,U+2324-2326,U+2328,U+232B,U+2336-237A,U+2389-238B,U+2395,U+239B-23AD,U+23CE,U+23FB-23FE,U+2400-2421,U+2423-2424,U+2500-25A1,U+25AA-25AB,U+25B2-25CC,U+25CE-25CF,U+25D4-25D5,U+25E6-25EB,U+25EF,U+25F6,U+266D,U+266F,U+2687,U+26A0,U+2715,U+2717,U+2736,U+276E-2771,U+2794,U+279C-279E,U+27C5-27C6,U+27DC,U+27E6-27EB,U+27F5-27F7,U+2916,U+294A,U+2987-2988,U+2A00,U+2A05-2A06,U+2B58,U+E0A0-E0A2,U+E0B0-E0B3,U+FE62,U+FF5B,U+FF5D,U+16910,U+1D538-1D539,U+1D53B-1D53E,U+1D540-1D544,U+1D546,U+1D54A-1D550,U+1D552-1D56B";
-
-    function UC(CC) {
-      return CC.split(",").map((CC => {
-        const [DC, lC = DC] = CC.slice(2).split("-");
-        return [parseInt(DC, 16), parseInt(lC, 16)]
+        return {
+          sources: await jF(HF),
+          names: pF.join("\0"),
+          sourceOfName: vF
+        }
+      }(FF, (async FF => {
+        const pF = await async function(FF, jF) {
+          const pF = new AbortController,
+            HF = () => {
+              pF.abort()
+            };
+          jF.addEventListener("abort", HF);
+          try {
+            const jF = await Promise.all(FF.map((async FF => {
+              try {
+                const jF = await fetch(FF, {
+                  signal: pF.signal
+                });
+                if (!jF.ok) throw new Error(`HTTP ${jF.status}`);
+                return [FF, await jF.blob()]
+              } catch (jF) {
+                throw pF.abort(), new CF.s(CF.o.Fetch, `fetching ${FF} failed: ${(0,qF.f)(jF)}`)
+              }
+            })));
+            return new Map(jF)
+          } finally {
+            jF.removeEventListener("abort", HF)
+          }
+        }(FF.filter((FF => !FF.startsWith("data:"))), jF);
+        return Promise.all(FF.map((FF => {
+          var jF;
+          return (0, gF.g)(null !== (jF = pF.get(FF)) && void 0 !== jF ? jF : FF)
+        })))
       }))
     }
-    const TC = {
-        latin: UC(sC),
-        rest: UC(ZC)
-      },
-      dC = new RegExp(`[${TC.rest.map((CC=>{let[DC,lC]=CC;return`\\u{${DC.toString(16)}}-\\u{${lC.toString(16)}}`})).join("")}]`, "u");
 
-    function MC(CC) {
-      return DC => {
-        console.warn(`[bloxd-wasm-client] the text font's ${CC} file did not load`, DC)
-      }
-    }
-    const IC = 397,
-      eC = 1,
-      qC = {
-        translate: CC => [CC],
-        keyBindingText: CC => CC,
-        isFriend: () => !1,
-        hiddenNames: {},
-        loadsFontRest: !1
-      };
-    let tC = null,
-      FC = 0,
-      JC = "none";
-
-    function OC() {
-      return FC
-    }
-    const VC = new Set;
-
-    function HC(CC) {
-      return VC.add(CC), () => {
-        VC.delete(CC)
-      }
+    function ZF(FF, jF) {
+      const pF = CF.s.from(FF, jF ? CF.o.Optional : CF.o.Error);
+      return pF.code !== CF.o.Fetch && pF.code !== CF.o.Error && (0, zF.e)(pF.message), pF
     }
 
-    function WC() {
-      FC++, !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0] ? JC = "all" : "none" === JC && (JC = "notBoards");
-      for (const CC of VC) CC()
-    }(0, hC.j)((() => {
-      WC(!1)
-    })), (0, LC.t)((() => {
-      (function() {
-        const CC = uC;
-        return uC = !1, CC
-      })() && WC(!1)
-    }));
-    const mC = new class {
-      constructor(CC) {
-        this.loaded = CC, this.latin = null, this.rest = null, this.restWanted = !1
-      }
-      load() {
-        if (null === this.latin) {
-          this.latin = new FontFace(BC, `url(${(0,SC.h)()}) format("woff2")`, {
-            unicodeRange: sC
-          }).load().then((CC => {
-            document.fonts.add(CC), this.loaded()
-          }), MC("Latin"));
-          const CC = new FontFace(BC, `url(${(0,SC.k)()}) format("woff2")`, {
-            unicodeRange: ZC,
-            display: "swap"
-          });
-          document.fonts.add(CC), CC.loaded.then((() => {
-            this.loaded()
-          }), MC("rest")), this.rest = CC, this.restWanted && CC.load()
-        }
-        return this.latin
-      }
-      loadRest() {
-        var CC;
-        this.restWanted || (this.restWanted = !0, null === (CC = this.rest) || void 0 === CC || CC.load())
-      }
-      async untilLoadedFor(CC) {
-        await this.load(), this.loadFor(CC), await document.fonts.load(`16px '${BC}'`, CC).catch((DC => {
-          console.warn("[bloxd-wasm-client] the text font did not load for", CC, DC)
+    function yF(FF) {
+      return FF.message ? new Error(`the texture worker failed: ${FF.message}`) : new CF.s(CF.o.Load, "the texture worker failed to start")
+    }
+    class JF {
+      constructor(FF) {
+        this.worker = FF, this.failure = void 0, this.abandonStep = null, FF.addEventListener("error", (FF => {
+          FF.preventDefault(), this.failure ??= yF(FF)
         }))
       }
-      loadFor(CC) {
-        !this.restWanted && dC.test(CC) && this.loadRest()
-      }
-    }(WC);
-
-    function fC(CC) {
-      Object.assign(qC, CC), qC.loadsFontRest && mC.loadRest(), WC(!1)
-    }
-
-    function GC(CC) {
-      CC !== tC && (tC = CC, WC())
-    }
-
-    function gC(CC) {
-      if ("none" === JC || null === CC) return;
-      CC(IC, "all" === JC ? 0 : eC, new Uint8Array(0)) && (JC = "none")
-    }
-    const zC = new Map,
-      YC = new Map;
-
-    function NC(CC, DC, lC) {
-      var oC;
-      const aC = lC ? `${CC}#${lC.join(",")}` : CC,
-        PC = zC.get(aC);
-      if (PC) return PC.image;
-      const AC = {
-        image: null !== (oC = YC.get(aC)) && void 0 !== oC ? oC : null
-      };
-      return zC.set(aC, AC), DC().then((async CC => {
-        if (null === CC) return null;
-        const DC = new Image;
-        DC.crossOrigin = "anonymous", DC.src = CC, await DC.decode();
-        const oC = await createImageBitmap(DC);
-        if (!lC) return oC;
+      static async generateRequired(FF, jF, pF, vF) {
+        let WF = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : CF.d,
+          zF = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : 0;
+        const gF = (0, KF.g)();
+        if (null !== gF) throw ZF(new CF.s(CF.o.Load, gF), !1);
+        let iF;
+        const yF = new AbortController;
         try {
-          return function(CC, DC) {
-            let [lC, oC, aC] = DC;
-            const PC = (0, vC.g)(CC.width, CC.height),
-              {
-                canvas: AC
-              } = PC;
-            return PC.drawImage(CC, 0, 0), PC.globalCompositeOperation = "multiply", PC.fillStyle = `rgb(${lC}, ${oC}, ${aC})`, PC.fillRect(0, 0, AC.width, AC.height), PC.globalCompositeOperation = "destination-in", PC.drawImage(CC, 0, 0), AC
-          }(oC, lC)
-        } finally {
-          oC.close()
+          iF = new JF(function() {
+            try {
+              return new tF
+            } catch (FF) {
+              throw new CF.s(CF.o.Load, `the texture worker failed to start: ${(0,qF.f)(FF)}`)
+            }
+          }());
+          const gF = (0, KF.b)().catch((FF => {
+              throw new CF.s(CF.o.Load, function(FF) {
+                return `the texture module didn't load (${(0,qF.f)(FF)})`
+              }(FF))
+            })),
+            ZF = (async () => {
+              const vF = function(FF, jF, pF) {
+                const HF = [],
+                  oF = new Map,
+                  vF = FF => {
+                    let jF = oF.get(FF);
+                    return void 0 === jF && (jF = HF.length, HF.push(FF), oF.set(FF, jF)), jF
+                  },
+                  WF = [],
+                  tF = [],
+                  KF = new Map,
+                  zF = (FF, jF) => {
+                    const pF = "object" === typeof FF && null !== FF && "animTextures" in FF ? FF.animTextures : void 0;
+                    if (!Array.isArray(pF) || !pF.every((FF => "string" === typeof FF))) throw new Error(`Block ${jF} has textureInfo the encoding doesn't cover`);
+                    WF.push(pF.length, ...pF.map(vF))
+                  };
+                let CF = 0;
+                for (const iF in FF) {
+                  const jF = FF[iF];
+                  WF.push(vF(iF));
+                  const pF = (jF.transTex ? 1 : 0) | (jF.Ii ? 2 : 0) | (jF.particlesIgnoreBlack ? 4 : 0),
+                    HF = "string" === typeof jF.itemTexture ? vF(jF.itemTexture) : 4294967295,
+                    oF = `${pF},${HF}`,
+                    qF = jF.textureInfo,
+                    gF = KF.get(qF);
+                  if ((null === gF || void 0 === gF ? void 0 : gF.fields) !== oF)
+                    if (KF.set(qF, {
+                        entry: CF++,
+                        fields: oF
+                      }), WF.push(1, pF, HF), "string" === typeof qF) WF.push(1, vF(qF));
+                    else if (Array.isArray(qF)) {
+                    WF.push(3, qF.length);
+                    for (const FF of qF) "string" === typeof FF ? WF.push(0, vF(FF)) : "number" === typeof FF ? (WF.push(2, tF.length), tF.push(FF)) : (WF.push(1), zF(FF, iF))
+                  } else qF ? (WF.push(2), zF(qF, iF)) : WF.push(0);
+                  else WF.push(0, gF.entry), CF++
+                }
+                const qF = [];
+                for (const iF in jF) qF.push(vF(iF), jF[iF]);
+                const gF = new Uint32Array(pF.map(vF));
+                return {
+                  strings: HF.join("\0"),
+                  blocks: new Uint32Array(WF),
+                  numbers: new Float64Array(tF),
+                  index: new Uint32Array(qF),
+                  armour: gF
+                }
+              }(FF, jF, HF.c.map(oF.h));
+              return {
+                inputs: vF,
+                sources: await sF(pF, yF.signal)
+              }
+            })(),
+            [RF, {
+              inputs: DF,
+              sources: hF
+            }] = await Promise.all([gF, ZF]),
+            bF = [DF.blocks.buffer, DF.numbers.buffer, DF.index.buffer, DF.armour.buffer, hF.sourceOfName.buffer];
+          for (const FF of hF.sources) bF.push(FF.buffer);
+          const OF = [],
+            {
+              assets: YF,
+              layerCap: XF,
+              warnings: QF
+            } = await iF.request({
+              type: "required",
+              module: RF,
+              inputs: DF,
+              isDefaultPack: vF,
+              maxLayerWidth: WF,
+              sheetLayers: zF,
+              ...hF
+            }, bF, ((FF, jF) => {
+              OF[FF] = jF
+            }));
+          return zF > 0 && (YF.blockAtlasPixels = function(FF, jF) {
+            const pF = [];
+            for (let HF = 0; HF < jF; HF++) {
+              const oF = FF[HF];
+              if (void 0 === oF) throw new Error(`the texture worker's sheet ${HF} of ${jF} didn't arrive`);
+              pF.push(oF)
+            }
+            return pF
+          }(OF, YF.imagesPerAtlas.length)), lF(QF), {
+            assets: YF,
+            layerCap: XF,
+            worker: iF
+          }
+        } catch (DF) {
+          var RF;
+          throw yF.abort(), null === (RF = iF) || void 0 === RF || RF.terminate(), ZF(DF, !1)
         }
-      })).then((CC => {
-        zC.get(aC) === AC && YC.delete(aC), CC !== AC.image && (AC.image = CC, WC(!1))
-      }), (DC => {
-        console.warn(`[bloxd-wasm-client] text icon ${CC} did not load`, DC), zC.get(aC) === AC && (zC.delete(aC), YC.delete(aC), null !== AC.image && WC(!1))
-      })), AC.image
-    }(0, kC.e)((() => {
-      YC.clear();
-      for (const [CC, {
-          image: DC
-        }] of zC) null !== DC && YC.set(CC, DC);
-      zC.clear(), WC(!1)
-    }));
-    const pC = new Set(oC.e),
-      CD = new Set(["CubeBlock", "SlabBlock", "StairsBlock"]);
-
-    function DD() {
-      (0, QC.i)().catch((() => {}))
-    }
-
-    function lD(CC) {
-      return pC.has(CC) ? NC(`icon:${CC}`, (async () => {
-        var DC, lC;
-        return null !== (DC = null === (lC = (0, kC.j)()) || void 0 === lC ? void 0 : lC.textureUrl(CC)) && void 0 !== DC ? DC : (await (0, QC.e)()).ingameIconUrl(CC)
-      })) : null
-    }
-    let oD = "unasked";
-    const aD = {
-      get canSeeRealPlayerNames() {
-        return bC.featureFlags.canSeeRealPlayerNames
-      },
-      get canSeePlayerWrittenText() {
-        return bC.featureFlags.canSeePlayerWrittenText
-      },
-      get localPlayerDbId() {
-        return tC
-      },
-      shownPlayerName: CC => (0, cC.f)(CC, qC.hiddenNames),
-      translate: (CC, DC) => {
-        const lC = "object" === typeof DC && null !== DC ? DC : void 0;
-        return qC.translate(CC, (0, cC.i)(lC, qC.hiddenNames))
-      },
-      keyBindingText: CC => qC.keyBindingText(CC),
-      isFriend: CC => qC.isFriend(CC, qC.hiddenNames),
-      iconImage: function(CC) {
-        if (pC.has(CC)) return lD(CC);
-        if ("unasked" === oD && (oD = "loading", (0, KC.e)().then((() => {
-            oD = "in", WC(!1)
-          }), (CC => {
-            oD = "failed", console.warn("[bloxd-wasm-client] the item sprite table did not load, so text item icons stay blank", CC)
-          }))), "in" !== oD) return null;
-        const DC = (0, AC.c)(CC),
-          lC = void 0 === DC ? void 0 : (0, PC.itemTypeNameOf)(DC);
-        if ("Gun" === lC) return null;
-        const oC = (0, KC.b)(CC),
-          LC = void 0 !== lC && CD.has(lC);
-        if (LC && void 0 === oC) return null;
-        const vC = void 0 !== DC && "GrayscaleArmour" === (0, PC.itemTypeOf)(DC) || Object.hasOwn(aC.c, CC),
-          bC = null !== oC && void 0 !== oC ? oC : CC;
-        return NC(LC ? `block:${bC}` : `item:${bC}`, (async () => {
-          var CC, DC;
-          const lC = (0, kC.j)(),
-            oC = await (0, QC.i)();
-          return null !== (CC = null !== (DC = null === lC || void 0 === lC ? void 0 : lC.textureUrl(bC)) && void 0 !== DC ? DC : oC.itemSpriteUrl(bC)) && void 0 !== CC ? CC : LC ? null : oC.notFoundUrl()
-        }), vC ? (0, aC.f)(CC) : void 0)
-      },
-      effectImage: lD,
-      rankIcon: function(CC) {
-        const DC = wC.get(CC);
-        if (DC) return DC;
-        const lC = (0, LC.e)(CC, (0, LC.j)(CC));
-        if (!lC) return (0, LC.g)("brands") && (0, LC.g)("solid") ? jC.has(CC) || (jC.add(CC), console.warn(`[bloxd-wasm-client] unknown rank icon "${CC}": not in the bundled Font Awesome subset, so its tag draws no icon`)) : uC = !0, null;
-        const oC = nC(lC);
-        return wC.set(CC, oC), oC
-      },
-      glyphsShown: CC => {
-        mC.loadFor(CC)
       }
+      async generateOptional() {
+        let FF;
+        try {
+          FF = await this.request({
+            type: "optional"
+          }, [])
+        } catch (jF) {
+          throw ZF(jF, !0)
+        } finally {
+          this.terminate()
+        }
+        return lF(FF.warnings),
+          function(FF) {
+            let {
+              blocks: jF,
+              counts: pF,
+              values: HF
+            } = FF;
+            const oF = {};
+            let vF = 0;
+            for (const [WF, tF] of iF(jF).entries()) {
+              const FF = [];
+              for (let jF = 0; jF < pF[WF]; jF++, vF += 3) FF.push([HF[vF], HF[vF + 1], HF[vF + 2]]);
+              oF[tF] = FF
+            }
+            return oF
+          }(FF)
+      }
+      terminate() {
+        var FF;
+        this.worker.terminate(), null === (FF = this.abandonStep) || void 0 === FF || FF.call(this)
+      }
+      request(FF, jF, pF) {
+        return new Promise(((HF, oF) => {
+          if (void 0 !== this.failure) return void oF(this.failure);
+          let vF = CF.w.None,
+            WF = 0,
+            tF = null;
+          const KF = () => {
+            var FF;
+            null === (FF = tF) || void 0 === FF || FF.stop(), this.abandonStep = null, this.worker.onmessage = null, this.worker.onerror = null, this.worker.onmessageerror = null
+          };
+          this.abandonStep = () => {
+            KF(), oF(new Error("the texture worker was terminated"))
+          }, this.worker.onmessage = jF => {
+            let {
+              data: zF
+            } = jF;
+            var qF;
+            if ("progress" === zF.type) return vF = zF.stage, WF = zF.wasmBytes, void(null === (qF = tF) || void 0 === qF || qF.restart(vF === CF.w.Generating ? CF.h : CF.l));
+            "sheet" === zF.type && pF ? pF(zF.sheet, zF.pixels) : (KF(), "failed" === zF.type ? oF(zF.moduleLoad ? new CF.s(CF.o.Load, zF.reason) : function(FF, jF) {
+              let {
+                reason: pF,
+                stack: HF
+              } = FF;
+              const oF = new Error(RF(pF, jF));
+              void 0 !== HF && (oF.stack = HF);
+              return oF
+            }(zF, WF)) : zF.type !== FF.type ? oF(new Error(`the texture worker answered ${zF.type} to ${FF.type}`)) : HF(zF))
+          }, this.worker.onerror = FF => {
+            KF(), oF(yF(FF))
+          }, this.worker.onmessageerror = () => {
+            KF(), oF(new Error("the texture worker's answer couldn't be read"))
+          };
+          try {
+            this.worker.postMessage(FF, jF), tF = (0, CF.x)((() => {
+              KF();
+              const jF = new CF.s("required" === FF.type ? `${CF.o.Stalled}${vF}` : CF.o.Optional, RF("the texture worker stopped responding", WF));
+              oF(jF)
+            }))
+          } catch (zF) {
+            KF(), oF(zF)
+          }
+        }))
+      }
+    }
+
+    function RF(FF, jF) {
+      return jF > 0 ? `${FF}, its module's memory ${Math.round(jF/2**20)} MiB` : FF
     }
   },
-  38047: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => yC,
-      i: () => JC,
-      k: () => ZC,
-      o: () => dC
+  38251: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => HF,
+      g: () => oF,
+      h: () => vF,
+      l: () => WF
     });
-    var oC = lC(38126),
-      aC = lC(38051),
-      PC = lC(38059),
-      AC = lC(38064);
+    const HF = 1024,
+      oF = 1024 * HF;
 
-    function KC(CC, DC, lC) {
-      const oC = "object" === typeof CC && null !== CC ? CC : {},
-        aC = function(CC, DC, lC) {
-          if (!Array.isArray(CC) || 0 === CC.length) return [];
-          const oC = [{
-            width: 0,
-            height: 0,
-            y: 0,
-            items: []
-          }];
-          for (const KC of (0, AC.g)(CC, AC.c.DEFAULT_FONT_SIZE, lC)) {
-            if ("text" !== KC.kind) {
-              oC[oC.length - 1].items.push({
-                content: KC,
-                chars: 1,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              });
-              continue
-            }
-            if (0 === KC.text.length) continue;
-            const CC = oC[oC.length - 1].items.reduce(((CC, DC) => CC + ("text" === DC.content.kind ? (0, PC.b)(DC.content.text) : DC.chars)), 0);
-            (0, PC.c)(KC.text, CC).forEach(((CC, DC) => {
-              DC > 0 && oC.push({
-                width: 0,
-                height: 0,
-                y: 0,
-                items: []
-              }), CC.length > 0 && oC[oC.length - 1].items.push({
-                content: {
-                  ...KC,
-                  text: CC
-                },
-                chars: CC.length,
-                size: {
-                  x: 0,
-                  width: 0
-                }
-              })
-            }))
-          }
-          let aC = AC.c.VERTICAL_PADDING / 2;
-          for (const PC of oC) {
-            if (0 === PC.items.length) continue;
-            const {
-              width: CC,
-              height: oC,
-              sizes: KC
-            } = (0, AC.e)(PC.items.map((CC => CC.content)), DC, lC);
-            PC.items.forEach(((CC, DC) => {
-              CC.size = KC[DC]
-            })), PC.width = CC, PC.height = oC, PC.y = aC, aC += oC + AC.c.LINE_SPACING
-          }
-          return oC
-        }(oC.content, DC, lC);
-      let KC = 0,
-        LC = AC.c.VERTICAL_PADDING,
-        vC = 0;
-      for (const PC of aC) {
-        KC = Math.max(KC, PC.width + 2 * AC.c.HORIZONTAL_PADDING), LC += PC.height + AC.c.LINE_SPACING;
-        for (const CC of PC.items) vC += CC.chars
-      }
-      const bC = "string" === typeof oC.backgroundColor ? oC.backgroundColor : "#22283b";
-      return {
-        width: KC,
-        height: LC,
-        chars: vC,
-        draw: (CC, DC) => {
-          const oC = [];
-          if (CC.fillStyle = bC, CC.fillRect(0, 0, KC, LC), null === DC)
-            for (const PC of aC) PC.items.length > 0 && (0, AC.k)(PC.items.map((CC => CC.content)), 0, PC.y, PC.height, CC, lC, oC);
-          else {
-            let PC = 0;
-            for (const KC of aC)
-              for (const aC of KC.items) {
-                if (PC >= DC) break;
-                const LC = "text" === aC.content.kind ? {
-                  ...aC.content,
-                  text: aC.content.text.substring(0, DC - PC)
-                } : aC.content;
-                (0, AC.j)(LC, aC.size.x, KC.y, KC.height, CC, lC, oC, aC.size.width), PC += aC.chars
-              }
-          }(0, AC.i)(oC, CC)
-        }
-      }
-    }
-    var LC = lC(38072),
-      vC = lC(38121);
-    const bC = 256,
-      cC = 1024,
-      hC = {
-        width: 1,
-        height: 7 / 8
-      };
-    var kC = lC(38129);
-    const QC = {
-      leaderboard: ""
-    };
-    var rC = lC(38131);
-    const yC = {
-        Nametag: 1,
-        MultilineText: 2,
-        Board: 3,
-        Leaderboard: 4
-      },
-      iC = 2048,
-      XC = 256,
-      RC = 10,
-      EC = 4,
-      xC = 65536,
-      nC = new TextDecoder;
-    let wC = rC.s,
-      uC = -1;
-    const jC = new Map,
-      SC = new Map;
-    let BC = 0;
-    const sC = new TextEncoder;
-
-    function ZC(CC, DC) {
-      const lC = sC.encode(JSON.stringify(DC)),
-        oC = new Uint8Array(lC.length + 1);
-      return oC[0] = CC, oC.set(lC, 1), oC
-    }
-    const UC = {
-        name: "Ag",
-        info: null,
-        colour: "default",
-        ranks: [],
-        effects: [],
-        health: .5,
-        rL: null,
-        hideNameSeed: null
-      },
-      TC = [ZC(yC.Nametag, UC), ZC(yC.Nametag, {
-        ...UC,
-        info: {
-          content: [{
-            str: "Ag"
-          }],
-          subtitle: ["Ag"]
-        }
-      }), ZC(yC.MultilineText, {
-        box: {
-          content: ["Ag"]
-        },
-        shown: null
-      }), ...oC.e.map(((CC, DC) => ZC(yC.Board, {
-        shared: {
-          text: "Ag",
-          textSize: DC
-        },
-        w: 0,
-        h: 0
-      })))];
-
-    function dC(CC) {
-      rC.k.load().then((() => {
-        if (CC()) return;
-        const DC = (0, aC.g)(1, 1, {
-          willReadFrequently: !0
-        });
-        var lC;
-        DC && (lC = DC.canvas, TC.map((CC => JC(CC, lC))))
-      }))
-    }
-    let MC = rC.y;
-
-    function IC() {
-      jC.clear(), SC.clear()
+    function vF(FF) {
+      return 2 ** Math.floor(Math.log2(Math.max(1, FF / oF)))
     }
 
-    function eC(CC, DC) {
-      const lC = CC.get(DC);
-      return void 0 !== lC && (CC.delete(DC), CC.set(DC, lC)), lC
+    function WF(FF) {
+      return (FF / oF).toFixed(1)
     }
-
-    function qC(CC, DC, lC) {
-      CC.set(DC, lC), CC.size > XC && CC.delete(CC.keys().next().value)
-    }
-
-    function tC(CC, DC, lC) {
-      if (CC === yC.Nametag) {
-        let CC = eC(jC, DC);
-        return void 0 === CC && (CC = (0, LC.d)(JSON.parse(DC), lC, wC), qC(jC, DC, CC)), CC
-      }
-      if (CC === yC.MultilineText) {
-        var aC;
-        const CC = JSON.parse(DC),
-          oC = JSON.stringify(null !== (aC = CC.box) && void 0 !== aC ? aC : null),
-          PC = "number" === typeof CC.shown ? CC.shown : null;
-        let AC = eC(SC, oC);
-        void 0 === AC && (AC = KC(CC.box, lC, wC), qC(SC, oC, AC));
-        const LC = null === PC ? null : Math.min(Math.max(0, Math.floor(PC)), AC.chars),
-          vC = AC;
-        return {
-          width: vC.width,
-          height: vC.height,
-          draw: CC => {
-            vC.draw(CC, LC)
-          }
-        }
-      }
-      if (CC === yC.Board) return function(CC, DC) {
-        var lC;
-        if (!DC.canSeePlayerWrittenText) return null;
-        const {
-          shared: aC,
-          w: PC = 0,
-          h: AC = 0
-        } = CC, KC = !PC;
-        let LC;
-        if (KC) {
-          var kC, QC;
-          LC = null !== (kC = null === aC || void 0 === aC || null === (QC = aC.text) || void 0 === QC ? void 0 : QC.toString()) && void 0 !== kC ? kC : ""
-        } else {
-          if ("string" !== typeof(null === aC || void 0 === aC ? void 0 : aC.text)) return null;
-          LC = aC.text
-        }
-        if ("" === LC.trim()) return null;
-        const rC = null !== (lC = null === aC || void 0 === aC ? void 0 : aC.textSize) && void 0 !== lC ? lC : 0,
-          yC = oC.e[rC].ingameFontSize;
-        let iC = hC,
-          XC = bC;
-        KC || (LC = (0, oC.q)(LC, rC, PC, AC), iC = (0, oC.w)(PC, AC), XC = Math.min(bC, cC / Math.max(iC.width, iC.height)));
-        const RC = Math.round(XC * iC.width),
-          EC = Math.round(XC * iC.height),
-          xC = XC / bC;
-        return {
-          width: RC,
-          height: EC,
-          draw: CC => {
-            vC.d.fontSize = yC * xC, vC.d.fontWeight = "bold", vC.d.font = "'Jetbrains Mono', monospace", vC.d.drawText(CC, LC, 0, (-10 - 7 * rC) * xC, RC, EC)
-          }
-        }
-      }(JSON.parse(DC), wC);
-      if (CC === yC.Leaderboard) return function(CC, DC, lC) {
-        var oC;
-        const aC = (0, kC.i)(CC.opts, QC),
-          PC = (0, kC.c)(aC, lC),
-          AC = {
-            top: (0, kC.f)(aC, (0, kC.j)(CC.top)),
-            around: null !== (oC = CC.around) && void 0 !== oC ? oC : null,
-            showPlayerText: DC.canSeePlayerWrittenText,
-            localPlayerDbId: DC.localPlayerDbId
-          };
-        return {
-          width: PC.pixelWidth,
-          height: PC.pixelHeight,
-          draw: CC => {
-            const {
-              a: DC,
-              d: lC
-            } = CC.getTransform();
-            (0, kC.b)(CC, Math.round(PC.pixelWidth * DC), Math.round(PC.pixelHeight * lC), PC, aC, AC)
-          }
-        }
-      }(JSON.parse(DC), wC, iC);
-      throw new Error(`unknown text plane kind ${CC}`)
-    }
-    const FC = 2 ** Math.floor(Math.log2(iC));
-
-    function JC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] && arguments[2],
-        oC = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+  },
+  38235: FF => {
+    FF.exports = function(FF, jF, pF, HF) {
+      var oF = self || window;
       try {
-        if (CC.length < 2) return [0, 0];
-        const PC = (0, aC.e)(DC);
-        if (!PC) return [0, 0];
-        const AC = MC();
-        AC !== uC && (uC = AC, IC());
-        const [KC] = CC, LC = nC.decode(CC.subarray(1));
-        let vC;
-        KC !== yC.Board && KC !== yC.Leaderboard || !wC.canSeePlayerWrittenText || wC.glyphsShown(LC), PC.save();
         try {
-          vC = tC(KC, LC, PC)
-        } finally {
-          PC.restore()
+          var vF;
+          try {
+            vF = new oF.Blob([FF])
+          } catch (zF) {
+            (vF = new(oF.BlobBuilder || oF.WebKitBlobBuilder || oF.MozBlobBuilder || oF.MSBlobBuilder)).append(FF), vF = vF.getBlob()
+          }
+          var WF = oF.URL || oF.webkitURL,
+            tF = WF.createObjectURL(vF),
+            KF = new oF[jF](tF, pF);
+          return WF.revokeObjectURL(tF), KF
+        } catch (zF) {
+          return new oF[jF]("data:application/javascript,".concat(encodeURIComponent(FF)), pF)
         }
-        if (null === vC || !(vC.width > 0 && vC.height > 0)) return [0, 0];
-        const bC = Math.min(1, iC / vC.width, iC / vC.height),
-          cC = CC => oC ? function(CC) {
-            const DC = 2 ** Math.ceil(Math.log2(CC));
-            return Math.min(FC, DC - CC > CC - DC / 2 ? DC / 2 : DC)
-          }(CC) : Math.min(iC, Math.ceil(CC * bC)),
-          [hC, kC] = [cC(vC.width), cC(vC.height)];
-        ! function(CC, DC, lC, oC, aC) {
-          const PC = Math.max(CC.width, lC),
-            AC = Math.max(CC.height, oC),
-            KC = aC || PC * AC > Math.max(EC * lC * oC, xC),
-            [LC, vC] = KC ? [lC, oC] : [PC, AC];
-          LC === CC.width && vC === CC.height ? DC.clearRect(0, 0, LC, vC) : (CC.width = LC, CC.height = vC)
-        }(DC, PC, hC, kC, lC), PC.save();
-        try {
-          const [CC, DC] = oC ? [hC / vC.width, kC / vC.height] : [bC, bC];
-          1 === CC && 1 === DC || PC.scale(CC, DC), vC.draw(PC)
-        } finally {
-          PC.restore()
-        }
-        return [hC, kC]
-      } catch (PC) {
-        ! function(CC, DC) {
-          BC < RC && (BC++, console.warn(`[bloxd-wasm-client] ${CC}`, DC))
-        }("could not raster a text plane", PC);
-        try {
-          DC.width = 1
-        } catch {}
-        return [0, 0]
+      } catch (zF) {
+        if (!HF) throw Error("Inline worker is not supported");
+        return new oF[jF](HF, pF)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

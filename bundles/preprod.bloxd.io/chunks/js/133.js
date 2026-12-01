@@ -1,318 +1,336 @@
 export const id = 133;
-export const ids = [133, 134, 155];
+export const ids = [133];
 export const modules = {
-  6198: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => oC.k,
-      g: () => aC,
-      i: () => oC.u
+  6315: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => CF,
+      h: () => zF
     });
-    var oC = lC(6206);
-    const aC = [!1, !0].flatMap((CC => ["terrain", "liquid", "model"].map((DC => ({
-      strict: CC,
-      program: DC
-    })))))
-  },
-  41335: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      ShaderPackPage: () => LC,
-      harnessShaderPackMode: () => hC,
-      setHarnessUrlShaderPack: () => cC,
-      shaderPackPage: () => bC
-    });
-    var oC = lC(125),
-      aC = lC(46),
-      PC = (lC(4968), lC(6198), lC(4965)),
-      AC = lC(7893);
-    lC(7869);
-    const KC = {
-      status: "none"
-    };
-    class LC {
-      constructor() {
-        this.stored = null, this.compiling = null, this.pagePack = null, this.resolved = null
-      }
-      preload() {
-        if (null === this.stored) {
-          if ((0, PC.k)(oC.featureFlags.settings.canUseShaderPacks)) return this.stored = Promise.resolve(null), vC().then((CC => {
-            CC && aC.i.removeItem(PC.e)
-          })), this.stored;
-          this.prefetchHint() && this.compiler().catch((() => {})), this.stored = this.readStored()
-        }
-        return this.stored
-      }
-      prefetchHint() {
-        return (0, PC.h)(oC.featureFlags.settings.canUseShaderPacks)
-      }
-      async loadActive() {
-        const CC = await this.load();
-        return "active" === CC.status ? CC.pack : null
-      }
-      load() {
-        return this.pagePack ??= this.read().catch((CC => (console.error("Failed to load the shader pack", CC), KC))).then((CC => (this.resolved ??= CC, CC))), this.pagePack
-      }
-      hasNone() {
-        var CC;
-        return "none" === (null === (CC = this.resolved) || void 0 === CC ? void 0 : CC.status)
-      }
-      block(CC) {
-        this.resolved = {
-          status: "blocked",
-          messageKey: CC,
-          variants: null
-        }, this.pagePack = Promise.resolve(this.resolved)
-      }
-      compiler() {
-        return this.compiling ??= Promise.all([lC.e(92), lC.e(153), lC.e(159)]).then((() => lC(54607))).then((CC => (CC.prefetchCompiler(), CC))), this.compiling
-      }
-      async readStored() {
-        const CC = await vC();
-        return CC && this.compiler().then((CC => CC.reconcileHint())).catch((CC => {
-          console.error("Failed to correct the shader pack hint", CC)
-        })), CC
-      }
-      async read() {
-        const CC = await this.preload();
-        return CC ? (await this.compiler()).compilePagePack(CC) : KC
-      }
-    }
-    async function vC() {
-      if (!(0, PC.n)(oC.featureFlags.settings.canUseShaderPacks)) return null;
-      try {
-        const CC = await (0, AC.h)(!0);
-        return CC || aC.i.setItem(PC.e, !1), CC
-      } catch (CC) {
-        return console.error("Failed to read the stored shader pack", CC), aC.i.removeItem(PC.e), null
-      }
-    }
-    const bC = new LC;
+    var HF = pF(51),
+      oF = pF(1665),
+      vF = pF(1314),
+      WF = pF(84),
+      tF = pF(4651),
+      KF = pF(1429);
 
-    function cC(CC, DC) {}
-
-    function hC() {
-      return null
-    }
-  },
-  7893: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => aC,
-      h: () => PC
-    });
-    var oC = lC(46);
-    const aC = "shaderPack";
-    async function PC() {
-      var CC;
-      let DC = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (CC = await oC.h.getItem(aC, DC)) && void 0 !== CC ? CC : null
-    }
-  },
-  7869: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      loadShaderPackTextures: () => AC,
-      shaderPackTextures: () => KC
-    });
-    var oC = lC(6206);
-    let aC = null,
-      PC = null;
-
-    function AC() {
-      return PC ??= Promise.all([lC.e(86), lC.e(215)]).then((() => lC(43023))).then((CC => {
-        let {
-          FORMER_BLOCK_IMAGE_NAMES: DC,
-          textureNameToIndex: lC,
-          textureAnimationData: PC
-        } = CC;
-        return aC ??= (0, oC.m)(lC, PC, DC), aC
-      })), PC
+    function zF() {
+      return !(0, WF.isMobile)()
     }
 
-    function KC() {
-      if (null === aC) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return aC
-    }
-  },
-  6206: (CC, DC, lC) => {
-    lC.d(DC, {
-      A: () => bC,
-      B: () => hC,
-      e: () => KC,
-      i: () => AC,
-      k: () => oC,
-      m: () => rC,
-      q: () => cC,
-      u: () => aC,
-      w: () => PC,
-      x: () => vC
-    });
-    const oC = 5;
-
-    function aC(CC) {
-      return CC === oC
-    }
-
-    function PC(CC) {
-      return [...CC.features]
-    }
-    const AC = 262144,
-      KC = 256,
-      LC = 256;
-
-    function vC(CC) {
-      if ("object" !== typeof CC || null === CC || Array.isArray(CC)) return "The pack has no files.";
-      const DC = [];
-      for (const [lC, oC] of Object.entries(CC)) {
-        if ("string" !== typeof oC) return `${lC} isn't text.`;
-        DC.push({
-          path: lC,
-          source: oC
-        })
-      }
-      return DC.sort(((CC, DC) => cC(CC.path, DC.path))),
-        function(CC) {
-          if (0 === CC.length) return "The pack has no .wgsl files.";
-          if (CC.length > KC) return `The pack has more than ${KC} .wgsl files.`;
-          const DC = new Set;
-          for (const {
-              path: lC
-            }
-            of CC) {
-            const CC = kC(lC);
-            if (null !== CC) return CC;
-            if (DC.has(lC)) return `The pack has two files at ${lC}.`;
-            DC.add(lC)
+    function CF(FF) {
+      let {
+        disabled: jF,
+        openFolderPicker: pF,
+        onFiles: WF
+      } = FF;
+      const {
+        t: CF
+      } = (0, vF.C)(), qF = (0, HF.useRef)(null);
+      return (0, KF.jsxs)("div", {
+        className: "PackPickButtons",
+        "data-pad-mouse-only": !0,
+        children: [(0, KF.jsx)("input", {
+          ref: qF,
+          type: "file",
+          accept: ".zip,application/zip",
+          hidden: !0,
+          onChange: function(FF) {
+            const jF = Array.from(FF.target.files);
+            FF.target.value = "", WF(jF)
           }
-          return hC(CC) > AC ? `The pack's .wgsl files are over ${AC/1024} KB in total.` : null
-        }(DC) ?? DC
+        }), zF() && (0, KF.jsx)(oF.f, {
+          disabled: jF,
+          onClick: pF,
+          children: CF("general:chooseFolder")
+        }), (0, KF.jsx)(oF.f, {
+          disabled: jF,
+          onClick: () => {
+            (0, tF.f)(qF.current)
+          },
+          children: CF("general:chooseZip")
+        })]
+      })
+    }
+  },
+  6312: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => tF,
+      e: () => WF,
+      g: () => vF
+    });
+    var HF = pF(4103);
+    const oF = [FF => FF.strict ? "strict" : "nonStrict", FF => FF.program];
+
+    function vF(FF, jF) {
+      let pF = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const HF = {};
+      for (const oF in pF) HF[oF] = `\0${oF}\0`;
+      return FF(jF, HF).replace(/\0(\w+)\0/g, ((FF, jF) => pF[jF]))
     }
 
-    function bC(CC) {
-      const DC = {};
-      for (const lC of CC) DC[lC.path] = lC.source;
-      return DC
+    function WF(FF) {
+      return null === FF.file ? null : FF.line > 0 ? `${FF.file}:${FF.line}` : FF.file
     }
 
-    function cC(CC, DC) {
-      return CC < DC ? -1 : CC > DC ? 1 : 0
+    function tF(FF) {
+      const jF = new Map(FF.map((FF => [KF(FF).join("."), FF])));
+      if (0 === jF.size) return [];
+      const pF = CF([...jF.values()]);
+      return 0 === pF[0].length ? [] : pF
     }
 
-    function hC(CC) {
-      const DC = new TextEncoder;
-      let lC = 0;
-      for (const {
-          source: oC
+    function KF(FF) {
+      return oF.map((jF => jF(FF)))
+    }
+    const zF = oF.map((FF => new Set(HF.e.map(FF)).size));
+
+    function CF(FF) {
+      const jF = oF.map((jF => new Set(FF.map(jF)))),
+        pF = jF.reduce(((FF, jF) => FF * jF.size), 1),
+        HF = jF.every(((FF, jF) => 1 === FF.size || FF.size === zF[jF]));
+      if (pF === FF.length && HF) return [oF.filter(((FF, pF) => 1 === jF[pF].size)).map((jF => jF(FF[0])))];
+      let vF = null;
+      for (let WF = 0; WF < oF.length; WF++) {
+        if (1 === jF[WF].size) continue;
+        const pF = qF(FF, oF[WF]).flatMap(CF);
+        (null === vF || pF.length < vF.length) && (vF = pF)
+      }
+      return vF
+    }
+
+    function qF(FF, jF) {
+      const pF = new Map;
+      for (const oF of FF) {
+        var HF;
+        const FF = jF(oF);
+        pF.set(FF, [...null !== (HF = pF.get(FF)) && void 0 !== HF ? HF : [], oF])
+      }
+      return [...pF.values()]
+    }
+  },
+  7939: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      ShaderPackPublishForm: () => RF
+    });
+    var HF = pF(51),
+      oF = pF(7917),
+      vF = pF(185),
+      WF = pF(4112),
+      tF = pF(1550),
+      KF = pF(1665),
+      zF = pF(1920),
+      CF = pF(1247),
+      qF = pF(7943),
+      gF = pF(7947),
+      iF = pF(1712),
+      lF = pF(1314),
+      sF = pF(7960),
+      ZF = pF(7989),
+      yF = pF(7911),
+      JF = pF(1429);
+
+    function RF(FF) {
+      var jF, pF, qF;
+      let {
+        existing: RF,
+        onPublished: hF
+      } = FF;
+      const {
+        t: OF
+      } = (0, lF.C)(), {
+        userContext: YF,
+        isUserContextUpdating: XF
+      } = (0, CF.c)(), [QF, mF] = (0, HF.useState)(null), [IF, MF] = (0, HF.useState)(0), [TF, LF] = (0, HF.useState)(null !== (jF = null === RF || void 0 === RF ? void 0 : RF.name) && void 0 !== jF ? jF : ""), xF = (0, HF.useRef)(TF), fF = (0, HF.useRef)(""), aF = FF => {
+        xF.current = FF, LF(FF)
+      }, [VF, EF] = (0, HF.useState)(null !== (pF = null === RF || void 0 === RF ? void 0 : RF.description) && void 0 !== pF ? pF : ""), dF = (0, HF.useRef)(VF), nF = (0, HF.useRef)(""), BF = FF => {
+        dF.current = FF, EF(FF)
+      }, [AF, UF] = (0, HF.useState)(!1), {
+        loading: eF,
+        error: GF,
+        setError: SF,
+        onFiles: wF
+      } = (0, gF.f)((async FF => {
+        const jF = await (0, sF.loadPageShaderPackCompiler)();
+        if (!jF) return void SF(OF("shaderPack:compilerUnavailable"));
+        const pF = await (0, ZF.f)(jF, FF.files);
+        if (mF({
+            pack: FF,
+            validation: pF,
+            sourceBytes: (0, WF.x)(FF.files)
+          }), !RF) {
+          var HF;
+          if ("" !== xF.current.trim() && xF.current !== fF.current || (fF.current = (0, oF.R)(FF.manifest.name.trim(), oF.B), aF(fF.current)), "" === dF.current.trim() || dF.current === nF.current) nF.current = (0, oF.R)((null !== (HF = FF.manifest.description) && void 0 !== HF ? HF : "").trim(), oF.s), BF(nF.current);
+          MF((FF => FF + 1))
         }
-        of CC) lC += DC.encode(oC).byteLength;
-      return lC
-    }
-
-    function kC(CC) {
-      if (!CC.toLowerCase().endsWith(".wgsl")) return `${CC} isn't a .wgsl file.`;
-      if (CC.length > LC) return `A file path is over ${LC} characters.`;
-      if (CC.includes("\\") || /[\u0000-\u001f]/.test(CC)) return `${CC} isn't a valid file path.`;
-      return CC.split("/").some((CC => "" === CC || "." === CC || ".." === CC)) ? `${CC} isn't a valid file path.` : null
-    }
-    const QC = /^(.*)\[rot\[([1-4])$/;
-
-    function rC(CC, DC) {
-      let lC = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const oC = new Map;
-      DC.forEach(((CC, DC) => {
-        let {
-          numAnimStates: lC,
-          animStartIdx: aC
-        } = CC;
-        for (let PC = 1; PC < lC; PC++) oC.set(aC + PC - 1, DC)
-      }));
-      const aC = Object.entries(CC),
-        PC = new Map;
-      for (const [rC, yC] of aC) {
-        const CC = QC.exec(rC);
-        "1" === CC?.[2] && PC.set(CC[1], yC + 1)
-      }
-      const AC = CC => {
-          const DC = QC.exec(CC);
-          return DC && PC.has(DC[1]) ? {
-            root: DC[1],
-            rotation: Number(DC[2]) - 1
-          } : null
-        },
-        KC = new Set(aC.map((CC => {
-          let [DC] = CC;
-          return AC(DC)?.root ?? DC
-        }))),
-        LC = (CC, lC) => {
-          const oC = CC.replace(/_?0$/, "");
-          return (DC[lC]?.numAnimStates ?? 0) > 1 && !KC.has(oC) ? oC : CC
-        },
-        vC = new Map;
-      for (const [QC, rC] of aC) vC.set(rC, LC(AC(QC)?.root ?? QC, rC));
-      const bC = aC.reduce(((CC, DC) => {
-          let [, lC] = DC;
-          return Math.max(CC, lC + 1)
-        }), 0),
-        cC = Array.from({
-          length: bC
-        }, ((CC, DC) => ({
-          id: DC + 1,
-          rotation: 0
-        }))),
-        hC = new Map,
-        kC = new Map;
-      for (const [QC, rC] of aC) {
-        const CC = AC(QC),
-          DC = oC.get(rC);
-        if (void 0 !== DC) {
-          const lC = vC.get(DC);
-          kC.set(QC, {
-            name: QC,
-            texture: lC,
-            kind: "frame"
-          }), CC && !kC.has(CC.root) && kC.set(CC.root, {
-            name: CC.root,
-            texture: lC,
-            kind: "frame"
-          });
-          continue
-        }
-        const lC = vC.get(rC),
-          aC = CC?.root ?? QC;
-        if (lC !== aC && kC.set(aC, {
-            name: aC,
-            texture: lC,
-            kind: "frame"
-          }), CC) {
-          const DC = PC.get(CC.root);
-          cC[rC] = {
-            id: DC,
-            rotation: CC.rotation
-          }, hC.set(lC, DC), kC.set(QC, {
-            name: QC,
-            texture: lC,
-            kind: "rotation"
-          })
-        } else hC.set(lC, rC + 1)
-      }
-      for (const QC of hC.keys()) kC.delete(QC);
-      for (const [QC, rC] of lC) {
-        const CC = hC.get(rC);
-        void 0 === CC || hC.has(QC) || (hC.set(QC, CC), kC.delete(QC))
-      }
-      return {
-        named: [...hC].sort(((CC, DC) => {
-          let [lC] = CC, [oC] = DC;
-          return lC < oC ? -1 : lC > oC ? 1 : 0
-        })).map((CC => {
-          let [DC, lC] = CC;
-          return {
-            name: DC,
-            id: lC
+      })), cF = !XF && !YF.isLoggedIn() && !vF.d.offlineMode, uF = TF.trim(), rF = uF.length < oF.F, kF = null !== QF && !1 !== (null === (qF = QF.validation) || void 0 === qF ? void 0 : qF.ok) && !eF && !rF && !cF && !XF;
+      return (0, JF.jsxs)("div", {
+        className: "ShaderPackPublishForm",
+        children: [(0, JF.jsx)("p", {
+          className: "ShaderPackPublishIntro",
+          children: RF ? OF("shaderPackListing:uploadIntro", {
+            minutes: String(oF.K / 6e4)
+          }) : OF("shaderPackListing:publishIntro")
+        }), (0, JF.jsx)(bF, {}), cF && (0, JF.jsx)("div", {
+          className: "ShaderPackPublishNote Warning",
+          children: OF("shaderPackListing:publishNeedsLogin")
+        }), (0, JF.jsx)(gF.e, {
+          busy: eF,
+          disabled: eF || AF,
+          onFiles: FF => {
+            mF(null), wF(FF)
           }
-        })),
-        aliases: [...kC.values()],
-        layers: cC
-      }
+        }), QF && (0, JF.jsxs)("div", {
+          className: "ShaderPackPublishSummary",
+          children: [(0, JF.jsx)("div", {
+            className: "ShaderPackPublishPackName",
+            children: QF.pack.manifest.name
+          }), (0, JF.jsxs)("div", {
+            className: "ShaderPackPublishPackSize",
+            children: [OF("shaderPackListing:sizeValue", {
+              kilobytes: String((0, yF.M)(QF.sourceBytes))
+            }), " \xb7", " ", OF("shaderPackListing:filesValue", {
+              files: String(QF.pack.files.length)
+            })]
+          }), (0, JF.jsx)(DF, {
+            picked: QF
+          })]
+        }), !RF && (0, JF.jsxs)(JF.Fragment, {
+          children: [(0, JF.jsxs)("label", {
+            className: "ShaderPackPublishField",
+            children: [(0, JF.jsx)("span", {
+              children: OF("general:name")
+            }), (0, JF.jsx)(zF.e, {
+              className: "ShaderPackPublishInput",
+              defaultValue: TF,
+              maxLength: oF.B,
+              onValueChange: aF
+            }, IF), QF && rF && (0, JF.jsx)("span", {
+              className: "ShaderPackPublishHint",
+              children: OF("shaderPackListing:nameTooShort", {
+                min: String(oF.F)
+              })
+            })]
+          }), (0, JF.jsxs)("label", {
+            className: "ShaderPackPublishField",
+            children: [(0, JF.jsx)("span", {
+              children: OF("general:description")
+            }), (0, JF.jsx)(zF.e, {
+              className: "ShaderPackPublishInput ShaderPackPublishDescription",
+              defaultValue: VF,
+              maxLength: oF.s,
+              onValueChange: BF,
+              useTextarea: !0
+            }, IF)]
+          })]
+        }), GF && (0, JF.jsx)("div", {
+          className: "ShaderPackPublishNote Error",
+          children: GF
+        }), (0, JF.jsxs)(KF.l, {
+          className: "ShaderPackPublishButton",
+          disabled: !kF,
+          loading: AF,
+          onClick: () => {
+            !async function() {
+              var FF;
+              if (!QF) return;
+              const {
+                name: jF,
+                description: pF
+              } = null !== RF && void 0 !== RF ? RF : {
+                name: uF,
+                description: VF.trim()
+              }, HF = {
+                packId: null !== (FF = null === RF || void 0 === RF ? void 0 : RF.packId) && void 0 !== FF ? FF : null,
+                name: jF,
+                description: pF,
+                apiVersion: QF.pack.manifest.apiVersion,
+                files: (0, WF.u)(QF.pack.files),
+                keepCircleShadows: !0 === QF.pack.manifest.keepCircleShadows
+              };
+              if ((new TextEncoder).encode(JSON.stringify(HF)).byteLength > 1024 * oF.Q) SF(OF("shaderPackListing:publishTooBig", {
+                kilobytes: String(oF.Q)
+              }));
+              else {
+                UF(!0), SF(null);
+                try {
+                  hF(await iF.e.publishShaderPack(YF, HF))
+                } catch (vF) {
+                  console.error("Failed to publish the shader pack", vF), SF((0, yF.t)(vF, OF, "shaderPackListing:publishFailed"))
+                } finally {
+                  UF(!1)
+                }
+              }
+            }()
+          },
+          children: [(0, JF.jsx)(tF.e, {
+            name: "upload"
+          }), " ", OF(RF ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+        })]
+      })
+    }
+
+    function DF(FF) {
+      let {
+        picked: jF
+      } = FF;
+      const {
+        t: pF
+      } = (0, lF.C)(), {
+        validation: HF
+      } = jF;
+      return null === HF ? (0, JF.jsx)("div", {
+        className: "ShaderPackPublishNote",
+        children: pF("shaderPackListing:publishUnchecked")
+      }) : HF.ok ? (0, JF.jsxs)(JF.Fragment, {
+        children: [(0, JF.jsxs)("div", {
+          className: "ShaderPackPublishNote Ready",
+          children: [(0, JF.jsx)(tF.e, {
+            name: "circle-check"
+          }), " ", pF("shaderPackListing:publishReady")]
+        }), HF.offInStrict.length > 0 && (0, JF.jsxs)(JF.Fragment, {
+          children: [(0, JF.jsxs)("div", {
+            className: "ShaderPackPublishNote Warning",
+            children: [(0, JF.jsx)(tF.e, {
+              name: "triangle-exclamation"
+            }), " ", pF("shaderPack:offInStrict")]
+          }), (0, JF.jsx)(qF.d, {
+            diagnostics: HF.offInStrict,
+            t: pF
+          })]
+        })]
+      }) : (0, JF.jsxs)(JF.Fragment, {
+        children: [(0, JF.jsxs)("div", {
+          className: "ShaderPackPublishNote Error",
+          children: [(0, JF.jsx)(tF.e, {
+            name: "triangle-exclamation"
+          }), " ", pF("shaderPackListing:publishHasErrors")]
+        }), (0, JF.jsx)(qF.d, {
+          diagnostics: HF.errors,
+          more: HF.moreErrors,
+          t: pF
+        })]
+      })
+    }
+    const hF = "\0";
+
+    function bF() {
+      const {
+        t: FF
+      } = (0, lF.C)(), [jF, pF] = FF("shaderPackListing:bloxdhubHelp", {
+        site: hF
+      }).split(hF);
+      return (0, JF.jsxs)("p", {
+        className: "ShaderPackPublishIntro",
+        children: [jF, (0, JF.jsx)("a", {
+          className: "ShaderPackPublishLink",
+          href: oF.i,
+          target: "_blank",
+          rel: "noopener noreferrer",
+          children: oF.c
+        }), pF]
+      })
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

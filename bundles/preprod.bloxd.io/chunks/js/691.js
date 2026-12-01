@@ -1,19 +1,62 @@
 export const id = 691;
 export const ids = [691];
 export const modules = {
-  65232: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      lod3DPixelShaderWGSL: () => AC
+  65808: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      applyLightFoOffset: () => WF,
+      getFloatingOriginOffset: () => oF,
+      lightFoVersion: () => vF,
+      wrapRenderableForFO: () => tF
     });
-    var oC = lC(42376);
-    const aC = "lod3DPixelShader",
-      PC = "const GammaEncodePowerApprox=1.0/2.2;varying vUV: vec2f;var textureSampler: texture_3d<f32>;uniform lod: f32;uniform slice: f32;uniform gamma: i32;@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {let textureSize=textureDimensions(textureSampler,0);let textureCoordinates=vec3i(vec2i(fragmentInputs.vUV*vec2f(textureSize.xy)),i32(uniforms.slice));fragmentOutputs.color=textureLoad(textureSampler,textureCoordinates,i32(uniforms.lod));if (uniforms.gamma==0) {fragmentOutputs.color=vec4f(pow(fragmentOutputs.color.rgb,vec3f(GammaEncodePowerApprox)),fragmentOutputs.color.a);}}\n";
-    oC.d.ShadersStoreWGSL[aC] || (oC.d.ShadersStoreWGSL[aC] = PC);
-    const AC = {
-      name: aC,
-      shader: PC
+    var HF = pF(55150);
+
+    function oF(FF) {
+      const jF = FF.camera;
+      if (!jF) return {
+        x: 0,
+        y: 0,
+        z: 0
+      };
+      const pF = jF.worldMatrix;
+      return {
+        x: pF[12],
+        y: pF[13],
+        z: pF[14]
+      }
+    }
+
+    function vF(FF) {
+      return FF.camera ? FF.camera.worldMatrixVersion : 0
+    }
+
+    function WF(FF, jF) {
+      const pF = jF.camera?.worldMatrix;
+      if (!pF) return;
+      const oF = pF[12],
+        vF = pF[13],
+        WF = pF[14];
+      let tF = 0;
+      for (const KF of jF.lights) {
+        if (tF >= HF.c) break;
+        if (!KF._writeLightUbo) continue;
+        const jF = 4 + 16 * tF,
+          pF = FF[jF + 3];
+        if (0 === pF || 2 === pF) {
+          const pF = KF.worldMatrix;
+          FF[jF] = pF[12] - oF, FF[jF + 1] = pF[13] - vF, FF[jF + 2] = pF[14] - WF
+        }
+        tF++
+      }
+    }
+
+    function tF(FF, jF, pF) {
+      let HF = -1;
+      return () => {
+        const oF = jF.camera ? jF.camera.worldMatrixVersion : -1;
+        oF !== HF && (pF(), HF = oF), FF()
+      }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

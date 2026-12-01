@@ -1,24 +1,24 @@
-export const id = 30;
-export const ids = [30];
+export const id = 31;
+export const ids = [31];
 export const modules = {
-  41841: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      default: () => oC
+  42120: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      default: () => HF
     });
-    const oC = function() {
-      let CC;
+    const HF = function() {
+      let FF;
       return {
-        onCreate: DC => {
-          CC = DC
+        onCreate: jF => {
+          FF = jF
         },
-        onPlayerAltAction: (DC, lC, oC, aC, PC, AC) => {
-          if (!AC || "Mesh" !== CC.getEntityType(AC)) return;
-          const KC = CC.getEntityName(AC);
-          "Perks" === KC ? CC.openShop(DC, !1, "Perks") : "Returning Bonus" === KC && CC.openShop(DC, !1, "Returning Player Bonus")
+        onPlayerAltAction: (jF, pF, HF, oF, vF, WF) => {
+          if (!WF || "Mesh" !== FF.getEntityType(WF)) return;
+          const tF = FF.getEntityName(WF);
+          "Perks" === tF ? FF.openShop(jF, !1, "Perks") : "Returning Bonus" === tF && FF.openShop(jF, !1, "Returning Player Bonus")
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);

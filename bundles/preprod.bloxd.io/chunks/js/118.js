@@ -1,489 +1,539 @@
 export const id = 118;
-export const ids = [118];
+export const ids = [116, 117, 118];
 export const modules = {
-  6051: (CC, DC, lC) => {
-    lC.d(DC, {
-      d: () => hC
+  38736: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      countDecodesAs: () => qF,
+      decodedAudio: () => gF
     });
-    var oC = lC(1214),
-      aC = lC.n(oC),
-      PC = lC(1581),
-      AC = lC(1572),
-      KC = lC(5039),
-      LC = lC(157),
-      vC = lC(5103),
-      bC = lC(5075),
-      cC = lC(1431);
+    var HF = pF(4316),
+      oF = pF(6131);
+    const vF = oF.Howler,
+      WF = new Map;
+    let tF = 0;
+    const KF = {
+        song: 0,
+        sound: 0
+      },
+      zF = new WeakMap,
+      CF = new WeakSet;
 
-    function hC(CC) {
-      let {
-        game: DC
-      } = CC;
-      const lC = (0, LC.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        oC = (0, vC.h)(DC, lC),
-        hC = (0, KC.h)(oC),
-        kC = void 0 !== hC.blurhash;
-      return (0, cC.jsxs)("div", {
-        className: "SchematicImageContainer",
-        children: [hC.isLoading && !kC && (0, cC.jsx)(AC.e, {
-          loaderType: "Secondary"
-        }), !hC.failed && (null !== hC.src || kC) && (0, cC.jsx)("div", {
-          className: aC()("SchematicImage", bC.j, {
-            SchematicImageFadeIn: hC.fadeIn && !kC
-          }),
-          style: (0, bC.i)(hC),
-          children: (0, cC.jsx)(bC.e, {
-            image: hC
-          })
-        }), hC.failed && (0, cC.jsx)("div", {
-          className: "SchematicImageError",
-          children: (0, cC.jsx)(PC.b, {
-            name: "face-dizzy"
-          })
-        })]
-      })
-    }
-  },
-  7739: (CC, DC, lC) => {
-    lC.r(DC), lC.d(DC, {
-      default: () => tC
-    });
-    lC(6044);
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(368),
-      KC = lC(1194),
-      LC = lC(1355),
-      vC = lC(1177),
-      bC = lC(1312),
-      cC = lC(1750),
-      hC = lC(5108),
-      kC = lC(1228),
-      QC = lC(6051),
-      rC = lC(3877),
-      yC = lC(1700),
-      iC = lC(5622),
-      XC = lC(6056),
-      RC = lC(1572),
-      EC = lC(1763),
-      xC = lC(5614),
-      nC = lC(3720),
-      wC = lC(6060),
-      uC = lC(7612),
-      jC = lC(1790),
-      SC = lC(1431);
-    const BC = [{
-        scope: "customGames",
-        title: "studio:leaderboardCustomGames"
-      }, {
-        scope: "allGames",
-        title: "studio:leaderboardAllGames"
-      }, {
-        scope: "dormantGames",
-        title: "studio:leaderboardDormantGames"
-      }],
-      sC = 25,
-      ZC = "scope",
-      UC = "category",
-      TC = "customGames";
-    const dC = 7,
-      MC = {
-        playsPerDay: null,
-        avgPlaytimeMinutes: null,
-        retention: null
-      };
-
-    function IC(CC) {
-      let {
-        position: DC
-      } = CC;
-      const lC = uC.e[DC];
-      return (0, SC.jsxs)("td", {
-        className: PC()("StudioLeaderboardPosition", {
-          StudioLeaderboardTopPosition: void 0 !== lC,
-          [`StudioLeaderboardTopPosition${DC}`]: void 0 !== lC
-        }),
-        children: [void 0 !== lC && (0, SC.jsx)("img", {
-          className: "StudioLeaderboardPositionItem",
-          src: lC,
-          alt: ""
-        }), DC]
-      })
+    function qF(FF, jF) {
+      return zF.set(FF, jF), FF
     }
 
-    function eC(CC) {
-      let {
-        discoverability: DC
-      } = CC;
-      const {
-        playsPerDay: lC,
-        avgPlaytimeMinutes: aC,
-        retention: PC
-      } = null === DC ? MC : (0, hC.m)(DC);
-      return (0, SC.jsxs)(oC.Fragment, {
-        children: [(0, SC.jsx)("td", {
-          children: null !== lC ? (0, hC.e)(lC) : "-"
-        }), (0, SC.jsx)("td", {
-          children: null !== aC ? (0, hC.f)(aC) : "-"
-        }), (0, SC.jsx)("td", {
-          children: null !== PC ? (0, hC.i)(PC) : "-"
-        })]
-      })
-    }
-
-    function qC(CC) {
-      let {
-        discoverability: DC
-      } = CC;
-      return (0, SC.jsx)("td", {
-        className: "StudioLeaderboardEngagementScore",
-        children: void 0 !== (null === DC || void 0 === DC ? void 0 : DC.engagementScore) ? (0, LC.I)(Math.round(DC.engagementScore)) : "-"
-      })
-    }
-
-    function tC() {
-      var CC, DC;
-      const {
-        t: lC
-      } = (0, bC.E)(), aC = (0, EC.useNavigatePreserveSearch)(), {
-        userContext: PC,
-        isUserContextUpdating: uC
-      } = (0, kC.b)(), MC = (0, nC.p)(), [tC, FC] = (0, xC.m)(), JC = (OC = tC.get(ZC), BC.some((CC => CC.scope === OC)) ? OC : TC);
-      var OC;
-      const VC = function(CC) {
-          return AC.W.includes(CC) ? CC : null
-        }(tC.get(UC)),
-        HC = (0, xC.e)(tC.get(xC.c)),
-        [WC, mC] = (0, oC.useState)(null),
-        [fC, GC] = (0, oC.useState)(!1);
-
-      function gC(CC) {
-        FC((DC => {
-          (0, xC.h)(DC, ZC, CC.scope === TC ? null : CC.scope), (0, xC.h)(DC, UC, CC.category), (0, xC.l)(DC, CC.page)
-        }))
+    function gF() {
+      return {
+        bytes: tF,
+        songsDecoded: KF.song,
+        soundsDecoded: KF.sound
       }
-      const zC = !uC && PC.playerHasRank("developer"),
-        YC = zC && "allGames" === JC,
-        NC = zC && "dormantGames" === JC;
-      (0, oC.useEffect)((() => {
-        if (uC) return;
-        let CC = !1;
-        return mC(null), GC(!1), cC.e.getPublishedGamePreviews(PC, {
-          searchQuery: null,
-          pageNumber: HC,
-          pageSize: sC,
-          onlyFavouriteGames: !1,
-          onlyOwnedGames: !1,
-          onlyApprovedGames: !1,
-          schematicIdsToExclude: [],
-          gameCategories: null !== VC ? [VC] : [],
-          upAndComing: !1,
-          dormantGames: NC,
-          sortByEngagementScore: !0,
-          firstPartyGameNames: YC ? vC.b : void 0,
-          includeOwners: !0
-        }).then((DC => {
-          CC || mC(DC)
-        })).catch((DC => {
-          console.error("Failed to load the studio leaderboard", DC), CC || GC(!0)
-        })), () => {
-          CC = !0
-        }
-      }), [uC, YC, NC, VC, HC, PC]);
-      const pC = null !== (CC = null === WC || void 0 === WC ? void 0 : WC.results) && void 0 !== CC ? CC : null,
-        CD = function(CC, DC, lC) {
-          const [aC, PC] = (0, oC.useState)({}), AC = lC ? (null !== CC && void 0 !== CC ? CC : []).flatMap((CC => "firstPartyGame" === CC.type ? [(0, KC.f)(CC.gameNameWithVariation, !0)] : [])).join(",") : "", LC = (0, oC.useMemo)((() => "" === AC ? [] : AC.split(",")), [AC]);
-          return (0, oC.useEffect)((() => {
-            if (0 === LC.length) return void PC({});
-            let CC = !1;
-            return cC.e.getGamesByAnalyticsIds(DC, LC).then((DC => {
-              CC || PC(DC)
-            })).catch((CC => {
-              console.error("Failed to load first party discoverability for the studio leaderboard", CC)
-            })), () => {
-              CC = !0
-            }
-          }), [LC, DC]), aC
-        }(pC, PC, zC),
-        DD = null !== pC ? function(CC, DC, lC, oC, aC) {
-          return CC.map(((CC, PC) => {
-            var AC;
-            const LC = oC + PC + 1;
-            if ("customGame" === CC.type) {
-              const DC = CC.preview;
-              return {
-                key: DC.schematicId,
-                position: LC,
-                thumbnail: (0, SC.jsx)(QC.d, {
-                  game: DC
-                }),
-                name: DC.name,
-                owner: CC.owner,
-                category: DC.gameCategory,
-                ccu: DC.ccu,
-                favourites: DC.favourites,
-                discoverability: (0, hC.n)(DC) ? DC : null,
-                url: (0, jC.r)((0, KC.d)(DC.schematicId))
-              }
-            }
-            const vC = CC.gameNameWithVariation,
-              bC = (0, KC.f)(vC, !0);
-            return {
-              key: vC,
-              position: LC,
-              thumbnail: (0, SC.jsx)(wC.b, {
-                game: vC
-              }),
-              name: (0, jC.p)(vC, aC),
-              owner: null,
-              category: (0, jC.g)(vC),
-              ccu: (0, nC.e)(vC, DC),
-              favourites: null,
-              discoverability: null !== (AC = lC[bC]) && void 0 !== AC ? AC : null,
-              url: (0, jC.r)(bC)
-            }
-          }))
-        }(pC, MC, CD, (HC - 1) * sC, lC) : [],
-        lD = !fC && null === WC,
-        oD = !lD && !fC && 0 === DD.length,
-        aD = null !== (DC = null === WC || void 0 === WC ? void 0 : WC.totalPages) && void 0 !== DC ? DC : 1;
-      return (0, SC.jsxs)("div", {
-        className: "StudioPage StudioLeaderboard",
-        children: [(0, SC.jsx)("div", {
-          className: "StudioPageHeader",
-          children: (0, SC.jsx)("h1", {
-            className: "StudioPageTitle",
-            children: lC("studio:leaderboard")
-          })
-        }), (0, SC.jsxs)("div", {
-          className: "StudioLeaderboardBanner",
-          children: [!NC && (0, SC.jsx)("div", {
-            children: lC("studio:leaderboardBanner")
-          }), NC && (0, SC.jsx)("div", {
-            children: lC("studio:leaderboardDormantBanner")
-          }), (0, SC.jsx)("div", {
-            children: lC("studio:leaderboardMetricsBanner", {
-              days: dC
-            })
-          })]
-        }), zC && (0, SC.jsx)("div", {
-          className: "StudioLeaderboardScopes",
-          children: BC.map((CC => (0, SC.jsx)(yC.P, {
-            active: JC === CC.scope,
-            onClick: () => {
-              gC({
-                scope: CC.scope,
-                category: VC,
-                page: 1
-              })
-            },
-            children: lC(CC.title)
-          }, CC.scope)))
-        }), (0, SC.jsxs)("div", {
-          className: "StudioLeaderboardCategories",
-          children: [(0, SC.jsx)(yC.P, {
-            active: null === VC,
-            onClick: () => {
-              gC({
-                scope: JC,
-                category: null,
-                page: 1
-              })
-            },
-            children: lC("studio:leaderboardAllCategories")
-          }), AC.W.map((CC => (0, SC.jsx)(yC.P, {
-            active: VC === CC,
-            onClick: () => {
-              gC({
-                scope: JC,
-                category: CC,
-                page: 1
-              })
-            },
-            children: (0, AC.kb)(CC)
-          }, CC)))]
-        }), lD && (0, SC.jsx)("div", {
-          className: "StudioPageLoader AnimFadeIn",
-          children: (0, SC.jsx)(RC.e, {})
-        }), fC && (0, SC.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: lC("studio:failedToLoadLeaderboard")
-        }), oD && (0, SC.jsx)("div", {
-          className: "StudioPageMessage AnimFadeIn",
-          children: lC("studio:leaderboardEmpty")
-        }), !lD && !fC && !oD && (0, SC.jsx)("div", {
-          className: "StudioLeaderboardTableScroll AnimFadeIn",
-          children: (0, SC.jsx)(XC.c, {
-            className: "StudioTable",
-            columns: [{
-              key: "position",
-              header: "#"
-            }, {
-              key: "game",
-              header: lC("general:game")
-            }, {
-              key: "owner",
-              header: lC("general:owner")
-            }, ...null === VC ? [{
-              key: "category",
-              header: lC("general:category")
-            }] : [], ...zC ? [{
-              key: "engagementScore",
-              header: "engagementScore"
-            }] : [], {
-              key: "playsPerDay",
-              header: lC("studio:leaderboardPlaysPerDay")
-            }, {
-              key: "sessionLength",
-              header: lC("studio:leaderboardSessionLength")
-            }, {
-              key: "retention",
-              header: lC("studio:leaderboardSessionsPerPlayer")
-            }, ...NC ? [] : [{
-              key: "ccu",
-              header: lC("studio:metricCcu")
-            }], {
-              key: "favourites",
-              header: lC("general:favourites")
-            }],
-            rows: DD,
-            getRowKey: CC => CC.key,
-            renderRow: CC => (0, SC.jsxs)("tr", {
-              onClick: () => {
-                aC(CC.url)
-              },
-              children: [(0, SC.jsx)(IC, {
-                position: CC.position
-              }), (0, SC.jsx)("td", {
-                children: (0, SC.jsx)(wC.f, {
-                  thumbnail: CC.thumbnail,
-                  name: CC.name
-                })
-              }), (0, SC.jsxs)("td", {
-                className: "StudioLeaderboardOwner",
-                children: [null === CC.owner && "-", null !== CC.owner && (0, SC.jsx)(rC.g, {
-                  playerSocialPreview: CC.owner,
-                  showLocation: !1,
-                  opensProfileCard: !1
-                })]
-              }), null === VC && (0, SC.jsx)("td", {
-                children: (0, AC.kb)(CC.category)
-              }), zC && (0, SC.jsx)(qC, {
-                discoverability: CC.discoverability
-              }), (0, SC.jsx)(eC, {
-                discoverability: CC.discoverability
-              }), !NC && (0, SC.jsx)("td", {
-                children: null !== CC.ccu ? (0, LC.I)(CC.ccu) : "-"
-              }), (0, SC.jsx)("td", {
-                children: null !== CC.favourites ? (0, LC.I)(CC.favourites) : "-"
-              })]
-            })
-          })
-        }), !fC && (0, SC.jsx)(iC.b, {
-          className: "AnimFadeIn",
-          page: HC,
-          totalPages: aD,
-          onSetPage: CC => {
-            gC({
-              scope: JC,
-              category: VC,
-              page: CC
-            })
+    }
+
+    function iF(FF) {
+      if (CF.has(FF)) return;
+      CF.add(FF);
+      const jF = 1 === FF.decodeAudioData.length,
+        pF = FF.decodeAudioData.bind(FF);
+      FF.decodeAudioData = (FF, HF, oF) => {
+        const CF = FF => {
+          const jF = vF._howls.filter((FF => "loaded" !== FF._state));
+          try {
+            null === HF || void 0 === HF || HF(FF)
+          } finally {
+            const pF = jF.find((FF => "loaded" === FF._state));
+            void 0 !== pF && "string" === typeof pF._src && function(FF, jF, pF) {
+              var HF;
+              tF += pF - (null !== (HF = WF.get(jF)) && void 0 !== HF ? HF : 0), WF.set(jF, pF);
+              const oF = zF.get(FF);
+              void 0 !== oF && KF[oF]++
+            }(pF, pF._src, FF.length * FF.numberOfChannels * Float32Array.BYTES_PER_ELEMENT)
           }
-        })]
-      })
+          return FF
+        };
+        if (!jF) return pF(FF, CF, oF);
+        const qF = pF(FF).then(CF);
+        return qF.catch((FF => {
+          null === oF || void 0 === oF || oF(FF)
+        })), qF
+      }
+    }(0, HF.c)(gF);
+    const lF = oF.Howl.prototype,
+      sF = lF.init;
+    lF.init = function(FF) {
+      return oF.Howler.volume(), vF.ctx && iF(vF.ctx), sF.call(this, FF)
+    };
+    const ZF = lF.unload;
+    lF.unload = function() {
+      const FF = this._src,
+        jF = ZF.call(this);
+      if ("string" !== typeof FF) return jF;
+      const pF = WF.get(FF);
+      return void 0 !== pF && function(FF) {
+        return !vF._howls.some((jF => jF._src === FF || "string" === typeof jF._src && FF.indexOf(jF._src) >= 0))
+      }(FF) && (WF.delete(FF), tF -= pF), jF
     }
   },
-  6060: (CC, DC, lC) => {
-    lC.d(DC, {
-      b: () => AC,
-      f: () => PC
+  38767: (FF, jF, pF) => {
+    async function HF(FF) {
+      const jF = await fetch(FF, {
+        priority: "low"
+      });
+      if (!jF.ok) throw new Error(`Fetching ${FF} failed: HTTP ${jF.status}`);
+      const pF = jF.body.getReader();
+      for (; !(await pF.read()).done;);
+    }
+    pF.d(jF, {
+      d: () => HF
+    })
+  },
+  6131: (FF, jF, pF) => {
+    pF.r(jF), pF.d(jF, {
+      Howl: () => oF.Howl,
+      Howler: () => oF.Howler,
+      musicOutput: () => RF,
+      readyAudioContext: () => DF,
+      whenAudioOutput: () => sF
     });
-    var oC = lC(1790),
-      aC = lC(1431);
+    var HF, oF = pF(6140),
+      vF = pF(5023),
+      WF = pF(5835);
+    const tF = oF.Howler;
 
-    function PC(CC) {
-      let {
-        thumbnail: DC,
-        name: lC
-      } = CC;
-      return (0, aC.jsxs)("div", {
-        className: "StudioTableGameCell",
-        children: [(0, aC.jsx)("div", {
-          className: "StudioTableThumbnail",
-          children: DC
-        }), (0, aC.jsx)("span", {
-          className: "StudioTableGameName",
-          children: lC
-        })]
-      })
+    function KF() {
+      var FF, jF;
+      if (tF.ctx || !tF.usingWebAudio || "undefined" === typeof AudioContext || !(0, WF.f)()) return;
+      const pF = navigator.audioSession;
+      let HF;
+      "auto" === (null === pF || void 0 === pF ? void 0 : pF.type) && (pF.type = "ambient");
+      try {
+        HF = new AudioContext({
+          sampleRate: 44100
+        })
+      } catch {
+        return
+      }
+      const oF = HF.createGain();
+      oF.gain.setValueAtTime(tF._muted ? 0 : null !== (FF = tF._volume) && void 0 !== FF ? FF : 1, HF.currentTime), oF.connect(HF.destination), tF.ctx = HF, tF.masterGain = oF, null === (jF = tF._setup) || void 0 === jF || jF.call(tF)
+    }
+    tF._mobileUnloaded = !0;
+    const zF = tF.volume.bind(oF.Howler);
+    tF.volume = function() {
+      return KF(), zF(...arguments)
+    };
+    const CF = tF.mute.bind(oF.Howler);
+    tF.mute = FF => (KF(), CF(FF));
+    const qF = oF.Howl.prototype,
+      gF = qF.init;
+    qF.init = function(FF) {
+      return KF(), gF.call(this, FF)
+    };
+    let iF = [];
+    const lF = tF._setup;
+
+    function sF(FF) {
+      tF.ctx && tF.masterGain ? FF() : iF.push(FF)
     }
 
-    function AC(CC) {
-      let {
-        game: DC
-      } = CC;
-      return (0, aC.jsx)("img", {
-        className: "StudioTableThumbnailImage",
-        src: (0, oC.m)(DC),
-        alt: ""
-      })
+    function ZF() {
+      for (; tF._html5AudioPool.length < tF.html5PoolSize;) {
+        const FF = new Audio;
+        FF._unlocked = !0, tF._releaseHtml5Audio(FF)
+      }
+      for (const jF of tF._howls)
+        if (!jF._webAudio)
+          for (const pF of jF._getSoundIds()) {
+            var FF;
+            const HF = null === (FF = jF._soundById(pF)) || void 0 === FF ? void 0 : FF._node;
+            HF && !HF._unlocked && (HF._unlocked = !0, HF.load())
+          }
     }
-  },
-  7612: (CC, DC, lC) => {
-    lC.d(DC, {
-      e: () => oC
+    tF._setup = function() {
+      if (null === lF || void 0 === lF || lF.call(this), tF.ctx && tF.masterGain && iF.length > 0) {
+        const jF = iF;
+        iF = [];
+        for (const pF of jF) try {
+          pF()
+        } catch (FF) {
+          console.error("Audio output waiter failed", FF)
+        }
+      }
+    }, (0, WF.f)() && (tF._unlockAudio = () => {
+      const FF = tF.ctx;
+      if (tF._audioUnlocked || !FF) return;
+      tF.autoUnlock = !1;
+      const jF = FF.createBuffer(1, 1, 22050);
+      tF._scratchBuffer = jF;
+      const pF = new AbortController;
+      let HF = "afterPaint";
+      const oF = () => {
+          var HF;
+          if (tF._audioUnlocked) return;
+          null === (HF = tF._autoResume) || void 0 === HF || HF.call(tF);
+          const oF = FF.createBufferSource();
+          oF.buffer = jF, oF.connect(FF.destination), oF.start(0), FF.resume().catch((() => {})), oF.onended = () => {
+            oF.disconnect(0), tF._audioUnlocked = !0, pF.abort();
+            for (const FF of tF._howls) FF._emit("unlock")
+          }
+        },
+        KF = () => {
+          ZF(), oF()
+        },
+        zF = jF => {
+          if (ZF(), "inTap" === HF) {
+            if ("running" === FF.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), oF()
+          } else "afterPaint" === HF && (HF = "queued", (0, vF.b)(jF.timeStamp, (() => {
+            HF = "inTap", oF()
+          })))
+        };
+      for (const vF of ["touchstart", "touchend"]) document.addEventListener(vF, KF, {
+        capture: !0,
+        signal: pF.signal
+      });
+      for (const vF of WF.c) document.addEventListener(vF, zF, {
+        capture: !0,
+        signal: pF.signal
+      })
     });
-    const oC = {
-      1: lC(7621),
-      2: lC(7627),
-      3: lC(7633)
-    }
-  },
-  6056: (CC, DC, lC) => {
-    lC.d(DC, {
-      c: () => KC
-    });
-    var oC = lC(81),
-      aC = lC(1214),
-      PC = lC.n(aC),
-      AC = lC(1431);
+    let yF = 0;
+    const JF = null === (HF = tF._autoSuspend) || void 0 === HF ? void 0 : HF.bind(oF.Howler);
 
-    function KC(CC) {
+    function RF() {
+      DF();
+      const {
+        ctx: FF,
+        masterGain: jF
+      } = tF;
+      return FF && jF ? {
+        ctx: FF,
+        destination: jF,
+        holdAwake: FF => {
+          var jF, pF;
+          (yF += FF ? 1 : -1, FF) ? null === (jF = tF._autoResume) || void 0 === jF || jF.call(tF): null === (pF = tF._autoSuspend) || void 0 === pF || pF.call(tF)
+        },
+        wake: () => {
+          var jF;
+          "running" !== FF.state && (null === (jF = tF._autoResume) || void 0 === jF || jF.call(tF), FF.resume().catch((() => {})))
+        }
+      } : null
+    }
+
+    function DF() {
+      var FF;
+      (tF.volume(), tF.ctx && tF.autoUnlock) && (null === (FF = tF._unlockAudio) || void 0 === FF || FF.call(tF))
+    }
+    JF && (tF._autoSuspend = () => yF > 0 ? oF.Howler : JF())
+  },
+  38756: (FF, jF, pF) => {
+    function HF(FF, jF) {
       let {
-        columns: DC,
-        rows: lC,
-        getRowKey: aC,
-        renderRow: KC,
-        className: LC
-      } = CC;
-      return (0, AC.jsxs)("table", {
-        className: PC()("Table", LC),
-        children: [(0, AC.jsx)("thead", {
-          children: (0, AC.jsx)("tr", {
-            children: DC.map((CC => (0, AC.jsx)("th", {
-              children: CC.header
-            }, CC.key)))
-          })
-        }), (0, AC.jsx)("tbody", {
-          children: lC.map(((CC, DC) => (0, AC.jsx)(oC.Fragment, {
-            children: KC(CC, DC)
-          }, aC(CC))))
-        })]
-      })
+        afterJoin: pF,
+        joining: HF,
+        idle: oF,
+        fetchFile: vF,
+        xF: WF = () => !1
+      } = jF;
+      const tF = jF => {
+        jF >= FF.length || WF() || pF((() => {
+          oF((() => {
+            WF() || (HF() ? tF(jF) : vF(FF[jF]).catch((() => {})).finally((() => {
+              tF(jF + 1)
+            })))
+          }))
+        }))
+      };
+      tF(0)
+    }
+    pF.d(jF, {
+      c: () => HF
+    })
+  },
+  38753: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => HF
+    });
+    const HF = new Set(["gunSemiAutomatic", "gunSubmachineGun", "gunShotgun", "gunRifle", "gunPistol", "gunMisc", "step", "dig", "randomItems", "randomExp", "randomCash", "randomFallsmall", "note", "rpg", "phoneAndMoney"])
+  },
+  38781: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => vF,
+      g: () => tF,
+      i: () => WF
+    });
+    const HF = 4;
+    let oF = null;
+
+    function vF(FF) {
+      return oF = FF, () => {
+        oF === FF && (oF = null)
+      }
+    }
+
+    function WF() {
+      return null !== oF
+    }
+
+    function tF(FF, jF, pF, vF) {
+      const WF = function(FF, jF) {
+        return "randomCannon" === FF || "randomFirecracker" === FF ? "explosion" : FF.startsWith("gun") ? /_shot_|^headshot/.test(jF) ? "combat" : null : FF.startsWith("mob") ? "creature" : /^(hit\d*|bow|successfulBowHit)$/.test(jF) ? "combat" : /^(chestOpen|chestClose|doorOpen|doorClose|trapdoorOpen)/.test(jF) ? "container" : null
+      }(FF, jF);
+      if (null === WF || !oF) return;
+      pF * pF + vF * vF >= HF && oF(WF, Math.PI / 2 - Math.atan2(vF, pF))
     }
   },
-  6044: () => {},
-  7621: CC => {
-    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
+  38758: (FF, jF, pF) => {
+    pF.d(jF, {
+      e: () => CF,
+      h: () => qF
+    });
+    var HF = pF(20),
+      oF = pF(38723),
+      vF = pF(907),
+      WF = pF(38767),
+      tF = pF(6131),
+      KF = pF(242),
+      zF = pF(38756);
+    const CF = {
+        afterJoin: FF => {
+          (0, vF.b)(HF.e.get("gameState"), FF)
+        },
+        joining: () => (0, vF.f)(HF.e.get("gameState")),
+        idle: KF.d
+      },
+      qF = function(FF) {
+        const jF = new Set,
+          pF = new Set,
+          HF = jF => jF.flatMap((jF => {
+            const pF = (HF = (0, oF.q)(jF).src, vF = FF.canPlay, HF.find((FF => {
+              var jF;
+              const pF = null === (jF = /\.([^.]+)$/.exec(FF.split("?", 1)[0])) || void 0 === jF ? void 0 : jF[1];
+              return void 0 !== pF && vF(pF.toLowerCase())
+            })));
+            var HF, vF;
+            return void 0 === pF ? [] : [pF]
+          }));
+        return vF => {
+          var WF;
+          const tF = (0, oF.i)(vF),
+            KF = [];
+          jF.has(tF) || (jF.add(tF), KF.push(...HF((0, oF.l)(tF).filter((FF => FF !== vF)))));
+          const [CF, qF] = null !== (WF = [...oF.c].find((FF => {
+            let [, jF] = FF;
+            return jF.includes(tF)
+          }))) && void 0 !== WF ? WF : [void 0, []];
+          if (void 0 !== CF && !pF.has(CF)) {
+            pF.add(CF);
+            for (const FF of qF) jF.has(FF) || (jF.add(FF), KF.push(...HF((0, oF.l)(FF))))
+          }
+          KF.length > 0 && (0, zF.c)(KF, FF)
+        }
+      }({
+        ...CF,
+        fetchFile: WF.d,
+        canPlay: FF => !!tF.Howler.codecs(FF)
+      })
   },
-  7627: CC => {
-    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2WhxMjIwMDAcufYdRZz2OSXET4CBgYGBYc2mDyjpEpeL0AHVXTgCAQAJXjDPnoKDuAAAAABJRU5ErkJggg=="
+  38748: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => WF,
+      e: () => oF,
+      g: () => HF
+    });
+
+    function HF(FF) {
+      return FF.replace(/[_\-\s]*\d+$/, "") || FF
+    }
+
+    function oF(FF, jF, pF) {
+      return pF <= 0 ? 0 : FF * pF / Math.max(jF, pF)
+    }
+
+    function vF(FF, jF) {
+      const pF = FF.getDurationMs();
+      return pF > 0 ? FF.loudness * Math.max(0, 1 - (jF - FF.startMs) / pF) : 0
+    }
+    class WF {
+      constructor() {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 24,
+          jF = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 6;
+        this.maxVoices = FF, this.maxPerGroup = jF, this.voices = []
+      }
+      admit(FF) {
+        if (this.voices = this.voices.filter((FF => FF.isAlive())), null !== FF.group) {
+          const jF = this.voices.filter((jF => jF.group === FF.group));
+          if (jF.length >= this.maxPerGroup && !this.dropLeastWorth(jF, FF)) return !1
+        }
+        return !(this.voices.length >= this.maxVoices && !this.dropLeastWorth(this.voices, FF)) && (this.voices.push(FF), !0)
+      }
+      dropLeastWorth(FF, jF) {
+        let pF = null,
+          HF = 1 / 0;
+        for (const oF of FF) {
+          if (!oF.canStop()) continue;
+          const FF = vF(oF, jF.startMs);
+          FF < HF && (pF = oF, HF = FF)
+        }
+        return !(!pF || jF.loudness < HF) && (this.voices.splice(this.voices.indexOf(pF), 1), pF.stop(), !0)
+      }
+    }
   },
-  7633: CC => {
-    CC.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAK9JREFUOI3l0zEKwjAYhuE3QY+hWEWQ4lwovYE4WY+pDg7iBURwlrYgWtGD1EGCtk3aJZn6jV9+fh5CAp2LaBuY+zMArklW/PfreCUANttdaV7as31TE5pEyf0BwNQbAdCXUit1KmwUmaKkapd1Ya9atMn2h2PjQvdClVv+BCBNM+15vFxoe3fCKAwEgD8ZF/C7S5PIGw4EQP56uxXWfkoUBgCczpfSuzSJqrEu7GA+v28v0x7vVwcAAAAASUVORK5CYII="
+  38772: (FF, jF, pF) => {
+    pF.d(jF, {
+      d: () => yF,
+      g: () => ZF
+    });
+    var HF = pF(4155),
+      oF = pF(6131);
+    const vF = 1600,
+      WF = 1,
+      tF = .08,
+      KF = .1,
+      zF = 30;
+    let CF = null,
+      qF = !1,
+      gF = !1,
+      iF = null,
+      lF = !1;
+
+    function sF(FF) {
+      return Math.min(2e4, FF.sampleRate / 2)
+    }
+
+    function ZF(FF) {
+      if (lF = FF, FF === gF) return;
+      const {
+        ctx: jF,
+        masterGain: pF
+      } = oF.Howler;
+      if (!jF || !pF) return gF = !1, void((0, HF.r)("audio") && (0, HF.m)("audio", `water: no audio output yet, not muffled (${FF?"under":"out"})`));
+      gF = FF, null !== iF && (clearTimeout(iF), iF = null), CF && CF.context === jF && qF || (CF = jF.createBiquadFilter(), CF.type = "lowpass", CF.Q.value = WF, qF = !1);
+      const ZF = CF.frequency,
+        yF = jF.currentTime;
+      if (ZF.cancelScheduledValues(yF), FF) return qF ? ZF.setValueAtTime(ZF.value, yF) : (ZF.setValueAtTime(sF(jF), yF), CF.connect(jF.destination), pF.connect(CF), RF(pF, jF.destination), qF = !0, (0, HF.r)("audio") && (0, HF.m)("audio", `water: low-pass in the graph (context ${jF.state}, ${jF.sampleRate} Hz)`)), void ZF.exponentialRampToValueAtTime(vF, yF + tF);
+      ZF.setValueAtTime(ZF.value, yF), ZF.exponentialRampToValueAtTime(sF(jF), yF + KF), iF = setTimeout(JF, 1e3 * KF + zF)
+    }
+
+    function yF() {
+      lF = !1, gF = !1, null !== iF && (clearTimeout(iF), iF = null), JF()
+    }
+
+    function JF() {
+      if (iF = null, !qF || !CF) return;
+      qF = !1;
+      const {
+        masterGain: FF
+      } = oF.Howler, jF = CF.context;
+      FF && FF.context === jF && (FF.connect(jF.destination), RF(FF, CF)), CF.disconnect(), (0, HF.r)("audio") && (0, HF.m)("audio", "water: low-pass out of the graph")
+    }
+
+    function RF(FF, jF) {
+      try {
+        FF.disconnect(jF)
+      } catch {}
+    }(0, oF.whenAudioOutput)((function() {
+      lF && ZF(!0)
+    }))
+  },
+  38795: (FF, jF, pF) => {
+    pF.d(jF, {
+      b: () => vF,
+      d: () => WF,
+      h: () => HF
+    });
+    class HF {
+      constructor(FF) {
+        this.multipliers = {}, this._onUpdate = void 0, this._onUpdate = FF
+      }
+      setMultiplierType(FF, jF) {
+        var pF;
+        this.multipliers[FF] = jF, null === (pF = this._onUpdate) || void 0 === pF || pF.call(this)
+      }
+      removeMultiplier(FF) {
+        var jF;
+        delete this.multipliers[FF], null === (jF = this._onUpdate) || void 0 === jF || jF.call(this)
+      }
+      getMultiplierType(FF) {
+        return this.multipliers[FF]
+      }
+      getTotalMultipliedVal() {
+        let FF = 1;
+        for (const jF in this.multipliers) FF *= this.multipliers[jF];
+        return FF
+      }
+    }
+    class oF {
+      constructor() {
+        let FF = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        this.booleans = {}, this._onUpdate = void 0, this._onUpdate = FF
+      }
+      setBooleanType(FF, jF) {
+        const pF = this._getTotalBooleanVal();
+        this.booleans[FF] = !!jF;
+        const HF = this.getTotalBooleanVal();
+        var oF;
+        HF !== pF && (null === (oF = this._onUpdate) || void 0 === oF || oF.call(this, HF, this.booleans));
+        return HF
+      }
+      removeBoolean(FF) {
+        const jF = this._getTotalBooleanVal();
+        delete this.booleans[FF];
+        const pF = this._getTotalBooleanVal();
+        var HF;
+        null !== pF && pF !== jF && (null === (HF = this._onUpdate) || void 0 === HF || HF.call(this, pF, this.booleans));
+        return null !== pF && void 0 !== pF && pF
+      }
+      getBooleanType(FF) {
+        return this.booleans[FF]
+      }
+      getTotalBooleanVal() {
+        throw new Error("This is an abstract class, use BooleanAndCombinator")
+      }
+      forceUpdate() {
+        var FF;
+        null === (FF = this._onUpdate) || void 0 === FF || FF.call(this, this.getTotalBooleanVal(), this.booleans)
+      }
+      _getTotalBooleanVal() {
+        throw new Error("This is an abstract class, use BooleanAndCombinator")
+      }
+    }
+    class vF extends oF {
+      getTotalBooleanVal() {
+        const FF = this._getTotalBooleanVal();
+        if (null === FF) throw new Error("Should not be gotten before at least 1 type has been initialised");
+        return FF
+      }
+      _getTotalBooleanVal() {
+        let FF = !1,
+          jF = !0;
+        for (const pF in this.booleans) FF = !0, jF &&= this.booleans[pF];
+        return FF ? jF : null
+      }
+    }
+    class WF extends oF {
+      getTotalBooleanVal() {
+        const FF = this._getTotalBooleanVal();
+        if (null === FF) throw new Error("Should not be gotten before at least 1 type has been initialised");
+        return FF
+      }
+      _getTotalBooleanVal() {
+        let FF = !1,
+          jF = !1;
+        for (const pF in this.booleans) FF = !0, jF ||= this.booleans[pF];
+        return FF ? jF : null
+      }
+    }
+  },
+  38790: (FF, jF, pF) => {
+    pF.d(jF, {
+      c: () => vF,
+      e: () => HF,
+      i: () => oF
+    });
+    const HF = 15,
+      oF = 3,
+      vF = 30
   }
 };
 Object.freeze(modules);
-for (const CC in modules) Object.freeze(modules[CC]);
+for (const FF in modules) Object.freeze(modules[FF]);
